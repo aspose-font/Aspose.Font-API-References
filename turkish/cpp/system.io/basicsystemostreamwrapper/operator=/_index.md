@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BasicSystemOStreamWrapper::operator= metodu"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemOStreamWrapper::operator= metodu. C++'da taşıma atama operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSystemOStreamWrapper::operator= metodu. C++'da move atama operatörü."
 type: docs
 weight: 300
 url: /tr/cpp/system.io/basicsystemostreamwrapper/operator=/
@@ -28,7 +28,6 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 ## Ayrıca Bakınız
 
 * Class [BasicSystemOStreamWrapper](../)
-* Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemOStreamWrapper::operator=(const BasicSystemOStreamWrapper\&) method
@@ -42,7 +41,6 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

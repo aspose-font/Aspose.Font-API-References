@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyList::idx_get metodu"
+title: "System::Collections::Generic::_KeyList::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::_KeyList::idx_get metodu. Belirtilen konumdaki anahtarı alır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::_KeyList::idx_get yöntemi. C++'ta belirtilen konumdaki anahtarı alır."
 type: docs
 weight: 300
 url: /tr/cpp/system.collections.generic/_keylist/idx_get/
@@ -19,7 +19,7 @@ virtual TKey System::Collections::Generic::_KeyList<Dict>::idx_get(int index) co
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Anahtarı almak için indeks. |
+| index | int | [Index](../../../system/index/) anahtarı almak için. |
 
 ### ReturnValue
 

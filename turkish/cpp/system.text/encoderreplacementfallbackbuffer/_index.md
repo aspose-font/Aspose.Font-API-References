@@ -1,10 +1,10 @@
 ---
 title: "System::Text::EncoderReplacementFallbackBuffer sınıfı"
 linktitle: "EncoderReplacementFallbackBuffer"
-second_title: "Aspose.Font için C++"
-description: "System::Text::EncoderReplacementFallbackBuffer sınıfı. Kodlama geri dönüş stratejisini değiştirmek için tampon. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak allocate edilmelidir. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::EncoderReplacementFallbackBuffer sınıfı. Kodlama geri dönüş stratejisini değiştirmek için tampon. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Yığını üzerinde veya operator new ile bu tipin örneğini oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 1500
+weight: 1600
 url: /tr/cpp/system.text/encoderreplacementfallbackbuffer/
 ---
 ## EncoderReplacementFallbackBuffer class
@@ -26,7 +26,7 @@ class EncoderReplacementFallbackBuffer : public System::Text::EncoderFallbackBuf
 | [get_Remaining](./get_remaining/)() const override | Tampondaki kalan karakter sayısını alır. |
 | [GetNextChar](./getnextchar/)() override | Sonraki kullanılabilir karakteri alır. |
 | [MovePrevious](./moveprevious/)() override | Önceki karaktere hareket eder. |
-| [Reset](./reset/)() override | Tamponu başlangıç durumuna sıfırlar ([Fallback()](./fallback/) çağrısından önce). |
+| [Reset](./reset/)() override | Tamponu başlangıç durumuna sıfırlar ( [Fallback()](./fallback/) çağrısından önce). |
 ## Ayrıca Bakınız
 
 * Class [EncoderFallbackBuffer](../encoderfallbackbuffer/)

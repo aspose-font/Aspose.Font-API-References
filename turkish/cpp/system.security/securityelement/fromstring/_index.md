@@ -1,8 +1,8 @@
 ---
 title: "System::Security::SecurityElement::FromString yöntemi"
 linktitle: "FromString"
-second_title: "Aspose.Font için C++"
-description: "System::Security::SecurityElement::FromString yöntemi. XML kodundan C++'ta öğe oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::SecurityElement::FromString yöntemi. C++'ta XML kodundan öğe oluşturur."
 type: docs
 weight: 1900
 url: /tr/cpp/system.security/securityelement/fromstring/
@@ -27,7 +27,6 @@ Yeni oluşturulan öğe.
 
 ## Ayrıca Bakınız
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

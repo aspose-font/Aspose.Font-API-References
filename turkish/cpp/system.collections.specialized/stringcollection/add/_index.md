@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Add method"
+title: "System::Collections::Specialized::StringCollection::Add yöntemi"
 linktitle: "Add"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollection::Add method. C++'de değeri listenin sonuna ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollection::Add yöntemi. C++'de listenin sonuna değeri ekler."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.specialized/stringcollection/add/
@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::Add(const System::String
 
 ### ReturnValue
 
-Eklenecek öğenin indeksi.
+[Index](../../../system/index/) of inserted element.
 
 ## Ayrıca Bakınız
 

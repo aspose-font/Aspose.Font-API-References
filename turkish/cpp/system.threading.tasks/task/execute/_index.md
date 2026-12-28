@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::Execute metodu"
-linktitle: "Çalıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::Execute metodu. Görevin işlevini C++'ta yürütür."
+title: "System::Threading::Tasks::Task::Execute yöntemi"
+linktitle: "Execute"
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::Execute yöntemi. Görevin işlevini C++'da yürütür."
 type: docs
-weight: 1000
+weight: 1100
 url: /tr/cpp/system.threading.tasks/task/execute/
 ---
 ## Task::Execute method

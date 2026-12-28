@@ -1,8 +1,8 @@
 ---
 title: "System::DateTimeOffset::ParseExact yöntemi"
 linktitle: "ParseExact"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::ParseExact yöntemi. Belirtilen dizeyi, belirtilen biçimler, biçim sağlayıcı ve biçimlendirme stili kullanarak DateTimeOffset nesnesine C++'ta dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::ParseExact yöntemi. Belirtilen dizeyi, belirtilen biçimler, biçim sağlayıcı ve biçimlendirme stili kullanarak C++'de DateTimeOffset nesnesine dönüştürür."
 type: docs
 weight: 5600
 url: /tr/cpp/system/datetimeoffset/parseexact/
@@ -19,10 +19,10 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| input | const String\& | [String](../../string/) dönüştürmek için. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) biçim dizesi. |
+| input | const String\& | Dönüştürülecek [String](../../string/). |
+| formats | const ArrayPtr\<String\>\& | Biçim dizgelerinin [Array](../../array/) |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı. |
-| styles | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
+| stil | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -42,7 +41,7 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 ## DateTimeOffset::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Belirtilen dizeyi, belirtilen biçim, biçim sağlayıcı ve biçimlendirme stili kullanarak [DateTimeOffset](../) nesnesine dönüştürür.
+Belirtilen dizeyi, belirtilen biçim, biçim sağlayıcı ve biçimlendirme stilini kullanarak [DateTimeOffset](../) nesnesine dönüştürür.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -51,10 +50,10 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| input | const String\& | [String](../../string/) dönüştürmek için. |
+| input | const String\& | Dönüştürülecek [String](../../string/). |
 | biçim | const String\& | Biçim dizesi. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı. |
-| styles | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
+| stil | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
 
 ### ReturnValue
 
@@ -62,7 +61,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

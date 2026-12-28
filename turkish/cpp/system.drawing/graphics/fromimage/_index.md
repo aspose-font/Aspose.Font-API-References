@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Graphics::FromImage method"
 linktitle: "FromImage"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Graphics::FromImage method. C++'ta belirtilen görüntüden yeni bir Graphics nesnesi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Graphics::FromImage yöntemi. C++'ta belirtilen görüntüden yeni bir Graphics nesnesi oluşturur."
 type: docs
 weight: 300
 url: /tr/cpp/system.drawing/graphics/fromimage/
@@ -28,7 +28,6 @@ Oluşturulan [Graphics](../) nesnesi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Image](../../image/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

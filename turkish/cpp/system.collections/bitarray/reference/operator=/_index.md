@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::BitArray::Reference::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::Reference::operator= yöntemi. Referans alınan bit değerini C++'de ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::Reference::operator= yöntemi. C++'de referans alınan bit değerini ayarlar."
 type: docs
 weight: 500
 url: /tr/cpp/system.collections/bitarray/reference/operator=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections/bitarray/reference/operator=/
 ## Reference::operator=(bool) method
 
 
-Referans verilen bit değerini ayarlar.
+Referans alınan bit değerini ayarlar.
 
 ```cpp
 Reference & System::Collections::BitArray::Reference::operator=(bool value)
@@ -19,7 +19,7 @@ Reference & System::Collections::BitArray::Reference::operator=(bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | bool | ayarlamak için. |
+| value | bool | ayarlamak için. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Bu referans.
 
 ## Ayrıca Bakınız
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)
@@ -52,7 +51,6 @@ Bu referans.
 
 ## Ayrıca Bakınız
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

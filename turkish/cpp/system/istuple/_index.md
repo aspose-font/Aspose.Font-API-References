@@ -1,16 +1,16 @@
 ---
-title: "System::IsTuple method"
-linktitle: "IsTuple"
-second_title: "Aspose.Font için C++"
-description: "System::IsTuple yöntemi. Nesnenin tuple olup olmadığını (ITuple arayüzünü uygular) denetler. C++'ta konumsal desen uygulamasında kullanılır."
+title: "System::IsTuple yöntemi"
+linktitle: "DemetMi"
+second_title: "Aspose.Font C++ için"
+description: "System::IsTuple yöntemi. Nesnenin bir demet olup olmadığını (ITuple arayüzünü uygular) kontrol eder. C++'ta konumsal desen uygulamasında kullanılır."
 type: docs
-weight: 23100
+weight: 24900
 url: /tr/cpp/system/istuple/
 ---
 ## System::IsTuple method
 
 
-Nesnenin tuple olup olmadığını (ITuple arayüzünü uygular) denetler. Konumsal desen uygulamasında kullanılır.
+Nesnenin bir demet olup olmadığını (ITuple arayüzünü uygular) kontrol eder. Konumsal desen uygulamasında kullanılır.
 
 ```cpp
 bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
@@ -19,12 +19,12 @@ bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| nesne | const SharedPtr\<Object\>\& | denetlenecek nesne. |
-| uzunluk | int32_t | beklenen tuple uzunluğu |
+| nesne | const SharedPtr\<Object\>\& | kontrol edilecek nesne. |
+| uzunluk | int32_t | beklenen demet uzunluğu |
 
 ### ReturnValue
 
-nesnenin tuple olup olmadığı ve uzunluğunun beklenenle eşit olup olmadığı
+nesne bir demet mi ve uzunluğu beklenenle eşit mi
 
 ## Ayrıca Bakınız
 

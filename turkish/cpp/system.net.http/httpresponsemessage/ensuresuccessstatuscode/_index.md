@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode yöntemi"
+title: "System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode metodu"
 linktitle: "EnsureSuccessStatusCode"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode yöntemi. Durum kodunu kontrol eder. Durum kodu 2xx aralığında olmadığında C++'ta HttpRequestException fırlatılacaktır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode metodu. Durum kodunu kontrol eder. Durum kodu 2xx aralığına ait olmadığında HttpRequestException C++ içinde fırlatılır."
 type: docs
 weight: 300
 url: /tr/cpp/system.net.http/httpresponsemessage/ensuresuccessstatuscode/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http/httpresponsemessage/ensuresuccessstatuscode/
 ## HttpResponseMessage::EnsureSuccessStatusCode method
 
 
-Durum kodunu kontrol eder. Durum kodu 2xx aralığında olmadığında [HttpRequestException](../../httprequestexception/) fırlatılacaktır.
+Durum kodunu kontrol eder. [HttpRequestException](../../httprequestexception/) durum kodu 2xx aralığına ait olmadığında fırlatılacaktır.
 
 ```cpp
 System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode()
@@ -19,12 +19,11 @@ System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpResponseMessage::E
 
 ### ReturnValue
 
-Mevcut örnek.
+Geçerli örnek.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpResponseMessage](../)
 * Class [HttpResponseMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

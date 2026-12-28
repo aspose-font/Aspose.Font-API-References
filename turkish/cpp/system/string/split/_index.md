@@ -1,16 +1,16 @@
 ---
 title: "System::String::Split yöntemi"
-linktitle: "Split"
-second_title: "Aspose.Font için C++"
+linktitle: "Böl"
+second_title: "Aspose.Font C++ için"
 description: "System::String::Split yöntemi. Dizeyi C++'da karaktere göre böler."
 type: docs
-weight: 4300
+weight: 4400
 url: /tr/cpp/system/string/split/
 ---
 ## String::Split(char_t, int32_t, StringSplitOptions) const method
 
 
-Dizgeyi karaktere göre böler.
+Dizeyi karaktere göre böler.
 
 ```cpp
 ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -19,8 +19,8 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ayırıcı | char_t | Dizeyi bölecek karakter. |
-| count | int32_t | Döndürülecek azami alt dize sayısı. |
+| ayırıcı | char_t | Dizeyi bölmek için karakter. |
+| sayım | int32_t | Döndürülecek en fazla alt dize sayısı. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -38,7 +37,7 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 ## String::Split(char_t, StringSplitOptions) const method
 
 
-Dizgeyi karaktere göre böler.
+Dizeyi karaktere göre böler.
 
 ```cpp
 ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions opt=StringSplitOptions::None) const
@@ -47,7 +46,7 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ayırıcı | char_t | Dizeyi bölecek karakter. |
+| ayırıcı | char_t | Dizeyi bölmek için karakter. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -57,7 +56,6 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -65,7 +63,7 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 ## String::Split(char_t, char_t, StringSplitOptions) const method
 
 
-Dizgeyi iki karakterden birine göre böler.
+Dizeyi iki karakterden birine göre böler.
 
 ```cpp
 ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, StringSplitOptions opt=StringSplitOptions::None) const
@@ -74,8 +72,8 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| separatorA | char_t | Dizeyi bölecek ilk karakter. |
-| separatorB | char_t | Dizeyi bölecek ikinci karakter. |
+| separatorA | char_t | Dizeyi bölmek için ilk karakter. |
+| separatorB | char_t | Dizeyi bölmek için ikinci karakter. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -85,7 +83,6 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -93,7 +90,7 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## String::Split(const ArrayPtr\<char_t\>\&, int32_t, StringSplitOptions) const method
 
 
-Dizgeyi belirtilen karakterlerden birine göre böler.
+Dizeyi belirtilen karakterlerden birine göre böler.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32_t count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -102,8 +99,8 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) ayırıcı karakterlerin listesi. Boş ise, herhangi bir boşluk karakteri ayırıcı olarak kabul edilir. |
-| count | int32_t | Döndürülecek azami alt dize sayısı. |
+| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) ayırıcı karakterler. Boş ise, herhangi bir boşluk karakteri ayırıcı olarak kabul edilir. |
+| sayım | int32_t | Döndürülecek en fazla alt dize sayısı. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -113,7 +110,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -121,7 +117,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## String::Split(const ArrayPtr\<char_t\>\&, StringSplitOptions) const method
 
 
-Dizgeyi belirtilen karakterlerden birine göre böler.
+Dizeyi belirtilen karakterlerden birine göre böler.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, StringSplitOptions opt=StringSplitOptions::None) const
@@ -130,7 +126,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) ayırıcı karakterlerin listesi. Boş ise, herhangi bir boşluk karakteri ayırıcı olarak kabul edilir. |
+| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) ayırıcı karakterler. Boş ise, herhangi bir boşluk karakteri ayırıcı olarak kabul edilir. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -140,7 +136,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -148,7 +143,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 ## String::Split(const ArrayPtr\<String\>\&, int, StringSplitOptions) const method
 
 
-Dizeyi alt dizeye göre böler. Şu anda yalnızca sıfır veya bir öğeden oluşan ayırıcılar dizisini destekler.
+Dizeyi alt dizeye göre böler. Şu anda yalnızca sıfır veya bir eleman içeren ayırıcılar dizisini destekler.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -157,8 +152,8 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| separators | const ArrayPtr\<String\>\& | [Array](../../array/) ayırıcı dizelerin listesi. Boş ise, bölme işlemi yapılmaz. |
-| count | int | Bölünmüş dizi içindeki azami eleman sayısı. |
+| separators | const ArrayPtr\<String\>\& | [Array](../../array/) ayırıcı dizeler. Boş ise, bölme işlemi yapılmaz. |
+| sayım | int | Bölme dizisindeki en fazla öğe sayısı. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -168,7 +163,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -185,7 +179,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| separators | const ArrayPtr\<String\>\& | [Array](../../array/) ayırıcı dizelerin listesi. Boş ise, bölme işlemi yapılmaz. |
+| separators | const ArrayPtr\<String\>\& | [Array](../../array/) ayırıcı dizeler. Boş ise, bölme işlemi yapılmaz. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -195,7 +189,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -212,8 +205,8 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ayırıcı | const String\& | Ayırıcı olarak işlev gören alt dize. Boş ise, boşluk karakteri ayırıcı olarak davranır. |
-| count | int | Bölünmüş dizi içindeki azami eleman sayısı. |
+| ayırıcı | const String\& | Ayırıcı olarak kullanılan alt dize. Boş ise, boşluk karakteri ayırıcı olarak davranır. |
+| sayım | int | Bölme dizisindeki en fazla öğe sayısı. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -223,7 +216,6 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -240,7 +232,7 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ayırıcı | const String\& | Ayırıcı olarak işlev gören alt dize. Boş ise, boşluk karakteri ayırıcı olarak davranır. |
+| ayırıcı | const String\& | Ayırıcı olarak kullanılan alt dize. Boş ise, boşluk karakteri ayırıcı olarak davranır. |
 | opt | StringSplitOptions | Bölme seçenekleri. |
 
 ### ReturnValue
@@ -250,7 +242,6 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)

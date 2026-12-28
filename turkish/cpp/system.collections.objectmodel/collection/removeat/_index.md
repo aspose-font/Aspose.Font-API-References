@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::RemoveAt metodu"
+title: "System::Collections::ObjectModel::Collection::RemoveAt yöntemi"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::ObjectModel::Collection::RemoveAt metodu. Öğeyi C++'ta belirli konumda kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::ObjectModel::Collection::RemoveAt yöntemi. C++'da belirli konumdaki öğeyi kaldırır."
 type: docs
 weight: 1800
 url: /tr/cpp/system.collections.objectmodel/collection/removeat/
@@ -19,7 +19,7 @@ void System::Collections::ObjectModel::Collection<T>::RemoveAt(int index) overri
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin kaldırılacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi kaldırmak için. |
 
 ## Ayrıca Bakınız
 

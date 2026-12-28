@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Image::IsMultiImage yöntemi"
+title: "System::Drawing::Image::IsMultiImage metodu"
 linktitle: "IsMultiImage"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::IsMultiImage yöntemi. Orijinal formatın C++'da çoklu görüntü olup olmadığını döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::IsMultiImage metodu. Orijinal formatın çoklu görüntü olup olmadığını C++'da döndürür."
 type: docs
-weight: 2000
+weight: 2100
 url: /tr/cpp/system.drawing/image/ismultiimage/
 ---
 ## Image::IsMultiImage method

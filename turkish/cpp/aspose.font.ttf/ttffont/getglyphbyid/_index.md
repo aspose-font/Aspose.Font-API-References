@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::GetGlyphById yöntemi"
+title: "Aspose::Font::Ttf::TtfFont::GetGlyphById metodu"
 linktitle: "GetGlyphById"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtfFont::GetGlyphById yöntemi. Glifi glyph kimliğiyle döndürür. Glyph kimliği, font tipine bağlı olarak bir glif için benzersiz bir sayıdır. TTF Font glyph kimliği, (GlyphStringId) sınıfının ya da (GlyphUInt32Id) sınıfının bir örneği olabilir. Ad (string) glyph adresleme, TTF Fontlar için Post tablosu eşlemesi aracılığıyla desteklenir. CFF Font içinde ise, CFF yapıları glifleri isimle adreslemek için kullanılır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Ttf::TtfFont::GetGlyphById metodu. Glifi glyph kimliğiyle döndürür. Glyph kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. TTF Font glyph kimliği (GlyphStringId) sınıfının ya da (GlyphUInt32Id) sınıfının bir örneği olabilir. Ad (string) glyph adreslemesi, TTF Font'lar için Post tablo eşlemesi aracılığıyla desteklenir. CFF Font içinde ise, CFF yapıları glifleri isimle adreslemek için kullanılır C++'da."
 type: docs
 weight: 1800
 url: /tr/cpp/aspose.font.ttf/ttffont/getglyphbyid/
 ---
-## TtfFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## TtfFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Glyph'i glyph kimliğiyle döndürür. Glyph kimliği, font tipine bağlı olarak bir glif için benzersiz bir sayıdır. TTF [Font](../../../aspose.font/font/) glyph kimliği, ([GlyphStringId](../)) sınıfının ya da ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir. Ad (string) glyph adresleme, TTF Fontlar için Post tablosu eşlemesi aracılığıyla desteklenir. CFF [Font](../../../aspose.font/font/) içinde ise, CFF yapıları glifleri isimle adreslemek için kullanılır.
+Glifi glyph kimliğiyle döndürür. Glyph kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. TTF [Font](../../../aspose.font/font/) glyph kimliği ([GlyphStringId](../)) sınıfının ya da ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir. Ad (string) glyph adreslemesi, TTF Font'lar için Post tablo eşlemesi aracılığıyla desteklenir. CFF [Font](../../../aspose.font/font/) içinde ise, CFF yapıları glifleri isimle adreslemek için kullanılır.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kimlik | System::SharedPtr\<Glyphs::GlyphId\> | Glif kimliği. |
+| kimlik | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph kimliği. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glif.
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphById(System::String) method
+## TtfFont::GetGlyphById(const System::String\&) method
 
 
-Glifi glyph adıyla döndürür. Ad (string) glyph adresleme, TTF fontları için Post tablosu eşlemesi aracılığıyla desteklenir. CFF [Font](../../../aspose.font/font/) içinde ise, CFF yapıları glifleri isimle adreslemek için kullanılır.
+Glifi glyph adıyla döndürür. Ad (string) glyph adreslemesi, TTF fontları için Post tablo eşlemesi aracılığıyla desteklenir. CFF [Font](../../../aspose.font/font/) içinde ise, CFF yapıları glifleri isimle adreslemek için kullanılır.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System::String glyphName)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const System::String &glyphName)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphName | System::String | Glyph dize tanımlayıcısı. |
+| glyphName | const System::String\& | Glyph dize tanımlayıcısı. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ Glif.
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphById(uint32_t) method
+## TtfFont::GetGlyphById(const uint32_t\&) method
 
 
 Glif kimliğiyle glifi döndürür.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kimlik | uint32_t | Glif indeksi. |
+| kimlik | const uint32_t\& | Glif indeksi. |
 
 ### ReturnValue
 

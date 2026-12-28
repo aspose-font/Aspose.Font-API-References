@@ -1,8 +1,8 @@
 ---
-title: "System::Span::to_Span metodu"
+title: "System::Span::to_Span yöntemi"
 linktitle: "to_Span"
-second_title: "Aspose.Font için C++"
-description: "System::Span::to_Span yöntemi. Bir diziyi C++'da bir Span'e dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Span::to_Span yöntemi. Bir diziyi C++'ta Span'e dönüştürür."
 type: docs
 weight: 300
 url: /tr/cpp/system/span/to_span/
@@ -27,7 +27,6 @@ Diziyi temsil eden bir span.
 
 ## Ayrıca Bakınız
 
-* Class [Span](../)
 * Class [Span](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

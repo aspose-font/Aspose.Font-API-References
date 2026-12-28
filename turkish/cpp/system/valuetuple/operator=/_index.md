@@ -1,10 +1,10 @@
 ---
-title: "System::ValueTuple::operator= yöntemi"
+title: "System::ValueTuple::operator= metodu"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::ValueTuple::operator= yöntemi. Nesneyi bu değer tuple'ına C++'ta ayrıştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple::operator= metodu. Nesneyi bu değer tuple'ına C++'ta ayrıştırır."
 type: docs
-weight: 600
+weight: 800
 url: /tr/cpp/system/valuetuple/operator=/
 ---
 ## ValueTuple::operator=(const SharedPtr\<T\>\&) method
@@ -23,7 +23,6 @@ template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const Shar
 
 ## Ayrıca Bakınız
 
-* Class [ValueTuple](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
@@ -39,7 +38,6 @@ template<typename ...> ValueTuple & System::ValueTuple<Args>::operator=(const Va
 
 ## Ayrıca Bakınız
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

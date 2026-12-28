@@ -1,7 +1,7 @@
 ---
 title: "System::Drawing::Color::get_Blue metodu"
 linktitle: "get_Blue"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Drawing::Color::get_Blue metodu. ARGB değeri onaltılık gösterimde #FF0000FF olan bir rengi C++'da döndürür."
 type: docs
 weight: 3100
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Blue()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

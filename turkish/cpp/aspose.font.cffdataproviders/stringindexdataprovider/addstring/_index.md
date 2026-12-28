@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString metodu"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString method"
 linktitle: "AddString"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString metodu. C++'ta CFF String INDEX yapısına dize ekler."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString method. Dizeyi C++'da CFF String INDEX yapısına ekler."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
 ## StringIndexDataProvider::AddString method
 
 
-CFF String INDEX yapısına dize ekler.
+CFF String INDEX yapısına bir dize ekler.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(System::String value)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(const System::String &value)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::String | Dize değeri |
+| value | const System::String\& | Dize değeri |
 
 ## Ayrıca Bakınız
 

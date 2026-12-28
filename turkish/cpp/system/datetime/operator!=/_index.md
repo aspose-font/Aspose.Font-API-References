@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::DateTime::operator!= yöntemi. C++'ta geçerli nesne ile belirtilen DateTime nesnesinin farklı tarih ve saat değerlerini temsil edip etmediğini belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTime::operator!= yöntemi. Geçerli nesne ile belirtilen DateTime nesnesinin farklı tarih ve saat değerlerini temsil edip etmediğini belirler (C++)."
 type: docs
 weight: 3100
 url: /tr/cpp/system/datetime/operator!=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetime/operator!=/
 ## DateTime::operator!=(DateTime) const method
 
 
-Geçerli nesne ile belirtilen [DateTime](../) nesnesinin farklı tarih ve saat değerlerini temsil edip etmediğini belirler.
+Geçerli nesnenin ve belirtilen [DateTime](../) nesnesinin farklı tarih ve saat değerlerini temsil edip etmediğini belirler.
 
 ```cpp
 bool System::DateTime::operator!=(DateTime other) const
@@ -19,15 +19,14 @@ bool System::DateTime::operator!=(DateTime other) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | DateTime | Geçerli nesne ile karşılaştırılacak [DateTime](../) nesnesi |
+| other | DateTime | Geçerli nesneyle karşılaştırılacak [DateTime](../) nesnesi |
 
 ### ReturnValue
 
-Geçerli nesne ve belirtilen nesne farklı tarih ve saat değerlerini temsil ediyorsa doğru, aksi takdirde - yanlış
+Doğru ise geçerli nesne ve belirtilen nesne farklı tarih ve saat değerlerini temsil eder, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

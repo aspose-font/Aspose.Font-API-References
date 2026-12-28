@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::EventWaitHandle sınıfı"
 linktitle: "EventWaitHandle"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::EventWaitHandle sınıfı. Bekleyen iş parçacığına gönderilebilecek bir olay. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta işlevlere argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::EventWaitHandle sınıfı. Bekleyen iş parçacığına gönderilebilen bir olay. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığıt üzerinde veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 500
+weight: 700
 url: /tr/cpp/system.threading/eventwaithandle/
 ---
 ## EventWaitHandle class
@@ -28,7 +28,7 @@ class EventWaitHandle : public System::Threading::WaitHandle
 
 | Alan | Açıklama |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı geçerse ve hiçbir şey sinyal göndermezse, dizideki sinyalleri olan nesnenin indeksini döndürür. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı aşılır ve hiçbir şey sinyal vermezse dizideki sinyallenen nesnenin indeksini döndürür. |
 ## Ayrıca Bakınız
 
 * Class [WaitHandle](../waithandle/)

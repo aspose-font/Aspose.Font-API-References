@@ -1,10 +1,10 @@
 ---
 title: "System::Xml::Resolvers ad alanı"
 linktitle: "System::Xml::Resolvers"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta System::Xml::Resolvers ad alanını nasıl kullanılır."
 type: docs
-weight: 7900
+weight: 9100
 url: /tr/cpp/system.xml.resolvers/
 ---
 
@@ -19,4 +19,4 @@ url: /tr/cpp/system.xml.resolvers/
 
 | Enum | Açıklama |
 | --- | --- |
-| [XmlKnownDtds](./xmlknowndtds/) | Bu [Resolvers::XmlKnownDtds](./xmlknowndtds/) enumerasyonu, [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) tarafından kullanılır ve [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) tarafından tanınan hangi iyi bilinen DTD'lerin olduğunu tanımlar. |
+| [XmlKnownDtds](./xmlknowndtds/) | [Resolvers::XmlKnownDtds](./xmlknowndtds/) enum'ı, [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) tarafından kullanılır ve [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) tarafından tanınan bilinen DTD'leri tanımlar. |

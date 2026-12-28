@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs metodu"
+title: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs yöntemi"
 linktitle: "get_NumGlyphs"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs metodu. C++'ta glyph sayısı (“numGlyphs” ''maxp'' tablosundan)."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs yöntemi. C++'da glif sayısı (“numGlyphs” ''maxp'' tablosundan)."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
 ## TtfLtshTable::get_NumGlyphs method
 
 
-glif sayısı ('maxp' tablosundaki “numGlyphs” değerinden)
+'maxp' tablosundaki “numGlyphs” değerinden gelen glif sayısı.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs()

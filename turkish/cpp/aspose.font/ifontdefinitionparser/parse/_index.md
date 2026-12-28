@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::IFontDefinitionParser::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontDefinitionParser::Parse metodu. C++'de font dosyasını ayrıştırır."
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontDefinitionParser::Parse metodu. C++'da yazı tipi dosyasını ayrıştırır."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font/ifontdefinitionparser/parse/
@@ -10,10 +10,10 @@ url: /tr/cpp/aspose.font/ifontdefinitionparser/parse/
 ## IFontDefinitionParser::Parse method
 
 
-Yazı tipi dosyasını ayrıştırır.
+Font dosyasını ayrıştırır.
 
 ```cpp
-virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(System::SharedPtr<Sources::StreamSource> fontStreamSource)=0
+virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(const System::SharedPtr<Sources::StreamSource> &fontStreamSource)=0
 ```
 
 ## Ayrıca Bakınız

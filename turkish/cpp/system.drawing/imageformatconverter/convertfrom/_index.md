@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ImageFormatConverter::ConvertFrom metodu"
+title: "System::Drawing::ImageFormatConverter::ConvertFrom yöntemi"
 linktitle: "ConvertFrom"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::ImageFormatConverter::ConvertFrom metodu. C++'de nesneleri dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::ImageFormatConverter::ConvertFrom yöntemi. C++'da nesneleri dönüştürür."
 type: docs
 weight: 200
 url: /tr/cpp/system.drawing/imageformatconverter/convertfrom/
@@ -19,9 +19,9 @@ SharedPtr<Object> System::Drawing::ImageFormatConverter::ConvertFrom(const Share
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| context | const SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) dönüştürme bağlamı bilgisi. |
+| context | const SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) dönüşüm bağlamı bilgisi. |
 | kültür | const SharedPtr\<Globalization::CultureInfo\>\& | Nesneleri dönüştürürken kullanılacak kültür. |
-| value | const SharedPtr\<Object\>\& | [Object](../../../system/object/) dönüştürülecek. |
+| value | const SharedPtr\<Object\>\& | Dönüştürülecek [Object](../../../system/object/). |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ dönüştürülmüş nesne.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITypeDescriptorContext](../../../system.componentmodel/itypedescriptorcontext/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ImageFormatConverter](../)
@@ -48,9 +47,9 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) dönüştürme bağlamı bilgisi. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) dönüşüm bağlamı bilgisi. |
 | kültür | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Nesneleri dönüştürürken kullanılacak kültür. |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) dönüştürülecek. |
+| value | const System::SharedPtr\<System::Object\>\& | Dönüştürülecek [Object](../../../system/object/). |
 
 ### ReturnValue
 
@@ -76,9 +75,9 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) dönüştürme bağlamı bilgisi. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) dönüşüm bağlamı bilgisi. |
 | kültür | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Nesneleri dönüştürürken kullanılacak kültür. |
-| değer | const System::String\& | Dönüştürülecek değer. |
+| value | const System::String\& | Dönüştürülecek değer. |
 
 ### ReturnValue
 
@@ -105,7 +104,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) dönüştürülecek. |
+| value | const System::SharedPtr\<System::Object\>\& | Dönüştürülecek [Object](../../../system/object/). |
 
 ### ReturnValue
 

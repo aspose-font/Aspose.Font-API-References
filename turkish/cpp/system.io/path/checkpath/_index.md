@@ -1,8 +1,8 @@
 ---
 title: "System::IO::Path::CheckPath yöntemi"
 linktitle: "CheckPath"
-second_title: "Aspose.Font için C++"
-description: "System::IO::Path::CheckPath yöntemi. Belirtilen yolun geçerli olup olmadığını geçersiz karakterler içerip içermediğini kontrol ederek belirler. C++'da yol geçersiz karakterler içeriyorsa bir istisna fırlatılır."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::Path::CheckPath yöntemi. Belirtilen yolun geçerli olup olmadığını, geçersiz karakterler içerip içermediğini kontrol ederek belirler. C++'ta yol geçersiz karakterler içeriyorsa bir istisna fırlatılır."
 type: docs
 weight: 200
 url: /tr/cpp/system.io/path/checkpath/
@@ -21,7 +21,7 @@ static void System::IO::Path::CheckPath(const String &path, const String &msg=s_
 | --- | --- | --- |
 | yol | const String\& | Kontrol edilecek yol |
 | msg | const String\& | İstisna nesnesinin yapıcı metoduna geçirilecek mesaj |
-| allow_empty | bool | Boş veya null bir dizeyin doğru bir yol (true) olarak kabul edilip edilmeyeceğini belirtir (false); bu parametre false ve **path** boş ise bir ArgumentException fırlatılır; bu parametre false ve **path** null ise bir ArgumentNullException fırlatılır. |
+| allow_empty | bool | Boş veya null bir dizeyin doğru bir yol olarak kabul edilip edilmeyeceğini (doğru) belirtir; bu parametre false ise ve **path** boş ise bir [ArgumentException](../../../system/argumentexception/) fırlatılır; bu parametre false ise ve **path** null ise bir ArgumentNullException fırlatılır. |
 
 ## Ayrıca Bakınız
 

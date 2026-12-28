@@ -1,16 +1,16 @@
 ---
 title: "System::Drawing::Image::Save yöntemi"
 linktitle: "Save"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::Save yöntemi. Mevcut nesne tarafından temsil edilen görüntüyü, belirtilen kodlayıcı ve kodlayıcı parametrelerini kullanarak belirtilen akışa C++'da kaydeder."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::Save yöntemi. Mevcut nesne tarafından temsil edilen görüntüyü, belirtilen kodlayıcı ve kodlayıcı parametrelerini kullanarak belirtilen akıma C++'ta kaydeder."
 type: docs
-weight: 2200
+weight: 2300
 url: /tr/cpp/system.drawing/image/save/
 ---
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Mevcut nesne tarafından temsil edilen görüntüyü, belirtilen kodlayıcı ve kodlayıcı parametrelerini kullanarak belirtilen akışa kaydeder.
+Mevcut nesne tarafından temsil edilen görüntüyü belirtilen kodlayıcı ve kodlayıcı parametrelerini kullanarak belirtilen akışa kaydeder.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageCodecInfoPtr &encoder, const Imaging::EncoderParametersPtr &encoder_params)
@@ -19,9 +19,9 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | const SharedPtr\<System::IO::Stream\>\& | Görüntünün kaydedileceği bir akış |
-| kodlayıcı | const Imaging::ImageCodecInfoPtr\& | Kullanılacak kodlayıcı |
-| encoder_params | const Imaging::EncoderParametersPtr\& | Kullanılan kodlayıcının parametreleri |
+| stream | const SharedPtr\<System::IO::Stream\>\& | Görüntünün kaydedileceği bir akım |
+| encoder | const Imaging::ImageCodecInfoPtr\& | Kullanılacak kodlayıcı |
+| encoder_params | const Imaging::EncoderParametersPtr\& | Kullanılacak kodlayıcının parametreleri |
 
 ## Ayrıca Bakınız
 
@@ -35,7 +35,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageFormatPtr\&) method
 
 
-Geçerli nesne tarafından temsil edilen görüntüyü belirtilen akışa belirtilen biçimde kaydeder.
+Mevcut nesne tarafından temsil edilen görüntüyü belirtilen akışa belirtilen formatta kaydeder.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageFormatPtr &format)
@@ -44,8 +44,8 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | const SharedPtr\<System::IO::Stream\>\& | Görüntünün kaydedileceği bir akış |
-| biçim | const Imaging::ImageFormatPtr\& | Görüntünün kaydedileceği bir format |
+| stream | const SharedPtr\<System::IO::Stream\>\& | Görüntünün kaydedileceği bir akım |
+| biçim | const Imaging::ImageFormatPtr\& | Görüntüyü kaydetmek için bir biçim |
 
 ## Ayrıca Bakınız
 
@@ -58,7 +58,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 ## Image::Save(const String\&) method
 
 
-Geçerli nesne tarafından temsil edilen görüntüyü belirtilen dosyaya PNG biçiminde kaydeder.
+Mevcut nesne tarafından temsil edilen görüntüyü belirtilen dosyaya PNG formatında kaydeder.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename)
@@ -78,7 +78,7 @@ void System::Drawing::Image::Save(const String &filename)
 ## Image::Save(const String\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Geçerli nesne tarafından temsil edilen görüntüyü belirtilen kodlayıcı ve kodlayıcı parametrelerini kullanarak belirtilen dosyaya kaydeder.
+Mevcut nesne tarafından temsil edilen görüntüyü belirtilen kodlayıcı ve kodlayıcı parametrelerini kullanarak belirtilen dosyaya kaydeder.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCodecInfoPtr &encoder, const Imaging::EncoderParametersPtr &encoder_params)
@@ -88,7 +88,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | filename | const String\& | Görüntünün kaydedileceği dosyanın adı |
-| kodlayıcı | const Imaging::ImageCodecInfoPtr\& | Kullanılacak kodlayıcı |
+| encoder | const Imaging::ImageCodecInfoPtr\& | Kullanılacak kodlayıcı |
 | encoder_params | const Imaging::EncoderParametersPtr\& | Kullanılacak kodlayıcının parametreleri |
 
 ## Ayrıca Bakınız
@@ -102,7 +102,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 ## Image::Save(const String\&, const Imaging::ImageFormatPtr\&) method
 
 
-Geçerli nesne tarafından temsil edilen görüntüyü belirtilen dosyaya belirtilen biçimde kaydeder.
+Mevcut nesne tarafından temsil edilen görüntüyü belirtilen dosyaya belirtilen formatta kaydeder.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFormatPtr &format)
@@ -112,7 +112,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFo
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | filename | const String\& | Görüntünün kaydedileceği dosyanın adı |
-| biçim | const Imaging::ImageFormatPtr\& | Görüntünün kaydedileceği bir format |
+| biçim | const Imaging::ImageFormatPtr\& | Görüntüyü kaydetmek için bir biçim |
 
 ## Ayrıca Bakınız
 

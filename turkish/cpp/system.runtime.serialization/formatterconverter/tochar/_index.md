@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter::ToChar yöntemi"
+title: "System::Runtime::Serialization::FormatterConverter::ToChar metod"
 linktitle: "ToChar"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::Serialization::FormatterConverter::ToChar yöntemi. Bir değeri C++'da char16_t'ye dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::Serialization::FormatterConverter::ToChar metod. Bir değeri char16_t tipine C++'ta dönüştürür."
 type: docs
 weight: 400
 url: /tr/cpp/system.runtime.serialization/formatterconverter/tochar/
@@ -19,7 +19,7 @@ char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::Shar
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Dönüştürülmüş değer.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

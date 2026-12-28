@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern metodu"
+title: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern yöntemi"
 linktitle: "set_CurrencyPositivePattern"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern metodu. Para birimi pozitif desenini C++'da ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern yöntemi. C++'de para birimi pozitif desenini ayarlar."
 type: docs
 weight: 3800
 url: /tr/cpp/system.globalization/numberformatinfo/set_currencypositivepattern/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern(int va
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Desenin dizideki indeksi {"$n", "n$", "$ n", "n $"}, burada "n" sayı ve "$" para birimi simgesidir. |
+| value | int | [Index](../../../system/index/) dizisindeki desenin dizideki konumu {"$n", "n$", "$ n", "n $"}, burada "n" sayı ve "$" para birimi simgesidir. |
 
 ## Ayrıca Bakınız
 

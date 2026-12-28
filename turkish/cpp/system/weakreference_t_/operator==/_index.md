@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference< T >::operator== yöntemi"
+title: "System::WeakReference< T >::operator== method"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::WeakReference< T >::operator== yöntemi. C++'ta referans verilen nesneyi başka bir WeakReference sınıfı örneğiyle karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::WeakReference< T >::operator== yöntemi. C++'da referans verilen nesneyi başka bir WeakReference sınıfı örneğiyle karşılaştırır."
 type: docs
 weight: 300
 url: /tr/cpp/system/weakreference_t_/operator==/
@@ -27,7 +27,6 @@ Karşılaştırılan nesneler aynı nesneye referans veriyorsa doğru, aksi takd
 
 ## Ayrıca Bakınız
 
-* Class [WeakReference](../../weakreference/)
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

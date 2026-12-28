@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::NumberFormatInfo::set_PercentNegativePattern yöntemi"
 linktitle: "set_PercentNegativePattern"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentNegativePattern yöntemi. C++'de yüzde negatif desenini ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::NumberFormatInfo::set_PercentNegativePattern yöntemi. C++'ta yüzde negatif desenini ayarlar."
 type: docs
 weight: 5400
 url: /tr/cpp/system.globalization/numberformatinfo/set_percentnegativepattern/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentNegativePattern(int val
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Desenin dizi içindeki indeksi {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, burada "n" sayı, "%" yüzde işareti ve "-" eksi işaretidir. |
+| value | int | [Index](../../../system/index/) deseni dizideki indeksidir {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, burada "n" sayı, "%" yüzde işareti ve "-" eksi işaretidir. |
 
 ## Ayrıca Bakınız
 

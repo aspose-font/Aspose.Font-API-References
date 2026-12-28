@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::GetProperties metodu"
+title: "System::TypeInfo::GetProperties yöntemi"
 linktitle: "GetProperties"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetProperties metodu. Geçerli türün C++'taki tüm public özelliklerini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetProperties yöntemi. Geçerli Tipin C++'deki tüm genel özelliklerini döndürür."
 type: docs
-weight: 4000
+weight: 4300
 url: /tr/cpp/system/typeinfo/getproperties/
 ---
 ## TypeInfo::GetProperties() const method
 
 
-Geçerli Type'ın tüm public özelliklerini döndürür.
+Geçerli Tipin tüm genel özelliklerini döndürür.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties() const
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetPrope
 ## TypeInfo::GetProperties(System::Reflection::BindingFlags) const method
 
 
-Belirtilen bağlama kısıtlamalarını kullanarak geçerli Type'ın özelliklerini arar.
+Belirtilen bağlama kısıtlamalarını kullanarak geçerli Tipin özelliklerini arar.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties(System::Reflection::BindingFlags bindingAttr) const

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName metodu"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName metod"
 linktitle: "set_FamilyName"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName metodu. FamilyName değerini C++'ta alır/ayar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName metod. Alır/ayar FamilyName C++'da."
 type: docs
 weight: 3400
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_familyname/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_familyname/
 FamilyName'yi alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName(const System::String &value)
 ```
 
 ## Ayrıca Bakınız

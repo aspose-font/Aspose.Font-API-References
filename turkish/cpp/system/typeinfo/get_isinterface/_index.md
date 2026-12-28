@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::get_IsInterface metodu"
+title: "System::TypeInfo::get_IsInterface yöntemi"
 linktitle: "get_IsInterface"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::get_IsInterface metodu. Türün bir arayüz olup olmadığını gösteren bir değer alır; yani C++'ta sınıf ya da değer türü değildir."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::get_IsInterface yöntemi. Türün bir arayüz olup olmadığını gösteren bir değer alır; yani C++'ta sınıf ya da değer türü değildir."
 type: docs
-weight: 2200
+weight: 2300
 url: /tr/cpp/system/typeinfo/get_isinterface/
 ---
 ## TypeInfo::get_IsInterface method
 
 
-Type'ın bir arayüz olup olmadığını gösteren bir değer alır; yani bir sınıf veya değer tipi değildir.
+Type'ın bir arayüz olup olmadığını gösteren bir değer alır; yani sınıf veya değer tipi değildir.
 
 ```cpp
 bool System::TypeInfo::get_IsInterface() const

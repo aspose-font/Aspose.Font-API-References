@@ -1,7 +1,7 @@
 ---
 title: "System::IO::TextWriter::Write yöntemi"
 linktitle: "Write"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::IO::TextWriter::Write yöntemi. Belirtilen boolean değerinin dize temsilini C++'ta akışa yazar."
 type: docs
 weight: 900
@@ -19,7 +19,7 @@ virtual void System::IO::TextWriter::Write(bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | bool | Yazılacak değer |
+| value | bool | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -38,7 +38,7 @@ virtual void System::IO::TextWriter::Write(char_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | char_t | Yazılacak değer |
+| value | char_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -57,7 +57,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
 
 ## Ayrıca Bakınız
 
@@ -77,9 +77,9 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
-| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki 0 tabanlı indeks |
-| count | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki öğenin 0 tabanlı indeksi |
+| sayım | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin sonuna kadar sürdüğünü belirtir |
 
 ## Ayrıca Bakınız
 
@@ -90,7 +90,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 ## TextWriter::Write(const char_t *) method
 
 
-Belirtilen C-dizesini akışa yazar.
+Belirtilen c-dizisini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const char_t *value)
@@ -99,7 +99,7 @@ virtual void System::IO::TextWriter::Write(const char_t *value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const char_t * | Yazılacak c-string |
+| value | const char_t * | Yazılacak c-dizgisi |
 
 ## Ayrıca Bakınız
 
@@ -118,19 +118,18 @@ virtual void System::IO::TextWriter::Write(const SharedPtr<Object> &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<Object\>\& | Yazılacak nesne |
+| value | const SharedPtr\<Object\>\& | Yazılacak nesne |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TextWriter::Write(const String\&, const TArgs\&...) method
 
 
-Belirtilen değerleri belirtilen formata göre biçimlendirerek akışa yazar.
+Belirtilen değerleri belirtilen biçime göre biçimlendirerek akışa yazar.
 
 ```cpp
 template<class...> void System::IO::TextWriter::Write(const String &format, const TArgs &... args)
@@ -139,7 +138,7 @@ template<class...> void System::IO::TextWriter::Write(const String &format, cons
 
 | Parametre | Açıklama |
 | --- | --- |
-| TArgs | Yazılacak değer türlerinin listesi |
+| TArgs | Yazılacak değerlerin tip listesi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -164,7 +163,7 @@ virtual void System::IO::TextWriter::Write(const String &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Yazılacak dize |
+| value | const String\& | Yazılacak dize |
 
 ## Ayrıca Bakınız
 
@@ -184,7 +183,7 @@ virtual void System::IO::TextWriter::Write(const TypeInfo &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const TypeInfo\& | Yazılacak nesne |
+| value | const TypeInfo\& | Yazılacak nesne |
 
 ## Ayrıca Bakınız
 
@@ -204,7 +203,7 @@ virtual void System::IO::TextWriter::Write(Decimal value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | Decimal | Yazılacak nesne |
+| value | Decimal | Yazılacak nesne |
 
 ## Ayrıca Bakınız
 
@@ -224,7 +223,7 @@ virtual void System::IO::TextWriter::Write(double value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | double | Yazılacak değer |
+| value | double | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -243,7 +242,7 @@ virtual void System::IO::TextWriter::Write(float value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | float | Yazılacak değer |
+| value | float | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -262,7 +261,7 @@ virtual void System::IO::TextWriter::Write(int value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Yazılacak değer |
+| value | int | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -281,7 +280,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int64_t | Yazılacak değer |
+| value | int64_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -291,7 +290,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 ## TextWriter::Write(uint32_t) method
 
 
-Belirtilen işaretsiz 32-bit tam sayı değerinin dize temsilini akışa yazar.
+Belirtilen işaretsiz 32-bit tamsayı değerinin dize temsilini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint32_t value)
@@ -300,7 +299,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint32_t | Yazılacak değer |
+| value | uint32_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -310,7 +309,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 ## TextWriter::Write(uint64_t) method
 
 
-Belirtilen işaretsiz 64-bit tam sayı değerinin dize temsilini akışa yazar.
+Belirtilen işaretsiz 64-bit tamsayı değerinin dize temsilini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint64_t value)
@@ -319,7 +318,7 @@ virtual void System::IO::TextWriter::Write(uint64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint64_t | Yazılacak değer |
+| value | uint64_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 

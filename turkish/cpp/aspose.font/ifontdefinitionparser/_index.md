@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontDefinitionParser sınıf"
+title: "Aspose::Font::IFontDefinitionParser sınıfı"
 linktitle: "IFontDefinitionParser"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontDefinitionParser sınıf. C++'da yazı tipi dosyası ayrıştırıcıları için ortak arayüz."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontDefinitionParser sınıfı. C++'da font dosyası ayrıştırıcıları için ortak arayüz."
 type: docs
 weight: 1300
 url: /tr/cpp/aspose.font/ifontdefinitionparser/
@@ -20,7 +20,7 @@ class IFontDefinitionParser : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| virtual [Parse](./parse/)(System::SharedPtr\<Sources::StreamSource\>) | Yazı tipi dosyasını ayrıştırır. |
+| virtual [Parse](./parse/)(const System::SharedPtr\<Sources::StreamSource\>\&) | Font dosyasını ayrıştırır. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

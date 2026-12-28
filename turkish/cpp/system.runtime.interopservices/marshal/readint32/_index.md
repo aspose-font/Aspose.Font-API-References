@@ -1,10 +1,10 @@
 ---
 title: "System::Runtime::InteropServices::Marshal::ReadInt32 yöntemi"
 linktitle: "ReadInt32"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::ReadInt32 yöntemi. C++'ta bellekten int okur."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::ReadInt32 yöntemi. C++'ta belleğinden int okur."
 type: docs
-weight: 1100
+weight: 1200
 url: /tr/cpp/system.runtime.interopservices/marshal/readint32/
 ---
 ## Marshal::ReadInt32 method
@@ -19,8 +19,8 @@ static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
 
 ### ReturnValue
 

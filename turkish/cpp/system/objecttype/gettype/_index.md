@@ -1,8 +1,8 @@
 ---
 title: "System::ObjectType::GetType yöntemi"
 linktitle: "GetType"
-second_title: "Aspose.Font için C++"
-description: "System::ObjectType::GetType yöntemi. typeof() çevirisini uygular. C++'da ilkel tipler için aşırı yükleme."
+second_title: "Aspose.Font C++ için"
+description: "System::ObjectType::GetType yöntemi. typeof() çevirisini uygular. C++'ta Void için aşırı yükleme."
 type: docs
 weight: 100
 url: /tr/cpp/system/objecttype/gettype/
@@ -10,46 +10,90 @@ url: /tr/cpp/system/objecttype/gettype/
 ## ObjectType::GetType() method
 
 
-typeof() çevirisini uygular. İlkel tipler için aşırı yükleme.
+typeof() çevirisini uygular. [Void](../../void/) için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+const System::TypeInfo & System::ObjectType::GetType()
 ```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T | İlkel tip. |
-
-### ReturnValue
-
-Belirtilen tipi tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
+* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ObjectType::GetType() method
 
 
-typeof() çevirisini uygular. Enum tipleri için aşırı yükleme.
+typeof() çevirisini uygular. bool için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+const System::TypeInfo & System::ObjectType::GetType()
 ```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T | İlkel tip. |
-
-### ReturnValue
-
-Belirtilen tipi tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+typeof() çevirisini uygular. int64_t için aşırı yükleme.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Ayrıca Bakınız
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+typeof() çevirisini uygular. int32_t için aşırı yükleme.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Ayrıca Bakınız
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+typeof() çevirisini uygular. char16_t için aşırı yükleme.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Ayrıca Bakınız
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+typeof() çevirisini uygular. uint8_t için aşırı yükleme.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Ayrıca Bakınız
+
+* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,13 +103,36 @@ Belirtilen tipi tanımlayan [TypeInfo](../../typeinfo/) yapısına const referan
 typeof() çevirisini uygular. Yapılar ve işaretçiler için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
 | T | İlkel tip. |
+
+### ReturnValue
+
+Belirtilen yapıyı veya [SmartPtr](../../smartptr/) için çağrıldığında işaret edilen tipi tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
+
+## Ayrıca Bakınız
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+typeof() çevirisini uygular. MutlicastDelegate için aşırı yükleme.
+
+```cpp
+template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | MutlicastDelegate tipi. |
 
 ### ReturnValue
 
@@ -102,16 +169,16 @@ Belirtilen yapıyı tanımlayan [TypeInfo](../../typeinfo/) yapısına const ref
 ## ObjectType::GetType() method
 
 
-typeof() çevirisini uygular. MutlicastDelegate için aşırı yükleme.
+typeof() çevirisini uygular. Yapılar ve işaretçiler için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | MutlicastDelegate tipi. |
+| T | İlkel tip. |
 
 ### ReturnValue
 
@@ -125,10 +192,10 @@ Belirtilen yapıyı tanımlayan [TypeInfo](../../typeinfo/) yapısına const ref
 ## ObjectType::GetType() method
 
 
-typeof() çevirisini uygular. Yapılar ve işaretçiler için aşırı yükleme.
+typeof() çevirisini uygular. Enum tipleri için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
@@ -138,7 +205,7 @@ template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std
 
 ### ReturnValue
 
-Belirtilen yapıyı tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans veya [SmartPtr](../../smartptr/) için çağrıldığında işaret edilen tip.
+Belirtilen tipi tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
@@ -148,90 +215,23 @@ Belirtilen yapıyı tanımlayan [TypeInfo](../../typeinfo/) yapısına const ref
 ## ObjectType::GetType() method
 
 
-typeof() çevirisini uygular. uint8_t için aşırı yükleme.
+typeof() çevirisini uygular. İlkel tipler için aşırı yükleme.
 
 ```cpp
-const System::TypeInfo & System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | İlkel tip. |
+
+### ReturnValue
+
+Belirtilen tipi tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-typeof() çevirisini uygular. char16_t için aşırı yükleme.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Ayrıca Bakınız
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-typeof() çevirisini uygular. int32_t için aşırı yükleme.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Ayrıca Bakınız
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-typeof() çevirisini uygular. int64_t için aşırı yükleme.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Ayrıca Bakınız
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-typeof() çevirisini uygular. bool için aşırı yükleme.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Ayrıca Bakınız
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-typeof() çevirisini uygular. [Void](../../void/) için aşırı yükleme.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Ayrıca Bakınız
-
-* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -251,7 +251,7 @@ static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
 
 ### ReturnValue
 
-[String](../../string/) tipini tanımlayan [TypeInfo](../../typeinfo/) yapısına sabit referans.
+[String](../../string/) tipini tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
@@ -263,24 +263,24 @@ static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
 ## ObjectType::GetType(const T\&) method
 
 
-typeof() çevirisini uygular. Akıllı işaretçiler için aşırı yükleme.
+typeof() çevirisini uygular. İstisnalar için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | İşaretçi nesne tipi. |
+| T | [Exception](../../exception/) tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) için [TypeInfo](../../typeinfo/) al. |
+| obj | const T\& | [Object](../../object/) için [TypeInfo](../../typeinfo/) almak. |
 
 ### ReturnValue
 
-Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapısına sabit referans.
+Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
@@ -303,11 +303,11 @@ template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSm
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) için [TypeInfo](../../typeinfo/) al. |
+| obj | const T\& | [Object](../../object/) için [TypeInfo](../../typeinfo/) almak. |
 
 ### ReturnValue
 
-Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapısına sabit referans.
+Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
@@ -317,51 +317,24 @@ Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapı
 ## ObjectType::GetType(const T\&) method
 
 
-typeof() çevirisini uygular. İstisnalar için aşırı yükleme.
+typeof() çevirisini uygular. Akıllı işaretçiler için aşırı yükleme.
 
 ```cpp
-template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | [Exception](../../exception/) tipi. |
+| T | İşaretçi nesne tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) için [TypeInfo](../../typeinfo/) al. |
+| obj | const T\& | [Object](../../object/) için [TypeInfo](../../typeinfo/) almak. |
 
 ### ReturnValue
 
-Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapısına sabit referans.
-
-## Ayrıca Bakınız
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType(const T) method
-
-
-typeof() çevirisini uygular. İlkel tipler için aşırı yükleme.
-
-```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T | İlkel tip. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| obj | const T | IGNORED |
-
-### ReturnValue
-
-Geçilen nesnenin tipini tanımlayan [TypeInfo](../../typeinfo/) yapısına sabit referans.
+Geçilen nesnenin son sınıfını tanımlayan [TypeInfo](../../typeinfo/) yapısına const referans.
 
 ## Ayrıca Bakınız
 
@@ -384,7 +357,34 @@ template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::Ty
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const T | IGNORED |
+| obj | const T | YOK SAYILDI |
+
+### ReturnValue
+
+Geçilen nesnenin tipini tanımlayan [TypeInfo](../../typeinfo/) yapısına sabit referans.
+
+## Ayrıca Bakınız
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType(const T) method
+
+
+typeof() çevirisini uygular. İlkel tipler için aşırı yükleme.
+
+```cpp
+template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | İlkel tip. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| obj | const T | YOK SAYILDI |
 
 ### ReturnValue
 

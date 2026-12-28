@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::Compare metodu"
-linktitle: "Compare"
-second_title: "Aspose.Font için C++"
-description: "System::Uri::Compare metodu. Belirtilen Uri nesnelerini, belirtilen karşılaştırma kurallarını kullanarak C++'ta karşılaştırır."
+title: "System::Uri::Compare yöntemi"
+linktitle: "Karşılaştır"
+second_title: "Aspose.Font C++ için"
+description: "System::Uri::Compare yöntemi. Belirtilen karşılaştırma kurallarını kullanarak belirtilen Uri nesnelerini karşılaştırır (C++)."
 type: docs
 weight: 3500
 url: /tr/cpp/system/uri/compare/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/uri/compare/
 ## Uri::Compare method
 
 
-Belirtilen [Uri](../) nesnelerini, belirtilen karşılaştırma kurallarını kullanarak karşılaştırır.
+Belirtilen karşılaştırma kurallarını kullanarak belirtilen [Uri](../) nesnelerini karşılaştırır.
 
 ```cpp
 static int32_t System::Uri::Compare(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2, UriComponents partsToCompare, UriFormat compareFormat, StringComparison comparisonType)
@@ -32,7 +32,6 @@ static int32_t System::Uri::Compare(const SharedPtr<Uri> &uri1, const SharedPtr<
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Enum [UriComponents](../../uricomponents/)
 * Enum [UriFormat](../../uriformat/)
 * Enum [StringComparison](../../stringcomparison/)

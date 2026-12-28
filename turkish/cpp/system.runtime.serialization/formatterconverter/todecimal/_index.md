@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter::ToDecimal yöntemi"
+title: "System::Runtime::Serialization::FormatterConverter::ToDecimal metod"
 linktitle: "ToDecimal"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::Serialization::FormatterConverter::ToDecimal yöntemi. Bir değeri C++'da Decimal'e dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::Serialization::FormatterConverter::ToDecimal metod. Bir değeri Decimal tipine C++'ta dönüştürür."
 type: docs
 weight: 600
 url: /tr/cpp/system.runtime.serialization/formatterconverter/todecimal/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.runtime.serialization/formatterconverter/todecimal/
 ## FormatterConverter::ToDecimal method
 
 
-Bir değeri [Decimal](../../../system/decimal/) tipine dönüştürür.
+Bir değeri [Decimal](../../../system/decimal/)e dönüştürür.
 
 ```cpp
 Decimal System::Runtime::Serialization::FormatterConverter::ToDecimal(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ Decimal System::Runtime::Serialization::FormatterConverter::ToDecimal(System::Sh
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Dönüştürülmüş değer.
 
 * Class [Decimal](../../../system/decimal/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

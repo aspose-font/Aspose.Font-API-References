@@ -1,21 +1,25 @@
 ---
-title: "System::Security::Cryptography::DSASignatureFormatter::SetKey yöntemi"
+title: "System::Security::Cryptography::DSASignatureFormatter::SetKey metodu"
 linktitle: "SetKey"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::DSASignatureFormatter::SetKey yöntemi. C++'ta UYGULANMADI."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::DSASignatureFormatter::SetKey metodu. C++'ta imzalama için kullanılacak anahtarı ayarlar."
 type: docs
-weight: 300
+weight: 400
 url: /tr/cpp/system.security.cryptography/dsasignatureformatter/setkey/
 ---
 ## DSASignatureFormatter::SetKey method
 
 
-UYGULANMADI.
+İmzalama için kullanılacak anahtarı ayarlar.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureFormatter::SetKey(SharedPtr<AsymmetricAlgorithm> key) override
 ```
 
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| key | SharedPtr\<AsymmetricAlgorithm\> | Özel anahtarı tutan [DSA](../../dsa/) algoritması. |
 
 ## Ayrıca Bakınız
 

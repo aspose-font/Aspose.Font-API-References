@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Clone metodu"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Drawing2D::Matrix::Clone metodu. Geçerli nesnenin bir kopyasını C++'ta oluşturur."
+title: "System::Drawing::Drawing2D::Matrix::Clone method"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Drawing2D::Matrix::Clone yöntemi. Mevcut nesnenin bir kopyasını C++'da oluşturur."
 type: docs
 weight: 300
 url: /tr/cpp/system.drawing.drawing2d/matrix/clone/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing.drawing2d/matrix/clone/
 ## Matrix::Clone method
 
 
-Geçerli nesnenin bir kopyasını oluşturur.
+Mevcut nesnenin bir kopyasını oluşturur.
 
 ```cpp
 SharedPtr<Matrix> System::Drawing::Drawing2D::Matrix::Clone() const
@@ -19,12 +19,11 @@ SharedPtr<Matrix> System::Drawing::Drawing2D::Matrix::Clone() const
 
 ### ReturnValue
 
-Geçerli nesnenin tam bir kopyası olan bir [Matrix](../) nesnesi.
+Mevcut nesnenin tam bir kopyası olan bir [Matrix](../) nesnesi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Matrix](../)
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::CancellationTokenRegistration sınıfı"
+title: "System::Threading::CancellationTokenRegistration class"
 linktitle: "CancellationTokenRegistration"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::CancellationTokenRegistration sınıfı. C++'de bir iptal belirteci geri araması için kaydı temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::CancellationTokenRegistration sınıfı. C++'da bir iptal belirteci geri çağırması için kaydı temsil eder."
 type: docs
-weight: 300
+weight: 400
 url: /tr/cpp/system.threading/cancellationtokenregistration/
 ---
 ## CancellationTokenRegistration class
@@ -20,11 +20,11 @@ class CancellationTokenRegistration
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Dispose](./dispose/)() | Kayıt iptal edilir ve geri arama, ilişkili [CancellationTokenSource](../cancellationtokensource/) üzerinden kaldırılır. Bu yöntem çağrıldıktan sonra, ilişkili [CancellationTokenSource](../cancellationtokensource/) iptal edildiğinde kayıtlı geri arama artık tetiklenmez. |
+| [Dispose](./dispose/)() | Kayıtı iptal eder ve geri çağırmayı ilişkili [CancellationTokenSource](../cancellationtokensource/) üzerinden kaldırır. Bu yöntemi çağırdıktan sonra, ilişkili [CancellationTokenSource](../cancellationtokensource/) iptal edildiğinde kayıtlı geri çağırma artık tetiklenmez. |
 ## Açıklamalar
 
 
-Bu sınıf, bir iptal belirtecinden geri aramayı kayıttan çıkarmayı sağlar. İptal edildiğinde, geri aramayı ilişkili [CancellationTokenSource](../cancellationtokensource/) üzerinden kaldırır.
+Bu sınıf, bir iptal belirtecinden geri çağırmanın kaydını kaldırmaya izin verir. İptal edildiğinde, geri çağırmayı ilişkili [CancellationTokenSource](../cancellationtokensource/) üzerinden kaldırır.
 Bu sınıf doğrudan oluşturulmamalıdır - [CancellationToken](../cancellationtoken/) kayıt yöntemleri tarafından döndürülür.
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Exceptions::SvgConversionException typedef"
 linktitle: "SvgConversionException"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Exceptions::SvgConversionException typedef'i C++'ta nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da Aspose::Font::Exceptions::SvgConversionException typedef nasıl kullanılır?"
 type: docs
 weight: 1000
 url: /tr/cpp/aspose.font.exceptions/svgconversionexception/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.exceptions/svgconversionexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::SvgConversionException =  System::ExceptionWrapper<Details_SvgConversionException>
+using Aspose::Font::Exceptions::SvgConversionException = System::ExceptionWrapper<Details_SvgConversionException>
 ```
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
 title: "System::Version::CompareTo yöntemi"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "System::Version::CompareTo yöntemi. C++'da geçerli nesne ve belirtilen nesne tarafından temsil edilen sürümleri karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Version::CompareTo yöntemi. Geçerli nesne ve belirtilen nesne tarafından temsil edilen sürümleri C++'ta karşılaştırır."
 type: docs
 weight: 200
 url: /tr/cpp/system/version/compareto/
@@ -27,7 +27,6 @@ int System::Version::CompareTo(const Version &ver) const
 
 ## Ayrıca Bakınız
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

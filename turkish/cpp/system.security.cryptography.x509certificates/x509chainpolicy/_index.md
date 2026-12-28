@@ -1,16 +1,16 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy sınıfı"
 linktitle: "X509ChainPolicy"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509ChainPolicy sınıfı. X509 sertifika zinciri oluşturulurken uygulanacak zincir politikası. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta işlevlere argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509ChainPolicy sınıfı. X509 sertifika zinciri oluşturulurken uygulanacak zincir politikası. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Bu tür bir örnek asla yığına (stack) veya operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 1000
+weight: 1300
 url: /tr/cpp/system.security.cryptography.x509certificates/x509chainpolicy/
 ---
 ## X509ChainPolicy class
 
 
-X509 sertifika zinciri oluşturulurken uygulanacak zincir politikası. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirmek için kullanın.
+X509 sertifika zinciri oluşturulurken uygulanacak zincir politikası. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu tür bir örnek asla yığına (stack) veya operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 class X509ChainPolicy : public System::Object

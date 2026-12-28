@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_WhiteSmoke yöntemi"
 linktitle: "get_WhiteSmoke"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_WhiteSmoke yöntemi. ARGB değeri onaltılık gösterimde #FFF5F5F5 olan bir renk döndürür C++ içinde."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_WhiteSmoke yöntemi. C++'ta ARGB değeri onaltılık gösterimde #FFF5F5F5 olan bir rengi döndürür."
 type: docs
 weight: 16000
 url: /tr/cpp/system.drawing/color/get_whitesmoke/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_whitesmoke/
 ## Color::get_WhiteSmoke method
 
 
-ARGB değeri onaltılık gösterimde #FFF5F5F5 olan bir renk döndürür.
+ARGB değeri onaltılık gösterimde #FFF5F5F5 olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_WhiteSmoke()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_WhiteSmoke()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

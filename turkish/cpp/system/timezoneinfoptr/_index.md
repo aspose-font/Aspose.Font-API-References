@@ -1,16 +1,16 @@
 ---
 title: "System::TimeZoneInfoPtr typedef"
 linktitle: "TimeZoneInfoPtr"
-second_title: "Aspose.Font için C++"
-description: "System::TimeZoneInfoPtr typedef. C++'ta TimeZoneInfo sınıfının bir örneğine ortak gösterici için takma ad."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeZoneInfoPtr typedef. C++'da TimeZoneInfo sınıfının bir örneğine ortak gösterici için takma ad."
 type: docs
-weight: 13400
+weight: 14700
 url: /tr/cpp/system/timezoneinfoptr/
 ---
 ## TimeZoneInfoPtr typedef
 
 
-Ortak gösterici için bir [TimeZoneInfo](../timezoneinfo/) sınıf örneğine takma ad.
+Bir [TimeZoneInfo](../timezoneinfo/) sınıfı örneğine ortak gösterici için takma ad.
 
 ```cpp
 typedef SharedPtr<TimeZoneInfo> System::TimeZoneInfoPtr

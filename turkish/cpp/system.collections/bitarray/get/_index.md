@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Get method"
+title: "System::Collections::BitArray::Get metodu"
 linktitle: "Al"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::Get yöntemi. C++'da BitArray öğesini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::Get metodu. C++'de BitArray öğesini alır."
 type: docs
 weight: 800
 url: /tr/cpp/system.collections/bitarray/get/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::Get(int index) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Alınacak bitin indeksi. |
+| index | int | Alınacak bitin [Index](../../../system/index/). |
 
 ### ReturnValue
 

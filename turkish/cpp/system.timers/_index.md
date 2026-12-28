@@ -1,10 +1,10 @@
 ---
 title: "System::Timers ad alanı"
 linktitle: "System::Timers"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Timers ad alanı nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Timers ad alanını nasıl kullanılır."
 type: docs
-weight: 7100
+weight: 8300
 url: /tr/cpp/system.timers/
 ---
 
@@ -14,10 +14,10 @@ url: /tr/cpp/system.timers/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [ElapsedEventArgs](./elapsedeventargs/) | Zamanlayıcı olayı argümanları. |
-| [Timer](./timer/) | [Timer](./timer/) döngü içinde temsilciyi çağıran. |
+| [ElapsedEventArgs](./elapsedeventargs/) | Zamanlayıcı olayının argümanları. |
+| [Timer](./timer/) | [Timer](./timer/) döngü içinde delegeyi çağıran. |
 ## Typedefs
 
 | Typedef | Açıklama |
 | --- | --- |
-| [ElapsedEventHandler](./elapsedeventhandler/) | Zamanlayıcı olayını işlemek için temsilci türü. |
+| [ElapsedEventHandler](./elapsedeventhandler/) | Zamanlayıcı olayını işlemek için delege türü. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator== metodu"
+title: "System::Decimal::operator== method"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::operator== metodu. Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin C++'ta eşit olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::operator== method. C++'ta geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olup olmadığını belirler."
 type: docs
 weight: 2600
 url: /tr/cpp/system/decimal/operator==/
@@ -19,15 +19,14 @@ bool System::Decimal::operator==(const Decimal &d) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | const Decimal\& | Geçerli nesne ile karşılaştırılacak [Decimal](../) nesnesi |
+| d | const Decimal\& | Mevcut nesneyle karşılaştırmak için [Decimal](../) nesnesi |
 
 ### ReturnValue
 
-Doğru ise geçerli ve belirtilen nesneler tarafından temsil edilen değerler eşittir, aksi takdirde - yanlış
+Geçerli ve belirtilen nesneler tarafından temsil edilen değerler eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::Decimal::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Doğru ise geçerli nesne tarafından temsil edilen değer 0'dır, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer 0 ise doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 

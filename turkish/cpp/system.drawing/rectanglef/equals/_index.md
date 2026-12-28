@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Equals yöntemi"
+title: "System::Drawing::RectangleF::Equals method"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::RectangleF::Equals yöntemi. Geçerli ve belirtilen nesneler tarafından temsil edilen dikdörtgenlerin C++'da aynı olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::RectangleF::Equals method. Geçerli ve belirtilen nesneler tarafından temsil edilen dikdörtgenlerin C++'ta aynı olup olmadığını belirler."
 type: docs
 weight: 300
 url: /tr/cpp/system.drawing/rectanglef/equals/
@@ -23,11 +23,10 @@ bool System::Drawing::RectangleF::Equals(const RectangleF &rect) const
 
 ### ReturnValue
 
-Geçerli nesne ve belirtilen nesneler tarafından temsil edilen dikdörtgenler aynıysa doğru, aksi takdirde - yanlış
+Geçerli ve belirtilen nesneler tarafından temsil edilen dikdörtgenler aynıysa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::MatchEvaluator typedef"
 linktitle: "MatchEvaluator"
-second_title: "Aspose.Font için C++"
-description: "System::Text::RegularExpressions::MatchEvaluator typedef. C++'da eşleşmeyi değerlendirmek için delege türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::RegularExpressions::MatchEvaluator typedef. C++'ta eşleşmeyi değerlendirmek için delege türü."
 type: docs
 weight: 1400
 url: /tr/cpp/system.text.regularexpressions/matchevaluator/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.text.regularexpressions/matchevaluator/
 Eşleşmeyi değerlendirmek için delege türü.
 
 ```cpp
-using System::Text::RegularExpressions::MatchEvaluator =  System::MulticastDelegate<System::String(MatchPtr)>
+using System::Text::RegularExpressions::MatchEvaluator = System::MulticastDelegate<System::String(MatchPtr)>
 ```
 
 ## Ayrıca Bakınız

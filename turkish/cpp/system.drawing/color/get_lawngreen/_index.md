@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_LawnGreen yöntemi"
 linktitle: "get_LawnGreen"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LawnGreen yöntemi. ARGB değeri onaltılık gösterimde #FF7CFC00 olan bir renk döndürür C++ içinde."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LawnGreen yöntemi. C++'ta ARGB değeri onaltılık gösterimde #FF7CFC00 olan bir rengi döndürür."
 type: docs
 weight: 8300
 url: /tr/cpp/system.drawing/color/get_lawngreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LawnGreen()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

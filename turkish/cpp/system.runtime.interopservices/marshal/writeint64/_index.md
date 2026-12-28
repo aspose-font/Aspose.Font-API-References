@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt64 metodu"
+title: "System::Runtime::InteropServices::Marshal::WriteInt64 yöntemi"
 linktitle: "WriteInt64"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt64 metodu. C++'da long değerini belleğe yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::WriteInt64 yöntemi. C++'ta belleğe uzun değer yazar."
 type: docs
-weight: 2000
+weight: 2200
 url: /tr/cpp/system.runtime.interopservices/marshal/writeint64/
 ---
 ## Marshal::WriteInt64 method
 
 
-long'u belleğe yazar.
+Belleğe long yazar.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, int offset, int64_t value)
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, in
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
-| değer | int64_t | yazmak için. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
+| value | int64_t | yazmak için. |
 
 ## Ayrıca Bakınız
 

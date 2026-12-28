@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddMonths yöntemi"
+title: "System::DateTimeOffset::AddMonths metodu"
 linktitle: "AddMonths"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::AddMonths yöntemi. Belirtilen sayıda ayı DateTimeOffset nesnesine C++'de ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::AddMonths metodu. C++'ta DateTimeOffset nesnesine belirtilen sayıda ay ekler."
 type: docs
 weight: 700
 url: /tr/cpp/system/datetimeoffset/addmonths/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/addmonths/
 ## DateTimeOffset::AddMonths method
 
 
-Belirtilen sayıda ayı [DateTimeOffset](../) nesnesine ekler.
+[DateTimeOffset](../) nesnesine belirtilen sayıda ay ekler.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddMonths(int months) const
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddMonths(int months) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| aylar | int | Pozitif ya da negatif ay sayısı. |
+| aylar | int | Pozitif veya negatif ay sayısı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddMonths(int months) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

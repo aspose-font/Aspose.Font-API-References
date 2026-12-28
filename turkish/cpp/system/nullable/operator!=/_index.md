@@ -1,8 +1,8 @@
 ---
 title: "System::Nullable::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::Nullable::operator!= yöntemi. Geçerli nesne tarafından temsil edilen değerin, belirtilen Nullable nesnesi tarafından temsil edilen değere C++'ta eşit olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Nullable::operator!= yöntemi. C++'da mevcut nesne tarafından temsil edilen değerin, belirtilen Nullable nesnesi tarafından temsil edilen değere eşit olmadığını belirler."
 type: docs
 weight: 1000
 url: /tr/cpp/system/nullable/operator!=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/nullable/operator!=/
 ## Nullable::operator!=(const Nullable\<T1\>\&) const method
 
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen [Nullable](../) nesnesi tarafından temsil edilen değere eşit olmadığını belirler.
+Geçerli nesne tarafından temsil edilen değerin, belirtilen [Nullable](../) nesne tarafından temsil edilen değere eşit olmadığını belirler.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &other) const
@@ -19,19 +19,18 @@ template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &o
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Karşılaştırılacak [Nullable](../) nesnesinin temel türü |
+| T1 | Karşılaştırılacak [Nullable](../) nesnenin temel tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Karşılaştırma için [Nullable](../) nesnesine sabit referans |
+| other | const Nullable\<T1\>\& | Karşılaştırılacak [Nullable](../) nesneye sabit bir referans |
 
 ### ReturnValue
 
-Geçerli nesne tarafından temsil edilen değer, belirtilen [Nullable](../) nesnesi tarafından temsil edilen değere eşit değilse doğru, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer, belirtilen [Nullable](../) nesne tarafından temsil edilen değere eşit değilse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,15 +46,15 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Karşılaştırılacak değerin türü |
+| T1 | Karşılaştırılacak değerin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | const T1\& | Karşılaştırılacak değere sabit referans |
+| diğer | const T1\& | Karşılaştırılacak değere sabit bir referans |
 
 ### ReturnValue
 
-Geçerli nesne tarafından temsil edilen değer, belirtilen değere eşit değilse doğru, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer, belirtilen değere eşit değilse doğru, aksi takdirinde - yanlış
 
 ## Ayrıca Bakınız
 
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-Geçerli nesne tarafından temsil edilen değer null değilse doğru, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer null değilse doğru, aksi takdirinde - yanlış
 
 ## Ayrıca Bakınız
 

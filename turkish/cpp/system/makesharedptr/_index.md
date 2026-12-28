@@ -1,16 +1,16 @@
 ---
 title: "System::MakeSharedPtr yöntemi"
-linktitle: "MakeSharedPtr"
-second_title: "Aspose.Font için C++"
-description: "System::MakeSharedPtr yöntemi. Ham göstericiyi akıllı göstericiye dönüştürür. const göstericiler için aşırı yükleme. Örneğin C# yöntemlerinde ''this'' değişkeni C++'ta const olarak çevrildiğinde faydalıdır."
+linktitle: "PaylaşımlıGöstericiOluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::MakeSharedPtr yöntemi. Ham işaretçiyi akıllı işaretçiye dönüştürür. const işaretçiler için aşırı yükleme. Örneğin, C# yöntemlerinde ''this'' değişkeninin C++'da const olarak çevrildiği durumlarda faydalıdır."
 type: docs
-weight: 24900
+weight: 26700
 url: /tr/cpp/system/makesharedptr/
 ---
 ## System::MakeSharedPtr(const X *) method
 
 
-Ham göstericiyi akıllı göstericiye dönüştürür. const göstericiler için aşırı yükleme. Örneğin C# yöntemlerinde 'this' değişkeni const olarak çevrildiğinde faydalıdır.
+Ham işaretçiyi akıllı işaretçiye dönüştürür. const işaretçiler için aşırı yükleme. Örneğin, C# yöntemlerinde 'this' değişkeninin const olarak çevrildiği durumlarda faydalıdır.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
@@ -27,7 +27,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
 
 ### ReturnValue
 
-Nesneye paylaşımlı akıllı gösterici.
+Nesneye paylaşımlı akıllı işaretçi.
 
 ## Ayrıca Bakınız
 
@@ -37,7 +37,7 @@ Nesneye paylaşımlı akıllı gösterici.
 ## System::MakeSharedPtr(X *) method
 
 
-Ham göstericiyi akıllı göstericiye dönüştürür.
+Ham işaretçiyi akıllı işaretçiye dönüştürür.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
@@ -54,7 +54,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
 
 ### ReturnValue
 
-Nesneye paylaşımlı akıllı gösterici.
+Nesneye paylaşımlı akıllı işaretçi.
 
 ## Ayrıca Bakınız
 

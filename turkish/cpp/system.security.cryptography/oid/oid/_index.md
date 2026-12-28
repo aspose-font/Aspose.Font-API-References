@@ -1,7 +1,7 @@
 ---
 title: "System::Security::Cryptography::Oid::Oid yapıcı"
 linktitle: "Oid"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Security::Cryptography::Oid::Oid yapıcı. C++'da RTTI bilgisi."
 type: docs
 weight: 100
@@ -37,12 +37,11 @@ System::Security::Cryptography::Oid::Oid(const SharedPtr<Oid> &oid)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | Veri kopyalanacak tanımlayıcı. |
+| oid | const SharedPtr\<Oid\>\& | Verinin kopyalanacağı tanımlayıcı. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

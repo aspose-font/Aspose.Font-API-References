@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph yöntemi"
 linktitle: "GetFontMatrixForGlyph"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph yöntemi. C++'da kimliği belirtilen glif için dönüşüm matrisini hesaplar."
 type: docs
 weight: 600
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
 ## CffFontMetrics::GetFontMatrixForGlyph method
 
 
-Belirtilen kimliğe sahip glif için dönüşüm matrisini hesaplar.
+Kimliği belirtilen glif için dönüşüm matrisini hesaplar.
 
 ```cpp
-System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(System::SharedPtr<Glyphs::GlyphId> glyphId)
+System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(const System::SharedPtr<Glyphs::GlyphId> &glyphId)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glif tanımlayıcısı. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glif tanımlayıcısı. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TtfTables::TtfLtshTable sınıfı"
 linktitle: "TtfLtshTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfLtshTable sınıfı. C++'da TTF Yazı Tipi dosyasının Lineer Eşik tablosunu temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfLtshTable sınıfı. C++'ta TTF Font dosyasının Lineer Eşik tablosunu temsil eder."
 type: docs
 weight: 1100
 url: /tr/cpp/aspose.font.ttftables/ttfltshtable/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.ttftables/ttfltshtable/
 ## TtfLtshTable class
 
 
-TTF [Font](../../aspose.font/font/) dosyasının Lineer Eşik tablosunu temsil eder.
+TTF [Font](../../aspose.font/font/) dosyasının Linear Threshold tablosunu temsil eder.
 
 ```cpp
 class TtfLtshTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -20,10 +20,10 @@ class TtfLtshTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [get_NumGlyphs](./get_numglyphs/)() | glif sayısı ('maxp' tablosundaki “numGlyphs” değerinden) |
+| [get_NumGlyphs](./get_numglyphs/)() | 'maxp' tablosundaki “numGlyphs” değerinden gelen glif sayısı. |
 | static [get_Tag](./get_tag/)() | Tablo etiketini alır. |
 | [get_Version](./get_version/)() | Tablo sürümü. |
-| [GetYPel](./getypel/)(uint16_t) | Glif numarası hatalıysa glif için dikey piksel yüksekliğini/0 döndürür. |
+| [GetYPel](./getypel/)(uint16_t) | Glif numarası hatalıysa sıfır, aksi takdirde glif için dikey pel yüksekliğini döndürür. |
 ## Ayrıca Bakınız
 
 * Class [TtfTableBase](../ttftablebase/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Add metodu"
+title: "System::Drawing::SizeF::Add yöntemi"
 linktitle: "Add"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::SizeF::Add metodu. Belirtilen SizeF nesnelerinin toplamı olan yeni bir SizeF nesnesi döndürür; yani genişlik değeri belirtilen nesnelerin genişlik değerlerinin toplamına, yükseklik değeri ise belirtilen nesnelerin yükseklik değerlerinin toplamına eşittir C++ içinde."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::SizeF::Add yöntemi. Belirtilen SizeF nesnelerinin toplamı olan yeni bir SizeF nesnesi döndürür; yani genişlik değeri belirtilen nesnelerin genişlik değerlerinin toplamına, yükseklik değeri ise belirtilen nesnelerin yükseklik değerlerinin toplamına eşittir (C++)."
 type: docs
 weight: 1400
 url: /tr/cpp/system.drawing/sizef/add/
@@ -24,11 +24,10 @@ static SizeF System::Drawing::SizeF::Add(const SizeF &size1, const SizeF &size2)
 
 ### ReturnValue
 
-Bu [SizeF](../) nesnesi, **size1** ve **size2** toplamıdır
+**size1** ve **size2** toplamı olan [SizeF](../) nesnesi
 
 ## Ayrıca Bakınız
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

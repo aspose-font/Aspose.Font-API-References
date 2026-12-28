@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtcFontFileDefinition sınıfı"
 linktitle: "TtcFontFileDefinition"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtcFontFileDefinition sınıfı. C++'ta TTC Font için dosya tanımını temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Ttf::TtcFontFileDefinition sınıfı. C++'ta TTC Yazı Tipi için dosya tanımını temsil eder."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.ttf/ttcfontfiledefinition/
@@ -21,7 +21,7 @@ class TtcFontFileDefinition : public Aspose::Font::Sources::FontFileDefinition
 | Yöntem | Açıklama |
 | --- | --- |
 | [get_FontIndex](./get_fontindex/)() const | TTC [Font](../../aspose.font/font/) içinde [Font](../../aspose.font/font/) indeksini alır. |
-| [TtcFontFileDefinition](./ttcfontfiledefinition/)(int32_t, System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) | Yalnızca dosya içeriğini kullanarak bir dosya tanımı oluşturur. |
+| [TtcFontFileDefinition](./ttcfontfiledefinition/)(int32_t, const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) | Yalnızca dosya içeriği kullanarak bir dosya tanımı oluşturur. |
 ## Ayrıca Bakınız
 
 * Class [FontFileDefinition](../../aspose.font.sources/fontfiledefinition/)

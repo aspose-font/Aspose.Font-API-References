@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_MediumOrchid yöntemi"
 linktitle: "get_MediumOrchid"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_MediumOrchid yöntemi. ARGB değeri onaltılık gösterimde #FFBA55D3 olan bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_MediumOrchid yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FFBA55D3 olan bir rengi döndürür."
 type: docs
 weight: 10500
 url: /tr/cpp/system.drawing/color/get_mediumorchid/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_mediumorchid/
 ## Color::get_MediumOrchid method
 
 
-ARGB değeri onaltılık gösterimde #FFBA55D3 olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FFBA55D3 olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_MediumOrchid()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumOrchid()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

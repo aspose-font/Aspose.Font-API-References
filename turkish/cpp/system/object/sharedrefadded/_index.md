@@ -1,8 +1,8 @@
 ---
-title: "System::Object::SharedRefAdded yöntemi"
+title: "System::Object::SharedRefAdded metodu"
 linktitle: "SharedRefAdded"
-second_title: "Aspose.Font için C++"
-description: "System::Object::SharedRefAdded yöntemi. Paylaşılan referans sayacını artırır. Doğrudan çağrılmamalıdır; bunun yerine C++'ta akıllı işaretçiler veya ThisProtector kullanılmalıdır."
+second_title: "Aspose.Font C++ için"
+description: "System::Object::SharedRefAdded yöntemi. Paylaşılan referans sayacını artırır. Doğrudan çağrılmamalıdır; bunun yerine C++'da akıllı işaretçiler veya ThisProtector kullanın."
 type: docs
 weight: 1600
 url: /tr/cpp/system/object/sharedrefadded/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/object/sharedrefadded/
 ## Object::SharedRefAdded method
 
 
-Paylaşımlı referans sayacını artırır. Doğrudan çağrılmamalıdır; bunun yerine akıllı işaretçiler veya ThisProtector kullanılmalıdır.
+Paylaşılan referans sayacını artırır. Doğrudan çağrılmamalıdır; bunun yerine akıllı işaretçiler veya ThisProtector kullanılmalıdır.
 
 ```cpp
 Object * System::Object::SharedRefAdded()
@@ -19,7 +19,7 @@ Object * System::Object::SharedRefAdded()
 
 ### ReturnValue
 
-Mevcut nesneye ham işaretçi.
+Geçerli nesneye ham işaretçi.
 ## Açıklamalar
 
 
@@ -27,7 +27,6 @@ Uygulama.
 
 ## Ayrıca Bakınız
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

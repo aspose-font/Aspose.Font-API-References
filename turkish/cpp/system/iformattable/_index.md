@@ -1,16 +1,16 @@
 ---
 title: "System::IFormattable sınıfı"
 linktitle: "IFormattable"
-second_title: "Aspose.Font için C++"
-description: "System::IFormattable sınıfı. Belirtilen format dizesi ve format sağlayıcısını kullanarak geçerli nesnenin değerini biçimlendiren bir yöntem tanımlar (C++)."
+second_title: "Aspose.Font C++ için"
+description: "System::IFormattable sınıfı. Belirtilen biçim dizesi ve biçim sağlayıcısını kullanarak geçerli nesnenin değerini biçimlendiren bir yöntemi tanımlar."
 type: docs
-weight: 3900
+weight: 4200
 url: /tr/cpp/system/iformattable/
 ---
 ## IFormattable class
 
 
-Mevcut nesnenin değerini belirtilen format dizesi ve format sağlayıcıyı kullanarak biçimlendiren bir yöntemi tanımlar.
+Belirtilen biçim dizesi ve biçim sağlayıcıyı kullanarak mevcut nesnenin değerini biçimlendiren bir yöntemi tanımlar.
 
 ```cpp
 class IFormattable : public virtual System::Object

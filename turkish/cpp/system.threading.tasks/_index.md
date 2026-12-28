@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks ad alanı"
 linktitle: "System::Threading::Tasks"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Threading::Tasks ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Threading::Tasks ad alanı nasıl kullanılır."
 type: docs
-weight: 7000
+weight: 8200
 url: /tr/cpp/system.threading.tasks/
 ---
 
@@ -15,10 +15,10 @@ url: /tr/cpp/system.threading.tasks/
 | Sınıf | Açıklama |
 | --- | --- |
 | [Parallel](./parallel/) | Paralel döngüler ve bölgeler için destek sağlar. |
-| [ParallelLoopResult](./parallelloopresult/) | Bir [Parallel](./parallel/) döngüsünün tamamlama durumunu sağlar. |
+| [ParallelLoopResult](./parallelloopresult/) | [Parallel](./parallel/) döngüsünün tamamlama durumunu sağlar. |
 | [ParallelOptions](./paralleloptions/) | [Parallel](./parallel/) sınıfındaki yöntemlerin çalışmasını yapılandıran seçenekleri depolar. |
-| [ResultTask](./resulttask/) | Tamamlandığında bir sonuç değeri döndüren bir [Task](./task/) özelleştirmesidir. |
-| [ResultValueTask](./resultvaluetask/) | Doğrudan bir sonuç değeri ya da bir [ResultTask<T>](./resulttask/) içerebilen hibrit görev benzeri bir türü temsil eder. |
+| [ResultTask](./resulttask/) | Tamamlandığında bir sonuç değeri döndüren bir [Task](./task/) özelleştirmesi. |
+| [ResultValueTask](./resultvaluetask/) | Doğrudan bir sonuç değeri ya da bir [ResultTask<T>](./resulttask/) içerebilen hibrit görev benzeri bir tipi temsil eder. |
 | [Task](./task/) | Beklenebilen ve diğer görevlerle birleştirilebilen bir asenkron işlemi temsil eder. |
 | [TaskScheduler](./taskscheduler/) | Görevleri iş parçacıklarına kuyruğa ekleme düşük seviyeli işini yöneten bir nesneyi temsil eder. |
 | [ValueTask](./valuetask/) | Asenkron bir işlemin beklenebilir sonucunu sağlar. |

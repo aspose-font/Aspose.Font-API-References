@@ -1,16 +1,16 @@
 ---
 title: "System::Ref yöntemi"
 linktitle: "Ref"
-second_title: "Aspose.Font için C++"
-description: "System::Ref yöntemi. C++'ta Ref(std::ref(DynamicWeakPtr)) işlevinin çalışmasını sağlamak için sarmalayıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::Ref yöntemi. Ref(std::ref(DynamicWeakPtr)) işlevinin C++'ta çalışmasını sağlamak için bir sarmalayıcı."
 type: docs
-weight: 36700
+weight: 38700
 url: /tr/cpp/system/ref/
 ---
 ## System::Ref(const std::reference_wrapper\<T\>\&) method
 
 
-Ref(std::ref(DynamicWeakPtr)) işlevinin çalışmasını sağlamak için sarmalayıcı.
+Ref(std::ref(DynamicWeakPtr)) işlevinin çalışmasını sağlamak için bir sarmalayıcı.
 
 ```cpp
 template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::reference_wrapper<T> &wrapper)
@@ -19,15 +19,15 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Referans verilen tip. |
+| T | Referans alınan tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| sarmalayıcı | const std::reference_wrapper\<T\>\& | std sarmalayıcıyı açmak için. |
+| sarmalayıcı | const std::reference_wrapper\<T\>\& | std wrapper'ı açmak için. |
 
 ### ReturnValue
 
-[System](../):: içinde tanımlı referans tipi, std içinde değil.
+[System](../) içinde tanımlı referans türü, std içinde değil.
 
 ## Ayrıca Bakınız
 
@@ -65,7 +65,7 @@ Akıllı işaretçi referansı.
 ## System::Ref(T\&) method
 
 
-Nesnelere referans elde etmek için yardımcı işlev. Atamaların ardından [System::DynamicWeakPtr](../dynamicweakptr/) referans verilen nesneyi güncellemesini garanti etmek için kullanılır.
+Nesnelere referans edinmek için yardımcı işlev. Atamaların ardından [System::DynamicWeakPtr](../dynamicweakptr/) referans verilen nesneyi güncellemesini garanti etmek için kullanılır.
 
 ```cpp
 template<typename T> T & System::Ref(T &value)
@@ -74,15 +74,15 @@ template<typename T> T & System::Ref(T &value)
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Referans oluşturulacak tip. |
+| T | Referans oluşturulacak tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | T\& | Referans oluşturulacak değer. |
+| value | T\& | Referans oluşturulacak değer. |
 
 ### ReturnValue
 
-Bu işleve geçirilen değere referans.
+Bu fonksiyona geçirilen değere referans.
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName method"
+title: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName metodu"
 linktitle: "GetAllGlyphIndexesForGlyphName"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName method. C++'ta glif adıyla glif indekslerinin dizisini alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName metodu. C++'da glif adıyla glif indekslerinin dizisini alır."
 type: docs
 weight: 1300
 url: /tr/cpp/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
 ## TtfPostTable::GetAllGlyphIndexesForGlyphName method
 
 
-Glif adlarına göre glif indekslerinin dizisini alır.
+Glif adına göre glif indekslerinin dizisini alır.
 
 ```cpp
-System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName(System::String glyphName)
+System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName(const System::String &glyphName)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphName | System::String | Glif adı |
+| glyphName | const System::String\& | Glif adı |
 
 ### ReturnValue
 

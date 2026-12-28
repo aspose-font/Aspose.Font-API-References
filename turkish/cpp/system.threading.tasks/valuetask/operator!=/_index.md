@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Tasks::ValueTask::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::ValueTask::operator!= yöntemi. C++'ta ValueTask için eşitsizlik operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::ValueTask::operator!= yöntemi. C++'da ValueTask için eşitsizlik operatörü."
 type: docs
 weight: 1000
 url: /tr/cpp/system.threading.tasks/valuetask/operator!=/
@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ValueTask::operator!=(const ValueTask &other) con
 
 ### ReturnValue
 
-bool Örnekler eşit değilse true; aksi takdirde false.
+bool; örnekler eşit değilse doğru; aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

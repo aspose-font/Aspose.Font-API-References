@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_LightSeaGreen yöntemi"
+title: "System::Drawing::Color::get_LightSeaGreen metodu"
 linktitle: "get_LightSeaGreen"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LightSeaGreen yöntemi. ARGB değeri onaltılık gösterimde #FF20B2AA olan bir rengi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LightSeaGreen metodu. ARGB değeri onaltılık gösterimde #FF20B2AA olan bir rengi C++'da döndürür."
 type: docs
 weight: 9300
 url: /tr/cpp/system.drawing/color/get_lightseagreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSeaGreen()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

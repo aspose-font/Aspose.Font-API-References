@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BasicSystemIOStreamWrapper::AssignRV yöntemi"
 linktitle: "AssignRV"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemIOStreamWrapper::AssignRV yöntemi. C++'da taşıma yapıcı ve taşıma atama operatöründe işaretçileri sıfırlamak ve swap() çağırmak için kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSystemIOStreamWrapper::AssignRV yöntemi. C++'ta taşınma yapıcı ve taşınma atama operatöründe işaretçileri sıfırlamak ve swap() çağırmak için kullanılır."
 type: docs
 weight: 200
 url: /tr/cpp/system.io/basicsystemiostreamwrapper/assignrv/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicsystemiostreamwrapper/assignrv/
 ## BasicSystemIOStreamWrapper::AssignRV method
 
 
-Taşıma yapıcı ve taşıma atama operatöründe göstericileri sıfırlamak ve [swap()](../swap/) çağırmak için kullanılır.
+Göstericileri sıfırlamak ve [swap()](../swap/) çağırmak için move yapıcı ve move atama operatöründe kullanılır.
 
 ```cpp
 void System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::AssignRV(BasicSystemIOStreamWrapper &&right)
@@ -23,7 +23,6 @@ void System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::AssignRV(BasicSystemI
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

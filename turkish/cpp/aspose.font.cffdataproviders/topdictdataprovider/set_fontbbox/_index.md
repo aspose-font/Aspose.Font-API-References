@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox metodu"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox yöntemi"
 linktitle: "set_FontBBox"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox metodu. C++'ta FontBBox'i alır/ayar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox yöntemi. C++'ta FontBBox'yi alır/ayarlar."
 type: docs
 weight: 3500
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
@@ -10,10 +10,10 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
 ## TopDictDataProvider::set_FontBBox method
 
 
-Alır/ayar [FontBBox](../../../aspose.font/fontbbox/).
+[FontBBox](../../../aspose.font/fontbbox/) öğesini alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(System::SharedPtr<Aspose::Font::FontBBox> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(const System::SharedPtr<Aspose::Font::FontBBox> &value)
 ```
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::SetTemplateWeakPtr metodu"
+title: "System::Collections::CollectionBase::SetTemplateWeakPtr yöntemi"
 linktitle: "SetTemplateWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::CollectionBase::SetTemplateWeakPtr metodu. n''th şablon argümanını zayıf işaretçi (paylaşımlı yerine) olarak ayarlar. Kapsayıcılardaki işaretçilerin C++'ta zayıf moda geçişine izin verir."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::CollectionBase::SetTemplateWeakPtr yöntemi. n'inci şablon argümanını zayıf bir işaretçi (paylaşımlı yerine) olarak ayarlar. C++'ta kapsayıcılardaki işaretçileri zayıf moda geçiş yapmaya izin verir."
 type: docs
 weight: 700
 url: /tr/cpp/system.collections/collectionbase/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections/collectionbase/settemplateweakptr/
 ## CollectionBase::SetTemplateWeakPtr method
 
 
-n'inci şablon argümanını zayıf bir gösterici (paylaşılan yerine) olarak ayarlayın. Kapsayıcılardaki göstericileri zayıf moda geçiş yapmayı sağlar.
+n'inci şablon argümanını zayıf gösterici (paylaşımlı yerine) olarak ayarlayın. Kapsayıcılardaki göstergeleri zayıf moda geçişe izin verir.
 
 ```cpp
 void System::Collections::CollectionBase<T>::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Collections::CollectionBase<T>::SetTemplateWeakPtr(uint32_t argumen
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argüman | uint32_t | Zayıf işaretçi olarak ele alınacak şablon argümanının indeksi. |
+| argument | uint32_t | [Dizin](../../../system/index/) şablon argümanını zayıf işaretçi olarak ele alacak. |
 
 ## Ayrıca Bakınız
 

@@ -1,16 +1,16 @@
 ---
 title: "System::String::IsNullOrWhiteSpace yöntemi"
 linktitle: "IsNullOrWhiteSpace"
-second_title: "Aspose.Font için C++"
-description: "System::String::IsNullOrWhiteSpace yöntemi. Belirtilen dizenin C++'de null, boş veya yalnızca boşluk karakterlerinden oluşup oluşmadığını gösterir."
+second_title: "Aspose.Font C++ için"
+description: "System::String::IsNullOrWhiteSpace yöntemi. Belirtilen dizenin null, boş veya yalnızca boşluk karakterlerinden oluşup oluşmadığını C++'da gösterir."
 type: docs
-weight: 7200
+weight: 7300
 url: /tr/cpp/system/string/isnullorwhitespace/
 ---
 ## String::IsNullOrWhiteSpace method
 
 
-Belirtilen dizenin null, boş veya yalnızca boşluk karakterlerinden oluşup oluşmadığını gösterir.
+Belirtilen dizenin null, boş veya yalnızca boşluk karakterlerinden oluşup oluşmadığını belirtir.
 
 ```cpp
 static bool System::String::IsNullOrWhiteSpace(const String &str)
@@ -27,7 +27,6 @@ dize null veya boş veya yalnızca boşluk karakterlerinden oluşuyorsa true, ak
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

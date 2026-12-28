@@ -1,16 +1,16 @@
 ---
 title: "System::StringHashCompiletime sınıfı"
 linktitle: "StringHashCompiletime"
-second_title: "Aspose.Font için C++"
-description: "System::StringHashCompiletime sınıfı. C++'ta c-dizisinden bir hash değeri üreten yardımcı sınıf."
+second_title: "Aspose.Font C++ için"
+description: "System::StringHashCompiletime sınıfı. C++'ta c-string'den bir hash değeri üreten yardımcı sınıf."
 type: docs
-weight: 6000
+weight: 6900
 url: /tr/cpp/system/stringhashcompiletime/
 ---
 ## StringHashCompiletime class
 
 
-c-dizisinden (c-string) bir hash değeri üreten yardımcı sınıf.
+C-dizgisinden bir hash değeri üreten yardımcı sınıf.
 
 ```cpp
 template<unsigned>class StringHashCompiletime
@@ -19,12 +19,12 @@ template<unsigned>class StringHashCompiletime
 
 | Parametre | Açıklama |
 | --- | --- |
-| i | Hash değerinin üretilmesi gereken dizenin uzunluğu. |
+| i | Hash değerinin oluşturulacağı dizenin uzunluğu. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
-| static [Hash](./hash/)(uint32_t\&, int, const char_t *) | Belirtilen uzunluktaki belirtilen c-dizisinden bir hash değeri üretir. |
+| static [Hash](./hash/)(uint32_t\&, int, const char_t *) | Belirtilen uzunluktaki belirtilen c-string'den bir hash değeri üretir. |
 
 ## Ayrıca Bakınız
 

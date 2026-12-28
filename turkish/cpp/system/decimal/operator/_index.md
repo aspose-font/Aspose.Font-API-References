@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::operator/ yöntemi"
 linktitle: "operator/"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::operator/ yöntemi. Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesinin sonucu olan değeri temsil eden yeni bir Decimal sınıfı örneği döndürür C++ içinde."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::operator/ yöntemi. Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerle bölünmesinin sonucu olan bir değeri temsil eden Decimal sınıfının yeni bir örneğini döndürür C++ içinde."
 type: docs
 weight: 2100
 url: /tr/cpp/system/decimal/operator/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/decimal/operator/
 ## Decimal::operator/ method
 
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesinin sonucu olan değeri temsil eden yeni bir [Decimal](../) sınıfı örneği döndürür.
+Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerle bölünmesinin sonucu olan bir değeri temsil eden [Decimal](../) sınıfının yeni bir örneğini döndürür.
 
 ```cpp
 Decimal System::Decimal::operator/(const Decimal &d) const
@@ -19,15 +19,14 @@ Decimal System::Decimal::operator/(const Decimal &d) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | const Decimal\& | Bölücüyi temsil eden [Decimal](../) nesnesi |
+| d | const Decimal\& | Bölücüyü temsil eden [Decimal](../) nesnesi |
 
 ### ReturnValue
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesinin sonucu olan değeri temsil eden yeni bir [Decimal](../) sınıfı örneği.
+Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerle bölünmesinin sonucu olan bir değeri temsil eden [Decimal](../) sınıfının yeni bir örneği.
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

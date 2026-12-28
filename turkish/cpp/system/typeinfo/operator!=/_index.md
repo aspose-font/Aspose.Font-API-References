@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::operator!= yöntemi"
+title: "System::TypeInfo::operator!= metodu"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::operator!= yöntemi. C++'ta geçerli ve belirtilen TypeInfo nesnelerinin eşit olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::operator!= metodu. Mevcut ve belirtilen TypeInfo nesnelerinin C++'de eşit olmadığını belirler."
 type: docs
-weight: 4700
+weight: 5000
 url: /tr/cpp/system/typeinfo/operator!=/
 ---
 ## TypeInfo::operator!=(const TypeInfo\&) const method
 
 
-Geçerli ve belirtilen [TypeInfo](../) nesnelerinin eşit olmadığını belirler.
+Mevcut ve belirtilen [TypeInfo](../) nesnelerinin eşit olmadığını belirler.
 
 ```cpp
 bool System::TypeInfo::operator!=(const TypeInfo &info) const
@@ -19,7 +19,7 @@ bool System::TypeInfo::operator!=(const TypeInfo &info) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| info | const TypeInfo\& | Geçerli [TypeInfo](../) nesnesi null-nesne değilse doğru, aksi takdirde - yanlış |
+| info | const TypeInfo\& | Karşılaştırılacak [TypeInfo](../) nesnesi |
 
 ### ReturnValue
 
@@ -28,13 +28,12 @@ Nesnelerin hash değerleri eşit değilse doğru, aksi takdirde - yanlış
 ## Ayrıca Bakınız
 
 * Class [TypeInfo](../)
-* Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TypeInfo::operator!=(std::nullptr_t) const method
 
 
-Geçerli [TypeInfo](../) nesnesinin null-nesne olmadığını, yani bir tür temsil ettiğini belirler.
+Mevcut [TypeInfo](../) nesnesinin null-nesne olmadığını belirler, yani bir türü temsil eder.
 
 ```cpp
 bool System::TypeInfo::operator!=(std::nullptr_t) const
@@ -43,7 +42,7 @@ bool System::TypeInfo::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-Geçerli [TypeInfo](../) nesnesi null-nesne değilse doğru, aksi takdirde - yanlış
+Mevcut [TypeInfo](../) nesnesi null-nesne değilse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 

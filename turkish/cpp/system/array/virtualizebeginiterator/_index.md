@@ -1,10 +1,10 @@
 ---
 title: "System::Array::virtualizeBeginIterator yöntemi"
 linktitle: "virtualizeBeginIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Array::virtualizeBeginIterator yöntemi. Mevcut kapsayıcı için begin yineleyicisinin uygulamasını C++'de alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::virtualizeBeginIterator yöntemi. Geçerli kapsayıcı için başlangıç yineleyicisinin uygulamasını C++'de alır."
 type: docs
-weight: 4300
+weight: 4400
 url: /tr/cpp/system/array/virtualizebeginiterator/
 ---
 ## Array::virtualizeBeginIterator method

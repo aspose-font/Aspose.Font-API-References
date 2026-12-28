@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::ThreadStart typedef"
 linktitle: "ThreadStart"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::ThreadStart typedef. C++'da parametresiz bir iş parçacığı fonksiyonu."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::ThreadStart typedef. C++'da parametresiz iş parçacığı fonksiyonu."
 type: docs
-weight: 2300
+weight: 2600
 url: /tr/cpp/system.threading/threadstart/
 ---
 ## ThreadStart typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system.threading/threadstart/
 [Thread](../thread/) function with no parameters.
 
 ```cpp
-using System::Threading::ThreadStart =  System::MulticastDelegate<void()>
+using System::Threading::ThreadStart = System::MulticastDelegate<void()>
 ```
 
 ## Ayrıca Bakınız

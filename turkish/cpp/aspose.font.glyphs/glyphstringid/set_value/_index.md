@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId::set_Value metodu"
+title: "Aspose::Font::Glyphs::GlyphStringId::set_Value yöntemi"
 linktitle: "set_Value"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::set_Value metodu. Dize değerini C++'da ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::GlyphStringId::set_Value yöntemi. C++'ta dize değerini ayarlar."
 type: docs
 weight: 600
 url: /tr/cpp/aspose.font.glyphs/glyphstringid/set_value/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.glyphs/glyphstringid/set_value/
 Dize değerini ayarlar.
 
 ```cpp
-void Aspose::Font::Glyphs::GlyphStringId::set_Value(System::String value)
+void Aspose::Font::Glyphs::GlyphStringId::set_Value(const System::String &value)
 ```
 
 ## Ayrıca Bakınız

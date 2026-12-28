@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::IEnumerable sınıfı"
 linktitle: "IEnumerable"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::IEnumerable sınıfı. IEnumerable, C++'ta yinelemeye (enumerate) izin verilen tüm jenerik olmayan koleksiyonların temel arayüzüdür."
 type: docs
-weight: 500
+weight: 600
 url: /tr/cpp/system.collections/ienumerable/
 ---
 ## IEnumerable class

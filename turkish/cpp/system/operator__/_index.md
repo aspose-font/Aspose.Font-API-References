@@ -1,16 +1,16 @@
 ---
 title: "System::operator<< yöntemi"
 linktitle: "operator<<"
-second_title: "Aspose.Font için C++"
-description: "System::operator<< yöntemi. C++'ta UTF-8 kodlamasını kullanarak bir dizeyi çıktı akışına yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::operator<< yöntemi. C++'ta UTF-8 kodlamasıyla bir dizeyi çıktı akışına yazar."
 type: docs
-weight: 29200
+weight: 31200
 url: /tr/cpp/system/operator__/
 ---
 ## System::operator<<(std::ostream\&, const String\&) method
 
 
-UTF-8 kodlamasını kullanarak bir dizeyi çıktı akışına yazar.
+UTF-8 kodlamasıyla bir dizeyi çıktı akışına yazar.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &os, const String &str)
@@ -19,7 +19,7 @@ std::ostream & System::operator<<(std::ostream &os, const String &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| os | std::ostream\& | Bir çıktı akışı nesnesi (**basic_ostream**'un **char** ile örneklenmesi). |
+| os | std::ostream\& | Bir çıktı akışı nesnesi (**basic_ostream** ile **char** örneklemesi). |
 | str | const String\& | Çıktı akışına gönderilecek bir dize. |
 
 ### ReturnValue
@@ -34,7 +34,7 @@ Dizenin eklendiği bir çıktı akışı.
 ## System::operator<<(std::ostream\&, const Decimal\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
@@ -43,7 +43,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | decimal | const Decimal\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -58,7 +58,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 ## System::operator<<(std::ostream\&, const Exception\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Exception &exception)
@@ -67,7 +67,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | exception | const Exception\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -82,7 +82,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 ## System::operator<<(std::ostream\&, const Guid\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
@@ -91,7 +91,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | guid | const Guid\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -106,7 +106,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 ## System::operator<<(std::ostream\&, const Nullable\<T\>\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const Nullable<T> &value)
@@ -115,7 +115,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | value | const Nullable\<T\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -130,7 +130,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const OperatingSystem\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &os)
@@ -139,7 +139,7 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | os | const OperatingSystem\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -154,7 +154,7 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 ## System::operator<<(std::ostream\&, const SharedPtr\<T\>\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const SharedPtr<T> &object_ptr)
@@ -163,7 +163,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | object_ptr | const SharedPtr\<T\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -178,7 +178,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const System::Object\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const System::Object &object)
@@ -187,7 +187,7 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | object | const System::Object\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -202,7 +202,7 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 ## System::operator<<(std::ostream\&, const TypeInfo\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_info)
@@ -211,7 +211,7 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | type_info | const TypeInfo\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -226,7 +226,7 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 ## System::operator<<(std::ostream\&, const Version\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Version &version)
@@ -235,7 +235,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | version | const Version\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -250,7 +250,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 ## System::operator<<(std::ostream\&, const WeakPtr\<T\>\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const WeakPtr<T> &object_ptr)
@@ -259,7 +259,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | object_ptr | const WeakPtr\<T\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -274,7 +274,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, DateTime) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
@@ -283,7 +283,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | date_time | DateTime | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -298,7 +298,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 ## System::operator<<(std::ostream\&, DateTimeOffset) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
@@ -307,7 +307,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | value | DateTimeOffset | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -322,7 +322,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 ## System::operator<<(std::ostream\&, TimeSpan) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
@@ -331,7 +331,7 @@ std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | time_span | TimeSpan | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -346,7 +346,7 @@ std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
 ## System::operator<<(std::wostream\&, const String\&) method
 
 
-Bir dizeyi çıktı akışına yazar.
+Bir dizeyi çıktı akışına gönderir.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &os, const String &str)
@@ -370,7 +370,7 @@ Dizenin eklendiği bir çıktı akışı.
 ## System::operator<<(std::wostream\&, const Decimal\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal)
@@ -379,7 +379,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | decimal | const Decimal\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -394,7 +394,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 ## System::operator<<(std::wostream\&, const Exception\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Exception &exception)
@@ -403,7 +403,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | exception | const Exception\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -418,7 +418,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 ## System::operator<<(std::wostream\&, const Guid\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
@@ -427,7 +427,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | guid | const Guid\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -442,7 +442,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 ## System::operator<<(std::wostream\&, const Nullable\<T\>\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const Nullable<T> &value)
@@ -451,7 +451,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | value | const Nullable\<T\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -466,7 +466,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const OperatingSystem\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem &os)
@@ -475,7 +475,7 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | os | const OperatingSystem\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -490,7 +490,7 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 ## System::operator<<(std::wostream\&, const SharedPtr\<T\>\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const SharedPtr<T> &object_ptr)
@@ -499,7 +499,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | object_ptr | const SharedPtr\<T\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -514,7 +514,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const System::Object\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const System::Object &object)
@@ -523,7 +523,7 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | object | const System::Object\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -538,7 +538,7 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 ## System::operator<<(std::wostream\&, const TypeInfo\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_info)
@@ -547,7 +547,7 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | type_info | const TypeInfo\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -562,7 +562,7 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 ## System::operator<<(std::wostream\&, const Version\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Version &version)
@@ -571,7 +571,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | version | const Version\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -586,7 +586,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 ## System::operator<<(std::wostream\&, const WeakPtr\<T\>\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const WeakPtr<T> &object_ptr)
@@ -595,7 +595,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | object_ptr | const WeakPtr\<T\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -610,7 +610,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, DateTime) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
@@ -619,7 +619,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | date_time | DateTime | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -634,7 +634,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 ## System::operator<<(std::wostream\&, DateTimeOffset) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
@@ -643,7 +643,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | value | DateTimeOffset | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -658,7 +658,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 ## System::operator<<(std::wostream\&, TimeSpan) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
@@ -667,7 +667,7 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | time_span | TimeSpan | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -680,18 +680,18 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-başlık: System::operator>> yöntemi
-bağlantıbaşlığı: operator>>
-ikinci başlık: Aspose.Font for C++
-açıklama: 'System::operator>> yöntemi. C++'ta UTF-8 kodlamasını kullanarak giriş akışından bir dize alır.'
-tür: docs
-ağırlık: 35200
+title: System::operator>> yöntemi
+linktitle: operator>>
+second_title: Aspose.Font for C++
+description: 'System::operator>> yöntemi. C++'da UTF-8 kodlaması kullanarak giriş akışından bir dize alır.'
+type: docs
+weight: 37200
 url: /cpp/system/operator__/
 ---
 ## System::operator>>(std::istream\&, String\&) method
 
 
-UTF-8 kodlamasını kullanarak giriş akışından bir dize alır.
+Giriş akışından UTF-8 kodlaması kullanarak bir dize alır.
 
 ```cpp
 std::istream & System::operator>>(std::istream &in, String &str)

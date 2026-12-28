@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Mutex class"
 linktitle: "Mutex"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Mutex sınıfı. Mutex uygulaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak allocate edilmelidir. Bu tür bir örnek asla yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'de fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Mutex sınıfı. Mutex uygulaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'de fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 900
+weight: 1200
 url: /tr/cpp/system.threading/mutex/
 ---
 ## Mutex class
@@ -34,7 +34,7 @@ class Mutex : public System::Threading::WaitHandle
 
 | Alan | Açıklama |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı geçerse ve hiçbir şey sinyal göndermezse, dizideki sinyalleri olan nesnenin indeksini döndürür. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı aşılır ve hiçbir şey sinyal vermezse dizideki sinyallenen nesnenin indeksini döndürür. |
 ## Açıklamalar
 
 

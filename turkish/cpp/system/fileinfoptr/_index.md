@@ -1,16 +1,16 @@
 ---
 title: "System::FileInfoPtr typedef"
 linktitle: "FileInfoPtr"
-second_title: "Aspose.Font için C++"
-description: "System::FileInfoPtr typedef. C++'ta System::IO::FileInfo sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::FileInfoPtr typedef. C++'ta System::IO::FileInfo sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma ad."
 type: docs
-weight: 11800
+weight: 13000
 url: /tr/cpp/system/fileinfoptr/
 ---
 ## FileInfoPtr typedef
 
 
-[System::IO::FileInfo](../../system.io/fileinfo/) sınıfının bir örneğine işaret eden akıllı gösterici için bir takma ad.
+Bir akıllı göstericinin bir örneğine işaret eden akıllı gösterici takma adıdır [System::IO::FileInfo](../../system.io/fileinfo/) sınıfı.
 
 ```cpp
 typedef System::SmartPtr<System::IO::FileInfo> System::FileInfoPtr

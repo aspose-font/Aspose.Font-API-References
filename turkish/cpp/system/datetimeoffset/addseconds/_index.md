@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddSeconds yöntemi"
+title: "System::DateTimeOffset::AddSeconds metodu"
 linktitle: "AddSeconds"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::AddSeconds yöntemi. Belirtilen sayıda saniyeyi DateTimeOffset nesnesine C++'de ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::AddSeconds metodu. C++'ta DateTimeOffset nesnesine belirtilen sayıda saniye ekler."
 type: docs
 weight: 800
 url: /tr/cpp/system/datetimeoffset/addseconds/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/addseconds/
 ## DateTimeOffset::AddSeconds method
 
 
-Belirtilen sayıda saniyeyi [DateTimeOffset](../) nesnesine ekler.
+[DateTimeOffset](../) nesnesine belirtilen sayıda saniye ekler.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddSeconds(double seconds) const
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddSeconds(double seconds) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| saniyeler | double | Pozitif ya da negatif saniye sayısı. |
+| saniye | double | Pozitif veya negatif saniye sayısı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddSeconds(double seconds) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

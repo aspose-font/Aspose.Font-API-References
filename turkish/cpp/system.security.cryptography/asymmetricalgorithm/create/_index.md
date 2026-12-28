@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::AsymmetricAlgorithm::Create metodu"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::Create metodu. Varsayılan bir algoritma oluşturur. C++'da uygulanmamıştır."
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::AsymmetricAlgorithm::Create metodu. Varsayılan bir algoritma oluşturur. C++'ta uygulanmamıştır."
 type: docs
 weight: 1000
 url: /tr/cpp/system.security.cryptography/asymmetricalgorithm/create/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/asymmetricalgorithm/create/
 ## AsymmetricAlgorithm::Create() method
 
 
-Varsayılan bir algoritma oluşturur. Henüz uygulanmadı.
+Varsayılan bir algoritma oluşturur. Uygulanmadı.
 
 ```cpp
 static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::AsymmetricAlgorithm::Create()
@@ -25,13 +25,12 @@ Algoritma nesnesi.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../)
-* Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## AsymmetricAlgorithm::Create(const String\&) method
 
 
-İsme göre bir algoritma oluşturur. Henüz uygulanmadı.
+İsme göre algoritma oluşturur. Uygulanmadı.
 
 ```cpp
 static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::AsymmetricAlgorithm::Create(const String &alg_name)
@@ -49,7 +48,6 @@ Algoritma nesnesi.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::Void class"
+title: "System::Void sınıfı"
 linktitle: "Void"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Void sınıfını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Void sınıfı nasıl kullanılır."
 type: docs
-weight: 7400
+weight: 8300
 url: /tr/cpp/system/void/
 ---
 ## Void class

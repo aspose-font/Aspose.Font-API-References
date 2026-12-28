@@ -1,8 +1,8 @@
 ---
 title: "System::SmartPtr::static_pointer_cast yöntemi"
 linktitle: "static_pointer_cast"
-second_title: "Aspose.Font için C++"
-description: "System::SmartPtr::static_pointer_cast yöntemi. C++'da işaret edilen nesne üzerinde static_cast kullanarak işaretçiyi farklı bir tipe dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::SmartPtr::static_pointer_cast yöntemi. C++'da işaret edilen nesne üzerinde static_cast kullanarak işaretçiyi farklı bir türe dönüştürür."
 type: docs
 weight: 3500
 url: /tr/cpp/system/smartptr/static_pointer_cast/
@@ -23,11 +23,10 @@ template<class Y> SmartPtr<Y> System::SmartPtr<T>::static_pointer_cast() const
 
 ### ReturnValue
 
-Her zaman paylaşımlı modda olan, türü değişmiş işaretçi.
+Her zaman paylaşımlı modda olan, değiştirilmiş tipteki işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

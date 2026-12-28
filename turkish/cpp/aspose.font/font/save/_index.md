@@ -1,29 +1,29 @@
 ---
-title: "Aspose::Font::Font::Save yöntemi"
+title: "Aspose::Font::Font::Save metodu"
 linktitle: "Save"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Font::Save yöntemi. Yazı tipini C++ içinde özgün formatta kaydeder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Font::Save metodu. Fontu C++'ta özgün formata kaydeder."
 type: docs
 weight: 1900
 url: /tr/cpp/aspose.font/font/save/
 ---
-## Font::Save(System::SharedPtr\<System::IO::Stream\>) method
+## Font::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
-[Font](../) öğesini özgün formatta kaydeder.
+[Font](../) öğesini özgün formata kaydeder.
 
 ```cpp
-void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) override
+void Aspose::Font::Font::Save(const System::SharedPtr<System::IO::Stream> &stream) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | System::SharedPtr\<System::IO::Stream\> | Yazı tipi kaydetmek için akış. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | Fontu kaydetmek için akış. |
 ## Açıklamalar
 
 
-Not: Aşağıdaki [Font](../) türleri kaydetme için desteklenir: Yeni TTF Yazı tipleri; TTF [Font](../) alt kümeleri; CFF [Font](../) alt kümeleri; [Type1](../../../aspose.font.type1/)[Font](../) alt kümeleri.
+Not: Aşağıdaki [Font](../) türleri kaydetme için desteklenir: Yeni TTF Fontları; TTF [Font](../) alt kümeleri; CFF [Font](../) alt kümeleri; [Type1](../../../aspose.font.type1/)[Font](../) alt kümeleri.
 
 ## Ayrıca Bakınız
 
@@ -32,23 +32,23 @@ Not: Aşağıdaki [Font](../) türleri kaydetme için desteklenir: Yeni TTF Yaz�
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Save(System::String) method
+## Font::Save(const System::String\&) method
 
 
-[Font](../) öğesini özgün formatta kaydeder.
+[Font](../) öğesini özgün formata kaydeder.
 
 ```cpp
-void Aspose::Font::Font::Save(System::String fileName) override
+void Aspose::Font::Font::Save(const System::String &fileName) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileName | System::String | Yazı tipi kaydetmek için dosya. |
+| fileName | const System::String\& | Fontu kaydetmek için dosya. |
 ## Açıklamalar
 
 
-Not: Aşağıdaki [Font](../) türleri kaydetme için desteklenir: Yeni TTF Yazı tipleri; TTF [Font](../) alt kümeleri; CFF [Font](../) alt kümeleri; [Type1](../../../aspose.font.type1/)[Font](../) alt kümeleri.
+Not: Aşağıdaki [Font](../) türleri kaydetme için desteklenir: Yeni TTF Fontları; TTF [Font](../) alt kümeleri; CFF [Font](../) alt kümeleri; [Type1](../../../aspose.font.type1/)[Font](../) alt kümeleri.
 
 ## Ayrıca Bakınız
 

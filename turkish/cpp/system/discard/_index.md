@@ -1,10 +1,10 @@
 ---
 title: "System::Discard yöntemi"
-linktitle: "İptal"
-second_title: "Aspose.Font için C++"
+linktitle: "Atla"
+second_title: "Aspose.Font C++ için"
 description: "System::Discard yöntemi. Belirtilen tipin varsayılan yapıcıyla oluşturulmuş geçici örneğini döndürür; bu, C++'da ''_'' argümanını atmak yerine kullanılabilir."
 type: docs
-weight: 16500
+weight: 18000
 url: /tr/cpp/system/discard/
 ---
 ## System::Discard method
@@ -19,7 +19,7 @@ template<typename T> T & System::Discard(T &&initial=Details::DefaultValue<T>())
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Dönen örnek tip. |
+| T | Örneği döndürülen tip. |
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "System::ArraySegment::get_Array yöntemi"
+title: "System::ArraySegment::get_Array metodu"
 linktitle: "get_Array"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::ArraySegment sınıfının get_Array yöntemini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::ArraySegment sınıfının get_Array metodunu nasıl kullanılır."
 type: docs
 weight: 300
 url: /tr/cpp/system/arraysegment/get_array/
@@ -13,7 +13,7 @@ url: /tr/cpp/system/arraysegment/get_array/
 
 
 ```cpp
-System::ArrayPtr<T> System::ArraySegment<T>::get_Array()
+System::ArrayPtr<T> System::ArraySegment<T>::get_Array() const
 ```
 
 ## Ayrıca Bakınız

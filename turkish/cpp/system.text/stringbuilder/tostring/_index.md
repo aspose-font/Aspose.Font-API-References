@@ -1,16 +1,16 @@
 ---
 title: "System::Text::StringBuilder::ToString yöntemi"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::ToString yöntemi. C++'de oluşturucuda şu anda bulunan dizeyi alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::ToString yöntemi. C++'ta oluşturucuda şu anda bulunan dizeyi alır."
 type: docs
-weight: 1800
+weight: 1900
 url: /tr/cpp/system.text/stringbuilder/tostring/
 ---
 ## StringBuilder::ToString() const method
 
 
-Builder'da şu anda bulunan dizeyi alır.
+Yapıcıda şu anda bulunan dizeyi alır.
 
 ```cpp
 String System::Text::StringBuilder::ToString() const override
@@ -30,7 +30,7 @@ String System::Text::StringBuilder::ToString() const override
 ## StringBuilder::ToString(int, int) const method
 
 
-Builder'da şu anda bulunan alt diziyi alır.
+Yapıcıda şu anda bulunan alt dizeyi alır.
 
 ```cpp
 String System::Text::StringBuilder::ToString(int startIndex, int length) const
@@ -39,7 +39,7 @@ String System::Text::StringBuilder::ToString(int startIndex, int length) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| startIndex | int | Çıkarma aralığının başlangıç indeksi. |
+| startIndex | int | Çıkarma aralığı başlangıç indeksi. |
 | uzunluk | int | Çıkarılacak karakter sayısı. |
 
 ### ReturnValue

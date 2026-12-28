@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_GlyfTable yöntemi."
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_GlyfTable metodu"
 linktitle: "get_GlyfTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_GlyfTable yöntemi. C++'de glyf tablosunu alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_GlyfTable metodu. C++'de glyf tablosunu alır."
 type: docs
 weight: 600
 url: /tr/cpp/aspose.font.ttftables/ttftablerepository/get_glyftable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfGlyfTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfGlyfTable](../../ttfglyftable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
 title: "System::Net::CookieException typedef"
 linktitle: "CookieException"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Net::CookieException typedef nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Net::CookieException typedef nasıl kullanılır."
 type: docs
-weight: 5200
+weight: 5300
 url: /tr/cpp/system.net/cookieexception/
 ---
 ## CookieException typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system.net/cookieexception/
 
 
 ```cpp
-using System::Net::CookieException =  System::ExceptionWrapper<Details_CookieException>
+using System::Net::CookieException = System::ExceptionWrapper<Details_CookieException>
 ```
 
 ## Ayrıca Bakınız

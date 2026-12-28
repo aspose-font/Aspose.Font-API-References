@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaType::IsDerivedFrom metodu"
 linktitle: "IsDerivedFrom"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaType::IsDerivedFrom metodu. Belirtilen türetilmiş şema tipinin, C++'ta belirtilen temel şema tipinden türetilip türetilmediğini gösteren bir değer döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaType::IsDerivedFrom metodu. C++'da belirtilen türetilmiş şema tipinin, belirtilen temel şema tipinden türetilip türetilmediğini gösteren bir değer döndürür."
 type: docs
 weight: 1700
 url: /tr/cpp/system.xml.schema/xmlschematype/isderivedfrom/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.schema/xmlschematype/isderivedfrom/
 ## XmlSchemaType::IsDerivedFrom method
 
 
-Belirtilen türetilmiş şema tipinin belirtilen temel şema tipinden türetilip türetilmediğini gösteren bir değer döndürür.
+Belirtilen türetilmiş şema tipinin, belirtilen temel şema tipinden türetilip türetilmediğini gösteren bir değer döndürür.
 
 ```cpp
 static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchemaType> derivedType, const SharedPtr<XmlSchemaType> &baseType, XmlSchemaDerivationMethod except)
@@ -30,7 +30,6 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::operator== yöntemi"
+title: "System::Threading::Tasks::ResultValueTask::operator== method"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::ResultValueTask::operator== yöntemi. C++'da ResultValueTask için eşitlik operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::ResultValueTask::operator== yöntemi. C++'ta ResultValueTask için eşitlik operatörü."
 type: docs
 weight: 1200
 url: /tr/cpp/system.threading.tasks/resultvaluetask/operator==/
@@ -23,15 +23,14 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator==(const ResultValueT
 
 ### ReturnValue
 
-bool True if both tasks have the same result value or reference the same underlying task; otherwise, false.
+bool True her iki görev aynı sonuç değerine sahipse veya aynı temel göreve referans veriyorsa; aksi takdirde false.
 ## Açıklamalar
 
 
 
-bool True if either instance contains a direct result value, compares the results directly. Otherwise, compares the underlying task pointers.
+Eğer herhangi bir örnek doğrudan bir sonuç değeri içeriyorsa, sonuçları doğrudan karşılaştırır. Aksi takdirde, temel görev işaretçilerini karşılaştırır.
 ## Ayrıca Bakınız
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

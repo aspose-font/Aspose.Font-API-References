@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf yapıcı"
+title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf constructor"
 linktitle: "BasicSystemIOStreamBuf"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf yapıcı. C++'ta BasicSystemIOStreamBuf sınıfının yeni bir örneğini oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf constructor. C++'da BasicSystemIOStreamBuf'in yeni bir örneğini oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf() constructor
 
 
-[BasicSystemIOStreamBuf](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [BasicSystemIOStreamBuf](../) örneği oluşturur.
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf()
@@ -24,7 +24,7 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf()
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(BasicSystemIOStreamBuf\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSystemIOStreamBuf &&right) noexcept
@@ -38,13 +38,12 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 ## Ayrıca Bakınız
 
 * Class [BasicSystemIOStreamBuf](../)
-* Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(const BasicSystemIOStreamBuf\&) constructor
 
 
-Kopya yapıcı. Silindi.
+Kopya yapıcı. Silinmiş.
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const BasicSystemIOStreamBuf &)=delete
@@ -53,13 +52,12 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const B
 ## Ayrıca Bakınız
 
 * Class [BasicSystemIOStreamBuf](../)
-* Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(const SharedPtr\<Stream\>\&, SystemIOStreamWrappingMode, const std::locale\&) constructor
 
 
-[BasicSystemIOStreamBuf](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [BasicSystemIOStreamBuf](../) örneği oluşturur.
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const SharedPtr<Stream> &str, SystemIOStreamWrappingMode mode=SystemIOStreamWrappingMode::Binary, const std::locale &locale=std::locale())
@@ -68,9 +66,9 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const SharedPtr\<Stream\>\& | Akışa akıllı gösterici |
+| str | const SharedPtr\<Stream\>\& | Akışa akıllı işaretçi |
 | mod | SystemIOStreamWrappingMode | Sarma modu |
-| locale | const std::locale\& | [Stream](../../stream/)'in yerel ayarı |
+| locale | const std::locale\& | [Stream](../../stream/)'s yerel ayarı |
 
 ## Ayrıca Bakınız
 

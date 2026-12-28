@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::MoveTo::Transform metodu"
-linktitle: "Dönüştürme"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::RenderingPath::MoveTo::Transform metodu. Koordinatları dönüşüm matrisi ile C++'ta dönüştürür."
+linktitle: "Transform"
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::RenderingPath::MoveTo::Transform metodu. C++'da koordinatları dönüşüm matrisiyle dönüştürür."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.renderingpath/moveto/transform/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.renderingpath/moveto/transform/
 Koordinatları dönüşüm matrisiyle dönüştürür.
 
 ```cpp
-void Aspose::Font::RenderingPath::MoveTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::MoveTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| matris | System::SharedPtr\<TransformationMatrix\> | Dönüşüm matrisi. |
+| matris | const System::SharedPtr\<TransformationMatrix\>\& | Dönüşüm matrisi. |
 
 ## Ayrıca Bakınız
 

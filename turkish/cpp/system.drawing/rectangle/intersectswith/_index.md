@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Rectangle::IntersectsWith metodu"
 linktitle: "IntersectsWith"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Rectangle::IntersectsWith metodu. Geçerli ve belirtilen nesneler tarafından temsil edilen dikdörtgenlerin C++'da kesişip kesişmediğini belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Rectangle::IntersectsWith metodu. Mevcut ve belirtilen nesneler tarafından temsil edilen dikdörtgenlerin C++'da kesişip kesişmediğini belirler."
 type: docs
 weight: 1800
 url: /tr/cpp/system.drawing/rectangle/intersectswith/
@@ -23,11 +23,10 @@ bool System::Drawing::Rectangle::IntersectsWith(const Rectangle &rect)
 
 ### ReturnValue
 
-**rect** ile geçerli nesne tarafından temsil edilen dikdörtgenler kesişiyorsa doğru, aksi takdirde - yanlış
+Geçerli nesne ve **rect** tarafından temsil edilen dikdörtgenler kesişiyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

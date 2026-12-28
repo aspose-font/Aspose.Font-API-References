@@ -1,8 +1,8 @@
 ---
 title: "System::Nullable::operator-= yöntemi"
 linktitle: "operator-="
-second_title: "Aspose.Font için C++"
-description: "System::Nullable::operator-= yöntemi. Belirtilen Nullable nesnesi tarafından temsil edilen değeri sağ taraf argümanı olarak kullanarak, geçerli nesne tarafından temsil edilen değere operator-=() uygular C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Nullable::operator-= yöntemi. C++'da belirtilen Nullable nesnesinin temsil ettiği değeri sağ taraf argümanı olarak kullanarak mevcut nesne tarafından temsil edilen değere operator-=() uygular."
 type: docs
 weight: 1500
 url: /tr/cpp/system/nullable/operator-=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/nullable/operator-=/
 ## Nullable::operator-=(const Nullable\<T1\>\&) method
 
 
-Belirtilen [Nullable](../) nesnesi tarafından temsil edilen değeri sağ taraf argümanı olarak kullanarak, geçerli nesne tarafından temsil edilen değere [operator-=()](./) uygular.
+[operator-=()](./) öğesini, belirtilen [Nullable](../) nesnesinin temsil ettiği değeri sağ taraf argümanı olarak kullanarak mevcut nesne tarafından temsil edilen değere uygular.
 
 ```cpp
 template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable<T1> &other)
@@ -19,11 +19,11 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | [operator-=()](./) için sağ taraf argümanı olarak kullanılan değeri temsil eden bir [Nullable](../) nesnesinin temel türü. |
+| T1 | [operator-=()](./) işleminin sağ taraf argümanı olarak kullanılan değeri temsil eden bir [Nullable](../) nesnesinin temel türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Geçerli nesne tarafından temsil edilen değere uygulanan [operator-=()](./) için sağ taraf argümanı olarak kullanılan değeri temsil eden bir [Nullable](../) nesnesine sabit referans. |
+| other | const Nullable\<T1\>\& | Mevcut nesne tarafından temsil edilen değere uygulanan [operator-=()](./) işleminin sağ taraf argümanı olarak kullanılan değeri temsil eden bir [Nullable](../) nesnesine sabit referans. |
 
 ### ReturnValue
 
@@ -32,13 +32,12 @@ Kendine bir referans
 ## Ayrıca Bakınız
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator-=(const T1\&) method
 
 
-Belirtilen değeri sağ taraf argümanı olarak kullanarak, geçerli nesne tarafından temsil edilen değere [operator-=()](./) uygular.
+[operator-=()](./) öğesini, belirtilen değeri sağ taraf argümanı olarak kullanarak mevcut nesne tarafından temsil edilen değere uygular.
 
 ```cpp
 template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T>>::type System::Nullable<T>::operator-=(const T1 &other)
@@ -47,11 +46,11 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | [operator-=()](./) için sağ taraf değeri olarak kullanılan değerin türü. |
+| T1 | [operator-=()](./) işleminin sağ taraf değeri olarak kullanılan değerin türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const T1\& | Geçerli nesne tarafından temsil edilen değere uygulanan [operator-=()](./) için sağ taraf değeri olarak kullanılan değere sabit referans. |
+| other | const T1\& | Mevcut nesne tarafından temsil edilen değere uygulanan [operator-=()](./) işleminin sağ taraf değeri olarak kullanılan değere sabit referans. |
 
 ### ReturnValue
 
@@ -59,7 +58,6 @@ Kendine bir referans
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -74,7 +72,6 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-=(T1)
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

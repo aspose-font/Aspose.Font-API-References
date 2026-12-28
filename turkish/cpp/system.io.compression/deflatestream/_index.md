@@ -1,8 +1,8 @@
 ---
 title: "System::IO::Compression::DeflateStream typedef"
 linktitle: "DeflateStream"
-second_title: "Aspose.Font için C++"
-description: "System::IO::Compression::DeflateStream typedef. C++'ta Aspose::Zip::DeflateStream için bir takma ad."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::Compression::DeflateStream typedef. C++'ta Aspose::Zip::DeflateStream için bir takma addır."
 type: docs
 weight: 400
 url: /tr/cpp/system.io.compression/deflatestream/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.io.compression/deflatestream/
 ## DeflateStream typedef
 
 
-**Aspose::Zip::DeflateStream** için bir takma addır.
+**Aspose::Zip::DeflateStream** için bir takma ad.
 
 ```cpp
-using System::IO::Compression::DeflateStream =  Aspose::Zip::DeflateStream
+using System::IO::Compression::DeflateStream = Aspose::Zip::DeflateStream
 ```
 
 ## Ayrıca Bakınız

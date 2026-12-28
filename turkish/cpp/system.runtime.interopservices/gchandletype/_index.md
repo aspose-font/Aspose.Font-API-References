@@ -1,29 +1,29 @@
 ---
-title: "System::Runtime::InteropServices::GCHandleType enum"
+title: "System::Runtime::InteropServices::GCHandleType enum'ı"
 linktitle: "GCHandleType"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::GCHandleType enum. C++'ta çöp toplayıcı tarafından tutamağın nasıl işlendiğini tanımlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::GCHandleType enum. Çöp toplayıcı tarafından C++'ta tutamacın nasıl ele alındığını tanımlar."
 type: docs
-weight: 200
+weight: 500
 url: /tr/cpp/system.runtime.interopservices/gchandletype/
 ---
 ## GCHandleType enum
 
 
-Çöp toplayıcı tarafından tutamağın nasıl ele alındığını tanımlar.
+Handle'ın çöp toplama tarafından nasıl ele alındığını tanımlar.
 
 ```cpp
 enum class GCHandleType
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Weak | 0 | Zayıf işaretçi. |
-| WeakTrackResurrection | 1 | İzlenen dirilişli zayıf işaretçi. |
+| Zayıf | 0 | Zayıf işaretçi. |
+| WeakTrackResurrection | 1 | İzlenen diriliği olan zayıf işaretçi. |
 | Normal | 2 | Güçlü işaretçi. |
-| Pinned | 3 | Sabit (silinemez) işaretçi. |
+| Sabitlemiş | 3 | Sabitlemiş (silinemez) işaretçi. |
 
 ## Ayrıca Bakınız
 

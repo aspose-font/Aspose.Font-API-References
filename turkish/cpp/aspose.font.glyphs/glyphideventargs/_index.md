@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdEventArgs sınıfı"
+title: "Aspose::Font::Glyphs::GlyphIdEventArgs class"
 linktitle: "GlyphIdEventArgs"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphIdEventArgs sınıfını C++'da nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::Glyphs::GlyphIdEventArgs sınıfı nasıl kullanılır."
 type: docs
 weight: 600
 url: /tr/cpp/aspose.font.glyphs/glyphideventargs/
@@ -20,12 +20,13 @@ class GlyphIdEventArgs : public System::EventArgs
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [GlyphIdEventArgs](./glyphideventargs/)(System::SharedPtr\<Aspose::Font::Glyphs::GlyphId\>) |  |
+| [GlyphIdEventArgs](./glyphideventargs/)(const System::SharedPtr\<Aspose::Font::Glyphs::GlyphId\>\&) |  |
 ## Alanlar
 
 | Alan | Açıklama |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Boş bir [EventArgs](../../system/eventargs/) paylaşımlı işaretçiyi (null-pointer) temsil eden statik bir üye. |
+| static [Empty](../../system/eventargs/empty/) | Boş bir [EventArgs](../../system/eventargs/) paylaşımlı işaretçiyi (null işaretçi) temsil eden statik bir üye. |
+| [GlyphId](./glyphid/) |  |
 ## Ayrıca Bakınız
 
 * Class [EventArgs](../../system/eventargs/)

@@ -1,16 +1,16 @@
 ---
 title: "System::Runtime::CompilerServices::YieldAwaitable sınıfı"
 linktitle: "YieldAwaitable"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable sınıfı. C++'ta TaskUtils::Yield() tarafından döndürülen bir awaitable (beklenebilir) türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::CompilerServices::YieldAwaitable sınıfı. C++'ta TaskUtils::Yield() tarafından döndürülen bir awaitable (beklenebilir) türüdür."
 type: docs
-weight: 1100
+weight: 1300
 url: /tr/cpp/system.runtime.compilerservices/yieldawaitable/
 ---
 ## YieldAwaitable class
 
 
-TaskUtils::Yield() tarafından döndürülen bir awaitable (beklenebilir) tür.
+TaskUtils::Yield() tarafından döndürülen bir awaitable tür.
 
 ```cpp
 class YieldAwaitable
@@ -23,7 +23,7 @@ class YieldAwaitable
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [GetAwaiter](./getawaiter/)() const | Bu awaitable için awaiter'ı alır. |
+| [GetAwaiter](./getawaiter/)() const | Bu beklenebilir nesne için bekleyiciyi alır. |
 ## Açıklamalar
 
 

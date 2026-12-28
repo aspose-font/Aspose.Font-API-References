@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::GetField yöntemi"
-linktitle: "GetField"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetField yöntemi. Belirtilen alanı, belirtilen bağlama kısıtlamalarını kullanarak C++'ta arar."
+linktitle: "AlanAl"
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetField yöntemi. Belirtilen alanı, belirtilen bağlama kısıtlamalarını kullanarak C++'da arar."
 type: docs
-weight: 3300
+weight: 3500
 url: /tr/cpp/system/typeinfo/getfield/
 ---
 ## TypeInfo::GetField method

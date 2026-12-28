@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper yapıcı"
 linktitle: "BasicSystemIOStreamWrapper"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper yapıcı. C++'da taşıma yapıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper yapıcı. C++'ta taşınma yapıcı."
 type: docs
 weight: 100
 url: /tr/cpp/system.io/basicsystemiostreamwrapper/basicsystemiostreamwrapper/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicsystemiostreamwrapper/basicsystemiostreamwrapper/
 ## BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper(BasicSystemIOStreamWrapper\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper(BasicSystemIOStreamWrapper &&right) noexcept
@@ -24,13 +24,12 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 ## Ayrıca Bakınız
 
 * Class [BasicSystemIOStreamWrapper](../)
-* Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper(const BasicSystemIOStreamWrapper\&) constructor
 
 
-Kopya yapıcı. Silindi.
+Kopya yapıcı. Silinmiş.
 
 ```cpp
 System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper(const BasicSystemIOStreamWrapper &)=delete
@@ -38,7 +37,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

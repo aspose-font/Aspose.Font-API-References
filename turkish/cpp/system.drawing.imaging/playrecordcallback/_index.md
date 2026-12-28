@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Imaging::PlayRecordCallback typedef"
 linktitle: "PlayRecordCallback"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Imaging::PlayRecordCallback typedef. C++'ta EnumerateMetafileProc işlev nesnesinde parametre olarak kullanılan bir temsilcidir."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Imaging::PlayRecordCallback typedef. C++'ta EnumerateMetafileProc işlev nesnesinde parametre olarak kullanılan bir temsilci."
 type: docs
 weight: 3800
 url: /tr/cpp/system.drawing.imaging/playrecordcallback/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.drawing.imaging/playrecordcallback/
 ## PlayRecordCallback typedef
 
 
-EnumerateMetafileProc işlev nesnesinde parametre olarak kullanılan bir temsilci.
+EnumerateMetafileProc işlev nesnesinde parametre olarak kullanılan bir temsilcidir.
 
 ```cpp
-using System::Drawing::Imaging::PlayRecordCallback =  MulticastDelegate<void(EmfPlusRecordType, int32_t, int32_t, IntPtr)>
+using System::Drawing::Imaging::PlayRecordCallback = MulticastDelegate<void(EmfPlusRecordType, int32_t, int32_t, IntPtr)>
 ```
 
 ## Ayrıca Bakınız

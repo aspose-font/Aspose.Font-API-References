@@ -1,16 +1,16 @@
 ---
 title: "System::EncoderReplacementFallbackBufferPtr typedef"
 linktitle: "EncoderReplacementFallbackBufferPtr"
-second_title: "Aspose.Font için C++"
-description: "System::EncoderReplacementFallbackBufferPtr typedef. C++'ta System::Text::EncoderReplacementFallbackBuffer sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::EncoderReplacementFallbackBufferPtr typedef. C++'ta System::Text::EncoderReplacementFallbackBuffer sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma ad."
 type: docs
-weight: 10900
+weight: 12100
 url: /tr/cpp/system/encoderreplacementfallbackbufferptr/
 ---
 ## EncoderReplacementFallbackBufferPtr typedef
 
 
-[System::Text::EncoderReplacementFallbackBuffer](../../system.text/encoderreplacementfallbackbuffer/) sınıfının bir örneğine işaret eden akıllı gösterici için bir takma ad.
+[System::Text::EncoderReplacementFallbackBuffer](../../system.text/encoderreplacementfallbackbuffer/) sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma ad.
 
 ```cpp
 typedef System::SmartPtr<System::Text::EncoderReplacementFallbackBuffer> System::EncoderReplacementFallbackBufferPtr

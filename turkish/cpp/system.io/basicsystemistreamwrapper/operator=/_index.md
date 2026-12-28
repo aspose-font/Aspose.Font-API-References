@@ -1,7 +1,7 @@
 ---
 title: "System::IO::BasicSystemIStreamWrapper::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::IO::BasicSystemIStreamWrapper::operator= yöntemi. C++'ta taşıma atama operatörü."
 type: docs
 weight: 300
@@ -28,7 +28,6 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 ## Ayrıca Bakınız
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::operator=(const BasicSystemIStreamWrapper\&) method
@@ -42,7 +41,6 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Thread::Thread yapıcı"
-linktitle: "Thread"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Thread::Thread yapıcı. C++'da yapıcı."
+linktitle: "İş Parçacığı"
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Thread::Thread yapıcı. C++'ta yapıcı."
 type: docs
 weight: 100
 url: /tr/cpp/system.threading/thread/thread/
@@ -53,11 +53,10 @@ System::Threading::Thread::Thread(Thread &t)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| t | Thread\& | [Thread](../) veri kopyalanacak. |
+| t | Thread\& | [Thread](../) verileri kopyalamak için. |
 
 ## Ayrıca Bakınız
 
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

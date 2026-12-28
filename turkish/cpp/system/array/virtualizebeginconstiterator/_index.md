@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeBeginConstIterator yöntemi"
+title: "System::Array::virtualizeBeginConstIterator metodu"
 linktitle: "virtualizeBeginConstIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Array::virtualizeBeginConstIterator yöntemi. Geçerli kapsayıcı için begin const yineleyicisinin uygulamasını C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::virtualizeBeginConstIterator metodu. C++'da geçerli konteyner için begin const iterator'ın uygulamasını alır."
 type: docs
-weight: 4200
+weight: 4300
 url: /tr/cpp/system/array/virtualizebeginconstiterator/
 ---
 ## Array::virtualizeBeginConstIterator method

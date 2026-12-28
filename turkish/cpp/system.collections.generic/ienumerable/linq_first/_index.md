@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_First method"
+title: "System::Collections::Generic::IEnumerable::LINQ_First yöntemi"
 linktitle: "LINQ_First"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_First method. C++'de bir dizinin ilk elemanını döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_First yöntemi. Bir dizinin ilk öğesini C++'ta döndürür."
 type: docs
-weight: 1500
+weight: 1700
 url: /tr/cpp/system.collections.generic/ienumerable/linq_first/
 ---
 ## IEnumerable::LINQ_First() method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_First()
 
 ### ReturnValue
 
-Dizideki ilk eleman.
+Dizideki ilk öğe.
 
 ## Ayrıca Bakınız
 
@@ -38,11 +38,11 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_First(const Func<T, bool> &
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| koşul | const Func\<T, bool\>\& | Her bir elemanı bir koşul için test eden bir fonksiyon. |
+| predicate | const Func\<T, bool\>\& | Her elemanı bir koşul için test eden bir fonksiyon. |
 
 ### ReturnValue
 
-Belirtilen koşulu sağlayan dizideki ilk eleman.
+Belirtilen koşulu sağlayan dizideki ilk öğe.
 
 ## Ayrıca Bakınız
 

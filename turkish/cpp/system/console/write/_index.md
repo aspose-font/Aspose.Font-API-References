@@ -1,10 +1,10 @@
 ---
-title: "System::Console::Write yöntemi"
+title: "System::Console::Write method"
 linktitle: "Write"
-second_title: "Aspose.Font için C++"
-description: "System::Console::Write yöntemi. bool değerinin dize temsilini C++'da standart çıktı akışına yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::Console::Write method. C++'ta bool değerinin dize temsilini standart çıktı akışına yazar."
 type: docs
-weight: 1000
+weight: 1100
 url: /tr/cpp/system/console/write/
 ---
 ## Console::Write(bool) method
@@ -19,7 +19,7 @@ static void System::Console::Write(bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | bool | Çıktı verilecek değer |
+| value | bool | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -38,7 +38,7 @@ static void System::Console::Write(char_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | char_t | Çıktı verilecek değer |
+| value | char_t | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -57,7 +57,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Çıktı verilecek dizi |
+| tampon | const ArrayPtr\<char_t\>\& | Çıktılanacak dizi |
 
 ## Ayrıca Bakınız
 
@@ -77,9 +77,9 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Karakter dizisi |
-| indeks | int32_t | Çıktı aralığının başladığı dizideki indeks |
-| count | int32_t | Çıktı aralığındaki öğe sayısı |
+| tampon | const ArrayPtr\<char_t\>\& | Karakter dizisi |
+| indeks | int32_t | Çıktılanacak aralığın başladığı dizideki indeks |
+| sayım | int32_t | Çıktılanacak aralıktaki eleman sayısı |
 
 ## Ayrıca Bakınız
 
@@ -104,7 +104,7 @@ static void System::Console::Write(const char *)=delete
 ## Console::Write(const char_t *) method
 
 
-Belirtilen c-dizisini standart çıktı akışına yazar.
+Belirtilen c-dizesini standart çıktı akışına yazar.
 
 ```cpp
 static void System::Console::Write(const char_t *value)
@@ -113,7 +113,7 @@ static void System::Console::Write(const char_t *value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const char_t * | Çıktı verilecek c-dizgesi |
+| value | const char_t * | Çıktılanacak c-dizgesi |
 
 ## Ayrıca Bakınız
 
@@ -132,7 +132,7 @@ static void System::Console::Write(const Decimal &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const Decimal\& | Çıktı verilecek değer |
+| value | const Decimal\& | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -152,11 +152,11 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Çıktı nesnesinin türü |
+| T | Çıktılanacak nesnenin türü |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| object | const SharedPtr\<T\>\& | Çıktı için [Object](../../object/) |
+| object | const SharedPtr\<T\>\& | Çıktılanacak [Object](../../object/) |
 
 ## Ayrıca Bakınız
 
@@ -176,12 +176,12 @@ template<class...> static void System::Console::Write(const String &format, Args
 
 | Parametre | Açıklama |
 | --- | --- |
-| Bu | çıktı değerlerinin türleri |
+| Bu | Çıktılanacak değerlerin türleri |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | biçim | const String\& | Dize biçimi |
-| args | Args\&&... | Çıktı değerleri |
+| args | Args\&&... | Çıktılanacak değerler |
 
 ## Ayrıca Bakınız
 
@@ -201,7 +201,7 @@ static void System::Console::Write(const String &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Çıktı verilecek dize nesnesi |
+| value | const String\& | Çıktılanacak dize nesnesi |
 
 ## Ayrıca Bakınız
 
@@ -221,7 +221,7 @@ static void System::Console::Write(const TypeInfo &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const TypeInfo\& | Çıktı verilecek değer |
+| value | const TypeInfo\& | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -232,7 +232,7 @@ static void System::Console::Write(const TypeInfo &value)
 ## Console::Write(double) method
 
 
-Double-precision kayan nokta değerinin dize temsilini standart çıktı akışına yazar.
+Çift duyarlıklı kayan nokta değerinin dize temsilini standart çıktı akışına yazar.
 
 ```cpp
 static void System::Console::Write(double value)
@@ -241,7 +241,7 @@ static void System::Console::Write(double value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | double | Çıktı verilecek değer |
+| value | double | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -251,7 +251,7 @@ static void System::Console::Write(double value)
 ## Console::Write(float) method
 
 
-Single-precision kayan nokta değerinin dize temsilini standart çıktı akışına yazar.
+Tek duyarlıklı kayan nokta değerinin dize temsilini standart çıktı akışına yazar.
 
 ```cpp
 static void System::Console::Write(float value)
@@ -260,7 +260,7 @@ static void System::Console::Write(float value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | float | Çıktı verilecek değer |
+| value | float | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -279,7 +279,7 @@ static void System::Console::Write(int32_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int32_t | Çıktı verilecek değer |
+| value | int32_t | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -298,7 +298,7 @@ static void System::Console::Write(int64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int64_t | Çıktı verilecek değer |
+| value | int64_t | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -308,7 +308,7 @@ static void System::Console::Write(int64_t value)
 ## Console::Write(uint32_t) method
 
 
-İşaretsiz 32-bit tam sayı değerinin dize temsilini standart çıktı akışına yazar.
+İmzalı olmayan 32-bit tamsayı değerinin dize temsilini standart çıktı akışına yazar.
 
 ```cpp
 static void System::Console::Write(uint32_t value)
@@ -317,7 +317,7 @@ static void System::Console::Write(uint32_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint32_t | Çıktı verilecek değer |
+| value | uint32_t | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 
@@ -327,7 +327,7 @@ static void System::Console::Write(uint32_t value)
 ## Console::Write(uint64_t) method
 
 
-İşaretsiz 64-bit tam sayı değerinin dize temsilini standart çıktı akışına yazar.
+İmzalı olmayan 64-bit tamsayı değerinin dize temsilini standart çıktı akışına yazar.
 
 ```cpp
 static void System::Console::Write(uint64_t value)
@@ -336,7 +336,7 @@ static void System::Console::Write(uint64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint64_t | Çıktı verilecek değer |
+| value | uint64_t | Çıktılanacak değer |
 
 ## Ayrıca Bakınız
 

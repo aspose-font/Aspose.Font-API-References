@@ -1,8 +1,8 @@
 ---
-title: "System::Text::StringBuilder::CopyTo yöntemi"
+title: "System::Text::StringBuilder::CopyTo metodu"
 linktitle: "CopyTo"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::CopyTo yöntemi. C++'de builder''s verilerini mevcut dizi konumlarına kopyalar."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::CopyTo metodu. C++'ta oluşturucunun verilerini mevcut dizi konumlarına kopyalar."
 type: docs
 weight: 700
 url: /tr/cpp/system.text/stringbuilder/copyto/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text/stringbuilder/copyto/
 ## StringBuilder::CopyTo method
 
 
-Builder'ın verilerini mevcut dizi konumlarına kopyalar.
+Yapıcının verilerini mevcut dizi konumlarına kopyalar.
 
 ```cpp
 void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_t> const &destination, int destinationIndex, int count)
@@ -19,10 +19,10 @@ void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| sourceIndex | int | Kopyalamaya başlanacak oluşturucu içindeki indeks. |
+| sourceIndex | int | [Index](../../../system/index/) oluşturucuda kopyalamaya başlanacak konum. |
 | destination | System::ArrayPtr\<char_t\> const\& | Hedef dizi. |
-| destinationIndex | int | Eklemenin başlanacağı hedef dizi içindeki indeks. |
-| count | int | Kopyalanacak karakter sayısı. |
+| destinationIndex | int | [Index](../../../system/index/) hedef diziye eklemeye başlanacak konum. |
+| sayım | int | Kopyalanacak karakter sayısı. |
 
 ## Ayrıca Bakınız
 

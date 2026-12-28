@@ -1,24 +1,24 @@
 ---
 title: "System::Threading::ApartmentState enum"
 linktitle: "ApartmentState"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::ApartmentState enum. C++'ta iş parçacığının apartman durumunu ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::ApartmentState enum. İş parçacığının apartman durumunu C++'ta ayarlar."
 type: docs
-weight: 1800
+weight: 2100
 url: /tr/cpp/system.threading/apartmentstate/
 ---
 ## ApartmentState enum
 
 
-İş parçacığının apartman durumunu ayarlar.
+İş parçacığının apartment durumunu ayarlar.
 
 ```cpp
 enum class ApartmentState
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | STA | 0 | [Thread](../thread/) tek iş parçacıklı apartmanda oluşturulacak. |
 | MTA | 1 | [Thread](../thread/) tek iş parçacıklı apartmanda oluşturulacak. |

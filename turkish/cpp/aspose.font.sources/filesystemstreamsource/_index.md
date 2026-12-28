@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FileSystemStreamSource sınıf"
+title: "Aspose::Font::Sources::FileSystemStreamSource class"
 linktitle: "FileSystemStreamSource"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Sources::FileSystemStreamSource sınıf. C++'da dosya sistemine dayalı bir akış kaynağını temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Sources::FileSystemStreamSource class. C++'da dosya sistemine dayalı bir akış kaynağını temsil eder."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.sources/filesystemstreamsource/
@@ -21,10 +21,10 @@ class FileSystemStreamSource : public Aspose::Font::Sources::StreamSource
 | Yöntem | Açıklama |
 | --- | --- |
 | [Clone](./clone/)() override | Klonlar [FileSystemStreamSource](./) nesnesini. |
-| [FileSystemStreamSource](./filesystemstreamsource/)(System::String) | Yeni [FileSystemStreamSource](./) nesnesini başlatır. |
-| [get_FileName](./get_filename/)() const | Dosya adını alır. |
+| [FileSystemStreamSource](./filesystemstreamsource/)(const System::String\&) | Yeni [FileSystemStreamSource](./) nesnesini başlatır. |
+| [get_FileName](./get_filename/)() const | Alır dosya adını. |
 | [GetFontStream](./getfontstream/)() override | Yazı tipi dosya akışını döndürür. Kullanımdan sonra akışı kapatmayı unutmayın. |
-| [set_FileName](./set_filename/)(System::String) | Dosya adını ayarlar. |
+| [set_FileName](./set_filename/)(const System::String\&) | Ayarlar dosya adını. |
 ## Ayrıca Bakınız
 
 * Class [StreamSource](../streamsource/)

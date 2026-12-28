@@ -1,10 +1,10 @@
 ---
 title: "System::Equals< double, double > yöntemi"
 linktitle: "Eşittir< double, double >"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Equals< double, double > yöntemi. C++'ta çift duyarlıklı kayan nokta değerleri için özelleştirme."
 type: docs
-weight: 18400
+weight: 19900
 url: /tr/cpp/system/equals_double,double_/
 ---
 ## System::Equals< double, double > method

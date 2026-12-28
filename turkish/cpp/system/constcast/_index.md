@@ -1,10 +1,10 @@
 ---
 title: "System::ConstCast yöntemi"
-linktitle: "SabitDönüştürme"
-second_title: "Aspose.Font için C++"
+linktitle: "ConstDönüştür"
+second_title: "Aspose.Font C++ için"
 description: "System::ConstCast yöntemi. C++'da kullanımdan kaldırılmış dönüşümlerin sonu."
 type: docs
-weight: 16200
+weight: 17600
 url: /tr/cpp/system/constcast/
 ---
 ## System::ConstCast method
@@ -19,16 +19,16 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SmartPtr\<TFrom\>\& | Kaynak işaretçisi. |
+| obj | const SmartPtr\<TFrom\>\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüştürme izinliyse dönüş sonucu, aksi takdirde nullptr.
+Dönüşüm izinliyse dönüşüm sonucunu, aksi takdirde nullptr döndürür.
 ## Açıklamalar
 
 

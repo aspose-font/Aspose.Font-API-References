@@ -1,10 +1,10 @@
 ---
 title: "System::DateTimeKind enum"
 linktitle: "DateTimeKind"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeKind enum. Bu enumun değerleri, C++'ta tarih ve zaman türlerini temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeKind enum. Değerleri, C++'ta tarih ve zaman türlerini temsil eder."
 type: docs
-weight: 8000
+weight: 8900
 url: /tr/cpp/system/datetimekind/
 ---
 ## DateTimeKind enum
@@ -16,11 +16,11 @@ Tarih ve zaman türlerini temsil eden enum değerleri.
 enum class DateTimeKind
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Belirtilmemiş | 0 | Belirtilmemiş tür. |
+| Unspecified | 0 | Belirtilmemiş tür. |
 | Utc | 1 | UTC zamanı. |
 | Local | 2 | Yerel zaman. |
 

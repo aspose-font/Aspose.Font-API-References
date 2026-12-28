@@ -1,8 +1,8 @@
 ---
 title: "System::Version::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Version::Equals yöntemi. Geçerli ve belirtilen nesneler tarafından temsil edilen sürüm numaralarının C++'da eşit olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Version::Equals yöntemi. Geçerli ve belirtilen nesneler tarafından temsil edilen sürüm numaralarının C++'ta eşit olup olmadığını belirler."
 type: docs
 weight: 300
 url: /tr/cpp/system/version/equals/
@@ -19,15 +19,14 @@ bool System::Version::Equals(const Version &ver) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ver | const Version\& | Geçerli nesneyi karşılaştırmak için bir [Version](../) nesnesi |
+| ver | const Version\& | Geçerli nesne ile karşılaştırmak için bir [Version](../) nesnesi |
 
 ### ReturnValue
 
-Geçerli nesne ve belirtilen nesne tarafından temsil edilen sürüm numaraları eşitse doğru, aksi takdirde - yanlış
+Doğru, eğer geçerli nesne ve belirtilen nesne tarafından temsil edilen sürüm numaraları eşitse, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

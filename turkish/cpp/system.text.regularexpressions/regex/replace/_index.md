@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Replace metodu"
+title: "System::Text::RegularExpressions::Regex::Replace method"
 linktitle: "Değiştir"
-second_title: "Aspose.Font için C++"
-description: "System::Text::RegularExpressions::Regex::Replace metodu. C++'da dizedeki düzenli ifadenin tüm eşleşmelerini yerine koyma dizesiyle değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::RegularExpressions::Regex::Replace yöntemi. C++'ta dizedeki regex'in tüm eşleşmelerini yerine koyma dizesiyle değiştirir."
 type: docs
 weight: 800
 url: /tr/cpp/system.text.regularexpressions/regex/replace/
@@ -24,7 +24,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 ### ReturnValue
 
-Tüm düzenli ifade eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
+Tüm regex eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
 
 ## Ayrıca Bakınız
 
@@ -45,11 +45,11 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı yerine koyma dizeleri oluşturmak için temsilci. |
+| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı değiştirme dizeleri oluşturmak için temsilci. |
 
 ### ReturnValue
 
-Tüm eşleşmeler değiştirilmiş girdi dizeleri.
+Tüm eşleşmeler değiştirilmiş giriş dizeleri.
 
 ## Ayrıca Bakınız
 
@@ -71,12 +71,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı yerine koyma dizeleri oluşturmak için temsilci. |
-| count | int | Değiştirme sayısı sınırı. |
+| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı değiştirme dizeleri oluşturmak için temsilci. |
+| sayım | int | Değiştirme sayısı sınırı. |
 
 ### ReturnValue
 
-Tüm eşleşmeler değiştirilmiş girdi dizeleri.
+Tüm eşleşmeler değiştirilmiş giriş dizeleri.
 
 ## Ayrıca Bakınız
 
@@ -98,13 +98,13 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı yerine koyma dizeleri oluşturmak için temsilci. |
-| count | int | Değiştirme sayısı sınırı. |
-| startat | int | Değiştirmeye başlanacak girdi dizesindeki indeks. |
+| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı değiştirme dizeleri oluşturmak için temsilci. |
+| sayım | int | Değiştirme sayısı sınırı. |
+| startat | int | [Index](../../../system/index/) giriş dizesinde değiştirmenin başlayacağı yerde. |
 
 ### ReturnValue
 
-Tüm eşleşmeler değiştirilmiş girdi dizeleri.
+Tüm eşleşmeler değiştirilmiş giriş dizeleri.
 
 ## Ayrıca Bakınız
 
@@ -130,7 +130,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 ### ReturnValue
 
-Tüm düzenli ifade eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
+Tüm regex eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
 
 ## Ayrıca Bakınız
 
@@ -186,7 +186,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 ### ReturnValue
 
-Tüm düzenli ifade eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
+Tüm regex eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
 
 ## Ayrıca Bakınız
 
@@ -212,7 +212,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 ### ReturnValue
 
-Tüm düzenli ifade eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
+Tüm regex eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
 
 ## Ayrıca Bakınız
 
@@ -234,7 +234,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
 | desen | const String\& | Regexp deseni. |
-| değerlendirici | const MatchEvaluator\& | Her eşleşme için yerine koyma dizesi oluşturacak temsilci. |
+| değerlendirici | const MatchEvaluator\& | Her eşleşme için değiştirme dizesi oluşturmak üzere temsilci. |
 
 ### ReturnValue
 
@@ -250,7 +250,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&, RegexOptions) method
 
 
-Dizedeki tüm eşleşmeleri, temsilci tarafından oluşturulan değiştirme dizeleriyle (statik fonksiyon) değiştirir.
+Dizedeki tüm eşleşmeleri temsilci tarafından oluşturulan değiştirme dizeleriyle (statik işlev) değiştirir.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator, RegexOptions options)
@@ -261,12 +261,12 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
 | pattern | const String\& | [Regex](../) deseni. |
-| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı yerine koyma dizeleri oluşturmak için temsilci. |
+| değerlendirici | const MatchEvaluator\& | Eşleşmelere dayalı değiştirme dizeleri oluşturmak için temsilci. |
 | options | RegexOptions | [Regex](../) seçenekleri. |
 
 ### ReturnValue
 
-Tüm eşleşmeler değiştirilmiş girdi dizeleri.
+Tüm eşleşmeler değiştirilmiş giriş dizeleri.
 
 ## Ayrıca Bakınız
 
@@ -321,7 +321,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 ### ReturnValue
 
-Tüm düzenli ifade eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
+Tüm regex eşleşmeleri yerine koyma dizesiyle değiştirilmiş girdi dizesi.
 
 ## Ayrıca Bakınız
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Array::ConstrainedCopy yöntemi."
+title: "System::Array::ConstrainedCopy yöntemi"
 linktitle: "ConstrainedCopy"
-second_title: "Aspose.Font için C++"
-description: "System::Array::ConstrainedCopy yöntemi. Belirtilen kaynaktan başlayarak bir System.Array'den öğe aralığını C++'ta kopyalar."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::ConstrainedCopy yöntemi. C++'de belirtilen kaynaktan başlayan bir System.Array'den eleman aralığını kopyalar."
 type: docs
-weight: 4700
+weight: 4900
 url: /tr/cpp/system/array/constrainedcopy/
 ---
 ## Array::ConstrainedCopy method
 
 
-Belirtilen kaynaktan başlayarak bir [System.Array](../) içinden öğe aralığını kopyalar.
+Belirtilen kaynaktan başlayan bir [System.Array](../) içindeki eleman aralığını kopyalar.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::ConstrainedCopy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, const ArrayPtr<DstType> &dstArray, int64_t dstIndex, int64_t count)
@@ -19,20 +19,20 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Constr
 
 | Parametre | Açıklama |
 | --- | --- |
-| SrcType | Kaynak dizideki öğelerin türü |
-| DstType | Hedef dizideki öğelerin türü |
+| SrcType | Kaynak dizideki elemanların tipi |
+| DstType | Hedef dizi içindeki öğelerin türü |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Kaynak dizi |
-| srcIndex | int64_t | Kaynak dizide kopyalanacak öğe aralığının başlangıcını belirten indeks |
+| srcIndex | int64_t | [Index](../../index/) kaynak dizide kopyalanacak öğeler aralığının başlangıcını belirten |
 | dstArray | const ArrayPtr\<DstType\>\& | Hedef dizi |
-| dstIndex | int64_t | Hedef dizide kopyalanan öğelerin eklenmeye başlanacağı indeks |
-| count | int64_t | Kopyalanacak öğe sayısı |
+| dstIndex | int64_t | [Index](../../index/) hedef dizide kopyalanan öğelerin eklenmeye başlanacağı indeks |
+| sayım | int64_t | Kopyalanacak öğelerin sayısı |
 ## Açıklamalar
 
 
-GEÇİCİ HAM UYGULAMA, HİÇBİR DÜZELTMEN YOK!
+GEÇİCİ HAM UYGULAMA, HİÇBİR DÜZELTME YOK!
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)

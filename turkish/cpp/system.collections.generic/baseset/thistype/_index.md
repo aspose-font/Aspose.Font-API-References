@@ -1,19 +1,19 @@
 ---
 title: "System::Collections::Generic::BaseSet::ThisType typedef"
 linktitle: "ThisType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::ThisType typedef. C++'de kendine ait tür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::ThisType typedef. C++'de kendine ait tip."
 type: docs
-weight: 2600
+weight: 2700
 url: /tr/cpp/system.collections.generic/baseset/thistype/
 ---
 ## ThisType typedef
 
 
-Kendi türü.
+Kendi tipi.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisType =  System::Collections::Generic::BaseSet<T, SET_T>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisType = System::Collections::Generic::BaseSet<T, SET_T>
 ```
 
 ## Ayrıca Bakınız

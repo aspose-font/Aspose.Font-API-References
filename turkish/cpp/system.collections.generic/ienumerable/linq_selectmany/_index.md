@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_SelectMany metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_SelectMany yöntemi"
 linktitle: "LINQ_SelectMany"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::Collections::Generic::IEnumerable sınıfının LINQ_SelectMany metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Collections::Generic::IEnumerable sınıfının LINQ_SelectMany yöntemini nasıl kullanılır?"
 type: docs
-weight: 2700
+weight: 2900
 url: /tr/cpp/system.collections.generic/ienumerable/linq_selectmany/
 ---
 ## IEnumerable::LINQ_SelectMany(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) method
@@ -27,7 +27,7 @@ template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Ge
 ## IEnumerable::LINQ_SelectMany(const Func\<T, SharedPtr\<IEnumerable\<ResultType\>\>\>\&) method
 
 
-Bir dizinin her öğesini projeler ve ortaya çıkan dizileri tek bir diziye birleştirir.
+Bir dizinin her öğesini projeler ve ortaya çıkan dizileri tek bir dizi içinde birleştirir.
 
 ```cpp
 template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collections::Generic::IEnumerable<T>::LINQ_SelectMany(const Func<T, SharedPtr<IEnumerable<ResultType>>> &selector)
@@ -44,7 +44,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Girdi dizisinin her öğesi üzerinde bir bir-çok yansıtma işlevi çağrılarak elde edilen sonucu içeren bir [IEnumerable](../).
+Bir [IEnumerable](../) içinde, giriş dizisindeki her öğe üzerinde bir bir-çok projeksiyon işlevi çağırılarak elde edilen sonucu içerir.
 
 ## Ayrıca Bakınız
 

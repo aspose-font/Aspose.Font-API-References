@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::UnregisterMapping yöntemi"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::UnregisterMapping method"
 linktitle: "UnregisterMapping"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Web::Services::Protocols::HttpWebClientProtocol sınıfının UnregisterMapping yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Web::Services::Protocols::HttpWebClientProtocol sınıfının UnregisterMapping metodunu nasıl kullanılır."
 type: docs
 weight: 1500
 url: /tr/cpp/system.web.services.protocols/httpwebclientprotocol/unregistermapping/
@@ -19,7 +19,6 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::UnregisterMapping(
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpWebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

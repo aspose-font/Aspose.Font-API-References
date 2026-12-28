@@ -1,16 +1,16 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo metodu"
 linktitle: "GetNameInfo"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo metodu. Sertifikadan konu ya da verenin adını C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo metodu. C++'da sertifikadan konu ya da yayıncı adını alır."
 type: docs
-weight: 2100
+weight: 1700
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2/getnameinfo/
 ---
 ## X509Certificate2::GetNameInfo method
 
 
-Sertifikadan konu ya da yayıncı adını alır.
+Sertifikadan konu veya veren adını alır.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo(X509NameType name_type, bool for_issuer) const
@@ -20,11 +20,11 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNa
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | name_type | X509NameType | Ad biçimlendirme seçenekleri. |
-| for_issuer | bool | Doğru ise, verenin adını döndürür, aksi takdirde konunun adını döndürür. |
+| for_issuer | bool | true ise yayıncı adını, değilse konu adını döndürür. |
 
 ### ReturnValue
 
-Biçimlendirilmiş veren ya da konu adı.
+Biçimlendirilmiş veren veya konu adı.
 
 ## Ayrıca Bakınız
 

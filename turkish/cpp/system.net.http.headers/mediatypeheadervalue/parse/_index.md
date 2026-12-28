@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::Parse metodu. Verilen bir dizeyi C++'da MediaTypeHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::MediaTypeHeaderValue::Parse yöntemi"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::Parse yöntemi. Verilen bir dizeyi C++'ta MediaTypeHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 1100
 url: /tr/cpp/system.net.http.headers/mediatypeheadervalue/parse/
@@ -28,7 +28,6 @@ static System::SharedPtr<MediaTypeHeaderValue> System::Net::Http::Headers::Media
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

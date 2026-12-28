@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::IEqualityComparer::GetHashCode yöntemi"
-linktitle: "KarmaKodAl"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IEqualityComparer::GetHashCode yöntemi. C++'da bir nesne için karma kodu alır."
+linktitle: "HashKodunuAl"
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IEqualityComparer::GetHashCode yöntemi. C++'ta bir nesne için karma kodu alır."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections/iequalitycomparer/gethashcode/
@@ -28,7 +28,6 @@ virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer yapıcı"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor"
 linktitle: "GlyphOutlineRenderer"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer yapıcı. C++'ta yeni bir GlyphOutlineRenderer nesnesi başlatır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor. C++'ta yeni GlyphOutlineRenderer nesnesi başlatır."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
 ## GlyphOutlineRenderer::GlyphOutlineRenderer constructor
 
 
-Yeni bir [GlyphOutlineRenderer](../) nesnesi başlatır.
+Yeni [GlyphOutlineRenderer](../) nesnesi başlatır.
 
 ```cpp
-Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(System::SharedPtr<Rendering::IGlyphOutlinePainter> painter)
+Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(const System::SharedPtr<Rendering::IGlyphOutlinePainter> &painter)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| boyacı | System::SharedPtr\<Rendering::IGlyphOutlinePainter\> | Glif boyacısı. |
+| painter | const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\& | Glif boyacısı. |
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Text::StringBuilder::StringBuilder yapıcı"
 linktitle: "StringBuilder"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::StringBuilder yapıcı. C++'de yapıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::StringBuilder yapıcı. C++'ta yapıcı."
 type: docs
 weight: 100
 url: /tr/cpp/system.text/stringbuilder/stringbuilder/
@@ -53,7 +53,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | İlk değer. |
+| value | const String\& | İlk değer. |
 | kapasite | int | İlk dize kapasitesi. |
 
 ## Ayrıca Bakınız
@@ -74,8 +74,8 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | İlk değer. |
-| startIndex | int | İlk değer diliminin başlangıç indeksi. |
+| value | const String\& | İlk değer. |
+| startIndex | int | [Index](../../../system/index/) ilk değer diliminin başlangıcı için. |
 | uzunluk | int | İlk değer diliminin uzunluğu. |
 | kapasite | int | İlk dize kapasitesi. |
 

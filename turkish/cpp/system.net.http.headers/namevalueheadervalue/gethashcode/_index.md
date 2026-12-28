@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode yöntemi"
-linktitle: "KarmaKodAl"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode yöntemi. C# Object.GetHashCode() yönteminin benzeri. C++'ta özel nesnelerin hash'lenmesini sağlar."
+title: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode metodu"
+linktitle: "HashKodunuAl"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode metodu. C# Object.GetHashCode() metodunun bir benzeridir. C++'ta özel nesnelerin hashlenmesini sağlar."
 type: docs
 weight: 500
 url: /tr/cpp/system.net.http.headers/namevalueheadervalue/gethashcode/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/namevalueheadervalue/gethashcode/
 ## NameValueHeaderValue::GetHashCode() const method
 
 
-C# [Object.GetHashCode()](../../../system/object/gethashcode/) yönteminin benzeri. Özel nesnelerin karmalanmasını sağlar.
+C# [Object.GetHashCode()](../../../system/object/gethashcode/) yönteminin analoğu. Özel nesnelerin hashlenmesini sağlar.
 
 ```cpp
 int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const override
@@ -19,7 +19,7 @@ int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const ov
 
 ### ReturnValue
 
-İlgili sınıf tarafından hesaplanan karma kod değeri.
+İlgili sınıf tarafından hesaplanan hash kodu değeri.
 
 ## Ayrıca Bakınız
 
@@ -29,7 +29,7 @@ int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const ov
 ## NameValueHeaderValue::GetHashCode(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>) method
 
 
-Koleksiyonun tüm öğelerinin bir karma kodunu döndürür.
+Tüm koleksiyon öğelerinin bir hash kodunu döndürür.
 
 ```cpp
 static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values)
@@ -42,13 +42,12 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode(Sys
 
 ### ReturnValue
 
-Koleksiyondaki tüm öğelerin bir hash kodu.
+Tüm koleksiyon öğelerinin bir hash kodu.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

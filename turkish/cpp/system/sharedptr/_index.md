@@ -1,19 +1,19 @@
 ---
-title: "System::SharedPtr typedef"
+title: "System::SharedPtr typedef'i"
 linktitle: "SharedPtr"
-second_title: "Aspose.Font için C++"
-description: "System::SharedPtr typedef. Kütüphanede C++'da yaygın olarak kullanılan akıllı işaretçi için takma isim."
+second_title: "Aspose.Font C++ için"
+description: "System::SharedPtr typedef'i. Kütüphanede C++'da yaygın olarak kullanılan akıllı işaretçiye bir takma addır."
 type: docs
-weight: 12800
+weight: 14100
 url: /tr/cpp/system/sharedptr/
 ---
 ## SharedPtr typedef
 
 
-Kütüphanede yaygın olarak kullanılan akıllı gösterici için bir takma ad.
+Kütüphanede yaygın olarak kullanılan akıllı gösterici için takma ad.
 
 ```cpp
-using System::SharedPtr =  System::SmartPtr<T0>
+using System::SharedPtr = System::SmartPtr<T0>
 ```
 
 

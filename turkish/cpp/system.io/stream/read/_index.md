@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::Read yöntemi"
+title: "System::IO::Stream::Read method"
 linktitle: "Read"
-second_title: "Aspose.Font için C++"
-description: "System::IO::Stream::Read yöntemi. Akıştan belirtilen sayıda baytı okur ve bunları C++'ta belirtilen bayt dizisine yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::Stream::Read yöntemi. Belirtilen sayıda baytı akıştan okuyup C++'ta belirtilen bayt dizisine yazar."
 type: docs
 weight: 1800
 url: /tr/cpp/system.io/stream/read/
@@ -19,9 +19,9 @@ virtual int32_t System::IO::Stream::Read(const ArrayPtr<uint8_t> &buffer, int32_
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Okunan baytların yazılacağı bayt dizisi |
-| offset | int32_t | **buffer** içinde yazmaya başlanacak 0 tabanlı konum |
-| count | int32_t | Okunacak bayt sayısı |
+| tampon | const ArrayPtr\<uint8_t\>\& | Okunan baytların yazılacağı bayt dizisi |
+| ofset | int32_t | Yazmaya başlanacak **buffer** içinde 0 tabanlı bir konum |
+| sayım | int32_t | Okunacak bayt sayısı |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ virtual int32_t System::IO::Stream::Read(const System::Details::ArrayView<uint8_
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Okunan baytları yazmak için bayt dizi görünümü |
-| offset | int32_t | **buffer** içinde yazmaya başlanacak 0 tabanlı konum |
-| count | int32_t | Okunacak bayt sayısı |
+| tampon | const System::Details::ArrayView\<uint8_t\>\& | Okunan baytların yazılacağı bayt dizisi görünümü |
+| ofset | int32_t | Yazmaya başlanacak **buffer** içinde 0 tabanlı bir konum |
+| sayım | int32_t | Okunacak bayt sayısı |
 
 ### ReturnValue
 
@@ -74,9 +74,9 @@ template<std::size_t> int32_t System::IO::Stream::Read(const System::Details::St
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const System::Details::StackArray\<uint8_t, N\>\& | Okunan baytların yazılacağı bayt yığın dizisi |
-| offset | int32_t | **buffer** içinde yazmaya başlanacak 0 tabanlı konum |
-| count | int32_t | Okunacak bayt sayısı |
+| tampon | const System::Details::StackArray\<uint8_t, N\>\& | Okunan baytların yazılacağı bayt yığını dizisi |
+| ofset | int32_t | Yazmaya başlanacak **buffer** içinde 0 tabanlı bir konum |
+| sayım | int32_t | Okunacak bayt sayısı |
 
 ### ReturnValue
 
@@ -84,6 +84,30 @@ Okunan bayt sayısı
 
 ## Ayrıca Bakınız
 
+* Class [Stream](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## Stream::Read(const System::Span\<uint8_t\>\&) method
+
+
+Akıştan belirtilen sayıda baytı okur ve bunları belirtilen bayt aralığına yazar.
+
+```cpp
+virtual int32_t System::IO::Stream::Read(const System::Span<uint8_t> &buffer)
+```
+
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| tampon | const System::Span\<uint8_t\>\& | Okunan baytların yazılacağı bayt aralığı |
+
+### ReturnValue
+
+Okunan bayt sayısı
+
+## Ayrıca Bakınız
+
+* Class [Span](../../../system/span/)
 * Class [Stream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

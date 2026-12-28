@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::operator[] metodu"
+title: "System::Collections::Specialized::StringCollection::operator[] yöntemi"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollection::operator[] metodu. C++'da erişim işlevi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollection::operator[] yöntemi. C++'da erişim işlevi."
 type: docs
 weight: 2000
 url: /tr/cpp/system.collections.specialized/stringcollection/operator[]/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.specialized/stringcollection/operator[]/
 ## StringCollection::operator[] method
 
 
-Erişimci işlev.
+Erişimci fonksiyon.
 
 ```cpp
 System::String & System::Collections::Specialized::StringCollection::operator[](int index)
@@ -19,11 +19,11 @@ System::String & System::Collections::Specialized::StringCollection::operator[](
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Elemanı almak için indeks. |
+| index | int | [Index](../../../system/index/) elemanı almak için. |
 
 ### ReturnValue
 
-Belirtilen konumdaki string'e referans, mevcut ya da yeni oluşturulmuş.
+Belirtilen konumdaki dizeye referans, mevcut ya da yeni oluşturulmuş.
 
 ## Ayrıca Bakınız
 

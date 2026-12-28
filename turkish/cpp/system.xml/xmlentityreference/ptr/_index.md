@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlEntityReference::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlEntityReference::Ptr typedef. C++'ta bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlEntityReference::Ptr typedef. C++'da bu sınıfın bir örneğine ortak gösterici için bir takma addır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.xml/xmlentityreference/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml/xmlentityreference/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::XmlEntityReference::Ptr =  SharedPtr<XmlEntityReference>
+using System::Xml::XmlEntityReference::Ptr = SharedPtr<XmlEntityReference>
 ```
 
 ## Ayrıca Bakınız

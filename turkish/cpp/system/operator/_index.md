@@ -1,10 +1,10 @@
 ---
 title: "System::operator/ yöntemi"
 linktitle: "operator/"
-second_title: "Aspose.Font için C++"
-description: "System::operator/ yöntemi. Belirtilen değerin ve belirtilen Decimal nesnesi tarafından temsil edilen değerin bölünmesinin sonucu olan bir değeri temsil eden Decimal sınıfının yeni bir örneğini döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::operator/ yöntemi. Belirtilen değer ile belirtilen Decimal nesnesi tarafından temsil edilen değerin bölünmesinin sonucu olan bir değeri temsil eden Decimal sınıfının yeni bir örneğini döndürür C++'ta."
 type: docs
-weight: 28600
+weight: 30600
 url: /tr/cpp/system/operator/
 ---
 ## System::operator/ method
@@ -24,7 +24,7 @@ template<typename T,typename _> Decimal System::operator/(const T &x, const Deci
 
 ### ReturnValue
 
-**x**'in **d** tarafından temsil edilen değerle bölünmesinin sonucu olan bir değeri temsil eden [Decimal](../decimal/) sınıfının yeni bir örneği.
+[Decimal](../decimal/) sınıfının, **x**'in **d** tarafından temsil edilen değer ile bölünmesinin sonucu olan bir değeri temsil eden yeni bir örneği.
 
 ## Ayrıca Bakınız
 

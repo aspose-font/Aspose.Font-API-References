@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger yöntemi"
 linktitle: "GetFontCharactersMerger"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger yöntemi. C++'ta IFontCharactersMerger örneği oluşturur."
 type: docs
 weight: 100
@@ -10,17 +10,17 @@ url: /tr/cpp/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
 ## HelpersFactory::GetFontCharactersMerger method
 
 
-[IFontCharactersMerger](../../ifontcharactersmerger/) örneği oluşturur.
+Oluşturur [IFontCharactersMerger](../../ifontcharactersmerger/) örneğini.
 
 ```cpp
-static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(System::SharedPtr<Ttf::TtfFont> font1, System::SharedPtr<Ttf::TtfFont> font2)
+static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(const System::SharedPtr<Ttf::TtfFont> &font1, const System::SharedPtr<Ttf::TtfFont> &font2)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font1 | System::SharedPtr\<Ttf::TtfFont\> | Birleştirilecek ilk yazı tipi, bu yazı tipi birincil yazı tipi olarak kabul edilecektir. |
-| font2 | System::SharedPtr\<Ttf::TtfFont\> | Birleştirilecek ikinci yazı tipi |
+| font1 | const System::SharedPtr\<Ttf::TtfFont\>\& | Birleştirilecek ilk font, bu font birincil font olarak kabul edilecektir. |
+| font2 | const System::SharedPtr\<Ttf::TtfFont\>\& | Birleştirilecek ikinci font |
 
 ### ReturnValue
 

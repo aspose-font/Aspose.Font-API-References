@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni metodu"
+title: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni yöntemi"
 linktitle: "StringToHGlobalUni"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni metodu. Belirtilen bir dizenin içeriğini C++'ta yönetilmeyen belleğe kopyalar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni yöntemi. Belirtilen bir dize içeriğini C++'ta yönetilmeyen belleğe kopyalar."
 type: docs
-weight: 1600
+weight: 1800
 url: /tr/cpp/system.runtime.interopservices/marshal/stringtohglobaluni/
 ---
 ## Marshal::StringToHGlobalUni method

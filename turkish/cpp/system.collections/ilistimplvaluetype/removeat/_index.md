@@ -1,7 +1,7 @@
 ---
 title: "System::Collections::IListImplValueType::RemoveAt yöntemi"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::IListImplValueType::RemoveAt yöntemi. C++'ta belirtilen konumdaki öğeyi kaldırır."
 type: docs
 weight: 1100
@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplValueType<T>::RemoveAt(int index) ove
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin silineceği indeks. |
+| index | int | [Index](../../../system/index/) öğeyi silmek için. |
 
 ## Ayrıca Bakınız
 

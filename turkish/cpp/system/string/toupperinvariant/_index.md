@@ -1,16 +1,16 @@
 ---
 title: "System::String::ToUpperInvariant yöntemi"
 linktitle: "ToUpperInvariant"
-second_title: "Aspose.Font için C++"
-description: "System::String::ToUpperInvariant yöntemi. Tüm string'in karakterlerini C++'da değişmez kültür kullanarak büyük harfe dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::ToUpperInvariant yöntemi. C++'da tüm string karakterlerini değişmez kültür kullanarak büyük harfe dönüştürür."
 type: docs
-weight: 5500
+weight: 5600
 url: /tr/cpp/system/string/toupperinvariant/
 ---
 ## String::ToUpperInvariant method
 
 
-Tüm dize karakterlerini değişmez kültür kullanarak büyük harfe dönüştürür.
+Değişmez kültür kullanarak tüm dize karakterlerini büyük harfe dönüştürür.
 
 ```cpp
 String System::String::ToUpperInvariant() const
@@ -19,11 +19,10 @@ String System::String::ToUpperInvariant() const
 
 ### ReturnValue
 
-Dönüştürülmüş dize.
+Dönüştürülmüş string.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

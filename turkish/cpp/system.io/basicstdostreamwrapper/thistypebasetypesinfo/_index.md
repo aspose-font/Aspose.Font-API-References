@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::ThisTypeBaseTypesInfo typedef'i"
+title: "System::IO::BasicSTDOStreamWrapper::ThisTypeBaseTypesInfo typedef"
 linktitle: "ThisTypeBaseTypesInfo"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::IO::BasicSTDOStreamWrapper sınıfının System::IO::BasicSTDOStreamWrapper::ThisTypeBaseTypesInfo typedef'ini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::IO::BasicSTDOStreamWrapper sınıfının System::IO::BasicSTDOStreamWrapper::ThisTypeBaseTypesInfo typedef'ını nasıl kullanılır?"
 type: docs
 weight: 1200
 url: /tr/cpp/system.io/basicstdostreamwrapper/thistypebasetypesinfo/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/basicstdostreamwrapper/thistypebasetypesinfo/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisTypeBaseTypesInfo =  BaseTypesInfo<BaseType>
+using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisTypeBaseTypesInfo = BaseTypesInfo<BaseType>
 ```
 
 ## Ayrıca Bakınız

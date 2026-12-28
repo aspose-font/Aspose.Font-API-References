@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version metodu"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version yöntemi"
 linktitle: "set_Version"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version metodu. C++'ta sürümü alır/ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version yöntemi. C++'ta sürümü alır/ayarlar."
 type: docs
 weight: 5000
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_version/
@@ -10,10 +10,10 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_version/
 ## TopDictDataProvider::set_Version method
 
 
-version değerini alır/ayarlar.
+Sürümü alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(const System::String &value)
 ```
 
 ## Ayrıca Bakınız

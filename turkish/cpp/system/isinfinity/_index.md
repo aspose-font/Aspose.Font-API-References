@@ -1,10 +1,10 @@
 ---
 title: "System::IsInfinity yöntemi"
-linktitle: "IsInfinity"
-second_title: "Aspose.Font için C++"
-description: "System::IsInfinity yöntemi. Belirtilen değerin C++'da sonsuzluğu temsil edip etmediğini belirler."
+linktitle: "SonsuzMu"
+second_title: "Aspose.Font C++ için"
+description: "System::IsInfinity yöntemi. Belirtilen değerin C++'ta sonsuzluğu temsil edip etmediğini belirler."
 type: docs
-weight: 22700
+weight: 24400
 url: /tr/cpp/system/isinfinity/
 ---
 ## System::IsInfinity method
@@ -23,7 +23,7 @@ template<typename T> bool System::IsInfinity(const T &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Kontrol edilecek değer |
+| value | const T\& | Kontrol edilecek değer |
 
 ### ReturnValue
 

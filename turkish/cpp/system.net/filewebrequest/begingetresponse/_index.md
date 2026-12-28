@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebRequest::BeginGetResponse metodu"
+title: "System::Net::FileWebRequest::BeginGetResponse yöntemi"
 linktitle: "BeginGetResponse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::FileWebRequest::BeginGetResponse metodu. C++'ta kaynak için asenkron bir istek başlatır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::FileWebRequest::BeginGetResponse yöntemi. Kaynak için C++'ta eşzamansız bir istek başlatır."
 type: docs
 weight: 400
 url: /tr/cpp/system.net/filewebrequest/begingetresponse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net/filewebrequest/begingetresponse/
 ## FileWebRequest::BeginGetResponse method
 
 
-Kaynak için eşzamansız bir isteği başlatır.
+Kaynak için asenkron bir istek başlatır.
 
 ```cpp
 System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetResponse(AsyncCallback callback, System::SharedPtr<Object> state) override
@@ -19,19 +19,18 @@ System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetResponse(As
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geri arama | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri çağırma. |
-| durum | System::SharedPtr\<Object\> | Kullanıcı tarafından sağlanan veri, her eşzamansız işlemi benzersiz şekilde tanımlamak için kullanılır. |
+| geri arama | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri arama. |
+| durum | System::SharedPtr\<Object\> | Kullanıcı tarafından sağlanan veri, her asenkron işlemi benzersiz şekilde tanımlamak için kullanılır. |
 
 ### ReturnValue
 
-Başlatılan eşzamansız işlemi temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
+Başlatılan asenkron işlemi temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [FileWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

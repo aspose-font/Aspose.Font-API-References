@@ -1,16 +1,16 @@
 ---
-title: "System::setter_increment_wrap metodu"
+title: "System::setter_increment_wrap yöntemi"
 linktitle: "setter_increment_wrap"
-second_title: "Aspose.Font için C++"
-description: "System::setter_increment_wrap metodu. Çevirmen, setter ve getter tanımlı sınıf özelliğine yönelik C#''nin artırma ifadelerini, C++'ta bu işlevin çağrısına dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::setter_increment_wrap yöntemi. Çevirmen, setter ve getter tanımlı sınıf'' özelliğini hedef alan C#''s artış ifadelerini C++'ta bu fonksiyonun çağrısına dönüştürür."
 type: docs
-weight: 37500
+weight: 39500
 url: /tr/cpp/system/setter_increment_wrap/
 ---
 ## System::setter_increment_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
 
 
-Çevirmen, setter ve getter tanımlı sınıf özelliğine yönelik C#'nin artırma ifadelerini, bu işlevin çağrısına dönüştürür.
+Çevirmen, setter ve getter tanımlı sınıf' özelliğini hedef alan C#'s artış ifadelerini bu fonksiyonun çağrısına dönüştürür.
 
 ```cpp
 template<typename T,typename Host,typename HostGet,typename HostSet> std::enable_if<std::is_base_of<HostGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_increment_wrap(Host *const host, T(HostGet::*pGetter)(), void(HostSet::*pSetter)(T))
@@ -26,7 +26,7 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| host | Host *const | Özelliği artırılacak bir nesneye işaretçi |
+| host | Host *const | Artırılacak özelliği olan bir nesneye işaretçi |
 | pGetter | T(HostGet::*)() | Özelliğin getter metoduna işaret eden fonksiyon işaretçisi |
 | pSetter | void(HostSet::*)(T) | Özelliğin setter metoduna işaret eden fonksiyon işaretçisi |
 
@@ -36,13 +36,12 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 
 ## Ayrıca Bakınız
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_increment_wrap(T(*)(), void(*)(T)) method
 
 
-Çevirmen, setter ve getter tanımlı sınıf özelliğine yönelik C#'nin artırma ifadelerini, bu işlevin çağrısına dönüştürür.
+Çevirmen, setter ve getter tanımlı sınıf' özelliğini hedef alan C#'s artış ifadelerini bu fonksiyonun çağrısına dönüştürür.
 
 ```cpp
 template<typename T> T System::setter_increment_wrap(T(*pGetter)(), void(*pSetter)(T))
@@ -55,8 +54,8 @@ template<typename T> T System::setter_increment_wrap(T(*pGetter)(), void(*pSette
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pGetter | T(*)() | Özelliğin getter serbest fonksiyonuna işaret eden fonksiyon işaretçisi |
-| pSetter | void(*)(T) | Özelliğin setter serbest fonksiyonuna işaret eden fonksiyon işaretçisi |
+| pGetter | T(*)() | Özelliğin bağımsız getter işlevine işaret eden fonksiyon işaretçisi |
+| pSetter | void(*)(T) | Özelliğin ayarlayıcı serbest fonksiyonuna işaret eden fonksiyon işaretçisi |
 
 ### ReturnValue
 

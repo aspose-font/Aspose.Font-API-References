@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::Parse metodu. Belirtilen dizeyi C++'ta DateTimeOffset eşdeğerine dönüştürür."
+title: "System::DateTimeOffset::Parse yöntemi"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::Parse yöntemi. Belirtilen dizeyi C++'da DateTimeOffset eşdeğerine dönüştürür."
 type: docs
 weight: 5500
 url: /tr/cpp/system/datetimeoffset/parse/
@@ -19,7 +19,7 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| input | const String\& | [String](../../string/) dönüştürmek için. |
+| input | const String\& | Dönüştürülecek [String](../../string/). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -44,9 +43,9 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| input | const String\& | [String](../../string/) dönüştürmek için. |
+| input | const String\& | Dönüştürülecek [String](../../string/). |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı. |
-| styles | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
+| stil | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

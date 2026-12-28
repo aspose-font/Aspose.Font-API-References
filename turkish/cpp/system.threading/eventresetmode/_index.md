@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::EventResetMode enum"
 linktitle: "EventResetMode"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::EventResetMode enum. Olay durumunun C++'ta nasıl sıfırlandığını gösterir."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::EventResetMode enum. C++'ta olay durumunun nasıl sıfırlandığını gösterir."
 type: docs
-weight: 1900
+weight: 2200
 url: /tr/cpp/system.threading/eventresetmode/
 ---
 ## EventResetMode enum
@@ -16,11 +16,11 @@ Olay durumunun nasıl sıfırlandığını gösterir.
 enum class EventResetMode
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| AutoReset | 0 | [Event](../../system/event/) durumu okuma sırasında otomatik olarak sıfırlanır. |
+| AutoReset | 0 | [Event](../../system/event/) durumu okunduğunda otomatik olarak sıfırlanır. |
 | ManualReset | 1 | [Event](../../system/event/) durumu manuel olarak sıfırlanmalıdır. |
 
 ## Ayrıca Bakınız

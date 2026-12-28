@@ -1,10 +1,10 @@
 ---
 title: "System::Console::SetError yöntemi"
 linktitle: "SetError"
-second_title: "Aspose.Font için C++"
-description: "System::Console::SetError yöntemi. Belirtilen nesneyi C++'ta sınıfın '' Error özelliğine atar."
+second_title: "Aspose.Font C++ için"
+description: "System::Console::SetError yöntemi. Belirtilen nesneyi C++'da class'' Error özelliğine atar."
 type: docs
-weight: 700
+weight: 800
 url: /tr/cpp/system/console/seterror/
 ---
 ## Console::SetError method
@@ -19,7 +19,7 @@ static void System::Console::SetError(const SharedPtr<System::IO::TextWriter> &v
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<System::IO::TextWriter\>\& | Error özelliğine atanacak TextWrite nesnesi |
+| value | const SharedPtr\<System::IO::TextWriter\>\& | Error özelliğine atanacak TextWrite nesnesi |
 
 ## Ayrıca Bakınız
 

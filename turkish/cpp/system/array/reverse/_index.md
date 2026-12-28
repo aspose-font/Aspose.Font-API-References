@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Reverse method"
-linktitle: "Reverse"
-second_title: "Aspose.Font için C++"
-description: "System::Array::Reverse method. Belirtilen dizideki öğeleri C++'da tersine çevirir."
+title: "System::Array::Reverse yöntemi"
+linktitle: "Tersine çevir"
+second_title: "Aspose.Font C++ için"
+description: "System::Array::Reverse yöntemi. Belirtilen dizideki öğeleri C++'ta tersine çevirir."
 type: docs
-weight: 5700
+weight: 5900
 url: /tr/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -40,8 +40,8 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Hedef dizi |
-| startIndex | int | Tersine çevrilecek aralığın başladığı dizideki indeks |
-| count | int | Tersine çevrilecek aralığın boyutu |
+| startIndex | int | [Index](../../index/) dizide ters çevrilecek aralığın başladığı konum |
+| sayım | int | Ters çevrilecek aralığın boyutu |
 
 ## Ayrıca Bakınız
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault method"
 linktitle: "LINQ_ElementAtOrDefault"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault metodu. C++'da bir dizide belirtilen bir indeksteki öğeyi döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault yöntemi. C++'ta bir dizide belirtilen indeksdeki öğeyi döndürür."
 type: docs
-weight: 1400
+weight: 1600
 url: /tr/cpp/system.collections.generic/ienumerable/linq_elementatordefault/
 ---
 ## IEnumerable::LINQ_ElementAtOrDefault method
@@ -19,11 +19,11 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int inde
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Elemanı almak için indeks. |
+| index | int | [Index](../../../system/index/) elemanı almak için. |
 
 ### ReturnValue
 
-Belirtilen indeksteki öğe veya bulunamazsa varsayılan oluşturulmuş değer.
+Belirtilen indeksdeki öğe veya bulunamazsa varsayılan oluşturulmuş değer.
 
 ## Ayrıca Bakınız
 

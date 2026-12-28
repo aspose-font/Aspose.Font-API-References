@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::IEqualityComparer sınıfı"
 linktitle: "IEqualityComparer"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta System::Collections::IEqualityComparer sınıfı nasıl kullanılır."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system.collections/iequalitycomparer/
 ---
 ## IEqualityComparer class

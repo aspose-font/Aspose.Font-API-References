@@ -1,16 +1,16 @@
 ---
 title: "System::Array::rbegin yöntemi"
 linktitle: "rbegin"
-second_title: "Aspose.Font için C++"
-description: "System::Array::rbegin yöntemi. Ters çevrilmiş kapsayıcının ilk öğesine bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının son öğesine karşılık gelir. Kapsayıcı boşsa, döndürülen yineleyici C++'de rend()'e eşittir."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::rbegin yöntemi. Ters çevrilmiş kapsayıcının ilk elemanına bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının son elemanına karşılık gelir. Kapsayıcı boşsa, döndürülen yineleyici C++'ta rend()'e eşittir."
 type: docs
-weight: 3600
+weight: 3700
 url: /tr/cpp/system/array/rbegin/
 ---
 ## Array::rbegin() const method
 
 
-Ters çevrilmiş kapsayıcının ilk öğesine bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının son öğesine karşılık gelir. Kapsayıcı boşsa, döndürülen yineleyici [rend()](../rend/) ile eşittir.
+Ters çevrilmiş kapsayıcının ilk elemanına bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının son elemanına karşılık gelir. Kapsayıcı boşsa, döndürülen yineleyici [rend()](../rend/) ile eşittir.
 
 ```cpp
 const_reverse_iterator System::Array<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Array<T>::rbegin() const noexcept
 
 ### ReturnValue
 
-const nitelikli kapsayıcının son öğesine işaret eden bir yineleyici.
+Sabit nitelikli kapsayıcının son elemanına işaret eden bir yineleyici.
 
 ## Ayrıca Bakınız
 
@@ -30,7 +30,7 @@ const nitelikli kapsayıcının son öğesine işaret eden bir yineleyici.
 ## Array::rbegin() method
 
 
-Ters çevrilmiş kapsayıcının ilk öğesine bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının son öğesine karşılık gelir. Kapsayıcı boşsa, döndürülen yineleyici [rend()](../rend/) ile eşittir.
+Ters çevrilmiş kapsayıcının ilk elemanına bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının son elemanına karşılık gelir. Kapsayıcı boşsa, döndürülen yineleyici [rend()](../rend/) ile eşittir.
 
 ```cpp
 reverse_iterator System::Array<T>::rbegin() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Array<T>::rbegin() noexcept
 
 ### ReturnValue
 
-Kapsayıcının son öğesine işaret eden bir yineleyici.
+Kapsayıcının son elemanına işaret eden bir yineleyici.
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
 title: "System::ComponentModel::PropertyChangedEventHandler typedef"
 linktitle: "PropertyChangedEventHandler"
-second_title: "Aspose.Font için C++"
-description: "System::ComponentModel::PropertyChangedEventHandler typedef. C++'da PropertyChanged olayını işlemek için kullanılan işleyici tipi."
+second_title: "Aspose.Font C++ için"
+description: "System::ComponentModel::PropertyChangedEventHandler typedef. C++'da PropertyChanged olayını işlemek için kullanılan işleyici türü."
 type: docs
 weight: 1700
 url: /tr/cpp/system.componentmodel/propertychangedeventhandler/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.componentmodel/propertychangedeventhandler/
 PropertyChanged olayını işlemek için işleyici türü.
 
 ```cpp
-using System::ComponentModel::PropertyChangedEventHandler =  System::EventHandler<System::SharedPtr<PropertyChangedEventArgs>>
+using System::ComponentModel::PropertyChangedEventHandler = System::EventHandler<System::SharedPtr<PropertyChangedEventArgs>>
 ```
 
 ## Ayrıca Bakınız

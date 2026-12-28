@@ -1,8 +1,8 @@
 ---
-title: "System::String::IsNullOrEmpty method"
+title: "System::String::IsNullOrEmpty metodu"
 linktitle: "IsNullOrEmpty"
-second_title: "Aspose.Font için C++"
-description: "System::String::IsNullOrEmpty yöntemi. Dizenin boş olup olmadığını veya C++'da null kabul edilip edilmediğini kontrol eder."
+second_title: "Aspose.Font C++ için"
+description: "System::String::IsNullOrEmpty metodu. C++'ta dizenin boş olup olmadığını veya null olarak kabul edilip edilmediğini kontrol eder."
 type: docs
 weight: 2300
 url: /tr/cpp/system/string/isnullorempty/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/string/isnullorempty/
 ## String::IsNullOrEmpty() const method
 
 
-Dizenin boş ya da null olarak kabul edilip edilmediğini kontrol eder.
+Dizenin boş olup olmadığını veya null olarak kabul edilip edilmediğini denetler.
 
 ```cpp
 bool System::String::IsNullOrEmpty() const
@@ -19,7 +19,7 @@ bool System::String::IsNullOrEmpty() const
 
 ### ReturnValue
 
-dize boş veya null ise true, aksi takdirde false.
+true if string is empty or null, false otherwise.
 
 ## Ayrıca Bakınız
 
@@ -29,7 +29,7 @@ dize boş veya null ise true, aksi takdirde false.
 ## String::IsNullOrEmpty(const String\&) method
 
 
-Geçirilen dizenin null ya da boş olup olmadığını kontrol eder.
+Geçilen dizenin null ya da boş olup olmadığını denetler.
 
 ```cpp
 static bool System::String::IsNullOrEmpty(const String &str)
@@ -42,11 +42,10 @@ static bool System::String::IsNullOrEmpty(const String &str)
 
 ### ReturnValue
 
-dize null veya boş ise true, aksi takdirde false.
+true if string is null or empty, false otherwise.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

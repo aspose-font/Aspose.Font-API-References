@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToSingle yöntemi"
+title: "System::BitConverter::ToSingle metodu"
 linktitle: "ToSingle"
-second_title: "Aspose.Font için C++"
-description: "System::BitConverter::ToSingle yöntemi. Belirtilen diziden, belirtilen indeksten başlayarak dört baytı C++'de tek hassasiyetli kayan nokta değerine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::BitConverter::ToSingle metodu. Belirtilen diziden belirtilen indeksten başlayarak dört baytı C++'ta tek duyarlıklı kayan nokta değerine dönüştürür."
 type: docs
 weight: 1100
 url: /tr/cpp/system/bitconverter/tosingle/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/bitconverter/tosingle/
 ## BitConverter::ToSingle(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan dört baytı, tek duyarlıklı kayan nokta değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak dört baytı tek duyarlıklı kayan nokta değerine dönüştürür.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &val
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
-Dönüştürmeden elde edilen tek hassasiyetli kayan nokta değeri
+Dönüştürmeden elde edilen tek duyarlıklı kayan nokta değeri
 
 ## Ayrıca Bakınız
 
@@ -35,7 +35,7 @@ Dönüştürmeden elde edilen tek hassasiyetli kayan nokta değeri
 ## BitConverter::ToSingle(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan dört baytı, tek duyarlıklı kayan nokta değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak dört baytı tek duyarlıklı kayan nokta değerine dönüştürür.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,12 +44,12 @@ static float System::BitConverter::ToSingle(const System::Details::ArrayView<uin
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| value | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
-Dönüştürmeden elde edilen tek hassasiyetli kayan nokta değeri
+Dönüştürmeden elde edilen tek duyarlıklı kayan nokta değeri
 
 ## Ayrıca Bakınız
 

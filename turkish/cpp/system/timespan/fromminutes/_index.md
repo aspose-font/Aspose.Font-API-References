@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::FromMinutes yöntemi"
+title: "System::TimeSpan::FromMinutes metodu"
 linktitle: "FromMinutes"
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan::FromMinutes yöntemi. C++'ta belirtilen aralığı temsil eden yeni bir TimeSpan nesnesi döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan::FromMinutes metodu. Belirtilen aralığı temsil eden yeni bir TimeSpan nesnesi döndürür C++'ta."
 type: docs
 weight: 3900
 url: /tr/cpp/system/timespan/fromminutes/
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromMinutes(double value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | double | Zaman aralığı, dakika sayısı olarak ifade edilir. |
+| value | double | Dakika sayısı olarak ifade edilen zaman aralığı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Belirtilen aralığı temsil eden yeni bir [TimeSpan](../) nesnesi.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

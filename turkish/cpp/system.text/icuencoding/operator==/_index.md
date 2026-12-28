@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::operator== metod"
+title: "System::Text::ICUEncoding::operator== yöntemi"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Text::ICUEncoding::operator== metod. Kod sayfalarını kullanarak kodlamaları C++'ta karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::ICUEncoding::operator== yöntemi. C++'ta kod sayfalarını kullanarak kodlamaları karşılaştırır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.text/icuencoding/operator==/
@@ -27,7 +27,6 @@ Kod sayfaları eşleşiyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [ICUEncoding](../)
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

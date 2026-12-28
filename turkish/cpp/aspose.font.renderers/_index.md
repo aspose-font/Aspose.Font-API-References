@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::Renderers ad alanı"
 linktitle: "Aspose::Font::Renderers"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::Renderers ad alanı nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::Renderers ad alanını nasıl kullanılır?"
 type: docs
-weight: 1100
+weight: 1300
 url: /tr/cpp/aspose.font.renderers/
 ---
 
@@ -14,7 +14,7 @@ url: /tr/cpp/aspose.font.renderers/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/) | Glif kontur işleyicisini temsil eder. |
-| [GlyphRendererBase](./glyphrendererbase/) | Glif işleyicileri için temel sınıfı temsil eder. |
-| [IGlyphRenderer](./iglyphrenderer/) | Glifleri işlemek için kullanılan arabirim. |
-| [RenderingUtils](./renderingutils/) | İşleme için yardımcı yöntemler sağlar. |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/) | Glif kontur renderleyicisini temsil eder. |
+| [GlyphRendererBase](./glyphrendererbase/) | Glif renderleyicileri için temel sınıfı temsil eder. |
+| [IGlyphRenderer](./iglyphrenderer/) | Glifleri renderlemek için kullanılan arayüz. |
+| [RenderingUtils](./renderingutils/) | Renderleme için yardımcı yöntemler sağlar. |

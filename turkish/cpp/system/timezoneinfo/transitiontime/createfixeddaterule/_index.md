@@ -1,8 +1,8 @@
 ---
 title: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule yöntemi"
 linktitle: "CreateFixedDateRule"
-second_title: "Aspose.Font için C++"
-description: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule yöntemi. C++'ta belirli bir ayın belirli bir gününde gerçekleşen zaman değişikliğini temsil eden sabit tarih kuralını (time change that occurs on specific day of a specific month) gösteren TransitionTime sınıfının bir örneğini oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule yöntemi. TransitionTime sınıfının bir örneğini oluşturur; bu örnek, belirli bir ayın belirli bir gününde gerçekleşen sabit tarih kuralını (zaman değişikliğini) temsil eder C++'de."
 type: docs
 weight: 1000
 url: /tr/cpp/system/timezoneinfo/transitiontime/createfixeddaterule/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/timezoneinfo/transitiontime/createfixeddaterule/
 ## TransitionTime::CreateFixedDateRule method
 
 
-Belirli bir ayın belirli bir gününde gerçekleşen zaman değişikliğini (fixed-date rule) temsil eden [TransitionTime](../) sınıfının bir örneğini oluşturur.
+[TransitionTime](../) sınıfının bir örneğini oluşturur; bu örnek, belirli bir ayın belirli bir gününde gerçekleşen sabit tarih kuralını (zaman değişikliğini) temsil eder.
 
 ```cpp
 static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFixedDateRule(DateTime time_of_day, int month, int day)
@@ -25,11 +25,10 @@ static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFixedDateRule(
 
 ### ReturnValue
 
-Aşağıdaki zaman değişikliğini temsil eden bir [TransitionTime](../) sınıfı örneği.
+Aşağıda açıklanan zaman değişikliğini temsil eden [TransitionTime](../) sınıfının bir örneği.
 
 ## Ayrıca Bakınız
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)

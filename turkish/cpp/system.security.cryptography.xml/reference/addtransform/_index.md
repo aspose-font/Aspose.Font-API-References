@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::Xml::Reference::AddTransform metodu"
 linktitle: "AddTransform"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Security::Cryptography::Xml::Reference sınıfının AddTransform metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Security::Cryptography::Xml::Reference sınıfının AddTransform metodunu nasıl kullanılır."
 type: docs
 weight: 200
 url: /tr/cpp/system.security.cryptography.xml/reference/addtransform/
@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::Reference::AddTransform(SharedPtr<Tran
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Transform](../../transform/)
 * Class [Reference](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

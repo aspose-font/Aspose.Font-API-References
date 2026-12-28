@@ -1,25 +1,25 @@
 ---
 title: "Aspose::Font::License::SetLicense metodu"
 linktitle: "SetLicense"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::License::SetLicense metodu. Bileşeni C++'da lisanslar."
 type: docs
 weight: 400
 url: /tr/cpp/aspose.font/license/setlicense/
 ---
-## License::SetLicense(System::SharedPtr\<System::IO::Stream\>) method
+## License::SetLicense(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Bileşeni lisanslar.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Font::License::SetLicense(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | System::SharedPtr\<System::IO::Stream\> | Lisansı içeren bir akış. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | Lisansı içeren bir akış. |
 ## Açıklamalar
 
 
@@ -34,19 +34,19 @@ Bu metodu bir akıştan lisans yüklemek için kullanın.
 * Class [License](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## License::SetLicense(System::String) method
+## License::SetLicense(const System::String\&) method
 
 
 Bileşeni lisanslar.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::String licenseName)
+void Aspose::Font::License::SetLicense(const System::String &licenseName)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| licenseName | System::String | Tam veya kısa bir dosya adı<ms> ya da gömülü bir kaynağın adı</ms> olabilir. Değerlendirme moduna geçmek için boş bir dize kullanın. |
+| licenseName | const System::String\& | Tam veya kısa bir dosya adı<ms> ya da gömülü kaynağın adı</ms> olabilir. Değerlendirme moduna geçmek için boş bir dize kullanın. |
 ## Açıklamalar
 
 
@@ -62,13 +62,13 @@ Lisansı aşağıdaki konumlarda bulmaya çalışır:
 
 4. Giriş (başlangıç) derlemesini içeren klasör.
 
-5. İstemcinin çağıran derlemesindeki gömülü bir kaynak.
+5. İstemcinin çağıran derlemesindeki gömülü kaynak.
 
 **Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. Açık yol.
 
-2. İstemcinin çağıran derlemesindeki gömülü bir kaynak.
+2. İstemcinin çağıran derlemesindeki gömülü kaynak.
 
 </ms>
 
@@ -76,7 +76,7 @@ Lisansı aşağıdaki konumlarda bulmaya çalışır:
 
 2. **Aspose** bileşen JAR dosyasını içeren klasör.
 
-3. İstemcinin çağıran JAR dosyasını içeren klasör.
+3. İstemcinin çağırma JAR dosyasını içeren klasör.
 
 </java>
 

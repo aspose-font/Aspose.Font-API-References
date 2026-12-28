@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::TimeSpan yapıcı"
 linktitle: "TimeSpan"
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan::TimeSpan yapıcı. C++'ta sıfır zaman aralığını temsil eden bir TimeSpan nesnesi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan::TimeSpan yapıcı. C++'da sıfır zaman aralığını temsil eden bir TimeSpan nesnesi oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/timespan/timespan/
@@ -24,7 +24,7 @@ System::TimeSpan::TimeSpan()
 ## TimeSpan::TimeSpan(const TimeSpan\&) constructor
 
 
-Belirtilen [TimeSpan](../) nesnesinin temsil ettiği zaman aralığına eşit bir zaman aralığını temsil eden bir [TimeSpan](../) nesnesi oluşturur.
+Belirtilen [TimeSpan](../) nesnesi tarafından temsil edilen zaman aralığına eşit bir zaman aralığını temsil eden bir [TimeSpan](../) nesnesi oluşturur.
 
 ```cpp
 System::TimeSpan::TimeSpan(const TimeSpan &)=default
@@ -33,13 +33,12 @@ System::TimeSpan::TimeSpan(const TimeSpan &)=default
 ## Ayrıca Bakınız
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TimeSpan(int, int, int, int, int) constructor
 
 
-Belirtilen saat, dakika, saniye ve milisaniye sayısının toplamına eşit bir zaman aralığını temsil eden bir [TimeSpan](../) sınıfı örneği oluşturur.
+Belirtilen saat, dakika, saniye ve milisaniye sayısının toplamına eşit bir zaman aralığını temsil eden bir [TimeSpan](../) sınıfının örneğini oluşturur.
 
 ```cpp
 System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int milliseconds=0)
@@ -48,11 +47,11 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| günler | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının gün bileşenindeki gün sayısı |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının gün bileşenindeki gün sayısı |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının saat bileşenindeki saat sayısı |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının dakika bileşenindeki dakika sayısı |
-| saniyeler | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının saniye bileşenindeki saniye sayısı |
-| milisaniyeler | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının milisaniye bileşenindeki milisaniye sayısı |
+| saniye | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının saniye bileşenindeki saniye sayısı |
+| milisaniye | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının milisaniye bileşenindeki milisaniye sayısı |
 
 ## Ayrıca Bakınız
 
@@ -62,7 +61,7 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 ## TimeSpan::TimeSpan(int, int, int) constructor
 
 
-Belirtilen saat, dakika ve saniye sayısının toplamına eşit olan zaman aralığını temsil eden [TimeSpan](../) sınıfının bir örneğini oluşturur.
+Belirtilen saat, dakika ve saniye sayısının toplamına eşit bir zaman aralığını temsil eden bir [TimeSpan](../) sınıfının örneğini oluşturur.
 
 ```cpp
 System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
@@ -73,7 +72,7 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 | --- | --- | --- |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının saat bileşenindeki saat sayısı |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının dakika bileşenindeki dakika sayısı |
-| saniyeler | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının saniye bileşenindeki saniye sayısı |
+| saniye | int | Oluşturulan örnek tarafından temsil edilecek zaman aralığının saniye bileşenindeki saniye sayısı |
 
 ## Ayrıca Bakınız
 
@@ -83,7 +82,7 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 ## TimeSpan::TimeSpan(int64_t) constructor
 
 
-Belirtilen zaman aralığını temsil eden [TimeSpan](../) sınıfının bir örneğini oluşturur.
+Belirtilen zaman aralığını temsil eden bir [TimeSpan](../) sınıfının örneğini oluşturur.
 
 ```cpp
 System::TimeSpan::TimeSpan(int64_t ticks)
@@ -92,7 +91,7 @@ System::TimeSpan::TimeSpan(int64_t ticks)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ticks | int64_t | Oluşturulan örnek tarafından temsil edilecek zaman aralığı, 100 nanosaniye aralıklarının sayısı olarak ifade edilir. |
+| ticks | int64_t | Oluşturulan örnek tarafından temsil edilecek zaman aralığı, 100-nanosanisaniye aralıklarının sayısı olarak ifade edilir. |
 
 ## Ayrıca Bakınız
 

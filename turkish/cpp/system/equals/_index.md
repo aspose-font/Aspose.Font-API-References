@@ -1,10 +1,10 @@
 ---
 title: "System::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Equals yöntemi. C++'ta iki değere operator==() uygulayarak eşitliği belirler."
 type: docs
-weight: 18300
+weight: 19800
 url: /tr/cpp/system/equals/
 ---
 ## System::Equals method
@@ -19,8 +19,8 @@ template<typename TA,typename TB> bool System::Equals(const TA &a, const TB &b)
 
 | Parametre | Açıklama |
 | --- | --- |
-| TA | İlk karşılaştırılanın türü |
-| TB | İkinci karşılaştırılanın türü |
+| TA | İlk karşılaştırılanın tipi |
+| TB | İkinci karşılaştırılanın tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<typename TA,typename TB> bool System::Equals(const TA &a, const TB &b)
 
 ### ReturnValue
 
-[operator==()](../operator==/) **a** ve **b**'ye uygulandığında döndürülen boolean değer
+**a** ve **b**'ye uygulanan [operator==()](../operator==/) tarafından döndürülen boolean değer
 
 ## Ayrıca Bakınız
 

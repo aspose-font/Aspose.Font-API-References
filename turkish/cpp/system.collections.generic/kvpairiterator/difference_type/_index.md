@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::KVPairIterator::difference_type typedef"
 linktitle: "difference_type"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Collections::Generic::KVPairIterator sınıfının System::Collections::Generic::KVPairIterator::difference_type typedef'ını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'de System::Collections::Generic::KVPairIterator sınıfının System::Collections::Generic::KVPairIterator::difference_type typedef'ini nasıl kullanılır?"
 type: docs
 weight: 500
 url: /tr/cpp/system.collections.generic/kvpairiterator/difference_type/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.generic/kvpairiterator/difference_type/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::difference_type =  std::ptrdiff_t
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::difference_type = std::ptrdiff_t
 ```
 
 ## Ayrıca Bakınız

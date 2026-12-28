@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SetTypedValue yöntemi"
+title: "System::Xml::XPath::XPathNavigator::SetTypedValue metodu"
 linktitle: "SetTypedValue"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XPath::XPathNavigator::SetTypedValue yöntemi. Geçerli düğümün tipli değerini C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XPath::XPathNavigator::SetTypedValue metodu. Geçerli düğümün tiplenmiş değerini C++'ta ayarlar."
 type: docs
 weight: 7800
 url: /tr/cpp/system.xml.xpath/xpathnavigator/settypedvalue/
@@ -19,12 +19,11 @@ virtual void System::Xml::XPath::XPathNavigator::SetTypedValue(SharedPtr<Object>
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| typedValue | SharedPtr\<Object\> | Düğümün yeni tipli değeri. |
+| typedValue | SharedPtr\<Object\> | Düğümün yeni tiplenmiş değeri. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

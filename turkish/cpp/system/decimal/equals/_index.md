@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Equals metodu"
+title: "System::Decimal::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::Equals metodu. Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin C++'ta eşit olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::Equals yöntemi. C++'ta mevcut nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olup olmadığını belirler."
 type: docs
 weight: 400
 url: /tr/cpp/system/decimal/equals/
@@ -19,15 +19,14 @@ bool System::Decimal::Equals(const Decimal &d) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | const Decimal\& | Geçerli nesne ile karşılaştırılacak [Decimal](../) nesnesi |
+| d | const Decimal\& | Mevcut nesneyle karşılaştırmak için [Decimal](../) nesnesi |
 
 ### ReturnValue
 
-Doğru ise geçerli ve belirtilen nesneler tarafından temsil edilen değerler eşittir, aksi takdirde - yanlış
+Geçerli ve belirtilen nesneler tarafından temsil edilen değerler eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,11 +42,11 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Geçerli nesneyle karşılaştırılacak nesne |
+| obj | const SharedPtr\<Object\>\& | Geçerli nesne ile karşılaştırılacak nesne |
 
 ### ReturnValue
 
-Doğru ise geçerli ve belirtilen nesneler tarafından temsil edilen değerler eşittir, aksi takdirde - yanlış
+Geçerli ve belirtilen nesneler tarafından temsil edilen değerler eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
@@ -77,7 +76,6 @@ static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

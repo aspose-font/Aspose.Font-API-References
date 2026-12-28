@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr typedef. Bu sınıfın bir örneğine ortak gösterici için bir takma addır C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr typedef. C++'da bu sınıfın bir örneğine ortak gösterici için bir takma ad."
 type: docs
 weight: 100
 url: /tr/cpp/system.xml.schema/xmlschemasimpletypecontent/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml.schema/xmlschemasimpletypecontent/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr =  SharedPtr<XmlSchemaSimpleTypeContent>
+using System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr = SharedPtr<XmlSchemaSimpleTypeContent>
 ```
 
 ## Ayrıca Bakınız

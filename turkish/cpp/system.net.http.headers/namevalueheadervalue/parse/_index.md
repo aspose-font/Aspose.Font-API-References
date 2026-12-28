@@ -1,7 +1,7 @@
 ---
 title: "System::Net::Http::Headers::NameValueHeaderValue::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::Http::Headers::NameValueHeaderValue::Parse metodu. Verilen bir dizeyi C++'ta NameValueHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 1200
@@ -28,7 +28,6 @@ static System::SharedPtr<NameValueHeaderValue> System::Net::Http::Headers::NameV
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

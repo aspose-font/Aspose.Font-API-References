@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::get_BaseSchemaType yöntemi"
+title: "System::Xml::Schema::XmlSchemaType::get_BaseSchemaType metodu"
 linktitle: "get_BaseSchemaType"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaType::get_BaseSchemaType yöntemi. Derleme sonrası nesne tipini veya yerleşik XML Şema Tanım Dili (XSD) veri tipini, simpleType öğesini veya complexType öğesini döndürür. Bu, C++'da şema derlemesi sonrası bir infoset değeridir."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaType::get_BaseSchemaType metodu. C++'da derleme sonrası nesne tipini veya yerleşik XML Schema Definition Language (XSD) veri tipini, simpleType öğesini veya complexType öğesini döndürür. Bu, şema derlemesi sonrası bir infoset değeridir."
 type: docs
 weight: 200
 url: /tr/cpp/system.xml.schema/xmlschematype/get_baseschematype/
@@ -24,7 +24,6 @@ Yerleşik XSD veri tipi, simpleType öğesi veya complexType öğesi.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

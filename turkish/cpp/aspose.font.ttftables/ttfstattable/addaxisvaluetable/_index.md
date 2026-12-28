@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable yöntemi"
 linktitle: "AddAxisValueTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable yöntemi. C++'da tabloya bir Eksen Değer Tablosu yapısı ekler."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable yöntemi. C++'da tabloya bir Axis Value Table yapısı ekler."
 type: docs
 weight: 300
 url: /tr/cpp/aspose.font.ttftables/ttfstattable/addaxisvaluetable/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.ttftables/ttfstattable/addaxisvaluetable/
 Tabloya bir Axis Value Table yapısı ekler.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable(System::SharedPtr<TtfStatTable::AxisValueTableBase> axisValueTable)
+void Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable(const System::SharedPtr<TtfStatTable::AxisValueTableBase> &axisValueTable)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| axisValueTable | System::SharedPtr\<TtfStatTable::AxisValueTableBase\> | Eksen değer tablosu yapısı |
+| axisValueTable | const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\& | Axis value table yapısı |
 
 ## Ayrıca Bakınız
 

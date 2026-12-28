@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::NameValueCollection yapıcı"
+title: "System::Collections::Specialized::NameValueCollection::NameValueCollection constructor"
 linktitle: "NameValueCollection"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::NameValueCollection::NameValueCollection yapıcı. C++'ta boş bir NameValueCollection sınıfının yeni bir örneğini başlatır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::NameValueCollection::NameValueCollection constructor. C++'da boş olan NameValueCollection sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 100
 url: /tr/cpp/system.collections.specialized/namevaluecollection/namevaluecollection/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.specialized/namevaluecollection/namevaluecollect
 ## NameValueCollection::NameValueCollection() constructor
 
 
-Boş bir [NameValueCollection](../) sınıfının yeni bir örneğini başlatır.
+Boş olan [NameValueCollection](../) sınıfının yeni bir örneğini başlatır.
 
 ```cpp
 System::Collections::Specialized::NameValueCollection::NameValueCollection()
@@ -24,7 +24,7 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection()
 ## NameValueCollection::NameValueCollection(const System::SharedPtr\<NameValueCollection\>\&) constructor
 
 
-Belirtilen [NameValueCollection](../) içindeki girişleri yeni bir [NameValueCollection](../) içine kopyalar.
+Belirtilen [NameValueCollection](../) içindeki girdileri yeni bir [NameValueCollection](../) içine kopyalar.
 
 ```cpp
 System::Collections::Specialized::NameValueCollection::NameValueCollection(const System::SharedPtr<NameValueCollection> &col)
@@ -33,7 +33,6 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection(const
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

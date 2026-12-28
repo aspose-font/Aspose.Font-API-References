@@ -1,19 +1,19 @@
 ---
-title: "System::Event typedef"
+title: "System::Event typedef'i"
 linktitle: "Olay"
-second_title: "Aspose.Font için C++"
-description: "System::Event typedef. Bir olayı temsil eder - abonelerin C++'ta bir temsilci çağrısı yoluyla ilgi duyulan bir olay hakkında bilgilendirildiği mekanizma."
+second_title: "Aspose.Font C++ için"
+description: "System::Event typedef'i. Bir olayı temsil eder - abonelerin C++'ta bir temsilci çağrısı aracılığıyla ilgi duyulan bir olay hakkında bilgilendirildiği mekanizma."
 type: docs
-weight: 11300
+weight: 12500
 url: /tr/cpp/system/event/
 ---
 ## Event typedef
 
 
-Bir olayı temsil eder - abonelerin ilgi duyulan bir olay gerçekleştiğinde delegate çağrısı yoluyla bilgilendirildiği bir mekanizma.
+Bir olayı temsil eder - abonelerin ilgi duydukları bir olay hakkında temsilci çağrısı yoluyla bilgilendirildiği bir mekanizma.
 
 ```cpp
-using System::Event =  MulticastDelegate<Args...>
+using System::Event = MulticastDelegate<Args...>
 ```
 
 

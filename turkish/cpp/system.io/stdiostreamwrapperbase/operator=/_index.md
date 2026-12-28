@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::operator= yöntemi"
+title: "System::IO::STDIOStreamWrapperBase::operator= metodu"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::IO::STDIOStreamWrapperBase::operator= yöntemi. Kopya atama operatörü. C++'ta silinmiştir."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::STDIOStreamWrapperBase::operator= metodu. Kopya atama operatörü. C++'ta silinmiş."
 type: docs
 weight: 700
 url: /tr/cpp/system.io/stdiostreamwrapperbase/operator=/
@@ -18,7 +18,6 @@ STDIOStreamWrapperBase & System::IO::STDIOStreamWrapperBase<T, typename>::operat
 
 ## Ayrıca Bakınız
 
-* Class [STDIOStreamWrapperBase](../)
 * Class [STDIOStreamWrapperBase](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

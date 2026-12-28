@@ -1,10 +1,10 @@
 ---
-title: "System::Array::FindIndex yöntemi"
+title: "System::Array::FindIndex method"
 linktitle: "FindIndex"
-second_title: "Aspose.Font için C++"
-description: "System::Array::FindIndex yöntemi. Belirtilen dizide, belirtilen koşulu sağlayan ilk elemanı C++'ta arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::FindIndex yöntemi. Belirtilen C++ dizisinde, belirtilen koşulu sağlayan ilk öğeyi arar."
 type: docs
-weight: 5300
+weight: 5500
 url: /tr/cpp/system/array/findindex/
 ---
 ## Array::FindIndex method
@@ -19,12 +19,12 @@ static int System::Array<T>::FindIndex(System::ArrayPtr<T> arr, System::Predicat
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) içinde bir öğe aramak için |
-| eşleşme | System::Predicate\<T\> | Dizi öğelerinin eşleşmesi için koşulları tanımlayan bir predicate |
+| arr | System::ArrayPtr\<T\> | [Array](../) bir öğeyi aramak için |
+| eşleşme | System::Predicate\<T\> | Dizi öğelerini eşleştirmek için koşulları tanımlayan bir koşul fonksiyonu |
 
 ### ReturnValue
 
-Koşulu sağlayan dizideki ilk elemanın indeksi, aksi takdirde -1
+Koşulu sağlayan dizideki ilk öğenin indeksi, aksi takdirde -1
 
 ## Ayrıca Bakınız
 

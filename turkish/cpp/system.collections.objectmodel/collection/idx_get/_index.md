@@ -1,7 +1,7 @@
 ---
-title: "System::Collections::ObjectModel::Collection::idx_get metodu"
+title: "System::Collections::ObjectModel::Collection::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::ObjectModel::Collection::idx_get yöntemi. Belirtilen indeksteki değeri C++'ta alır."
 type: docs
 weight: 1100
@@ -19,7 +19,7 @@ virtual T System::Collections::ObjectModel::Collection<T>::idx_get(int index) co
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Değerin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) değeri almak için. |
 
 ### ReturnValue
 

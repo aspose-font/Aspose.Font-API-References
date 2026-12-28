@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::IndexOf yöntemi"
+title: "System::Collections::Generic::List::IndexOf metodu"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::IndexOf yöntemi. C++'ta belirli bir öğenin ilk indeksini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::IndexOf yöntemi. Belirli bir öğenin C++'deki ilk dizinini alır."
 type: docs
 weight: 3100
 url: /tr/cpp/system.collections.generic/list/indexof/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/list/indexof/
 ## List::IndexOf(const T\&) const method
 
 
-Belirli öğenin ilk dizinini alır.
+Belirli öğenin ilk indeksini alır.
 
 ```cpp
 int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
 
 ### ReturnValue
 
-Belirtilen öğenin ilk oluşumunun indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of first occurance of specified item or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -33,7 +33,7 @@ Belirtilen öğenin ilk oluşumunun indeksi veya bulunamazsa -1.
 ## List::IndexOf(const T\&, int) const method
 
 
-Listede belirli öğeyi arar.
+Listede belirli bir öğeyi arar.
 
 ```cpp
 int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) const
@@ -43,11 +43,11 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) con
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | öğe | const T\& | Aranacak öğe. |
-| indeks | int | Aramaya başlanacak indeks. |
+| index | int | [Index](../../../system/index/) aramaya başlamak için. |
 
 ### ReturnValue
 
-Belirtilen öğenin ilk örneğinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of first instance of specified item or -1 if not found.
 
 ## Ayrıca Bakınız
 

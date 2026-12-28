@@ -1,16 +1,16 @@
 ---
-title: "System::Array::TrueForAll yöntemi"
+title: "System::Array::TrueForAll method"
 linktitle: "TrueForAll"
-second_title: "Aspose.Font için C++"
-description: "System::Array::TrueForAll yöntemi. Belirtilen dizideki tüm elemanların, belirtilen koşulu sağlayıp sağlamadığını C++'ta belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::TrueForAll yöntemi. Belirtilen C++ dizisindeki tüm öğelerin, belirtilen koşulu sağlayıp sağlamadığını belirler."
 type: docs
-weight: 5900
+weight: 6100
 url: /tr/cpp/system/array/trueforall/
 ---
 ## Array::TrueForAll method
 
 
-Belirtilen dizideki tüm öğelerin, belirtilen koşul tarafından tanımlanan koşulları sağlayıp sağlamadığını belirler.
+Belirtilen dizideki tüm öğelerin, belirtilen koşul tarafından tanımlanan koşulları karşılayıp karşılamadığını belirler.
 
 ```cpp
 static bool System::Array<T>::TrueForAll(System::ArrayPtr<T> arr, System::Predicate<T> match)
@@ -19,12 +19,12 @@ static bool System::Array<T>::TrueForAll(System::ArrayPtr<T> arr, System::Predic
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | Koşullara karşı eşleşecek [Array](../) elemanları |
-| eşleşme | System::Predicate\<T\> | Dizi öğelerinin eşleşmesi için koşulları tanımlayan bir predicate |
+| arr | System::ArrayPtr\<T\> | [Array](../) koşullara karşı eşleşecek öğeler |
+| eşleşme | System::Predicate\<T\> | Dizi öğelerini eşleştirmek için koşulları tanımlayan bir koşul fonksiyonu |
 
 ### ReturnValue
 
-tüm arr dizisi elemanları predicate match tarafından tanımlanan koşulları sağlarsa true, aksi takdirde false
+tüm arr dizisi öğeleri predicate match tarafından tanımlanan koşulları sağlarsa true, aksi takdirde false
 
 ## Ayrıca Bakınız
 

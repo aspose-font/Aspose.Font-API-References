@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::TtfCommon ad alanı"
 linktitle: "Aspose::Font::TtfCommon"
-second_title: "Aspose.Font için C++"
-description: "C++'da Aspose::Font::TtfCommon ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::TtfCommon ad alanını nasıl kullanılır."
 type: docs
-weight: 1900
+weight: 2100
 url: /tr/cpp/aspose.font.ttfcommon/
 ---
 
@@ -14,4 +14,4 @@ url: /tr/cpp/aspose.font.ttfcommon/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [Version16Dot16](./version16dot16/) | [Version16Dot16](./version16dot16/) veri tipini temsil eder. |
+| [Version16Dot16](./version16dot16/) | Temsil eder [Version16Dot16](./version16dot16/) veri tipi. |

@@ -1,10 +1,10 @@
 ---
 title: "System::String::ToU16Str yöntemi"
 linktitle: "ToU16Str"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::String::ToU16Str yöntemi. C++'ta dizeyi std::u16string'e dönüştürür."
 type: docs
-weight: 5200
+weight: 5300
 url: /tr/cpp/system/string/tou16str/
 ---
 ## String::ToU16Str method
@@ -19,7 +19,7 @@ std::u16string System::String::ToU16Str() const
 
 ### ReturnValue
 
-u16string'e dönüştürülmüş orijinal dize.
+U16string'e dönüştürülmüş özgün dize.
 
 ## Ayrıca Bakınız
 

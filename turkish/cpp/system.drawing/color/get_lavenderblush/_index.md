@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_LavenderBlush metodu"
+title: "System::Drawing::Color::get_LavenderBlush yöntemi"
 linktitle: "get_LavenderBlush"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LavenderBlush metodu. ARGB değeri onaltılık gösterimde #FFFFF0F5 olan bir renk döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LavenderBlush yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FFFFF0F5 olan bir rengi döndürür."
 type: docs
 weight: 8200
 url: /tr/cpp/system.drawing/color/get_lavenderblush/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_lavenderblush/
 ## Color::get_LavenderBlush method
 
 
-ARGB değeri onaltılık gösterimde #FFFFF0F5 olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FFFFF0F5 olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_LavenderBlush()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LavenderBlush()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

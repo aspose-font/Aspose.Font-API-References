@@ -1,8 +1,8 @@
 ---
-title: "System::ArraySegment::get_Count yöntemi"
+title: "System::ArraySegment::get_Count metodu"
 linktitle: "get_Count"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::ArraySegment sınıfının get_Count yöntemini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::ArraySegment sınıfının get_Count metodunu nasıl kullanılır."
 type: docs
 weight: 400
 url: /tr/cpp/system/arraysegment/get_count/
@@ -13,7 +13,7 @@ url: /tr/cpp/system/arraysegment/get_count/
 
 
 ```cpp
-int32_t System::ArraySegment<T>::get_Count()
+int32_t System::ArraySegment<T>::get_Count() const
 ```
 
 ## Ayrıca Bakınız

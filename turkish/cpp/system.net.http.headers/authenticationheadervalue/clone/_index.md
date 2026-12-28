@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::AuthenticationHeaderValue::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::Clone yöntemi. C++'da RTTI bilgisi."
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::Clone yöntemi. C++'ta RTTI bilgisi."
 type: docs
 weight: 200
 url: /tr/cpp/system.net.http.headers/authenticationheadervalue/clone/
@@ -23,7 +23,6 @@ Geçerli nesnenin bir kopyasını oluşturur ve ona bir paylaşımlı işaretçi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

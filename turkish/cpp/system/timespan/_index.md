@@ -1,16 +1,16 @@
 ---
 title: "System::TimeSpan sınıfı"
 linktitle: "TimeSpan"
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan sınıfı. Bir zaman aralığını temsil eder. Bu tip yığıt (stack) üzerinde tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. C++'ta bu tipteki nesneleri yönetmek için System::SmartPtr sınıfını asla kullanmayın."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan sınıfı. Bir zaman aralığını temsil eder. Bu tip yığına (stack) tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. C++'ta bu tipteki nesneleri yönetmek için System::SmartPtr sınıfını asla kullanmayın."
 type: docs
-weight: 6100
+weight: 7000
 url: /tr/cpp/system/timespan/
 ---
 ## TimeSpan class
 
 
-Bir zaman aralığını temsil eder. Bu tip yığıt üzerinde tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. Bu tipteki nesneleri yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
+Bir zaman aralığını temsil eder. Bu tip yığına tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. Bu tipteki nesneleri yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
 
 ```cpp
 class TimeSpan
@@ -20,11 +20,11 @@ class TimeSpan
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Add](./add/)(TimeSpan) const | Geçerli ve belirtilen nesneler tarafından temsil edilen zaman aralıklarının toplamı olan bir zaman aralığını temsil eden yeni bir [TimeSpan](./) sınıf örneği döndürür. |
+| [Add](./add/)(TimeSpan) const | Geçerli ve belirtilen nesneler tarafından temsil edilen zaman aralıklarının toplamını temsil eden yeni bir [TimeSpan](./) sınıf örneği döndürür. |
 | static [Compare](./compare/)(TimeSpan, TimeSpan) | İki [TimeSpan](./) nesnesini karşılaştırır. |
-| [CompareTo](./compareto/)(TimeSpan) const | Geçerli ve belirtilen nesneleri karşılaştırır. |
-| [CompareTo](./compareto/)(const SharedPtr\<Object\>\&) const | Geçerli ve belirtilen nesneleri karşılaştırır. |
-| [Duration](./duration/)() const | Geçerli nesnenin mutlak değeri olan bir değere sahip yeni bir [TimeSpan](./) nesnesi döndürür. |
+| [CompareTo](./compareto/)(TimeSpan) const | Geçerli nesneyi ve belirtilen nesneyi karşılaştırır. |
+| [CompareTo](./compareto/)(const SharedPtr\<Object\>\&) const | Geçerli nesneyi ve belirtilen nesneyi karşılaştırır. |
+| [Duration](./duration/)() const | Geçerli nesnenin mutlak değerine sahip yeni bir [TimeSpan](./) nesnesi döndürür. |
 | [Equals](./equals/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olup olmadığını belirler. |
 | [Equals](./equals/)(const SharedPtr\<Object\>\&) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olup olmadığını belirler. |
 | static [Equals](./equals/)(TimeSpan, TimeSpan) | Belirtilen nesneler aynı zaman aralığını temsil ediyorsa true, aksi takdirde false döndürür. |
@@ -43,76 +43,76 @@ class TimeSpan
 | [get_TotalDays](./get_totaldays/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli gün cinsinden değerini döndürür. |
 | [get_TotalHours](./get_totalhours/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli saat cinsinden değerini döndürür. |
 | [get_TotalMilliseconds](./get_totalmilliseconds/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli milisaniye cinsinden değerini döndürür. |
-| [get_TotalMinutes](./get_totalminutes/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli dakika cinsinden değerini döndürür. |
-| [get_TotalSeconds](./get_totalseconds/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli saniye cinsinden değerini döndürür. |
-| [GetHashCode](./gethashcode/)() const | Mevcut nesne için bir karma kodu döndürür. |
+| [get_TotalMinutes](./get_totalminutes/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli dakikalar cinsinden değerini döndürür. |
+| [get_TotalSeconds](./get_totalseconds/)() const | Geçerli [TimeSpan](./) nesnesinin tam ve kesirli saniyeler cinsinden değerini döndürür. |
+| [GetHashCode](./gethashcode/)() const | Geçerli nesne için bir karma kodu döndürür. |
 | [IsNull](./isnull/)() const |  |
-| [Negate](./negate/)() const | Geçerli [TimeSpan](./) nesnesi tarafından temsil edilen değerin negatifini temsil eden yeni bir [TimeSpan](./) nesne örneği döndürür. |
-| [operator!=](./operator!=/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olmadığını belirler. |
+| [Negate](./negate/)() const | Geçerli [TimeSpan](./) nesnesi tarafından temsil edilen negatif değeri temsil eden yeni bir [TimeSpan](./) nesnesi döndürür. |
+| [operator!=](./operator!=/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olmamasını belirler. |
 | [operator!=](./operator!=/)(std::nullptr_t) const |  |
-| [operator+](./operator+/)(TimeSpan) const | Geçerli ve belirtilen nesneler tarafından temsil edilen zaman aralıklarının toplamı olan bir zaman aralığını temsil eden yeni bir [TimeSpan](./) sınıf örneği döndürür. |
+| [operator+](./operator+/)(TimeSpan) const | Geçerli ve belirtilen nesneler tarafından temsil edilen zaman aralıklarının toplamını temsil eden yeni bir [TimeSpan](./) sınıf örneği döndürür. |
 | [operator+](./operator+/)() const | Kendisini döndürür. |
-| [operator+=](./operator+=/)(TimeSpan) | Geçerli ve belirtilen nesneler tarafından temsil edilen zaman aralıklarının toplamı olan zaman aralığını geçerli nesneye atar. |
-| [operator-](./operator-/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığından belirtilen nesne tarafından temsil edilen zaman aralığının çıkarılması sonucu oluşan bir zaman aralığını temsil eden yeni bir [TimeSpan](./) sınıf örneği döndürür. |
-| [operator-](./operator-/)() const | Geçerli [TimeSpan](./) nesnesi tarafından temsil edilen değerin negatifini temsil eden yeni bir [TimeSpan](./) nesne örneği döndürür. |
-| [operator-=](./operator-=/)(TimeSpan) | Geçerli nesne tarafından temsil edilen zaman aralığından belirtilen nesne tarafından temsil edilen zaman aralığının çıkarılması sonucu oluşan zaman aralığını geçerli nesneye atar. |
+| [operator+=](./operator+=/)(TimeSpan) | Geçerli nesneye, geçerli ve belirtilen nesneler tarafından temsil edilen zaman aralıklarının toplamı olan zaman aralığını atar. |
+| [operator-](./operator-/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığından belirtilen nesne tarafından temsil edilen zaman aralığının çıkarılması sonucu oluşan zaman aralığını temsil eden yeni bir [TimeSpan](./) sınıfı örneği döndürür. |
+| [operator-](./operator-/)() const | Geçerli [TimeSpan](./) nesnesi tarafından temsil edilen negatif değeri temsil eden yeni bir [TimeSpan](./) nesnesi döndürür. |
+| [operator-=](./operator-=/)(TimeSpan) | Geçerli nesneye, geçerli nesne tarafından temsil edilen zaman aralığından belirtilen nesne tarafından temsil edilen zaman aralığının çıkarılması sonucu oluşan zaman aralığını atar. |
 | [operator/](./operator//)(double) const |  |
 | [operator/](./operator//)(TimeSpan) const |  |
 | [operator/=](./operator/=/)(double) |  |
 | [operator<](./operator_/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha kısa olup olmadığını belirler. |
 | [operator<](./operator_/)(std::nullptr_t) const |  |
-| [operator<=](./operator_=/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha kısa veya eşit olup olmadığını belirler. |
+| [operator<=](./operator_=/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha kısa ya da eşit olup olmadığını belirler. |
 | [operator<=](./operator_=/)(std::nullptr_t) const |  |
 | [operator=](./operator=/)(const TimeSpan\&) | Belirtilen [TimeSpan](./) nesnesi tarafından temsil edilen zaman aralığını geçerli [TimeSpan](./) nesnesine ayarlar. |
 | [operator==](./operator==/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olup olmadığını belirler. |
 | [operator==](./operator==/)(std::nullptr_t) const |  |
 | [operator>](./operator_/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha uzun olup olmadığını belirler. |
 | [operator>](./operator_/)(std::nullptr_t) const |  |
-| [operator>=](./operator_=/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha uzun veya eşit olup olmadığını belirler. |
+| [operator>=](./operator_=/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha uzun ya da eşit olup olmadığını belirler. |
 | [operator>=](./operator_=/)(std::nullptr_t) const |  |
-| static [Parse](./parse/)(const String\&) | Dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Dizeyi, belirtilen biçim sağlayıcısını kullanarak eşdeğer [TimeSpan](./) nesnesine dönüştürür. |
+| static [Parse](./parse/)(const String\&) | Dizeyi eşdeğer bir [TimeSpan](./) nesnesine dönüştürür. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen biçim sağlayıcısını kullanarak dizeyi eşdeğer bir [TimeSpan](./) nesnesine dönüştürür. |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, std::nullptr_t) |  |
-| static [ParseExact](./parseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) | Dizeyi, belirtilen biçimler, biçim sağlayıcısı ve stiller kullanılarak eşdeğer [TimeSpan](./) nesnesine dönüştürür. |
+| static [ParseExact](./parseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) | Belirtilen biçimleri, biçim sağlayıcısını ve stilleri kullanarak dizeyi eşdeğer bir [TimeSpan](./) nesnesine dönüştürür. |
 | static [ParseExact](./parseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles) |  |
 | static [ParseExact](./parseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles) |  |
 | static [ParseExact](./parseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, Globalization::TimeSpanStyles) |  |
-| static [ParseExact](./parseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) | Dizeyi, belirtilen biçim, biçim sağlayıcısı ve stiller kullanılarak eşdeğer [TimeSpan](./) nesnesine dönüştürür. |
+| static [ParseExact](./parseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) | Belirtilen biçim, biçim sağlayıcısı ve stilleri kullanarak dizeyi eşdeğer bir [TimeSpan](./) nesnesine dönüştürür. |
 | static [ParseExact](./parseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles) |  |
 | static [ParseExact](./parseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles) |  |
 | static [ParseExact](./parseexact/)(const String\&, const String\&, std::nullptr_t, Globalization::TimeSpanStyles) |  |
-| [Subtract](./subtract/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığından belirtilen nesne tarafından temsil edilen zaman aralığının çıkarılması sonucu oluşan bir zaman aralığını temsil eden yeni bir [TimeSpan](./) sınıf örneği döndürür. |
+| [Subtract](./subtract/)(TimeSpan) const | Geçerli nesne tarafından temsil edilen zaman aralığından belirtilen nesne tarafından temsil edilen zaman aralığının çıkarılması sonucu oluşan zaman aralığını temsil eden yeni bir [TimeSpan](./) sınıfı örneği döndürür. |
 | [TimeSpan](./timespan/)() | Sıfır zaman aralığını temsil eden bir [TimeSpan](./) nesnesi oluşturur. |
 | explicit [TimeSpan](./timespan/)(int64_t) | Belirtilen zaman aralığını temsil eden bir [TimeSpan](./) sınıfı örneği oluşturur. |
 | [TimeSpan](./timespan/)(int, int, int) | Belirtilen saat, dakika ve saniye sayısının toplamına eşit olan zaman aralığını temsil eden bir [TimeSpan](./) sınıfı örneği oluşturur. |
 | [TimeSpan](./timespan/)(int, int, int, int, int) | Belirtilen saat, dakika, saniye ve milisaniye sayısının toplamına eşit olan zaman aralığını temsil eden bir [TimeSpan](./) sınıfı örneği oluşturur. |
-| [TimeSpan](./timespan/)(const TimeSpan\&) | Belirtilen [TimeSpan](./) nesnesi tarafından temsil edilen zaman aralığına eşit olan zaman aralığını temsil eden bir [TimeSpan](./) nesnesi oluşturur. |
+| [TimeSpan](./timespan/)(const TimeSpan\&) | Belirtilen [TimeSpan](./) nesnesi tarafından temsil edilen zaman aralığına eşit bir zaman aralığını temsil eden bir [TimeSpan](./) nesnesi oluşturur. |
 | [ToString](./tostring/)() const | Geçerli nesne tarafından temsil edilen zaman aralığının dize temsilini döndürür. |
-| [ToString](./tostring/)(const String\&) const | Geçerli nesnenin değerini, belirtilen biçimi kullanarak eşdeğer dize temsiline dönüştürür. |
-| [ToString](./tostring/)(const String\&, const SharedPtr\<IFormatProvider\>\&) const | Geçerli nesnenin değerini, belirtilen biçim ve biçim sağlayıcısını kullanarak eşdeğer dize temsiline dönüştürür. |
+| [ToString](./tostring/)(const String\&) const | Geçerli nesnenin değerini belirtilen biçimi kullanarak eşdeğer dize temsiline dönüştürür. |
+| [ToString](./tostring/)(const String\&, const SharedPtr\<IFormatProvider\>\&) const | Geçerli nesnenin değerini belirtilen biçim ve biçim sağlayıcısını kullanarak eşdeğer dize temsiline dönüştürür. |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, std::nullptr_t) const |  |
 | static [TryParse](./tryparse/)(const String\&, TimeSpan\&) | Dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
-| static [TryParse](./tryparse/)(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Dizeyi, belirtilen biçim sağlayıcısını kullanarak eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
+| static [TryParse](./tryparse/)(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Belirtilen biçim sağlayıcısını kullanarak dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParse](./tryparse/)(const String\&, std::nullptr_t, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Dizeyi, belirtilen biçimler ve biçim sağlayıcısını kullanarak eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Belirtilen biçimleri ve biçim sağlayıcısını kullanarak dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Dizeyi, belirtilen biçim, biçim sağlayıcısı ve stilleri kullanarak eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Belirtilen biçim, biçim sağlayıcı ve stilleri kullanarak dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, std::nullptr_t, Globalization::TimeSpanStyles, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Dizeyi, belirtilen biçimler, biçim sağlayıcısı ve stilleri kullanarak eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Belirtilen biçimler, biçim sağlayıcı ve stilleri kullanarak dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, Globalization::TimeSpanStyles, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Dizeyi, belirtilen biçim ve biçim sağlayıcısını kullanarak eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Belirtilen biçim ve biçim sağlayıcıyı kullanarak dizeyi eşdeğer [TimeSpan](./) nesnesine dönüştürür ve dönüşüm sonucunu döndürür. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, std::nullptr_t, TimeSpan\&) |  |
@@ -121,13 +121,13 @@ class TimeSpan
 
 | Alan | Açıklama |
 | --- | --- |
-| static [MaxValue](./maxvalue/) | En uzun olası aralığı temsil eden [TimeSpan](./) nesnesi. |
-| static [MinValue](./minvalue/) | /// En kısa olası aralığı temsil eden [TimeSpan](./) nesnesi. |
-| static constexpr [TicksPerDay](./ticksperday/) | Bir günde (24 saatlik aralık) 100 nanosaniyelik aralıkların sayısı. |
-| static constexpr [TicksPerHour](./ticksperhour/) | Bir saatte 100 nanosaniyelik aralıkların sayısı. |
-| static constexpr [TicksPerMillisecond](./tickspermillisecond/) | Bir milisaniyede 100 nanosaniyelik aralıkların sayısı. |
-| static constexpr [TicksPerMinute](./ticksperminute/) | Bir dakikada 100 nanosaniyelik aralıkların sayısı. |
-| static constexpr [TicksPerSecond](./tickspersecond/) | Bir saniyede 100 nanosaniyelik aralıkların sayısı. |
+| static [MaxValue](./maxvalue/) | Mümkün olan en uzun aralığı temsil eden [TimeSpan](./) nesnesi. |
+| static [MinValue](./minvalue/) | /// Mümkün olan en kısa aralığı temsil eden [TimeSpan](./) nesnesi. |
+| static constexpr [TicksPerDay](./ticksperday/) | Bir gün (24 saatlik aralık) içindeki 100-nanosecond aralıklarının sayısı. |
+| static constexpr [TicksPerHour](./ticksperhour/) | Bir saat içindeki 100-nanosecond aralıklarının sayısı. |
+| static constexpr [TicksPerMillisecond](./tickspermillisecond/) | Bir milisaniye içindeki 100-nanosecond aralıklarının sayısı. |
+| static constexpr [TicksPerMinute](./ticksperminute/) | Bir dakika içindeki 100-nanosecond aralıklarının sayısı. |
+| static constexpr [TicksPerSecond](./tickspersecond/) | Bir saniye içindeki 100-nanosecond aralıklarının sayısı. |
 | static [Zero](./zero/) | Sıfır aralığını temsil eden [TimeSpan](./) nesnesi. |
 ## Açıklamalar
 

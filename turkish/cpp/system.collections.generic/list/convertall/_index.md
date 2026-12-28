@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ConvertAll yöntemi"
+title: "System::Collections::Generic::List::ConvertAll metodu"
 linktitle: "ConvertAll"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::ConvertAll yöntemi. Öğeleri farklı bir türe dönüştürülmüş bir liste oluşturur C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::ConvertAll metodu. C++'de farklı bir tipe dönüştürülmüş öğelerin bir listesini oluşturur."
 type: docs
 weight: 1300
 url: /tr/cpp/system.collections.generic/list/convertall/
@@ -19,20 +19,19 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 | Parametre | Açıklama |
 | --- | --- |
-| OutputType | Çıktı liste öğesi türü. |
+| OutputType | Çıktı liste öğe tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| converter | Converter\<T, OutputType\> | [Converter](../../../system/converter/) öğeleri dönüştürmek için kullanılacak. |
+| converter | Converter\<T, OutputType\> | [Converter](../../../system/converter/) öğelerin dönüştürülmesi için kullanılacak. |
 
 ### ReturnValue
 
-Dönüştürülmüş öğelerin yeni oluşturulmuş bir listesi.
+Dönüştürülmüş öğelerin yeni oluşturulmuş listesi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

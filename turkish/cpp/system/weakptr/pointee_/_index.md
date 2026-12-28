@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::Pointee_ typedef'i"
+title: "System::WeakPtr::Pointee_ typedef"
 linktitle: "Pointee_"
-second_title: "Aspose.Font için C++"
-description: "System::WeakPtr::Pointee_ typedef'i. C++'ta işaret edilen tip."
+second_title: "Aspose.Font C++ için"
+description: "System::WeakPtr::Pointee_ typedef. C++'ta işaret edilen tip için bir takma ad."
 type: docs
 weight: 600
 url: /tr/cpp/system/weakptr/pointee_/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/weakptr/pointee_/
 ## Pointee_ typedef
 
 
-İşaret edilen tip.
+İşaret edilen tip için takma ad.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

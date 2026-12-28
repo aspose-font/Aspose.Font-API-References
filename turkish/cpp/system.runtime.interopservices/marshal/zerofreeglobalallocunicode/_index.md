@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode metodu"
+title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode method"
 linktitle: "ZeroFreeGlobalAllocUnicode"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode metodu. C++'ta SecureStringToGlobalAllocUnicode metodu kullanılarak ayrılan yönetilmeyen dize işaretçisini serbest bırakır."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode yöntemi. C++'ta SecureStringToGlobalAllocUnicode yöntemiyle ayrılan yönetilmeyen dize işaretçisini serbest bırakır."
 type: docs
-weight: 2200
+weight: 2500
 url: /tr/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocunicode/
 ---
 ## Marshal::ZeroFreeGlobalAllocUnicode method
 
 
-SecureStringToGlobalAllocUnicode yöntemi kullanılarak ayrılan yönetilmeyen dize işaretçisini serbest bırakır.
+SecureStringToGlobalAllocUnicode yöntemi kullanılarak tahsis edilen yönetilmeyen dize işaretçisini serbest bırakır.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode(IntPtr s)

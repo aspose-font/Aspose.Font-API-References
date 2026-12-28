@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator% metodu"
+title: "System::Decimal::operator% yöntemi"
 linktitle: "operator%"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::operator% metodu. C++'ta geçerli ve belirtilen nesneler tarafından temsil edilen değerlerle yapılan modulo işleminin sonucu olan bir değeri temsil eden Decimal sınıfının yeni bir örneğini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::operator% yöntemi. C++'ta mevcut ve belirtilen nesneler tarafından temsil edilen değerlerle yapılan modulo işleminin sonucu olan bir değeri temsil eden Decimal sınıfının yeni bir örneğini döndürür."
 type: docs
 weight: 1100
 url: /tr/cpp/system/decimal/operator%/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/decimal/operator%/
 ## Decimal::operator% method
 
 
-Geçerli ve belirtilen nesneler tarafından temsil edilen değerlerle yapılan modulo işleminin sonucu olan bir değeri temsil eden [Decimal](../) sınıfının yeni bir örneğini döndürür.
+Mevcut ve belirtilen nesneler tarafından temsil edilen değerlerle modulo işleminin sonucu olan bir değeri temsil eden yeni bir [Decimal](../) sınıf örneği döndürür.
 
 ```cpp
 Decimal System::Decimal::operator%(const Decimal &d) const
@@ -19,15 +19,14 @@ Decimal System::Decimal::operator%(const Decimal &d) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | const Decimal\& | Bölücüyi temsil eden [Decimal](../) nesnesi |
+| d | const Decimal\& | Bölücüyü temsil eden [Decimal](../) nesnesi |
 
 ### ReturnValue
 
-Geçerli ve belirtilen nesneler tarafından temsil edilen değerlerle yapılan modulo işleminin sonucu olan bir değeri temsil eden [Decimal](../) sınıfının yeni bir örneği.
+Mevcut ve belirtilen nesneler tarafından temsil edilen değerlerle modulo işleminin sonucu olan bir değeri temsil eden yeni bir [Decimal](../) sınıf örneği.
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

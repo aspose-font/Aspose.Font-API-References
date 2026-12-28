@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::IFontEncoding::DecodeToGidParameterized yöntemi"
 linktitle: "DecodeToGidParameterized"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontEncoding::DecodeToGidParameterized yöntemi. C++'ta parametreli çözümleme yöntemi."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontEncoding::DecodeToGidParameterized metodu. C++'da parametreli çözümleme metodu."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font/ifontencoding/decodetogidparameterized/
@@ -13,14 +13,14 @@ url: /tr/cpp/aspose.font/ifontencoding/decodetogidparameterized/
 Parametreli çözümleme yöntemi.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | [IEncodingParameters](../../iencodingparameters/) arayüzünün uygulanması. |
-| charCode | uint32_t | Glyph tanımlayıcısını almak için karakter kodu. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | [IEncodingParameters](../../iencodingparameters/) arayüzünün uygulanması. |
+| charCode | uint32_t | Glif tanımlayıcısını almak için karakter kodu. |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ Geçilen karakter koduna ilişkin glif tanımlayıcısı.
 ## Açıklamalar
 
 
-Bazı yazı tipi türleri birden fazla kodlama algoritması/hariç harita içerebilir. Bu yüzden, [IEncodingParameters](../../iencodingparameters/) arayüzü somut yazı tipi kodlama parametreleri oluşturmak için kullanılır.
+Bazı yazı tipi türleri birden fazla kodlama algoritması/haritasına sahip olabilir. Bu nedenle, [IEncodingParameters](../../iencodingparameters/) arayüzü somut yazı tipi kodlama parametreleri oluşturmak için kullanılır.
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Complement yöntemi"
+title: "System::Drawing::Region::Complement method"
 linktitle: "Tamamlayıcı"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Region::Complement yöntemi. Belirtilen dikdörtgenle tanımlanan bölgenin, bu bölgeyle kesişmeyen kısmıyla mevcut nesne tarafından temsil edilen bölgeyi C++'ta değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Region::Complement yöntemi. Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen recangle ile tanımlanan ve bu bölgeyle kesişmeyen bölge parçasıyla C++'ta değiştirir."
 type: docs
 weight: 400
 url: /tr/cpp/system.drawing/region/complement/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/region/complement/
 ## Region::Complement(const Rectangle\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen dikdörtgen tarafından tanımlanan ve bu bölgeyle kesişmeyen bölge kısmıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen recangle ile tanımlanan ve bu bölgeyle kesişmeyen bölge parçasıyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Complement(const Rectangle &rect)
@@ -30,7 +30,7 @@ void System::Drawing::Region::Complement(const Rectangle &rect)
 ## Region::Complement(const RectangleF\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen dikdörtgen tarafından tanımlanan ve bu bölgeyle kesişmeyen bölge kısmıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen recangle ile tanımlanan ve bu bölgeyle kesişmeyen bölge parçasıyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Complement(const RectangleF &rect)
@@ -50,7 +50,7 @@ void System::Drawing::Region::Complement(const RectangleF &rect)
 ## Region::Complement(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen yol tarafından tanımlanan ve bu bölgeyle kesişmeyen bölge kısmıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen yol ile tanımlanan ve bu bölgeyle kesişmeyen bölge parçasıyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Complement(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -71,7 +71,7 @@ void System::Drawing::Region::Complement(const SharedPtr<Drawing2D::GraphicsPath
 ## Region::Complement(const SharedPtr\<Region\>\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen bölgenin bu bölgeyle kesişmeyen kısmıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen bölgenin bu bölgeyle kesişmeyen parçasıyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
@@ -85,7 +85,6 @@ void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

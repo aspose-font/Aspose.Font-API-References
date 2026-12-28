@@ -1,10 +1,10 @@
 ---
-title: "System::operator== yöntemi"
+title: "System::operator== metodu"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "C++'ta sınıfın operator== metodunu nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta sınıfın operator== yöntemini nasıl kullanılır."
 type: docs
-weight: 32500
+weight: 34500
 url: /tr/cpp/system/operator==/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -33,11 +33,11 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 | Parametre | Açıklama |
 | --- | --- |
-| Chars | [String](../string/) literal tipi. |
+| Chars | [String](../string/) literal türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| left | Chars\& | [String](../string/) karşılaştırma literalı. |
+| left | Chars\& | [String](../string/) karşılaştırılacak literal. |
 | right | const String\& | [String](../string/) karşılaştırmak için. |
 
 ### ReturnValue
@@ -61,7 +61,7 @@ bool System::operator==(const SharedPtr<Object> &left, const String &right)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| left | const SharedPtr\<Object\>\& | [Object](../object/) stringe dönüştürmek ve karşılaştırmak için. |
+| left | const SharedPtr\<Object\>\& | [Object](../object/) dizeye dönüştürmek ve karşılaştırmak için. |
 | right | const String\& | [String](../string/) karşılaştırmak için. |
 
 ### ReturnValue
@@ -92,7 +92,7 @@ bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 ### ReturnValue
 
-URI'lar eşitse doğru, aksi takdirde yanlış.
+URI'lar eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
@@ -132,7 +132,7 @@ Göstericiler eşleşiyorsa doğru, aksi takdirde yanlış.
 ## System::operator==(const SmartPtr\<X\>\&, const Y *) method
 
 
-Akıllı işaretçinin basit (C) işaretçiye karşı eşitlik karşılaştırması.
+Akıllı işaretçi ile basit (C) işaretçi arasındaki eşitlik karşılaştırması.
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const SmartPtr<X> &x, const Y *y)
@@ -162,7 +162,7 @@ Göstericiler eşleşiyorsa doğru, aksi takdirde yanlış.
 ## System::operator==(const T1\&, const Nullable\<T2\>\&) method
 
 
-Belirtilen değerin, belirtilen [Nullable](../nullable/) nesnesi tarafından temsil edilen değerle [operator==()](./) uygulanarak eşit olup olmadığını belirler.
+Belirtilen değerin, belirtilen [Nullable](../nullable/) nesnesi tarafından temsil edilen değerle eşit olup olmadığını, bu değerlere [operator==()](./) uygulanarak belirler.
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator==(const T1 &some, const Nullable<T2> &other)
@@ -191,7 +191,7 @@ Karşılaştırılan değerler eşitse doğru, aksi takdirde - yanlış
 ## System::operator==(const X *, const SmartPtr\<Y\>\&) method
 
 
-Akıllı işaretçinin basit (C) işaretçiye karşı eşitlik karşılaştırması.
+Akıllı işaretçi ile basit (C) işaretçi arasındaki eşitlik karşılaştırması.
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const X *x, const SmartPtr<Y> &y)
@@ -235,7 +235,7 @@ bool System::operator==(std::nullptr_t, const DateTimeOffset &)
 ## System::operator==(std::nullptr_t, const Nullable\<T\>\&) method
 
 
-Belirtilen [Nullable](../nullable/) nesnenin null değerine eşit bir değeri temsil edip etmediğini belirler.
+Belirtilen [Nullable](../nullable/) nesnenin null değerine eşit bir değer temsil edip etmediğini belirler.
 
 ```cpp
 template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &other)
@@ -248,7 +248,7 @@ template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &
 
 ### ReturnValue
 
-Belirtilen nesne null değerini temsil ediyorsa doğru, aksi takdirde yanlış
+Belirtilen nesne null değerini temsil ediyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
@@ -271,7 +271,7 @@ bool System::operator==(std::nullptr_t, const String &str)
 
 ### ReturnValue
 
-true eğer dize null ise, false aksi takdirde.
+Dize null ise true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 
@@ -322,7 +322,7 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 ## System::operator==(std::nullptr_t, T const\&) method
 
 
-Değer tipi nesnenin (çevrilmiş C# yapısı vb.) null olup olmadığını denetler.
+Değer tipi nesnesinin (çevirilmiş C# yapısı vb.) null olup olmadığını denetler.
 
 ```cpp
 template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>::value &&!std::is_array<T>::value &&detail::has_method_is_null<T>::value, bool>::type System::operator==(std::nullptr_t, T const &x)
@@ -331,11 +331,11 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Değer türü. |
+| T | Değer tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | std::nullptr_t | [Object](../object/) denetlemek için. |
+| x | std::nullptr_t | Denetlenecek [Object](../object/). |
 
 ### ReturnValue
 
@@ -390,7 +390,7 @@ Eşleşen dizeler varsa doğru, aksi takdirde yanlış.
 ## System::operator==(T const\&, std::nullptr_t) method
 
 
-Değer tipi nesnenin (çevrilmiş C# yapısı vb.) null olup olmadığını denetler.
+Değer tipi nesnesinin (çevirilmiş C# yapısı vb.) null olup olmadığını denetler.
 
 ```cpp
 template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>::value &&!std::is_array<T>::value &&detail::has_method_is_null<T>::value, bool>::type System::operator==(T const &x, std::nullptr_t)
@@ -399,11 +399,11 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Değer türü. |
+| T | Değer tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | T const\& | [Object](../object/) denetlemek için. |
+| x | T const\& | Denetlenecek [Object](../object/). |
 
 ### ReturnValue
 

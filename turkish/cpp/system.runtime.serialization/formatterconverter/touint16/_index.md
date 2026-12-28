@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter::ToUInt16 yöntemi"
+title: "System::Runtime::Serialization::FormatterConverter::ToUInt16 metod"
 linktitle: "ToUInt16"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::Serialization::FormatterConverter::ToUInt16 yöntemi. Bir değeri C++'da uint16_t'ye dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::Serialization::FormatterConverter::ToUInt16 metod. Bir değeri uint16_t tipine C++'ta dönüştürür."
 type: docs
 weight: 1400
 url: /tr/cpp/system.runtime.serialization/formatterconverter/touint16/
@@ -19,7 +19,7 @@ uint16_t System::Runtime::Serialization::FormatterConverter::ToUInt16(System::Sh
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Dönüştürülmüş değer.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

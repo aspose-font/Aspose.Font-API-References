@@ -1,26 +1,26 @@
 ---
 title: "System::Compare yöntemi"
-linktitle: "Compare"
-second_title: "Aspose.Font için C++"
-description: "System::Compare yöntemi. C++'ta iki değeri karşılaştırır."
+linktitle: "Karşılaştır"
+second_title: "Aspose.Font C++ için"
+description: "System::Compare yöntemi. C++'da iki kayan nokta değerini karşılaştırır."
 type: docs
-weight: 15900
+weight: 17300
 url: /tr/cpp/system/compare/
 ---
 ## System::Compare(const TA\&, const TB\&) method
 
 
-İki değeri karşılaştırır.
+İki kayan nokta değerini karşılaştırır.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| TA | İlk karşılaştırılanın türü |
-| TB | İkinci karşılaştırılanın türü |
+| TA | İlk karşılaştırılanın tipi |
+| TB | İkinci karşılaştırılanın tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -38,17 +38,17 @@ template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::
 ## System::Compare(const TA\&, const TB\&) method
 
 
-İki kayan nokta değerini karşılaştırır.
+İki değeri karşılaştırır.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| TA | İlk karşılaştırılanın türü |
-| TB | İkinci karşılaştırılanın türü |
+| TA | İlk karşılaştırılanın tipi |
+| TB | İkinci karşılaştırılanın tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |

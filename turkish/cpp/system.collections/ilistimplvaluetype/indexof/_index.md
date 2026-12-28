@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::IListImplValueType::IndexOf yöntemi"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IListImplValueType::IndexOf yöntemi. C++'da kapsayıcıda öğenin ilk görünümünün indeksini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IListImplValueType::IndexOf yöntemi. C++'ta kapsayıcı içinde bir öğenin ilk göründüğü indeksi alır."
 type: docs
 weight: 800
 url: /tr/cpp/system.collections/ilistimplvaluetype/indexof/
@@ -19,11 +19,11 @@ virtual int System::Collections::IListImplValueType<T>::IndexOf(System::SharedPt
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<System::Object\> | Aranacak öğe. |
+| value | System::SharedPtr\<System::Object\> | Aranacak öğe. |
 
 ### ReturnValue
 
-Kapsayıcıda öğenin ilk görünümünün indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## Ayrıca Bakınız
 

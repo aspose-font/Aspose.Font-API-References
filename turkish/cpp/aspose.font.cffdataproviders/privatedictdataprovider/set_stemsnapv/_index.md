@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV metodu"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV method"
 linktitle: "set_StemSnapV"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV metodu. C++'de StemSnapV'ı alır/ayar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV method. C++'da StemSnapV değerini alır/ayarlar."
 type: docs
 weight: 3400
 url: /tr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnapv/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnapv/
 StemSnapV'yi alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Ayrıca Bakınız

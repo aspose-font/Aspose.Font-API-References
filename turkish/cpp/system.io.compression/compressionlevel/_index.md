@@ -1,28 +1,20 @@
 ---
-title: "System::IO::Compression::CompressionLevel enum"
+title: "System::IO::Compression::CompressionLevel typedef"
 linktitle: "CompressionLevel"
-second_title: "Aspose.Font için C++"
-description: "System::IO::Compression::CompressionLevel enum. C++'de bir sıkıştırma işleminin hıza mı yoksa sıkıştırma boyutuna mı odaklandığını gösteren değerleri belirtir."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::Compression::CompressionLevel typedef. C++'ta Aspose::Zip::CompressionLevel enumu için bir takma addır."
 type: docs
-weight: 100
+weight: 200
 url: /tr/cpp/system.io.compression/compressionlevel/
 ---
-## CompressionLevel enum
+## CompressionLevel typedef
 
 
-Bir sıkıştırma işleminin hıza mı yoksa sıkıştırma boyutuna mı öncelik verdiğini gösteren değerleri belirtir.
+**Aspose::Zip::CompressionLevel** enumu için bir takma ad.
 
 ```cpp
-enum class CompressionLevel
+using System::IO::Compression::CompressionLevel = Aspose::Zip::CompressionLevel
 ```
-
-### Değerler
-
-| Ad | Değer | Açıklama |
-| --- | --- | --- |
-| Optimal | 0 |  |
-| En hızlı | 1 |  |
-| NoCompression | 2 |  |
 
 ## Ayrıca Bakınız
 

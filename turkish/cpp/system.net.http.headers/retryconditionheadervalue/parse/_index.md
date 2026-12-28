@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RetryConditionHeaderValue::Parse yöntemi"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::Parse yöntemi. Verilen bir dizeyi C++'ta RetryConditionHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::RetryConditionHeaderValue::Parse metodu"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::Parse metodu. Verilen bir dizeyi C++'da RetryConditionHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 800
 url: /tr/cpp/system.net.http.headers/retryconditionheadervalue/parse/
@@ -28,7 +28,6 @@ static System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

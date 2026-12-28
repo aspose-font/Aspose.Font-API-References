@@ -1,10 +1,10 @@
 ---
 title: "System::SmartPtrMode enum"
 linktitle: "SmartPtrMode"
-second_title: "Aspose.Font için C++"
-description: "System::SmartPtrMode enum. SmartPtr işaretçi türü: zayıf veya paylaşımlı. C++'da nesnenin silinip silinmeyeceği kararı verilirken işaretçinin sayılıp sayılmayacağını tanımlar."
+second_title: "Aspose.Font C++ için"
+description: "System::SmartPtrMode enum. SmartPtr gösterici türü: zayıf veya paylaşımlı. C++'ta nesnenin silinip silinmeyeceği kararı verilirken göstericinin sayılıp sayılmayacağını tanımlar."
 type: docs
-weight: 8500
+weight: 9500
 url: /tr/cpp/system/smartptrmode/
 ---
 ## SmartPtrMode enum
@@ -16,12 +16,12 @@ url: /tr/cpp/system/smartptrmode/
 enum class SmartPtrMode : char
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Shared | 0 | Paylaşımlı mod: işaretçi referans sayımına katılır. |
-| Weak | 1 | Zayıf mod: işaretçi referans sayımına katılmaz. |
+| Shared | 0 | Paylaşımlı mod: gösterici referans sayımına katılır. |
+| Zayıf | 1 | Zayıf mod: gösterici referans sayımına katılmaz. |
 
 ## Ayrıca Bakınız
 

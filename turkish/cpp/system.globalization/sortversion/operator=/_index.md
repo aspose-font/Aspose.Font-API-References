@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortVersion::operator= yöntemi"
+title: "System::Globalization::SortVersion::operator= method"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Globalization::SortVersion sınıfının operator= yönteminin nasıl kullanılacağını."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Globalization::SortVersion sınıfının operator= metodunu nasıl kullanılır."
 type: docs
 weight: 700
 url: /tr/cpp/system.globalization/sortversion/operator=/
@@ -18,7 +18,6 @@ SortVersion & System::Globalization::SortVersion::operator=(const SortVersion &)
 
 ## Ayrıca Bakınız
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Image::SelectActiveFrame yöntemi"
+title: "System::Drawing::Image::SelectActiveFrame metodu"
 linktitle: "SelectActiveFrame"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::SelectActiveFrame yöntemi. Belirtilen çerçeveyi C++'da seçer."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::SelectActiveFrame metodu. C++'da belirtilen çerçeveyi seçer."
 type: docs
-weight: 2400
+weight: 2500
 url: /tr/cpp/system.drawing/image/selectactiveframe/
 ---
 ## Image::SelectActiveFrame method

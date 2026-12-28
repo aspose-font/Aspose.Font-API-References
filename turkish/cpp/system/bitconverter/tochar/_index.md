@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToChar yöntemi"
+title: "System::BitConverter::ToChar metodu"
 linktitle: "ToChar"
-second_title: "Aspose.Font için C++"
-description: "System::BitConverter::ToChar yöntemi. Belirtilen diziden, belirtilen indeksten başlayarak iki baytı C++'de char_t değerine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::BitConverter::ToChar metodu. Belirtilen diziden belirtilen indeksten başlayarak iki baytı C++'ta char_t değerine dönüştürür."
 type: docs
 weight: 600
 url: /tr/cpp/system/bitconverter/tochar/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/bitconverter/tochar/
 ## BitConverter::ToChar(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan iki baytı, char_t değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak iki baytı char_t değerine dönüştürür.
 
 ```cpp
 static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &valu
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Dönüştürmeden elde edilen char_t değeri
 ## BitConverter::ToChar(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan iki baytı, char_t değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak iki baytı char_t değerine dönüştürür.
 
 ```cpp
 static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| value | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 

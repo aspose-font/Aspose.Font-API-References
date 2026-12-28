@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Exclude yöntemi"
+title: "System::Drawing::Region::Exclude method"
 linktitle: "Hariç tut"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Region::Exclude yöntemi. Belirtilen dikdörtgenle tanımlanan bölgenin, mevcut nesnenin temsil ettiği bölgeden çıkarılması sonucunda elde edilen bölgeyle, mevcut nesnenin temsil ettiği bölgeyi C++'ta değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Region::Exclude yöntemi. Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen rectange ile tanımlanan bölgenin ondan dışlanması sonucuyla C++'ta değiştirir."
 type: docs
 weight: 700
 url: /tr/cpp/system.drawing/region/exclude/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/region/exclude/
 ## Region::Exclude(const Rectangle\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen dikdörtgen tarafından tanımlanan bölgenin dışlanması sonucuyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen rectange ile tanımlanan bölgenin ondan dışlanması sonucuyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Exclude(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Exclude(const Rectangle &rect)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | const Rectangle\& | Hariç tutulacak bir bölgeyi tanımlayan bir dikdörtgen |
+| rect | const Rectangle\& | Hariç tutmak için bir bölge tanımlayan bir dikdörtgen |
 
 ## Ayrıca Bakınız
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Exclude(const Rectangle &rect)
 ## Region::Exclude(const RectangleF\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen dikdörtgen tarafından tanımlanan bölgenin dışlanması sonucuyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen rectange ile tanımlanan bölgenin ondan dışlanması sonucuyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Exclude(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Exclude(const RectangleF &rect)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | const RectangleF\& | Hariç tutulacak bir bölgeyi tanımlayan bir dikdörtgen |
+| rect | const RectangleF\& | Hariç tutmak için bir bölge tanımlayan bir dikdörtgen |
 
 ## Ayrıca Bakınız
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Exclude(const RectangleF &rect)
 ## Region::Exclude(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen yol tarafından tanımlanan bölgenin dışlanması sonucuyla değiştirir.
+Mevcut nesne tarafından temsil edilen bölgeyi, belirtilen yol tarafından tanımlanan bölgenin dışlanması sonucuyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| yol | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Hariç tutulacak bir bölgeyi tanımlayan bir yol |
+| yol | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Dışlanacak bir bölgeyi tanımlayan bir yol |
 
 ## Ayrıca Bakınız
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &
 ## Region::Exclude(const SharedPtr\<Region\>\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, belirtilen bölgenin dışlanması sonucuyla değiştirir.
+Mevcut nesne tarafından temsil edilen bölgeyi, belirtilen bölgenin dışlanması sonucuyla değiştirir.
 
 ```cpp
 void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bölge | const SharedPtr\<Region\>\& | Hariç tutulacak bir bölge |
+| bölge | const SharedPtr\<Region\>\& | Dışlanacak bir bölge |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

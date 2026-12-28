@@ -1,8 +1,8 @@
 ---
 title: "System::Net::CookieCollection::Add yöntemi"
 linktitle: "Add"
-second_title: "Aspose.Font için C++"
-description: "System::Net::CookieCollection::Add yöntemi. C++'da bir çerezi koleksiyona ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::CookieCollection::Add yöntemi. C++'ta koleksiyona bir çerez ekler."
 type: docs
 weight: 200
 url: /tr/cpp/system.net/cookiecollection/add/
@@ -40,12 +40,11 @@ void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cook
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| çerezler | System::SharedPtr\<CookieCollection\> | Mevcut koleksiyona çerezlerin kopyalanacağı koleksiyon. |
+| çerezler | System::SharedPtr\<CookieCollection\> | Çerezlerin mevcut koleksiyona kopyalanacağı koleksiyon. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieCollection](../)
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Printing::PrintEventHandler typedef"
 linktitle: "PrintEventHandler"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Printing::PrintEventHandler typedef. C++'ta BeginPrint ve EndPrint olaylarını işleyen bir fonksiyon nesnesi türüdür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Printing::PrintEventHandler typedef. C++'de BeginPrint ve EndPrint olaylarını işleyen bir fonksiyon nesnesi türü."
 type: docs
 weight: 1500
 url: /tr/cpp/system.drawing.printing/printeventhandler/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.drawing.printing/printeventhandler/
 BeginPrint ve EndPrint olaylarını işleyen bir fonksiyon nesnesi türüdür.
 
 ```cpp
-using System::Drawing::Printing::PrintEventHandler =  System::EventHandler<System::SharedPtr<PrintEventArgs>>
+using System::Drawing::Printing::PrintEventHandler = System::EventHandler<System::SharedPtr<PrintEventArgs>>
 ```
 
 ## Ayrıca Bakınız

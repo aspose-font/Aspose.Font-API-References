@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized yöntemi"
 linktitle: "DecodeToGidParameterized"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized yöntemi. Parametreli çözümleme yöntemi. C++'da CFF Font türü için desteklenmez."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized yöntemi. Parametreli çözümleme yöntemi. C++'da CFF Font tipi için desteklenmez."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.cff/cffencoding/decodetogidparameterized/
@@ -10,21 +10,21 @@ url: /tr/cpp/aspose.font.cff/cffencoding/decodetogidparameterized/
 ## CffEncoding::DecodeToGidParameterized method
 
 
-Parametreli çözümleme yöntemi. CFF [Font](../../../aspose.font/font/) türü için desteklenmez.
+Parametreli çözümleme yöntemi. CFF [Font](../../../aspose.font/font/) tipi için desteklenmez.
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Implementation of [IEncodingParameters](../../../aspose.font/iencodingparameters/)interface. |
-| charCode | uint32_t | Glyph tanımlayıcısını almak için karakter kodu. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | [IEncodingParameters](../../../aspose.font/iencodingparameters/) arayüzünün uygulanması. |
+| charCode | uint32_t | Glif tanımlayıcısını almak için karakter kodu. |
 
 ### ReturnValue
 
-Geçilen charCode ile ilişkili glif tanımlayıcısı.
+Geçilen charCode ile ilgili glif tanımlayıcısı.
 
 ## Ayrıca Bakınız
 

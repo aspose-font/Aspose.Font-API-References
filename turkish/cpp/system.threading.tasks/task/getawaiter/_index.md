@@ -1,16 +1,16 @@
 ---
 title: "System::Threading::Tasks::Task::GetAwaiter yöntemi"
 linktitle: "GetAwaiter"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::GetAwaiter yöntemi. Bu görev için Await ile kullanılacak bir awaiter alır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::GetAwaiter yöntemi. C++'ta Await ile kullanılmak üzere bu görev için bir awaiter alır."
 type: docs
-weight: 1900
+weight: 2000
 url: /tr/cpp/system.threading.tasks/task/getawaiter/
 ---
 ## Task::GetAwaiter method
 
 
-Await ile kullanılmak üzere bu görev için bir awaiter alır.
+Await ile kullanılmak üzere bu görev için bir bekleyici alır.
 
 ```cpp
 Runtime::CompilerServices::TaskAwaiter System::Threading::Tasks::Task::GetAwaiter() const

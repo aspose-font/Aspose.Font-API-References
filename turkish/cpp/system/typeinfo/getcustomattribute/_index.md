@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::GetCustomAttribute yöntemi"
 linktitle: "GetCustomAttribute"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetCustomAttribute yöntemi. C++ içinde belirtilen türe sahip ve geçerli nesne tarafından temsil edilen türe uygulanmış özel özniteliği arar."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetCustomAttribute yöntemi. C++'ta belirtilen tipe sahip ve mevcut nesne tarafından temsil edilen tipe uygulanmış özel özniteliği arar."
 type: docs
-weight: 3000
+weight: 3200
 url: /tr/cpp/system/typeinfo/getcustomattribute/
 ---
 ## TypeInfo::GetCustomAttribute method
@@ -19,16 +19,14 @@ ObjectPtr System::TypeInfo::GetCustomAttribute(const TypeInfo &attributeType) co
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attributeType | const TypeInfo\& | Aranacak öznitelik türünü temsil eden [TypeInfo](../) nesnesine sabit referans |
+| attributeType | const TypeInfo\& | Aranacak özniteliğin tipini temsil eden [TypeInfo](../) nesnesine sabit referans |
 
 ### ReturnValue
 
-Bulunan özniteliği temsil eden bir nesneye işaretçi, ya da arama kriterlerine uyan öznitelik bulunamazsa null-pointer
+Bulunan özniteliği temsil eden nesneye bir işaretçi, ya da arama kriterlerine uyan öznitelik bulunamazsa null işaretçi
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../../smartptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

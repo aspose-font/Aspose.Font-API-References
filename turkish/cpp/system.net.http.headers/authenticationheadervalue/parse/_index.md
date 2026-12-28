@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::Parse yöntemi"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::Parse yöntemi. C++'da verilen bir dizeyi AuthenticationHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::Parse metodu"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::Parse yöntemi. Verilen bir dizeyi C++'ta AuthenticationHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 900
 url: /tr/cpp/system.net.http.headers/authenticationheadervalue/parse/
@@ -28,7 +28,6 @@ static System::SharedPtr<AuthenticationHeaderValue> System::Net::Http::Headers::
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AuthenticationHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

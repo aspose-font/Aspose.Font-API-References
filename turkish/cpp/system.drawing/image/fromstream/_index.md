@@ -1,10 +1,10 @@
 ---
 title: "System::Drawing::Image::FromStream yöntemi"
 linktitle: "FromStream"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::FromStream yöntemi. Belirtilen akıştan bir Image nesnesi oluşturur C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::FromStream yöntemi. Belirtilen akıştan C++'ta bir Image nesnesi oluşturur."
 type: docs
-weight: 2900
+weight: 3100
 url: /tr/cpp/system.drawing/image/fromstream/
 ---
 ## Image::FromStream method
@@ -19,9 +19,9 @@ static SharedPtr<Image> System::Drawing::Image::FromStream(const SharedPtr<Syste
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | const SharedPtr\<System::IO::Stream\>\& | Görüntü verilerini içeren bir akış |
-| use_embedded_color_management | bool | IGNORED |
-| validate_image_data | bool | IGNORED |
+| stream | const SharedPtr\<System::IO::Stream\>\& | Görüntü verisi içeren bir akış |
+| use_embedded_color_management | bool | YOK SAYILDI |
+| validate_image_data | bool | YOK SAYILDI |
 
 ### ReturnValue
 

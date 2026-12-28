@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy metodu"
+title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy yöntemi"
 linktitle: "LINQ_ThenBy"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::Linq::IOrderedEnumerable sınıfının LINQ_ThenBy metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Linq::IOrderedEnumerable sınıfının LINQ_ThenBy yöntemini nasıl kullanılır."
 type: docs
 weight: 300
 url: /tr/cpp/system.linq/iorderedenumerable/linq_thenby/
@@ -19,7 +19,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrde
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)
@@ -27,7 +26,7 @@ template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrde
 ## IOrderedEnumerable::LINQ_ThenBy(const Func\<T, Key\>\&) method
 
 
-Bir anahtara göre dizideki öğeleri artan sırada sonraki bir sıralama gerçekleştirir.
+Bir anahtara göre bir dizideki öğeleri artan sırada sonraki bir sıralama gerçekleştirir.
 
 ```cpp
 template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEnumerable<T>::LINQ_ThenBy(const Func<T, Key> &keySelector)
@@ -36,7 +35,7 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 
 | Parametre | Açıklama |
 | --- | --- |
-| Anahtar | keySelector tarafından döndürülen anahtarın tipi. |
+| Key | keySelector tarafından döndürülen anahtarın türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -49,7 +48,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)

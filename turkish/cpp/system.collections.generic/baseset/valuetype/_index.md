@@ -1,19 +1,19 @@
 ---
 title: "System::Collections::Generic::BaseSet::ValueType typedef"
 linktitle: "ValueType"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::Generic::BaseSet::ValueType typedef. C++'de değer türü."
 type: docs
-weight: 2700
+weight: 2800
 url: /tr/cpp/system.collections.generic/baseset/valuetype/
 ---
 ## ValueType typedef
 
 
-Değer türü.
+Değer tipi.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ValueType =  T
+using System::Collections::Generic::BaseSet< T, SET_T >::ValueType = T
 ```
 
 ## Ayrıca Bakınız

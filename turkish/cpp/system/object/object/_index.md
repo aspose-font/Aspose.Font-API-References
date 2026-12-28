@@ -1,7 +1,7 @@
 ---
 title: "System::Object::Object yapıcı"
-linktitle: "Object"
-second_title: "Aspose.Font için C++"
+linktitle: "Nesne"
+second_title: "Aspose.Font C++ için"
 description: "System::Object::Object yapıcı. Nesneyi oluşturur. C++'ta tüm iç veri yapılarını başlatır."
 type: docs
 weight: 100
@@ -24,7 +24,7 @@ System::Object::Object()
 ## Object::Object(Object const\&) constructor
 
 
-Kopya kurucu. Gerçekte hiçbir şeyi kopyalamaz, sadece yeni nesneyi başlatır ve alt sınıfların kopya oluşturmasını sağlar.
+Kopya yapıcı. Aslında hiçbir şeyi kopyalamaz, sadece yeni nesneyi başlatır ve alt sınıfların kopya yapımını sağlar.
 
 ```cpp
 System::Object::Object(Object const &x)
@@ -33,11 +33,10 @@ System::Object::Object(Object const &x)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | Object const\& | Resmi parametre. |
+| x | Object const\& | Formal parametre. |
 
 ## Ayrıca Bakınız
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

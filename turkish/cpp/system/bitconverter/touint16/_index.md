@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToUInt16 yöntemi"
+title: "System::BitConverter::ToUInt16 metodu"
 linktitle: "ToUInt16"
-second_title: "Aspose.Font için C++"
-description: "System::BitConverter::ToUInt16 yöntemi. Belirtilen dizideki belirtilen indeksten başlayan iki baytı C++'ta işaretsiz 16-bit tamsayı değerine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::BitConverter::ToUInt16 metodu. Belirtilen diziden belirtilen indeksten başlayarak iki baytı C++'da işaretsiz 16-bit tamsayı değerine dönüştürür."
 type: docs
 weight: 1300
 url: /tr/cpp/system/bitconverter/touint16/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/bitconverter/touint16/
 ## BitConverter::ToUInt16(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan iki baytı, işaretsiz 16-bit tam sayı değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak iki baytı işaretsiz 16-bit tam sayı değerine dönüştürür.
 
 ```cpp
 static uint16_t System::BitConverter::ToUInt16(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static uint16_t System::BitConverter::ToUInt16(const System::ArrayPtr<uint8_t> &
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Dönüştürmeden elde edilen işaretsiz 16-bit tamsayı değeri
 ## BitConverter::ToUInt16(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan iki baytı, işaretsiz 16-bit tam sayı değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak iki baytı işaretsiz 16-bit tam sayı değerine dönüştürür.
 
 ```cpp
 static uint16_t System::BitConverter::ToUInt16(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static uint16_t System::BitConverter::ToUInt16(const System::Details::ArrayView<
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| value | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 

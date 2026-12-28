@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::FromKnownColor yöntemi"
+title: "System::Drawing::Color::FromKnownColor metodu"
 linktitle: "FromKnownColor"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::FromKnownColor yöntemi. Belirtilen bilinen rengi temsil eden Color sınıfının bir örneğini C++'ta oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::FromKnownColor metodu. Belirtilen bilinen rengi temsil eden Color sınıfının bir örneğini C++'da oluşturur."
 type: docs
 weight: 2000
 url: /tr/cpp/system.drawing/color/fromknowncolor/
@@ -27,7 +27,6 @@ static Color System::Drawing::Color::FromKnownColor(KnownColor kc)
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Enum [KnownColor](../../knowncolor/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

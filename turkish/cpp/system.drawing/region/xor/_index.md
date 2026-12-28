@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Xor method"
+title: "System::Drawing::Region::Xor yöntemi"
 linktitle: "Xor"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Region::Xor method. Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen dikdörtgen tarafından tanımlanan bölgenin kesişmeyen kısımlarıyla C++'da değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Region::Xor yöntemi. Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen dikdörtgen tarafından tanımlanan ve kesişmeyen bölümlerle değiştirir C++ içinde."
 type: docs
 weight: 2000
 url: /tr/cpp/system.drawing/region/xor/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/region/xor/
 ## Region::Xor(const Rectangle\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen dikdörtgen tarafından tanımlanan bölgenin kesişmeyen kısımlarıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen dikdörtgen tarafından tanımlanan ve kesişmeyen bölümlerle değiştirir.
 
 ```cpp
 void System::Drawing::Region::Xor(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | const Rectangle\& | Geçerli nesne tarafından temsil edilen bölgeyle xor yapılacak bir bölgeyi tanımlayan bir dikdörtgen |
+| rect | const Rectangle\& | Geçerli nesne tarafından temsil edilen bölge ile XOR yapılacak bölgeyi tanımlayan bir dikdörtgen |
 
 ## Ayrıca Bakınız
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 ## Region::Xor(const RectangleF\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen dikdörtgen tarafından tanımlanan bölgenin kesişmeyen kısımlarıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen dikdörtgen tarafından tanımlanan ve kesişmeyen bölümlerle değiştirir.
 
 ```cpp
 void System::Drawing::Region::Xor(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | const RectangleF\& | Geçerli nesne tarafından temsil edilen bölgeyle xor yapılacak bir bölgeyi tanımlayan bir dikdörtgen |
+| rect | const RectangleF\& | Geçerli nesne tarafından temsil edilen bölge ile XOR yapılacak bölgeyi tanımlayan bir dikdörtgen |
 
 ## Ayrıca Bakınız
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 ## Region::Xor(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen yol tarafından tanımlanan bölgenin kesişmeyen kısımlarıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen yol tarafından tanımlanan ve kesişmeyen bölümlerle değiştirir.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| yol | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Geçerli nesne tarafından temsil edilen bölgeyle xor yapılacak bir bölgeyi tanımlayan bir yol |
+| yol | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Geçerli nesne tarafından temsil edilen bölge ile XOR yapılacak bölgeyi tanımlayan bir yol |
 
 ## Ayrıca Bakınız
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 ## Region::Xor(const SharedPtr\<Region\>\&) method
 
 
-Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen bölgenin kesişmeyen kısımlarıyla değiştirir.
+Geçerli nesne tarafından temsil edilen bölgeyi, bu bölge ile belirtilen bölge arasında kesişmeyen bölümlerle değiştirir.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bölge | const SharedPtr\<Region\>\& | Geçerli nesne tarafından temsil edilen bölgeyle xor yapılacak bir bölge |
+| bölge | const SharedPtr\<Region\>\& | Geçerli nesne tarafından temsil edilen bölge ile XOR yapılacak bir bölge |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

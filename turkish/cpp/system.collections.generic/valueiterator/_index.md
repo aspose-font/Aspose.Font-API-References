@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::ValueIterator sınıfı"
 linktitle: "ValueIterator"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::Generic::ValueIterator sınıfı. C++'da değer erişimi sağlayan sözlük yineleyicisi."
 type: docs
-weight: 4800
+weight: 5300
 url: /tr/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class
@@ -25,13 +25,13 @@ template<typename Dict>class ValueIterator : public System::Details::NativeItera
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [CloneIterator](./cloneiterator/)() const override | Mevcut yineleyiciyi klonlar. |
-| [DecrementIterator](./decrementiterator/)() override | Yineleyiciyi bir adım geriye hareket ettirir. |
-| [IncrementIterator](./incrementiterator/)() override | Yineleyiciyi bir adım ileri hareket ettirir. |
-| [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | Yineleyiciyi belirtilen adım sayısı kadar hareket ettirir. |
+| [CloneIterator](./cloneiterator/)() const override | Geçerli yineleyiciyi klonlar. |
+| [DecrementIterator](./decrementiterator/)() override | İteratörü bir adım geri hareket ettirir. |
+| [IncrementIterator](./incrementiterator/)() override | İteratörü bir adım ileri hareket ettirir. |
+| [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | İteratörü belirtilen adım sayısı kadar hareket ettirir. |
 | [ValueIterator](./valueiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | Yapıcı. |
 | [ValueIterator](./valueiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | Yapıcı. |
-| [ValueIterator](./valueiterator/)(ValueIterator\&&) | Taşıma kurucusu. |
+| [ValueIterator](./valueiterator/)(ValueIterator\&&) | Taşıma yapıcı. |
 | virtual [~ValueIterator](./~valueiterator/)() | Yıkıcı. |
 
 ## Ayrıca Bakınız

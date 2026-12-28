@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetAssembly metodu"
+title: "System::Reflection::Assembly::GetAssembly yöntemi"
 linktitle: "GetAssembly"
-second_title: "Aspose.Font için C++"
-description: "System::Reflection::Assembly::GetAssembly metodu. C++'de belirli bir türü tanımlayan derlemeyi alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Reflection::Assembly::GetAssembly yöntemi. Belirli bir tipi tanımlayan derlemeyi C++'ta alır."
 type: docs
 weight: 900
 url: /tr/cpp/system.reflection/assembly/getassembly/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.reflection/assembly/getassembly/
 ## Assembly::GetAssembly method
 
 
-Belirli bir türü tanımlayan derlemeyi alır.
+Belirli bir tipi tanımlayan derlemeyi alır.
 
 ```cpp
 static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(const TypeInfo &type)
@@ -19,16 +19,15 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| tür | const TypeInfo\& | Tanımlayan derlemeyi almak için tür. |
+| tip | const TypeInfo\& | Tanımlayan derlemesi alınacak tip. |
 
 ### ReturnValue
 
-Belirli bir türü tanımlayan derlemeye işaretçi.
+Belirli bir tipi tanımlayan derlemeye işaretçi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

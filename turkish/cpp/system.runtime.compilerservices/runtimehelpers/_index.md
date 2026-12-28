@@ -1,16 +1,16 @@
 ---
 title: "System::Runtime::CompilerServices::RuntimeHelpers sınıfı"
 linktitle: "RuntimeHelpers"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::CompilerServices::RuntimeHelpers sınıfı. C++'ta çalışma zamanında bazı nesne bilgilerini almak için yardımcı sınıf."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::CompilerServices::RuntimeHelpers sınıfı. C++'ta derleyicilere destek sağlayan bir dizi statik yöntem ve özellik sunar."
 type: docs
-weight: 800
+weight: 900
 url: /tr/cpp/system.runtime.compilerservices/runtimehelpers/
 ---
 ## RuntimeHelpers class
 
 
-Çalışma zamanında bazı nesne bilgilerini almak için yardımcı sınıf.
+Derleyiciler için destek sağlayan bir dizi statik yöntem ve özellik sunar.
 
 ```cpp
 class RuntimeHelpers

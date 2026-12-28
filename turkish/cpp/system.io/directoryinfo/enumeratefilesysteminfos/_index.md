@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::EnumerateFileSystemInfos method"
+title: "System::IO::DirectoryInfo::EnumerateFileSystemInfos metodu"
 linktitle: "EnumerateFileSystemInfos"
-second_title: "Aspose.Font için C++"
-description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos method. Geçerli nesne tarafından temsil edilen dizinde bulunan tüm dosya ve dizinleri içeren yinelenebilir bir koleksiyon döndürür C++ içinde."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos metodu. C++'ta geçerli nesne tarafından temsil edilen dizinde bulunan tüm dosya ve dizinleri içeren sayılabilir bir koleksiyon döndürür."
 type: docs
 weight: 700
 url: /tr/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
 ## DirectoryInfo::EnumerateFileSystemInfos() method
 
 
-Geçerli nesne tarafından temsil edilen dizinde bulunan tüm dosya ve dizinleri içeren yinelenebilir bir koleksiyon döndürür.
+Geçerli nesne tarafından temsil edilen dizinde bulunan tüm dosya ve dizinleri içeren sayılabilir bir koleksiyon döndürür.
 
 ```cpp
 SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFileSystemInfos()
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -40,12 +39,11 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 
 ### ReturnValue
 
-Bulunan dosya ve dizinleri temsil eden, adları **searchPattern** ile eşleşen [FileSystemInfo](../../filesysteminfo/) nesnelerine ortak işaretçilerin yinelenebilir koleksiyonu
+Adı **searchPattern** ile eşleşen bulunan dosya ve dizinleri temsil eden [FileSystemInfo](../../filesysteminfo/) nesnelerine ortak işaretçilerin sayılabilir koleksiyonu
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -54,7 +52,7 @@ Bulunan dosya ve dizinleri temsil eden, adları **searchPattern** ile eşleşen 
 ## DirectoryInfo::EnumerateFileSystemInfos(const String\&, SearchOption) method
 
 
-Geçerli nesne tarafından temsil edilen dizinde ya da bu nesnenin temsil ettiği dizinden kök alan tüm dizin ağacında belirtilen arama kriterlerini karşılayan dosya ve dizinleri arar.
+Geçerli nesne tarafından temsil edilen dizinde veya geçerli nesne tarafından temsil edilen dizinde köklenen tüm dizin ağacında belirtilen arama kriterlerini karşılayan dosya ve dizinleri arar.
 
 ```cpp
 SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFileSystemInfos(const String &searchPattern, SearchOption searchOption)
@@ -64,16 +62,15 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | searchPattern | const String\& | Aranacak dosya ve dizinlerin ad deseni |
-| searchOption | SearchOption | Aramanın yalnızca geçerli nesne tarafından temsil edilen dizinde mi yoksa geçerli nesne tarafından temsil edilen dizinde köklenen tüm dizin ağacında mı yapılacağını belirtir |
+| searchOption | SearchOption | Aramanın yalnızca geçerli nesne tarafından temsil edilen dizinde mi yoksa bu dizinden kök alan bütün dizin ağacında mı yapılacağını belirtir. |
 
 ### ReturnValue
 
-Bulunan dosya ve dizinleri temsil eden, adları **searchPattern** ile eşleşen [FileSystemInfo](../../filesysteminfo/) nesnelerine ortak işaretçilerin yinelenebilir koleksiyonu
+Adı **searchPattern** ile eşleşen bulunan dosya ve dizinleri temsil eden [FileSystemInfo](../../filesysteminfo/) nesnelerine ortak işaretçilerin sayılabilir koleksiyonu
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

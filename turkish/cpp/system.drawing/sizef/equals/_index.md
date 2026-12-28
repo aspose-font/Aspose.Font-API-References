@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Equals metodu"
+title: "System::Drawing::SizeF::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::SizeF::Equals metodu. Mevcut nesne ile belirtilen nesnenin eşit olup olmadığını belirler, yani aynı genişlik ve yükseklik değerleri çiftini temsil eder C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::SizeF::Equals yöntemi. Mevcut nesne ile belirtilen nesnenin eşit olup olmadığını belirler, yani C++'da aynı genişlik ve yükseklik değer çiftini temsil eder."
 type: docs
 weight: 200
 url: /tr/cpp/system.drawing/sizef/equals/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/sizef/equals/
 ## SizeF::Equals method
 
 
-Mevcut nesne ile belirtilen nesnenin eşit olup olmadığını belirler; yani aynı genişlik ve yükseklik değer çiftini temsil edip etmediklerini.
+Geçerli nesne ile belirtilen nesnenin eşit olup olmadığını belirler, yani aynı genişlik ve yükseklik değer çiftini temsil eder.
 
 ```cpp
 bool System::Drawing::SizeF::Equals(const SizeF &size) const
@@ -19,7 +19,7 @@ bool System::Drawing::SizeF::Equals(const SizeF &size) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| size | const SizeF\& | Geçerli nesneyle karşılaştırılacak nesne |
+| size | const SizeF\& | Geçerli nesne ile karşılaştırılacak nesne |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Nesneler eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,7 +1,7 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::ValueAs yöntemi"
 linktitle: "ValueAs"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Xml::XPath::XPathNavigator::ValueAs yöntemi. C++'ta ad alanı öneklerini çözmek için belirtilen IXmlNamespaceResolver nesnesini kullanarak, geçerli düğümün değerini belirtilen Tip olarak döndürür."
 type: docs
 weight: 8100
@@ -24,12 +24,11 @@ SharedPtr<Object> System::Xml::XPath::XPathNavigator::ValueAs(const TypeInfo &re
 
 ### ReturnValue
 
-İstenen Tip olarak geçerli düğümün değeri.
+İstenen Tipte geçerli düğümün değeri.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

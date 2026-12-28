@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_PaleVioletRed yöntemi"
+title: "System::Drawing::Color::get_PaleVioletRed metodu"
 linktitle: "get_PaleVioletRed"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_PaleVioletRed yöntemi. ARGB değeri onaltılık gösterimde #FFDB7093 olan bir rengi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_PaleVioletRed metodu. Hexadecimal gösterimde ARGB değeri #FFDB7093 olan bir renk C++'da döndürür."
 type: docs
 weight: 12700
 url: /tr/cpp/system.drawing/color/get_palevioletred/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_palevioletred/
 ## Color::get_PaleVioletRed method
 
 
-Hexadecimal gösterimde ARGB değeri #FFDB7093 olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FFDB7093 olan bir renk döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_PaleVioletRed()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PaleVioletRed()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

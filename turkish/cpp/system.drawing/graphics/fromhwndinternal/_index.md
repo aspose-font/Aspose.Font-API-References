@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FromHwndInternal metodu"
+title: "System::Drawing::Graphics::FromHwndInternal yöntemi"
 linktitle: "FromHwndInternal"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Graphics::FromHwndInternal metodu. C++'de UYGULANMADI."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Graphics::FromHwndInternal yöntemi. C++'ta YAPILMAMIŞ."
 type: docs
 weight: 200
 url: /tr/cpp/system.drawing/graphics/fromhwndinternal/
@@ -20,7 +20,6 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromHwndInternal(IntPtr hw
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

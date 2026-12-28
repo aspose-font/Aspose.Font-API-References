@@ -1,16 +1,16 @@
 ---
 title: "System::String::rbegin yöntemi"
 linktitle: "rbegin"
-second_title: "Aspose.Font için C++"
-description: "System::String::rbegin yöntemi. C++'ta gerçek dize tamponunun son karakterine (varsa) ters yineleyici döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::rbegin yöntemi. C++'da gerçek dize tamponunun son karakterine (varsa) ters yineleyici döndürür."
 type: docs
-weight: 3700
+weight: 3800
 url: /tr/cpp/system/string/rbegin/
 ---
 ## String::rbegin method
 
 
-Gerçek dize tamponunun son karakterine (varsa) ters yineleyici döndürür.
+Gerçek dize tamponunun son karakterine (varsa) ters yineleyiciyi döndürür.
 
 ```cpp
 reverse_iterator System::String::rbegin() const

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Type1::FontSpecificEncodings sınıfı"
 linktitle: "FontSpecificEncodings"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Type1::FontSpecificEncodings sınıfı. C++'ta tüketici‑bilinçli Fontlar için belirli kodlamaları temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Type1::FontSpecificEncodings sınıfı. C++'da tüketici farkındalıklı Yazı Tipleri için belirli kodlamaları temsil eder."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.type1/fontspecificencodings/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.type1/fontspecificencodings/
 ## FontSpecificEncodings class
 
 
-Kullanıcı odaklı Fontlar için belirli kodlamaları temsil eder.
+Kullanıcı odaklı Yazı tipleri için belirli kodlamaları temsil eder.
 
 ```cpp
 class FontSpecificEncodings : public System::Object
@@ -20,7 +20,7 @@ class FontSpecificEncodings : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [RegisterEncoding](./registerencoding/)(System::String, System::ArrayPtr\<System::String\>) | Tüketici‑bilinçli Yazı tipleri için kodlamayı kaydedin. |
+| [RegisterEncoding](./registerencoding/)(const System::String\&, const System::ArrayPtr\<System::String\>\&) | Tüketici farkındalıklı Yazı Tipleri için kodlamayı kaydet. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::Clone yöntemi. Mevcut nesnenin bir kopyasını C++'ta oluşturur."
+title: "System::Drawing::Drawing2D::LinearGradientBrush::Clone method"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::Clone yöntemi. Mevcut nesnenin bir kopyasını C++'da oluşturur."
 type: docs
 weight: 200
 url: /tr/cpp/system.drawing.drawing2d/lineargradientbrush/clone/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing.drawing2d/lineargradientbrush/clone/
 ## LinearGradientBrush::Clone method
 
 
-Geçerli nesnenin bir kopyasını oluşturur.
+Mevcut nesnenin bir kopyasını oluşturur.
 
 ```cpp
 SharedPtr<Object> System::Drawing::Drawing2D::LinearGradientBrush::Clone() override
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Drawing::Drawing2D::LinearGradientBrush::Clone() overr
 
 ### ReturnValue
 
-Mevcut nesnenin kopyasına bir paylaşımlı işaretçi.
+Geçerli nesnenin kopyasına bir paylaşımlı gösterici.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

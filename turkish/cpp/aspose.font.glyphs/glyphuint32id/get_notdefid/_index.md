@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphUInt32Id::get_NotDefId yöntemi"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::get_NotDefId metodu"
 linktitle: "get_NotDefId"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphUInt32Id::get_NotDefId yöntemi. C++'de varsayılan olmayan değeri alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::get_NotDefId metodu. C++'de varsayılan olmayan değeri alır."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.glyphs/glyphuint32id/get_notdefid/
@@ -19,7 +19,6 @@ static System::SharedPtr<GlyphUInt32Id> Aspose::Font::Glyphs::GlyphUInt32Id::get
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphUInt32Id](../)
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

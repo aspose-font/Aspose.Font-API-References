@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::TryParse metodu"
+title: "System::TimeSpan::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::TimeSpan sınıfının TryParse yönteminin nasıl kullanılacağını."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::TimeSpan sınıfının TryParse yöntemini nasıl kullanılır."
 type: docs
 weight: 4400
 url: /tr/cpp/system/timespan/tryparse/
@@ -22,7 +22,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -40,7 +39,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
@@ -57,18 +55,17 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFor
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| result | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
+| sonuç | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
 
 ### ReturnValue
 
-Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
+Doğru, eğer dize başarıyla dönüştürüldüyse; aksi takdirde, yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -85,7 +82,6 @@ static bool System::TimeSpan::TryParse(const String &input, std::nullptr_t, Time
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, TimeSpan\&) method
@@ -101,16 +97,15 @@ static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| result | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
+| sonuç | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
 
 ### ReturnValue
 
-Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
+Doğru, eğer dize başarıyla dönüştürüldüyse; aksi takdirde, yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

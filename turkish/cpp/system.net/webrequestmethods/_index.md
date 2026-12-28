@@ -1,10 +1,10 @@
 ---
 title: "System::Net::WebRequestMethods sınıfı"
 linktitle: "WebRequestMethods"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::WebRequestMethods sınıfı. C++'ta web isteklerinin dize sabitlerini temsil eder."
 type: docs
-weight: 3900
+weight: 4000
 url: /tr/cpp/system.net/webrequestmethods/
 ---
 ## WebRequestMethods class

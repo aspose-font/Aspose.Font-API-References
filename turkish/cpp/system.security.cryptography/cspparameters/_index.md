@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::CspParameters sınıfı"
 linktitle: "CspParameters"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::CspParameters sınıfı. Kriptografik Servis Sağlayıcısının parametreleri. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek hiçbir zaman yığıt üzerinde veya new operatörüyle oluşturulmamalıdır, aksi takdirde çalışma zamanı hataları ve/veya doğrulama hataları ortaya çıkar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::CspParameters sınıfı. Kriptografik Servis Sağlayıcı parametreleri. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
 type: docs
 weight: 700
 url: /tr/cpp/system.security.cryptography/cspparameters/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/cspparameters/
 ## CspParameters class
 
 
-Kriptografik Servis Sağlayıcısının parametreleri. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek hiçbir zaman yığıt üzerinde veya new operatörüyle oluşturulmamalıdır, aksi takdirde çalışma zamanı hataları ve/veya doğrulama hataları ortaya çıkar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+Kriptografik Servis Sağlayıcı parametreleri. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 ```cpp
 class CspParameters : public System::Object
@@ -24,6 +24,14 @@ class CspParameters : public System::Object
 | [CspParameters](./cspparameters/)(int) | Yapıcı. |
 | [CspParameters](./cspparameters/)(int, const System::String\&) | Yapıcı. |
 | [CspParameters](./cspparameters/)(int, const System::String\&, const System::String\&) | Yapıcı. |
+## Alanlar
+
+| Alan | Açıklama |
+| --- | --- |
+| [KeyContainerName](./keycontainername/) | RTTI bilgisi. |
+| [KeyNumber](./keynumber/) | Asimetrik anahtarın imza anahtarı mı yoksa değişim anahtarı mı olduğunu belirtir. |
+| [ProviderName](./providername/) | CSP adı. |
+| [ProviderType](./providertype/) | CSP türü. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

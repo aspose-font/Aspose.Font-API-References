@@ -1,19 +1,19 @@
 ---
 title: "System::ArrayPtr typedef"
 linktitle: "ArrayPtr"
-second_title: "Aspose.Font için C++"
-description: "System::ArrayPtr typedef. C++'da ''pointer to array'' tipinin takma adı."
+second_title: "Aspose.Font C++ için"
+description: "System::ArrayPtr typedef. C++'da ''pointer to array'' türünün takma adı."
 type: docs
-weight: 9600
+weight: 10800
 url: /tr/cpp/system/arrayptr/
 ---
 ## ArrayPtr typedef
 
 
-‘pointer to array’ tipinin takma adı.
+'diziye işaretçi' türü için takma ad.
 
 ```cpp
-using System::ArrayPtr =  SmartPtr<Array<T>>
+using System::ArrayPtr = SmartPtr<Array<T>>
 ```
 
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::Regex::Matches metodu"
-linktitle: "Matches"
-second_title: "Aspose.Font için C++"
-description: "System::Text::RegularExpressions::Regex::Matches metodu. C++'ta verilen dizede regex'in tüm eşleşmelerini tekrar tekrar eşleştirerek alır."
+linktitle: "Eşleşmeler"
+second_title: "Aspose.Font C++ için"
+description: "System::Text::RegularExpressions::Regex::Matches metodu. C++'de verilen string içinde düzenli ifadeyi tekrar tekrar eşleştirerek tüm eşleşmeleri alır."
 type: docs
 weight: 700
 url: /tr/cpp/system.text.regularexpressions/regex/matches/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text.regularexpressions/regex/matches/
 ## Regex::Matches(const String\&, int) method
 
 
-Verilen dizede regex'in tüm eşleşmelerini tekrar tekrar eşleştirerek alır.
+Verilen dizgede regex'in tüm eşleşmelerini tekrarlı eşleştirme yaparak alır.
 
 ```cpp
 MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String &input, int startat=0)
@@ -20,7 +20,7 @@ MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| startat | int | Eşleştirmeye başlanacak indeks. |
+| startat | int | [Index](../../../system/index/) eşleştirmenin başlayacağı yer. |
 
 ### ReturnValue
 
@@ -47,14 +47,14 @@ static MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
 | desen | const String\& | Regexp deseni. |
-| seçenekler | RegexOptions | Eşleştirme seçenekleri. |
+| options | RegexOptions | Eşleştirme seçenekleri. |
 | matchTimeout | TimeSpan | Zaman aşımı. |
 | startat | int | [Match](../../match/) başlangıç konumu. |
 | uzunluk | int | İncelenecek karakter sayısı (0 sınırsızdır). |
 
 ### ReturnValue
 
-Tekrar tekrar eşleştirerek bulunan tüm eşleşmeler.
+Tekrarlı eşleştirme ile bulunan tüm eşleşmeler.
 
 ## Ayrıca Bakınız
 

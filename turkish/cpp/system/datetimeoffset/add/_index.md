@@ -1,8 +1,8 @@
 ---
 title: "System::DateTimeOffset::Add yöntemi"
 linktitle: "Add"
-second_title: "Aspose.Font için C++"
-description: "C++'ta DateTimeOffset nesnesine belirtilen zaman aralığını ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::Add yöntemi. Belirtilen zaman aralığını C++'de DateTimeOffset nesnesine ekler."
 type: docs
 weight: 200
 url: /tr/cpp/system/datetimeoffset/add/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/add/
 ## DateTimeOffset::Add method
 
 
-Belirtilen bir zaman aralığını [DateTimeOffset](../) nesnesine ekler.
+Belirtilen zaman aralığını [DateTimeOffset](../) nesnesine ekler.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::Add(TimeSpan value) const
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::Add(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TimeSpan | Pozitif ya da negatif bir zaman aralığı. |
+| value | TimeSpan | Pozitif ya da negatif bir zaman aralığı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::Add(TimeSpan value) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

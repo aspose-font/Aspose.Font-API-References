@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::CompareTo yöntemi"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::CompareTo yöntemi. Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerden küçük, eşit veya büyük olup olmadığını C++ içinde belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::CompareTo yöntemi. C++'ta mevcut nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerden küçük, eşit veya büyük olup olmadığını belirler."
 type: docs
 weight: 300
 url: /tr/cpp/system/decimal/compareto/
@@ -27,7 +27,6 @@ int System::Decimal::CompareTo(const Decimal &d) const
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

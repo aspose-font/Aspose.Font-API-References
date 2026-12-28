@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_LightCoral yöntemi"
+title: "System::Drawing::Color::get_LightCoral metodu"
 linktitle: "get_LightCoral"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LightCoral yöntemi. #FFF08080 onaltılık gösterimde ARGB değerine sahip bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LightCoral metodu. ARGB değeri onaltılık gösterimde #FFF08080 olan bir rengi C++'da döndürür."
 type: docs
 weight: 8600
 url: /tr/cpp/system.drawing/color/get_lightcoral/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightCoral()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

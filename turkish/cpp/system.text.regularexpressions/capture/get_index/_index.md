@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Capture::get_Index metodu"
+title: "System::Text::RegularExpressions::Capture::get_Index yöntemi"
 linktitle: "get_Index"
-second_title: "Aspose.Font için C++"
-description: "System::Text::RegularExpressions::Capture::get_Index metodu. C++'ta yakalanan alt dizenin indeksini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::RegularExpressions::Capture::get_Index yöntemi. C++'ta yakalanan alt dizeyin dizinini alır."
 type: docs
 weight: 200
 url: /tr/cpp/system.text.regularexpressions/capture/get_index/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text.regularexpressions/capture/get_index/
 ## Capture::get_Index method
 
 
-Yakalanan alt dizenin indeksini alır.
+Yakalanan alt dizeyin dizinini alır.
 
 ```cpp
 int System::Text::RegularExpressions::Capture::get_Index() const
@@ -19,7 +19,7 @@ int System::Text::RegularExpressions::Capture::get_Index() const
 
 ### ReturnValue
 
-Yakalanan alt dizenin başlangıç indeksi.
+[Index](../../../system/index/) of beginning of captured substring.
 
 ## Ayrıca Bakınız
 

@@ -1,27 +1,27 @@
 ---
 title: "System::MidpointRounding enum"
 linktitle: "MidpointRounding"
-second_title: "Aspose.Font için C++"
-description: "System::MidpointRounding enum. C++'daki yuvarlama işlevlerinin davranışını belirtir."
+second_title: "Aspose.Font C++ için"
+description: "System::MidpointRounding enum. C++'daki yuvarlama işlevlerinin davranışını belirler."
 type: docs
-weight: 8300
+weight: 9300
 url: /tr/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum
 
 
-Yuvarlama fonksiyonlarının davranışını belirtir.
+Yuvarlama işlevlerinin davranışını belirtir.
 
 ```cpp
 enum class MidpointRounding
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| ToEven | 0 | En yakın çift sayıya yuvarlar. |
-| AwayFromZero | 1 | Sıfırdan uzak en yakın sayıya yuvarlar. |
+| ToEven | 0 | En yakın çift sayıya yuvarla. |
+| AwayFromZero | 1 | Sıfırdan uzak en yakın sayıya yuvarla. |
 
 ## Ayrıca Bakınız
 

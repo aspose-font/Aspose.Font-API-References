@@ -1,10 +1,10 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey metodu"
 linktitle: "set_PrivateKey"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey metodu. Sertifikayla ilişkili özel anahtarı ayarlar veya temizler C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey metodu. C++'da sertifikayla ilişkili özel anahtarı ayarlar veya temizler."
 type: docs
-weight: 2800
+weight: 2200
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2/set_privatekey/
 ---
 ## X509Certificate2::set_PrivateKey method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Pri
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<AsymmetricAlgorithm\>\& | Özel anahtar nesnesi (veya sıfırlamak için nullptr). |
+| value | const SharedPtr\<AsymmetricAlgorithm\>\& | Özel anahtar nesnesi (veya ayarlamamak için nullptr). |
 
 ## Ayrıca Bakınız
 

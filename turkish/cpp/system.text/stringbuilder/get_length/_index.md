@@ -1,16 +1,16 @@
 ---
-title: "System::Text::StringBuilder::get_Length yöntemi"
+title: "System::Text::StringBuilder::get_Length metodu"
 linktitle: "get_Length"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::get_Length yöntemi. C++'ta oluşturucuda şu anda bulunan dizenin uzunluğunu alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::get_Length metodu. C++'ta oluşturucuda şu anda bulunan dizenin uzunluğunu alır."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system.text/stringbuilder/get_length/
 ---
 ## StringBuilder::get_Length method
 
 
-Builder'da şu anda bulunan dize uzunluğunu alır.
+Yapıcıda şu anda bulunan dize uzunluğunu alır.
 
 ```cpp
 int System::Text::StringBuilder::get_Length() const
@@ -19,7 +19,7 @@ int System::Text::StringBuilder::get_Length() const
 
 ### ReturnValue
 
-Oluşturucuda şu anda depolanan karakter sayısı.
+Şu anda oluşturucuda depolanan karakter sayısı.
 
 ## Ayrıca Bakınız
 

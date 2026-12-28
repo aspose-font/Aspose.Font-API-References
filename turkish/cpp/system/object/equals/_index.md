@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Equals method"
+title: "System::Object::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Object::Equals yöntemi. C++'da C# Object.Equals semantiğini kullanarak nesneleri karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Object::Equals yöntemi. Nesneleri C++'da C# Object.Equals semantiği kullanarak karşılaştırır."
 type: docs
 weight: 300
 url: /tr/cpp/system/object/equals/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/object/equals/
 ## Object::Equals(ptr) method
 
 
-C# [Object.Equals](./) semantiğini kullanarak nesneleri karşılaştırır.
+Nesneleri C# [Object.Equals](./) semantiği kullanarak karşılaştırır.
 
 ```cpp
 virtual bool System::Object::Equals(ptr obj)
@@ -23,7 +23,7 @@ virtual bool System::Object::Equals(ptr obj)
 
 ### ReturnValue
 
-Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
+Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlıştır.
 
 ## Ayrıca Bakınız
 
@@ -34,7 +34,7 @@ Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
 ## Object::Equals(double const\&, double const\&) method
 
 
-IEC 60559:1989'a göre NaN'in hiçbir değere, NaN dahil, eşit olmamasına rağmen, iki NaN'in eşit kabul edildiği C# tarzı kayan nokta karşılaştırmasını taklit eder.
+IEC 60559:1989'a göre NaN'in herhangi bir değere, NaN dahil, eşit olmamasına rağmen, iki NaN'in eşit kabul edildiği C# tarzı kayan nokta karşılaştırmasını taklit eder.
 
 ```cpp
 bool System::Object::Equals(double const &objA, double const &objB)
@@ -48,7 +48,7 @@ bool System::Object::Equals(double const &objA, double const &objB)
 
 ### ReturnValue
 
-Eğer **objA** ve **objB** her ikisi de NaN ise ya da eşitse doğru, aksi takdirde yanlış.
+Her iki **objA** ve **objB** NaN ise veya eşitse doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
@@ -58,7 +58,7 @@ Eğer **objA** ve **objB** her ikisi de NaN ise ya da eşitse doğru, aksi takdi
 ## Object::Equals(float const\&, float const\&) method
 
 
-IEC 60559:1989'a göre NaN'in hiçbir değere, NaN dahil, eşit olmamasına rağmen, iki NaN'in eşit kabul edildiği C# tarzı kayan nokta karşılaştırmasını taklit eder.
+IEC 60559:1989'a göre NaN'in herhangi bir değere, NaN dahil, eşit olmamasına rağmen, iki NaN'in eşit kabul edildiği C# tarzı kayan nokta karşılaştırmasını taklit eder.
 
 ```cpp
 bool System::Object::Equals(float const &objA, float const &objB)
@@ -72,7 +72,7 @@ bool System::Object::Equals(float const &objA, float const &objB)
 
 ### ReturnValue
 
-Eğer **objA** ve **objB** her ikisi de NaN ise ya da eşitse doğru, aksi takdirde yanlış.
+Her iki **objA** ve **objB** NaN ise veya eşitse doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
@@ -82,7 +82,36 @@ Eğer **objA** ve **objB** her ikisi de NaN ise ya da eşitse doğru, aksi takdi
 ## Object::Equals(T1 const\&, T2 const\&) method
 
 
-Referans türü nesneleri C# tarzında karşılaştırır.
+Değer tipi nesneleri C# tarzında karşılaştırır.
+
+```cpp
+template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &&!IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T1 | Karşılaştırılacak ilk nesnenin türü. |
+| T2 | Karşılaştırılacak ikinci nesnenin türü. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| objA | T1 const\& | Karşılaştırılacak ilk nesne. |
+| objB | T2 const\& | Karşılaştırılacak ikinci nesne. |
+
+### ReturnValue
+
+Eşitlik operatörü mevcut olduğunda nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
+
+## Ayrıca Bakınız
+
+* Class [Object](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Object::Equals(T1 const\&, T2 const\&) method
+
+
+Referans tipi nesneleri C# tarzında karşılaştırır.
 
 ```cpp
 template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
@@ -102,35 +131,6 @@ template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&
 ### ReturnValue
 
 Nesneler referansla ya da anlamsal olarak ([Object.Equals](./) benzeri karşılaştırma ile) eşleşiyorsa doğru, aksi takdirde yanlış.
-
-## Ayrıca Bakınız
-
-* Class [Object](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## Object::Equals(T1 const\&, T2 const\&) method
-
-
-Değer türü nesneleri C# tarzında karşılaştırır.
-
-```cpp
-template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &&!IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T1 | Karşılaştırılacak ilk nesnenin türü. |
-| T2 | Karşılaştırılacak ikinci nesnenin türü. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| objA | T1 const\& | Karşılaştırılacak ilk nesne. |
-| objB | T2 const\& | Karşılaştırılacak ikinci nesne. |
-
-### ReturnValue
-
-Nesneler mevcut eşitlik operatörü ile eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 

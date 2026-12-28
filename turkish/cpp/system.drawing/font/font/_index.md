@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Font::Font yapıcı"
 linktitle: "Font"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Font::Font yapıcı. Belirtilen mevcut fontu belirtilen font stilinde temsil eden Font sınıfının yeni bir örneğini C++'da oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Font::Font yapıcı. C++'da belirtilen mevcut yazı tipini belirtilen yazı tipi stiliyle temsil eden Font sınıfının yeni bir örneğini oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.drawing/font/font/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/font/font/
 ## Font::Font(const SharedPtr\<Font\>\&, FontStyle) constructor
 
 
-Belirtilen mevcut fontu belirtilen font stilinde temsil eden [Font](../) sınıfının yeni bir örneğini oluşturur.
+Belirtilen mevcut fontu ve belirtilen font stilini temsil eden yeni bir [Font](../) sınıfı örneği oluşturur.
 
 ```cpp
 System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_style)
@@ -25,7 +25,6 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -33,7 +32,7 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 ## Font::Font(const SharedPtr\<FontFamily\>\&, float, FontStyle, GraphicsUnit, uint8_t, bool) constructor
 
 
- [Font](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [Font](../) sınıfı örneği oluşturur.
 
 ```cpp
 System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, FontStyle style, GraphicsUnit unit=GraphicsUnit::Point, uint8_t gdi_charset=1, bool gdi_vertical_font=false)
@@ -42,12 +41,12 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| aile | const SharedPtr\<FontFamily\>\& | Yeni yazı tipinin yazı tipi ailesi |
-| em_size | float | Yeni yazı tipinin em boyutu, **unit** parametresi tarafından belirtilen birimlerde |
-| stil | FontStyle | Yeni yazı tipinin stili |
-| birim | GraphicsUnit | Yeni yazı tipinin ölçüm birimleri |
-| gdi_charset | uint8_t | Yeni yazı tipi için kullanılacak bir GDI karakter kümesi |
-| gdi_vertical_font | bool | Yeni yazı tipi bir GDI dikey yazı tipinden türetilmişse doğru |
+| family | const SharedPtr\<FontFamily\>\& | Yeni fontun font ailesi |
+| em_size | float | Yeni fontun **unit** parametresiyle belirtilen birimlerdeki em boyutu |
+| style | FontStyle | Yeni fontun stili |
+| unit | GraphicsUnit | Yeni fontun ölçüm birimleri |
+| gdi_charset | uint8_t | Yeni font için kullanılacak bir GDI karakter kümesi |
+| gdi_vertical_font | bool | Yeni font bir GDI dikey fontundan türetilmişse doğru |
 
 ## Ayrıca Bakınız
 
@@ -61,7 +60,7 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 ## Font::Font(const SharedPtr\<FontFamily\>\&, float, GraphicsUnit) constructor
 
 
- [Font](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [Font](../) sınıfı örneği oluşturur.
 
 ```cpp
 System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, GraphicsUnit unit=GraphicsUnit::Point)
@@ -70,9 +69,9 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| aile | const SharedPtr\<FontFamily\>\& | Yeni yazı tipinin yazı tipi ailesi |
-| em_size | float | Yeni yazı tipinin em boyutu, **unit** parametresi tarafından belirtilen birimlerde |
-| birim | GraphicsUnit | Yeni yazı tipinin ölçüm birimleri |
+| family | const SharedPtr\<FontFamily\>\& | Yeni fontun font ailesi |
+| em_size | float | Yeni fontun **unit** parametresiyle belirtilen birimlerdeki em boyutu |
+| unit | GraphicsUnit | Yeni fontun ölçüm birimleri |
 
 ## Ayrıca Bakınız
 
@@ -85,7 +84,7 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 ## Font::Font(const String\&, float, FontStyle, GraphicsUnit, uint8_t, bool) constructor
 
 
- [Font](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [Font](../) sınıfı örneği oluşturur.
 
 ```cpp
 System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle style, GraphicsUnit unit=GraphicsUnit::Point, uint8_t gdi_charset=1, bool gdi_vertical_font=false)
@@ -94,12 +93,12 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family_name | const String\& | Yeni yazı tipinin yazı tipi ailesinin adı |
-| em_size | float | Yeni yazı tipinin em boyutu, **unit** parametresi tarafından belirtilen birimlerde |
-| stil | FontStyle | Yeni yazı tipinin stili |
-| birim | GraphicsUnit | Yeni yazı tipinin ölçüm birimleri |
-| gdi_charset | uint8_t | Yeni yazı tipi için kullanılacak bir GDI karakter kümesi |
-| gdi_vertical_font | bool | Yeni yazı tipi bir GDI dikey yazı tipinden türetilmişse doğru |
+| family_name | const String\& | Yeni fontun font ailesinin adı |
+| em_size | float | Yeni fontun **unit** parametresiyle belirtilen birimlerdeki em boyutu |
+| style | FontStyle | Yeni fontun stili |
+| unit | GraphicsUnit | Yeni fontun ölçüm birimleri |
+| gdi_charset | uint8_t | Yeni font için kullanılacak bir GDI karakter kümesi |
+| gdi_vertical_font | bool | Yeni font bir GDI dikey fontundan türetilmişse doğru |
 
 ## Ayrıca Bakınız
 
@@ -112,7 +111,7 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 ## Font::Font(const String\&, float, GraphicsUnit) constructor
 
 
- [Font](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [Font](../) sınıfı örneği oluşturur.
 
 ```cpp
 System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUnit unit=GraphicsUnit::Point)
@@ -121,9 +120,9 @@ System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUn
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family_name | const String\& | Yeni yazı tipinin yazı tipi ailesinin adı |
-| em_size | float | Yeni yazı tipinin em boyutu, **unit** parametresi tarafından belirtilen birimlerde |
-| birim | GraphicsUnit | Yeni yazı tipinin ölçüm birimleri |
+| family_name | const String\& | Yeni fontun font ailesinin adı |
+| em_size | float | Yeni fontun **unit** parametresiyle belirtilen birimlerdeki em boyutu |
+| unit | GraphicsUnit | Yeni fontun ölçüm birimleri |
 
 ## Ayrıca Bakınız
 

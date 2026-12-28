@@ -1,10 +1,10 @@
 ---
 title: "System::Text::ICUEncodingPtr typedef"
 linktitle: "ICUEncodingPtr"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Text::ICUEncodingPtr typedef. C++'ta ICU kodlama işaretçisi."
 type: docs
-weight: 3200
+weight: 3500
 url: /tr/cpp/system.text/icuencodingptr/
 ---
 ## ICUEncodingPtr typedef

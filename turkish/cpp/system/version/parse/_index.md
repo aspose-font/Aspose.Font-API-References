@@ -1,8 +1,8 @@
 ---
 title: "System::Version::Parse yöntemi"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Version::Parse yöntemi. Bir sürüm numarasının dize temsilini C++'daki Version sınıfının eşdeğer örneğine dönüştürür."
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Version::Parse yöntemi. Bir sürüm numarasının dize temsilini C++'ta Version sınıfının eşdeğer örneğine dönüştürür."
 type: docs
 weight: 1200
 url: /tr/cpp/system/version/parse/
@@ -23,11 +23,10 @@ static Version System::Version::Parse(const String &input)
 
 ### ReturnValue
 
-[Version](../) sınıfının, **girdi** tarafından temsil edilen sürüm numarasına eşdeğer sürüm numarasını temsil eden bir örnek
+[Version](../) sınıfının, **input** tarafından temsil edilen sürüm numarasına eşdeğer sürüm numarasını temsil eden bir örnek
 
 ## Ayrıca Bakınız
 
-* Class [Version](../)
 * Class [String](../../string/)
 * Class [Version](../)
 * Namespace [System](../../)

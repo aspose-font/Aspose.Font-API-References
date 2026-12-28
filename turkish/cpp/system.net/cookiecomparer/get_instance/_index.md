@@ -1,8 +1,8 @@
 ---
 title: "System::Net::CookieComparer::get_Instance yöntemi"
 linktitle: "get_Instance"
-second_title: "Aspose.Font için C++"
-description: "System::Net::CookieComparer::get_Instance yöntemi. C++'da RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::CookieComparer::get_Instance yöntemi. C++'ta RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.net/cookiecomparer/get_instance/
@@ -27,7 +27,6 @@ Bu sınıfın aynı örneği.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieComparer](../)
 * Class [CookieComparer](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::FontFamily::Clone yöntemi. Geçerli FontFamily nesnesinin bir kopyasını C++'da döndürür."
+title: "System::Drawing::FontFamily::Clone metodu"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::FontFamily::Clone metodu. Geçerli FontFamily nesnesinin bir kopyasını C++'da döndürür."
 type: docs
 weight: 300
 url: /tr/cpp/system.drawing/fontfamily/clone/
@@ -24,7 +24,6 @@ Oluşturulan [FontFamily](../) nesnesi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

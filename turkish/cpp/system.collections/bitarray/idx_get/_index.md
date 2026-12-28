@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::idx_get yöntemi"
+title: "System::Collections::BitArray::idx_get metodu"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::idx_get yöntemi. C++'da alıcı fonksiyon."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::idx_get metodu. C++'de getter işlevi."
 type: docs
 weight: 1200
 url: /tr/cpp/system.collections/bitarray/idx_get/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Çıkarılacak bitin indeksi. |
+| index | int | Çıkarılacak bitin [Index](../../../system/index/). |
 
 ### ReturnValue
 

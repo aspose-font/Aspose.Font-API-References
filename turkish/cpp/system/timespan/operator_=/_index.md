@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::operator<= yöntemi"
 linktitle: "operator<="
-second_title: "Aspose.Font için C++"
-description: "C++'da System::TimeSpan sınıfının operator<= yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::TimeSpan sınıfının operator<= yöntemini nasıl kullanılır."
 type: docs
 weight: 2800
 url: /tr/cpp/system/timespan/operator_=/
@@ -24,7 +24,7 @@ bool System::TimeSpan::operator<=(std::nullptr_t) const
 ## TimeSpan::operator<=(TimeSpan) const method
 
 
-Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha kısa veya eşit olup olmadığını belirler.
+Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha kısa ya da eşit olup olmadığını belirler.
 
 ```cpp
 bool System::TimeSpan::operator<=(TimeSpan value) const
@@ -33,7 +33,7 @@ bool System::TimeSpan::operator<=(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | TimeSpan | Mevcut nesneyle karşılaştırılacak [TimeSpan](../) nesnesi |
+| value | TimeSpan | Mevcut nesneyle karşılaştırmak için [TimeSpan](../) nesnesi |
 
 ### ReturnValue
 
@@ -42,15 +42,14 @@ Mevcut nesne tarafından temsil edilen zaman aralığı **value** tarafından te
 ## Ayrıca Bakınız
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-başlık: System::TimeSpan::operator>= yöntemi
-bağlantı başlığı: operator>=
-ikinci başlık: Aspose.Font for C++
-açıklama: 'C++'da System::TimeSpan sınıfının operator>= yöntemini nasıl kullanılır.'
-tür: docs
+title: System::TimeSpan::operator>= yöntemi
+linktitle: operator>=
+second_title: Aspose.Font for C++
+description: 'C++'ta System::TimeSpan sınıfının operator>= yöntemini nasıl kullanılır.'
+type: docs
 ağırlık: 3200
 url: /cpp/system/timespan/operator_=/
 ---
@@ -71,7 +70,7 @@ bool System::TimeSpan::operator>=(std::nullptr_t) const
 ## TimeSpan::operator>=(TimeSpan) const method
 
 
-Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha uzun veya eşit olup olmadığını belirler.
+Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığından daha uzun ya da eşit olup olmadığını belirler.
 
 ```cpp
 bool System::TimeSpan::operator>=(TimeSpan value) const
@@ -80,15 +79,14 @@ bool System::TimeSpan::operator>=(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | TimeSpan | Mevcut nesneyle karşılaştırılacak [TimeSpan](../) nesnesi |
+| value | TimeSpan | Mevcut nesneyle karşılaştırmak için [TimeSpan](../) nesnesi |
 
 ### ReturnValue
 
-Mevcut nesne tarafından temsil edilen zaman aralığı **value** tarafından temsil edilen zaman aralığından daha uzun veya eşitse doğru, aksi takdirde - yanlış
+Doğru eğer mevcut nesne tarafından temsil edilen zaman aralığı, **value** tarafından temsil edilen zaman aralığından uzun veya eşitse, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

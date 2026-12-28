@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr typedef. C++ içinde bu sınıfın bir örneğine ortak gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr typedef. C++'ta bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır."
 type: docs
 weight: 1000
 url: /tr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr =  SharedPtr<XmlSchemaSimpleContentRestriction>
+using System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr = SharedPtr<XmlSchemaSimpleContentRestriction>
 ```
 
 ## Ayrıca Bakınız

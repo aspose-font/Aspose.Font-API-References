@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData metodu"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData method"
 linktitle: "VerifyData"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData metodu. Veri imzasını C++'de denetler."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData method. C++'ta veri imzasını kontrol eder."
 type: docs
 weight: 1800
 url: /tr/cpp/system.security.cryptography/rsacryptoserviceprovider/verifydata/
@@ -19,19 +19,18 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyData(const 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) imzasını kontrol etmek için. |
+| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) imzayı kontrol etmek için. |
 | halg | const SharedPtr\<Object\>\& | Kullanılacak hash algoritması. |
 | imza | const ByteArrayPtr\& | Alındığı gibi imza. |
 
 ### ReturnValue
 
-İmza geçerliyse Doğru, aksi takdirde yanlış.
+İmza geçerliyse doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

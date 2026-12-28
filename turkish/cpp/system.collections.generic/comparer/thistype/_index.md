@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::Comparer::ThisType typedef'i"
 linktitle: "ThisType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::Comparer::ThisType typedef'i. C++'ta geçerli tip."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::Comparer::ThisType typedef. C++'deki geçerli tip."
 type: docs
 weight: 300
 url: /tr/cpp/system.collections.generic/comparer/thistype/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.collections.generic/comparer/thistype/
 ## ThisType typedef
 
 
-Geçerli tür.
+Geçerli tip.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::ThisType =  Comparer<T>
+using System::Collections::Generic::Comparer< T >::ThisType = Comparer<T>
 ```
 
 ## Ayrıca Bakınız

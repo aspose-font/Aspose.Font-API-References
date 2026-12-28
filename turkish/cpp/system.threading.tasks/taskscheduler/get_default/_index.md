@@ -1,7 +1,7 @@
 ---
-title: "System::Threading::Tasks::TaskScheduler::get_Default yöntemi"
+title: "System::Threading::Tasks::TaskScheduler::get_Default method"
 linktitle: "get_Default"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Threading::Tasks::TaskScheduler::get_Default yöntemi. C++'ta çerçeve tarafından sağlanan varsayılan TaskScheduler örneğini alır."
 type: docs
 weight: 300
@@ -24,7 +24,6 @@ Varsayılan [TaskScheduler](../) örneği.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

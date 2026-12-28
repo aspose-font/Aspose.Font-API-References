@@ -1,16 +1,16 @@
 ---
-title: "System::IsNaN yöntemi"
-linktitle: "IsNaN"
-second_title: "Aspose.Font için C++"
-description: "System::IsNaN yöntemi. Belirtilen değerin C++'ta Not-A-Number (NaN) olup olmadığını belirler."
+title: "System::IsNaN metodu"
+linktitle: "NaNMi"
+second_title: "Aspose.Font C++ için"
+description: "System::IsNaN yöntemi. Belirtilen değerin C++'da Not-A-Number değeri olup olmadığını belirler."
 type: docs
-weight: 22800
+weight: 24500
 url: /tr/cpp/system/isnan/
 ---
 ## System::IsNaN method
 
 
-Belirtilen değerin Not-A-Number (NaN) olup olmadığını belirler.
+Belirtilen değerin Not-A-Number değeri olup olmadığını belirler.
 
 ```cpp
 template<typename T> bool System::IsNaN(const T &value)
@@ -23,7 +23,7 @@ template<typename T> bool System::IsNaN(const T &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Kontrol edilecek değer |
+| value | const T\& | Kontrol edilecek değer |
 
 ### ReturnValue
 

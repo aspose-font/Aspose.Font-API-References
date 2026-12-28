@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::set_Status yöntemi"
 linktitle: "set_Status"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::set_Status yöntemi. Görev durumunu C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::set_Status yöntemi. C++'ta görev durumunu ayarlar."
 type: docs
-weight: 2300
+weight: 2400
 url: /tr/cpp/system.threading.tasks/task/set_status/
 ---
 ## Task::set_Status method
