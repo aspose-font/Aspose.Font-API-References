@@ -1,86 +1,86 @@
 ---
-title: GetGlyphComponentsById
-second_title: Referencia de la API de Aspose.Font para .NET
-description: Obtiene un glifo por identificador de glifo pasado y completa la lista pasada de identificadores de glifo con componentes de este glifo. El ID de glifo es un número único para un glifo que depende del tipo de fuente. El ID de glifo de fuente TTF puede ser una instancia de GlyphStringIdaspose.font.glyphs/glyphstringid clase o GlyphUInt32Idaspose.font.glyphs/glyphuint32id  class. El direccionamiento de glifos de nombre cadena es compatible con las fuentes TTF a través de la asignación de tablas de publicación. En el caso de la fuente CFF interna las estructuras CFF se utilizan para direccionar los glifos por nombre.
+title: "TtfFont.GetGlyphComponentsById"
+second_title: "Referencia de API de Aspose.Font para .NET"
+description: "Método TtfFont. Obtiene un glifo mediante el identificador de glifo proporcionado y rellena la lista de identificadores de glifos pasada con los componentes de este glifo. El id del glifo es un número único para un glifo que depende del tipo de fuente. El id de glifo de una fuente TTF puede ser una instancia de la clase GlyphStringId o de la clase GlyphUInt32Id. La dirección de glifos mediante cadena de nombre es compatible con fuentes TTF a través del mapeo de la tabla Post. En caso de fuentes CFF, se utilizan las estructuras CFF para direccionar glifos por nombre."
 type: docs
 weight: 190
 url: /es/net/aspose.font.ttf/ttffont/getglyphcomponentsbyid/
 ---
 ## GetGlyphComponentsById(GlyphId, GlyphIdList) {#getglyphcomponentsbyid}
 
-Obtiene un glifo por identificador de glifo pasado y completa la lista pasada de identificadores de glifo con componentes de este glifo. El ID de glifo es un número único para un glifo, que depende del tipo de fuente. El ID de glifo de fuente TTF puede ser una instancia de ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) clase o ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) ) class. El direccionamiento de glifos de nombre (cadena) es compatible con las fuentes TTF a través de la asignación de tablas de publicación. En el caso de la fuente CFF interna, las estructuras CFF se utilizan para direccionar los glifos por nombre.
+Obtiene un glifo mediante el identificador de glifo proporcionado y rellena la lista de identificadores de glifos pasada con los componentes de este glifo. El id del glifo es un número único para un glifo, que depende del tipo de fuente. El id de glifo de una fuente TTF puede ser una instancia de la clase ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) o de la clase ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)). La dirección de glifos mediante cadena (string) es compatible con fuentes TTF a través del mapeo de la tabla Post. En caso de una fuente CFF, se utilizan las estructuras CFF para direccionar glifos por nombre.
 
 ```csharp
 public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| id | GlyphId | Identificación de glifo. |
-| componentsToPopulate | GlyphIdList | Lista de identificadores de glifos para completar. |
+| id | GlyphId | Id del glifo. |
+| componentsToPopulate | GlyphIdList | Lista de identificadores de glifos a rellenar. |
 
-### Observaciones
+## Observaciones
 
-Se debe pasar la colección vacía componentsToPopulate que contendrá la lista de ID de componentes de glifo.
+Se debe pasar una colección vacía componentsToPopulate que contendrá la lista de ids de componentes de glifos.
 
 ### Ver también
 
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* espacio de nombres [Aspose.Font.Ttf](../../ttffont)
-* asamblea [Aspose.Font](../../../)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(string, GlyphIdList) {#getglyphcomponentsbyid_1}
 
-Obtiene un glifo por nombre de glifo pasado y completa la lista pasada de identificadores de glifo con componentes de este glifo.
+Obtiene un glifo por el nombre de glifo proporcionado y llena la lista de identificadores de glifo pasada con los componentes de este glifo.
 
 ```csharp
 public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPopulate)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | glyphName | String | Nombre del glifo. |
-| componentsToPopulate | GlyphIdList | Lista de identificadores de glifos para completar. |
+| componentsToPopulate | GlyphIdList | Lista de identificadores de glifos a rellenar. |
 
-### Observaciones
+## Observaciones
 
-Se debe pasar la colección vacía componentsToPopulate que contendrá la lista de ID de componentes de glifo.
+Se debe pasar una colección vacía componentsToPopulate que contendrá la lista de ids de componentes de glifos.
 
 ### Ver también
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* espacio de nombres [Aspose.Font.Ttf](../../ttffont)
-* asamblea [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(uint, GlyphIdList) {#getglyphcomponentsbyid_2}
 
-Obtiene un glifo por índice de glifo aprobado y completa la lista aprobada de identificadores de glifo con componentes de este glifo.
+Obtiene un glifo por el índice de glifo proporcionado y llena la lista de identificadores de glifo pasada con los componentes de este glifo.
 
 ```csharp
 public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| id | UInt32 | Índice de glifos. |
-| componentsToPopulate | GlyphIdList | Lista de identificadores de glifos para completar. |
+| id | UInt32 | Índice del glifo. |
+| componentsToPopulate | GlyphIdList | Lista de identificadores de glifos a rellenar. |
 
-### Observaciones
+## Observaciones
 
-Se debe pasar la colección vacía componentsToPopulate que contendrá la lista de ID de componentes de glifo.
+Se debe pasar una colección vacía componentsToPopulate que contendrá la lista de ids de componentes de glifos.
 
 ### Ver también
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* espacio de nombres [Aspose.Font.Ttf](../../ttffont)
-* asamblea [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

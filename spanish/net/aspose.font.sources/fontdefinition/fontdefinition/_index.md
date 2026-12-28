@@ -1,7 +1,7 @@
 ---
-title: FontDefinition
-second_title: Referencia de la API de Aspose.Font para .NET
-description: Crea una definición de fuente de un solo archivo.
+title: "FontDefinition.FontDefinition"
+second_title: "Referencia de API de Aspose.Font para .NET"
+description: "Constructor FontDefinition. Crea una definición de fuente de un solo archivo"
 type: docs
 weight: 10
 url: /es/net/aspose.font.sources/fontdefinition/fontdefinition/
@@ -14,19 +14,19 @@ Crea una definición de fuente de un solo archivo.
 public FontDefinition(FontType fontType, string fileExtension, StreamSource streamSource)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontType | FontType | Tipo de fuente. |
-| fileExtension | String | Extensión de archivo de fuente. |
-| streamSource | StreamSource | Fuente de flujo de fuentes. |
+| fileExtension | String | Extensión del archivo de fuente. |
+| streamSource | StreamSource | Origen del flujo de fuente. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Crea una definición de fuente de un solo archivo.
 public FontDefinition(FontType fontType, StreamSource streamSource)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontType | FontType | Tipo de fuente. |
-| streamSource | StreamSource | Fuente de flujo de fuentes. |
+| streamSource | StreamSource | Origen del flujo de fuente. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -62,20 +62,20 @@ public FontDefinition(string fontName, FontType fontType, string fileExtension,
     StreamSource streamSource)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontName | String | Nombre de la fuente. |
 | fontType | FontType | Tipo de fuente. |
-| fileExtension | String | Extensión de archivo de fuente. |
-| streamSource | StreamSource | Fuente de flujo de fuentes. |
+| fileExtension | String | Extensión del archivo de fuente. |
+| streamSource | StreamSource | Origen del flujo de fuente. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -87,18 +87,18 @@ Crea una definición de fuente de un solo archivo.
 public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontType | FontType | Tipo de fuente. |
-| fileDefinition | FontFileDefinition | Definición de archivo de fuente. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -110,19 +110,19 @@ Crea una definición de fuente de un solo archivo.
 public FontDefinition(string fontName, FontType fontType, FontFileDefinition fileDefinition)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontName | String | Nombre de la fuente. |
 | fontType | FontType | Tipo de fuente. |
-| fileDefinition | FontFileDefinition | Definición de archivo de fuente. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -135,20 +135,20 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
     FontFileDefinition fileDefinition)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontName | String | Nombre de la fuente. |
-| postscriptName | String | Postscript Nombre de la fuente. |
+| postscriptName | String | Nombre de fuente Postscript. |
 | fontType | FontType | Tipo de fuente. |
-| fileDefinition | FontFileDefinition | Definición de archivo de fuente. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -160,18 +160,18 @@ Crea una definición de fuente de varios archivos.
 public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontType | FontType | Tipo de fuente. |
 | fileDefinitions | FontFileDefinition[] | Matriz de objetos FontFileDefinition. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -184,20 +184,20 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
     FontFileDefinition[] fileDefinitions)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontName | String | Nombre de la fuente. |
-| postscriptName | String | Postscript Nombre de la fuente. |
+| postscriptName | String | Nombre de fuente Postscript. |
 | fontType | FontType | Tipo de fuente. |
 | fileDefinitions | FontFileDefinition[] | Matriz de objetos FontFileDefinition. |
 
 ### Ver también
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -210,21 +210,21 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
     FontType fontType, FontFileDefinition fileDefinition)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontNames | MultiLanguageString | Nombres de fuentes. |
-| postscriptNames | MultiLanguageString | Nombres de fuentes PostScript. |
+| postscriptNames | MultiLanguageString | Nombres de fuentes Postscript. |
 | fontType | FontType | Tipo de fuente. |
-| fileDefinition | FontFileDefinition | Definición de archivo de fuente. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Ver también
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
@@ -237,20 +237,20 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
     FontType fontType, FontFileDefinition[] fileDefinitions)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontNames | MultiLanguageString | Nombres de fuentes. |
-| postscriptNames | MultiLanguageString | Nombres de fuentes PostScript. |
+| postscriptNames | MultiLanguageString | Nombres de fuentes Postscript. |
 | fontType | FontType | Tipo de fuente. |
 | fileDefinitions | FontFileDefinition[] | Matriz de objetos FontFileDefinition. |
 
 ### Ver también
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* espacio de nombres [Aspose.Font.Sources](../../fontdefinition)
-* asamblea [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
