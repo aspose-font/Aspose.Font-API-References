@@ -1,6 +1,6 @@
 ---
 title: "AsposeFontAbout"
-second_title: "Aspose.Font 用于 Node.js，通过 C++"
+second_title: "Aspose.Font for Node.js via C++"
 description: "获取关于产品的信息。"
 type: docs
 url: /zh/nodejs-cpp/misc/AsposeFontAbout/
@@ -19,8 +19,8 @@ function AsposeFontAbout()
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-| errorCode | 代码错误 (0 无错误) |
-| errorText | 文本错误 (\"\" 无错误) |
+| errorCode | 错误代码（0 表示无错误） |
+| errorText | 错误文本（"" 表示无错误） |
 | 产品 | 产品名称 |
 | 版本 | 产品版本 |
 | islicensed | 产品已授权 |
