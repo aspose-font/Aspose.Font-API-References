@@ -21,23 +21,23 @@ function AsposeFontConvert(
 
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
-| fileBlob | Blob-objekt | Innehåll i källfont för konvertering. |
-| fileName | string | Filnamn. |
+| fileBlob | Blob-objekt | Innehåll för källteckensnitt för konvertering. |
+| fileName | sträng | Filnamn. |
 | fontType | FontType | Teckensnittstyp att konvertera. |
 | fontSavingFormat | FontSavingFormats | Teckensnittformat att konvertera till. |
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | kodfel (0 inget fel) |
-|  | errorText | textfel (\"\" inget fel) |
+|  | errorCode | felkod (0 inget fel) |
+|  | errorText | feltext ("" inget fel) |
 |  | fileNameResult | resultatfilnamn |
 
 ### Anmärkningar
 
-Obs: TTF-teckensnittstyp stöds nu endast.
+Obs: TTF-teckensnittstypen stöds nu endast.
 
 ### Exempel
 

@@ -16,11 +16,11 @@ function AsposeFontAbout()
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-| errorCode | kodfel (0 inget fel) |
-| errorText | textfel (\"\" inget fel) |
+| errorCode | felkod (0 inget fel) |
+| errorText | feltext ("" inget fel) |
 | produkt | Produktnamn |
 | version | Produktversion |
 | islicensed | Produkten är licensierad |
