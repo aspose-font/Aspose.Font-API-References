@@ -1,14 +1,14 @@
 ---
-title: UpdateNamesByNameId
-second_title: Aspose.Font per Riferimento API .NET
-description: Seleziona tutti i record relativi alla categoria della stringa logica specificata dal parametro nameId e aggiorna il campo del nome dati stringa in questi record. I campi relativi alla piattaforma platformID Platformspecific encoding ID e alla lingua Language ID non sono interessati da questo metodo. Solo i dati della stringa del nome vengono sostituiti con un nuovo nome. Utilizzare questo metodo con cautela poiché sostituirà i nomi originali per tutte le piattaforme e le lingue correlato a nameId. Può creare conflitti per i casi in cui i nomi originali avevano valori diversi causando loperazione di sostituzione che modifica tutti questi valori con uno nuovo singolo. E questo nuovo valore potrebbe avere unincoerenza logica con alcune piattaforme e linguaggi. Questo metodo è utile nei casi in cui il nome originale ha una rappresentazione singola per tutte le piattaforme e tutte le lingue ad esempio  quando i dati della stringa del nome sono in lingua inglese.
+title: "TtfNameTable.UpdateNamesByNameId"
+second_title: "Riferimento API di Aspose.Font per .NET"
+description: "TtfNameTable method. Seleziona tutti i record relativi alla categoria di stringa logica specificata dal parametro nameId e aggiorna i dati della stringa del campo name in questi record. I campi relativi a platform platformID, Platformspecific encoding ID e Language ID non sono influenzati da questo metodo. Vengono sostituiti solo i dati della stringa name con un nuovo nome. Utilizzare questo metodo con cautela perché sostituirà i nomi originali per tutte le piattaforme e le lingue associate a nameId. Può generare conflitti nei casi in cui i nomi originali avevano valori diversi, poiché l'operazione di sostituzione cambia tutti questi valori con un unico nuovo valore. E questo nuovo valore può presentare incoerenze logiche con alcune piattaforme e lingue. Questo metodo è utile nei casi in cui il nome originale ha una rappresentazione unica per tutte le piattaforme e le lingue, ad esempio quando i dati della stringa name sono in lingua inglese."
 type: docs
 weight: 100
 url: /it/net/aspose.font.ttftables/ttfnametable/updatenamesbynameid/
 ---
 ## TtfNameTable.UpdateNamesByNameId method
 
-Seleziona tutti i record relativi alla categoria della stringa logica, specificata dal parametro nameId e aggiorna il campo del nome (dati stringa) in questi record. I campi relativi alla piattaforma (platformID, Platform-specific encoding ID) e alla lingua (Language ID) non sono interessati da questo metodo. Solo i dati della stringa del nome vengono sostituiti con un nuovo nome. Utilizzare questo metodo con cautela, poiché sostituirà i nomi originali per tutte le piattaforme e le lingue, correlato a nameId. Può creare conflitti per i casi in cui i nomi originali avevano valori diversi, causando l'operazione di sostituzione che modifica tutti questi valori con uno nuovo singolo. E questo nuovo valore potrebbe avere un'incoerenza logica con alcune piattaforme e linguaggi. Questo metodo è utile nei casi in cui il nome originale ha una rappresentazione singola per tutte le piattaforme e tutte le lingue, ad esempio , quando i dati della stringa del nome sono in lingua inglese.
+Seleziona tutti i record relativi alla categoria logica di stringa, specificata dal parametro nameId, e aggiorna il campo nome (dati stringa) in questi record. I campi relativi alla piattaforma (platformID, Platform-specific encoding ID) e alla lingua (Language ID) non sono influenzati da questo metodo. Solo i dati della stringa nome vengono sostituiti con un nuovo nome. Utilizzare questo metodo con cautela, poiché sostituirà i nomi originali per tutte le piattaforme e lingue correlate a nameId. Può generare conflitti nei casi in cui i nomi originali avevano valori diversi, poiché l'operazione di sostituzione cambia tutti questi valori con un unico nuovo valore. E questo nuovo valore può presentare un'incoerenza logica con alcune piattaforme e lingue. Questo metodo è utile nei casi in cui il nome originale ha una rappresentazione unica per tutte le piattaforme e lingue, ad esempio quando i dati della stringa nome sono in lingua inglese.
 
 ```csharp
 public void UpdateNamesByNameId(NameId nameId, string newName)
@@ -16,14 +16,14 @@ public void UpdateNamesByNameId(NameId nameId, string newName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nameId | NameId | Identificatore del nome, categoria della stringa logica, specificato da[`NameId`](../../ttfnametable.nameid) enumerazione |
-| newName | String | Nuovo nome o nuova stringa di dati |
+| nameId | NameId | Identificatore del nome, categoria di stringa logica, specificata dall'enumerazione [`NameId`](../../ttfnametable.nameid/) |
+| newName | Stringa | Nuovo nome o nuovi dati della stringa |
 
-### Guarda anche
+### Vedi anche
 
-* enum [NameId](../../ttfnametable.nameid)
-* class [TtfNameTable](../../ttfnametable)
-* spazio dei nomi [Aspose.Font.TtfTables](../../ttfnametable)
-* assemblea [Aspose.Font](../../../)
+* enum [NameId](../../ttfnametable.nameid/)
+* class [TtfNameTable](../)
+* namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
