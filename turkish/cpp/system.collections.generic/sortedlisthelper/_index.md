@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::SortedListHelper sınıfı"
 linktitle: "SortedListHelper"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::SortedListHelper sınıfı. Bu yardımcı sınıf, IDictionary arayüzünden gelen get_Keys ve get_Values sanal işlevlerini gizlemek ve bunları C++'ta farklı dönüş tipi olan işlevlerle değiştirmek için kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::SortedListHelper sınıfı. Bu yardımcı sınıf, IDictionary arayüzünden gelen get_Keys ve get_Values sanal işlevlerini gizlemek ve bunları C++'da farklı dönüş tipi olan işlevlerle değiştirmek için kullanılır."
 type: docs
-weight: 4300
+weight: 4800
 url: /tr/cpp/system.collections.generic/sortedlisthelper/
 ---
 ## SortedListHelper class

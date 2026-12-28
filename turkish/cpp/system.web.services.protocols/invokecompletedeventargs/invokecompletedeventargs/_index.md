@@ -1,7 +1,7 @@
 ---
 title: "System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs yapıcı"
 linktitle: "InvokeCompletedEventArgs"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs yapıcı. C++'ta yeni bir örnek oluşturur."
 type: docs
 weight: 100
@@ -21,14 +21,13 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 | --- | --- | --- |
 | hata | Exception | Asenkron bir işlem sırasında oluşan herhangi bir hata. |
 | iptal edildi | bool | Asenkron bir işlemin iptal edilip edilmediğini gösteren bir değer. |
-| userState | System::SharedPtr\<Object\> | İsteğe bağlı, kullanıcı tarafından sağlanan durum nesnesi, [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)) yöntemine geçirilir. |
+| userState | System::SharedPtr\<Object\> | İsteğe bağlı kullanıcı tarafından sağlanan durum nesnesi, [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)) yöntemine iletilir. |
 | sonuçlar | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Asenkron işlem sonuçlarının bir koleksiyonu. |
 
 ## Ayrıca Bakınız
 
 * Typedef [Exception](../../../system/exception/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)

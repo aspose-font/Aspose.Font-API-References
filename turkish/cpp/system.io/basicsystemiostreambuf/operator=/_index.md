@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::operator= yöntemi"
+title: "System::IO::BasicSystemIOStreamBuf::operator= method"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemIOStreamBuf::operator= yöntemi. C++'ta taşıma atama operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSystemIOStreamBuf::operator= method. C++'da taşıma atama operatörü."
 type: docs
 weight: 400
 url: /tr/cpp/system.io/basicsystemiostreambuf/operator=/
@@ -28,7 +28,6 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 ## Ayrıca Bakınız
 
 * Class [BasicSystemIOStreamBuf](../)
-* Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamBuf::operator=(const BasicSystemIOStreamBuf\&) method
@@ -42,7 +41,6 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

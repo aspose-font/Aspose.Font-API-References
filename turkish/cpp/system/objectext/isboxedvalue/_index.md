@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectExt::IsBoxedValue method"
+title: "System::ObjectExt::IsBoxedValue yöntemi"
 linktitle: "IsBoxedValue"
-second_title: "Aspose.Font için C++"
-description: "System::ObjectExt::IsBoxedValue method. object'in C++'da kutuya alınmış bir değer olup olmadığını denetler."
+second_title: "Aspose.Font C++ için"
+description: "System::ObjectExt::IsBoxedValue yöntemi. Nesnenin C++'ta kutulanmış bir değer olup olmadığını kontrol eder."
 type: docs
-weight: 1200
+weight: 1300
 url: /tr/cpp/system/objectext/isboxedvalue/
 ---
 ## ObjectExt::IsBoxedValue method
 
 
-Nesnenin kutlanmış bir değer olup olmadığını denetler.
+Nesnenin kutulanmış bir değer olup olmadığını denetler.
 
 ```cpp
 static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
@@ -19,11 +19,11 @@ static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) öğesinin kutuya alınmış bir değer olup olmadığını test etmek için. |
+| obj | const SmartPtr\<Object\>\& | Kutu değer olup olmadığını test etmek için [Object](../../object/). |
 
 ### ReturnValue
 
-**obj**'in kutuya alınmış bir değer olması durumunda doğru, aksi takdirde yanlış.
+**obj** bir kutu değer ise doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 

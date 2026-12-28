@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Offset metodu"
+title: "System::Drawing::Point::Offset yöntemi"
 linktitle: "Ofset"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Point::Offset metodu. Geçerli nesnenin temsil ettiği X ve Y koordinat değerlerini belirtilen değerlerle C++'da kaydırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Point::Offset yöntemi. Mevcut nesnenin temsil ettiği X ve Y koordinat değerlerini C++'da belirtilen değerlerle ofsetler."
 type: docs
 weight: 900
 url: /tr/cpp/system.drawing/point/offset/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/point/offset/
 ## Point::Offset(int, int) method
 
 
-Geçerli nesne tarafından temsil edilen X ve Y koordinat değerlerini belirtilen değerlerle kaydırır.
+Mevcut nesnenin temsil ettiği X ve Y koordinat değerlerini belirtilen değerlerle ofsetler.
 
 ```cpp
 void System::Drawing::Point::Offset(int dx, int dy)
@@ -19,8 +19,8 @@ void System::Drawing::Point::Offset(int dx, int dy)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dx | int | X koordinat değerini kaydırmak için değer |
-| dy | int | Y koordinat değerini kaydırmak için değer |
+| dx | int | X koordinat değerini ofsetlemek için değer |
+| dy | int | Y koordinat değerini ofsetlemek için değer |
 
 ## Ayrıca Bakınız
 
@@ -30,7 +30,7 @@ void System::Drawing::Point::Offset(int dx, int dy)
 ## Point::Offset(Point) method
 
 
-Geçerli nesnenin temsil ettiği X ve Y koordinatlarını, belirtilen [Point](../) nesnesinin temsil ettiği X ve Y koordinat değerleriyle sırasıyla kaydırır.
+Mevcut nesnenin temsil ettiği X ve Y koordinatlarını, belirtilen [Point](../) nesnesinin temsil ettiği X ve Y koordinat değerleriyle karşılık olarak ofsetler.
 
 ```cpp
 void System::Drawing::Point::Offset(Point point)
@@ -39,11 +39,10 @@ void System::Drawing::Point::Offset(Point point)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | Point | X ve Y koordinatlarını kaydırmak için değerleri belirten [Point](../) nesnesi |
+| point | Point | X ve Y koordinatlarını ofsetlemek için değerleri belirten [Point](../) nesnesi |
 
 ## Ayrıca Bakınız
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

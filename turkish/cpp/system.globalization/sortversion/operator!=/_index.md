@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::SortVersion::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::SortVersion::operator!= yöntemi. Mevcut SortVersion örneğinin C++'ta belirtilen bir SortVersion nesnesine eşit olmadığını kontrol eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::SortVersion::operator!= yöntemi. C++'ta mevcut SortVersion örneğinin belirtilen bir SortVersion nesnesine eşit olmadığını kontrol eder."
 type: docs
 weight: 600
 url: /tr/cpp/system.globalization/sortversion/operator!=/
@@ -27,7 +27,6 @@ Nesneler farklı sürümleri temsil ediyorsa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
 title: "System::Xml::Xsl::Runtime ad alanı"
 linktitle: "System::Xml::Xsl::Runtime"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Xml::Xsl::Runtime ad alanı nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Xml::Xsl::Runtime ad alanını nasıl kullanılır."
 type: docs
-weight: 8400
+weight: 9600
 url: /tr/cpp/system.xml.xsl.runtime/
 ---
 

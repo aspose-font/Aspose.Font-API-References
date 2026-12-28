@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToDouble yöntemi"
+title: "System::BitConverter::ToDouble metodu"
 linktitle: "ToDouble"
-second_title: "Aspose.Font için C++"
-description: "System::BitConverter::ToDouble yöntemi. Belirtilen diziden, belirtilen indeksten başlayarak sekiz baytı C++'de double hassasiyetli kayan nokta değerine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::BitConverter::ToDouble metodu. Belirtilen diziden belirtilen indeksten başlayarak sekiz baytı C++'ta çift duyarlıklı kayan nokta değerine dönüştürür."
 type: docs
 weight: 700
 url: /tr/cpp/system/bitconverter/todouble/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/bitconverter/todouble/
 ## BitConverter::ToDouble(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan sekiz baytı, çift duyarlıklı kayan nokta değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak sekiz baytı çift duyarlıklı kayan nokta değerine dönüştürür.
 
 ```cpp
 static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &va
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
-Dönüştürmeden elde edilen double hassasiyetli kayan nokta değeri
+Dönüştürmeden elde edilen çift duyarlıklı kayan nokta değeri
 
 ## Ayrıca Bakınız
 
@@ -35,7 +35,7 @@ Dönüştürmeden elde edilen double hassasiyetli kayan nokta değeri
 ## BitConverter::ToDouble(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan sekiz baytı, çift duyarlıklı kayan nokta değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak sekiz baytı çift duyarlıklı kayan nokta değerine dönüştürür.
 
 ```cpp
 static double System::BitConverter::ToDouble(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,12 +44,12 @@ static double System::BitConverter::ToDouble(const System::Details::ArrayView<ui
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| value | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
-Dönüştürmeden elde edilen double hassasiyetli kayan nokta değeri
+Dönüştürmeden elde edilen çift duyarlıklı kayan nokta değeri
 
 ## Ayrıca Bakınız
 

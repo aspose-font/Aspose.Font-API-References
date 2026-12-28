@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::traits_type typedef'i"
+title: "System::IO::BasicSystemIOStreamBuf::traits_type typedef"
 linktitle: "traits_type"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::IO::BasicSystemIOStreamBuf sınıfının System::IO::BasicSystemIOStreamBuf::traits_type typedef'ını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::IO::BasicSystemIOStreamBuf sınıfının System::IO::BasicSystemIOStreamBuf::traits_type typedef'ını nasıl kullanılır?"
 type: docs
 weight: 1100
 url: /tr/cpp/system.io/basicsystemiostreambuf/traits_type/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/basicsystemiostreambuf/traits_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::traits_type =  Traits
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::traits_type = Traits
 ```
 
 ## Ayrıca Bakınız

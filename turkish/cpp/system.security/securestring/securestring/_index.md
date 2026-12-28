@@ -1,8 +1,8 @@
 ---
 title: "System::Security::SecureString::SecureString yapıcı"
 linktitle: "SecureString"
-second_title: "Aspose.Font için C++"
-description: "System::Security::SecureString::SecureString yapıcı. C++'de RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::SecureString::SecureString yapıcı. C++'ta RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.security/securestring/securestring/
@@ -37,8 +37,8 @@ System::Security::SecureString::SecureString(const char16_t *value, int32_t leng
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const char16_t * | Karakter dizisine işaretçi. |
-| uzunluk | int32_t | **value** dizisindeki eleman sayısı. |
+| value | const char16_t * | Karakter dizisine işaretçi. |
+| uzunluk | int32_t | **value** dizisindeki öğe sayısı. |
 
 ## Ayrıca Bakınız
 
@@ -56,7 +56,6 @@ System::Security::SecureString::SecureString(const SecureString &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [SecureString](../)
 * Class [SecureString](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

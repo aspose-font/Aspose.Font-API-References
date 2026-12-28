@@ -1,24 +1,24 @@
 ---
-title: "System::Runtime::InteropServices::VarEnum enum"
+title: "System::Runtime::InteropServices::VarEnum enum'ı"
 linktitle: "VarEnum"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::VarEnum enum. C++'ta dizi öğelerinin nasıl serileştirileceğini tanımlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::VarEnum enum. Dizi öğelerinin C++'ta nasıl aktarılacağını tanımlar."
 type: docs
-weight: 300
+weight: 600
 url: /tr/cpp/system.runtime.interopservices/varenum/
 ---
 ## VarEnum enum
 
 
-Dizi öğelerinin nasıl marshalled edileceğini tanımlar.
+Dizi öğelerinin nasıl marshalled edilmesi gerektiğini tanımlar.
 
 ```cpp
 enum class VarEnum
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | VT_EMPTY | 0 | Değer belirtilmemiş. |
 | VT_NULL | 1 | [Marshal](../marshal/) null olarak. |
@@ -37,20 +37,20 @@ enum class VarEnum
 | VT_DECIMAL | 14 | [Decimal](../../system/decimal/) değeri. |
 | VT_I1 | 16 | [Byte](../../system/byte/) değeri. |
 | VT_UI1 | 17 | İşaretsiz bayt değeri. |
-| VT_UI2 | 18 | İşaretsiz 2 bayt tam sayı. |
-| VT_UI4 | 19 | İşaretsiz 4 bayt tam sayı. |
-| VT_I8 | 20 | 8 bayt tam sayı. |
-| VT_UI8 | 21 | İşaretsiz 8 bayt tam sayı. |
+| VT_UI2 | 18 | İşaretsiz 2 bayt tamsayı. |
+| VT_UI4 | 19 | İşaretsiz 4 bayt tamsayı. |
+| VT_I8 | 20 | 8 bayt tamsayı. |
+| VT_UI8 | 21 | İşaretsiz 8 bayt tamsayı. |
 | VT_INT | 22 | Tam sayı değeri. |
-| VT_UINT | 23 | İşaretsiz tam sayı değeri. |
+| VT_UINT | 23 | İşaretsiz tamsayı değeri. |
 | VT_VOID | 24 | C tarzı void. |
 | VT_HRESULT | 25 | HRESULT uyumlu değeri. |
 | VT_PTR | 26 | İşaretçi değeri. |
 | VT_SAFEARRAY | 27 | Güvenli dizi değeri. |
 | VT_CARRAY | 28 | C tarzı dizi. |
 | VT_USERDEFINED | 29 | Kullanıcı tanımlı tip. |
-| VT_LPSTR | 30 | Null sonlandırmalı karakter dizisi. |
-| VT_LPWSTR | 31 | Null sonlandırmalı wchar_t dizisi. |
+| VT_LPSTR | 30 | Null sonlandırmalı karakter dizesi. |
+| VT_LPWSTR | 31 | Null sonlandırmalı wchar_ts dizesi. |
 | VT_RECORD | 36 | Kullanıcı tanımlı tip. |
 | VT_FILETIME | 64 | Dosya adı. |
 | VT_BLOB | 65 | Uzunluk ön ekli bayt dizisi. |
@@ -60,7 +60,7 @@ enum class VarEnum
 | VT_STORED_OBJECT | 69 | [Object](../../system/object/) depolamada serileştirildi. |
 | VT_BLOB_OBJECT | 70 | [Object](../../system/object/) blob içinde serileştirildi. |
 | VT_CF | 71 | Pano formatı. |
-| VT_CLSID | 72 | Sınıf kimliği. |
+| VT_CLSID | 72 | Sınıf Kimliği. |
 | VT_VECTOR | 4096 | Vektör. |
 | VT_ARRAY | 8192 | Güvenli dizi. |
 | VT_BYREF | 16384 | Referans. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_OldValue yöntemi"
+title: "System::Xml::XmlNodeChangedEventArgs::get_OldValue method"
 linktitle: "get_OldValue"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_OldValue yöntemi. Düğümün özgün değerini C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlNodeChangedEventArgs::get_OldValue method. C++'da düğümün orijinal değerini döndürür."
 type: docs
 weight: 700
 url: /tr/cpp/system.xml/xmlnodechangedeventargs/get_oldvalue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml/xmlnodechangedeventargs/get_oldvalue/
 ## XmlNodeChangedEventArgs::get_OldValue method
 
 
-Düğümün orijinal değerini döndürür.
+Düğümün özgün değerini döndürür.
 
 ```cpp
 String System::Xml::XmlNodeChangedEventArgs::get_OldValue()
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeChangedEventArgs::get_OldValue()
 
 ### ReturnValue
 
-Düğümün özgün değeri. Bu yöntem, düğüm bir öznitelik ya da metin düğümü değilse veya düğüm ekleniyorsa **nullptr** döndürür. **XmlDocument::NodeChanging** olayında çağrılırsa, **get_OldValue** değişiklik başarılıysa değiştirilecek mevcut değeri döndürür. **XmlDocument::NodeChanged** olayında çağrılırsa, **get_OldValue** değişiklik öncesindeki düğüm değerini döndürür.
+Düğümün orijinal değeri. Bu yöntem, düğüm ne bir öznitelik ne de bir metin düğümü ise ya da düğüm ekleniyorsa **nullptr** döndürür. Eğer bir [XmlDocument::NodeChanging](../../xmldocument/nodechanging/) olayında çağrılırsa, **get_OldValue** değişiklik başarılıysa değiştirilecek olan düğümün mevcut değerini döndürür. Eğer bir [XmlDocument::NodeChanged](../../xmldocument/nodechanged/) olayında çağrılırsa, **get_OldValue** değişiklik öncesindeki düğüm değerini döndürür.
 
 ## Ayrıca Bakınız
 

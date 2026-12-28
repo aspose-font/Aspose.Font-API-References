@@ -1,7 +1,7 @@
 ---
 title: "System::Security::Cryptography::DSA::Create yöntemi"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
 description: "System::Security::Cryptography::DSA::Create yöntemi. C++'ta varsayılan DSA algoritma uygulamasını oluşturur."
 type: docs
 weight: 900
@@ -25,7 +25,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../)
-* Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const DSAParameters\&) method
@@ -45,7 +44,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParam
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -70,7 +68,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -92,7 +89,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_si
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

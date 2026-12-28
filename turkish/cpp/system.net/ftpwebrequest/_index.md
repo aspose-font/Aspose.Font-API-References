@@ -1,16 +1,16 @@
 ---
 title: "System::Net::FtpWebRequest sınıfı"
 linktitle: "FtpWebRequest"
-second_title: "Aspose.Font için C++"
-description: "System::Net::FtpWebRequest sınıfı. Bir Dosya Transfer Protokolü (FTP) istemcisi uygular. Çevirilen kodun FtpWebRequest referanslarıyla bağlanmasını sağlayan sahte sınıf, ancak çalıştırmaz. C++'ta düzgün uygulanmış üye içermez."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::FtpWebRequest sınıfı. Bir Dosya Transfer Protokolü (FTP) istemcisi uygular. Çevirisi yapılmış kodun FtpWebRequest referanslarıyla bağlanmasını mümkün kılan sahte bir sınıftır, ancak çalıştırmaz. C++'ta düzgün uygulanmış üyeler içermez."
 type: docs
-weight: 1200
+weight: 1300
 url: /tr/cpp/system.net/ftpwebrequest/
 ---
 ## FtpWebRequest class
 
 
-Bir Dosya Transfer Protokolü (FTP) istemcisi uygular. Çevirilen kodun [FtpWebRequest](./) referanslarıyla bağlanmasını sağlayan sahte sınıf, ancak çalıştırmaz. Düzgün uygulanmış üye içermez.
+Bir Dosya Transfer Protokolü (FTP) istemcisi uygular. Çevirisi yapılmış kodun [FtpWebRequest](./) referanslarıyla bağlanmasını mümkün kılan sahte bir sınıftır, ancak çalıştırmaz. Düzgün uygulanmış üyeler içermez.
 
 ```cpp
 class FtpWebRequest : public System::Net::WebRequest

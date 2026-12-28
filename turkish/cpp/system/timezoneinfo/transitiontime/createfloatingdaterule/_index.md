@@ -1,8 +1,8 @@
 ---
 title: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule yöntemi"
 linktitle: "CreateFloatingDateRule"
-second_title: "Aspose.Font için C++"
-description: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule yöntemi. C++'ta belirli bir ayın belirli bir haftasındaki belirli bir günde gerçekleşen değişken tarih kuralını (zaman değişikliğini) temsil eden bir TransitionTime sınıfı örneği oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule yöntemi. TransitionTime sınıfının bir örneğini oluşturur; bu örnek, belirli bir ayın belirli bir haftasının belirli bir gününde gerçekleşen kayan tarih kuralını (zaman değişikliğini) temsil eder C++'de."
 type: docs
 weight: 1100
 url: /tr/cpp/system/timezoneinfo/transitiontime/createfloatingdaterule/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/timezoneinfo/transitiontime/createfloatingdaterule/
 ## TransitionTime::CreateFloatingDateRule method
 
 
-Belirli bir ayın belirli bir haftasındaki belirli bir günde gerçekleşen değişken tarih kuralını (zaman değişikliğini) temsil eden bir [TransitionTime](../) sınıfı örneği oluşturur.
+[TransitionTime](../) sınıfının bir örneğini oluşturur; bu örnek, belirli bir ayın belirli bir haftasının belirli bir gününde gerçekleşen kayan tarih kuralını (zaman değişikliğini) temsil eder.
 
 ```cpp
 static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule(DateTime time_of_day, int month, int week, DayOfWeek day_of_week)
@@ -21,16 +21,15 @@ static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFloatingDateRu
 | --- | --- | --- |
 | time_of_day | DateTime | Zaman değişikliğinin gerçekleştiği belirli zaman. |
 | ay | int | Zaman değişikliğinin gerçekleştiği yılın ayı. |
-| week | int | Zaman değişikliğinin gerçekleştiği ayın haftası. |
+| hafta | int | Zaman değişikliğinin gerçekleştiği ayın haftası. |
 | day_of_week | DayOfWeek | Zaman değişikliğinin gerçekleştiği haftanın günü. |
 
 ### ReturnValue
 
-Aşağıdaki zaman değişikliğini temsil eden bir [TransitionTime](../) sınıfı örneği.
+Aşağıda açıklanan zaman değişikliğini temsil eden [TransitionTime](../) sınıfının bir örneği.
 
 ## Ayrıca Bakınız
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Enum [DayOfWeek](../../../dayofweek/)
 * Class [TransitionTime](../)

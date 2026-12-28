@@ -1,16 +1,16 @@
 ---
 title: "System::NullableUtils sınıfı"
 linktitle: "NullableUtils"
-second_title: "Aspose.Font için C++"
-description: "System::NullableUtils sınıfı. C# System.Nullable (tip argümanı olmadan) statik sınıfını temsil eder. C++'da sınıf şablonlarını aşırı yükleyemediği için özgün adı kullanmak mümkün değildir. Null atanabilen bir değer tipini destekler. Bu sınıf C++'da kalıtılamaz."
+second_title: "Aspose.Font C++ için"
+description: "System::NullableUtils sınıfı. C# System.Nullable (tip argümanı olmadan) statik sınıfını temsil eder. C++'da sınıf şablonlarını aşırı yükleyemediği için orijinal adı kullanamaz. Null atanabilen bir değer tipini destekler. Bu sınıf C++'da kalıtılamaz."
 type: docs
-weight: 4700
+weight: 5300
 url: /tr/cpp/system/nullableutils/
 ---
 ## NullableUtils class
 
 
-C# [System.Nullable](../nullable/) (tip argümanı olmadan) statik sınıfını temsil eder. C++'da sınıf şablonlarını aşırı yükleyemediği için özgün adı kullanmak mümkün değildir. Null atanabilen bir değer tipini destekler. Bu sınıf kalıtılamaz.
+[System.Nullable](../nullable/) (tip argümanı olmadan) statik sınıfını temsil eder. C++'da sınıf şablonlarını aşırı yükleyemediği için orijinal adı kullanamaz. Null atanabilen bir değer tipini destekler. Bu sınıf kalıtılamaz.
 
 ```cpp
 class NullableUtils

@@ -1,10 +1,10 @@
 ---
 title: "System::MakeYieldEnumerator yöntemi"
 linktitle: "MakeYieldEnumerator"
-second_title: "Aspose.Font için C++"
-description: "System::MakeYieldEnumerator yöntemi. C++'ta bir yield işlevinden IEnumerator oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::MakeYieldEnumerator yöntemi. C++'da bir yield işlevinden IEnumerator oluşturur."
 type: docs
-weight: 25500
+weight: 27500
 url: /tr/cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method

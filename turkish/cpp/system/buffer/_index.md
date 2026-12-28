@@ -1,16 +1,16 @@
 ---
 title: "System::Buffer sınıfı"
-linktitle: "Buffer"
-second_title: "Aspose.Font için C++"
-description: "System::Buffer sınıfı. Ham bayt dizilerini işleyen yöntemler içerir. Bu, örnek hizmeti olmayan statik bir türdür. C++'ta hiçbir şekilde onun örneklerini oluşturmamalısınız."
+linktitle: "Tampon"
+second_title: "Aspose.Font C++ için"
+description: "System::Buffer sınıfı. Ham bayt dizilerini işleyen yöntemler içerir. Bu, örnek hizmeti olmayan statik bir türdür. C++'ta hiçbir şekilde ondan örnek oluşturulmamalıdır."
 type: docs
-weight: 1000
+weight: 1200
 url: /tr/cpp/system/buffer/
 ---
 ## Buffer class
 
 
-Ham bayt dizilerini işleyen yöntemler içerir. Bu, örnek hizmeti olmayan statik bir türdür. Onun örneklerini hiçbir şekilde oluşturmamalısınız.
+Ham bayt dizilerini işleyen yöntemler içerir. Bu, örnek hizmeti olmayan statik bir tiptir. Onun örneklerini hiçbir şekilde oluşturmayın.
 
 ```cpp
 class Buffer
@@ -20,23 +20,24 @@ class Buffer
 
 | Yöntem | Açıklama |
 | --- | --- |
-| static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | Belirtilen sayıda baytı kaynak tampondan hedef tamponuna kopyalar. |
-| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
-| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
-| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
-| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
-| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
-| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
-| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | İki belirtilen tipli diziyi ham bayt dizileri olarak yorumlar ve birinden diğerine veri kopyalar. |
+| static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | Belirtilen sayıda baytı kaynak tamponundan hedef tamponuna kopyalar. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) | Belirtilen iki diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
+| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Belirtilen iki tipli diziyi ham bayt dizileri olarak yorumlar ve verileri birinden diğerine kopyalar. |
 | static [ByteLength](./bytelength/)(const SharedPtr\<Array\<T\>\>\&) | Belirtilen dizinin tüm elemanları tarafından kullanılan bayt sayısını belirler. |
 | static [ByteLength](./bytelength/)(const System::Details::ArrayView\<T\>\&) | Belirtilen dizinin tüm elemanları tarafından kullanılan bayt sayısını belirler. |
 | static [ByteLength](./bytelength/)(const System::Details::StackArray\<T, N\>\&) | Belirtilen dizinin tüm elemanları tarafından kullanılan bayt sayısını belirler. |
-| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | Belirtilen tipli dizi, ham bayt dizisi olarak yorumlanır ve belirtilen bayt ofsetindeki bayt değeri alınır. |
-| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | Belirtilen tipli dizi, ham bayt dizisi olarak yorumlanır ve belirtilen bayt ofsetindeki bayt değeri alınır. |
-| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | Belirtilen tipli dizi, ham bayt dizisi olarak yorumlanır ve belirtilen bayt ofsetindeki bayt değeri alınır. |
-| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | Belirtilen tipli dizi, ham bayt dizisi olarak yorumlanır ve belirtilen bayt ofsetindeki bayt değeri ayarlanır. |
-| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | Belirtilen tipli dizi, ham bayt dizisi olarak yorumlanır ve belirtilen bayt ofsetindeki bayt değeri ayarlanır. |
-| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | Belirtilen tipli dizi, ham bayt dizisi olarak yorumlanır ve belirtilen bayt ofsetindeki bayt değeri ayarlanır. |
+| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | Belirtilen tipli diziyi ham bayt dizisi olarak yorumlar ve belirtilen bayt ofsetindeki bayt değerini alır. |
+| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | Belirtilen tipli diziyi ham bayt dizisi olarak yorumlar ve belirtilen bayt ofsetindeki bayt değerini alır. |
+| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | Belirtilen tipli diziyi ham bayt dizisi olarak yorumlar ve belirtilen bayt ofsetindeki bayt değerini alır. |
+| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | Belirtilen tipli diziyi ham bayt dizisi olarak yorumlar ve belirtilen bayt ofsetindeki bayt değerini ayarlar. |
+| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | Belirtilen tipli diziyi ham bayt dizisi olarak yorumlar ve belirtilen bayt ofsetindeki bayt değerini ayarlar. |
+| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | Belirtilen tipli diziyi ham bayt dizisi olarak yorumlar ve belirtilen bayt ofsetindeki bayt değerini ayarlar. |
 ## Açıklamalar
 
 

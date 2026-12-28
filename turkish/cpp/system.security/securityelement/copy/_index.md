@@ -1,8 +1,8 @@
 ---
 title: "System::Security::SecurityElement::Copy yöntemi"
 linktitle: "Kopyala"
-second_title: "Aspose.Font için C++"
-description: "System::Security::SecurityElement::Copy yöntemi. Etiketi C++'ta kopyalar."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::SecurityElement::Copy yöntemi. C++'ta etiketi klonlar."
 type: docs
 weight: 500
 url: /tr/cpp/system.security/securityelement/copy/
@@ -23,7 +23,6 @@ Etiket kopyası.
 
 ## Ayrıca Bakınız
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

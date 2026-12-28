@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt32 metodu"
+title: "System::Runtime::InteropServices::Marshal::WriteInt32 yöntemi"
 linktitle: "WriteInt32"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt32 metodu. C++'da int değerini belleğe yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::WriteInt32 yöntemi. int'i C++'ta belleğe yazar."
 type: docs
-weight: 1900
+weight: 2100
 url: /tr/cpp/system.runtime.interopservices/marshal/writeint32/
 ---
 ## Marshal::WriteInt32 method
 
 
-int'i belleğe yazar.
+Belleğe int yazar.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::WriteInt32(IntPtr ptr, int offset, int32_t value)
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt32(IntPtr ptr, in
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
-| değer | int32_t | yazmak için. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
+| value | int32_t | yazmak için. |
 
 ## Ayrıca Bakınız
 

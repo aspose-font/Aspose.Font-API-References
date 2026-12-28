@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::AddSort yöntemi"
+title: "System::Xml::XPath::XPathExpression::AddSort method"
 linktitle: "AddSort"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XPath::XPathExpression::AddSort yöntemi. Türetilmiş bir sınıfta geçersiz kılındığında, C++ içinde belirtilen IComparer nesnesine göre XPath ifadesiyle seçilen düğümleri sıralar."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XPath::XPathExpression::AddSort method. Türetilmiş bir sınıfta geçersiz kılındığında, C++'ta belirtilen IComparer nesnesine göre XPath ifadesiyle seçilen düğümleri sıralar."
 type: docs
 weight: 100
 url: /tr/cpp/system.xml.xpath/xpathexpression/addsort/
@@ -20,12 +20,11 @@ virtual void System::Xml::XPath::XPathExpression::AddSort(SharedPtr<Object> expr
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | expr | SharedPtr\<Object\> | Sıralama anahtarını temsil eden bir nesne. Bu, düğümün **string** değeri ya da derlenmiş bir [XPath](../../) ifadesine sahip bir [XPathExpression](../) nesnesi olabilir. |
-| comparer | SharedPtr\<Collections::Generic::IComparer\<SharedPtr\<Object\>\>\> | İki nesneyi eşitlik açısından karşılaştırmak için belirli veri tipi karşılaştırmalarını sağlayan bir IComparer nesnesi. |
+| comparer | SharedPtr\<Collections::Generic::IComparer\<SharedPtr\<Object\>\>\> | İki nesneyi eşdeğerlik açısından karşılaştırmak için belirli veri tipi karşılaştırmalarını sağlayan bir IComparer nesnesi. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IComparer](../../../system.collections.generic/icomparer/)
 * Class [XPathExpression](../)
 * Namespace [System::Xml::XPath](../../)
@@ -51,7 +50,6 @@ virtual void System::Xml::XPath::XPathExpression::AddSort(SharedPtr<Object> expr
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [XmlSortOrder](../../xmlsortorder/)
 * Enum [XmlCaseOrder](../../xmlcaseorder/)
 * Class [String](../../../system/string/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::AddExtensionObject yöntemi"
+title: "System::Xml::Xsl::XsltArgumentList::AddExtensionObject method"
 linktitle: "AddExtensionObject"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Xsl::XsltArgumentList::AddExtensionObject yöntemi. C++'ta bir yeni nesneyi XsltArgumentList'e ekler ve onu ad alanı URI'siyle ilişkilendirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Xsl::XsltArgumentList::AddExtensionObject method. C++'da yeni bir nesneyi XsltArgumentList'e ekler ve onu namespace URI'siyle ilişkilendirir."
 type: docs
 weight: 200
 url: /tr/cpp/system.xml.xsl/xsltargumentlist/addextensionobject/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.xsl/xsltargumentlist/addextensionobject/
 ## XsltArgumentList::AddExtensionObject method
 
 
-Yeni bir nesneyi [XsltArgumentList](../) içine ekler ve onu ad alanı URI'siyle ilişkilendirir.
+Yeni bir nesneyi [XsltArgumentList](../)'e ekler ve onu namespace URI'siyle ilişkilendirir.
 
 ```cpp
 void System::Xml::Xsl::XsltArgumentList::AddExtensionObject(const String &namespaceUri, const SharedPtr<Object> &extension)
@@ -19,14 +19,13 @@ void System::Xml::Xsl::XsltArgumentList::AddExtensionObject(const String &namesp
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| namespaceUri | const String\& | Nesneyle ilişkilendirilecek ad alanı URI'si. Varsayılan ad alanını kullanmak için boş bir dize belirtin. |
-| uzantı | const SharedPtr\<Object\>\& | Listeye eklemek için nesne. |
+| namespaceUri | const String\& | Nesneyle ilişkilendirilecek namespace URI. Varsayılan namespace'i kullanmak için boş bir dize belirtin. |
+| uzantı | const SharedPtr\<Object\>\& | Listeye eklenecek nesne. |
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpStatusDescription sınıfı"
+title: "System::Net::HttpStatusDescription sınıf"
 linktitle: "HttpStatusDescription"
-second_title: "Aspose.Font için C++"
-description: "System::Net::HttpStatusDescription sınıfı. HTTP durumunun dize temsili elde etmek için yardımcı yöntemleri içerir (C++)."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::HttpStatusDescription sınıfı. HTTP durumunun dize temsiliğini elde etmek için yardımcı yöntemleri içerir C++'da."
 type: docs
-weight: 1800
+weight: 1900
 url: /tr/cpp/system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class
 
 
-HTTP durumunun dize temsili alınması için yardımcı yöntemleri içerir.
+HTTP durumunun dize temsilini almak için yardımcı yöntemler içerir.
 
 ```cpp
 class HttpStatusDescription : public System::Object

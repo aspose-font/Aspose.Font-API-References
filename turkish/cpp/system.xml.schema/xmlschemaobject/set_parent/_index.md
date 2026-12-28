@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::set_Parent yöntemi"
+title: "System::Xml::Schema::XmlSchemaObject::set_Parent method"
 linktitle: "set_Parent"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaObject::set_Parent yöntemi. Bu XmlSchemaObject'in ebeveynini C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaObject::set_Parent method. C++'da bu XmlSchemaObject'in ebeveynini ayarlar."
 type: docs
 weight: 1000
 url: /tr/cpp/system.xml.schema/xmlschemaobject/set_parent/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.schema/xmlschemaobject/set_parent/
 ## XmlSchemaObject::set_Parent method
 
 
-Bu [XmlSchemaObject](../) nesnesinin ebeveynini ayarlar.
+Bu [XmlSchemaObject](../) öğesinin ebeveynini ayarlar.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObject::set_Parent(const SharedPtr<XmlSchemaObject> &value)
@@ -19,12 +19,11 @@ void System::Xml::Schema::XmlSchemaObject::set_Parent(const SharedPtr<XmlSchemaO
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<XmlSchemaObject\>\& | Ayarlanacak değer. |
+| value | const SharedPtr\<XmlSchemaObject\>\& | Ayarlanacak değer. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaObject](../)
 * Class [XmlSchemaObject](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

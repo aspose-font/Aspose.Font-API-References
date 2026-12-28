@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix metod"
 linktitle: "set_FontMatrix"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix metod. C++'ta FontMatrix'i alır/ayar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix metod. Alır/ayar FontMatrix C++'da."
 type: docs
 weight: 3600
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontmatrix/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontmatrix/
 FontMatrix'ı alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix(System::SharedPtr<TransformationMatrix> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix(const System::SharedPtr<TransformationMatrix> &value)
 ```
 
 ## Ayrıca Bakınız

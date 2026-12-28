@@ -1,7 +1,7 @@
 ---
 title: "System::Decimal::GetBits yöntemi"
 linktitle: "GetBits"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Decimal::GetBits yöntemi. Belirtilen Decimal nesnesini, temsil ettiği değerin ikili temsiline C++'de dönüştürür."
 type: docs
 weight: 3800
@@ -23,12 +23,11 @@ static System::ArrayPtr<int> System::Decimal::GetBits(const Decimal &d)
 
 ### ReturnValue
 
-**d** tarafından temsil edilen değerin ikili temsiline ait ayrı bitleri temsil eden bir dizi
+**d** tarafından temsil edilen değerin ikili temsiline ait farklı bitleri temsil eden öğelere sahip bir dizi
 
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

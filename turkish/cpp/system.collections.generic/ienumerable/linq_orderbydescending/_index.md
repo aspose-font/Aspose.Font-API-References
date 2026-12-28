@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderByDescending metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_OrderByDescending yöntemi"
 linktitle: "LINQ_OrderByDescending"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Collections::Generic::IEnumerable sınıfının LINQ_OrderByDescending metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Collections::Generic::IEnumerable sınıfının LINQ_OrderByDescending yöntemini nasıl kullanılır."
 type: docs
-weight: 2400
+weight: 2600
 url: /tr/cpp/system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<Source, Key\>\&) method
@@ -36,11 +36,11 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 | Parametre | Açıklama |
 | --- | --- |
-| keySelector | Bir öğeden anahtar çıkarmak için bir işlev. |
+| keySelector | Bir elemandan anahtar çıkarmak için bir fonksiyon. |
 
 ### ReturnValue
 
-Anahtarın azalan sırasına göre sıralanmış öğelere sahip bir IOrderedEnumerable.
+Anahtarın azalan sırasına göre sıralanmış elemanları içeren bir IOrderedEnumerable.
 
 ## Ayrıca Bakınız
 

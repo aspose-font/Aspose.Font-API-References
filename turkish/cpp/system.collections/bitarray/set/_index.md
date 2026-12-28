@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::BitArray::Set yöntemi"
 linktitle: "Set"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::Set yöntemi. BitArray öğesini C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::Set yöntemi. C++'da BitArray öğesini ayarlar."
 type: docs
 weight: 2000
 url: /tr/cpp/system.collections/bitarray/set/
@@ -19,8 +19,8 @@ void System::Collections::BitArray::Set(int index, bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Ayarlanacak bitin indeksi. |
-| value | bool | [Boolean](../../../system/boolean/) ayarlanan değerin temsili. |
+| index | int | Ayarlanacak bitin [Index](../../../system/index/). |
+| value | bool | Ayarlanan değerin [Boolean](../../../system/boolean/) temsili. |
 
 ## Ayrıca Bakınız
 

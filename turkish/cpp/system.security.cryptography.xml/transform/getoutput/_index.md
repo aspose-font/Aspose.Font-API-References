@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::GetOutput yöntemi"
+title: "System::Security::Cryptography::Xml::Transform::GetOutput metodu"
 linktitle: "GetOutput"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Security::Cryptography::Xml::Transform sınıfının GetOutput yöntemini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Security::Cryptography::Xml::Transform sınıfının GetOutput metodunu nasıl kullanılır."
 type: docs
 weight: 700
 url: /tr/cpp/system.security.cryptography.xml/transform/getoutput/
@@ -19,7 +19,6 @@ virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOut
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,7 +34,6 @@ virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOut
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

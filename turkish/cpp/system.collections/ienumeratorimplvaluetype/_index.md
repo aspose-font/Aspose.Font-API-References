@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::IEnumeratorImplValueType sınıfı"
 linktitle: "IEnumeratorImplValueType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IEnumeratorImplValueType sınıfı. Genel Iterator IEnumeratorImplRefType üzerine jenerik olmayan IEnumerator uygulaması oluşturan bir sarmalayıcı - C++'ta değer tipleri için sarmalayıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IEnumeratorImplValueType sınıfı. Genel olmayan IEnumerator uygulamasını, genel Iterator IEnumeratorImplRefType üzerine oluşturan sarmalayıcı - C++'ta değer tipleri için sarmalayıcı."
 type: docs
-weight: 800
+weight: 900
 url: /tr/cpp/system.collections/ienumeratorimplvaluetype/
 ---
 ## IEnumeratorImplValueType class
 
 
-Genel Iterator [IEnumeratorImplRefType](../ienumeratorimplreftype/) üzerine jenerik olmayan [IEnumerator](../ienumerator/) uygulaması oluşturan bir sarmalayıcı - değer tipleri için sarmalayıcı.
+Genel olmayan [IEnumerator](../ienumerator/) uygulamasını, genel Iterator [IEnumeratorImplRefType](../ienumeratorimplreftype/) üzerine oluşturan sarmalayıcı - değer tipleri için sarmalayıcı.
 
 ```cpp
 template<typename T>class IEnumeratorImplValueType : public System::Collections::IEnumerator
@@ -19,14 +19,14 @@ template<typename T>class IEnumeratorImplValueType : public System::Collections:
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Eleman tipi. |
+| T | Öğe türü. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
 | [get_Current](./get_current/)() const override | Geçerli öğeyi alır. |
 | [IEnumeratorImplValueType](./ienumeratorimplvaluetype/)(System::SharedPtr\<System::Collections::Generic::IEnumerator\<T\>\>) | sarmalayıcı yapıcı |
-| [MoveNext](./movenext/)() override | Enumerator'ı bir sonraki elemana taşır. Daha önce bir elemana referans verilmemişse, referansı mevcut ilk elemana ayarlar. Eğer konteyner sonuna gelinmişse, hiçbir şey yapmaz. |
+| [MoveNext](./movenext/)() override | İteratörü bir sonraki öğeye taşır. Daha önce hiçbir öğe referans alınmamışsa, referansı mevcut ilk öğeye ayarlar. Eğer konteyner sonuna gelinmişse, hiçbir şey yapmaz. |
 
 ## Ayrıca Bakınız
 

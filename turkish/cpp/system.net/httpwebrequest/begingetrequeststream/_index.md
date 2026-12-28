@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::BeginGetRequestStream yöntemi"
+title: "System::Net::HttpWebRequest::BeginGetRequestStream metodu"
 linktitle: "BeginGetRequestStream"
-second_title: "Aspose.Font için C++"
-description: "System::Net::HttpWebRequest::BeginGetRequestStream yöntemi. C++'ta kaynağa veri yazmak için bir akış elde etmeyi sağlayan eşzamansız bir işlemi başlatır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::HttpWebRequest::BeginGetRequestStream metodu. C++'ta kaynağa veri yazmak için bir akış elde etmek amacıyla eşzamansız bir işlem başlatır."
 type: docs
 weight: 400
 url: /tr/cpp/system.net/httpwebrequest/begingetrequeststream/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net/httpwebrequest/begingetrequeststream/
 ## HttpWebRequest::BeginGetRequestStream method
 
 
-Kaynağa veri yazmak için bir akış elde etmeye yönelik eşzamansız bir işlemi başlatır.
+Kaynağa veri yazmak için bir akış elde etmeye yönelik asenkron bir işlem başlatır.
 
 ```cpp
 System::SharedPtr<IAsyncResult> System::Net::HttpWebRequest::BeginGetRequestStream(AsyncCallback callback, System::SharedPtr<Object> state) override
@@ -19,19 +19,18 @@ System::SharedPtr<IAsyncResult> System::Net::HttpWebRequest::BeginGetRequestStre
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geri arama | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri çağırma. |
-| durum | System::SharedPtr\<Object\> | Kullanıcı tarafından sağlanan veri, her eşzamansız işlemi benzersiz şekilde tanımlamak için kullanılır. |
+| geri arama | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri arama. |
+| durum | System::SharedPtr\<Object\> | Kullanıcı tarafından sağlanan veri, her asenkron işlemi benzersiz şekilde tanımlamak için kullanılır. |
 
 ### ReturnValue
 
-Başlatılan eşzamansız işlemi temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
+Başlatılan asenkron işlemi temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

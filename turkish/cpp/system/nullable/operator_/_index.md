@@ -1,8 +1,8 @@
 ---
 title: "System::Nullable::operator< yöntemi"
 linktitle: "operator<"
-second_title: "Aspose.Font için C++"
-description: "System::Nullable::operator< yöntemi. Belirtilen Nullable nesnesi tarafından temsil edilen değerle karşılaştırarak, bu değerleri C++'ta operator<() uygulayarak, geçerli nesne tarafından temsil edilen değerin daha küçük olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Nullable::operator< yöntemi. Bu değerler üzerine operator<() uygulayarak, geçerli nesne tarafından temsil edilen değerin, belirtilen Nullable nesne tarafından temsil edilen değerden küçük olup olmadığını C++'ta belirler."
 type: docs
 weight: 1600
 url: /tr/cpp/system/nullable/operator_/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/nullable/operator_/
 ## Nullable::operator<(const Nullable\<T1\>\&) const method
 
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen [Nullable](../) nesnesi tarafından temsil edilen değerden daha küçük olup olmadığını, bu değerlere [operator<()](./) uygulayarak belirler.
+Bu değerler üzerine [operator<()](./) uygulayarak, geçerli nesne tarafından temsil edilen değerin, belirtilen [Nullable](../) nesne tarafından temsil edilen değerden küçük olup olmadığını belirler.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator<(const Nullable<T1> &other) const
@@ -19,26 +19,25 @@ template<typename T1> bool System::Nullable<T>::operator<(const Nullable<T1> &ot
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Karşılaştırılacak [Nullable](../) nesnesinin temel türü |
+| T1 | Karşılaştırılacak [Nullable](../) nesnenin temel tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Karşılaştırma için [Nullable](../) nesnesine sabit referans |
+| other | const Nullable\<T1\>\& | Karşılaştırılacak [Nullable](../) nesneye sabit bir referans |
 
 ### ReturnValue
 
-Geçerli nesne tarafından temsil edilen değer, belirtilen [Nullable](../) nesnesi tarafından temsil edilen değerden daha küçükse true, aksi takdirde false.
+Geçerli nesne tarafından temsil edilen değer, belirtilen [Nullable](../) nesne tarafından temsil edilen değerden küçükse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator<(const T1\&) const method
 
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen değerden daha küçük olup olmadığını, bu değerlere [operator<()](./) uygulayarak belirler.
+Bu değerlere [operator<()](./) uygulayarak geçerli nesne tarafından temsil edilen değerin belirtilen değerden küçük olup olmadığını belirler.
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator<(const T1 &other) const
@@ -47,15 +46,15 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Karşılaştırılacak değerin türü |
+| T1 | Karşılaştırılacak değerin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | const T1\& | Karşılaştırılacak değere sabit referans |
+| diğer | const T1\& | Karşılaştırılacak değere sabit bir referans |
 
 ### ReturnValue
 
-Doğru, geçerli nesne tarafından temsil edilen değer belirtilen değerden küçükse, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer, belirtilen değerden küçükse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
@@ -65,7 +64,7 @@ Doğru, geçerli nesne tarafından temsil edilen değer belirtilen değerden kü
 ## Nullable::operator<(std::nullptr_t) const method
 
 
-Her zaman false döndürür.
+Her zaman yanlış döndürür.
 
 ```cpp
 bool System::Nullable<T>::operator<(std::nullptr_t) const
@@ -77,18 +76,18 @@ bool System::Nullable<T>::operator<(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-başlık: System::Nullable::operator> metodu
-bağlantı başlığı: operator>
-ikinci başlık: Aspose.Font for C++
-açıklama: 'System::Nullable::operator> metodu. Geçerli nesne tarafından temsil edilen değerin, belirtilen Nullable nesnesi tarafından temsil edilen değerden büyük olup olmadığını, bu değerlere operator>() uygulayarak C++'de belirler.'
-tür: docs
+başlık: System::Nullable::operator> yöntemi
+linktitle: operator>
+second_title: Aspose.Font for C++
+description: 'System::Nullable::operator> yöntemi. Geçerli nesne tarafından temsil edilen değerin, belirtilen Nullable nesne tarafından temsil edilen değerden büyük olup olmadığını C++'da bu değerlere operator>() uygulayarak belirler.'
+type: docs
 ağırlık: 2000
 url: /cpp/system/nullable/operator_/
 ---
 ## Nullable::operator>(const Nullable\<T1\>\&) const method
 
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen [Nullable](../) nesnesi tarafından temsil edilen değerden büyük olup olmadığını, bu değerlere [operator>()](./) uygulayarak belirler.
+Bu değerlere [operator>()](./) uygulayarak geçerli nesne tarafından temsil edilen değerin, belirtilen [Nullable](../) nesne tarafından temsil edilen değerden büyük olup olmadığını belirler.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator>(const Nullable<T1> &other) const
@@ -97,26 +96,25 @@ template<typename T1> bool System::Nullable<T>::operator>(const Nullable<T1> &ot
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Karşılaştırılacak [Nullable](../) nesnesinin temel türü |
+| T1 | Karşılaştırılacak [Nullable](../) nesnenin temel tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Karşılaştırma için [Nullable](../) nesnesine sabit referans |
+| other | const Nullable\<T1\>\& | Karşılaştırılacak [Nullable](../) nesneye sabit bir referans |
 
 ### ReturnValue
 
-Doğru, geçerli nesne tarafından temsil edilen değer belirtilen [Nullable](../) nesnesi tarafından temsil edilen değerden büyükse, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer, belirtilen [Nullable](../) nesne tarafından temsil edilen değerden büyükse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator>(const T1\&) const method
 
 
-Geçerli nesne tarafından temsil edilen değerin, belirtilen değerden büyük olup olmadığını, bu değerlere [operator>()](./) uygulayarak belirler.
+Bu değerlere [operator>()](./) uygulayarak geçerli nesne tarafından temsil edilen değerin, belirtilen değerden büyük olup olmadığını belirler.
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator>(const T1 &other) const
@@ -125,15 +123,15 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Karşılaştırılacak değerin türü |
+| T1 | Karşılaştırılacak değerin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | const T1\& | Karşılaştırılacak değere sabit referans |
+| diğer | const T1\& | Karşılaştırılacak değere sabit bir referans |
 
 ### ReturnValue
 
-Doğru, geçerli nesne tarafından temsil edilen değer belirtilen değerden büyükse, aksi takdirde - yanlış
+Geçerli nesne tarafından temsil edilen değer, belirtilen değerden büyükse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
@@ -143,7 +141,7 @@ Doğru, geçerli nesne tarafından temsil edilen değer belirtilen değerden bü
 ## Nullable::operator>(std::nullptr_t) const method
 
 
-Her zaman false döndürür.
+Her zaman yanlış döndürür.
 
 ```cpp
 bool System::Nullable<T>::operator>(std::nullptr_t) const

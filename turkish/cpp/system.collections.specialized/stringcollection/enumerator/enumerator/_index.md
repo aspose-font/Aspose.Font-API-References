@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator yapıcı"
-linktitle: "İteratör"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator yapıcı. C++'da belirtilen koleksiyon üzerinden yineleyen bir sayıcı oluşturur."
+linktitle: "Enumerator"
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator yapıcı. Belirtilen koleksiyon üzerinde yineleme yapan enumeratörü C++'da oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.collections.specialized/stringcollection/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.specialized/stringcollection/enumerator/enumerat
 ## Enumerator::Enumerator constructor
 
 
-Belirtilen koleksiyon üzerinde yineleme yapan enumerator'ı oluşturur.
+Belirtilen koleksiyon üzerinde yineleme yapan enumeratörü oluşturur.
 
 ```cpp
 System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const SharedPtr<StringCollection> &data)
@@ -19,12 +19,11 @@ System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| veri | const SharedPtr\<StringCollection\>\& | Üzerinde yineleme yapılacak koleksiyon. |
+| veri | const SharedPtr\<StringCollection\>\& | İterasyon yapılacak koleksiyon. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [StringCollection](../../)
 * Class [Enumerator](../)
 * Class [StringCollection](../../)
 * Namespace [System::Collections::Specialized](../../../)

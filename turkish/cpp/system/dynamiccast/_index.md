@@ -1,10 +1,10 @@
 ---
 title: "System::DynamicCast yöntemi"
-linktitle: "DinamikDönüştürme"
-second_title: "Aspose.Font için C++"
-description: "System::DynamicCast yöntemi. C++'da Exception nesneleri üzerinde dinamik dönüşüm gerçekleştirir."
+linktitle: "DinamikDönüştür"
+second_title: "Aspose.Font C++ için"
+description: "System::DynamicCast yöntemi. C++'ta Exception nesneleri üzerinde dinamik dönüşüm gerçekleştirir."
 type: docs
-weight: 17000
+weight: 18500
 url: /tr/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
@@ -20,15 +20,15 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 | Parametre | Açıklama |
 | --- | --- |
 | TTo | Hedef [Exception](../exception/) türü. |
-| TFrom | Kaynak [İstisna](../exception/) türü. |
+| TFrom | Kaynak [Exception](../exception/) türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const TFrom\& | Kaynak işaretçisi. |
+| obj | const TFrom\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
@@ -40,7 +40,7 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın
 ## System::DynamicCast(SmartPtr\<TFrom\> const\&) method
 
 
-Dinamik dönüşüm gerçekleştirir [SmartPtr](../smartptr/) nesneleri üzerinde.
+[SmartPtr](../smartptr/) nesneleri üzerinde dinamik dönüşüm gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &&!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::DynamicCast(SmartPtr<TFrom> const &obj)
@@ -49,16 +49,16 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
@@ -71,38 +71,7 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın
 ## System::DynamicCast(SmartPtr\<TFrom\>) method
 
 
-Kutu içinde bulunan enum'u dönüşüm yoluyla kutudan çıkarır.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| TTo | Hedef enum türü. |
-| TFrom | Kaynak işaretlenen tür. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Verileri ayıklamak için nesneye işaretçi. |
-
-### ReturnValue
-
-Ayıklanmış enum değeri.
-
-## Deprecated
-Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
-
-## Ayrıca Bakınız
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-Nesneler üzerinde [Exception](../exception/) nesnelerine dinamik dönüşüm gerçekleştirir.
+Nesneler üzerinde dinamik dönüşüm yaparak [Exception](../exception/) nesnelerine dönüştürür.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
@@ -112,15 +81,15 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 | Parametre | Açıklama |
 | --- | --- |
 | TTo | Hedef [Exception](../exception/) türü. |
-| TFrom | [Nesne](../object/) türü. |
+| TFrom | [Object](../object/) türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
@@ -131,10 +100,41 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+Kutulanmış enum'u dönüşüm aracılığıyla kutudan çıkarır.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| TTo | Hedef enum türü. |
+| TFrom | Kaynak işaret edilen tür. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | Veri çıkarılacak nesneye işaretçi. |
+
+### ReturnValue
+
+Kutudan çıkarılmış enum değeri.
+
+## Deprecated
+Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
+
+## Ayrıca Bakınız
+
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(std::nullptr_t) method
 
 
-Null nesneler üzerinde dinamik dönüşüm gerçekleştirir.
+null nesneler üzerinde dinamik dönüşüm gerçekleştirir.
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t) noexcept
@@ -143,7 +143,7 @@ template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t)
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
 
 ### ReturnValue
 
@@ -203,7 +203,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TFrom | Kaynak IntPtr değeri. |
+| value | TFrom | Kaynak IntPtr değeri. |
 
 ### ReturnValue
 

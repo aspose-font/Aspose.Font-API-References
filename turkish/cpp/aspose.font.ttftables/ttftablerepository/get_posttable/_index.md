@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_PostTable metod"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_PostTable metodu"
 linktitle: "get_PostTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_PostTable metod. C++'de post tablosunu alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_PostTable metodu. C++'de post tablosunu alır."
 type: docs
 weight: 1500
 url: /tr/cpp/aspose.font.ttftables/ttftablerepository/get_posttable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfPostTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfPostTable](../../ttfposttable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

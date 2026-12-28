@@ -1,8 +1,8 @@
 ---
 title: "System::Text::Encoding::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Text::Encoding::Clone yöntemi. C++'ta kodlama nesnesini klonlar."
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Text::Encoding::Clone yöntemi. C++'de kodlama nesnesini kopyalar."
 type: docs
 weight: 100
 url: /tr/cpp/system.text/encoding/clone/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text/encoding/clone/
 ## Encoding::Clone method
 
 
-Kodlama nesnesini kopyalar.
+Kodlama nesnesini klonlar.
 
 ```cpp
 virtual SharedPtr<Object> System::Text::Encoding::Clone()
@@ -24,7 +24,6 @@ virtual SharedPtr<Object> System::Text::Encoding::Clone()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

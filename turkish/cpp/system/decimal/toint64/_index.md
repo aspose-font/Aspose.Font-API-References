@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::ToInt64 metodu"
+title: "System::Decimal::ToInt64 yöntemi"
 linktitle: "ToInt64"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::ToInt64 yöntemi. Decimal değerini C++'ta işaretli 64-bit tam sayı değerine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::ToInt64 yöntemi. Decimal değerini C++'da işaretli 64-bit tam sayı değerine dönüştürür."
 type: docs
 weight: 5000
 url: /tr/cpp/system/decimal/toint64/
@@ -18,7 +18,6 @@ static int64_t System::Decimal::ToInt64(Decimal value)
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

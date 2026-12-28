@@ -1,16 +1,16 @@
 ---
-title: "System::Build yöntemi"
+title: "System::Build metodu"
 linktitle: "Build"
-second_title: "Aspose.Font için C++"
-description: "System::Build yöntemi. C++'da doğrudan sahiplik ile bir nesne oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Build metodu. C++'ta doğrudan sahiplik ile bir nesne oluşturun."
 type: docs
-weight: 15100
+weight: 16400
 url: /tr/cpp/system/build/
 ---
 ## System::Build method
 
 
-Doğrudan sahiplikle bir nesne oluştur.
+Doğrudan sahiplik ile bir nesne oluşturun.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&... args)
@@ -20,11 +20,11 @@ template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&
 | Parametre | Açıklama |
 | --- | --- |
 | T | Oluşturulacak nesnenin türü |
-| Args | Nesne oluşturma için argüman türleri |
+| Argümanlar | Nesne oluşturma için argüman türleri |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| args | Args\&&... | Nesne yapıcısına iletilecek argümanlar |
+| args | Args\&&... | Nesne yapıcıya iletilecek argümanlar |
 
 ### ReturnValue
 

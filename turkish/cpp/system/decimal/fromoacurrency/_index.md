@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::FromOACurrency yöntemi"
 linktitle: "FromOACurrency"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::FromOACurrency yöntemi. Belirtilen OLE para birimi değerini eşdeğer Decimal değerine dönüştürür. C++ içinde UYGULANMAMIŞ."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::FromOACurrency yöntemi. Belirtilen OLE para birimi değerini eşdeğer Decimal değerine dönüştürür. C++'ta YAPILMAMIŞTIR."
 type: docs
 weight: 3700
 url: /tr/cpp/system/decimal/fromoacurrency/
@@ -18,7 +18,6 @@ static Decimal System::Decimal::FromOACurrency(int64_t currency)
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

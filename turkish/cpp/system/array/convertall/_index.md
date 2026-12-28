@@ -1,16 +1,16 @@
 ---
-title: "System::Array::ConvertAll yöntemi"
+title: "System::Array::ConvertAll metodu"
 linktitle: "ConvertAll"
-second_title: "Aspose.Font için C++"
-description: "System::Array::ConvertAll yöntemi. Belirtilen diziden dönüştürülmüş elemanlarla yeni bir Array nesnesi oluşturur ve C++'ta belirtilen dönüştürücü temsilcisi kullanılarak OutputType türüne dönüştürülmüş elemanlarla doldurur."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::ConvertAll metodu. C++'da belirtilen dönüştürücü temsilcisi kullanılarak belirtilen diziden öğeleri **OutputType** tipine dönüştüren yeni bir Array nesnesi oluşturur ve doldurur."
 type: docs
-weight: 4800
+weight: 5000
 url: /tr/cpp/system/array/convertall/
 ---
 ## Array::ConvertAll(ArrayPtr\<InputType\>, Converter\<InputType, OutputType\>) method
 
 
-Belirtilen diziden dönüştürülmüş elemanlarla yeni bir [Array](../) nesnesi oluşturur ve belirtilen dönüştürücü temsilcisi kullanılarak **OutputType** türüne dönüştürülmüş elemanlarla doldurur.
+Belirtilen dönüştürücü temsilcisi kullanılarak belirtilen diziden öğeleri **OutputType** tipine dönüştüren yeni bir [Array](../) nesnesi oluşturur ve doldurur.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, Converter<InputType, OutputType> converter)
@@ -19,17 +19,17 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 
 | Parametre | Açıklama |
 | --- | --- |
-| InputType | Girdi dizisinin elemanlarının türü |
-| OutputType | Sonuç dizisinin elemanlarının türü |
+| InputType | Giriş dizisinin öğelerinin tipi |
+| OutputType | Sonuç dizisinin öğelerinin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | input_array | ArrayPtr\<InputType\> | Bir [Array](../) nesnesi |
-| converter | Converter\<InputType, OutputType\> | Girdi dizisinin her bir elemanını **OutputType** türündeki eşdeğer değerlere dönüştürmek için kullanılan bir [Converter](../../converter/) nesnesi |
+| converter | Converter\<InputType, OutputType\> | Giriş dizisinin her bir öğesini **OutputType** tipine eşdeğer değerlere dönüştürmek için kullanılan bir [Converter](../../converter/) nesnesi |
 
 ### ReturnValue
 
-**input_array** değerlerine eşdeğer **OutputType** türündeki değerleri içeren yeni bir dizi
+**input_array** değerlerine eşdeğer **OutputType** tipinde değerler içeren yeni bir dizi
 
 ## Ayrıca Bakınız
 
@@ -41,7 +41,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 ## Array::ConvertAll(ArrayPtr\<InputType\>, std::function\<OutputType(InputType)>) method
 
 
-Belirtilen diziden dönüştürülmüş elemanlarla yeni bir [Array](../) nesnesi oluşturur ve belirtilen dönüştürücü fonksiyon nesnesi kullanılarak **OutputType** türüne dönüştürülmüş elemanlarla doldurur.
+Belirtilen dönüştürücü fonksiyon nesnesi kullanılarak belirtilen diziden öğeleri **OutputType** tipine dönüştüren yeni bir [Array](../) nesnesi oluşturur ve doldurur.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, std::function<OutputType(InputType)> converter)
@@ -50,17 +50,17 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 
 | Parametre | Açıklama |
 | --- | --- |
-| InputType | Girdi dizisinin elemanlarının türü |
-| OutputType | Sonuç dizisinin elemanlarının türü |
+| InputType | Giriş dizisinin öğelerinin tipi |
+| OutputType | Sonuç dizisinin öğelerinin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | input_array | ArrayPtr\<InputType\> | Bir [Array](../) nesnesi |
-| dönüştürücü | std::function\<OutputType(InputType)> | Girdi dizisinin her bir elemanını **OutputType** türündeki eşdeğer değerlere dönüştürmek için kullanılan bir fonksiyon nesnesi |
+| dönüştürücü | std::function\<OutputType(InputType)> | Giriş dizisinin her bir öğesini **OutputType** tipine eşdeğer değerlere dönüştürmek için kullanılan bir fonksiyon nesnesi |
 
 ### ReturnValue
 
-**input_array** değerlerine eşdeğer **OutputType** türündeki değerleri içeren yeni bir dizi
+**input_array** değerlerine eşdeğer **OutputType** tipinde değerler içeren yeni bir dizi
 
 ## Ayrıca Bakınız
 

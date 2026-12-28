@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::StackFrame::operator= metodu"
+title: "System::Diagnostics::StackFrame::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Diagnostics::StackFrame::operator= metodu. C++'ta değişiklik yok."
+second_title: "Aspose.Font C++ için"
+description: "System::Diagnostics::StackFrame::operator= yöntemi. C++'da değişiklik yok."
 type: docs
 weight: 700
 url: /tr/cpp/system.diagnostics/stackframe/operator=/
@@ -18,7 +18,6 @@ const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &
 
 ## Ayrıca Bakınız
 
-* Class [StackFrame](../)
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

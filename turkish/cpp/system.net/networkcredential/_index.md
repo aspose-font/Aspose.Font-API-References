@@ -1,16 +1,16 @@
 ---
 title: "System::Net::NetworkCredential class"
 linktitle: "NetworkCredential"
-second_title: "Aspose.Font için C++"
-description: "System::Net::NetworkCredential sınıfı. Şifre tabanlı kimlik doğrulama şemaları için kimlik bilgileri sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığıt üzerinde veya operator new kullanılarak oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::NetworkCredential sınıfı. Şifre tabanlı kimlik doğrulama şemaları için kimlik bilgileri sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2900
+weight: 3000
 url: /tr/cpp/system.net/networkcredential/
 ---
 ## NetworkCredential class
 
 
-Şifre tabanlı kimlik doğrulama şemaları için kimlik bilgileri sağlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığıt üzerinde veya operator new kullanılarak oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+Şifre tabanlı kimlik doğrulama şemaları için kimlik bilgileri sağlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 class NetworkCredential : public System::Net::ICredentials,
@@ -31,7 +31,7 @@ class NetworkCredential : public System::Net::ICredentials,
 | [NetworkCredential](./networkcredential/)(String, String) | Yeni bir örnek oluşturur. |
 | [NetworkCredential](./networkcredential/)(String, String, String) | Yeni bir örnek oluşturur. |
 | [set_Domain](./set_domain/)(String) | Kimlik bilgilerini doğrulayan etki alanını ayarlar. |
-| [set_Password](./set_password/)(String) | Parolayı ayarlar. |
+| [set_Password](./set_password/)(String) | Şifreyi ayarlar. |
 | [set_UserName](./set_username/)(String) | Kullanıcı adını ayarlar. |
 ## Ayrıca Bakınız
 

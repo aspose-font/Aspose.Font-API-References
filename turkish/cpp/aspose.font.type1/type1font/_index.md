@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Type1::Type1Font sınıfı"
 linktitle: "Type1Font"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Type1::Type1Font sınıfı. C++'ta Type1Font'u temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Type1::Type1Font sınıfı. C++'da Type1Font'u temsil eder."
 type: docs
 weight: 300
 url: /tr/cpp/aspose.font.type1/type1font/
@@ -24,22 +24,22 @@ class Type1Font : public Aspose::Font::Font
 | [get_Encoding](./get_encoding/)() override | [Font](../../aspose.font/font/) kodlamasını alır. |
 | [get_FontDefinition](./get_fontdefinition/)() override | [Font](../../aspose.font/font/) tanımını alır. |
 | [get_FontFamily](./get_fontfamily/)() override | [Font](../../aspose.font/font/) ailesini alır. [Font](../../aspose.font/font/) ailesi ayarlayıcısı henüz uygulanmadı. |
-| [get_FontName](./get_fontname/)() override | [Font](../../aspose.font/font/) yüz adı alır. [Font](../../aspose.font/font/) yüz adı ayarlayıcısı henüz uygulanmadı. |
+| [get_FontName](./get_fontname/)() override | [Font](../../aspose.font/font/) yüz adı alınır. [Font](../../aspose.font/font/) yüz adı ayarlayıcısı henüz uygulanmadı. |
 | [get_FontNames](./get_fontnames/)() override | [Font](../../aspose.font/font/) adlarını alır. |
 | [get_FontStyle](./get_fontstyle/)() override | [Font](../../aspose.font/font/) stilini alır. Bu, genelleştirilmiş bir türde hesaplanan ve temsil edilen bir değerdir. |
-| [get_FontType](./get_fonttype/)() override | [Font](../../aspose.font/font/) tipini alır. [FontType.Type1](../../aspose.font/fonttype/) değerini döndürür. |
-| [get_GlyphIdType](./get_glyphidtype/)() override | Glyph kimliği tip tanımı. |
+| [get_FontType](./get_fonttype/)() override | [Font](../../aspose.font/font/) türü alınır. [FontType.Type1](../../aspose.font/fonttype/) değeri döndürülür. |
+| [get_GlyphIdType](./get_glyphidtype/)() override | Glif kimliği türü belirtimi. |
 | [get_Metrics](./get_metrics/)() override | [Font](../../aspose.font/font/) ölçümlerini alır. |
-| [get_NumGlyphs](./get_numglyphs/)() override | Belirtilen [Font](../../aspose.font/font/) içindeki glif sayısını alır. |
+| [get_NumGlyphs](./get_numglyphs/)() override | [Font](../../aspose.font/font/) içindeki glif sayısını alır. |
 | [get_PostscriptNames](./get_postscriptnames/)() override | Postscript [Font](../../aspose.font/font/) adlarını alır. |
-| [get_Style](./get_style/)() override | [Font](../../aspose.font/font/) stilini alır. Bu, [Font](../../aspose.font/font/) dosyası tarafından sağlanan ham bir dize değeridir. Stil ayarlayıcısı henüz uygulanmadı. |
-| [GetAllGlyphIds](./getallglyphids/)() override | [Font](../../aspose.font/font/) içinde mevcut olan tüm glyph kimliklerinin dizisini döndürür. Glyph kimliği, font tipine bağlı olarak bir glyph için benzersiz bir sayıdır. [Type1](../)[Font](../../aspose.font/font/) glyph kimliği ([GlyphStringId](../)) sınıfının bir örneği ya da ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir. |
-| virtual [GetGlyphById](./getglyphbyid/)(System::String) | Glif kimliğiyle glifi döndürür. |
-| [GetGlyphById](./getglyphbyid/)(uint32_t) | Glif kimliğiyle glifi döndürür. |
-| [GetGlyphById](./getglyphbyid/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Glyph kimliğine göre glyph döndürür. Glyph kimliği, font tipine bağlı olarak bir glyph için benzersiz bir sayıdır. [Type1](../)[Font](../../aspose.font/font/) glyph kimliği ([GlyphStringId](../)) sınıfının bir örneği ya da ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir. |
+| [get_Style](./get_style/)() override | [Font](../../aspose.font/font/) stili alınır. Bu, [Font](../../aspose.font/font/) dosyası tarafından sağlanan ham bir dize değeridir. Stil ayarlayıcısı henüz uygulanmadı. |
+| [GetAllGlyphIds](./getallglyphids/)() override | [Font](../../aspose.font/font/) içinde mevcut olan tüm glif kimliklerinin dizisini döndürür. Glif kimliği, font türüne bağlı olan bir glif için benzersiz bir sayıdır. [Type1](../)[Font](../../aspose.font/font/) glif kimliği, ([GlyphStringId](../)) sınıfının bir örneği veya ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir. |
+| virtual [GetGlyphById](./getglyphbyid/)(const System::String\&) | Glif kimliğiyle glifi döndürür. |
+| [GetGlyphById](./getglyphbyid/)(const uint32_t\&) | Glif kimliğiyle glifi döndürür. |
+| [GetGlyphById](./getglyphbyid/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Glif kimliğine göre glifi döndürür. Glif kimliği, font türüne bağlı olan bir glif için benzersiz bir sayıdır. [Type1](../)[Font](../../aspose.font/font/) glif kimliği, ([GlyphStringId](../)) sınıfının bir örneği veya ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir. |
 | [set_FontFamily](./set_fontfamily/)(System::String) override | [Font](../../aspose.font/font/) ailesini alır. [Font](../../aspose.font/font/) ailesi ayarlayıcısı henüz uygulanmadı. |
-| [set_FontName](./set_fontname/)(System::String) override | [Font](../../aspose.font/font/) yüz adı alır. [Font](../../aspose.font/font/) yüz adı ayarlayıcısı henüz uygulanmadı. |
-| [set_Style](./set_style/)(System::String) override | [Font](../../aspose.font/font/) stilini alır. Bu, [Font](../../aspose.font/font/) dosyası tarafından sağlanan ham bir dize değeridir. Stil ayarlayıcısı henüz uygulanmadı. |
+| [set_FontName](./set_fontname/)(System::String) override | [Font](../../aspose.font/font/) yüz adı alınır. [Font](../../aspose.font/font/) yüz adı ayarlayıcısı henüz uygulanmadı. |
+| [set_Style](./set_style/)(System::String) override | [Font](../../aspose.font/font/) stili alınır. Bu, [Font](../../aspose.font/font/) dosyası tarafından sağlanan ham bir dize değeridir. Stil ayarlayıcısı henüz uygulanmadı. |
 ## Ayrıca Bakınız
 
 * Class [Font](../../aspose.font/font/)

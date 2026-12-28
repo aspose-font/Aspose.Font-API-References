@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Subtract yöntemi"
 linktitle: "Çıkar"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::Subtract yöntemi. Belirtilen bir Decimal değerini diğerinden C++'ta çıkarır."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::Subtract yöntemi. C++'da belirtilen bir Decimal değerini diğerinden çıkarır."
 type: docs
 weight: 4500
 url: /tr/cpp/system/decimal/subtract/
@@ -19,8 +19,8 @@ static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d1 | const Decimal\& | Çıkan sayı. |
-| d2 | const Decimal\& | Çıkarılan sayı. |
+| d1 | const Decimal\& | Azalan. |
+| d2 | const Decimal\& | Çıkan. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

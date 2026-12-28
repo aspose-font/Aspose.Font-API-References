@@ -1,10 +1,10 @@
 ---
 title: "System::AggregateException typedef"
 linktitle: "AggregateException"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::AggregateException typedef nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::AggregateException typedef nasıl C++'ta kullanılır."
 type: docs
-weight: 9500
+weight: 10500
 url: /tr/cpp/system/aggregateexception/
 ---
 ## AggregateException typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system/aggregateexception/
 
 
 ```cpp
-using System::AggregateException =  ExceptionWrapper<Details_AggregateException>
+using System::AggregateException = ExceptionWrapper<Details_AggregateException>
 ```
 
 ## Ayrıca Bakınız

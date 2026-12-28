@@ -1,10 +1,10 @@
 ---
-title: "System::StreamReaderPtr typedef"
+title: "System::StreamReaderPtr typedef'i"
 linktitle: "StreamReaderPtr"
-second_title: "Aspose.Font için C++"
-description: "System::StreamReaderPtr typedef. C++'ta System::IO::StreamReader sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::StreamReaderPtr typedef. C++'da System::IO::StreamReader sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
 type: docs
-weight: 13000
+weight: 14300
 url: /tr/cpp/system/streamreaderptr/
 ---
 ## StreamReaderPtr typedef

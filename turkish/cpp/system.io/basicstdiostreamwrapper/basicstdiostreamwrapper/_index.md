@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper yapıcı"
+title: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper constructor"
 linktitle: "BasicSTDIOStreamWrapper"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper yapıcı. Kopya yapıcı. C++'ta silinmiştir."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper yapıcı. Kopya yapıcı. C++'ta silinmiş."
 type: docs
 weight: 100
 url: /tr/cpp/system.io/basicstdiostreamwrapper/basicstdiostreamwrapper/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicstdiostreamwrapper/basicstdiostreamwrapper/
 ## BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper(const BasicSTDIOStreamWrapper\&) constructor
 
 
-Kopya yapıcı. Silindi.
+Kopya yapıcı. Silinmiş.
 
 ```cpp
 System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(const BasicSTDIOStreamWrapper &)=delete
@@ -19,13 +19,12 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(const 
 ## Ayrıca Bakınız
 
 * Class [BasicSTDIOStreamWrapper](../)
-* Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper(std::basic_iostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode, STDIOStreamPositionPreference) constructor
 
 
-[BasicSTDIOStreamWrapper](../) sınıfının yeni bir örneğini oluşturur.
+[BasicSTDIOStreamWrapper](../) yeni bir örnek oluşturur.
 
 ```cpp
 System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::basic_iostream<char_type, traits_type> &str, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary, STDIOStreamPositionPreference pref_pos=STDIOStreamPositionPreference::Zero)
@@ -36,7 +35,7 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::b
 | --- | --- | --- |
 | str | std::basic_iostream\<char_type, traits_type\>\& | Akışa referans |
 | mod | STDIOStreamWrappingMode | Sarma modu |
-| pref_pos | STDIOStreamPositionPreference | Okuma ve yazma konumu farklıysa, tercih edilecek konum |
+| pref_pos | STDIOStreamPositionPreference | Farklı olduğunda okuma ve yazma konumu olarak tercih edilecek konum |
 
 ## Ayrıca Bakınız
 

@@ -1,7 +1,7 @@
 ---
 title: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData yapıcı"
 linktitle: "AsnEncodedData"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData yapıcı. C++'ta yapıcı."
 type: docs
 weight: 100
@@ -19,7 +19,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPt
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | Ham bayt biçiminde kodlanmış veri. |
+| raw_data | const ByteArrayPtr\& | Ham bayt formatında kodlanmış veri. |
 
 ## Ayrıca Bakınız
 
@@ -39,7 +39,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<A
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) kopyalanacak veri kaynağı. |
+| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) kopyalanacak veri. |
 ## Açıklamalar
 
 
@@ -47,7 +47,6 @@ Kopya yapıcı.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../)
 * Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -64,7 +63,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) kodlanmış verinin tanımlayıcısı. |
-| raw_data | const ByteArrayPtr\& | Ham bayt biçiminde kodlanmış veri. |
+| raw_data | const ByteArrayPtr\& | Ham bayt formatında kodlanmış veri. |
 
 ## Ayrıca Bakınız
 
@@ -87,7 +86,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | oid | const String\& | [Object](../../../system/object/) kodlanmış verinin tanımlayıcısı. |
-| raw_data | const ByteArrayPtr\& | Ham bayt biçiminde kodlanmış veri. |
+| raw_data | const ByteArrayPtr\& | Ham bayt formatında kodlanmış veri. |
 
 ## Ayrıca Bakınız
 

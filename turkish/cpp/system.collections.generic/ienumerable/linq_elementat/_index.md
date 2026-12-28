@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ElementAt yöntemi"
+title: "System::Collections::Generic::IEnumerable::LINQ_ElementAt method"
 linktitle: "LINQ_ElementAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ElementAt yöntemi. Bir dizide belirtilen bir indeksdeki öğeyi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_ElementAt yöntemi. C++'ta bir dizide belirtilen indeksdeki öğeyi döndürür."
 type: docs
-weight: 1300
+weight: 1500
 url: /tr/cpp/system.collections.generic/ienumerable/linq_elementat/
 ---
 ## IEnumerable::LINQ_ElementAt method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAt(int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Elemanı almak için indeks. |
+| index | int | [Index](../../../system/index/) elemanı almak için. |
 
 ### ReturnValue
 

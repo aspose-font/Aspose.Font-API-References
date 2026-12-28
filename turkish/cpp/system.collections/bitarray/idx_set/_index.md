@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::idx_set yöntemi"
+title: "System::Collections::BitArray::idx_set metodu"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::idx_set yöntemi. C++'de ayarlayıcı işlev."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::idx_set metodu. C++'de setter işlevi."
 type: docs
 weight: 1300
 url: /tr/cpp/system.collections/bitarray/idx_set/
@@ -19,8 +19,8 @@ void System::Collections::BitArray::idx_set(int index, bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Ayarlanacak bitin indeksi. |
-| değer | bool | Yeni bit değeri. |
+| index | int | Ayarlanacak bitin [Index](../../../system/index/). |
+| value | bool | Yeni bit değeri. |
 
 ## Ayrıca Bakınız
 

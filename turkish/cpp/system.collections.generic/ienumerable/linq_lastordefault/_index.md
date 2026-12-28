@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IEnumerable::LINQ_LastOrDefault yöntemi"
 linktitle: "LINQ_LastOrDefault"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_LastOrDefault yöntemi. Bir dizinin son öğesini, ya da dizi boşsa varsayılan bir değeri C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_LastOrDefault yöntemi. Bir dizinin son elemanını döndürür, ya da dizi boşsa varsayılan bir değer döndürür C++'da."
 type: docs
-weight: 1900
+weight: 2100
 url: /tr/cpp/system.collections.generic/ienumerable/linq_lastordefault/
 ---
 ## IEnumerable::LINQ_LastOrDefault method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_LastOrDefault()
 
 ### ReturnValue
 
-Dizideki son öğe veya dizi boşsa varsayılan oluşturulmuş değer.
+Dizideki son eleman veya dizi boşsa varsayılan oluşturulmuş değer.
 
 ## Ayrıca Bakınız
 

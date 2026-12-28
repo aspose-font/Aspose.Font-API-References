@@ -1,8 +1,8 @@
 ---
 title: "System::IFormatProvider::GetFormat yöntemi"
 linktitle: "GetFormat"
-second_title: "Aspose.Font için C++"
-description: "System::IFormatProvider::GetFormat yöntemi. Belirtilen tür için biçimlendirme hizmetleri sağlayan bir nesne döndürür (C++'da)."
+second_title: "Aspose.Font C++ için"
+description: "System::IFormatProvider::GetFormat yöntemi. Belirtilen tip için C++'ta biçimlendirme hizmetleri sağlayan bir nesne döndürür."
 type: docs
 weight: 100
 url: /tr/cpp/system/iformatprovider/getformat/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/iformatprovider/getformat/
 ## IFormatProvider::GetFormat method
 
 
-Belirtilen tip için biçimlendirme hizmeti sağlayan bir nesne döndürür.
+Belirtilen tür için biçimlendirme hizmeti sağlayan bir nesne döndürür.
 
 ```cpp
 virtual SharedPtr<Object> System::IFormatProvider::GetFormat(const TypeInfo &formatType)=0
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::IFormatProvider::GetFormat(const TypeInfo &for
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| formatType | const TypeInfo\& | Biçimlendirme nesnesinin istendiği tür |
+| formatType | const TypeInfo\& | Biçimlendirme nesnesinin istendiği tip |
 
 ### ReturnValue
 
-Belirtilen tür için biçimlendirme hizmetleri sağlayan bir nesne
+Belirtilen tip için biçimlendirme hizmetleri sağlayan bir nesne
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [IFormatProvider](../)
 * Namespace [System](../../)

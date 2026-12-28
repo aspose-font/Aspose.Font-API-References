@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetHeaderString metodu"
+title: "System::Net::Http::Headers::HttpHeaders::GetHeaderString yöntemi"
 linktitle: "GetHeaderString"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetHeaderString metodu. Belirtilen başlık adıyla değerlerin bir dize temsili döndürür C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::HttpHeaders::GetHeaderString yöntemi. Belirtilen başlık adıyla değerlerin bir dize temsiliğini C++'ta döndürür."
 type: docs
 weight: 800
 url: /tr/cpp/system.net.http.headers/httpheaders/getheaderstring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/httpheaders/getheaderstring/
 ## HttpHeaders::GetHeaderString(String) method
 
 
-Belirtilen başlık adıyla değerlerin dize temsili döndürür.
+Belirtilen başlık adıyla değerlerin bir dize temsiliğini döndürür.
 
 ```cpp
 String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerName)
@@ -34,7 +34,7 @@ Belirtilen başlık adıyla değerlerin bir dize temsili.
 ## HttpHeaders::GetHeaderString(String, System::SharedPtr\<Object\>) method
 
 
-Belirtilen başlık adıyla değerlerin dize temsili döndürür.
+Belirtilen başlık adıyla değerlerin bir dize temsiliğini döndürür.
 
 ```cpp
 String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerName, System::SharedPtr<Object> exclude)
@@ -44,7 +44,7 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | headerName | Dize | Başlık adı. |
-| hariç tut | System::SharedPtr\<Object\> | Hariç tutulacak başlık değeri. |
+| hariç | System::SharedPtr\<Object\> | Hariç tutulacak başlık değeri. |
 
 ### ReturnValue
 
@@ -54,7 +54,6 @@ Belirtilen başlık adıyla değerlerin bir dize temsili.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

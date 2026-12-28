@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::IEqualityComparer::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IEqualityComparer::Equals yöntemi. C++'da RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IEqualityComparer::Equals yöntemi. C++'ta RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.collections/iequalitycomparer/equals/
@@ -32,7 +32,6 @@ Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

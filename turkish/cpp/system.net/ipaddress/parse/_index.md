@@ -1,7 +1,7 @@
 ---
 title: "System::Net::IPAddress::Parse yöntemi"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::IPAddress::Parse yöntemi. Verilen bir dizeyi C++'ta IPAddress sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 2100
@@ -23,12 +23,11 @@ static System::SharedPtr<IPAddress> System::Net::IPAddress::Parse(String ipStrin
 
 ### ReturnValue
 
-Bir [IPAddress](../) sınıfının örneği.
+[IPAddress](../) sınıfının bir örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [String](../../../system/string/)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

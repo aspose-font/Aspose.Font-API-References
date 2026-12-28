@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_Gainsboro yöntemi"
 linktitle: "get_Gainsboro"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Gainsboro yöntemi. ARGB değeri onaltılık gösterimde #FFDCDCDC olan bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Gainsboro yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FFDCDCDC olan bir rengi döndürür."
 type: docs
 weight: 6800
 url: /tr/cpp/system.drawing/color/get_gainsboro/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_gainsboro/
 ## Color::get_Gainsboro method
 
 
-ARGB değeri onaltılık gösterimde #FFDCDCDC olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FFDCDCDC olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_Gainsboro()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Gainsboro()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

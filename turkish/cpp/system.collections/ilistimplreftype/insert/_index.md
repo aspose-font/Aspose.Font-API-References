@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Insert yöntemi"
+title: "System::Collections::IListImplRefType::Insert metodu"
 linktitle: "Ekle"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IListImplRefType::Insert yöntemi. Belirtilen konuma bir öğe ekler ve diğer öğeleri C++'ta kaydırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IListImplRefType::Insert metodu. C++'de belirtilen konuma öğe ekler, diğer öğeleri kaydırır."
 type: docs
 weight: 900
 url: /tr/cpp/system.collections/ilistimplreftype/insert/
@@ -19,8 +19,8 @@ virtual void System::Collections::IListImplRefType<T>::Insert(int index, System:
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğelerin ekleneceği indeks. |
-| değer | System::SharedPtr\<System::Object\> | Belirtilen indekse eklenecek öğe. |
+| index | int | [Index](../../../system/index/) öğeleri eklemek için. |
+| value | System::SharedPtr\<System::Object\> | Belirtilen indekste eklenecek öğe. |
 
 ## Ayrıca Bakınız
 

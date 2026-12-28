@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::BitArray::Reference::operator^= yöntemi"
 linktitle: "operator^="
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::Reference::operator^= yöntemi. C++'de atama XOR operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::Reference::operator^= yöntemi. C++'de atama xor operatörü."
 type: docs
 weight: 600
 url: /tr/cpp/system.collections/bitarray/reference/operator^=/
@@ -19,7 +19,7 @@ Reference & System::Collections::BitArray::Reference::operator^=(bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | bool | Sağ taraf operandı. |
+| value | bool | RHS işlenen. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Bu referans.
 
 ## Ayrıca Bakınız
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

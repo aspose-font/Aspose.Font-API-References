@@ -1,10 +1,10 @@
 ---
 title: "System::IsNegativeInfinity yöntemi"
-linktitle: "IsNegativeInfinity"
-second_title: "Aspose.Font için C++"
+linktitle: "NegatifSonsuzMu"
+second_title: "Aspose.Font C++ için"
 description: "System::IsNegativeInfinity yöntemi. Belirtilen değerin C++'da negatif sonsuzluğu temsil edip etmediğini belirler."
 type: docs
-weight: 22900
+weight: 24600
 url: /tr/cpp/system/isnegativeinfinity/
 ---
 ## System::IsNegativeInfinity method
@@ -23,11 +23,11 @@ template<typename T> bool System::IsNegativeInfinity(const T &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Kontrol edilecek değer |
+| value | const T\& | Kontrol edilecek değer |
 
 ### ReturnValue
 
-**value** negatif sonsuzluğu temsil ediyorsa doğru, aksi takdirde - false
+**value** negatif sonsuzluğu temsil ediyorsa true, aksi takdirde - false
 
 ## Ayrıca Bakınız
 

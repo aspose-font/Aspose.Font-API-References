@@ -1,29 +1,29 @@
 ---
 title: "System::Text::NormalizationForm enum"
 linktitle: "NormalizationForm"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Text::NormalizationForm enum. Unicode dizesini C++'ta nasıl normalleştireceğini tanımlar."
 type: docs
-weight: 2900
+weight: 3200
 url: /tr/cpp/system.text/normalizationform/
 ---
 ## NormalizationForm enum
 
 
-Unicode dizesinin nasıl normalleştirileceğini tanımlar.
+[Unicode](../../system.text.unicode/) dizesini nasıl normalleştireceğini tanımlar.
 
 ```cpp
 enum class NormalizationForm
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| FormC | 1 | Tam kanonik ayrıştırma kullan, ardından dizileri birincil birleşiklerle değiştir. |
-| FormD | 2 | Tam kanonik ayrıştırma kullan. |
-| FormKC | 5 | Tam uyumluluk ayrıştırması kullan, ardından dizileri birincil birleşiklerle değiştir. |
-| FormKD | 6 | Tam uyumluluk ayrıştırması kullan. |
+| FormC | 1 | Tam kanonik ayrıştırma kullanın, ardından dizileri birincil birleşiklerle değiştirin. |
+| FormD | 2 | Tam kanonik ayrıştırma kullanın. |
+| FormKC | 5 | Tam uyumluluk ayrıştırması kullanın, ardından dizileri birincil birleşiklerle değiştirin. |
+| FormKD | 6 | Tam uyumluluk ayrıştırması kullanın. |
 
 ## Ayrıca Bakınız
 

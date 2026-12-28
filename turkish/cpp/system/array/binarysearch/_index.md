@@ -1,10 +1,10 @@
 ---
 title: "System::Array::BinarySearch yöntemi"
 linktitle: "BinarySearch"
-second_title: "Aspose.Font için C++"
-description: "System::Array::BinarySearch yöntemi. Sıralı dizi içinde ikili arama gerçekleştirir C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::BinarySearch yöntemi. C++'de sıralı dizi içinde ikili arama gerçekleştirir."
 type: docs
-weight: 4600
+weight: 4800
 url: /tr/cpp/system/array/binarysearch/
 ---
 ## Array::BinarySearch(System::ArrayPtr\<T\>, const T\&) method
@@ -19,12 +19,12 @@ static int System::Array<T>::BinarySearch(System::ArrayPtr<T> arr, const T &item
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | Arama yapılacak sıralı dizi |
+| arr | System::ArrayPtr<T> | Arama yapılacak sıralı dizi |
 | öğe | const T\& | Aranacak bir öğe |
 
 ### ReturnValue
 
-Bulunan öğenin indeksi, eğer bulunursa; aksi takdirde, aranan öğeden daha büyük bir sonraki öğenin indeksinin bit düzeyinde tamamlayıcısı olan negatif bir tam sayı ya da daha büyük bir öğe yoksa dizideki öğe sayısının bit düzeyinde tamamlayıcısı.
+[Index](../../index/) of the searched item if one is found, otherwise, a negative integer that is the bitwise complement of the index of the next item greater than searched item or, if there is no greater item, the bitwise complement of the number of elements in the array.
 
 ## Ayrıca Bakınız
 

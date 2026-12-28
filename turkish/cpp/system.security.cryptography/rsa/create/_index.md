@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::Create yöntemi"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::RSA::Create yöntemi. C++'ta varsayılan RSA algoritması uygulamasını oluşturur."
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::RSA::Create yöntemi. C++'ta varsayılan RSA algoritma uygulamasını oluşturur."
 type: docs
 weight: 1500
 url: /tr/cpp/system.security.cryptography/rsa/create/
@@ -19,7 +19,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -41,7 +40,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParam
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const String\&) method
@@ -56,12 +54,11 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| alg_name | const String\& | Şu olmalı: "System.Security.Cryptography.RSACryptoServiceProvider". |
+| alg_name | const String\& | "System.Security.Cryptography.RSACryptoServiceProvider" olmalıdır. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -83,7 +80,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_si
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

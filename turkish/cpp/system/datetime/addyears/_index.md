@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::AddYears yöntemi"
 linktitle: "AddYears"
-second_title: "Aspose.Font için C++"
-description: "System::DateTime::AddYears yöntemi. C++'da belirtilen sayı kadar yıl bileşeni artırılarak, mevcut nesnenin temsil ettiği tarih ve saat değerine eşit yeni bir DateTime sınıfı örneği döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTime::AddYears yöntemi. C++'ta geçerli nesnenin temsil ettiği tarih ve saat değerine yıl bileşeni belirtilen sayı kadar artırılarak eşit olan yeni bir DateTime sınıfı örneği döndürür."
 type: docs
 weight: 1000
 url: /tr/cpp/system/datetime/addyears/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetime/addyears/
 ## DateTime::AddYears method
 
 
-Mevcut nesnenin temsil ettiği tarih ve saat değerine eşit, yıl bileşeni belirtilen sayı kadar artırılmış yeni bir [DateTime](../) sınıfı örneği döndürür.
+Belirtilen sayı kadar yıl bileşeni artırılarak mevcut nesne tarafından temsil edilen tarih ve saat değerine eşit bir değer temsil eden yeni bir [DateTime](../) sınıfı örneği döndürür.
 
 ```cpp
 DateTime System::DateTime::AddYears(int value) const
@@ -19,15 +19,14 @@ DateTime System::DateTime::AddYears(int value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Eklenecek yıl sayısı; değer pozitif ya da negatif olabilir |
+| value | int | Eklenecek yıl sayısı; değer pozitif veya negatif olabilir. |
 
 ### ReturnValue
 
-Mevcut nesnenin temsil ettiği tarih ve saat değerine eşit, yıl bileşeni **value** kadar artırılmış yeni bir [DateTime](../) sınıfı örneği
+Yıl bileşeni **value** kadar artırılarak mevcut nesne tarafından temsil edilen tarih ve saat değerine eşit bir değer temsil eden yeni bir [DateTime](../) sınıfı örneği.
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_MediumPurple yöntemi"
+title: "System::Drawing::Color::get_MediumPurple metodu"
 linktitle: "get_MediumPurple"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_MediumPurple yöntemi. #FF9370DB onaltılık gösterimde ARGB değerine sahip bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_MediumPurple metodu. #FF9370DB hexadesimal gösterimdeki ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 10600
 url: /tr/cpp/system.drawing/color/get_mediumpurple/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_mediumpurple/
 ## Color::get_MediumPurple method
 
 
-ARGB değeri onaltılık gösterimde #FF9370DB olan bir rengi döndürür.
+#FF9370DB hexadesimal gösterimdeki ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_MediumPurple()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumPurple()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

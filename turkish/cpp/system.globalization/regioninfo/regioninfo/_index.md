@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::RegionInfo::RegionInfo yapıcı"
 linktitle: "RegionInfo"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::RegionInfo sınıfının RegionInfo yapıcısını C++'de nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'de System::Globalization::RegionInfo sınıfının RegionInfo yapıcısını nasıl kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/system.globalization/regioninfo/regioninfo/
@@ -19,7 +19,6 @@ System::Globalization::RegionInfo::RegionInfo(const RegionInfo &)=delete
 ## Ayrıca Bakınız
 
 * Class [RegionInfo](../)
-* Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RegionInfo::RegionInfo(const String\&) constructor
@@ -34,7 +33,7 @@ System::Globalization::RegionInfo::RegionInfo(const String &name)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ad | const String\& | Dil & Bölge çifti (sadece bölge değil). Örneğin: "en-US" veya "en_US". |
+| name | const String\& | Dil ve Bölge çifti (sadece bölge değil). Örneğin: "en-US" veya "en_US". |
 ## Açıklamalar
 
 

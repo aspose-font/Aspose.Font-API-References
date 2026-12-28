@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::Add method"
+title: "System::Xml::Schema::XmlSchemaCollection::Add yöntemi"
 linktitle: "Add"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaCollection::Add yöntemi. XmlSchema'ı C++'ta koleksiyona ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaCollection::Add yöntemi. XmlSchema'ı C++'da koleksiyona ekler."
 type: docs
 weight: 200
 url: /tr/cpp/system.xml.schema/xmlschemacollection/add/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.schema/xmlschemacollection/add/
 ## XmlSchemaCollection::Add(const SharedPtr\<XmlSchema\>\&) method
 
 
-[XmlSchema](../../xmlschema/) koleksiyona ekler.
+Koleksiyona [XmlSchema](../../xmlschema/) ekler.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchema> &schema)
@@ -19,7 +19,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Koleksiyona eklenecek [XmlSchema](../../xmlschema/). |
+| schema | const SharedPtr\<XmlSchema\>\& | Koleksiyona eklemek için [XmlSchema](../../xmlschema/). |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 ## XmlSchemaCollection::Add(const SharedPtr\<XmlSchema\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-[XmlSchema](../../xmlschema/) koleksiyona ekler. Belirtilen [XmlResolver](../../../system.xml/xmlresolver/) herhangi bir dış referansı çözmek için kullanılır.
+[XmlSchema](../../xmlschema/) koleksiyona ekler. Belirtilen [XmlResolver](../../../system.xml/xmlresolver/) dış referansları çözmek için kullanılır.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchema> &schema, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -44,8 +44,8 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Koleksiyona eklenecek [XmlSchema](../../xmlschema/). |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | **include** ve **import** öğelerinde başvurulan ad alanlarını çözmek için kullanılan [XmlResolver](../../../system.xml/xmlresolver/). Bu **nullptr** ise, dış referanslar çözülmez. |
+| schema | const SharedPtr\<XmlSchema\>\& | Koleksiyona eklemek için [XmlSchema](../../xmlschema/). |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) **include** ve **import** öğelerinde başvurulan ad alanlarını çözmek için kullanılır. Bu **nullptr** ise, dış referanslar çözülmez. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 ## XmlSchemaCollection::Add(const SharedPtr\<XmlSchemaCollection\>\&) method
 
 
-Verilen koleksiyonda tanımlı tüm ad alanlarını (ilişkili şemaları dahil) bu koleksiyona ekler.
+Verilen koleksiyonda tanımlanan tüm ad alanlarını (ilişkili şemaları dahil) bu koleksiyona ekler.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaCollection> &schema)
@@ -76,7 +76,6 @@ void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaColl
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaCollection](../)
 * Class [XmlSchemaCollection](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -92,12 +91,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ns | const String\& | Şema ile ilişkili ad alanı URI'si. XML Şemaları için, bu genellikle **targetNamespace** olur. |
+| ns | const String\& | Şema ile ilişkili ad alanı URI'si. XML Şemaları için bu genellikle **targetNamespace** olur. |
 | reader | const SharedPtr\<XmlReader\>\& | Eklemek için şemayı içeren [XmlReader](../../../system.xml/xmlreader/). |
 
 ### ReturnValue
 
-Şema koleksiyonuna eklenen [XmlSchema](../../xmlschema/); eklenen şema bir XDR şemasıysa veya şemada derleme hataları varsa **nullptr**.
+Şema koleksiyonuna eklenen [XmlSchema](../../xmlschema/); eklenen şema bir XDR şeması ise veya şemada derleme hataları varsa **nullptr**.
 
 ## Ayrıca Bakınız
 
@@ -111,7 +110,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 ## XmlSchemaCollection::Add(const String\&, const SharedPtr\<XmlReader\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-[XmlReader](../../../system.xml/xmlreader/) içinde bulunan şemayı şema koleksiyonuna ekler. Belirtilen [XmlResolver](../../../system.xml/xmlresolver/) herhangi bir dış kaynağı çözmek için kullanılır.
+[XmlReader](../../../system.xml/xmlreader/) içinde bulunan şemayı şema koleksiyonuna ekler. Belirtilen [XmlResolver](../../../system.xml/xmlresolver/) dış kaynakları çözmek için kullanılır.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const SharedPtr<XmlReader> &reader, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -120,13 +119,13 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ns | const String\& | Şema ile ilişkili ad alanı URI'si. XML Şemaları için, bu genellikle **targetNamespace** olur. |
+| ns | const String\& | Şema ile ilişkili ad alanı URI'si. XML Şemaları için bu genellikle **targetNamespace** olur. |
 | reader | const SharedPtr\<XmlReader\>\& | Eklemek için şemayı içeren [XmlReader](../../../system.xml/xmlreader/). |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | **include** ve **import** öğelerinde veya **x-schema** özniteliğinde (XDR şemaları) başvurulan ad alanlarını çözmek için kullanılan [XmlResolver](../../../system.xml/xmlresolver/). Bu **nullptr** ise, dış referanslar çözülmez. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) **include** ve **import** öğelerinde veya **x-schema** özniteliğinde (XDR şemaları) başvurulan ad alanlarını çözmek için kullanılır. Bu **nullptr** ise, dış referanslar çözülmez. |
 
 ### ReturnValue
 
-Şema koleksiyonuna eklenen [XmlSchema](../../xmlschema/); eklenen şema bir XDR şemasıysa veya şemada derleme hataları varsa **nullptr**.
+Şema koleksiyonuna eklenen [XmlSchema](../../xmlschema/); eklenen şema bir XDR şeması ise veya şemada derleme hataları varsa **nullptr**.
 
 ## Ayrıca Bakınız
 
@@ -141,7 +140,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 ## XmlSchemaCollection::Add(const String\&, const String\&) method
 
 
-Verilen URL tarafından bulunan şemayı şema koleksiyonuna ekler.
+Verilen URL tarafından konumlandırılan şemayı şema koleksiyonuna ekler.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const String &uri)
@@ -150,12 +149,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ns | const String\& | Şema ile ilişkili ad alanı URI'si. XML Şemaları için, bu genellikle **targetNamespace** olur. |
-| uri | const String\& | Yüklenecek şemayı belirten URL. |
+| ns | const String\& | Şema ile ilişkili ad alanı URI'si. XML Şemaları için bu genellikle **targetNamespace** olur. |
+| uri | const String\& | Yüklemek için şemayı belirten URL. |
 
 ### ReturnValue
 
-Şema koleksiyonuna eklenen [XmlSchema](../../xmlschema/); eklenen şema bir XDR şemasıysa veya şemada derleme hataları varsa **nullptr**.
+Şema koleksiyonuna eklenen [XmlSchema](../../xmlschema/); eklenen şema bir XDR şeması ise veya şemada derleme hataları varsa **nullptr**.
 
 ## Ayrıca Bakınız
 

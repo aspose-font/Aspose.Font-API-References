@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TtfTables::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "C++'ta  sınıfının operator!= yöntemini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da  sınıfının operator!= yöntemini nasıl kullanılır?"
 type: docs
 weight: 2200
 url: /tr/cpp/aspose.font.ttftables/operator!=/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.ttftables/operator!=/
 
 
 ```cpp
-bool Aspose::Font::TtfTables::operator!=(const TtfGaspTable::GaspRange &o1, const TtfGaspTable::GaspRange &o2)
+bool Aspose::Font::TtfTables::operator!=(TtfGaspTable::GaspRange o1, TtfGaspTable::GaspRange o2)
 ```
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::CompareTo method"
+title: "System::DateTime::CompareTo metodu"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "System::DateTime::CompareTo method. Geçerli nesne ve belirtilen DateTime sınıfı örneği tarafından temsil edilen iki tarih ve saat değerini karşılaştırır ve zaman çizelgesi üzerindeki değerlerin göreceli konumlarını gösteren değeri C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTime::CompareTo metodu. Geçerli nesne ve belirtilen DateTime sınıfı örneği tarafından temsil edilen iki tarih ve saat değerini karşılaştırır ve C++'ta zaman çizelgesi üzerindeki değerlerin göreceli konumlarını gösteren değeri döndürür."
 type: docs
 weight: 1100
 url: /tr/cpp/system/datetime/compareto/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetime/compareto/
 ## DateTime::CompareTo method
 
 
-Geçerli nesne ve belirtilen [DateTime](../) sınıfı örneği tarafından temsil edilen iki tarih ve saat değerini karşılaştırır ve zaman çizelgesi üzerindeki değerlerin göreceli konumlarını gösteren değeri döndürür.
+[DateTime](../) sınıfının belirtilen örneği ve geçerli nesne tarafından temsil edilen iki tarih ve saat değerini karşılaştırır ve değerlerin zaman çizelgesi üzerindeki göreceli konumlarını gösteren değeri döndürür.
 
 ```cpp
 int System::DateTime::CompareTo(DateTime value) const
@@ -19,15 +19,14 @@ int System::DateTime::CompareTo(DateTime value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | DateTime | Geçerli nesneyle karşılaştırmak için bir [DateTime](../) sınıfı örneği. |
+| value | DateTime | Geçerli nesneyle karşılaştırmak için [DateTime](../) sınıfının bir örneği |
 
 ### ReturnValue
 
-Geçerli nesne, **value** tarafından temsil edilen değerden daha erken bir değeri temsil ediyorsa 0'dan küçük bir değer; iki nesne tarafından temsil edilen değerler aynıysa 0; geçerli nesne, **value** tarafından temsil edilen değerden daha sonraki bir değeri temsil ediyorsa 0'dan büyük bir değer.
+**value** tarafından temsil edilen değerden daha erken bir değer temsil ediyorsa 0'dan küçük bir değer; her iki nesne tarafından temsil edilen değerler aynıysa 0; **value** tarafından temsil edilen değerden daha sonraki bir değer temsil ediyorsa 0'dan büyük bir değer.
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

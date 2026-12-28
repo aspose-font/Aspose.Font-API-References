@@ -1,8 +1,8 @@
 ---
-title: "System::ExceptionWrapper::operator= metodu"
+title: "System::ExceptionWrapper::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::ExceptionWrapper::operator= metodu. C++'ta atama operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::ExceptionWrapper::operator= yöntemi. C++'ta atama operatörü."
 type: docs
 weight: 400
 url: /tr/cpp/system/exceptionwrapper/operator=/
@@ -28,7 +28,6 @@ Yeni atanmış değerle örnek.
 ## Ayrıca Bakınız
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::operator=(ExceptionWrapper\&&) method
@@ -47,11 +46,10 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(ExceptionWrapper &&oth
 
 ### ReturnValue
 
-Yeni taşınan değerle bir örnek.
+Yeni taşınmış değerle örnek.
 
 ## Ayrıca Bakınız
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

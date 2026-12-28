@@ -1,10 +1,10 @@
 ---
 title: "System::Text::EncoderExceptionFallbackBuffer sınıfı"
 linktitle: "EncoderExceptionFallbackBuffer"
-second_title: "Aspose.Font için C++"
-description: "System::Text::EncoderExceptionFallbackBuffer sınıfı. İstisna fırlatan kodlama geri dönüş stratejisi için tampon. Aslında hiçbir şey depolamaz, bunun yerine istisna fırlatır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığıt üzerinde veya operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::EncoderExceptionFallbackBuffer sınıfı. İstisna fırlatan kodlama geri dönüş stratejisi için tampon. Aslında hiçbir şey depolamaz, ancak bunun yerine istisna fırlatır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 1100
+weight: 1200
 url: /tr/cpp/system.text/encoderexceptionfallbackbuffer/
 ---
 ## EncoderExceptionFallbackBuffer class

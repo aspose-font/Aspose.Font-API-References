@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OfType metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_OfType method"
 linktitle: "LINQ_OfType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_OfType metodu. C++'da belirtilen türe göre dizinin öğelerini filtreler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_OfType yöntemi. C++'ta belirtilen türe göre dizinin öğelerini filtreler."
 type: docs
-weight: 2200
+weight: 2400
 url: /tr/cpp/system.collections.generic/ienumerable/linq_oftype/
 ---
 ## IEnumerable::LINQ_OfType() method
@@ -23,7 +23,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-ResultType dizisinden öğeler içeren bir [IEnumerable](../).
+ResultType dizisinden öğeleri içeren bir [IEnumerable](../).
 
 ## Ayrıca Bakınız
 

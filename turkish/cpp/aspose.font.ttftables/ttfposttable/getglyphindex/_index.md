@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex method"
+title: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex metodu"
 linktitle: "GetGlyphIndex"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex method. C++'ta glif adıyla glif indeksini alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex metodu. C++'da glif adıyla glif indeksini alır."
 type: docs
 weight: 1400
 url: /tr/cpp/aspose.font.ttftables/ttfposttable/getglyphindex/
@@ -13,17 +13,17 @@ url: /tr/cpp/aspose.font.ttftables/ttfposttable/getglyphindex/
 Glif adına göre glif indeksini alır.
 
 ```cpp
-uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(System::String glyphName)
+uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(const System::String &glyphName)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphName | System::String | Glif adı. |
+| glyphName | const System::String\& | Glif adı. |
 
 ### ReturnValue
 
-Glif indeksi. Bu yazı tipi dosyasındaki glifler için PostScript adı bilgisi sağlanmadığında, tanımsız glif veya ".notdef" glifi olan 0 indeksini döndürür.
+Glif indeksi. Bu yazı tipi dosyasındaki glifler için PostScript adı bilgisi sağlanmadığında, tanımsız glif veya \".notdef\" glifi olan 0 indeksini döndürür.
 
 ## Ayrıca Bakınız
 

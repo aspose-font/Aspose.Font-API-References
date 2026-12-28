@@ -1,8 +1,8 @@
 ---
 title: "System::Text::Encoding::GetString yöntemi"
 linktitle: "GetString"
-second_title: "Aspose.Font için C++"
-description: "System::Text::Encoding::GetString yöntemi. C++'ta bir bayt tamponunu dizeye çözer."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::Encoding::GetString yöntemi. C++'ta bir bayt tamponunu bir dizeye çözer."
 type: docs
 weight: 2700
 url: /tr/cpp/system.text/encoding/getstring/
@@ -46,7 +46,7 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int in
 | --- | --- | --- |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) baytları okumak için. |
 | indeks | int | Giriş tamponu ofseti. |
-| count | int | Giriş tamponu boyutu. |
+| sayım | int | Giriş tamponu boyutu. |
 
 ### ReturnValue
 
@@ -56,6 +56,31 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int in
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
+## Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Bayt tamponunu bir dizeye çözer.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) baytları okumak için. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## Ayrıca Bakınız
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -97,7 +122,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 | --- | --- | --- |
 | bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) baytları okumak için. |
 | indeks | int | Giriş tamponu ofseti. |
-| count | int | Giriş tamponu boyutu. |
+| sayım | int | Giriş tamponu boyutu. |
 
 ### ReturnValue
 
@@ -147,7 +172,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 | --- | --- | --- |
 | bytes | System::Details::StackArray\<uint8_t, N\> | [Buffer](../../../system/buffer/) baytları okumak için. |
 | indeks | int | Giriş tamponu ofseti. |
-| count | int | Giriş tamponu boyutu. |
+| sayım | int | Giriş tamponu boyutu. |
 
 ### ReturnValue
 

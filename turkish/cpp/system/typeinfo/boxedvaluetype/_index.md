@@ -1,8 +1,8 @@
 ---
 title: "System::TypeInfo::BoxedValueType yöntemi"
 linktitle: "BoxedValueType"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::BoxedValueType yöntemi. C++'ta birden fazla Boxed* sınıfı tarafından paylaşılacak BoxedValue tipi için benzersiz bir TypeInfo yapısı sağlar."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::BoxedValueType yöntemi. C++'ta birden çok Boxed* sınıfı tarafından paylaşılacak BoxedValue tipi için benzersiz TypeInfo yapısı sağlar."
 type: docs
 weight: 100
 url: /tr/cpp/system/typeinfo/boxedvaluetype/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/typeinfo/boxedvaluetype/
 ## TypeInfo::BoxedValueType method
 
 
-Benzersiz bir [TypeInfo](../) yapısı, birden fazla Boxed* sınıfı tarafından paylaşılacak [BoxedValue](../boxedvalue/) tipi için sağlar.
+Birden çok Boxed* sınıfı tarafından paylaşılacak [BoxedValue](../boxedvalue/) tipi için benzersiz [TypeInfo](../) yapısı sağlar.
 
 ```cpp
 template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
@@ -19,7 +19,7 @@ template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | [TypeInfo](../) yapısını tutacak tip. |
+| T | Tip, [TypeInfo](../) yapısını tutmak için. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
 
 ## Ayrıca Bakınız
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

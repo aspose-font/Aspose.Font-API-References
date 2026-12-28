@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator yöntemi"
+title: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator method"
 linktitle: "virtualizeEndConstIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator yöntemi. Mevcut kapsayıcı için C++'da son const yineleyicisinin uygulamasını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator method. Mevcut konteyner için son sabit yineleyicisinin uygulamasını C++'de alır."
 type: docs
-weight: 1700
+weight: 1800
 url: /tr/cpp/system.collections.generic/baseset/virtualizeendconstiterator/
 ---
 ## BaseSet::virtualizeEndConstIterator method

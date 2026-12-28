@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlReaderSettings::Clone yöntemi. C++'ta XmlReaderSettings örneğinin bir kopyasını oluşturur."
+title: "System::Xml::XmlReaderSettings::Clone metodu"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlReaderSettings::Clone metodu. C++'da XmlReaderSettings örneğinin bir kopyasını oluşturur."
 type: docs
 weight: 300
 url: /tr/cpp/system.xml/xmlreadersettings/clone/
@@ -24,7 +24,6 @@ Klonlanmış [XmlReaderSettings](../) nesnesi.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlReaderSettings](../)
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

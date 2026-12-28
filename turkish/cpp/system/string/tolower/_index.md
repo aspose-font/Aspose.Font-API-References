@@ -1,16 +1,16 @@
 ---
 title: "System::String::ToLower method"
 linktitle: "ToLower"
-second_title: "Aspose.Font için C++"
-description: "System::String::ToLower yöntemi. Tüm string'in karakterlerini C++'da küçük harfe dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::ToLower yöntemi. C++'da dize'nin tüm karakterlerini küçük harfe dönüştürür."
 type: docs
-weight: 4900
+weight: 5000
 url: /tr/cpp/system/string/tolower/
 ---
 ## String::ToLower() const method
 
 
-Tüm dize karakterlerini küçük harfe dönüştürür.
+Stringin tüm karakterlerini küçük harfe dönüştürür.
 
 ```cpp
 String System::String::ToLower() const
@@ -19,18 +19,17 @@ String System::String::ToLower() const
 
 ### ReturnValue
 
-Dönüştürülmüş dize.
+Dönüştürülmüş string.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::ToLower(const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-Tüm dize karakterlerini belirli bir kültür kullanarak küçük harfe dönüştürür.
+Belirli bir kültür kullanarak tüm dize karakterlerini küçük harfe dönüştürür.
 
 ```cpp
 String System::String::ToLower(const SharedPtr<System::Globalization::CultureInfo> &cultureInfo) const
@@ -43,11 +42,10 @@ String System::String::ToLower(const SharedPtr<System::Globalization::CultureInf
 
 ### ReturnValue
 
-Dönüştürülmüş dize.
+Dönüştürülmüş string.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

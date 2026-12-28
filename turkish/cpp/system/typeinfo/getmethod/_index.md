@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::GetMethod metodu"
 linktitle: "GetMethod"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetMethod metodu. Belirtilen ada sahip yöntemi C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetMethod metodu. Belirtilen ada sahip yöntemi C++'de alır."
 type: docs
-weight: 3900
+weight: 4100
 url: /tr/cpp/system/typeinfo/getmethod/
 ---
 ## TypeInfo::GetMethod method
@@ -19,7 +19,7 @@ SharedPtr<System::Reflection::MethodInfo> System::TypeInfo::GetMethod(const Stri
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ad | const String\& | Alınacak yöntemin adı. |
+| name | const String\& | Alınacak yöntemin adı. |
 
 ### ReturnValue
 

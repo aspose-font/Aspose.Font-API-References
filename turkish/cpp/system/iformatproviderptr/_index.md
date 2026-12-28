@@ -1,16 +1,16 @@
 ---
 title: "System::IFormatProviderPtr typedef"
 linktitle: "IFormatProviderPtr"
-second_title: "Aspose.Font için C++"
-description: "System::IFormatProviderPtr typedef. C++'ta System::IFormatProvider sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::IFormatProviderPtr typedef. C++'ta System::IFormatProvider sınıfının bir örneğine işaret eden bir akıllı göstericiye takma ad."
 type: docs
-weight: 12300
+weight: 13600
 url: /tr/cpp/system/iformatproviderptr/
 ---
 ## IFormatProviderPtr typedef
 
 
-Bir akıllı göstericinin, [System::IFormatProvider](../iformatprovider/) sınıfının bir örneğine işaret etmesi için bir takma addır.
+Bir akıllı göstericiye takma ad; bu gösterici, [System::IFormatProvider](../iformatprovider/) sınıfının bir örneğine işaret eder.
 
 ```cpp
 typedef System::SmartPtr<System::IFormatProvider> System::IFormatProviderPtr

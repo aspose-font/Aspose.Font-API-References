@@ -1,10 +1,10 @@
 ---
 title: "System::Console::SetIn yöntemi"
 linktitle: "SetIn"
-second_title: "Aspose.Font için C++"
-description: "System::Console::SetIn yöntemi. C++'da In özelliğini belirtilen TextReader nesnesine ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Console::SetIn yöntemi. In özelliğini belirtilen TextReader nesnesine C++'ta atar."
 type: docs
-weight: 800
+weight: 900
 url: /tr/cpp/system/console/setin/
 ---
 ## Console::SetIn method
@@ -19,7 +19,7 @@ static void System::Console::SetIn(const SharedPtr<System::IO::TextReader> &valu
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<System::IO::TextReader\>\& | In özelliğine atanacak TextReader nesnesi |
+| value | const SharedPtr\<System::IO::TextReader\>\& | In özelliğine atanacak TextReader nesnesi |
 
 ## Ayrıca Bakınız
 

@@ -1,16 +1,16 @@
 ---
 title: "System::Runtime::InteropServices::Marshal::PtrToStringUTF8 yöntemi"
 linktitle: "PtrToStringUTF8"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringUTF8 yöntemi. C++'ta yönetilmeyen sıfır sonlandırmalı UTF8 dizesinden yönetilen String oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::PtrToStringUTF8 yöntemi. C++'ta yönetilmeyen sıfır sonlandırmalı UTF8-dizeden yönetilen String oluşturur."
 type: docs
-weight: 800
+weight: 900
 url: /tr/cpp/system.runtime.interopservices/marshal/ptrtostringutf8/
 ---
 ## Marshal::PtrToStringUTF8(IntPtr) method
 
 
-Yönetilmeyen sıfır sonlandırmalı UTF8 dizesinden yönetilen [String](../../../system/string/) oluşturur.
+Yönetilmeyen sıfır sonlandırmalı UTF8-dizeden yönetilen [String](../../../system/string/) oluşturur.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUTF8(IntPtr ptr)
@@ -34,7 +34,7 @@ Yönetilen bir dize.
 ## Marshal::PtrToStringUTF8(IntPtr, int) method
 
 
-Yönetilmeyen UTF8 dizesinden yönetilen [String](../../../system/string/) oluşturur.
+Yönetilmeyen UTF8-dizeden yönetilen [String](../../../system/string/) oluşturur.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUTF8(IntPtr ptr, int length)

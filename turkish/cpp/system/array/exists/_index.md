@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Exists yöntemi"
+title: "System::Array::Exists metodu"
 linktitle: "Exists"
-second_title: "Aspose.Font için C++"
-description: "System::Array::Exists yöntemi. Belirtilen Array nesnesinin, belirtilen koşulu sağlayan bir eleman içerip içermediğini C++'ta belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::Exists metodu. Belirtilen Array nesnesinin, belirtilen koşul (predicate) gereksinimlerini karşılayan bir öğe içerip içermediğini C++'ta belirler."
 type: docs
-weight: 5000
+weight: 5200
 url: /tr/cpp/system/array/exists/
 ---
 ## Array::Exists method
 
 
-Belirtilen [Array](../) nesnesinin, belirtilen koşulu sağlayan bir eleman içerip içermediğini belirler.
+Belirtilen [Array](../) nesnesinin, belirtilen koşul (predicate) gereksinimlerini karşılayan bir öğe içerip içermediğini belirler.
 
 ```cpp
 static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> match)
@@ -19,12 +19,12 @@ static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> mat
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | ArrayPtr\<T\> | Elemanın aranacağı dizi |
-| eşleşme | std::function\<bool(T)> | Gereksinimleri tanımlayan ve bir elemanın bunları sağlayıp sağlamadığını kontrol eden fonksiyon nesnesi |
+| arr | ArrayPtr\<T\> | Öğenin aranacağı dizi |
+| eşleşme | std::function\<bool(T)> | Gereksinimleri tanımlayan ve bir öğenin bunları karşılayıp karşılamadığını kontrol eden fonksiyon nesnesi |
 
 ### ReturnValue
 
-**arr** belirtilen **match** gereksinimlerini sağlayan bir eleman içeriyorsa doğru
+Eğer **arr** tanımlanan **match** gereksinimlerini karşılayan bir öğe içeriyorsa doğru
 
 ## Ayrıca Bakınız
 

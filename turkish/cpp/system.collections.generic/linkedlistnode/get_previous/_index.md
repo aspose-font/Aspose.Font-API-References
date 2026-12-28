@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_Previous metod"
+title: "System::Collections::Generic::LinkedListNode::get_Previous yöntemi"
 linktitle: "get_Previous"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::LinkedListNode::get_Previous metod. C++'da önceki düğümü alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::LinkedListNode::get_Previous yöntemi. C++'de önceki düğümü alır."
 type: docs
 weight: 400
 url: /tr/cpp/system.collections.generic/linkedlistnode/get_previous/
@@ -19,12 +19,11 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedListNode<T>::ge
 
 ### ReturnValue
 
-Önceki düğüme işaretçi (varsa) veya null.
+Önceki düğüme (varsa) veya null'a işaretçi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [LinkedListNode](../)
 * Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

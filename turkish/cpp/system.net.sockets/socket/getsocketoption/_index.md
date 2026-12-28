@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::GetSocketOption method"
 linktitle: "GetSocketOption"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Sockets::Socket::GetSocketOption method. C++'da belirtilen seçenek adını karşılayan değeri döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Sockets::Socket::GetSocketOption yöntemi. C++'ta belirtilen seçenek adını karşılayan değeri döndürür."
 type: docs
 weight: 3900
 url: /tr/cpp/system.net.sockets/socket/getsocketoption/
@@ -24,12 +24,11 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 
 ### ReturnValue
 
-Belirtilen seçenek adını karşılayan değer.
+Belirtilen seçenek adına karşılık gelen değer.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Class [Socket](../)
@@ -53,7 +52,7 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 
 ### ReturnValue
 
-Belirtilen seçenek adını karşılayan değer.
+Belirtilen seçenek adına karşılık gelen değer.
 
 ## Ayrıca Bakınız
 
@@ -77,7 +76,7 @@ void System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel
 | --- | --- | --- |
 | optionLevel | SocketOptionLevel | Soket seçenek seviyesi. |
 | optionName | SocketOptionName | Seçenek adı. |
-| optionValue | System::ArrayPtr\<uint8_t\> | İlgili değerin atanacağı çıktı parametresi. |
+| optionValue | System::ArrayPtr\<uint8_t\> | Karşılık gelen değerin atanacağı çıktı parametresi. |
 
 ## Ayrıca Bakınız
 

@@ -1,10 +1,10 @@
 ---
 title: "System::Security::Cryptography::Pkcs ad alanı"
 linktitle: "System::Security::Cryptography::Pkcs"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta System::Security::Cryptography::Pkcs ad alanını nasıl kullanılır."
 type: docs
-weight: 6100
+weight: 6600
 url: /tr/cpp/system.security.cryptography.pkcs/
 ---
 
@@ -14,6 +14,6 @@ url: /tr/cpp/system.security.cryptography.pkcs/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [CmsSigner](./cmssigner/) | CMS kullanarak nesneleri imzalamak için API sağlar. Nesneleri kendisi imzalamaz, bunun için SignedCMS sınıfını kullanın. Henüz uygulanmadı. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) fonksiyonu kullanılarak allocate edilmelidir. Bu tipin bir örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya assert hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
-| [ContentInfo](./contentinfo/) | CMS/PKCS #7 standardı tarafından tanımlanan içerik bilgisi. Henüz uygulanmadı. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) fonksiyonu kullanılarak allocate edilmelidir. Bu tipin bir örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya assert hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
-| [SignedCms](./signedcms/) | CMS/PKCS #7 standardına göre içerik imzalar. Henüz uygulanmadı. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu tür bir örneği yığına (stack) ya da new operatörüyle oluşturmamalısınız, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirin. |
+| [CmsSigner](./cmssigner/) | CMS kullanarak nesneleri imzalamak için API sağlar. Nesneleri kendiliğinden imzalamaz, bunun için SignedCMS sınıfını kullanın. Henüz uygulanmadı. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Her zaman bu sınıfı [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
+| [ContentInfo](./contentinfo/) | CMS/PKCS #7 standardı tarafından tanımlanan içerik bilgisi. Henüz uygulanmadı. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Her zaman bu sınıfı [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
+| [SignedCms](./signedcms/) | CMS/PKCS #7 standardına göre içeriği imzalar. Henüz uygulanmadı. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Her zaman bu sınıfı [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |

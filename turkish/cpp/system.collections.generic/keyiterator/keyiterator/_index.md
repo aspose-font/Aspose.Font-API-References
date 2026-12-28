@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyIterator::KeyIterator yapıcı"
+title: "System::Collections::Generic::KeyIterator::KeyIterator constructor"
 linktitle: "KeyIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::KeyIterator::KeyIterator yapıcı. C++'de yapıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::KeyIterator::KeyIterator constructor. C++'de yapıcı."
 type: docs
 weight: 100
 url: /tr/cpp/system.collections.generic/keyiterator/keyiterator/
@@ -19,8 +19,8 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | Tutmak için yineleyici. |
-| end | const typename Dict::map_t::const_iterator\& | Konteynerin sonundaki yineleyici. |
+| yineleyici | const typename Dict::map_t::const_iterator\& | Tutmak için yineleyici. |
+| end | const typename Dict::map_t::const_iterator\& | Konteynerin sonuna olan yineleyici. |
 
 ## Ayrıca Bakınız
 
@@ -30,7 +30,7 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict
 ## KeyIterator::KeyIterator(KeyIterator\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other) noexcept
@@ -43,7 +43,6 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other
 
 ## Ayrıca Bakınız
 
-* Class [KeyIterator](../)
 * Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,8 +58,8 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(typename Dict::map_
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | Tutmak için yineleyici. |
-| end | typename Dict::map_t::const_iterator\&& | Konteynerin sonundaki yineleyici. |
+| yineleyici | typename Dict::map_t::const_iterator\&& | Tutmak için yineleyici. |
+| end | typename Dict::map_t::const_iterator\&& | Konteynerin sonuna olan yineleyici. |
 
 ## Ayrıca Bakınız
 

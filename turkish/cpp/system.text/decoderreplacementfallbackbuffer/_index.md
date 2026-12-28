@@ -1,10 +1,10 @@
 ---
-title: "System::Text::DecoderReplacementFallbackBuffer class"
+title: "System::Text::DecoderReplacementFallbackBuffer sınıfı"
 linktitle: "DecoderReplacementFallbackBuffer"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Text::DecoderReplacementFallbackBuffer sınıfı. C++'ta kod çözme geri dönüş stratejisini değiştirmek için tampon."
 type: docs
-weight: 800
+weight: 900
 url: /tr/cpp/system.text/decoderreplacementfallbackbuffer/
 ---
 ## DecoderReplacementFallbackBuffer class
@@ -25,7 +25,7 @@ class DecoderReplacementFallbackBuffer : public System::Text::DecoderFallbackBuf
 | [get_Remaining](./get_remaining/)() const override | Tampondaki kalan karakter sayısını alır. |
 | [GetNextChar](./getnextchar/)() override | Sonraki kullanılabilir karakteri alır. |
 | [MovePrevious](./moveprevious/)() override | Önceki karaktere hareket eder. |
-| [Reset](./reset/)() override | Tamponu başlangıç durumuna sıfırlar ([Fallback()](./fallback/) çağrısından önce). |
+| [Reset](./reset/)() override | Tamponu başlangıç durumuna sıfırlar ( [Fallback()](./fallback/) çağrısından önce). |
 ## Ayrıca Bakınız
 
 * Class [DecoderFallbackBuffer](../decoderfallbackbuffer/)

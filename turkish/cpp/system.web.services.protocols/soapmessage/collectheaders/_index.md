@@ -1,7 +1,7 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders yöntemi"
+title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders method"
 linktitle: "CollectHeaders"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Web::Services::Protocols::SoapMessage::CollectHeaders yöntemi. C++'ta SOAP başlıklarının iç koleksiyonunu ayarlar."
 type: docs
 weight: 200
@@ -10,7 +10,7 @@ url: /tr/cpp/system.web.services.protocols/soapmessage/collectheaders/
 ## SoapMessage::CollectHeaders method
 
 
-SOAP başlıklarının dahili koleksiyonunu ayarlar.
+SOAP başlıklarının iç koleksiyonunu ayarlar.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::SharedPtr<Object> target, System::ArrayPtr<System::SharedPtr<SoapHeaderMapping>> headers, SoapHeaderDirection direction)
@@ -19,14 +19,13 @@ void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::Share
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| target | System::SharedPtr\<Object\> | SOAP başlıklarının alınacağı nesne. |
-| headers | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | İç koleksiyonun doldurulacağı bir başlık koleksiyonu. |
-| direction | SoapHeaderDirection | SOAP başlık yönü. |
+| hedef | System::SharedPtr\<Object\> | SOAP başlıklarını alacağı nesne. |
+| başlıklar | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | İç koleksiyonun doldurulacağı başlıkların bir koleksiyonu. |
+| yön | SoapHeaderDirection | SOAP başlık yönü. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapMessage](../)

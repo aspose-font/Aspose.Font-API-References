@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Reverse metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_Reverse yöntemi"
 linktitle: "LINQ_Reverse"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Reverse metodu. C++'da bir dizideki öğelerin sırasını tersine çevirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_Reverse yöntemi. C++'ta bir dizideki öğelerin sırasını tersine çevirir."
 type: docs
-weight: 2500
+weight: 2700
 url: /tr/cpp/system.collections.generic/ienumerable/linq_reverse/
 ---
 ## IEnumerable::LINQ_Reverse method
 
 
-Bir dizinin öğelerinin sırasını tersine çevirir.
+Bir dizideki öğelerin sırasını tersine çevirir.
 
 ```cpp
 SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>::LINQ_Reverse()
@@ -19,7 +19,7 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 ### ReturnValue
 
-Girdi dizisinin öğelerine ters sırada karşılık gelen bir dizi.
+Giriş dizisinin öğelerine ters sırada karşılık gelen bir dizi.
 
 ## Ayrıca Bakınız
 

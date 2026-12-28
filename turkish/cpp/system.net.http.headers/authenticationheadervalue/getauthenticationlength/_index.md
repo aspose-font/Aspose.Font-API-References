@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength yöntemi"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength metodu"
 linktitle: "GetAuthenticationLength"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength yöntemi. Belirtilen dizeyi ayrıştırır ve C++'da dize temsilinin son indeksini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength metodu. Belirtilen dizeyi ayrıştırır ve dize temsilinin son indeksini C++'ta döndürür."
 type: docs
 weight: 800
 url: /tr/cpp/system.net.http.headers/authenticationheadervalue/getauthenticationlength/
@@ -20,18 +20,17 @@ static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthent
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | Dize | Ayrıştırılması gereken dize. |
-| startIndex | int32_t | Ayrıştırma için bir başlangıç konumu. |
+| startIndex | int32_t | Ayrıştırma için başlangıç konumu. |
 | parsedValue | System::SharedPtr\<Object\>\& | Ayrıştırılmış bir değerin atanacağı çıktı parametresi. |
 
 ### ReturnValue
 
-Ayrıştırılmış bir alt dize uzunluğu, aksi takdirde 0.
+Ayrıştırılmış bir alt dizenin uzunluğu, aksi takdirde 0.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatype::ChangeType yöntemi"
+title: "System::Xml::Schema::XmlSchemaDatatype::ChangeType method"
 linktitle: "ChangeType"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::ChangeType yöntemi. XmlSchemaDatatype tarafından temsil edilen XML şema tipinin geçerli temsillerinden biri olan belirtilen değeri, C++'ta belirtilen çalışma zamanı tipine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaDatatype::ChangeType method. XmlSchemaDatatype tarafından temsil edilen XML şema tipinin geçerli temsillerinden biri olan belirtilen değeri, C++'da belirtilen çalışma zamanı tipine dönüştürür."
 type: docs
 weight: 100
 url: /tr/cpp/system.xml.schema/xmlschemadatatype/changetype/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.schema/xmlschemadatatype/changetype/
 ## XmlSchemaDatatype::ChangeType(SharedPtr\<Object\>, const TypeInfo\&) method
 
 
-Belirtilen değeri, [XmlSchemaDatatype](../) tarafından temsil edilen XML şema tipinin geçerli temsillerinden biri olan tipten, belirtilen çalışma zamanı tipine dönüştürür.
+Belirtilen değeri, türü [XmlSchemaDatatype](../) tarafından temsil edilen XML şema tipinin geçerli temsillerinden biri olan, belirtilen çalışma zamanı tipine dönüştürür.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ChangeType(SharedPtr<Object> value, const TypeInfo &targetType)
@@ -19,8 +19,8 @@ virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ChangeType(Sha
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | SharedPtr\<Object\> | Belirtilen tipe dönüştürülmek üzere giriş değeri. |
-| targetType | const TypeInfo\& | Giriş değerini dönüştürmek için hedef tür. |
+| value | SharedPtr\<Object\> | Belirtilen tipe dönüştürülecek giriş değeri. |
+| targetType | const TypeInfo\& | Giriş değerinin dönüştürüleceği hedef tip. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Dönüştürülmüş giriş değeri.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlSchemaDatatype](../)
 * Namespace [System::Xml::Schema](../../)
@@ -37,7 +36,7 @@ Dönüştürülmüş giriş değeri.
 ## XmlSchemaDatatype::ChangeType(SharedPtr\<Object\>, const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Belirtilen değeri, türü [XmlSchemaDatatype](../) tarafından temsil edilen XML şema türünün geçerli temsillerinden biri olan, [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) kullanılarak belirtilen çalışma zamanı türüne dönüştürür; eğer [XmlSchemaDatatype](../) **xs:QName** türünü veya ondan türetilmiş bir türü temsil ediyorsa.
+Belirtilen değeri, türü [XmlSchemaDatatype](../) tarafından temsil edilen XML şema tipinin geçerli temsillerinden biri olan, [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) kullanılarak belirtilen çalışma zamanı tipine dönüştürür; bu, [XmlSchemaDatatype](../) **xs:QName** tipini veya ondan türetilen bir tipi temsil ediyorsa geçerlidir.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ChangeType(SharedPtr<Object> value, const TypeInfo &targetType, SharedPtr<IXmlNamespaceResolver> namespaceResolver)
@@ -46,9 +45,9 @@ virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ChangeType(Sha
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | SharedPtr\<Object\> | Belirtilen tipe dönüştürülmek üzere giriş değeri. |
-| targetType | const TypeInfo\& | Giriş değerini dönüştürmek için hedef tür. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Namespace öneklerini çözmek için kullanılan bir [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/). Bu, yalnızca [XmlSchemaDatatype](../) **xs:QName** türünü veya ondan türetilmiş bir türü temsil ediyorsa işe yarar. |
+| value | SharedPtr\<Object\> | Belirtilen tipe dönüştürülecek giriş değeri. |
+| targetType | const TypeInfo\& | Giriş değerinin dönüştürüleceği hedef tip. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) ad alanı öneklerini çözmek için kullanılır. Bu, yalnızca [XmlSchemaDatatype](../) **xs:QName** tipini veya ondan türetilen bir tipi temsil ediyorsa yararlıdır. |
 
 ### ReturnValue
 
@@ -57,7 +56,6 @@ Dönüştürülmüş giriş değeri.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XmlSchemaDatatype](../)

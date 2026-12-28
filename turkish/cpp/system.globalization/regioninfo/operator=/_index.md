@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::RegionInfo::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::RegionInfo sınıfının operator= yöntemini C++'da nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'de System::Globalization::RegionInfo sınıfının operator= yöntemini nasıl kullanılır."
 type: docs
 weight: 1700
 url: /tr/cpp/system.globalization/regioninfo/operator=/
@@ -18,7 +18,6 @@ RegionInfo & System::Globalization::RegionInfo::operator=(const RegionInfo &)=de
 
 ## Ayrıca Bakınız
 
-* Class [RegionInfo](../)
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

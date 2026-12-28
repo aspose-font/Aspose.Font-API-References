@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MethodBase::GetCurrentMethod metodu"
+title: "System::Reflection::MethodBase::GetCurrentMethod yöntemi"
 linktitle: "GetCurrentMethod"
-second_title: "Aspose.Font için C++"
-description: "System::Reflection::MethodBase::GetCurrentMethod metodu. Bu metod, geçerli metodun adını almayı sağlar. Çevirmen, C++'de parametre olarak ASPOSE_CURRENT_FUNCTION'ı otomatik olarak değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Reflection::MethodBase::GetCurrentMethod yöntemi. Bu yöntem, geçerli yöntem adını almayı sağlar. Çevirmen, C++'ta ASPOSE_CURRENT_FUNCTION parametresini otomatik olarak yerleştirir."
 type: docs
 weight: 400
 url: /tr/cpp/system.reflection/methodbase/getcurrentmethod/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.reflection/methodbase/getcurrentmethod/
 ## MethodBase::GetCurrentMethod method
 
 
-Bu yöntem, geçerli yöntem adını almayı sağlar. Çevirmen, ASPOSE_CURRENT_FUNCTION parametresini otomatik olarak yerleştirir.
+Bu yöntem, geçerli yöntem adını almayı sağlar. Çevirmen, parametreyi otomatik olarak ASPOSE_CURRENT_FUNCTION olarak yerleştirir.
 
 ```cpp
 static System::SharedPtr<MemberInfo> System::Reflection::MethodBase::GetCurrentMethod(const String &full_name)
@@ -19,7 +19,6 @@ static System::SharedPtr<MemberInfo> System::Reflection::MethodBase::GetCurrentM
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MemberInfo](../../memberinfo/)
 * Class [String](../../../system/string/)
 * Class [MethodBase](../)
 * Namespace [System::Reflection](../../)

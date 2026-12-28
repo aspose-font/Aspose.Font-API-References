@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::License sınıfı"
 linktitle: "Lisans"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::License sınıfı. Bileşeni C++'ta lisanslamak için yöntemler sağlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::License sınıfı. Bileşeni C++'da lisanslamak için yöntemler sağlar."
 type: docs
 weight: 2400
 url: /tr/cpp/aspose.font/license/
@@ -23,8 +23,8 @@ class License : public System::Object
 | [get_Embedded](./get_embedded/)() const | [License](./) numarası gömülü kaynak olarak eklendi. |
 | [License](./license/)() | Bu sınıfın yeni bir örneğini başlatır. |
 | [set_Embedded](./set_embedded/)(bool) | [License](./) numarası gömülü kaynak olarak eklendi. |
-| [SetLicense](./setlicense/)(System::String) | Bileşeni lisanslar. |
-| [SetLicense](./setlicense/)(System::SharedPtr\<System::IO::Stream\>) | Bileşeni lisanslar. |
+| [SetLicense](./setlicense/)(const System::String\&) | Bileşeni lisanslar. |
+| [SetLicense](./setlicense/)(const System::SharedPtr\<System::IO::Stream\>\&) | Bileşeni lisanslar. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IEnumerable::LINQ_Select yöntemi"
 linktitle: "LINQ_Select"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Collections::Generic::IEnumerable sınıfının LINQ_Select yönteminin nasıl kullanılacağını."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Collections::Generic::IEnumerable sınıfının LINQ_Select yöntemini nasıl kullanılır."
 type: docs
-weight: 2600
+weight: 2800
 url: /tr/cpp/system.collections.generic/ienumerable/linq_select/
 ---
 ## IEnumerable::LINQ_Select(const Func\<Source, int32_t, Result\>\&) method
@@ -44,7 +44,7 @@ template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Ge
 ## IEnumerable::LINQ_Select(const Func\<T, int32_t, ResultType\>\&) method
 
 
-Bir dizinin her öğesini, öğenin indeksini dahil ederek yeni bir forma dönüştürür.
+Bir dizinin her öğesini, öğenin indeksini ekleyerek yeni bir forma dönüştürür.
 
 ```cpp
 template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collections::Generic::IEnumerable<T>::LINQ_Select(const Func<T, int32_t, ResultType> &selector)
@@ -61,7 +61,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Bir [IEnumerable](../) **selector** işlevi tarafından döndürülen öğeleri içerir.
+Bir **selector** işlevi tarafından döndürülen öğeleri içeren bir [IEnumerable](../).
 
 ## Ayrıca Bakınız
 
@@ -91,7 +91,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Bir [IEnumerable](../) **selector** işlevi tarafından döndürülen öğeleri içerir.
+Bir **selector** işlevi tarafından döndürülen öğeleri içeren bir [IEnumerable](../).
 
 ## Ayrıca Bakınız
 

@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectType sınıf"
+title: "System::ObjectType sınıfı"
 linktitle: "ObjectType"
-second_title: "Aspose.Font için C++"
-description: "System::ObjectType sınıf. Nesne tipi alıcılarını uygulayan statik yöntemler sağlar. Bu, örnek hizmeti olmayan statik bir tiptir. C++'ta hiçbir şekilde onun örneklerini oluşturmayınız."
+second_title: "Aspose.Font C++ için"
+description: "System::ObjectType sınıfı. Nesne tipi getter'larını uygulayan statik yöntemler sağlar. Bu, örnek hizmeti olmayan statik bir tiptir. C++'ta hiçbir şekilde onun örneklerini oluşturmayınız."
 type: docs
-weight: 5000
+weight: 5600
 url: /tr/cpp/system/objecttype/
 ---
 ## ObjectType class
 
 
-Nesne tipi alıcılarını uygulayan statik yöntemler sağlar. Bu, örnek hizmeti olmayan statik bir türdür. Herhangi bir şekilde onun örneklerini asla oluşturmamalısınız.
+Nesne tipi alıcılarını uygulayan statik yöntemler sağlar. Bu, örnek hizmeti olmayan bir statik tiptir. Herhangi bir yolla onun örneklerini asla oluşturmayın.
 
 ```cpp
 class ObjectType
@@ -32,12 +32,12 @@ class ObjectType
 | static [GetType](./gettype/)() | typeof() çevirisini uygular. MutlicastDelegate için aşırı yükleme. |
 | static [GetType](./gettype/)() | typeof() çevirisini uygular. Yapılar ve işaretçiler için aşırı yükleme. |
 | static [GetType](./gettype/)(const String\&) | typeof() çevirisini uygular. string tipi için aşırı yükleme. |
-| static [GetType](./gettype/)() | typeof() çevirisini uygular. uint8_t için aşırı yükleme. |
-| static [GetType](./gettype/)() | typeof() çevirisini uygular. uint8_t için aşırı yükleme. |
-| static [GetType](./gettype/)() | typeof() çevirisini uygular. uint8_t için aşırı yükleme. |
-| static [GetType](./gettype/)() | typeof() çevirisini uygular. uint8_t için aşırı yükleme. |
-| static [GetType](./gettype/)() | typeof() çevirisini uygular. uint8_t için aşırı yükleme. |
-| static [GetType](./gettype/)() | typeof() çevirisini uygular. uint8_t için aşırı yükleme. |
+| static [GetType](./gettype/)() | typeof() çevirisini uygular. [Void](../void/) için aşırı yükleme. |
+| static [GetType](./gettype/)() | typeof() çevirisini uygular. [Void](../void/) için aşırı yükleme. |
+| static [GetType](./gettype/)() | typeof() çevirisini uygular. [Void](../void/) için aşırı yükleme. |
+| static [GetType](./gettype/)() | typeof() çevirisini uygular. [Void](../void/) için aşırı yükleme. |
+| static [GetType](./gettype/)() | typeof() çevirisini uygular. [Void](../void/) için aşırı yükleme. |
+| static [GetType](./gettype/)() | typeof() çevirisini uygular. [Void](../void/) için aşırı yükleme. |
 ## Ayrıca Bakınız
 
 * Namespace [System](../)

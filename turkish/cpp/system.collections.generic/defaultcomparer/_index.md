@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::DefaultComparer sınıfı"
 linktitle: "DefaultComparer"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::DefaultComparer sınıfı. Varsayılan karşılaştırıcı sınıfı. Değerleri karşılaştırmak için < operatörünü ve == operatörünü kullanır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::DefaultComparer sınıfı. Varsayılan karşılaştırıcı sınıfı. Değerleri karşılaştırmak için < operatörü ve == operatörünü kullanır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek yığına (stack) ya da operator new ile oluşturulmamalıdır, aksi takdirde çalışma zamanı hataları ve/veya doğrulama hataları ortaya çıkar. Bu sınıfı her zaman C++'da System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin."
 type: docs
 weight: 1000
 url: /tr/cpp/system.collections.generic/defaultcomparer/
@@ -10,16 +10,16 @@ url: /tr/cpp/system.collections.generic/defaultcomparer/
 ## DefaultComparer class
 
 
-Varsayılan karşılaştırıcı sınıfı. Değerleri karşılaştırmak için < operatörünü ve == operatörünü kullanır. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Varsayılan karşılaştırıcı sınıfı. Değerleri karşılaştırmak için < operatörü ve == operatörünü kullanır. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek yığına (stack) ya da operator new ile oluşturulmamalıdır, aksi takdirde çalışma zamanı hataları ve/veya doğrulama hataları ortaya çıkar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 ```cpp
-template<class T>class DefaultComparer : public System::Collections::Generic::IComparer<T>
+template<class T,typename>class DefaultComparer : public System::Collections::Generic::IComparer<T>
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Karşılaştırılan tür. |
+| T | Karşılaştırılan tip. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
@@ -30,7 +30,7 @@ template<class T>class DefaultComparer : public System::Collections::Generic::IC
 | Typedef | Açıklama |
 | --- | --- |
 | [BaseType](./basetype/) | Uygulanan arayüz. |
-| [ThisType](./thistype/) | Geçerli tür. |
+| [ThisType](./thistype/) | Geçerli tip. |
 
 ## Ayrıca Bakınız
 

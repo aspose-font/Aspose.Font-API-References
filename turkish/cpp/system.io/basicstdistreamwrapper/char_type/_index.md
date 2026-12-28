@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIStreamWrapper::char_type typedef'ı"
+title: "System::IO::BasicSTDIStreamWrapper::char_type typedef"
 linktitle: "char_type"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSTDIStreamWrapper::char_type typedef'ı. C++'ta RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSTDIStreamWrapper::char_type typedef. C++'ta RTTI bilgisi."
 type: docs
 weight: 1000
 url: /tr/cpp/system.io/basicstdistreamwrapper/char_type/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/basicstdistreamwrapper/char_type/
 RTTI bilgisi.
 
 ```cpp
-using System::IO::BasicSTDIStreamWrapper< T, typename >::char_type =  typename BaseType::char_type
+using System::IO::BasicSTDIStreamWrapper< T, typename >::char_type = typename BaseType::char_type
 ```
 
 ## Ayrıca Bakınız

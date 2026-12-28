@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::BaseDictionary sınıfı"
 linktitle: "BaseDictionary"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseDictionary sınıfı. Çeşitli sözlük benzeri veri yapılarına (ör. Dictionary, SortedDictionary) ortak kodu uygular. Doğrudan kullanılmamalıdır, yalnızca kapsayıcıları tanımlarken kalıtım için kullanılabilir. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da new operatörü ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseDictionary sınıfı. Çeşitli sözlük benzeri veri yapıları (ör. Dictionary, SortedDictionary) için ortak kodu uygular. Doğrudan kullanılmamalıdır, yalnızca kapsayıcı tanımlarken kalıtım için kullanılabilir. Bu sınıfın nesneleri yalnızca System::MakeObject() fonksiyonu kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığında veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıf her zaman System::SmartPtr işaretçisine sarılmalı ve bu işaretçi fonksiyonlara argüman olarak geçirilmelidir."
 type: docs
 weight: 500
 url: /tr/cpp/system.collections.generic/basedictionary/
@@ -10,16 +10,17 @@ url: /tr/cpp/system.collections.generic/basedictionary/
 ## BaseDictionary class
 
 
-Çeşitli sözlük benzeri veri yapılarına (ör. [Dictionary](../dictionary/), [SortedDictionary](../sorteddictionary/)) ortak kodu uygular. Doğrudan kullanılmamalıdır, yalnızca kapsayıcıları tanımlarken kalıtım için kullanılabilir. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da new operatörü ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Çeşitli sözlük benzeri veri yapıları (ör. [Dictionary](../dictionary/), [SortedDictionary](../sorteddictionary/)) için ortak kodu uygular. Doğrudan kullanılmamalıdır, yalnızca kapsayıcı tanımlarken kalıtım için kullanılabilir. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) fonksiyonu kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığında veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıf her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarılmalı ve bu işaretçi fonksiyonlara argüman olarak geçirilmelidir.
 
 ```cpp
-template<typename Map>class BaseDictionary : public System::Collections::Generic::IDictionary<Map::key_type, Map::mapped_type>
+template<typename Map>class BaseDictionary : public System::Collections::Generic::IDictionary<Map::key_type, Map::mapped_type>,
+                                             public System::Collections::Generic::IReadOnlyDictionary<Map::key_type, Map::mapped_type>
 ```
 
 
 | Parametre | Açıklama |
 | --- | --- |
-| Harita | Temel harita tipi. |
+| Harita | Temel harita türü. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
@@ -30,25 +31,25 @@ template<typename Map>class BaseDictionary : public System::Collections::Generic
 | [BaseDictionary](./basedictionary/)(int, const Args\&...) | Temel harita yapıcısına argümanları iletmek için yönlendirme yapıcısı. |
 | [BaseDictionary](./basedictionary/)(BaseType *, const Args\&...) | Kopyalama yapıcısı. |
 | [BaseDictionary](./basedictionary/)(BaseType *) | Kopyalama yapıcısı. |
-| [begin](./begin/)() const | Konteynerin anahtar-değer öğesi için KVPair sarmalayıcısına bir yineleyici döndürür. C# stilinde uygulanmıştır - yineleyici get_Key() ve get_Value() arabirimiyle KVPair nesnesini döndürmelidir. Konteyner boşsa, döndürülen yineleyici [end()](../ienumerable/end/) ile eşit olacaktır. |
-| [cbegin](./cbegin/)() const | Konteynerin ilk öğesine bir yineleyici döndürür. STL stilinde uygulanmıştır. Konteyner boşsa, döndürülen yineleyici [end()](../ienumerable/end/) ile eşit olacaktır. |
-| [cend](./cend/)() const | Konteynerin son öğesini izleyen öğeye bir yineleyici döndürür. STL stilinde uygulanmıştır. Bu öğe bir yer tutucu görevi görür; ona erişmeye çalışmak tanımsız davranışa neden olur. |
+| [begin](./begin/)() const | Konteynerin anahtar-değer öğesi için KVPair sarmalayıcısına bir yineleyici döndürür. C# tarzında uygulanmıştır - yineleyici get_Key() ve get_Value() arayüzüne sahip KVPair nesnesini döndürmelidir. Eğer konteyner boşsa, döndürülen yineleyici [end()](../ienumerable/end/) ile eşit olacaktır. |
+| [cbegin](./cbegin/)() const | Konteynerin ilk öğesine bir yineleyici döndürür. STL tarzında uygulanmıştır. Eğer konteyner boşsa, döndürülen yineleyici [end()](../ienumerable/end/) ile eşit olacaktır. |
+| [cend](./cend/)() const | Konteynerin son öğesini izleyen öğeye bir yineleyici döndürür. STL tarzında uygulanmıştır. Bu öğe bir yer tutucu görevi görür; ona erişmeye çalışmak tanımsız davranışa yol açar. |
 | [Clear](./clear/)() override | Tüm öğeleri siler. |
 | [ContainsKey](./containskey/)(const key_t\&) const override | Anahtarın sözlükte bulunup bulunmadığını denetler. |
 | [ContainsValue](./containsvalue/)(const mapped_t\&) | Değerin sözlükte bulunup bulunmadığını denetler. Değerleri karşılaştırmak için == operatörünü kullanır. |
 | [data](./data/)() | Temel veri depolama erişicisi. |
 | [data](./data/)() const | Temel veri depolama erişicisi. |
-| [end](./end/)() const | Konteynerin son öğesini izleyen anahtar-değer öğesi için KVPair sarmalayıcısına bir yineleyici döndürür. C# stilinde uygulanmıştır - yineleyici get_Key() ve get_Value() arabirimiyle KVPair nesnesini döndürmelidir. Bu öğe bir yer tutucu görevi görür; ona erişmeye çalışmak tanımsız davranışa neden olur. |
+| [end](./end/)() const | Konteynerin son öğesini izleyen anahtar-değer öğesi için KVPair sarmalayıcısına bir yineleyici döndürür. C# tarzında uygulanmıştır - yineleyici get_Key() ve get_Value() arayüzüne sahip KVPair nesnesini döndürmelidir. Bu öğe bir yer tutucu görevi görür; ona erişmeye çalışmak tanımsız davranışa yol açar. |
 | [get_Count](./get_count/)() const override | Öğelerin sayısını alır. |
 | virtual [GetEnumerator](./getenumerator/)() | Enumerator örneği oluşturur, alt sınıf tarafından uygulanmalıdır. |
 | [GetValueOrDefault](./getvalueordefault/)(const key_t\&) const override | Bulunursa değeri döndürür; aksi takdirde **Value()** döndürür. |
 | [GetValueOrDefault](./getvalueordefault/)(const key_t\&, const mapped_t\&) const override | Bulunursa değeri döndürür; aksi takdirde **defaultValue** döndürür. |
 | [GetValueOrNull](./getvalueornull/)(const key_t\&) const override | Bulunursa değeri döndürür; aksi takdirde **null** döndürür. Yalnızca referans tipleri için anlamlıdır. |
-| [idx_get](./idx_get/)(const key_t\&) const override | Anahtarlı alıcı işlevi. |
+| [idx_get](./idx_get/)(const key_t\&) const override | Anahtarlı alıcı fonksiyon. |
 | [idx_set](./idx_set/)(const key_t\&, mapped_t) override | Anahtarlı ayarlayıcı işlevi. Öğeyi değiştirir veya oluşturur. |
-| virtual [operator[]](./operator[]/)(const key_t\&) | Erişimci işlev. |
-| [Remove](./remove/)(const key_t\&) override | Sözlükten belirli bir anahtarı kaldırır. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(unsigned int) override |  |
+| virtual [operator[]](./operator[]/)(const key_t\&) | Erişimci fonksiyon. |
+| [Remove](./remove/)(const key_t\&) override | Belirli anahtarı sözlükten kaldırır. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(unsigned int) override | RTTI bilgisi. |
 | [TryGetValue](./trygetvalue/)(const key_t\&, mapped_t\&) const override | Anahtarlı değeri arar ve bulunursa getirir. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Mevcut kapsayıcı için begin const yineleyicisinin uygulamasını alır. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Mevcut kapsayıcı için begin yineleyicisinin uygulamasını alır. |
@@ -58,16 +59,18 @@ template<typename Map>class BaseDictionary : public System::Collections::Generic
 
 | Typedef | Açıklama |
 | --- | --- |
-| [BaseType](./basetype/) | Uygulanan arabirim. |
-| [const_iterator](./const_iterator/) | Const iterator türü. |
-| [iterator](./iterator/) | Iterator türü. |
-| [KeyCollection](./keycollection/) | Temel depolama tipiyle doğru ayırıcıyı kullandığımızdan emin olun. |
-| [KVPair](./kvpair/) | Anahtar-değer çifti türü. |
+| [BaseType](./basetype/) | Uygulanan arayüz. |
+| [const_iterator](./const_iterator/) | Const yineleyici türü. |
+| [iterator](./iterator/) | Yineleyici türü. |
+| [KeyCollection](./keycollection/) | Temel depolama türüyle doğru ayırıcıyı kullandığımızdan emin olun. |
+| [KVPair](./kvpair/) | Anahtar-değer çifti türü |
 | [map_t](./map_t/) | Dahili harita türü. |
-| [ValueCollection](./valuecollection/) | Değerler koleksiyonu. |
+| [ValueCollection](./valuecollection/) | Değer koleksiyonu. |
+| [ValueType](./valuetype/) | Değer türü adı. |
 
 ## Ayrıca Bakınız
 
 * Class [IDictionary](../idictionary/)
+* Class [IReadOnlyDictionary](../ireadonlydictionary/)
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

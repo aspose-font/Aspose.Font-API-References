@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToUInt64 yöntemi"
+title: "System::BitConverter::ToUInt64 metodu"
 linktitle: "ToUInt64"
-second_title: "Aspose.Font için C++"
-description: "System::BitConverter::ToUInt64 yöntemi. Belirtilen diziden, belirtilen indeksten başlayarak sekiz baytı C++'de işaretsiz 64 bitlik tam sayı değerine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::BitConverter::ToUInt64 metodu. Belirtilen diziden belirtilen indeksten başlayarak sekiz baytı C++'ta işaretsiz 64-bit tamsayı değerine dönüştürür."
 type: docs
 weight: 1500
 url: /tr/cpp/system/bitconverter/touint64/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/bitconverter/touint64/
 ## BitConverter::ToUInt64(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan sekiz baytı, işaretsiz 64-bit tam sayı değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak sekiz baytı işaretsiz 64-bit tam sayı değerine dönüştürür.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
-Dönüştürmeden elde edilen işaretsiz 64 bitlik tam sayı değeri
+Dönüştürmeden elde edilen işaretsiz 64-bit tamsayı değeri
 
 ## Ayrıca Bakınız
 
@@ -35,7 +35,7 @@ Dönüştürmeden elde edilen işaretsiz 64 bitlik tam sayı değeri
 ## BitConverter::ToUInt64(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Belirtilen dizinin belirtilen indeksinden başlayan sekiz baytı, işaretsiz 64-bit tam sayı değerine dönüştürür.
+Belirtilen diziden, belirtilen indeks'ten başlayarak sekiz baytı işaretsiz 64-bit tam sayı değerine dönüştürür.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,12 +44,12 @@ static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
-| startIndex | int | Dönüştürme için baytların alınmaya başlanacağı dizideki indeks |
+| value | const System::Details::ArrayView\<uint8_t\>\& | Dönüştürülecek baytları içeren ArrayView |
+| startIndex | int | Dönüştürme için baytları almaya başlanacak dizideki [Index](../../index/) |
 
 ### ReturnValue
 
-Dönüştürmeden elde edilen işaretsiz 64 bitlik tam sayı değeri
+Dönüştürmeden elde edilen işaretsiz 64-bit tamsayı değeri
 
 ## Ayrıca Bakınız
 

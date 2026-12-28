@@ -1,7 +1,7 @@
 ---
 title: "System::Collections::BitArray::BitArray yapıcı"
 linktitle: "BitArray"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::BitArray::BitArray yapıcı. C++'da kopya yapıcı."
 type: docs
 weight: 100
@@ -24,7 +24,6 @@ System::Collections::BitArray::BitArray(const BitArray &bits)
 ## Ayrıca Bakınız
 
 * Class [BitArray](../)
-* Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BitArray::BitArray(const BitArrayPtr\&) constructor
@@ -39,7 +38,7 @@ System::Collections::BitArray::BitArray(const BitArrayPtr &array)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| array | const BitArrayPtr\& | [BitArray](../) kopyalanacak veri. |
+| array | const BitArrayPtr\& | Veri kopyalanacak [BitArray](../). |
 
 ## Ayrıca Bakınız
 
@@ -79,7 +78,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<bool> &values)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değerler | const System::ArrayPtr\<bool\>\& | Eleman bazında veri kopyalanacak kapsayıcı. |
+| değerler | const System::ArrayPtr\<bool\>\& | Veriyi eleman bazında kopyalamak için kapsayıcı. |
 
 ## Ayrıca Bakınız
 
@@ -99,7 +98,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<int> &values)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değerler | const System::ArrayPtr\<int\>\& | Bit bazında veri kopyalanacak kapsayıcı. |
+| değerler | const System::ArrayPtr\<int\>\& | Veriyi bit düzeyinde kopyalamak için kapsayıcı. |
 
 ## Ayrıca Bakınız
 
@@ -119,7 +118,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<uint8_t> &bytes)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bayt | const System::ArrayPtr\<uint8_t\>\& | Bit bazında veri kopyalanacak kapsayıcı. |
+| bayt | const System::ArrayPtr\<uint8_t\>\& | Veriyi bit düzeyinde kopyalamak için kapsayıcı. |
 
 ## Ayrıca Bakınız
 
@@ -139,7 +138,7 @@ System::Collections::BitArray::BitArray(int length, bool defaultValue=false)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| uzunluk | int | Doldurulacak eleman sayısı. |
+| uzunluk | int | Doldurulacak öğe sayısı. |
 | defaultValue | bool | Doldurma değeri. |
 
 ## Ayrıca Bakınız

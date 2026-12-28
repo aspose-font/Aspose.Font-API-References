@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::Factories ad alanı"
 linktitle: "Aspose::Font::Factories"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::Factories ad alanını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::Factories ad alanını nasıl kullanılır."
 type: docs
-weight: 700
+weight: 800
 url: /tr/cpp/aspose.font.factories/
 ---
 

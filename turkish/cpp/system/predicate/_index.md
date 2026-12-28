@@ -1,19 +1,19 @@
 ---
 title: "System::Predicate typedef"
 linktitle: "Predicate"
-second_title: "Aspose.Font için C++"
-description: "System::Predicate typedef. C++'ta tek bir argüman kabul eden ve bool değer döndüren bir çağrılabilir varlık olan bir predicate - bir işaretçiyi temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Predicate typedef. Bir predicate'e işaretçi temsil eder - tek bir argüman kabul eden ve C++'ta bool değer döndüren çağrılabilir bir varlık."
 type: docs
-weight: 12600
+weight: 13900
 url: /tr/cpp/system/predicate/
 ---
 ## Predicate typedef
 
 
-Bir koşula işaret eden göstericiyi temsil eder - tek bir argüman kabul eden ve bir bool değeri döndüren çağrılabilir bir varlık.
+Bir önermeye işaret eden göstericiyi temsil eder - tek bir argüman kabul edip bool değer döndüren çağrılabilir bir varlık.
 
 ```cpp
-using System::Predicate =  MulticastDelegate<bool(T)>
+using System::Predicate = MulticastDelegate<bool(T)>
 ```
 
 ## Açıklamalar
@@ -27,16 +27,16 @@ using System::Predicate =  MulticastDelegate<bool(T)>
 
 int main()
 {
-  // Diziyi doldur.
+  // Diziyi doldurun.
   auto arr = System::MakeArray<int>({-1, -123, 5, 3, 7});
 
-  // 3'ten büyük bir dizi öğesi döndüren predicate'i oluştur.
+  // 3'ten büyük bir dizi öğesi döndüren predicate'i oluşturun.
   const auto predicate = static_cast<System::Predicate<int>>([](int a) -> bool
   {
       return a > 3;
   });
 
-  // Oluşturulan predicate'i kullanarak dizinin ilk öğesini bulun ve yazdır.
+  // Oluşturulan predicate'i kullanarak dizinin ilk öğesini bulun ve yazdırın.
   int firstItem = System::Array<int>::Find(arr, predicate);
   std::cout << firstItem << std::endl;
 

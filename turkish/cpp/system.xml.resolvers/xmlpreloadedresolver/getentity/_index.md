@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::GetEntity metodu"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::GetEntity yöntemi"
 linktitle: "GetEntity"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::GetEntity metodu. Bir URI'yi C++'da gerçek kaynağı içeren bir nesneye eşler."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Resolvers::XmlPreloadedResolver::GetEntity yöntemi. C++'ta gerçek kaynağı içeren bir nesneye bir URI eşler."
 type: docs
 weight: 400
 url: /tr/cpp/system.xml.resolvers/xmlpreloadedresolver/getentity/
@@ -21,7 +21,7 @@ SharedPtr<Object> System::Xml::Resolvers::XmlPreloadedResolver::GetEntity(Shared
 | --- | --- | --- |
 | absoluteUri | SharedPtr\<Uri\> | [XmlResolver::ResolveUri(SharedPtr<Uri>,String)](../../../system.xml/xmlresolver/resolveuri/) çağrısından döndürülen URI. |
 | rol | Dize | Şu anda kullanılmıyor. |
-| ofObjectToReturn | const TypeInfo\& | Döndürülecek nesnenin türü. [XmlPreloadedResolver](../) URI'ler için Stream nesneleri ve TextReader nesnelerini, URI'ler [String](../../../system/string/) olarak eklendiyse destekler. İstenen tür çözümleyici tarafından desteklenmiyorsa bir istisna fırlatılır. Bu çözümleyicinin belirli bir **Type**'ı destekleyip desteklemediğini belirlemek için XmlPreloadedResolver::SupportsType(SharedPtr<Uri>,TypeInfo) metodunu kullanın. |
+| ofObjectToReturn | const TypeInfo\& | Döndürülecek nesnenin türü. [XmlPreloadedResolver](../) URI'ler için eklenen [String](../../../system/string/) tipinde olanlar için Stream nesnelerini ve TextReader nesnelerini destekler. İstenen tür çözücü tarafından desteklenmiyorsa bir istisna fırlatılır. Bu çözücünün belirli bir **Type**'ı destekleyip desteklemediğini belirlemek için XmlPreloadedResolver::SupportsType(SharedPtr<Uri>,TypeInfo) yöntemini kullanın. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Gerçek kaynağa karşılık gelen bir Stream veya TextReader nesnesi.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

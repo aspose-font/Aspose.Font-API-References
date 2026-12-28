@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Semaphore sınıfı"
-linktitle: "Semafor"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Semaphore sınıfı. Semaphore uygulaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirin."
+linktitle: "Semaphore"
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Semaphore sınıfı. Semaphore uygulaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığıt üzerinde veya operator new kullanarak asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 1000
+weight: 1300
 url: /tr/cpp/system.threading/semaphore/
 ---
 ## Semaphore class
@@ -22,18 +22,18 @@ class Semaphore : public System::Threading::WaitHandle
 | --- | --- |
 | [Release](./release/)() | Semafor üzerindeki kilidi serbest bırakır. |
 | [Release](./release/)(int) | Semafor üzerindeki birden fazla kilidi serbest bırakır. |
-| virtual [Reset](./reset/)() | Semaforu sinyalleri olmayan duruma ayarlar. Desteklenmez. |
+| virtual [Reset](./reset/)() | Semaforu sinyallendirilmemiş duruma ayarlar. Desteklenmez. |
 | [Semaphore](./semaphore/)(int, int) | RTTI bilgisi. |
 | [Semaphore](./semaphore/)(int, int, const String\&) | Adlandırılmış semafor oluşturur. |
 | [Semaphore](./semaphore/)(int, int, const String\&, bool\&) | Adlandırılmış semafor oluşturur. |
-| virtual [Set](./set/)() | Semaforu sinyalleri olan duruma ayarlar. Desteklenmez. |
+| virtual [Set](./set/)() | Semaforu sinyallendirilmiş duruma ayarlar. Desteklenmez. |
 | [WaitOne](./waitone/)() override | Semaforu kilitler. Gerekirse sınırsız bekleme yapar. |
 | [WaitOne](./waitone/)(int) override | Semaforu kilitler. Gerekirse bekleme yapar. |
 ## Alanlar
 
 | Alan | Açıklama |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı geçerse ve hiçbir şey sinyal göndermezse, dizideki sinyalleri olan nesnenin indeksini döndürür. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı aşılır ve hiçbir şey sinyal vermezse dizideki sinyallenen nesnenin indeksini döndürür. |
 ## Ayrıca Bakınız
 
 * Class [WaitHandle](../waithandle/)

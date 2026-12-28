@@ -1,16 +1,16 @@
 ---
-title: "System::Text::UTF8Encoding class"
+title: "System::Text::UTF8Encoding sınıfı"
 linktitle: "UTF8Encoding"
-second_title: "Aspose.Font için C++"
-description: "System::Text::UTF8Encoding sınıfı. UTF-8 kodlaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Bu tür bir örneği yığıt (stack) üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::UTF8Encoding sınıfı. UTF-8 kodlaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Yığın üzerinde veya operator new kullanarak bu tipin örneğini oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2800
+weight: 3000
 url: /tr/cpp/system.text/utf8encoding/
 ---
 ## UTF8Encoding class
 
 
-UTF-8 kodlaması. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+UTF-8 kodlaması. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığıt üzerinde veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirin.
 
 ```cpp
 class UTF8Encoding : public System::Text::ICUEncoding
@@ -20,11 +20,11 @@ class UTF8Encoding : public System::Text::ICUEncoding
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Clone](./clone/)() override | Kodlama nesnesini kopyalar. |
+| [Clone](./clone/)() override | Kodlama nesnesini klonlar. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Nesneyle karşılaştırır. |
 | [GetHashCode](./gethashcode/)() const override | Kodlamanın karma kodunu alır. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | Belirtilen sayıda karakteri kodlamak için gereken azami bayt sayısını al. |
-| [GetMaxCharCount](./getmaxcharcount/)(int) override | Belirtilen sayıda baytı çözmek için gereken azami karakter sayısını al. |
+| [GetMaxCharCount](./getmaxcharcount/)(int) override | Belirtilen sayıda baytı çözümlemek için gereken azami karakter sayısını al. |
 | [GetPreamble](./getpreamble/)() override | Kod sayfası ön ekini al. |
 | [operator==](./operator==/)(const UTF8Encoding\&) const | Kodlamaların parametrelerini karşılaştırır. |
 | [UTF8Encoding](./utf8encoding/)() | Yapıcı. |

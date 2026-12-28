@@ -1,16 +1,16 @@
 ---
 title: "System::DBNull sınıfı"
 linktitle: "DBNull"
-second_title: "Aspose.Font için C++"
-description: "System::DBNull sınıfı. Var olmayan bir değeri temsil eder. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Yığıt üzerinde veya new operatörüyle bu tipin örneği asla oluşturulmamalıdır; aksi takdirde çalışma zamanı hataları ve/veya doğrulama hataları ortaya çıkar. Bu sınıfı her zaman bir System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::DBNull sınıfı. Mevcut olmayan bir değeri temsil eder. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 1800
+weight: 2000
 url: /tr/cpp/system/dbnull/
 ---
 ## DBNull class
 
 
-Var olmayan bir değeri temsil eder. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak tahsis edilmelidir. Yığıt üzerinde veya new operatörüyle bu tipin örneği asla oluşturulmamalıdır; aksi takdirde çalışma zamanı hataları ve/veya doğrulama hataları ortaya çıkar. Bu sınıfı her zaman bir [System::SmartPtr](../smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Mevcut olmayan bir değeri temsil eder. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 ```cpp
 class DBNull : public System::Object
@@ -20,7 +20,7 @@ class DBNull : public System::Object
 
 | Alan | Açıklama |
 | --- | --- |
-| static [Value](./value/) | Bir [DBNull](./) örneğine ait paylaşımlı gösterici. |
+| static [Value](./value/) | Bir [DBNull](./) örneğine ait paylaşımlı işaretçi. |
 ## Ayrıca Bakınız
 
 * Class [Object](../object/)

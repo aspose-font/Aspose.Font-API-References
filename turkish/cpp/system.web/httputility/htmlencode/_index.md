@@ -1,8 +1,8 @@
 ---
 title: "System::Web::HttpUtility::HtmlEncode yöntemi"
 linktitle: "HtmlEncode"
-second_title: "Aspose.Font için C++"
-description: "System::Web::HttpUtility::HtmlEncode yöntemi. C++'de HTML parçacığını kodlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Web::HttpUtility::HtmlEncode yöntemi. C++'ta Html parçacığını kodlar."
 type: docs
 weight: 200
 url: /tr/cpp/system.web/httputility/htmlencode/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.web/httputility/htmlencode/
 ## HttpUtility::HtmlEncode(const SharedPtr\<Object\>\&) method
 
 
-HTML parçacığını kodlar.
+Html parçacığını kodlar.
 
 ```cpp
 static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &value)
@@ -19,24 +19,23 @@ static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &valu
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<Object\>\& | Kodlanacak HTML parçacığı. |
+| value | const SharedPtr\<Object\>\& | Kodlanacak Html parçacığı. |
 
 ### ReturnValue
 
-Kodlanmış HTML parçacığı.
+Kodlanmış Html parçacığı.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpUtility](../)
 * Namespace [System::Web](../../)
 * Library [Aspose.Font for C++](../../../)
 ## HttpUtility::HtmlEncode(const String\&) method
 
 
-HTML parçacığını kodlar.
+Html parçacığını kodlar.
 
 ```cpp
 static String System::Web::HttpUtility::HtmlEncode(const String &str)
@@ -45,11 +44,11 @@ static String System::Web::HttpUtility::HtmlEncode(const String &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | Kodlanacak HTML parçacığı. |
+| str | const String\& | Kodlanacak Html parçacığı. |
 
 ### ReturnValue
 
-Kodlanmış HTML parçacığı.
+Kodlanmış Html parçacığı.
 
 ## Ayrıca Bakınız
 
@@ -60,7 +59,7 @@ Kodlanmış HTML parçacığı.
 ## HttpUtility::HtmlEncode(const String\&, const SharedPtr\<IO::TextWriter\>\&) method
 
 
-HTML parçacığını kodlar.
+Html parçacığını kodlar.
 
 ```cpp
 static void System::Web::HttpUtility::HtmlEncode(const String &str, const SharedPtr<IO::TextWriter> &output)
@@ -69,7 +68,7 @@ static void System::Web::HttpUtility::HtmlEncode(const String &str, const Shared
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | Kodlanacak HTML parçacığı. |
+| str | const String\& | Kodlanacak Html parçacığı. |
 | çıktı | const SharedPtr\<IO::TextWriter\>\& | Çıktı için bir TextWriter nesnesi. |
 
 ## Ayrıca Bakınız

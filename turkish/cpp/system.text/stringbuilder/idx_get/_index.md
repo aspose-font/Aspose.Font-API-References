@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::idx_get yöntemi"
+title: "System::Text::StringBuilder::idx_get metodu"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::idx_get yöntemi. C++'ta belirtilen konumdaki karakteri alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::idx_get metodu. C++'ta belirtilen konumdaki karakteri alır."
 type: docs
-weight: 1000
+weight: 1100
 url: /tr/cpp/system.text/stringbuilder/idx_get/
 ---
 ## StringBuilder::idx_get method

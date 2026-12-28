@@ -1,7 +1,7 @@
 ---
 title: "System::DateTimeOffset::EqualsExact yöntemi"
 linktitle: "EqualsExact"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::DateTimeOffset::EqualsExact yöntemi. İki DateTimeOffset nesnesinin aynı zaman noktasını temsil edip aynı ofsete sahip olup olmadığını C++'ta kontrol eder."
 type: docs
 weight: 1300
@@ -19,15 +19,14 @@ bool System::DateTimeOffset::EqualsExact(const DateTimeOffset &other) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | [Object](../../object/) karşılaştırma için. |
+| other | const DateTimeOffset\& | Karşılaştırma için [Object](../../object/). |
 
 ### ReturnValue
 
-true ise geçerli nesne **other** ile tam olarak eşitse, aksi takdirde - false.
+geçerli nesne **other** ile tam olarak eşitse true, aksi takdirde - false.
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,11 +42,11 @@ bool System::DateTimeOffset::EqualsExact(const SharedPtr<Object> &obj) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | [Object](../../object/) karşılaştırma için. |
+| obj | const SharedPtr\<Object\>\& | Karşılaştırma için [Object](../../object/). |
 
 ### ReturnValue
 
-true ise geçerli nesne **obj** ile tam olarak eşitse, aksi takdirde - false.
+geçerli nesne **obj** ile tam olarak eşitse true, aksi takdirinde - false.
 
 ## Ayrıca Bakınız
 

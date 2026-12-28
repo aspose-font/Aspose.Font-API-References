@@ -1,10 +1,10 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method"
-linktitle: "Import"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method. C++'de belirtilen sertifika verilerinden bilgileri içe aktarır."
+linktitle: "İçe aktar"
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method. C++'ta belirtilen sertifika verilerinden bilgileri içe aktarır."
 type: docs
-weight: 2400
+weight: 1800
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2/import/
 ---
 ## X509Certificate2::Import(const ByteArrayPtr\&) method
@@ -40,7 +40,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | veri | const ByteArrayPtr\& | X.509 sertifika verileri. |
-| password | const SecureStringPtr\& | Sertifika verilerine erişmek için gerekli şifre. |
+| password | const SecureStringPtr\& | Sertifika verilerine erişmek için gereken parola. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Ayrıca Bakınız
@@ -64,7 +64,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | veri | const ByteArrayPtr\& | Sertifika dosya adı. |
-| password | const String\& | Sertifika verilerine erişmek için gerekli şifre. |
+| password | const String\& | Sertifika verilerine erişmek için gereken parola. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Ayrıca Bakınız
@@ -108,7 +108,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | filename | const String\& | Sertifika dosya adı. |
-| password | const SecureStringPtr\& | Sertifika verilerine erişmek için gerekli şifre. |
+| password | const SecureStringPtr\& | Sertifika verilerine erişmek için gereken parola. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Ayrıca Bakınız
@@ -132,7 +132,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | filename | const String\& | Sertifika dosya adı. |
-| password | const String\& | Sertifika verilerine erişmek için gerekli şifre. |
+| password | const String\& | Sertifika verilerine erişmek için gereken parola. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Ayrıca Bakınız

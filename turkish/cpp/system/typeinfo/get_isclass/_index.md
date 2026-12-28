@@ -1,16 +1,16 @@
 ---
 title: "System::TypeInfo::get_IsClass metodu"
 linktitle: "get_IsClass"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::get_IsClass metodu. Tip'in bir sınıf veya temsilci olup olmadığını gösteren bir değer alır; yani değer tipi veya arayüz değildir C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::get_IsClass metodu. Tipin bir sınıf mı yoksa bir temsilci mi olduğunu gösteren bir değer alır; yani değer tipi ya da arayüz değildir C++'ta."
 type: docs
-weight: 1800
+weight: 1900
 url: /tr/cpp/system/typeinfo/get_isclass/
 ---
 ## TypeInfo::get_IsClass method
 
 
-Türün bir sınıf mı yoksa bir temsilci mi olduğunu gösteren bir değer alır; yani değer türü ya da arabirim değildir.
+Type'ın bir sınıf veya temsilci olup olmadığını gösteren bir değer alır; yani değer tipi veya arayüz değildir.
 
 ```cpp
 bool System::TypeInfo::get_IsClass() const

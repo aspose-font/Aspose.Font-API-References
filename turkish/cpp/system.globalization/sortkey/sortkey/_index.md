@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortKey::SortKey yapıcı"
+title: "System::Globalization::SortKey::SortKey constructor"
 linktitle: "SortKey"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Globalization::SortKey sınıfının SortKey yapıcısını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Globalization::SortKey sınıfının SortKey yapıcısını nasıl kullanılır?"
 type: docs
 weight: 100
 url: /tr/cpp/system.globalization/sortkey/sortkey/
@@ -18,7 +18,6 @@ System::Globalization::SortKey::SortKey(const SortKey &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [SortKey](../)
 * Class [SortKey](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

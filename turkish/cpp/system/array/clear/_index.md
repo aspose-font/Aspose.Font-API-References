@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Clear yöntemi"
-linktitle: "Temizle"
-second_title: "Aspose.Font için C++"
-description: "System::Array::Clear yöntemi. C++'ta mevcut nesne tarafından temsil edilen dizi yalnızca okunabilir olduğu için desteklenmez."
+title: "System::Array::Clear method"
+linktitle: "Clear"
+second_title: "Aspose.Font C++ için"
+description: "System::Array::Clear method. C++'da mevcut nesne tarafından temsil edilen dizi yalnızca okunabilir olduğu için desteklenmez."
 type: docs
 weight: 600
 url: /tr/cpp/system/array/clear/
@@ -25,7 +25,7 @@ virtual void System::Array<T>::Clear() override
 ## Array::Clear(const ArrayPtr\<Type\>\&, int, int) method
 
 
-**count** değerlerini, belirtilen dizide **startIndex** indeksinden başlayarak varsayılan değerlerle değiştirir.
+Belirtilen dizide **startIndex** indeksinden başlayarak **count** değeri varsayılan değerlerle değiştirir.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type> &arr, int startIndex, int count)
@@ -34,13 +34,13 @@ template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type>
 
 | Parametre | Açıklama |
 | --- | --- |
-| Tür | Hedef dizideki öğelerin türü |
+| Tür | Hedef dizideki öğelerin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Hedef dizi |
-| startIndex | int | Öğeleri değiştirmeye başlanacak indeks |
-| count | int | Değiştirilecek öğe sayısı |
+| startIndex | int | [Index](../../index/) öğeleri değiştirmeye başlanacak konum |
+| sayım | int | Değiştirilecek öğe sayısı |
 
 ## Ayrıca Bakınız
 

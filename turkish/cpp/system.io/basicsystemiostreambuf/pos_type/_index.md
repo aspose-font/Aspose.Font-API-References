@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::pos_type typedef'i"
+title: "System::IO::BasicSystemIOStreamBuf::pos_type typedef"
 linktitle: "pos_type"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemIOStreamBuf sınıfının System::IO::BasicSystemIOStreamBuf::pos_type typedef'ini C++'ta nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::IO::BasicSystemIOStreamBuf sınıfının System::IO::BasicSystemIOStreamBuf::pos_type typedef'ını nasıl kullanılır."
 type: docs
 weight: 1000
 url: /tr/cpp/system.io/basicsystemiostreambuf/pos_type/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/basicsystemiostreambuf/pos_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::pos_type =  typename traits_type::pos_type
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::pos_type = typename traits_type::pos_type
 ```
 
 ## Ayrıca Bakınız

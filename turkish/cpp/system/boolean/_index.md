@@ -1,16 +1,16 @@
 ---
 title: "System::Boolean sınıfı"
-linktitle: "Boolean"
-second_title: "Aspose.Font için C++"
-description: "System::Boolean sınıfı. C++'de System.Boolean .Net tipinin statik üyelerini tutan sınıf."
+linktitle: "Mantıksal"
+second_title: "Aspose.Font C++ için"
+description: "System::Boolean sınıfı. C++'ta System.Boolean .Net tipinin statik üyelerini tutan sınıf."
 type: docs
-weight: 600
+weight: 800
 url: /tr/cpp/system/boolean/
 ---
 ## Boolean class
 
 
-Statik üyeleri [System.Boolean](./) .[Net](../../system.net/) tipinde tutan sınıf.
+Statik üyeleri tutan sınıf: [System.Boolean](./) .[Net](../../system.net/) tipi.
 
 ```cpp
 class Boolean

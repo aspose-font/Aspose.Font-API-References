@@ -1,10 +1,10 @@
 ---
 title: "System::Text::ICUDecoder sınıfı"
 linktitle: "ICUDecoder"
-second_title: "Aspose.Font için C++"
-description: "System::Text::ICUDecoder sınıfı. Kod çözme için ICU kullanan bir çözücüdür. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığıt üzerinde veya operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::ICUDecoder sınıfı. Kod çözme için ICU kullanan bir çözücü. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2000
+weight: 2200
 url: /tr/cpp/system.text/icudecoder/
 ---
 ## ICUDecoder class
@@ -29,7 +29,7 @@ class ICUDecoder : public System::Text::Decoder
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) | Bir tamponun çözülmesinden elde edilen karakterleri al. |
 | virtual [GetChars](./getchars/)(const uint8_t *, int, char_t *, int, bool) | Bir tamponun çözülmesinden elde edilen karakterleri al. |
 | [ICUDecoder](./icudecoder/)(ICUEncoding *) | Yapıcı. |
-| virtual [Reset](./reset/)() | İç değişkenleri başlangıç durumuna ayarlar. |
+| virtual [Reset](./reset/)() | Dahili değişkenleri başlangıç durumuna ayarlar. |
 | virtual [~ICUDecoder](./~icudecoder/)() | Yıkıcı. |
 ## Typedefs
 

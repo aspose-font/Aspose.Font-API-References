@@ -1,7 +1,7 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues yöntemi"
+title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues method"
 linktitle: "UpdateHeaderValues"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues yöntemi. C++'ta SOAP başlıklarının iç koleksiyonunu günceller."
 type: docs
 weight: 2800
@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| target | System::SharedPtr\<Object\> | SOAP başlıklarının alınacağı nesne. |
-| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | İç koleksiyonun güncelleneceği başlıklardan oluşan bir koleksiyon. |
+| hedef | System::SharedPtr\<Object\> | SOAP başlıklarını alacağı nesne. |
+| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | İç koleksiyonun güncelleneceği başlıkların bir koleksiyonu. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

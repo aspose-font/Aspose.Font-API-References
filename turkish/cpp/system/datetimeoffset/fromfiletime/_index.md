@@ -1,8 +1,8 @@
 ---
 title: "System::DateTimeOffset::FromFileTime yöntemi"
 linktitle: "FromFileTime"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::FromFileTime yöntemi. Windows dosya zamanını yerel zaman offsetiyle tarih ve saate C++'ta dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::FromFileTime yöntemi. Windows dosya zamanını C++'ta yerel zaman kaymasıyla tarih ve saate dönüştürür."
 type: docs
 weight: 5000
 url: /tr/cpp/system/datetimeoffset/fromfiletime/
@@ -23,11 +23,10 @@ static DateTimeOffset System::DateTimeOffset::FromFileTime(int64_t file_time)
 
 ### ReturnValue
 
-Yerel zaman offsetiyle tarih ve saat.
+Yerel zaman kaymasıyla tarih ve saat.
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource yapıcı"
+title: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource constructor"
 linktitle: "TtcFontSource"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource yapıcı. C++'da IStreamSource akışı sağlayan nesneye dayalı TTC Font kaynağı oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtcFontSource::TtcFontSource constructor. C++'da IStreamSource akışı sağlayan nesneye dayalı TTC Font kaynağı oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.ttf/ttcfontsource/ttcfontsource/
 ---
-## TtcFontSource::TtcFontSource(System::SharedPtr\<Sources::StreamSource\>) constructor
+## TtcFontSource::TtcFontSource(const System::SharedPtr\<Sources::StreamSource\>\&) constructor
 
 
-IStreamSource akışını sağlayan nesneye dayalı TTC [Font](../../../aspose.font/font/) kaynağı oluşturur.
+IStreamSource akışı sağlayan nesneye dayalı TTC [Font](../../../aspose.font/font/) kaynağı oluşturur.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::StreamSource> source)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::SharedPtr<Sources::StreamSource> &source)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| source | System::SharedPtr\<Sources::StreamSource\> | TTC [Font](../../../aspose.font/font/) koleksiyon verilerini çıkarmak için kaynak akış. |
+| source | const System::SharedPtr\<Sources::StreamSource\>\& | TTC [Font](../../../aspose.font/font/) koleksiyon verilerini çıkarmak için kaynak akış. |
 
 ## Ayrıca Bakınız
 
@@ -28,19 +28,19 @@ Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::Strea
 * Class [TtcFontSource](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtcFontSource::TtcFontSource(System::String) constructor
+## TtcFontSource::TtcFontSource(const System::String\&) constructor
 
 
 ttc font koleksiyon dosya yoluna dayalı TTC [Font](../../../aspose.font/font/) kaynağı oluşturur.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::String filePath)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::String &filePath)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filePath | System::String | [Font](../../../aspose.font/font/) koleksiyon dosyası. |
+| filePath | const System::String\& | [Font](../../../aspose.font/font/) koleksiyon dosyası. |
 
 ## Ayrıca Bakınız
 

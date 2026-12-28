@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Floor yöntemi"
 linktitle: "Floor"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::Floor yöntemi. Belirtilen değere eşit veya daha küçük olan en büyük tam sayı değerini C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::Floor yöntemi. Belirtilen değerden küçük veya ona eşit olan en büyük tam sayı değerini C++ içinde döndürür."
 type: docs
 weight: 3600
 url: /tr/cpp/system/decimal/floor/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/decimal/floor/
 ## Decimal::Floor method
 
 
-Belirtilen değerden küçük veya ona eşit olan en büyük tam sayıyı döndürür.
+Belirtilen değerden küçük veya ona eşit olan en büyük tam sayı değerini döndürür.
 
 ```cpp
 static Decimal System::Decimal::Floor(const Decimal &d)
@@ -19,15 +19,14 @@ static Decimal System::Decimal::Floor(const Decimal &d)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | const Decimal\& | Bir ondalık sayı |
+| d | const Decimal\& | Ondalık bir sayı |
 
 ### ReturnValue
 
-Belirtilen **d** değerine eşit veya daha küçük olan en büyük tam sayı değeri
+**d** değerinden küçük veya ona eşit olan en büyük tam sayı değeri
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,16 +1,16 @@
 ---
-title: "System::String::operator< yöntemi"
+title: "System::String::operator< metodu"
 linktitle: "operator<"
-second_title: "Aspose.Font için C++"
-description: "System::String::operator< yöntemi. C++'ta dizeleri sıralama karşılaştırması yapar."
+second_title: "Aspose.Font C++ için"
+description: "System::String::operator< metodu. C++'ta dizeleri sıralama karşılaştırması yapar."
 type: docs
-weight: 3000
+weight: 3100
 url: /tr/cpp/system/string/operator_/
 ---
 ## String::operator< method
 
 
-Dizgileri sıralı karşılaştırır.
+Dizeleri sıralı karşılaştırır.
 
 ```cpp
 bool System::String::operator<(const String &str) const
@@ -19,31 +19,30 @@ bool System::String::operator<(const String &str) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | [String](../) mevcut olanla karşılaştırmak için. |
+| str | const String\& | Mevcut olanla karşılaştırmak için [String](../). |
 
 ### ReturnValue
 
-str'den daha küçükse true, aksi takdirde false.
+Bu, str'den küçük olarak değerlendirilirse doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::String::operator> yöntemi
-bağlantı başlığı: operator>
-ikinci başlık: Aspose.Font for C++
-description: 'System::String::operator> yöntemi. C++'ta dizeleri sıralama karşılaştırması yapar.'
-tür: docs
-ağırlık: 3300
+title: System::String::operator> metodu
+linktitle: operator>
+second_title: Aspose.Font for C++
+açıklama: 'System::String::operator> metodu. C++'ta dizeleri sıralı olarak karşılaştırır.'
+type: docs
+ağırlık: 3400
 url: /cpp/system/string/operator_/
 ---
 ## String::operator> method
 
 
-Dizgileri sıralı karşılaştırır.
+Dizeleri sıralı karşılaştırır.
 
 ```cpp
 bool System::String::operator>(const String &str) const
@@ -52,15 +51,14 @@ bool System::String::operator>(const String &str) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | [String](../) mevcut olanla karşılaştırmak için. |
+| str | const String\& | Mevcut olanla karşılaştırmak için [String](../). |
 
 ### ReturnValue
 
-str'den daha büyükse true, aksi takdirde false.
+true if this is considering more than str, false otherwise.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

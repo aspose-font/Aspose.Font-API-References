@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::TryParseExact metodu"
+title: "System::TimeSpan::TryParseExact yöntemi"
 linktitle: "TryParseExact"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::TimeSpan sınıfının TryParseExact metodunu nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::TimeSpan sınıfının TryParseExact yönteminin nasıl kullanılacağı."
 type: docs
 weight: 4500
 url: /tr/cpp/system/timespan/tryparseexact/
@@ -24,7 +24,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -42,7 +41,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +61,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -82,7 +79,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
@@ -98,14 +94,14 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) biçim dizesi. |
+| formats | const ArrayPtr\<String\>\& | Biçim dizgelerinin [Array](../../array/) |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| styles | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
-| result | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
+| stil | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
+| sonuç | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
 
 ### ReturnValue
 
-Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
+Doğru, eğer dize başarıyla dönüştürüldüyse; aksi takdirde, yanlış.
 
 ## Ayrıca Bakınız
 
@@ -114,7 +110,6 @@ Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -131,13 +126,13 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) biçim dizesi. |
+| formats | const ArrayPtr\<String\>\& | Biçim dizgelerinin [Array](../../array/) |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| result | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
+| sonuç | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
 
 ### ReturnValue
 
-Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
+Doğru, eğer dize başarıyla dönüştürüldüyse; aksi takdirde, yanlış.
 
 ## Ayrıca Bakınız
 
@@ -145,7 +140,6 @@ Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -164,7 +158,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) method
@@ -180,7 +173,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -200,7 +192,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -217,7 +208,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -237,7 +227,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -254,7 +243,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -273,12 +261,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 | girdi | const String\& | Girdi dizesi. |
 | biçim | const String\& | Standart veya özel biçim dizesi. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| styles | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
-| result | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
+| stil | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
+| sonuç | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
 
 ### ReturnValue
 
-Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
+Doğru, eğer dize başarıyla dönüştürüldüyse; aksi takdirde, yanlış.
 
 ## Ayrıca Bakınız
 
@@ -286,7 +274,6 @@ Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -305,18 +292,17 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 | girdi | const String\& | Girdi dizesi. |
 | biçim | const String\& | Standart veya özel biçim dizesi. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| result | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
+| sonuç | TimeSpan\& | Dizeye karşılık gelen zaman aralığı. |
 
 ### ReturnValue
 
-Dize başarıyla dönüştürüldüyse doğru; aksi takdirde yanlış.
+Doğru, eğer dize başarıyla dönüştürüldüyse; aksi takdirde, yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -334,7 +320,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, std::nullptr_t, TimeSpan\&) method
@@ -349,7 +334,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 ## Ayrıca Bakınız
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

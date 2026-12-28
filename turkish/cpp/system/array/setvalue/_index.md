@@ -1,16 +1,16 @@
 ---
-title: "System::Array::SetValue method"
+title: "System::Array::SetValue metodu"
 linktitle: "SetValue"
-second_title: "Aspose.Font için C++"
-description: "System::Array::SetValue yöntemi. Belirtilen indeksdeki öğenin değerini C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::SetValue metodu. C++'ta belirtilen indeks'teki öğenin değerini ayarlar."
 type: docs
-weight: 4100
+weight: 4200
 url: /tr/cpp/system/array/setvalue/
 ---
 ## Array::SetValue method
 
 
-Belirtilen indeksteki öğenin değerini ayarlar.
+Belirtilen dizindeki öğenin değerini ayarlar.
 
 ```cpp
 void System::Array<T>::SetValue(const T &value, int index)
@@ -19,8 +19,8 @@ void System::Array<T>::SetValue(const T &value, int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Ayarlanacak değere const bir referans |
-| indeks | int | Öğenin indeksi |
+| value | const T\& | Ayarlanacak değere const referans |
+| index | int | [Index](../../index/) öğenin |
 
 ## Ayrıca Bakınız
 

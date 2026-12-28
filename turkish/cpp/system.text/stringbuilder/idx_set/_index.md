@@ -1,10 +1,10 @@
 ---
 title: "System::Text::StringBuilder::idx_set yöntemi"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::idx_set yöntemi. Belirtilen konumdaki karakteri C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::idx_set yöntemi. C++'ta belirtilen konumdaki karakteri ayarlar."
 type: docs
-weight: 1100
+weight: 1200
 url: /tr/cpp/system.text/stringbuilder/idx_set/
 ---
 ## StringBuilder::idx_set method

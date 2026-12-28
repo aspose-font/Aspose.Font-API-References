@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TextUtils::IMorseDecoder::Decode method"
-linktitle: "Çöz"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TextUtils::IMorseDecoder::Decode method. C++'da Morse kodunu çözer."
+title: "Aspose::Font::TextUtils::IMorseDecoder::Decode metodu"
+linktitle: "Decode"
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TextUtils::IMorseDecoder::Decode metodu. C++'de Morse kodunu çözer."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.textutils/imorsedecoder/decode/
@@ -13,16 +13,16 @@ url: /tr/cpp/aspose.font.textutils/imorsedecoder/decode/
 Morse kodunu çözer.
 
 ```cpp
-virtual System::String Aspose::Font::TextUtils::IMorseDecoder::Decode(System::String morseText, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u'/', char16_t outputSeparator=u' ')=0
+virtual System::String Aspose::Font::TextUtils::IMorseDecoder::Decode(const System::String &morseText, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u'/', char16_t outputSeparator=u' ')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| morseText | System::String | Morse kodu ile kodlanmış metin, ör. "... --- ..." (SOS) |
-| alfabe | MorseAlphabets | Morse kodu alfabesi |
+| morseText | const System::String\& | Morse kodu ile kodlanmış metin, örneğin "... --- ..." (SOS) |
+| alfabe | MorseAlphabets | Morse kodunun alfabesi |
 | inputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
-| outputSeparator | char16_t | Çözülmüş metinde kelimeleri ayırmak için kullanılan sembol |
+| outputSeparator | char16_t | Çözülen metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue
 

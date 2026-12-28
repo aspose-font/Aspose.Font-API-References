@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::Generic::IDictionary class"
 linktitle: "IDictionary"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IDictionary sınıfı. Sözlük benzeri kapsayıcılar için arayüz. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new kullanarak oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IDictionary sınıfı. Sözlük benzeri kapsayıcılar için bir arayüz. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2100
+weight: 2200
 url: /tr/cpp/system.collections.generic/idictionary/
 ---
 ## IDictionary class
 
 
-Dictionary benzeri kapsayıcılar için arayüz. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new kullanarak oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+Dictionary benzeri kapsayıcılar için bir arayüz. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 template<typename TKey,typename TValue>class IDictionary : public System::Collections::Generic::ICollection<KeyValuePair<TKey, TValue>>
@@ -20,17 +20,17 @@ template<typename TKey,typename TValue>class IDictionary : public System::Collec
 | Parametre | Açıklama |
 | --- | --- |
 | TKey | Anahtar türü. |
-| TValue | Değer türü. |
+| TValue | Değer tipi. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
-| virtual [Add](./add/)(const TKey\&, const TValue\&) | Kapsayıcıya anahtar-değer çifti ekler. |
-| virtual [ContainsKey](./containskey/)(const TKey\&) const | Kapsayıcının anahtar içerip içermediğini denetler. |
+| virtual [Add](./add/)(const TKey\&, const TValue\&) | Konteynere anahtar-değer çifti ekler. |
+| virtual [ContainsKey](./containskey/)(const TKey\&) const | Konteynerin anahtar içerip içermediğini kontrol eder. |
 | [CopyTo](./copyto/)(ArrayPtr\<KeyValuePair\<TKey, TValue\>\>, int) override | Sözlüğün içeriğini mevcut dizi elemanlarına kopyalar. |
-| virtual [get_Count](./get_count/)() const | get_Count üye işlevinin gizliliğini kaldırır. |
-| [get_IsFixedSize](./get_isfixedsize/)() const | Koleksiyon boyutunun sabit olup olmadığını denetler. |
-| [get_IsSynchronized](./get_issynchronized/)() const | Kapsayıcının iş parçacığı güvenli olup olmadığını denetler. |
+| virtual [get_Count](./get_count/)() const | get_Count üye işlevini ortaya çıkarır. |
+| [get_IsFixedSize](./get_isfixedsize/)() const | Koleksiyon boyutunun sabit olup olmadığını kontrol eder. |
+| [get_IsSynchronized](./get_issynchronized/)() const | Kapsayıcının çok iş parçacıklı güvenli olup olmadığını kontrol eder. |
 | virtual [get_Keys](./get_keys/)() const | Anahtar koleksiyonuna erişir. |
 | virtual [get_Values](./get_values/)() const | Değer koleksiyonuna erişir. |
 | virtual [GetValueOrDefault](./getvalueordefault/)(const TKey\&) const | Bulunursa değeri döndürür; aksi takdirde **Value()** döndürür. |
@@ -45,7 +45,7 @@ template<typename TKey,typename TValue>class IDictionary : public System::Collec
 | Typedef | Açıklama |
 | --- | --- |
 | [BaseType](./basetype/) | RTTI bilgisi. |
-| [KeyValuePairType](./keyvaluepairtype/) | Anahtar-değer çifti tipi. |
+| [KeyValuePairType](./keyvaluepairtype/) | Anahtar-değer çifti türü. |
 
 ## Ayrıca Bakınız
 

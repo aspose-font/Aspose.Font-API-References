@@ -1,7 +1,7 @@
 ---
 title: "System::Net::Http::Headers::RetryConditionHeaderValue::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::Http::Headers::RetryConditionHeaderValue::TryParse yöntemi. Verilen bir dizeyi C++'ta RetryConditionHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
 type: docs
 weight: 900
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::RetryConditionHeaderValue::TryParse(Stri
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

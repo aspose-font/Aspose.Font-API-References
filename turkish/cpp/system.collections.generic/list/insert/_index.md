@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::List::Insert metodu"
 linktitle: "Ekle"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::Insert metodu. C++'da belirtilen konuma öğeyi ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::Insert metodu. C++'da belirtilen konuma öğe ekler."
 type: docs
 weight: 3200
 url: /tr/cpp/system.collections.generic/list/insert/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/list/insert/
 ## List::Insert method
 
 
-Öğeyi belirtilen konuma ekler.
+Belirtilen konuma öğe ekler.
 
 ```cpp
 void System::Collections::Generic::List<T>::Insert(int index, const T &item) override
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::Insert(int index, const T &item) ove
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin ekleneceği indeks. |
+| index | int | [Index](../../../system/index/) öğeyi eklemek için. |
 | öğe | const T\& | Eklenecek öğe. |
 
 ## Ayrıca Bakınız

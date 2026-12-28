@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_FontType yöntemi"
+title: "Aspose::Font::Font::get_FontType metodu"
 linktitle: "get_FontType"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Font::get_FontType yöntemi. C++'ta Font tipini alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Font::get_FontType yöntemi. Font tipini alır. C++'da."
 type: docs
 weight: 900
 url: /tr/cpp/aspose.font/font/get_fonttype/
@@ -11,6 +11,8 @@ url: /tr/cpp/aspose.font/font/get_fonttype/
 
 
 [Font](../) tipini alır.
+
+.
 
 ```cpp
 Aspose::Font::FontType Aspose::Font::Font::get_FontType() override=0

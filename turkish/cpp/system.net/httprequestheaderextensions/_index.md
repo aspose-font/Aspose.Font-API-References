@@ -1,16 +1,16 @@
 ---
 title: "System::Net::HttpRequestHeaderExtensions sınıfı"
 linktitle: "HttpRequestHeaderExtensions"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::HttpRequestHeaderExtensions sınıfı. C++'ta HttpRequestHeader enum değerleriyle çalışmak için yardımcı yöntemler içerir."
 type: docs
-weight: 1600
+weight: 1700
 url: /tr/cpp/system.net/httprequestheaderextensions/
 ---
 ## HttpRequestHeaderExtensions class
 
 
-[HttpRequestHeader](../httprequestheader/) enum değerleriyle çalışmak için yardımcı yöntemler içerir.
+Bu, [HttpRequestHeader](../httprequestheader/) enum değerleriyle çalışmak için yardımcı yöntemler içerir.
 
 ```cpp
 class HttpRequestHeaderExtensions

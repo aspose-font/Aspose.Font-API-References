@@ -1,10 +1,10 @@
 ---
-title: "System::Console::SetOut yöntemi"
+title: "System::Console::SetOut method"
 linktitle: "SetOut"
-second_title: "Aspose.Font için C++"
-description: "System::Console::SetOut yöntemi. Belirtilen nesneyi C++'da sınıfın Out özelliğine atar."
+second_title: "Aspose.Font C++ için"
+description: "System::Console::SetOut method. Belirtilen nesneyi C++'ta sınıfın Out özelliğine atar."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system/console/setout/
 ---
 ## Console::SetOut method
@@ -19,7 +19,7 @@ static void System::Console::SetOut(const SharedPtr<System::IO::TextWriter> &val
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<System::IO::TextWriter\>\& | Out özelliğine atanacak TextWrite nesnesi |
+| value | const SharedPtr\<System::IO::TextWriter\>\& | Out özelliğine atanacak TextWrite nesnesi |
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsBaseOf yöntemi."
+title: "System::Uri::IsBaseOf metodu"
 linktitle: "IsBaseOf"
-second_title: "Aspose.Font için C++"
-description: "System::Uri::IsBaseOf yöntemi. Geçerli Uri nesnesi tarafından temsil edilen URI'nin, belirtilen Uri nesnesi tarafından temsil edilen URI'nin temel olup olmadığını C++'ta belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Uri::IsBaseOf metodu. Geçerli Uri nesnesi tarafından temsil edilen URI'nin, belirtilen Uri nesnesi tarafından temsil edilen URI'nin temel olup olmadığını C++'ta belirler."
 type: docs
 weight: 2800
 url: /tr/cpp/system/uri/isbaseof/
@@ -23,12 +23,11 @@ bool System::Uri::IsBaseOf(const SharedPtr<Uri> &uri) const
 
 ### ReturnValue
 
-Geçerli [Uri](../) nesnesi tarafından temsil edilen URI, **uri** tarafından temsil edilen URI'nin temeli ise Doğru
+Geçerli [Uri](../) nesnesi tarafından temsil edilen URI, **uri** tarafından temsil edilen URI'nin temelini oluşturuyorsa doğru
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

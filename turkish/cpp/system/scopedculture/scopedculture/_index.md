@@ -1,8 +1,8 @@
 ---
 title: "System::ScopedCulture::ScopedCulture yapıcı"
 linktitle: "ScopedCulture"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::ScopedCulture sınıfının ScopedCulture yapıcısını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::ScopedCulture sınıfının ScopedCulture yapıcısını nasıl kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/system/scopedculture/scopedculture/
@@ -18,7 +18,6 @@ System::ScopedCulture::ScopedCulture(const ScopedCulture &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [ScopedCulture](../)
 * Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

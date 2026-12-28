@@ -1,10 +1,10 @@
 ---
 title: "System::Drawing::Image::GetThumbnailImage yöntemi"
 linktitle: "GetThumbnailImage"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Drawing::Image::GetThumbnailImage yöntemi. Bu System::Drawing::Image nesnesi için C++'da bir küçük resim alır."
 type: docs
-weight: 1900
+weight: 2000
 url: /tr/cpp/system.drawing/image/getthumbnailimage/
 ---
 ## Image::GetThumbnailImage method
@@ -21,8 +21,8 @@ SharedPtr<Image> System::Drawing::Image::GetThumbnailImage(int thumbWidth, int t
 | --- | --- | --- |
 | thumbWidth | int | Küçük resmin genişliği |
 | thumbHeight | int | Küçük resmin yüksekliği |
-| geri arama | Image::GetThumbnailImageAbort | Yok sayıldı |
-| callbackData | IntPtr | Yok sayıldı |
+| geri arama | Image::GetThumbnailImageAbort | Yoksayıldı |
+| callbackData | IntPtr | Yoksayıldı |
 
 ### ReturnValue
 

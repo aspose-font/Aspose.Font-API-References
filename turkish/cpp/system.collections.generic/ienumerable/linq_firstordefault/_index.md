@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault yöntemi"
 linktitle: "LINQ_FirstOrDefault"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault metodu. Bir dizinin ilk öğesini döndürür veya dizi boşsa varsayılan bir değer döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault yöntemi. C++'da bir dizinin ilk elemanını döndürür; dizi boşsa varsayılan bir değer döndürür."
 type: docs
-weight: 1600
+weight: 1800
 url: /tr/cpp/system.collections.generic/ienumerable/linq_firstordefault/
 ---
 ## IEnumerable::LINQ_FirstOrDefault() method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault()
 
 ### ReturnValue
 
-Dizideki ilk öğe veya dizi boşsa varsayılan oluşturulmuş değer.
+Dizinin ilk elemanı veya dizi boşsa varsayılan oluşturulmuş değer.
 
 ## Ayrıca Bakınız
 
@@ -29,7 +29,7 @@ Dizideki ilk öğe veya dizi boşsa varsayılan oluşturulmuş değer.
 ## IEnumerable::LINQ_FirstOrDefault(std::function\<bool(T)>) method
 
 
-Bir koşulu sağlayan dizinin ilk öğesini döndürür; böyle bir öğe bulunamazsa varsayılan bir değer döndürür.
+Koşulu sağlayan dizinin ilk öğesini döndürür; böyle bir öğe bulunamazsa varsayılan bir değer döndürür.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault(std::function<bool(T)> predicate)
@@ -38,11 +38,11 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault(std::functio
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| koşul | std::function\<bool(T)> | Her bir elemanı bir koşul için test eden bir fonksiyon. |
+| predicate | std::function\<bool(T)> | Her elemanı bir koşul için test eden bir fonksiyon. |
 
 ### ReturnValue
 
-default(T) eğer kaynak boşsa veya hiçbir öğe koşul tarafından belirtilen testi geçmezse; aksi takdirde, koşul tarafından belirtilen testi geçen kaynaktaki ilk öğe.
+Kaynak boşsa veya hiçbir eleman predicate tarafından belirtilen testi geçmezse default(T); aksi takdirde, predicate tarafından belirtilen testi geçen ilk eleman.
 
 ## Ayrıca Bakınız
 

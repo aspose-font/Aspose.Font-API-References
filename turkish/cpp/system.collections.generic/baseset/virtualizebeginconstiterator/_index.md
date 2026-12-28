@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::virtualizeBeginConstIterator yöntemi"
+title: "System::Collections::Generic::BaseSet::virtualizeBeginConstIterator method"
 linktitle: "virtualizeBeginConstIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::virtualizeBeginConstIterator yöntemi. C++'ta geçerli kapsayıcının begin const yineleyicisinin uygulamasını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::virtualizeBeginConstIterator method. Mevcut konteyner için başlangıç sabit yineleyicisinin uygulamasını C++'de alır."
 type: docs
-weight: 1500
+weight: 1600
 url: /tr/cpp/system.collections.generic/baseset/virtualizebeginconstiterator/
 ---
 ## BaseSet::virtualizeBeginConstIterator method

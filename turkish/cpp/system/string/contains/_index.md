@@ -1,8 +1,8 @@
 ---
-title: "System::String::Contains yöntemi"
+title: "System::String::Contains method"
 linktitle: "Contains"
-second_title: "Aspose.Font için C++"
-description: "System::String::Contains yöntemi. String'in verilen karakteri C++'da içerip içermediğini kontrol eder."
+second_title: "Aspose.Font C++ için"
+description: "System::String::Contains yöntemi. C++'da dize verilen karakteri içeriyor mu kontrol eder."
 type: docs
 weight: 700
 url: /tr/cpp/system/string/contains/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/string/contains/
 ## String::Contains(char16_t) const method
 
 
-string'in verilen karakteri içerip içermediğini denetler.
+Dizenin verilen karakteri içerip içermediğini kontrol eder.
 
 ```cpp
 bool System::String::Contains(char16_t value) const
@@ -19,7 +19,7 @@ bool System::String::Contains(char16_t value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | char16_t | Karakteri ara. |
+| value | char16_t | Karakteri ara. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Karakter mevcutsa true, aksi takdirde false.
 ## String::Contains(const String\&) const method
 
 
-str'nin mevcut string içinde bir alt dize olup olmadığını denetler.
+str'nin geçerli dizenin bir alt dize olup olmadığını kontrol eder.
 
 ```cpp
 bool System::String::Contains(const String &str) const
@@ -46,11 +46,10 @@ bool System::String::Contains(const String &str) const
 
 ### ReturnValue
 
-Alt dize mevcutsa true, aksi takdirde false.
+alt dize mevcutsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

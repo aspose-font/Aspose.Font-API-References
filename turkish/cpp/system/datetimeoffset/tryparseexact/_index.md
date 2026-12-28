@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::TryParseExact yöntemi"
+title: "System::DateTimeOffset::TryParseExact metodu"
 linktitle: "TryParseExact"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::TryParseExact yöntemi. Belirtilen dizeyi, belirtilen biçimler, biçim sağlayıcı ve biçimlendirme stili kullanarak C++'ta DateTimeOffset nesnesine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::TryParseExact yöntemi. Belirtilen dizeyi, belirtilen biçimler, biçim sağlayıcı ve biçimlendirme stili kullanarak DateTimeOffset nesnesine dönüştürmeye çalışır C++'ta."
 type: docs
 weight: 5800
 url: /tr/cpp/system/datetimeoffset/tryparseexact/
@@ -19,15 +19,15 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| input | const String\& | [String](../../string/) dönüştürmek için. |
+| input | const String\& | Dönüştürülecek [String](../../string/). |
 | biçimler | const ArrayPtr\<String\>\& | Biçim dizesi dizileri. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı. |
-| styles | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
+| stil | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
 | result | DateTimeOffset\& | [DateTimeOffset](../) **input** ile eşdeğer olan. |
 
 ### ReturnValue
 
-**input** başarıyla dönüştürüldüyse true, aksi takdirde false.
+**input** başarıyla dönüştürüldüyse true, aksi takdirde - false.
 
 ## Ayrıca Bakınız
 
@@ -36,7 +36,6 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,15 +51,15 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| input | const String\& | [String](../../string/) dönüştürmek için. |
+| input | const String\& | Dönüştürülecek [String](../../string/). |
 | biçim | const String\& | Biçim dizesi. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı. |
-| styles | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
+| stil | Globalization::DateTimeStyles | Tarih ve saat biçimlendirme stilleri. |
 | result | DateTimeOffset\& | [DateTimeOffset](../) **input** ile eşdeğer olan. |
 
 ### ReturnValue
 
-**input** başarıyla dönüştürüldüyse true, aksi takdirde false.
+**input** başarıyla dönüştürüldüyse true, aksi takdirde - false.
 
 ## Ayrıca Bakınız
 
@@ -68,7 +67,6 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

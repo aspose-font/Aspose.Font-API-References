@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName metodu"
 linktitle: "set_FriendlyName"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName method. C++'de sertifikanın dostça adını ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName metodu. C++'da sertifikanın dostça adını ayarlar."
 type: docs
-weight: 2700
+weight: 2100
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2/set_friendlyname/
 ---
 ## X509Certificate2::set_FriendlyName method
 
 
-Sertifikanın dostça adını ayarlar.
+Sertifikanın dostane adını ayarlar.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName(const String &value)
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Fri
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Sertifikanın dostane adı. |
+| value | const String\& | Sertifikanın dostça adı. |
 
 ## Ayrıca Bakınız
 

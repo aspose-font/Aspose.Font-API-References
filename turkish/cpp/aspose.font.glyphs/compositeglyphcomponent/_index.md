@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyphComponent class"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponent sınıfı"
 linktitle: "CompositeGlyphComponent"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent class. C++'da birleşik glif bileşenini (yerleştirme matrisiyle glif) temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::CompositeGlyphComponent sınıfı. C++'da yerleştirme matrisi içeren birleşik glif bileşenini temsil eder."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.glyphs/compositeglyphcomponent/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.glyphs/compositeglyphcomponent/
 ## CompositeGlyphComponent class
 
 
-Birleşik glif bileşenini (yerleştirme matrisi olan glif) temsil eder.
+Bir birleşik glif bileşenini (yerleştirme matrisi olan glif) temsil eder.
 
 ```cpp
 class CompositeGlyphComponent : public System::Object
@@ -20,7 +20,7 @@ class CompositeGlyphComponent : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [CompareTo](./compareto/)(System::SharedPtr\<CompositeGlyphComponent\>) |  |
+| [CompareTo](./compareto/)(const System::SharedPtr\<CompositeGlyphComponent\>\&) |  |
 | [get_Glyph](./get_glyph/)() const | Bileşen glifini alır. |
 | [get_Matrix](./get_matrix/)() const | Bileşen dönüşüm matrisini alır. |
 ## Ayrıca Bakınız

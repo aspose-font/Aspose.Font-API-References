@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile yöntemi"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile metodu"
 linktitle: "CreateFromCertFile"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile yöntemi. Belirtilen PKCS7 dosyasından sertifika oluşturur C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile metodu. Belirtilen PKCS7 dosyasından C++'da sertifika oluşturur."
 type: docs
 weight: 2900
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate/createfromcertfile/
@@ -28,7 +28,6 @@ Yeni oluşturulan sertifika.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

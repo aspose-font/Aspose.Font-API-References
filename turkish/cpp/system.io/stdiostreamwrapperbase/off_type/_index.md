@@ -1,7 +1,7 @@
 ---
 title: "System::IO::STDIOStreamWrapperBase::off_type typedef"
 linktitle: "off_type"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta System::IO::STDIOStreamWrapperBase sınıfının System::IO::STDIOStreamWrapperBase::off_type typedef'ını nasıl kullanılır."
 type: docs
 weight: 1300
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/stdiostreamwrapperbase/off_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::off_type =  typename T::off_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::off_type = typename T::off_type
 ```
 
 ## Ayrıca Bakınız

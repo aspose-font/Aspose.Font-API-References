@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Licensing::IVentureLicenseTarget sınıfı"
 linktitle: "IVentureLicenseTarget"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::Licensing::IVentureLicenseTarget sınıfını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Licensing::IVentureLicenseTarget sınıfını C++'ta nasıl kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.licensing/iventurelicensetarget/
@@ -21,7 +21,7 @@ class IVentureLicenseTarget : public virtual System::Object
 | Yöntem | Açıklama |
 | --- | --- |
 | virtual [GetVentureLicense](./getventurelicense/)() |  |
-| virtual [SetVentureLicense](./setventurelicense/)(System::SharedPtr\<VentureLicense\>) |  |
+| virtual [SetVentureLicense](./setventurelicense/)(const System::SharedPtr\<VentureLicense\>\&) |  |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

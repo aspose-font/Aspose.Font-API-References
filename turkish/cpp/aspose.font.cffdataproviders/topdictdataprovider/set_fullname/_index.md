@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName yöntemi"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName metodu"
 linktitle: "set_FullName"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName yöntemi. C++'ta FullName değerini alır/ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName metodu. C++'ta FullName değerini alır/ayarlar."
 type: docs
 weight: 3800
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
@@ -10,10 +10,10 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
 ## TopDictDataProvider::set_FullName method
 
 
-FullName'yi alır/ayarlar.
+FullName'ı alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(const System::String &value)
 ```
 
 ## Ayrıca Bakınız

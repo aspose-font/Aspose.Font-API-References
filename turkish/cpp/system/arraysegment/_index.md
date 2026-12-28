@@ -1,16 +1,16 @@
 ---
 title: "System::ArraySegment sınıfı"
 linktitle: "ArraySegment"
-second_title: "Aspose.Font için C++"
-description: "System::ArraySegment sınıfı. Tek boyutlu bir dizinin bir segmentini temsil eder. Bu tip yığıt (stack) üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'ta bu tipin nesnelerini yönetmek için System::SmartPtr sınıfını asla kullanmayın."
+second_title: "Aspose.Font C++ için"
+description: "System::ArraySegment sınıfı. Tek boyutlu bir dizinin bir segmentini temsil eder. Bu tür, yığına (stack) tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'ta bu türün nesnelerini yönetmek için System::SmartPtr sınıfını asla kullanmayın."
 type: docs
-weight: 300
+weight: 500
 url: /tr/cpp/system/arraysegment/
 ---
 ## ArraySegment class
 
 
-Tek boyutlu bir dizinin bir segmentini temsil eder. Bu tip yığıt (stack) üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tipin nesnelerini yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
+Tek boyutlu bir dizinin bir segmentini temsil eder. Bu tür, yığına tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu türün nesnelerini yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
 
 ```cpp
 template<typename T>class ArraySegment : public System::Object
@@ -19,7 +19,7 @@ template<typename T>class ArraySegment : public System::Object
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Dizi segmenti öğelerinin tipi. |
+| T | Dizi segmenti öğelerinin türü. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
-| [GetHashCode](./gethashcode/)() const override | C# [Object.GetHashCode()](../object/gethashcode/) yönteminin bir benzeridir. Özel nesnelerin hashlenmesini sağlar. |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
+| [GetHashCode](./gethashcode/)() const override | C# [Object.GetHashCode()](../object/gethashcode/) metodunun analoğu. Özel nesnelerin hashlenmesini sağlar. |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## Açıklamalar
 
 
@@ -66,7 +69,7 @@ int main()
   // Dizi segmenti öğelerini yazdır.
   Print(fullArray);
 
-  // Dizi segmentini oluştur.
+  // Dizinin segmentini oluştur.
   auto segment = MakeObject<ArraySegment<String>>(array, 1, 2);
 
   // Dizi segmenti öğelerini yazdır.

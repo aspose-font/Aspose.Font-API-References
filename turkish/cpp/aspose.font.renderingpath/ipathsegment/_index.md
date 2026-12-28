@@ -1,7 +1,7 @@
 ---
-title: "Aspose::Font::RenderingPath::IPathSegment sınıfı"
+title: "Aspose::Font::RenderingPath::IPathSegment class"
 linktitle: "IPathSegment"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::RenderingPath::IPathSegment sınıfı. C++'da herhangi bir yol segmentinin arayüzünü temsil eder."
 type: docs
 weight: 300
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.renderingpath/ipathsegment/
 ## IPathSegment class
 
 
-Herhangi bir yol segmentinin arayüzünü temsil eder.
+Herhangi bir yol segmentinin arabirimini temsil eder.
 
 ```cpp
 class IPathSegment : public System::ICloneable
@@ -23,7 +23,7 @@ class IPathSegment : public System::ICloneable
 | virtual [CompareTo](./compareto/)(System::SharedPtr\<IPathSegment\>) |  |
 | virtual [Copy](./copy/)() | Segment nesnesinin bir kopyasını oluşturur. |
 | virtual [Shift](./shift/)(double, double) | x ve y koordinatlarıyla kaydırma gerçekleştirir. |
-| virtual [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) | Koordinatları dönüşüm matrisiyle dönüştürür. |
+| virtual [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) | Koordinatları dönüşüm matrisiyle dönüştürür. |
 ## Ayrıca Bakınız
 
 * Class [ICloneable](../../system/icloneable/)

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::HttpRequestException typedef"
 linktitle: "HttpRequestException"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::HttpRequestException typedef'i C++'ta nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::HttpRequestException typedef'i C++'de nasıl kullanılır."
 type: docs
 weight: 1400
 url: /tr/cpp/system.net.http/httprequestexception/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.net.http/httprequestexception/
 
 
 ```cpp
-using System::Net::Http::HttpRequestException =  System::ExceptionWrapper<Details_HttpRequestException>
+using System::Net::Http::HttpRequestException = System::ExceptionWrapper<Details_HttpRequestException>
 ```
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
 title: "System::Func::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Func::operator= yöntemi. C++'da kopya atama."
+second_title: "Aspose.Font C++ için"
+description: "System::Func::operator= yöntemi. C++'ta kopya ataması."
 type: docs
 weight: 300
 url: /tr/cpp/system/func/operator=/
@@ -19,15 +19,14 @@ Func & System::Func<Args>::operator=(const Func &other)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const Func\& | [Func](../) geçerli nesneye kopyalamak için temsilci. |
+| other | const Func\& | [Func](../) temsilcisi mevcut nesneye kopyalamak için. |
 
 ### ReturnValue
 
-Bu nesneye referans.
+Buna referans.
 
 ## Ayrıca Bakınız
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,15 +42,14 @@ Func & System::Func<Args>::operator=(Func &&other) noexcept
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | Func\&& | [Func](../) geçerli nesneye taşımak için temsilci. Durum değiştirilebilir. |
+| other | Func\&& | [Func](../) temsilcisi mevcut nesneye taşımak için. Durum değiştirilebilir. |
 
 ### ReturnValue
 
-Bu nesneye referans.
+Buna referans.
 
 ## Ayrıca Bakınız
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

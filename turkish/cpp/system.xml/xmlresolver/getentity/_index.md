@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlResolver::GetEntity yöntemi"
+title: "System::Xml::XmlResolver::GetEntity metodu"
 linktitle: "GetEntity"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlResolver::GetEntity yöntemi. Türetilmiş bir sınıfta geçersiz kılındığında, bir URI'yi gerçek kaynağı içeren bir nesneye C++'ta eşler."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlResolver::GetEntity metodu. Türetilmiş bir sınıfta geçersiz kılındığında, bir URI'yi gerçek kaynağı içeren bir nesneye eşler C++'da."
 type: docs
 weight: 100
 url: /tr/cpp/system.xml/xmlresolver/getentity/
@@ -25,12 +25,11 @@ virtual SharedPtr<Object> System::Xml::XmlResolver::GetEntity(SharedPtr<Uri> abs
 
 ### ReturnValue
 
-Bir akış nesnesi veya akış dışı bir tür belirtilmişse **nullptr**.
+Bir akış nesnesi veya **nullptr**, akış dışı bir tür belirtilmişse.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

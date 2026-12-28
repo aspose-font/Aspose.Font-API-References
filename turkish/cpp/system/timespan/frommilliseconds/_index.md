@@ -1,7 +1,7 @@
 ---
 title: "System::TimeSpan::FromMilliseconds yöntemi"
 linktitle: "FromMilliseconds"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::TimeSpan::FromMilliseconds yöntemi. Belirtilen aralığı temsil eden yeni bir TimeSpan nesnesi döndürür C++'da."
 type: docs
 weight: 3800
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromMilliseconds(double value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | double | Milisaniye sayısı olarak ifade edilen zaman aralığı. |
+| value | double | Milisaniye sayısı olarak ifade edilen zaman aralığı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Belirtilen aralığı temsil eden yeni bir [TimeSpan](../) nesnesi.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

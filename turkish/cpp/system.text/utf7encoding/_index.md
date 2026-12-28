@@ -1,16 +1,16 @@
 ---
 title: "System::Text::UTF7Encoding sınıfı"
 linktitle: "UTF7Encoding"
-second_title: "Aspose.Font için C++"
-description: "System::Text::UTF7Encoding sınıfı. UTF-7 kodlaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak allocate edilmelidir. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::UTF7Encoding sınıfı. UTF-7 kodlaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak allocate edilmelidir. Bu tür bir örneği yığıt üzerinde veya operator new kullanarak oluşturmayın, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2700
+weight: 2900
 url: /tr/cpp/system.text/utf7encoding/
 ---
 ## UTF7Encoding class
 
 
-UTF-7 kodlaması. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+UTF-7 kodlaması. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak allocate edilmelidir. Bu tür bir örneği yığıt üzerinde veya operator new kullanarak oluşturmayın, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 class UTF7Encoding : public System::Text::Encoding
@@ -20,7 +20,7 @@ class UTF7Encoding : public System::Text::Encoding
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Clone](./clone/)() override | Kodlama nesnesini kopyalar. |
+| [Clone](./clone/)() override | Kodlama nesnesini klonlar. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Nesneyle karşılaştırır. |
 | [GetByteCount](./getbytecount/)(const char_t *, int) override | Bir karakter tamponunu kodlamak için gereken karakter sayısını alın. |
 | virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>, int, int) | Bir karakter tamponunu kodlamak için gereken karakter sayısını alın. |
@@ -45,13 +45,14 @@ class UTF7Encoding : public System::Text::Encoding
 | [GetChars](./getchars/)(const uint8_t *, int, char_t *, int) override | Bir bayt tamponunu çözmenin sonucunda oluşan karakterleri alın. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int) | Bir bayt tamponunu çözmenin sonucunda oluşan karakterleri alın. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>) | Bir bayt tamponunu çözmenin sonucunda oluşan karakterleri alın. |
-| [GetDecoder](./getdecoder/)() override | İstekleri bu nesneye yönlendiren bir çözücü alın. |
-| [GetEncoder](./getencoder/)() override | İstekleri bu nesneye yönlendiren bir kodlayıcı alın. |
+| [GetDecoder](./getdecoder/)() override | Bu nesneye istekleri yönlendiren bir çözücü alın. |
+| [GetEncoder](./getencoder/)() override | Bu nesneye istekleri yönlendiren bir kodlayıcı alın. |
 | [GetHashCode](./gethashcode/)() const override | Kodlamanın karma kodunu alır. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | Belirtilen sayıda karakteri kodlamak için gereken azami bayt sayısını al. |
-| [GetMaxCharCount](./getmaxcharcount/)(int) override | Belirtilen sayıda baytı çözmek için gereken azami karakter sayısını al. |
+| [GetMaxCharCount](./getmaxcharcount/)(int) override | Belirtilen sayıda baytı çözümlemek için gereken azami karakter sayısını al. |
 | [GetString](./getstring/)(ArrayPtr\<uint8_t\>, int, int) override | Bayt tamponunu bir dizeye çözer. |
 | virtual [GetString](./getstring/)(uint8_t *, int) | Bayt tamponunu bir dizeye çözer. |
+| [GetString](./getstring/)(const ReadOnlySpan\<uint8_t\>\&) | Bayt tamponunu bir dizeye çözer. |
 | virtual [GetString](./getstring/)(ArrayPtr\<uint8_t\>) | Bayt tamponunu bir dizeye çözer. |
 | virtual [GetString](./getstring/)(const System::Details::ArrayView\<uint8_t\>\&) | Bayt tamponunu bir dizeye çözer. |
 | [GetString](./getstring/)(System::Details::StackArray\<uint8_t, N\>\&) | Bayt tamponunu bir dizeye çözer. |
@@ -65,7 +66,7 @@ class UTF7Encoding : public System::Text::Encoding
 | Alan | Açıklama |
 | --- | --- |
 | static constexpr [DEFAULT_CODE_PAGE](../encoding/default_code_page/) | Varsayılan kod sayfası değeri. |
-| static constexpr [UTF7_CODE_PAGE](./utf7_code_page/) | [Windows](../../system.windows/) tarafından UTF-7 kod sayfası kimliği için kullanılan sihirli sayı. |
+| static constexpr [UTF7_CODE_PAGE](./utf7_code_page/) | UTF-7 kod sayfası kimliği için [Windows](../../system.windows/) tarafından kullanılan sihirli sayı. |
 ## Ayrıca Bakınız
 
 * Class [Encoding](../encoding/)

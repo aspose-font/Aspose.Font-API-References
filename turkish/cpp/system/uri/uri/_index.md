@@ -1,8 +1,8 @@
 ---
 title: "System::Uri::Uri yapıcı"
 linktitle: "Uri"
-second_title: "Aspose.Font için C++"
-description: "System::Uri::Uri yapıcı. Belirtilen temel ve göreli URI'lerden bir Uri nesnesi oluşturur C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Uri::Uri yapıcı. C++'ta belirtilen temel ve göreli URI'lerden bir Uri nesnesi oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/uri/uri/
@@ -26,7 +26,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUr
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../)
-* Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&) constructor
@@ -47,7 +46,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -55,7 +53,7 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&, bool) constructor
 
 
-Belirtilen temel URI'yi temsil eden [Uri](../) nesnesi ve göreli URI'nin dize temsili üzerinden bir [Uri](../) nesnesi oluşturur; bir argüman URI'nin kaçışlı olup olmayacağını belirtir.
+Belirtilen temel URI'yi temsil eden [Uri](../) nesnesi ve göreli URI'nin dize temsili kullanılarak bir [Uri](../) nesnesi oluşturur; bir argüman URI'nin kaçış yapılması gerekip gerekmediğini belirtir.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool dontEscape)
@@ -66,12 +64,11 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool 
 | --- | --- | --- |
 | baseUri | const SharedPtr\<Uri\>\& | Temel URI |
 | relativeUri | const String\& | Temel URI'ye eklenen göreli URI |
-| dontEscape | bool | URI'nin kaçışlı olmaması gerektiğini belirtir |
+| dontEscape | bool | URI'nin kaçış yapılmaması gerektiğini belirtir |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -99,7 +96,7 @@ System::Uri::Uri(const String &uriString)
 ## Uri::Uri(const String\&, bool) constructor
 
 
-Belirtilen URI'yi temsil eden bir [Uri](../) nesnesi oluşturur; bir argüman URI'nin kaçışlı olup olmayacağını belirtir.
+Belirtilen URI'yi temsil eden bir [Uri](../) nesnesi oluşturur; bir argüman URI'nin kaçış yapılması gerektiğini belirtir.
 
 ```cpp
 System::Uri::Uri(const String &uriString, bool dontEscape)
@@ -109,7 +106,7 @@ System::Uri::Uri(const String &uriString, bool dontEscape)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | uriString | const String\& | Oluşturulan nesne tarafından temsil edilecek dize URI |
-| dontEscape | bool | URI'nin kaçışlı olmaması gerektiğini belirtir |
+| dontEscape | bool | URI'nin kaçış yapılmaması gerektiğini belirtir |
 
 ## Ayrıca Bakınız
 

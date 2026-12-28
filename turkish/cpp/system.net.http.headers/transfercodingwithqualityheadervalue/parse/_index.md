@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse yöntemi. Verilen bir dizeyi C++'ta TransferCodingWithQualityHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse method"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse yöntemi. Geçilen bir dizeyi C++'da TransferCodingWithQualityHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 400
 url: /tr/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/parse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/parse/
 ## TransferCodingWithQualityHeaderValue::Parse method
 
 
-Verilen bir dizeyi [TransferCodingWithQualityHeaderValue](../) sınıfının bir örneğine dönüştürür.
+Geçilen bir dizeyi [TransferCodingWithQualityHeaderValue](../) sınıfının bir örneğine dönüştürür.
 
 ```cpp
 static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse(String input)
@@ -28,7 +28,6 @@ static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [TransferCodingWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

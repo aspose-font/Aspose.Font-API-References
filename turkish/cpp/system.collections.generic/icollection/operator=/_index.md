@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::operator= yöntemi"
+title: "System::Collections::Generic::ICollection::operator= method"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::ICollection::operator= yöntemi. C++'da taşıma atama operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::ICollection::operator= method. C++'de taşıma atama operatörü."
 type: docs
 weight: 1000
 url: /tr/cpp/system.collections.generic/icollection/operator=/
@@ -19,11 +19,10 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(const ICol
 
 ### ReturnValue
 
-Bu nesneye referans.
+Buna referans.
 
 ## Ayrıca Bakınız
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,11 +38,10 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(ICollectio
 
 ### ReturnValue
 
-Bu nesneye referans.
+Buna referans.
 
 ## Ayrıca Bakınız
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,19 +1,19 @@
 ---
 title: "System::RTaskPtr typedef"
 linktitle: "RTaskPtr"
-second_title: "Aspose.Font için C++"
-description: "System::RTaskPtr typedef. C++'ta System::Threading::Tasks::ResultTask sınıfının bir örneğine işaret eden bir akıllı gösterici takma adı."
+second_title: "Aspose.Font C++ için"
+description: "System::RTaskPtr typedef. C++'ta System::Threading::Tasks::ResultTask sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
 type: docs
-weight: 12700
+weight: 14000
 url: /tr/cpp/system/rtaskptr/
 ---
 ## RTaskPtr typedef
 
 
-Bir akıllı göstericinin, [System::Threading::Tasks::ResultTask](../../system.threading.tasks/resulttask/) sınıfının bir örneğine işaret eden takma adı.
+Akıllı göstericinin, [System::Threading::Tasks::ResultTask](../../system.threading.tasks/resulttask/) sınıfının bir örneğine işaret etmesi için bir takma addır.
 
 ```cpp
-using System::RTaskPtr =  System::SmartPtr<System::Threading::Tasks::ResultTask<T>>
+using System::RTaskPtr = System::SmartPtr<System::Threading::Tasks::ResultTask<T>>
 ```
 
 ## Ayrıca Bakınız

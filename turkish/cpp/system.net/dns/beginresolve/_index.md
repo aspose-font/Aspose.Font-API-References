@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Dns::BeginResolve yöntemi"
 linktitle: "BeginResolve"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Dns::BeginResolve yöntemi. Belirtilen ana bilgisayar adını kullanarak yeni bir IPHostEntry-sınıfı örneği oluşturmak için eşzamansız bir işlem başlatır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Dns::BeginResolve yöntemi. Belirtilen ana bilgisayar adını kullanarak yeni bir IPHostEntry sınıfı örneği oluşturmak için asenkron bir işlem başlatır C++'ta."
 type: docs
 weight: 400
 url: /tr/cpp/system.net/dns/beginresolve/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net/dns/beginresolve/
 ## Dns::BeginResolve method
 
 
-Belirtilen ana bilgisayar adını kullanarak yeni bir IPHostEntry-class örneği oluşturmak için eşzamanlı bir işlem başlatır.
+Belirtilen ana bilgisayar adını kullanarak yeni bir IPHostEntry-class örneği oluşturmak için asenkron bir işlem başlatır.
 
 ```cpp
 static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginResolve(String hostName, AsyncCallback requestCallback, System::SharedPtr<Object> stateObject)
@@ -20,12 +20,12 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginResolve(String hos
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | hostName | String | Yeni bir [IPHostEntry](../../iphostentry/) sınıfı örneği oluşturmak için kullanılan bir ana bilgisayar adı. |
-| requestCallback | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri çağırma. |
-| stateObject | System::SharedPtr\<Object\> | Kullanıcı tarafından sağlanan veri, her eşzamansız işlemi benzersiz şekilde tanımlamak için kullanılır. |
+| requestCallback | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri arama. |
+| stateObject | System::SharedPtr\<Object\> | Kullanıcı tarafından sağlanan veri, her asenkron işlemi benzersiz şekilde tanımlamak için kullanılır. |
 
 ### ReturnValue
 
-Başlatılan eşzamansız işlemi temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
+Başlatılan asenkron işlemi temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
 
 ## Ayrıca Bakınız
 
@@ -33,7 +33,6 @@ Başlatılan eşzamansız işlemi temsil eden bir [IAsyncResult](../../../system
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Data::DataColumnCollection::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Data::DataColumnCollection::idx_get yöntemi. C++'de indekse göre sütunu alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Data::DataColumnCollection::idx_get yöntemi. C++'da indekse göre sütunu alır."
 type: docs
 weight: 200
 url: /tr/cpp/system.data/datacolumncollection/idx_get/
@@ -19,7 +19,7 @@ System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | const int32_t | Alınacak sütunun indeksi. |
+| index | const int32_t | Alınacak sütunun [Index](../../../system/index/) |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Font::GetGlyphsForText metodu"
 linktitle: "GetGlyphsForText"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Font::GetGlyphsForText metodu. C++'da metin için glif temsillerini alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Font::GetGlyphsForText metodu. C++'ta metin için glif temsillerini alır."
 type: docs
 weight: 1800
 url: /tr/cpp/aspose.font/font/getglyphsfortext/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font/font/getglyphsfortext/
 Metin için glif temsillerini alır.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Girdi metni. |
+| text | const System::String\& | Girdi metni. |
 
 ### ReturnValue
 

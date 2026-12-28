@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::set_t typedef'ı"
+title: "System::Collections::Generic::BaseSet::set_t typedef"
 linktitle: "set_t"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::set_t typedef'ı. C++'da temel veri tipi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::set_t typedef. C++'de temel veri tipi."
 type: docs
-weight: 2400
+weight: 2500
 url: /tr/cpp/system.collections.generic/baseset/set_t/
 ---
 ## set_t typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.generic/baseset/set_t/
 Temel veri tipi.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::set_t =  SET_T
+using System::Collections::Generic::BaseSet< T, SET_T >::set_t = SET_T
 ```
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::IKVCollection::RemoveAt yöntemi"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IKVCollection::RemoveAt yöntemi. Belirtilen konumdaki öğeyi C++'da kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IKVCollection::RemoveAt yöntemi. C++'da belirtilen konumdaki öğeyi kaldırır."
 type: docs
 weight: 1200
 url: /tr/cpp/system.collections.generic/ikvcollection/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::RemoveAt(int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Elemanın silineceği indeks. |
+| index | int | [Dizin](../../../system/index/) öğeyi silmek için. |
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::SystemIStreamWrapper typedef"
 linktitle: "SystemIStreamWrapper"
-second_title: "Aspose.Font için C++"
-description: "System::IO::SystemIStreamWrapper typedef. C++'de char karakter tipleri için BasicSystemIStreamWrapper özellemeleri."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::SystemIStreamWrapper typedef. C++'da char karakter tipleri için BasicSystemIStreamWrapper'ın özelleştirmeleri."
 type: docs
 weight: 4900
 url: /tr/cpp/system.io/systemistreamwrapper/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.io/systemistreamwrapper/
 ## SystemIStreamWrapper typedef
 
 
-char karakter tipleri için [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) özellemeleri.
+[BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) için char karakter tiplerinin özelleştirmeleri.
 
 ```cpp
-using System::IO::SystemIStreamWrapper =  BasicSystemIStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIStreamWrapper = BasicSystemIStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## Ayrıca Bakınız

@@ -1,19 +1,19 @@
 ---
 title: "System::IO::Compression::BrotliStream typedef"
 linktitle: "BrotliStream"
-second_title: "Aspose.Font için C++"
-description: "System::IO::Compression::BrotliStream typedef. C++'de Aspose::Brotli::BrotliStream için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::Compression::BrotliStream typedef. C++'ta Aspose::Brotli::BrotliStream için bir takma addır."
 type: docs
-weight: 200
+weight: 100
 url: /tr/cpp/system.io.compression/brotlistream/
 ---
 ## BrotliStream typedef
 
 
-**Aspose::Brotli::BrotliStream** için bir takma addır.
+**Aspose::Brotli::BrotliStream** için bir takma ad.
 
 ```cpp
-using System::IO::Compression::BrotliStream =  Aspose::Brotli::BrotliStream
+using System::IO::Compression::BrotliStream = Aspose::Brotli::BrotliStream
 ```
 
 ## Ayrıca Bakınız

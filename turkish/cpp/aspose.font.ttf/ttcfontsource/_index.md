@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtcFontSource sınıfı"
 linktitle: "TtcFontSource"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtcFontSource sınıfı. C++'ta TTC Yazı Tipi kaynağını temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Ttf::TtcFontSource sınıfı. C++'ta TTC Font kaynağını temsil eder."
 type: docs
 weight: 300
 url: /tr/cpp/aspose.font.ttf/ttcfontsource/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.ttf/ttcfontsource/
 ## TtcFontSource class
 
 
-TTC [Yazı Tipi](../../aspose.font/font/) kaynağını temsil eder.
+TTC [Font](../../aspose.font/font/) kaynağını temsil eder.
 
 ```cpp
 class TtcFontSource : public Aspose::Font::IFontSource
@@ -20,9 +20,9 @@ class TtcFontSource : public Aspose::Font::IFontSource
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [GetFontDefinitions](./getfontdefinitions/)() override | TTC [Yazı Tipi](../../aspose.font/font/) kaynağının [Yazı Tipi](../../aspose.font/font/) tanım dizisini döndürür. |
-| [TtcFontSource](./ttcfontsource/)(System::SharedPtr\<Sources::StreamSource\>) | IStreamSource akış sağlayıcı nesnesine dayanarak TTC [Yazı Tipi](../../aspose.font/font/) kaynağı oluşturur. |
-| [TtcFontSource](./ttcfontsource/)(System::String) | ttc yazı tipi koleksiyonu dosya yoluna dayanarak TTC [Yazı Tipi](../../aspose.font/font/) kaynağı oluşturur. |
+| [GetFontDefinitions](./getfontdefinitions/)() override | TTC [Font](../../aspose.font/font/) kaynağının [Font](../../aspose.font/font/) tanım dizisini döndürür. |
+| [TtcFontSource](./ttcfontsource/)(const System::SharedPtr\<Sources::StreamSource\>\&) | IStreamSource akışı sağlayan nesneye dayanarak TTC [Font](../../aspose.font/font/) kaynağı oluşturur. |
+| [TtcFontSource](./ttcfontsource/)(const System::String\&) | TTC font koleksiyonu dosya yoluna dayanarak TTC [Font](../../aspose.font/font/) kaynağı oluşturur. |
 ## Ayrıca Bakınız
 
 * Class [IFontSource](../../aspose.font/ifontsource/)

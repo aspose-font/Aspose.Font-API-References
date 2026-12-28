@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName yöntemi"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName metod"
 linktitle: "SetBaseFontName"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName yöntemi. BaseFontName alanı için dize değerini ayarlar ve yeni ayarlanan dize değeriyle ilişkili SID'yi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName metod. BaseFontName alanı için dize değerini ayarlar ve yeni ayarlanan dize değeriyle ilişkili SID'yi C++'da döndürür."
 type: docs
 weight: 5300
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
 BaseFontName alanı için dize değerini ayarlar ve yeni ayarlanan dize değeriyle ilişkili SID'yi döndürür.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(const System::String &value)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::String | BaseFontName alanı için değer |
+| value | const System::String\& | BaseFontName alanı için değer |
 
 ### ReturnValue
 

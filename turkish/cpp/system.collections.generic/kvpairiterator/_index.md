@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::Generic::KVPairIterator sınıfı"
 linktitle: "KVPairIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::KVPairIterator sınıfı. Iterator uyarlaması, std::pair'ı C++'ta Dictionary'den beklenen KVPair içine sarar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::KVPairIterator sınıfı. Adaptif yineleyici, std::pair'i C++'ta Dictionary'den beklenen KVPair'e sarar."
 type: docs
-weight: 3000
+weight: 3400
 url: /tr/cpp/system.collections.generic/kvpairiterator/
 ---
 ## KVPairIterator class
 
 
-Yineleyici uyarlanıyor, std::pair'ı [Dictionary](../dictionary/) tarafından beklenen KVPair içine sarar.
+Adaptif yineleyici, std::pair'i [Dictionary](../dictionary/) tarafından beklenen KVPair'e sarar.
 
 ```cpp
 template<typename KVPair,typename Container>class KVPairIterator
@@ -20,7 +20,7 @@ template<typename KVPair,typename Container>class KVPairIterator
 | Parametre | Açıklama |
 | --- | --- |
 | KVPair | Gerekli dönüş tipi |
-| Container | sarmalanmış konteyner tipi |
+| Kapsayıcı | sarmalanmış konteyner tipi |
 ## Yöntemler
 
 | Yöntem | Açıklama |

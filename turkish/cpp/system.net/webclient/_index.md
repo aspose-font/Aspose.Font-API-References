@@ -1,10 +1,10 @@
 ---
 title: "System::Net::WebClient sınıfı"
 linktitle: "WebClient"
-second_title: "Aspose.Font için C++"
-description: "System::Net::WebClient sınıfı. WebClient, veri gönderme ve alma için ortak yöntemler sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'de fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::WebClient sınıfı. WebClient, veri gönderme ve alma için ortak yöntemler sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak oluşturulmalıdır. Bu tür bir örnek yığına (stack) ya da new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 3500
+weight: 3600
 url: /tr/cpp/system.net/webclient/
 ---
 ## WebClient class
@@ -20,10 +20,10 @@ class WebClient : public System::ComponentModel::Component
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [DownloadData](./downloaddata/)(const String\&) const | Belirtilen kaynağı bayt dizisi olarak indirir. |
-| [DownloadData](./downloaddata/)(const SharedPtr\<Uri\>\&) const | Belirtilen kaynağı bayt dizisi olarak indirir. |
-| [DownloadString](./downloadstring/)(const String\&) const | Belirtilen kaynağı dize olarak indirir. |
-| [DownloadString](./downloadstring/)(const SharedPtr\<Uri\>\&) const | Belirtilen kaynağı dize olarak indirir. |
+| [DownloadData](./downloaddata/)(const String\&) const | Belirtilen kaynağı bir bayt dizisi olarak indirir. |
+| [DownloadData](./downloaddata/)(const SharedPtr\<Uri\>\&) const | Belirtilen kaynağı bir bayt dizisi olarak indirir. |
+| [DownloadString](./downloadstring/)(const String\&) const | Belirtilen kaynağı bir dize olarak indirir. |
+| [DownloadString](./downloadstring/)(const SharedPtr\<Uri\>\&) const | Belirtilen kaynağı bir dize olarak indirir. |
 | [get_Encoding](./get_encoding/)() const | Dizeleri indirmek veya yüklemek için kullanılan kodlamayı alır. |
 | [set_Encoding](./set_encoding/)(const SharedPtr\<Text::Encoding\>\&) | Dizeleri indirmek veya yüklemek için kullanılan kodlamayı ayarlar. |
 | [set_UseDefaultCredentials](./set_usedefaultcredentials/)(bool) | UYGULANMADI. |

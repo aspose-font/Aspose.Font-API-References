@@ -1,16 +1,16 @@
 ---
-title: "System::Array::iterator typedef'i"
-linktitle: "iterator"
-second_title: "Aspose.Font için C++"
-description: "System::Array::iterator typedef'i. C++'de yineleyici türü."
+title: "System::Array::iterator typedef"
+linktitle: "yineleyici"
+second_title: "Aspose.Font C++ için"
+description: "System::Array::iterator typedef. C++'de yineleyici türü."
 type: docs
-weight: 6400
+weight: 6600
 url: /tr/cpp/system/array/iterator/
 ---
 ## iterator typedef
 
 
-Iterator türü.
+Yineleyici türü.
 
 ```cpp
 typedef vector_t::iterator System::Array< T >::iterator

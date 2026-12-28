@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_GreenYellow metodu"
+title: "System::Drawing::Color::get_GreenYellow yöntemi"
 linktitle: "get_GreenYellow"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_GreenYellow metodu. ARGB değeri onaltılık gösterimde #FFADFF2F olan bir rengi döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_GreenYellow yöntemi. #FFADFF2F hexadecimal gösterimindeki ARGB değerine sahip bir rengi C++ içinde döndürür."
 type: docs
 weight: 7400
 url: /tr/cpp/system.drawing/color/get_greenyellow/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_greenyellow/
 ## Color::get_GreenYellow method
 
 
-ARGB değeri onaltılık gösterimde #FFADFF2F olan bir rengi döndürür.
+Hexadecimal gösterimindeki ARGB değeri #FFADFF2F olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_GreenYellow()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_GreenYellow()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::SetTemplParamType yöntemi"
 linktitle: "SetTemplParamType"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::TypeInfo::SetTemplParamType yöntemi. C++'ta şablon parametresi tip tanımlayıcısını ayarlar."
 type: docs
-weight: 5200
+weight: 5600
 url: /tr/cpp/system/typeinfo/settemplparamtype/
 ---
 ## TypeInfo::SetTemplParamType method
@@ -19,11 +19,10 @@ void System::TypeInfo::SetTemplParamType(const TypeInfo &templParam)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| templParam | const TypeInfo\& | Ayarlanacak şablon parametresi tip tanımlayıcısına işaretçi. |
+| templParam | const TypeInfo\& | Ayarlamak için şablon parametresi tür tanımlayıcısına işaretçi. |
 
 ## Ayrıca Bakınız
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

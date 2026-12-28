@@ -1,10 +1,10 @@
 ---
 title: "System::Runtime::CompilerServices ad alanı"
 linktitle: "System::Runtime::CompilerServices"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta System::Runtime::CompilerServices ad alanını nasıl kullanılır."
 type: docs
-weight: 5500
+weight: 6000
 url: /tr/cpp/system.runtime.compilerservices/
 ---
 
@@ -14,6 +14,7 @@ url: /tr/cpp/system.runtime.compilerservices/
 
 | Sınıf | Açıklama |
 | --- | --- |
+| [ConditionalWeakTable](./conditionalweaktable/) |  |
 | [ConfiguredResultTaskAwaitable](./configuredresulttaskawaitable/) |  |
 | [ConfiguredResultValueTaskAwaitable](./configuredresultvaluetaskawaitable/) |  |
 | [ConfiguredTaskAwaitable](./configuredtaskawaitable/) |  |
@@ -21,7 +22,8 @@ url: /tr/cpp/system.runtime.compilerservices/
 | [ITuple](./ituple/) | Genel amaçlı bir [Tuple](../system/tuple/) uygulaması tanımlar; bu, temel [Tuple](../system/tuple/) tipini bilmeden [Tuple](../system/tuple/) örnek üyelerine erişim sağlar. |
 | [ResultTaskAwaiter](./resulttaskawaiter/) |  |
 | [ResultValueTaskAwaiter](./resultvaluetaskawaiter/) |  |
-| [RuntimeHelpers](./runtimehelpers/) | Çalışma zamanında bazı nesne bilgilerini almak için yardımcı sınıf. |
+| [RuntimeHelpers](./runtimehelpers/) | Derleyiciler için destek sağlayan bir dizi statik yöntem ve özellik sunar. |
 | [TaskAwaiter](./taskawaiter/) |  |
+| [Unsafe](./unsafe/) | Güvensiz bellek manipülasyonu için düşük seviyeli işlemler sağlar. |
 | [ValueTaskAwaiter](./valuetaskawaiter/) |  |
-| [YieldAwaitable](./yieldawaitable/) | TaskUtils::Yield() tarafından döndürülen bir awaitable (beklenebilir) tür. |
+| [YieldAwaitable](./yieldawaitable/) | TaskUtils::Yield() tarafından döndürülen bir awaitable tür. |

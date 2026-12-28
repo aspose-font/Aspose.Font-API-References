@@ -1,16 +1,16 @@
 ---
 title: "System::MakeTuple yöntemi"
-linktitle: "MakeTuple"
-second_title: "Aspose.Font için C++"
-description: "System::MakeTuple yöntemi. C++'ta yığıt üzerinde bir demet oluşturur."
+linktitle: "DemetOluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::MakeTuple yöntemi. C++'ta yığında bir tuple oluşturur."
 type: docs
-weight: 25100
+weight: 26900
 url: /tr/cpp/system/maketuple/
 ---
 ## System::MakeTuple method
 
 
-Yığıt üzerinde bir demet oluşturur.
+Yığında bir tuple oluşturur.
 
 ```cpp
 template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
@@ -19,7 +19,7 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 | Parametre | Açıklama |
 | --- | --- |
-| Args | [Tuple](../tuple/) üye türleri. |
+| Args | [Tuple](../tuple/) üye tipleri. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |

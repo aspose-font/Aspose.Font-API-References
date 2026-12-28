@@ -1,10 +1,10 @@
 ---
 title: "System::Diagnostics::StopwatchPtr typedef"
 linktitle: "StopwatchPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Diagnostics::StopwatchPtr typedef. C++'ta işaretçi türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Diagnostics::StopwatchPtr typedef. C++'de işaretçi türü."
 type: docs
-weight: 1200
+weight: 1300
 url: /tr/cpp/system.diagnostics/stopwatchptr/
 ---
 ## StopwatchPtr typedef

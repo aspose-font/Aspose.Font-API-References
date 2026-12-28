@@ -1,19 +1,19 @@
 ---
-title: "System::Collections::Generic::BaseSet::BaseType typedef'ı"
+title: "System::Collections::Generic::BaseSet::BaseType typedef"
 linktitle: "BaseType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::BaseType typedef'ı. C++'da uygulanmış arayüz."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::BaseType typedef. C++'de uygulanmış arayüz."
 type: docs
-weight: 1900
+weight: 2000
 url: /tr/cpp/system.collections.generic/baseset/basetype/
 ---
 ## BaseType typedef
 
 
-Uygulanan arabirim.
+Uygulanan arayüz.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::BaseType =  ICollection<T>
+using System::Collections::Generic::BaseSet< T, SET_T >::BaseType = ICollection<T>
 ```
 
 ## Ayrıca Bakınız

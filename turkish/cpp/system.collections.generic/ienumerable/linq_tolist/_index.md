@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ToList method"
+title: "System::Collections::Generic::IEnumerable::LINQ_ToList yöntemi"
 linktitle: "LINQ_ToList"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::Generic::IEnumerable::LINQ_ToList yöntemi. C++'da bir diziden List<T> oluşturur."
 type: docs
-weight: 3000
+weight: 3700
 url: /tr/cpp/system.collections.generic/ienumerable/linq_tolist/
 ---
 ## IEnumerable::LINQ_ToList method
 
 
-Bir diziden bir [List<T>](../../list/) oluşturur.
+Bir diziden [List<T>](../../list/) oluşturur.
 
 ```cpp
 System::SharedPtr<Collections::Generic::List<T>> System::Collections::Generic::IEnumerable<T>::LINQ_ToList()

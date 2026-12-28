@@ -1,16 +1,16 @@
 ---
-title: "System::Array::reverse_iterator typedef'i"
+title: "System::Array::reverse_iterator typedef"
 linktitle: "reverse_iterator"
-second_title: "Aspose.Font için C++"
-description: "System::Array::reverse_iterator typedef'i. C++'ta ters yineleyici (iterator) türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::reverse_iterator typedef. C++'da ters yineleyici türü."
 type: docs
-weight: 6500
+weight: 6700
 url: /tr/cpp/system/array/reverse_iterator/
 ---
 ## reverse_iterator typedef
 
 
-Reverse iterator türü.
+Ters yineleyici türü.
 
 ```cpp
 typedef vector_t::reverse_iterator System::Array< T >::reverse_iterator

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText metodu"
 linktitle: "GetGlyphsForText"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText metodu. C++'da metin için glif temsili alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText metodu. C++'ta metin için glif temsili sağlar."
 type: docs
 weight: 2000
 url: /tr/cpp/aspose.font.ttf/ttffont/getglyphsfortext/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.ttf/ttffont/getglyphsfortext/
 ## TtfFont::GetGlyphsForText method
 
 
-Metin için glif temsili al.
+Metin için glif temsillerini al.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Girdi metni. |
+| text | const System::String\& | Girdi metni. |
 
 ### ReturnValue
 

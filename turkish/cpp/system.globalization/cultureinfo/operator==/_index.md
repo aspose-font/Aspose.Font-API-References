@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::CultureInfo::operator== yöntemi"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::CultureInfo::operator== yöntemi. C++'da kültür parametrelerini karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::CultureInfo::operator== yöntemi. C++'ta kültür parametrelerini karşılaştırır."
 type: docs
 weight: 3100
 url: /tr/cpp/system.globalization/cultureinfo/operator==/
@@ -27,7 +27,6 @@ Kültür parametreleri eşleşiyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [CultureInfo](../)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

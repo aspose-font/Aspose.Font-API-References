@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::ReadByte metodu"
+title: "System::Runtime::InteropServices::Marshal::ReadByte yöntemi"
 linktitle: "ReadByte"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::ReadByte metodu. C++'da byte'ı belleğinden okur."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::ReadByte yöntemi. C++'ta belleğinden bayt okur."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system.runtime.interopservices/marshal/readbyte/
 ---
 ## Marshal::ReadByte method
@@ -19,8 +19,8 @@ static uint8_t System::Runtime::InteropServices::Marshal::ReadByte(IntPtr ptr, i
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
 
 ### ReturnValue
 

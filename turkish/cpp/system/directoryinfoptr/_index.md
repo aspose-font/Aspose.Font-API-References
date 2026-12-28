@@ -1,10 +1,10 @@
 ---
 title: "System::DirectoryInfoPtr typedef"
 linktitle: "DirectoryInfoPtr"
-second_title: "Aspose.Font için C++"
-description: "System::DirectoryInfoPtr typedef. C++'da System::IO::DirectoryInfo sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::DirectoryInfoPtr typedef. C++'da System::IO::DirectoryInfo sınıfının bir örneğine işaret eden bir akıllı gösterici için bir takma addır."
 type: docs
-weight: 10500
+weight: 11700
 url: /tr/cpp/system/directoryinfoptr/
 ---
 ## DirectoryInfoPtr typedef

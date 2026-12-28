@@ -1,8 +1,8 @@
 ---
-title: "System::String::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::String::Clone yöntemi. C++'da mevcut dizenin bir kopyasını oluşturur."
+title: "System::String::Clone metodu"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::String::Clone metodu. Geçerli dizenin bir kopyasını C++'ta oluşturur."
 type: docs
 weight: 500
 url: /tr/cpp/system/string/clone/
@@ -19,11 +19,10 @@ String System::String::Clone() const
 
 ### ReturnValue
 
-Hiç null olmayan mevcut dizenin tam kopyası.
+Hiç null olmayan geçerli dizenin tam kopyası.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

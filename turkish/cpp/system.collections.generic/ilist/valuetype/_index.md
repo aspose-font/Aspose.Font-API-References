@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::Generic::IList::ValueType typedef"
 linktitle: "ValueType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IList::ValueType typedef. C++'de değer türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IList::ValueType typedef. C++'da değer türü."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system.collections.generic/ilist/valuetype/
 ---
 ## ValueType typedef
 
 
-Değer türü.
+Değer tipi.
 
 ```cpp
 typedef T System::Collections::Generic::IList< T >::ValueType

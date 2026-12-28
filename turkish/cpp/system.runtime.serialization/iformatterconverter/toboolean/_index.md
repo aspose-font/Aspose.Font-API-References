@@ -1,8 +1,8 @@
 ---
 title: "System::Runtime::Serialization::IFormatterConverter::ToBoolean yöntemi"
 linktitle: "ToBoolean"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToBoolean yöntemi. Bir değeri C++'ta bool tipine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::Serialization::IFormatterConverter::ToBoolean yöntemi. C++'da bir değeri bool'a dönüştürür."
 type: docs
 weight: 200
 url: /tr/cpp/system.runtime.serialization/iformatterconverter/toboolean/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.runtime.serialization/iformatterconverter/toboolean/
 ## IFormatterConverter::ToBoolean method
 
 
-Bir değeri bool tipine dönüştürür.
+Bir değeri bool'a dönüştürür.
 
 ```cpp
 virtual bool System::Runtime::Serialization::IFormatterConverter::ToBoolean(System::SharedPtr<Object> value)=0
@@ -19,7 +19,7 @@ virtual bool System::Runtime::Serialization::IFormatterConverter::ToBoolean(Syst
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Dönüştürülmüş değer.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

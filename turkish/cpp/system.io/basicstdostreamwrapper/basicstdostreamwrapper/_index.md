@@ -1,7 +1,7 @@
 ---
 title: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper yapıcı"
 linktitle: "BasicSTDOStreamWrapper"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper yapıcı. Kopya yapıcı. C++'ta silinmiş."
 type: docs
 weight: 100
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicstdostreamwrapper/basicstdostreamwrapper/
 ## BasicSTDOStreamWrapper::BasicSTDOStreamWrapper(const BasicSTDOStreamWrapper\&) constructor
 
 
-Kopya yapıcı. Silindi.
+Kopya yapıcı. Silinmiş.
 
 ```cpp
 System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(const BasicSTDOStreamWrapper &)=delete
@@ -18,7 +18,6 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(const Ba
 
 ## Ayrıca Bakınız
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

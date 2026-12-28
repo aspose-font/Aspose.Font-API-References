@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr typedef. C++'ta bu sınıfın bir örneğine ortak işaretçi için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr typedef. Bu sınıfın bir örneğine ait paylaşımlı gösterici için bir takma addır C++'da."
 type: docs
 weight: 500
 url: /tr/cpp/system.xml.schema/xmlschemacollectionenumerator/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml.schema/xmlschemacollectionenumerator/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr =  SharedPtr<XmlSchemaCollectionEnumerator>
+using System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr = SharedPtr<XmlSchemaCollectionEnumerator>
 ```
 
 ## Ayrıca Bakınız

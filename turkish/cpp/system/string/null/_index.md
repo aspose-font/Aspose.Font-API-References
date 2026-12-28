@@ -1,10 +1,10 @@
 ---
 title: "System::String::Null alanı"
-linktitle: "Null"
-second_title: "Aspose.Font için C++"
-description: "System::String::Null alanı. C++'ta null dize."
+linktitle: "Boş"
+second_title: "Aspose.Font C++ için"
+description: "System::String::Null alanı. C++'da null dize."
 type: docs
-weight: 7500
+weight: 7600
 url: /tr/cpp/system/string/null/
 ---
 ## Null field

@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::get_IsSealed yöntemi"
 linktitle: "get_IsSealed"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::get_IsSealed yöntemi. C++ içinde türün sealed olarak bildirildiğini gösteren bir değer alır."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::get_IsSealed yöntemi. Tipin C++'da sealed olarak bildirildiğini gösteren bir değer alır."
 type: docs
-weight: 2300
+weight: 2500
 url: /tr/cpp/system/typeinfo/get_issealed/
 ---
 ## TypeInfo::get_IsSealed method

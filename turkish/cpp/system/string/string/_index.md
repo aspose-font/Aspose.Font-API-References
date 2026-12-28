@@ -1,8 +1,8 @@
 ---
 title: "System::String::String yapıcı"
 linktitle: "Dize"
-second_title: "Aspose.Font için C++"
-description: "System::String::String yapıcı. Varsayılan yapıcı. C++'ta null olarak kabul edilen bir string nesnesi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::String::String yapıcı. Varsayılan yapıcı. C++'da null olarak kabul edilen bir string nesnesi oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/string/string/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/string/string/
 ## String::String() constructor
 
 
-Varsayılan yapıcı. Null olarak kabul edilen bir dize nesnesi oluşturur.
+Varsayılan yapıcı. Null olarak kabul edilen bir string nesnesi oluşturur.
 
 ```cpp
 System::String::String()
@@ -24,7 +24,7 @@ System::String::String()
 ## String::String(codeporting_icu::UnicodeString\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::String::String(codeporting_icu::UnicodeString &&str) noexcept
@@ -33,7 +33,7 @@ System::String::String(codeporting_icu::UnicodeString &&str) noexcept
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | codeporting_icu::UnicodeString\&& | UnicodeString'ı [String](../) içine sarmak için. |
+| str | codeporting_icu::UnicodeString\&& | UnicodeString'ı [String](../) içine sarmak. |
 
 ## Ayrıca Bakınız
 
@@ -43,7 +43,7 @@ System::String::String(codeporting_icu::UnicodeString &&str) noexcept
 ## String::String(const ArrayPtr\<char16_t\>\&) constructor
 
 
-Tüm karakter dizisini dizeye dönüştürür.
+Tüm karakter dizisini stringe dönüştürür.
 
 ```cpp
 System::String::String(const ArrayPtr<char16_t> &arr)
@@ -52,7 +52,7 @@ System::String::String(const ArrayPtr<char16_t> &arr)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | const ArrayPtr\<char16_t\>\& | [Array](../../array/) dizeye dönüştürmek için. |
+| arr | const ArrayPtr\<char16_t\>\& | [Array](../../array/) string'e dönüştürmek için. |
 
 ## Ayrıca Bakınız
 
@@ -63,7 +63,7 @@ System::String::String(const ArrayPtr<char16_t> &arr)
 ## String::String(const ArrayPtr\<char16_t\>\&, int, int) constructor
 
 
-Karakter dizisinin alt aralığını dizeye dönüştürür. Parametreler dizi sınırları dışındaysa, boş bir dize oluşturulur.
+Karakter dizisinin alt aralığını stringe dönüştürür. Parametreler dizi sınırları dışındaysa, boş bir string oluşturulur.
 
 ```cpp
 System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
@@ -73,7 +73,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | arr | const ArrayPtr\<char16_t\>\& | Karakter dizisi. |
-| offset | int | Alt dizi başlangıç indeksi. |
+| ofset | int | Alt dizi başlangıç indeksi. |
 | len | int | Alt dizi uzunluğu. |
 
 ## Ayrıca Bakınız
@@ -85,7 +85,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 ## String::String(const char *, int) constructor
 
 
-Dizeyi karakter dize işaretçisi ve açık uzunluktan oluşturur.
+Karakter string işaretçisi ve açık uzunluktan string oluşturur.
 
 ```cpp
 System::String::String(const char *str, int length)
@@ -95,7 +95,7 @@ System::String::String(const char *str, int length)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | const char * | [String](../) UTF8 verisine işaretçi, literal veya dizi olabilir. |
-| uzunluk | int | Açık dize uzunluğu |
+| uzunluk | int | Açık string uzunluğu |
 
 ## Ayrıca Bakınız
 
@@ -105,7 +105,7 @@ System::String::String(const char *str, int length)
 ## String::String(const char16_t *, int) constructor
 
 
-Dizeyi karakter dize işaretçisi ve açık uzunluktan oluşturur.
+Karakter string işaretçisi ve açık uzunluktan string oluşturur.
 
 ```cpp
 System::String::String(const char16_t *str, int length)
@@ -115,7 +115,7 @@ System::String::String(const char16_t *str, int length)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | const char16_t * | [String](../) işaretçi, literal veya dizi olabilir. |
-| uzunluk | int | Açık dize uzunluğu |
+| uzunluk | int | Açık string uzunluğu |
 
 ## Ayrıca Bakınız
 
@@ -125,7 +125,7 @@ System::String::String(const char16_t *str, int length)
 ## String::String(const char16_t *, int, int) constructor
 
 
-Dizeyi karakter dize işaretçisinden başlangıç konumundan uzunluk kullanarak oluşturur.
+Başlangıç konumundan uzunluk kullanarak karakter string işaretçisinden string oluşturur.
 
 ```cpp
 System::String::String(const char16_t *str, int start, int length)
@@ -156,7 +156,7 @@ System::String::String(const char16_t ch, int count)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | ch | const char16_t | Doldurma karakteri. |
-| count | int | Hedef uzunluğu. |
+| sayım | int | Hedef uzunluk. |
 
 ## Ayrıca Bakınız
 
@@ -166,7 +166,7 @@ System::String::String(const char16_t ch, int count)
 ## String::String(const codeporting_icu::UnicodeString\&) constructor
 
 
-UnicodeString'i [String](../) içine sarar.
+UnicodeString'ı [String](../) içine sarar.
 
 ```cpp
 System::String::String(const codeporting_icu::UnicodeString &str)
@@ -175,17 +175,37 @@ System::String::String(const codeporting_icu::UnicodeString &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const codeporting_icu::UnicodeString\& | UnicodeString'ı [String](../) içine sarmak için. |
+| str | const codeporting_icu::UnicodeString\& | UnicodeString'ı [String](../) içine sarmak. |
 
 ## Ayrıca Bakınız
 
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## String::String(const ReadOnlySpan\<char16_t\>\&) constructor
+
+
+Belirtilen yalnızca okunabilir aralıkta gösterilen Unicode karakterlerine göre yeni bir [System.String](../) sınıfı örneği başlatır.
+
+```cpp
+System::String::String(const ReadOnlySpan<char16_t> &value)
+```
+
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| value | const ReadOnlySpan\<char16_t\>\& | Unicode karakterlerinin yalnızca okunabilir bir aralığı. |
+
+## Ayrıca Bakınız
+
+* Class [ReadOnlySpan](../../readonlyspan/)
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## String::String(const std::string\&) constructor
 
 
-[String](../) oluşturur, UTF-8 formatında sunulan std::string dizesinden.
+UTF-8 formatında sunulan std::string string'inden [String](../) oluşturur.
 
 ```cpp
 System::String::String(const std::string &utf8str)
@@ -194,7 +214,7 @@ System::String::String(const std::string &utf8str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| utf8str | const std::string\& | [String](../) içine dönüştürülecek std::string dizesi. |
+| utf8str | const std::string\& | std::string string'i [String](../)'e dönüştürmek için. |
 
 ## Ayrıca Bakınız
 
@@ -204,7 +224,7 @@ System::String::String(const std::string &utf8str)
 ## String::String(const std::u16string\&) constructor
 
 
-[String](../) oluşturur, utf16 dizesinden.
+utf16 dizesinden [String](../) oluşturur.
 
 ```cpp
 System::String::String(const std::u16string &str)
@@ -213,7 +233,7 @@ System::String::String(const std::u16string &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const std::u16string\& | [String](../) içine dönüştürülecek Utf16 dizesi. |
+| str | const std::u16string\& | Utf16 dizesini [String](../) içine dönüştürmek. |
 
 ## Ayrıca Bakınız
 
@@ -223,7 +243,7 @@ System::String::String(const std::u16string &str)
 ## String::String(const std::u32string\&) constructor
 
 
-[String](../) oluşturur, std::u32string dizesinden.
+std::u32string dizesinden [String](../) oluşturur.
 
 ```cpp
 System::String::String(const std::u32string &u32str)
@@ -232,7 +252,7 @@ System::String::String(const std::u32string &u32str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| u32str | const std::u32string\& | [String](../) içine dönüştürülecek std::u32string dizesi. |
+| u32str | const std::u32string\& | std::u32string dizesini [String](../) içine dönüştürmek. |
 
 ## Ayrıca Bakınız
 
@@ -242,7 +262,7 @@ System::String::String(const std::u32string &u32str)
 ## String::String(const std::wstring\&) constructor
 
 
-[String](../) oluşturur, widestring'den.
+widestring'den [String](../) oluşturur.
 
 ```cpp
 System::String::String(const std::wstring &str)
@@ -251,7 +271,7 @@ System::String::String(const std::wstring &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const std::wstring\& | [String](../) içine dönüştürülecek widestring. |
+| str | const std::wstring\& | Widestring'i [String](../) içine dönüştürmek. |
 
 ## Ayrıca Bakınız
 
@@ -270,18 +290,17 @@ System::String::String(const String &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | [String](../) kopyalamak için. |
+| str | const String\& | Kopyalamak için [String](../). |
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) constructor
 
 
-Dizeyi karakter dize işaretçisi temel alarak oluşturur. İşaret edilen dizeyi UTF8'de null sonlu olarak kabul eder, hedef dize uzunluğunu null karakterine göre hesaplar.
+Karakter string işaretçisine dayanarak string oluşturur. İşaret edilen stringi UTF8'de null ile sonlandırılmış olarak kabul eder, hedef string uzunluğunu null karakterine göre hesaplar.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char>::value>::type *=nullptr)
@@ -290,7 +309,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Karakter dize işaretçisi. |
+| value | const T\& | Karakter dize işaretçisi. |
 
 ## Ayrıca Bakınız
 
@@ -300,7 +319,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) constructor
 
 
-Dizeyi karakter dize işaretçisi temel alarak oluşturur. İşaret edilen dizeyi null sonlu olarak kabul eder, hedef dize uzunluğunu null karakterine göre hesaplar.
+Karakter string işaretçisine dayanarak string oluşturur. İşaret edilen stringi null ile sonlandırılmış olarak kabul eder, hedef string uzunluğunu null karakterine göre hesaplar.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char16_t>::value>::type *=nullptr)
@@ -309,7 +328,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Karakter dize işaretçisi. |
+| value | const T\& | Karakter dize işaretçisi. |
 
 ## Ayrıca Bakınız
 
@@ -319,7 +338,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) constructor
 
 
-Dizeyi geniş karakter dize işaretçisi temel alarak oluşturur. İşaret edilen dizeyi null sonlu olarak kabul eder, hedef dize uzunluğunu null karakterine göre hesaplar. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtük dönüşümlere izin verilmez.
+Widecharacter string işaretçisine dayanarak string oluşturur. İşaret edilen stringi null ile sonlandırılmış olarak kabul eder, hedef string uzunluğunu null karakterine göre hesaplar. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtülü dönüşümlere izin verilmez.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, wchar_t>::value>::type *=nullptr)
@@ -328,7 +347,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | Karakter dize işaretçisi. |
+| value | const T\& | Karakter dize işaretçisi. |
 
 ## Ayrıca Bakınız
 
@@ -351,7 +370,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const T\& | nullptr |
+| value | const T\& | nullptr |
 
 ## Ayrıca Bakınız
 
@@ -361,7 +380,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const wchar_t *, int) constructor
 
 
-Dizeyi geniş karakter dize işaretçisi ve açık uzunluktan oluşturur. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtük dönüşümlere izin verilmez.
+Widecharacter string işaretçisi ve açık uzunluktan string oluşturur. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtülü dönüşümlere izin verilmez.
 
 ```cpp
 System::String::String(const wchar_t *str, int length)
@@ -371,7 +390,7 @@ System::String::String(const wchar_t *str, int length)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | const wchar_t * | [String](../) işaretçi, literal veya dizi olabilir. |
-| uzunluk | int | Açık dize uzunluğu |
+| uzunluk | int | Açık string uzunluğu |
 
 ## Ayrıca Bakınız
 
@@ -381,7 +400,7 @@ System::String::String(const wchar_t *str, int length)
 ## String::String(const wchar_t, int) constructor
 
 
-Doldurma yapıcı. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtük dönüşümlere izin verilmez.
+Doldurma yapıcı. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtülü dönüşümlere izin verilmez.
 
 ```cpp
 System::String::String(const wchar_t ch, int count=1)
@@ -391,7 +410,7 @@ System::String::String(const wchar_t ch, int count=1)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | ch | const wchar_t | Doldurma karakteri. |
-| count | int | Hedef uzunluğu. |
+| sayım | int | Hedef uzunluk. |
 
 ## Ayrıca Bakınız
 
@@ -401,7 +420,7 @@ System::String::String(const wchar_t ch, int count=1)
 ## String::String(String\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::String::String(String &&str) noexcept
@@ -410,18 +429,17 @@ System::String::String(String &&str) noexcept
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | String\&& | [String](../) veriyi taşımak için. |
+| str | String\&& | Veri taşımak için [String](../). |
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) constructor
 
 
-Dizeyi dize sabiti temel alarak oluşturur. Sabiti UTF8'de null sonlu bir dize olarak kabul eder, hedef dize uzunluğunu sabit boyutuna göre hesaplar.
+String literalına dayanarak string oluşturur. Literalı UTF8'de null ile sonlandırılmış bir string olarak kabul eder, hedef string uzunluğunu literalın boyutuna göre hesaplar.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char>::value>::type *=nullptr)
@@ -430,7 +448,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | T\& | [String](../) literal işaretçi. |
+| value | T\& | [String](../) literal işaretçisi. |
 
 ## Ayrıca Bakınız
 
@@ -440,7 +458,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char16_t\>::value\>::type *) constructor
 
 
-Dizeyi dize sabiti temel alarak oluşturur. Sabiti null sonlu bir dize olarak kabul eder, hedef dize uzunluğunu sabit boyutuna göre hesaplar.
+String literalına dayanarak string oluşturur. Literalı null ile sonlandırılmış bir string olarak kabul eder, hedef string uzunluğunu literalın boyutuna göre hesaplar.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char16_t>::value>::type *=nullptr)
@@ -449,7 +467,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | T\& | [String](../) literal işaretçi. |
+| value | T\& | [String](../) literal işaretçisi. |
 
 ## Ayrıca Bakınız
 
@@ -459,7 +477,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, wchar_t\>::value\>::type *) constructor
 
 
-Dizeyi geniş dize sabiti temel alarak oluşturur. Sabiti null sonlu bir dize olarak kabul eder, hedef dize uzunluğunu sabit boyutuna göre hesaplar. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtük dönüşümlere izin verilmez.
+Widestring literalına dayanarak string oluşturur. Literalı null ile sonlandırılmış bir string olarak kabul eder, hedef string uzunluğunu literalın boyutuna göre hesaplar. wchar_t dönüşümü bazı platformlarda zaman alıcıdır, bu yüzden örtülü dönüşümlere izin verilmez.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, wchar_t>::value>::type *=nullptr)
@@ -468,7 +486,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | T\& | [String](../) literal işaretçi. |
+| value | T\& | [String](../) literal işaretçisi. |
 
 ## Ayrıca Bakınız
 

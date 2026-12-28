@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::IList sınıfı"
 linktitle: "IList"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IList sınıfı. IList, C++'da indeksle bireysel olarak erişilebilen nesnelerden oluşan jenerik olmayan bir koleksiyonu temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IList sınıfı. IList, C++'da indeksle bireysel olarak erişilebilen nesnelerden oluşan generic olmayan bir koleksiyonu temsil eder."
 type: docs
-weight: 1000
+weight: 1100
 url: /tr/cpp/system.collections/ilist/
 ---
 ## IList class
@@ -20,7 +20,7 @@ class IList : public virtual System::Collections::ICollection
 
 | Yöntem | Açıklama |
 | --- | --- |
-| virtual [Add](./add/)(SharedPtr\<System::Object\>) | Liste sonuna öğe ekler. |
+| virtual [Add](./add/)(SharedPtr\<System::Object\>) | Öğeyi listenin sonuna ekler. |
 | virtual [Clear](./clear/)() | Listedeki tüm öğeleri kaldırır. |
 | virtual [Contains](./contains/)(SharedPtr\<System::Object\>) const | Öğenin listede olup olmadığını kontrol eder. |
 | virtual [get_IsFixedSize](./get_isfixedsize/)() const | Listenin sabit bir boyuta sahip olup olmadığını gösteren bir değer alır. |

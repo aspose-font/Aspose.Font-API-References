@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::Dispose metodu"
+title: "System::Threading::Tasks::Task::Dispose yöntemi"
 linktitle: "Dispose"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::Dispose metodu. Görevle ilişkili kaynakları C++'ta serbest bırakır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::Dispose yöntemi. Görevle ilişkili kaynakları C++'da serbest bırakır."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system.threading.tasks/task/dispose/
 ---
 ## Task::Dispose method

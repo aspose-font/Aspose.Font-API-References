@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::get_Namespace metodu"
+title: "System::TypeInfo::get_Namespace yöntemi"
 linktitle: "get_Namespace"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::get_Namespace metodu. C++'ta türün ad alanını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::get_Namespace yöntemi. C++'ta Türün ad alanını alır."
 type: docs
-weight: 2700
+weight: 2900
 url: /tr/cpp/system/typeinfo/get_namespace/
 ---
 ## TypeInfo::get_Namespace method

@@ -1,16 +1,16 @@
 ---
 title: "System::Int64 sınıfı"
 linktitle: "Int64"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Int64 sınıfı. C++'ta 64-bit tam sayı ile çalışmak için yöntemler içerir."
 type: docs
-weight: 4200
+weight: 4600
 url: /tr/cpp/system/int64/
 ---
 ## Int64 class
 
 
-64 bit tamsayıyla çalışmak için yöntemler içerir.
+64 bit tam sayı ile çalışmak için yöntemler içerir.
 
 ```cpp
 class Int64
@@ -20,17 +20,17 @@ class Int64
 
 | Yöntem | Açıklama |
 | --- | --- |
-| static [Parse](./parse/)(const String\&) | Belirtilen sayının dize temsili içeren dizeyi eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsili içeren dizeyi, sağlanan biçimlendirme bilgilerini kullanarak eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&) | Belirtilen, bir sayının dize temsili içeren dizeyi eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen, bir sayının dize temsili içeren dizeyi sağlanan biçimlendirme bilgilerini kullanarak eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, std::nullptr_t) |  |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsili içeren dizeyi, sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Belirtilen, bir sayının dize temsili içeren dizeyi sağlanan biçimlendirme bilgileri ve sayı stili kullanarak eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, std::nullptr_t) |  |
-| static [TryParse](./tryparse/)(const String\&, int64_t\&) | Belirtilen sayının dize temsili içeren dizeyi eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int64_t\&) | Belirtilen sayının dize temsili içeren dizeyi, sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
+| static [TryParse](./tryparse/)(const String\&, int64_t\&) | Belirtilen, bir sayının dize temsili içeren dizeyi eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int64_t\&) | Belirtilen, bir sayının dize temsili içeren dizeyi sağlanan biçimlendirme bilgileri ve sayı stili kullanarak eşdeğer 64-bit işaretli tam sayıya dönüştürür. |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&, int64_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&, int64_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, std::nullptr_t, int64_t\&) |  |
@@ -38,8 +38,8 @@ class Int64
 
 | Alan | Açıklama |
 | --- | --- |
-| static constexpr [MaxValue](./maxvalue/) | Alınabilecek en büyük değer. |
-| static constexpr [MinValue](./minvalue/) | Alınabilecek en küçük değer. |
+| static constexpr [MaxValue](./maxvalue/) | Mümkün olan en büyük değer. |
+| static constexpr [MinValue](./minvalue/) | Mümkün olan en küçük değer. |
 ## Ayrıca Bakınız
 
 * Namespace [System](../)

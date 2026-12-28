@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id metodu"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id yöntemi"
 linktitle: "ToGlyphUInt32Id"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id metodu. C++'de GlyphId'yi GlyphUInt32Id'ye dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id yöntemi. C++'ta GlyphId'yi GlyphUInt32Id'ye dönüştür."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.glyphs/glyphuint32id/toglyphuint32id/
@@ -19,12 +19,11 @@ System::SharedPtr<GlyphUInt32Id> Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUIn
 
 ### ReturnValue
 
-bu
+this
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphUInt32Id](../)
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

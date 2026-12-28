@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr yöntemi"
 linktitle: "SetTemplateWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr yöntemi. n''th şablon argümanını zayıf bir işaretçi (paylaşımlı yerine) olarak ayarlar. Kapsayıcılardaki işaretçilerin C++'ta zayıf moda geçişine izin verir."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr yöntemi. n'inci şablon argümanını zayıf gösterici (paylaşımlı yerine) olarak ayarlar. C++'ta kapsayıcılardaki göstericileri zayıf moda geçiş yapmaya izin verir."
 type: docs
 weight: 1100
 url: /tr/cpp/system.xml.schema/xmlschemaobjectcollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.schema/xmlschemaobjectcollection/settemplateweakptr/
 ## XmlSchemaObjectCollection::SetTemplateWeakPtr method
 
 
-n'inci şablon argümanını zayıf bir gösterici (paylaşılan yerine) olarak ayarlayın. Kapsayıcılardaki göstericileri zayıf moda geçiş yapmayı sağlar.
+n'inci şablon argümanını zayıf gösterici (paylaşımlı yerine) olarak ayarlayın. Kapsayıcılardaki göstergeleri zayıf moda geçişe izin verir.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr(uint32_t
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argüman | uint32_t | Zayıf işaretçi olarak ele alınacak şablon argümanının indeksi. |
+| argument | uint32_t | [Dizin](../../../system/index/) şablon argümanını zayıf işaretçi olarak ele alacak. |
 
 ## Ayrıca Bakınız
 

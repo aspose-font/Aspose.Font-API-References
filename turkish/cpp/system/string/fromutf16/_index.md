@@ -1,16 +1,16 @@
 ---
-title: "System::String::FromUtf16 yöntemi"
+title: "System::String::FromUtf16 metodu"
 linktitle: "FromUtf16"
-second_title: "Aspose.Font için C++"
-description: "System::String::FromUtf16 yöntemi. C++'da utf16 dizesinden String oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::String::FromUtf16 metodu. C++'ta utf16 dizesinden String oluşturur."
 type: docs
-weight: 6800
+weight: 6900
 url: /tr/cpp/system/string/fromutf16/
 ---
 ## String::FromUtf16 method
 
 
-[String](../) oluşturur, utf16 dizesinden.
+utf16 dizesinden [String](../) oluşturur.
 
 ```cpp
 static String System::String::FromUtf16(const std::u16string &u16str)
@@ -27,7 +27,6 @@ static String System::String::FromUtf16(const std::u16string &u16str)
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

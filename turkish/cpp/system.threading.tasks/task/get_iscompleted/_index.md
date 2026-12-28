@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::get_IsCompleted metodu"
+title: "System::Threading::Tasks::Task::get_IsCompleted yöntemi"
 linktitle: "get_IsCompleted"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::get_IsCompleted metodu. Görevin C++ içinde tamamlanıp tamamlanmadığını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::get_IsCompleted yöntemi. Görevin C++'ta tamamlanıp tamamlanmadığını alır."
 type: docs
-weight: 1500
+weight: 1600
 url: /tr/cpp/system.threading.tasks/task/get_iscompleted/
 ---
 ## Task::get_IsCompleted method
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::Task::get_IsCompleted() const
 
 ### ReturnValue
 
-bool Görev tamamlandıysa (başarıyla, hatalı veya iptal edildi) True
+bool True görev tamamlandıysa (başarıyla, hatalı veya iptal edildi)
 
 ## Ayrıca Bakınız
 

@@ -1,10 +1,10 @@
 ---
 title: "System::Text::EncodingEncoder sınıfı"
 linktitle: "EncodingEncoder"
-second_title: "Aspose.Font için C++"
-description: "System::Text::EncodingEncoder sınıfı. Kodlama için kodlama nesnesini kullanan bir kodlayıcı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::EncodingEncoder sınıfı. Kodlama için kodlama nesnesini kullanan bir kodlayıcı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığıt üzerinde veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak C++'de geçirin."
 type: docs
-weight: 1800
+weight: 1900
 url: /tr/cpp/system.text/encodingencoder/
 ---
 ## EncodingEncoder class

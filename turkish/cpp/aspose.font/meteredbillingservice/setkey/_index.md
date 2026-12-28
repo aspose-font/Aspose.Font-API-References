@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::MeteredBillingService::Setkey yöntemi"
 linktitle: "Setkey"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::MeteredBillingService::Setkey yöntemi. C++'ta abonelik genel ve özel anahtarını ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::MeteredBillingService::Setkey yöntemi. Abonelik genel ve özel anahtarını C++'da ayarlar."
 type: docs
 weight: 900
 url: /tr/cpp/aspose.font/meteredbillingservice/setkey/
@@ -13,14 +13,14 @@ url: /tr/cpp/aspose.font/meteredbillingservice/setkey/
 Aboneliğin genel ve özel anahtarını ayarlar.
 
 ```cpp
-bool Aspose::Font::MeteredBillingService::Setkey(System::String subscriptionPublicKey, System::String subscriptionPrivateKey)
+bool Aspose::Font::MeteredBillingService::Setkey(const System::String &subscriptionPublicKey, const System::String &subscriptionPrivateKey)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| subscriptionPublicKey | System::String | abonelik genel anahtar |
-| subscriptionPrivateKey | System::String | abonelik özel anahtar |
+| subscriptionPublicKey | const System::String\& | abonelik genel anahtarı |
+| subscriptionPrivateKey | const System::String\& | abonelik özel anahtarı |
 
 ### ReturnValue
 

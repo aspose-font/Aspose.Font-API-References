@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlProcessingInstruction::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlProcessingInstruction::Ptr typedef. Bu sınıfın bir örneğine ortak gösterici (shared pointer) için bir takma addır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlProcessingInstruction::Ptr typedef. C++'da bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır."
 type: docs
 weight: 1400
 url: /tr/cpp/system.xml/xmlprocessinginstruction/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml/xmlprocessinginstruction/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::XmlProcessingInstruction::Ptr =  SharedPtr<XmlProcessingInstruction>
+using System::Xml::XmlProcessingInstruction::Ptr = SharedPtr<XmlProcessingInstruction>
 ```
 
 ## Ayrıca Bakınız

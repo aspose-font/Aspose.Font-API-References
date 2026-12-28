@@ -1,16 +1,16 @@
 ---
 title: "System::Decimal sınıfı"
 linktitle: "Decimal"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal sınıfı. Ondalık bir sayıyı temsil eder. Bu tip yığıt (stack) üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'ta bu tipin nesnelerini yönetmek için System::SmartPtr sınıfını asla kullanmayın."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal sınıfı. Ondalık bir sayıyı temsil eder. Bu tür, yığıt üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'ta bu tür nesneleri yönetmek için System::SmartPtr sınıfını asla kullanmayın."
 type: docs
-weight: 1900
+weight: 2100
 url: /tr/cpp/system/decimal/
 ---
 ## Decimal class
 
 
-Ondalık bir sayıyı temsil eder. Bu tip yığıt (stack) üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tipin nesnelerini yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
+Ondalık bir sayıyı temsil eder. Bu tür, yığıt üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tür nesneleri yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
 
 ```cpp
 class Decimal
@@ -20,8 +20,8 @@ class Decimal
 
 | Yöntem | Açıklama |
 | --- | --- |
-| static [Add](./add/)(const Decimal\&, const Decimal\&) | İki belirtilen [Decimal](./) değerini ekler. |
-| static [Ceiling](./ceiling/)(const Decimal\&) | Belirtilen değerden büyük veya eşit olan en küçük tam sayıyı döndürür. |
+| static [Add](./add/)(const Decimal\&, const Decimal\&) | Belirtilen iki [Decimal](./) değerini ekler. |
+| static [Ceiling](./ceiling/)(const Decimal\&) | Belirtilen değerden büyük veya ona eşit olan en küçük tam sayı değerini döndürür. |
 | static [Compare](./compare/)(const Decimal\&, const Decimal\&) | İlk [Decimal](./) nesnesi tarafından temsil edilen değerin, ikinci [Decimal](./) nesnesi tarafından temsil edilen değerden küçük, eşit veya büyük olup olmadığını belirler. |
 | [CompareTo](./compareto/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerden küçük, eşit veya büyük olup olmadığını belirler. |
 | [Decimal](./decimal/)() | 0'ı temsil eden bir örnek oluşturur. |
@@ -35,28 +35,28 @@ class Decimal
 | [Decimal](./decimal/)(std::uint64_t) | Belirtilen değeri temsil eden bir örnek oluşturur. |
 | [Decimal](./decimal/)(float) | Belirtilen değeri temsil eden bir örnek oluşturur. |
 | [Decimal](./decimal/)(double) | Belirtilen değeri temsil eden bir örnek oluşturur. |
-| explicit [Decimal](./decimal/)(const std::string\&) | Değerinin dize temsili std::string sınıfının bir örneği olarak belirtilen bir değeri temsil eden bir örnek oluşturur. |
+| explicit [Decimal](./decimal/)(const std::string\&) | Değerin dize temsili std::string sınıfının bir örneği olarak belirtildiğinde, bu değeri temsil eden bir örnek oluşturur. |
 | [Decimal](./decimal/)(int32_t, int32_t, int32_t, bool, uint8_t) | Belirtilen bileşenlerden bir [Decimal](./) nesnesi oluşturur. |
-| [Decimal](./decimal/)(const Decimal\&) | Belirtilen [Decimal](./) nesnesiyle aynı sayıyı temsil eden bir [Decimal](./) sınıfı örneği oluşturur. |
-| [Decimal](./decimal/)(const ArrayPtr\<int32_t\>\&) | İkili temsili içeren tamsayı dizisinden bir [Decimal](./) sınıfı örneği oluşturur. |
+| [Decimal](./decimal/)(const Decimal\&) | Belirtilen [Decimal](./) nesnesiyle aynı sayıyı temsil eden bir [Decimal](./) sınıf örneği oluşturur. |
+| [Decimal](./decimal/)(const ArrayPtr\<int32_t\>\&) | İkili temsili içeren tamsayı dizisinden bir [Decimal](./) sınıf örneği oluşturur. |
 | [Decimal](./decimal/)(std::nullptr_t) | Her zaman ArgumentNullException fırlatır. |
-| [Decimal](./decimal/)(const number_type\&) | Belirtilen değeri temsil eden bir [Decimal](./) sınıfı örneği oluşturur. |
+| [Decimal](./decimal/)(const number_type\&) | Belirtilen değeri temsil eden bir [Decimal](./) sınıf örneği oluşturur. |
 | static [Divide](./divide/)(const Decimal\&, const Decimal\&) | Belirtilen iki [Decimal](./) değerini böler. |
 | [Equals](./equals/)(const Decimal\&) const | Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olup olmadığını belirler. |
 | [Equals](./equals/)(const SharedPtr\<Object\>\&) const | Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olup olmadığını belirler. |
 | static [Equals](./equals/)(const Decimal\&, const Decimal\&) | Belirtilen nesneler tarafından temsil edilen değerlerin eşit olup olmadığını belirler. |
-| static [Floor](./floor/)(const Decimal\&) | Belirtilen değerden küçük veya ona eşit olan en büyük tam sayıyı döndürür. |
+| static [Floor](./floor/)(const Decimal\&) | Belirtilen değerden küçük veya ona eşit olan en büyük tam sayı değerini döndürür. |
 | static [FromOACurrency](./fromoacurrency/)(int64_t) | [Convert](../convert/) belirtilen OLE para birimi değerini eşdeğer [Decimal](./) değerine dönüştürür. UYGULANMADI. |
-| static [GetBits](./getbits/)(const Decimal\&) | Belirtilen [Decimal](./) nesneyi temsil ettiği değerin ikili gösterimine dönüştürür. |
+| static [GetBits](./getbits/)(const Decimal\&) | Belirtilen [Decimal](./) nesnesini temsil ettiği değerin ikili temsiline dönüştürür. |
 | static [GetBytes](./getbytes/)(const Decimal\&, const System::ArrayPtr\<uint8_t\>\&) | [Convert](../convert/) belirtilen [Decimal](./) değerini bayt dizisine dönüştürür. |
-| [GetHashCode](./gethashcode/)() const | Mevcut nesne için bir karma kodu döndürür. |
-| [GetTypeCode](./gettypecode/)() const | Nesne tür kodunu alır. |
+| [GetHashCode](./gethashcode/)() const | Geçerli nesne için bir karma kodu döndürür. |
+| [GetTypeCode](./gettypecode/)() const | Nesnenin tip kodunu alır. |
 | static [Multiply](./multiply/)(const Decimal\&, const Decimal\&) | Belirtilen iki [Decimal](./) değerini çarpar. |
-| static [Negate](./negate/)(const Decimal\&) | Belirtilen nesne tarafından temsil edilen değerin negatifine dönüşen bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
+| static [Negate](./negate/)(const Decimal\&) | Belirtilen nesne tarafından temsil edilen değerin negatifinden elde edilen bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
 | explicit [operator bool](./operatorbool/)() const | Geçerli nesne tarafından temsil edilen değeri bir boolean değere dönüştürür. |
-| explicit [operator double](./operatordouble/)() const | Geçerli nesne tarafından temsil edilen değeri çift duyarlıklı kayan nokta değerine dönüştürür. |
-| explicit [operator float](./operatorfloat/)() const | Geçerli nesne tarafından temsil edilen değeri tek duyarlıklı kayan nokta değerine dönüştürür. |
-| [operator!=](./operator!=/)(const Decimal\&) const | Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olmama durumunu belirler. |
+| explicit [operator double](./operatordouble/)() const | Geçerli nesne tarafından temsil edilen değeri çift hassasiyetli kayan nokta değerine dönüştürür. |
+| explicit [operator float](./operatorfloat/)() const | Geçerli nesne tarafından temsil edilen değeri tek hassasiyetli kayan nokta değerine dönüştürür. |
+| [operator!=](./operator!=/)(const Decimal\&) const | Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olmadığını belirler. |
 | [operator!=](./operator!=/)(std::nullptr_t) const | Geçerli nesne tarafından temsil edilen değerin 0'dan farklı olup olmadığını belirler. |
 | [operator%](./operator%/)(const Decimal\&) const | Geçerli ve belirtilen nesneler tarafından temsil edilen değerlerle yapılan modulo işleminin sonucu olan bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
 | [operator%=](./operator%=/)(const Decimal\&) | Geçerli nesneye, geçerli ve belirtilen nesneler tarafından temsil edilen değerlerle yapılan modulo işleminin sonucu olan yeni bir değer atar. |
@@ -66,52 +66,52 @@ class Decimal
 | [operator++](./operator++/)() | Geçerli nesne tarafından temsil edilen değeri artırır. |
 | [operator+=](./operator+=/)(const Decimal\&) | Geçerli nesneye, geçerli ve belirtilen nesneler tarafından temsil edilen değerlerin toplamı olan yeni bir değer atar. |
 | [operator-](./operator-/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerden belirtilen nesne tarafından temsil edilen değerin çıkarılmasının sonucu olan bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
-| [operator-](./operator-/)() const | Geçerli nesne tarafından temsil edilen değerin negatifine dönüşen bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
+| [operator-](./operator-/)() const | Geçerli nesne tarafından temsil edilen değerin negatifinden elde edilen bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
 | [operator--](./operator--/)() | Geçerli nesne tarafından temsil edilen değeri azaltır. |
-| [operator-=](./operator-=/)(const Decimal\&) | Geçerli nesneye, belirtilen nesne tarafından temsil edilen değerin, geçerli nesne tarafından temsil edilen değerden çıkarılması sonucu elde edilen yeni bir değeri atar. |
-| [operator/](./operator//)(const Decimal\&) const | [Decimal](./) sınıfının, geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesi sonucu elde edilen bir değeri temsil eden yeni bir örneğini döndürür. |
-| [operator/=](./operator/=/)(const Decimal\&) | Geçerli nesneye, geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesi sonucu elde edilen yeni bir değeri atar. |
+| [operator-=](./operator-=/)(const Decimal\&) | Geçerli nesneye, geçerli nesne tarafından temsil edilen değerden belirtilen nesne tarafından temsil edilen değerin çıkarılmasının sonucu olan yeni bir değer atar. |
+| [operator/](./operator//)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesinin sonucu olan bir değeri temsil eden yeni bir [Decimal](./) sınıf örneği döndürür. |
+| [operator/=](./operator/=/)(const Decimal\&) | Geçerli nesneye, geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere bölünmesinin sonucu olan yeni bir değer atar. |
 | [operator<](./operator_/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerden küçük olup olmadığını belirler. |
-| [operator<=](./operator_=/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere eşit veya daha küçük olup olmadığını belirler. |
+| [operator<=](./operator_=/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere küçük veya eşit olup olmadığını belirler. |
 | [operator=](./operator=/)(const Decimal\&) | Belirtilen nesne tarafından temsil edilen değeri geçerli nesneye atar. |
 | [operator==](./operator==/)(const Decimal\&) const | Geçerli nesne ve belirtilen nesne tarafından temsil edilen değerlerin eşit olup olmadığını belirler. |
 | [operator==](./operator==/)(std::nullptr_t) const | Geçerli nesne tarafından temsil edilen değerin 0 olup olmadığını belirler. |
 | [operator>](./operator_/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değerden büyük olup olmadığını belirler. |
-| [operator>=](./operator_=/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere eşit veya daha büyük olup olmadığını belirler. |
-| static [Parse](./parse/)(const String\&) | Ondalık bir sayının dize temsiliğini, eşdeğer bir [Decimal](./) sınıfı örneğine dönüştürür. |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles) | Ondalık bir sayının dize temsiliğini, belirtilen stil kullanılarak eşdeğer bir [Decimal](./) sınıfı örneğine dönüştürür. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Ondalık bir sayının dize temsiliğini, belirtilen biçim sağlayıcısı kullanılarak eşdeğer bir [Decimal](./) sınıfı örneğine dönüştürür. |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Ondalık bir sayının dize temsiliğini, belirtilen stil ve biçim sağlayıcısı kullanılarak eşdeğer bir [Decimal](./) sınıfı örneğine dönüştürür. |
-| static [Remainder](./remainder/)(const Decimal\&, const Decimal\&) | İki [Decimal](./) değerinin bölünmesinden kalan değeri hesaplar. |
-| static [Round](./round/)(const Decimal\&, MidpointRounding) | Belirtilen değeri en yakın tam sayıya yuvarlar. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda fonksiyonun davranışını belirler. |
-| static [Round](./round/)(const Decimal\&, int, MidpointRounding) | Belirtilen değeri, belirtilen ondalık basamak sayısına sahip en yakın değere yuvarlar. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda fonksiyonun davranışını belirler. |
-| static [Subtract](./subtract/)(const Decimal\&, const Decimal\&) | Bir belirtilen [Decimal](./) değerini diğerinden çıkarır. |
-| static [ToByte](./tobyte/)(Decimal) | [Decimal](./) değerini işaretsiz 8-bit tam sayı değerine dönüştürür. |
-| static [ToDouble](./todouble/)(Decimal) | [Decimal](./) değerini çift duyarlıklı kayan nokta sayısına dönüştürür. |
-| static [ToInt16](./toint16/)(Decimal) | [Decimal](./) değerini işaretli 16-bit tam sayı değerine dönüştürür. |
-| static [ToInt32](./toint32/)(Decimal) | [Decimal](./) değerini işaretli 32-bit tam sayı değerine dönüştürür. |
-| static [ToInt64](./toint64/)(Decimal) | [Decimal](./) değerini işaretli 64-bit tam sayı değerine dönüştürür. |
-| static [ToOACurrency](./tooacurrency/)(const Decimal\&) | [Convert](../convert/) belirtilen [Decimal](./) değerini eşdeğer OLE para birimi değerine dönüştürür. UYGULANMADI. |
-| static [ToSByte](./tosbyte/)(Decimal) | [Decimal](./) değerini işaretli 8-bit tam sayı değerine dönüştürür. |
-| static [ToSingle](./tosingle/)(Decimal) | [Decimal](./) değerini tek duyarlıklı kayan nokta sayısına dönüştürür. |
+| [operator>=](./operator_=/)(const Decimal\&) const | Geçerli nesne tarafından temsil edilen değerin, belirtilen nesne tarafından temsil edilen değere eşit veya büyük olup olmadığını belirler. |
+| static [Parse](./parse/)(const String\&) | Ondalık bir sayının dize temsili, [Decimal](./) sınıfının eşdeğer bir örneğine dönüştürülür. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles) | Ondalık bir sayının dize temsili, belirtilen stil kullanılarak [Decimal](./) sınıfının eşdeğer bir örneğine dönüştürülür. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Ondalık bir sayının dize temsili, belirtilen biçim sağlayıcı kullanılarak [Decimal](./) sınıfının eşdeğer bir örneğine dönüştürülür. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Ondalık bir sayının dize temsili, belirtilen stil ve biçim sağlayıcı kullanılarak [Decimal](./) sınıfının eşdeğer bir örneğine dönüştürülür. |
+| static [Remainder](./remainder/)(const Decimal\&, const Decimal\&) | İki [Decimal](./) değerin bölünmesinden kalan hesaplanır. |
+| static [Round](./round/)(const Decimal\&, MidpointRounding) | Belirtilen değer en yakın tam sayıya yuvarlanır. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda işlevin davranışını belirtir. |
+| static [Round](./round/)(const Decimal\&, int, MidpointRounding) | Belirtilen değer, belirtilen kesirli basamak sayısına sahip en yakın değere yuvarlanır. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda işlevin davranışını belirtir. |
+| static [Subtract](./subtract/)(const Decimal\&, const Decimal\&) | Bir belirtilen [Decimal](./) değer, diğerinden çıkarılır. |
+| static [ToByte](./tobyte/)(Decimal) | [Decimal](./) değer, işaretsiz 8-bit tam sayı değerine dönüştürülür. |
+| static [ToDouble](./todouble/)(Decimal) | [Decimal](./) değer, çift duyarlıklı kayan nokta sayısına dönüştürülür. |
+| static [ToInt16](./toint16/)(Decimal) | [Decimal](./) değer, işaretli 16-bit tam sayı değerine dönüştürülür. |
+| static [ToInt32](./toint32/)(Decimal) | [Decimal](./) değer, işaretli 32-bit tam sayı değerine dönüştürülür. |
+| static [ToInt64](./toint64/)(Decimal) | [Decimal](./) değer, işaretli 64-bit tam sayı değerine dönüştürülür. |
+| static [ToOACurrency](./tooacurrency/)(const Decimal\&) | [Convert](../convert/) belirtilen [Decimal](./) değeri eşdeğer OLE para birimi değerine dönüştürür. UYGULANMADI. |
+| static [ToSByte](./tosbyte/)(Decimal) | [Decimal](./) değer, işaretli 8-bit tam sayı değerine dönüştürülür. |
+| static [ToSingle](./tosingle/)(Decimal) | [Decimal](./) değer, tek duyarlıklı kayan nokta sayısına dönüştürülür. |
 | [ToStdString](./tostdstring/)() const | Nesne tarafından temsil edilen değerin dize temsili içeren bir std::string örneği döndürür. |
-| [ToString](./tostring/)() const | Nesne tarafından temsil edilen değerin dize temsili döndürür. |
+| [ToString](./tostring/)() const | Nesne tarafından temsil edilen değerin dize temsili döndürülür. |
 | [ToString](./tostring/)(const SharedPtr\<IFormatProvider\>\&) const | Geçerli nesneyi, kültüre özgü biçim bilgilerini kullanarak dizeye dönüştürür. |
 | [ToString](./tostring/)(const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
 | [ToString](./tostring/)(const SharedPtr\<Globalization::NumberFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const Decimal\&, std::nullptr_t) const |  |
-| [ToString](./tostring/)(const String\&, const SharedPtr\<IFormatProvider\>\&) const | Geçerli nesneyi, belirtilen [IFormatProvider](../iformatprovider/) nesnesi tarafından sağlanan belirtilen dize biçimi ve kültüre özgü biçim bilgilerini kullanarak dize temsiline dönüştürür. |
+| [ToString](./tostring/)(const String\&, const SharedPtr\<IFormatProvider\>\&) const | Geçerli nesneyi, belirtilen dize biçimini ve belirtilen [IFormatProvider](../iformatprovider/) nesnesi tarafından sağlanan kültüre özgü biçim bilgilerini kullanarak dize temsiline dönüştürür. |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, std::nullptr_t) const |  |
-| [ToStringInternal](./tostringinternal/)() const | Nesne tarafından temsil edilen değerin dize temsili döndürür. İç kullanım için. |
-| static [ToUInt16](./touint16/)(Decimal) | [Decimal](./) değerini işaretsiz 16-bit tamsayı değerine dönüştürür. |
-| static [ToUInt32](./touint32/)(Decimal) | [Decimal](./) değerini işaretsiz 32-bit tamsayı değerine dönüştürür. |
+| [ToStringInternal](./tostringinternal/)() const | Nesne tarafından temsil edilen değerin dize temsili döndürülür. Dahili kullanım için. |
+| static [ToUInt16](./touint16/)(Decimal) | [Decimal](./) değer, işaretsiz 16-bit tam sayı değerine dönüştürülür. |
+| static [ToUInt32](./touint32/)(Decimal) | [Decimal](./) değer, işaretsiz 32-bit tam sayı değerine dönüştürülür. |
 | static [ToUInt64](./touint64/)(Decimal) | [Decimal](./) değerini işaretsiz 64-bit tamsayı değerine dönüştürür. |
-| static [Truncate](./truncate/)(const Decimal\&) | Belirtilen [Decimal](./) nesnesi tarafından temsil edilen değerin bütün kesirli basamakları atılarak, tam kısmı aynı olan bir değeri temsil eden [Decimal](./) nesnesini döndürür. |
+| static [Truncate](./truncate/)(const Decimal\&) | Belirtilen [Decimal](./) nesnesi tarafından temsil edilen değerin tam kısmına eşit bir değeri temsil eden [Decimal](./) nesnesini, tüm kesirli basamaklar atılmış şekilde döndürür. |
 | static [TryParse](./tryparse/)(const String\&, Decimal\&) | Bir sayının dize temsili içeren belirtilen dizeyi eşdeğer [Decimal](./) değerine dönüştürür. |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, Decimal\&) | Sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak, bir sayının dize temsili içeren belirtilen dizeyi eşdeğer [Decimal](./) değerine dönüştürür. |
-| static [Type](./type/)() | [Decimal](./) sınıfının tip bilgisini temsil eden [TypeInfo](../typeinfo/) nesnesine bir referans döndürür. |
+| static [Type](./type/)() | [Decimal](./) sınıfının tip bilgilerini temsil eden [TypeInfo](../typeinfo/) nesnesine bir referans döndürür. |
 | [~Decimal](./~decimal/)() | Yıkıcı. |
 ## Alanlar
 

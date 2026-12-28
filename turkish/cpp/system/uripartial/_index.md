@@ -1,28 +1,28 @@
 ---
 title: "System::UriPartial enum"
 linktitle: "UriPartial"
-second_title: "Aspose.Font için C++"
-description: "System::UriPartial enum. C++'de Uri.GetLeftPart yöntemi için bir URI'nin bölümlerini temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::UriPartial enum. C++'daki Uri.GetLeftPart yöntemi için bir URI'nın bölümlerini temsil eder."
 type: docs
-weight: 9300
+weight: 10300
 url: /tr/cpp/system/uripartial/
 ---
 ## UriPartial enum
 
 
-Bir URI'nin bölümlerini [Uri.GetLeftPart](../uri/getleftpart/) yöntemi için temsil eder.
+[Uri.GetLeftPart](../uri/getleftpart/) yöntemi için bir URI'nın bölümlerini temsil eder.
 
 ```cpp
 enum class UriPartial
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Şema | 0 | URI'nin şema bileşeni. |
-| Yetki | 1 | URI'nin şema ve yetki bileşenleri. |
-| Yol | 2 | URI'nin şema, yetki ve yol bileşenleri. |
+| Şema | 0 | URI'nın şema bileşeni. |
+| Yetki | 1 | URI'nın şema ve yetki bileşenleri. |
+| Yol | 2 | URI'nın şema, yetki ve yol bileşenleri. |
 | Sorgu | 3 | URI'nin şema, yetki, yol ve sorgu bileşenleri. |
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Bitmap::Clone metodu"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Bitmap::Clone yöntemi. Geçerli nesnenin bir kopyasını C++'da oluşturur."
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Bitmap::Clone metodu. Mevcut nesnenin bir kopyasını C++ içinde oluşturur."
 type: docs
 weight: 300
 url: /tr/cpp/system.drawing/bitmap/clone/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/bitmap/clone/
 ## Bitmap::Clone() method
 
 
-Geçerli nesnenin bir kopyasını oluşturur.
+Mevcut nesnenin bir kopyasını oluşturur.
 
 ```cpp
 virtual SharedPtr<Image> System::Drawing::Bitmap::Clone() override
@@ -19,7 +19,7 @@ virtual SharedPtr<Image> System::Drawing::Bitmap::Clone() override
 
 ### ReturnValue
 
-Geçerli nesnenin bir kopyası.
+Mevcut nesnenin bir kopyası.
 
 ## Ayrıca Bakınız
 
@@ -31,7 +31,7 @@ Geçerli nesnenin bir kopyası.
 ## Bitmap::Clone(Rectangle, Imaging::PixelFormat) method
 
 
-Geçerli nesne tarafından temsil edilen bitmap görüntüsünün bir bölgesinin kopyasını temsil eden bir [Bitmap](../) nesnesi oluşturur.
+Mevcut nesne tarafından temsil edilen bitmap görüntüsünün bir bölgesinin kopyasını temsil eden bir [Bitmap](../) nesnesi oluşturur.
 
 ```cpp
 SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelFormat format)
@@ -40,7 +40,7 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelF
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | Dikdörtgen | Kopyalanacak bölgeyi belirten dikdörtgen |
+| rect | Rectangle | Kopyalanacak bölgeyi belirten dikdörtgen |
 | format | Imaging::PixelFormat | Yeni [Bitmap](../) için piksel biçimi |
 
 ### ReturnValue
@@ -50,7 +50,6 @@ Oluşturulan [Bitmap](../) nesnesi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [Rectangle](../../rectangle/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)
@@ -59,7 +58,7 @@ Oluşturulan [Bitmap](../) nesnesi
 ## Bitmap::Clone(RectangleF, Imaging::PixelFormat) method
 
 
-Geçerli nesne tarafından temsil edilen bitmap görüntüsünün bir bölgesinin kopyasını temsil eden bir [Bitmap](../) nesnesi oluşturur.
+Mevcut nesne tarafından temsil edilen bitmap görüntüsünün bir bölgesinin kopyasını temsil eden bir [Bitmap](../) nesnesi oluşturur.
 
 ```cpp
 SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(RectangleF rect, Imaging::PixelFormat format)
@@ -78,7 +77,6 @@ Oluşturulan [Bitmap](../) nesnesi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [RectangleF](../../rectanglef/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

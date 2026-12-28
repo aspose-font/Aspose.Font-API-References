@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource metodu"
+title: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource yöntemi"
 linktitle: "CreateLinkedTokenSource"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource metodu. Sağlanan tokenlerden herhangi biri iptal edildiğinde iptal edilen bağlı bir token kaynağı oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource yöntemi. Sağlanan belirteçlerden herhangi biri iptal edildiğinde iptal olan bağlı bir belirteç kaynağı C++'ta oluşturur."
 type: docs
 weight: 600
 url: /tr/cpp/system.threading/cancellationtokensource/createlinkedtokensource/
@@ -19,23 +19,21 @@ static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSo
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| token1 | const CancellationToken\& | İzlenecek ilk iptal tokeni. |
-| token2 | const CancellationToken\& | İzlenecek ikinci iptal tokeni. |
+| token1 | const CancellationToken\& | İzlenecek ilk iptal belirteci. |
+| token2 | const CancellationToken\& | İzlenecek ikinci iptal belirteci. |
 
 ### ReturnValue
 
-Giriş tokenlerinden herhangi biri iptal edildiğinde iptal olacak yeni token kaynağı.
+Herhangi bir giriş belirteci iptal edildiğinde iptal olacak yeni belirteç kaynağı.
 ## Açıklamalar
 
 
 
-Dönen kaynak, giriş tokenlerinden herhangi biri zaten iptal edilmişse hemen iptal olur.
+Dönen kaynak, giriş belirtecinden biri zaten iptal edilmişse hemen iptal olur.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CancellationTokenSource](../)
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

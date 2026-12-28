@@ -1,16 +1,16 @@
 ---
 title: "System::Comparison::operator() yöntemi"
 linktitle: "operator()"
-second_title: "Aspose.Font için C++"
-description: "System::Comparison::operator() yöntemi. C++ içinde mevcut nesne tarafından işaret edilen çağrılabilir nesneyi çalıştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Comparison::operator() yöntemi. C++'da geçerli nesnenin işaret ettiği çağrılabilir nesneyi yürütür."
 type: docs
-weight: 200
+weight: 100
 url: /tr/cpp/system/comparison/operator()/
 ---
 ## Comparison::operator() method
 
 
-Mevcut nesne tarafından işaret edilen çalıştırılabilir nesneyi çağırır.
+Geçerli nesnenin işaret ettiği çağrılabilir nesneyi çalıştırır.
 
 ```cpp
 bool System::Comparison<T>::operator()(T a, T b)

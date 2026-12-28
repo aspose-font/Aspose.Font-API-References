@@ -1,10 +1,10 @@
 ---
 title: "System::Is yöntemi"
 linktitle: "Mi"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Is yöntemi. Üst düzey eşleştirme işlevi. C++'da bir değere desen uygular."
 type: docs
-weight: 22000
+weight: 23700
 url: /tr/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
@@ -19,12 +19,12 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 
 | Parametre | Açıklama |
 | --- | --- |
-| A | Desen türü (Details::Pattern'ten türemelidir). |
+| A | Desen türü (Details::Pattern'den türemelidir). |
 | E | Eşleştirilecek değerin türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| e | const E\\& | Karşılaştırılacak değer. |
+| e | const E\\& | Eşleştirilecek değer. |
 | a | const A\\& | Uygulanacak desen. |
 
 ### ReturnValue
@@ -47,17 +47,17 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 
 | Parametre | Açıklama |
 | --- | --- |
-| ExpressionT | sol ifade türü. |
-| ConstantT | sabit ifadenin türü. |
+| ExpressionT | sol ifade tipi. |
+| ConstantT | sabit ifade türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const ExpressionT\& | denetlenecek ifade. |
-| sabit | const ConstantT\& | soldaki ile karşılaştırılacak ifade. |
+| sabit | const ConstantT\& | sol ifadeyle karşılaştırılacak ifade. |
 
 ### ReturnValue
 
-tip kontrolü başarılıysa true, aksi takdirde false.
+tip denetimi başarılıysa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 
@@ -66,7 +66,7 @@ tip kontrolü başarılıysa true, aksi takdirde false.
 ## System::Is(const ExpressionT\&, ResultT\&) method
 
 
-'is' bildirim deseni çevirisini uygular.
+'is' bildirim desen çevirisini uygular.
 
 ```cpp
 template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const ExpressionT &left, ResultT &result)
@@ -76,17 +76,17 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 | Parametre | Açıklama |
 | --- | --- |
 | PatternT | kontrol edilecek tip. |
-| ExpressionT | sol ifade türü. |
+| ExpressionT | sol ifade tipi. |
 | ResultT | sonuç ifadesinin tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const ExpressionT\& | denetlenecek ifade. |
-| result | ResultT\& | kontrol edilen tipe atanacak değişken. |
+| sonuç | ResultT\\& | denetlenen tipe atanacak değişken. |
 
 ### ReturnValue
 
-tip kontrolü başarılıysa true, aksi takdirde false.
+tip denetimi başarılıysa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

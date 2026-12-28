@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::get_IsCanceled yöntemi"
 linktitle: "get_IsCanceled"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::get_IsCanceled yöntemi. Görevin iptal nedeniyle tamamlanıp tamamlanmadığını C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::get_IsCanceled yöntemi. C++'ta görevin iptal nedeniyle tamamlanıp tamamlanmadığını alır."
 type: docs
-weight: 1400
+weight: 1500
 url: /tr/cpp/system.threading.tasks/task/get_iscanceled/
 ---
 ## Task::get_IsCanceled method
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::Task::get_IsCanceled() const
 
 ### ReturnValue
 
-bool True eğer görev iptal edildi
+bool Görev iptal edildiyse doğru
 
 ## Ayrıca Bakınız
 

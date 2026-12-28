@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::GidToUnicode yöntemi"
+title: "Aspose::Font::Ttf::TtfEncoding::GidToUnicode metodu"
 linktitle: "GidToUnicode"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtfEncoding::GidToUnicode yöntemi. Glyph kimliğini unicode'a çözer. Glyph kimliği, yazı tipine bağlı olarak benzersiz bir sayıdır. Örneğin: Type1''s kimliği bir glyph adıdır, (GlyphStringId) sınıfının bir örneğidir. TTF''s kimliği bir int dizinidir, C++'ta (GlyphUInt32Id) sınıfının bir örneğidir."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Ttf::TtfEncoding::GidToUnicode yöntemi. Glif kimliğini unicode'a çözer. Glif kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. Örneğin: Type1'in kimliği bir glif adıdır, (GlyphStringId) sınıfının bir örneğidir. TTF'in kimliği bir int dizinidir, C++'ta (GlyphUInt32Id) sınıfının bir örneğidir."
 type: docs
 weight: 400
 url: /tr/cpp/aspose.font.ttf/ttfencoding/gidtounicode/
@@ -10,20 +10,20 @@ url: /tr/cpp/aspose.font.ttf/ttfencoding/gidtounicode/
 ## TtfEncoding::GidToUnicode method
 
 
-Glyph kimliğini unicode'a çözer. Glyph kimliği, yazı tipine bağlı olarak benzersiz bir sayıdır. Örneğin: [Type1](../../../aspose.font.type1/)'s kimliği bir glyph adıdır, ([GlyphStringId](../)) sınıfının bir örneğidir. TTF'nin kimliği bir int dizinidir, ([GlyphUInt32Id](../)) sınıfının bir örneğidir.
+Glif kimliğini unicode'a çözer. Glif kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. Örneğin: [Type1](../../../aspose.font.type1/)'in kimliği bir glif adıdır, ([GlyphStringId](../)) sınıfının bir örneğidir. TTF'in kimliği bir int dizinidir, ([GlyphUInt32Id](../)) sınıfının bir örneğidir.
 
 ```cpp
-uint32_t Aspose::Font::Ttf::TtfEncoding::GidToUnicode(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+uint32_t Aspose::Font::Ttf::TtfEncoding::GidToUnicode(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Çözülecek sembolün glyph tanımlayıcısı. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Çözülecek sembolün glif tanımlayıcısı. |
 
 ### ReturnValue
 
-Geçilen glyph kimliğine ilişkin Unicode değeri.
+Geçilen glif kimliğiyle ilişkili Unicode değeri.
 
 ## Ayrıca Bakınız
 

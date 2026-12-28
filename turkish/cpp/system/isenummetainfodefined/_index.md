@@ -1,10 +1,10 @@
 ---
-title: "System::IsEnumMetaInfoDefined method"
+title: "System::IsEnumMetaInfoDefined yöntemi"
 linktitle: "EnumMetaBilgiTanımlıMi"
-second_title: "Aspose.Font için C++"
-description: "C++'da sınıfın IsEnumMetaInfoDefined yöntemi nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta  sınıfının IsEnumMetaInfoDefined yöntemini nasıl kullanılır?"
 type: docs
-weight: 22500
+weight: 24200
 url: /tr/cpp/system/isenummetainfodefined/
 ---
 ## System::IsEnumMetaInfoDefined(T) method

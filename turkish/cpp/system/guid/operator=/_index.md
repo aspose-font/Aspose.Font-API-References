@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::operator= metodu"
+title: "System::Guid::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Guid::operator= metodu. C++'de belirtilen Guid nesnesi tarafından temsil edilen GUID değerini geçerli nesneye atar."
+second_title: "Aspose.Font C++ için"
+description: "System::Guid::operator= yöntemi. C++'ta belirtilen Guid nesnesi tarafından temsil edilen GUID değerini mevcut nesneye atar."
 type: docs
 weight: 700
 url: /tr/cpp/system/guid/operator=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/guid/operator=/
 ## Guid::operator= method
 
 
-Geçerli nesneye, belirtilen [Guid](../) nesnesi tarafından temsil edilen GUID değerini atar.
+Belirtilen [Guid](../) nesnesi tarafından temsil edilen GUID değerini mevcut nesneye atar.
 
 ```cpp
 Guid & System::Guid::operator=(const Guid &guid)
@@ -27,7 +27,6 @@ Kendine bir referans
 
 ## Ayrıca Bakınız
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

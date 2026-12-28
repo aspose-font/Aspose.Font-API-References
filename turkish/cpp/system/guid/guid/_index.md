@@ -1,7 +1,7 @@
 ---
 title: "System::Guid::Guid yapıcı"
 linktitle: "Guid"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Guid::Guid yapıcı. C++'ta tüm sıfırlardan oluşan bir GUID'i temsil eden bir nesne oluşturur."
 type: docs
 weight: 100
@@ -24,7 +24,7 @@ System::Guid::Guid()
 ## Guid::Guid(const ArrayPtr\<uint8_t\>\&) constructor
 
 
-İmzasız 8-bit tamsayı değerleri dizisi olarak belirtilen bir GUID'i temsil eden bir nesne oluşturur.
+Unsigned 8-bit tam sayı değerleri dizisi olarak belirtilen bir GUID'i temsil eden bir nesne oluşturur.
 
 ```cpp
 System::Guid::Guid(const ArrayPtr<uint8_t> &b)
@@ -58,13 +58,12 @@ System::Guid::Guid(const Guid &guid)
 ## Ayrıca Bakınız
 
 * Class [Guid](../)
-* Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Guid::Guid(const String\&) constructor
 
 
-Dize olarak belirtilen bir GUID'i temsil eden bir nesne oluşturur.
+Bir dize olarak belirtilen bir GUID'i temsil eden bir nesne oluşturur.
 
 ```cpp
 System::Guid::Guid(const String &g)
@@ -73,7 +72,7 @@ System::Guid::Guid(const String &g)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| g | const String\& | Oluşturulan nesne tarafından temsil edilecek bir GUID'in dize temsili |
+| g | const String\& | Oluşturulan nesne tarafından temsil edilecek GUID'in dize temsili |
 
 ## Ayrıca Bakınız
 
@@ -84,7 +83,7 @@ System::Guid::Guid(const String &g)
 ## Guid::Guid(const System::Details::ArrayView\<uint8_t\>\&) constructor
 
 
-İmzasız 8-bit tamsayı değerleri dizisi görünümü olarak belirtilen bir GUID'i temsil eden bir nesne oluşturur.
+Unsigned 8-bit tam sayı değerlerinin dizi görünümü olarak belirtilen bir GUID'i temsil eden bir nesne oluşturur.
 
 ```cpp
 System::Guid::Guid(const System::Details::ArrayView<uint8_t> &b)
@@ -138,7 +137,7 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, const System::Details::Array
 | a | int32_t | GUID'in 0-31 bitleri |
 | b | int16_t | GUID'in 32-47 bitleri |
 | c | int16_t | GUID'in 48-63 bitleri |
-| d | const System::Details::ArrayView\<uint8_t\>\& | GUID'in 64-127 bitlerini içeren bir bayt dizisi görünümü |
+| d | const System::Details::ArrayView\<uint8_t\>\& | GUID'in 64-127 bitlerini içeren bir bayt dizi görünümü |
 
 ## Ayrıca Bakınız
 
@@ -166,8 +165,8 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, uint8_t d, uint8_t e, uint8_
 | g | uint8_t | GUID'in 88-95 bitleri |
 | h | uint8_t | GUID'in 96-103 bitleri |
 | i | uint8_t | GUID'in 104-111 bitleri |
-| j | uint8_t | GUID'in 112-119 bitleri |
-| k | uint8_t | GUID'in 120-127 bitleri |
+| j | uint8_t | GUID'in 112-119. bitleri |
+| k | uint8_t | GUID'in 120-127. bitleri |
 
 ## Ayrıca Bakınız
 
@@ -195,8 +194,8 @@ System::Guid::Guid(uint32_t a, uint16_t b, uint16_t c, uint8_t d, uint8_t e, uin
 | g | uint8_t | GUID'in 88-95 bitleri |
 | h | uint8_t | GUID'in 96-103 bitleri |
 | i | uint8_t | GUID'in 104-111 bitleri |
-| j | uint8_t | GUID'in 112-119 bitleri |
-| k | uint8_t | GUID'in 120-127 bitleri |
+| j | uint8_t | GUID'in 112-119. bitleri |
+| k | uint8_t | GUID'in 120-127. bitleri |
 
 ## Ayrıca Bakınız
 

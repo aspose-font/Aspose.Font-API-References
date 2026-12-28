@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortVersion::operator== yöntemi"
+title: "System::Globalization::SortVersion::operator== method"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::SortVersion::operator== yöntemi. Mevcut SortVersion örneğinin C++'ta belirtilen bir SortVersion nesnesine eşit olup olmadığını kontrol eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::SortVersion::operator== method. Mevcut SortVersion örneğinin belirtilen SortVersion nesnesine C++'ta eşit olup olmadığını denetler."
 type: docs
 weight: 800
 url: /tr/cpp/system.globalization/sortversion/operator==/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.globalization/sortversion/operator==/
 ## SortVersion::operator== method
 
 
-Mevcut [SortVersion](../) örneğinin belirtilen bir [SortVersion](../) nesnesine eşit olup olmadığını kontrol eder.
+Mevcut [SortVersion](../) örneğinin belirtilen [SortVersion](../) nesnesine eşit olup olmadığını denetler.
 
 ```cpp
 bool System::Globalization::SortVersion::operator==(const SortVersion &other)
@@ -27,7 +27,6 @@ Nesneler aynı sürümü temsil ediyorsa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

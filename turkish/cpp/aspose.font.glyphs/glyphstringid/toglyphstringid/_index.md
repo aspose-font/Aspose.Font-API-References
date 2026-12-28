@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId::ToGlyphStringId metodu"
+title: "Aspose::Font::Glyphs::GlyphStringId::ToGlyphStringId yöntemi"
 linktitle: "ToGlyphStringId"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::ToGlyphStringId metodu. GlyphId'yi GlyphStringId'ye C++'da dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::GlyphStringId::ToGlyphStringId yöntemi. C++'ta GlyphId'yi GlyphStringId'ye dönüştür."
 type: docs
 weight: 700
 url: /tr/cpp/aspose.font.glyphs/glyphstringid/toglyphstringid/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.glyphs/glyphstringid/toglyphstringid/
 ## GlyphStringId::ToGlyphStringId method
 
 
-Dönüştür [GlyphId](../../glyphid/) to [GlyphStringId](../).
+[GlyphId](../../glyphid/) öğesini [GlyphStringId](../) öğesine dönüştür.
 
 ```cpp
 System::SharedPtr<GlyphStringId> Aspose::Font::Glyphs::GlyphStringId::ToGlyphStringId() override
@@ -19,12 +19,11 @@ System::SharedPtr<GlyphStringId> Aspose::Font::Glyphs::GlyphStringId::ToGlyphStr
 
 ### ReturnValue
 
-bu
+this
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphStringId](../)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

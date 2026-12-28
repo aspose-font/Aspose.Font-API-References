@@ -1,25 +1,25 @@
 ---
 title: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById metodu"
 linktitle: "GetGlyphById"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById metodu. Glif kimliğiyle glifi döndürür. C++'da Type1MetricFont türü için desteklenmez."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById metodu. Glifi glif kimliğiyle döndürür. C++'ta Type1MetricFont türü için desteklenmemektedir."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.type1/type1metricfont/getglyphbyid/
 ---
-## Type1MetricFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1MetricFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Glif kimliğiyle glifi döndürür. [Type1MetricFont](../) türü için desteklenmez.
+Glifi glif kimliğiyle döndürür. [Type1MetricFont](../) türü için desteklenmemektedir.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kimlik | System::SharedPtr\<Glyphs::GlyphId\> | Glif tanımlayıcısı. |
+| kimlik | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glif tanımlayıcısı. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glif.
 * Class [Type1MetricFont](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1MetricFont::GetGlyphById(System::String) method
+## Type1MetricFont::GetGlyphById(const System::String\&) method
 
 
-Glif kimliğiyle glifi döndürür. [Type1MetricFont](../) türü için desteklenmez.
+Glifi glif kimliğiyle döndürür. [Type1MetricFont](../) türü için desteklenmemektedir.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::String id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::String &id) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kimlik | System::String | Glif tanımlayıcısı. |
+| kimlik | const System::String\& | Glif tanımlayıcısı. |
 
 ### ReturnValue
 

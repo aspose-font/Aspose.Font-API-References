@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::DefaultConstructor typedef"
 linktitle: "DefaultConstructor"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::DefaultConstructor typedef. C++'da tür oluşturmak için fonksiyon işaretçisi."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::DefaultConstructor typedef. C++'da tipi oluşturmak için fonksiyon işaretçisi."
 type: docs
-weight: 5600
+weight: 6000
 url: /tr/cpp/system/typeinfo/defaultconstructor/
 ---
 ## DefaultConstructor typedef

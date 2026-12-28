@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::LoadInput yöntemi"
+title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::LoadInput metodu"
 linktitle: "LoadInput"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Security::Cryptography::Xml::XmlDsigExcC14NTransform sınıfının LoadInput yöntemini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Security::Cryptography::Xml::XmlDsigExcC14NTransform sınıfının LoadInput metodunu nasıl kullanılır."
 type: docs
 weight: 800
 url: /tr/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/loadinput/
@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::LoadInput(Sha
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigExcC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

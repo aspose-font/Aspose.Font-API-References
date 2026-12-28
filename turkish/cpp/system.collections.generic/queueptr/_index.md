@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::QueuePtr sınıfı"
 linktitle: "QueuePtr"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::QueuePtr sınıfı. Kuyruk işaretçisi. Bu tip, diğer nesnelerin silinmesini yönetmek için bir işaretçidir. Yığına (stack) ayrılmalı ve C++'ta fonksiyonlara değer olarak ya da const referansla geçirilmelidir."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::QueuePtr sınıfı. Kuyruk işaretçisi. Bu tip, diğer nesnelerin silinmesini yönetmek için bir işaretçidir. Yığına (stack) ayrılmalı ve C++'ta işlevlere değer olarak ya da const referansla geçirilmelidir."
 type: docs
-weight: 3700
+weight: 4200
 url: /tr/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class

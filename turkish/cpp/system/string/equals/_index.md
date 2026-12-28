@@ -1,8 +1,8 @@
 ---
 title: "System::String::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::String::Equals yöntemi. String eşitliği karşılaştırması. C++'da System::StringComparison::Ordinal karşılaştırma modunu kullanır."
+second_title: "Aspose.Font C++ için"
+description: "System::String::Equals yöntemi. Dize eşitliği karşılaştırması. C++'da System::StringComparison::Ordinal karşılaştırma modunu kullanır."
 type: docs
 weight: 1100
 url: /tr/cpp/system/string/equals/
@@ -28,7 +28,6 @@ Eşleşen dizeler varsa doğru, aksi takdirde yanlış.
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Equals(const String\&, System::StringComparison) const method
@@ -44,15 +43,14 @@ bool System::String::Equals(const String &str, System::StringComparison comparis
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | const String\& | [String](../) mevcut olanla karşılaştırmak için. |
-| comparison_type | System::StringComparison | [Comparison](../../comparison/) modu (detaylar için [System::StringComparison](../../stringcomparison/) bakınız). |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) modu (ayrıntılar için [System::StringComparison](../../stringcomparison/) bakınız). |
 
 ### ReturnValue
 
-Seçilen karşılaştırma türüyle string'ler eşleşiyorsa true, aksi takdirde false.
+seçilen karşılaştırma türü kullanılarak dizeler eşleşiyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -60,7 +58,7 @@ Seçilen karşılaştırma türüyle string'ler eşleşiyorsa true, aksi takdird
 ## String::Equals(const String\&, const String\&) method
 
 
-Equal iki dizeyi Ordial karşılaştırma modunu kullanarak karşılaştırır.
+İki dizeyi Ordinal karşılaştırma modunu kullanarak eşit karşılaştırır.
 
 ```cpp
 static bool System::String::Equals(const String &strA, const String &strB)
@@ -79,13 +77,12 @@ Eşleşen dizeler varsa doğru, aksi takdirde yanlış.
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Equals(const String\&, const String\&, System::StringComparison) method
 
 
-Equal iki dizeyi karşılaştırır.
+İki dizeyi eşit karşılaştırır.
 
 ```cpp
 static bool System::String::Equals(const String &strA, const String &strB, System::StringComparison comparison_type)
@@ -104,7 +101,6 @@ Eşleşen dizeler varsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::FindIndex yöntemi"
+title: "System::Collections::Generic::List::FindIndex metodu"
 linktitle: "FindIndex"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::FindIndex yöntemi. C++'da belirli bir koşula uyan öğeyi arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::FindIndex metodu. C++'da belirli bir koşula uyan öğeyi arar."
 type: docs
 weight: 2200
 url: /tr/cpp/system.collections.generic/list/findindex/
@@ -19,13 +19,13 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, int count, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| startIndex | int | Aramaya başlanacak indeks. |
-| count | int | İncelenecek öğe sayısı. |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) elemanları kontrol etmek için. |
+| startIndex | int | [Index](../../../system/index/) aramaya başlanacak yer. |
+| sayım | int | İçinden geçilecek öğe sayısı. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) ile öğeleri kontrol etmek için. |
 
 ### ReturnValue
 
-Eşleşen öğenin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -45,12 +45,12 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, System::Pre
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| startIndex | int | Aramaya başlanacak indeks. |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) elemanları kontrol etmek için. |
+| startIndex | int | [Index](../../../system/index/) aramaya başlanacak yer. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) ile öğeleri kontrol etmek için. |
 
 ### ReturnValue
 
-Eşleşen öğenin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -70,11 +70,11 @@ int System::Collections::Generic::List<T>::FindIndex(System::Predicate<T> match)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) elemanları kontrol etmek için. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) ile öğeleri kontrol etmek için. |
 
 ### ReturnValue
 
-Eşleşen öğenin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Ayrıca Bakınız
 

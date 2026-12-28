@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::idx_set yöntemi"
+title: "System::Collections::Generic::List::idx_set metodu"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::idx_set yöntemi. Öğeyi belirli bir konuma ayarlar C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::idx_set metodu. C++'de belirli bir konumdaki öğeyi ayarlar."
 type: docs
 weight: 3000
 url: /tr/cpp/system.collections.generic/list/idx_set/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/list/idx_set/
 ## List::idx_set method
 
 
-Öğeyi belirli konumda ayarlar.
+Belirli konumdaki öğeyi ayarlar.
 
 ```cpp
 void System::Collections::Generic::List<T>::idx_set(int index, T value) override
@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::idx_set(int index, T value) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin ayarlanacağı indeks. |
-| değer | T | Belirtilen konuma ayarlanacak değer. |
+| index | int | [Index](../../../system/index/) öğeyi ayarlamak için. |
+| value | T | Belirtilen konuma ayarlanacak değer. |
 
 ## Ayrıca Bakınız
 

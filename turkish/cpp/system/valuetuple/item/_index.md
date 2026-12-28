@@ -1,8 +1,8 @@
 ---
-title: "System::ValueTuple::Item yöntemi"
+title: "System::ValueTuple::Item metodu"
 linktitle: "Öğe"
-second_title: "Aspose.Font için C++"
-description: "System::ValueTuple::Item yöntemi. C++'ta ValueTuple nesnesinin bileşeninin değerine referansı alır."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple::Item metodu. C++'ta ValueTuple nesnesinin bileşeninin değerine referansı alır."
 type: docs
 weight: 500
 url: /tr/cpp/system/valuetuple/item/
@@ -19,10 +19,11 @@ template<std::size_t> std::tuple_element_t<Index, tuple_t> & System::ValueTuple<
 
 | Parametre | Açıklama |
 | --- | --- |
-| İndeks | Sınıfın döndürmesi gereken öğe sayısı. |
+| Index | Sınıfın döndürmesi gereken öğe sayısı. |
 
 ## Ayrıca Bakınız
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,10 +39,11 @@ template<std::size_t> const std::tuple_element_t<Index, tuple_t> & System::Value
 
 | Parametre | Açıklama |
 | --- | --- |
-| İndeks | Sınıfın döndürmesi gereken öğe sayısı. |
+| Index | Sınıfın döndürmesi gereken öğe sayısı. |
 
 ## Ayrıca Bakınız
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

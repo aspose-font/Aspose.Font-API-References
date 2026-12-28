@@ -1,10 +1,10 @@
 ---
 title: "System::Diagnostics::ProcessWindowStyle enum"
 linktitle: "ProcessWindowStyle"
-second_title: "Aspose.Font için C++"
-description: "System::Diagnostics::ProcessWindowStyle enum. C++'de süreç penceresinin stili."
+second_title: "Aspose.Font C++ için"
+description: "System::Diagnostics::ProcessWindowStyle enum. C++'de işlem penceresinin stili."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum
@@ -16,9 +16,9 @@ url: /tr/cpp/system.diagnostics/processwindowstyle/
 enum class ProcessWindowStyle
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | Normal | 0 | Normal pencere. |
 | Gizli | 1 | Gizli pencere. |

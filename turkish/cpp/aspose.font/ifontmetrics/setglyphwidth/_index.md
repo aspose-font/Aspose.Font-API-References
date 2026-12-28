@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::SetGlyphWidth yöntemi"
+title: "Aspose::Font::IFontMetrics::SetGlyphWidth metodu"
 linktitle: "SetGlyphWidth"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontMetrics::SetGlyphWidth yöntemi. C++'de glif genişliğini ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontMetrics::SetGlyphWidth metodu. C++'ta glif genişliğini ayarlar."
 type: docs
 weight: 2500
 url: /tr/cpp/aspose.font/ifontmetrics/setglyphwidth/
@@ -13,14 +13,14 @@ url: /tr/cpp/aspose.font/ifontmetrics/setglyphwidth/
 Glif genişliğini ayarlar.
 
 ```cpp
-virtual void Aspose::Font::IFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value)=0
+virtual void Aspose::Font::IFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glif tanımlayıcısı. |
-| değer | double | Yeni genişlik |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glif tanımlayıcısı. |
+| value | double | Yeni genişlik |
 
 ## Ayrıca Bakınız
 

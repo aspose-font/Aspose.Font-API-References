@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::Equals yöntemi"
+title: "System::Uri::Equals metodu"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Uri::Equals yöntemi. Geçerli ve belirtilen nesneler tarafından temsil edilen URI'lerin C++'ta eşit olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Uri::Equals metodu. C++'ta geçerli ve belirtilen nesneler tarafından temsil edilen URI'lerin eşit olup olmadığını belirler."
 type: docs
 weight: 200
 url: /tr/cpp/system/uri/equals/
@@ -23,12 +23,11 @@ virtual bool System::Uri::Equals(SharedPtr<Object> comparand) override
 
 ### ReturnValue
 
-URI'lar eşitse doğru, aksi takdirde yanlış.
+URI'lar eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,16 +1,16 @@
 ---
-title: "System::CheckedCast yöntemi"
-linktitle: "CheckedCast"
-second_title: "Aspose.Font için C++"
-description: "System::CheckedCast yöntemi. Belirtilen değerin TTo tipinin değer aralığına düşüp düşmediğini belirler ve düşüyorsa C++'da onu TTo tipine dönüştürür."
+title: "System::CheckedCast method"
+linktitle: "KontrollüDönüştür"
+second_title: "Aspose.Font C++ için"
+description: "System::CheckedCast method. Belirtilen değerin TTo tipinin değer aralığına düşüp düşmediğini belirler ve düşüyorsa C++'da onu TTo tipine dönüştürür."
 type: docs
-weight: 15800
+weight: 17200
 url: /tr/cpp/system/checkedcast/
 ---
 ## System::CheckedCast method
 
 
-Belirtilen değerin **TTo** tipinin değer aralığına düşüp düşmediğini belirler ve düşüyorsa onu **TTo** tipine dönüştürür.
+Belirtilen değerin **TTo** tipinin değer aralığına düşüp düşmediğini belirler ve düşüyorsa **TTo** tipine dönüştürür.
 
 ```cpp
 template<typename TTo,typename TFrom> TTo System::CheckedCast(TFrom value)
@@ -24,11 +24,11 @@ template<typename TTo,typename TFrom> TTo System::CheckedCast(TFrom value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TFrom | Dönüştürülecek değer |
+| value | TFrom | Dönüştürülecek değer |
 
 ### ReturnValue
 
-Türü **TTo** olan ve **value** ile eşdeğer olan değer
+**TTo** tipindeki, **value** ile eşdeğer değer
 
 ## Ayrıca Bakınız
 

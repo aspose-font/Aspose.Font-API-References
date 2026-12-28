@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IList::idx_set yöntemi"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IList::idx_set yöntemi. Belirtilen indekste öğeyi C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IList::idx_set yöntemi. Belirtilen indeksteki öğeyi C++'da ayarlar."
 type: docs
-weight: 300
+weight: 400
 url: /tr/cpp/system.collections.generic/ilist/idx_set/
 ---
 ## IList::idx_set method
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IList<T>::idx_set(int index, T value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Ayarlanacak öğenin indeksi. |
-| değer | T | Seçilen öğeye ayarlanacak değer. |
+| index | int | [Index](../../../system/index/) ayarlanacak öğenin. |
+| value | T | Seçilen öğeye ayarlanacak değer. |
 
 ## Ayrıca Bakınız
 

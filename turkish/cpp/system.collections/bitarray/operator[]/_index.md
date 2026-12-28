@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::operator[] yöntemi"
+title: "System::Collections::BitArray::operator[] metodu"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::operator[] yöntemi. C++'ta erişim işlevi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::operator[] metodu. C++'de erişim işlevi."
 type: docs
 weight: 1700
 url: /tr/cpp/system.collections/bitarray/operator[]/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections/bitarray/operator[]/
 ## BitArray::operator[] method
 
 
-Erişimci işlev.
+Erişimci fonksiyon.
 
 ```cpp
 Reference System::Collections::BitArray::operator[](int index)
@@ -19,7 +19,7 @@ Reference System::Collections::BitArray::operator[](int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Erişilecek bitin indeksi. |
+| index | int | Erişilecek bitin [Index](../../../system/index/). |
 
 ### ReturnValue
 

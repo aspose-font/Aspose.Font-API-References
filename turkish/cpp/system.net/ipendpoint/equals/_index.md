@@ -1,8 +1,8 @@
 ---
 title: "System::Net::IPEndPoint::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Net::IPEndPoint::Equals yöntemi. C++'da C# Object.Equals mantığını kullanarak nesneleri karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::IPEndPoint::Equals yöntemi. Nesneleri C++'da C# Object.Equals semantiği kullanarak karşılaştırır."
 type: docs
 weight: 300
 url: /tr/cpp/system.net/ipendpoint/equals/
@@ -19,16 +19,15 @@ bool System::Net::IPEndPoint::Equals(System::SharedPtr<Object> comparand) overri
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) geçerli nesneyi karşılaştırmak için. |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) mevcut olanı karşılaştırmak için. |
 
 ### ReturnValue
 
-Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
+Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlıştır.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

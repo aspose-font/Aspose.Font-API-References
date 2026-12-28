@@ -1,16 +1,16 @@
 ---
 title: "System::LEqual yöntemi"
-linktitle: "LEqual"
-second_title: "Aspose.Font için C++"
-description: "System::LEqual yöntemi. C++'ta ''<='' göreli desen çevirisini uygular."
+linktitle: "KüçükEşit"
+second_title: "Aspose.Font C++ için"
+description: "System::LEqual yöntemi. C++'da ''<='' göreli desen çevirisini uygular."
 type: docs
-weight: 23900
+weight: 25700
 url: /tr/cpp/system/lequal/
 ---
 ## System::LEqual method
 
 
-''<='' göreli desen çevirisini uygular.
+'<=' göreli desen çevirisini uygular.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::LEqual(const ExpressionT &left, const ConstantT &constant)
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::LEqual(const Expression
 
 | Parametre | Açıklama |
 | --- | --- |
-| ExpressionT | sol ifade türü. |
-| ConstantT | sabit ifadenin türü. |
+| ExpressionT | sol ifade tipi. |
+| ConstantT | sabit ifade türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const ExpressionT\& | denetlenecek ifade. |
-| sabit | const ConstantT\& | soldaki ile karşılaştırılacak ifade. |
+| sabit | const ConstantT\& | sol ifadeyle karşılaştırılacak ifade. |
 
 ### ReturnValue
 
-tip kontrolü başarılıysa true, aksi takdirde false.
+tip denetimi başarılıysa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

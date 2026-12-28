@@ -1,10 +1,10 @@
 ---
 title: "System::String::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::String::operator= yöntemi. C++'de atama operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::String::operator= yöntemi. C++'ta atama operatörü."
 type: docs
-weight: 3100
+weight: 3200
 url: /tr/cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -19,15 +19,14 @@ String & System::String::operator=(const String &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | [String](../) kopyalamak için. |
+| str | const String\& | Kopyalamak için [String](../). |
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,15 +42,14 @@ String & System::String::operator=(String &&str) noexcept
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | String\&& | [String](../) veriyi taşımak için. |
+| str | String\&& | Veri taşımak için [String](../). |
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

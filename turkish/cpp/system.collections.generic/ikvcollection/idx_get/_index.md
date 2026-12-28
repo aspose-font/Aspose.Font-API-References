@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::IKVCollection::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IKVCollection::idx_get yöntemi. C++'da alıcı fonksiyon."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IKVCollection::idx_get yöntemi. C++'da getter işlevi."
 type: docs
 weight: 700
 url: /tr/cpp/system.collections.generic/ikvcollection/idx_get/
@@ -19,7 +19,7 @@ virtual T System::Collections::Generic::IKVCollection<T>::idx_get(int index) con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi almak için. |
 
 ### ReturnValue
 

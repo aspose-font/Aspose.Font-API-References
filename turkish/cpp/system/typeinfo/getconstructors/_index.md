@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::GetConstructors metodu"
+title: "System::TypeInfo::GetConstructors yöntemi"
 linktitle: "GetConstructors"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetConstructors metodu. Geçerli tür için C++'ta tanımlı tüm public yapıcıları döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetConstructors yöntemi. Geçerli Tür için tanımlanan tüm public yapıcıları C++'ta döndürür."
 type: docs
-weight: 2900
+weight: 3100
 url: /tr/cpp/system/typeinfo/getconstructors/
 ---
 ## TypeInfo::GetConstructors() const method

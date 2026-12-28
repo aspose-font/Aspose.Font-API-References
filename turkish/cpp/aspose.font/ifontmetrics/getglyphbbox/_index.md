@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::GetGlyphBBox yöntemi"
+title: "Aspose::Font::IFontMetrics::GetGlyphBBox metodu"
 linktitle: "GetGlyphBBox"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontMetrics::GetGlyphBBox yöntemi. C++'de glif BBox'ını döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontMetrics::GetGlyphBBox metodu. C++'da glif BBox'ını döndürür."
 type: docs
 weight: 1300
 url: /tr/cpp/aspose.font/ifontmetrics/getglyphbbox/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font/ifontmetrics/getglyphbbox/
 ## IFontMetrics::GetGlyphBBox method
 
 
-Glyph BBox'yi döndürür.
+Döndürür glif BBox.
 
 ```cpp
-virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | glif tanımlayıcısı |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | glif tanımlayıcısı |
 
 ### ReturnValue
 

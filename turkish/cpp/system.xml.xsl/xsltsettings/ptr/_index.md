@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Xsl::XsltSettings::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Xsl::XsltSettings::Ptr typedef. Bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Xsl::XsltSettings::Ptr typedef. C++'ta bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır."
 type: docs
 weight: 800
 url: /tr/cpp/system.xml.xsl/xsltsettings/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml.xsl/xsltsettings/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::Xsl::XsltSettings::Ptr =  SharedPtr<XsltSettings>
+using System::Xml::Xsl::XsltSettings::Ptr = SharedPtr<XsltSettings>
 ```
 
 ## Ayrıca Bakınız

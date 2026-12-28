@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource yapıcı"
 linktitle: "FileSystemStreamSource"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource yapıcı. C++'ta yeni FileSystemStreamSource nesnesini başlatır."
 type: docs
 weight: 100
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.sources/filesystemstreamsource/filesystemstreamsource/
 Yeni [FileSystemStreamSource](../) nesnesini başlatır.
 
 ```cpp
-Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource(System::String fileName)
+Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource(const System::String &fileName)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileName | System::String | Dosya adı. |
+| fileName | const System::String\& | Dosya adı. |
 
 ## Ayrıca Bakınız
 

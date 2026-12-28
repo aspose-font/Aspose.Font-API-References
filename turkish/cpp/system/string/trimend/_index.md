@@ -1,10 +1,10 @@
 ---
 title: "System::String::TrimEnd yöntemi"
 linktitle: "TrimEnd"
-second_title: "Aspose.Font için C++"
-description: "System::String::TrimEnd yöntemi. C++'de dizenin sonundaki tüm boşluk karakterlerini kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::String::TrimEnd yöntemi. Dizenin sonundan tüm boşluk karakterlerini C++'da kaldırır."
 type: docs
-weight: 5900
+weight: 6000
 url: /tr/cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
@@ -23,7 +23,6 @@ String System::String::TrimEnd() const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Kaldırma sonucu.
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
@@ -63,7 +61,7 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | Kaldırılacak karakterlerin [Array](../../array/) dizisi. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) kaldırılacak karakterler. |
 
 ### ReturnValue
 
@@ -71,7 +69,6 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::TrimEnd(const String &anyOf) const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

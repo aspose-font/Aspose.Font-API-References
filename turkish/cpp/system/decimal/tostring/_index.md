@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::ToString yöntemi"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::ToString yöntemi. Nesnenin temsil ettiği değerin dize temsili C++'de döndürülür."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::ToString yöntemi. Nesne tarafından temsil edilen değerin dize temsili C++'de döndürülür."
 type: docs
 weight: 3000
 url: /tr/cpp/system/decimal/tostring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/decimal/tostring/
 ## Decimal::ToString() const method
 
 
-Nesne tarafından temsil edilen değerin dize temsili döndürür.
+Nesne tarafından temsil edilen değerin dize temsili döndürülür.
 
 ```cpp
 String System::Decimal::ToString() const
@@ -34,7 +34,6 @@ String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 ## Ayrıca Bakınız
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

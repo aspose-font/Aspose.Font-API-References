@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_GhostWhite yöntemi"
 linktitle: "get_GhostWhite"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_GhostWhite yöntemi. Hexadecimal gösteriminde ARGB değeri #FFF8F8FF olan bir rengi döndürür C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_GhostWhite yöntemi. #FFF8F8FF hexadecimal gösteriminde ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 6900
 url: /tr/cpp/system.drawing/color/get_ghostwhite/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_ghostwhite/
 ## Color::get_GhostWhite method
 
 
-ARGB değeri onaltılık gösterimde #FFF8F8FF olan bir rengi döndürür.
+#FFF8F8FF hexadecimal gösteriminde ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_GhostWhite()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_GhostWhite()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

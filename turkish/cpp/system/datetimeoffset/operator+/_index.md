@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::operator+ yöntemi"
+title: "System::DateTimeOffset::operator+ metodu"
 linktitle: "operator+"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::operator+ yöntemi. C++'da geçerli nesnenin temsil ettiği değer ile belirtilen zaman aralığının toplamını temsil eden tarih ve saat değerini gösteren yeni bir DateTimeOffset sınıfı örneği döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::operator+ metodu. Mevcut nesnenin temsil ettiği değer ile belirtilen zaman aralığının toplamını temsil eden tarih ve saat değerini içeren yeni bir DateTimeOffset sınıfı örneği döndürür."
 type: docs
 weight: 3400
 url: /tr/cpp/system/datetimeoffset/operator+/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/operator+/
 ## DateTimeOffset::operator+ method
 
 
-Geçerli nesnenin temsil ettiği değer ile belirtilen zaman aralığının toplamını temsil eden tarih ve saat değerini gösteren yeni bir [DateTimeOffset](../) sınıfı örneği döndürür.
+Mevcut nesnenin temsil ettiği değer ile belirtilen zaman aralığının toplamını temsil eden tarih ve saat değerini içeren yeni bir [DateTimeOffset](../) sınıfı örneği döndürür.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::operator+(TimeSpan value) const
@@ -19,15 +19,14 @@ DateTimeOffset System::DateTimeOffset::operator+(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TimeSpan | Geçerli nesnenin temsil ettiği değere eklenecek zaman aralığı |
+| value | TimeSpan | Mevcut nesnenin temsil ettiği değere eklenecek zaman aralığı |
 
 ### ReturnValue
 
-Geçerli nesnenin temsil ettiği değer ile **value**'nin toplamını temsil eden tarih ve saat değerini gösteren yeni bir [DateTimeOffset](../) sınıfı örneği.
+Mevcut nesnenin temsil ettiği değer ile **value**'nin toplamını temsil eden tarih ve saat değerini içeren yeni bir [DateTimeOffset](../) sınıfı örneği.
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

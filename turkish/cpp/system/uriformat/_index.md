@@ -1,28 +1,28 @@
 ---
 title: "System::UriFormat enum"
 linktitle: "UriFormat"
-second_title: "Aspose.Font için C++"
-description: "System::UriFormat enum. URI'nin C++'ta nasıl kaçışa uğratıldığını belirtir."
+second_title: "Aspose.Font C++ için"
+description: "System::UriFormat enum. URI'nin C++'ta nasıl kaçış (escape) edildiğini belirtir."
 type: docs
-weight: 9000
+weight: 10000
 url: /tr/cpp/system/uriformat/
 ---
 ## UriFormat enum
 
 
-URI'nin nasıl kaçış (escape) yapılacağını belirtir.
+URI'nin nasıl kaçtığını belirtir.
 
 ```cpp
 enum class UriFormat
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | UriEscaped | 1 | RFC-2396'ya göre kaçış. |
 | Kaçış yapılmamış | 2 | Kaçış yok. |
-| SafeUnescaped | 3 | URI içinde ayrılmış bir anlamı olan yalnızca karakterler kaçışa uğratılır. |
+| SafeUnescaped | 3 | Yalnızca URI'de ayrılmış bir anlamı olan karakterler kaçış yapılır. |
 
 ## Ayrıca Bakınız
 

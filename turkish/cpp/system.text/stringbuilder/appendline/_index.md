@@ -1,8 +1,8 @@
 ---
-title: "System::Text::StringBuilder::AppendLine yöntemi"
+title: "System::Text::StringBuilder::AppendLine metodu"
 linktitle: "AppendLine"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::AppendLine yöntemi. C++'de oluşturucuya yeni satır karakteri ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::AppendLine metodu. C++'ta oluşturucuya yeni satır karakteri ekler."
 type: docs
 weight: 500
 url: /tr/cpp/system.text/stringbuilder/appendline/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text/stringbuilder/appendline/
 ## StringBuilder::AppendLine() method
 
 
-Builder'a yeni satır karakteri ekler.
+Yeni satır karakterini yapıcıya ekler.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::AppendLine()
@@ -19,18 +19,17 @@ StringBuilder * System::Text::StringBuilder::AppendLine()
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::AppendLine(const String\&) method
 
 
-Builder'a yeni satır karakteri izleyen dize ekler.
+Dizeyi yeni satır karakteriyle birlikte yapıcıya ekler.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::AppendLine(const String &str)
@@ -43,11 +42,10 @@ StringBuilder * System::Text::StringBuilder::AppendLine(const String &str)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

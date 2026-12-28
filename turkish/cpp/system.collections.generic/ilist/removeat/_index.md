@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IList::RemoveAt yöntemi"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IList::RemoveAt yöntemi. Belirtilen indeksteki elemanı C++'de kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IList::RemoveAt yöntemi. Belirtilen indeksteki öğeyi C++'da kaldırır."
 type: docs
-weight: 600
+weight: 700
 url: /tr/cpp/system.collections.generic/ilist/removeat/
 ---
 ## IList::RemoveAt method
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IList<T>::RemoveAt(int index)=0
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin kaldırılacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi kaldırmak için. |
 
 ## Ayrıca Bakınız
 

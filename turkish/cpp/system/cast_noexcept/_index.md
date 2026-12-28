@@ -1,16 +1,16 @@
 ---
 title: "System::Cast_noexcept yöntemi"
-linktitle: "Cast_noexcept"
-second_title: "Aspose.Font için C++"
+linktitle: "Dönüştür_noexcept"
+second_title: "Aspose.Font C++ için"
 description: "System::Cast_noexcept yöntemi. C++'ta SmartPtr nesneleri üzerinde dönüşüm (cast) gerçekleştirir."
 type: docs
-weight: 15500
+weight: 16800
 url: /tr/cpp/system/cast_noexcept/
 ---
 ## System::Cast_noexcept method
 
 
-[SmartPtr](../smartptr/) nesneleri üzerinde dönüşüm gerçekleştirir.
+[SmartPtr](../smartptr/) nesneleri üzerinde dönüşüm (cast) gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::Cast_noexcept(SmartPtr<TFrom> const &obj)
@@ -19,16 +19,16 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüştürme izinliyse dönüş sonucu, aksi takdirde nullptr.
+Dönüşüm izinliyse dönüşüm sonucunu, aksi takdirde nullptr döndürür.
 
 ## Ayrıca Bakınız
 

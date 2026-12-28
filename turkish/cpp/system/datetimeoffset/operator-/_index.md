@@ -1,7 +1,7 @@
 ---
 title: "System::DateTimeOffset::operator- yöntemi"
 linktitle: "operator-"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::DateTimeOffset::operator- yöntemi. Geçerli ve belirtilen nesneler tarafından temsil edilen tarih ve saat değerleri arasındaki zaman aralığını temsil eden TimeSpan sınıfının bir örneğini C++'ta döndürür."
 type: docs
 weight: 3500
@@ -23,12 +23,11 @@ TimeSpan System::DateTimeOffset::operator-(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-Geçerli nesne ve **other** tarafından temsil edilen tarih ve saat değerleri arasındaki zaman aralığını temsil eden [TimeSpan](../../timespan/) sınıfının bir örneği.
+[TimeSpan](../../timespan/) sınıfının, geçerli nesne ve **other** tarafından temsil edilen tarih ve saat değerleri arasındaki zaman aralığını temsil eden bir örneği.
 
 ## Ayrıca Bakınız
 
 * Class [TimeSpan](../../timespan/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,7 +43,7 @@ DateTimeOffset System::DateTimeOffset::operator-(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TimeSpan | Çıkarılacak bir zaman aralığı |
+| value | TimeSpan | Çıkarılacak bir zaman aralığı |
 
 ### ReturnValue
 
@@ -52,7 +51,6 @@ Geçerli nesne tarafından temsil edilen değerden **value** çıkarılması son
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

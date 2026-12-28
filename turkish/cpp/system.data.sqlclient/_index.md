@@ -1,10 +1,10 @@
 ---
 title: "System::Data::SqlClient ad alanı"
 linktitle: "System::Data::SqlClient"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Data::SqlClient ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Data::SqlClient ad alanı nasıl kullanılır."
 type: docs
-weight: 3500
+weight: 3900
 url: /tr/cpp/system.data.sqlclient/
 ---
 
@@ -14,4 +14,4 @@ url: /tr/cpp/system.data.sqlclient/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [SqlConnectionStringBuilder](./sqlconnectionstringbuilder/) | SQL tabanlı bağlantı oluşturucu. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu tür bir örnek, yığıt üzerinde veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıf her zaman [System::SmartPtr](../system/smartptr/) işaretçisiyle sarılmalı ve bu işaretçi fonksiyonlara argüman olarak geçirilmelidir. |
+| [SqlConnectionStringBuilder](./sqlconnectionstringbuilder/) | SQL tabanlı bağlantı oluşturucu. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Her zaman bu sınıfı [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |

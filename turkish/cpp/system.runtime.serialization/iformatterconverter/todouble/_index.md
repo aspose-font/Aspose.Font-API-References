@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToDouble metodu"
+title: "System::Runtime::Serialization::IFormatterConverter::ToDouble yöntemi"
 linktitle: "ToDouble"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToDouble metodu. Bir değeri C++'ta bir double'a dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::Serialization::IFormatterConverter::ToDouble yöntemi. Bir değeri C++'ta double'a dönüştürür."
 type: docs
 weight: 700
 url: /tr/cpp/system.runtime.serialization/iformatterconverter/todouble/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.runtime.serialization/iformatterconverter/todouble/
 ## IFormatterConverter::ToDouble method
 
 
-Bir değeri double tipine dönüştürür.
+Bir değeri double'a dönüştürür.
 
 ```cpp
 virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(System::SharedPtr<Object> value)=0
@@ -19,7 +19,7 @@ virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(Sys
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Dönüştürülmüş değer.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::String::ToUpper yöntemi"
+title: "System::String::ToUpper metodu"
 linktitle: "ToUpper"
-second_title: "Aspose.Font için C++"
-description: "System::String::ToUpper yöntemi. C++'da tüm string'in karakterlerini büyük harfe dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::ToUpper metodu. Tüm string''s karakterlerini C++'ta büyük harfe dönüştürür."
 type: docs
-weight: 5400
+weight: 5500
 url: /tr/cpp/system/string/toupper/
 ---
 ## String::ToUpper() const method
@@ -19,18 +19,17 @@ String System::String::ToUpper() const
 
 ### ReturnValue
 
-Dönüştürülmüş dize.
+Dönüştürülmüş string.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::ToUpper(const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-Tüm dize karakterlerini belirli bir kültür kullanarak büyük harfe dönüştürür.
+Belirli bir kültür kullanarak tüm dize karakterlerini büyük harfe dönüştürür.
 
 ```cpp
 String System::String::ToUpper(const SharedPtr<System::Globalization::CultureInfo> &cultureInfo) const
@@ -43,11 +42,10 @@ String System::String::ToUpper(const SharedPtr<System::Globalization::CultureInf
 
 ### ReturnValue
 
-Dönüştürülmüş dize.
+Dönüştürülmüş string.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

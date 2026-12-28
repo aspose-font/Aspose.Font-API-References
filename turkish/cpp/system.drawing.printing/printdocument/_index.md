@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintDocument sınıfı"
+title: "System::Drawing::Printing::PrintDocument class"
 linktitle: "PrintDocument"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Printing::PrintDocument sınıfı. Windows Forms uygulamasından yazdırma sırasında çıktıyı bir yazıcıya gönderir. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Bu tür bir örneği yığına (stack) ya da new operatörüyle oluşturmaktan kaçının, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta işlevlere argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Printing::PrintDocument class. Windows Forms uygulamasından yazdırırken çıktıyı bir yazıcıya gönderir. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'de işlevlere argüman olarak geçirmek için kullanın."
 type: docs
 weight: 500
 url: /tr/cpp/system.drawing.printing/printdocument/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing.printing/printdocument/
 ## PrintDocument class
 
 
-Bir [Windows](../../system.windows/) Forms uygulamasından yazdırma sırasında çıktıyı bir yazıcıya gönderir. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu tür bir örneği yığına (stack) ya da new operatörüyle oluşturmaktan kaçının, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirmek için kullanın.
+Bir yazıcıya çıktı gönderir, [Windows](../../system.windows/) Forms uygulamasından yazdırırken. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirmek için kullanın.
 
 ```cpp
 class PrintDocument : public System::Object
@@ -25,6 +25,11 @@ class PrintDocument : public System::Object
 | [set_DocumentName](./set_documentname/)(const String\&) | UYGULANMADI. |
 | [set_PrintController](./set_printcontroller/)(const SharedPtr\<PrintController\>\&) | UYGULANMADI. |
 | [set_PrinterSettings](./set_printersettings/)(const SharedPtr\<PrinterSettings\>\&) | UYGULANMADI. |
+## Alanlar
+
+| Alan | Açıklama |
+| --- | --- |
+| [PrintPage](./printpage/) | Geçerli sayfa için yazdırılacak çıktı gerektiğinde tetiklenen bir olay. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

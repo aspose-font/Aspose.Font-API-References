@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::get_IsFaulted yöntemi"
 linktitle: "get_IsFaulted"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::get_IsFaulted yöntemi. Görevin işlenmemiş bir istisna nedeniyle tamamlanıp tamamlanmadığını C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::get_IsFaulted yöntemi. C++'ta görevinin işlenmemiş bir istisna nedeniyle tamamlanıp tamamlanmadığını alır."
 type: docs
-weight: 1600
+weight: 1700
 url: /tr/cpp/system.threading.tasks/task/get_isfaulted/
 ---
 ## Task::get_IsFaulted method

@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XPath::XPathItem::ValueAs yöntemi"
 linktitle: "ValueAs"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XPath::XPathItem::ValueAs yöntemi. Öğenin değerini belirtilen türde C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XPath::XPathItem::ValueAs yöntemi. Öğenin değerini belirtilen türe C++ içinde döndürür."
 type: docs
 weight: 1100
 url: /tr/cpp/system.xml.xpath/xpathitem/valueas/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.xpath/xpathitem/valueas/
 ## XPathItem::ValueAs(const TypeInfo\&) method
 
 
-Öğenin değerini belirtilen tipte döndürür.
+Öğenin değerini belirtilen türe döndürür.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo &returnType)
@@ -28,7 +28,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XPathItem](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 ## XPathItem::ValueAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Türetilmiş bir sınıfta geçersiz kılındığında, ad alanı öneklerini çözmek için belirtilen [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) nesnesi kullanılarak belirtilen türde öğenin değerini döndürür.
+Türetilmiş bir sınıfta geçersiz kılındığında, öğenin değerini [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) nesnesi kullanılarak belirtilen türe döndürür, bu nesne ad alanı öneklerini çözmek için belirtilir.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -45,7 +44,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | Öğenin değerinin döndürüleceği tür. |
+| returnType | const TypeInfo\& | Öğenin değerini döndürmek için kullanılacak tip. |
 | nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Ad alanı öneklerini çözmek için kullanılan [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) nesnesi. |
 
 ### ReturnValue
@@ -55,7 +54,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathItem](../)

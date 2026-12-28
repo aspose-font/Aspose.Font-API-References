@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals yöntemi"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals metodu"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals yöntemi. C++'ta iki sertifikayı karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals metodu. İki sertifikayı C++'da karşılaştırır."
 type: docs
 weight: 300
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate/equals/
@@ -19,16 +19,15 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate::Equals(S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | Geçerli nesne ile karşılaştırılacak sertifika. |
+| obj | SharedPtr\<Object\> | Mevcut nesneyle karşılaştırılacak sertifika. |
 
 ### ReturnValue
 
-Geçerli sertifika belirtilen sertifikaya eşitse true.
+Mevcut sertifika belirtilen sertifikaya eşitse true.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

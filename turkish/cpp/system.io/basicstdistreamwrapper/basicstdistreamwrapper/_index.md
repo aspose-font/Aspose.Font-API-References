@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper yapıcı"
+title: "System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper constructor"
 linktitle: "BasicSTDIStreamWrapper"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper yapıcı. Kopya yapıcı. C++'ta silinmiştir."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper yapıcı metodu. Kopya yapıcı. C++'ta silinmiştir."
 type: docs
 weight: 100
 url: /tr/cpp/system.io/basicstdistreamwrapper/basicstdistreamwrapper/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicstdistreamwrapper/basicstdistreamwrapper/
 ## BasicSTDIStreamWrapper::BasicSTDIStreamWrapper(const BasicSTDIStreamWrapper\&) constructor
 
 
-Kopya yapıcı. Silindi.
+Kopya yapıcı. Silinmiş.
 
 ```cpp
 System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(const BasicSTDIStreamWrapper &)=delete
@@ -19,13 +19,12 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(const Ba
 ## Ayrıca Bakınız
 
 * Class [BasicSTDIStreamWrapper](../)
-* Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIStreamWrapper::BasicSTDIStreamWrapper(std::basic_istream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
 
 
-[BasicSTDIStreamWrapper](../) sınıfının yeni bir örneğini oluşturur.
+[BasicSTDIStreamWrapper](../) yeni bir örnek oluşturur.
 
 ```cpp
 System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(std::basic_istream<char_type, traits_type> &str, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary)
