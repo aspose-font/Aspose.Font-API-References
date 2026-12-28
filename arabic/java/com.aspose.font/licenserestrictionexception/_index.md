@@ -1,9 +1,9 @@
 ---
 title: "LicenseRestrictionException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل الاستثناء الذي يمكن إلقاؤه عند محاولة تنفيذ وظيفة مقيدة في وضع التقييم."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناءً يمكن إلقاؤه عند محاولة تنفيذ وظيفة مقيدة في وضع التقييم."
 type: docs
-weight: 60
+weight: 63
 url: /ar/java/com.aspose.font/licenserestrictionexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class LicenseRestrictionException extends FontException
 ```
 
-يمثل الاستثناء الذي يمكن إلقاؤه عند محاولة تنفيذ وظيفة مقيدة في وضع التقييم.
-## المنشئات
+يمثل استثناءً يمكن إلقاؤه عند محاولة تنفيذ وظيفة مقيدة في وضع التقييم.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [LicenseRestrictionException()](#LicenseRestrictionException--) | يُنشئ كائن FontCreationException جديد. |
-| [LicenseRestrictionException(String message)](#LicenseRestrictionException-java.lang.String-) | يُنشئ كائن FontCreationException جديد. |
-| [LicenseRestrictionException(String message, RuntimeException innerException)](#LicenseRestrictionException-java.lang.String-java.lang.RuntimeException-) | يُنشئ كائن FontCreationException جديد. |
+| [LicenseRestrictionException()](#LicenseRestrictionException--) | ينشئ كائن  FontCreationException  جديد. |
+| [LicenseRestrictionException(String message)](#LicenseRestrictionException-java.lang.String-) | ينشئ كائن  FontCreationException  جديد. |
+| [LicenseRestrictionException(String message, RuntimeException innerException)](#LicenseRestrictionException-java.lang.String-java.lang.RuntimeException-) | ينشئ كائن  FontCreationException  جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public LicenseRestrictionException()
 ```
 
 
-يُنشئ كائن FontCreationException جديد.
+ينشئ كائن  FontCreationException  جديد.
 
 ### LicenseRestrictionException(String message) {#LicenseRestrictionException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public LicenseRestrictionException(String message)
 ```
 
 
-يُنشئ كائن FontCreationException جديد.
+ينشئ كائن  FontCreationException  جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### LicenseRestrictionException(String message, RuntimeException innerException) {#LicenseRestrictionException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public LicenseRestrictionException(String message, RuntimeException innerExcepti
 ```
 
 
-يُنشئ كائن FontCreationException جديد.
+ينشئ كائن  FontCreationException  جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

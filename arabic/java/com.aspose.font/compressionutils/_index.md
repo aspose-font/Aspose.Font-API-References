@@ -1,7 +1,7 @@
 ---
 title: "CompressionUtils"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يوفر طرق مساعدة للضغط وفك الضغط."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يوفر طرقًا مساعدة للضغط وفك الضغط."
 type: docs
 weight: 28
 url: /ar/java/com.aspose.font/compressionutils/
@@ -12,17 +12,17 @@ java.lang.Object
 public class CompressionUtils
 ```
 
-يوفر طرق مساعدة للضغط وفك الضغط.
-## المنشئات
+يوفر طرقًا مساعدة للضغط وفك الضغط.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [CompressionUtils()](#CompressionUtils--) |  |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | يفك ضغط مصفوفة البايت المضغوطة بـ Brotli. |
+| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | يفك ضغط مصفوفة البايت المضغوطة بـ Brotli المعطاة. |
 | [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | يضغط مصفوفة البايت المعطاة باستخدام خوارزمية Brotli. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
@@ -45,7 +45,7 @@ public static byte[] decodeByBrotli(byte[] input)
 ```
 
 
-يفك ضغط مصفوفة البايت المضغوطة بـ Brotli.
+يفك ضغط مصفوفة البايت المضغوطة بـ Brotli المعطاة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -65,8 +65,8 @@ public static byte[] encodeByBrotli(byte[] buff, int buffLength)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buff | byte[] | مخزن الإدخال للضغط. |
-| buffLength | int | طول البيانات المراد ضغطها. |
+| المخزن المؤقت | byte[] | مخزن الإدخال للضغط. |
+| طول_المخزن | int | طول البيانات التي سيتم ضغطها. |
 
 **Returns:**
 byte[] - مصفوفة البايت المضغوطة.

@@ -1,23 +1,23 @@
 ---
 title: "AxisValueTableFormat3"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل تنسيق جدول قيمة المحور 3"
 type: docs
 weight: 15
 url: /ar/java/com.aspose.font/axisvaluetableformat3/
 ---
 **Inheritance:**
-java.lang.Object، [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axisvaluetablebase)
+java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axisvaluetablebase)
 ```
 public class AxisValueTableFormat3 extends AxisValueTableBase
 ```
 
 يمثل تنسيق جدول قيمة المحور 3
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [AxisValueTableFormat3(int flags, int valueNameId, int axisIndex, float value, float linkedValue)](#AxisValueTableFormat3-int-int-int-float-float-) | منشئ |
+| [AxisValueTableFormat3(int flags, int valueNameId, int axisIndex, float value, float linkedValue)](#AxisValueTableFormat3-int-int-int-float-float-) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
@@ -26,11 +26,11 @@ public class AxisValueTableFormat3 extends AxisValueTableBase
 | [getAxisIndex()](#getAxisIndex--) | يحصل على الفهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | يحصل على حقل أعلام جدول قيم المحور. |
-| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (رقم الإصدار). |
+| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (\_version number). |
 | [getLinkedValue()](#getLinkedValue--) | القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة. |
-| [getValue()](#getValue--) | القيمة الرقمية لهذه قيمة السمة. |
-| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
-| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
+| [getValue()](#getValue--) | القيمة الرقمية لهذه القيمة السمة. |
+| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
+| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -44,15 +44,15 @@ public AxisValueTableFormat3(int flags, int valueNameId, int axisIndex, float va
 ```
 
 
-منشئ
+المُنشئ
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأعلام | int | الأعلام |
-| valueNameId | int | معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة |
-| axisIndex | int | المواصفة: فهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور. يجب أن يكون أقل من designAxisCount. |
-| القيمة | float | القيمة الرقمية لهذه قيمة السمة. |
+| valueNameId | int | معرّف الاسم للإدخالات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
+| axisIndex | int | Spec: فهرس يبدأ من الصفر في مصفوفة سجلات المحور يحدد محور التغيّر التصميمي الذي ينطبق عليه جدول قيم المحور. يجب أن يكون أقل من designAxisCount. |
+| القيمة | float | القيمة الرقمية لهذه القيمة السمة. |
 | linkedValue | float | القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -79,7 +79,7 @@ public int getAxisIndex()
 يحصل على الفهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور.
 
 **Returns:**
-int - فهرس يبدأ من الصفر إلى مصفوفة سجلات المحور يحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور.
+int - فهرس يبدأ من الصفر في مصفوفة سجلات المحور يحدد محور التغيّر التصميمي الذي ينطبق عليه جدول قيم المحور.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -106,10 +106,10 @@ public int getFormat()
 ```
 
 
-يحصل على معرف التنسيق (رقم الإصدار).
+يحصل على معرف التنسيق (\_version number).
 
 **Returns:**
-int - معرف التنسيق (رقم الإصدار).
+int - معرف التنسيق (\_version number).
 ### getLinkedValue() {#getLinkedValue--}
 ```
 public float getLinkedValue()
@@ -119,24 +119,24 @@ public float getLinkedValue()
 القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة.
 
 **Returns:**
-float - القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة.
+float - القيمة الرقمية لتخطيط مرتبط بالنمط من هذه القيمة.
 ### getValue() {#getValue--}
 ```
 public float getValue()
 ```
 
 
-القيمة الرقمية لهذه قيمة السمة.
+القيمة الرقمية لهذه القيمة السمة.
 
 **Returns:**
-float - القيمة الرقمية لهذه السمة.
+float - القيمة الرقمية لهذه القيمة السمة.
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
 java.lang.String - الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
@@ -146,10 +146,10 @@ public int getValueNameId()
 ```
 
 
-يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
-int - معرّف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
+int - معرّف الاسم للإدخالات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,9 +1,9 @@
 ---
 title: "CffIndexProviderType"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يحدد هياكل INDEX المدعومة من عائلة واجهة موفر الفهرس."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يحدد هياكل INDEX المدعومة من عائلة واجهة مزود الفهرس."
 type: docs
-weight: 133
+weight: 144
 url: /ar/java/com.aspose.font/cffindexprovidertype/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum CffIndexProviderType extends Enum<CffIndexProviderType>
 ```
 
-يحدد هياكل INDEX المدعومة من عائلة واجهة موفر الفهرس.
+يحدد هياكل INDEX المدعومة من عائلة واجهة مزود الفهرس.
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| [NameIndex](#NameIndex) | Name INDEX |
-| [StringIndex](#StringIndex) | String INDEX |
+| [NameIndex](#NameIndex) | اسم الفهرس |
+| [StringIndex](#StringIndex) | سلسلة الفهرس |
 ## الطرق
 
 | طريقة | الوصف |
@@ -46,7 +46,7 @@ public static final CffIndexProviderType NameIndex
 ```
 
 
-Name INDEX
+اسم الفهرس
 
 ### StringIndex {#StringIndex}
 ```
@@ -54,7 +54,7 @@ public static final CffIndexProviderType StringIndex
 ```
 
 
-String INDEX
+سلسلة الفهرس
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

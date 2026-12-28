@@ -1,7 +1,7 @@
 ---
 title: "IFontMorseEncoder"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يعلن عن وظائف لتشفير النص بشفرة مورس والحصول على النتيجة كرموز الخط."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يعلن عن وظائف لتشفير النص بشيفرة مورس والحصول على النتيجة كرموز خط."
 type: docs
 weight: 12
 url: /ar/java/com.aspose.font.textutils/ifontmorseencoder/

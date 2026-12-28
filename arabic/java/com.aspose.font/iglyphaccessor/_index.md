@@ -1,9 +1,9 @@
 ---
 title: "IGlyphAccessor"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يحدد وظيفة لاسترجاع معرفات الحروف المحددة والحروف."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يحدد وظائف لاسترجاع معرفات الحروف المحددة والحروف."
 type: docs
-weight: 127
+weight: 138
 url: /ar/java/com.aspose.font/iglyphaccessor/
 ---```
 public interface IGlyphAccessor

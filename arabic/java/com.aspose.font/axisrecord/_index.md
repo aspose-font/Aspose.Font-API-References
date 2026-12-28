@@ -1,6 +1,6 @@
 ---
 title: "AxisRecord"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل بنية سجل المحور."
 type: docs
 weight: 10
@@ -12,21 +12,21 @@ java.lang.Object
 public class AxisRecord
 ```
 
-يمثل بنية Axis Record. Spec: سجل المحور يوفر معلومات حول محور تصميم واحد.
-## المنشئات
+يمثل بنية Axis Record. المواصفة: سجل المحور يوفر معلومات حول محور تصميم واحد.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [AxisRecord(String tag, int axisNameId, int axisOrdering)](#AxisRecord-java.lang.String-int-int-) | منشئ |
+| [AxisRecord(String tag, int axisNameId, int axisOrdering)](#AxisRecord-java.lang.String-int-int-) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisNameId()](#getAxisNameId--) | يعيد حقل axisNameID. |
-| [getAxisOrdering()](#getAxisOrdering--) | يعيد حقل axisOrdering. |
+| [getAxisNameId()](#getAxisNameId--) | يرجع حقل axisNameID. |
+| [getAxisOrdering()](#getAxisOrdering--) | يرجع حقل axisOrdering. |
 | [getClass()](#getClass--) |  |
-| [getTag()](#getTag--) | يعيد tag يحدد محور التباين التصميمي. |
+| [getTag()](#getTag--) | يرجع علامة تحدد محور التباين في التصميم. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -40,12 +40,12 @@ public AxisRecord(String tag, int axisNameId, int axisOrdering)
 ```
 
 
-منشئ
+المُنشئ
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| tag | java.lang.String | Tag، spec: علامة تحدد محور التباين التصميمي |
+| علامة | java.lang.String | علامة، المواصفة: علامة تحدد محور التباين في التصميم |
 | axisNameId | int | معرف الاسم للمدخلات في جدول 'name' التي توفر سلسلة عرض لهذا المحور |
 | axisOrdering | int | القيمة التي يمكن للتطبيقات استخدامها لتحديد الترتيب الأساسي لأسماء الوجوه، أو لترتيب التسميات عند تكوين أسماء العائلة أو الوجوه. |
 
@@ -70,7 +70,7 @@ public int getAxisNameId()
 ```
 
 
-يعيد حقل axisNameID. Spec: حقل axisNameID يوفر معرف اسم يمكن استخدامه للحصول على سلاسل من جدول 'name' يمكن استخدامها للإشارة إلى المحور في واجهات المستخدم للتطبيق.
+يرجع حقل axisNameID. المواصفة: حقل axisNameID يوفر معرف اسم يمكن استخدامه للحصول على سلاسل من جدول 'name' يمكن استخدامها للإشارة إلى المحور في واجهات المستخدم للتطبيق.
 
 **Returns:**
 int - حقل axisNameID.
@@ -80,7 +80,7 @@ public int getAxisOrdering()
 ```
 
 
-يعيد حقل axisOrdering. Spec: قيمة يمكن للتطبيقات استخدامها لتحديد الترتيب الأساسي لأسماء الوجوه، أو لترتيب التسميات عند تكوين أسماء العائلة أو الوجوه.
+يرجع حقل axisOrdering. المواصفة: قيمة يمكن للتطبيقات استخدامها لتحديد الترتيب الأساسي لأسماء الوجوه، أو لترتيب التسميات عند تكوين أسماء العائلة أو الوجوه.
 
 **Returns:**
 int - حقل axisOrdering.
@@ -100,10 +100,10 @@ public String getTag()
 ```
 
 
-يعيد tag يحدد محور التباين التصميمي. Spec: كل سجل محور يحتوي على tag يحدد المحور. يجب أن تتبع قيم Tag القواعد الخاصة بوسوم المحور الموضحة في سجل وسوم محور التباين التصميمي OpenType.
+يرجع علامة تحدد محور التباين في التصميم. المواصفة: كل سجل محور يحتوي على علامة تحدد المحور. يجب أن تتبع قيم العلامات القواعد الخاصة بوسوم المحاور الموضحة في OpenType Design-Variation Axis Tag Registry.
 
 **Returns:**
-java.lang.String - tag يحدد محور التباين التصميمي.
+java.lang.String - علامة تحدد محور التباين في التصميم.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

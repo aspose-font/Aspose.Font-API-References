@@ -1,9 +1,9 @@
 ---
 title: "IEncodingParameters"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "واجهة عامة لدعم معلمات الترميز."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "واجهة مشتركة لدعم معلمات الترميز."
 type: docs
-weight: 121
+weight: 132
 url: /ar/java/com.aspose.font/iencodingparameters/
 ---```
 public interface IEncodingParameters

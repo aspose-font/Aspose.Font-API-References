@@ -1,7 +1,7 @@
 ---
 title: "CffFont"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل تنسيق الخط المدمج CFF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل Compact Font Format CFF."
 type: docs
 weight: 19
 url: /ar/java/com.aspose.font/cfffont/
@@ -18,8 +18,9 @@ public class CffFont extends Font
 | طريقة | الوصف |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | يقوم بتحويل الخط إلى تنسيق آخر. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | يقوم بتحويل الخط إلى تنسيق آخر باستخدام خيارات التحويل المحددة. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | يعيد مصفوفة جميع معرّفات الرموز المتاحة في الخط. |
+| [getAllGlyphIds()](#getAllGlyphIds--) | يعيد مصفوفة من جميع معرفات glyph المتاحة في الخط. |
 | [getClass()](#getClass--) |  |
 | [getCommonFontsSettings()](#getCommonFontsSettings--) | يحصل على الإعدادات المشتركة لخطوط CFF. |
 | [getEncoding()](#getEncoding--) | يحصل على ترميز الخط. |
@@ -30,33 +31,33 @@ public class CffFont extends Font
 | [getFontSaver()](#getFontSaver--) | يحصل على وظيفة حفظ الخط. |
 | [getFontStyle()](#getFontStyle--) | يحصل على نمط الخط. |
 | [getFontType()](#getFontType--) | يحصل على نوع الخط. |
-| [getGlyphAccessor()](#getGlyphAccessor--) | الوصول إلى رموز الخط. |
-| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | يعيد الرمز حسب معرّف الرمز. |
-| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | يعيد الرمز حسب اسم الرمز. |
-| [getGlyphById(long id)](#getGlyphById-long-) | يعيد الرمز حسب معرّف الرمز. |
-| [getGlyphIdType()](#getGlyphIdType--) | يحصل على مواصفات نوع معرّف الرمز. |
-| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | يحصل على تمثيل الرموز للنص. |
-| [getIndexDataProvider(CffIndexProviderType indexType)](#getIndexDataProvider-com.aspose.font.CffIndexProviderType-) | يحصل على الموفر لنوع بنية CFF INDEX المحدد. |
+| [getGlyphAccessor()](#getGlyphAccessor--) | مستخرج glyph للخط. |
+| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | يعيد glyph حسب معرف glyph. |
+| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | يعيد glyph حسب اسم glyph. |
+| [getGlyphById(long id)](#getGlyphById-long-) | يعيد glyph حسب معرف glyph. |
+| [getGlyphIdType()](#getGlyphIdType--) | يحصل على مواصفة نوع معرف glyph. |
+| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | يحصل على تمثيل الحروف للنص. |
+| [getIndexDataProvider(CffIndexProviderType indexType)](#getIndexDataProvider-com.aspose.font.CffIndexProviderType-) | يحصل على الموفر للنوع المحدد من بنية CFF INDEX. |
 | [getMetrics()](#getMetrics--) | يحصل على مقاييس الخط. |
-| [getNumGlyphs()](#getNumGlyphs--) | يحصل على عدد الرموز في الخط. |
+| [getNumGlyphs()](#getNumGlyphs--) | يحصل على عدد glyphs في الخط. |
 | [getPostscriptNames()](#getPostscriptNames--) | يحصل على أسماء الخط Postscript. |
 | [getStyle()](#getStyle--) | يحصل على نمط الخط. |
 | [getTopDictDataProvider()](#getTopDictDataProvider--) |  |
 | [hashCode()](#hashCode--) |  |
-| [isCidKeyedFont()](#isCidKeyedFont--) | يحصل على القيمة التي تشير إلى أن الخط يستخدم cid-keyed. |
+| [isCidKeyedFont()](#isCidKeyedFont--) | يحصل على القيمة التي تشير إلى أن الخط بنظام CID. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | يفتح خطًا باستخدام كائن FontDefinition. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | يفتح خطًا باستخدام نوع الخط ومصفوفة بايتات بيانات الخط. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | يفتح خطًا باستخدام نوع الخط ومصدر الدفق. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | يفتح خطًا باستخدام نوع الخط واسم ملف الخط. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | يفتح خطًا، باستخدام نوع الخط ومصفوفة بايت لبيانات الخط. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | يفتح خطًا، باستخدام نوع الخط ومصدر الدفق. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | يفتح خطًا، باستخدام نوع الخط واسم ملف الخط. |
 | [save(OutputStream stream)](#save-java.io.OutputStream-) | يحفظ الخط بالتنسيق الأصلي. |
 | [save(String fileName)](#save-java.lang.String-) | يحفظ الخط بالتنسيق الأصلي. |
 | [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | يحفظ الخط بالتنسيق المحدد. |
 | [setCommonFontsSettings(CffFontsSettings value)](#setCommonFontsSettings-com.aspose.font.CffFontsSettings-) | يحدد الإعدادات المشتركة لخطوط CFF. |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | لم يتم تنفيذ مُعيّن عائلة الخط بعد. |
-| [setFontName(String value)](#setFontName-java.lang.String-) | لم يتم تنفيذ مُعيّن اسم وجه الخط بعد. |
-| [setStyle(String value)](#setStyle-java.lang.String-) | لم يتم تنفيذ مُعيّن النمط بعد. |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | معين Font family setter غير مُنفذ بعد. |
+| [setFontName(String value)](#setFontName-java.lang.String-) | معين Font face name غير مُنفذ بعد. |
+| [setStyle(String value)](#setStyle-java.lang.String-) | معين Style غير مُنفذ بعد. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -67,7 +68,7 @@ public Font convert(FontType fontType)
 ```
 
 
-يحوّل الخط إلى تنسيق آخر. ملاحظة: نوع خط TTF مدعوم الآن فقط.
+يقوم بتحويل الخط إلى تنسيق آخر. ملاحظة: نوع خط TTF هو المدعوم الآن فقط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -76,6 +77,24 @@ public Font convert(FontType fontType)
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+يقوم بتحويل الخط إلى تنسيق آخر باستخدام خيارات التحويل المحددة.
+
+ملاحظة: أنواع خطوط TTF و CFF مدعومة الآن فقط.
+
+**Parameters:**
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع تنسيق الخط للتحويل إليه. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | الخيارات التي تتحكم في عملية التحويل. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -97,7 +116,7 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-يعيد مصفوفة من جميع معرفات الرموز المتاحة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط CFF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ).
+يعيد مصفوفة من جميع معرفات الحروف المتاحة في الخط. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف خط CFF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ).
 
 **Returns:**
 com.aspose.font.GlyphId[]
@@ -160,7 +179,7 @@ public String getFontName()
 يحصل على اسم واجهة الخط.
 
 **Returns:**
-java.lang.String - اسم وجه الخط.
+java.lang.String - اسم واجهة الخط.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
@@ -187,7 +206,7 @@ public int getFontStyle()
 ```
 
 
-يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام.
+يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام.
 
 **Returns:**
 int - نمط الخط. عادةً، مزيج من قيم أعلام ثابتة لفئة FontStyle أو 0.
@@ -217,12 +236,12 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-يعيد الرمز حسب معرفه. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط CFF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphInt32Id ).
+يعيد الحرف حسب معرفه. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف خط CFF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| id | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز. |
+| id | [GlyphId](../../com.aspose.font/glyphid) | معرف Glyph. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -232,12 +251,12 @@ public Glyph getGlyphById(String glyphName)
 ```
 
 
-يعيد الرمز حسب اسم الرمز.
+يعيد glyph حسب اسم glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | java.lang.String | اسم الرمز. |
+| glyphName | java.lang.String | اسم Glyph. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -247,12 +266,12 @@ public Glyph getGlyphById(long id)
 ```
 
 
-يعيد الرمز حسب معرّف الرمز.
+يعيد glyph حسب معرف glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف | long | معرف الرمز. |
+| id | long | معرف Glyph. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -262,7 +281,7 @@ public GlyphIdType getGlyphIdType()
 ```
 
 
-يحصل على مواصفات نوع معرّف الرمز.
+يحصل على مواصفة نوع معرف glyph.
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype) - Glyph id type specification.
@@ -272,7 +291,7 @@ public GlyphId[] getGlyphsForText(String text)
 ```
 
 
-يحصل على تمثيل الرموز للنص.
+يحصل على تمثيل الحروف للنص.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -287,7 +306,7 @@ public ICffIndexDataProvider getIndexDataProvider(CffIndexProviderType indexType
 ```
 
 
-يحصل على الموفر لنوع بنية CFF INDEX المحدد.
+يحصل على الموفر للنوع المحدد من بنية CFF INDEX.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -312,10 +331,10 @@ public int getNumGlyphs()
 ```
 
 
-يحصل على عدد الرموز في الخط.
+يحصل على عدد glyphs في الخط.
 
 **Returns:**
-int - عدد الرموز في الخط.
+int - عدد glyphs في Font.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
@@ -332,10 +351,10 @@ public String getStyle()
 ```
 
 
-يحصل على نمط الخط. هذه قيمة سلسلة خام مقدمة من ملف الخط.
+يجلب نمط Font. هذه قيمة سلسلة خام مقدمة من ملف Font.
 
 **Returns:**
-java.lang.String - نمط الخط.
+java.lang.String - نمط Font.
 ### getTopDictDataProvider() {#getTopDictDataProvider--}
 ```
 public TopDictDataProvider getTopDictDataProvider()
@@ -362,10 +381,10 @@ public boolean isCidKeyedFont()
 ```
 
 
-يحصل على القيمة التي تشير إلى أن الخط يستخدم cid-keyed.
+يحصل على القيمة التي تشير إلى أن الخط بنظام CID.
 
 **Returns:**
-منطقي - قيمة تشير إلى أن الخط يستخدم cid-keyed.
+boolean - قيمة تشير إلى أن الخط بنظام CID.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -393,7 +412,7 @@ public static Font open(FontDefinition fontDefinition)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | كائن تعريف الخط. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | كائن تعريف Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -403,12 +422,12 @@ public static Font open(FontType fontType, byte[] fontData)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط ومصفوفة بايتات بيانات الخط.
+يفتح خطًا، باستخدام نوع الخط ومصفوفة بايت لبيانات الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fontData | byte[] | مصفوفة بايت لتحميل الخط منها. |
 
 **Returns:**
@@ -419,13 +438,13 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط ومصدر الدفق.
+يفتح خطًا، باستخدام نوع الخط ومصدر الدفق.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر الدفق للخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر Stream للخط. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -435,13 +454,13 @@ public static Font open(FontType fontType, String fileName)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط واسم ملف الخط.
+يفتح خطًا، باستخدام نوع الخط واسم ملف الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
-| fileName | java.lang.String | اسم ملف الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
+| fileName | java.lang.String | اسم ملف Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -466,7 +485,7 @@ public void save(OutputStream stream)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | java.io.OutputStream | دفق لحفظ الخط. |
+| stream | java.io.OutputStream | دفق لحفظ الخط. |
 
 ### save(String fileName) {#save-java.lang.String-}
 ```
@@ -502,7 +521,7 @@ public void saveToFormat(OutputStream stream, FontSavingFormats outFormat)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | java.io.OutputStream | دفق لحفظ الخط |
+| stream | java.io.OutputStream | دفق لحفظ الخط |
 | outFormat | [FontSavingFormats](../../com.aspose.font/fontsavingformats) | الصيغة المطلوبة |
 
 ### setCommonFontsSettings(CffFontsSettings value) {#setCommonFontsSettings-com.aspose.font.CffFontsSettings-}
@@ -524,7 +543,7 @@ public void setFontFamily(String value)
 ```
 
 
-لم يتم تنفيذ مُعيّن عائلة الخط بعد.
+معين Font family setter غير مُنفذ بعد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -537,12 +556,12 @@ public void setFontName(String value)
 ```
 
 
-لم يتم تنفيذ مُعيّن اسم وجه الخط بعد.
+معين Font face name غير مُنفذ بعد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | java.lang.String | اسم واجهة الخط الجديدة. |
+| القيمة | java.lang.String | اسم واجهة الخط الجديد. |
 
 ### setStyle(String value) {#setStyle-java.lang.String-}
 ```
@@ -550,7 +569,7 @@ public void setStyle(String value)
 ```
 
 
-لم يتم تنفيذ مُعيّن النمط بعد.
+معين Style غير مُنفذ بعد.
 
 **Parameters:**
 | معامل | نوع | الوصف |

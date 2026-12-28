@@ -1,9 +1,9 @@
 ---
 title: "TtfEncoding"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل ترميز خط TTF."
 type: docs
-weight: 92
+weight: 100
 url: /ar/java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -20,17 +20,17 @@ public class TtfEncoding implements IFontEncoding
 
 | طريقة | الوصف |
 | --- | --- |
-| [decodeToGid(long unicode)](#decodeToGid-long-) | تنفيذ DecodeToGlyphId لخط TTF يبحث عن جدول Unicode ويعيد glyph id للرمز Unicode. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | الإصدار المعلم يسمح باستخدام جدول CMap محدد (ليس Unicode). |
-| [encode(long gid, long charCode)](#encode-long-long-) | يقوم بترميز الحرف. |
+| [decodeToGid(long unicode)](#decodeToGid-long-) | تنفيذ DecodeToGlyphId لخط TTF يجد جدول Unicode ويعيد معرف glyph للحرف Unicode. |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | الإصدار \_version يسمح باستخدام جدول CMap محدد (ليس Unicode). |
+| [encode(long gid, long charCode)](#encode-long-long-) | يقوم بترميز glyph. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | يفك تشفير glyph id إلى Unicode. |
+| [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | يفك تشفير معرف glyph إلى Unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | يفك تشفير Unicode ويعيد glyph id. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | يفك تشفير Unicode ويعيد معرف glyph. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -40,12 +40,12 @@ public GlyphId decodeToGid(long unicode)
 ```
 
 
-تنفيذ DecodeToGlyphId لخط TTF يبحث عن جدول Unicode ويعيد glyph id للرمز Unicode. glyph id هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم حرف، وهو نسخة من الفئة ( GlyphStringId ). معرف TTF هو فهرس int، وهو نسخة من الفئة ( GlyphUInt32Id ).
+تنفيذ DecodeToGlyphId لخط TTF يجد جدول Unicode ويعيد معرف glyph للحرف Unicode. معرف glyph هو رقم فريد لشكل، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، وهو نسخة من الفئة ( GlyphStringId ). معرف TTF هو فهرس int، وهو نسخة من الفئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | long | رمز الحرف للحصول على معرف الحرف. |
+| unicode | long | رمز الحرف للحصول على معرف glyph. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -55,13 +55,13 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-الإصدار المعلم يسمح باستخدام جدول CMap محدد (ليس Unicode).
+الإصدار \_version يسمح باستخدام جدول CMap محدد (ليس Unicode).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | تنفيذ واجهة IEncodingParameters. |
-| charCode | long | رمز الحرف للحصول على معرف glyph. |
+| charCode | long | رمز الحرف للحصول على معرف glyph له. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -76,7 +76,7 @@ public void encode(long gid, long charCode)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | long | معرف الرمز. |
+| gid | long | معرف glyph. |
 | charCode | long | رمز الحرف. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -110,15 +110,15 @@ public long gidToUnicode(GlyphId glyphId)
 ```
 
 
-يفك تشفير glyph id إلى Unicode. glyph id هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، وهو نسخة من الفئة ( GlyphStringId ). معرف TTF هو فهرس int، وهو نسخة من الفئة ( GlyphUInt32Id ).
+يفك تشفير معرف glyph إلى Unicode. معرف glyph هو رقم فريد لشكل، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، وهو نسخة من الفئة ( GlyphStringId ). معرف TTF هو فهرس int، وهو نسخة من الفئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الحرف للرمز المراد فك تشفيره. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph للرمز المراد فك تشفيره. |
 
 **Returns:**
-long - قيمة Unicode المتعلقة بمعرف الحرف الممرَّر.
+long - قيمة Unicode المتعلقة بمعرف glyph الممرَّر.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -161,12 +161,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-يفك تشفير Unicode ويعيد glyph id.
+يفك تشفير Unicode ويعيد معرف glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | long | Unicode للحصول على معرف الحرف. |
+| unicode | long | Unicode للحصول على معرف glyph. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

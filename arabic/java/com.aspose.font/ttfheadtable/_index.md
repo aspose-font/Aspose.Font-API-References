@@ -1,9 +1,9 @@
 ---
 title: "TtfHeadTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول الرأس لملف الخط TTF."
 type: docs
-weight: 99
+weight: 108
 url: /ar/java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -18,27 +18,27 @@ public class TtfHeadTable extends TtfTableBase
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCheckSumAdjustment()](#getCheckSumAdjustment--) | يحصل على uint32 checkSumAdjustment. |
+| [getCheckSumAdjustment()](#getCheckSumAdjustment--) | يحصل على تعديل مجموع التحقق uint32. |
 | [getClass()](#getClass--) |  |
-| [getCreated()](#getCreated--) | يحصل على longDateTime تاريخ إنشائي دولي. |
-| [getFlags()](#getFlags--) | يحصل على uint16 flags. |
-| [getFontDirectionHint()](#getFontDirectionHint--) | يحصل على int16 fontDirectionHint. 0 رموز مختلطة الاتجاه؛ 1 رموز من اليسار إلى اليمين فقط؛ 2 مثل 1 ولكن يحتوي أيضًا على محايد؛ -1 رموز من اليمين إلى اليسار فقط؛ -2 مثل -1 ولكن يحتوي أيضًا على محايد. |
-| [getFontRevision()](#getFontRevision--) | احصل على fixed fontRevision الذي يحدده صانع الخط. |
+| [getCreated()](#getCreated--) | يحصل على تاريخ دولي تم إنشاؤه longDateTime. |
+| [getFlags()](#getFlags--) | يحصل على العلامات uint16. |
+| [getFontDirectionHint()](#getFontDirectionHint--) | يحصل على int16 fontDirectionHint. 0 رموز ذات اتجاه مختلط؛ 1 رموز من اليسار إلى اليمين فقط بقوة؛ 2 مثل 1 ولكن يحتوي أيضًا على محايدات؛ -1 رموز من اليمين إلى اليسار فقط بقوة؛ -2 مثل -1 ولكن يحتوي أيضًا على محايدات. |
+| [getFontRevision()](#getFontRevision--) | احصل على نسخة الخط الثابتة fontRevision التي يحددها صانع الخط. |
 | [getGlyphDataFormat()](#getGlyphDataFormat--) | يحصل على int16 glyphDataFormat 0 للتنسيق الحالي. |
-| [getIndexToLocFormat()](#getIndexToLocFormat--) | يحصل على int16 indexToLocFormat 0 للإزاحات القصيرة، 1 للطويلة. |
+| [getIndexToLocFormat()](#getIndexToLocFormat--) | يحصل على int16 indexToLocFormat 0 للمواضع القصيرة، 1 للمواضع الطويلة. |
 | [getLowestRecPPEM()](#getLowestRecPPEM--) | يحصل على uint16 lowestRecPPEM أصغر حجم قابل للقراءة بالبكسل. |
 | [getMacStyle()](#getMacStyle--) | يحصل على uint16 macStyle. |
-| [getMagicNumber()](#getMagicNumber--) | يحصل على uint32 magicNumber المحدد إلى 0x5F0F3CF5. |
-| [getModified()](#getModified--) | يحصل على longDateTime تاريخ تعديل دولي. |
+| [getMagicNumber()](#getMagicNumber--) | يحصل على uint32 magicNumber مُعيّن إلى 0x5F0F3CF5. |
+| [getModified()](#getModified--) | يحصل على longDateTime تاريخ دولي معدل. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | يحصل على uint16 unitsPerEM النطاق من 64 إلى 16384. |
-| [getVersion()](#getVersion--) | الإصدار Fixed 0x00010000 إذا (الإصدار 1.0). |
-| [getXMax()](#getXMax--) | يحصل على FWord xMax لجميع صناديق حدود الرموز. |
-| [getXMin()](#getXMin--) | يحصل على FWord xMin لجميع صناديق حدود الرموز. |
-| [getYMax()](#getYMax--) | يحصل على FWord yMax لجميع صناديق حدود الرموز. |
-| [getYMin()](#getYMin--) | يحصل على FWord yMin لجميع صناديق حدود الرموز. |
+| [getVersion()](#getVersion--) | تم إصلاح \_version 0x00010000 إذا (\_version 1.0). |
+| [getXMax()](#getXMax--) | يحصل على FWord xMax لجميع صناديق حدود الحروف. |
+| [getXMin()](#getXMin--) | يحصل على FWord xMin لجميع صناديق حدود الحروف. |
+| [getYMax()](#getYMax--) | يحصل على FWord yMax لجميع صناديق حدود الحروف. |
+| [getYMin()](#getYMin--) | يحصل على FWord yMin لجميع صناديق حدود الحروف. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -67,7 +67,7 @@ public long getCheckSumAdjustment()
 ```
 
 
-يحصل على uint32 checkSumAdjustment. لحسابه: اضبطه إلى 0، احسب المجموع الاختباري لجدول 'head' وضعه في دليل الجدول، اجمع الخط بالكامل كـ uint32، ثم خزن B1B0AFBA - المجموع. المجموع الاختباري لجدول 'head' لن يكون خاطئًا. هذا مقبول.
+يحصل على uint32 checkSumAdjustment. لحسابه: اضبطه إلى 0، احسب المجموع الاختباري لجدول 'head' وضعه في دليل الجداول، اجمع الخط بأكمله كـ uint32، ثم خزن B1B0AFBA - المجموع. المجموع الاختباري لجدول 'head' لن يكون خاطئًا. هذا مقبول.
 
 **Returns:**
 long - Uint32 checkSumAdjustment.
@@ -87,17 +87,17 @@ public Date getCreated()
 ```
 
 
-يحصل على longDateTime تاريخ إنشائي دولي.
+يحصل على تاريخ دولي تم إنشاؤه longDateTime.
 
 **Returns:**
-java.util.Date - LongDateTime تاريخ إنشائي دولي.
+java.util.Date - LongDateTime تاريخ دولي تم إنشاؤه.
 ### getFlags() {#getFlags--}
 ```
 public int getFlags()
 ```
 
 
-يحصل على uint16 flags.
+يحصل على العلامات uint16.
 
 **Returns:**
 int - UInt16 flags.
@@ -107,7 +107,7 @@ public short getFontDirectionHint()
 ```
 
 
-يحصل على int16 fontDirectionHint. 0 رموز مختلطة الاتجاه؛ 1 رموز من اليسار إلى اليمين فقط؛ 2 مثل 1 ولكن يحتوي أيضًا على محايد؛ -1 رموز من اليمين إلى اليسار فقط؛ -2 مثل -1 ولكن يحتوي أيضًا على محايد.
+يحصل على int16 fontDirectionHint. 0 رموز ذات اتجاه مختلط؛ 1 رموز من اليسار إلى اليمين فقط بقوة؛ 2 مثل 1 ولكن يحتوي أيضًا على محايدات؛ -1 رموز من اليمين إلى اليسار فقط بقوة؛ -2 مثل -1 ولكن يحتوي أيضًا على محايدات.
 
 **Returns:**
 short - Int16 fontDirectionHint.
@@ -117,10 +117,10 @@ public float getFontRevision()
 ```
 
 
-احصل على fixed fontRevision الذي يحدده صانع الخط.
+احصل على نسخة الخط الثابتة fontRevision التي يحددها صانع الخط.
 
 **Returns:**
-float - Fixed fontRevision المحدد من قبل صانع الخط.
+float - Fixed fontRevision مُعيّن من قبل صانع الخط.
 ### getGlyphDataFormat() {#getGlyphDataFormat--}
 ```
 public short getGlyphDataFormat()
@@ -137,10 +137,10 @@ public short getIndexToLocFormat()
 ```
 
 
-يحصل على int16 indexToLocFormat 0 للإزاحات القصيرة، 1 للطويلة.
+يحصل على int16 indexToLocFormat 0 للمواضع القصيرة، 1 للمواضع الطويلة.
 
 **Returns:**
-short - Int16 indexToLocFormat 0 للإزاحات القصيرة، 1 للطويلة.
+short - Int16 indexToLocFormat 0 للمواضع القصيرة، 1 للمواضع الطويلة.
 ### getLowestRecPPEM() {#getLowestRecPPEM--}
 ```
 public int getLowestRecPPEM()
@@ -167,17 +167,17 @@ public long getMagicNumber()
 ```
 
 
-يحصل على uint32 magicNumber المحدد إلى 0x5F0F3CF5.
+يحصل على uint32 magicNumber مُعيّن إلى 0x5F0F3CF5.
 
 **Returns:**
-long - UInt32 magicNumber تم تعيينه إلى 0x5F0F3CF5.
+long - UInt32 magicNumber مُعيّن إلى 0x5F0F3CF5.
 ### getModified() {#getModified--}
 ```
 public Date getModified()
 ```
 
 
-يحصل على longDateTime تاريخ تعديل دولي.
+يحصل على longDateTime تاريخ دولي معدل.
 
 **Returns:**
 java.util.Date - LongDateTime تاريخ دولي معدل.
@@ -190,7 +190,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -227,50 +227,50 @@ public float getVersion()
 ```
 
 
-الإصدار Fixed 0x00010000 إذا (الإصدار 1.0).
+تم إصلاح \_version 0x00010000 إذا (\_version 1.0).
 
 **Returns:**
-float - الإصدار الثابت 0x00010000 إذا (الإصدار 1.0).
+float - Fixed \\_version 0x00010000 إذا (\\_version 1.0).
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()
 ```
 
 
-يحصل على FWord xMax لجميع صناديق حدود الرموز.
+يحصل على FWord xMax لجميع صناديق حدود الحروف.
 
 **Returns:**
-short - FWord xMax لجميع صناديق حدود الحرف.
+قصير - FWord xMax لجميع صناديق حدود الحروف.
 ### getXMin() {#getXMin--}
 ```
 public short getXMin()
 ```
 
 
-يحصل على FWord xMin لجميع صناديق حدود الرموز.
+يحصل على FWord xMin لجميع صناديق حدود الحروف.
 
 **Returns:**
-short - FWord xMin لجميع صناديق حدود الحرف.
+قصير - FWord xMin لجميع صناديق حدود الحروف.
 ### getYMax() {#getYMax--}
 ```
 public short getYMax()
 ```
 
 
-يحصل على FWord yMax لجميع صناديق حدود الرموز.
+يحصل على FWord yMax لجميع صناديق حدود الحروف.
 
 **Returns:**
-short - FWord yMax لجميع صناديق حدود الحرف.
+قصير - FWord yMax لجميع صناديق حدود الحروف.
 ### getYMin() {#getYMin--}
 ```
 public short getYMin()
 ```
 
 
-يحصل على FWord yMin لجميع صناديق حدود الرموز.
+يحصل على FWord yMin لجميع صناديق حدود الحروف.
 
 **Returns:**
-short - FWord yMin لجميع صناديق حدود الحرف.
+قصير - FWord yMin لجميع صناديق حدود الحروف.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,9 +1,9 @@
 ---
 title: "FontStyle"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تعداد نمط الخط"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "تعداد أنماط الخط"
 type: docs
-weight: 47
+weight: 49
 url: /ar/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -12,12 +12,12 @@ java.lang.Object
 public final class FontStyle
 ```
 
-تعداد نمط الخط
+تعداد أنماط الخط
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| [Bold](#Bold) | يحدد نمط الخط الغامق. |
+| [Bold](#Bold) | يحدد نمط الخط العريض. |
 | [Italic](#Italic) | يحدد نمط الخط المائل. |
 | [Regular](#Regular) | يحدد نمط الخط العادي. |
 ## الطرق
@@ -39,7 +39,7 @@ public static final int Bold
 ```
 
 
-يحدد نمط الخط الغامق.
+يحدد نمط الخط العريض.
 
 ### Italic {#Italic}
 ```

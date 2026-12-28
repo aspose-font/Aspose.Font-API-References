@@ -1,9 +1,9 @@
 ---
 title: "RenderingUtils"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يوفر طرقًا مساعدة للتصوير."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يوفر طرق مساعدة للتصيير."
 type: docs
-weight: 72
+weight: 80
 url: /ar/java/com.aspose.font/renderingutils/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class RenderingUtils
 ```
 
-يوفر طرقًا مساعدة للتصوير.
+يوفر طرق مساعدة للتصيير.
 ## الطرق
 
 | طريقة | الوصف |
@@ -36,13 +36,13 @@ public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSiz
 ```
 
 
-عرض النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات.
+عرض النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | الخط |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | النص ممثل كمصفوفة من معرفات glyph. |
+| font | [Font](../../com.aspose.font/font) | خط |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | النص ممثل كمصفوفة من معرفات الرموز |
 | fontSize | double | حجم الخط |
 
 **Returns:**
@@ -53,16 +53,16 @@ public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSiz
 ```
 
 
-عرض النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات.
+عرض النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | الخط |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | النص ممثل كمصفوفة من معرفات glyph. |
+| font | [Font](../../com.aspose.font/font) | خط |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | النص ممثل كمصفوفة من معرفات الرموز |
 | fontSize | double | حجم الخط |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط |
-| lineSpacingValue | int | قيمة تباعد السطر |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط |
+| lineSpacingValue | int | قيمة تباعد الأسطر |
 | maxWidth | int | العرض الأقصى بالبكسل للصورة |
 
 **Returns:**
@@ -98,8 +98,8 @@ public static InputStream drawText(Font font, String text, double fontSize, Rend
 | font | [Font](../../com.aspose.font/font) | الخط. |
 | text | java.lang.String | النص. |
 | fontSize | double | حجم الخط. |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط. |
-| lineSpacingValue | int | قيمة تباعد السطر. |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط. |
+| lineSpacingValue | int | قيمة تباعد الأسطر. |
 | maxWidth | int | العرض الأقصى بالبكسل للصورة الناتجة. |
 
 **Returns:**

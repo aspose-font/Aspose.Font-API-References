@@ -1,9 +1,9 @@
 ---
 title: "GlyphState"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد حالة الحرف."
 type: docs
-weight: 138
+weight: 149
 url: /ar/java/com.aspose.font/glyphstate/
 ---
 **Inheritance:**

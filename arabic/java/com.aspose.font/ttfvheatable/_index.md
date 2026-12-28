@@ -1,9 +1,9 @@
 ---
 title: "TtfVheaTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول hhea لملف الخط TTF."
 type: docs
-weight: 112
+weight: 123
 url: /ar/java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**
@@ -19,22 +19,22 @@ public class TtfVheaTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAdvanceHeightMax()](#getAdvanceHeightMax--) | يحصل على AdvanceHeightMax. |
-| [getAscent()](#getAscent--) | يحصل على Ascent. |
-| [getCaretOffset()](#getCaretOffset--) | يحصل على CaretOffset. |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | يحصل على CaretSlopeRise. |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | يحصل على CaretSlopeRun. |
+| [getAscent()](#getAscent--) | يسترجع Ascent. |
+| [getCaretOffset()](#getCaretOffset--) | يسترجع CaretOffset. |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | يسترجع CaretSlopeRise. |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | يسترجع CaretSlopeRun. |
 | [getClass()](#getClass--) |  |
-| [getDescent()](#getDescent--) | يحصل على Descent. |
-| [getLineGap()](#getLineGap--) | يحصل على LineGap. |
-| [getMetricDataFormat()](#getMetricDataFormat--) | يحصل على MetricDataFormat. |
-| [getMinBottomSideBearing()](#getMinBottomSideBearing--) | يحصل على MinBottomSideBearing. |
-| [getMinTopSideBearing()](#getMinTopSideBearing--) | يحصل على MinTopSideBearing. |
-| [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | يحصل على MetricDataFormat. |
+| [getDescent()](#getDescent--) | يسترجع Descent. |
+| [getLineGap()](#getLineGap--) | يسترجع LineGap. |
+| [getMetricDataFormat()](#getMetricDataFormat--) | يسترجع MetricDataFormat. |
+| [getMinBottomSideBearing()](#getMinBottomSideBearing--) | يسترجع MinBottomSideBearing. |
+| [getMinTopSideBearing()](#getMinTopSideBearing--) | يسترجع MinTopSideBearing. |
+| [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | يسترجع MetricDataFormat. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
-| [getVersion()](#getVersion--) | يحصل على رقم الإصدار لجدول الرأس العمودي. |
-| [getYMaxExtent()](#getYMaxExtent--) | يحصل على \_yMaxExtent. |
+| [getVersion()](#getVersion--) | يسترجع رقم الإصدار لجدول الرأس العمودي. |
+| [getYMaxExtent()](#getYMaxExtent--) | يسترجع \_yMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,7 +63,7 @@ public short getAdvanceHeightMax()
 ```
 
 
-يحصل على AdvanceHeightMax. الحد الأقصى لقياس ارتفاع التقدم بوحدات FUnits الموجود في الخط.
+يسترجع AdvanceHeightMax. أقصى قياس لارتفاع التقدم بوحدات FUnits الموجود في الخط.
 
 **Returns:**
 short - الـ AdvanceHeightMax.
@@ -73,7 +73,7 @@ public short getAscent()
 ```
 
 
-يحصل على Ascent. المسافة بوحدات FUnits من الخط المركزي إلى \_descent للخط السابق\\u2019s.
+يسترجع Ascent. المسافة بوحدات FUnits من الخط الأوسط إلى السطر السابق\\u2019s \_descent.
 
 **Returns:**
 short - الـ Ascent.
@@ -83,7 +83,7 @@ public short getCaretOffset()
 ```
 
 
-يحصل على CaretOffset.
+يسترجع CaretOffset.
 
 **Returns:**
 short - الـ CaretOffset.
@@ -93,7 +93,7 @@ public short getCaretSlopeRise()
 ```
 
 
-يحصل على CaretSlopeRise.
+يسترجع CaretSlopeRise.
 
 **Returns:**
 short - الـ CaretSlopeRise.
@@ -103,7 +103,7 @@ public short getCaretSlopeRun()
 ```
 
 
-يحصل على CaretSlopeRun.
+يسترجع CaretSlopeRun.
 
 **Returns:**
 short - الـ CaretSlopeRun.
@@ -123,7 +123,7 @@ public short getDescent()
 ```
 
 
-يحصل على Descent. المسافة بوحدات FUnits من الخط المركزي إلى \_ascent للخط التالي\\u2019s.
+يسترجع Descent. المسافة بوحدات FUnits من الخط الأوسط إلى السطر التالي\\u2019s \_ascent.
 
 **Returns:**
 short - الـ Descent.
@@ -133,7 +133,7 @@ public short getLineGap()
 ```
 
 
-يحصل على LineGap. الفجوة الطباعة العمودية لهذا الخط.
+يسترجع LineGap. الفجوة الطباعية العمودية لهذا الخط.
 
 **Returns:**
 short - الـ LineGap.
@@ -143,7 +143,7 @@ public short getMetricDataFormat()
 ```
 
 
-يحصل على MetricDataFormat.
+يسترجع MetricDataFormat.
 
 **Returns:**
 short - الـ MetricDataFormat.
@@ -153,7 +153,7 @@ public short getMinBottomSideBearing()
 ```
 
 
-يحصل على MinBottomSideBearing. الحد الأدنى لقياس الجانب السفلي الموجود في الخط، بوحدات FUnits.
+يسترجع MinBottomSideBearing. الحد الأدنى لقياس الجانب السفلي الموجود في الخط، بوحدات FUnits.
 
 **Returns:**
 short - الـ MinBottomSideBearing.
@@ -163,20 +163,20 @@ public short getMinTopSideBearing()
 ```
 
 
-يحصل على MinTopSideBearing. الحد الأدنى لقياس sidebearing العلوي الموجود في الخط، بوحدات FUnits.
+يحصل على MinTopSideBearing. الحد الأدنى لقياس الجانب العلوي الموجود في الخط، بوحدات FUnits.
 
 **Returns:**
-short - ال MinTopSideBearing.
+short - الـ MinTopSideBearing.
 ### getNumOfLongVerMetrics() {#getNumOfLongVerMetrics--}
 ```
 public int getNumOfLongVerMetrics()
 ```
 
 
-يحصل على MetricDataFormat. عدد ارتفاعات التقدم في جدول المقاييس العمودية.
+يحصل على MetricDataFormat. عدد الارتفاعات المتقدمة في جدول المقاييس العمودية.
 
 **Returns:**
-int - ال MetricDataFormat.
+int - الـ MetricDataFormat.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -186,7 +186,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -213,7 +213,7 @@ public Version16Dot16 getVersion()
 ```
 
 
-يحصل على رقم الإصدار لجدول الرأس العمودي.
+يسترجع رقم الإصدار لجدول الرأس العمودي.
 
 **Returns:**
 [Version16Dot16](../../com.aspose.font/version16dot16) - The Version number of the vertical header table.
@@ -223,10 +223,10 @@ public short getYMaxExtent()
 ```
 
 
-يحصل على \_yMaxExtent.
+يسترجع \_yMaxExtent.
 
 **Returns:**
-short - ال \_yMaxExtent.
+short - الـ \_yMaxExtent.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

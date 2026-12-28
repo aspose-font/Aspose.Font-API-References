@@ -1,9 +1,9 @@
 ---
 title: "GaspRange"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "توفر مصفوفة سجلات GaspRange سلوكيات موصى بها لأحجام ppem المختلفة"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "المصفوفة من سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة"
 type: docs
-weight: 48
+weight: 50
 url: /ar/java/com.aspose.font/gasprange/
 ---
 **Inheritance:**
@@ -12,10 +12,10 @@ java.lang.Object
 public class GaspRange
 ```
 
-توفر مصفوفة سجلات GaspRange سلوكيات موصى بها لأحجام ppem المختلفة
-## المنشئات
+المصفوفة من سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [GaspRange(int rangeMaxPPEM, AsFoEnumSet<RangeGaspBehaviorFlags> rangeGaspBehaviorFlags)](#GaspRange-int-com.aspose.font.util.AsFoEnumSet-com.aspose.font.RangeGaspBehaviorFlags--) |  |
 ## الطرق
@@ -24,8 +24,8 @@ public class GaspRange
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getRangeGaspBehaviorFlags()](#getRangeGaspBehaviorFlags--) | يحصل على الأعلام التي تصف سلوك المرسّخ المطلوب. |
-| [getRangeMaxPPEM()](#getRangeMaxPPEM--) | يحصل على الحد الأعلى للنطاق، بوحدة PPEM. |
+| [getRangeGaspBehaviorFlags()](#getRangeGaspBehaviorFlags--) | يسترجع الأعلام التي تصف سلوك rasterizer المطلوب. |
+| [getRangeMaxPPEM()](#getRangeMaxPPEM--) | يسترجع الحد الأعلى للنطاق، بوحدة PPEM. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -76,7 +76,7 @@ public AsFoEnumSet<RangeGaspBehaviorFlags> getRangeGaspBehaviorFlags()
 ```
 
 
-يحصل على الأعلام التي تصف سلوك المرسّخ المطلوب.
+يسترجع الأعلام التي تصف سلوك rasterizer المطلوب.
 
 **Returns:**
 [AsFoEnumSet](../../com.aspose.font.util/asfoenumset) - The flags describing desired rasterizer behavior.
@@ -86,7 +86,7 @@ public int getRangeMaxPPEM()
 ```
 
 
-يحصل على الحد الأعلى للنطاق، بوحدة PPEM.
+يسترجع الحد الأعلى للنطاق، بوحدة PPEM.
 
 **Returns:**
 int - الحد الأعلى للنطاق، بوحدة PPEM.

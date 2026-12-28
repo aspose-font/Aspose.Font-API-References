@@ -1,9 +1,9 @@
 ---
 title: "TtfFpgmTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول fpgm لملف الخط TTF."
 type: docs
-weight: 96
+weight: 105
 url: /ar/java/com.aspose.font/ttffpgmtable/
 ---
 **Inheritance:**
@@ -64,7 +64,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getProgram() {#getProgram--}
 ```
 public byte[] getProgram()
@@ -74,7 +74,7 @@ public byte[] getProgram()
 يحصل على برنامج fpgm.
 
 **Returns:**
-byte[] - برنامج Fpgm.
+byte[] - برنامج fpgm.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

@@ -1,9 +1,9 @@
 ---
 title: "MacLanguageId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تعداد معرف لغة منصة ماك."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "تعداد معرف لغة منصة ماكنتوش."
 type: docs
-weight: 63
+weight: 66
 url: /ar/java/com.aspose.font/maclanguageid/
 ---
 **Inheritance:**
@@ -12,136 +12,136 @@ java.lang.Object
 public final class MacLanguageId
 ```
 
-تعداد معرف لغة منصة ماك.
+تعداد معرف لغة منصة ماكنتوش.
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| [Afrikaans](#Afrikaans) | قيمة LanguageId للغة الأفريكانية. |
-| [Albanian](#Albanian) | قيمة LanguageId للغة الألبانية. |
-| [Amharic](#Amharic) | قيمة LanguageId للغة الأمهرية. |
-| [Arabic](#Arabic) | قيمة LanguageId للغة العربية. |
-| [Armenian](#Armenian) | قيمة LanguageId للغة الأرمنية. |
-| [Assamese](#Assamese) | قيمة LanguageId للغة الأسامية. |
-| [Aymara](#Aymara) | Aymara LanguageId قيمة |
-| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | Azerbaijani (Arabic script) LanguageId قيمة |
-| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | Azerbaijani (Cyrillic script) LanguageId قيمة |
-| [Azerbaijani_Roman](#Azerbaijani-Roman) | Azerbaijani (Roman script) LanguageId قيمة |
-| [Basque](#Basque) | Basque LanguageId قيمة |
-| [Bengali](#Bengali) | Bengali LanguageId قيمة |
-| [Breton](#Breton) | Breton LanguageId قيمة |
-| [Bulgarian](#Bulgarian) | Bulgarian LanguageId قيمة |
-| [Burmese](#Burmese) | Burmese LanguageId قيمة |
-| [Byelorussian](#Byelorussian) | Byelorussian LanguageId قيمة |
-| [Catalan](#Catalan) | Catalan LanguageId قيمة |
-| [Chinese_Simplified](#Chinese-Simplified) | Chinese (Simplified) LanguageId قيمة |
-| [Chinese_Traditional](#Chinese-Traditional) | Chinese (Traditional) LanguageId قيمة |
-| [Croatian](#Croatian) | Croatian LanguageId قيمة |
-| [Czech](#Czech) | Czech LanguageId قيمة |
-| [Danish](#Danish) | Danish LanguageId قيمة |
-| [Dutch](#Dutch) | Dutch LanguageId قيمة |
-| [Dzongkha](#Dzongkha) | Dzongkha LanguageId قيمة |
-| [English](#English) | English LanguageId قيمة |
-| [Esperanto](#Esperanto) | Esperanto LanguageId قيمة |
-| [Estonian](#Estonian) | Estonian LanguageId قيمة |
-| [Faroese](#Faroese) | Faroese LanguageId قيمة |
-| [Farsi_Persian](#Farsi-Persian) | Farsi/Persian LanguageId قيمة |
-| [Finnish](#Finnish) | Finnish LanguageId قيمة |
-| [Flemish](#Flemish) | Flemish LanguageId قيمة |
+| [Afrikaans](#Afrikaans) | قيمة LanguageId للغة الأفريكانية |
+| [Albanian](#Albanian) | قيمة LanguageId للغة الألبانية |
+| [Amharic](#Amharic) | قيمة LanguageId للغة الأمهرية |
+| [Arabic](#Arabic) | قيمة LanguageId للغة العربية |
+| [Armenian](#Armenian) | قيمة LanguageId للغة الأرمنية |
+| [Assamese](#Assamese) | قيمة LanguageId للغة الأسامية |
+| [Aymara](#Aymara) | قيمة LanguageId للغة الأيمارا |
+| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | قيمة LanguageId للغة الأذربيجانية (الخط العربي) |
+| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | قيمة LanguageId للغة الأذربيجانية (الخط السيريلكي) |
+| [Azerbaijani_Roman](#Azerbaijani-Roman) | قيمة LanguageId للغة الأذربيجانية (الخط الروماني) |
+| [Basque](#Basque) | قيمة LanguageId للغة الباسكية |
+| [Bengali](#Bengali) | قيمة LanguageId للغة البنغالية |
+| [Breton](#Breton) | قيمة LanguageId للغة البريتونية |
+| [Bulgarian](#Bulgarian) | قيمة LanguageId للغة البلغارية |
+| [Burmese](#Burmese) | البورمية LanguageId قيمة |
+| [Byelorussian](#Byelorussian) | البيلاروسية LanguageId قيمة |
+| [Catalan](#Catalan) | الكاتالونية LanguageId قيمة |
+| [Chinese_Simplified](#Chinese-Simplified) | الصينية (المبسطة) LanguageId قيمة |
+| [Chinese_Traditional](#Chinese-Traditional) | الصينية (التقليدية) LanguageId قيمة |
+| [Croatian](#Croatian) | الكرواتية LanguageId قيمة |
+| [Czech](#Czech) | التشيكية LanguageId قيمة |
+| [Danish](#Danish) | الدنماركية LanguageId قيمة |
+| [Dutch](#Dutch) | الهولندية LanguageId قيمة |
+| [Dzongkha](#Dzongkha) | الدزونغخية LanguageId قيمة |
+| [English](#English) | الإنجليزية LanguageId قيمة |
+| [Esperanto](#Esperanto) | الإسبرانتو LanguageId قيمة |
+| [Estonian](#Estonian) | الإستونية LanguageId قيمة |
+| [Faroese](#Faroese) | الفاروية LanguageId قيمة |
+| [Farsi_Persian](#Farsi-Persian) | الفارسية LanguageId قيمة |
+| [Finnish](#Finnish) | الفنلندية LanguageId قيمة |
+| [Flemish](#Flemish) | الفلمنكية LanguageId قيمة |
 | [French](#French) | الفرنسية LanguageId قيمة |
 | [Galician](#Galician) | الجاليكية LanguageId قيمة |
 | [Galla](#Galla) | غالا LanguageId قيمة |
 | [Georgian](#Georgian) | الجورجية LanguageId قيمة |
 | [German](#German) | الألمانية LanguageId قيمة |
 | [Greek](#Greek) | اليونانية LanguageId قيمة |
-| [Greek_Polytonic](#Greek-Polytonic) | اليونانية (متعددة النبرات) LanguageId قيمة |
+| [Greek_Polytonic](#Greek-Polytonic) | اليونانية (متعددة النغمات) LanguageId قيمة |
 | [Greenlandic](#Greenlandic) | الجرينلاندية LanguageId قيمة |
-| [Guarani](#Guarani) | الغوارانية LanguageId قيمة |
-| [Gujarati](#Gujarati) | الغوجاراتية LanguageId قيمة |
-| [Hebrew](#Hebrew) | العبرية LanguageId قيمة |
-| [Hindi](#Hindi) | الهندية LanguageId قيمة |
-| [Hungarian](#Hungarian) | الهنغارية LanguageId قيمة |
-| [Icelandic](#Icelandic) | الآيسلندية LanguageId قيمة |
-| [Indonesian](#Indonesian) | الإندونيسية LanguageId قيمة |
-| [Inuktitut](#Inuktitut) | الإينوكتيت LanguageId قيمة |
-| [Irish_Gaelic](#Irish-Gaelic) | الغيلية الإيرلندية LanguageId قيمة |
-| [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | الغيلية الإيرلندية (مع نقطة فوق) LanguageId قيمة |
-| [Italian](#Italian) | الإيطالية LanguageId قيمة |
-| [Japanese](#Japanese) | اليابانية LanguageId قيمة |
-| [Javanese](#Javanese) | الجاوية (بالخط الروماني) LanguageId قيمة |
-| [Kannada](#Kannada) | الكانادا LanguageId قيمة |
-| [Kashmiri](#Kashmiri) | الكشميرية LanguageId قيمة |
-| [Kazakh](#Kazakh) | الكازاخستانية LanguageId قيمة |
-| [Khmer](#Khmer) | الخميرية LanguageId قيمة |
-| [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | كينيارواندا/روندا LanguageId value |
-| [Kirghiz](#Kirghiz) | القيرغيزية LanguageId value |
-| [Korean](#Korean) | الكورية LanguageId value |
-| [Kurdish](#Kurdish) | الكردية LanguageId value |
-| [Lao](#Lao) | اللاوية LanguageId value |
-| [Latin](#Latin) | اللاتينية LanguageId value |
-| [Latvian](#Latvian) | اللاتفية LanguageId value |
-| [Lithuanian](#Lithuanian) | الليتوانية LanguageId value |
-| [Macedonian](#Macedonian) | المقدونية LanguageId value |
-| [Malagasy](#Malagasy) | المالاجاشية LanguageId value |
-| [Malay_Arabic](#Malay-Arabic) | الماليزية (الخط العربي) LanguageId value |
-| [Malay_Roman](#Malay-Roman) | الماليزية (الخط الروماني) LanguageId value |
-| [Malayalam](#Malayalam) | المالايالامية LanguageId value |
-| [Maltese](#Maltese) | المالطية LanguageId value |
-| [Manx_Gaelic](#Manx-Gaelic) | المانكسية LanguageId value |
-| [Marathi](#Marathi) | الماراثية LanguageId value |
-| [Moldavian](#Moldavian) | المولدوفية LanguageId value |
-| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | المنغولية (الخط السيريلي) LanguageId value |
-| [Mongolian_Mongolian](#Mongolian-Mongolian) | المنغولية (الخط المنغولي) LanguageId value |
-| [Nepali](#Nepali) | النيبالية LanguageId value |
-| [Norwegian](#Norwegian) | النرويجية LanguageId value |
-| [Nyanja_Chewa](#Nyanja-Chewa) | نيانجا/تشوا LanguageId value |
-| [Oriya](#Oriya) | الأوريا LanguageId value |
-| [Pashto](#Pashto) | البشتونية LanguageId value |
-| [Polish](#Polish) | البولندية LanguageId value |
-| [Portuguese](#Portuguese) | البرتغالية LanguageId القيمة |
-| [Punjabi](#Punjabi) | البنجابية LanguageId القيمة |
-| [Quechua](#Quechua) | الكيتشوا LanguageId القيمة |
-| [Romanian](#Romanian) | الرومانية LanguageId القيمة |
-| [Rundi](#Rundi) | الروندي LanguageId القيمة |
-| [Russian](#Russian) | الروسية LanguageId القيمة |
-| [Sami](#Sami) | السامي LanguageId القيمة |
-| [Sanskrit](#Sanskrit) | السنسكريتية LanguageId القيمة |
-| [Scottish_Gaelic](#Scottish-Gaelic) | الغيلية الاسكتلندية LanguageId القيمة |
-| [Serbian](#Serbian) | الصربية LanguageId القيمة |
-| [Sindhi](#Sindhi) | السندية LanguageId القيمة |
-| [Sinhalese](#Sinhalese) | السنهالية LanguageId القيمة |
-| [Slovak](#Slovak) | السلوفاكية LanguageId القيمة |
-| [Slovenian](#Slovenian) | السلوفينية LanguageId القيمة |
-| [Somali](#Somali) | الصومالية LanguageId القيمة |
-| [Spanish](#Spanish) | الإسبانية LanguageId القيمة |
-| [Sundanese](#Sundanese) | السوندانية (النص الروماني) LanguageId القيمة |
-| [Swahili](#Swahili) | السواحيلية LanguageId القيمة |
-| [Swedish](#Swedish) | السويدية LanguageId القيمة |
-| [Tagalog](#Tagalog) | التاغالوغية LanguageId القيمة |
-| [Tajiki](#Tajiki) | الطاجيكية LanguageId القيمة |
-| [Tamil](#Tamil) | التاميلية LanguageId القيمة |
-| [Tatar](#Tatar) | التتارية LanguageId القيمة |
-| [Telugu](#Telugu) | التيلغوية LanguageId القيمة |
-| [Thai](#Thai) | التايلاندية LanguageId القيمة |
-| [Tibetan](#Tibetan) | قيمة LanguageId للغة التبتية |
-| [Tigrinya](#Tigrinya) | قيمة LanguageId للغة التيغرينيا |
-| [Tongan](#Tongan) | قيمة LanguageId للغة التونغية |
-| [Turkish](#Turkish) | قيمة LanguageId للغة التركية |
-| [Turkmen](#Turkmen) | قيمة LanguageId للغة التركمان |
-| [Uighur](#Uighur) | قيمة LanguageId للغة الأويغورية |
-| [Ukrainian](#Ukrainian) | قيمة LanguageId للغة الأوكرانية |
-| [Urdu](#Urdu) | قيمة LanguageId للغة الأردية |
-| [Uzbek](#Uzbek) | قيمة LanguageId للغة الأوزبكية |
-| [Vietnamese](#Vietnamese) | قيمة LanguageId للغة الفيتنامية |
-| [Welsh](#Welsh) | قيمة LanguageId للغة الويلزية |
-| [Yiddish](#Yiddish) | قيمة LanguageId للغة اليديشية |
+| [Guarani](#Guarani) | Guarani LanguageId قيمة |
+| [Gujarati](#Gujarati) | Gujarati LanguageId قيمة |
+| [Hebrew](#Hebrew) | Hebrew LanguageId قيمة |
+| [Hindi](#Hindi) | Hindi LanguageId قيمة |
+| [Hungarian](#Hungarian) | Hungarian LanguageId قيمة |
+| [Icelandic](#Icelandic) | Icelandic LanguageId قيمة |
+| [Indonesian](#Indonesian) | Indonesian LanguageId قيمة |
+| [Inuktitut](#Inuktitut) | Inuktitut LanguageId قيمة |
+| [Irish_Gaelic](#Irish-Gaelic) | Irish Gaelic LanguageId قيمة |
+| [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | Irish Gaelic (مع نقطة فوق) LanguageId قيمة |
+| [Italian](#Italian) | Italian LanguageId قيمة |
+| [Japanese](#Japanese) | Japanese LanguageId قيمة |
+| [Javanese](#Javanese) | Javanese (النص الروماني) LanguageId قيمة |
+| [Kannada](#Kannada) | Kannada LanguageId قيمة |
+| [Kashmiri](#Kashmiri) | Kashmiri LanguageId قيمة |
+| [Kazakh](#Kazakh) | Kazakh LanguageId قيمة |
+| [Khmer](#Khmer) | Khmer LanguageId قيمة |
+| [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | Kinyarwanda/Ruanda LanguageId قيمة |
+| [Kirghiz](#Kirghiz) | Kirghiz LanguageId قيمة |
+| [Korean](#Korean) | Korean LanguageId قيمة |
+| [Kurdish](#Kurdish) | Kurdish LanguageId قيمة |
+| [Lao](#Lao) | Lao LanguageId قيمة |
+| [Latin](#Latin) | Latin LanguageId قيمة |
+| [Latvian](#Latvian) | Latvian LanguageId قيمة |
+| [Lithuanian](#Lithuanian) | Lithuanian LanguageId قيمة |
+| [Macedonian](#Macedonian) | المقدونية LanguageId قيمة |
+| [Malagasy](#Malagasy) | المالاجية LanguageId قيمة |
+| [Malay_Arabic](#Malay-Arabic) | الماليزية (الخط العربي) LanguageId قيمة |
+| [Malay_Roman](#Malay-Roman) | الماليزية (الخط الروماني) LanguageId قيمة |
+| [Malayalam](#Malayalam) | المالايالام LanguageId قيمة |
+| [Maltese](#Maltese) | المالطية LanguageId قيمة |
+| [Manx_Gaelic](#Manx-Gaelic) | المانكسية الغيلية LanguageId قيمة |
+| [Marathi](#Marathi) | الماراثية LanguageId قيمة |
+| [Moldavian](#Moldavian) | المولدوفية LanguageId قيمة |
+| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | المنغولية (الخط السيريلي) LanguageId قيمة |
+| [Mongolian_Mongolian](#Mongolian-Mongolian) | المنغولية (الخط المنغولي) LanguageId قيمة |
+| [Nepali](#Nepali) | النيبالية LanguageId قيمة |
+| [Norwegian](#Norwegian) | النرويجية LanguageId قيمة |
+| [Nyanja_Chewa](#Nyanja-Chewa) | نيانجا/تشوا LanguageId قيمة |
+| [Oriya](#Oriya) | الأوريية LanguageId قيمة |
+| [Pashto](#Pashto) | البشتونية LanguageId قيمة |
+| [Polish](#Polish) | البولندية LanguageId قيمة |
+| [Portuguese](#Portuguese) | البرتغالية LanguageId قيمة |
+| [Punjabi](#Punjabi) | البنجابية LanguageId قيمة |
+| [Quechua](#Quechua) | الكويتشوا LanguageId قيمة |
+| [Romanian](#Romanian) | الرومانية LanguageId قيمة |
+| [Rundi](#Rundi) | الروندي LanguageId قيمة |
+| [Russian](#Russian) | الروسية LanguageId قيمة |
+| [Sami](#Sami) | السامي LanguageId قيمة |
+| [Sanskrit](#Sanskrit) | السنسكريتية LanguageId قيمة |
+| [Scottish_Gaelic](#Scottish-Gaelic) | الاسكتلندية الغيلية LanguageId قيمة |
+| [Serbian](#Serbian) | الصربية LanguageId قيمة |
+| [Sindhi](#Sindhi) | السندية LanguageId قيمة |
+| [Sinhalese](#Sinhalese) | السنهالية LanguageId قيمة |
+| [Slovak](#Slovak) | السلوفاكية LanguageId قيمة |
+| [Slovenian](#Slovenian) | السلوفينية LanguageId قيمة |
+| [Somali](#Somali) | الصومالية LanguageId قيمة |
+| [Spanish](#Spanish) | الإسبانية LanguageId قيمة |
+| [Sundanese](#Sundanese) | السوندانية (النص الروماني) LanguageId قيمة |
+| [Swahili](#Swahili) | السواحيلية LanguageId قيمة |
+| [Swedish](#Swedish) | السويدية LanguageId قيمة |
+| [Tagalog](#Tagalog) | التاغالوغية LanguageId قيمة |
+| [Tajiki](#Tajiki) | الطاجيكية LanguageId قيمة |
+| [Tamil](#Tamil) | التاميلية LanguageId قيمة |
+| [Tatar](#Tatar) | التترية LanguageId قيمة |
+| [Telugu](#Telugu) | التيلوغوية LanguageId قيمة |
+| [Thai](#Thai) | التايلاندية LanguageId قيمة |
+| [Tibetan](#Tibetan) | التبتية LanguageId قيمة |
+| [Tigrinya](#Tigrinya) | التغرينية LanguageId قيمة |
+| [Tongan](#Tongan) | التونغية LanguageId قيمة |
+| [Turkish](#Turkish) | التركية LanguageId قيمة |
+| [Turkmen](#Turkmen) | التركمانية LanguageId قيمة |
+| [Uighur](#Uighur) | الأويغورية LanguageId قيمة |
+| [Ukrainian](#Ukrainian) | الأوكرانية LanguageId قيمة |
+| [Urdu](#Urdu) | الأردية LanguageId قيمة |
+| [Uzbek](#Uzbek) | قيمة LanguageId للأوزبكية |
+| [Vietnamese](#Vietnamese) | قيمة LanguageId للفيتنامية |
+| [Welsh](#Welsh) | قيمة LanguageId للويلزية |
+| [Yiddish](#Yiddish) | قيمة LanguageId للييديش |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getId()](#getId--) | احصل على القيمة الصحيحة. |
+| [getId()](#getId--) | احصل على القيمة عدد صحيح. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -155,7 +155,7 @@ public static final MacLanguageId Afrikaans
 ```
 
 
-قيمة LanguageId للغة الأفريكانية.
+قيمة LanguageId للغة الأفريكانية
 
 ### Albanian {#Albanian}
 ```
@@ -163,7 +163,7 @@ public static final MacLanguageId Albanian
 ```
 
 
-قيمة LanguageId للغة الألبانية.
+قيمة LanguageId للغة الألبانية
 
 ### Amharic {#Amharic}
 ```
@@ -171,7 +171,7 @@ public static final MacLanguageId Amharic
 ```
 
 
-قيمة LanguageId للغة الأمهرية.
+قيمة LanguageId للغة الأمهرية
 
 ### Arabic {#Arabic}
 ```
@@ -179,7 +179,7 @@ public static final MacLanguageId Arabic
 ```
 
 
-قيمة LanguageId للغة العربية.
+قيمة LanguageId للغة العربية
 
 ### Armenian {#Armenian}
 ```
@@ -187,7 +187,7 @@ public static final MacLanguageId Armenian
 ```
 
 
-قيمة LanguageId للغة الأرمنية.
+قيمة LanguageId للغة الأرمنية
 
 ### Assamese {#Assamese}
 ```
@@ -195,7 +195,7 @@ public static final MacLanguageId Assamese
 ```
 
 
-قيمة LanguageId للغة الأسامية.
+قيمة LanguageId للغة الأسامية
 
 ### Aymara {#Aymara}
 ```
@@ -203,7 +203,7 @@ public static final MacLanguageId Aymara
 ```
 
 
-Aymara LanguageId قيمة
+قيمة LanguageId للغة الأيمارا
 
 ### Azerbaijani_Arabic {#Azerbaijani-Arabic}
 ```
@@ -211,7 +211,7 @@ public static final MacLanguageId Azerbaijani_Arabic
 ```
 
 
-Azerbaijani (Arabic script) LanguageId قيمة
+قيمة LanguageId للغة الأذربيجانية (الخط العربي)
 
 ### Azerbaijani_Cyrillic {#Azerbaijani-Cyrillic}
 ```
@@ -219,7 +219,7 @@ public static final MacLanguageId Azerbaijani_Cyrillic
 ```
 
 
-Azerbaijani (Cyrillic script) LanguageId قيمة
+قيمة LanguageId للغة الأذربيجانية (الخط السيريلكي)
 
 ### Azerbaijani_Roman {#Azerbaijani-Roman}
 ```
@@ -227,7 +227,7 @@ public static final MacLanguageId Azerbaijani_Roman
 ```
 
 
-Azerbaijani (Roman script) LanguageId قيمة
+قيمة LanguageId للغة الأذربيجانية (الخط الروماني)
 
 ### Basque {#Basque}
 ```
@@ -235,7 +235,7 @@ public static final MacLanguageId Basque
 ```
 
 
-Basque LanguageId قيمة
+قيمة LanguageId للغة الباسكية
 
 ### Bengali {#Bengali}
 ```
@@ -243,7 +243,7 @@ public static final MacLanguageId Bengali
 ```
 
 
-Bengali LanguageId قيمة
+قيمة LanguageId للغة البنغالية
 
 ### Breton {#Breton}
 ```
@@ -251,7 +251,7 @@ public static final MacLanguageId Breton
 ```
 
 
-Breton LanguageId قيمة
+قيمة LanguageId للغة البريتونية
 
 ### Bulgarian {#Bulgarian}
 ```
@@ -259,7 +259,7 @@ public static final MacLanguageId Bulgarian
 ```
 
 
-Bulgarian LanguageId قيمة
+قيمة LanguageId للغة البلغارية
 
 ### Burmese {#Burmese}
 ```
@@ -267,7 +267,7 @@ public static final MacLanguageId Burmese
 ```
 
 
-Burmese LanguageId قيمة
+البورمية LanguageId قيمة
 
 ### Byelorussian {#Byelorussian}
 ```
@@ -275,7 +275,7 @@ public static final MacLanguageId Byelorussian
 ```
 
 
-Byelorussian LanguageId قيمة
+البيلاروسية LanguageId قيمة
 
 ### Catalan {#Catalan}
 ```
@@ -283,7 +283,7 @@ public static final MacLanguageId Catalan
 ```
 
 
-Catalan LanguageId قيمة
+الكاتالونية LanguageId قيمة
 
 ### Chinese_Simplified {#Chinese-Simplified}
 ```
@@ -291,7 +291,7 @@ public static final MacLanguageId Chinese_Simplified
 ```
 
 
-Chinese (Simplified) LanguageId قيمة
+الصينية (المبسطة) LanguageId قيمة
 
 ### Chinese_Traditional {#Chinese-Traditional}
 ```
@@ -299,7 +299,7 @@ public static final MacLanguageId Chinese_Traditional
 ```
 
 
-Chinese (Traditional) LanguageId قيمة
+الصينية (التقليدية) LanguageId قيمة
 
 ### Croatian {#Croatian}
 ```
@@ -307,7 +307,7 @@ public static final MacLanguageId Croatian
 ```
 
 
-Croatian LanguageId قيمة
+الكرواتية LanguageId قيمة
 
 ### Czech {#Czech}
 ```
@@ -315,7 +315,7 @@ public static final MacLanguageId Czech
 ```
 
 
-Czech LanguageId قيمة
+التشيكية LanguageId قيمة
 
 ### Danish {#Danish}
 ```
@@ -323,7 +323,7 @@ public static final MacLanguageId Danish
 ```
 
 
-Danish LanguageId قيمة
+الدنماركية LanguageId قيمة
 
 ### Dutch {#Dutch}
 ```
@@ -331,7 +331,7 @@ public static final MacLanguageId Dutch
 ```
 
 
-Dutch LanguageId قيمة
+الهولندية LanguageId قيمة
 
 ### Dzongkha {#Dzongkha}
 ```
@@ -339,7 +339,7 @@ public static final MacLanguageId Dzongkha
 ```
 
 
-Dzongkha LanguageId قيمة
+الدزونغخية LanguageId قيمة
 
 ### English {#English}
 ```
@@ -347,7 +347,7 @@ public static final MacLanguageId English
 ```
 
 
-English LanguageId قيمة
+الإنجليزية LanguageId قيمة
 
 ### Esperanto {#Esperanto}
 ```
@@ -355,7 +355,7 @@ public static final MacLanguageId Esperanto
 ```
 
 
-Esperanto LanguageId قيمة
+الإسبرانتو LanguageId قيمة
 
 ### Estonian {#Estonian}
 ```
@@ -363,7 +363,7 @@ public static final MacLanguageId Estonian
 ```
 
 
-Estonian LanguageId قيمة
+الإستونية LanguageId قيمة
 
 ### Faroese {#Faroese}
 ```
@@ -371,7 +371,7 @@ public static final MacLanguageId Faroese
 ```
 
 
-Faroese LanguageId قيمة
+الفاروية LanguageId قيمة
 
 ### Farsi_Persian {#Farsi-Persian}
 ```
@@ -379,7 +379,7 @@ public static final MacLanguageId Farsi_Persian
 ```
 
 
-Farsi/Persian LanguageId قيمة
+الفارسية LanguageId قيمة
 
 ### Finnish {#Finnish}
 ```
@@ -387,7 +387,7 @@ public static final MacLanguageId Finnish
 ```
 
 
-Finnish LanguageId قيمة
+الفنلندية LanguageId قيمة
 
 ### Flemish {#Flemish}
 ```
@@ -395,7 +395,7 @@ public static final MacLanguageId Flemish
 ```
 
 
-Flemish LanguageId قيمة
+الفلمنكية LanguageId قيمة
 
 ### French {#French}
 ```
@@ -451,7 +451,7 @@ public static final MacLanguageId Greek_Polytonic
 ```
 
 
-اليونانية (متعددة النبرات) LanguageId قيمة
+اليونانية (متعددة النغمات) LanguageId قيمة
 
 ### Greenlandic {#Greenlandic}
 ```
@@ -467,7 +467,7 @@ public static final MacLanguageId Guarani
 ```
 
 
-الغوارانية LanguageId قيمة
+Guarani LanguageId قيمة
 
 ### Gujarati {#Gujarati}
 ```
@@ -475,7 +475,7 @@ public static final MacLanguageId Gujarati
 ```
 
 
-الغوجاراتية LanguageId قيمة
+Gujarati LanguageId قيمة
 
 ### Hebrew {#Hebrew}
 ```
@@ -483,7 +483,7 @@ public static final MacLanguageId Hebrew
 ```
 
 
-العبرية LanguageId قيمة
+Hebrew LanguageId قيمة
 
 ### Hindi {#Hindi}
 ```
@@ -491,7 +491,7 @@ public static final MacLanguageId Hindi
 ```
 
 
-الهندية LanguageId قيمة
+Hindi LanguageId قيمة
 
 ### Hungarian {#Hungarian}
 ```
@@ -499,7 +499,7 @@ public static final MacLanguageId Hungarian
 ```
 
 
-الهنغارية LanguageId قيمة
+Hungarian LanguageId قيمة
 
 ### Icelandic {#Icelandic}
 ```
@@ -507,7 +507,7 @@ public static final MacLanguageId Icelandic
 ```
 
 
-الآيسلندية LanguageId قيمة
+Icelandic LanguageId قيمة
 
 ### Indonesian {#Indonesian}
 ```
@@ -515,7 +515,7 @@ public static final MacLanguageId Indonesian
 ```
 
 
-الإندونيسية LanguageId قيمة
+Indonesian LanguageId قيمة
 
 ### Inuktitut {#Inuktitut}
 ```
@@ -523,7 +523,7 @@ public static final MacLanguageId Inuktitut
 ```
 
 
-الإينوكتيت LanguageId قيمة
+Inuktitut LanguageId قيمة
 
 ### Irish_Gaelic {#Irish-Gaelic}
 ```
@@ -531,7 +531,7 @@ public static final MacLanguageId Irish_Gaelic
 ```
 
 
-الغيلية الإيرلندية LanguageId قيمة
+Irish Gaelic LanguageId قيمة
 
 ### Irish_Gaelic_WDA {#Irish-Gaelic-WDA}
 ```
@@ -539,7 +539,7 @@ public static final MacLanguageId Irish_Gaelic_WDA
 ```
 
 
-الغيلية الإيرلندية (مع نقطة فوق) LanguageId قيمة
+Irish Gaelic (مع نقطة فوق) LanguageId قيمة
 
 ### Italian {#Italian}
 ```
@@ -547,7 +547,7 @@ public static final MacLanguageId Italian
 ```
 
 
-الإيطالية LanguageId قيمة
+Italian LanguageId قيمة
 
 ### Japanese {#Japanese}
 ```
@@ -555,7 +555,7 @@ public static final MacLanguageId Japanese
 ```
 
 
-اليابانية LanguageId قيمة
+Japanese LanguageId قيمة
 
 ### Javanese {#Javanese}
 ```
@@ -563,7 +563,7 @@ public static final MacLanguageId Javanese
 ```
 
 
-الجاوية (بالخط الروماني) LanguageId قيمة
+Javanese (النص الروماني) LanguageId قيمة
 
 ### Kannada {#Kannada}
 ```
@@ -571,7 +571,7 @@ public static final MacLanguageId Kannada
 ```
 
 
-الكانادا LanguageId قيمة
+Kannada LanguageId قيمة
 
 ### Kashmiri {#Kashmiri}
 ```
@@ -579,7 +579,7 @@ public static final MacLanguageId Kashmiri
 ```
 
 
-الكشميرية LanguageId قيمة
+Kashmiri LanguageId قيمة
 
 ### Kazakh {#Kazakh}
 ```
@@ -587,7 +587,7 @@ public static final MacLanguageId Kazakh
 ```
 
 
-الكازاخستانية LanguageId قيمة
+Kazakh LanguageId قيمة
 
 ### Khmer {#Khmer}
 ```
@@ -595,7 +595,7 @@ public static final MacLanguageId Khmer
 ```
 
 
-الخميرية LanguageId قيمة
+Khmer LanguageId قيمة
 
 ### Kinyarwanda_Ruanda {#Kinyarwanda-Ruanda}
 ```
@@ -603,7 +603,7 @@ public static final MacLanguageId Kinyarwanda_Ruanda
 ```
 
 
-كينيارواندا/روندا LanguageId value
+Kinyarwanda/Ruanda LanguageId قيمة
 
 ### Kirghiz {#Kirghiz}
 ```
@@ -611,7 +611,7 @@ public static final MacLanguageId Kirghiz
 ```
 
 
-القيرغيزية LanguageId value
+Kirghiz LanguageId قيمة
 
 ### Korean {#Korean}
 ```
@@ -619,7 +619,7 @@ public static final MacLanguageId Korean
 ```
 
 
-الكورية LanguageId value
+Korean LanguageId قيمة
 
 ### Kurdish {#Kurdish}
 ```
@@ -627,7 +627,7 @@ public static final MacLanguageId Kurdish
 ```
 
 
-الكردية LanguageId value
+Kurdish LanguageId قيمة
 
 ### Lao {#Lao}
 ```
@@ -635,7 +635,7 @@ public static final MacLanguageId Lao
 ```
 
 
-اللاوية LanguageId value
+Lao LanguageId قيمة
 
 ### Latin {#Latin}
 ```
@@ -643,7 +643,7 @@ public static final MacLanguageId Latin
 ```
 
 
-اللاتينية LanguageId value
+Latin LanguageId قيمة
 
 ### Latvian {#Latvian}
 ```
@@ -651,7 +651,7 @@ public static final MacLanguageId Latvian
 ```
 
 
-اللاتفية LanguageId value
+Latvian LanguageId قيمة
 
 ### Lithuanian {#Lithuanian}
 ```
@@ -659,7 +659,7 @@ public static final MacLanguageId Lithuanian
 ```
 
 
-الليتوانية LanguageId value
+Lithuanian LanguageId قيمة
 
 ### Macedonian {#Macedonian}
 ```
@@ -667,7 +667,7 @@ public static final MacLanguageId Macedonian
 ```
 
 
-المقدونية LanguageId value
+المقدونية LanguageId قيمة
 
 ### Malagasy {#Malagasy}
 ```
@@ -675,7 +675,7 @@ public static final MacLanguageId Malagasy
 ```
 
 
-المالاجاشية LanguageId value
+المالاجية LanguageId قيمة
 
 ### Malay_Arabic {#Malay-Arabic}
 ```
@@ -683,7 +683,7 @@ public static final MacLanguageId Malay_Arabic
 ```
 
 
-الماليزية (الخط العربي) LanguageId value
+الماليزية (الخط العربي) LanguageId قيمة
 
 ### Malay_Roman {#Malay-Roman}
 ```
@@ -691,7 +691,7 @@ public static final MacLanguageId Malay_Roman
 ```
 
 
-الماليزية (الخط الروماني) LanguageId value
+الماليزية (الخط الروماني) LanguageId قيمة
 
 ### Malayalam {#Malayalam}
 ```
@@ -699,7 +699,7 @@ public static final MacLanguageId Malayalam
 ```
 
 
-المالايالامية LanguageId value
+المالايالام LanguageId قيمة
 
 ### Maltese {#Maltese}
 ```
@@ -707,7 +707,7 @@ public static final MacLanguageId Maltese
 ```
 
 
-المالطية LanguageId value
+المالطية LanguageId قيمة
 
 ### Manx_Gaelic {#Manx-Gaelic}
 ```
@@ -715,7 +715,7 @@ public static final MacLanguageId Manx_Gaelic
 ```
 
 
-المانكسية LanguageId value
+المانكسية الغيلية LanguageId قيمة
 
 ### Marathi {#Marathi}
 ```
@@ -723,7 +723,7 @@ public static final MacLanguageId Marathi
 ```
 
 
-الماراثية LanguageId value
+الماراثية LanguageId قيمة
 
 ### Moldavian {#Moldavian}
 ```
@@ -731,7 +731,7 @@ public static final MacLanguageId Moldavian
 ```
 
 
-المولدوفية LanguageId value
+المولدوفية LanguageId قيمة
 
 ### Mongolian_Cyrillic {#Mongolian-Cyrillic}
 ```
@@ -739,7 +739,7 @@ public static final MacLanguageId Mongolian_Cyrillic
 ```
 
 
-المنغولية (الخط السيريلي) LanguageId value
+المنغولية (الخط السيريلي) LanguageId قيمة
 
 ### Mongolian_Mongolian {#Mongolian-Mongolian}
 ```
@@ -747,7 +747,7 @@ public static final MacLanguageId Mongolian_Mongolian
 ```
 
 
-المنغولية (الخط المنغولي) LanguageId value
+المنغولية (الخط المنغولي) LanguageId قيمة
 
 ### Nepali {#Nepali}
 ```
@@ -755,7 +755,7 @@ public static final MacLanguageId Nepali
 ```
 
 
-النيبالية LanguageId value
+النيبالية LanguageId قيمة
 
 ### Norwegian {#Norwegian}
 ```
@@ -763,7 +763,7 @@ public static final MacLanguageId Norwegian
 ```
 
 
-النرويجية LanguageId value
+النرويجية LanguageId قيمة
 
 ### Nyanja_Chewa {#Nyanja-Chewa}
 ```
@@ -771,7 +771,7 @@ public static final MacLanguageId Nyanja_Chewa
 ```
 
 
-نيانجا/تشوا LanguageId value
+نيانجا/تشوا LanguageId قيمة
 
 ### Oriya {#Oriya}
 ```
@@ -779,7 +779,7 @@ public static final MacLanguageId Oriya
 ```
 
 
-الأوريا LanguageId value
+الأوريية LanguageId قيمة
 
 ### Pashto {#Pashto}
 ```
@@ -787,7 +787,7 @@ public static final MacLanguageId Pashto
 ```
 
 
-البشتونية LanguageId value
+البشتونية LanguageId قيمة
 
 ### Polish {#Polish}
 ```
@@ -795,7 +795,7 @@ public static final MacLanguageId Polish
 ```
 
 
-البولندية LanguageId value
+البولندية LanguageId قيمة
 
 ### Portuguese {#Portuguese}
 ```
@@ -803,7 +803,7 @@ public static final MacLanguageId Portuguese
 ```
 
 
-البرتغالية LanguageId القيمة
+البرتغالية LanguageId قيمة
 
 ### Punjabi {#Punjabi}
 ```
@@ -811,7 +811,7 @@ public static final MacLanguageId Punjabi
 ```
 
 
-البنجابية LanguageId القيمة
+البنجابية LanguageId قيمة
 
 ### Quechua {#Quechua}
 ```
@@ -819,7 +819,7 @@ public static final MacLanguageId Quechua
 ```
 
 
-الكيتشوا LanguageId القيمة
+الكويتشوا LanguageId قيمة
 
 ### Romanian {#Romanian}
 ```
@@ -827,7 +827,7 @@ public static final MacLanguageId Romanian
 ```
 
 
-الرومانية LanguageId القيمة
+الرومانية LanguageId قيمة
 
 ### Rundi {#Rundi}
 ```
@@ -835,7 +835,7 @@ public static final MacLanguageId Rundi
 ```
 
 
-الروندي LanguageId القيمة
+الروندي LanguageId قيمة
 
 ### Russian {#Russian}
 ```
@@ -843,7 +843,7 @@ public static final MacLanguageId Russian
 ```
 
 
-الروسية LanguageId القيمة
+الروسية LanguageId قيمة
 
 ### Sami {#Sami}
 ```
@@ -851,7 +851,7 @@ public static final MacLanguageId Sami
 ```
 
 
-السامي LanguageId القيمة
+السامي LanguageId قيمة
 
 ### Sanskrit {#Sanskrit}
 ```
@@ -859,7 +859,7 @@ public static final MacLanguageId Sanskrit
 ```
 
 
-السنسكريتية LanguageId القيمة
+السنسكريتية LanguageId قيمة
 
 ### Scottish_Gaelic {#Scottish-Gaelic}
 ```
@@ -867,7 +867,7 @@ public static final MacLanguageId Scottish_Gaelic
 ```
 
 
-الغيلية الاسكتلندية LanguageId القيمة
+الاسكتلندية الغيلية LanguageId قيمة
 
 ### Serbian {#Serbian}
 ```
@@ -875,7 +875,7 @@ public static final MacLanguageId Serbian
 ```
 
 
-الصربية LanguageId القيمة
+الصربية LanguageId قيمة
 
 ### Sindhi {#Sindhi}
 ```
@@ -883,7 +883,7 @@ public static final MacLanguageId Sindhi
 ```
 
 
-السندية LanguageId القيمة
+السندية LanguageId قيمة
 
 ### Sinhalese {#Sinhalese}
 ```
@@ -891,7 +891,7 @@ public static final MacLanguageId Sinhalese
 ```
 
 
-السنهالية LanguageId القيمة
+السنهالية LanguageId قيمة
 
 ### Slovak {#Slovak}
 ```
@@ -899,7 +899,7 @@ public static final MacLanguageId Slovak
 ```
 
 
-السلوفاكية LanguageId القيمة
+السلوفاكية LanguageId قيمة
 
 ### Slovenian {#Slovenian}
 ```
@@ -907,7 +907,7 @@ public static final MacLanguageId Slovenian
 ```
 
 
-السلوفينية LanguageId القيمة
+السلوفينية LanguageId قيمة
 
 ### Somali {#Somali}
 ```
@@ -915,7 +915,7 @@ public static final MacLanguageId Somali
 ```
 
 
-الصومالية LanguageId القيمة
+الصومالية LanguageId قيمة
 
 ### Spanish {#Spanish}
 ```
@@ -923,7 +923,7 @@ public static final MacLanguageId Spanish
 ```
 
 
-الإسبانية LanguageId القيمة
+الإسبانية LanguageId قيمة
 
 ### Sundanese {#Sundanese}
 ```
@@ -931,7 +931,7 @@ public static final MacLanguageId Sundanese
 ```
 
 
-السوندانية (النص الروماني) LanguageId القيمة
+السوندانية (النص الروماني) LanguageId قيمة
 
 ### Swahili {#Swahili}
 ```
@@ -939,7 +939,7 @@ public static final MacLanguageId Swahili
 ```
 
 
-السواحيلية LanguageId القيمة
+السواحيلية LanguageId قيمة
 
 ### Swedish {#Swedish}
 ```
@@ -947,7 +947,7 @@ public static final MacLanguageId Swedish
 ```
 
 
-السويدية LanguageId القيمة
+السويدية LanguageId قيمة
 
 ### Tagalog {#Tagalog}
 ```
@@ -955,7 +955,7 @@ public static final MacLanguageId Tagalog
 ```
 
 
-التاغالوغية LanguageId القيمة
+التاغالوغية LanguageId قيمة
 
 ### Tajiki {#Tajiki}
 ```
@@ -963,7 +963,7 @@ public static final MacLanguageId Tajiki
 ```
 
 
-الطاجيكية LanguageId القيمة
+الطاجيكية LanguageId قيمة
 
 ### Tamil {#Tamil}
 ```
@@ -971,7 +971,7 @@ public static final MacLanguageId Tamil
 ```
 
 
-التاميلية LanguageId القيمة
+التاميلية LanguageId قيمة
 
 ### Tatar {#Tatar}
 ```
@@ -979,7 +979,7 @@ public static final MacLanguageId Tatar
 ```
 
 
-التتارية LanguageId القيمة
+التترية LanguageId قيمة
 
 ### Telugu {#Telugu}
 ```
@@ -987,7 +987,7 @@ public static final MacLanguageId Telugu
 ```
 
 
-التيلغوية LanguageId القيمة
+التيلوغوية LanguageId قيمة
 
 ### Thai {#Thai}
 ```
@@ -995,7 +995,7 @@ public static final MacLanguageId Thai
 ```
 
 
-التايلاندية LanguageId القيمة
+التايلاندية LanguageId قيمة
 
 ### Tibetan {#Tibetan}
 ```
@@ -1003,7 +1003,7 @@ public static final MacLanguageId Tibetan
 ```
 
 
-قيمة LanguageId للغة التبتية
+التبتية LanguageId قيمة
 
 ### Tigrinya {#Tigrinya}
 ```
@@ -1011,7 +1011,7 @@ public static final MacLanguageId Tigrinya
 ```
 
 
-قيمة LanguageId للغة التيغرينيا
+التغرينية LanguageId قيمة
 
 ### Tongan {#Tongan}
 ```
@@ -1019,7 +1019,7 @@ public static final MacLanguageId Tongan
 ```
 
 
-قيمة LanguageId للغة التونغية
+التونغية LanguageId قيمة
 
 ### Turkish {#Turkish}
 ```
@@ -1027,7 +1027,7 @@ public static final MacLanguageId Turkish
 ```
 
 
-قيمة LanguageId للغة التركية
+التركية LanguageId قيمة
 
 ### Turkmen {#Turkmen}
 ```
@@ -1035,7 +1035,7 @@ public static final MacLanguageId Turkmen
 ```
 
 
-قيمة LanguageId للغة التركمان
+التركمانية LanguageId قيمة
 
 ### Uighur {#Uighur}
 ```
@@ -1043,7 +1043,7 @@ public static final MacLanguageId Uighur
 ```
 
 
-قيمة LanguageId للغة الأويغورية
+الأويغورية LanguageId قيمة
 
 ### Ukrainian {#Ukrainian}
 ```
@@ -1051,7 +1051,7 @@ public static final MacLanguageId Ukrainian
 ```
 
 
-قيمة LanguageId للغة الأوكرانية
+الأوكرانية LanguageId قيمة
 
 ### Urdu {#Urdu}
 ```
@@ -1059,7 +1059,7 @@ public static final MacLanguageId Urdu
 ```
 
 
-قيمة LanguageId للغة الأردية
+الأردية LanguageId قيمة
 
 ### Uzbek {#Uzbek}
 ```
@@ -1067,7 +1067,7 @@ public static final MacLanguageId Uzbek
 ```
 
 
-قيمة LanguageId للغة الأوزبكية
+قيمة LanguageId للأوزبكية
 
 ### Vietnamese {#Vietnamese}
 ```
@@ -1075,7 +1075,7 @@ public static final MacLanguageId Vietnamese
 ```
 
 
-قيمة LanguageId للغة الفيتنامية
+قيمة LanguageId للفيتنامية
 
 ### Welsh {#Welsh}
 ```
@@ -1083,7 +1083,7 @@ public static final MacLanguageId Welsh
 ```
 
 
-قيمة LanguageId للغة الويلزية
+قيمة LanguageId للويلزية
 
 ### Yiddish {#Yiddish}
 ```
@@ -1091,7 +1091,7 @@ public static final MacLanguageId Yiddish
 ```
 
 
-قيمة LanguageId للغة اليديشية
+قيمة LanguageId للييديش
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -1124,10 +1124,10 @@ public int getId()
 ```
 
 
-احصل على القيمة الصحيحة.
+احصل على القيمة عدد صحيح.
 
 **Returns:**
-int - القيمة الصحيحة.
+int - القيمة عدد صحيح.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

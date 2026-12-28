@@ -1,9 +1,9 @@
 ---
 title: "FontFileDefinition"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل تعريف ملف Font."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل تعريف ملف الخط."
 type: docs
-weight: 42
+weight: 44
 url: /ar/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -12,15 +12,15 @@ java.lang.Object
 public class FontFileDefinition
 ```
 
-يمثل تعريف ملف Font.
-## المنشئات
+يمثل تعريف ملف الخط.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [FontFileDefinition(StreamSource streamSource)](#FontFileDefinition-com.aspose.font.StreamSource-) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource, long offset)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
-| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | ينشئ تعريف ملف باستخدام ملف الخط (الممثل بـ File) ومحتوى الملف. |
+| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | يقوم بإنشاء تعريف ملف باستخدام ملف الخط (الممثل بـ File) ومحتوى الملف. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -78,7 +78,7 @@ public FontFileDefinition(String fileExtension, StreamSource streamSource, long 
 | --- | --- | --- |
 | fileExtension | java.lang.String | امتداد ملف الخط. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر تدفق الخط. |
-| الإزاحة | long | الإزاحة إلى بيانات الخط في مصدر الدفق. |
+| offset | long | الإزاحة إلى بيانات الخط في مصدر الدفق. |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```
@@ -86,7 +86,7 @@ public FontFileDefinition(File fontFile)
 ```
 
 
-ينشئ تعريف ملف باستخدام ملف الخط (الممثل بـ File) ومحتوى الملف.
+يقوم بإنشاء تعريف ملف باستخدام ملف الخط (الممثل بـ File) ومحتوى الملف.
 
 **Parameters:**
 | معامل | نوع | الوصف |

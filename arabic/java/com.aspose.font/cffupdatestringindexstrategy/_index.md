@@ -1,9 +1,9 @@
 ---
 title: "CffUpdateStringIndexStrategy"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يحدد كيفية إضافة السلاسل إلى تخزين CFF String INDEX."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يحدد كيفية إضافة سلاسل إلى تخزين CFF String INDEX."
 type: docs
-weight: 134
+weight: 145
 url: /ar/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-يحدد كيفية إضافة السلاسل إلى تخزين CFF String INDEX. عندما نحاول إضافة سلسلة إلى CFF String INDEX، قد يحدث أن تكون هذه السلسلة موجودة بالفعل في String INDEX. باستخدام الخيار SearchForDuplicates يمكننا فرض البحث في String INDEX لاكتشاف ما إذا كانت هذه السلسلة موجودة أم لا. هذا النهج يوفر مساحة في بنية String INDEX، لكنه يتطلب وقتًا أكبر لإضافة السلسلة.
+يحدد كيفية إضافة السلاسل إلى تخزين CFF String INDEX. عندما نحاول إضافة سلسلة ما إلى CFF String INDEX، قد يحدث أن تكون هذه السلسلة موجودة بالفعل في String INDEX. باستخدام الخيار SearchForDuplicates يمكننا فرض البحث عبر String INDEX لاكتشاف ما إذا كانت هذه السلسلة موجودة أم لا. هذا النهج يوفر مساحة في بنية String INDEX، لكنه يتطلب وقتًا إضافيًا لإضافة السلسلة.
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| [AddStringAsIs](#AddStringAsIs) | يحدد أنه لا يجب إجراء أي فحوصات للتكرارات عند إضافة سلسلة. |
-| [SearchForDuplicates](#SearchForDuplicates) | يحدد أن البحث عن السلسلة التي سيتم إضافتها يجب أن يتم في بنية String INDEX لتجنب إضافة التكرارات. |
+| [AddStringAsIs](#AddStringAsIs) | يحدد أنه لا ينبغي إجراء أي فحص للتكرارات عند إضافة سلسلة. |
+| [SearchForDuplicates](#SearchForDuplicates) | يحدد أنه يجب إجراء البحث عن السلسلة المراد إضافتها في بنية String INDEX لتجنب إضافة التكرارات. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -46,7 +46,7 @@ public static final CffUpdateStringIndexStrategy AddStringAsIs
 ```
 
 
-يحدد أنه لا يجب إجراء أي فحوصات للتكرارات عند إضافة سلسلة. هذا النهج يعمل بشكل أسرع، لكنه قد يؤدي إلى استخدام غير فعال للذاكرة في String INDEX.
+يحدد أنه لا ينبغي إجراء أي فحص للتكرارات عند إضافة سلسلة. هذا النهج يعمل بشكل أسرع، لكنه قد يؤدي إلى استخدام غير فعال للذاكرة في String INDEX.
 
 ### SearchForDuplicates {#SearchForDuplicates}
 ```
@@ -54,7 +54,7 @@ public static final CffUpdateStringIndexStrategy SearchForDuplicates
 ```
 
 
-يحدد أن البحث عن السلسلة التي سيتم إضافتها يجب أن يتم في بنية String INDEX لتجنب إضافة التكرارات.
+يحدد أنه يجب إجراء البحث عن السلسلة المراد إضافتها في بنية String INDEX لتجنب إضافة التكرارات.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

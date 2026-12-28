@@ -1,9 +1,9 @@
 ---
 title: "FontConversionException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء تحويل Font."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء تحويل الخط."
 type: docs
-weight: 36
+weight: 37
 url: /ar/java/com.aspose.font/fontconversionexception/
 ---
 **Inheritance:**
@@ -13,13 +13,13 @@ public class FontConversionException extends FontException
 ```
 
 يمثل استثناء تحويل الخط. يمكن إلقاء الاستثناء في حالة حدوث أخطاء أثناء عملية تحويل الخط.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [FontConversionException()](#FontConversionException--) | ينشئ كائن  FontConversionException  جديد. |
-| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | ينشئ كائن  FontConversionException  جديد. |
-| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | ينشئ كائن  FontConversionException  جديد. |
+| [FontConversionException()](#FontConversionException--) | يقوم بإنشاء كائن FontConversionException جديد. |
+| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | يقوم بإنشاء كائن FontConversionException جديد. |
+| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | يقوم بإنشاء كائن FontConversionException جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public FontConversionException()
 ```
 
 
-ينشئ كائن  FontConversionException  جديد.
+يقوم بإنشاء كائن FontConversionException جديد.
 
 ### FontConversionException(String message) {#FontConversionException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public FontConversionException(String message)
 ```
 
 
-ينشئ كائن  FontConversionException  جديد.
+يقوم بإنشاء كائن FontConversionException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### FontConversionException(String message, RuntimeException innerException) {#FontConversionException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public FontConversionException(String message, RuntimeException innerException)
 ```
 
 
-ينشئ كائن  FontConversionException  جديد.
+يقوم بإنشاء كائن FontConversionException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "GlyphRendererBase"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل الفئة الأساسية لمُرَسِّمي الحروف."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل الفئة الأساسية لمُرسمي الحروف."
 type: docs
-weight: 53
+weight: 55
 url: /ar/java/com.aspose.font/glyphrendererbase/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public abstract class GlyphRendererBase implements IGlyphRenderer
 ```
 
-يمثل الفئة الأساسية لمُرَسِّمي الحروف.
+يمثل الفئة الأساسية لمُرسمي الحروف.
 ## الطرق
 
 | طريقة | الوصف |
@@ -26,11 +26,11 @@ public abstract class GlyphRendererBase implements IGlyphRenderer
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | يعرض glyph. |
-| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | يعرض glyph، هدف هذا الإصدار المحمل - للاستخدام مع ذاكرة التخزين المؤقت للglyphs. |
+| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | يعرض glyph، هدف هذا الإصدار المحمل \_version - لاستخدامه مع التخزين المؤقت للglyphs. |
 | [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | يعرض glyph. |
 | [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | يعرض glyph |
 | [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | يعرض glyph. |
-| [renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | يعرض glyph باستخدام مسار glyph مستقل. |
+| [renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | يعرض الحرف باستخدام مسار حرف مستقل. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -97,8 +97,8 @@ public void renderGlyph(IFont font, GlyphId glyphId)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على glyph. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس glyph الفيزيائي داخل الخط. لاحظ أن هذا ليس Unicode. |
+| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على الحرف. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
 
 ### renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-}
 ```
@@ -106,15 +106,15 @@ public void renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, Transformation
 ```
 
 
-يعرض glyph، هدف هذا الإصدار المحمل - للاستخدام مع ذاكرة التخزين المؤقت للglyphs.
+يعرض glyph، هدف هذا الإصدار المحمل \_version - لاستخدامه مع التخزين المؤقت للglyphs.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على glyph. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس glyph الفيزيائي داخل الخط. لاحظ أن هذا ليس Unicode. |
-| glyph | [Glyph](../../com.aspose.font/glyph) | glyph للتنفيذ. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات glyph. |
+| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على الحرف. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| glyph | [Glyph](../../com.aspose.font/glyph) | الحرف المراد عرضه. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ### renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-}
 ```
@@ -127,9 +127,9 @@ public void renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphP
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على glyph. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس glyph الفيزيائي داخل الخط. لاحظ أن هذا ليس Unicode. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات glyph. |
+| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على الحرف. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ### renderGlyph(IFont font, long glyphIndex) {#renderGlyph-com.aspose.font.IFont-long-}
 ```
@@ -142,8 +142,8 @@ public void renderGlyph(IFont font, long glyphIndex)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على glyph. |
-| glyphIndex | long | فهرس glyph الفيزيائي داخل الخط. لاحظ أن هذا ليس Unicode. |
+| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على الحرف. |
+| glyphIndex | long | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
 
 ### renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-}
 ```
@@ -156,9 +156,9 @@ public void renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphP
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على glyph. |
-| glyphIndex | long | فهرس glyph الفيزيائي داخل الخط. لاحظ أن هذا ليس Unicode. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات glyph. |
+| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على الحرف. |
+| glyphIndex | long | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ### renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix) {#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-}
 ```
@@ -166,15 +166,15 @@ public void renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph,
 ```
 
 
-يقوم بعرض glyph باستخدام مسار glyph مستقل. عائلة الدالة RenderGlyph() تغير مسار glyph عند العرض. يؤدي ذلك إلى ضرورة إعادة تحميل هذا glyph مرة أخرى. تستخدم هذه الدالة نسخة من مسار glyph ولا تغير مسار glyph الأصلي، لذا يمكن إعادة استخدام نفس glyph عدة مرات. تم تصميم هذا الإصدار من الدالة للاستخدام مع ذاكرة تخزين مؤقتة لل glyphs.
+يعرض الحرف باستخدام مسار حرف مستقل. عائلة الدالة RenderGlyph() تغير مسار الحرف عند العرض. يؤدي ذلك إلى ضرورة إعادة تحميل هذا الحرف مرة أخرى. تستخدم هذه الدالة نسخة من مسار الحرف ولا تغير مسار الحرف الأصلي، لذا يمكن إعادة استخدام نفس الحرف عدة مرات. هذا \_version من الدالة مخصص للاستخدام مع ذاكرة تخزين مؤقت للحروف.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على glyph. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس glyph الفيزيائي داخل الخط. لاحظ أن هذا ليس Unicode. |
-| glyph | [Glyph](../../com.aspose.font/glyph) | glyph للتنفيذ. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات glyph. |
+| font | [IFont](../../com.aspose.font/ifont) | الخط الذي يحتوي على الحرف. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| glyph | [Glyph](../../com.aspose.font/glyph) | الحرف المراد عرضه. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ### toString() {#toString--}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "HelpersFactory"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "ينشئ كائنات متعلقة بمساحة الأسماء TtfHelpers"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "ينشئ كائنات مرتبطة بنطاق TtfHelpers"
 type: docs
-weight: 56
+weight: 58
 url: /ar/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object
 public class HelpersFactory
 ```
 
-ينشئ كائنات متعلقة بمساحة الأسماء TtfHelpers
+ينشئ كائنات مرتبطة بنطاق TtfHelpers
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontCharactersMerger(TtfFont font1, TtfFont font2)](#getFontCharactersMerger-com.aspose.font.TtfFont-com.aspose.font.TtfFont-) | ينشئ مثيل IFontCharactersMerger |
+| [getFontCharactersMerger(TtfFont font1, TtfFont font2)](#getFontCharactersMerger-com.aspose.font.TtfFont-com.aspose.font.TtfFont-) | ينشئ كائن IFontCharactersMerger |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -58,7 +58,7 @@ public static IFontCharactersMerger getFontCharactersMerger(TtfFont font1, TtfFo
 ```
 
 
-ينشئ مثيل IFontCharactersMerger
+ينشئ كائن IFontCharactersMerger
 
 **Parameters:**
 | معامل | نوع | الوصف |

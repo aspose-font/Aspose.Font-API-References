@@ -1,9 +1,9 @@
 ---
 title: "FontSavingFormats"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد نوع الخط."
 type: docs
-weight: 135
+weight: 146
 url: /ar/java/com.aspose.font/fontsavingformats/
 ---
 **Inheritance:**
@@ -18,9 +18,9 @@ public enum FontSavingFormats extends Enum<FontSavingFormats>
 | حقل | الوصف |
 | --- | --- |
 | [OTF](#OTF) | خط OpenType. |
-| [SVG](#SVG) | تنسيق الخط SVG(Scalable Vector Graphics) |
-| [TTF](#TTF) | تنسيق الخط TTF (TrueType). |
-| [WOFF](#WOFF) | WOFF (Web Open Font Format). |
+| [SVG](#SVG) | SVG(Scalable Vector Graphics) تنسيق الخط |
+| [TTF](#TTF) | TTF (TrueType) تنسيق الخط. |
+| [WOFF](#WOFF) | WOFF(Web Open Font Format). |
 | [WOFF2](#WOFF2) | تنسيق ملف WOFF 2.0 |
 ## الطرق
 
@@ -57,7 +57,7 @@ public static final FontSavingFormats SVG
 ```
 
 
-تنسيق الخط SVG(Scalable Vector Graphics)
+SVG(Scalable Vector Graphics) تنسيق الخط
 
 ### TTF {#TTF}
 ```
@@ -65,7 +65,7 @@ public static final FontSavingFormats TTF
 ```
 
 
-تنسيق الخط TTF (TrueType).
+TTF (TrueType) تنسيق الخط.
 
 ### WOFF {#WOFF}
 ```
@@ -73,7 +73,7 @@ public static final FontSavingFormats WOFF
 ```
 
 
-WOFF (Web Open Font Format).
+WOFF(Web Open Font Format).
 
 ### WOFF2 {#WOFF2}
 ```

@@ -1,9 +1,9 @@
 ---
-title: "License"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يوفر طرقًا لتراخيص المكوّن."
+title: "رخصة"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يوفر طرقًا لترخيص المكوّن."
 type: docs
-weight: 58
+weight: 61
 url: /ar/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -12,15 +12,15 @@ java.lang.Object
 public class License
 ```
 
-يوفر طرقًا لتراخيص المكوّن.
+يوفر طرقًا لترخيص المكوّن.
 
-في هذا المثال، سيتم محاولة العثور على ملف ترخيص يُدعى MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المدمجة للتجميع المستدعي.
+في هذا المثال، سيتم محاولة العثور على ملف ترخيص باسم MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المضمنة للتجميع المستدعي.
 
 License license = new License();
-license.setLicense(\"MyLicense.lic\");
-## المنشئات
+license.setLicense("MyLicense.lic");
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [License()](#License--) | يقوم بتهيئة نسخة جديدة من هذه الفئة. |
 ## الطرق
@@ -32,8 +32,8 @@ license.setLicense(\"MyLicense.lic\");
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setLicense(InputStream stream)](#setLicense-java.io.InputStream-) | يُرخص المكوّن. |
-| [setLicense(String licenseName)](#setLicense-java.lang.String-) | يُرخص المكوّن. |
+| [setLicense(InputStream stream)](#setLicense-java.io.InputStream-) | يرخص المكوّن. |
+| [setLicense(String licenseName)](#setLicense-java.lang.String-) | يرخص المكوّن. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -46,10 +46,10 @@ public License()
 
 يقوم بتهيئة نسخة جديدة من هذه الفئة.
 
-في هذا المثال، سيتم محاولة العثور على ملف ترخيص يُدعى MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المدمجة للتجميع المستدعي.
+في هذا المثال، سيتم محاولة العثور على ملف ترخيص باسم MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المضمنة للتجميع المستدعي.
 
 License license = new License();
-license.setLicense(\"MyLicense.lic\");
+license.setLicense("MyLicense.lic");
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -108,11 +108,11 @@ public void setLicense(InputStream stream)
 ```
 
 
-يُرخص المكوّن.
+يرخص المكوّن.
 
 دفق يحتوي على الترخيص.
 
-استخدم هذه الطريقة لتحميل ترخيص من دفق.
+استخدم هذه الطريقة لتحميل الترخيص من دفق.
 
 License license = new License();
 license.setLicense(myStream);
@@ -120,7 +120,7 @@ license.setLicense(myStream);
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | java.io.InputStream | دفق الترخيص |
+| stream | java.io.InputStream | دفق الترخيص |
 
 ### setLicense(String licenseName) {#setLicense-java.lang.String-}
 ```
@@ -128,7 +128,7 @@ public void setLicense(String licenseName)
 ```
 
 
-يُرخص المكوّن.
+يرخص المكوّن.
 
 يحاول العثور على الترخيص في المواقع التالية:
 
@@ -136,15 +136,15 @@ public void setLicense(String licenseName)
 
 2. مجلد ملف jar الخاص بالمكوّن.
 
-في هذا المثال، سيتم محاولة العثور على ملف ترخيص يُدعى MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المدمجة للتجميع المستدعي.
+في هذا المثال، سيتم محاولة العثور على ملف ترخيص باسم MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المضمنة للتجميع المستدعي.
 
 License license = new License();
-license.setLicense(\"MyLicense.lic\");
+license.setLicense("MyLicense.lic");
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| licenseName | java.lang.String | يمكن أن يكون اسم ملف كامل أو مختصر أو اسم مورد مدمج. استخدم سلسلة فارغة للتبديل إلى وضع التقييم. |
+| licenseName | java.lang.String | يمكن أن يكون اسم ملف كامل أو قصير أو اسم مورد مضمّن. استخدم سلسلة فارغة للتبديل إلى وضع التقييم |
 
 ### toString() {#toString--}
 ```

@@ -1,6 +1,6 @@
 ---
 title: "CffEncoding"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل ترميز _font الخاص بـ CFF."
 type: docs
 weight: 18
@@ -20,21 +20,21 @@ public class CffEncoding implements IFontEncoding, ISupportsNameAddressing
 
 | طريقة | الوصف |
 | --- | --- |
-| [decodeToGid(long charCode)](#decodeToGid-long-) | يحصل على Gid لرمز الحرف الممرّر. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | طريقة فك تشفير معلمة. |
-| [encode(long gid, long charCode)](#encode-long-long-) | يقوم بترميز الحرف. |
+| [decodeToGid(long charCode)](#decodeToGid-long-) | يحصل على Gid لرمز charCode الممرَّر. |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | طريقة فك التشفير المعلمة. |
+| [encode(long gid, long charCode)](#encode-long-long-) | يقوم بترميز glyph. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | يرجع خريطة الاسم إلى ترميز رمز الحرف. |
-| [getNameToGidIndex()](#getNameToGidIndex--) | يرجع خريطة الاسم إلى ترميز رمز الحرف. |
-| [getNameToSidIndex()](#getNameToSidIndex--) | يرجع خريطة الاسم إلى ترميز رمز الحرف. |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | يعيد خريطة الترميز من الاسم إلى رمز الحرف. |
+| [getNameToGidIndex()](#getNameToGidIndex--) | يعيد خريطة الترميز من الاسم إلى رمز الحرف. |
+| [getNameToSidIndex()](#getNameToSidIndex--) | يعيد خريطة الترميز من الاسم إلى رمز الحرف. |
 | [getSidName(int sid)](#getSidName-int-) | يحصل على الاسم للـ SID المحدد. |
-| [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | يفك تشفير Gid إلى Unicode. |
+| [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | يفكّ تشفير Gid إلى Unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | يفك تشفير Unicode ويعيد glyph id. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | يفك تشفير Unicode ويعيد معرف glyph. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -44,12 +44,12 @@ public GlyphId decodeToGid(long charCode)
 ```
 
 
-يحصل على Gid لرمز الحرف الممرّر. تم تصميم هذه الطريقة لخطوط CFF CIDFonts، حيث يجب أن يكون charCode قيمة CID صالحة. معرف الشكل (Glyph id) هو رقم فريد لشكل، وهو يعتمد على نوع \_font. يمكن أن يكون معرف شكل خط CFF Font مثالًا من الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ).
+يحصل على Gid لرمز charCode الممرَّر. تم تصميم هذه الطريقة لـ CFF CIDFonts، حيث يجب أن يكون charCode قيمة CID صالحة. Glyph id هو رقم فريد للرمز، وهو يعتمد على نوع \\_font. يمكن أن يكون Glyph id في خط CFF مثالاً من فئة ( GlyphStringId ) أو فئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charCode | long | رمز الحرف (CID) للحصول على معرف الشكل. |
+| charCode | long | رمز الحرف (CID) للحصول على معرف الرمز. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to CID passed.
@@ -59,13 +59,13 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-طريقة فك ترميز معلمة. غير مدعومة لنوع خط CFF.
+طريقة فك الترميز المعلمة. غير مدعومة لنوع خط CFF.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | تنفيذ واجهة IEncodingParameters. |
-| charCode | long | رمز الحرف للحصول على معرف الحرف. |
+| charCode | long | رمز الحرف للحصول على معرف glyph. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to charCode passed.
@@ -75,13 +75,13 @@ public void encode(long gid, long charCode)
 ```
 
 
-يقوم بترميز الشكل. غير مدعومة لأنواع خطوط CFF.
+يقوم بترميز الرمز. غير مدعومة لأنواع خطوط CFF.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | long | معرف الشكل |
-| charCode | long | CharCode المرتبط بمعرف الشكل. |
+| gid | long | معرف Glyph |
+| charCode | long | CharCode المرتبط بمعرف Glyph. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -114,7 +114,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-يعيد خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط.
+يرجع خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -124,7 +124,7 @@ public NameToCodeMap getNameToGidIndex()
 ```
 
 
-يعيد خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط.
+يرجع خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -134,7 +134,7 @@ public NameToCodeMap getNameToSidIndex()
 ```
 
 
-يعيد خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط.
+يرجع خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -149,25 +149,25 @@ public String getSidName(int sid)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | int | معرف السلسلة. |
+| sid | int | معرف String. |
 
 **Returns:**
-java.lang.String - الاسم من فهرس السلسلة إذا وجد.
+java.lang.String - الاسم من فهرس String إذا تم العثور عليه.
 ### gidToUnicode(GlyphId gid) {#gidToUnicode-com.aspose.font.GlyphId-}
 ```
 public long gidToUnicode(GlyphId gid)
 ```
 
 
-يفك ترميز Gid إلى يونيكود. معرف الشكل هو رقم فريد لشكل، وهو يعتمد على نوع \_font. يمكن أن يكون معرف شكل خط CFF Font مثالًا من الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ).
+يفك تشفير Gid إلى يونيكود. Glyph id هو رقم فريد للرمز، وهو يعتمد على نوع \\_font. يمكن أن يكون Glyph id في خط CFF مثالاً من فئة ( GlyphStringId ) أو فئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | [GlyphId](../../com.aspose.font/glyphid) | معرف الحرف للرمز المراد فك تشفيره. |
+| gid | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph للرمز المراد فك تشفيره. |
 
 **Returns:**
-long - قيمة Unicode المتعلقة بمعرف الحرف الممرَّر.
+long - قيمة Unicode المتعلقة بمعرف glyph الممرَّر.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -210,12 +210,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-يفك ترميز يونيكود ويعيد معرف الشكل. معرف الشكل هو رقم فريد لشكل، وهو يعتمد على نوع \_font. يمكن أن يكون معرف شكل خط CFF Font مثالًا من الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ).
+يفك تشفير يونيكود ويعيد معرف Glyph. Glyph id هو رقم فريد للرمز، وهو يعتمد على نوع \\_font. يمكن أن يكون Glyph id في خط CFF مثالاً من فئة ( GlyphStringId ) أو فئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | long | Unicode للحصول على معرف الحرف. |
+| unicode | long | Unicode للحصول على معرف glyph. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

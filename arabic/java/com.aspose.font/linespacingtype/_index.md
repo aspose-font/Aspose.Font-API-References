@@ -1,6 +1,6 @@
 ---
 title: "RenderingUtils.LineSpacingType"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "نوع تباعد السطر."
 type: docs
 weight: 10
@@ -17,8 +17,8 @@ public enum RenderingUtils.LineSpacingType extends Enum<RenderingUtils.LineSpaci
 
 | حقل | الوصف |
 | --- | --- |
-| [PercentOfFontHeight](#PercentOfFontHeight) | قيمة تباعد السطر مُحددة بنسبة من ارتفاع الخط. |
-| [Pixels](#Pixels) | قيمة تباعد السطر مُحددة بالبكسلات. |
+| [PercentOfFontHeight](#PercentOfFontHeight) | قيمة تباعد السطر مضبوطة كنسبة من ارتفاع الخط. |
+| [Pixels](#Pixels) | قيمة تباعد السطر مضبوطة بالبكسلات. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -46,7 +46,7 @@ public static final RenderingUtils.LineSpacingType PercentOfFontHeight
 ```
 
 
-قيمة تباعد السطر مُحددة بنسبة من ارتفاع الخط.
+قيمة تباعد السطر مضبوطة كنسبة من ارتفاع الخط.
 
 ### Pixels {#Pixels}
 ```
@@ -54,7 +54,7 @@ public static final RenderingUtils.LineSpacingType Pixels
 ```
 
 
-قيمة تباعد السطر مُحددة بالبكسلات.
+قيمة تباعد السطر مضبوطة بالبكسلات.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

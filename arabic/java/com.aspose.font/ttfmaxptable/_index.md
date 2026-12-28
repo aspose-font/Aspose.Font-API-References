@@ -1,9 +1,9 @@
 ---
 title: "TtfMaxpTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول maxp لملف الخط TTF"
 type: docs
-weight: 104
+weight: 113
 url: /ar/java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -19,25 +19,25 @@ public class TtfMaxpTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMaxComponentContours()](#getMaxComponentContours--) | يحصل على uint16 maxComponentContours الخطوط في الحرف المركب. |
-| [getMaxComponentDepth()](#getMaxComponentDepth--) | يحصل على uint16 maxComponentDepth مستويات التكرار، تُضبط إلى 0 إذا كان الخط يحتوي فقط على حروف بسيطة. |
-| [getMaxComponentElements()](#getMaxComponentElements--) | يحصل على uint16 maxComponentElements عدد الحروف المشار إليها في المستوى الأعلى. |
-| [getMaxComponentPoints()](#getMaxComponentPoints--) | يحصل على uint16 maxComponentPoints النقاط في الحرف المركب. |
-| [getMaxContours()](#getMaxContours--) | يحصل على uint16 maxContours الخطوط في الحرف غير المركب. |
-| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | يحصل على uint16 maxFunctionDefs عدد الـ FDEFs. |
-| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | يحصل على uint16 maxInstructionDefs عدد الـ IDEFs. |
-| [getMaxPoints()](#getMaxPoints--) | يحصل على uint16 maxPoints النقاط في الحرف غير المركب. |
-| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | يحصل على uint16 maxSizeOfInstructions عدد البايتات لتعليمات الحرف. |
-| [getMaxStackElements()](#getMaxStackElements--) | يحصل على uint16 maxStackElements أقصى عمق للمكدس. |
-| [getMaxStorage()](#getMaxStorage--) | يحصل على uint16 maxStorage عدد مواقع مساحة التخزين. |
-| [getMaxTwilightPoints()](#getMaxTwilightPoints--) | يحصل على uint16 maxTwilightPoints النقاط المستخدمة في منطقة الشفق (Z0). |
-| [getMaxZones()](#getMaxZones--) | يحصل على uint16 maxZones مُضبط إلى 2. |
-| [getNumGlyphs()](#getNumGlyphs--) | يحصل على uint16 numGlyphs عدد الحروف في الخط. |
+| [getMaxComponentContours()](#getMaxComponentContours--) | Gets uint16 maxComponentContours contours in compound glyph. |
+| [getMaxComponentDepth()](#getMaxComponentDepth--) | Gets uint16 maxComponentDepth levels of recursion, set to 0 if font has only simple glyphs. |
+| [getMaxComponentElements()](#getMaxComponentElements--) | Gets uint16 maxComponentElements number of glyphs referenced at top level. |
+| [getMaxComponentPoints()](#getMaxComponentPoints--) | Gets uint16 maxComponentPoints points in compound glyph. |
+| [getMaxContours()](#getMaxContours--) | Gets uint16 maxContours contours in non-compound glyph. |
+| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Gets uint16 maxFunctionDefs number of FDEFs. |
+| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Gets uint16 maxInstructionDefs number of IDEFs. |
+| [getMaxPoints()](#getMaxPoints--) | Get uint16 maxPoints points in non-compound glyph. |
+| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Gets uint16 maxSizeOfInstructions byte count for glyph instructions. |
+| [getMaxStackElements()](#getMaxStackElements--) | Gets uint16 maxStackElements maximum stack depth. |
+| [getMaxStorage()](#getMaxStorage--) | Gets uint16 maxStorage number of Storage Area locations. |
+| [getMaxTwilightPoints()](#getMaxTwilightPoints--) | Gets uint16 maxTwilightPoints points used in Twilight Zone (Z0). |
+| [getMaxZones()](#getMaxZones--) | Gets uint16 maxZones set to 2. |
+| [getNumGlyphs()](#getNumGlyphs--) | Gets uint16 numGlyphs the number of glyphs in the Font. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
-| [getTableVersion()](#getTableVersion--) | يحصل على نسخة التنسيق. |
+| [getTableVersion()](#getTableVersion--) | Gets format \_version. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
-| [getVersion()](#getVersion--) | يحصل على الإصدار الثابت 0x00010000 إذا (الإصدار 1.0). |
+| [getVersion()](#getVersion--) | يحصل على الإصدار الثابت \\_version 0x00010000 إذا (\\_version 1.0). |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -76,7 +76,7 @@ public int getMaxComponentContours()
 ```
 
 
-يحصل على uint16 maxComponentContours الخطوط في الحرف المركب.
+Gets uint16 maxComponentContours contours in compound glyph.
 
 **Returns:**
 int - UInt16 maxComponentContours الخطوط في الحرف المركب.
@@ -86,17 +86,17 @@ public int getMaxComponentDepth()
 ```
 
 
-يحصل على uint16 maxComponentDepth مستويات التكرار، تُضبط إلى 0 إذا كان الخط يحتوي فقط على حروف بسيطة.
+Gets uint16 maxComponentDepth levels of recursion, set to 0 if font has only simple glyphs.
 
 **Returns:**
-int - Uint16 maxComponentDepth مستويات التكرار، تُضبط إلى 0 إذا كان الخط يحتوي فقط على حروف بسيطة.
+int - Uint16 maxComponentDepth مستويات التكرار، اضبطها إلى 0 إذا كان الخط يحتوي فقط على حروف بسيطة.
 ### getMaxComponentElements() {#getMaxComponentElements--}
 ```
 public int getMaxComponentElements()
 ```
 
 
-يحصل على uint16 maxComponentElements عدد الحروف المشار إليها في المستوى الأعلى.
+Gets uint16 maxComponentElements number of glyphs referenced at top level.
 
 **Returns:**
 int - UInt16 maxComponentElements عدد الحروف المشار إليها في المستوى الأعلى.
@@ -106,7 +106,7 @@ public int getMaxComponentPoints()
 ```
 
 
-يحصل على uint16 maxComponentPoints النقاط في الحرف المركب.
+Gets uint16 maxComponentPoints points in compound glyph.
 
 **Returns:**
 int - UInt16 maxComponentPoints النقاط في الحرف المركب.
@@ -116,7 +116,7 @@ public int getMaxContours()
 ```
 
 
-يحصل على uint16 maxContours الخطوط في الحرف غير المركب.
+Gets uint16 maxContours contours in non-compound glyph.
 
 **Returns:**
 int - UInt16 maxContours الخطوط في الحرف غير المركب.
@@ -126,27 +126,27 @@ public int getMaxFunctionDefs()
 ```
 
 
-يحصل على uint16 maxFunctionDefs عدد الـ FDEFs.
+Gets uint16 maxFunctionDefs number of FDEFs.
 
 **Returns:**
-int - UInt16 maxFunctionDefs عدد الـ FDEFs.
+int - UInt16 maxFunctionDefs عدد تعريفات FDEF.
 ### getMaxInstructionDefs() {#getMaxInstructionDefs--}
 ```
 public int getMaxInstructionDefs()
 ```
 
 
-يحصل على uint16 maxInstructionDefs عدد الـ IDEFs.
+Gets uint16 maxInstructionDefs number of IDEFs.
 
 **Returns:**
-int - UInt16 maxInstructionDefs عدد الـ IDEFs.
+int - UInt16 maxInstructionDefs عدد تعريفات IDEF.
 ### getMaxPoints() {#getMaxPoints--}
 ```
 public int getMaxPoints()
 ```
 
 
-يحصل على uint16 maxPoints النقاط في الحرف غير المركب.
+Get uint16 maxPoints points in non-compound glyph.
 
 **Returns:**
 int - UInt16 maxPoints النقاط في الحرف غير المركب.
@@ -156,7 +156,7 @@ public int getMaxSizeOfInstructions()
 ```
 
 
-يحصل على uint16 maxSizeOfInstructions عدد البايتات لتعليمات الحرف.
+Gets uint16 maxSizeOfInstructions byte count for glyph instructions.
 
 **Returns:**
 int - UInt16 maxSizeOfInstructions عدد البايتات لتعليمات الحرف.
@@ -166,7 +166,7 @@ public int getMaxStackElements()
 ```
 
 
-يحصل على uint16 maxStackElements أقصى عمق للمكدس.
+Gets uint16 maxStackElements maximum stack depth.
 
 **Returns:**
 int - UInt16 maxStackElements أقصى عمق للمكدس.
@@ -176,7 +176,7 @@ public int getMaxStorage()
 ```
 
 
-يحصل على uint16 maxStorage عدد مواقع مساحة التخزين.
+Gets uint16 maxStorage number of Storage Area locations.
 
 **Returns:**
 int - UInt16 maxStorage عدد مواقع مساحة التخزين.
@@ -186,7 +186,7 @@ public int getMaxTwilightPoints()
 ```
 
 
-يحصل على uint16 maxTwilightPoints النقاط المستخدمة في منطقة الشفق (Z0).
+Gets uint16 maxTwilightPoints points used in Twilight Zone (Z0).
 
 **Returns:**
 int - UInt16 maxTwilightPoints النقاط المستخدمة في منطقة الشفق (Z0).
@@ -196,17 +196,17 @@ public int getMaxZones()
 ```
 
 
-يحصل على uint16 maxZones مُضبط إلى 2.
+Gets uint16 maxZones set to 2.
 
 **Returns:**
-int - Uint16 maxZones تُضبط إلى 2.
+int - Uint16 maxZones ضبط إلى 2.
 ### getNumGlyphs() {#getNumGlyphs--}
 ```
 public int getNumGlyphs()
 ```
 
 
-يحصل على uint16 numGlyphs عدد الحروف في الخط.
+Gets uint16 numGlyphs the number of glyphs in the Font.
 
 **Returns:**
 int - UInt16 numGlyphs عدد الحروف في الخط.
@@ -219,17 +219,17 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTableVersion() {#getTableVersion--}
 ```
 public Version16Dot16 getTableVersion()
 ```
 
 
-يحصل على إصدار التنسيق. استخدم الخصائص MajorNumber و MinorNUmber للكائن Version16Dot16 في التدوين الست عشري لتحديد الإصدار المستخدم.
+يحصل على تنسيق \\_version. استخدم الخصائص MajorNumber و MinorNUmber للكائن Version16Dot16 في الترميز السداسي عشري لاكتشاف \\_version المستخدم.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-يحصل على الإصدار الثابت 0x00010000 إذا (الإصدار 1.0). مهمل، استخدم الخاصية TableVersion بدلاً من ذلك.
+يحصل على الإصدار الثابت \\_version 0x00010000 إذا (\\_version 1.0). مهمل، استخدم خاصية TableVersion بدلاً من ذلك.
 
 **Returns:**
-float - الإصدار الثابت 0x00010000 إذا (الإصدار 1.0).
+float - Fixed \\_version 0x00010000 إذا (\\_version 1.0).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

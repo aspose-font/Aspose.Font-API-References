@@ -1,9 +1,9 @@
 ---
 title: "ISupportsNameAddressing"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد الأعضاء الذين يخصون الترميزات التي تدعم عنونة أسماء الحروف"
 type: docs
-weight: 132
+weight: 143
 url: /ar/java/com.aspose.font/isupportsnameaddressing/
 ---```
 public interface ISupportsNameAddressing

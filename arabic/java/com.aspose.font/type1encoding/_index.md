@@ -1,9 +1,9 @@
 ---
 title: "Type1Encoding"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل ترميز خط Type1."
 type: docs
-weight: 114
+weight: 125
 url: /ar/java/com.aspose.font/type1encoding/
 ---
 **Inheritance:**
@@ -20,18 +20,18 @@ public class Type1Encoding implements IFontEncoding, ISupportsNameAddressing
 
 | طريقة | الوصف |
 | --- | --- |
-| [decodeToGid(long charCode)](#decodeToGid-long-) | يفك تشفير Gid إلى Unicode. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | طريقة فك تشفير معلمة. |
-| [encode(long gid, long charCode)](#encode-long-long-) | يقوم بترميز الحرف. |
+| [decodeToGid(long charCode)](#decodeToGid-long-) | يفكّ تشفير Gid إلى Unicode. |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | طريقة فك التشفير المعلمة. |
+| [encode(long gid, long charCode)](#encode-long-long-) | يقوم بترميز glyph. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | يرجع خريطة الاسم إلى ترميز رمز الحرف. |
-| [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | يفك تشفير Gid إلى Unicode. |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | يعيد خريطة الترميز من الاسم إلى رمز الحرف. |
+| [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | يفكّ تشفير Gid إلى Unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | يرجع GlyphId للـ Unicode. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | يعيد GlyphId للـ Unicode. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -41,12 +41,12 @@ public GlyphId decodeToGid(long charCode)
 ```
 
 
-يفك تشفير Gid إلى Unicode. معرف الحرف (Glyph id) هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم الحرف، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id).
+يفكّ تشفير Gid إلى Unicode. Glyph id هو رقم فريد للرمز، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، وهو مثال على الفئة ( GlyphStringId ). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charCode | long | رمز الحرف للحصول على معرف الحرف. |
+| charCode | long | رمز الحرف للحصول على معرف glyph. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -56,7 +56,7 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-طريقة فك تشفير معلمة. غير مدعومة لنوع الخط Type1.
+طريقة فك التشفير المعلمة. غير مدعومة لنوع الخط Type1.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -72,13 +72,13 @@ public void encode(long gid, long charCode)
 ```
 
 
-يقوم بترميز الحرف. بالنسبة لخطوط TTF يكون رمز الحرف هو Unicode. غير مدعومة لأنواع الخط Type1.
+يقوم بترميز glyph. بالنسبة لخطوط TTF، رمز الحرف هو Unicode. غير مدعومة لأنواع الخط Type1.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | long | معرف الرمز. |
-| charCode | long | رمز الحرف المرتبط بمعرف الحرف. |
+| gid | long | معرف Glyph. |
+| charCode | long | رمز الحرف المرتبط بمعرف glyph. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -111,7 +111,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-يرجع خريطة الاسم إلى ترميز رمز الحرف. ملاحظة: رمز الحرف ليس Unicode. رمز الحرف هو فهرس حرف في "جدول" ترميز الخط.
+يعيد خريطة الترميز من الاسم إلى رمز الحرف. ملاحظة: رمز الحرف ليس Unicode. رمز الحرف هو فهرس حرف في "جدول" ترميز الخط.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -121,15 +121,15 @@ public long gidToUnicode(GlyphId gid)
 ```
 
 
-يفك تشفير Gid إلى Unicode. معرف الحرف (Glyph id) هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم الحرف، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id).
+يفكّ تشفير Gid إلى Unicode. Glyph id هو رقم فريد للرمز، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، وهو مثال على الفئة ( GlyphStringId ). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | [GlyphId](../../com.aspose.font/glyphid) | معرف الحرف للرمز المراد فك تشفيره. |
+| gid | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph للرمز المراد فك تشفيره. |
 
 **Returns:**
-long - قيمة Unicode المتعلقة بمعرف الحرف الممرَّر.
+long - قيمة Unicode المتعلقة بمعرف glyph الممرَّر.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -172,12 +172,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-يرجع GlyphId للـ Unicode. أو notdef إذا كان الخط لا يحتوي على حرف للـ Unicode. معرف الحرف (Glyph id) هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم الحرف، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id).
+يعيد GlyphId للـ Unicode. أو notdef إذا كان الخط لا يحتوي على glyph للـ Unicode. Glyph id هو رقم فريد للرمز، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، وهو مثال على الفئة ( GlyphStringId ). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ( GlyphUInt32Id ).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | long | Unicode للحصول على معرف الحرف. |
+| unicode | long | Unicode للحصول على معرف glyph. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

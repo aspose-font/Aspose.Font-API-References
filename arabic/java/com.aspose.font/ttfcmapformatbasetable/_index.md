@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormatBaseTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل الفئة الأساسية للجدول الفرعي CMap."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل الفئة الأساسية لجدول فرعي CMap."
 type: docs
-weight: 88
+weight: 96
 url: /ar/java/com.aspose.font/ttfcmapformatbasetable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class TtfCMapFormatBaseTable
 ```
 
-يمثل الفئة الأساسية للجدول الفرعي CMap.
+يمثل الفئة الأساسية لجدول فرعي CMap.
 ## الطرق
 
 | طريقة | الوصف |
@@ -20,7 +20,7 @@ public class TtfCMapFormatBaseTable
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllCodes()](#getAllCodes--) | يحصل على جميع الرموز من جدول فرعي CMap الحالي. |
 | [getClass()](#getClass--) |  |
-| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | يحصل على فهرس glyph لرمز حرف معين. |
+| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | يحصل على فهرس glyph لرمز حرف معين |
 | [getPlatformId()](#getPlatformId--) | يحصل على PlatformId. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | يحصل على PlatformSpecificId. |
 | [hashCode()](#hashCode--) |  |
@@ -71,7 +71,7 @@ public long getGlyphIndex(long charCode)
 ```
 
 
-يحصل على فهرس glyph لرمز حرف معين.
+يحصل على فهرس glyph لرمز حرف معين
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -79,7 +79,7 @@ public long getGlyphIndex(long charCode)
 | charCode | long | رمز الحرف |
 
 **Returns:**
-long - فهرس الحرف.
+long - فهرس الشكل.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()
@@ -89,7 +89,7 @@ public int getPlatformId()
 يحصل على PlatformId.
 
 **Returns:**
-int - معرف المنصة.
+int - PlatformId.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -99,7 +99,7 @@ public int getPlatformSpecificId()
 يحصل على PlatformSpecificId.
 
 **Returns:**
-int - معرف المنصة المحدد.
+int - PlatformSpecificId.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

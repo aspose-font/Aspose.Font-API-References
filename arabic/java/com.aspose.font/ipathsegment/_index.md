@@ -1,9 +1,9 @@
 ---
 title: "IPathSegment"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تمثل واجهة أي مقطع مسار."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل واجهة أي مقطع مسار."
 type: docs
-weight: 131
+weight: 142
 url: /ar/java/com.aspose.font/ipathsegment/
 ---
 **All Implemented Interfaces:**
@@ -12,13 +12,13 @@ java.lang.Cloneable
 public interface IPathSegment extends Cloneable
 ```
 
-تمثل واجهة أي مقطع مسار.
+يمثل واجهة أي مقطع مسار.
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [copy()](#copy--) | ينشئ نسخة من كائن الجزء. |
-| [shift(double dx, double dy)](#shift-double-double-) | ينفّذ إزاحة باستخدام إحداثيات x و y. |
+| [shift(double dx, double dy)](#shift-double-double-) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 ### copy() {#copy--}
 ```
@@ -36,13 +36,13 @@ public abstract void shift(double dx, double dy)
 ```
 
 
-ينفّذ إزاحة باستخدام إحداثيات x و y.
+ينفذ إزاحة بواسطة إحداثيات x و y.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dx | double | قيمة dx. |
-| dy | double | قيمة dy. |
+| dx | double | القيمة dx. |
+| dy | double | القيمة dy. |
 
 ### transform(TransformationMatrix matrix) {#transform-com.aspose.font.TransformationMatrix-}
 ```

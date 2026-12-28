@@ -1,9 +1,9 @@
 ---
 title: "NameToCodeMap"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل خريطة الاسم إلى الرمز."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل خريطة الاسم إلى الشيفرة."
 type: docs
-weight: 70
+weight: 73
 url: /ar/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object
 public class NameToCodeMap
 ```
 
-يمثل خريطة الاسم إلى الرمز.
+يمثل خريطة الاسم إلى الشيفرة.
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [containsKey(String name)](#containsKey-java.lang.String-) | يعيد true في حالة وجود المفتاح بالفعل في الخريطة. |
+| [containsKey(String name)](#containsKey-java.lang.String-) | يرجع true في حال كان المفتاح موجودًا بالفعل في الخريطة. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(String name)](#get-java.lang.String-) | يحصل على الرمز بالاسم. |
 | [getClass()](#getClass--) |  |
-| [getKeys()](#getKeys--) | يعيد مجموعة أسماء السلاسل. |
+| [getKeys()](#getKeys--) | يرجع مجموعة أسماء السلاسل. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -36,15 +36,15 @@ public boolean containsKey(String name)
 ```
 
 
-يعيد true في حالة وجود المفتاح بالفعل في الخريطة.
+يرجع true في حال كان المفتاح موجودًا بالفعل في الخريطة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم | java.lang.String | اسم الرمز. |
+| الاسم | java.lang.String | اسم Glyph. |
 
 **Returns:**
-boolean - صحيح أو خطأ.
+boolean - True أو false.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -71,10 +71,10 @@ public int get(String name)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم | java.lang.String | اسم الرمز. |
+| الاسم | java.lang.String | اسم Glyph. |
 
 **Returns:**
-int - رمز الحرف.
+int - رمز Glyph.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -91,7 +91,7 @@ public Collection<String> getKeys()
 ```
 
 
-يعيد مجموعة أسماء السلاسل.
+يرجع مجموعة أسماء السلاسل.
 
 **Returns:**
 java.util.Collection<java.lang.String> - مجموعة أسماء السلاسل.

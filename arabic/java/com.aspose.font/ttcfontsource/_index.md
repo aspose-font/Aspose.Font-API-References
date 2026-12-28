@@ -1,9 +1,9 @@
 ---
 title: "TtcFontSource"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل مصدر خط TTC."
 type: docs
-weight: 80
+weight: 88
 url: /ar/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -16,19 +16,19 @@ public class TtcFontSource implements IFontSource
 ```
 
 يمثل مصدر خط TTC.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | ينشئ مصدر خط TTC استنادًا إلى كائن تدفق IStreamSource المقدم. |
-| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | ينشئ مصدر خط TTC استنادًا إلى مسار ملف مجموعة خطوط ttc. |
+| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | ينشئ مصدر خط TTC بناءً على كائن تدفق IStreamSource المقدم. |
+| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | ينشئ مصدر خط TTC بناءً على مسار ملف مجموعة خطوط ttc. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontDefinitions()](#getFontDefinitions--) | يرجع مصفوفة تعريف الخط لمصدر خط TTC. |
+| [getFontDefinitions()](#getFontDefinitions--) | يعيد مصفوفة تعريف الخط لمصدر خط TTC. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,12 +42,12 @@ public TtcFontSource(StreamSource source)
 ```
 
 
-ينشئ مصدر خط TTC استنادًا إلى كائن تدفق IStreamSource المقدم.
+ينشئ مصدر خط TTC بناءً على كائن تدفق IStreamSource المقدم.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| source | [StreamSource](../../com.aspose.font/streamsource) | تدفق المصدر لاستخراج بيانات مجموعة خطوط TTC منه. |
+| source | [StreamSource](../../com.aspose.font/streamsource) | دفق المصدر لاستخراج بيانات مجموعة خطوط TTC منه. |
 
 ### TtcFontSource(String filePath) {#TtcFontSource-java.lang.String-}
 ```
@@ -55,7 +55,7 @@ public TtcFontSource(String filePath)
 ```
 
 
-ينشئ مصدر خط TTC استنادًا إلى مسار ملف مجموعة خطوط ttc.
+ينشئ مصدر خط TTC بناءً على مسار ملف مجموعة خطوط ttc.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -93,7 +93,7 @@ public FontDefinition[] getFontDefinitions()
 ```
 
 
-يرجع مصفوفة تعريف الخط لمصدر خط TTC.
+يعيد مصفوفة تعريف الخط لمصدر خط TTC.
 
 **Returns:**
 com.aspose.font.FontDefinition[] - جميع تعريفات الخطوط من مصدر خط TTC.

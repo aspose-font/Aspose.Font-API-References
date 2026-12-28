@@ -1,9 +1,9 @@
 ---
 title: "TtfOs2Table"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول OS/2 لملف الخط TTF."
 type: docs
-weight: 106
+weight: 115
 url: /ar/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -24,7 +24,7 @@ public class TtfOs2Table extends TtfTableBase
 | [getFSType()](#getFSType--) | يحصل على قيمة FSType. |
 | [getLicenseFlags()](#getLicenseFlags--) | يحصل على العلامات المضمنة (fsType) في تمثيل الكائن. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
-| [getPanose()](#getPanose--) | تُستخدم سلسلة الأرقام المكوّنة من 10 بايتات هذه لوصف الخصائص البصرية للخط المعطى. |
+| [getPanose()](#getPanose--) | تُستخدم سلسلة الأرقام المكوّنة من 10 بايتات لوصف الخصائص البصرية للخط المعطى. |
 | [getSCapHeight()](#getSCapHeight--) | يحصل على قيمة SCapHeight. |
 | [getSFamilyClass()](#getSFamilyClass--) | هذا المعامل هو تصنيف لتصميم عائلة الخط. |
 | [getSTypoAscender()](#getSTypoAscender--) | يحصل على قيمة STypoAscender. |
@@ -44,7 +44,7 @@ public class TtfOs2Table extends TtfTableBase
 | [getUSMaxContext()](#getUSMaxContext--) | يحصل على قيمة USMaxContext. |
 | [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | يحصل على قيمة USUpperOpticalPointSize. |
 | [getUSWeightClass()](#getUSWeightClass--) | يشير إلى الوزن البصري (درجة السواد أو سمك الخطوط) للأحرف في الخط. |
-| [getUSWidthClass()](#getUSWidthClass--) | يشير إلى تغيير نسبي عن نسبة العرض إلى الارتفاع الطبيعية كما يحددها مصمم الخط للرموز في الخط. |
+| [getUSWidthClass()](#getUSWidthClass--) | يشير إلى تغيير نسبي عن نسبة العرض إلى الارتفاع العادية كما يحددها مصمم الخط للرموز في الخط. |
 | [getUSWinAscent()](#getUSWinAscent--) | يحصل على قيمة USWinAscent. |
 | [getUSWinDescent()](#getUSWinDescent--) | يحصل على قيمة USWinDescent. |
 | [getVersion()](#getVersion--) | يحصل على قيمة Version. |
@@ -154,17 +154,17 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getPanose() {#getPanose--}
 ```
 public byte[] getPanose()
 ```
 
 
-يتم استخدام سلسلة الأرقام المكونة من 10 بايت هذه لوصف الخصائص البصرية لنوع خط معين. تُستخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة.
+يتم استخدام سلسلة الأرقام المكوّنة من 10 بايت لوصف الخصائص البصرية لنوع الخط المحدد. تُستخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة.
 
 **Returns:**
-byte[] - الخصائص البصرية لنوع خط معين.
+byte[] - الخصائص البصرية لنوع الخط المحدد.
 ### getSCapHeight() {#getSCapHeight--}
 ```
 public short getSCapHeight()
@@ -181,7 +181,7 @@ public short getSFamilyClass()
 ```
 
 
-هذا المعامل هو تصنيف لتصميم عائلة الخط. فئة الخط والفئة الفرعية للخط هي قيم مسجلة تُعيّنها IBM لكل عائلة خط. يُقصد من هذا المعامل استخدامها لاختيار خط بديل عندما لا يكون الخط المطلوب متاحًا.
+هذه المعلمة هي تصنيف لتصميم عائلة الخط. فئة الخط والفئة الفرعية للخط هي قيم مسجلة تُعيّنها IBM لكل عائلة خط. تُستخدم هذه المعلمة لاختيار خط بديل عندما لا يكون الخط المطلوب متاحًا.
 
 **Returns:**
 short - تصنيف تصميم عائلة الخط.
@@ -361,10 +361,10 @@ public int getUSWidthClass()
 ```
 
 
-يشير إلى تغيير نسبي عن نسبة العرض إلى الارتفاع الطبيعية كما يحددها مصمم الخط للرموز في الخط.
+يشير إلى تغيير نسبي عن نسبة العرض إلى الارتفاع العادية كما يحددها مصمم الخط للرموز في الخط.
 
 **Returns:**
-int - تغيير نسبي عن نسبة الأبعاد الطبيعية (العرض إلى الارتفاع) كما حددها مصمم الخط للرموز في الخط.
+int - تغيير نسبي عن نسبة الأبعاد الطبيعية (العرض إلى الارتفاع) كما يحددها مصمم الخط للرموز في الخط.
 ### getUSWinAscent() {#getUSWinAscent--}
 ```
 public int getUSWinAscent()
@@ -404,7 +404,7 @@ public short getXAvgCharWidth()
 يحصل على معامل متوسط عرض الحرف.
 
 **Returns:**
-short - معامل عرض الحرف المتوسط.
+short - معلمة متوسط عرض الحرف.
 ### getYStrikeoutPosition() {#getYStrikeoutPosition--}
 ```
 public short getYStrikeoutPosition()
@@ -504,7 +504,7 @@ public short getYSuperscriptYSize()
 يحصل على قيمة YSuperscriptYSize.
 
 **Returns:**
-قصير - قيمة YSuperscriptYSize.
+short - قيمة YSuperscriptYSize.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
