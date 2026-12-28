@@ -1,7 +1,7 @@
 ---
 title: "MorseAlphabets"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el conjunto de alfabetos compatibles con código Morse"
+description: "Representa el conjunto de alfabetos compatibles con código Morse."
 type: docs
 weight: 15
 url: /es/java/com.aspose.font.textutils/morsealphabets/
@@ -12,18 +12,18 @@ java.lang.Object, java.lang.Enum
 public enum MorseAlphabets extends Enum<MorseAlphabets>
 ```
 
-Representa el conjunto de alfabetos compatibles con código Morse
+Representa el conjunto de alfabetos compatibles con código Morse.
 ## Campos
 
 | Campo | Descripción |
 | --- | --- |
 | [Arabic](#Arabic) | El alfabeto de código árabe. |
 | [Cyrillic](#Cyrillic) | El alfabeto de código cirílico. |
-| [Greek](#Greek) | El alfabeto de código Morse griego. |
+| [Greek](#Greek) | El alfabeto griego de código Morse. |
 | [Hebrew](#Hebrew) | El alfabeto de código hebreo. |
 | [Kurdish](#Kurdish) | El alfabeto de código kurdo. |
-| [Latin](#Latin) | El alfabeto de código Morse latino. |
-| [Persian](#Persian) | El alfabeto de código persa (Farsi). |
+| [Latin](#Latin) | El alfabeto latino de código Morse. |
+| [Persian](#Persian) | El alfabeto persa (Farsi) de código. |
 | [Portuguese](#Portuguese) | El alfabeto de código portugués. |
 ## Métodos
 
@@ -68,7 +68,7 @@ public static final MorseAlphabets Greek
 ```
 
 
-El alfabeto de código Morse griego.
+El alfabeto griego de código Morse.
 
 ### Hebrew {#Hebrew}
 ```
@@ -92,7 +92,7 @@ public static final MorseAlphabets Latin
 ```
 
 
-El alfabeto de código Morse latino.
+El alfabeto latino de código Morse.
 
 ### Persian {#Persian}
 ```
@@ -100,7 +100,7 @@ public static final MorseAlphabets Persian
 ```
 
 
-El alfabeto de código persa (Farsi).
+El alfabeto persa (Farsi) de código.
 
 ### Portuguese {#Portuguese}
 ```

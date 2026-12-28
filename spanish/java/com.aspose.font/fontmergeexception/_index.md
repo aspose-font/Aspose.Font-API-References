@@ -3,7 +3,7 @@ title: "FontMergeException"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa una excepción de combinación de Font."
 type: docs
-weight: 43
+weight: 45
 url: /es/java/com.aspose.font/fontmergeexception/
 ---
 **Inheritance:**

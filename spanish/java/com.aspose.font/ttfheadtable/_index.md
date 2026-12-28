@@ -3,7 +3,7 @@ title: "TtfHeadTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla head del archivo de fuente TTF."
 type: docs
-weight: 99
+weight: 108
 url: /es/java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -20,21 +20,21 @@ Representa la tabla "head" del archivo de fuente TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getCheckSumAdjustment()](#getCheckSumAdjustment--) | Obtiene uint32 checkSumAdjustment. |
 | [getClass()](#getClass--) |  |
-| [getCreated()](#getCreated--) | Obtiene longDateTime creado fecha internacional. |
+| [getCreated()](#getCreated--) | Obtiene longDateTime de la fecha internacional de creación. |
 | [getFlags()](#getFlags--) | Obtiene uint16 flags. |
 | [getFontDirectionHint()](#getFontDirectionHint--) | Obtiene int16 fontDirectionHint. 0 Glifos de dirección mixta; 1 Solo glifos fuertemente de izquierda a derecha; 2 Como 1 pero también contiene neutrales; -1 Solo glifos fuertemente de derecha a izquierda; -2 Como -1 pero también contiene neutrales. |
-| [getFontRevision()](#getFontRevision--) | Obtiene fixed fontRevision establecido por el fabricante de la fuente. |
+| [getFontRevision()](#getFontRevision--) | Obtén fontRevision fijo establecido por el fabricante de la fuente. |
 | [getGlyphDataFormat()](#getGlyphDataFormat--) | Obtiene int16 glyphDataFormat 0 para el formato actual. |
 | [getIndexToLocFormat()](#getIndexToLocFormat--) | Obtiene int16 indexToLocFormat 0 para desplazamientos cortos, 1 para largos. |
 | [getLowestRecPPEM()](#getLowestRecPPEM--) | Obtiene uint16 lowestRecPPEM el tamaño legible más pequeño en píxeles. |
 | [getMacStyle()](#getMacStyle--) | Obtiene uint16 macStyle. |
-| [getMagicNumber()](#getMagicNumber--) | Obtiene uint32 magicNumber establecido en 0x5F0F3CF5. |
-| [getModified()](#getModified--) | Obtiene longDateTime modificado fecha internacional. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getMagicNumber()](#getMagicNumber--) | Obtiene uint32 magicNumber establecido a 0x5F0F3CF5. |
+| [getModified()](#getModified--) | Obtiene longDateTime de la fecha internacional modificada. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Obtiene uint16 unitsPerEM rango de 64 a 16384. |
-| [getVersion()](#getVersion--) | Versión Fixed 0x00010000 si (versión 1.0). |
+| [getVersion()](#getVersion--) | Corregido \_version 0x00010000 si (\_version 1.0). |
 | [getXMax()](#getXMax--) | Obtiene FWord xMax para todas las cajas delimitadoras de glifos. |
 | [getXMin()](#getXMin--) | Obtiene FWord xMin para todas las cajas delimitadoras de glifos. |
 | [getYMax()](#getYMax--) | Obtiene FWord yMax para todas las cajas delimitadoras de glifos. |
@@ -87,10 +87,10 @@ public Date getCreated()
 ```
 
 
-Obtiene longDateTime creado fecha internacional.
+Obtiene longDateTime de la fecha internacional de creación.
 
 **Returns:**
-java.util.Date - LongDateTime creado fecha internacional.
+java.util.Date - LongDateTime fecha internacional creada.
 ### getFlags() {#getFlags--}
 ```
 public int getFlags()
@@ -100,7 +100,7 @@ public int getFlags()
 Obtiene uint16 flags.
 
 **Returns:**
-int - UInt16 flags.
+int - UInt16 banderas.
 ### getFontDirectionHint() {#getFontDirectionHint--}
 ```
 public short getFontDirectionHint()
@@ -117,7 +117,7 @@ public float getFontRevision()
 ```
 
 
-Obtiene fixed fontRevision establecido por el fabricante de la fuente.
+Obtén fontRevision fijo establecido por el fabricante de la fuente.
 
 **Returns:**
 float - Fixed fontRevision establecido por el fabricante de la fuente.
@@ -150,7 +150,7 @@ public int getLowestRecPPEM()
 Obtiene uint16 lowestRecPPEM el tamaño legible más pequeño en píxeles.
 
 **Returns:**
-int - UInt16 lowestRecPPEM el tamaño legible más pequeño en píxeles.
+int - UInt16 lowestRecPPEM tamaño legible más pequeño en píxeles.
 ### getMacStyle() {#getMacStyle--}
 ```
 public int getMacStyle()
@@ -167,7 +167,7 @@ public long getMagicNumber()
 ```
 
 
-Obtiene uint32 magicNumber establecido en 0x5F0F3CF5.
+Obtiene uint32 magicNumber establecido a 0x5F0F3CF5.
 
 **Returns:**
 long - UInt32 magicNumber establecido en 0x5F0F3CF5.
@@ -177,7 +177,7 @@ public Date getModified()
 ```
 
 
-Obtiene longDateTime modificado fecha internacional.
+Obtiene longDateTime de la fecha internacional modificada.
 
 **Returns:**
 java.util.Date - LongDateTime fecha internacional modificada.
@@ -187,20 +187,20 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -227,10 +227,10 @@ public float getVersion()
 ```
 
 
-Versión Fixed 0x00010000 si (versión 1.0).
+Corregido \_version 0x00010000 si (\_version 1.0).
 
 **Returns:**
-float - Versión fija 0x00010000 si (versión 1.0).
+float - Fijo \_version 0x00010000 si (\_version 1.0).
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()

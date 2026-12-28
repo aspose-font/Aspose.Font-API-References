@@ -3,7 +3,7 @@ title: "FontFactory"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Contiene funcionalidad para abrir fuentes de diferentes tipos y otros métodos para crear varios objetos."
 type: docs
-weight: 41
+weight: 43
 url: /es/java/com.aspose.font/fontfactory/
 ---
 **Inheritance:**
@@ -27,10 +27,10 @@ Contiene funcionalidad para abrir fuentes de diferentes tipos y otros métodos p
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Abre una fuente, usando el objeto FontDefinition. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Abre una fuente, usando el tipo de fuente y la matriz de bytes de datos de fuente. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Abre una fuente, usando el tipo de fuente y la fuente de flujo. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Abre una fuente, usando el tipo de fuente y el nombre de archivo de fuente. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Abre una fuente usando el objeto FontDefinition. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Abre una fuente usando el tipo de fuente y el arreglo de bytes de datos de la fuente. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Abre una fuente usando el tipo de fuente y la fuente de flujo. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Abre una fuente usando el tipo de fuente y el nombre del archivo de fuente. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -100,7 +100,7 @@ public Font open(FontDefinition fontDefinition)
 ```
 
 
-Abre una fuente, usando el objeto FontDefinition.
+Abre una fuente usando el objeto FontDefinition.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -115,13 +115,13 @@ public Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Abre una fuente, usando el tipo de fuente y la matriz de bytes de datos de fuente.
+Abre una fuente usando el tipo de fuente y el arreglo de bytes de datos de la fuente.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Tipo de fuente. |
-| fontData | byte[] | Arreglo de bytes para cargar la fuente. |
+| fontData | byte[] | Matriz de bytes para cargar la fuente desde. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -131,7 +131,7 @@ public Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Abre una fuente, usando el tipo de fuente y la fuente de flujo.
+Abre una fuente usando el tipo de fuente y la fuente de flujo.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -147,13 +147,13 @@ public Font open(FontType fontType, String fileName)
 ```
 
 
-Abre una fuente, usando el tipo de fuente y el nombre de archivo de fuente.
+Abre una fuente usando el tipo de fuente y el nombre del archivo de fuente.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Tipo de fuente. |
-| fileName | java.lang.String | Nombre del archivo de fuente. |
+| fileName | java.lang.String | Nombre de archivo de fuente. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.

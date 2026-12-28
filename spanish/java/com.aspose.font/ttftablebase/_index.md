@@ -3,7 +3,7 @@ title: "TtfTableBase"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la definición de tabla TTF."
 type: docs
-weight: 110
+weight: 119
 url: /es/java/com.aspose.font/ttftablebase/
 ---
 **Inheritance:**
@@ -19,7 +19,7 @@ Representa la definición de tabla TTF.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -59,10 +59,10 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

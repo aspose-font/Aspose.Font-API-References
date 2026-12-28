@@ -3,7 +3,7 @@ title: "NameIndexDataProvider"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Proporciona configuraciones comunes a fuentes CFF."
 type: docs
-weight: 68
+weight: 71
 url: /es/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -90,7 +90,7 @@ Obtiene el nombre de la fuente en el índice especificado.
 | índice | int | Índice de fuente. |
 
 **Returns:**
-java.lang.String - Nombre de fuente.
+java.lang.String - Nombre de la fuente.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()

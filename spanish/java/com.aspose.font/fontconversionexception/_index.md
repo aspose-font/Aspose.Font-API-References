@@ -3,7 +3,7 @@ title: "FontConversionException"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa una excepción de conversión de Font."
 type: docs
-weight: 36
+weight: 37
 url: /es/java/com.aspose.font/fontconversionexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontConversionException extends FontException
 ```
 
-Representa una excepción de conversión de Font. La excepción puede lanzarse en caso de errores durante el proceso de conversión de Font.
+Representa una excepción de conversión de fuentes. La excepción puede lanzarse en caso de errores durante el proceso de conversión de fuentes.
 ## Constructores
 
 | Constructor | Descripción |

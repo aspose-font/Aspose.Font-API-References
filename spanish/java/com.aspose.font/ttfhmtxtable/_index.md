@@ -3,7 +3,7 @@ title: "TtfHmtxTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla hmtx del archivo de fuente TTF."
 type: docs
-weight: 101
+weight: 110
 url: /es/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -22,8 +22,8 @@ Representa la tabla "hmtx" del archivo de fuente TTF.
 | [getClass()](#getClass--) |  |
 | [getHMetrics()](#getHMetrics--) | Obtiene métricas horizontales. |
 | [getLeftSidebearings()](#getLeftSidebearings--) | Obtiene los bearings laterales izquierdos. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -53,7 +53,7 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-En la tabla hmtx pueden existir casos en los que el número total de glifos no sea igual a hhea.numberOfHMetrics. Para estos casos la tabla hmtx contiene un arreglo adicional 'leftSideBearing' que corresponde a la propiedad LeftSidebearings. Pero los glifos con índices desde hhea.numOfLongHorMetrics hasta maxp.numGlyphs también tienen anchos. Y estos anchos, de acuerdo con la especificación de la tabla hmtx, tienen los siguientes valores: "Aquí se asume que advanceWidth es el mismo que el advanceWidth de la última entrada anterior".
+En la tabla hmtx pueden existir casos en los que el número total de glifos no sea igual a hhea.numberOfHMetrics. Para estos casos la tabla hmtx contiene una matriz adicional 'leftSideBearing' que corresponde a la propiedad LeftSidebearings. Pero los glifos con índices desde hhea.numOfLongHorMetrics hasta maxp.numGlyphs también tienen anchos. Y estos anchos, de acuerdo con la especificación de la tabla hmtx, tienen los siguientes valores: "Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above".
 
 **Returns:**
 int - Ancho de avance adicional.
@@ -93,20 +93,20 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

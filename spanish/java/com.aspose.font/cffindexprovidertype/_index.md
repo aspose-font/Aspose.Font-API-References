@@ -1,9 +1,9 @@
 ---
 title: "CffIndexProviderType"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Especifica las estructuras INDEX compatibles con la familia de interfaces del proveedor de índices."
+description: "Especifica estructuras INDEX soportadas por la familia de interfaces del proveedor de índices."
 type: docs
-weight: 133
+weight: 144
 url: /es/java/com.aspose.font/cffindexprovidertype/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum CffIndexProviderType extends Enum<CffIndexProviderType>
 ```
 
-Especifica las estructuras INDEX compatibles con la familia de interfaces del proveedor de índices.
+Especifica estructuras INDEX soportadas por la familia de interfaces del proveedor de índices.
 ## Campos
 
 | Campo | Descripción |

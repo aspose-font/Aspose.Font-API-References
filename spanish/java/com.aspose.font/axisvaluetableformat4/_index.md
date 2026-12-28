@@ -1,7 +1,7 @@
 ---
 title: "AxisValueTableFormat4"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el formato 4 de la tabla de valores de eje"
+description: "Representa el formato 4 de la tabla de valores Axis"
 type: docs
 weight: 16
 url: /es/java/com.aspose.font/axisvaluetableformat4/
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axi
 public class AxisValueTableFormat4 extends AxisValueTableBase
 ```
 
-Representa el formato 4 de la tabla de valores de eje
+Representa el formato 4 de la tabla de valores Axis
 ## Constructores
 
 | Constructor | Descripción |
@@ -26,7 +26,7 @@ Representa el formato 4 de la tabla de valores de eje
 | [getAxisValues()](#getAxisValues--) | Matriz de registros AxisValue que proporcionan la combinación de valores de eje, uno para cada eje contribuyente. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Obtiene el campo de indicadores de la tabla de valores del eje. |
-| [getFormat()](#getFormat--) | Obtiene el identificador de formato (número de versión). |
+| [getFormat()](#getFormat--) | Obtiene el identificador de formato (número \_version). |
 | [getValueName()](#getValueName--) | Obtiene el nombre de la tabla 'name' que proporciona una cadena de visualización para este valor de atributo. |
 | [getValueNameId()](#getValueNameId--) | Obtiene el ID de nombre para las entradas en la tabla 'name' que proporcionan una cadena de visualización para este valor de atributo. |
 | [hashCode()](#hashCode--) |  |
@@ -102,10 +102,10 @@ public int getFormat()
 ```
 
 
-Obtiene el identificador de formato (número de versión).
+Obtiene el identificador de formato (número \_version).
 
 **Returns:**
-int - El identificador de formato (número de versión).
+int - El identificador de formato (número \_version).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()

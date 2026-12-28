@@ -3,7 +3,7 @@ title: "TtfTableRepository"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "repositorio de tablas TTF"
 type: docs
-weight: 111
+weight: 120
 url: /es/java/com.aspose.font/ttftablerepository/
 ---
 **Inheritance:**

@@ -3,7 +3,7 @@ title: "MultiLanguageString"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa una cadena multilingüe."
 type: docs
-weight: 66
+weight: 69
 url: /es/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -22,7 +22,7 @@ Representa una cadena multilingüe.
 
 | Método | Descripción |
 | --- | --- |
-| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Agrega una cadena de un idioma específico. |
+| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Agrega una cadena de un idioma específico |
 | [containsString(String str)](#containsString-java.lang.String-) | Devuelve true si la cadena está presente en todas las cadenas de idioma. |
 | [equals(Object objToCompare)](#equals-java.lang.Object-) | Devuelve true si los objetos se consideran iguales. |
 | [getAllLanguageIds()](#getAllLanguageIds--) | Obtiene los identificadores de idioma para todas las cadenas o una matriz vacía si no hay cadenas presentes. |
@@ -56,7 +56,7 @@ public void addLanguageString(String str, int languageId)
 ```
 
 
-Agrega una cadena de un idioma específico.
+Agrega una cadena de un idioma específico
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -90,7 +90,7 @@ Devuelve true si los objetos se consideran iguales.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| objToCompare | java.lang.Object | objeto a comparar con |
+| objToCompare | java.lang.Object | objeto con el que comparar |
 
 **Returns:**
 boolean - resultado de la comparación

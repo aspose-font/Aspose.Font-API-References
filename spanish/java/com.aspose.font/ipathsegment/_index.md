@@ -3,7 +3,7 @@ title: "IPathSegment"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la interfaz de cualquier segmento de ruta."
 type: docs
-weight: 131
+weight: 142
 url: /es/java/com.aspose.font/ipathsegment/
 ---
 **All Implemented Interfaces:**

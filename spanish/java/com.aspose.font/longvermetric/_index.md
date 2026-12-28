@@ -1,7 +1,7 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el registro de métricas verticales."
+description: "Representa el registro de métricas verticales"
 type: docs
 weight: 10
 url: /es/java/com.aspose.font/ttfvmtxtable.longvermetric/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfVmtxTable.LongVerMetric
 ```
 
-Representa el registro de métricas verticales.
+Representa el registro de métricas verticales
 ## Constructores
 
 | Constructor | Descripción |
@@ -25,7 +25,7 @@ Representa el registro de métricas verticales.
 | [clone()](#clone--) |  |
 | [equals(TtfVmtxTable.LongVerMetric obj1, TtfVmtxTable.LongVerMetric obj2)](#equals-com.aspose.font.TtfVmtxTable.LongVerMetric-com.aspose.font.TtfVmtxTable.LongVerMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceHeight()](#getAdvanceHeight--) | Obtiene el valor de altura de avance. |
+| [getAdvanceHeight()](#getAdvanceHeight--) | Obtiene el valor de la altura de avance. |
 | [getClass()](#getClass--) |  |
 | [getTopSideBearing()](#getTopSideBearing--) | Obtiene el valor del margen superior. |
 | [hashCode()](#hashCode--) |  |
@@ -88,10 +88,10 @@ public int getAdvanceHeight()
 ```
 
 
-Obtiene el valor de altura de avance.
+Obtiene el valor de la altura de avance.
 
 **Returns:**
-int - El valor de altura de avance.
+int - El valor de la altura de avance.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()

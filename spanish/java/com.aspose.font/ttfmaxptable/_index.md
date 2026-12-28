@@ -1,9 +1,9 @@
 ---
 title: "TtfMaxpTable"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la tabla maxp del archivo de fuente TTF"
+description: "Representa la tabla maxp del archivo de fuente TTF."
 type: docs
-weight: 104
+weight: 113
 url: /es/java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -20,24 +20,24 @@ Representa la tabla "maxp" del archivo de fuente TTF
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getMaxComponentContours()](#getMaxComponentContours--) | Obtiene uint16 maxComponentContours contornos en glifo compuesto. |
-| [getMaxComponentDepth()](#getMaxComponentDepth--) | Obtiene uint16 maxComponentDepth niveles de recursión, establecido en 0 si la fuente tiene solo glifos simples. |
-| [getMaxComponentElements()](#getMaxComponentElements--) | Obtiene uint16 maxComponentElements número de glifos referenciados en el nivel superior. |
+| [getMaxComponentDepth()](#getMaxComponentDepth--) | Obtiene uint16 maxComponentDepth niveles de recursión, establecido a 0 si la fuente solo tiene glifos simples. |
+| [getMaxComponentElements()](#getMaxComponentElements--) | Obtiene uint16 maxComponentElements número de glifos referenciados a nivel superior. |
 | [getMaxComponentPoints()](#getMaxComponentPoints--) | Obtiene uint16 maxComponentPoints puntos en glifo compuesto. |
 | [getMaxContours()](#getMaxContours--) | Obtiene uint16 maxContours contornos en glifo no compuesto. |
 | [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Obtiene uint16 maxFunctionDefs número de FDEFs. |
 | [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Obtiene uint16 maxInstructionDefs número de IDEFs. |
 | [getMaxPoints()](#getMaxPoints--) | Obtiene uint16 maxPoints puntos en glifo no compuesto. |
-| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Obtiene uint16 maxSizeOfInstructions recuento de bytes para instrucciones de glifos. |
+| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Obtiene uint16 maxSizeOfInstructions recuento de bytes para instrucciones de glifo. |
 | [getMaxStackElements()](#getMaxStackElements--) | Obtiene uint16 maxStackElements profundidad máxima de la pila. |
 | [getMaxStorage()](#getMaxStorage--) | Obtiene uint16 maxStorage número de ubicaciones del Área de Almacenamiento. |
-| [getMaxTwilightPoints()](#getMaxTwilightPoints--) | Obtiene uint16 maxTwilightPoints puntos usados en la zona Twilight (Z0). |
+| [getMaxTwilightPoints()](#getMaxTwilightPoints--) | Obtiene uint16 maxTwilightPoints puntos usados en la Zona Crepuscular (Z0). |
 | [getMaxZones()](#getMaxZones--) | Obtiene uint16 maxZones establecido en 2. |
-| [getNumGlyphs()](#getNumGlyphs--) | Obtiene uint16 numGlyphs el número de glifos en la fuente. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTableVersion()](#getTableVersion--) | Obtiene la versión del formato. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getNumGlyphs()](#getNumGlyphs--) | Obtiene uint16 numGlyphs el número de glifos en la Fuente. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTableVersion()](#getTableVersion--) | Obtiene formato \_version. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
-| [getVersion()](#getVersion--) | Obtiene la versión fija 0x00010000 si (versión 1.0). |
+| [getVersion()](#getVersion--) | Obtiene fixed \_version 0x00010000 si (\_version 1.0). |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -86,20 +86,20 @@ public int getMaxComponentDepth()
 ```
 
 
-Obtiene uint16 maxComponentDepth niveles de recursión, establecido en 0 si la fuente tiene solo glifos simples.
+Obtiene uint16 maxComponentDepth niveles de recursión, establecido a 0 si la fuente solo tiene glifos simples.
 
 **Returns:**
-int - Uint16 maxComponentDepth niveles de recursión, establezca a 0 si la fuente tiene solo glifos simples.
+int - Uint16 maxComponentDepth niveles de recursión, establecido en 0 si la fuente solo tiene glifos simples.
 ### getMaxComponentElements() {#getMaxComponentElements--}
 ```
 public int getMaxComponentElements()
 ```
 
 
-Obtiene uint16 maxComponentElements número de glifos referenciados en el nivel superior.
+Obtiene uint16 maxComponentElements número de glifos referenciados a nivel superior.
 
 **Returns:**
-int - UInt16 maxComponentElements número de glifos referenciados en el nivel superior.
+int - UInt16 maxComponentElements número de glifos referenciados a nivel superior.
 ### getMaxComponentPoints() {#getMaxComponentPoints--}
 ```
 public int getMaxComponentPoints()
@@ -156,7 +156,7 @@ public int getMaxSizeOfInstructions()
 ```
 
 
-Obtiene uint16 maxSizeOfInstructions recuento de bytes para instrucciones de glifos.
+Obtiene uint16 maxSizeOfInstructions recuento de bytes para instrucciones de glifo.
 
 **Returns:**
 int - UInt16 maxSizeOfInstructions recuento de bytes para instrucciones de glifo.
@@ -186,10 +186,10 @@ public int getMaxTwilightPoints()
 ```
 
 
-Obtiene uint16 maxTwilightPoints puntos usados en la zona Twilight (Z0).
+Obtiene uint16 maxTwilightPoints puntos usados en la Zona Crepuscular (Z0).
 
 **Returns:**
-int - UInt16 maxTwilightPoints puntos usados en la Zona Crepuscular (Z0).
+int - UInt16 maxTwilightPoints puntos usados en la zona Twilight (Z0).
 ### getMaxZones() {#getMaxZones--}
 ```
 public int getMaxZones()
@@ -206,40 +206,40 @@ public int getNumGlyphs()
 ```
 
 
-Obtiene uint16 numGlyphs el número de glifos en la fuente.
+Obtiene uint16 numGlyphs el número de glifos en la Fuente.
 
 **Returns:**
-int - UInt16 numGlyphs el número de glifos en la Fuente.
+int - UInt16 numGlyphs el número de glifos en la fuente.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTableVersion() {#getTableVersion--}
 ```
 public Version16Dot16 getTableVersion()
 ```
 
 
-Obtiene la versión del formato. Use las propiedades MajorNumber y MinorNUmber del objeto  Version16Dot16  en notación hexadecimal para detectar la versión utilizada.
+Obtiene el formato \_version. Use las propiedades MajorNumber y MinorNUmber del objeto Version16Dot16 en notación hexadecimal para detectar el \_version usado.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-Obtiene la versión fija 0x00010000 si (versión 1.0). Obsoleto, use la propiedad  TableVersion  en su lugar.
+Obtiene la versión fija \_version 0x00010000 si (\_version 1.0). Obsoleto, use la propiedad TableVersion en su lugar.
 
 **Returns:**
-float - Versión fija 0x00010000 si (versión 1.0).
+float - Fijo \_version 0x00010000 si (\_version 1.0).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

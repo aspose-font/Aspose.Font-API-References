@@ -1,9 +1,9 @@
 ---
 title: "LicenseFlags"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa un contenedor auxiliar para banderas de incrustación del campo fsType de la tabla OS/2."
+description: "Representa un contenedor auxiliar para los indicadores de incrustación del campo fsType de la tabla OS/2."
 type: docs
-weight: 59
+weight: 62
 url: /es/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class LicenseFlags
 ```
 
-Representa un contenedor auxiliar para las banderas de incrustación de la tabla 'OS/2' (campo fsType).
+Representa un contenedor auxiliar para los indicadores de incrustación de la tabla 'OS/2' (campo fsType).
 ## Métodos
 
 | Método | Descripción |
@@ -26,9 +26,9 @@ Representa un contenedor auxiliar para las banderas de incrustación de la tabla
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | Devuelve true si la bandera fsType está ausente en la tabla 'OS/2'. |
 | [isInstallableEmbedding()](#isInstallableEmbedding--) | Detecta si fsType es una incrustación Installable. |
 | [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | Detecta si fsType permite la incrustación NoSubsetting. |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Detecta si fsType permite la incrustación Preview and Print. |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Detecta si fsType permite la incrustación de vista previa e impresión. |
 | [isReservedType()](#isReservedType--) | Detecta si el bit reservado (bit 0) está activado para fsType. |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Detecta si fsType es una incrustación Restricted License. |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Detecta si fsType es una incrustación de Licencia Restringida. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -89,7 +89,7 @@ public boolean isBitmapOnlyEmbedding()
 Detecta si fsType permite la incrustación BitmapOnly.
 
 **Returns:**
-boolean - Detecta si fsType permite la incrustación BitmapOnly.
+boolean - Detecta si fsType permite la incrustación solo de mapa de bits.
 ### isEditableEmbedding() {#isEditableEmbedding--}
 ```
 public boolean isEditableEmbedding()
@@ -99,7 +99,7 @@ public boolean isEditableEmbedding()
 Detecta si fsType permite la incrustación Editable.
 
 **Returns:**
-boolean - Detecta si fsType permite incrustación Editable.
+boolean - Detecta si fsType permite la incrustación editable.
 ### isFSTypeAbsent() {#isFSTypeAbsent--}
 ```
 public boolean isFSTypeAbsent()
@@ -119,7 +119,7 @@ public boolean isInstallableEmbedding()
 Detecta si fsType es una incrustación Installable.
 
 **Returns:**
-boolean - Detecta si fsType es una incrustación Instalable.
+boolean - Detecta si fsType es una incrustación instalable.
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
@@ -129,17 +129,17 @@ public boolean isNoSubsettingEmbedding()
 Detecta si fsType permite la incrustación NoSubsetting.
 
 **Returns:**
-boolean - Detecta si fsType permite incrustación NoSubsetting.
+boolean - Detecta si fsType permite la incrustación sin subconjunto.
 ### isPreviewAndPrintEmbedding() {#isPreviewAndPrintEmbedding--}
 ```
 public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-Detecta si fsType permite la incrustación Preview and Print.
+Detecta si fsType permite la incrustación de vista previa e impresión.
 
 **Returns:**
-boolean - Detecta si fsType permite incrustación de Vista previa e Impresión.
+boolean - Detecta si fsType permite la incrustación de vista previa e impresión.
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
@@ -156,7 +156,7 @@ public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-Detecta si fsType es una incrustación Restricted License.
+Detecta si fsType es una incrustación de Licencia Restringida.
 
 **Returns:**
 boolean - Detecta si fsType es una incrustación de Licencia Restringida.

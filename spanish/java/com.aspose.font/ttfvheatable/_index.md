@@ -3,7 +3,7 @@ title: "TtfVheaTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla hhea del archivo de fuente TTF."
 type: docs
-weight: 112
+weight: 123
 url: /es/java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**
@@ -30,8 +30,8 @@ Representa la tabla "hhea" del archivo de fuente TTF.
 | [getMinBottomSideBearing()](#getMinBottomSideBearing--) | Obtiene MinBottomSideBearing. |
 | [getMinTopSideBearing()](#getMinTopSideBearing--) | Obtiene MinTopSideBearing. |
 | [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | Obtiene MetricDataFormat. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [getVersion()](#getVersion--) | Obtiene el número de versión de la tabla de encabezado vertical. |
 | [getYMaxExtent()](#getYMaxExtent--) | Obtiene \_yMaxExtent. |
@@ -66,17 +66,17 @@ public short getAdvanceHeightMax()
 Obtiene AdvanceHeightMax. La medida máxima de altura de avance en FUnits encontrada en la fuente.
 
 **Returns:**
-short - La AdvanceHeightMax.
+short - El AdvanceHeightMax.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
 ```
 
 
-Obtiene Ascent. Distancia en FUnits desde la línea central hasta el \_descent de la línea anterior\\u2019s.
+Obtiene Ascent. Distancia en FUnits desde la línea central hasta la \_descent de la línea anterior\u2019s.
 
 **Returns:**
-short - La Ascent.
+short - El Ascent.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
@@ -86,7 +86,7 @@ public short getCaretOffset()
 Obtiene CaretOffset.
 
 **Returns:**
-short - La CaretOffset.
+short - El CaretOffset.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
@@ -96,7 +96,7 @@ public short getCaretSlopeRise()
 Obtiene CaretSlopeRise.
 
 **Returns:**
-short - La CaretSlopeRise.
+short - El CaretSlopeRise.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
@@ -106,7 +106,7 @@ public short getCaretSlopeRun()
 Obtiene CaretSlopeRun.
 
 **Returns:**
-short - La CaretSlopeRun.
+short - El CaretSlopeRun.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -123,10 +123,10 @@ public short getDescent()
 ```
 
 
-Obtiene Descent. Distancia en FUnits desde la línea central hasta el \_ascent de la siguiente línea\\u2019s.
+Obtiene Descent. Distancia en FUnits desde la línea central hasta la \_ascent de la siguiente línea\u2019s.
 
 **Returns:**
-short - La Descent.
+short - El Descent.
 ### getLineGap() {#getLineGap--}
 ```
 public short getLineGap()
@@ -136,7 +136,7 @@ public short getLineGap()
 Obtiene LineGap. El espacio tipográfico vertical para esta fuente.
 
 **Returns:**
-short - La LineGap.
+short - El LineGap.
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
@@ -146,7 +146,7 @@ public short getMetricDataFormat()
 Obtiene MetricDataFormat.
 
 **Returns:**
-short - La MetricDataFormat.
+short - El MetricDataFormat.
 ### getMinBottomSideBearing() {#getMinBottomSideBearing--}
 ```
 public short getMinBottomSideBearing()
@@ -156,7 +156,7 @@ public short getMinBottomSideBearing()
 Obtiene MinBottomSideBearing. La medida mínima de sidebearing inferior encontrada en la fuente, en FUnits.
 
 **Returns:**
-short - La MinBottomSideBearing.
+short - El MinBottomSideBearing.
 ### getMinTopSideBearing() {#getMinTopSideBearing--}
 ```
 public short getMinTopSideBearing()
@@ -183,17 +183,17 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
 java.lang.String - La etiqueta.
