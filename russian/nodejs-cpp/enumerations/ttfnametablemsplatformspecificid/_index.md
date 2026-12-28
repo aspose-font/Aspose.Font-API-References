@@ -1,6 +1,6 @@
 ---
 title: "Перечисление TtfNameTableMSPlatformSpecificId"
-second_title: "Справочник API Aspose.Font для .NET"
+second_title: "Aspose.Font для .NET справки API"
 description: "Перечисление Aspose.Font.TtfNameTableMSPlatformSpecificId. Указывает MSPlatformSpecificId"
 type: docs
 weight: 132
