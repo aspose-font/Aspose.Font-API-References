@@ -1,9 +1,9 @@
 ---
 title: "FontEnvironment"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Bietet Informationen über die aktuelle Umgebung und Plattform."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Informationen über die aktuelle Umgebung und Plattform bereit."
 type: docs
-weight: 39
+weight: 41
 url: /de/java/com.aspose.font/fontenvironment/
 ---
 **Inheritance:**
@@ -12,22 +12,22 @@ java.lang.Object
 public class FontEnvironment
 ```
 
-Bietet Informationen über die aktuelle Umgebung und Plattform.
+Stellt Informationen über die aktuelle Umgebung und Plattform bereit.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCffCommonFontsSettings()](#getCffCommonFontsSettings--) | Gemeinsame Einstellungen für CFF-Schriften. |
+| [getCffCommonFontsSettings()](#getCffCommonFontsSettings--) | Einstellungen, die für CFF-Schriften gelten. |
 | [getClass()](#getClass--) |  |
-| [getCurrent()](#getCurrent--) | Liest die aktuelle Umgebung. |
-| [getCurrentPlatformId()](#getCurrentPlatformId--) | Liest die aktuelle Plattform-ID. |
-| [getFontSpecificEncodings()](#getFontSpecificEncodings--) | Speichert spezifische Kodierungen für verbraucherbewusste Schriften. |
-| [getStrictness()](#getStrictness--) | Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Bereiche enthalten. |
+| [getCurrent()](#getCurrent--) | Liefert die aktuelle Umgebung. |
+| [getCurrentPlatformId()](#getCurrentPlatformId--) | Liefert die aktuelle Plattform-ID. |
+| [getFontSpecificEncodings()](#getFontSpecificEncodings--) | Speichert spezifische Codierungen für verbraucherbewusste Schriften. |
+| [getStrictness()](#getStrictness--) | Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Inhalte enthalten. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Bereiche enthalten. |
+| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Inhalte enthalten. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -53,7 +53,7 @@ public static CffFontsSettings getCffCommonFontsSettings()
 ```
 
 
-Gemeinsame Einstellungen für CFF-Schriften.
+Einstellungen, die für CFF-Schriften gelten.
 
 **Returns:**
 [CffFontsSettings](../../com.aspose.font/cfffontssettings)
@@ -73,7 +73,7 @@ public static FontEnvironment getCurrent()
 ```
 
 
-Liest die aktuelle Umgebung.
+Liefert die aktuelle Umgebung.
 
 **Returns:**
 [FontEnvironment](../../com.aspose.font/fontenvironment) - Current environment.
@@ -83,17 +83,17 @@ public int getCurrentPlatformId()
 ```
 
 
-Liest die aktuelle Plattform-ID.
+Liefert die aktuelle Plattform-ID.
 
 **Returns:**
-int – aktuelle Plattform-ID.
+int - Aktuelle Plattform-ID.
 ### getFontSpecificEncodings() {#getFontSpecificEncodings--}
 ```
 public FontSpecificEncodings getFontSpecificEncodings()
 ```
 
 
-Speichert spezifische Kodierungen für verbraucherbewusste Schriften. Zum Beispiel verwendet PDF spezifische Kodierungen für Adobe Symbol und ZapfDingbats.
+Speichert spezifische Codierungen für verbraucherbewusste Schriften. Zum Beispiel verwendet PDF spezifische Codierungen für Adobe Symbol und ZapfDingbats.
 
 **Returns:**
 [FontSpecificEncodings](../../com.aspose.font/fontspecificencodings) - Specific encodings for consumer-aware Fonts.
@@ -103,7 +103,7 @@ public FontEnvironment.ParsingStrictness getStrictness()
 ```
 
 
-Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Bereiche enthalten. Eine tolerante Einstellung wird für Verbraucher empfohlen, die jede Schrift öffnen möchten, ungeachtet möglicher Unzulänglichkeiten der Schrift. Interne Schriftstrukturen sind nicht garantiert konsistent. Eine strenge Einstellung wird für Verbraucher empfohlen, die überwiegend gültige und solide Schriften öffnen möchten.
+Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Inhalte enthalten. Eine tolerante Einstellung wird für Verbraucher empfohlen, die jede Schrift öffnen möchten, ungeachtet möglicher Unzulänglichkeiten der Schrift. Interne Schriftstrukturen sind nicht garantiert konsistent. Eine strenge Einstellung wird für Verbraucher empfohlen, die überwiegend gültige und solide Schriften öffnen möchten.
 
 **Returns:**
 [ParsingStrictness](../../com.aspose.font/parsingstrictness) - Strictness.
@@ -139,12 +139,12 @@ public void setStrictness(FontEnvironment.ParsingStrictness value)
 ```
 
 
-Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Bereiche enthalten. Eine tolerante Einstellung wird für Verbraucher empfohlen, die jede Schrift öffnen möchten, ungeachtet möglicher Unzulänglichkeiten der Schrift. Interne Schriftstrukturen sind nicht garantiert konsistent. Eine strenge Einstellung wird für Verbraucher empfohlen, die überwiegend gültige und solide Schriften öffnen möchten.
+Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen oder grob beschnittene Inhalte enthalten. Eine tolerante Einstellung wird für Verbraucher empfohlen, die jede Schrift öffnen möchten, ungeachtet möglicher Unzulänglichkeiten der Schrift. Interne Schriftstrukturen sind nicht garantiert konsistent. Eine strenge Einstellung wird für Verbraucher empfohlen, die überwiegend gültige und solide Schriften öffnen möchten.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | [ParsingStrictness](../../com.aspose.font/parsingstrictness) | Striktheit. |
+| value | [ParsingStrictness](../../com.aspose.font/parsingstrictness) | Strenge. |
 
 ### toString() {#toString--}
 ```

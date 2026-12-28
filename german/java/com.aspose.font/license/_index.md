@@ -1,9 +1,9 @@
 ---
 title: "Lizenz"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Methoden zum Lizenzieren der Komponente bereit."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Methoden bereit, um die Komponente zu lizenzieren."
 type: docs
-weight: 58
+weight: 61
 url: /de/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class License
 ```
 
-Stellt Methoden zum Lizenzieren der Komponente bereit.
+Stellt Methoden bereit, um die Komponente zu lizenzieren.
 
 In diesem Beispiel wird versucht, eine Lizenzdatei mit dem Namen MyLicense.lic im Ordner zu finden, der die Komponente enthält, im Ordner, der die aufrufende Assembly enthält, im Ordner der Einstieg‑Assembly und anschließend in den eingebetteten Ressourcen der aufrufenden Assembly.
 
@@ -130,7 +130,7 @@ public void setLicense(String licenseName)
 
 Lizenziert die Komponente.
 
-Versucht, die Lizenz an den folgenden Orten zu finden:
+Versucht, die Lizenz an den folgenden Speicherorten zu finden:
 
 1. Expliziter Pfad.
 

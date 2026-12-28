@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine mit der WOFF-Schriftverarbeitung zusammenhängende Ausnahme dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine mit der WOFF-Schriftartenverarbeitung verbundene Ausnahme dar."
 type: docs
-weight: 119
+weight: 130
 url: /de/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class WoffFormatException extends IllegalStateException
 ```
 
-Stellt eine mit der WOFF-Schriftverarbeitung zusammenhängende Ausnahme dar.
+Stellt eine mit der WOFF-Schriftartenverarbeitung verbundene Ausnahme dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |

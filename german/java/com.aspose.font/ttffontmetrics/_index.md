@@ -1,9 +1,9 @@
 ---
 title: "TtfFontMetrics"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die TTF Schriftmetriken dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt TTF-Schriftartmetriken dar."
 type: docs
-weight: 95
+weight: 104
 url: /de/java/com.aspose.font/ttffontmetrics/
 ---
 **Inheritance:**
@@ -12,39 +12,39 @@ java.lang.Object, [com.aspose.font.FontMetrics](../../com.aspose.font/fontmetric
 public class TtfFontMetrics extends FontMetrics
 ```
 
-Stellt die TTF Schriftmetriken dar.
+Stellt TTF-Schriftartmetriken dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAscender()](#getAscender--) | Liefert Aufstiegswert. |
+| [getAscender()](#getAscender--) | Gibt den Ascender-Wert zurück. |
 | [getAscender(double fontSize)](#getAscender-double-) | Gibt den Ascender für eine bestimmte Schriftgröße zurück. |
 | [getClass()](#getClass--) |  |
-| [getDescender()](#getDescender--) | Liefert Descender-Wert. |
+| [getDescender()](#getDescender--) | Gibt den Descender-Wert zurück. |
 | [getDescender(double fontSize)](#getDescender-double-) | Gibt den Descender für eine bestimmte Schriftgröße zurück. |
-| [getFontBBox()](#getFontBBox--) | Liefert den FontBBox-Wert. |
-| [getFontMatrix()](#getFontMatrix--) | Liefert den FontBBox-Wert. |
-| [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | Gibt das Glyph-Bbox zurück. |
-| [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | Gibt die Breite von Glyphen anhand der Glyphen‑ID zurück. |
-| [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | Gibt den Kerning-Wert für das Glyph-Paar zurück. |
-| [getLineGap()](#getLineGap--) | Liest den LineGap-Wert. |
+| [getFontBBox()](#getFontBBox--) | Liefert den FontBBox‑Wert. |
+| [getFontMatrix()](#getFontMatrix--) | Liefert den FontBBox‑Wert. |
+| [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | Gibt das Glyph‑Bbox zurück. |
+| [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | Gibt die Breite des Glyphs anhand der Glyph-ID zurück. |
+| [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | Gibt den Kerning‑Wert für das Glyph‑Paar zurück. |
+| [getLineGap()](#getLineGap--) | Liefert den LineGap‑Wert. |
 | [getTypoAscender()](#getTypoAscender--) | Liest den TypoAscender-Wert. |
-| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Gibt den typografischen Ascender für eine bestimmte Schriftgröße zurück. |
+| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Gibt den typografischen Ascender für eine bestimmte Font-Größe zurück. |
 | [getTypoDescender()](#getTypoDescender--) | Liest den TypoDescender-Wert. |
-| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Gibt den typografischen Descender für eine bestimmte Schriftgröße zurück. |
+| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Gibt den typografischen Descender für eine bestimmte Font-Größe zurück. |
 | [getTypoLineGap()](#getTypoLineGap--) | Liest den TypoLineGap-Wert. |
-| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Gibt den Zeilenabstand für eine bestimmte Schriftgröße zurück. |
+| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Gibt den Zeilenabstand für eine bestimmte Font-Größe zurück. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Liest den UnitsPerEM-Wert. |
 | [hashCode()](#hashCode--) |  |
 | [isFixedPitch()](#isFixedPitch--) | Liest den IsFixedPitch-Wert. |
 | [measureString(String unicode, double fontSize)](#measureString-java.lang.String-double-) | Misst die Zeichenkette und gibt die Zeichenkettenbreite zurück. |
-| [measureString(long[] charCodes, double fontSize)](#measureString-long---double-) | Misst Text, dargestellt als Array von Zeichen­codes, und gibt die String‑Breite zurück. |
+| [measureString(long[] charCodes, double fontSize)](#measureString-long---double-) | Misst Text, der als Array von Zeichen-Codes dargestellt ist, und gibt die String-Breite zurück. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setAscender(double value)](#setAscender-double-) | Setzt Aufstiegswert. |
+| [setAscender(double value)](#setAscender-double-) | Setzt den Ascender-Wert. |
 | [setDescender(double value)](#setDescender-double-) | Setzt den Descender-Wert. |
-| [setGlyphWidth(GlyphId glyphId, double value)](#setGlyphWidth-com.aspose.font.GlyphId-double-) | Setzt die Glyph-Breite. |
+| [setGlyphWidth(GlyphId glyphId, double value)](#setGlyphWidth-com.aspose.font.GlyphId-double-) | Setzt die Glyphenbreite. |
 | [setTypoAscender(double value)](#setTypoAscender-double-) | Setzt den TypoAscender-Wert. |
 | [setTypoDescender(double value)](#setTypoDescender-double-) | Setzt den TypoDescender-Wert. |
 | [setUnitsPerEM(long value)](#setUnitsPerEM-long-) |  |
@@ -73,7 +73,7 @@ public double getAscender()
 ```
 
 
-Liefert Aufstiegswert.
+Gibt den Ascender-Wert zurück.
 
 **Returns:**
 double - Ascender-Wert.
@@ -108,7 +108,7 @@ public double getDescender()
 ```
 
 
-Liefert Descender-Wert.
+Gibt den Descender-Wert zurück.
 
 **Returns:**
 double - Descender-Wert.
@@ -133,7 +133,7 @@ public FontBBox getFontBBox()
 ```
 
 
-Liefert den FontBBox-Wert.
+Liefert den FontBBox‑Wert.
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox)
@@ -143,7 +143,7 @@ public TransformationMatrix getFontMatrix()
 ```
 
 
-Liefert den FontBBox-Wert.
+Liefert den FontBBox‑Wert.
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix)
@@ -153,12 +153,12 @@ public FontBBox getGlyphBBox(GlyphId glyphId)
 ```
 
 
-Gibt das Glyph-Bbox zurück. Gibt FontBBox zurück, wenn das BBox für das Glyph nicht definiert war. Kann von spezifischen Font-Encoding-Erben überschrieben werden.
+Gibt das Glyph Bbox zurück. Gibt FontBBox zurück, wenn BBox für die Glyphe nicht definiert war. Kann von spezifischen Font-Encoding-Erben überschrieben werden.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑Bezeichner. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator. |
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - Glyph BBox.
@@ -168,12 +168,12 @@ public double getGlyphWidth(GlyphId glyphId)
 ```
 
 
-Gibt die Breite von Glyphen anhand der Glyphen‑ID zurück.
+Gibt die Breite des Glyphs anhand der Glyph-ID zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑Bezeichner. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator. |
 
 **Returns:**
 double - Glyphenbreite.
@@ -183,7 +183,7 @@ public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 ```
 
 
-Gibt den Kerning-Wert für das Glyph-Paar zurück.
+Gibt den Kerning‑Wert für das Glyph‑Paar zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -199,7 +199,7 @@ public double getLineGap()
 ```
 
 
-Liest den LineGap-Wert.
+Liefert den LineGap‑Wert.
 
 **Returns:**
 double - LineGap-Wert.
@@ -219,7 +219,7 @@ public double getTypoAscender(double fontSize)
 ```
 
 
-Gibt den typografischen Ascender für eine bestimmte Schriftgröße zurück.
+Gibt den typografischen Ascender für eine bestimmte Font-Größe zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -227,7 +227,7 @@ Gibt den typografischen Ascender für eine bestimmte Schriftgröße zurück.
 | fontSize | double | Schriftgröße. |
 
 **Returns:**
-double - Typografischer Aufsteigerwert.
+double - Typographic ascender-Wert.
 ### getTypoDescender() {#getTypoDescender--}
 ```
 public double getTypoDescender()
@@ -244,7 +244,7 @@ public double getTypoDescender(double fontSize)
 ```
 
 
-Gibt den typografischen Descender für eine bestimmte Schriftgröße zurück.
+Gibt den typografischen Descender für eine bestimmte Font-Größe zurück.
 
 param fontSize Schriftgröße.
 
@@ -254,7 +254,7 @@ param fontSize Schriftgröße.
 | fontSize | double |  |
 
 **Returns:**
-double - Typografischer Abstiegwert.
+double - Typographic descender-Wert.
 ### getTypoLineGap() {#getTypoLineGap--}
 ```
 public double getTypoLineGap()
@@ -271,7 +271,7 @@ public double getTypoLineGap(double fontSize)
 ```
 
 
-Gibt den Zeilenabstand für eine bestimmte Schriftgröße zurück.
+Gibt den Zeilenabstand für eine bestimmte Font-Größe zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -279,7 +279,7 @@ Gibt den Zeilenabstand für eine bestimmte Schriftgröße zurück.
 | fontSize | double | Schriftgröße. |
 
 **Returns:**
-double - Zeilenabstandswert.
+double - Line gap-Wert.
 ### getUnitsPerEM() {#getUnitsPerEM--}
 ```
 public long getUnitsPerEM()
@@ -325,14 +325,14 @@ Misst die Zeichenkette und gibt die Zeichenkettenbreite zurück.
 | fontSize | double | Schriftgröße. |
 
 **Returns:**
-double - Zeichenkettenbreite.
+double - String-Breite.
 ### measureString(long[] charCodes, double fontSize) {#measureString-long---double-}
 ```
 public double measureString(long[] charCodes, double fontSize)
 ```
 
 
-Misst Text, dargestellt als Array von Zeichen­codes, und gibt die String‑Breite zurück.
+Misst Text, der als Array von Zeichen-Codes dargestellt ist, und gibt die String-Breite zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -341,7 +341,7 @@ Misst Text, dargestellt als Array von Zeichen­codes, und gibt die String‑Brei
 | fontSize | double | Schriftgröße. |
 
 **Returns:**
-double - Zeichenkettenbreite.
+double - String-Breite.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -364,12 +364,12 @@ public void setAscender(double value)
 ```
 
 
-Setzt Aufstiegswert.
+Setzt den Ascender-Wert.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | double | Aufsteigerwert. |
+| Wert | double | Ascender-Wert. |
 
 ### setDescender(double value) {#setDescender-double-}
 ```
@@ -382,7 +382,7 @@ Setzt den Descender-Wert.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | double | Abstiegwert. |
+| Wert | double | Descender-Wert. |
 
 ### setGlyphWidth(GlyphId glyphId, double value) {#setGlyphWidth-com.aspose.font.GlyphId-double-}
 ```
@@ -390,12 +390,12 @@ public void setGlyphWidth(GlyphId glyphId, double value)
 ```
 
 
-Setzt die Glyph-Breite.
+Setzt die Glyphenbreite.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑Bezeichner. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator. |
 | Wert | double | Neue Breite. |
 
 ### setTypoAscender(double value) {#setTypoAscender-double-}

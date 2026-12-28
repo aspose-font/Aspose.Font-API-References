@@ -1,7 +1,7 @@
 ---
 title: "TtfCMapTable.TtfCMapSubtableDescription"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Bietet kurze Informationen über die CMap Untertabelle."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Bietet kurze Informationen über die CMap-Untertabelle."
 type: docs
 weight: 10
 url: /de/java/com.aspose.font/ttfcmaptable.ttfcmapsubtabledescription/
@@ -12,16 +12,16 @@ java.lang.Object
 public abstract static class TtfCMapTable.TtfCMapSubtableDescription
 ```
 
-Bietet kurze Informationen über die CMap Untertabelle.
+Bietet kurze Informationen über die CMap-Untertabelle.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFormat()](#getFormat--) | Ruft das Untertabellenformat ab. |
-| [getPlatformId()](#getPlatformId--) | Ruft die Plattform-ID ab. |
-| [getPlatformSpecificId()](#getPlatformSpecificId--) | Ruft die plattformspezifische Kodierungs-ID ab. |
+| [getFormat()](#getFormat--) | Gibt das Subtable-Format zurück. |
+| [getPlatformId()](#getPlatformId--) | Gibt die Plattform-ID zurück. |
+| [getPlatformSpecificId()](#getPlatformSpecificId--) | Gibt die plattformspezifische Kodierungs-ID zurück. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -60,17 +60,17 @@ public int getFormat()
 ```
 
 
-Ruft das Untertabellenformat ab.
+Gibt das Subtable-Format zurück.
 
 **Returns:**
-int - Untertabellenformat.
+int - Subtable-Format.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()
 ```
 
 
-Ruft die Plattform-ID ab.
+Gibt die Plattform-ID zurück.
 
 **Returns:**
 int - Plattform-ID.
@@ -80,7 +80,7 @@ public int getPlatformSpecificId()
 ```
 
 
-Ruft die plattformspezifische Kodierungs-ID ab.
+Gibt die plattformspezifische Kodierungs-ID zurück.
 
 **Returns:**
 int - Plattformspezifische Kodierungs-ID.

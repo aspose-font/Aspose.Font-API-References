@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdList"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Glyph-ID-Liste dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Glyph‑ID‑Liste dar."
 type: docs
-weight: 51
+weight: 53
 url: /de/java/com.aspose.font/glyphidlist/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class GlyphIdList extends ArrayList<GlyphId>
 ```
 
-Stellt eine Glyph-ID-Liste dar.
+Stellt eine Glyph‑ID‑Liste dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [<T>toArray(T[] arg0)](#-T-toArray-T---) |  |
 | [add(E arg0)](#add-E-) |  |
-| [add(GlyphId glyphId)](#add-com.aspose.font.GlyphId-) | Fügt der Liste eine Glyph‑ID hinzu. |
+| [add(GlyphId glyphId)](#add-com.aspose.font.GlyphId-) | Fügt der Liste eine Glyph-ID hinzu. |
 | [add(int arg0, E arg1)](#add-int-E-) |  |
 | [addAll(int arg0, Collection<? extends E> arg1)](#addAll-int-java.util.Collection---extends-E--) |  |
 | [addAll(Collection<? extends E> arg0)](#addAll-java.util.Collection---extends-E--) |  |
@@ -31,7 +31,7 @@ Stellt eine Glyph-ID-Liste dar.
 | [ensureCapacity(int arg0)](#ensureCapacity-int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [forEach(Consumer<? super E> arg0)](#forEach-java.util.function.Consumer---super-E--) |  |
-| [get(int index)](#get-int-) | Gibt die Glyph-ID nach dem Index zurück. |
+| [get(int index)](#get-int-) | Gibt die Glyph-ID anhand des Index zurück. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [indexOf(Object arg0)](#indexOf-java.lang.Object-) |  |
@@ -96,12 +96,12 @@ public boolean add(GlyphId glyphId)
 ```
 
 
-Fügt der Liste eine Glyph‑ID hinzu.
+Fügt der Liste eine Glyph-ID hinzu.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Bezeichner |
 
 **Returns:**
 boolean
@@ -179,7 +179,7 @@ Gibt true zurück, falls die Glyph-ID in der Liste ist.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Bezeichner |
 
 **Returns:**
 boolean - true, falls die Glyph-ID in der Liste ist, sonst false
@@ -260,7 +260,7 @@ public GlyphId get(int index)
 ```
 
 
-Gibt die Glyph-ID nach dem Index zurück.
+Gibt die Glyph-ID anhand des Index zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -391,7 +391,7 @@ Entfernt die Glyph-ID aus der Liste.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Bezeichner |
 
 **Returns:**
 boolean - true, wenn das Element erfolgreich entfernt wurde; sonst false

@@ -1,9 +1,9 @@
 ---
 title: "TtfOs2Table"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die OS/2-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 106
+weight: 115
 url: /de/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -18,47 +18,47 @@ Stellt die "OS/2"-Tabelle der TTF-Schriftdatei dar.
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAchVendId()](#getAchVendId--) | Ruft den AchVendId-Wert ab. |
+| [getAchVendId()](#getAchVendId--) | Liest AchVendId-Wert. |
 | [getClass()](#getClass--) |  |
-| [getFSSelection()](#getFSSelection--) | Enthält Informationen über die Beschaffenheit der Schriftmuster. |
-| [getFSType()](#getFSType--) | Ruft den FSType-Wert ab. |
-| [getLicenseFlags()](#getLicenseFlags--) | Ruft eingebettete Flags (fsType) in der Objektrepräsentation ab. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getPanose()](#getPanose--) | Diese 10-Byte‑Zahlenreihe wird verwendet, um die visuellen Merkmale einer bestimmten Schriftart zu beschreiben. |
-| [getSCapHeight()](#getSCapHeight--) | Ruft den SCapHeight-Wert ab. |
+| [getFSSelection()](#getFSSelection--) | Enthält Informationen über die Art der Schriftmuster. |
+| [getFSType()](#getFSType--) | Liest FSType-Wert. |
+| [getLicenseFlags()](#getLicenseFlags--) | Liest eingebettete Flags (fsType) in der Objektrepräsentation. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getPanose()](#getPanose--) | Diese 10‑Byte‑Reihe von Zahlen wird verwendet, um die visuellen Merkmale einer bestimmten Schriftart zu beschreiben. |
+| [getSCapHeight()](#getSCapHeight--) | Liest SCapHeight-Wert. |
 | [getSFamilyClass()](#getSFamilyClass--) | Dieser Parameter ist eine Klassifizierung des Schriftfamilien-Designs. |
-| [getSTypoAscender()](#getSTypoAscender--) | Ruft den STypoAscender-Wert ab. |
-| [getSTypoDescender()](#getSTypoDescender--) | Ruft den STypoDescender-Wert ab. |
-| [getSTypoLineGap()](#getSTypoLineGap--) | Ruft den STypoLineGap-Wert ab. |
-| [getSXHeight()](#getSXHeight--) | Ruft den SXHeight-Wert ab. |
-| [getSupportedTableVersions()](#getSupportedTableVersions--) | Ruft die unterstützten Versionen der OS/2-Tabelle ab. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getSTypoAscender()](#getSTypoAscender--) | Liest STypoAscender-Wert. |
+| [getSTypoDescender()](#getSTypoDescender--) | Liest STypoDescender-Wert. |
+| [getSTypoLineGap()](#getSTypoLineGap--) | Liest STypoLineGap-Wert. |
+| [getSXHeight()](#getSXHeight--) | Liest SXHeight-Wert. |
+| [getSupportedTableVersions()](#getSupportedTableVersions--) | Liest unterstützte Versionen der OS/2-Tabelle. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
-| [getULCodePageRange()](#getULCodePageRange--) | Ruft den ULCodePageRange-Wert ab. |
-| [getULUnicodeRange()](#getULUnicodeRange--) | Ruft den ULUnicodeRange-Wert ab. |
-| [getUSBreakChar()](#getUSBreakChar--) | Ruft den USBreakChar-Wert ab. |
-| [getUSDefaultChar()](#getUSDefaultChar--) | Ruft den USDefaultChar-Wert ab. |
-| [getUSFirstCharIndex()](#getUSFirstCharIndex--) | Ruft den USFirstCharIndex-Wert ab. |
-| [getUSLastCharIndex()](#getUSLastCharIndex--) | Ruft den USLastCharIndex-Wert ab. |
-| [getUSLowerOpticalPointSize()](#getUSLowerOpticalPointSize--) | Ruft den USLowerOpticalPointSize-Wert ab. |
-| [getUSMaxContext()](#getUSMaxContext--) | Ruft den USMaxContext-Wert ab. |
-| [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Ruft den USUpperOpticalPointSize-Wert ab. |
-| [getUSWeightClass()](#getUSWeightClass--) | Gibt das visuelle Gewicht (Grad der Schwärzung oder Strichstärke) der Zeichen in der Schrift an. |
-| [getUSWidthClass()](#getUSWidthClass--) | Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Schriftgestalter für die Glyphen einer Schrift festgelegt wurde. |
-| [getUSWinAscent()](#getUSWinAscent--) | Ruft den USWinAscent-Wert ab. |
-| [getUSWinDescent()](#getUSWinDescent--) | Ruft den USWinDescent-Wert ab. |
-| [getVersion()](#getVersion--) | Ruft den Versionswert ab. |
-| [getXAvgCharWidth()](#getXAvgCharWidth--) | Ruft den Parameter für die durchschnittliche Zeichenbreite ab. |
-| [getYStrikeoutPosition()](#getYStrikeoutPosition--) | Ruft den Wert YStrikeoutPosition ab. |
-| [getYStrikeoutSize()](#getYStrikeoutSize--) | Ruft den Wert YStrikeoutSize ab. |
-| [getYSubscriptXOffset()](#getYSubscriptXOffset--) | Ruft den Wert YSubscriptXOffset ab. |
-| [getYSubscriptXSize()](#getYSubscriptXSize--) | Ruft den Wert YSubscriptXSize ab. |
-| [getYSubscriptYOffset()](#getYSubscriptYOffset--) | Ruft den Wert YSubscriptYOffset ab. |
-| [getYSubscriptYSize()](#getYSubscriptYSize--) | Ruft den Wert YSubscriptYSize ab. |
-| [getYSuperscriptXOffset()](#getYSuperscriptXOffset--) | Ruft den Wert YSuperscriptXOffset ab. |
-| [getYSuperscriptXSize()](#getYSuperscriptXSize--) | Ruft den Wert YSuperscriptXSize ab. |
-| [getYSuperscriptYOffset()](#getYSuperscriptYOffset--) | Ruft den Wert YSuperscriptYOffset ab. |
-| [getYSuperscriptYSize()](#getYSuperscriptYSize--) | Ruft den Wert YSuperscriptYSize ab. |
+| [getULCodePageRange()](#getULCodePageRange--) | Liest ULCodePageRange-Wert. |
+| [getULUnicodeRange()](#getULUnicodeRange--) | Liest ULUnicodeRange-Wert. |
+| [getUSBreakChar()](#getUSBreakChar--) | Liest USBreakChar-Wert. |
+| [getUSDefaultChar()](#getUSDefaultChar--) | Liest USDefaultChar-Wert. |
+| [getUSFirstCharIndex()](#getUSFirstCharIndex--) | Liest den USFirstCharIndex-Wert. |
+| [getUSLastCharIndex()](#getUSLastCharIndex--) | Liest den USLastCharIndex-Wert. |
+| [getUSLowerOpticalPointSize()](#getUSLowerOpticalPointSize--) | Liest den USLowerOpticalPointSize-Wert. |
+| [getUSMaxContext()](#getUSMaxContext--) | Liest den USMaxContext-Wert. |
+| [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Liest den USUpperOpticalPointSize-Wert. |
+| [getUSWeightClass()](#getUSWeightClass--) | Gibt das visuelle Gewicht (Grad der Schwärzung oder Dicke der Striche) der Zeichen in der Font an. |
+| [getUSWidthClass()](#getUSWidthClass--) | Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Font-Designer für die Glyphen in einer Font festgelegt wurde. |
+| [getUSWinAscent()](#getUSWinAscent--) | Liest den USWinAscent-Wert. |
+| [getUSWinDescent()](#getUSWinDescent--) | Liest den USWinDescent-Wert. |
+| [getVersion()](#getVersion--) | Liest den Version-Wert. |
+| [getXAvgCharWidth()](#getXAvgCharWidth--) | Liest den Parameter Average Character Width. |
+| [getYStrikeoutPosition()](#getYStrikeoutPosition--) | Liest den YStrikeoutPosition-Wert. |
+| [getYStrikeoutSize()](#getYStrikeoutSize--) | Liest den YStrikeoutSize-Wert. |
+| [getYSubscriptXOffset()](#getYSubscriptXOffset--) | Liest den YSubscriptXOffset-Wert. |
+| [getYSubscriptXSize()](#getYSubscriptXSize--) | Liest den YSubscriptXSize-Wert. |
+| [getYSubscriptYOffset()](#getYSubscriptYOffset--) | Liest den YSubscriptYOffset-Wert. |
+| [getYSubscriptYSize()](#getYSubscriptYSize--) | Liest den YSubscriptYSize-Wert. |
+| [getYSuperscriptXOffset()](#getYSuperscriptXOffset--) | Liest den YSuperscriptXOffset-Wert. |
+| [getYSuperscriptXSize()](#getYSuperscriptXSize--) | Liest den YSuperscriptXSize-Wert. |
+| [getYSuperscriptYOffset()](#getYSuperscriptYOffset--) | Liest den YSuperscriptYOffset-Wert. |
+| [getYSuperscriptYSize()](#getYSuperscriptYSize--) | Liest den YSuperscriptYSize-Wert. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -87,7 +87,7 @@ public byte[] getAchVendId()
 ```
 
 
-Ruft den AchVendId-Wert ab.
+Liest AchVendId-Wert.
 
 **Returns:**
 byte[] - AchVendId-Wert.
@@ -107,7 +107,7 @@ public int getFSSelection()
 ```
 
 
-Enthält Informationen über die Beschaffenheit der Schriftmuster.
+Enthält Informationen über die Art der Schriftmuster.
 
 > ```
 > 0	bit 1	ITALIC	Font contains Italic characters, otherwise they are upright.
@@ -127,11 +127,11 @@ public int getFSType()
 ```
 
 
-Ruft den FSType-Wert ab.
+Liest FSType-Wert.
 
 --------------------
 
-Gibt die Lizenzrechte für das Einbetten der Schriftart an.
+Gibt die Lizenzrechte für das Einbetten von Schriftarten für die Font an.
 
 **Returns:**
 int - FSType-Wert.
@@ -141,7 +141,7 @@ public LicenseFlags getLicenseFlags()
 ```
 
 
-Ruft eingebettete Flags (fsType) in der Objektrepräsentation ab.
+Liest eingebettete Flags (fsType) in der Objektrepräsentation.
 
 **Returns:**
 [LicenseFlags](../../com.aspose.font/licenseflags) - Embedded flags.
@@ -151,37 +151,37 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getPanose() {#getPanose--}
 ```
 public byte[] getPanose()
 ```
 
 
-Diese 10‑Byte‑Reihe von Zahlen wird verwendet, um die visuellen Merkmale eines bestimmten Schriftsatzes zu beschreiben. Diese Merkmale werden anschließend genutzt, um die Schriftart mit anderen Schriftarten ähnlichen Aussehens, aber unterschiedlicher Namen, zu verknüpfen.
+Diese 10‑Byte‑Reihe von Zahlen wird verwendet, um die visuellen Merkmale einer bestimmten Schriftart zu beschreiben. Diese Merkmale werden anschließend genutzt, um die Schrift mit anderen Schriftarten ähnlichen Aussehens, aber unterschiedlicher Namen, zu verknüpfen.
 
 **Returns:**
-byte[] - Die visuellen Merkmale eines bestimmten Schriftsatzes.
+byte[] - Die visuellen Merkmale einer bestimmten Schriftart.
 ### getSCapHeight() {#getSCapHeight--}
 ```
 public short getSCapHeight()
 ```
 
 
-Ruft den SCapHeight-Wert ab.
+Liest SCapHeight-Wert.
 
 **Returns:**
-short - SCapHeight-Wert.
+short - SCapHeight‑Wert.
 ### getSFamilyClass() {#getSFamilyClass--}
 ```
 public short getSFamilyClass()
 ```
 
 
-Dieser Parameter ist eine Klassifizierung des Schriftfamilien‑Designs. Die Schriftklasse und die Schriftunterklasse sind von IBM für jede Schriftfamilie registrierte Werte. Dieser Parameter ist dafür vorgesehen, bei Nichtverfügbarkeit der angeforderten Schriftart eine alternative Schriftart auszuwählen.
+Dieser Parameter ist eine Klassifizierung des Schriftfamilien‑Designs. Die Schriftklasse und Schriftunterklasse sind von IBM registrierte Werte, die jeder Schriftfamilie zugewiesen werden. Dieser Parameter ist dafür vorgesehen, bei Nichtverfügbarkeit der angeforderten Schrift eine alternative Schrift auszuwählen.
 
 **Returns:**
 short - Klassifizierung des Schriftfamilien‑Designs.
@@ -191,47 +191,47 @@ public short getSTypoAscender()
 ```
 
 
-Ruft den STypoAscender-Wert ab.
+Liest STypoAscender-Wert.
 
 **Returns:**
-short - STypoAscender-Wert.
+short - STypoAscender‑Wert.
 ### getSTypoDescender() {#getSTypoDescender--}
 ```
 public short getSTypoDescender()
 ```
 
 
-Ruft den STypoDescender-Wert ab.
+Liest STypoDescender-Wert.
 
 **Returns:**
-short - STypoDescender-Wert.
+short - STypoDescender‑Wert.
 ### getSTypoLineGap() {#getSTypoLineGap--}
 ```
 public short getSTypoLineGap()
 ```
 
 
-Ruft den STypoLineGap-Wert ab.
+Liest STypoLineGap-Wert.
 
 **Returns:**
-short - STypoLineGap-Wert.
+short - STypoLineGap‑Wert.
 ### getSXHeight() {#getSXHeight--}
 ```
 public short getSXHeight()
 ```
 
 
-Ruft den SXHeight-Wert ab.
+Liest SXHeight-Wert.
 
 **Returns:**
-short - SXHeight-Wert.
+short - SXHeight‑Wert.
 ### getSupportedTableVersions() {#getSupportedTableVersions--}
 ```
 public int[] getSupportedTableVersions()
 ```
 
 
-Ruft die unterstützten Versionen der OS/2-Tabelle ab.
+Liest unterstützte Versionen der OS/2-Tabelle.
 
 **Returns:**
 int[] - Unterstützte Versionen der OS/2‑Tabelle.
@@ -241,10 +241,10 @@ public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -261,7 +261,7 @@ public long[] getULCodePageRange()
 ```
 
 
-Ruft den ULCodePageRange-Wert ab.
+Liest ULCodePageRange-Wert.
 
 **Returns:**
 long[] - ULCodePageRange‑Wert.
@@ -271,7 +271,7 @@ public long[] getULUnicodeRange()
 ```
 
 
-Ruft den ULUnicodeRange-Wert ab.
+Liest ULUnicodeRange-Wert.
 
 **Returns:**
 long[] - ULUnicodeRange‑Wert.
@@ -281,7 +281,7 @@ public int getUSBreakChar()
 ```
 
 
-Ruft den USBreakChar-Wert ab.
+Liest USBreakChar-Wert.
 
 **Returns:**
 int - USBreakChar‑Wert.
@@ -291,7 +291,7 @@ public int getUSDefaultChar()
 ```
 
 
-Ruft den USDefaultChar-Wert ab.
+Liest USDefaultChar-Wert.
 
 **Returns:**
 int - USDefaultChar‑Wert.
@@ -301,7 +301,7 @@ public int getUSFirstCharIndex()
 ```
 
 
-Ruft den USFirstCharIndex-Wert ab.
+Liest den USFirstCharIndex-Wert.
 
 **Returns:**
 int - USFirstCharIndex‑Wert.
@@ -311,7 +311,7 @@ public int getUSLastCharIndex()
 ```
 
 
-Ruft den USLastCharIndex-Wert ab.
+Liest den USLastCharIndex-Wert.
 
 **Returns:**
 int - USLastCharIndex‑Wert.
@@ -321,7 +321,7 @@ public int getUSLowerOpticalPointSize()
 ```
 
 
-Ruft den USLowerOpticalPointSize-Wert ab.
+Liest den USLowerOpticalPointSize-Wert.
 
 **Returns:**
 int - Der USLowerOpticalPointSize‑Wert.
@@ -331,7 +331,7 @@ public int getUSMaxContext()
 ```
 
 
-Ruft den USMaxContext-Wert ab.
+Liest den USMaxContext-Wert.
 
 **Returns:**
 int - UsMaxContext‑Wert.
@@ -341,7 +341,7 @@ public int getUSUpperOpticalPointSize()
 ```
 
 
-Ruft den USUpperOpticalPointSize-Wert ab.
+Liest den USUpperOpticalPointSize-Wert.
 
 **Returns:**
 int - Der USUpperOpticalPointSize‑Wert.
@@ -351,27 +351,27 @@ public int getUSWeightClass()
 ```
 
 
-Gibt das visuelle Gewicht (Grad der Schwärzung oder Strichstärke) der Zeichen in der Schrift an.
+Gibt das visuelle Gewicht (Grad der Schwärzung oder Dicke der Striche) der Zeichen in der Font an.
 
 **Returns:**
-int - Das visuelle Gewicht (Grad der Schwärze oder Strichstärke) der Zeichen in der Font.
+int - Das visuelle Gewicht (Grad der Schwärze oder Strichstärke) der Zeichen in der Schrift.
 ### getUSWidthClass() {#getUSWidthClass--}
 ```
 public int getUSWidthClass()
 ```
 
 
-Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Schriftgestalter für die Glyphen einer Schrift festgelegt wurde.
+Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Font-Designer für die Glyphen in einer Font festgelegt wurde.
 
 **Returns:**
-int - Eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis), wie von einem Schriftgestalter für die Glyphen in einer Font angegeben.
+int - Eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis), wie sie von einem Schriftgestalter für die Glyphen einer Schrift festgelegt wurde.
 ### getUSWinAscent() {#getUSWinAscent--}
 ```
 public int getUSWinAscent()
 ```
 
 
-Ruft den USWinAscent-Wert ab.
+Liest den USWinAscent-Wert.
 
 **Returns:**
 int - USWinAscent‑Wert.
@@ -381,7 +381,7 @@ public int getUSWinDescent()
 ```
 
 
-Ruft den USWinDescent-Wert ab.
+Liest den USWinDescent-Wert.
 
 **Returns:**
 int - USWinDescent‑Wert.
@@ -391,120 +391,120 @@ public int getVersion()
 ```
 
 
-Ruft den Versionswert ab.
+Liest den Version-Wert.
 
 **Returns:**
-int - Versionswert.
+int - Versions‑Wert.
 ### getXAvgCharWidth() {#getXAvgCharWidth--}
 ```
 public short getXAvgCharWidth()
 ```
 
 
-Ruft den Parameter für die durchschnittliche Zeichenbreite ab.
+Liest den Parameter Average Character Width.
 
 **Returns:**
-short - Der Parameter für die durchschnittliche Zeichenbreite.
+short - Der Parameter Durchschnittliche Zeichenbreite.
 ### getYStrikeoutPosition() {#getYStrikeoutPosition--}
 ```
 public short getYStrikeoutPosition()
 ```
 
 
-Ruft den Wert YStrikeoutPosition ab.
+Liest den YStrikeoutPosition-Wert.
 
 **Returns:**
-short - YStrikeoutPosition‑Wert.
+short - YStrikeoutPosition-Wert.
 ### getYStrikeoutSize() {#getYStrikeoutSize--}
 ```
 public short getYStrikeoutSize()
 ```
 
 
-Ruft den Wert YStrikeoutSize ab.
+Liest den YStrikeoutSize-Wert.
 
 **Returns:**
-short - YStrikeoutSize‑Wert.
+short - YStrikeoutSize-Wert.
 ### getYSubscriptXOffset() {#getYSubscriptXOffset--}
 ```
 public short getYSubscriptXOffset()
 ```
 
 
-Ruft den Wert YSubscriptXOffset ab.
+Liest den YSubscriptXOffset-Wert.
 
 **Returns:**
-short - YSubscriptXOffset‑Wert.
+short - YSubscriptXOffset-Wert.
 ### getYSubscriptXSize() {#getYSubscriptXSize--}
 ```
 public short getYSubscriptXSize()
 ```
 
 
-Ruft den Wert YSubscriptXSize ab.
+Liest den YSubscriptXSize-Wert.
 
 **Returns:**
-short - YSubscriptXSize‑Wert.
+short - YSubscriptXSize-Wert.
 ### getYSubscriptYOffset() {#getYSubscriptYOffset--}
 ```
 public short getYSubscriptYOffset()
 ```
 
 
-Ruft den Wert YSubscriptYOffset ab.
+Liest den YSubscriptYOffset-Wert.
 
 **Returns:**
-short - YSubscriptYOffset‑Wert.
+short - YSubscriptYOffset-Wert.
 ### getYSubscriptYSize() {#getYSubscriptYSize--}
 ```
 public short getYSubscriptYSize()
 ```
 
 
-Ruft den Wert YSubscriptYSize ab.
+Liest den YSubscriptYSize-Wert.
 
 **Returns:**
-short - YSubscriptYSize‑Wert.
+short - YSubscriptYSize-Wert.
 ### getYSuperscriptXOffset() {#getYSuperscriptXOffset--}
 ```
 public short getYSuperscriptXOffset()
 ```
 
 
-Ruft den Wert YSuperscriptXOffset ab.
+Liest den YSuperscriptXOffset-Wert.
 
 **Returns:**
-short - YSuperscriptXOffset‑Wert.
+short - YSuperscriptXOffset-Wert.
 ### getYSuperscriptXSize() {#getYSuperscriptXSize--}
 ```
 public short getYSuperscriptXSize()
 ```
 
 
-Ruft den Wert YSuperscriptXSize ab.
+Liest den YSuperscriptXSize-Wert.
 
 **Returns:**
-short - YSuperscriptXSize‑Wert.
+short - YSuperscriptXSize-Wert.
 ### getYSuperscriptYOffset() {#getYSuperscriptYOffset--}
 ```
 public short getYSuperscriptYOffset()
 ```
 
 
-Ruft den Wert YSuperscriptYOffset ab.
+Liest den YSuperscriptYOffset-Wert.
 
 **Returns:**
-short - YSuperscriptYOffset‑Wert.
+short - YSuperscriptYOffset-Wert.
 ### getYSuperscriptYSize() {#getYSuperscriptYSize--}
 ```
 public short getYSuperscriptYSize()
 ```
 
 
-Ruft den Wert YSuperscriptYSize ab.
+Liest den YSuperscriptYSize-Wert.
 
 **Returns:**
-Kurz - YSuperscriptYSize Wert.
+short - YSuperscriptYSize-Wert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

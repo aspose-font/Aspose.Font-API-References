@@ -1,9 +1,9 @@
 ---
 title: "HelpersFactory"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Erstellt Objekte, die zum Namespace TtfHelpers gehören"
 type: docs
-weight: 56
+weight: 58
 url: /de/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**
@@ -19,7 +19,7 @@ Erstellt Objekte, die zum Namespace TtfHelpers gehören
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontCharactersMerger(TtfFont font1, TtfFont font2)](#getFontCharactersMerger-com.aspose.font.TtfFont-com.aspose.font.TtfFont-) | Erstellt eine IFontCharactersMerger‑Instanz |
+| [getFontCharactersMerger(TtfFont font1, TtfFont font2)](#getFontCharactersMerger-com.aspose.font.TtfFont-com.aspose.font.TtfFont-) | Erstellt eine IFontCharactersMerger-Instanz |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -58,7 +58,7 @@ public static IFontCharactersMerger getFontCharactersMerger(TtfFont font1, TtfFo
 ```
 
 
-Erstellt eine IFontCharactersMerger‑Instanz
+Erstellt eine IFontCharactersMerger-Instanz
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

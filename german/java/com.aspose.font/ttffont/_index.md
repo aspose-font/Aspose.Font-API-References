@@ -1,9 +1,9 @@
 ---
 title: "TtfFont"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt TrueType Font TTF dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die TrueType-Schrift TTF dar."
 type: docs
-weight: 94
+weight: 102
 url: /de/java/com.aspose.font/ttffont/
 ---
 **Inheritance:**
@@ -12,53 +12,55 @@ java.lang.Object, [com.aspose.font.Font](../../com.aspose.font/font)
 public class TtfFont extends Font
 ```
 
-Stellt die TrueType Schrift (TTF) dar.
+Stellt die TrueType-Schrift (TTF) dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
-| [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Konvertiert die Font in ein anderes Format. |
-| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | Konvertiert die Font in ein anderes Format mit begrenztem Zeichensatz  *Hinweis: TTF Font-Typ wird jetzt nur noch unterstützt.* |
+| [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Konvertiert die Schrift in ein anderes Format. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Konvertiert die Schrift in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen. |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | Konvertiert die Schrift in ein anderes Format mit begrenztem Zeichensatz |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-) | Konvertiert die Schrift in ein anderes Format mit begrenztem Zeichensatz unter Verwendung der angegebenen Konvertierungsoptionen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | Gibt ein Array aller Glyph-IDs zurück, die in der Font verfügbar sind. |
-| [getCffFont()](#getCffFont--) | Liefert CFF Font, falls vorhanden. |
+| [getAllGlyphIds()](#getAllGlyphIds--) | Gibt ein Array aller Glyph-IDs zurück, die in der Schrift verfügbar sind. |
+| [getCffFont()](#getCffFont--) | Liefert die CFF-Schrift, falls vorhanden. |
 | [getClass()](#getClass--) |  |
-| [getEncoding()](#getEncoding--) | Liefert Font‑Kodierung. |
-| [getFontDefinition()](#getFontDefinition--) | Liefert Font‑Definition. |
-| [getFontFamily()](#getFontFamily--) | Liefert Font‑Familie. |
-| [getFontName()](#getFontName--) | Liefert Font‑Face‑Name. |
-| [getFontNames()](#getFontNames--) | Liefert Font‑Namen. |
-| [getFontSaver()](#getFontSaver--) | Liefert Font‑Speicherfunktionalität. |
-| [getFontStyle()](#getFontStyle--) | Liefert Font‑Stil. |
-| [getFontType()](#getFontType--) | Liefert Font‑Typ. |
-| [getGlyphAccessor()](#getGlyphAccessor--) | Font‑Glyph‑Zugriff. |
-| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Gibt Glyph nach Glyph-ID zurück. |
-| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | Gibt Glyph nach Glyph-Namen zurück. |
-| [getGlyphById(long id)](#getGlyphById-long-) | Gibt Glyph nach Glyph-ID zurück. |
-| [getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-com.aspose.font.GlyphId-com.aspose.font.GlyphIdList-) | Liefert ein Glyph anhand der übergebenen Glyph‑Kennung und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs. |
-| [getGlyphComponentsById(String glyphName, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-java.lang.String-com.aspose.font.GlyphIdList-) | Liefert ein Glyph anhand des übergebenen Glyph‑Namens und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs. |
-| [getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-long-com.aspose.font.GlyphIdList-) | Liefert ein Glyph anhand des übergebenen Glyph‑Index und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs. |
-| [getGlyphIdType()](#getGlyphIdType--) | Liefert Glyph-ID‑Typ‑Spezifikation. |
-| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Erhalte Glyph‑Darstellung für Text. |
-| [getMetrics()](#getMetrics--) | Liefert Font‑Metriken. |
-| [getNumGlyphs()](#getNumGlyphs--) | Ermittelt die Anzahl der Glyphen im Font. |
-| [getPostscriptNames()](#getPostscriptNames--) | Ermittelt die Postscript-Fontnamen. |
-| [getStyle()](#getStyle--) | Liefert Font‑Stil. |
-| [getTtfTables()](#getTtfTables--) | Ermittelt TTF-Tabellen. |
+| [getEncoding()](#getEncoding--) | Liefert die Schriftkodierung. |
+| [getFontDefinition()](#getFontDefinition--) | Liefert die Schriftdefinition. |
+| [getFontFamily()](#getFontFamily--) | Liefert die Schriftfamilie. |
+| [getFontName()](#getFontName--) | Liefert den Schriftartnamen. |
+| [getFontNames()](#getFontNames--) | Liefert die Schriftnamen. |
+| [getFontSaver()](#getFontSaver--) | Liefert die Speicherfunktionalität für die Schrift. |
+| [getFontStyle()](#getFontStyle--) | Ruft den Schriftstil ab. |
+| [getFontType()](#getFontType--) | Ruft den Schrifttyp ab. |
+| [getGlyphAccessor()](#getGlyphAccessor--) | Glyph-Zugriff für Schrift. |
+| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Gibt das Glyph anhand der Glyph-ID zurück. |
+| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | Gibt das Glyph anhand des Glyph-Namens zurück. |
+| [getGlyphById(long id)](#getGlyphById-long-) | Gibt das Glyph anhand der Glyph-ID zurück. |
+| [getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-com.aspose.font.GlyphId-com.aspose.font.GlyphIdList-) | Liest ein Glyph anhand der übergebenen Glyph-ID und füllt die übergebene Liste von Glyph-IDs mit den Komponenten dieses Glyphs. |
+| [getGlyphComponentsById(String glyphName, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-java.lang.String-com.aspose.font.GlyphIdList-) | Liest ein Glyph anhand des übergebenen Glyph-Namens und füllt die übergebene Liste von Glyph-IDs mit den Komponenten dieses Glyphs. |
+| [getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-long-com.aspose.font.GlyphIdList-) | Liest ein Glyph anhand des übergebenen Glyph-Index und füllt die übergebene Liste von Glyph-IDs mit den Komponenten dieses Glyphs. |
+| [getGlyphIdType()](#getGlyphIdType--) | Liest die Glyph-ID-Typenspezifikation. |
+| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Erhalte die Glyph-Darstellung für Text. |
+| [getMetrics()](#getMetrics--) | Liest die Schriftmetriken. |
+| [getNumGlyphs()](#getNumGlyphs--) | Liest die Anzahl der Glyphs in der Schrift. |
+| [getPostscriptNames()](#getPostscriptNames--) | Liest die Postscript-Schriftnamen. |
+| [getStyle()](#getStyle--) | Ruft den Schriftstil ab. |
+| [getTtfTables()](#getTtfTables--) | Liest die TTF-Tabellen. |
 | [hashCode()](#hashCode--) |  |
-| [isSymbolic()](#isSymbolic--) | Gibt true zurück, falls der Font symbolisch ist. |
+| [isSymbolic()](#isSymbolic--) | Gibt true zurück, falls die Schrift symbolisch ist. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öffnet einen Font mithilfe eines FontDefinition-Objekts. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öffnet einen Font mithilfe des Font-Typs und eines Byte-Arrays mit Font-Daten. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öffnet einen Font mithilfe des Font-Typs und einer Stream-Quelle. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öffnet einen Font mithilfe des Font-Typs und des Font-Dateinamens. |
-| [save(OutputStream stream)](#save-java.io.OutputStream-) | Speichert den Font im Originalformat. |
-| [save(String fileName)](#save-java.lang.String-) | Speichert den Font im Originalformat. |
-| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Speichert den Font im angegebenen Format. |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Setzt die Font-Familie. |
-| [setFontName(String value)](#setFontName-java.lang.String-) | Setzt den Font-Face-Namen. |
-| [setStyle(String value)](#setStyle-java.lang.String-) | Setzt den Font-Stil. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öffnet eine Schrift, unter Verwendung eines FontDefinition-Objekts. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und eines Byte-Arrays mit Schrift-Daten. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und einer Stream-Quelle. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und des Schriftdateinamens. |
+| [save(OutputStream stream)](#save-java.io.OutputStream-) | Speichert die Schrift im Originalformat. |
+| [save(String fileName)](#save-java.lang.String-) | Speichert die Schrift im Originalformat. |
+| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Speichert die Schrift im angegebenen Format. |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Setzt die Schriftfamilie. |
+| [setFontName(String value)](#setFontName-java.lang.String-) | Setzt den Schriftartnamen. |
+| [setStyle(String value)](#setStyle-java.lang.String-) | Setzt den Schriftstil. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -69,31 +71,68 @@ public Font convert(FontType fontType)
 ```
 
 
-Konvertiert den Font in ein anderes Format. Hinweis: Der TTF-Fonttyp wird derzeit nur unterstützt.
+Konvertiert die Schrift in ein anderes Format. Hinweis: TTF- und CFF-Schrifttypen werden derzeit nur unterstützt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Font-Formattyp, in den konvertiert werden soll. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Schriftformattyp, in den konvertiert werden soll. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Konvertiert die Schrift in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen.
+
+Hinweis: TTF- und CFF-Schriftarten werden jetzt ausschließlich unterstützt.
+
+**Parameters:**
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Schriftformattyp, in den konvertiert werden soll. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Optionen, die den Konvertierungsprozess steuern. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### convert(FontType fontType, Collection<Integer> limitingCharacterSet) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--}
 ```
 public Font convert(FontType fontType, Collection<Integer> limitingCharacterSet)
 ```
 
 
-Konvertiert die Font in ein anderes Format mit begrenztem Zeichensatz  *Hinweis: TTF Font-Typ wird jetzt nur noch unterstützt.*
+Konvertiert die Schrift in ein anderes Format mit begrenztem Zeichensatz
+
+Hinweis: TTF- und CFF-Schriftarten werden jetzt ausschließlich unterstützt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Font-Formattyp, in den konvertiert werden soll. |
-| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Begrenzender Zeichensatz. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Schriftformattyp, in den konvertiert werden soll. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Eine Sammlung von Zeichen-Codes, die bestimmt, welche Glyphen in die resultierende Schrift eingebunden werden. Übergeben Sie null, um die Schrift zu konvertieren, ohne den Glyphensatz einzuschränken. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)
+```
+
+
+Konvertiert die Schrift in ein anderes Format mit begrenztem Zeichensatz unter Verwendung der angegebenen Konvertierungsoptionen.
+
+**Parameters:**
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Schriftformattyp, in den konvertiert werden soll. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Eine Sammlung von Zeichen-Codes, die bestimmt, welche Glyphen in die resultierende Schrift eingebunden werden. Übergeben Sie null, um die Schrift zu konvertieren, ohne den Glyphensatz einzuschränken. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Optionen, die den Konvertierungsprozess steuern. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -115,7 +154,7 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-Gibt ein Array aller Glyph‑IDs zurück, die im Font verfügbar sind. Eine Glyph‑ID ist eine eindeutige Nummer für eine Glyphe, die vom Font‑Typ abhängt. Eine TTF‑Font‑Glyph‑ID kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein. Die Glyph‑Adressierung nach Name (string) wird für TTF‑Fonts über das Post‑Tabellen‑Mapping unterstützt. Im Falle eines CFF‑Fonts werden die CFF‑Strukturen verwendet, um Glyphen per Name zu adressieren.
+Gibt ein Array aller Glyph‑IDs zurück, die in der Schrift verfügbar sind. Eine Glyph‑ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängt. Eine TTF‑Schrift‑Glyph‑ID kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein. Die Glyph‑Adressierung per Name (string) wird für TTF‑Schriften über die Post‑Tabellen‑Zuordnung unterstützt. Im Falle einer CFF‑Schrift werden die CFF‑Strukturen verwendet, um Glyphen per Name anzusprechen.
 
 **Returns:**
 com.aspose.font.GlyphId[] - Glyph‑Bezeichner.
@@ -125,7 +164,7 @@ public Font getCffFont()
 ```
 
 
-Liefert CFF Font, falls vorhanden.
+Liefert die CFF-Schrift, falls vorhanden.
 
 **Returns:**
 [Font](../../com.aspose.font/font) - CFF Font.
@@ -145,7 +184,7 @@ public IFontEncoding getEncoding()
 ```
 
 
-Liefert Font‑Kodierung.
+Liefert die Schriftkodierung.
 
 **Returns:**
 [IFontEncoding](../../com.aspose.font/ifontencoding) - Font encoding.
@@ -155,7 +194,7 @@ public FontDefinition getFontDefinition()
 ```
 
 
-Liefert Font‑Definition.
+Liefert die Schriftdefinition.
 
 **Returns:**
 [FontDefinition](../../com.aspose.font/fontdefinition) - Font definition.
@@ -165,27 +204,27 @@ public String getFontFamily()
 ```
 
 
-Liefert Font‑Familie.
+Liefert die Schriftfamilie.
 
 **Returns:**
-java.lang.String - Font‑Familie.
+java.lang.String - Schriftfamilie.
 ### getFontName() {#getFontName--}
 ```
 public String getFontName()
 ```
 
 
-Liefert Font‑Face‑Name.
+Liefert den Schriftartnamen.
 
 **Returns:**
-java.lang.String - Font‑Face‑Name.
+java.lang.String - Schriftartname.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
 ```
 
 
-Liefert Font‑Namen.
+Liefert die Schriftnamen.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names
@@ -195,7 +234,7 @@ public IFontSaver getFontSaver()
 ```
 
 
-Liefert Font‑Speicherfunktionalität.
+Liefert die Speicherfunktionalität für die Schrift.
 
 **Returns:**
 [IFontSaver](../../com.aspose.font/ifontsaver) - Font save functionality.
@@ -205,17 +244,17 @@ public int getFontStyle()
 ```
 
 
-Ermittelt den Font-Stil. Dies ist ein Wert, der berechnet und in einem generalisierten Typ dargestellt wird.
+Liefert den Schriftstil. Dies ist ein Wert, der berechnet und in einem verallgemeinerten Typ dargestellt wird.
 
 **Returns:**
-int - Font-Stil. In der Regel eine Kombination von Konstanten‑Flag‑Werten der FontStyle‑Klasse oder 0.
+int - Schriftstil. In der Regel eine Kombination von Konstanten‑Flag‑Werten der Klasse FontStyle oder 0.
 ### getFontType() {#getFontType--}
 ```
 public FontType getFontType()
 ```
 
 
-Ermittelt den Font-Typ. Gibt den Wert FontType.TTF zurück.
+Liefert den Schrifttyp. Gibt den Wert FontType.TTF zurück.
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -225,7 +264,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Schriftzeichen-Glyph-Zugriff. Ruft Glyphs und Glyph-Identifikatoren ab.
+Schrift‑Glyph‑Zugriff. Ruft Glyphen und Glyph‑Bezeichner ab.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -235,7 +274,7 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-Gibt ein Glyph anhand der Glyph-ID zurück. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Die Glyph-ID einer TTF-Schrift kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein. Die Namens-(String-)Glyph-Adressierung wird für TTF-Schriften über die Post-Tabellen-Zuordnung unterstützt. Im Falle einer CFF-Schrift werden die CFF-Strukturen verwendet, um Glyphs über ihren Namen anzusprechen.
+Gibt die Glyphe anhand ihrer Glyph‑ID zurück. Eine Glyph‑ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängt. Eine TTF‑Schrift‑Glyph‑ID kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein. Die Glyph‑Adressierung per Name (string) wird für TTF‑Schriften über die Post‑Tabellen‑Zuordnung unterstützt. Im Falle einer CFF‑Schrift werden die CFF‑Strukturen verwendet, um Glyphen per Name anzusprechen.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -250,12 +289,12 @@ public Glyph getGlyphById(String glyphName)
 ```
 
 
-Gibt ein Glyph anhand des Glyph-Namens zurück. Die Namens-(String-)Glyph-Adressierung wird für TTF-Schriften über die Post-Tabellen-Zuordnung unterstützt. Im Falle einer CFF-Schrift werden die CFF-Strukturen verwendet, um Glyphs über ihren Namen anzusprechen.
+Gibt die Glyphe anhand ihres Glyph‑Namens zurück. Die Glyph‑Adressierung per Name (string) wird für TTF‑Schriften über die Post‑Tabellen‑Zuordnung unterstützt. Im Falle einer CFF‑Schrift werden die CFF‑Strukturen verwendet, um Glyphen per Name anzusprechen.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphName | java.lang.String | Glyph-String-Identifikator. |
+| glyphName | java.lang.String | Glyph‑String‑Bezeichner. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -265,12 +304,12 @@ public Glyph getGlyphById(long id)
 ```
 
 
-Gibt Glyph nach Glyph-ID zurück.
+Gibt das Glyph anhand der Glyph-ID zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | long | Glyph-Index. |
+| id | long | Glyph‑Index. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -280,17 +319,17 @@ public void getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
 ```
 
 
-Ermittelt ein Glyph anhand der übergebenen Glyph-Identifikator und füllt die übergebene Liste von Glyph-Identifikatoren mit den Komponenten dieses Glyphs. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Die Glyph-ID einer TTF-Schrift kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein. Die Namens-(String-)Glyph-Adressierung wird für TTF-Schriften über die Post-Tabellen-Zuordnung unterstützt. Im Falle einer CFF-Schrift werden die CFF-Strukturen verwendet, um Glyphs über ihren Namen anzusprechen.
+Liefert eine Glyphe anhand der übergebenen Glyph‑ID und füllt die übergebene Liste von Glyph‑Bezeichnern mit den Komponenten dieser Glyphe. Eine Glyph‑ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängt. Eine TTF‑Schrift‑Glyph‑ID kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein. Die Glyph‑Adressierung per Name (string) wird für TTF‑Schriften über die Post‑Tabellen‑Zuordnung unterstützt. Im Falle einer CFF‑Schrift werden die CFF‑Strukturen verwendet, um Glyphen per Name anzusprechen.
 
 --------------------
 
-Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die Glyph-Komponenten-ID-Liste enthält.
+Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die ID‑Liste der Glyph‑Komponenten enthält.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | [GlyphId](../../com.aspose.font/glyphid) | Glyph-ID. |
-| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | Liste der zu füllenden Glyph-Identifikatoren. |
+| id | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑ID. |
+| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | Liste von Glyph‑Bezeichnern zum Befüllen. |
 
 ### getGlyphComponentsById(String glyphName, GlyphIdList componentsToPopulate) {#getGlyphComponentsById-java.lang.String-com.aspose.font.GlyphIdList-}
 ```
@@ -298,17 +337,17 @@ public void getGlyphComponentsById(String glyphName, GlyphIdList componentsToPop
 ```
 
 
-Liefert ein Glyph anhand des übergebenen Glyph‑Namens und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs.
+Liest ein Glyph anhand des übergebenen Glyph-Namens und füllt die übergebene Liste von Glyph-IDs mit den Komponenten dieses Glyphs.
 
 --------------------
 
-Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die Glyph-Komponenten-ID-Liste enthält.
+Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die ID‑Liste der Glyph‑Komponenten enthält.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphName | java.lang.String | Glyph-Name. |
-| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | Liste der zu füllenden Glyph-Identifikatoren. |
+| glyphName | java.lang.String | Glyph‑Name. |
+| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | Liste von Glyph‑Bezeichnern zum Befüllen. |
 
 ### getGlyphComponentsById(long id, GlyphIdList componentsToPopulate) {#getGlyphComponentsById-long-com.aspose.font.GlyphIdList-}
 ```
@@ -316,17 +355,17 @@ public void getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)
 ```
 
 
-Liefert ein Glyph anhand des übergebenen Glyph‑Index und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs.
+Liest ein Glyph anhand des übergebenen Glyph-Index und füllt die übergebene Liste von Glyph-IDs mit den Komponenten dieses Glyphs.
 
 --------------------
 
-Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die Glyph-Komponenten-ID-Liste enthält.
+Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die ID‑Liste der Glyph‑Komponenten enthält.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | long | Glyph-Index. |
-| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | Liste der zu füllenden Glyph-Identifikatoren. |
+| id | long | Glyph‑Index. |
+| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | Liste von Glyph‑Bezeichnern zum Befüllen. |
 
 ### getGlyphIdType() {#getGlyphIdType--}
 ```
@@ -334,7 +373,7 @@ public GlyphIdType getGlyphIdType()
 ```
 
 
-Liefert Glyph-ID‑Typ‑Spezifikation.
+Liest die Glyph-ID-Typenspezifikation.
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype) - Glyph id type specification.
@@ -344,22 +383,22 @@ public GlyphId[] getGlyphsForText(String text)
 ```
 
 
-Erhalte Glyph‑Darstellung für Text.
+Erhalte die Glyph-Darstellung für Text.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| text | java.lang.String | Eingabetext. |
+| Text | java.lang.String | Eingabetext. |
 
 **Returns:**
-com.aspose.font.GlyphId[] – GlyphId-Array.
+com.aspose.font.GlyphId[] - GlyphId-Array.
 ### getMetrics() {#getMetrics--}
 ```
 public IFontMetrics getMetrics()
 ```
 
 
-Liefert Font‑Metriken.
+Liest die Schriftmetriken.
 
 **Returns:**
 [IFontMetrics](../../com.aspose.font/ifontmetrics) - Font metrics.
@@ -369,17 +408,17 @@ public int getNumGlyphs()
 ```
 
 
-Ermittelt die Anzahl der Glyphen im Font.
+Liest die Anzahl der Glyphs in der Schrift.
 
 **Returns:**
-int – Anzahl der Glyphs in der Schrift.
+int - Anzahl der Glyphen in der Schrift.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Ermittelt die Postscript-Fontnamen.
+Liest die Postscript-Schriftnamen.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript font names.
@@ -389,17 +428,17 @@ public String getStyle()
 ```
 
 
-Ermittelt den Schriftstil. Dies ist ein Roh-String-Wert, der von der Schriftdatei bereitgestellt wird.
+Ermittelt den Schriftstil. Dies ist ein Rohzeichenkettenwert, der von der Schriftdatei bereitgestellt wird.
 
 **Returns:**
-java.lang.String – Schriftstil.
+java.lang.String - Schriftstil.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ermittelt TTF-Tabellen.
+Liest die TTF-Tabellen.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - TTF tables.
@@ -419,10 +458,10 @@ public boolean isSymbolic()
 ```
 
 
-Gibt true zurück, falls der Font symbolisch ist.
+Gibt true zurück, falls die Schrift symbolisch ist.
 
 **Returns:**
-boolean – Wahr, falls die Schrift symbolisch ist.
+boolean - Wahr, falls die Schrift symbolisch ist.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -445,12 +484,12 @@ public static Font open(FontDefinition fontDefinition)
 ```
 
 
-Öffnet einen Font mithilfe eines FontDefinition-Objekts.
+Öffnet eine Schrift, unter Verwendung eines FontDefinition-Objekts.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Schriftdefinitions-Objekt. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Schriftdefinitionsobjekt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -460,13 +499,13 @@ public static Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und eines Byte-Arrays mit Font-Daten.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und eines Byte-Arrays mit Schrift-Daten.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
-| fontData | byte[] | Byte-Array, aus dem die Schrift geladen wird. |
+| fontData | byte[] | Byte-Array, um die Schrift zu laden. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -476,7 +515,7 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und einer Stream-Quelle.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und einer Stream-Quelle.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -492,7 +531,7 @@ public static Font open(FontType fontType, String fileName)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und des Font-Dateinamens.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und des Schriftdateinamens.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -508,7 +547,7 @@ public void save(OutputStream stream)
 ```
 
 
-Speichert den Font im Originalformat.
+Speichert die Schrift im Originalformat.
 
 --------------------
 
@@ -531,7 +570,7 @@ public void save(String fileName)
 ```
 
 
-Speichert den Font im Originalformat.
+Speichert die Schrift im Originalformat.
 
 --------------------
 
@@ -554,7 +593,7 @@ public void saveToFormat(OutputStream stream, FontSavingFormats outFormat)
 ```
 
 
-Speichert den Font im angegebenen Format.
+Speichert die Schrift im angegebenen Format.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -568,7 +607,7 @@ public void setFontFamily(String value)
 ```
 
 
-Setzt die Font-Familie.
+Setzt die Schriftfamilie.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -581,7 +620,7 @@ public void setFontName(String value)
 ```
 
 
-Setzt den Font-Face-Namen.
+Setzt den Schriftartnamen.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -594,7 +633,7 @@ public void setStyle(String value)
 ```
 
 
-Setzt Schriftstil. Dies ist ein Rohzeichenfolgenwert, der von der Schriftdatei bereitgestellt wird.
+Setzt den Schriftstil. Dies ist ein Rohzeichenkettenwert, der von der Schriftdatei bereitgestellt wird.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

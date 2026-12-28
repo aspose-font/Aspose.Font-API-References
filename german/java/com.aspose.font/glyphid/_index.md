@@ -1,9 +1,9 @@
 ---
 title: "GlyphId"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Glyph-IDs dar, die in der Schriftart verfügbar sind."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Glyph‑IDs dar, die in der Schriftart verfügbar sind."
 type: docs
-weight: 50
+weight: 52
 url: /de/java/com.aspose.font/glyphid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class GlyphId
 ```
 
-Stellt Glyph-IDs dar, die in der Schriftart verfügbar sind. Eine Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der Klasse ( GlyphStringId ). Die ID von TTF ist ein int-Index, eine Instanz der Klasse ( GlyphUInt32Id ).
+Stellt Glyph‑IDs dar, die in der Schriftart verfügbar sind. Eine Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Schrifttyp abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph‑Name, eine Instanz der Klasse ( GlyphStringId ). Die ID von TTF ist ein int‑Index, eine Instanz der Klasse ( GlyphUInt32Id ).
 ## Methoden
 
 | Methode | Beschreibung |
@@ -26,7 +26,7 @@ Stellt Glyph-IDs dar, die in der Schriftart verfügbar sind. Eine Glyph-ID ist e
 | [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Gibt true zurück, wenn zwei Glyph-IDs ungleich sind. |
 | [toGlyphStringId()](#toGlyphStringId--) | Virtueller Cast zu GlyphStringId. |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Virtuelle Umwandlung zu GlyphUInt32Id. |
-| [toString()](#toString--) | Gibt die String-Darstellung der Glyph-ID zurück. |
+| [toString()](#toString--) | Gibt die Zeichenkettenrepräsentation der glyph id zurück. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -41,7 +41,7 @@ Gibt true zurück, wenn zwei Glyph-IDs ungleich sind.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | java.lang.Object | Glyph-Identifikator zum Vergleichen. |
+| obj | java.lang.Object | Glyph-Identifikator zum Vergleich mit. |
 
 **Returns:**
 boolean - Vergleichsergebnis.
@@ -119,7 +119,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Virtueller Cast zu GlyphStringId. GlyphStringId überschreibt, um eine Instanz zurückzugeben.
+Virtueller Cast zu GlyphStringId. GlyphStringId überschreibt, um die Instanz zurückzugeben.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null
@@ -129,7 +129,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Virtuelle Umwandlung zu GlyphUInt32Id. GlyphUInt32Id überschreibt, um die Instanz zurückzugeben.
+Virtueller Cast zu GlyphUInt32Id. GlyphUInt32Id überschreibt, um die Instanz zurückzugeben.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -139,7 +139,7 @@ public abstract String toString()
 ```
 
 
-Gibt die String-Darstellung der Glyph-ID zurück.
+Gibt die Zeichenkettenrepräsentation der glyph id zurück.
 
 **Returns:**
 java.lang.String - Glyph-Bezeichner

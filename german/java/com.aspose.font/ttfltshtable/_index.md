@@ -1,9 +1,9 @@
 ---
 title: "TtfLtshTable"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die Linear-Threshold-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 103
+weight: 112
 url: /de/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -19,12 +19,12 @@ Stellt die Linear-Threshold-Tabelle der TTF-Schriftdatei dar.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNumGlyphs()](#getNumGlyphs--) | Ruft die Anzahl der Glyphen ab (aus "numGlyphs" in der 'maxp'-Tabelle). |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Ruft das Tabellen-Tag ab. |
+| [getNumGlyphs()](#getNumGlyphs--) | Liefert die Anzahl der Glyphen (aus "numGlyphs" in der 'maxp'-Tabelle). |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Liefert das Tabellentag. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
-| [getVersion()](#getVersion--) | Ruft die Tabellen-Version ab. |
-| [getYPel(int glyphNum)](#getYPel-int-) | Gibt die vertikale Pel-Höhe für Glyph/Zero zurück, wenn die Glyph-Nummer inkorrekt ist. |
+| [getVersion()](#getVersion--) | Liefert die Tabellen\_Version. |
+| [getYPel(int glyphNum)](#getYPel-int-) | Gibt die vertikale Pel-Höhe für das Glyph/Null zurück, falls die Glyph-Nummer inkorrekt ist. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,7 +63,7 @@ public int getNumGlyphs()
 ```
 
 
-Ruft die Anzahl der Glyphen ab (aus "numGlyphs" in der 'maxp'-Tabelle).
+Liefert die Anzahl der Glyphen (aus "numGlyphs" in der 'maxp'-Tabelle).
 
 **Returns:**
 int - Die Anzahl der Glyphen (aus "numGlyphs" in der 'maxp'-Tabelle).
@@ -73,20 +73,20 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Ruft das Tabellen-Tag ab.
+Liefert das Tabellentag.
 
 **Returns:**
-java.lang.String - Das Tabellen-Tag.
+java.lang.String - Das Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -103,17 +103,17 @@ public int getVersion()
 ```
 
 
-Ruft die Tabellen-Version ab.
+Liefert die Tabellen\_Version.
 
 **Returns:**
-int - Die Tabellenversion.
+int - Die Tabellen\_Version.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-Gibt die vertikale Pel-Höhe für Glyph/Zero zurück, wenn die Glyph-Nummer inkorrekt ist.
+Gibt die vertikale Pel-Höhe für das Glyph/Null zurück, falls die Glyph-Nummer inkorrekt ist.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -121,7 +121,7 @@ Gibt die vertikale Pel-Höhe für Glyph/Zero zurück, wenn die Glyph-Nummer inko
 | glyphNum | int | Eine Glyph-Nummer (Index). |
 
 **Returns:**
-byte - Die vertikale Pel-Höhe für Glyph/Zero, wenn die Glyph-Nummer inkorrekt ist.
+byte - Die vertikale Pel-Höhe für das Glyph/Null, falls die Glyph-Nummer inkorrekt ist.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

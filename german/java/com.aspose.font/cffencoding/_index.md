@@ -1,6 +1,6 @@
 ---
 title: "CffEncoding"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die CFF _font-Kodierung dar."
 type: docs
 weight: 18
@@ -22,19 +22,19 @@ Stellt die CFF \_font‑Kodierung dar.
 | --- | --- |
 | [decodeToGid(long charCode)](#decodeToGid-long-) | Liefert Gid für übergebenen charCode. |
 | [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametrisierte Dekodiermethode. |
-| [encode(long gid, long charCode)](#encode-long-long-) | Kodiert den Glyph. |
+| [encode(long gid, long charCode)](#encode-long-long-) | Kodiert das Glyph. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. |
 | [getNameToGidIndex()](#getNameToGidIndex--) | Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. |
 | [getNameToSidIndex()](#getNameToSidIndex--) | Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. |
-| [getSidName(int sid)](#getSidName-int-) | Liefert Namen für die angegebene SID. |
+| [getSidName(int sid)](#getSidName-int-) | Liefert den Namen für die angegebene SID. |
 | [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | Dekodiert Gid zu Unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Dekodiert ein Unicode-Zeichen und gibt die Glyph-ID zurück. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Dekodiert ein Unicode und gibt die Glyph-ID zurück. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ Liefert Gid für übergebenen charCode. Diese Methode ist für CFF CIDFonts konz
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| charCode | long | Zeichencode (CID), für den ein Glyph-Identifikator ermittelt werden soll. |
+| charCode | long | Zeichencode (CID), für den der Glyph-Identifikator ermittelt werden soll. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to CID passed.
@@ -59,12 +59,12 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Parametrisierte Dekodiermethode. Nicht unterstützt für den CFF Font-Typ.
+Parametrisierte Dekodiermethode. Nicht unterstützt für CFF Font-Typ.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementierung des Interfaces IEncodingParameters. |
+| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementierung des IEncodingParameters-Interfaces. |
 | charCode | long | Zeichencode, für den der Glyph‑Bezeichner ermittelt werden soll. |
 
 **Returns:**
@@ -80,8 +80,8 @@ Kodiert das Glyph. Nicht unterstützt für CFF Font-Typen.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| gid | long | Glyph id |
-| charCode | long | CharCode, der mit der Glyph id verknüpft ist. |
+| gid | long | Glyph-ID |
+| charCode | long | CharCode, der mit der Glyph-ID verknüpft ist. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -114,7 +114,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. Hinweis: Zeichencode ist kein Unicode. Zeichencode ist ein Zeichen‑Index in der Font‑Kodierung „table“.
+Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichen‑Index in der Font‑Kodierungstabelle.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -124,7 +124,7 @@ public NameToCodeMap getNameToGidIndex()
 ```
 
 
-Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. Hinweis: Zeichencode ist kein Unicode. Zeichencode ist ein Zeichen‑Index in der Font‑Kodierung „table“.
+Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichen‑Index in der Font‑Kodierungstabelle.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -134,7 +134,7 @@ public NameToCodeMap getNameToSidIndex()
 ```
 
 
-Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. Hinweis: Zeichencode ist kein Unicode. Zeichencode ist ein Zeichen‑Index in der Font‑Kodierung „table“.
+Gibt die Zuordnung von Namen zu Zeichencode‑Kodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichen‑Index in der Font‑Kodierungstabelle.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -144,7 +144,7 @@ public String getSidName(int sid)
 ```
 
 
-Liefert Namen für die angegebene SID.
+Liefert den Namen für die angegebene SID.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -167,7 +167,7 @@ Dekodiert Gid zu Unicode. Glyph id ist eine eindeutige Nummer für ein Glyph, di
 | gid | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑Bezeichner des zu dekodierenden Symbols. |
 
 **Returns:**
-long – Unicode‑Wert, der zur übergebenen Glyph‑Id gehört.
+long – Unicode‑Wert, der zur übergebenen Glyph-ID gehört.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -210,12 +210,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Dekodiert ein Unicode und gibt die Glyph id zurück. Glyph id ist eine eindeutige Nummer für ein Glyph, die vom \_font‑Typ abhängt. CFF Font Glyph id kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein.
+Dekodiert ein Unicode und gibt die Glyph-ID zurück. Glyph id ist eine eindeutige Nummer für ein Glyph, die vom \_font‑Typ abhängt. CFF Font Glyph id kann eine Instanz der Klasse ( GlyphStringId ) oder der Klasse ( GlyphUInt32Id ) sein.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| unicode | long | Unicode, für den der Glyph‑Bezeichner ermittelt werden soll. |
+| unicode | long | Unicode, für das der Glyph‑Bezeichner ermittelt werden soll. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

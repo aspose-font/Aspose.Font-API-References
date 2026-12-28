@@ -1,9 +1,9 @@
 ---
 title: "FontNotSupportedOperationException"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt eine nicht unterstützte Operationsausnahme dar."
 type: docs
-weight: 45
+weight: 47
 url: /de/java/com.aspose.font/fontnotsupportedoperationexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontNotSupportedOperationException extends FontException
 ```
 
-Stellt eine nicht unterstützte Operationsausnahme dar. Die Ausnahme kann ausgelöst werden, wenn eine Operation für einen bestimmten Schriftarttyp nicht unterstützt wird.
+Stellt eine nicht unterstützte Vorgangs‑Ausnahme dar. Die Ausnahme kann ausgelöst werden, wenn ein Vorgang für einen bestimmten Schriftarttyp nicht unterstützt wird.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | Initialisiert ein neues FontNotSupportedOperationException-Objekt. |
-| [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | Initialisiert ein neues FontNotSupportedOperationException-Objekt. |
-| [FontNotSupportedOperationException(String message, RuntimeException innerException)](#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontNotSupportedOperationException-Objekt. |
+| [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | Initialisiert ein neues FontNotSupportedOperationException‑Objekt. |
+| [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | Initialisiert ein neues FontNotSupportedOperationException‑Objekt. |
+| [FontNotSupportedOperationException(String message, RuntimeException innerException)](#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontNotSupportedOperationException‑Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -51,7 +51,7 @@ public FontNotSupportedOperationException()
 ```
 
 
-Initialisiert ein neues FontNotSupportedOperationException-Objekt.
+Initialisiert ein neues FontNotSupportedOperationException‑Objekt.
 
 ### FontNotSupportedOperationException(String message) {#FontNotSupportedOperationException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontNotSupportedOperationException(String message)
 ```
 
 
-Initialisiert ein neues FontNotSupportedOperationException-Objekt.
+Initialisiert ein neues FontNotSupportedOperationException‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -72,7 +72,7 @@ public FontNotSupportedOperationException(String message, RuntimeException inner
 ```
 
 
-Initialisiert ein neues FontNotSupportedOperationException-Objekt.
+Initialisiert ein neues FontNotSupportedOperationException‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

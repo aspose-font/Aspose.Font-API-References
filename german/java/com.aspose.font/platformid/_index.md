@@ -1,9 +1,9 @@
 ---
 title: "PlatformId"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die PlatformId‑Aufzählung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die PlatformId-Aufzählung dar."
 type: docs
-weight: 141
+weight: 152
 url: /de/java/com.aspose.font/platformid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum PlatformId extends Enum<PlatformId>
 ```
 
-Stellt die PlatformId‑Aufzählung dar.
+Stellt die PlatformId-Aufzählung dar.
 ## Felder
 
 | Feld | Beschreibung |
@@ -48,7 +48,7 @@ public static final PlatformId ISO
 ```
 
 
-Value2 Apple-Spezifikation: (reserviert; nicht verwenden) MS-Spezifikation: ISO‑Kodierung. Hinweis: Die Plattform‑ID 2 (ISO) wurde mit der OpenType‑Spezifikation v1.3 veraltet. Sie sollte ISO/IEC 10646 darstellen, im Gegensatz zu Unicode; beide Standards haben identische Zeichenkodierungszuweisungen.
+Value2 Apple-Spezifikation: (reserviert; nicht verwenden) MS-Spezifikation: ISO‑Kodierung. Hinweis: Die Plattform‑ID 2 (ISO) wurde mit der OpenType Specification v1.3 veraltet. Sie sollte ISO/IEC 10646 darstellen, im Gegensatz zu Unicode; beide Standards haben identische Zeichenkodierungszuweisungen
 
 ### Macintosh {#Macintosh}
 ```

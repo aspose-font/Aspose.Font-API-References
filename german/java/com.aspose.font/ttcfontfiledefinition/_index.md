@@ -1,9 +1,9 @@
 ---
 title: "TtcFontFileDefinition"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Dateidefinition für die TTC Schriftart dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Dateidefinition für TTC-Schrift dar."
 type: docs
-weight: 79
+weight: 87
 url: /de/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
@@ -12,12 +12,12 @@ java.lang.Object, [com.aspose.font.FontFileDefinition](../../com.aspose.font/fon
 public class TtcFontFileDefinition extends FontFileDefinition
 ```
 
-Stellt die Dateidefinition für die TTC Schriftart dar.
+Stellt die Dateidefinition für TTC-Schrift dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource streamSource, long offset)](#TtcFontFileDefinition-int-java.lang.String-com.aspose.font.StreamSource-long-) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
+| [TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource streamSource, long offset)](#TtcFontFileDefinition-int-java.lang.String-com.aspose.font.StreamSource-long-) | Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -28,7 +28,7 @@ Stellt die Dateidefinition für die TTC Schriftart dar.
 | [getFileName()](#getFileName--) | Liefert Dateinamen. |
 | [getFontIndex()](#getFontIndex--) | Liefert Schriftindex innerhalb der TTC-Schrift. |
 | [getOffset()](#getOffset--) | Liefert Offset innerhalb des Streams. |
-| [getStreamSource()](#getStreamSource--) | Liefert die Stream-Quelle. |
+| [getStreamSource()](#getStreamSource--) | Liefert die Streamquelle. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,7 +42,7 @@ public TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource s
 ```
 
 
-Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet.
+Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -50,7 +50,7 @@ Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet.
 | fontIndex | int | Index der Schrift innerhalb der TTC-Schriftensammlung. |
 | fileExtension | java.lang.String | Erweiterung der Schriftdateisammlung. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle der Schriftdateisammlung. |
-| Versatz | long | Versatz zu den Schriftartdaten in der Schriftdateisammlung, siehe TTC-Header, Offset-Tabelle in der OpenType-Schriftdateispezifikation. |
+| offset | long | Offset zu den Schriftartdaten in der Schriftdateisammlung, siehe TTC-Header, Offset-Tabelle in der OpenType-Schriftdatei-Spezifikation |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -106,7 +106,7 @@ public long getFontIndex()
 Liefert Schriftindex innerhalb der TTC-Schrift.
 
 **Returns:**
-long - Schriftartindex innerhalb der TTC-Schrift.
+long - Font-Index innerhalb TTC Font.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -116,14 +116,14 @@ public long getOffset()
 Liefert Offset innerhalb des Streams.
 
 **Returns:**
-long - Versatz innerhalb des Streams.
+long - Offset innerhalb des Streams.
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()
 ```
 
 
-Liefert die Stream-Quelle.
+Liefert die Streamquelle.
 
 **Returns:**
 [StreamSource](../../com.aspose.font/streamsource) - The stream source.

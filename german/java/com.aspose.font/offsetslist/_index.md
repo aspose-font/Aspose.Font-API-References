@@ -1,6 +1,6 @@
 ---
 title: "TtfLocaTable.OffsetsList"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt eine Liste von Glyphen-Offsets dar."
 type: docs
 weight: 10
@@ -23,7 +23,7 @@ Stellt eine Liste von Glyphen-Offsets dar.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | Liefert die Anzahl der Glyphen-Offsets. |
+| [size()](#size--) | Ermittelt die Anzahl der Glyphen-Offsets. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -100,7 +100,7 @@ public int size()
 ```
 
 
-Liefert die Anzahl der Glyphen-Offsets.
+Ermittelt die Anzahl der Glyphen-Offsets.
 
 **Returns:**
 int - Anzahl der Glyphen-Offsets.

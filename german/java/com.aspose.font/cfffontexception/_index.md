@@ -1,6 +1,6 @@
 ---
 title: "CffFontException"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt eine allgemeine, verarbeitungsbezogene Ausnahme für Schriftarten im CFF‑Format dar."
 type: docs
 weight: 20

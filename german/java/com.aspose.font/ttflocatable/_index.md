@@ -1,9 +1,9 @@
 ---
 title: "TtfLocaTable"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Loca-Tabelle der TTF-Schriftdatei dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die loca-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 102
+weight: 111
 url: /de/java/com.aspose.font/ttflocatable/
 ---
 **Inheritance:**
@@ -19,8 +19,8 @@ Stellt die "loca"-Tabelle der TTF-Schriftdatei dar.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -60,20 +60,20 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

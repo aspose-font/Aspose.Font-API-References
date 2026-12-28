@@ -1,9 +1,9 @@
 ---
 title: "FontAgrumentException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Font-Argumentausnahme dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Font‑Argumentausnahme dar."
 type: docs
-weight: 33
+weight: 34
 url: /de/java/com.aspose.font/fontagrumentexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontAgrumentException extends FontException
 ```
 
-Stellt die Font argument exception dar. Die Ausnahme kann ausgelöst werden, falls falsche Argumentverwendungen vorliegen.
+Stellt eine Font‑Argument‑Ausnahme dar. Die Ausnahme kann ausgelöst werden, wenn Argumente unsachgemäß verwendet werden.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [FontAgrumentException()](#FontAgrumentException--) | Initialisiert ein neues FontAgrumentException-Objekt. |
-| [FontAgrumentException(String message)](#FontAgrumentException-java.lang.String-) | Initialisiert ein neues FontAgrumentException-Objekt. |
-| [FontAgrumentException(String message, RuntimeException innerException)](#FontAgrumentException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontAgrumentException-Objekt. |
+| [FontAgrumentException()](#FontAgrumentException--) | Initialisiert ein neues FontAgrumentException‑Objekt. |
+| [FontAgrumentException(String message)](#FontAgrumentException-java.lang.String-) | Initialisiert ein neues FontAgrumentException‑Objekt. |
+| [FontAgrumentException(String message, RuntimeException innerException)](#FontAgrumentException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontAgrumentException‑Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -51,7 +51,7 @@ public FontAgrumentException()
 ```
 
 
-Initialisiert ein neues FontAgrumentException-Objekt.
+Initialisiert ein neues FontAgrumentException‑Objekt.
 
 ### FontAgrumentException(String message) {#FontAgrumentException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontAgrumentException(String message)
 ```
 
 
-Initialisiert ein neues FontAgrumentException-Objekt.
+Initialisiert ein neues FontAgrumentException‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -72,7 +72,7 @@ public FontAgrumentException(String message, RuntimeException innerException)
 ```
 
 
-Initialisiert ein neues FontAgrumentException-Objekt.
+Initialisiert ein neues FontAgrumentException‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

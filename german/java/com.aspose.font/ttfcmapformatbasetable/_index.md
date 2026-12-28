@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormatBaseTable"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Basisklasse der CMap Untertabelle dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Basisklasse für CMap-Untertabelle dar."
 type: docs
-weight: 88
+weight: 96
 url: /de/java/com.aspose.font/ttfcmapformatbasetable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class TtfCMapFormatBaseTable
 ```
 
-Stellt die Basisklasse der CMap Untertabelle dar.
+Stellt die Basisklasse für CMap-Untertabelle dar.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -54,7 +54,7 @@ public ArrayList<Long> getAllCodes()
 Ruft alle Codes aus der aktuellen CMap-Untertabelle ab.
 
 **Returns:**
-java.util.ArrayList<java.lang.Long> - Alle Codes aus der aktuellen CMap‑Untertabelle.
+java.util.ArrayList<java.lang.Long> - Alle Codes aus der aktuellen CMap-Untertabelle.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -89,7 +89,7 @@ public int getPlatformId()
 Ruft PlatformId ab.
 
 **Returns:**
-int - PlatformId.
+int - PlattformId.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()

@@ -1,9 +1,9 @@
 ---
 title: "TtfHheaTable"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die hhea-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 100
+weight: 109
 url: /de/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -18,23 +18,23 @@ Stellt die "hhea"-Tabelle der TTF-Schriftdatei dar.
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Ermittelt uFWord advanceWidthMax muss mit den horizontalen Metriken konsistent sein. |
-| [getAscent()](#getAscent--) | Ermittelt die Ascent. |
-| [getCaretOffset()](#getCaretOffset--) | Ermittelt den Offset des Caret. |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | Ermittelt caret slop rise. |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | Ermittelt caret slop run. |
+| [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Liest uFWord advanceWidthMax, muss mit den horizontalen Metriken konsistent sein. |
+| [getAscent()](#getAscent--) | Liest den Aufstieg. |
+| [getCaretOffset()](#getCaretOffset--) | Liest den Offset des Carets. |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | Liest den Anstieg des Caret‑Schiefwinkels. |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | Liest die Laufweite des Caret‑Schiefwinkels. |
 | [getClass()](#getClass--) |  |
-| [getDescent()](#getDescent--) | Ermittelt die Descent. |
-| [getLineGap()](#getLineGap--) | Ermittelt die lineGap. |
-| [getMetricDataFormat()](#getMetricDataFormat--) | Ermittelt das Format der metrics data. |
-| [getMinLeftSideBearing()](#getMinLeftSideBearing--) | Ermittelt den MinLeftSideBearing-Wert. |
-| [getMinRightSideBearing()](#getMinRightSideBearing--) | Ermittelt den MinRightSideBearing-Wert. |
-| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Ermittelt uint16 numOfLongHorMetrics Anzahl der advance widths in der Metriktabelle. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getDescent()](#getDescent--) | Liest den Abstieg. |
+| [getLineGap()](#getLineGap--) | Liest die Zeilenlücke. |
+| [getMetricDataFormat()](#getMetricDataFormat--) | Liest das Format der Metrikdaten. |
+| [getMinLeftSideBearing()](#getMinLeftSideBearing--) | Liest den Wert von MinLeftSideBearing. |
+| [getMinRightSideBearing()](#getMinRightSideBearing--) | Liest den Wert von MinRightSideBearing. |
+| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Liest uint16 numOfLongHorMetrics, Anzahl der Vorschubbreiten in der Metriktabelle. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
-| [getVersion()](#getVersion--) | Ermittelt die Version. |
-| [getXMaxExtent()](#getXMaxExtent--) | Ermittelt den XMaxExtent-Wert. |
+| [getVersion()](#getVersion--) | Liest \_version. |
+| [getXMaxExtent()](#getXMaxExtent--) | Liest den Wert von XMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,7 +63,7 @@ public int getAdvanceWidthMax()
 ```
 
 
-Ermittelt uFWord advanceWidthMax muss mit den horizontalen Metriken konsistent sein.
+Liest uFWord advanceWidthMax, muss mit den horizontalen Metriken konsistent sein.
 
 **Returns:**
 int - uFWord advanceWidthMax muss mit den horizontalen Metriken konsistent sein.
@@ -73,40 +73,40 @@ public short getAscent()
 ```
 
 
-Ermittelt die Ascent.
+Liest den Aufstieg.
 
 **Returns:**
-short - Die Ascent.
+short - Der Aufstieg.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
 ```
 
 
-Ermittelt den Offset des Caret.
+Liest den Offset des Carets.
 
 **Returns:**
-short - Der Offset des Caret.
+short - Der Offset des Carets.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
 ```
 
 
-Ermittelt caret slop rise.
+Liest den Anstieg des Caret‑Schiefwinkels.
 
 **Returns:**
-short - Der caret slop rise.
+short - Der Anstieg des Caret‑Schiefwinkels.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
 ```
 
 
-Ermittelt caret slop run.
+Liest die Laufweite des Caret‑Schiefwinkels.
 
 **Returns:**
-short - Der caret slop run.
+short - Die Laufweite des Caret‑Schiefwinkels.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -123,7 +123,7 @@ public short getDescent()
 ```
 
 
-Ermittelt die Descent.
+Liest den Abstieg.
 
 **Returns:**
 short - Der Abstieg.
@@ -133,7 +133,7 @@ public short getLineGap()
 ```
 
 
-Ermittelt die lineGap.
+Liest die Zeilenlücke.
 
 **Returns:**
 short - Der Zeilenabstand.
@@ -143,7 +143,7 @@ public short getMetricDataFormat()
 ```
 
 
-Ermittelt das Format der metrics data.
+Liest das Format der Metrikdaten.
 
 **Returns:**
 short - Das Format der Metrikdaten.
@@ -153,7 +153,7 @@ public short getMinLeftSideBearing()
 ```
 
 
-Ermittelt den MinLeftSideBearing-Wert.
+Liest den Wert von MinLeftSideBearing.
 
 **Returns:**
 short - Der MinLeftSideBearing-Wert.
@@ -163,7 +163,7 @@ public short getMinRightSideBearing()
 ```
 
 
-Ermittelt den MinRightSideBearing-Wert.
+Liest den Wert von MinRightSideBearing.
 
 **Returns:**
 short - Der MinRightSideBearing-Wert.
@@ -173,7 +173,7 @@ public int getNumOfLongHorMetrics()
 ```
 
 
-Ermittelt uint16 numOfLongHorMetrics Anzahl der advance widths in der Metriktabelle.
+Liest uint16 numOfLongHorMetrics, Anzahl der Vorschubbreiten in der Metriktabelle.
 
 **Returns:**
 int - UInt16 numOfLongHorMetrics Anzahl der Vorwärtsbreiten in der Metriktabelle.
@@ -183,20 +183,20 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -213,17 +213,17 @@ public float getVersion()
 ```
 
 
-Ermittelt die Version.
+Liest \_version.
 
 **Returns:**
-float - Tabellenformatversion.
+float - Tabellenformat \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()
 ```
 
 
-Ermittelt den XMaxExtent-Wert.
+Liest den Wert von XMaxExtent.
 
 **Returns:**
 short - Der XMaxExtent-Wert.

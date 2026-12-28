@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Stream-Quelle basierend auf _content stream dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Stream‑Quelle dar, die auf dem _content‑Stream basiert."
 type: docs
 weight: 17
 url: /de/java/com.aspose.font/bytecontentstreamsource/
@@ -17,15 +17,15 @@ Stellt eine Stream‑Quelle dar, die auf dem \_content‑Stream basiert.
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Initialisiert ein neues ByteContentStreamSource-Objekt. |
+| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Initialisiert ein neues ByteContentStreamSource‑Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
-| [deepClone()](#deepClone--) | Klonen des ByteContentStreamSource-Objekts. |
+| [deepClone()](#deepClone--) | Klont das ByteContentStreamSource‑Objekt. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontStream()](#getFontStream--) | Gibt den Font-Dateistream zurück. |
+| [getFontStream()](#getFontStream--) | Gibt den Font‑Dateistream zurück. |
 | [getOffset()](#getOffset--) | Liefert den Offset innerhalb der Quelle. |
 | [hashCode()](#hashCode--) |  |
 | [mustCloseAfterUse()](#mustCloseAfterUse--) | Die Erben können verhindern, dass der Stream geschlossen wird. |
@@ -42,7 +42,7 @@ public ByteContentStreamSource(byte[] fileContent)
 ```
 
 
-Initialisiert ein neues ByteContentStreamSource-Objekt.
+Initialisiert ein neues ByteContentStreamSource‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -55,7 +55,7 @@ public Object deepClone()
 ```
 
 
-Klonen des ByteContentStreamSource-Objekts.
+Klont das ByteContentStreamSource‑Objekt.
 
 **Returns:**
 java.lang.Object
@@ -90,10 +90,10 @@ public InputStream getFontStream()
 ```
 
 
-Gibt den Font-Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen.
+Gibt den Font‑Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen.
 
 **Returns:**
-java.io.InputStream - Font-Dateistream.
+java.io.InputStream - Font‑Dateistream.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -103,7 +103,7 @@ public long getOffset()
 Liefert den Offset innerhalb der Quelle.
 
 **Returns:**
-long - Offset innerhalb der Quelle.
+long – Offset innerhalb der Quelle.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -120,10 +120,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Die Erben können verhindern, dass der Stream geschlossen wird. Gibt true zurück, wenn die StreamSource den Stream nach der Verwendung schließen möchte. Andernfalls wird false zurückgegeben.
+Die Erben können verhindern, dass der Stream geschlossen wird. Gibt true zurück, wenn die Stream-Quelle möchte, dass der Stream nach der Verwendung geschlossen wird. Andernfalls wird false zurückgegeben.
 
 **Returns:**
-boolean - true, wenn die StreamSource den Stream nach der Verwendung schließen möchte, sonst false.
+boolean – True, wenn die Stream-Quelle möchte, dass der Stream nach der Verwendung geschlossen wird, sonst false.
 ### notify() {#notify--}
 ```
 public final native void notify()

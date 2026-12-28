@@ -1,9 +1,9 @@
 ---
 title: "FontFactory"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Enthält Funktionen zum Öffnen von Schriftarten verschiedener Typen und weitere Methoden zum Erstellen verschiedener Objekte."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Enthält Funktionalität zum Öffnen von Schriftarten verschiedener Typen und weitere Methoden zum Erstellen verschiedener Objekte."
 type: docs
-weight: 41
+weight: 43
 url: /de/java/com.aspose.font/fontfactory/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontFactory
 ```
 
-Enthält Funktionalität zum Öffnen von Schriftarten verschiedener Typen und weitere Methoden zur Erstellung verschiedener Objekte.
+Enthält Funktionalität zum Öffnen von Schriften unterschiedlicher Typen und weitere Methoden zum Erzeugen verschiedener Objekte.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -27,10 +27,10 @@ Enthält Funktionalität zum Öffnen von Schriftarten verschiedener Typen und we
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öffnet einen Font mithilfe eines FontDefinition-Objekts. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öffnet einen Font mithilfe des Font-Typs und eines Byte-Arrays mit Font-Daten. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öffnet einen Font mithilfe des Font-Typs und einer Stream-Quelle. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öffnet einen Font mithilfe des Font-Typs und des Font-Dateinamens. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öffnet eine Schrift, unter Verwendung eines FontDefinition-Objekts. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und eines Byte-Arrays mit Schrift-Daten. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und einer Stream-Quelle. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und des Schriftdateinamens. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -100,12 +100,12 @@ public Font open(FontDefinition fontDefinition)
 ```
 
 
-Öffnet einen Font mithilfe eines FontDefinition-Objekts.
+Öffnet eine Schrift, unter Verwendung eines FontDefinition-Objekts.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Schriftdefinitions-Objekt. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Schriftdefinitionsobjekt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -115,13 +115,13 @@ public Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und eines Byte-Arrays mit Font-Daten.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und eines Byte-Arrays mit Schrift-Daten.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
-| fontData | byte[] | Byte-Array, aus dem die Schrift geladen wird. |
+| fontData | byte[] | Byte-Array, um die Schrift zu laden. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -131,7 +131,7 @@ public Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und einer Stream-Quelle.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und einer Stream-Quelle.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -147,7 +147,7 @@ public Font open(FontType fontType, String fileName)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und des Font-Dateinamens.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und des Schriftdateinamens.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
