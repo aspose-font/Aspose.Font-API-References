@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyph"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет составной глиф шрифта."
 type: docs
 weight: 25
@@ -22,15 +22,15 @@ public class CompositeGlyph extends Glyph
 | [getClass()](#getClass--) |  |
 | [getComponents()](#getComponents--) | Получает список компонентов. |
 | [getGlyphBBox()](#getGlyphBBox--) | Получает ограничивающий прямоугольник глифа. |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | Получает координату x бокового отступа glyph. |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | Получает координату y бокового отступа glyph. |
-| [getPath()](#getPath--) | Получает путь glyph. |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | Получает координату x бокового отступа глифа. |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | Получает координату y бокового отступа глифа. |
+| [getPath()](#getPath--) | Получает путь глифа. |
 | [getSourceResolution()](#getSourceResolution--) | Получает разрешение исходного набора команд. |
-| [getState()](#getState--) | Получает состояние glyph. |
-| [getWidthVectorX()](#getWidthVectorX--) | Получает вектор ширины glyph. |
-| [getWidthVectorY()](#getWidthVectorY--) | Получает вектор ширины glyph. |
+| [getState()](#getState--) | Получает состояние глифа. |
+| [getWidthVectorX()](#getWidthVectorX--) | Получает вектор ширины глифа. |
+| [getWidthVectorY()](#getWidthVectorY--) | Получает вектор ширины глифа. |
 | [hashCode()](#hashCode--) |  |
-| [isEmpty()](#isEmpty--) | Истина, если glyph не содержит инструкций рисования. |
+| [isEmpty()](#isEmpty--) | Истина, если глиф не содержит инструкций рисования. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -46,7 +46,7 @@ public Object clone()
 Возвращает копию глифа.
 
 **Returns:**
-java.lang.Object - Копия Glyph
+java.lang.Object — копия глифа
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -98,27 +98,27 @@ public double getLeftSidebearingX()
 ```
 
 
-Получает координату x бокового отступа glyph.
+Получает координату x бокового отступа глифа.
 
 **Returns:**
-double - Координата x бокового отступа glyph.
+double - координата x бокового отступа глифа.
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-Получает координату y бокового отступа glyph.
+Получает координату y бокового отступа глифа.
 
 **Returns:**
-double - Координата y бокового отступа glyph.
+double - координата y бокового отступа глифа.
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()
 ```
 
 
-Получает путь glyph.
+Получает путь глифа.
 
 **Returns:**
 [SegmentPath](../../com.aspose.font/segmentpath) - Glyph path.
@@ -131,14 +131,14 @@ public int getSourceResolution()
 Получает разрешение исходного набора команд.
 
 **Returns:**
-int - Разрешение исходного набора команд.
+int - разрешение исходного набора команд.
 ### getState() {#getState--}
 ```
 public GlyphState getState()
 ```
 
 
-Получает состояние glyph.
+Получает состояние глифа.
 
 **Returns:**
 [GlyphState](../../com.aspose.font/glyphstate) - Glyph state.
@@ -148,20 +148,20 @@ public double getWidthVectorX()
 ```
 
 
-Получает вектор ширины glyph. Координата x.
+Получает вектор ширины глифа. Координата x.
 
 **Returns:**
-double - Вектор ширины glyph. Координата x.
+double - Вектор ширины глифа. Координата x.
 ### getWidthVectorY() {#getWidthVectorY--}
 ```
 public double getWidthVectorY()
 ```
 
 
-Получает вектор ширины glyph. Координата y.
+Получает вектор ширины глифа. Координата y.
 
 **Returns:**
-double - Вектор ширины glyph. Координата y.
+double - Вектор ширины глифа. Координата y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -178,10 +178,10 @@ public boolean isEmpty()
 ```
 
 
-Истина, если glyph не содержит инструкций рисования.
+Истина, если глиф не содержит инструкций рисования.
 
 **Returns:**
-boolean - Истина, если glyph не содержит инструкций рисования.
+boolean - Истина, если глиф не содержит инструкций рисования.
 ### notify() {#notify--}
 ```
 public final native void notify()

@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyphComponentList"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет список компонентов составного глифа."
 type: docs
 weight: 27

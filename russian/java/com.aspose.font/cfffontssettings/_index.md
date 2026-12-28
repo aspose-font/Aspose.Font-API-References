@@ -1,6 +1,6 @@
 ---
 title: "CffFontsSettings"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет настройки, общие для шрифтов CFF."
 type: docs
 weight: 22

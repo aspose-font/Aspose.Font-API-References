@@ -1,9 +1,9 @@
 ---
 title: "NameToCodeMap"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет отображение имени в код."
 type: docs
-weight: 70
+weight: 73
 url: /ru/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**
@@ -25,7 +25,7 @@ public class NameToCodeMap
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | Получает количество пар имя-код в карте. |
+| [size()](#size--) | Получает количество пар имя‑код в карте. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -41,10 +41,10 @@ public boolean containsKey(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String | Имя глифа. |
+| name | java.lang.String | Имя глифа. |
 
 **Returns:**
-boolean - True или false.
+boolean - true или false.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -71,10 +71,10 @@ public int get(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String | Имя глифа. |
+| name | java.lang.String | Имя глифа. |
 
 **Returns:**
-int - Код глифа.
+int - код глифа.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -94,7 +94,7 @@ public Collection<String> getKeys()
 Возвращает коллекцию строковых имен.
 
 **Returns:**
-java.util.Collection<java.lang.String> - Коллекция строковых имён.
+java.util.Collection<java.lang.String> - коллекция строковых имен.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -127,10 +127,10 @@ public int size()
 ```
 
 
-Получает количество пар имя-код в карте.
+Получает количество пар имя‑код в карте.
 
 **Returns:**
-int - Количество пар имя‑код в карте.
+int - количество пар имя‑код в карте.
 ### toString() {#toString--}
 ```
 public String toString()

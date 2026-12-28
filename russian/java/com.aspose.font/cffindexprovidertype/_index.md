@@ -1,9 +1,9 @@
 ---
 title: "CffIndexProviderType"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Указывает структуры INDEX, поддерживаемые семейством интерфейсов поставщика индексов."
 type: docs
-weight: 133
+weight: 144
 url: /ru/java/com.aspose.font/cffindexprovidertype/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ public enum CffIndexProviderType extends Enum<CffIndexProviderType>
 
 | Поле | Описание |
 | --- | --- |
-| [NameIndex](#NameIndex) | Имя INDEX |
+| [NameIndex](#NameIndex) | Name INDEX |
 | [StringIndex](#StringIndex) | String INDEX |
 ## Методы
 
@@ -46,7 +46,7 @@ public static final CffIndexProviderType NameIndex
 ```
 
 
-Имя INDEX
+Name INDEX
 
 ### StringIndex {#StringIndex}
 ```
@@ -199,7 +199,7 @@ public static CffIndexProviderType valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [CffIndexProviderType](../../com.aspose.font/cffindexprovidertype)

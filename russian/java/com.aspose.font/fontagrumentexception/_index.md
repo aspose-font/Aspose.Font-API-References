@@ -1,9 +1,9 @@
 ---
 title: "FontAgrumentException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение аргумента Font."
 type: docs
-weight: 33
+weight: 34
 url: /ru/java/com.aspose.font/fontagrumentexception/
 ---
 **Inheritance:**
@@ -78,7 +78,7 @@ public FontAgrumentException(String message, RuntimeException innerException)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

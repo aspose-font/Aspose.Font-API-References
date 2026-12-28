@@ -1,9 +1,9 @@
 ---
 title: "TtcFontSource"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет источник шрифта TTC."
 type: docs
-weight: 80
+weight: 88
 url: /ru/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -20,15 +20,15 @@ public class TtcFontSource implements IFontSource
 
 | Конструктор | Описание |
 | --- | --- |
-| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Создает источник шрифта TTC на основе объекта, предоставляющего поток IStreamSource. |
-| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Создает источник шрифта TTC на основе пути к файлу коллекции шрифтов ttc. |
+| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Создаёт источник шрифта TTC на основе объекта, предоставляющего поток IStreamSource. |
+| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Создаёт источник шрифта TTC на основе пути к файлу коллекции шрифтов ttc. |
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontDefinitions()](#getFontDefinitions--) | Возвращает массив определений шрифтов источника TTC Font. |
+| [getFontDefinitions()](#getFontDefinitions--) | Возвращает массив определений шрифтов TTC-источника. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,7 +42,7 @@ public TtcFontSource(StreamSource source)
 ```
 
 
-Создает источник шрифта TTC на основе объекта, предоставляющего поток IStreamSource.
+Создаёт источник шрифта TTC на основе объекта, предоставляющего поток IStreamSource.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -55,7 +55,7 @@ public TtcFontSource(String filePath)
 ```
 
 
-Создает источник шрифта TTC на основе пути к файлу коллекции шрифтов ttc.
+Создаёт источник шрифта TTC на основе пути к файлу коллекции шрифтов ttc.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -93,10 +93,10 @@ public FontDefinition[] getFontDefinitions()
 ```
 
 
-Возвращает массив определений шрифтов источника TTC Font.
+Возвращает массив определений шрифтов TTC-источника.
 
 **Returns:**
-com.aspose.font.FontDefinition[] — Все определения шрифтов из источника TTC Font.
+com.aspose.font.FontDefinition[] - все определения шрифтов из TTC-источника.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

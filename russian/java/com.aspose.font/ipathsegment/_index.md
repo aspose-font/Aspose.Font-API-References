@@ -1,9 +1,9 @@
 ---
 title: "IPathSegment"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет интерфейс любого сегмента пути."
 type: docs
-weight: 131
+weight: 142
 url: /ru/java/com.aspose.font/ipathsegment/
 ---
 **All Implemented Interfaces:**
@@ -17,7 +17,7 @@ public interface IPathSegment extends Cloneable
 
 | Метод | Описание |
 | --- | --- |
-| [copy()](#copy--) | Создаёт копию объекта сегмента. |
+| [copy()](#copy--) | Создает копию объекта сегмента. |
 | [shift(double dx, double dy)](#shift-double-double-) | Выполняет сдвиг по координатам x и y. |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | Преобразует координаты с помощью матрицы преобразования. |
 ### copy() {#copy--}
@@ -26,7 +26,7 @@ public abstract IPathSegment copy()
 ```
 
 
-Создаёт копию объекта сегмента.
+Создает копию объекта сегмента.
 
 **Returns:**
 [IPathSegment](../../com.aspose.font/ipathsegment) - Copy of the segment object.

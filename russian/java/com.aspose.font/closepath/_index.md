@@ -1,6 +1,6 @@
 ---
 title: "ClosePath"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет операцию ClosePath."
 type: docs
 weight: 24
@@ -20,8 +20,8 @@ public class ClosePath implements IPathSegment
 
 | Метод | Описание |
 | --- | --- |
-| [clone()](#clone--) | Создаёт новый объект, являющийся копией текущего экземпляра. |
-| [copy()](#copy--) | Создаёт копию объекта сегмента. |
+| [clone()](#clone--) | Создает новый объект, являющийся копией текущего экземпляра. |
+| [copy()](#copy--) | Создает копию объекта сегмента. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getX()](#getX--) | Получает координату x. |
@@ -41,7 +41,7 @@ public Object clone()
 ```
 
 
-Создаёт новый объект, являющийся копией текущего экземпляра.
+Создает новый объект, являющийся копией текущего экземпляра.
 
 **Returns:**
 java.lang.Object - Новый объект, являющийся копией этого экземпляра.
@@ -51,7 +51,7 @@ public IPathSegment copy()
 ```
 
 
-Создаёт копию объекта сегмента.
+Создает копию объекта сегмента.
 
 **Returns:**
 [IPathSegment](../../com.aspose.font/ipathsegment) - Copy of the segment object.
@@ -161,7 +161,7 @@ public void transform(TransformationMatrix matrix)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Матрица трансформации. |
+| matrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Трансформационная матрица преобразования. |
 
 ### wait() {#wait--}
 ```

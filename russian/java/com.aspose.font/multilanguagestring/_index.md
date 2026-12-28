@@ -1,9 +1,9 @@
 ---
 title: "MultiLanguageString"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет многоязычную строку."
 type: docs
-weight: 66
+weight: 69
 url: /ru/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -17,21 +17,21 @@ public class MultiLanguageString
 
 | Конструктор | Описание |
 | --- | --- |
-| [MultiLanguageString()](#MultiLanguageString--) | Создаёт пустую многоязычную строку. |
+| [MultiLanguageString()](#MultiLanguageString--) | Создает пустую многоязычную строку. |
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
-| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Добавляет строку конкретного языка |
+| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Добавляет строку определенного языка |
 | [containsString(String str)](#containsString-java.lang.String-) | Возвращает true, если строка присутствует во всех языковых строках. |
 | [equals(Object objToCompare)](#equals-java.lang.Object-) | Возвращает true, если объекты считаются равными. |
 | [getAllLanguageIds()](#getAllLanguageIds--) | Получает идентификаторы языков для всех строк или пустой массив, если строки отсутствуют. |
 | [getAllStrings()](#getAllStrings--) | Возвращает все строки всех языков. |
 | [getClass()](#getClass--) |  |
 | [getEnglishString()](#getEnglishString--) | Возвращает английскую строку, если она найдена. |
-| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | Возвращает строку, соответствующую переданному идентификатору языка, если она найдена. |
+| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | Возвращает строку, связанную с переданным идентификатором языка, если она найдена. |
 | [hashCode()](#hashCode--) | Реализация GetHashCode. |
-| [isEmpty()](#isEmpty--) | True, если MultiLanguageString не содержит строк языков. |
+| [isEmpty()](#isEmpty--) | True, если MultiLanguageString не имеет строк языков. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [op_Equality(MultiLanguageString obj1, String obj2)](#op-Equality-com.aspose.font.MultiLanguageString-java.lang.String-) | Реализация оператора равенства. |
@@ -48,7 +48,7 @@ public MultiLanguageString()
 ```
 
 
-Создаёт пустую многоязычную строку.
+Создает пустую многоязычную строку.
 
 ### addLanguageString(String str, int languageId) {#addLanguageString-java.lang.String-int-}
 ```
@@ -56,7 +56,7 @@ public void addLanguageString(String str, int languageId)
 ```
 
 
-Добавляет строку конкретного языка
+Добавляет строку определенного языка
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -78,7 +78,7 @@ public boolean containsString(String str)
 | str | java.lang.String | Строка для проверки. |
 
 **Returns:**
-boolean — True, если строка присутствует во всех языковых строках.
+boolean - True, если строка присутствует во всех языковых строках.
 ### equals(Object objToCompare) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object objToCompare)
@@ -130,17 +130,17 @@ public String getEnglishString()
 ```
 
 
-Возвращает английскую строку, если найдена. В противном случае возвращает первую неанглийскую строку.
+Возвращает английскую строку, если она найдена. В противном случае возвращает первую неанглийскую строку.
 
 **Returns:**
-java.lang.String - Английская строка, если найдена, иначе первая неанглийская строка.
+java.lang.String - английская строка, если найдена, иначе первая неанглийская строка.
 ### getStringForLanguageId(int languageId) {#getStringForLanguageId-int-}
 ```
 public String getStringForLanguageId(int languageId)
 ```
 
 
-Возвращает строку, связанную с переданным идентификатором языка, если найдена. В противном случае пустая строка.
+Возвращает строку, связанную с переданным идентификатором языка, если найдена. Пустая строка в противном случае.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -148,7 +148,7 @@ public String getStringForLanguageId(int languageId)
 | languageId | int | Идентификатор языка. |
 
 **Returns:**
-java.lang.String - Строка, связанная с переданным идентификатором языка, если найдена. Пустая строка в противном случае.
+java.lang.String - строка, связанная с переданным идентификатором языка, если найдена. Пустая строка в противном случае.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -165,10 +165,10 @@ public boolean isEmpty()
 ```
 
 
-True, если MultiLanguageString не содержит строк языков.
+True, если MultiLanguageString не имеет строк языков.
 
 **Returns:**
-boolean - True, если MultiLanguageString не содержит строк языков.
+boolean - true, если MultiLanguageString не содержит строк языков.
 ### notify() {#notify--}
 ```
 public final native void notify()

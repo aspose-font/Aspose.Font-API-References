@@ -1,9 +1,9 @@
 ---
 title: "TtfVheaTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу hhea файла шрифта TTF."
 type: docs
-weight: 112
+weight: 123
 url: /ru/java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfVheaTable extends TtfTableBase
 ```
 
-Представляет таблицу "hhea" файла шрифта TTF.
+Представляет таблицу "hhea" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -32,8 +32,8 @@ public class TtfVheaTable extends TtfTableBase
 | [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | Получает MetricDataFormat. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
-| [getVersion()](#getVersion--) | Получает номер версии вертикальной таблицы заголовка. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
+| [getVersion()](#getVersion--) | Получает номер версии вертикальной заголовочной таблицы. |
 | [getYMaxExtent()](#getYMaxExtent--) | Получает \_yMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -66,17 +66,17 @@ public short getAdvanceHeightMax()
 Получает AdvanceHeightMax. Максимальное измерение высоты продвижения в FUnits, найденное в шрифте.
 
 **Returns:**
-short - значение AdvanceHeightMax.
+short - Эта AdvanceHeightMax.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
 ```
 
 
-Получает Ascent. Расстояние в FUnits от центральной линии до предыдущей строки\\u2019s \_descent.
+Получает Ascent. Расстояние в FUnits от центральной линии до предыдущего line\\u2019s \_descent.
 
 **Returns:**
-short - значение Ascent.
+short - Эта Ascent.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
@@ -86,7 +86,7 @@ public short getCaretOffset()
 Получает CaretOffset.
 
 **Returns:**
-short - значение CaretOffset.
+short - Эта CaretOffset.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
@@ -96,7 +96,7 @@ public short getCaretSlopeRise()
 Получает CaretSlopeRise.
 
 **Returns:**
-short - значение CaretSlopeRise.
+short - Эта CaretSlopeRise.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
@@ -106,7 +106,7 @@ public short getCaretSlopeRun()
 Получает CaretSlopeRun.
 
 **Returns:**
-short - значение CaretSlopeRun.
+short - Эта CaretSlopeRun.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -123,10 +123,10 @@ public short getDescent()
 ```
 
 
-Получает Descent. Расстояние в FUnits от центральной линии до следующей строки\\u2019s \_ascent.
+Получает Descent. Расстояние в FUnits от центральной линии до следующего line\\u2019s \_ascent.
 
 **Returns:**
-short - значение Descent.
+short - Эта Descent.
 ### getLineGap() {#getLineGap--}
 ```
 public short getLineGap()
@@ -136,7 +136,7 @@ public short getLineGap()
 Получает LineGap. Вертикальный типографический зазор для этого шрифта.
 
 **Returns:**
-short - значение LineGap.
+short - Эта LineGap.
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
@@ -146,27 +146,27 @@ public short getMetricDataFormat()
 Получает MetricDataFormat.
 
 **Returns:**
-short - значение MetricDataFormat.
+short - Эта MetricDataFormat.
 ### getMinBottomSideBearing() {#getMinBottomSideBearing--}
 ```
 public short getMinBottomSideBearing()
 ```
 
 
-Получает MinBottomSideBearing. Минимальное измерение нижнего бокового отступа, найденное в шрифте, в FUnits.
+Получает MinBottomSideBearing. Минимальное измерение нижней боковой границы, найденное в шрифте, в FUnits.
 
 **Returns:**
-short - значение MinBottomSideBearing.
+short - Эта MinBottomSideBearing.
 ### getMinTopSideBearing() {#getMinTopSideBearing--}
 ```
 public short getMinTopSideBearing()
 ```
 
 
-Получает MinTopSideBearing. Минимальное измерение верхнего бокового отступа, найденное в шрифте, в FUnits.
+Получает MinTopSideBearing. Минимальное измерение верхней боковой границы, найденное в шрифте, в FUnits.
 
 **Returns:**
-short - MinTopSideBearing.
+short - Эта MinTopSideBearing.
 ### getNumOfLongVerMetrics() {#getNumOfLongVerMetrics--}
 ```
 public int getNumOfLongVerMetrics()
@@ -176,7 +176,7 @@ public int getNumOfLongVerMetrics()
 Получает MetricDataFormat. Количество высот продвижения в таблице вертикальных метрик.
 
 **Returns:**
-int - MetricDataFormat.
+int - Эта MetricDataFormat.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -186,7 +186,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -196,14 +196,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег.
+java.lang.String - Этот tag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -213,7 +213,7 @@ public Version16Dot16 getVersion()
 ```
 
 
-Получает номер версии вертикальной таблицы заголовка.
+Получает номер версии вертикальной заголовочной таблицы.
 
 **Returns:**
 [Version16Dot16](../../com.aspose.font/version16dot16) - The Version number of the vertical header table.
@@ -226,7 +226,7 @@ public short getYMaxExtent()
 Получает \_yMaxExtent.
 
 **Returns:**
-short - значение \_yMaxExtent.
+short - Эта \_yMaxExtent.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

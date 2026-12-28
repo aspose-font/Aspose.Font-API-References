@@ -1,9 +1,9 @@
 ---
 title: "GlyphRendererBase"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет базовый класс для рендереров глифов."
 type: docs
-weight: 53
+weight: 55
 url: /ru/java/com.aspose.font/glyphrendererbase/
 ---
 **Inheritance:**
@@ -26,7 +26,7 @@ public abstract class GlyphRendererBase implements IGlyphRenderer
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | Отрисовывает глиф. |
-| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Отрисовывает глиф, цель этой перегруженной версии — использовать кэш для глифов. |
+| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Отрисовывает глиф, цель этой перегруженной \_версии — использовать кэш для глифов. |
 | [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | Отрисовывает глиф. |
 | [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | Отрисовывает глиф |
 | [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | Отрисовывает глиф. |
@@ -106,7 +106,7 @@ public void renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, Transformation
 ```
 
 
-Отрисовывает глиф, цель этой перегруженной версии — использовать кэш для глифов.
+Отрисовывает глиф, цель этой перегруженной \_версии — использовать кэш для глифов.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -166,7 +166,7 @@ public void renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph,
 ```
 
 
-Отрисовывает глиф, используя независимый путь глифа. Семейство функций RenderGlyph() изменяет путь глифа при отрисовке. Это приводит к необходимости повторно загружать этот глиф. Эта функция использует копию пути глифа и не изменяет оригинальный путь глифа, поэтому один и тот же глиф может быть использован многократно. Эта версия функции предназначена для использования с кешем глифов.
+Отрисовывает глиф, используя независимый путь глифа. Семейство функций RenderGlyph() изменяет путь глифа при отрисовке. Это приводит к необходимости повторно загружать этот глиф. Эта \_версия функции предназначена для использования с кэшем глифов.
 
 **Parameters:**
 | Параметр | Тип | Описание |

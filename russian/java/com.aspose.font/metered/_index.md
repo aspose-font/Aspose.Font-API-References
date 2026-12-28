@@ -1,9 +1,9 @@
 ---
-title: "Metered"
-second_title: "Справочник API Aspose.Font for Java"
+title: "Измеряемый"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет методы установки измеряемого ключа."
 type: docs
-weight: 64
+weight: 67
 url: /ru/java/com.aspose.font/metered/
 ---
 **Inheritance:**

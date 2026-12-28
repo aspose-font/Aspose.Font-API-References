@@ -1,9 +1,9 @@
 ---
 title: "NameRecord"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет структуру NameRecord таблицы имён."
 type: docs
-weight: 69
+weight: 72
 url: /ru/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class NameRecord
 ```
 
-Представляет структуру NameRecord таблицы 'name'.
+Представляет структуру NameRecord таблицы 'name'
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -27,7 +27,7 @@ public class NameRecord
 | [getLanguageId()](#getLanguageId--) | Получает идентификатор языка. |
 | [getNameId()](#getNameId--) | Получает идентификатор имени. |
 | [getPlatformId()](#getPlatformId--) | Получает код идентификатора платформы. |
-| [getPlatformSpecificId()](#getPlatformSpecificId--) | Получает идентификатор кодировки, специфичной для платформы. |
+| [getPlatformSpecificId()](#getPlatformSpecificId--) | Получает идентификатор кодировки, специфичный для платформы. |
 | [getString()](#getString--) | Получает строку из хранилища строк, связанную с этой записью имени. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -76,7 +76,7 @@ public int getLanguageId()
 Получает идентификатор языка.
 
 **Returns:**
-int - Идентификатор языка.
+int — идентификатор языка.
 ### getNameId() {#getNameId--}
 ```
 public int getNameId()
@@ -86,7 +86,7 @@ public int getNameId()
 Получает идентификатор имени.
 
 **Returns:**
-int - Идентификатор имени.
+int — идентификатор имени.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()
@@ -96,17 +96,17 @@ public int getPlatformId()
 Получает код идентификатора платформы.
 
 **Returns:**
-int - Код идентификатора платформы.
+int — код идентификатора платформы.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
 ```
 
 
-Получает идентификатор кодировки, специфичной для платформы.
+Получает идентификатор кодировки, специфичный для платформы.
 
 **Returns:**
-int - Идентификатор кодировки, специфичной для платформы.
+int — идентификатор кодировки, специфичный для платформы.
 ### getString() {#getString--}
 ```
 public String getString()
@@ -116,7 +116,7 @@ public String getString()
 Получает строку из хранилища строк, связанную с этой записью имени.
 
 **Returns:**
-java.lang.String - Строка в хранилище строк, связанная с этой записью имени.
+java.lang.String — строка из хранилища строк, связанная с этой записью имени.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,9 +1,9 @@
 ---
 title: "TtfNameTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу имён файла шрифта TTF."
 type: docs
-weight: 105
+weight: 114
 url: /ru/java/com.aspose.font/ttfnametable/
 ---
 **Inheritance:**
@@ -12,34 +12,34 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfNameTable extends TtfTableBase
 ```
 
-Представляет таблицу "name" файла шрифта TTF.
+Представляет таблицу "name" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
-| [addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platformId, int platformSpecificId, NameId nameId)](#addMultiLanguageNames-com.aspose.font.MultiLanguageString-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Извлекает все многоязычные строки из переданного объекта  mlNames  и создает соответствующую структуру NameRecord для каждой извлечённой строки, используя переданные параметры  platformId ,  platformSpecificId  и  nameId . |
+| [addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platformId, int platformSpecificId, NameId nameId)](#addMultiLanguageNames-com.aspose.font.MultiLanguageString-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Извлекает все многоязычные строки из переданного объекта  mlNames  и создаёт соответствующую структуру NameRecord для каждой извлечённой строки, используя переданные параметры  platformId ,  platformSpecificId  и  nameId . |
 | [addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name)](#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-) | Добавляет запись в таблицу. |
-| [deleteRecords(PlatformId platformId, int platformSpecificId)](#deleteRecords-com.aspose.font.PlatformId-int-) | Удаляет все записи, связанные с указанной платформой. |
-| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Удаляет все записи, связанные с переданными параметрами. |
-| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-) | Удаляет запись(и), связанные с указанными параметрами. |
+| [deleteRecords(PlatformId platformId, int platformSpecificId)](#deleteRecords-com.aspose.font.PlatformId-int-) | Удаляет все записи, связанные с указанной платформой |
+| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Удаляет все записи, связанные с переданными параметрами |
+| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-) | Удаляет запись(и), связанные с указанными параметрами |
 | [deleteRecordsByNameId(NameId nameId)](#deleteRecordsByNameId-com.aspose.font.NameId-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllNameRecords()](#getAllNameRecords--) | Возвращает все структуры  NameRecord  из таблицы. |
+| [getAllNameRecords()](#getAllNameRecords--) | Возвращает все  структуры NameRecord  из таблицы. |
 | [getClass()](#getClass--) |  |
 | [getMultiLanguageNameById(NameId nameId)](#getMultiLanguageNameById-com.aspose.font.NameId-) | возвращает имя по nameId |
 | [getMultiLanguageNameById(NameId nameId, PlatformId platformId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-) | Возвращает имя по nameId, используя переданный идентификатор платформы. |
-| [getMultiLanguageNameById(NameId nameId, PlatformId platformId, int platformSpecificId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-int-) | Возвращает имя в виде объекта типа  MultiLanguageString . |
+| [getMultiLanguageNameById(NameId nameId, PlatformId platformId, int platformSpecificId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-int-) | Возвращает имя как объект типа  MultiLanguageString . |
 | [getNameById(NameId nameId)](#getNameById-com.aspose.font.NameId-) | Возвращает имя по nameId, если найдено, иначе null. |
-| [getNameRecordsByNameId(NameId nameId)](#getNameRecordsByNameId-com.aspose.font.NameId-) | Возвращает все структуры  NameRecord , у которых поле NameId равно переданному значению  nameId . |
+| [getNameRecordsByNameId(NameId nameId)](#getNameRecordsByNameId-com.aspose.font.NameId-) | Возвращает все  структуры NameRecord , у которых поле NameId равно переданному значению  nameId . |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
 | [updateName(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId, String newName)](#updateName-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-java.lang.String-) | Обновляет имя в записи(ях), связанных с указанной платформой (комбинация platformId и platformSpecificId), категорией (nameId) и языком (languageId). |
-| [updateNamesByNameId(NameId nameId, String newName)](#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-) | Выбирает все записи, связанные с логической категорией строки, указанной параметром nameId, и обновляет поле name (строковые данные) в этих записях. |
+| [updateNamesByNameId(NameId nameId, String newName)](#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-) | Выбирает все записи, связанные с логической строковой категорией, указанной параметром nameId, и обновляет поле name (строковые данные) в этих записях. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ public void addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platfo
 ```
 
 
-Извлекает все многоязычные строки из переданного объекта  mlNames  и создает соответствующую структуру NameRecord для каждой извлечённой строки, используя переданные параметры  platformId ,  platformSpecificId  и  nameId . Значение поля languageID извлекается из объекта  mlNames . Новая только что созданная запись добавляется в таблицу. Если будет найдена запись, совпадающая с только что созданной по полям platformID, platformSpecificID, nameID и, langugeId, то новая созданная запись не будет добавлена и только строковые данные будут обновлены для существующей записи.
+Извлекает все многоязычные строки из переданного объекта  mlNames  и создает соответствующую структуру NameRecord для каждой извлечённой строки, используя переданные параметры  platformId ,  platformSpecificId  и  nameId . Значение поля languageID извлекается из объекта  mlNames . Только что созданная запись добавляется в таблицу. Если будет найдена запись, совпадающая с только что созданной по полям platformID, platformSpecificID, nameID и langugeId, то новая запись добавлена не будет, и только строковые данные будут обновлены в существующей записи.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -57,7 +57,7 @@ public void addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platfo
 | mlNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Многоязычная строка |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | Идентификатор платформы |
 | platformSpecificId | int | Идентификатор кодировки, специфичной для платформы |
-| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая категория строки, указанная перечислением  NameId  |
+| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая строковая категория, указанная перечислением  NameId  |
 
 ### addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name) {#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-}
 ```
@@ -70,11 +70,11 @@ public void addName(NameId nameId, PlatformId platformId, int platformSpecificId
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая категория строк, указана перечислением [NameId](../../com.aspose.font/nameid). |
+| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая строковая категория, указанная перечислением [NameId](../../com.aspose.font/nameid). |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | Идентификатор платформы. |
-| platformSpecificId | int | Идентификатор кодировки, специфичной для платформы. Пожалуйста, используйте значение из одного из перечислений —  UnicodePlatformSpecificId ,  MacPlatformSpecificId ,  MSPlatformSpecificId . Какое перечисление использовать, определяется контекстом ( параметр  platformId ). |
+| platformSpecificId | int | Идентификатор кодировки, специфичной для платформы. Пожалуйста, используйте значение из одного из следующих перечислений —  UnicodePlatformSpecificId ,  MacPlatformSpecificId ,  MSPlatformSpecificId . Какое перечисление использовать, определяется контекстом (параметр  platformId ). |
 | languageId | int | Идентификатор языка. Пожалуйста, используйте значение из перечислений  MSLanguageId  или  MacLanguageId , в зависимости от контекста, определяемого параметром  platformId . |
-| имя | java.lang.String | Фактические строковые данные. |
+| name | java.lang.String | Фактические строковые данные. |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId) {#deleteRecords-com.aspose.font.PlatformId-int-}
 ```
@@ -82,7 +82,7 @@ public void deleteRecords(PlatformId platformId, int platformSpecificId)
 ```
 
 
-Удаляет все записи, связанные с указанной платформой.
+Удаляет все записи, связанные с указанной платформой
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -96,14 +96,14 @@ public void deleteRecords(PlatformId platformId, int platformSpecificId, NameId 
 ```
 
 
-Удаляет все записи, связанные с переданными параметрами.
+Удаляет все записи, связанные с переданными параметрами
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | Идентификатор платформы |
 | platformSpecificId | int | Идентификатор кодировки, специфичной для платформы |
-| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая категория строки, указанная перечислением  NameId  |
+| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая строковая категория, указанная перечислением  NameId  |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId) {#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-}
 ```
@@ -111,14 +111,14 @@ public void deleteRecords(PlatformId platformId, int platformSpecificId, NameId 
 ```
 
 
-Удаляет запись(и), связанные с указанными параметрами.
+Удаляет запись(и), связанные с указанными параметрами
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | Идентификатор платформы |
 | platformSpecificId | int | Идентификатор кодировки, специфичной для платформы |
-| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая категория строки, указанная перечислением  NameId  |
+| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая строковая категория, указанная перечислением  NameId  |
 | languageId | int | Идентификатор языка |
 
 ### deleteRecordsByNameId(NameId nameId) {#deleteRecordsByNameId-com.aspose.font.NameId-}
@@ -155,7 +155,7 @@ public NameRecord[] getAllNameRecords()
 ```
 
 
-Возвращает все структуры  NameRecord  из таблицы.
+Возвращает все  структуры NameRecord  из таблицы.
 
 **Returns:**
 com.aspose.font.NameRecord[] - Все структуры  NameRecord  из таблицы.
@@ -206,7 +206,7 @@ public MultiLanguageString getMultiLanguageNameById(NameId nameId, PlatformId pl
 ```
 
 
-Возвращает имя в виде объекта типа  MultiLanguageString . Метод собирает все структуры NameRecord, которые совпадают с переданными параметрами nameId, platformId и platformSpecificId, а затем создает результирующий объект на основе этого списка структур.
+Возвращает имя в виде объекта типа  MultiLanguageString . Метод собирает все структуры NameRecord, совпадающие с переданными параметрами nameId, platformId и platformSpecificId, а затем создает результирующий объект на основе этого списка структур.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -238,7 +238,7 @@ public NameRecord[] getNameRecordsByNameId(NameId nameId)
 ```
 
 
-Возвращает все структуры  NameRecord , у которых поле NameId равно переданному значению  nameId . Если записи не найдены, будет возвращен пустой массив.
+Возвращает все структуры  NameRecord , у которых поле NameId равно переданному значению  nameId . Если записи не найдены, будет возвращён пустой массив.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -256,7 +256,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -266,14 +266,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -326,7 +326,7 @@ public void updateName(PlatformId platformId, int platformSpecificId, NameId nam
 | --- | --- | --- |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | Идентификатор платформы |
 | platformSpecificId | int | Идентификатор кодировки, специфичной для платформы |
-| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая категория строки, указанная перечислением  NameId  |
+| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая строковая категория, указанная перечислением  NameId  |
 | languageId | int | Идентификатор языка |
 | newName | java.lang.String | Новое имя или новые строковые данные |
 
@@ -336,12 +336,12 @@ public void updateNamesByNameId(NameId nameId, String newName)
 ```
 
 
-Выбирает все записи, связанные с логической категорией строк, указанной параметром nameId, и обновляет поле name (строковые данные) в этих записях. Поля, связанные с платформой (platformID, Platform-specific encoding ID) и языком (Language ID), этим методом не затрагиваются. Заменяются только строковые данные name на новое имя. Используйте этот метод с осторожностью, так как он заменит оригинальные имена для всех платформ и языков, связанных с nameId. Это может вызвать конфликты в случаях, когда оригинальные имена имели разные значения, поскольку операция замены меняет все эти значения на одно новое. И новое значение может быть логически несогласованным с некоторыми платформами и языками. Метод полезен в ситуациях, когда оригинальное имя имеет единственное представление для всех платформ и языков, например, когда строковые данные name находятся на английском языке.
+Выбирает все записи, связанные с логической строковой категорией, указанной параметром nameId, и обновляет поле name (строковые данные) в этих записях. Поля, связанные с платформой (platformID, Platform-specific encoding ID) и языком (Language ID), этим методом не затрагиваются. Только строковые данные name заменяются новым именем. Используйте этот метод с осторожностью, поскольку он заменит оригинальные имена для всех платформ и языков, связанных с nameId. Это может вызвать конфликты в случаях, когда оригинальные имена имели разные значения, так как операция замены меняет все эти значения на одно новое. И новое значение может иметь логическую несогласованность с некоторыми платформами и языками. Метод полезен в ситуациях, когда оригинальное имя имеет единственное представление для всех платформ и языков, например, когда строковые данные имени находятся в английском языке.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая категория строки, указанная перечислением  NameId  |
+| nameId | [NameId](../../com.aspose.font/nameid) | Идентификатор имени, логическая строковая категория, указанная перечислением  NameId  |
 | newName | java.lang.String | Новое имя или новые строковые данные |
 
 ### wait() {#wait--}

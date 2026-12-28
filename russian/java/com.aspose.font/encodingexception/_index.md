@@ -1,9 +1,9 @@
 ---
 title: "EncodingException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение кодирования."
 type: docs
-weight: 30
+weight: 31
 url: /ru/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class EncodingException extends FontException
 
 | Конструктор | Описание |
 | --- | --- |
-| [EncodingException()](#EncodingException--) | Инициализирует новый объект EncodingException. |
-| [EncodingException(String message)](#EncodingException-java.lang.String-) | Инициализирует новый объект EncodingException. |
-| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект EncodingException. |
+| [EncodingException()](#EncodingException--) | Инициализирует новый  EncodingException  объект. |
+| [EncodingException(String message)](#EncodingException-java.lang.String-) | Инициализирует новый  EncodingException  объект. |
+| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый  EncodingException  объект. |
 ## Методы
 
 | Метод | Описание |
@@ -51,7 +51,7 @@ public EncodingException()
 ```
 
 
-Инициализирует новый объект EncodingException.
+Инициализирует новый  EncodingException  объект.
 
 ### EncodingException(String message) {#EncodingException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public EncodingException(String message)
 ```
 
 
-Инициализирует новый объект EncodingException.
+Инициализирует новый  EncodingException  объект.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -72,13 +72,13 @@ public EncodingException(String message, RuntimeException innerException)
 ```
 
 
-Инициализирует новый объект EncodingException.
+Инициализирует новый  EncodingException  объект.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

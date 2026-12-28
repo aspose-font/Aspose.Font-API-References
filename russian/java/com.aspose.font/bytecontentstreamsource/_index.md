@@ -1,6 +1,6 @@
 ---
 title: "ByteContentStreamSource"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет источник потока, основанный на _content stream."
 type: docs
 weight: 17
@@ -17,12 +17,12 @@ public class ByteContentStreamSource extends StreamSource
 
 | Конструктор | Описание |
 | --- | --- |
-| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Инициализирует новый объект  ByteContentStreamSource  object. |
+| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Инициализирует новый  ByteContentStreamSource  объект. |
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
-| [deepClone()](#deepClone--) | Клонирует объект ByteContentStreamSource. |
+| [deepClone()](#deepClone--) | Клонирует объект  ByteContentStreamSource . |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFontStream()](#getFontStream--) | Возвращает поток файла шрифта. |
@@ -42,7 +42,7 @@ public ByteContentStreamSource(byte[] fileContent)
 ```
 
 
-Инициализирует новый объект  ByteContentStreamSource  object.
+Инициализирует новый  ByteContentStreamSource  объект.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -55,7 +55,7 @@ public Object deepClone()
 ```
 
 
-Клонирует объект ByteContentStreamSource.
+Клонирует объект  ByteContentStreamSource .
 
 **Returns:**
 java.lang.Object
@@ -103,7 +103,7 @@ public long getOffset()
 Получает смещение внутри источника.
 
 **Returns:**
-long - Смещение внутри источника.
+long — смещение внутри источника.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -123,7 +123,7 @@ public boolean mustCloseAfterUse()
 Наследники могут предотвратить закрытие потока. Возвращает true, если источник потока хочет, чтобы поток был закрыт после использования. В противном случае возвращает false.
 
 **Returns:**
-boolean - True, если источник потока хочет, чтобы поток был закрыт после использования, иначе false.
+boolean — true, если источник потока хочет, чтобы поток был закрыт после использования, иначе false.
 ### notify() {#notify--}
 ```
 public final native void notify()

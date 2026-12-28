@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу cmap файла шрифта TTF."
 type: docs
-weight: 89
+weight: 97
 url: /ru/java/com.aspose.font/ttfcmaptable/
 ---
 **Inheritance:**
@@ -12,19 +12,19 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfCMapTable extends TtfTableBase
 ```
 
-Представляет "cmap" таблицу файла шрифта TTF.
+Представляет таблицу "cmap" файла шрифта TTF.
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findUnicodeTable()](#findUnicodeTable--) | Ищет и возвращает Unicode CMap. |
-| [getAllSubtables()](#getAllSubtables--) | Возвращает все подтаблицы из таблицы CMap. |
+| [getAllSubtables()](#getAllSubtables--) | Возвращает все \_подтаблицы из таблицы CMap. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
-| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Возвращает подтаблицы CMap для planformId и platformSpecificId. |
+| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Возвращает \_подтаблицы CMap для planformId и platformSpecificId. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,10 +63,10 @@ public TtfCMapTable.TtfCMapSubtableDescription[] getAllSubtables()
 ```
 
 
-Возвращает все подтаблицы из таблицы CMap.
+Возвращает все \_подтаблицы из таблицы CMap.
 
 **Returns:**
-com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - массив объектов TtfCmapSubtableDescription.
+com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - массив объектов TtfCmapSubtableDescription
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -86,23 +86,23 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getPlatformTables(int platformId, int platformSpecificId) {#getPlatformTables-int-int-}
 ```
 public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSpecificId)
 ```
 
 
-Возвращает подтаблицы CMap для planformId и platformSpecificId.
+Возвращает \_подтаблицы CMap для planformId и platformSpecificId.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | platformId | int | Идентификатор платформы. |
-| platformSpecificId | int | Идентификатор кодировки, специфичной для платформы. |
+| platformSpecificId | int | Идентификатор специфической кодировки платформы. |
 
 **Returns:**
-com.aspose.font.TtfCMapFormatBaseTable[] - подтаблицы CMap.
+com.aspose.font.TtfCMapFormatBaseTable[] - CMap \_подтаблицы.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -112,14 +112,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

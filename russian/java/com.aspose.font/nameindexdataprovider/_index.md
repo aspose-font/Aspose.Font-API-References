@@ -1,9 +1,9 @@
 ---
 title: "NameIndexDataProvider"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет настройки, общие для шрифтов CFF."
 type: docs
-weight: 68
+weight: 71
 url: /ru/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -36,8 +36,8 @@ public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [removeName(int index)](#removeName-int-) | Удаляет имя по указанному индексу. |
-| [set(int index, String name)](#set-int-java.lang.String-) | Указывает имя шрифта по указанному индексу. |
-| [setName(String name, int index)](#setName-java.lang.String-int-) | Устанавливает имя шрифта по указанному индексу. |
+| [set(int index, String name)](#set-int-java.lang.String-) | Указывает имя шрифта в указанном индексе. |
+| [setName(String name, int index)](#setName-java.lang.String-int-) | Устанавливает имя шрифта в указанном индексе. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,12 +54,12 @@ public abstract void addName(String name)
 ```
 
 
-Добавляет имя шрифта в структуру Name INDEX. Используйте этот метод с осторожностью, потому что каждое имя шрифта в структуре CFF Name INDEX должно иметь соответствующую структуру DICT в верхнем индексе Top DICT согласно спецификации CFF.
+Добавляет имя шрифта в структуру Name INDEX. Используйте этот метод с осторожностью, поскольку каждое имя шрифта в структуре CFF Name INDEX должно иметь соответствующую структуру DICT в индексе Top DICT согласно спецификации CFF.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -125,7 +125,7 @@ public abstract String getName(int index)
 | индекс | int | Индекс шрифта. |
 
 **Returns:**
-java.lang.String - Имя шрифта.
+java.lang.String — имя шрифта.
 ### getRawBytes() {#getRawBytes--}
 ```
 public abstract byte[] getRawBytes()
@@ -135,7 +135,7 @@ public abstract byte[] getRawBytes()
 Получает все байты структуры CFF INDEX.
 
 **Returns:**
-byte[] - Байты структуры CFF INDEX
+byte[] — байты структуры CFF INDEX
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -168,7 +168,7 @@ public abstract void removeName(int index)
 ```
 
 
-Удаляет имя по указанному индексу. Используйте этот метод с осторожностью, потому что каждое имя шрифта в структуре CFF Name INDEX должно иметь соответствующую структуру DICT в верхнем индексе Top DICT согласно спецификации CFF.
+Удаляет имя в указанном индексе. Используйте этот метод с осторожностью, поскольку каждое имя шрифта в структуре CFF Name INDEX должно иметь соответствующую структуру DICT в индексе Top DICT согласно спецификации CFF.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -181,13 +181,13 @@ public abstract void set(int index, String name)
 ```
 
 
-Указывает имя шрифта по указанному индексу.
+Указывает имя шрифта в указанном индексе.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | индекс | int | Индекс шрифта. |
-| имя | java.lang.String | Имя шрифта. |
+| name | java.lang.String | Имя шрифта. |
 
 ### setName(String name, int index) {#setName-java.lang.String-int-}
 ```
@@ -195,12 +195,12 @@ public abstract void setName(String name, int index)
 ```
 
 
-Устанавливает имя шрифта по указанному индексу.
+Устанавливает имя шрифта в указанном индексе.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String | Имя шрифта. |
+| name | java.lang.String | Имя шрифта. |
 | индекс | int | Индекс шрифта. |
 
 ### toString() {#toString--}

@@ -1,9 +1,9 @@
 ---
 title: "PlatformId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет перечисление PlatformId."
 type: docs
-weight: 141
+weight: 152
 url: /ru/java/com.aspose.font/platformid/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ public enum PlatformId extends Enum<PlatformId>
 
 | Поле | Описание |
 | --- | --- |
-| [ISO](#ISO) | Value2 Apple спецификация: (зарезервировано; не использовать) MS спецификация: ISO кодировка. |
+| [ISO](#ISO) | Value2 Apple spec: (зарезервировано; не использовать) MS spec: ISO кодировка. |
 | [Macintosh](#Macintosh) | Value 1 код менеджера скриптов Macintosh. |
 | [Microsoft](#Microsoft) | Value 3 кодировка Microsoft. |
 | [Unicode](#Unicode) | Value 0 Unicode |
@@ -48,7 +48,7 @@ public static final PlatformId ISO
 ```
 
 
-Value2 Apple спецификация: (зарезервировано; не использовать) MS спецификация: ISO кодировка. Обратите внимание, что platform ID 2 (ISO) устарел начиная с OpenType Specification v1.3. Он был предназначен для представления ISO/IEC 10646, в отличие от Unicode; оба стандарта имеют одинаковые назначения кодовых точек.
+Value2 Apple spec: (зарезервировано; не использовать) MS spec: ISO кодировка. Обратите внимание, что platform ID 2 (ISO) устарел начиная с OpenType Specification v1.3. Он был предназначен для представления ISO/IEC 10646, в отличие от Unicode; оба стандарта имеют одинаковые назначения кодовых точек.
 
 ### Macintosh {#Macintosh}
 ```
@@ -217,7 +217,7 @@ public static PlatformId valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [PlatformId](../../com.aspose.font/platformid)

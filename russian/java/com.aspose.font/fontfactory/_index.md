@@ -1,9 +1,9 @@
 ---
 title: "FontFactory"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Содержит функциональность для открытия шрифтов разных типов и другие методы для создания различных объектов."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Содержит функции для открытия шрифтов разных типов и другие методы для создания различных объектов."
 type: docs
-weight: 41
+weight: 43
 url: /ru/java/com.aspose.font/fontfactory/
 ---
 **Inheritance:**
@@ -137,7 +137,7 @@ public Font open(FontType fontType, StreamSource fontStreamSource)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Потоковый источник для шрифта. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Поток-источник для шрифта. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.

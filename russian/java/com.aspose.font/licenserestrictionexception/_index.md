@@ -1,9 +1,9 @@
 ---
 title: "LicenseRestrictionException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение, которое может быть выброшено при попытке выполнить функциональность, ограниченную в режиме оценки."
 type: docs
-weight: 60
+weight: 63
 url: /ru/java/com.aspose.font/licenserestrictionexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class LicenseRestrictionException extends FontException
 
 | Конструктор | Описание |
 | --- | --- |
-| [LicenseRestrictionException()](#LicenseRestrictionException--) | Инициализирует новый объект  FontCreationException  . |
-| [LicenseRestrictionException(String message)](#LicenseRestrictionException-java.lang.String-) | Инициализирует новый объект  FontCreationException  . |
-| [LicenseRestrictionException(String message, RuntimeException innerException)](#LicenseRestrictionException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект  FontCreationException  . |
+| [LicenseRestrictionException()](#LicenseRestrictionException--) | Инициализирует новый объект FontCreationException. |
+| [LicenseRestrictionException(String message)](#LicenseRestrictionException-java.lang.String-) | Инициализирует новый объект FontCreationException. |
+| [LicenseRestrictionException(String message, RuntimeException innerException)](#LicenseRestrictionException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект FontCreationException. |
 ## Методы
 
 | Метод | Описание |
@@ -51,7 +51,7 @@ public LicenseRestrictionException()
 ```
 
 
-Инициализирует новый объект  FontCreationException  .
+Инициализирует новый объект FontCreationException.
 
 ### LicenseRestrictionException(String message) {#LicenseRestrictionException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public LicenseRestrictionException(String message)
 ```
 
 
-Инициализирует новый объект  FontCreationException  .
+Инициализирует новый объект FontCreationException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -72,13 +72,13 @@ public LicenseRestrictionException(String message, RuntimeException innerExcepti
 ```
 
 
-Инициализирует новый объект  FontCreationException  .
+Инициализирует новый объект FontCreationException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```
