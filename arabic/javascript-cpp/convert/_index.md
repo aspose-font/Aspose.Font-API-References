@@ -1,7 +1,7 @@
 ---
-title: "دوال تحويل font"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "دوال لتحويل font إلى صيغ true type."
+title: "دوال تحويل الخط"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "دوال لتحويل الخط إلى صيغ True Type."
 type: docs
 url: /ar/javascript-cpp/convert/
 ---
@@ -10,15 +10,15 @@ url: /ar/javascript-cpp/convert/
 
 | دالة | الوصف |
 | -------- | ----------- |
-| [AsposeFontConvert](./asposefontconvert) | تحويل font إلى صيغ مدعومة. |
-| [AsposeFontConvertToTTF](./asposefontconverttottf/) | تحويل خط إلى تنسيق TTF. |
-| [AsposeFontConvertToWOFF](./asposefontconverttowoff/) | تحويل خط إلى تنسيق WOFF. |
-| [AsposeFontConvertToWOFF2](./asposefontconverttowoff2/) | تحويل خط إلى تنسيق WOFF2. |
-| [AsposeFontConvertToSVG](./asposefontconverttosvg/) | تحويل خط إلى تنسيق SVG. |
+| [AsposeFontConvert](./asposefontconvert) | تحويل خط إلى صيغ مدعومة. |
+| [AsposeFontConvertToTTF](./asposefontconverttottf/) | تحويل الخط إلى تنسيق TTF. |
+| [AsposeFontConvertToWOFF](./asposefontconverttowoff/) | تحويل الخط إلى تنسيق WOFF. |
+| [AsposeFontConvertToWOFF2](./asposefontconverttowoff2/) | تحويل الخط إلى تنسيق WOFF2. |
+| [AsposeFontConvertToSVG](./asposefontconverttosvg/) | تحويل الخط إلى تنسيق SVG. |
 
 ## Detailed Description
 
-دوال لتحويل font إلى صيغ true type.
+دوال لتحويل الخط إلى صيغ True Type.
 
 ```js
 /* Web Worker*/

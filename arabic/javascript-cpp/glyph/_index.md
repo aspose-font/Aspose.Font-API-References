@@ -1,7 +1,7 @@
 ---
-title: "دوال Glyph Font"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "دوال للعمل مع Glyphs لملفات Font"
+title: "دوال خطوط Glyph"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "دوال للعمل مع Glyphs لملفات الخط"
 type: docs
 url: /ar/javascript-cpp/glyph/
 ---
@@ -10,13 +10,14 @@ url: /ar/javascript-cpp/glyph/
 
 | الاسم | الوصف |
 | -------------- | -------------- |
-| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | الحصول على عدد glyph للخط. |
+| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | الحصول على عدد الرموز في الخط. |
 | [AsposeFontGetMetrics](./asposefontgetmetrics/) | الحصول على مقاييس الخط. |
+| [AsposeFontGetGlyphNames](./asposefontgetglyphnames/) | الحصول على أسماء الرموز في الخط. |
 
 
 ## Detailed Description
 
-دوال للعمل مع Font Glyphs.
+دوال للعمل مع Glyphs الخط.
 
 ```js
 /* Web Worker*/
