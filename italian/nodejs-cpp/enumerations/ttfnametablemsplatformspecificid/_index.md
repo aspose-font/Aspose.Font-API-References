@@ -1,6 +1,6 @@
 ---
 title: "Enum TtfNameTableMSPlatformSpecificId"
-second_title: "Riferimento API di Aspose.Font per .NET"
+second_title: "Riferimento API Aspose.Font per .NET"
 description: "Enum Aspose.Font.TtfNameTableMSPlatformSpecificId. Specifica MSPlatformSpecificId"
 type: docs
 weight: 132
@@ -18,7 +18,7 @@ Specifica MSPlatformSpecificId.
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-|  | Symbol | `0` | Symbol MS PlatformSpecificId. |
+|  | Symbol | `0` | Simbolo MS PlatformSpecificId. |
 |  | Unicode_BMP_UCS2 | `1` | Unicode BMP (UCS2) MS PlatformSpecificId. |
 |  | ShiftJIS | `2` | ShiftJIS MS PlatformSpecificId. |
 |  | PRC | `3` | PRC MS PlatformSpecificId. |

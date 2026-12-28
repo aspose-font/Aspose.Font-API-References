@@ -1,6 +1,6 @@
 ---
 title: "Enum TtfNameTableMacLanguageId"
-second_title: "Riferimento API di Aspose.Font per .NET"
+second_title: "Riferimento API Aspose.Font per .NET"
 description: "Enum Aspose.Font.TtfNameTableMacLanguageId. Specifica MacLanguageId"
 type: docs
 weight: 140
@@ -28,30 +28,30 @@ Rappresenta l'enumerazione MacLanguageId.
 |  | Danish | `7` | Valore LanguageId danese |
 |  | Portuguese | `8` | Valore LanguageId portoghese |
 |  | Norwegian | `9` | Valore LanguageId norvegese |
-|  | Hebrew | `10` | Ebraico LanguageId valore |
-|  | Japanese | `11` | Giapponese LanguageId valore |
-|  | Arabic | `12` | Arabo LanguageId valore |
-|  | Finnish | `13` | Finlandese LanguageId valore |
-|  | Greek | `14` | Greco LanguageId valore |
-|  | Icelandic | `15` | Islandese LanguageId valore |
-|  | Maltese | `16` | Maltese LanguageId valore |
-|  | Turkish | `17` | Turco LanguageId valore |
-|  | Croatian | `18` | Croato LanguageId valore |
-|  | Chinese_Traditional | `19` | Cinese (Tradizionale) LanguageId valore |
-|  | Urdu | `20` | Urdu LanguageId valore |
-|  | Hindi | `21` | Hindi LanguageId valore |
-|  | Thai | `22` | Thai LanguageId valore |
-|  | Korean | `23` | Coreano LanguageId valore |
-|  | Lithuanian | `24` | Lituano LanguageId valore |
+|  | Hebrew | `10` | Valore LanguageId ebraico |
+|  | Japanese | `11` | Valore LanguageId giapponese |
+|  | Arabic | `12` | Valore LanguageId arabo |
+|  | Finnish | `13` | Valore LanguageId finlandese |
+|  | Greek | `14` | Valore LanguageId greco |
+|  | Icelandic | `15` | Valore LanguageId islandese |
+|  | Maltese | `16` | Valore LanguageId maltese |
+|  | Turkish | `17` | Valore LanguageId turco |
+|  | Croatian | `18` | Valore LanguageId croato |
+|  | Chinese_Traditional | `19` | Valore LanguageId cinese (tradizionale) |
+|  | Urdu | `20` | Valore LanguageId urdu |
+|  | Hindi | `21` | Valore LanguageId hindi |
+|  | Thai | `22` | Valore LanguageId tailandese |
+|  | Korean | `23` | Valore LanguageId coreano |
+|  | Lithuanian | `24` | Valore LanguageId lituano |
 |  | Polish | `25` | Polacco LanguageId valore |
 |  | Hungarian | `26` | Ungherese LanguageId valore |
 |  | Estonian | `27` | Estone LanguageId valore |
 |  | Latvian | `28` | Lettone LanguageId valore |
 |  | Sami | `29` | Sami LanguageId valore |
 |  | Faroese | `30` | Faroese LanguageId valore |
-|  | Farsi_Persian | `31` | Farsi/Persiano LanguageId valore |
+|  | Farsi_Persian | `31` | Farsi/persiano LanguageId valore |
 |  | Russian | `32` | Russo LanguageId valore |
-|  | Chinese_Simplified | `33` | Cinese (Semplificato) LanguageId valore |
+|  | Chinese_Simplified | `33` | Cinese (semplificato) LanguageId valore |
 |  | Flemish | `34` | Fiammingo LanguageId valore |
 |  | Irish_Gaelic | `35` | Gaelico irlandese LanguageId valore |
 |  | Albanian | `36` | Albanese LanguageId valore |
@@ -65,7 +65,7 @@ Rappresenta l'enumerazione MacLanguageId.
 |  | Bulgarian | `44` | Bulgaro LanguageId valore |
 |  | Ukrainian | `45` | Ucraino LanguageId valore |
 |  | Byelorussian | `46` | Bielorusso LanguageId valore |
-|  | Uzbek | `47` | Uzbeko LanguageId valore |
+|  | Uzbek | `47` | Uzbek LanguageId valore |
 |  | Kazakh | `48` | Kazako LanguageId valore |
 |  | Azerbaijani_Cyrillic | `49` | Azero (scrittura cirillica) LanguageId valore |
 |  | Azerbaijani_Arabic | `50` | Azero (scrittura araba) LanguageId valore |
@@ -81,11 +81,11 @@ Rappresenta l'enumerazione MacLanguageId.
 |  | Kurdish | `60` | Pashto LanguageId valore |
 |  | Kashmiri | `61` | Kashmiri LanguageId valore |
 |  | Sindhi | `62` | Sindhi LanguageId valore |
-|  | Tibetan | `63` | Tibetan LanguageId valore |
-|  | Nepali | `64` | Nepali LanguageId valore |
-|  | Sanskrit | `65` | Sanskrit LanguageId valore |
+|  | Tibetan | `63` | Tibetano LanguageId valore |
+|  | Nepali | `64` | Nepalese LanguageId valore |
+|  | Sanskrit | `65` | Sanscrito LanguageId valore |
 |  | Marathi | `66` | Marathi LanguageId valore |
-|  | Bengali | `67` | Bengali LanguageId valore |
+|  | Bengali | `67` | Bengalese LanguageId valore |
 |  | Assamese | `68` | Assamese LanguageId valore |
 |  | Gujarati | `69` | Gujarati LanguageId valore |
 |  | Punjabi | `70` | Punjabi LanguageId valore |
@@ -94,45 +94,45 @@ Rappresenta l'enumerazione MacLanguageId.
 |  | Kannada | `73` | Kannada LanguageId valore |
 |  | Tamil | `74` | Tamil LanguageId valore |
 |  | Telugu | `75` | Telugu LanguageId valore |
-|  | Sinhalese | `76` | Sinhalese LanguageId valore |
-|  | Burmese | `77` | Burmese LanguageId valore |
+|  | Sinhalese | `76` | Singalese LanguageId valore |
+|  | Burmese | `77` | Birmano LanguageId valore |
 |  | Khmer | `78` | Khmer LanguageId valore |
 |  | Lao | `79` | Lao LanguageId valore |
-|  | Vietnamese | `80` | Vietnamese LanguageId valore |
-|  | Indonesian | `81` | Indonesian LanguageId valore |
+|  | Vietnamese | `80` | Vietnamita LanguageId valore |
+|  | Indonesian | `81` | Indonesiano LanguageId valore |
 |  | Tagalog | `82` | Tagalog LanguageId valore |
-|  | Malay_Roman | `83` | Malay (Roman script) LanguageId valore |
-|  | Malay_Arabic | `84` | Malay (Arabic script) LanguageId valore |
-|  | Amharic | `85` | Amharic LanguageId valore |
-|  | Tigrinya | `86` | Tigrinya LanguageId valore |
+|  | Malay_Roman | `83` | Malese (scrittura romana) LanguageId valore |
+|  | Malay_Arabic | `84` | Malese (scrittura araba) LanguageId valore |
+|  | Amharic | `85` | Amarico LanguageId valore |
+|  | Tigrinya | `86` | Tigrino LanguageId valore |
 |  | Galla | `87` | Galla LanguageId valore |
-|  | Somali | `88` | Somali LanguageId valore |
+|  | Somali | `88` | Somalo LanguageId valore |
 |  | Swahili | `89` | Swahili LanguageId valore |
 |  | Kinyarwanda_Ruanda | `90` | Kinyarwanda/Ruanda LanguageId valore |
 |  | Rundi | `91` | Rundi LanguageId valore |
 |  | Nyanja_Chewa | `92` | Nyanja/Chewa LanguageId valore |
-|  | Malagasy | `93` | Malagasy LanguageId valore |
+|  | Malagasy | `93` | Malgascio LanguageId valore |
 |  | Esperanto | `94` | Esperanto LanguageId valore |
-|  | Welsh | `128` | Welsh LanguageId valore |
-|  | Basque | `129` | Basque LanguageId valore |
-|  | Catalan | `130` | Catalan LanguageId valore |
-|  | Latin | `131` | Latin LanguageId valore |
+|  | Welsh | `128` | Gallese LanguageId valore |
+|  | Basque | `129` | Basco LanguageId valore |
+|  | Catalan | `130` | Catalano LanguageId valore |
+|  | Latin | `131` | Latino LanguageId valore |
 |  | Quechua | `132` | Quechua LanguageId valore |
 |  | Guarani | `133` | Guarani LanguageId valore |
-|  | Aymara | `134` | Aymara LanguageId valore |
-|  | Tatar | `135` | Tatar LanguageId valore |
-|  | Uighur | `136` | Uighur LanguageId valore |
-|  | Dzongkha | `137` | Dzongkha LanguageId valore |
-|  | Javanese | `138` | Javanese (Roman script) LanguageId valore |
-|  | Sundanese | `139` | Sundanese (Roman script) LanguageId valore |
-|  | Galician | `140` | Galician LanguageId valore |
-|  | Afrikaans | `141` | Afrikaans LanguageId valore |
-|  | Breton | `142` | Breton LanguageId valore |
-|  | Inuktitut | `143` | Inuktitut LanguageId valore |
-|  | Scottish_Gaelic | `144` | Valore LanguageId del gaelico scozzese |
-|  | Manx_Gaelic | `145` | Valore LanguageId del gaelico di Man |
-|  | Irish_Gaelic_WDA | `146` | Valore LanguageId del gaelico irlandese (con punto sopra) |
-|  | Tongan | `147` | Valore LanguageId tongano |
-|  | Greek_Polytonic | `148` | Valore LanguageId greco (politonico) |
-|  | Greenlandic | `149` | Valore LanguageId groenlandese |
-|  | Azerbaijani_Roman | `150` | Valore LanguageId azero (scrittura latina) |
+|  | Aymara | `134` | Valore LanguageId Aymara |
+|  | Tatar | `135` | Valore LanguageId Tatar |
+|  | Uighur | `136` | Valore LanguageId Uighur |
+|  | Dzongkha | `137` | Valore LanguageId Dzongkha |
+|  | Javanese | `138` | Valore LanguageId Javanese (script Roman) |
+|  | Sundanese | `139` | Valore LanguageId Sundanese (script Roman) |
+|  | Galician | `140` | Valore LanguageId Galician |
+|  | Afrikaans | `141` | Valore LanguageId Afrikaans |
+|  | Breton | `142` | Valore LanguageId Breton |
+|  | Inuktitut | `143` | Valore LanguageId Inuktitut |
+|  | Scottish_Gaelic | `144` | Valore LanguageId Scottish Gaelic |
+|  | Manx_Gaelic | `145` | Valore LanguageId Manx Gaelic |
+|  | Irish_Gaelic_WDA | `146` | Valore LanguageId Irish Gaelic (con punto sopra) |
+|  | Tongan | `147` | Valore LanguageId Tongan |
+|  | Greek_Polytonic | `148` | Valore LanguageId Greek (politonico) |
+|  | Greenlandic | `149` | Valore LanguageId Greenlandic |
+|  | Azerbaijani_Roman | `150` | Valore LanguageId Azerbaijani (script Roman) |
