@@ -22,7 +22,7 @@ function AsposeFontConvertToWOFF(
 | --------- | ---- | ----------- |
 | fileBlob | Blob-Objekt | Inhalt der Quellschrift für die Konvertierung. |
 | fileName | string | Dateiname. |
-| fontType | FontType | Schriftarttyp zum Konvertieren. |
+| fontType | FontType | Schrifttyp zum Konvertieren. |
 
 ### Rückgabewert
 
@@ -30,7 +30,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
 |  | fileNameResult | Ergebnisdateiname |
 
 ### Beispiele

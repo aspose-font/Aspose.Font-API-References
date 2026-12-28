@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetGlyphCount"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Lese Informationen (Metadaten) aus einer Schriftdatei."
+description: "Rufe Informationen (Metadaten) aus einer Schriftdatei ab."
 type: docs
 url: /de/javascript-cpp/glyph/asposefontgetglyphcount/
 ---
 ## AsposeFontGetGlyphCount function
 
-_Anzahl der Glyphen der Schrift abrufen._
+_Abrufen der Glyphanzahl der Schriftart._
 
 ```js
 function AsposeFontGetGlyphCount(
@@ -27,7 +27,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
 |  | glyphCount | Anzahl der Glyphen |
 
 ### Beispiele

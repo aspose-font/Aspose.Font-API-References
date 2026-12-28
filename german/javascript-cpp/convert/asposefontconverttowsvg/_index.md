@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontConvertToSVG"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Konvertiert die Schriftart in das svg-Format"
+description: "Konvertiert die Schriftart in das SVG-Format"
 type: docs
 weight: 10
 url: /de/javascript-cpp/convert/asposefontconverttosvg/
@@ -22,7 +22,7 @@ function AsposeFontConvertToSVG(
 | --------- | ---- | ----------- |
 | fileBlob | Blob-Objekt | Inhalt der Quellschrift für die Konvertierung. |
 | fileName | string | Dateiname. |
-| fontType | FontType | Schriftarttyp zum Konvertieren. |
+| fontType | FontType | Schrifttyp zum Konvertieren. |
 
 ### Rückgabewert
 
@@ -30,7 +30,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
 |  | fileNameResult | Ergebnisdateiname |
 
 ### Beispiele

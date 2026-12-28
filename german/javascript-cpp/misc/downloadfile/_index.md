@@ -6,7 +6,7 @@ type: docs
 url: /de/javascript-cpp/misc/downloadfile/
 ---
 
-_Erstellt einen Link in HTML, um die Datei herunterzuladen._
+_Erstelle einen Link in HTML, um die Datei herunterzuladen._
 
 ```js
 function DownloadFile(
