@@ -1,9 +1,9 @@
 ---
 title: "CffUpdateStringIndexStrategy"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Specifica come aggiungere stringhe allo storage CFF String INDEX."
 type: docs
-weight: 134
+weight: 145
 url: /it/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-Specifica come aggiungere stringhe allo storage CFF String INDEX. Quando proviamo ad aggiungere una stringa nello CFF String INDEX, può verificarsi la situazione che questa stringa sia già presente nello String INDEX. Usando l'opzione SearchForDuplicates possiamo forzare la ricerca nello String INDEX per rilevare se questa stringa è già presente o meno. Questo approccio salva spazio nella struttura String INDEX, ma richiede più tempo per aggiungere la stringa.
+Specifica come aggiungere stringhe allo storage CFF String INDEX. Quando proviamo ad aggiungere una stringa nel CFF String INDEX, può verificarsi la situazione in cui questa stringa è già presente nello String INDEX. Utilizzando l'opzione SearchForDuplicates possiamo forzare la ricerca nello String INDEX per rilevare se la stringa è già presente o meno. Questo approccio salva spazio nella struttura String INDEX, ma richiede più tempo per aggiungere la stringa.
 ## Campi
 
 | Campo | Descrizione |
@@ -46,7 +46,7 @@ public static final CffUpdateStringIndexStrategy AddStringAsIs
 ```
 
 
-Specifica che non devono essere eseguiti controlli per duplicati quando si aggiunge una stringa. Questo approccio è più veloce, ma può comportare un utilizzo inefficiente della memoria per String INDEX.
+Specifica che non devono essere eseguiti controlli per duplicati quando si aggiunge una stringa. Questo approccio è più veloce, ma può comportare un uso inefficiente della memoria per String INDEX.
 
 ### SearchForDuplicates {#SearchForDuplicates}
 ```

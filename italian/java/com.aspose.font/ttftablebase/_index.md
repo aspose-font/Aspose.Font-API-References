@@ -1,9 +1,9 @@
 ---
 title: "TtfTableBase"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la definizione della tabella TTF."
 type: docs
-weight: 110
+weight: 119
 url: /it/java/com.aspose.font/ttftablebase/
 ---
 **Inheritance:**

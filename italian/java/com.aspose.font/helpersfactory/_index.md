@@ -1,9 +1,9 @@
 ---
 title: "HelpersFactory"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Crea oggetti relativi allo spazio dei nomi TtfHelpers"
 type: docs
-weight: 56
+weight: 58
 url: /it/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**

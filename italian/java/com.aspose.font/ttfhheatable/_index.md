@@ -1,9 +1,9 @@
 ---
 title: "TtfHheaTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella hhea del file di carattere TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella hhea del file font TTF."
 type: docs
-weight: 100
+weight: 109
 url: /it/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -12,17 +12,17 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHheaTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "hhea" del file di font TTF.
+Rappresenta la tabella "hhea" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Ottiene uFWord advanceWidthMax deve essere coerente con le metriche orizzontali. |
-| [getAscent()](#getAscent--) | Ottiene l'ascesa. |
+| [getAscent()](#getAscent--) | Ottiene l'ascent. |
 | [getCaretOffset()](#getCaretOffset--) | Ottiene l'offset del caret. |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | Ottiene caret slop rise. |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | Ottiene caret slop run. |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | Ottiene il caret slop rise. |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | Ottiene il caret slop run. |
 | [getClass()](#getClass--) |  |
 | [getDescent()](#getDescent--) | Ottiene la discesa. |
 | [getLineGap()](#getLineGap--) | Ottiene il lineGap. |
@@ -31,9 +31,9 @@ Rappresenta la tabella "hhea" del file di font TTF.
 | [getMinRightSideBearing()](#getMinRightSideBearing--) | Ottiene il valore MinRightSideBearing. |
 | [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Ottiene uint16 numOfLongHorMetrics numero di larghezze di avanzamento nella tabella metriche. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
-| [getVersion()](#getVersion--) | Ottiene la versione. |
+| [getVersion()](#getVersion--) | Ottiene \_version. |
 | [getXMaxExtent()](#getXMaxExtent--) | Ottiene il valore XMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -73,7 +73,7 @@ public short getAscent()
 ```
 
 
-Ottiene l'ascesa.
+Ottiene l'ascent.
 
 **Returns:**
 short - L'ascesa.
@@ -93,20 +93,20 @@ public short getCaretSlopeRise()
 ```
 
 
-Ottiene caret slop rise.
+Ottiene il caret slop rise.
 
 **Returns:**
-short - Il caret slop rise.
+short - L'innalzamento del caret slop.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
 ```
 
 
-Ottiene caret slop run.
+Ottiene il caret slop run.
 
 **Returns:**
-short - Il caret slop run.
+short - La corsa del caret slop.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -176,7 +176,7 @@ public int getNumOfLongHorMetrics()
 Ottiene uint16 numOfLongHorMetrics numero di larghezze di avanzamento nella tabella metriche.
 
 **Returns:**
-int - UInt16 numOfLongHorMetrics numero di larghezze di avanzamento nella tabella delle metriche.
+int - UInt16 numOfLongHorMetrics numero di larghezze di avanzamento nella tabella metriche.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -193,10 +193,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-Ottiene la versione.
+Ottiene \_version.
 
 **Returns:**
-float - Versione del formato della tabella.
+float - Formato tabella \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

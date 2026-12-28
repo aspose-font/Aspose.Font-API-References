@@ -1,9 +1,9 @@
 ---
 title: "IncorrectFontDataException"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta le eccezioni per i casi in cui alcuni valori dell'oggetto Font sono invalidi."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta eccezioni per i casi in cui alcuni valori dell'oggetto Font sono invalidi."
 type: docs
-weight: 57
+weight: 59
 url: /it/java/com.aspose.font/incorrectfontdataexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class IncorrectFontDataException extends FontException
 ```
 
-Rappresenta le eccezioni per i casi in cui alcuni valori dell'oggetto Font sono invalidi.
+Rappresenta eccezioni per i casi in cui alcuni valori dell'oggetto Font sono invalidi.
 ## Costruttori
 
 | Costruttore | Descrizione |

@@ -1,9 +1,9 @@
 ---
 title: "TtfHmtxTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la tabella hmtx del file di font TTF."
 type: docs
-weight: 101
+weight: 110
 url: /it/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHmtxTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "hmtx" del file di font TTF.
+Rappresenta la tabella "hmtx" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -21,9 +21,9 @@ Rappresenta la tabella "hmtx" del file di font TTF.
 | [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | Nella tabella hmtx potrebbero esserci casi in cui il numero totale di glifi non è uguale a hhea.numberOfHMetrics. |
 | [getClass()](#getClass--) |  |
 | [getHMetrics()](#getHMetrics--) | Ottiene le metriche orizzontali. |
-| [getLeftSidebearings()](#getLeftSidebearings--) | Ottiene i left side bearings. |
+| [getLeftSidebearings()](#getLeftSidebearings--) | Ottiene le sporgenze laterali sinistre. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -53,7 +53,7 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-Nella tabella hmtx potrebbero esserci casi in cui il numero totale di glifi non è uguale a hhea.numberOfHMetrics. Per questi casi la tabella hmtx contiene un array aggiuntivo 'leftSideBearing' che corrisponde alla proprietà LeftSidebearings. Tuttavia i glifi con indici da hhea.numOfLongHorMetrics a maxp.numGlyphs hanno anche larghezze. E queste larghezze, in conformità alla specifica per la tabella hmtx, hanno i seguenti valori: "Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above".
+Nella tabella hmtx potrebbero esserci casi in cui il numero totale di glifi non è uguale a hhea.numberOfHMetrics. Per questi casi la tabella hmtx contiene un array aggiuntivo 'leftSideBearing' che corrisponde alla proprietà LeftSidebearings. Tuttavia i glifi con indici da hhea.numOfLongHorMetrics a maxp.numGlyphs hanno anche larghezze. E queste larghezze, in conformità con la specifica per la tabella hmtx, hanno i seguenti valori: "Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above".
 
 **Returns:**
 int - Larghezza di avanzamento aggiuntiva.
@@ -83,10 +83,10 @@ public short[] getLeftSidebearings()
 ```
 
 
-Ottiene i left side bearings.
+Ottiene le sporgenze laterali sinistre.
 
 **Returns:**
-short[] - Left side bearings.
+short[] - Sporgenze laterali sinistre.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -103,10 +103,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

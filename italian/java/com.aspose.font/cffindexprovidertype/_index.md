@@ -1,9 +1,9 @@
 ---
 title: "CffIndexProviderType"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Specifica le strutture INDEX supportate dalla famiglia di interfacce del provider di indice."
 type: docs
-weight: 133
+weight: 144
 url: /it/java/com.aspose.font/cffindexprovidertype/
 ---
 **Inheritance:**

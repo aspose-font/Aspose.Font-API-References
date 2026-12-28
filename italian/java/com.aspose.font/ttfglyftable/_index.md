@@ -1,9 +1,9 @@
 ---
 title: "TtfGlyfTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella glyf del file di carattere TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella glyf del file di font TTF."
 type: docs
-weight: 98
+weight: 107
 url: /it/java/com.aspose.font/ttfglyftable/
 ---
 **Inheritance:**
@@ -17,12 +17,12 @@ Rappresenta la tabella "glyf" del file TTF font.
 
 | Metodo | Descrizione |
 | --- | --- |
-| [containsGlyph(int glyphIndex)](#containsGlyph-int-) | Restituisce true se la tabella contiene il glifo con glyphIndex. |
+| [containsGlyph(int glyphIndex)](#containsGlyph-int-) | Restituisce true nel caso in cui la tabella contenga il glifo con glyphIndex. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getGlyph(long glyphIndex)](#getGlyph-long-) | Restituisce un glifo per indice di glifo. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -37,7 +37,7 @@ public boolean containsGlyph(int glyphIndex)
 ```
 
 
-Restituisce true se la tabella contiene il glifo con glyphIndex.
+Restituisce true nel caso in cui la tabella contenga il glifo con glyphIndex.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -102,10 +102,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

@@ -1,6 +1,6 @@
 ---
 title: "ClosePath"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'operazione ClosePath."
 type: docs
 weight: 24

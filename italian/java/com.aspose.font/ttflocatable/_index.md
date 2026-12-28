@@ -1,9 +1,9 @@
 ---
 title: "TtfLocaTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella loca del file di font TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella loca del file Font TTF."
 type: docs
-weight: 102
+weight: 111
 url: /it/java/com.aspose.font/ttflocatable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfLocaTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "loca" del file di font TTF.
+Rappresenta la tabella "loca" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -20,7 +20,7 @@ Rappresenta la tabella "loca" del file di font TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -70,10 +70,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

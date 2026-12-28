@@ -1,9 +1,9 @@
 ---
 title: "FontBBox"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "rappresenta il bounding box del font."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "rappresenta il riquadro di delimitazione del font."
 type: docs
-weight: 34
+weight: 35
 url: /it/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontBBox
 ```
 
-rappresenta il bounding box del font.
+rappresenta il riquadro di delimitazione del font.
 ## Metodi
 
 | Metodo | Descrizione |

@@ -1,9 +1,9 @@
 ---
 title: "MSLanguageId"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Enumerazione degli ID lingua della piattaforma Microsoft."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Enumerazione dell'ID lingua della piattaforma Microsoft."
 type: docs
-weight: 62
+weight: 65
 url: /it/java/com.aspose.font/mslanguageid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public final class MSLanguageId
 ```
 
-Enumerazione degli ID lingua della piattaforma Microsoft.
+Enumerazione dell'ID lingua della piattaforma Microsoft.
 ## Campi
 
 | Campo | Descrizione |
@@ -43,16 +43,16 @@ Enumerazione degli ID lingua della piattaforma Microsoft.
 | [Azeri_Latin](#Azeri-Latin) | Azero (Latino, Regione: Azerbaigian) valore LanguageId |
 | [Bashkir](#Bashkir) | Bashkir (Regione: Russia) valore LanguageId |
 | [Basque](#Basque) | Basco (Regione: Paesi Baschi, EUQ) valore LanguageId |
-| [Belarusian](#Belarusian) | Bielorusso (Regione: Belarus, BEL) valore LanguageId |
+| [Belarusian](#Belarusian) | Bielorusso (Regione: Bielorussia, BEL) valore LanguageId |
 | [Bengali_Bangladesh](#Bengali-Bangladesh) | Bengalese (Regione: Bangladesh) valore LanguageId |
 | [Bengali_India](#Bengali-India) | Bengalese (Regione: India) valore LanguageId |
 | [Bosnian_Cyrillic](#Bosnian-Cyrillic) | Bosniaco (Cirillico, Regione: Bosnia ed Erzegovina) valore LanguageId |
 | [Bosnian_Latin](#Bosnian-Latin) | Bosniaco (Latino, Regione: Bosnia ed Erzegovina) valore LanguageId |
 | [Breton](#Breton) | Bretone (Regione: Francia) valore LanguageId |
 | [Bulgarian](#Bulgarian) | Bulgaro (Regione: Bulgaria, BGR) valore LanguageId |
-| [Catalan](#Catalan) | Catalano (Regione: Catalan, CAT) valore LanguageId |
-| [Chinese_Hong_Kong](#Chinese-Hong-Kong) | Cinese (Regione: Hong Kong S.A.R.) |
-| [Chinese_Macao](#Chinese-Macao) | Cinese (Regione: Macao S.A.R.) |
+| [Catalan](#Catalan) | Catalano (Regione: Catalogna, CAT) valore LanguageId |
+| [Chinese_Hong_Kong](#Chinese-Hong-Kong) | Cinese (Regione: Hong Kong SAR) |
+| [Chinese_Macao](#Chinese-Macao) | Cinese (Regione: Macao SAR) |
 | [Chinese_PRC](#Chinese-PRC) | Cinese (Regione: Repubblica Popolare Cinese) valore LanguageId |
 | [Chinese_Singapore](#Chinese-Singapore) | Cinese (Regione: Singapore) valore LanguageId |
 | [Chinese_Taiwan](#Chinese-Taiwan) | Cinese (Regione: Taiwan) valore LanguageId |
@@ -68,7 +68,7 @@ Enumerazione degli ID lingua della piattaforma Microsoft.
 | [English_Australia](#English-Australia) | Inglese (Australiano, Regione: Australia, ENA) valore LanguageId |
 | [English_Belize](#English-Belize) | Inglese (Regione: Belize) valore LanguageId |
 | [English_Canada](#English-Canada) | Inglese (Canadese, Regione: Canada, ENC) valore LanguageId |
-| [English_Caribbean](#English-Caribbean) | Inglese (Regione: Caribbean) valore LanguageId |
+| [English_Caribbean](#English-Caribbean) | Inglese (Regione: Caraibi) valore LanguageId |
 | [English_India](#English-India) | Inglese (Regione: India) valore LanguageId |
 | [English_Ireland](#English-Ireland) | Inglese (Regione: Irlanda, ENI) valore LanguageId |
 | [English_Jamaica](#English-Jamaica) | Inglese (Regione: Giamaica) valore LanguageId |
@@ -93,56 +93,56 @@ Enumerazione degli ID lingua della piattaforma Microsoft.
 | [French_Switzerland](#French-Switzerland) | Francese (Svizzero, Regione: Svizzera, FRS) valore LanguageId |
 | [Frisian](#Frisian) | Frisone (Regione: Paesi Bassi, NLD) valore LanguageId |
 | [Galician](#Galician) | Galiziano (Regione: Galizia) valore LanguageId |
-| [Georgian](#Georgian) | Georgiano (Regione: Georgia) LanguageId value |
-| [German_Austria](#German-Austria) | Tedesco (Austriaco, Regione: Austria, DEA) LanguageId value |
-| [German_Germany](#German-Germany) | Tedesco (Standard, Regione: Germania, DEU) LanguageId value |
-| [German_Liechtenstein](#German-Liechtenstein) | Tedesco (Regione: Liechtenstein, DEC) LanguageId value |
-| [German_Luxembourg](#German-Luxembourg) | Tedesco (Regione: Lussemburgo, DEL) LanguageId value |
-| [German_Switzerland](#German-Switzerland) | Tedesco (Svizzero, Regione: Svizzera, DES) LanguageId value |
-| [Greek](#Greek) | Greco (Regione: Grecia, ELL) LanguageId value |
-| [Greenlandic](#Greenlandic) | Groenlandese (Regione: Groenlandia) LanguageId value |
-| [Gujarati](#Gujarati) | Gujarati (Regione: India) LanguageId value |
-| [Hausa](#Hausa) | Hausa (Latino, Regione: Nigeria) LanguageId value |
-| [Hebrew](#Hebrew) | Ebraico (Regione: Israele) LanguageId value |
-| [Hindi](#Hindi) | Hindi (Regione: India) LanguageId value |
-| [Hungarian](#Hungarian) | Ungherese (Regione: Ungheria, HUN) LanguageId value |
-| [Icelandic](#Icelandic) | Islandese (Regione: Islanda, ISL) LanguageId value |
-| [Igbo](#Igbo) | Igbo (Regione: Nigeria) LanguageId value |
-| [Indonesian](#Indonesian) | Indonesiano (Regione: Indonesia) LanguageId value |
-| [Inuktitut](#Inuktitut) | Inuktitut (Regione: Canada) LanguageId value |
-| [Inuktitut_Latin](#Inuktitut-Latin) | Inuktitut (Latino, Regione: Canada) LanguageId value |
-| [Irish](#Irish) | Irlandese (Regione: Irlanda) LanguageId value |
-| [Italian_Italy](#Italian-Italy) | Italiano (Standard, Regione: Italia, ITA) LanguageId value |
-| [Italian_Switzerland](#Italian-Switzerland) | Italiano (Svizzero, Regione: Svizzera, ITS) LanguageId value |
-| [Japanese](#Japanese) | Giapponese (Regione: Giappone) LanguageId value |
-| [Kannada](#Kannada) | Kannada (Regione: India) LanguageId value |
-| [Kazakh](#Kazakh) | Kazako (Regione: Kazakistan) LanguageId value |
-| [Khmer](#Khmer) | Khmer (Regione: Cambogia) LanguageId value |
+| [Georgian](#Georgian) | Georgiano (Regione: Georgia) valore LanguageId |
+| [German_Austria](#German-Austria) | Tedesco (Austriaco, Regione: Austria, DEA) valore LanguageId |
+| [German_Germany](#German-Germany) | Tedesco (Standard, Regione: Germania, DEU) valore LanguageId |
+| [German_Liechtenstein](#German-Liechtenstein) | Tedesco (Regione: Liechtenstein, DEC) valore LanguageId |
+| [German_Luxembourg](#German-Luxembourg) | Tedesco (Regione: Lussemburgo, DEL) valore LanguageId |
+| [German_Switzerland](#German-Switzerland) | Tedesco (Svizzero, Regione: Svizzera, DES) valore LanguageId |
+| [Greek](#Greek) | Greco (Regione: Grecia, ELL) valore LanguageId |
+| [Greenlandic](#Greenlandic) | Groenlandese (Regione: Groenlandia) valore LanguageId |
+| [Gujarati](#Gujarati) | Gujarati (Regione: India) valore LanguageId |
+| [Hausa](#Hausa) | Hausa (Latino, Regione: Nigeria) valore LanguageId |
+| [Hebrew](#Hebrew) | Ebraico (Regione: Israele) valore LanguageId |
+| [Hindi](#Hindi) | Hindi (Regione: India) valore LanguageId |
+| [Hungarian](#Hungarian) | Hungarian (Regione: Hungary, HUN) valore LanguageId |
+| [Icelandic](#Icelandic) | Icelandic (Regione: Iceland, ISL) valore LanguageId |
+| [Igbo](#Igbo) | Igbo (Regione: Nigeria) valore LanguageId |
+| [Indonesian](#Indonesian) | Indonesian (Regione: Indonesia) valore LanguageId |
+| [Inuktitut](#Inuktitut) | Inuktitut (Regione: Canada) valore LanguageId |
+| [Inuktitut_Latin](#Inuktitut-Latin) | Inuktitut (Latin, Regione: Canada) valore LanguageId |
+| [Irish](#Irish) | Irish (Regione: Ireland) valore LanguageId |
+| [Italian_Italy](#Italian-Italy) | Italian (Standard, Regione: Italy, ITA) valore LanguageId |
+| [Italian_Switzerland](#Italian-Switzerland) | Italian (Swiss, Regione: Switzerland, ITS) valore LanguageId |
+| [Japanese](#Japanese) | Japanese (Regione: Japan) valore LanguageId |
+| [Kannada](#Kannada) | Kannada (Regione: India) valore LanguageId |
+| [Kazakh](#Kazakh) | Kazakh (Regione: Kazakhstan) valore LanguageId |
+| [Khmer](#Khmer) | Khmer (Regione: Cambodia) valore LanguageId |
 | [Kiche](#Kiche) | K\u2019iche (Regione: Guatemala) valore LanguageId |
 | [Kinyarwanda](#Kinyarwanda) | Kinyarwanda (Regione: Rwanda) valore LanguageId |
 | [Kiswahili](#Kiswahili) | Kiswahili (Regione: Kenya) valore LanguageId |
 | [Konkani](#Konkani) | Konkani (Regione: India) valore LanguageId |
-| [Korean](#Korean) | Korean (Regione: Corea) valore LanguageId |
-| [Kyrgyz](#Kyrgyz) | Kyrgyz (Regione: Kirghizistan) valore LanguageId |
+| [Korean](#Korean) | Korean (Regione: Korea) valore LanguageId |
+| [Kyrgyz](#Kyrgyz) | Kyrgyz (Regione: Kyrgyzstan) valore LanguageId |
 | [Lao](#Lao) | Lao (Regione: Lao P.D.R.) |
-| [Latvian](#Latvian) | Latvian (Regione: Lettonia, LVI) valore LanguageId |
-| [Lithuanian](#Lithuanian) | Lithuanian (Regione: Lituania, LTH) valore LanguageId |
-| [Lower_Sorbian](#Lower-Sorbian) | Lower Sorbian (Regione: Germania) valore LanguageId |
-| [Luxembourgish](#Luxembourgish) | Luxembourgish (Regione: Lussemburgo) valore LanguageId |
-| [Macedonian](#Macedonian) | Macedonian (Regione: Macedonia del Nord) valore LanguageId |
-| [Malay_Brunei_Darussalam](#Malay-Brunei-Darussalam) | Malay (Regione: Brunei Darussalam) valore LanguageId |
-| [Malay_Malaysia](#Malay-Malaysia) | Malay (Regione: Malesia) valore LanguageId |
+| [Latvian](#Latvian) | Latvian (Regione: Latvia, LVI) valore LanguageId |
+| [Lithuanian](#Lithuanian) | Lithuanian (Regione: Lithuania, LTH) valore LanguageId |
+| [Lower_Sorbian](#Lower-Sorbian) | Lower Sorbian (Regione: Germany) valore LanguageId |
+| [Luxembourgish](#Luxembourgish) | Luxembourgish (Regione: Luxembourg) valore LanguageId |
+| [Macedonian](#Macedonian) | Macedonian (Regione: North Macedonia) valore LanguageId |
+| [Malay_Brunei_Darussalam](#Malay-Brunei-Darussalam) | Malese (Regione: Brunei Darussalam) valore LanguageId |
+| [Malay_Malaysia](#Malay-Malaysia) | Malese (Regione: Malaysia) valore LanguageId |
 | [Malayalam](#Malayalam) | Malayalam (Regione: India) valore LanguageId |
 | [Maltese](#Maltese) | Maltese (Regione: Malta) valore LanguageId |
 | [Maori](#Maori) | Maori (Regione: Nuova Zelanda) valore LanguageId |
 | [Mapudungun](#Mapudungun) | Mapudungun (Regione: Cile) valore LanguageId |
 | [Marathi](#Marathi) | Marathi (Regione: India) valore LanguageId |
 | [Mohawk](#Mohawk) | Mohawk (Regione: Mohawk) valore LanguageId |
-| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Mongolian (Cirillico, Regione: Mongolia) valore LanguageId |
-| [Mongolian_Traditional](#Mongolian-Traditional) | Mongolian (Tradizionale, Regione: People\u2019s Republic of China) valore LanguageId |
-| [Nepali](#Nepali) | Nepali (Regione: Nepal) valore LanguageId |
-| [Norwegian_Bokmal](#Norwegian-Bokmal) | Norwegian (Bokmal, Regione: Norvegia, NOR) valore LanguageId |
-| [Norwegian_Nynorsk](#Norwegian-Nynorsk) | Norwegian (Nynorsk, Regione: Norvegia, NON) valore LanguageId |
+| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Mongolo (Cirillico, Regione: Mongolia) valore LanguageId |
+| [Mongolian_Traditional](#Mongolian-Traditional) | Mongolo (Tradizionale, Regione: Repubblica Popolare Cinese) valore LanguageId |
+| [Nepali](#Nepali) | Nepalese (Regione: Nepal) valore LanguageId |
+| [Norwegian_Bokmal](#Norwegian-Bokmal) | Norvegese (Bokmål, Regione: Norvegia, NOR) valore LanguageId |
+| [Norwegian_Nynorsk](#Norwegian-Nynorsk) | Norvegese (Nynorsk, Regione: Norvegia, NON) valore LanguageId |
 | [Occitan](#Occitan) | Occitano (Regione: Francia) valore LanguageId |
 | [Odia](#Odia) | Odia (precedentemente Oriya, Regione: India) valore LanguageId |
 | [Pashto](#Pashto) | Pashto (Regione: Afghanistan) valore LanguageId |
@@ -159,20 +159,20 @@ Enumerazione degli ID lingua della piattaforma Microsoft.
 | [Sami_Inari](#Sami-Inari) | Sami (Inari, Regione: Finlandia) valore LanguageId |
 | [Sami_Lule_Norway](#Sami-Lule-Norway) | Sami (Lule, Regione: Norvegia) valore LanguageId |
 | [Sami_Lule_Sweden](#Sami-Lule-Sweden) | Sami (Lule, Regione: Svezia) valore LanguageId |
-| [Sami_Northern_Finland](#Sami-Northern-Finland) | Sami (Settentrionale, Regione: Finlandia) valore LanguageId |
-| [Sami_Northern_Norway](#Sami-Northern-Norway) | Sami (Settentrionale, Regione: Norvegia) valore LanguageId |
-| [Sami_Northern_Sweden](#Sami-Northern-Sweden) | Sami (Settentrionale, Regione: Svezia) valore LanguageId |
+| [Sami_Northern_Finland](#Sami-Northern-Finland) | Sami (Northern, Regione: Finlandia) valore LanguageId |
+| [Sami_Northern_Norway](#Sami-Northern-Norway) | Sami (Northern, Regione: Norvegia) valore LanguageId |
+| [Sami_Northern_Sweden](#Sami-Northern-Sweden) | Sami (Northern, Regione: Svezia) valore LanguageId |
 | [Sami_Skolt](#Sami-Skolt) | Sami (Skolt, Regione: Finlandia) valore LanguageId |
-| [Sami_Southern_Norway](#Sami-Southern-Norway) | Sami (Meridionale, Regione: Norvegia) valore LanguageId |
-| [Sami_Southern_Sweden](#Sami-Southern-Sweden) | Sami (Meridionale, Regione: Svezia) valore LanguageId |
+| [Sami_Southern_Norway](#Sami-Southern-Norway) | Sami (Southern, Regione: Norvegia) valore LanguageId |
+| [Sami_Southern_Sweden](#Sami-Southern-Sweden) | Sami (Southern, Regione: Svezia) valore LanguageId |
 | [Sanskrit](#Sanskrit) | Sanskrit (Regione: India) valore LanguageId |
 | [Serbian_Cyrillic_BIH](#Serbian-Cyrillic-BIH) | Serbo (Cirillico, Regione: Bosnia ed Erzegovina) valore LanguageId |
 | [Serbian_Cyrillic_Serbia](#Serbian-Cyrillic-Serbia) | Serbo (Cirillico, Regione: Serbia) valore LanguageId |
-| [Serbian_Latin_BIH](#Serbian-Latin-BIH) | Serbo (latino, Regione: Bosnia ed Erzegovina) valore LanguageId |
-| [Serbian_Latin_Serbia](#Serbian-Latin-Serbia) | Serbo (latino, Regione: Serbia) valore LanguageId |
-| [Sesotho_Sa_Leboa](#Sesotho-Sa-Leboa) | Sesotho sa Leboa (Sotho del Nord, Regione: Sudafrica, SA) valore LanguageId |
+| [Serbian_Latin_BIH](#Serbian-Latin-BIH) | Serbo (Latino, Regione: Bosnia ed Erzegovina) valore LanguageId |
+| [Serbian_Latin_Serbia](#Serbian-Latin-Serbia) | Serbo (Latino, Regione: Serbia) valore LanguageId |
+| [Sesotho_Sa_Leboa](#Sesotho-Sa-Leboa) | Sesotho sa Leboa (Northern Sotho, Regione: Sudafrica, SA) valore LanguageId |
 | [Setswana](#Setswana) | Setswana (Regione: Sudafrica, SA) valore LanguageId |
-| [Sinhala](#Sinhala) | Singalese (Regione: Sri Lanka) valore LanguageId |
+| [Sinhala](#Sinhala) | Sinhala (Regione: Sri Lanka) valore LanguageId |
 | [Slovak](#Slovak) | Slovacco (Regione: Slovacchia, SKY) valore LanguageId |
 | [Slovenian](#Slovenian) | Sloveno (Regione: Slovenia, SLV) valore LanguageId |
 | [Spanish_Argentina](#Spanish-Argentina) | Spagnolo (Regione: Argentina) valore LanguageId |
@@ -185,14 +185,14 @@ Enumerazione degli ID lingua della piattaforma Microsoft.
 | [Spanish_El_Salvador](#Spanish-El-Salvador) | Spagnolo (Regione: El Salvador) valore LanguageId |
 | [Spanish_Guatemala](#Spanish-Guatemala) | Spagnolo (Regione: Guatemala) valore LanguageId |
 | [Spanish_Honduras](#Spanish-Honduras) | Spagnolo (Regione: Honduras) valore LanguageId |
-| [Spanish_Mexico](#Spanish-Mexico) | Spagnolo (messicano, Regione: Messico, ESM) valore LanguageId |
-| [Spanish_Modern_Sort](#Spanish-Modern-Sort) | Spagnolo (ordinamento moderno, Regione: Spagna, ESN) valore LanguageId |
+| [Spanish_Mexico](#Spanish-Mexico) | Spagnolo (Messicano, Regione: Messico, ESM) valore LanguageId |
+| [Spanish_Modern_Sort](#Spanish-Modern-Sort) | Spagnolo (Ordinamento Moderno, Regione: Spagna, ESN) valore LanguageId |
 | [Spanish_Nicaragua](#Spanish-Nicaragua) | Spagnolo (Regione: Nicaragua) valore LanguageId |
 | [Spanish_Panama](#Spanish-Panama) | Spagnolo (Regione: Panama) valore LanguageId |
 | [Spanish_Paraguay](#Spanish-Paraguay) | Spagnolo (Regione: Paraguay) valore LanguageId |
 | [Spanish_Peru](#Spanish-Peru) | Spagnolo (Regione: Perù) valore LanguageId |
 | [Spanish_Puerto_Rico](#Spanish-Puerto-Rico) | Spagnolo (Regione: Porto Rico) valore LanguageId |
-| [Spanish_Traditional_Sort](#Spanish-Traditional-Sort) | Spagnolo (ordinamento tradizionale, Regione: Spagna, ESP) valore LanguageId |
+| [Spanish_Traditional_Sort](#Spanish-Traditional-Sort) | Spagnolo (Ordinamento Tradizionale, Regione: Spagna, ESP) valore LanguageId |
 | [Spanish_United_States](#Spanish-United-States) | Spagnolo (Regione: Stati Uniti) valore LanguageId |
 | [Spanish_Uruguay](#Spanish-Uruguay) | Spagnolo (Regione: Uruguay) valore LanguageId |
 | [Spanish_Venezuela](#Spanish-Venezuela) | Spagnolo (Regione: Venezuela) valore LanguageId |
@@ -205,23 +205,23 @@ Enumerazione degli ID lingua della piattaforma Microsoft.
 | [Tatar](#Tatar) | Tatar (Regione: Russia) valore LanguageId |
 | [Telugu](#Telugu) | Telugu (Regione: India) valore LanguageId |
 | [Thai](#Thai) | Thai (Regione: Thailandia) valore LanguageId |
-| [Tibetan](#Tibetan) | Tibetano (Regione: RPC) valore LanguageId |
-| [Turkish](#Turkish) | Turco (Regione: Turchia, TRK) valore LanguageId |
-| [Turkmen](#Turkmen) | Turkmeno (Regione: Turkmenistan) valore LanguageId |
-| [Uighur](#Uighur) | Uiguro (Regione: RPC) valore LanguageId |
-| [Ukrainian](#Ukrainian) | Ucraino (Regione: Ucraina, UKR) valore LanguageId |
-| [Upper_Sorbian](#Upper-Sorbian) | Sorabo Superiore (Regione: Germania) valore LanguageId |
-| [Urdu](#Urdu) | Urdu (Regione: Repubblica Islamica del Pakistan) valore LanguageId |
-| [Uzbek_Cyrillic](#Uzbek-Cyrillic) | Uzbeko (Cirillico, Regione: Uzbekistan) valore LanguageId |
-| [Uzbek_Latin](#Uzbek-Latin) | Uzbeko (Latino, Regione: Uzbekistan) valore LanguageId |
-| [Vietnamese](#Vietnamese) | Vietnamita (Regione: Vietnam) valore LanguageId |
-| [Welsh](#Welsh) | Gallese (Regione: Regno Unito) valore LanguageId |
-| [Wolof](#Wolof) | Wolof (Regione: Senegal) valore LanguageId |
-| [Yakut](#Yakut) | Yakut (Regione: Russia) valore LanguageId |
-| [Yi](#Yi) | Yi (Regione: RPC) valore LanguageId |
-| [Yoruba](#Yoruba) | Yoruba (Regione: Nigeria) valore LanguageId |
-| [isiXhosa](#isiXhosa) | isiXhosa (Regione: Sudafrica, SA) valore LanguageId |
-| [isiZulu](#isiZulu) | isiZulu (Regione: Sudafrica, SA) valore LanguageId |
+| [Tibetan](#Tibetan) | Tibetano (Region: PRC) valore LanguageId |
+| [Turkish](#Turkish) | Turco (Region: Turkey, TRK) valore LanguageId |
+| [Turkmen](#Turkmen) | Turkmeno (Region: Turkmenistan) valore LanguageId |
+| [Uighur](#Uighur) | Uiguro (Region: PRC) valore LanguageId |
+| [Ukrainian](#Ukrainian) | Ucraino (Region: Ukraine, UKR) valore LanguageId |
+| [Upper_Sorbian](#Upper-Sorbian) | Sorabo superiore (Region: Germany) valore LanguageId |
+| [Urdu](#Urdu) | Urdu (Region: Islamic Republic of Pakistan) valore LanguageId |
+| [Uzbek_Cyrillic](#Uzbek-Cyrillic) | Uzbeko (Cyrillic, Region: Uzbekistan) valore LanguageId |
+| [Uzbek_Latin](#Uzbek-Latin) | Uzbeko (Latin, Region: Uzbekistan) valore LanguageId |
+| [Vietnamese](#Vietnamese) | Vietnamita (Region: Vietnam) valore LanguageId |
+| [Welsh](#Welsh) | Gallese (Region: United Kingdom) valore LanguageId |
+| [Wolof](#Wolof) | Wolof (Region: Senegal) valore LanguageId |
+| [Yakut](#Yakut) | Yakut (Region: Russia) valore LanguageId |
+| [Yi](#Yi) | Yi (Region: PRC) valore LanguageId |
+| [Yoruba](#Yoruba) | Yoruba (Region: Nigeria) valore LanguageId |
+| [isiXhosa](#isiXhosa) | isiXhosa (Region: South Africa, SA) valore LanguageId |
+| [isiZulu](#isiZulu) | isiZulu (Region: South Africa, SA) valore LanguageId |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -386,7 +386,7 @@ public static final MSLanguageId Arabic_U_A_E
 ```
 
 
-Arabo (Regione: U.A.E.) valore LanguageId
+Arabo (Region: U.A.E.) valore LanguageId
 
 ### Arabic_Yemen {#Arabic-Yemen}
 ```
@@ -450,7 +450,7 @@ public static final MSLanguageId Belarusian
 ```
 
 
-Bielorusso (Regione: Belarus, BEL) valore LanguageId
+Bielorusso (Regione: Bielorussia, BEL) valore LanguageId
 
 ### Bengali_Bangladesh {#Bengali-Bangladesh}
 ```
@@ -506,7 +506,7 @@ public static final MSLanguageId Catalan
 ```
 
 
-Catalano (Regione: Catalan, CAT) valore LanguageId
+Catalano (Regione: Catalogna, CAT) valore LanguageId
 
 ### Chinese_Hong_Kong {#Chinese-Hong-Kong}
 ```
@@ -514,7 +514,7 @@ public static final MSLanguageId Chinese_Hong_Kong
 ```
 
 
-Cinese (Regione: Hong Kong S.A.R.) valore LanguageId
+Cinese (Region: Hong Kong S.A.R.) valore LanguageId
 
 ### Chinese_Macao {#Chinese-Macao}
 ```
@@ -522,7 +522,7 @@ public static final MSLanguageId Chinese_Macao
 ```
 
 
-Cinese (Regione: Macao S.A.R.) valore LanguageId
+Cinese (Region: Macao S.A.R.) valore LanguageId
 
 ### Chinese_PRC {#Chinese-PRC}
 ```
@@ -650,7 +650,7 @@ public static final MSLanguageId English_Caribbean
 ```
 
 
-Inglese (Regione: Caribbean) valore LanguageId
+Inglese (Regione: Caraibi) valore LanguageId
 
 ### English_India {#English-India}
 ```
@@ -850,7 +850,7 @@ public static final MSLanguageId Georgian
 ```
 
 
-Georgiano (Regione: Georgia) LanguageId value
+Georgiano (Regione: Georgia) valore LanguageId
 
 ### German_Austria {#German-Austria}
 ```
@@ -858,7 +858,7 @@ public static final MSLanguageId German_Austria
 ```
 
 
-Tedesco (Austriaco, Regione: Austria, DEA) LanguageId value
+Tedesco (Austriaco, Regione: Austria, DEA) valore LanguageId
 
 ### German_Germany {#German-Germany}
 ```
@@ -866,7 +866,7 @@ public static final MSLanguageId German_Germany
 ```
 
 
-Tedesco (Standard, Regione: Germania, DEU) LanguageId value
+Tedesco (Standard, Regione: Germania, DEU) valore LanguageId
 
 ### German_Liechtenstein {#German-Liechtenstein}
 ```
@@ -874,7 +874,7 @@ public static final MSLanguageId German_Liechtenstein
 ```
 
 
-Tedesco (Regione: Liechtenstein, DEC) LanguageId value
+Tedesco (Regione: Liechtenstein, DEC) valore LanguageId
 
 ### German_Luxembourg {#German-Luxembourg}
 ```
@@ -882,7 +882,7 @@ public static final MSLanguageId German_Luxembourg
 ```
 
 
-Tedesco (Regione: Lussemburgo, DEL) LanguageId value
+Tedesco (Regione: Lussemburgo, DEL) valore LanguageId
 
 ### German_Switzerland {#German-Switzerland}
 ```
@@ -890,7 +890,7 @@ public static final MSLanguageId German_Switzerland
 ```
 
 
-Tedesco (Svizzero, Regione: Svizzera, DES) LanguageId value
+Tedesco (Svizzero, Regione: Svizzera, DES) valore LanguageId
 
 ### Greek {#Greek}
 ```
@@ -898,7 +898,7 @@ public static final MSLanguageId Greek
 ```
 
 
-Greco (Regione: Grecia, ELL) LanguageId value
+Greco (Regione: Grecia, ELL) valore LanguageId
 
 ### Greenlandic {#Greenlandic}
 ```
@@ -906,7 +906,7 @@ public static final MSLanguageId Greenlandic
 ```
 
 
-Groenlandese (Regione: Groenlandia) LanguageId value
+Groenlandese (Regione: Groenlandia) valore LanguageId
 
 ### Gujarati {#Gujarati}
 ```
@@ -914,7 +914,7 @@ public static final MSLanguageId Gujarati
 ```
 
 
-Gujarati (Regione: India) LanguageId value
+Gujarati (Regione: India) valore LanguageId
 
 ### Hausa {#Hausa}
 ```
@@ -922,7 +922,7 @@ public static final MSLanguageId Hausa
 ```
 
 
-Hausa (Latino, Regione: Nigeria) LanguageId value
+Hausa (Latino, Regione: Nigeria) valore LanguageId
 
 ### Hebrew {#Hebrew}
 ```
@@ -930,7 +930,7 @@ public static final MSLanguageId Hebrew
 ```
 
 
-Ebraico (Regione: Israele) LanguageId value
+Ebraico (Regione: Israele) valore LanguageId
 
 ### Hindi {#Hindi}
 ```
@@ -938,7 +938,7 @@ public static final MSLanguageId Hindi
 ```
 
 
-Hindi (Regione: India) LanguageId value
+Hindi (Regione: India) valore LanguageId
 
 ### Hungarian {#Hungarian}
 ```
@@ -946,7 +946,7 @@ public static final MSLanguageId Hungarian
 ```
 
 
-Ungherese (Regione: Ungheria, HUN) LanguageId value
+Hungarian (Regione: Hungary, HUN) valore LanguageId
 
 ### Icelandic {#Icelandic}
 ```
@@ -954,7 +954,7 @@ public static final MSLanguageId Icelandic
 ```
 
 
-Islandese (Regione: Islanda, ISL) LanguageId value
+Icelandic (Regione: Iceland, ISL) valore LanguageId
 
 ### Igbo {#Igbo}
 ```
@@ -962,7 +962,7 @@ public static final MSLanguageId Igbo
 ```
 
 
-Igbo (Regione: Nigeria) LanguageId value
+Igbo (Regione: Nigeria) valore LanguageId
 
 ### Indonesian {#Indonesian}
 ```
@@ -970,7 +970,7 @@ public static final MSLanguageId Indonesian
 ```
 
 
-Indonesiano (Regione: Indonesia) LanguageId value
+Indonesian (Regione: Indonesia) valore LanguageId
 
 ### Inuktitut {#Inuktitut}
 ```
@@ -978,7 +978,7 @@ public static final MSLanguageId Inuktitut
 ```
 
 
-Inuktitut (Regione: Canada) LanguageId value
+Inuktitut (Regione: Canada) valore LanguageId
 
 ### Inuktitut_Latin {#Inuktitut-Latin}
 ```
@@ -986,7 +986,7 @@ public static final MSLanguageId Inuktitut_Latin
 ```
 
 
-Inuktitut (Latino, Regione: Canada) LanguageId value
+Inuktitut (Latin, Regione: Canada) valore LanguageId
 
 ### Irish {#Irish}
 ```
@@ -994,7 +994,7 @@ public static final MSLanguageId Irish
 ```
 
 
-Irlandese (Regione: Irlanda) LanguageId value
+Irish (Regione: Ireland) valore LanguageId
 
 ### Italian_Italy {#Italian-Italy}
 ```
@@ -1002,7 +1002,7 @@ public static final MSLanguageId Italian_Italy
 ```
 
 
-Italiano (Standard, Regione: Italia, ITA) LanguageId value
+Italian (Standard, Regione: Italy, ITA) valore LanguageId
 
 ### Italian_Switzerland {#Italian-Switzerland}
 ```
@@ -1010,7 +1010,7 @@ public static final MSLanguageId Italian_Switzerland
 ```
 
 
-Italiano (Svizzero, Regione: Svizzera, ITS) LanguageId value
+Italian (Swiss, Regione: Switzerland, ITS) valore LanguageId
 
 ### Japanese {#Japanese}
 ```
@@ -1018,7 +1018,7 @@ public static final MSLanguageId Japanese
 ```
 
 
-Giapponese (Regione: Giappone) LanguageId value
+Japanese (Regione: Japan) valore LanguageId
 
 ### Kannada {#Kannada}
 ```
@@ -1026,7 +1026,7 @@ public static final MSLanguageId Kannada
 ```
 
 
-Kannada (Regione: India) LanguageId value
+Kannada (Regione: India) valore LanguageId
 
 ### Kazakh {#Kazakh}
 ```
@@ -1034,7 +1034,7 @@ public static final MSLanguageId Kazakh
 ```
 
 
-Kazako (Regione: Kazakistan) LanguageId value
+Kazakh (Regione: Kazakhstan) valore LanguageId
 
 ### Khmer {#Khmer}
 ```
@@ -1042,7 +1042,7 @@ public static final MSLanguageId Khmer
 ```
 
 
-Khmer (Regione: Cambogia) LanguageId value
+Khmer (Regione: Cambodia) valore LanguageId
 
 ### Kiche {#Kiche}
 ```
@@ -1082,7 +1082,7 @@ public static final MSLanguageId Korean
 ```
 
 
-Korean (Regione: Corea) valore LanguageId
+Korean (Regione: Korea) valore LanguageId
 
 ### Kyrgyz {#Kyrgyz}
 ```
@@ -1090,7 +1090,7 @@ public static final MSLanguageId Kyrgyz
 ```
 
 
-Kyrgyz (Regione: Kirghizistan) valore LanguageId
+Kyrgyz (Regione: Kyrgyzstan) valore LanguageId
 
 ### Lao {#Lao}
 ```
@@ -1098,7 +1098,7 @@ public static final MSLanguageId Lao
 ```
 
 
-Lao (Regione: Lao P.D.R.) valore LanguageId
+Lao (Region: Lao P.D.R.) valore LanguageId
 
 ### Latvian {#Latvian}
 ```
@@ -1106,7 +1106,7 @@ public static final MSLanguageId Latvian
 ```
 
 
-Latvian (Regione: Lettonia, LVI) valore LanguageId
+Latvian (Regione: Latvia, LVI) valore LanguageId
 
 ### Lithuanian {#Lithuanian}
 ```
@@ -1114,7 +1114,7 @@ public static final MSLanguageId Lithuanian
 ```
 
 
-Lithuanian (Regione: Lituania, LTH) valore LanguageId
+Lithuanian (Regione: Lithuania, LTH) valore LanguageId
 
 ### Lower_Sorbian {#Lower-Sorbian}
 ```
@@ -1122,7 +1122,7 @@ public static final MSLanguageId Lower_Sorbian
 ```
 
 
-Lower Sorbian (Regione: Germania) valore LanguageId
+Lower Sorbian (Regione: Germany) valore LanguageId
 
 ### Luxembourgish {#Luxembourgish}
 ```
@@ -1130,7 +1130,7 @@ public static final MSLanguageId Luxembourgish
 ```
 
 
-Luxembourgish (Regione: Lussemburgo) valore LanguageId
+Luxembourgish (Regione: Luxembourg) valore LanguageId
 
 ### Macedonian {#Macedonian}
 ```
@@ -1138,7 +1138,7 @@ public static final MSLanguageId Macedonian
 ```
 
 
-Macedonian (Regione: Macedonia del Nord) valore LanguageId
+Macedonian (Regione: North Macedonia) valore LanguageId
 
 ### Malay_Brunei_Darussalam {#Malay-Brunei-Darussalam}
 ```
@@ -1146,7 +1146,7 @@ public static final MSLanguageId Malay_Brunei_Darussalam
 ```
 
 
-Malay (Regione: Brunei Darussalam) valore LanguageId
+Malese (Regione: Brunei Darussalam) valore LanguageId
 
 ### Malay_Malaysia {#Malay-Malaysia}
 ```
@@ -1154,7 +1154,7 @@ public static final MSLanguageId Malay_Malaysia
 ```
 
 
-Malay (Regione: Malesia) valore LanguageId
+Malese (Regione: Malaysia) valore LanguageId
 
 ### Malayalam {#Malayalam}
 ```
@@ -1210,7 +1210,7 @@ public static final MSLanguageId Mongolian_Cyrillic
 ```
 
 
-Mongolian (Cirillico, Regione: Mongolia) valore LanguageId
+Mongolo (Cirillico, Regione: Mongolia) valore LanguageId
 
 ### Mongolian_Traditional {#Mongolian-Traditional}
 ```
@@ -1218,7 +1218,7 @@ public static final MSLanguageId Mongolian_Traditional
 ```
 
 
-Mongolian (Tradizionale, Regione: People\u2019s Republic of China) valore LanguageId
+Mongolo (Tradizionale, Regione: Repubblica Popolare Cinese) valore LanguageId
 
 ### Nepali {#Nepali}
 ```
@@ -1226,7 +1226,7 @@ public static final MSLanguageId Nepali
 ```
 
 
-Nepali (Regione: Nepal) valore LanguageId
+Nepalese (Regione: Nepal) valore LanguageId
 
 ### Norwegian_Bokmal {#Norwegian-Bokmal}
 ```
@@ -1234,7 +1234,7 @@ public static final MSLanguageId Norwegian_Bokmal
 ```
 
 
-Norwegian (Bokmal, Regione: Norvegia, NOR) valore LanguageId
+Norvegese (Bokmål, Regione: Norvegia, NOR) valore LanguageId
 
 ### Norwegian_Nynorsk {#Norwegian-Nynorsk}
 ```
@@ -1242,7 +1242,7 @@ public static final MSLanguageId Norwegian_Nynorsk
 ```
 
 
-Norwegian (Nynorsk, Regione: Norvegia, NON) valore LanguageId
+Norvegese (Nynorsk, Regione: Norvegia, NON) valore LanguageId
 
 ### Occitan {#Occitan}
 ```
@@ -1378,7 +1378,7 @@ public static final MSLanguageId Sami_Northern_Finland
 ```
 
 
-Sami (Settentrionale, Regione: Finlandia) valore LanguageId
+Sami (Northern, Regione: Finlandia) valore LanguageId
 
 ### Sami_Northern_Norway {#Sami-Northern-Norway}
 ```
@@ -1386,7 +1386,7 @@ public static final MSLanguageId Sami_Northern_Norway
 ```
 
 
-Sami (Settentrionale, Regione: Norvegia) valore LanguageId
+Sami (Northern, Regione: Norvegia) valore LanguageId
 
 ### Sami_Northern_Sweden {#Sami-Northern-Sweden}
 ```
@@ -1394,7 +1394,7 @@ public static final MSLanguageId Sami_Northern_Sweden
 ```
 
 
-Sami (Settentrionale, Regione: Svezia) valore LanguageId
+Sami (Northern, Regione: Svezia) valore LanguageId
 
 ### Sami_Skolt {#Sami-Skolt}
 ```
@@ -1410,7 +1410,7 @@ public static final MSLanguageId Sami_Southern_Norway
 ```
 
 
-Sami (Meridionale, Regione: Norvegia) valore LanguageId
+Sami (Southern, Regione: Norvegia) valore LanguageId
 
 ### Sami_Southern_Sweden {#Sami-Southern-Sweden}
 ```
@@ -1418,7 +1418,7 @@ public static final MSLanguageId Sami_Southern_Sweden
 ```
 
 
-Sami (Meridionale, Regione: Svezia) valore LanguageId
+Sami (Southern, Regione: Svezia) valore LanguageId
 
 ### Sanskrit {#Sanskrit}
 ```
@@ -1450,7 +1450,7 @@ public static final MSLanguageId Serbian_Latin_BIH
 ```
 
 
-Serbo (latino, Regione: Bosnia ed Erzegovina) valore LanguageId
+Serbo (Latino, Regione: Bosnia ed Erzegovina) valore LanguageId
 
 ### Serbian_Latin_Serbia {#Serbian-Latin-Serbia}
 ```
@@ -1458,7 +1458,7 @@ public static final MSLanguageId Serbian_Latin_Serbia
 ```
 
 
-Serbo (latino, Regione: Serbia) valore LanguageId
+Serbo (Latino, Regione: Serbia) valore LanguageId
 
 ### Sesotho_Sa_Leboa {#Sesotho-Sa-Leboa}
 ```
@@ -1466,7 +1466,7 @@ public static final MSLanguageId Sesotho_Sa_Leboa
 ```
 
 
-Sesotho sa Leboa (Sotho del Nord, Regione: Sudafrica, SA) valore LanguageId
+Sesotho sa Leboa (Northern Sotho, Regione: Sudafrica, SA) valore LanguageId
 
 ### Setswana {#Setswana}
 ```
@@ -1482,7 +1482,7 @@ public static final MSLanguageId Sinhala
 ```
 
 
-Singalese (Regione: Sri Lanka) valore LanguageId
+Sinhala (Regione: Sri Lanka) valore LanguageId
 
 ### Slovak {#Slovak}
 ```
@@ -1586,7 +1586,7 @@ public static final MSLanguageId Spanish_Mexico
 ```
 
 
-Spagnolo (messicano, Regione: Messico, ESM) valore LanguageId
+Spagnolo (Messicano, Regione: Messico, ESM) valore LanguageId
 
 ### Spanish_Modern_Sort {#Spanish-Modern-Sort}
 ```
@@ -1594,7 +1594,7 @@ public static final MSLanguageId Spanish_Modern_Sort
 ```
 
 
-Spagnolo (ordinamento moderno, Regione: Spagna, ESN) valore LanguageId
+Spagnolo (Ordinamento Moderno, Regione: Spagna, ESN) valore LanguageId
 
 ### Spanish_Nicaragua {#Spanish-Nicaragua}
 ```
@@ -1642,7 +1642,7 @@ public static final MSLanguageId Spanish_Traditional_Sort
 ```
 
 
-Spagnolo (ordinamento tradizionale, Regione: Spagna, ESP) valore LanguageId
+Spagnolo (Ordinamento Tradizionale, Regione: Spagna, ESP) valore LanguageId
 
 ### Spanish_United_States {#Spanish-United-States}
 ```
@@ -1746,7 +1746,7 @@ public static final MSLanguageId Tibetan
 ```
 
 
-Tibetano (Regione: RPC) valore LanguageId
+Tibetano (Region: PRC) valore LanguageId
 
 ### Turkish {#Turkish}
 ```
@@ -1754,7 +1754,7 @@ public static final MSLanguageId Turkish
 ```
 
 
-Turco (Regione: Turchia, TRK) valore LanguageId
+Turco (Region: Turkey, TRK) valore LanguageId
 
 ### Turkmen {#Turkmen}
 ```
@@ -1762,7 +1762,7 @@ public static final MSLanguageId Turkmen
 ```
 
 
-Turkmeno (Regione: Turkmenistan) valore LanguageId
+Turkmeno (Region: Turkmenistan) valore LanguageId
 
 ### Uighur {#Uighur}
 ```
@@ -1770,7 +1770,7 @@ public static final MSLanguageId Uighur
 ```
 
 
-Uiguro (Regione: RPC) valore LanguageId
+Uiguro (Region: PRC) valore LanguageId
 
 ### Ukrainian {#Ukrainian}
 ```
@@ -1778,7 +1778,7 @@ public static final MSLanguageId Ukrainian
 ```
 
 
-Ucraino (Regione: Ucraina, UKR) valore LanguageId
+Ucraino (Region: Ukraine, UKR) valore LanguageId
 
 ### Upper_Sorbian {#Upper-Sorbian}
 ```
@@ -1786,7 +1786,7 @@ public static final MSLanguageId Upper_Sorbian
 ```
 
 
-Sorabo Superiore (Regione: Germania) valore LanguageId
+Sorabo superiore (Region: Germany) valore LanguageId
 
 ### Urdu {#Urdu}
 ```
@@ -1794,7 +1794,7 @@ public static final MSLanguageId Urdu
 ```
 
 
-Urdu (Regione: Repubblica Islamica del Pakistan) valore LanguageId
+Urdu (Region: Islamic Republic of Pakistan) valore LanguageId
 
 ### Uzbek_Cyrillic {#Uzbek-Cyrillic}
 ```
@@ -1802,7 +1802,7 @@ public static final MSLanguageId Uzbek_Cyrillic
 ```
 
 
-Uzbeko (Cirillico, Regione: Uzbekistan) valore LanguageId
+Uzbeko (Cyrillic, Region: Uzbekistan) valore LanguageId
 
 ### Uzbek_Latin {#Uzbek-Latin}
 ```
@@ -1810,7 +1810,7 @@ public static final MSLanguageId Uzbek_Latin
 ```
 
 
-Uzbeko (Latino, Regione: Uzbekistan) valore LanguageId
+Uzbeko (Latin, Region: Uzbekistan) valore LanguageId
 
 ### Vietnamese {#Vietnamese}
 ```
@@ -1818,7 +1818,7 @@ public static final MSLanguageId Vietnamese
 ```
 
 
-Vietnamita (Regione: Vietnam) valore LanguageId
+Vietnamita (Region: Vietnam) valore LanguageId
 
 ### Welsh {#Welsh}
 ```
@@ -1826,7 +1826,7 @@ public static final MSLanguageId Welsh
 ```
 
 
-Gallese (Regione: Regno Unito) valore LanguageId
+Gallese (Region: United Kingdom) valore LanguageId
 
 ### Wolof {#Wolof}
 ```
@@ -1834,7 +1834,7 @@ public static final MSLanguageId Wolof
 ```
 
 
-Wolof (Regione: Senegal) valore LanguageId
+Wolof (Region: Senegal) valore LanguageId
 
 ### Yakut {#Yakut}
 ```
@@ -1842,7 +1842,7 @@ public static final MSLanguageId Yakut
 ```
 
 
-Yakut (Regione: Russia) valore LanguageId
+Yakut (Region: Russia) valore LanguageId
 
 ### Yi {#Yi}
 ```
@@ -1850,7 +1850,7 @@ public static final MSLanguageId Yi
 ```
 
 
-Yi (Regione: RPC) valore LanguageId
+Yi (Region: PRC) valore LanguageId
 
 ### Yoruba {#Yoruba}
 ```
@@ -1858,7 +1858,7 @@ public static final MSLanguageId Yoruba
 ```
 
 
-Yoruba (Regione: Nigeria) valore LanguageId
+Yoruba (Region: Nigeria) valore LanguageId
 
 ### isiXhosa {#isiXhosa}
 ```
@@ -1866,7 +1866,7 @@ public static final MSLanguageId isiXhosa
 ```
 
 
-isiXhosa (Regione: Sudafrica, SA) valore LanguageId
+isiXhosa (Region: South Africa, SA) valore LanguageId
 
 ### isiZulu {#isiZulu}
 ```
@@ -1874,7 +1874,7 @@ public static final MSLanguageId isiZulu
 ```
 
 
-isiZulu (Regione: Sudafrica, SA) valore LanguageId
+isiZulu (Region: South Africa, SA) valore LanguageId
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "FontFileDefinition"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la definizione del file Font."
 type: docs
-weight: 42
+weight: 44
 url: /it/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -20,7 +20,7 @@ Rappresenta la definizione del file Font.
 | [FontFileDefinition(StreamSource streamSource)](#FontFileDefinition-com.aspose.font.StreamSource-) | Crea una definizione di file utilizzando solo il contenuto del file. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-) | Crea una definizione di file utilizzando solo il contenuto del file. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource, long offset)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-) | Crea una definizione di file utilizzando solo il contenuto del file. |
-| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Crea una definizione di file usando il file di carattere (rappresentato da File) e il contenuto del file. |
+| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Crea una definizione di file usando il file di font (rappresentato da File) e il contenuto del file. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -29,8 +29,8 @@ Rappresenta la definizione del file Font.
 | [getClass()](#getClass--) |  |
 | [getFileExtension()](#getFileExtension--) | Ottiene l'estensione del file. |
 | [getFileName()](#getFileName--) | Ottiene il nome del file. |
-| [getOffset()](#getOffset--) | Ottiene l'offset all'interno dello stream. |
-| [getStreamSource()](#getStreamSource--) | Ottiene la sorgente dello stream. |
+| [getOffset()](#getOffset--) | Ottiene l'offset all'interno del flusso. |
+| [getStreamSource()](#getStreamSource--) | Ottiene la sorgente del flusso. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -49,7 +49,7 @@ Crea una definizione di file utilizzando solo il contenuto del file.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Sorgente di stream del Font. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origine del flusso di font. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-}
 ```
@@ -63,7 +63,7 @@ Crea una definizione di file utilizzando solo il contenuto del file.
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | fileExtension | java.lang.String | Estensione del file Font. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Sorgente di stream del Font. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origine del flusso di font. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource, long offset) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-}
 ```
@@ -77,8 +77,8 @@ Crea una definizione di file utilizzando solo il contenuto del file.
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | fileExtension | java.lang.String | Estensione del file Font. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Sorgente di stream del Font. |
-| offset | long | Offset ai dati del carattere nella sorgente del flusso. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origine del flusso di font. |
+| offset | long | Offset ai dati del font nella sorgente dello stream. |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```
@@ -86,7 +86,7 @@ public FontFileDefinition(File fontFile)
 ```
 
 
-Crea una definizione di file usando il file di carattere (rappresentato da File) e il contenuto del file.
+Crea una definizione di file usando il file di font (rappresentato da File) e il contenuto del file.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -144,7 +144,7 @@ public long getOffset()
 ```
 
 
-Ottiene l'offset all'interno dello stream.
+Ottiene l'offset all'interno del flusso.
 
 **Returns:**
 long - Offset all'interno del flusso.
@@ -154,7 +154,7 @@ public StreamSource getStreamSource()
 ```
 
 
-Ottiene la sorgente dello stream.
+Ottiene la sorgente del flusso.
 
 **Returns:**
 [StreamSource](../../com.aspose.font/streamsource) - The stream source.

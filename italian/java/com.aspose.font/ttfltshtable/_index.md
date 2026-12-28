@@ -1,9 +1,9 @@
 ---
 title: "TtfLtshTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella Linear Threshold del file di font TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella Linear Threshold del file TTF Font."
 type: docs
-weight: 103
+weight: 112
 url: /it/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfLtshTable extends TtfTableBase
 ```
 
-Rappresenta la tabella Linear Threshold del file di font TTF.
+Rappresenta la tabella Linear Threshold del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -23,8 +23,8 @@ Rappresenta la tabella Linear Threshold del file di font TTF.
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
 | [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
-| [getVersion()](#getVersion--) | Ottiene la versione della tabella. |
-| [getYPel(int glyphNum)](#getYPel-int-) | Restituisce l'altezza verticale del pel per il glifo/zero se il numero del glifo è errato. |
+| [getVersion()](#getVersion--) | Ottiene la \_version della tabella. |
+| [getYPel(int glyphNum)](#getYPel-int-) | Restituisce l'altezza verticale del pixel per il glifo/zero se il numero del glifo è errato. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -86,7 +86,7 @@ public static String getTag()
 Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - L'etichetta della tabella.
+java.lang.String - Il tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -103,17 +103,17 @@ public int getVersion()
 ```
 
 
-Ottiene la versione della tabella.
+Ottiene la \_version della tabella.
 
 **Returns:**
-int - La versione della tabella.
+int - La \_version della tabella.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-Restituisce l'altezza verticale del pel per il glifo/zero se il numero del glifo è errato.
+Restituisce l'altezza verticale del pixel per il glifo/zero se il numero del glifo è errato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -121,7 +121,7 @@ Restituisce l'altezza verticale del pel per il glifo/zero se il numero del glifo
 | glyphNum | int | Un numero di glifo (indice). |
 
 **Returns:**
-byte - L'altezza verticale del pel per il glifo/zero se il numero del glifo è errato.
+byte - L'altezza verticale del pixel per il glifo/zero se il numero del glifo è errato.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

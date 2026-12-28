@@ -1,7 +1,7 @@
 ---
 title: "CffFont"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta Compact Font Format CFF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta il Compact Font Format CFF."
 type: docs
 weight: 19
 url: /it/java/com.aspose.font/cfffont/
@@ -18,8 +18,9 @@ Rappresenta il Compact Font Format (CFF).
 | Metodo | Descrizione |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Converte il Font in un altro formato. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Converte il font in un altro formato utilizzando le opzioni di conversione specificate. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | Restituisce un array di tutti gli ID glifo, disponibili nel Font. |
+| [getAllGlyphIds()](#getAllGlyphIds--) | Restituisce un array di tutti gli ID dei glifi disponibili nel Font. |
 | [getClass()](#getClass--) |  |
 | [getCommonFontsSettings()](#getCommonFontsSettings--) | Ottiene le impostazioni comuni ai font CFF. |
 | [getEncoding()](#getEncoding--) | Ottiene la codifica del Font. |
@@ -31,32 +32,32 @@ Rappresenta il Compact Font Format (CFF).
 | [getFontStyle()](#getFontStyle--) | Ottiene lo stile del Font. |
 | [getFontType()](#getFontType--) | Ottiene il tipo di Font. |
 | [getGlyphAccessor()](#getGlyphAccessor--) | Accessor dei glifi del Font. |
-| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Restituisce il glifo per ID glifo. |
-| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | Restituisce il glifo per nome glifo. |
-| [getGlyphById(long id)](#getGlyphById-long-) | Restituisce il glifo per ID glifo. |
-| [getGlyphIdType()](#getGlyphIdType--) | Ottiene la specifica del tipo di ID glifo. |
+| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Restituisce il glifo per ID del glifo. |
+| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | Restituisce il glifo per nome del glifo. |
+| [getGlyphById(long id)](#getGlyphById-long-) | Restituisce il glifo per ID del glifo. |
+| [getGlyphIdType()](#getGlyphIdType--) | Ottiene la specifica del tipo di ID del glifo. |
 | [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Ottiene la rappresentazione dei glifi per il testo. |
 | [getIndexDataProvider(CffIndexProviderType indexType)](#getIndexDataProvider-com.aspose.font.CffIndexProviderType-) | Ottiene il provider per il tipo di struttura CFF INDEX specificato. |
 | [getMetrics()](#getMetrics--) | Ottiene le metriche del Font. |
 | [getNumGlyphs()](#getNumGlyphs--) | Ottiene il numero di glifi nel Font. |
-| [getPostscriptNames()](#getPostscriptNames--) | Ottiene i nomi del font Postscript. |
+| [getPostscriptNames()](#getPostscriptNames--) | Ottiene i nomi del Font PostScript. |
 | [getStyle()](#getStyle--) | Ottiene lo stile del Font. |
 | [getTopDictDataProvider()](#getTopDictDataProvider--) |  |
 | [hashCode()](#hashCode--) |  |
-| [isCidKeyedFont()](#isCidKeyedFont--) | Ottiene il valore che indica che il font è cid-keyed. |
+| [isCidKeyedFont()](#isCidKeyedFont--) | Ottiene il valore che indica che il Font è cid-keyed. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Apre un font, utilizzando l'oggetto FontDefinition. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Apre un font, utilizzando il tipo di font e l'array di byte dei dati del font. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Apre un font, utilizzando il tipo di font e la sorgente stream. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Apre un font, utilizzando il tipo di font e il nome del file del font. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Apre un font, usando l'oggetto FontDefinition. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Apre un font, usando il tipo di font e l'array di byte dei dati del font. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Apre un font, usando il tipo di font e la sorgente stream. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Apre un font, usando il tipo di font e il nome del file del font. |
 | [save(OutputStream stream)](#save-java.io.OutputStream-) | Salva il Font nel formato originale. |
 | [save(String fileName)](#save-java.lang.String-) | Salva il Font nel formato originale. |
 | [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Salva il Font nel formato specificato. |
 | [setCommonFontsSettings(CffFontsSettings value)](#setCommonFontsSettings-com.aspose.font.CffFontsSettings-) | Specifica le impostazioni comuni ai font CFF. |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Il setter della famiglia del font non è ancora implementato. |
-| [setFontName(String value)](#setFontName-java.lang.String-) | Il setter del nome del font non è ancora implementato. |
-| [setStyle(String value)](#setStyle-java.lang.String-) | Il setter dello stile non è ancora implementato. |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Il setter della famiglia del Font non è ancora implementato. |
+| [setFontName(String value)](#setFontName-java.lang.String-) | Il setter del nome del Font face non è ancora implementato. |
+| [setStyle(String value)](#setStyle-java.lang.String-) | Il setter dello Stile non è ancora implementato. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -72,10 +73,28 @@ Converte il Font in un altro formato. Nota: il tipo di Font TTF è ora supportat
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Tipo di formato del Font in cui convertire. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Tipo di formato del font in cui convertire. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Converte il font in un altro formato utilizzando le opzioni di conversione specificate.
+
+Nota: i tipi di font TTF e CFF sono ora supportati solo.
+
+**Parameters:**
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Tipo di formato del font in cui convertire. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Opzioni che controllano il processo di conversione. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -97,7 +116,7 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-Restituisce un array di tutti gli ID dei glifi disponibili nel font. L'ID del glifo è un numero unico per un glifo, dipendente dal tipo di font. L'ID del glifo del font CFF può essere un'istanza della classe ( GlyphStringId ) o della classe ( GlyphUInt32Id ).
+Restituisce un array di tutti gli ID glifo disponibili nel Font. L'ID glifo è un numero unico per un glifo, dipendente dal tipo di font. L'ID glifo del Font CFF può essere un'istanza della classe ( GlyphStringId ) o della classe ( GlyphUInt32Id ).
 
 **Returns:**
 com.aspose.font.GlyphId[]
@@ -197,7 +216,7 @@ public FontType getFontType()
 ```
 
 
-Ottiene il tipo di font. Restituisce il valore FontType.CFF.
+Ottiene il tipo di Font. Restituisce il valore FontType.CFF.
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -207,7 +226,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Accessor dei glifi del font. Recupera i glifi e gli identificatori dei glifi.
+Accessor dei glifi del Font. Recupera glifi e identificatori dei glifi.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -217,12 +236,12 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-Restituisce il glifo per ID glifo. L'ID del glifo è un numero unico per un glifo, dipendente dal tipo di font. L'ID del glifo del font CFF può essere un'istanza della classe ( GlyphStringId ) o della classe ( GlyphInt32Id ).
+Restituisce il glifo per ID glifo. L'ID glifo è un numero unico per un glifo, dipendente dal tipo di font. L'ID glifo del Font CFF può essere un'istanza della classe ( GlyphStringId ) o della classe ( GlyphInt32Id ).
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| id | [GlyphId](../../com.aspose.font/glyphid) | ID glifo. |
+| id | [GlyphId](../../com.aspose.font/glyphid) | Id del glifo. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -232,7 +251,7 @@ public Glyph getGlyphById(String glyphName)
 ```
 
 
-Restituisce il glifo per nome glifo.
+Restituisce il glifo per nome del glifo.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -247,12 +266,12 @@ public Glyph getGlyphById(long id)
 ```
 
 
-Restituisce il glifo per ID glifo.
+Restituisce il glifo per ID del glifo.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| id | long | ID glifo. |
+| id | long | Id del glifo. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -262,7 +281,7 @@ public GlyphIdType getGlyphIdType()
 ```
 
 
-Ottiene la specifica del tipo di ID glifo.
+Ottiene la specifica del tipo di ID del glifo.
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype) - Glyph id type specification.
@@ -277,7 +296,7 @@ Ottiene la rappresentazione dei glifi per il testo.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| text | java.lang.String | Testo di input. |
+| testo | java.lang.String | Testo di input. |
 
 **Returns:**
 com.aspose.font.GlyphId[] - array di GlyphId.
@@ -322,7 +341,7 @@ public MultiLanguageString getPostscriptNames()
 ```
 
 
-Ottiene i nomi del font Postscript.
+Ottiene i nomi del Font PostScript.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names.
@@ -362,10 +381,10 @@ public boolean isCidKeyedFont()
 ```
 
 
-Ottiene il valore che indica che il font è cid-keyed.
+Ottiene il valore che indica che il Font è cid-keyed.
 
 **Returns:**
-boolean - Valore che indica che il font è cid-keyed.
+boolean - Valore che indica che il Font è cid-keyed.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -388,12 +407,12 @@ public static Font open(FontDefinition fontDefinition)
 ```
 
 
-Apre un font, utilizzando l'oggetto FontDefinition.
+Apre un font, usando l'oggetto FontDefinition.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Oggetto definizione del Font. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Oggetto di definizione del Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -403,7 +422,7 @@ public static Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Apre un font, utilizzando il tipo di font e l'array di byte dei dati del font.
+Apre un font, usando il tipo di font e l'array di byte dei dati del font.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -419,13 +438,13 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Apre un font, utilizzando il tipo di font e la sorgente stream.
+Apre un font, usando il tipo di font e la sorgente stream.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Tipo di Font. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Sorgente stream per il font. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Flusso di origine per il font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -435,13 +454,13 @@ public static Font open(FontType fontType, String fileName)
 ```
 
 
-Apre un font, utilizzando il tipo di font e il nome del file del font.
+Apre un font, usando il tipo di font e il nome del file del font.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Tipo di Font. |
-| fileName | java.lang.String | Nome file del font. |
+| fileName | java.lang.String | Nome file del Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -466,7 +485,7 @@ Salva il Font nel formato originale.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | java.io.OutputStream | Stream per salvare il font. |
+| stream | java.io.OutputStream | Flusso per salvare il font. |
 
 ### save(String fileName) {#save-java.lang.String-}
 ```
@@ -502,7 +521,7 @@ Salva il Font nel formato specificato.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | java.io.OutputStream | stream per salvare il font |
+| stream | java.io.OutputStream | flusso per salvare il font |
 | outFormat | [FontSavingFormats](../../com.aspose.font/fontsavingformats) | formato desiderato |
 
 ### setCommonFontsSettings(CffFontsSettings value) {#setCommonFontsSettings-com.aspose.font.CffFontsSettings-}
@@ -516,7 +535,7 @@ Specifica le impostazioni comuni ai font CFF.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | [CffFontsSettings](../../com.aspose.font/cfffontssettings) | Definizione del font. |
+| value | [CffFontsSettings](../../com.aspose.font/cfffontssettings) | Definizione del Font. |
 
 ### setFontFamily(String value) {#setFontFamily-java.lang.String-}
 ```
@@ -524,7 +543,7 @@ public void setFontFamily(String value)
 ```
 
 
-Il setter della famiglia del font non è ancora implementato.
+Il setter della famiglia del Font non è ancora implementato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -537,12 +556,12 @@ public void setFontName(String value)
 ```
 
 
-Il setter del nome del font non è ancora implementato.
+Il setter del nome del Font face non è ancora implementato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | java.lang.String | Nuovo nome faccia del Font. |
+| valore | java.lang.String | Nuovo nome del Font. |
 
 ### setStyle(String value) {#setStyle-java.lang.String-}
 ```
@@ -550,7 +569,7 @@ public void setStyle(String value)
 ```
 
 
-Il setter dello stile non è ancora implementato.
+Il setter dello Stile non è ancora implementato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

@@ -1,9 +1,9 @@
 ---
 title: "NameToCodeMap"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la mappa nome-codice."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la mappa nome‑codice."
 type: docs
-weight: 70
+weight: 73
 url: /it/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object
 public class NameToCodeMap
 ```
 
-Rappresenta la mappa nome-codice.
+Rappresenta la mappa nome‑codice.
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [containsKey(String name)](#containsKey-java.lang.String-) | Restituisce true nel caso in cui la chiave sia già nella mappa. |
+| [containsKey(String name)](#containsKey-java.lang.String-) | Restituisce true se la chiave è già presente nella mappa. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(String name)](#get-java.lang.String-) | Ottiene il codice per nome. |
 | [getClass()](#getClass--) |  |
-| [getKeys()](#getKeys--) | Restituisce la collezione di nomi di stringa. |
+| [getKeys()](#getKeys--) | Restituisce la collezione di nomi stringa. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -36,7 +36,7 @@ public boolean containsKey(String name)
 ```
 
 
-Restituisce true nel caso in cui la chiave sia già nella mappa.
+Restituisce true se la chiave è già presente nella mappa.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -74,7 +74,7 @@ Ottiene il codice per nome.
 | nome | java.lang.String | Nome del glifo. |
 
 **Returns:**
-int - Codice glifo.
+int - codice del glifo.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -91,10 +91,10 @@ public Collection<String> getKeys()
 ```
 
 
-Restituisce la collezione di nomi di stringa.
+Restituisce la collezione di nomi stringa.
 
 **Returns:**
-java.util.Collection<java.lang.String> - Collezione di nomi stringa.
+java.util.Collection<java.lang.String> - collezione di nomi stringa.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -130,7 +130,7 @@ public int size()
 Ottiene il conteggio delle coppie nome-codice nella mappa.
 
 **Returns:**
-int - Conteggio delle coppie nome-codice nella mappa.
+int - conteggio delle coppie nome-codice nella mappa.
 ### toString() {#toString--}
 ```
 public String toString()

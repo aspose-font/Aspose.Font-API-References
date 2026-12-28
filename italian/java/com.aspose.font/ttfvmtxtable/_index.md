@@ -1,9 +1,9 @@
 ---
 title: "TtfVmtxTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la tabella vmtx del file di font TTF."
 type: docs
-weight: 113
+weight: 124
 url: /it/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfVmtxTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "vmtx" del file di font TTF.
+Rappresenta la tabella "vmtx" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -20,7 +20,7 @@ Rappresenta la tabella "vmtx" del file di font TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTopSideBearings()](#getTopSideBearings--) | Ottiene i Top Side Bearings. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [getVMetrics()](#getVMetrics--) | Ottiene le metriche verticali. |
@@ -72,10 +72,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - L'etichetta della tabella.
+java.lang.String - Il tag della tabella.
 ### getTopSideBearings() {#getTopSideBearings--}
 ```
 public short[] getTopSideBearings()
@@ -85,7 +85,7 @@ public short[] getTopSideBearings()
 Ottiene i Top Side Bearings. Array di top side bearings del glifo.
 
 **Returns:**
-short[] - I cuscinetti superiori laterali.
+short[] - I Top Side Bearings.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

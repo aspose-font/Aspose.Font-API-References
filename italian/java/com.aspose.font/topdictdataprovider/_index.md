@@ -1,9 +1,9 @@
 ---
 title: "TopDictDataProvider"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Dichiara la funzionalità per leggere/aggiornare la struttura CFF Top DICT."
 type: docs
-weight: 77
+weight: 85
 url: /it/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**

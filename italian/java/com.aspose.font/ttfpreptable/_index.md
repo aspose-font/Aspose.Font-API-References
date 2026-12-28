@@ -1,9 +1,9 @@
 ---
 title: "TtfPrepTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella prep del file di carattere TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella prep del file di font TTF."
 type: docs
-weight: 108
+weight: 117
 url: /it/java/com.aspose.font/ttfpreptable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfPrepTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "prep" del file di font TTF.
+Rappresenta la tabella "prep" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -20,8 +20,8 @@ Rappresenta la tabella "prep" del file di font TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getProgram()](#getProgram--) | Set di istruzioni. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getProgram()](#getProgram--) | Insieme di istruzioni. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -71,20 +71,20 @@ public byte[] getProgram()
 ```
 
 
-Set di istruzioni.
+Insieme di istruzioni.
 
 **Returns:**
-byte[] - Set di istruzioni.
+byte[] - Insieme di istruzioni.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

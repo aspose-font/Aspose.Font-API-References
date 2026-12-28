@@ -1,9 +1,9 @@
 ---
 title: "StreamSource"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Definisce un modo per ottenere un flusso di file quando è necessario."
 type: docs
-weight: 74
+weight: 82
 url: /it/java/com.aspose.font/streamsource/
 ---
 **Inheritance:**
@@ -17,18 +17,18 @@ Definisce un modo per ottenere un flusso di file quando è necessario.
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [StreamSource()](#StreamSource--) | Inizializza l'istanza della sorgente di stream. |
+| [StreamSource()](#StreamSource--) | Inizializza l'istanza della sorgente di flusso. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [deepClone()](#deepClone--) | Clona l'oggetto della sorgente di stream. |
+| [deepClone()](#deepClone--) | Clona l'oggetto sorgente del flusso. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontStream()](#getFontStream--) | Restituisce lo stream del Font. |
+| [getFontStream()](#getFontStream--) | Restituisce il flusso del Font. |
 | [getOffset()](#getOffset--) | Ottiene l'offset all'interno della sorgente. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Gli eredi possono impedire la chiusura del stream. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Gli eredi possono impedire la chiusura del flusso. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setOffset(long value)](#setOffset-long-) | Imposta l'offset all'interno della sorgente. |
@@ -42,7 +42,7 @@ public StreamSource()
 ```
 
 
-Inizializza l'istanza della sorgente di stream.
+Inizializza l'istanza della sorgente di flusso.
 
 ### deepClone() {#deepClone--}
 ```
@@ -50,10 +50,10 @@ public abstract Object deepClone()
 ```
 
 
-Clona l'oggetto della sorgente di stream.
+Clona l'oggetto sorgente del flusso.
 
 **Returns:**
-java.lang.Object - Copia dell'oggetto della sorgente di stream.
+java.lang.Object - Copia dell'oggetto sorgente del flusso.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -85,10 +85,10 @@ public abstract InputStream getFontStream()
 ```
 
 
-Restituisce lo stream del Font.
+Restituisce il flusso del Font.
 
 **Returns:**
-java.io.InputStream - Stream del Font.
+java.io.InputStream - Flusso del Font.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -115,10 +115,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Gli eredi possono impedire la chiusura del stream. Restituisce true se la sorgente di stream desidera che il stream venga chiuso dopo l'uso. Altrimenti restituisce false.
+Gli eredi possono impedire la chiusura del flusso. Restituisce true se la sorgente del flusso desidera che il flusso venga chiuso dopo l'uso. Altrimenti restituisce false.
 
 **Returns:**
-boolean - True se la sorgente di stream desidera che il stream venga chiuso dopo l'uso, altrimenti false.
+boolean - True se la sorgente del flusso desidera che il flusso venga chiuso dopo l'uso, altrimenti false.
 ### notify() {#notify--}
 ```
 public final native void notify()

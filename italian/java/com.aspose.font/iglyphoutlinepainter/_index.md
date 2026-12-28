@@ -1,9 +1,9 @@
 ---
 title: "IGlyphOutlinePainter"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Definisce un metodo di contorno per disegnare i glifi."
 type: docs
-weight: 128
+weight: 139
 url: /it/java/com.aspose.font/iglyphoutlinepainter/
 ---
 **All Implemented Interfaces:**
@@ -20,7 +20,7 @@ Definisce un metodo di contorno per disegnare i glifi.
 | [closePath()](#closePath--) | Elabora l'operazione ClosePath. |
 | [curveTo(CurveTo curveTo)](#curveTo-com.aspose.font.CurveTo-) | Elabora l'operazione CurveTo. |
 | [lineTo(LineTo lineTo)](#lineTo-com.aspose.font.LineTo-) | Elabora l'operazione LineTo. |
-| [moveTo(MoveTo moveTo)](#moveTo-com.aspose.font.MoveTo-) | Processa l'operazione MoveTo. |
+| [moveTo(MoveTo moveTo)](#moveTo-com.aspose.font.MoveTo-) | Elabora l'operazione MoveTo. |
 ### closePath() {#closePath--}
 ```
 public abstract void closePath()
@@ -61,7 +61,7 @@ public abstract void moveTo(MoveTo moveTo)
 ```
 
 
-Processa l'operazione MoveTo.
+Elabora l'operazione MoveTo.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
