@@ -10,8 +10,8 @@ url: /it/nodejs-cpp/enumerations/
 
 | Enumerazione | Descrizione |
 | ----------- | ----------- |
-| [FontSavingFormats](./fontsavingformats/) | Specifica il tipo di Font. |
-| [FontType](./fonttype/) | Specifica il tipo di Font. |
+| [FontSavingFormats](./fontsavingformats/) | Specifica il tipo di font. |
+| [FontType](./fonttype/) | Specifica il tipo di font. |
 | [TtfNameTableNameId](./ttfnametablenameid/) | Specifica NameId. |
 | [TtfNameTablePlatformId](./ttfnametableplatformid/) | Rappresenta l'enumerazione PlatformId. |
 | [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Rappresenta l'enumerazione MSPlatformSpecificId. |

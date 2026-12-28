@@ -1,7 +1,7 @@
 ---
 title: "Funzioni varie"
 second_title: "Aspose.Font per Node.js via C++"
-description: "Funzioni secondarie per lavorare con file Font."
+description: "Funzioni secondarie per lavorare con i file Font."
 type: docs
 url: /it/nodejs-cpp/misc/
 ---
@@ -13,5 +13,5 @@ url: /it/nodejs-cpp/misc/
 
 ## Detailed Description
 
-Funzioni secondarie per lavorare con file Font.
+Funzioni secondarie per lavorare con i file Font.
 

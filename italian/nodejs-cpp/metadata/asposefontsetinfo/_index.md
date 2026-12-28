@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontSetInfo"
 second_title: "Aspose.Font per Node.js via C++"
-description: "Imposta le informazioni (metadata) in un file Font."
+description: "Imposta informazioni (metadati) in un file Font."
 type: docs
 url: /it/nodejs-cpp/metadata/asposefontsetinfo/
 ---
 ## AsposeFontSetInfo function
 
-_Imposta le informazioni (metadata) in un file Font._
+_Imposta informazioni (metadati) in un file Font._
 
 ```js
 function AsposeFontSetInfo(
@@ -25,18 +25,18 @@ function AsposeFontSetInfo(
 | fileName | string | Nome file. |
 | nameId | TtfNameTableNameId | Identificatore del nome, categoria logica della stringa, specificata dall'enumerazione [`NameId`](../../enumerations/ttfnametablenameid/) |
 |  | platformId | TtfNameTablePlatformId | Identificatore della piattaforma |
-| platformSpecificId | int | Identificatore di codifica specifico della piattaforma. Si prega di utilizzare un valore da una delle seguenti enumerazioni - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). L'enumerazione da utilizzare è definita dal contesto (parametro *platformId*) |
-| languageId | int | Identificatore della lingua. Si prega di utilizzare un valore dalle enumerazioni [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) o [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) a seconda del contesto, definito dal parametro *platformId*. |
-|  | testo | string | Dati della stringa effettivi |
+| platformSpecificId | int | Identificatore di codifica specifico per la piattaforma. Si prega di utilizzare un valore da una di queste enumerazioni - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). L'enumerazione da utilizzare è definita dal contesto (*platformId* parametro) |
+| languageId | int | Identificatore di lingua. Si prega di utilizzare un valore dalle enumerazioni [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) o [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) dipendenti dal contesto, definite dal parametro *platformId*. |
+|  | testo | string | Dati effettivi della stringa |
 
-### Valore restituito
+### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
-|  | errorCode | codice errore (0 nessun errore) |
+|  | errorCode | errore di codice (0 nessun errore) |
 |  | errorText | errore di testo ("" nessun errore) |
-|  | fileNameResult | nome file risultato |
+|  | fileNameResult | nome file del risultato |
 
 ### Esempi
 
