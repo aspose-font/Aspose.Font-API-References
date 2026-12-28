@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontSetInfo"
 second_title: "Aspose.Font för Node.js via C++"
-description: "Ställ in information (metadata) i en fontfil."
+description: "Ställ in information (metadata) i en Font-fil."
 type: docs
 url: /sv/nodejs-cpp/metadata/asposefontsetinfo/
 ---
 ## AsposeFontSetInfo function
 
-_Ställ in information (metadata) i en fontfil._
+_Ange info (metadata) i en Font-fil._
 
 ```js
 function AsposeFontSetInfo(
@@ -23,10 +23,10 @@ function AsposeFontSetInfo(
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
 | fileName | string | Filnamn. |
-| nameId | TtfNameTableNameId | Namnidentifierare, logisk strängkategori, specificerad av [`NameId`](../../enumerations/ttfnametablenameid/)‑enumerationen |
+| nameId | TtfNameTableNameId | Namnidentifierare, logisk strängkategori, specificerad av [`NameId`](../../enumerations/ttfnametablenameid/) enumeration |
 |  | platformId | TtfNameTablePlatformId | Plattformsidentifierare |
-| platformSpecificId | int | Plattformspecifik kodningsidentifierare. Använd ett värde från någon av dessa enumerationer – [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Vilken enumeration som ska användas bestäms av kontext (*platformId* parameter). |
-| languageId | int | Språkidentifierare. Använd ett värde från [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) eller [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/)‑enumerationerna beroende på kontext, definierad av *platformId*-parametern. |
+| platformSpecificId | int | Plattformspecifik kodningsidentifierare. Använd värdet från någon av dessa uppräkningar - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Vilken uppräkning som ska användas bestäms av kontext (*platformId* parameter) |
+| languageId | int | Språkidentifierare. Använd värdet från [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) eller [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) uppräkningar beroende på kontext, definierat av *platformId* parameter. |
 |  | text | string | Faktisk strängdata |
 
 ### Returvärde
@@ -34,8 +34,8 @@ function AsposeFontSetInfo(
 JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | felkod (0 inget fel) |
-|  | errorText | textfel ("" inget fel) |
+|  | errorCode | felkod (0 ingen fel) |
+|  | errorText | feltext ("" ingen fel) |
 |  | fileNameResult | resultatfilnamn |
 
 ### Exempel

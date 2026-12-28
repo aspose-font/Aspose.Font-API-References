@@ -20,15 +20,15 @@ function AsposeFontConvertToWOFF2(
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
 | fileName | string | Filnamn. |
-| fontType | FontType | Teckensnittstyp att konvertera. |
+| fontType | FontType | Typsnittstyp att konvertera. |
 
 ### Returvärde
 
 JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | felkod (0 inget fel) |
-|  | errorText | textfel ("" inget fel) |
+|  | errorCode | felkod (0 ingen fel) |
+|  | errorText | feltext ("" ingen fel) |
 |  | fileNameResult | resultatfilnamn |
 
 ### Exempel

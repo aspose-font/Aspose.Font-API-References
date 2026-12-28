@@ -29,19 +29,28 @@ is_root: true
 
 | Funktion | Beskrivning |
 | -------- | ----------- |
-| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Hämta information (metadata) från en teckensnittsfil. |
-| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Ange information (metadata) i en teckensnittsfil. |
+| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Hämta information (metadata) från en Font-file. |
+| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Ange information (metadata) i en Font-file. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Returnerar grundläggande teckensnittsegenskaper: familjenamn, stil och teckensnittstyp. |
+
+## Glyph Font functions
+
+| Funktion | Beskrivning |
+| -------- | ----------- |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Hämta antalet glyfer i teckensnittet. |
+| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Hämta mått för teckensnittet. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Hämta glyfnamn för teckensnittet. |
 
 
 ## Miscellaneous
 
 | Namn | Beskrivning |
 | -------------- | -------------- |
-| [AsposeFontAbout](./misc/asposefontabout/) | Hämta information om produkten. |
+| [AsposeFontAbout](./misc/asposefontabout/) | Hämta information om Product. |
 
 ## Enumerationer
 
-| Uppräkning | Beskrivning |
+| Enumeration | Beskrivning |
 | ----------- | ----------- |
 | [FontSavingFormats](./enumerations/fontsavingformats/) | Anger teckensnittstyp. |
 | [FontStyle](./enumerations/fontstyle/) | Anger teckensnittsstil. |

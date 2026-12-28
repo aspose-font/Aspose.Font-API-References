@@ -18,8 +18,8 @@ public enum FontSavingFormats
 
 | Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| TTF | `0` | TTF (TrueType) Teckensnittformat. |
-| WOFF | `1` | WOFF (Web Open Font Format). |
-| WOFF2 | `2` | WOFF-filformat 2.0 |
-| SVG | `3` | SVG (Scalable Vector Graphics) Teckensnittformat |
-| OTF | `4` | OTF (OpenType) Teckensnittformat |
+| TTF | `0` | TTF (TrueType) Font-format. |
+| WOFF | `1` | WOFF(Web Open Font Format). |
+| WOFF2 | `2` | WOFF filformat 2.0 |
+| SVG | `3` | SVG(Scalable Vector Graphics) Font-format |
+| OTF | `4` | OTF (OpenType) Font-format |
