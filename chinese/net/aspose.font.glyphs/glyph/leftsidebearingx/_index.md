@@ -1,7 +1,7 @@
 ---
 title: "Glyph.LeftSidebearingX"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Glyph 属性。获取字形左侧间距的 x 坐标"
+description: "Glyph 属性。获取字形左侧间距的 x 坐标。"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.glyphs/glyph/leftsidebearingx/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyph/leftsidebearingx/
 public double LeftSidebearingX { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

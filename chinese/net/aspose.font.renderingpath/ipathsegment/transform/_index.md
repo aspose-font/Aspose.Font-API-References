@@ -16,9 +16,9 @@ public void Transform(TransformationMatrix matrix)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | TransformationMatrix | 变换矩阵。 |
+| 矩阵 | TransformationMatrix | 变换矩阵. |
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * interface [IPathSegment](../)

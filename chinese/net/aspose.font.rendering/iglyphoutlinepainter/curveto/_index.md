@@ -1,7 +1,7 @@
 ---
 title: "IGlyphOutlinePainter.CurveTo"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IGlyphOutlinePainter 方法。处理 CurveTo 操作"
+description: "IGlyphOutlinePainter 方法. 处理 CurveTo 操作"
 type: docs
 weight: 20
 url: /zh/net/aspose.font.rendering/iglyphoutlinepainter/curveto/
@@ -18,7 +18,7 @@ public void CurveTo(CurveTo curveTo)
 | --- | --- | --- |
 | curveTo | CurveTo | CurveTo 参考 |
 
-### 另见
+### 另请参阅
 
 * class [CurveTo](../../../aspose.font.renderingpath/curveto/)
 * interface [IGlyphOutlinePainter](../)

@@ -1,14 +1,14 @@
 ---
 title: "Type1Encoding.DecodeToGidParameterized"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Type1Encoding 方法。参数化解码方法。Type1 字体类型不受支持。"
+description: "Type1Encoding 方法。参数化解码方法。不支持 Type1 字体类型"
 type: docs
 weight: 20
 url: /zh/net/aspose.font.type1/type1encoding/decodetogidparameterized/
 ---
 ## Type1Encoding.DecodeToGidParameterized method
 
-参数化解码方法。不支持 Type1 字体类型。
+参数化解码方法。不支持 Type1 Font 类型。
 
 ```csharp
 public GlyphId DecodeToGidParameterized(IEncodingParameters parameters, uint charCode)
@@ -23,7 +23,7 @@ public GlyphId DecodeToGidParameterized(IEncodingParameters parameters, uint cha
 
 不支持 Type1 字体类型。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IEncodingParameters](../../../aspose.font/iencodingparameters/)

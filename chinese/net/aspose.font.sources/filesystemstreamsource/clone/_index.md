@@ -18,7 +18,7 @@ public override object Clone()
 
 FileSystemStreamSource 对象的副本。
 
-### 另见
+### 另请参阅
 
 * class [FileSystemStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

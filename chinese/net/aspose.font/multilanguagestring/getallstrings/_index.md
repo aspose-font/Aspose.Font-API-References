@@ -18,7 +18,7 @@ public string[] GetAllStrings()
 
 所有语言的所有字符串数组。
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

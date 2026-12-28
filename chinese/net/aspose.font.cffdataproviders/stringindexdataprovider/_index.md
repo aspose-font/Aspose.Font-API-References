@@ -25,13 +25,13 @@ public abstract class StringIndexDataProvider : ICffIndexDataProvider
 
 | 名称 | 描述 |
 | --- | --- |
-| abstract [AddString](../../aspose.font.cffdataproviders/stringindexdataprovider/addstring/)(string) | 向 CFF String INDEX 结构添加字符串。 |
+| abstract [AddString](../../aspose.font.cffdataproviders/stringindexdataprovider/addstring/)(string) | 向 CFF String INDEX 结构中添加字符串。 |
 | abstract [GetRawBytes](../../aspose.font.cffdataproviders/stringindexdataprovider/getrawbytes/)() | 获取 CFF INDEX 结构的所有字节。 |
-| abstract [GetString](../../aspose.font.cffdataproviders/stringindexdataprovider/getstring/)(int) | 从 CFF String INDEX 结构获取指定索引处的字符串。 |
-| abstract [RemoveString](../../aspose.font.cffdataproviders/stringindexdataprovider/removestring/)(int) | 在指定索引处从 CFF String Index 结构中删除字符串。 |
+| abstract [GetString](../../aspose.font.cffdataproviders/stringindexdataprovider/getstring/)(int) | 从 CFF String INDEX 结构中获取指定索引处的字符串。 |
+| abstract [RemoveString](../../aspose.font.cffdataproviders/stringindexdataprovider/removestring/)(int) | 在指定索引处从 CFF String Index 结构中移除字符串。 |
 | abstract [SetString](../../aspose.font.cffdataproviders/stringindexdataprovider/setstring/)(string, int) | 在指定索引处设置 CFF String Index 结构中的字符串。 |
 
-### 另见
+### 另请参阅
 
 * interface [ICffIndexDataProvider](../icffindexdataprovider/)
 * namespace [Aspose.Font.CffDataProviders](../../aspose.font.cffdataproviders/)

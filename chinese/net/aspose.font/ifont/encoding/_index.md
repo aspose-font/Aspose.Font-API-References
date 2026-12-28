@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifont/encoding/
 public IFontEncoding Encoding { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontEncoding](../../ifontencoding/)
 * interface [IFont](../)

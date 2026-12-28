@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/cidfonttype/
 public int CidFontType { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

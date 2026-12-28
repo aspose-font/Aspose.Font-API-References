@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttf/ttffont/fontfamily/
 ---
 ## TtfFont.FontFamily property
 
-获取或设置字体族。
+获取或设置字体系列。
 
 ```csharp
 public override string FontFamily { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFont](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

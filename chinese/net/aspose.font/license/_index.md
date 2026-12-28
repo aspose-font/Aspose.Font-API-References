@@ -1,9 +1,9 @@
 ---
 title: "类 License"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.License 类。提供对组件授权的方法"
+description: "Aspose.Font.License 类。提供对组件进行授权的方法"
 type: docs
-weight: 530
+weight: 570
 url: /zh/net/aspose.font/license/
 ---
 ## License class
@@ -27,7 +27,7 @@ public class License
 | [SetLicense](../../aspose.font/license/setlicense/#setlicense)(Stream) | 对组件进行授权。 |
 | [SetLicense](../../aspose.font/license/setlicense/#setlicense_1)(string) | 对组件进行授权。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

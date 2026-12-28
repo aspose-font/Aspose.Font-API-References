@@ -1,7 +1,7 @@
 ---
 title: "类 BuildVersionInfo"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.BuildVersionInfo 类。提供有关当前产品名称和版本的信息"
+description: "Aspose.Font.BuildVersionInfo 类。提供当前产品名称和版本的信息"
 type: docs
 weight: 10
 url: /zh/net/aspose.font/buildversioninfo/
@@ -29,7 +29,7 @@ public static class BuildVersionInfo
 Console.WriteLine("I am currently using {0}, version number {1}!", BuildVersionInfo.Product, BuildVersionInfo.Version);
 ```
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

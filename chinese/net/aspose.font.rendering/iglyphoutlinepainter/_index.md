@@ -1,14 +1,14 @@
 ---
 title: "接口 IGlyphOutlinePainter"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Rendering.IGlyphOutlinePainter 接口。定义了一种轮廓绘制字形的方法"
+description: "Aspose.Font.Rendering.IGlyphOutlinePainter 接口。定义轮廓绘制字形的方法。"
 type: docs
-weight: 620
+weight: 660
 url: /zh/net/aspose.font.rendering/iglyphoutlinepainter/
 ---
 ## IGlyphOutlinePainter interface
 
-定义了一种轮廓方式来绘制字形。
+定义一种轮廓方式来绘制字形。
 
 ```csharp
 public interface IGlyphOutlinePainter : IGlyphPainter
@@ -23,7 +23,7 @@ public interface IGlyphOutlinePainter : IGlyphPainter
 | [LineTo](../../aspose.font.rendering/iglyphoutlinepainter/lineto/)(LineTo) | 处理 LineTo 操作。 |
 | [MoveTo](../../aspose.font.rendering/iglyphoutlinepainter/moveto/)(MoveTo) | 处理 MoveTo 操作。 |
 
-### 另见
+### 另请参阅
 
 * interface [IGlyphPainter](../iglyphpainter/)
 * namespace [Aspose.Font.Rendering](../../aspose.font.rendering/)

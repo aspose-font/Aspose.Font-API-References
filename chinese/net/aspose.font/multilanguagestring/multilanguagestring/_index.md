@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/multilanguagestring/multilanguagestring/
 public MultiLanguageString()
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

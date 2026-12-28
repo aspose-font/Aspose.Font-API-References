@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
 ---
 ## StringIndexDataProvider.AddString method
 
-向 CFF String INDEX 结构添加字符串。
+向 CFF String INDEX 结构中添加字符串。
 
 ```csharp
 public abstract void AddString(string value)
@@ -18,7 +18,7 @@ public abstract void AddString(string value)
 | --- | --- | --- |
 | 值 | String | 字符串值 |
 
-### 另见
+### 另请参阅
 
 * class [StringIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

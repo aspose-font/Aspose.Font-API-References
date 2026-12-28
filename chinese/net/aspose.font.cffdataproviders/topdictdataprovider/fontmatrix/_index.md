@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/fontmatrix/
 public TransformationMatrix FontMatrix { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [TopDictDataProvider](../)

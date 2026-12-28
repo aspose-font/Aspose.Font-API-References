@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxcomponentpoints/
 public ushort MaxComponentPoints { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfMaxpTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

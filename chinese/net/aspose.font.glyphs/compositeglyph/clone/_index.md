@@ -18,7 +18,7 @@ public override object Clone()
 
 Glyph 的副本。
 
-### 另见
+### 另请参阅
 
 * class [CompositeGlyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

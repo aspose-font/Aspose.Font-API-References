@@ -1,7 +1,7 @@
 ---
 title: "TtfMaxpTable.MaxStackElements"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfMaxpTable 属性。获取 uint16 maxStackElements，即最大堆栈深度"
+description: "TtfMaxpTable 属性。获取 uint16 maxStackElements 的最大堆栈深度"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxstackelements/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxstackelements/
 public ushort MaxStackElements { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfMaxpTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.PrepTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 prep 表"
+description: "TtfTableRepository 属性。获取 prep 表"
 type: docs
 weight: 160
 url: /zh/net/aspose.font.ttftables/ttftablerepository/preptable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/preptable/
 public TtfPrepTable PrepTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfPrepTable](../../ttfpreptable/)
 * class [TtfTableRepository](../)

@@ -18,7 +18,7 @@ public abstract string ToString()
 
 字形标识符
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

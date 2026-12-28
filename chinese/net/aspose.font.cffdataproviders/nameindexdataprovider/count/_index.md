@@ -1,7 +1,7 @@
 ---
 title: "NameIndexDataProvider.Count"
 second_title: "Aspose.Font for .NET API 参考"
-description: "NameIndexDataProvider 属性。CFF INDEX 结构中的对象数量"
+description: "NameIndexDataProvider 属性。CFF INDEX 结构中对象的数量"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.cffdataproviders/nameindexdataprovider/count/
@@ -14,7 +14,7 @@ CFF INDEX 结构中的对象数量。
 public abstract int Count { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [NameIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

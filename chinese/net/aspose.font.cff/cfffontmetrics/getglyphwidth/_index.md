@@ -1,14 +1,14 @@
 ---
 title: "CffFontMetrics.GetGlyphWidth"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CffFontMetrics 方法。返回字形宽度。可能被特定 Font 编码的继承者覆盖"
+description: "CffFontMetrics 方法。返回字形宽度。可能被特定字体编码的继承者覆盖"
 type: docs
 weight: 70
 url: /zh/net/aspose.font.cff/cfffontmetrics/getglyphwidth/
 ---
 ## CffFontMetrics.GetGlyphWidth method
 
-返回字形宽度。可能被特定字体编码的继承者覆盖。
+返回字形宽度。可能会被特定的字体编码继承者覆盖。
 
 ```csharp
 public override double GetGlyphWidth(GlyphId glyphId)
@@ -22,7 +22,7 @@ public override double GetGlyphWidth(GlyphId glyphId)
 
 字形宽度。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [CffFontMetrics](../)

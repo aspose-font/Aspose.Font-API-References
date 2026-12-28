@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/privatedictdataprovider/defaultwidthx/
 public int DefaultWidthX { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [PrivateDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

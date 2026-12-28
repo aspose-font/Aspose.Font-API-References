@@ -18,7 +18,7 @@ public TtfCMapSubtableDescription[] GetAllSubtables()
 
 包含 [`TtfCMapSubtableDescription`](../../ttfcmaptable.ttfcmapsubtabledescription/) 对象的数组
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapSubtableDescription](../../ttfcmaptable.ttfcmapsubtabledescription/)
 * class [TtfCMapTable](../)

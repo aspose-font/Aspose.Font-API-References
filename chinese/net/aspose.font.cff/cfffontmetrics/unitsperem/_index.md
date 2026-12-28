@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffontmetrics/unitsperem/
 public override uint UnitsPerEM { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [CffFontMetrics](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

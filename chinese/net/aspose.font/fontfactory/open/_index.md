@@ -22,7 +22,7 @@ public Font Open(FontDefinition fontDefinition)
 
 字体已加载。
 
-### 另见
+### 另请参阅
 
 * class [Font](../../font/)
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
@@ -43,13 +43,13 @@ public Font Open(FontType fontType, StreamSource fontStreamSource)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | FontType | 字体类型。 |
-| fontStreamSource | StreamSource | 字体的流来源。 |
+| fontStreamSource | StreamSource | 字体的流源。 |
 
 ### 返回值
 
 字体已加载。
 
-### 另见
+### 另请参阅
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)
@@ -62,7 +62,7 @@ public Font Open(FontType fontType, StreamSource fontStreamSource)
 
 ## Open(FontType, string) {#open_2}
 
-使用字体类型和字体文件名打开字体。
+打开字体，使用字体类型和字体文件名。
 
 ```csharp
 public Font Open(FontType fontType, string fileName)
@@ -77,7 +77,7 @@ public Font Open(FontType fontType, string fileName)
 
 字体已加载。
 
-### 另见
+### 另请参阅
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)
@@ -104,7 +104,7 @@ public Font Open(FontType fontType, byte[] fontData)
 
 字体已加载。
 
-### 另见
+### 另请参阅
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)

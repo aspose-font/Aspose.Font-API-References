@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifont/style/
 public string Style { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../)
 * namespace [Aspose.Font](../../../aspose.font/)

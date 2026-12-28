@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfposttable/underlinethickness/
 public short UnderlineThickness { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

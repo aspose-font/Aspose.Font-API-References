@@ -3,7 +3,7 @@ title: "类 IncorrectFontDataException"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Exceptions.IncorrectFontDataException 类。表示当 Font 对象的某些值无效时的异常。"
 type: docs
-weight: 230
+weight: 270
 url: /zh/net/aspose.font.exceptions/incorrectfontdataexception/
 ---
 ## IncorrectFontDataException class
@@ -23,7 +23,7 @@ public class IncorrectFontDataException : FontException
 | [IncorrectFontDataException](incorrectfontdataexception/#constructor_1)(SerializationInfo, StreamingContext) | 初始化新的 [`FontAgrumentException`](../fontagrumentexception/) 对象。 |
 | [IncorrectFontDataException](incorrectfontdataexception/#constructor_3)(string, Exception) | 初始化新的 [`FontAgrumentException`](../fontagrumentexception/) 对象。 |
 
-### 另见
+### 另请参阅
 
 * class [FontException](../fontexception/)
 * namespace [Aspose.Font.Exceptions](../../aspose.font.exceptions/)

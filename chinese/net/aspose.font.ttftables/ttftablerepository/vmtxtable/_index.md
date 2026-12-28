@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.VmtxTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 vmtx 表"
+description: "TtfTableRepository 属性。获取 vmtx 表"
 type: docs
 weight: 190
 url: /zh/net/aspose.font.ttftables/ttftablerepository/vmtxtable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/vmtxtable/
 public TtfVmtxTable VmtxTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfVmtxTable](../../ttfvmtxtable/)
 * class [TtfTableRepository](../)

@@ -8,13 +8,13 @@ url: /zh/net/aspose.font/nametocodemap/count/
 ---
 ## NameToCodeMap.Count property
 
-获取映射中名称-代码对的数量。
+获取映射中名称-代码对的计数。
 
 ```csharp
 public int Count { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [NameToCodeMap](../)
 * namespace [Aspose.Font](../../../aspose.font/)

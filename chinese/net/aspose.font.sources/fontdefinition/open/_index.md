@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.Open"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontDefinition 方法。返回针对字体文件和字体类型的 FontDefinition。"
+description: "FontDefinition 方法。返回字体文件和字体类型的 FontDefinition"
 type: docs
 weight: 20
 url: /zh/net/aspose.font.sources/fontdefinition/open/
@@ -23,7 +23,7 @@ public static FontDefinition Open(string fileName, FontType fontType)
 
 FontDefinition.
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontDefinition](../)
@@ -42,14 +42,14 @@ public static FontDefinition Open(StreamSource source, FontType fontType)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | StreamSource | 字体流来源。 |
+| source | StreamSource | 字体流源。 |
 | fontType | FontType | 字体类型。 |
 
 ### 返回值
 
 FontDefinition.
 
-### 另见
+### 另请参阅
 
 * class [StreamSource](../../streamsource/)
 * enum [FontType](../../../aspose.font/fonttype/)

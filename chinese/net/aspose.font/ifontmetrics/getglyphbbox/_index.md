@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.GetGlyphBBox"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IFontMetrics 方法。返回字形 BBox"
+description: "IFontMetrics 方法. 返回字形 BBox"
 type: docs
 weight: 130
 url: /zh/net/aspose.font/ifontmetrics/getglyphbbox/
@@ -22,7 +22,7 @@ public FontBBox GetGlyphBBox(GlyphId glyphId)
 
 字形 BBox
 
-### 另见
+### 另请参阅
 
 * class [FontBBox](../../fontbbox/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

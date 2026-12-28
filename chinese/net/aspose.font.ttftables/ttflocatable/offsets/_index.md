@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttflocatable/offsets/
 public virtual OffsetsList Offsets { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [OffsetsList](../../ttflocatable.offsetslist/)
 * class [TtfLocaTable](../)

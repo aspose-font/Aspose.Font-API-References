@@ -1,7 +1,7 @@
 ---
 title: "TtfNameTable.NameRecord.PlatformSpecificId"
 second_title: "Aspose.Font for .NET API 参考"
-description: "NameRecord property. 平台特定编码标识符"
+description: "NameRecord 属性。平台特定编码标识符"
 type: docs
 weight: 50
 url: /zh/net/aspose.font.ttftables/ttfnametable.namerecord/platformspecificid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfnametable.namerecord/platformspecificid/
 public ushort PlatformSpecificId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [NameRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,7 +1,7 @@
 ---
 title: "类 NameIndexDataProvider"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.CffDataProviders.NameIndexDataProvider 类。声明用于访问 CFF Name INDEX 结构的功能"
+description: "Aspose.Font.CffDataProviders.NameIndexDataProvider 类。声明用于访问 CFF Name INDEX 结构的功能。"
 type: docs
 weight: 90
 url: /zh/net/aspose.font.cffdataproviders/nameindexdataprovider/
@@ -25,13 +25,13 @@ public abstract class NameIndexDataProvider : ICffIndexDataProvider
 
 | 名称 | 描述 |
 | --- | --- |
-| abstract [AddName](../../aspose.font.cffdataproviders/nameindexdataprovider/addname/)(string) | 向 Name INDEX 结构添加字体名称。请谨慎使用此方法，因为根据 CFF 规范，CFF Name INDEX 结构中的每个字体名称必须在 Top DICT 索引中拥有相应的 DICT 结构。 |
-| abstract [GetName](../../aspose.font.cffdataproviders/nameindexdataprovider/getname/)(int) | 获取指定索引处的字体名称。 |
+| abstract [AddName](../../aspose.font.cffdataproviders/nameindexdataprovider/addname/)(string) | 向 Name INDEX 结构添加字体名称。使用此方法时请谨慎，因为根据 CFF 规范，CFF Name INDEX 结构中的每个字体名称必须在 Top DICT 索引中具有相应的 DICT 结构。 |
+| abstract [GetName](../../aspose.font.cffdataproviders/nameindexdataprovider/getname/)(int) | 获取 指定索引处的字体名称。 |
 | abstract [GetRawBytes](../../aspose.font.cffdataproviders/nameindexdataprovider/getrawbytes/)() | 获取 CFF INDEX 结构的所有字节。 |
-| abstract [RemoveName](../../aspose.font.cffdataproviders/nameindexdataprovider/removename/)(int) | 删除指定索引处的名称。请谨慎使用此方法，因为根据 CFF 规范，CFF Name INDEX 结构中的每个字体名称必须在 Top DICT 索引中拥有相应的 DICT 结构。 |
-| abstract [SetName](../../aspose.font.cffdataproviders/nameindexdataprovider/setname/)(string, int) | 设置指定索引处的字体名称。 |
+| abstract [RemoveName](../../aspose.font.cffdataproviders/nameindexdataprovider/removename/)(int) | 删除 指定索引处的名称。使用此方法时请谨慎，因为根据 CFF 规范，CFF Name INDEX 结构中的每个字体名称必须在 Top DICT 索引中具有相应的 DICT 结构。 |
+| abstract [SetName](../../aspose.font.cffdataproviders/nameindexdataprovider/setname/)(string, int) | 设置 指定索引处的字体名称。 |
 
-### 另见
+### 另请参阅
 
 * interface [ICffIndexDataProvider](../icffindexdataprovider/)
 * namespace [Aspose.Font.CffDataProviders](../../aspose.font.cffdataproviders/)

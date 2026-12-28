@@ -18,7 +18,7 @@ public GlyphUInt32Id(uint value)
 | --- | --- | --- |
 | 值 | UInt32 | 字形标识符。 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

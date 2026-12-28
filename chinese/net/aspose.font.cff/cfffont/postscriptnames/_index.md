@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffont/postscriptnames/
 public override MultiLanguageString PostscriptNames { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * class [CffFont](../)

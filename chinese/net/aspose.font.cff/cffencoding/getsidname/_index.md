@@ -22,7 +22,7 @@ public string GetSidName(int sid)
 
 如果找到，则从字符串 INDEX 获取名称。
 
-### 另见
+### 另请参阅
 
 * class [CffEncoding](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

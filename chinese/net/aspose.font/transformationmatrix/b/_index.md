@@ -1,7 +1,7 @@
 ---
 title: "TransformationMatrix.B"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TransformationMatrix 属性。获取或设置 B 变换矩阵的值"
+description: "TransformationMatrix 属性。获取或设置 B 转换矩阵值"
 type: docs
 weight: 30
 url: /zh/net/aspose.font/transformationmatrix/b/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/transformationmatrix/b/
 public double B { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

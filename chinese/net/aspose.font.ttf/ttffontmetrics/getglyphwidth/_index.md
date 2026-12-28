@@ -1,7 +1,7 @@
 ---
 title: "TtfFontMetrics.GetGlyphWidth"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfFontMetrics 方法。返回 glyph 宽度（按 glyph id）"
+description: "TtfFontMetrics 方法。根据字形 ID 返回字形宽度"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.ttf/ttffontmetrics/getglyphwidth/
@@ -22,7 +22,7 @@ public override double GetGlyphWidth(GlyphId glyphId)
 
 字形宽度。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfFontMetrics](../)

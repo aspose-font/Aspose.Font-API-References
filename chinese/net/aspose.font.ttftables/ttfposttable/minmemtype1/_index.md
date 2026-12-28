@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfposttable/minmemtype1/
 ---
 ## TtfPostTable.MinMemType1 property
 
-获取 uint32 minMemType1。当 TrueType 字体以 Type 1 字体下载时的最小内存使用量。
+获取 uint32 minMemType1，即 TrueType 字体以 Type 1 字体下载时的最小内存使用量。
 
 ```csharp
 public uint MinMemType1 { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

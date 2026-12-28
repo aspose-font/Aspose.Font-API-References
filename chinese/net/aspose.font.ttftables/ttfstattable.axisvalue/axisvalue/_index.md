@@ -16,10 +16,10 @@ public AxisValue(ushort axisIndex, float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| axisIndex | UInt16 | 零基索引指向轴记录数组，用于标识此值适用的轴。必须小于 designAxisCount。 |
+| axisIndex | UInt16 | 零基索引，指向轴记录数组中标识此值适用的轴。必须小于 designAxisCount。 |
 | 值 | 单个 | 此属性值的数值。 |
 
-### 另见
+### 另请参阅
 
 * class [AxisValue](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
 ---
 ## TtfPostTable.GetAllGlyphIndexesForGlyphName method
 
-获取按字形名称的字形索引数组。
+获取按字形名称的字形索引数组
 
 ```csharp
 public uint[] GetAllGlyphIndexesForGlyphName(string glyphName)
@@ -22,7 +22,7 @@ public uint[] GetAllGlyphIndexesForGlyphName(string glyphName)
 
 字形索引数组
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfhheatable/metricdataformat/
 ---
 ## TtfHheaTable.MetricDataFormat property
 
-获取度量数据格式。
+获取 metric data format。
 
 ```csharp
 public short MetricDataFormat { get; }
@@ -18,7 +18,7 @@ public short MetricDataFormat { get; }
 
 metricDataFormat。
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

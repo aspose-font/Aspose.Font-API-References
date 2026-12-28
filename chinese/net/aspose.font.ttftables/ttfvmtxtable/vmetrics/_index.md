@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfvmtxtable/vmetrics/
 public LongVerMetric[] VMetrics { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * struct [LongVerMetric](../../ttfvmtxtable.longvermetric/)
 * class [TtfVmtxTable](../)

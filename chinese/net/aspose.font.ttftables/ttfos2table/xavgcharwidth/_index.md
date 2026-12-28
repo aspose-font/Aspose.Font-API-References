@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfos2table/xavgcharwidth/
 ---
 ## TtfOs2Table.XAvgCharWidth property
 
-获取 Average Character Width 参数。
+获取平均字符宽度参数。
 
 ```csharp
 public short XAvgCharWidth { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/axisindex/
 ---
 ## TtfStatTable.AxisValueTableFormat2.AxisIndex property
 
-获取指向轴记录数组的零基索引，该索引标识轴值表适用的设计变体轴。
+获取指向轴记录数组的零基索引，以标识轴值表适用的设计变体轴。
 
 ```csharp
 public ushort AxisIndex { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [AxisValueTableFormat2](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

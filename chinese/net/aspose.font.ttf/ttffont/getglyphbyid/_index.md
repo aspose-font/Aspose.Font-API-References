@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttf/ttffont/getglyphbyid/
 ---
 ## GetGlyphById(GlyphId) {#getglyphbyid}
 
-根据字形 ID 返回字形。字形 ID 是针对字形的唯一编号，取决于字体类型。TTF 字体的字形 ID 可以是 ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) 类或 ([`GlyphUInt32Id`](../../../aspose.font/glyphs/glyphuint32id/)) 类的实例。通过 Post 表映射支持使用名称（字符串）对 TTF 字体进行字形寻址。如果是 CFF 字体，则使用 CFF 结构通过名称来寻址字形。
+根据字形 ID 返回字形。字形 ID 是针对字形的唯一编号，取决于字体类型。TTF 字体的字形 ID 可以是 ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) 类或 ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)) 类的实例。通过 Post 表映射支持使用名称（字符串）对 TTF 字体进行字形寻址。如果是 CFF 字体，则使用 CFF 结构通过名称来寻址字形。
 
 ```csharp
 public override Glyph GetGlyphById(GlyphId id)
@@ -22,7 +22,7 @@ public override Glyph GetGlyphById(GlyphId id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
@@ -34,7 +34,7 @@ public override Glyph GetGlyphById(GlyphId id)
 
 ## GetGlyphById(string) {#getglyphbyid_1}
 
-根据字形名称返回字形。名称（string）字形寻址在 TTF 字体中通过 Post 表映射得到支持。若字体为 CFF，则使用 CFF 结构通过名称寻址字形。
+根据字形名称返回字形。通过 Post 表映射，支持使用名称（字符串）对 TTF 字体进行字形寻址。若字体为 CFF，则使用 CFF 结构通过名称寻址字形。
 
 ```csharp
 public Glyph GetGlyphById(string glyphName)
@@ -48,7 +48,7 @@ public Glyph GetGlyphById(string glyphName)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [TtfFont](../)
@@ -59,7 +59,7 @@ public Glyph GetGlyphById(string glyphName)
 
 ## GetGlyphById(uint) {#getglyphbyid_2}
 
-根据字形 id 返回字形。
+根据字形 ID 返回字形。
 
 ```csharp
 public Glyph GetGlyphById(uint id)
@@ -73,7 +73,7 @@ public Glyph GetGlyphById(uint id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [TtfFont](../)

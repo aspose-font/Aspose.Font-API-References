@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/setweightsid/
 ---
 ## TopDictDataProvider.SetWeightSid method
 
-更新 CFF Top DICT 数据中 Weight 字段的 SID（string identifier）值。
+更新 CFF Top DICT 数据中 Weight 字段的 SID（字符串标识符）值。
 
 ```csharp
 public void SetWeightSid(int sid)
@@ -18,7 +18,7 @@ public void SetWeightSid(int sid)
 | --- | --- | --- |
 | sid | Int32 | Weight 字段的新 SID 值（运算符） |
 
-### 另见
+### 另请参阅
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontmetrics/linegap/
 public virtual double LineGap { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

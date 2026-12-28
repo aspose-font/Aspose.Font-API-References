@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.FontName"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontDefinition 属性。返回字体名称。"
+description: "FontDefinition 属性。返回字体名称"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.sources/fontdefinition/fontname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.sources/fontdefinition/fontname/
 public virtual string FontName { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontDefinition](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

@@ -1,7 +1,7 @@
 ---
 title: "Font.PostscriptNames"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Font 属性。获取 Postscript Font 名称。"
+description: "Font 属性。获取 PostScript 字体名称。"
 type: docs
 weight: 140
 url: /zh/net/aspose.font/font/postscriptnames/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/postscriptnames/
 public abstract MultiLanguageString PostscriptNames { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../multilanguagestring/)
 * class [Font](../)

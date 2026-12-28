@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1metricfont/fontstyle/
 public override FontStyle FontStyle { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [FontStyle](../../../aspose.font/fontstyle/)
 * class [Type1MetricFont](../)

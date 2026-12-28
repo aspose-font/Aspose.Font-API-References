@@ -19,7 +19,7 @@ public void AddLanguageString(string str, int languageId)
 | str | String | 要添加的字符串 |
 | languageId | Int32 | 语言标识符 |
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

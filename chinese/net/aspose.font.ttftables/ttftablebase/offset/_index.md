@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttftablebase/offset/
 ---
 ## TtfTableBase.Offset property
 
-获取 sfnt 开始处的偏移。
+获取相对于 sfnt 开始的偏移量。
 
 ```csharp
 public uint Offset { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfTableBase](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

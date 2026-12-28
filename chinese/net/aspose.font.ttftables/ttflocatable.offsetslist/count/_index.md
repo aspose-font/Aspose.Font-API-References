@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttflocatable.offsetslist/count/
 ---
 ## TtfLocaTable.OffsetsList.Count property
 
-获取字形偏移计数。
+获取字形偏移数量。
 
 ```csharp
 public int Count { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [OffsetsList](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

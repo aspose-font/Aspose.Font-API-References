@@ -1,9 +1,9 @@
 ---
 title: "类 TextUtilsFactory"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Factories.TextUtilsFactory 类。提供检索文本服务对象创建者的功能"
+description: "Aspose.Font.Factories.TextUtilsFactory 类。提供检索文本服务对象创建者的功能。"
 type: docs
-weight: 260
+weight: 300
 url: /zh/net/aspose.font.factories/textutilsfactory/
 ---
 ## TextUtilsFactory class
@@ -30,7 +30,7 @@ public class TextUtilsFactory
 | [GetMorseDecoder](../../aspose.font.factories/textutilsfactory/getmorsedecoder/)() | 获取 [`IMorseDecoder`](../../aspose.font.textutils/imorsedecoder/) 实例。 |
 | [GetMorseEncoder](../../aspose.font.factories/textutilsfactory/getmorseencoder/)() | 获取 [`IMorseEncoder`](../../aspose.font.textutils/imorseencoder/) 实例。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.Factories](../../aspose.font.factories/)
 * assembly [Aspose.Font](../../)

@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.NumGlyphs"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Type1Font 属性。获取 字体中字形的数量。"
+description: "Type1Font 属性。获取字体中字形的数量"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.type1/type1font/numglyphs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1font/numglyphs/
 public override int NumGlyphs { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Type1Font](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

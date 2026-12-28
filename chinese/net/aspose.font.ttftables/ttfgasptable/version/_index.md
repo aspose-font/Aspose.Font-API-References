@@ -1,7 +1,7 @@
 ---
 title: "TtfGaspTable.Version"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfGaspTable 属性。获取表版本"
+description: "TtfGaspTable 属性。获取 表版本"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.ttftables/ttfgasptable/version/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfgasptable/version/
 public ushort Version { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfGaspTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

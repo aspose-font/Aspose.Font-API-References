@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.FileDefinitions"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontDefinition 属性。获取文件定义集合。"
+description: "FontDefinition 属性。获取文件定义集合"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.sources/fontdefinition/filedefinitions/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.sources/fontdefinition/filedefinitions/
 public FontFileDefinition[] FileDefinitions { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontFileDefinition](../../fontfiledefinition/)
 * class [FontDefinition](../)

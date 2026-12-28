@@ -1,9 +1,9 @@
 ---
 title: "类 LineTo"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.RenderingPath.LineTo 类。表示 LineTo 操作"
+description: "Aspose.Font.RenderingPath.LineTo 类。 表示 LineTo 操作"
 type: docs
-weight: 670
+weight: 710
 url: /zh/net/aspose.font.renderingpath/lineto/
 ---
 ## LineTo class
@@ -30,7 +30,7 @@ public class LineTo : IPathSegment
 | [Shift](../../aspose.font.renderingpath/lineto/shift/)(double, double) | 按 x 和 y 坐标执行平移。 |
 | [Transform](../../aspose.font.renderingpath/lineto/transform/)(TransformationMatrix) | 使用变换矩阵转换坐标。 |
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

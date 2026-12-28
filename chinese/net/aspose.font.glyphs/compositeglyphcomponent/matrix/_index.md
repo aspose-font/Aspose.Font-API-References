@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponent.Matrix"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CompositeGlyphComponent 属性。获取组件变换矩阵"
+description: "CompositeGlyphComponent 属性。获取组件的变换矩阵"
 type: docs
 weight: 20
 url: /zh/net/aspose.font.glyphs/compositeglyphcomponent/matrix/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/compositeglyphcomponent/matrix/
 public TransformationMatrix Matrix { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [CompositeGlyphComponent](../)

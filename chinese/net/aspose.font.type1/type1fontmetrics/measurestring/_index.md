@@ -17,13 +17,13 @@ public override double MeasureString(string unicode, double fontSize)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | unicode | String | Unicode 字符串。 |
-| fontSize | Double | 字体大小。 |
+| fontSize | 双精度 | 字体大小。 |
 
 ### 返回值
 
 字符串宽度。
 
-### 另见
+### 另请参阅
 
 * class [Type1FontMetrics](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

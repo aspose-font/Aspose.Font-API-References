@@ -8,7 +8,7 @@ url: /zh/net/aspose.font/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-设置计量公钥和私钥
+设置计量公共密钥和私有密钥
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
@@ -19,7 +19,7 @@ public void SetMeteredKey(string publicKey, string privateKey)
 | publicKey | String | 公钥 |
 | privateKey | String | 私钥 |
 
-### 另见
+### 另请参阅
 
 * class [Metered](../)
 * namespace [Aspose.Font](../../../aspose.font/)

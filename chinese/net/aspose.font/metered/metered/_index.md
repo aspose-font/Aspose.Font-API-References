@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/metered/metered/
 public Metered()
 ```
 
-### 另见
+### 另请参阅
 
 * class [Metered](../)
 * namespace [Aspose.Font](../../../aspose.font/)

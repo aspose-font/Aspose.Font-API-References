@@ -22,7 +22,7 @@ public override double GetGlyphWidth(GlyphId glyphId)
 
 字形宽度。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [Type1FontMetrics](../)

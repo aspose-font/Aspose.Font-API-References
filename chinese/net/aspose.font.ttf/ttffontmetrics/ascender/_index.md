@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttf/ttffontmetrics/ascender/
 ---
 ## TtfFontMetrics.Ascender property
 
-获取升部值。
+获取 ascender 值。
 
 ```csharp
 public override double Ascender { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

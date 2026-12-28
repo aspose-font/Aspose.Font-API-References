@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.LtshTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 LTSH 表"
+description: "TtfTableRepository 属性。获取 LTSH 表"
 type: docs
 weight: 110
 url: /zh/net/aspose.font.ttftables/ttftablerepository/ltshtable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/ltshtable/
 public TtfLtshTable LtshTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfLtshTable](../../ttfltshtable/)
 * class [TtfTableRepository](../)

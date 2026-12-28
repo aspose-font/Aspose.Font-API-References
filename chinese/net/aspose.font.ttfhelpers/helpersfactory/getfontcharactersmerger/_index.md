@@ -23,7 +23,7 @@ public static IFontCharactersMerger GetFontCharactersMerger(TtfFont font1, TtfFo
 
 [`IFontCharactersMerger`](../../ifontcharactersmerger/) instance
 
-### 另见
+### 另请参阅
 
 * interface [IFontCharactersMerger](../../ifontcharactersmerger/)
 * class [TtfFont](../../../aspose.font.ttf/ttffont/)

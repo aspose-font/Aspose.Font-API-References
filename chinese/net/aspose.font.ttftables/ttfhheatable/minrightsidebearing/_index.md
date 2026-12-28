@@ -18,7 +18,7 @@ public short MinRightSideBearing { get; }
 
 MinRightSideBearing 值。
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

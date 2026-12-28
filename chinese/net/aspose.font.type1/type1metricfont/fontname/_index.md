@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1metricfont/fontname/
 public override string FontName { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Type1MetricFont](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

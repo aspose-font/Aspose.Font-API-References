@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetCopyright"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TopDictDataProvider 方法。设置 Copyright 字段的字符串值，并返回与新设置的字符串值关联的 SID"
+description: "TopDictDataProvider 方法。设置 Copyright 字段的字符串值并返回与新设置的字符串值关联的 SID"
 type: docs
 weight: 300
 url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
 ---
 ## TopDictDataProvider.SetCopyright method
 
-设置 Copyright 字段的字符串值，并返回与新设置的字符串值关联的 SID。
+为 Copyright 字段设置字符串值，并返回与新设置的字符串值关联的 SID。
 
 ```csharp
 public int SetCopyright(string value)
@@ -22,7 +22,7 @@ public int SetCopyright(string value)
 
 Copyright SID（字符串标识符）
 
-### 另见
+### 另请参阅
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

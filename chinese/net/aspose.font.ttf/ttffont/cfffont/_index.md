@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.CffFont"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfFont 属性。获取 CFF 字体（如果存在）"
+description: "TtfFont 属性。获取（如果存在）CFF 字体"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.ttf/ttffont/cfffont/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/cfffont/
 public virtual Font CffFont { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Font](../../../aspose.font/font/)
 * class [TtfFont](../)
