@@ -3,7 +3,7 @@ title: "TtfTableRepository"
 second_title: "Aspose.Font för Java API-referens"
 description: "arkiv för TTF-tabeller"
 type: docs
-weight: 111
+weight: 120
 url: /sv/java/com.aspose.font/ttftablerepository/
 ---
 **Inheritance:**
@@ -18,20 +18,20 @@ arkiv för TTF-tabeller
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCMapTable()](#getCMapTable--) | Hämtar cmap-tabellen. |
-| [getCffTable()](#getCffTable--) | Hämtar cff-tabellen. |
+| [getCMapTable()](#getCMapTable--) | Hämtar cmap‑tabellen. |
+| [getCffTable()](#getCffTable--) | Hämtar cff‑tabellen. |
 | [getClass()](#getClass--) |  |
-| [getCvtTable()](#getCvtTable--) | Hämtar cvt-tabellen. |
-| [getFpgmTable()](#getFpgmTable--) | Hämtar fpgm-tabellen. |
-| [getGaspTable()](#getGaspTable--) | Hämtar GASP-tabellen. |
-| [getGlyfTable()](#getGlyfTable--) | Hämtar glyf-tabellen. |
-| [getHeadTable()](#getHeadTable--) | Hämtar head-tabellen. |
-| [getHheaTable()](#getHheaTable--) | Hämtar hhea-tabellen. |
-| [getHmtxTable()](#getHmtxTable--) | Hämtar hmtx-tabellen. |
-| [getLocaTable()](#getLocaTable--) | Hämtar loca-tabellen. |
-| [getLtshTable()](#getLtshTable--) | Hämtar LTSH-tabellen. |
+| [getCvtTable()](#getCvtTable--) | Hämtar cvt‑tabellen. |
+| [getFpgmTable()](#getFpgmTable--) | Hämtar fpgm‑tabellen. |
+| [getGaspTable()](#getGaspTable--) | Hämtar GASP‑tabellen. |
+| [getGlyfTable()](#getGlyfTable--) | Hämtar glyf‑tabellen. |
+| [getHeadTable()](#getHeadTable--) | Hämtar head‑tabellen. |
+| [getHheaTable()](#getHheaTable--) | Hämtar hhea‑tabellen. |
+| [getHmtxTable()](#getHmtxTable--) | Hämtar hmtx‑tabellen. |
+| [getLocaTable()](#getLocaTable--) | Hämtar loca‑tabellen. |
+| [getLtshTable()](#getLtshTable--) | Hämtar LTSH‑tabellen. |
 | [getMaxpTable()](#getMaxpTable--) | Hämtar maxp-tabellen. |
-| [getNameTable()](#getNameTable--) | Hämtar name-tabellen. |
+| [getNameTable()](#getNameTable--) | Hämtar namn-tabellen. |
 | [getOs2Table()](#getOs2Table--) | Hämtar OS/2-tabellen. |
 | [getPostTable()](#getPostTable--) | Hämtar post-tabellen. |
 | [getPrepTable()](#getPrepTable--) | Hämtar prep-tabellen. |
@@ -66,7 +66,7 @@ public TtfCMapTable getCMapTable()
 ```
 
 
-Hämtar cmap-tabellen.
+Hämtar cmap‑tabellen.
 
 **Returns:**
 [TtfCMapTable](../../com.aspose.font/ttfcmaptable) - Cmap table.
@@ -76,7 +76,7 @@ public TtfCffTable getCffTable()
 ```
 
 
-Hämtar cff-tabellen.
+Hämtar cff‑tabellen.
 
 **Returns:**
 [TtfCffTable](../../com.aspose.font/ttfcfftable) - Cff table.
@@ -96,7 +96,7 @@ public TtfCvtTable getCvtTable()
 ```
 
 
-Hämtar cvt-tabellen.
+Hämtar cvt‑tabellen.
 
 **Returns:**
 [TtfCvtTable](../../com.aspose.font/ttfcvttable) - Cvt table.
@@ -106,7 +106,7 @@ public TtfFpgmTable getFpgmTable()
 ```
 
 
-Hämtar fpgm-tabellen.
+Hämtar fpgm‑tabellen.
 
 **Returns:**
 [TtfFpgmTable](../../com.aspose.font/ttffpgmtable) - Fpgm table.
@@ -116,7 +116,7 @@ public TtfGaspTable getGaspTable()
 ```
 
 
-Hämtar GASP-tabellen.
+Hämtar GASP‑tabellen.
 
 **Returns:**
 [TtfGaspTable](../../com.aspose.font/ttfgasptable) - The GASP table.
@@ -126,7 +126,7 @@ public TtfGlyfTable getGlyfTable()
 ```
 
 
-Hämtar glyf-tabellen.
+Hämtar glyf‑tabellen.
 
 **Returns:**
 [TtfGlyfTable](../../com.aspose.font/ttfglyftable) - Glyf table.
@@ -136,7 +136,7 @@ public TtfHeadTable getHeadTable()
 ```
 
 
-Hämtar head-tabellen.
+Hämtar head‑tabellen.
 
 **Returns:**
 [TtfHeadTable](../../com.aspose.font/ttfheadtable) - Head table.
@@ -146,7 +146,7 @@ public TtfHheaTable getHheaTable()
 ```
 
 
-Hämtar hhea-tabellen.
+Hämtar hhea‑tabellen.
 
 **Returns:**
 [TtfHheaTable](../../com.aspose.font/ttfhheatable) - Hhea table.
@@ -156,7 +156,7 @@ public TtfHmtxTable getHmtxTable()
 ```
 
 
-Hämtar hmtx-tabellen.
+Hämtar hmtx‑tabellen.
 
 **Returns:**
 [TtfHmtxTable](../../com.aspose.font/ttfhmtxtable) - Hmtx table.
@@ -166,7 +166,7 @@ public TtfLocaTable getLocaTable()
 ```
 
 
-Hämtar loca-tabellen.
+Hämtar loca‑tabellen.
 
 **Returns:**
 [TtfLocaTable](../../com.aspose.font/ttflocatable) - Loca table.
@@ -176,7 +176,7 @@ public TtfLtshTable getLtshTable()
 ```
 
 
-Hämtar LTSH-tabellen.
+Hämtar LTSH‑tabellen.
 
 **Returns:**
 [TtfLtshTable](../../com.aspose.font/ttfltshtable) - The LTSH table.
@@ -196,7 +196,7 @@ public TtfNameTable getNameTable()
 ```
 
 
-Hämtar name-tabellen.
+Hämtar namn-tabellen.
 
 **Returns:**
 [TtfNameTable](../../com.aspose.font/ttfnametable) - Name table.

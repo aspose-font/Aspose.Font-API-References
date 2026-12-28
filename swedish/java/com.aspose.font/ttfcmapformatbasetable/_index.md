@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormatBaseTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar basklass för CMap-undertabell."
+description: "Representerar basklass för CMap-subtabell."
 type: docs
-weight: 88
+weight: 96
 url: /sv/java/com.aspose.font/ttfcmapformatbasetable/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object
 public class TtfCMapFormatBaseTable
 ```
 
-Representerar basklass för CMap-undertabell.
+Representerar basklass för CMap-subtabell.
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllCodes()](#getAllCodes--) | Hämtar alla koder från den aktuella CMap:s deltabell. |
+| [getAllCodes()](#getAllCodes--) | Hämtar alla koder från den aktuella CMap-undertabellen. |
 | [getClass()](#getClass--) |  |
 | [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Hämtar ett glyfindex för en given teckenkod |
 | [getPlatformId()](#getPlatformId--) | Hämtar PlatformId. |
@@ -51,10 +51,10 @@ public ArrayList<Long> getAllCodes()
 ```
 
 
-Hämtar alla koder från den aktuella CMap:s deltabell.
+Hämtar alla koder från den aktuella CMap-undertabellen.
 
 **Returns:**
-java.util.ArrayList<java.lang.Long> - Alla koder från aktuell CMap:s deltabell.
+java.util.ArrayList<java.lang.Long> - Alla koder från aktuell CMaps deltabell.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -89,7 +89,7 @@ public int getPlatformId()
 Hämtar PlatformId.
 
 **Returns:**
-int - PlatformId.
+int - PlattformId.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -99,7 +99,7 @@ public int getPlatformSpecificId()
 Hämtar PlatformSpecificId.
 
 **Returns:**
-int - PlatformSpecificId.
+int - PlattformSpecifikId.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

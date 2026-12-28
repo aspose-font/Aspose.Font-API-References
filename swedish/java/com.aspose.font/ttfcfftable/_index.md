@@ -1,9 +1,9 @@
 ---
 title: "TtfCffTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar cff-tabellen i TTF-fontfilen."
+description: "Representerar cff‑tabellen i TTF‑fontfilen."
 type: docs
-weight: 90
+weight: 98
 url: /sv/java/com.aspose.font/ttfcfftable/
 ---
 **Inheritance:**
@@ -18,11 +18,11 @@ Representerar "cff"-tabell i TTF-typsnittsfilen.
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCffSource()](#getCffSource--) | Råa byte för konturer i Compact Font Format-representation. |
+| [getCffSource()](#getCffSource--) | Rå byte för konturer i Compact Font Format‑representation. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -52,7 +52,7 @@ public StreamSource getCffSource()
 ```
 
 
-Råa byte för konturer i Compact Font Format-representation.
+Rå byte för konturer i Compact Font Format‑representation.
 
 **Returns:**
 [StreamSource](../../com.aspose.font/streamsource) - Raw bytes for outlines in Compact Font Format representation.
@@ -82,17 +82,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

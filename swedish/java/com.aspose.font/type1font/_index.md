@@ -3,7 +3,7 @@ title: "Type1Font"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar Type1-typsnitt."
 type: docs
-weight: 115
+weight: 126
 url: /sv/java/com.aspose.font/type1font/
 ---
 **Inheritance:**
@@ -17,40 +17,41 @@ Representerar Type1-typsnitt.
 
 | Metod | Beskrivning |
 | --- | --- |
-| [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Konverterar Fonten till ett annat format. |
+| [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Konverterar Font till ett annat format. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Konverterar fonten till ett annat format med de angivna konverteringsalternativen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | Returnerar en array med alla glyfid, tillgängliga i Fonten. |
+| [getAllGlyphIds()](#getAllGlyphIds--) | Returnerar en array med alla glyfid, tillgängliga i Font. |
 | [getClass()](#getClass--) |  |
 | [getEncoding()](#getEncoding--) | Hämtar Font‑kodning. |
 | [getFontDefinition()](#getFontDefinition--) | Hämtar Font‑definition. |
 | [getFontFamily()](#getFontFamily--) | Hämtar Font‑familj. |
 | [getFontName()](#getFontName--) | Hämtar Font‑ansiktsnamn. |
 | [getFontNames()](#getFontNames--) | Hämtar Font‑namn. |
-| [getFontSaver()](#getFontSaver--) | Hämtar Font‑sparfunktionalitet. |
-| [getFontStyle()](#getFontStyle--) | Hämtar Font‑stil. |
-| [getFontType()](#getFontType--) | Hämtar Font‑typ. |
-| [getGlyphAccessor()](#getGlyphAccessor--) | Font‑glyf‑åtkomst. |
+| [getFontSaver()](#getFontSaver--) | Hämtar Font‑sparfunktion. |
+| [getFontStyle()](#getFontStyle--) | Hämtar teckensnittsstil. |
+| [getFontType()](#getFontType--) | Hämtar teckensnittstyp. |
+| [getGlyphAccessor()](#getGlyphAccessor--) | Teckensnittsglyfåtkomst. |
 | [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Returnerar glyf efter glyfid. |
 | [getGlyphById(String id)](#getGlyphById-java.lang.String-) | Returnerar glyf efter glyfid. |
 | [getGlyphById(long id)](#getGlyphById-long-) | Returnerar glyf efter glyfid. |
-| [getGlyphIdType()](#getGlyphIdType--) | Specifikation av glyph-id-typ. |
+| [getGlyphIdType()](#getGlyphIdType--) | Specifikation av glyph‑id‑typ. |
 | [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Hämtar glyfrepresentation för text. |
-| [getMetrics()](#getMetrics--) | Hämtar Font‑metrik. |
-| [getNumGlyphs()](#getNumGlyphs--) | Hämtar antalet glyfer i Fonten. |
+| [getMetrics()](#getMetrics--) | Hämtar teckensnittsmått. |
+| [getNumGlyphs()](#getNumGlyphs--) | Hämtar antalet glyfer i teckensnittet. |
 | [getPostscriptNames()](#getPostscriptNames--) | Hämtar PostScript Font-namn. |
-| [getStyle()](#getStyle--) | Hämtar Font‑stil. |
+| [getStyle()](#getStyle--) | Hämtar teckensnittsstil. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öppnar en font med FontDefinition-objekt. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öppnar en font med fonttyp och bytearray för fontdata. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öppnar en font med fonttyp och strömkälla. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öppnar en font med fonttyp och fontfilnamn. |
-| [save(OutputStream stream)](#save-java.io.OutputStream-) | Sparar Fonten i originalformat. |
-| [save(String fileName)](#save-java.lang.String-) | Sparar Fonten i originalformat. |
-| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Sparar Fonten i angivet format. |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Font-familjens inställare är ännu inte implementerad. |
-| [setFontName(String value)](#setFontName-java.lang.String-) | Font-ansiktsnamnets inställare är ännu inte implementerad. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öppnar ett teckensnitt med FontDefinition-objekt. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öppnar ett teckensnitt med teckensnittstyp och teckensnittsdata som bytearray. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öppnar ett teckensnitt med teckensnittstyp och strömkälla. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öppnar ett teckensnitt med teckensnittstyp och teckensnittfilnamn. |
+| [save(OutputStream stream)](#save-java.io.OutputStream-) | Sparar teckensnittet i originalformat. |
+| [save(String fileName)](#save-java.lang.String-) | Sparar teckensnittet i originalformat. |
+| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Sparar teckensnittet i angivet format. |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Font-familj-inställaren är ännu inte implementerad. |
+| [setFontName(String value)](#setFontName-java.lang.String-) | Font-ansiktsnamns-inställaren är ännu inte implementerad. |
 | [setStyle(String value)](#setStyle-java.lang.String-) | Stil-inställaren är ännu inte implementerad. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -62,7 +63,7 @@ public Font convert(FontType fontType)
 ```
 
 
-Konverterar Fonten till ett annat format.
+Konverterar Font till ett annat format.
 
 > ```
 > Note: TTF Font type is now supported only.
@@ -71,10 +72,28 @@ Konverterar Fonten till ett annat format.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Font-formattyp att konvertera till. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittformat att konvertera till. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Konverterar fonten till ett annat format med de angivna konverteringsalternativen.
+
+Obs: TTF- och CFF-typsnittstyper stöds nu endast.
+
+**Parameters:**
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittformat att konvertera till. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Alternativ som styr konverteringsprocessen. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -96,7 +115,7 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-Returnerar en array med alla glyph-id:n, tillgängliga i teckensnittet. Glyph-id är ett unikt nummer för en glyph, som är beroende av teckensnittstypen. Type1-teckensnittets glyph-id kan vara en instans av klassen ( GlyphStringId ) eller klassen ( GlyphUInt32Id ).
+Returnerar en array med alla glyph‑id:n, tillgängliga i teckensnittet. Glyph‑id är ett unikt nummer för en glyph, som är beroende av teckensnittstypen. Type1‑fontglyph‑id kan vara en instans av klassen ( GlyphStringId ) eller klassen ( GlyphUInt32Id ).
 
 **Returns:**
 com.aspose.font.GlyphId[]
@@ -139,7 +158,7 @@ public String getFontFamily()
 Hämtar Font‑familj.
 
 **Returns:**
-java.lang.String - Font-familj.
+java.lang.String - Typsnittsfamilj.
 ### getFontName() {#getFontName--}
 ```
 public String getFontName()
@@ -149,7 +168,7 @@ public String getFontName()
 Hämtar Font‑ansiktsnamn.
 
 **Returns:**
-java.lang.String - Font face name.
+java.lang.String - Typsnittets ansiktsnamn.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
@@ -166,7 +185,7 @@ public IFontSaver getFontSaver()
 ```
 
 
-Hämtar Font‑sparfunktionalitet.
+Hämtar Font‑sparfunktion.
 
 **Returns:**
 [IFontSaver](../../com.aspose.font/ifontsaver) - Font save functionality.
@@ -176,10 +195,10 @@ public int getFontStyle()
 ```
 
 
-Hämtar Font-stil. Detta är ett värde som beräknas och representeras i en generaliserad typ.
+Hämtar typsnittsstil. Detta är ett värde som beräknas och representeras i en generaliserad typ.
 
 **Returns:**
-int - Font-stil. Vanligtvis en kombination av konstantflaggvärden i FontStyle-klassen eller 0.
+int - Typsnittsstil. Vanligtvis en kombination av konstantflaggvärden i FontStyle-klassen eller 0.
 ### getFontType() {#getFontType--}
 ```
 public FontType getFontType()
@@ -196,7 +215,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Typsnittsglyf‑åtkomst. Hämtar glyfer och glyfidenterifierare.
+Typsnittsglyfåtkomst. Hämtar glyfer och glyfidenterifierare.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -206,7 +225,7 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-Returnerar en glyph efter glyph-id. Glyph-id är ett unikt nummer för en glyph, som är beroende av teckensnittstypen. Type1-teckensnittets glyph-id kan vara en instans av klassen ( GlyphStringId ) eller klassen ( GlyphUInt32Id ).
+Returnerar glyph efter glyph‑id. Glyph‑id är ett unikt nummer för en glyph, som är beroende av teckensnittstypen. Type1‑fontglyph‑id kan vara en instans av klassen ( GlyphStringId ) eller klassen ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -251,7 +270,7 @@ public GlyphIdType getGlyphIdType()
 ```
 
 
-Specifikation av glyph-id-typ.
+Specifikation av glyph‑id‑typ.
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype)
@@ -266,17 +285,17 @@ Hämtar glyfrepresentation för text.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| text | java.lang.String | Indatatext. |
+| text | java.lang.String | Inmatningstext. |
 
 **Returns:**
-com.aspose.font.GlyphId[] - GlyphId‑array.
+com.aspose.font.GlyphId[] - GlyphId-array.
 ### getMetrics() {#getMetrics--}
 ```
 public IFontMetrics getMetrics()
 ```
 
 
-Hämtar Font‑metrik.
+Hämtar teckensnittsmått.
 
 **Returns:**
 [IFontMetrics](../../com.aspose.font/ifontmetrics) - Font metrics.
@@ -286,10 +305,10 @@ public int getNumGlyphs()
 ```
 
 
-Hämtar antalet glyfer i Fonten.
+Hämtar antalet glyfer i teckensnittet.
 
 **Returns:**
-int - Antal glyfer i typsnittet.
+int - Antal glyfer i teckensnittet.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
@@ -306,10 +325,10 @@ public String getStyle()
 ```
 
 
-Hämtar typsnittsstil. Detta är ett rått strängvärde som tillhandahålls av typsnittsfilen.
+Hämtar teckensnittsstil. Detta är ett rått strängvärde som tillhandahålls av teckensnittsfilen.
 
 **Returns:**
-java.lang.String - Typsnittsstil.
+java.lang.String - Teckensnittsstil.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -342,12 +361,12 @@ public static Font open(FontDefinition fontDefinition)
 ```
 
 
-Öppnar en font med FontDefinition-objekt.
+Öppnar ett teckensnitt med FontDefinition-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Typsnittsdefinitionsobjekt. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Teckensnittsdefinitionsobjekt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -357,13 +376,13 @@ public static Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Öppnar en font med fonttyp och bytearray för fontdata.
+Öppnar ett teckensnitt med teckensnittstyp och teckensnittsdata som bytearray.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fontData | byte[] | Byte‑array för att läsa in typsnitt från. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fontData | byte[] | Byte-array för att läsa in teckensnitt från. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -373,13 +392,13 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Öppnar en font med fonttyp och strömkälla.
+Öppnar ett teckensnitt med teckensnittstyp och strömkälla.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Strömkälla för typsnitt. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Strömkälla för teckensnitt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -389,13 +408,13 @@ public static Font open(FontType fontType, String fileName)
 ```
 
 
-Öppnar en font med fonttyp och fontfilnamn.
+Öppnar ett teckensnitt med teckensnittstyp och teckensnittfilnamn.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fileName | java.lang.String | Fontfilnamn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fileName | java.lang.String | Teckensnittfilnamn. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -405,7 +424,7 @@ public void save(OutputStream stream)
 ```
 
 
-Sparar Fonten i originalformat.
+Sparar teckensnittet i originalformat.
 
 --------------------
 
@@ -420,7 +439,7 @@ Sparar Fonten i originalformat.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| ström | java.io.OutputStream | Ström för att spara teckensnitt. |
+| stream | java.io.OutputStream | Ström för att spara teckensnitt. |
 
 ### save(String fileName) {#save-java.lang.String-}
 ```
@@ -428,7 +447,7 @@ public void save(String fileName)
 ```
 
 
-Sparar Fonten i originalformat.
+Sparar teckensnittet i originalformat.
 
 --------------------
 
@@ -451,12 +470,12 @@ public void saveToFormat(OutputStream stream, FontSavingFormats outFormat)
 ```
 
 
-Sparar Fonten i angivet format.
+Sparar teckensnittet i angivet format.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| ström | java.io.OutputStream | ström för att spara teckensnitt |
+| stream | java.io.OutputStream | ström för att spara teckensnitt |
 | outFormat | [FontSavingFormats](../../com.aspose.font/fontsavingformats) | önskat format |
 
 ### setFontFamily(String value) {#setFontFamily-java.lang.String-}
@@ -465,12 +484,12 @@ public void setFontFamily(String value)
 ```
 
 
-Font-familjens inställare är ännu inte implementerad.
+Font-familj-inställaren är ännu inte implementerad.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | java.lang.String | Ny fontfamilj. |
+| värde | java.lang.String | Ny teckensnittsfamilj. |
 
 ### setFontName(String value) {#setFontName-java.lang.String-}
 ```
@@ -478,7 +497,7 @@ public void setFontName(String value)
 ```
 
 
-Font-ansiktsnamnets inställare är ännu inte implementerad.
+Font-ansiktsnamns-inställaren är ännu inte implementerad.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -491,12 +510,12 @@ public void setStyle(String value)
 ```
 
 
-Style-settern är ännu inte implementerad. Detta är ett rått strängvärde som tillhandahålls av teckensnittsfilen.
+Style‑setteraren är ännu inte implementerad. Detta är ett rått strängvärde som tillhandahålls av teckensnittsfilen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | java.lang.String | Ny fontstil. |
+| värde | java.lang.String | Ny typsnittsstil. |
 
 ### toString() {#toString--}
 ```

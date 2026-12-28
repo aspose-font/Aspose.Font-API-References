@@ -3,7 +3,7 @@ title: "TtfEncoding"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar TTF-typsnittskodning."
 type: docs
-weight: 92
+weight: 100
 url: /sv/java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -20,17 +20,17 @@ Representerar TTF-typsnittskodning.
 
 | Metod | Beskrivning |
 | --- | --- |
-| [decodeToGid(long unicode)](#decodeToGid-long-) | TTF‑fontens DecodeToGlyphId‑implementation hittar unicode‑tabellen och returnerar glyfid för unicode‑tecken. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametriserad version tillåter att använda en specifik CMap‑tabell (inte unicode). |
-| [encode(long gid, long charCode)](#encode-long-long-) | Kodar tecknet. |
+| [decodeToGid(long unicode)](#decodeToGid-long-) | TTF Fonts DecodeToGlyphId-implementation hittar unicode-tabellen och returnerar glyph id för unicode-tecken. |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametriserad \_version tillåter att använda en specifik CMap-tabell (inte unicode). |
+| [encode(long gid, long charCode)](#encode-long-long-) | Kodar glyphen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | Avkodar glyfid till unicode. |
+| [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | Avkodar glyph id till unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Avkodar en unicode och returnerar glyfid. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Avkodar en unicode och returnerar glyph id. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -40,12 +40,12 @@ public GlyphId decodeToGid(long unicode)
 ```
 
 
-TTF‑fontens DecodeToGlyphId‑implementation hittar unicode‑tabellen och returnerar glyfid för unicode‑tecken. Glyfid är ett unikt nummer för en glyf, vilket beror på fonttypen. Till exempel: Type1:s id är ett glyfnamn, en instans av klassen ( GlyphStringId ). TTF:s id är ett int‑index, en instans av klassen ( GlyphUInt32Id ).
+TTF Fonts DecodeToGlyphId-implementation hittar unicode-tabellen och returnerar glyph id för unicode-tecken. Glyph id är ett unikt nummer för en glyph, som är beroende av typsnittstyp. Till exempel: Type1:s id är ett glyph-namn, en instans av klassen ( GlyphStringId ). Ttf:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| unicode | long | Teckenkod för att hämta teckenidentifierare för. |
+| unicode | long | Teckenkod för att hämta glyph‑identifierare för. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -55,13 +55,13 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Parametriserad version tillåter att använda en specifik CMap‑tabell (inte unicode).
+Parametriserad \_version tillåter att använda en specifik CMap-tabell (inte unicode).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementering av gränssnittet IEncodingParameters. |
-| charCode | long | teckenkod för att hämta glyfid. |
+| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementering av IEncodingParameters-gränssnittet. |
+| charCode | long | teckenkod för att få glyph identifier för. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -71,12 +71,12 @@ public void encode(long gid, long charCode)
 ```
 
 
-Kodar glyfen. För TTF‑fonter är teckenkoden unicode.
+Kodar glyphen. För TTF-typsnitt är teckenkoden unicode.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| gid | long | Glyfidentifierare. |
+| gid | long | Glyfid‑identifierare. |
 | charCode | long | Teckenkod. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -110,15 +110,15 @@ public long gidToUnicode(GlyphId glyphId)
 ```
 
 
-Avkodar glyfid till unicode. Glyfid är ett unikt nummer för en glyf, vilket beror på fonttypen. Till exempel: Type1:s id är ett glyfnamn, en instans av klassen ( GlyphStringId ). TTF:s id är ett int‑index, en instans av klassen ( GlyphUInt32Id ).
+Avkodar glyph id till unicode. Glyph id är ett unikt nummer för en glyph, som är beroende av typsnittstyp. Till exempel: Type1:s id är ett glyph-namn, en instans av klassen ( GlyphStringId ). Ttf:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑identifierare för symbol att avkoda. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑identifierare för symbolen som ska avkodas. |
 
 **Returns:**
-long – Unicode‑värde relaterat till det angivna glyph‑id.
+long - Unicode‑värde relaterat till det överförda glyph‑id‑et.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -161,7 +161,7 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Avkodar en unicode och returnerar glyfid.
+Avkodar en unicode och returnerar glyph id.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

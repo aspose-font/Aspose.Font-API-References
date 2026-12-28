@@ -3,7 +3,7 @@ title: "IncorrectFontDataException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar undantag för fall då vissa värden i Font-objektet är ogiltiga."
 type: docs
-weight: 57
+weight: 59
 url: /sv/java/com.aspose.font/incorrectfontdataexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ Representerar undantag för fall då vissa värden i Font-objektet är ogiltiga.
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [IncorrectFontDataException()](#IncorrectFontDataException--) | Initierar ett nytt  FontAgrumentException ‑objekt. |
-| [IncorrectFontDataException(String message)](#IncorrectFontDataException-java.lang.String-) | Initierar ett nytt  FontAgrumentException ‑objekt. |
-| [IncorrectFontDataException(String message, RuntimeException innerException)](#IncorrectFontDataException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  FontAgrumentException ‑objekt. |
+| [IncorrectFontDataException()](#IncorrectFontDataException--) | Initierar ett nytt FontAgrumentException-objekt. |
+| [IncorrectFontDataException(String message)](#IncorrectFontDataException-java.lang.String-) | Initierar ett nytt FontAgrumentException-objekt. |
+| [IncorrectFontDataException(String message, RuntimeException innerException)](#IncorrectFontDataException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontAgrumentException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public IncorrectFontDataException()
 ```
 
 
-Initierar ett nytt  FontAgrumentException ‑objekt.
+Initierar ett nytt FontAgrumentException-objekt.
 
 ### IncorrectFontDataException(String message) {#IncorrectFontDataException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public IncorrectFontDataException(String message)
 ```
 
 
-Initierar ett nytt  FontAgrumentException ‑objekt.
+Initierar ett nytt FontAgrumentException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public IncorrectFontDataException(String message, RuntimeException innerExceptio
 ```
 
 
-Initierar ett nytt  FontAgrumentException ‑objekt.
+Initierar ett nytt FontAgrumentException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

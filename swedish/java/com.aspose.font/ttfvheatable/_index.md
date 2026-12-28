@@ -1,9 +1,9 @@
 ---
 title: "TtfVheaTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar hhea-tabell i TTF-teckensnittfilen."
+description: "Representerar hhea-tabellen i TTF-teckensnittsfilen."
 type: docs
-weight: 112
+weight: 123
 url: /sv/java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**
@@ -31,9 +31,9 @@ Representerar "hhea"-tabellen i TTF-typsnittsfilen.
 | [getMinTopSideBearing()](#getMinTopSideBearing--) | Hämtar MinTopSideBearing. |
 | [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | Hämtar MetricDataFormat. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getVersion()](#getVersion--) | Hämtar versionsnummer för den vertikala huvudtabellen. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getVersion()](#getVersion--) | Hämtar versionsnummer för den vertikala rubriktabellen. |
 | [getYMaxExtent()](#getYMaxExtent--) | Hämtar \_yMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -63,10 +63,10 @@ public short getAdvanceHeightMax()
 ```
 
 
-Hämtar AdvanceHeightMax. Det maximala avståndet för höjd i FUnits som finns i teckensnittet.
+Hämtar AdvanceHeightMax. Den maximala framstegshöjds-mätningen i FUnits som finns i teckensnittet.
 
 **Returns:**
-short - Det maximala avståndet för AdvanceHeightMax.
+kort - Den AdvanceHeightMax.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
@@ -76,7 +76,7 @@ public short getAscent()
 Hämtar Ascent. Avstånd i FUnits från mittlinjen till föregående radens \_descent.
 
 **Returns:**
-short - Ascent.
+kort - Den Ascent.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
@@ -86,7 +86,7 @@ public short getCaretOffset()
 Hämtar CaretOffset.
 
 **Returns:**
-short - CaretOffset.
+kort - Den CaretOffset.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
@@ -96,7 +96,7 @@ public short getCaretSlopeRise()
 Hämtar CaretSlopeRise.
 
 **Returns:**
-short - CaretSlopeRise.
+kort - Den CaretSlopeRise.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
@@ -106,7 +106,7 @@ public short getCaretSlopeRun()
 Hämtar CaretSlopeRun.
 
 **Returns:**
-short - CaretSlopeRun.
+kort - Den CaretSlopeRun.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -126,7 +126,7 @@ public short getDescent()
 Hämtar Descent. Avstånd i FUnits från mittlinjen till nästa radens \_ascent.
 
 **Returns:**
-short - Descent.
+kort - Den Descent.
 ### getLineGap() {#getLineGap--}
 ```
 public short getLineGap()
@@ -136,7 +136,7 @@ public short getLineGap()
 Hämtar LineGap. Det vertikala typografiska gapet för detta teckensnitt.
 
 **Returns:**
-short - LineGap.
+kort - Den LineGap.
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
@@ -146,17 +146,17 @@ public short getMetricDataFormat()
 Hämtar MetricDataFormat.
 
 **Returns:**
-short - MetricDataFormat.
+kort - Den MetricDataFormat.
 ### getMinBottomSideBearing() {#getMinBottomSideBearing--}
 ```
 public short getMinBottomSideBearing()
 ```
 
 
-Hämtar MinBottomSideBearing. Den minsta mätningen för botten sidbäring som finns i teckensnittet, i FUnits.
+Hämtar MinBottomSideBearing. Den minsta botten sidbärings-mätningen som finns i teckensnittet, i FUnits.
 
 **Returns:**
-short - MinBottomSideBearing.
+kort - Den MinBottomSideBearing.
 ### getMinTopSideBearing() {#getMinTopSideBearing--}
 ```
 public short getMinTopSideBearing()
@@ -173,7 +173,7 @@ public int getNumOfLongVerMetrics()
 ```
 
 
-Hämtar MetricDataFormat. Antalet framstegshöjder i den vertikala metriktabellen.
+Hämtar MetricDataFormat. Antal advance heights i den vertikala metriktabellen.
 
 **Returns:**
 int - Den MetricDataFormat.
@@ -193,7 +193,7 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
 java.lang.String - Taggen.
@@ -203,7 +203,7 @@ public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -213,7 +213,7 @@ public Version16Dot16 getVersion()
 ```
 
 
-Hämtar versionsnummer för den vertikala huvudtabellen.
+Hämtar versionsnummer för den vertikala rubriktabellen.
 
 **Returns:**
 [Version16Dot16](../../com.aspose.font/version16dot16) - The Version number of the vertical header table.

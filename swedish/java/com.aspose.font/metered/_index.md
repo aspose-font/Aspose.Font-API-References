@@ -1,9 +1,9 @@
 ---
-title: "Måttad"
+title: "Måttbaserad"
 second_title: "Aspose.Font för Java API-referens"
 description: "Tillhandahåller metoder för att ställa in mätad nyckel."
 type: docs
-weight: 64
+weight: 67
 url: /sv/java/com.aspose.font/metered/
 ---
 **Inheritance:**
@@ -16,7 +16,7 @@ Tillhandahåller metoder för att ställa in mätad nyckel.
 
 --------------------
 
-I det här exemplet kommer ett försök att ställa in mättad offentlig och privat nyckel att göras.
+I det här exemplet kommer ett försök att ställa in en mättad offentlig och privat nyckel att göras.
 
 ```
 The component jar file:
@@ -35,8 +35,8 @@ The component jar file:
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getConsumptionCredit()](#getConsumptionCredit--) | Hämtar konsumtionskredit |
-| [getConsumptionQuantity()](#getConsumptionQuantity--) | Hämtar konsumtionsfilens storlek |
+| [getConsumptionCredit()](#getConsumptionCredit--) | Hämtar förbrukningskredit |
+| [getConsumptionQuantity()](#getConsumptionQuantity--) | Hämtar förbrukningsfilens storlek |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -84,20 +84,20 @@ public static double getConsumptionCredit()
 ```
 
 
-Hämtar konsumtionskredit
+Hämtar förbrukningskredit
 
 **Returns:**
-double - konsumtionskvantitet
+double - förbrukningsmängd
 ### getConsumptionQuantity() {#getConsumptionQuantity--}
 ```
 public static double getConsumptionQuantity()
 ```
 
 
-Hämtar konsumtionsfilens storlek
+Hämtar förbrukningsfilens storlek
 
 **Returns:**
-double - konsumtionskvantitet
+double - förbrukningsmängd
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

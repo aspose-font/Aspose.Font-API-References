@@ -1,9 +1,9 @@
 ---
 title: "FontException"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar vanligt Font-bearbetningsrelaterat undantag."
+description: "Representerar vanligt Font-processrelaterat undantag."
 type: docs
-weight: 40
+weight: 42
 url: /sv/java/com.aspose.font/fontexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontException extends IllegalStateException
 ```
 
-Representerar vanligt Font-bearbetningsrelaterat undantag.
+Representerar vanligt Font-processrelaterat undantag.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FontException()](#FontException--) | Initierar nytt  FontException  objekt. |
-| [FontException(String message)](#FontException-java.lang.String-) | Initierar nytt  FontException  objekt. |
-| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Initierar nytt  FontException  objekt. |
+| [FontException()](#FontException--) | Initierar ett nytt FontException-objekt. |
+| [FontException(String message)](#FontException-java.lang.String-) | Initierar ett nytt FontException-objekt. |
+| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public FontException()
 ```
 
 
-Initierar nytt  FontException  objekt.
+Initierar ett nytt FontException-objekt.
 
 ### FontException(String message) {#FontException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontException(String message)
 ```
 
 
-Initierar nytt  FontException  objekt.
+Initierar ett nytt FontException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public FontException(String message, RuntimeException innerException)
 ```
 
 
-Initierar nytt  FontException  objekt.
+Initierar ett nytt FontException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

@@ -1,9 +1,9 @@
 ---
 title: "NameIndexDataProvider"
 second_title: "Aspose.Font för Java API-referens"
-description: "Tillhandahåller inställningar gemensamma för CFF-typsnitt."
+description: "Tillhandahåller inställningar gemensamma för CFF-teckensnitt."
 type: docs
-weight: 68
+weight: 71
 url: /sv/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 ```
 
-Tillhandahåller inställningar gemensamma för CFF-typsnitt.
+Tillhandahåller inställningar gemensamma för CFF-teckensnitt.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -25,19 +25,19 @@ Tillhandahåller inställningar gemensamma för CFF-typsnitt.
 
 | Metod | Beskrivning |
 | --- | --- |
-| [addName(String name)](#addName-java.lang.String-) | Lägger till ett typsnittsnamn i Name‑INDEX‑strukturen. |
+| [addName(String name)](#addName-java.lang.String-) | Lägger till ett fontnamn i Name INDEX‑strukturen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | Hämtar typsnittsnamn på angivet index. |
+| [get(int index)](#get-int-) | Hämtar fontnamnet på det angivna indexet. |
 | [getClass()](#getClass--) |  |
-| [getCount()](#getCount--) | Hämtar antalet objekt i CFF‑INDEX‑strukturen. |
-| [getName(int index)](#getName-int-) | Hämtar namn på typsnitt på angivet index. |
-| [getRawBytes()](#getRawBytes--) | Hämtar alla byte i CFF INDEX-strukturen. |
+| [getCount()](#getCount--) | Hämtar antalet objekt i CFF INDEX‑strukturen. |
+| [getName(int index)](#getName-int-) | Hämtar namnet på fonten på det angivna indexet. |
+| [getRawBytes()](#getRawBytes--) | Hämtar alla byte i CFF INDEX‑strukturen. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [removeName(int index)](#removeName-int-) | Tar bort namnet på det angivna indexet. |
-| [set(int index, String name)](#set-int-java.lang.String-) | Anger teckensnittets namn på det angivna indexet. |
-| [setName(String name, int index)](#setName-java.lang.String-int-) | Ställer in teckensnittets namn på det angivna indexet. |
+| [set(int index, String name)](#set-int-java.lang.String-) | Anger fontnamnet på det angivna indexet. |
+| [setName(String name, int index)](#setName-java.lang.String-int-) | Ställer in fontnamnet på det angivna indexet. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,7 +54,7 @@ public abstract void addName(String name)
 ```
 
 
-Lägger till ett teckensnittsnamn i Name INDEX-strukturen. Använd den här metoden med försiktighet eftersom varje teckensnittsnamn i CFF Name INDEX-strukturen måste ha en motsvarande DICT-struktur i Top DICT-indexet enligt CFF-specifikationen.
+Lägger till ett fontnamn i Name INDEX‑strukturen. Använd denna metod med försiktighet eftersom varje fontnamn i CFF Name INDEX‑strukturen måste ha en motsvarande DICT‑struktur i Top DICT‑indexet enligt CFF‑specifikationen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -82,15 +82,15 @@ public abstract String get(int index)
 ```
 
 
-Hämtar typsnittsnamn på angivet index.
+Hämtar fontnamnet på det angivna indexet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Teckensnittindex. |
+| index | int | Font‑index. |
 
 **Returns:**
-java.lang.String - Teckensnittsnamn.
+java.lang.String - Typsnittsnamn.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -107,7 +107,7 @@ public abstract int getCount()
 ```
 
 
-Hämtar antalet objekt i CFF‑INDEX‑strukturen.
+Hämtar antalet objekt i CFF INDEX‑strukturen.
 
 **Returns:**
 int
@@ -117,25 +117,25 @@ public abstract String getName(int index)
 ```
 
 
-Hämtar namn på typsnitt på angivet index.
+Hämtar namnet på fonten på det angivna indexet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Teckensnittindex. |
+| index | int | Font‑index. |
 
 **Returns:**
-java.lang.String - Teckensnittsnamnet.
+java.lang.String - Fontnamnet.
 ### getRawBytes() {#getRawBytes--}
 ```
 public abstract byte[] getRawBytes()
 ```
 
 
-Hämtar alla byte i CFF INDEX-strukturen.
+Hämtar alla byte i CFF INDEX‑strukturen.
 
 **Returns:**
-byte[] - Byte i CFF INDEX-strukturen
+byte[] - Byte i CFF INDEX‑strukturen
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -168,12 +168,12 @@ public abstract void removeName(int index)
 ```
 
 
-Tar bort namnet på det angivna indexet. Använd den här metoden med försiktighet eftersom varje teckensnittsnamn i CFF Name INDEX-strukturen måste ha en motsvarande DICT-struktur i Top DICT-indexet enligt CFF-specifikationen.
+Tar bort namnet på det angivna indexet. Använd denna metod med försiktighet eftersom varje fontnamn i CFF Name INDEX‑strukturen måste ha en motsvarande DICT‑struktur i Top DICT‑indexet enligt CFF‑specifikationen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Teckensnittindex. |
+| index | int | Font‑index. |
 
 ### set(int index, String name) {#set-int-java.lang.String-}
 ```
@@ -181,13 +181,13 @@ public abstract void set(int index, String name)
 ```
 
 
-Anger teckensnittets namn på det angivna indexet.
+Anger fontnamnet på det angivna indexet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Teckensnittindex. |
-| namn | java.lang.String | Teckensnittsnamn. |
+| index | int | Font‑index. |
+| namn | java.lang.String | Fontnamn. |
 
 ### setName(String name, int index) {#setName-java.lang.String-int-}
 ```
@@ -195,13 +195,13 @@ public abstract void setName(String name, int index)
 ```
 
 
-Ställer in teckensnittets namn på det angivna indexet.
+Ställer in fontnamnet på det angivna indexet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| namn | java.lang.String | Teckensnittsnamn. |
-| index | int | Teckensnittindex. |
+| namn | java.lang.String | Fontnamn. |
+| index | int | Font‑index. |
 
 ### toString() {#toString--}
 ```

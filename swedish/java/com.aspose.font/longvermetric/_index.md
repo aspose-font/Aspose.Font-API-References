@@ -1,7 +1,7 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar vertikal metrisk post."
+description: "Representerar vertikala måttpost."
 type: docs
 weight: 10
 url: /sv/java/com.aspose.font/ttfvmtxtable.longvermetric/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfVmtxTable.LongVerMetric
 ```
 
-Representerar vertikal metrisk post.
+Representerar vertikala måttpost.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -25,9 +25,9 @@ Representerar vertikal metrisk post.
 | [clone()](#clone--) |  |
 | [equals(TtfVmtxTable.LongVerMetric obj1, TtfVmtxTable.LongVerMetric obj2)](#equals-com.aspose.font.TtfVmtxTable.LongVerMetric-com.aspose.font.TtfVmtxTable.LongVerMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceHeight()](#getAdvanceHeight--) | Hämtar förskjutningshöjdvärdet. |
+| [getAdvanceHeight()](#getAdvanceHeight--) | Hämtar förskjutningshöjdsvärdet. |
 | [getClass()](#getClass--) |  |
-| [getTopSideBearing()](#getTopSideBearing--) | Hämtar top side bearing‑värdet. |
+| [getTopSideBearing()](#getTopSideBearing--) | Hämtar värdet för toppsidobäring. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -88,10 +88,10 @@ public int getAdvanceHeight()
 ```
 
 
-Hämtar förskjutningshöjdvärdet.
+Hämtar förskjutningshöjdsvärdet.
 
 **Returns:**
-int - Förskjutningshöjdvärdet.
+int - Förskjutningshöjdsvärdet.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,10 +108,10 @@ public short getTopSideBearing()
 ```
 
 
-Hämtar top side bearing‑värdet.
+Hämtar värdet för toppsidobäring.
 
 **Returns:**
-short - Top side bearing‑värdet.
+short - Värdet för toppsidobäring.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

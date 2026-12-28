@@ -1,9 +1,9 @@
 ---
 title: "SvgConversionException"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar fontkonverteringsundantag för SVG-format."
+description: "Representerar ett undantag för teckensnittskonvertering för SVG-format."
 type: docs
-weight: 76
+weight: 84
 url: /sv/java/com.aspose.font/svgconversionexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class SvgConversionException extends FontException
 ```
 
-Representerar teckensnittskonverteringsundantag för SVG-format. Undantaget kan kastas vid fel under teckensnittskonverteringsprocessen.
+Representerar Font-konverteringsundantag för SVG-format. Undantaget kan kastas vid fel under fontkonverteringsprocessen.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |

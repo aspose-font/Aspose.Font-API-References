@@ -1,7 +1,7 @@
 ---
 title: "CffFontMetrics"
 second_title: "Aspose.Font för Java API-referens"
-description: "Implementering av CFF-typsnittsmått"
+description: "Implementering av CFF-teckensnittsmått"
 type: docs
 weight: 21
 url: /sv/java/com.aspose.font/cfffontmetrics/
@@ -12,42 +12,42 @@ java.lang.Object, [com.aspose.font.FontMetrics](../../com.aspose.font/fontmetric
 public class CffFontMetrics extends FontMetrics
 ```
 
-Implementering av CFF-typsnittsmått
+Implementering av CFF-teckensnittsmått
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAscender()](#getAscender--) | Hämtar Ascender‑värdet. |
-| [getAscender(double fontSize)](#getAscender-double-) | Returnerar ascender för en specifik teckenstorlek. |
+| [getAscender()](#getAscender--) | Hämtar Ascender-värdet. |
+| [getAscender(double fontSize)](#getAscender-double-) | Returnerar ascender för specifik Font-storlek. |
 | [getClass()](#getClass--) |  |
-| [getDescender()](#getDescender--) | Hämtar Descender‑värdet. |
-| [getDescender(double fontSize)](#getDescender-double-) | Returnerar descender för en specifik teckenstorlek. |
-| [getFontBBox()](#getFontBBox--) | Hämtar FontBBox‑värdet. |
-| [getFontMatrix()](#getFontMatrix--) | Hämtar FontMatrix‑värdet. |
+| [getDescender()](#getDescender--) | Hämtar Descender-värdet. |
+| [getDescender(double fontSize)](#getDescender-double-) | Returnerar descender för specifik Font-storlek. |
+| [getFontBBox()](#getFontBBox--) | Hämtar FontBBox-värdet. |
+| [getFontMatrix()](#getFontMatrix--) | Hämtar FontMatrix-värdet. |
 | [getFontMatrixForGlyph(GlyphId glyphId)](#getFontMatrixForGlyph-com.aspose.font.GlyphId-) | Beräknar transformationsmatris för glyph som anges av id. |
 | [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | Returnerar glyf Bbox. |
 | [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | Returnerar glyfbredd. |
-| [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | Returnerar kerningvärde för glyfparet. |
-| [getLineGap()](#getLineGap--) | Hämtar LineGap-värde. |
-| [getTypoAscender()](#getTypoAscender--) | Hämtar TypoAscender-värde. |
-| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Returnerar typografisk ascender för specifik Font-storlek. |
-| [getTypoDescender()](#getTypoDescender--) | Hämtar TypoDescender-värde. |
-| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Returnerar typografisk descender för specifik fontstorlek. |
-| [getTypoLineGap()](#getTypoLineGap--) | Hämtar TypoLineGap-värde. |
-| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Returnerar radgap för specifik Font-storlek. |
-| [getUnitsPerEM()](#getUnitsPerEM--) | Hämtar UnitsPerEM-värde. |
+| [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | Returnerar kerningvärdet för glyfparet. |
+| [getLineGap()](#getLineGap--) | Hämtar LineGap-värdet. |
+| [getTypoAscender()](#getTypoAscender--) | Hämtar TypoAscender‑värdet. |
+| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Returnerar typografisk ascender för specifik Font size. |
+| [getTypoDescender()](#getTypoDescender--) | Hämtar TypoDescender‑värdet. |
+| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Returnerar typografisk descender för specifik font size. |
+| [getTypoLineGap()](#getTypoLineGap--) | Hämtar TypoLineGap‑värdet. |
+| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Returnerar radavstånd för specifik Font size. |
+| [getUnitsPerEM()](#getUnitsPerEM--) | Hämtar UnitsPerEM‑värdet. |
 | [hashCode()](#hashCode--) |  |
-| [isFixedPitch()](#isFixedPitch--) | Hämtar IsFixedPitch-värde. |
-| [measureString(String unicode, double fontSize)](#measureString-java.lang.String-double-) | Mäter sträng och returnerar strängbredd. |
+| [isFixedPitch()](#isFixedPitch--) | Hämtar IsFixedPitch‑värdet. |
+| [measureString(String unicode, double fontSize)](#measureString-java.lang.String-double-) | Mäter sträng och returnerar strängens bredd. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setAscender(double value)](#setAscender-double-) | Ställer in Ascender-värde. |
-| [setDescender(double value)](#setDescender-double-) | Ställer in Descender-värde. |
+| [setAscender(double value)](#setAscender-double-) | Ställer in Ascender‑värdet. |
+| [setDescender(double value)](#setDescender-double-) | Ställer in Descender‑värdet. |
 | [setGlyphWidth(GlyphId glyphId, double value)](#setGlyphWidth-com.aspose.font.GlyphId-double-) |  |
-| [setTypoAscender(double value)](#setTypoAscender-double-) | Ställer in TypoAscender-värde. |
-| [setTypoDescender(double value)](#setTypoDescender-double-) | Ställer in TypoDescender-värde. |
-| [setUnitsPerEM(long value)](#setUnitsPerEM-long-) | Ställer in UnitsPerEM-värde. |
+| [setTypoAscender(double value)](#setTypoAscender-double-) | Ställer in TypoAscender‑värdet. |
+| [setTypoDescender(double value)](#setTypoDescender-double-) | Ställer in TypoDescender‑värdet. |
+| [setUnitsPerEM(long value)](#setUnitsPerEM-long-) | Ställer in UnitsPerEM‑värdet. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -73,25 +73,25 @@ public double getAscender()
 ```
 
 
-Hämtar Ascender‑värdet.
+Hämtar Ascender-värdet.
 
 **Returns:**
-double - Ascender-värde.
+double - Ascender‑värde.
 ### getAscender(double fontSize) {#getAscender-double-}
 ```
 public double getAscender(double fontSize)
 ```
 
 
-Returnerar ascender för en specifik teckenstorlek.
+Returnerar ascender för specifik Font-storlek.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontSize | double | Fontstorlek. |
+| fontSize | double | Teckenstorlek. |
 
 **Returns:**
-double - Ascender-värde.
+double - Ascender‑värde.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,32 +108,32 @@ public double getDescender()
 ```
 
 
-Hämtar Descender‑värdet.
+Hämtar Descender-värdet.
 
 **Returns:**
-double - Descender-värde.
+double - Descender‑värde.
 ### getDescender(double fontSize) {#getDescender-double-}
 ```
 public double getDescender(double fontSize)
 ```
 
 
-Returnerar descender för en specifik teckenstorlek.
+Returnerar descender för specifik Font-storlek.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontSize | double | Fontstorlek. |
+| fontSize | double | Teckenstorlek. |
 
 **Returns:**
-double - Descender-värde.
+double - Descender‑värde.
 ### getFontBBox() {#getFontBBox--}
 ```
 public FontBBox getFontBBox()
 ```
 
 
-Hämtar FontBBox‑värdet.
+Hämtar FontBBox-värdet.
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - FontBBox value.
@@ -143,7 +143,7 @@ public TransformationMatrix getFontMatrix()
 ```
 
 
-Hämtar FontMatrix‑värdet.
+Hämtar FontMatrix-värdet.
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix) - FontMatrix value.
@@ -158,7 +158,7 @@ Beräknar transformationsmatris för glyph som anges av id.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyfidentifierare. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyfid‑identifierare. |
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix) - Glyph transformation matrix.
@@ -168,12 +168,12 @@ public FontBBox getGlyphBBox(GlyphId glyphId)
 ```
 
 
-Returnerar glyf Bbox. Returnerar FontBBox om BBox inte var definierad för glyfen. Kan åsidosättas av specifika teckenkodningsarvtagare.
+Returnerar glyph Bbox. Returnerar FontBBox om BBox inte var definierad för glyphen. Kan åsidosättas av specifika fontkodningsarvtagare.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyfidentifierare. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyfid‑identifierare. |
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - Glyph BBox.
@@ -183,83 +183,83 @@ public double getGlyphWidth(GlyphId glyphId)
 ```
 
 
-Returnerar glyph‑bredd. Kan åsidosättas av specifika Font‑kodnings‑ärvda klasser.
+Returnerar glyphbredd. Kan åsidosättas av specifika Font‑kodningsarvtagare.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyfidentifierare. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyfid‑identifierare. |
 
 **Returns:**
-double - Glyph-bredd.
+double - Glyfbredd.
 ### getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId) {#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-}
 ```
 public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 ```
 
 
-Returnerar kerningvärde för glyfparet.
+Returnerar kerningvärdet för glyfparet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| prevGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Första glyph i paret. |
-| nextGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Fontstorlek. |
+| prevGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Första glyfen i paret. |
+| nextGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Teckenstorlek. |
 
 **Returns:**
-double - Kerningvärde.
+double - Kerning‑värde.
 ### getLineGap() {#getLineGap--}
 ```
 public double getLineGap()
 ```
 
 
-Hämtar LineGap-värde.
+Hämtar LineGap-värdet.
 
 **Returns:**
-double - LineGap-värde.
+double - LineGap‑värde.
 ### getTypoAscender() {#getTypoAscender--}
 ```
 public double getTypoAscender()
 ```
 
 
-Hämtar TypoAscender-värde.
+Hämtar TypoAscender‑värdet.
 
 **Returns:**
-double - TypoAscender-värde.
+double - TypoAscender‑värde.
 ### getTypoAscender(double fontSize) {#getTypoAscender-double-}
 ```
 public double getTypoAscender(double fontSize)
 ```
 
 
-Returnerar typografisk ascender för specifik Font-storlek.
+Returnerar typografisk ascender för specifik Font size.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontSize | double | Fontstorlek. |
+| fontSize | double | Teckenstorlek. |
 
 **Returns:**
-double - Typographic ascender-värde.
+double - Typografisk ascender‑värde.
 ### getTypoDescender() {#getTypoDescender--}
 ```
 public double getTypoDescender()
 ```
 
 
-Hämtar TypoDescender-värde.
+Hämtar TypoDescender‑värdet.
 
 **Returns:**
-double - TypoDescender-värde.
+double - TypoDescender‑värde.
 ### getTypoDescender(double fontSize) {#getTypoDescender-double-}
 ```
 public double getTypoDescender(double fontSize)
 ```
 
 
-Returnerar typografisk descender för specifik fontstorlek.
+Returnerar typografisk descender för specifik font size.
 
 param fontSize teckenstorlek.
 
@@ -269,42 +269,42 @@ param fontSize teckenstorlek.
 | fontSize | double |  |
 
 **Returns:**
-double - Typographic descender-värde.
+double - Typografisk descender‑värde.
 ### getTypoLineGap() {#getTypoLineGap--}
 ```
 public double getTypoLineGap()
 ```
 
 
-Hämtar TypoLineGap-värde.
+Hämtar TypoLineGap‑värdet.
 
 **Returns:**
-double - TypoLineGap-värde.
+double - TypoLineGap‑värde.
 ### getTypoLineGap(double fontSize) {#getTypoLineGap-double-}
 ```
 public double getTypoLineGap(double fontSize)
 ```
 
 
-Returnerar radgap för specifik Font-storlek.
+Returnerar radavstånd för specifik Font size.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontSize | double | Fontstorlek. |
+| fontSize | double | Teckenstorlek. |
 
 **Returns:**
-double - Line gap-värde.
+double - Line gap‑värde.
 ### getUnitsPerEM() {#getUnitsPerEM--}
 ```
 public long getUnitsPerEM()
 ```
 
 
-Hämtar UnitsPerEM-värde.
+Hämtar UnitsPerEM‑värdet.
 
 **Returns:**
-long - UnitsPerEM-värde.
+long - UnitsPerEM‑värde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -321,23 +321,23 @@ public boolean isFixedPitch()
 ```
 
 
-Hämtar IsFixedPitch-värde.
+Hämtar IsFixedPitch‑värdet.
 
 **Returns:**
-boolean - IsFixedPitch-värde.
+boolean - IsFixedPitch‑värde.
 ### measureString(String unicode, double fontSize) {#measureString-java.lang.String-double-}
 ```
 public double measureString(String unicode, double fontSize)
 ```
 
 
-Mäter sträng och returnerar strängbredd.
+Mäter sträng och returnerar strängens bredd.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| unicode | java.lang.String | Unicode-sträng. |
-| fontSize | double | Fontstorlek. |
+| unicode | java.lang.String | Unicode‑sträng. |
+| fontSize | double | Teckenstorlek. |
 
 **Returns:**
 double - Strängbredd.
@@ -363,12 +363,12 @@ public void setAscender(double value)
 ```
 
 
-Ställer in Ascender-värde.
+Ställer in Ascender‑värdet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | double | Ascender-värde. |
+| värde | double | Ascender‑värde. |
 
 ### setDescender(double value) {#setDescender-double-}
 ```
@@ -376,12 +376,12 @@ public void setDescender(double value)
 ```
 
 
-Ställer in Descender-värde.
+Ställer in Descender‑värdet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | double | Descender-värde. |
+| värde | double | Descender‑värde. |
 
 ### setGlyphWidth(GlyphId glyphId, double value) {#setGlyphWidth-com.aspose.font.GlyphId-double-}
 ```
@@ -403,12 +403,12 @@ public void setTypoAscender(double value)
 ```
 
 
-Ställer in TypoAscender-värde.
+Ställer in TypoAscender‑värdet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | double | TypoAscender-värde. |
+| värde | double | TypoAscender‑värde. |
 
 ### setTypoDescender(double value) {#setTypoDescender-double-}
 ```
@@ -416,12 +416,12 @@ public void setTypoDescender(double value)
 ```
 
 
-Ställer in TypoDescender-värde.
+Ställer in TypoDescender‑värdet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | double | TypoDescender-värde. |
+| värde | double | TypoDescender‑värde. |
 
 ### setUnitsPerEM(long value) {#setUnitsPerEM-long-}
 ```
@@ -429,12 +429,12 @@ public void setUnitsPerEM(long value)
 ```
 
 
-Ställer in UnitsPerEM-värde.
+Ställer in UnitsPerEM‑värdet.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | long | UnitsPerEM-värde. |
+| värde | long | UnitsPerEM‑värde. |
 
 ### toString() {#toString--}
 ```

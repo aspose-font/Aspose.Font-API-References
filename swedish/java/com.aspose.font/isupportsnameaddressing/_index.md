@@ -1,9 +1,9 @@
 ---
 title: "ISupportsNameAddressing"
 second_title: "Aspose.Font för Java API-referens"
-description: "Definierar medlemmar som är specifika för kodningar som stöder glyfnamnadsadressering"
+description: "Definierar medlemmar som är specifika för kodningar som stödjer glyfnamnadsadressering"
 type: docs
-weight: 132
+weight: 143
 url: /sv/java/com.aspose.font/isupportsnameaddressing/
 ---```
 public interface ISupportsNameAddressing

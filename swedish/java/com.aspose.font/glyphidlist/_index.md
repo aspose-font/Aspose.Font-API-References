@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdList"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar lista över glyfid."
+description: "Representerar en lista med glyfid."
 type: docs
-weight: 51
+weight: 53
 url: /sv/java/com.aspose.font/glyphidlist/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class GlyphIdList extends ArrayList<GlyphId>
 ```
 
-Representerar lista över glyfid.
+Representerar en lista med glyfid.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -101,7 +101,7 @@ Lägger till glyph‑id i listan.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | glyph identifierare |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | glyph‑identifierare |
 
 **Returns:**
 boolean
@@ -179,7 +179,7 @@ Returnerar true om glyph‑id finns i listan.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | glyph identifierare |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | glyph‑identifierare |
 
 **Returns:**
 boolean - true om glyph‑id finns i listan, annars false
@@ -391,10 +391,10 @@ Tar bort glyph‑id från listan.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | glyph identifierare |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | glyph‑identifierare |
 
 **Returns:**
-boolean - true om objektet har tagits bort framgångsrikt; annars false
+boolean - true om objektet tas bort framgångsrikt; annars false
 ### remove(int arg0) {#remove-int-}
 ```
 public E remove(int arg0)

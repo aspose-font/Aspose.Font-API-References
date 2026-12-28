@@ -3,7 +3,7 @@ title: "NameRecord"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar NameRecord-strukturen i namntabellen"
 type: docs
-weight: 69
+weight: 72
 url: /sv/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class NameRecord
 ```
 
-Representerar NameRecord-struktur för 'name'-tabellen
+Representerar NameRecord‑struktur för 'name'-tabellen.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -28,7 +28,7 @@ Representerar NameRecord-struktur för 'name'-tabellen
 | [getNameId()](#getNameId--) | Hämtar namnidentifierare. |
 | [getPlatformId()](#getPlatformId--) | Hämtar plattformsidentifieringskod. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | Hämtar plattformspecifik kodningsidentifierare. |
-| [getString()](#getString--) | Hämtar strängen i stränglagringen som är relaterad till denna namnpost. |
+| [getString()](#getString--) | Hämtar strängen i stränglagringen som är relaterad till detta namnregister. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -113,10 +113,10 @@ public String getString()
 ```
 
 
-Hämtar strängen i stränglagringen som är relaterad till denna namnpost.
+Hämtar strängen i stränglagringen som är relaterad till detta namnregister.
 
 **Returns:**
-java.lang.String - Sträng i stränglagringen relaterad till denna namnpost.
+java.lang.String - Sträng i stränglagringen relaterad till detta namnregister.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,7 +1,7 @@
 ---
 title: "CffFontException"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar ett vanligt bearbetningsrelaterat undantag för typsnitt i CFF-format."
+description: "Representerar ett vanligt bearbetningsrelaterat undantag för teckensnitt i CFF-format."
 type: docs
 weight: 20
 url: /sv/java/com.aspose.font/cfffontexception/
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class CffFontException extends FontException
 ```
 
-Representerar ett vanligt bearbetningsrelaterat undantag för typsnitt i CFF-format.
+Representerar ett vanligt bearbetningsrelaterat undantag för teckensnitt i CFF-format.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [CffFontException()](#CffFontException--) | Initierar nytt CffFontException-objekt. |
-| [CffFontException(String message)](#CffFontException-java.lang.String-) | Initierar nytt CffFontException-objekt. |
-| [CffFontException(String message, RuntimeException innerException)](#CffFontException-java.lang.String-java.lang.RuntimeException-) | Initierar nytt CffFontException-objekt. |
+| [CffFontException()](#CffFontException--) | Initierar ett nytt CffFontException-objekt. |
+| [CffFontException(String message)](#CffFontException-java.lang.String-) | Initierar ett nytt CffFontException-objekt. |
+| [CffFontException(String message, RuntimeException innerException)](#CffFontException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt CffFontException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public CffFontException()
 ```
 
 
-Initierar nytt CffFontException-objekt.
+Initierar ett nytt CffFontException-objekt.
 
 ### CffFontException(String message) {#CffFontException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public CffFontException(String message)
 ```
 
 
-Initierar nytt CffFontException-objekt.
+Initierar ett nytt CffFontException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public CffFontException(String message, RuntimeException innerException)
 ```
 
 
-Initierar nytt CffFontException-objekt.
+Initierar ett nytt CffFontException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

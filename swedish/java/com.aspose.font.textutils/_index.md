@@ -14,7 +14,7 @@ Det **com.aspose.font.text.utils**-paketet tillhandahåller klasser och gränssn
 
 | Klass | Beskrivning |
 | --- | --- |
-| [TextUtilsFactory](../com.aspose.font.textutils/textutilsfactory) | Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt |
+| [TextUtilsFactory](../com.aspose.font.textutils/textutilsfactory) | Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt. |
 
 ## Gränssnitt
 

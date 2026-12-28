@@ -1,7 +1,7 @@
 ---
 title: "CffFontsSettings"
 second_title: "Aspose.Font för Java API-referens"
-description: "Tillhandahåller inställningar gemensamma för CFF-typsnitt."
+description: "Tillhandahåller inställningar gemensamma för CFF-teckensnitt."
 type: docs
 weight: 22
 url: /sv/java/com.aspose.font/cfffontssettings/
@@ -12,7 +12,7 @@ java.lang.Object
 public class CffFontsSettings
 ```
 
-Tillhandahåller inställningar gemensamma för CFF-typsnitt.
+Tillhandahåller inställningar gemensamma för CFF-teckensnitt.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -28,7 +28,7 @@ Tillhandahåller inställningar gemensamma för CFF-typsnitt.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | Specificerar strategin för att uppdatera strängar i CFF String INDEX‑strukturen. |
+| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | Anger strategin för att uppdatera strängar i CFF String INDEX‑strukturen. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -108,7 +108,7 @@ public void setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsSt
 ```
 
 
-Specificerar strategin för att uppdatera strängar i CFF String INDEX‑strukturen.
+Anger strategin för att uppdatera strängar i CFF String INDEX‑strukturen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

@@ -1,9 +1,9 @@
 ---
 title: "TtfHeadTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar huvudtabell för TTF-teckensnittsfilen."
+description: "Representerar huvudtabellen i TTF Font-filen."
 type: docs
-weight: 99
+weight: 108
 url: /sv/java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHeadTable extends TtfTableBase
 ```
 
-Representerar "head"-tabell i TTF-typsnittsfilen.
+Representerar "head"-tabellen i TTF-typsnittsfilen.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -20,10 +20,10 @@ Representerar "head"-tabell i TTF-typsnittsfilen.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getCheckSumAdjustment()](#getCheckSumAdjustment--) | Hämtar uint32 checkSumAdjustment. |
 | [getClass()](#getClass--) |  |
-| [getCreated()](#getCreated--) | Hämtar longDateTime skapad internationellt datum. |
-| [getFlags()](#getFlags--) | Hämtar uint16 flaggor. |
-| [getFontDirectionHint()](#getFontDirectionHint--) | Hämtar int16 fontDirectionHint. 0 Blandade riktade glyfer; 1 Endast starkt vänster-till-höger glyfer; 2 Som 1 men innehåller också neutrala; -1 Endast starkt höger-till-vänster glyfer; -2 Som -1 men innehåller också neutrala. |
-| [getFontRevision()](#getFontRevision--) | Hämtar fast fontRevision som satts av teckensnittstillverkaren. |
+| [getCreated()](#getCreated--) | Hämtar longDateTime för det skapade internationella datumet. |
+| [getFlags()](#getFlags--) | Hämtar uint16 flags. |
+| [getFontDirectionHint()](#getFontDirectionHint--) | Hämtar int16 fontDirectionHint. 0 Blandade riktade glyphs; 1 Endast starkt vänster‑till‑höger glyphs; 2 Som 1 men innehåller också neutrala; -1 Endast starkt höger‑till‑vänster glyphs; -2 Som -1 men innehåller också neutrala. |
+| [getFontRevision()](#getFontRevision--) | Hämta fast fontRevision som satts av teckensnittstillverkaren. |
 | [getGlyphDataFormat()](#getGlyphDataFormat--) | Hämtar int16 glyphDataFormat 0 för aktuellt format. |
 | [getIndexToLocFormat()](#getIndexToLocFormat--) | Hämtar int16 indexToLocFormat 0 för korta offset, 1 för långa. |
 | [getLowestRecPPEM()](#getLowestRecPPEM--) | Hämtar uint16 lowestRecPPEM minsta läsbara storlek i pixlar. |
@@ -31,14 +31,14 @@ Representerar "head"-tabell i TTF-typsnittsfilen.
 | [getMagicNumber()](#getMagicNumber--) | Hämtar uint32 magicNumber satt till 0x5F0F3CF5. |
 | [getModified()](#getModified--) | Hämtar longDateTime modifierat internationellt datum. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Hämtar uint16 unitsPerEM intervall från 64 till 16384. |
-| [getVersion()](#getVersion--) | Fast version 0x00010000 om (version 1.0). |
-| [getXMax()](#getXMax--) | Hämtar FWord xMax för alla glyf-begränsningsrutor. |
-| [getXMin()](#getXMin--) | Hämtar FWord xMin för alla glyf-begränsningsrutor. |
-| [getYMax()](#getYMax--) | Hämtar FWord yMax för alla glyf-begränsningsrutor. |
-| [getYMin()](#getYMin--) | Hämtar FWord yMin för alla glyf-begränsningsrutor. |
+| [getVersion()](#getVersion--) | Fixade \_version 0x00010000 om (\_version 1.0). |
+| [getXMax()](#getXMax--) | Hämtar FWord xMax för alla glyf‑begränsningsrutor. |
+| [getXMin()](#getXMin--) | Hämtar FWord xMin för alla glyf‑begränsningsrutor. |
+| [getYMax()](#getYMax--) | Hämtar FWord yMax för alla glyf‑begränsningsrutor. |
+| [getYMin()](#getYMin--) | Hämtar FWord yMin för alla glyf‑begränsningsrutor. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -67,7 +67,7 @@ public long getCheckSumAdjustment()
 ```
 
 
-Hämtar uint32 checkSumAdjustment. För att beräkna: sätt den till 0, beräkna kontrollsumman för 'head'-tabellen och placera den i tabellkatalogen, summera hela teckensnittet som uint32, och lagra sedan B1B0AFBA - summa. Kontrollsumman för 'head'-tabellen kommer inte att vara fel. Det är OK.
+Hämtar uint32 checkSumAdjustment. För att beräkna: sätt den till 0, beräkna kontrollsumman för 'head'-tabellen och placera den i tabellkatalogen, summera hela typsnittet som uint32, och lagra sedan B1B0AFBA - summa. Kontrollsumman för 'head'-tabellen blir inte fel. Det är OK.
 
 **Returns:**
 long - Uint32 checkSumAdjustment.
@@ -87,17 +87,17 @@ public Date getCreated()
 ```
 
 
-Hämtar longDateTime skapad internationellt datum.
+Hämtar longDateTime för det skapade internationella datumet.
 
 **Returns:**
-java.util.Date - LongDateTime skapad internationellt datum.
+java.util.Date - LongDateTime skapat internationellt datum.
 ### getFlags() {#getFlags--}
 ```
 public int getFlags()
 ```
 
 
-Hämtar uint16 flaggor.
+Hämtar uint16 flags.
 
 **Returns:**
 int - UInt16 flaggor.
@@ -107,7 +107,7 @@ public short getFontDirectionHint()
 ```
 
 
-Hämtar int16 fontDirectionHint. 0 Blandade riktade glyfer; 1 Endast starkt vänster-till-höger glyfer; 2 Som 1 men innehåller också neutrala; -1 Endast starkt höger-till-vänster glyfer; -2 Som -1 men innehåller också neutrala.
+Hämtar int16 fontDirectionHint. 0 Blandade riktade glyphs; 1 Endast starkt vänster‑till‑höger glyphs; 2 Som 1 men innehåller också neutrala; -1 Endast starkt höger‑till‑vänster glyphs; -2 Som -1 men innehåller också neutrala.
 
 **Returns:**
 short - Int16 fontDirectionHint.
@@ -117,10 +117,10 @@ public float getFontRevision()
 ```
 
 
-Hämtar fast fontRevision som satts av teckensnittstillverkaren.
+Hämta fast fontRevision som satts av teckensnittstillverkaren.
 
 **Returns:**
-float - Fast fontRevision satt av teckensnittstillverkaren.
+float - Fixed fontRevision satt av typsnittstillverkaren.
 ### getGlyphDataFormat() {#getGlyphDataFormat--}
 ```
 public short getGlyphDataFormat()
@@ -197,17 +197,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -227,50 +227,50 @@ public float getVersion()
 ```
 
 
-Fast version 0x00010000 om (version 1.0).
+Fixade \_version 0x00010000 om (\_version 1.0).
 
 **Returns:**
-float - Fast version 0x00010000 om (version 1.0).
+float - Fast \_version 0x00010000 om (\_version 1.0).
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()
 ```
 
 
-Hämtar FWord xMax för alla glyf-begränsningsrutor.
+Hämtar FWord xMax för alla glyf‑begränsningsrutor.
 
 **Returns:**
-short - FWord xMax för alla glyf‑begränsningsrutor.
+kort - FWord xMax för alla glyfbegränsningsrutor.
 ### getXMin() {#getXMin--}
 ```
 public short getXMin()
 ```
 
 
-Hämtar FWord xMin för alla glyf-begränsningsrutor.
+Hämtar FWord xMin för alla glyf‑begränsningsrutor.
 
 **Returns:**
-short - FWord xMin för alla glyf‑begränsningsrutor.
+kort - FWord xMin för alla glyfbegränsningsrutor.
 ### getYMax() {#getYMax--}
 ```
 public short getYMax()
 ```
 
 
-Hämtar FWord yMax för alla glyf-begränsningsrutor.
+Hämtar FWord yMax för alla glyf‑begränsningsrutor.
 
 **Returns:**
-short - FWord yMax för alla glyf‑begränsningsrutor.
+kort - FWord yMax för alla glyfbegränsningsrutor.
 ### getYMin() {#getYMin--}
 ```
 public short getYMin()
 ```
 
 
-Hämtar FWord yMin för alla glyf-begränsningsrutor.
+Hämtar FWord yMin för alla glyf‑begränsningsrutor.
 
 **Returns:**
-short - FWord yMin för alla glyf‑begränsningsrutor.
+kort - FWord yMin för alla glyfbegränsningsrutor.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

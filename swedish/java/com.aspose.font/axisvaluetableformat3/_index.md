@@ -26,8 +26,8 @@ Representerar Axis value table-format 3
 | [getAxisIndex()](#getAxisIndex--) | Hämtar nollbaserat index i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Hämtar fältet för flaggor i axelvärdestabellen. |
-| [getFormat()](#getFormat--) | Hämtar formatidentifierare (versionsnummer). |
-| [getLinkedValue()](#getLinkedValue--) | Det numeriska värdet för en stilkopplad mappning från detta värde. |
+| [getFormat()](#getFormat--) | Hämtar formatidentifierare (\_version-nummer). |
+| [getLinkedValue()](#getLinkedValue--) | Det numeriska värdet för en stil-länkad mappning från detta värde. |
 | [getValue()](#getValue--) | Det numeriska värdet för detta attributvärde. |
 | [getValueName()](#getValueName--) | Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [getValueNameId()](#getValueNameId--) | Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
@@ -53,7 +53,7 @@ Konstruktor
 | valueNameId | int | Namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde |
 | axisIndex | int | Spec: Nollbaserat index i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för. Måste vara mindre än designAxisCount. |
 | värde | float | Det numeriska värdet för detta attributvärde. |
-| linkedValue | float | Det numeriska värdet för en stilkopplad mappning från detta värde. |
+| linkedValue | float | Det numeriska värdet för en stil-länkad mappning från detta värde. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -106,20 +106,20 @@ public int getFormat()
 ```
 
 
-Hämtar formatidentifierare (versionsnummer).
+Hämtar formatidentifierare (\_version-nummer).
 
 **Returns:**
-int - Formatidentifieraren (versionsnummer).
+int - Formatidentifieraren (\_version-nummer).
 ### getLinkedValue() {#getLinkedValue--}
 ```
 public float getLinkedValue()
 ```
 
 
-Det numeriska värdet för en stilkopplad mappning från detta värde.
+Det numeriska värdet för en stil-länkad mappning från detta värde.
 
 **Returns:**
-float - Det numeriska värdet för en stilkopplad mappning från detta värde.
+float - Det numeriska värdet för en stil-länkad mappning från detta värde.
 ### getValue() {#getValue--}
 ```
 public float getValue()
@@ -139,7 +139,7 @@ public String getValueName()
 Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
@@ -149,7 +149,7 @@ public int getValueNameId()
 Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

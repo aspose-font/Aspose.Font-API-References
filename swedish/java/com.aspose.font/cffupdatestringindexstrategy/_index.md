@@ -3,7 +3,7 @@ title: "CffUpdateStringIndexStrategy"
 second_title: "Aspose.Font för Java API-referens"
 description: "Specificerar hur man lägger till strängar i CFF String INDEX-lagring."
 type: docs
-weight: 134
+weight: 145
 url: /sv/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-Anger hur man lägger till strängar i CFF String INDEX-lagring. När vi försöker lägga till en sträng i CFF String INDEX kan det uppstå en situation där denna sträng redan finns i String INDEX. Genom att använda alternativet SearchForDuplicates kan vi tvinga en sökning i String INDEX för att upptäcka om strängen redan finns eller inte. Detta tillvägagångssätt sparar utrymme i String INDEX-strukturen, men kräver mer tid för att lägga till strängen.
+Anger hur man lägger till strängar i CFF String INDEX‑lagring. När vi försöker lägga till en sträng i CFF String INDEX kan det uppstå en situation där denna sträng redan finns i String INDEX. Genom att använda alternativet SearchForDuplicates kan vi tvinga en sökning i String INDEX för att upptäcka om strängen redan finns eller inte. Detta tillvägagångssätt sparar utrymme i String INDEX‑strukturen, men kräver mer tid för att lägga till strängen.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
 | [AddStringAsIs](#AddStringAsIs) | Anger att inga kontroller för dubbletter ska utföras när en sträng läggs till. |
-| [SearchForDuplicates](#SearchForDuplicates) | Anger att sökningen efter den sträng som ska läggas till ska utföras i String INDEX-strukturen för att undvika att lägga till dubbletter. |
+| [SearchForDuplicates](#SearchForDuplicates) | Anger att sökningen efter strängen som ska läggas till ska utföras i String INDEX‑strukturen för att undvika att lägga till dubbletter. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -54,7 +54,7 @@ public static final CffUpdateStringIndexStrategy SearchForDuplicates
 ```
 
 
-Anger att sökningen efter den sträng som ska läggas till ska utföras i String INDEX-strukturen för att undvika att lägga till dubbletter.
+Anger att sökningen efter strängen som ska läggas till ska utföras i String INDEX‑strukturen för att undvika att lägga till dubbletter.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

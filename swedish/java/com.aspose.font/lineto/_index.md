@@ -1,9 +1,9 @@
 ---
 title: "LineTo"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar LineTo-operation."
+description: "Representerar LineTo‑operationen."
 type: docs
-weight: 61
+weight: 64
 url: /sv/java/com.aspose.font/lineto/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public class LineTo implements IPathSegment
 ```
 
-Representerar LineTo-operation.
+Representerar LineTo‑operationen.
 ## Metoder
 
 | Metod | Beskrivning |

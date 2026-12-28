@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.LongHorMetric"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar metrisk post."
+description: "Representerar måttpost."
 type: docs
 weight: 10
 url: /sv/java/com.aspose.font/ttfhmtxtable.longhormetric/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfHmtxTable.LongHorMetric
 ```
 
-Representerar metrisk post.
+Representerar måttpost.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -25,9 +25,9 @@ Representerar metrisk post.
 | [clone()](#clone--) |  |
 | [equals(TtfHmtxTable.LongHorMetric obj1, TtfHmtxTable.LongHorMetric obj2)](#equals-com.aspose.font.TtfHmtxTable.LongHorMetric-com.aspose.font.TtfHmtxTable.LongHorMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceWidth()](#getAdvanceWidth--) | Hämtar förskjutningsbreddvärde. |
+| [getAdvanceWidth()](#getAdvanceWidth--) | Hämtar värdet för förskjutningsbredd. |
 | [getClass()](#getClass--) |  |
-| [getLeftSideBearing()](#getLeftSideBearing--) | Hämtar värde för vänster sidbäring. |
+| [getLeftSideBearing()](#getLeftSideBearing--) | Hämtar värdet för vänster sidbäring. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -88,10 +88,10 @@ public int getAdvanceWidth()
 ```
 
 
-Hämtar förskjutningsbreddvärde.
+Hämtar värdet för förskjutningsbredd.
 
 **Returns:**
-int - Avancerad breddvärde.
+int - Värde för förskjutningsbredd.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,7 +108,7 @@ public short getLeftSideBearing()
 ```
 
 
-Hämtar värde för vänster sidbäring.
+Hämtar värdet för vänster sidbäring.
 
 **Returns:**
 short - Värde för vänster sidbäring.

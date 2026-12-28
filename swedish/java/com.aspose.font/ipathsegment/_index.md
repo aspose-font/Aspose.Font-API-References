@@ -1,9 +1,9 @@
 ---
 title: "IPathSegment"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar gränssnittet för ett godtyckligt vägsegment."
+description: "Representerar gränssnittet för alla vägsegment."
 type: docs
-weight: 131
+weight: 142
 url: /sv/java/com.aspose.font/ipathsegment/
 ---
 **All Implemented Interfaces:**
@@ -12,7 +12,7 @@ java.lang.Cloneable
 public interface IPathSegment extends Cloneable
 ```
 
-Representerar gränssnittet för ett godtyckligt vägsegment.
+Representerar gränssnittet för alla vägsegment.
 ## Metoder
 
 | Metod | Beskrivning |

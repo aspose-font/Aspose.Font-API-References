@@ -3,7 +3,7 @@ title: "GlyphUInt32Id"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar heltalsglyfid."
 type: docs
-weight: 55
+weight: 57
 url: /sv/java/com.aspose.font/glyphuint32id/
 ---
 **Inheritance:**
@@ -17,12 +17,12 @@ Representerar heltalsglyfid.
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [GlyphUInt32Id(long value)](#GlyphUInt32Id-long-) | Initierar ett nytt  GlyphUInt32Id  objekt. |
+| [GlyphUInt32Id(long value)](#GlyphUInt32Id-long-) | Initierar ett nytt GlyphUInt32Id-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | Returnerar true om Id:n är lika. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Returnerar true om Ids är lika. |
 | [getClass()](#getClass--) |  |
 | [getNotDefId()](#getNotDefId--) | Hämtar odefinierat glyph-id. |
 | [getValue()](#getValue--) | Hämtar int‑värdet för ID:t. |
@@ -34,8 +34,8 @@ Representerar heltalsglyfid.
 | [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Returnerar sant om två glyph-id:n inte är lika. |
 | [op_Inequality(GlyphUInt32Id obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Implementering av ojämlikhetsoperator. |
 | [setValue(long value)](#setValue-long-) | Sätter int‑värdet för ID:t. |
-| [toGlyphStringId()](#toGlyphStringId--) | Virtuell kastning till GlyphStringId. |
-| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Kasta GlyphId till GlyphUInt32Id |
+| [toGlyphStringId()](#toGlyphStringId--) | Virtuell cast till GlyphStringId. |
+| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Cast GlyphId till GlyphUInt32Id |
 | [toString()](#toString--) | Hämtar strängrepresentationen av heltalsvärdet. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -46,12 +46,12 @@ public GlyphUInt32Id(long value)
 ```
 
 
-Initierar ett nytt  GlyphUInt32Id  objekt.
+Initierar ett nytt GlyphUInt32Id-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | long | Glyfidentifierare. |
+| värde | long | Glyfid‑identifierare. |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -59,15 +59,15 @@ public boolean equals(Object obj)
 ```
 
 
-Returnerar true om Id:n är lika.
+Returnerar true om Ids är lika.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj | java.lang.Object | glyph identifierare att jämföra med |
+| obj | java.lang.Object | glyph‑identifierare att jämföra med |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -135,8 +135,8 @@ Returnerar sant om två glyph-id:n är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifierare att jämföra. |
-| obj2 | java.lang.Object | Andra glyph-identifierare att jämföra. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifieraren att jämföra. |
+| obj2 | java.lang.Object | Andra glyph-identifieraren att jämföra. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -155,7 +155,7 @@ Implementering av likhetsoperator.
 | obj2 | java.lang.Object | andra glyph‑identifieraren att jämföra |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### op_Inequality(GlyphId obj1, Object obj2) {#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-}
 ```
 public static boolean op_Inequality(GlyphId obj1, Object obj2)
@@ -167,8 +167,8 @@ Returnerar sant om två glyph-id:n inte är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifierare att jämföra. |
-| obj2 | java.lang.Object | Andra glyph-identifierare att jämföra. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifieraren att jämföra. |
+| obj2 | java.lang.Object | Andra glyph-identifieraren att jämföra. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -187,7 +187,7 @@ Implementering av ojämlikhetsoperator.
 | obj2 | java.lang.Object | andra glyph‑identifieraren att jämföra |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### setValue(long value) {#setValue-long-}
 ```
 public void setValue(long value)
@@ -199,7 +199,7 @@ Sätter int‑värdet för ID:t.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | long | Int‑värde för ID:t. |
+| värde | long | Int‑värdet för ID:t. |
 
 ### toGlyphStringId() {#toGlyphStringId--}
 ```
@@ -207,7 +207,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Virtuell cast till GlyphStringId. GlyphStringId återdefinierar för att returnera en instans.
+Virtuell cast till GlyphStringId. GlyphStringId åsidosätter för att returnera instansen.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null
@@ -217,7 +217,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Kasta GlyphId till GlyphUInt32Id
+Cast GlyphId till GlyphUInt32Id
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - this
@@ -230,7 +230,7 @@ public String toString()
 Hämtar strängrepresentationen av heltalsvärdet.
 
 **Returns:**
-java.lang.String – glyfidentifierare
+java.lang.String - glyfidens identifierare
 ### wait() {#wait--}
 ```
 public final void wait()

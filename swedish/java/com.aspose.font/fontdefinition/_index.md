@@ -3,7 +3,7 @@ title: "FontDefinition"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar definition av Font-filuppsättning."
 type: docs
-weight: 38
+weight: 40
 url: /sv/java/com.aspose.font/fontdefinition/
 ---
 **Inheritance:**
@@ -12,21 +12,21 @@ java.lang.Object
 public class FontDefinition
 ```
 
-Representerar definition av teckensnittfiluppsättning. Denna klass innehåller fält som inte är relaterade till teckensnittets interna data. Dessa fält beskriver teckensnittets placering och annan data som behövs för att ladda teckensnitt från någon teckensnittskälla (fil, minne, etc).
+Representerar Font-filuppsättningsdefinition. Denna klass innehåller fält som inte är relaterade till Font intern data. Dessa fält beskriver Font-placering och annan data som behövs för att ladda Font från någon Font-källa (fil, minne, etc).
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Skapar en enkel-fils teckensnittsdefinition. |
-| [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Skapar en enkel-fils teckensnittsdefinition. |
-| [FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Skapar en enkel-fils teckensnittsdefinition. |
-| [FontDefinition(FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en enkel-fils teckensnittsdefinition. |
-| [FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en enkel-fils teckensnittsdefinition. |
-| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en enkel-fils teckensnittsdefinition. |
-| [FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Skapar en flermodulig teckensnittsdefinition. |
-| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Skapar en flermodulig teckensnittsdefinition. |
-| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en flermodulig teckensnittsdefinition. |
-| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Skapar en flermodulig teckensnittsdefinition. |
+| [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Skapar en enkelfils Font-definition. |
+| [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Skapar en enkelfils Font-definition. |
+| [FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Skapar en enkelfils Font-definition. |
+| [FontDefinition(FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en enkelfils Font-definition. |
+| [FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en enkelfils Font-definition. |
+| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en enkelfils Font-definition. |
+| [FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Skapar en flermfils Font-definition. |
+| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Skapar en flermfils Font-definition. |
+| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Skapar en flermfils Font-definition. |
+| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Skapar en flermfils Font-definition. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -34,16 +34,16 @@ Representerar definition av teckensnittfiluppsättning. Denna klass innehåller 
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFileDefinitions()](#getFileDefinitions--) | Hämtar samling av fildefinitioner. |
-| [getFontName()](#getFontName--) | Returnerar teckensnittets namn. |
-| [getFontNames()](#getFontNames--) | Hämtar teckensnittens namn som en  MultiLanguageString . |
-| [getFontType()](#getFontType--) | Hämtar Font‑typ. |
-| [getPostscriptName()](#getPostscriptName--) | Hämtar postscript-teckensnittets namn. |
-| [getPostscriptNames()](#getPostscriptNames--) | Hämtar postscript-teckensnittens namn som en  MultiLanguageString . |
+| [getFontName()](#getFontName--) | Returnerar typsnittsnamn. |
+| [getFontNames()](#getFontNames--) | Hämtar typsnittsnamn som en  MultiLanguageString . |
+| [getFontType()](#getFontType--) | Hämtar teckensnittstyp. |
+| [getPostscriptName()](#getPostscriptName--) | Hämtar postscript-typsnittsnamn. |
+| [getPostscriptNames()](#getPostscriptNames--) | Hämtar postscript-typsnittsnamn som en  MultiLanguageString . |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | Returnerar FontDefinition för teckensnittets strömkälla och teckensnittstyp. |
-| [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | Returnerar FontDefinition för teckensnittfil och teckensnittstyp. |
+| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | Returnerar FontDefinition för typsnittströmkälla och typsnittstyp. |
+| [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | Returnerar FontDefinition för typsnittfil och typsnittstyp. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,14 +54,14 @@ public FontDefinition(FontType fontType, String fileExtension, StreamSource stre
 ```
 
 
-Skapar en enkel-fils teckensnittsdefinition.
+Skapar en enkelfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fileExtension | java.lang.String | Teckensnittfilens filändelse. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fileExtension | java.lang.String | Font-filändelse. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
 
 ### FontDefinition(FontType fontType, StreamSource streamSource) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-}
 ```
@@ -69,13 +69,13 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 ```
 
 
-Skapar en enkel-fils teckensnittsdefinition.
+Skapar en enkelfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
 
 ### FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource) {#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-}
 ```
@@ -83,15 +83,15 @@ public FontDefinition(String fontName, FontType fontType, String fileExtension, 
 ```
 
 
-Skapar en enkel-fils teckensnittsdefinition.
+Skapar en enkelfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | java.lang.String | Teckensnittsnamn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fileExtension | java.lang.String | Teckensnittfilens filändelse. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
+| fontName | java.lang.String | Fontnamn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fileExtension | java.lang.String | Font-filändelse. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
 
 ### FontDefinition(FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
 ```
@@ -99,12 +99,12 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 ```
 
 
-Skapar en enkel-fils teckensnittsdefinition.
+Skapar en enkelfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
@@ -113,13 +113,13 @@ public FontDefinition(String fontName, FontType fontType, FontFileDefinition fil
 ```
 
 
-Skapar en enkel-fils teckensnittsdefinition.
+Skapar en enkelfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | java.lang.String | Teckensnittsnamn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontName | java.lang.String | Fontnamn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
@@ -128,14 +128,14 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 ```
 
 
-Skapar en enkel-fils teckensnittsdefinition.
+Skapar en enkelfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | java.lang.String | Teckensnittsnamn. |
-| postscriptName | java.lang.String | Postscript-teckensnittets namn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontName | java.lang.String | Fontnamn. |
+| postscriptName | java.lang.String | Postscript Font-namn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
@@ -144,12 +144,12 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 ```
 
 
-Skapar en flermodulig teckensnittsdefinition.
+Skapar en flermfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Array av FontFileDefinition-objekt. |
 
 ### FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
@@ -158,14 +158,14 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 ```
 
 
-Skapar en flermodulig teckensnittsdefinition.
+Skapar en flermfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | java.lang.String | Teckensnittsnamn. |
-| postscriptName | java.lang.String | Postscript-teckensnittets namn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontName | java.lang.String | Fontnamn. |
+| postscriptName | java.lang.String | Postscript Font-namn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Array av FontFileDefinition-objekt. |
 
 ### FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
@@ -174,14 +174,14 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 ```
 
 
-Skapar en flermodulig teckensnittsdefinition.
+Skapar en flermfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Teckensnittsnamn. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript-teckensnittsnamn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Font-namn. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript Font-namn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
@@ -190,14 +190,14 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 ```
 
 
-Skapar en flermodulig teckensnittsdefinition.
+Skapar en flermfils Font-definition.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Teckensnittsnamn. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript-teckensnittsnamn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Font-namn. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript Font-namn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Array av FontFileDefinition-objekt. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -241,17 +241,17 @@ public String getFontName()
 ```
 
 
-Returnerar teckensnittets namn.
+Returnerar typsnittsnamn.
 
 **Returns:**
-java.lang.String - Teckensnittsnamn.
+java.lang.String - Typsnittsnamn.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
 ```
 
 
-Hämtar teckensnittens namn som en  MultiLanguageString .
+Hämtar typsnittsnamn som en  MultiLanguageString .
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names as a  MultiLanguageString .
@@ -261,7 +261,7 @@ public FontType getFontType()
 ```
 
 
-Hämtar Font‑typ.
+Hämtar teckensnittstyp.
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -271,17 +271,17 @@ public String getPostscriptName()
 ```
 
 
-Hämtar postscript-teckensnittets namn.
+Hämtar postscript-typsnittsnamn.
 
 **Returns:**
-java.lang.String - Postscript-teckensnittets namn.
+java.lang.String – Postscript‑teckensnittnamn.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Hämtar postscript-teckensnittens namn som en  MultiLanguageString .
+Hämtar postscript-typsnittsnamn som en  MultiLanguageString .
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names as a  MultiLanguageString .
@@ -317,13 +317,13 @@ public static FontDefinition open(StreamSource source, FontType fontType)
 ```
 
 
-Returnerar FontDefinition för teckensnittets strömkälla och teckensnittstyp.
+Returnerar FontDefinition för typsnittströmkälla och typsnittstyp.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| source | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| source | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 
 **Returns:**
 [FontDefinition](../../com.aspose.font/fontdefinition) - FontDefinition.
@@ -333,13 +333,13 @@ public static FontDefinition open(String fileName, FontType fontType)
 ```
 
 
-Returnerar FontDefinition för teckensnittfil och teckensnittstyp.
+Returnerar FontDefinition för typsnittfil och typsnittstyp.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fileName | java.lang.String | Fontfilnamn. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
+| fileName | java.lang.String | Teckensnittfilnamn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
 
 **Returns:**
 [FontDefinition](../../com.aspose.font/fontdefinition) - FontDefinition.

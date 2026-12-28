@@ -22,7 +22,7 @@ Representerar en uppsättning alfabet som stöds för Morse-kod
 | [Greek](#Greek) | Det grekiska morsekodalfabetet. |
 | [Hebrew](#Hebrew) | Det hebreiska kodalfabetet. |
 | [Kurdish](#Kurdish) | Det kurdiska kodalfabetet. |
-| [Latin](#Latin) | Det latinska morsekodalfabetet. |
+| [Latin](#Latin) | Det latinska Morse-kodalfabetet. |
 | [Persian](#Persian) | Det persiska (Farsi) kodalfabetet. |
 | [Portuguese](#Portuguese) | Det portugisiska kodalfabetet. |
 ## Metoder
@@ -92,7 +92,7 @@ public static final MorseAlphabets Latin
 ```
 
 
-Det latinska morsekodalfabetet.
+Det latinska Morse-kodalfabetet.
 
 ### Persian {#Persian}
 ```

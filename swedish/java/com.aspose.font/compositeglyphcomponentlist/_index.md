@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponentList"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar lista över komponenter för sammansatta glyfer."
+description: "Representerar lista över komponenter för sammansatt glyph."
 type: docs
 weight: 27
 url: /sv/java/com.aspose.font/compositeglyphcomponentlist/
@@ -12,7 +12,7 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class CompositeGlyphComponentList extends ArrayList<CompositeGlyphComponent>
 ```
 
-Representerar lista över komponenter för sammansatta glyfer.
+Representerar lista över komponenter för sammansatt glyph.
 ## Metoder
 
 | Metod | Beskrivning |

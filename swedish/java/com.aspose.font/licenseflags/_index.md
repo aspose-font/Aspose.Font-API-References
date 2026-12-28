@@ -1,9 +1,9 @@
 ---
-title: "Licensflaggor"
+title: "LicenseFlags"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar ett hjälparomslag för inbäddningsflaggor från OS/2-tabellfältet fsType."
+description: "Representerar ett hjälparpaket för inbäddningsflaggor från OS/2-tabellfältet fsType."
 type: docs
-weight: 59
+weight: 62
 url: /sv/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -19,16 +19,16 @@ Representerar en hjälparwrapper för inbäddningsflaggor från 'OS/2'-tabellen 
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFSType()](#getFSType--) | Hämtar rått fsType-värde från OS/2-tabellen eller 0 om detta fält inte finns i tabellen. |
+| [getFSType()](#getFSType--) | Hämtar råt fsType-värde från OS/2-tabellen eller 0 om detta fält inte finns i tabellen. |
 | [hashCode()](#hashCode--) |  |
 | [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | Detekterar om fsType tillåter BitmapOnly-inbäddning. |
-| [isEditableEmbedding()](#isEditableEmbedding--) | Detekterar om fsType tillåter Editable-inbäddning. |
+| [isEditableEmbedding()](#isEditableEmbedding--) | Detekterar om fsType tillåter redigerbar inbäddning. |
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | Returnerar true om fsType-flaggan saknas i 'OS/2'-tabellen. |
-| [isInstallableEmbedding()](#isInstallableEmbedding--) | Detekterar om fsType är Installable-inbäddning. |
+| [isInstallableEmbedding()](#isInstallableEmbedding--) | Detekterar om fsType är installabel inbäddning. |
 | [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | Detekterar om fsType tillåter NoSubsetting-inbäddning. |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Detekterar om fsType tillåter Preview and Print-inbäddning. |
-| [isReservedType()](#isReservedType--) | Detekterar om reserverad bit (bit 0) är satt för fsType. |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Detekterar om fsType är Restricted License-inbäddning. |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Detekterar om fsType tillåter förhandsgranskning och utskrifts-inbäddning. |
+| [isReservedType()](#isReservedType--) | Detekterar om den reserverade biten (bit 0) är satt för fsType. |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Detekterar om fsType är begränsad licens-inbäddning. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -66,7 +66,7 @@ public int getFSType()
 ```
 
 
-Hämtar rått fsType-värde från OS/2-tabellen eller 0 om detta fält inte finns i tabellen.
+Hämtar råt fsType-värde från OS/2-tabellen eller 0 om detta fält inte finns i tabellen.
 
 **Returns:**
 int - Rått fsType-värde från OS/2-tabellen eller 0 om detta fält inte finns i tabellen.
@@ -96,7 +96,7 @@ public boolean isEditableEmbedding()
 ```
 
 
-Detekterar om fsType tillåter Editable-inbäddning.
+Detekterar om fsType tillåter redigerbar inbäddning.
 
 **Returns:**
 boolean - Detekterar om fsType tillåter redigerbar inbäddning.
@@ -109,17 +109,17 @@ public boolean isFSTypeAbsent()
 Returnerar true om fsType-flaggan saknas i 'OS/2'-tabellen.
 
 **Returns:**
-boolean - Sant om fsType-flaggan saknas i 'OS/2'-tabellen.
+boolean - True om fsType-flaggan saknas i 'OS/2'-tabellen.
 ### isInstallableEmbedding() {#isInstallableEmbedding--}
 ```
 public boolean isInstallableEmbedding()
 ```
 
 
-Detekterar om fsType är Installable-inbäddning.
+Detekterar om fsType är installabel inbäddning.
 
 **Returns:**
-boolean - Detekterar om fsType är installerbar inbäddning.
+boolean - Detekterar om fsType är installabel inbäddning.
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
@@ -129,37 +129,37 @@ public boolean isNoSubsettingEmbedding()
 Detekterar om fsType tillåter NoSubsetting-inbäddning.
 
 **Returns:**
-boolean - Detekterar om fsType tillåter inbäddning utan delmängdsindelning.
+boolean - Detekterar om fsType tillåter NoSubsetting-inbäddning.
 ### isPreviewAndPrintEmbedding() {#isPreviewAndPrintEmbedding--}
 ```
 public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-Detekterar om fsType tillåter Preview and Print-inbäddning.
+Detekterar om fsType tillåter förhandsgranskning och utskrifts-inbäddning.
 
 **Returns:**
-boolean - Detekterar om fsType tillåter förhandsgranskning och utskriftsinbäddning.
+boolean - Detekterar om fsType tillåter förhandsgranskning och utskrifts-inbäddning.
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
 ```
 
 
-Detekterar om reserverad bit (bit 0) är satt för fsType.
+Detekterar om den reserverade biten (bit 0) är satt för fsType.
 
 **Returns:**
-boolean - Detekterar om reserverad bit (bit 0) är satt för fsType.
+boolean - Detekterar om den reserverade biten (bit 0) är satt för fsType.
 ### isRestrictedLicenseEmbedding() {#isRestrictedLicenseEmbedding--}
 ```
 public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-Detekterar om fsType är Restricted License-inbäddning.
+Detekterar om fsType är begränsad licens-inbäddning.
 
 **Returns:**
-boolean - Detekterar om fsType är inbäddning med begränsad licens.
+boolean - Detekterar om fsType är begränsad licens-inbäddning.
 ### notify() {#notify--}
 ```
 public final native void notify()

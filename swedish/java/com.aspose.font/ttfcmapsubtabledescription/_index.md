@@ -1,7 +1,7 @@
 ---
 title: "TtfCMapTable.TtfCMapSubtableDescription"
 second_title: "Aspose.Font för Java API-referens"
-description: "Tillhandahåller kort information om CMap-undertabell."
+description: "Tillhandahåller kort information om CMap-subtabell."
 type: docs
 weight: 10
 url: /sv/java/com.aspose.font/ttfcmaptable.ttfcmapsubtabledescription/
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract static class TtfCMapTable.TtfCMapSubtableDescription
 ```
 
-Tillhandahåller kort information om CMap-undertabell.
+Tillhandahåller kort information om CMap-subtabell.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -63,7 +63,7 @@ public int getFormat()
 Hämtar subtabellformat.
 
 **Returns:**
-int - subtabellformat.
+int - Subtabellformat.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()
@@ -73,7 +73,7 @@ public int getPlatformId()
 Hämtar plattforms-ID.
 
 **Returns:**
-int - plattforms-ID.
+int - Plattforms-ID.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -83,7 +83,7 @@ public int getPlatformSpecificId()
 Hämtar plattformspecifik kodnings-ID.
 
 **Returns:**
-int - plattformspecifik kodnings-ID.
+int - Plattformspecifik kodnings-ID.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

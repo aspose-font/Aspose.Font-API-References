@@ -3,7 +3,7 @@ title: "GlyphRendererBase"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar basklass för glyfrenderare."
 type: docs
-weight: 53
+weight: 55
 url: /sv/java/com.aspose.font/glyphrendererbase/
 ---
 **Inheritance:**
@@ -25,12 +25,12 @@ Representerar basklass för glyfrenderare.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | Renderar glyf. |
-| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renderar glyf, ett mål med den här överlagrade versionen - att användas med cache för glyfer. |
-| [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | Renderar glyf. |
-| [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | Renderar glyf |
-| [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | Renderar glyf. |
-| [renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renderar glyf med en oberoende glyfväg. |
+| [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | Renderar glyph. |
+| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renderar glyph, ett mål med denna överlagrade \_version - att användas med cache för glyphs. |
+| [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | Renderar glyph. |
+| [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | Renderar glyph |
+| [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | Renderar glyph. |
+| [renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renderar glyph med en oberoende glyph-sökväg. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -92,13 +92,13 @@ public void renderGlyph(IFont font, GlyphId glyphId)
 ```
 
 
-Renderar glyf.
+Renderar glyph.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | Typsnittet som innehåller glyfen. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysiskt glyfindex i typsnittet. Observera att detta inte är en Unicode. |
+| font | [IFont](../../com.aspose.font/ifont) | Fonten som innehåller glyphen. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysisk glyph-index i Font. Observera att detta inte är en unicode. |
 
 ### renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-}
 ```
@@ -106,15 +106,15 @@ public void renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, Transformation
 ```
 
 
-Renderar glyf, ett mål med den här överlagrade versionen - att användas med cache för glyfer.
+Renderar glyph, ett mål med denna överlagrade \_version - att användas med cache för glyphs.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | Typsnittet som innehåller glyfen. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysiskt glyfindex i typsnittet. Observera att detta inte är en Unicode. |
-| glyph | [Glyph](../../com.aspose.font/glyph) | Glyf att rendera. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyfkoordinater. |
+| font | [IFont](../../com.aspose.font/ifont) | Fonten som innehåller glyphen. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysisk glyph-index i Font. Observera att detta inte är en unicode. |
+| glyph | [Glyph](../../com.aspose.font/glyph) | Glyph att rendera. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyph-koordinater. |
 
 ### renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-}
 ```
@@ -122,14 +122,14 @@ public void renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphP
 ```
 
 
-Renderar glyf.
+Renderar glyph.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | Typsnittet som innehåller glyfen. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysiskt glyfindex i typsnittet. Observera att detta inte är en Unicode. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyfkoordinater. |
+| font | [IFont](../../com.aspose.font/ifont) | Fonten som innehåller glyphen. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysisk glyph-index i Font. Observera att detta inte är en unicode. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyph-koordinater. |
 
 ### renderGlyph(IFont font, long glyphIndex) {#renderGlyph-com.aspose.font.IFont-long-}
 ```
@@ -137,13 +137,13 @@ public void renderGlyph(IFont font, long glyphIndex)
 ```
 
 
-Renderar glyf
+Renderar glyph
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | Typsnittet som innehåller glyfen. |
-| glyphIndex | long | Fysiskt glyfindex i typsnittet. Observera att detta inte är en Unicode. |
+| font | [IFont](../../com.aspose.font/ifont) | Fonten som innehåller glyphen. |
+| glyphIndex | long | Fysisk glyph-index i Font. Observera att detta inte är en unicode. |
 
 ### renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-}
 ```
@@ -151,14 +151,14 @@ public void renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphP
 ```
 
 
-Renderar glyf.
+Renderar glyph.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | Typsnittet som innehåller glyfen. |
-| glyphIndex | long | Fysiskt glyfindex i typsnittet. Observera att detta inte är en Unicode. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyfkoordinater. |
+| font | [IFont](../../com.aspose.font/ifont) | Fonten som innehåller glyphen. |
+| glyphIndex | long | Fysisk glyph-index i Font. Observera att detta inte är en unicode. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyph-koordinater. |
 
 ### renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix) {#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-}
 ```
@@ -166,15 +166,15 @@ public void renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph,
 ```
 
 
-Ritar tecknet med en oberoende teckenväg. RenderGlyph()-funktionfamiljen ändrar teckenvägen vid rendering. Detta leder till att tecknet måste laddas om igen. Funktionen använder en kopia av teckenvägen och ändrar inte den ursprungliga teckenvägen, så samma tecken kan återanvändas flera gånger. Denna version av funktionen är avsedd för användning med en cache av tecken.
+Renderar glyph med en oberoende glyph-sökväg. RenderGlyph()-funktionsfamiljen ändrar glyph-sökvägen vid rendering. Detta leder till att glyphen måste laddas om igen. Denna \_version av funktionen är avsedd för användning med cache för glyphs.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| font | [IFont](../../com.aspose.font/ifont) | Typsnittet som innehåller glyfen. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysiskt glyfindex i typsnittet. Observera att detta inte är en Unicode. |
-| glyph | [Glyph](../../com.aspose.font/glyph) | Glyf att rendera. |
-| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyfkoordinater. |
+| font | [IFont](../../com.aspose.font/ifont) | Fonten som innehåller glyphen. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Fysisk glyph-index i Font. Observera att detta inte är en unicode. |
+| glyph | [Glyph](../../com.aspose.font/glyph) | Glyph att rendera. |
+| glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matris som tillämpas på glyph-koordinater. |
 
 ### toString() {#toString--}
 ```
