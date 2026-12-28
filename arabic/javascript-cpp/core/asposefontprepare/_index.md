@@ -1,12 +1,12 @@
 ---
 title: "AsposeFontPrepare"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "حفظ الـ BLOB في نظام الملفات الذاكرة (Memory FS) للمعالجة."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "حفظ الـ BLOB في نظام الملفات الذاكرة للمعالجة."
 type: docs
 url: /ar/javascript-cpp/core/asposefontprepare/
 ---
 
-_احفظ الـ BLOB في نظام الملفات الذاكرة للمعالجة._
+_احفظ BLOB في نظام الملفات الذاكرة للمعالجة._
 
 ```js
 function AsposeFontPrepare(

@@ -1,7 +1,7 @@
 ---
 title: "الدوال الأساسية"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "الدوال الأساسية للعمل مع ملفات Font."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "الدوال الأساسية للعمل مع ملفات الخط."
 type: docs
 url: /ar/javascript-cpp/core/
 ---
@@ -10,12 +10,12 @@ url: /ar/javascript-cpp/core/
 
 | الاسم | الوصف |
 | -------------- | -------------- |
-| [AsposeFontPrepare](./asposefontprepare/) | حفظ الـ BLOB في نظام الملفات الذاكرة (Memory FS) للمعالجة. |
-| [AsposeFontPrepareBase64](./asposefontpreparebase64/) | حفظ الـ BLOB الممثل كسلسلة نصية في نظام الملفات الذاكرة (Memory FS) للمعالجة. |
+| [AsposeFontPrepare](./asposefontprepare/) | حفظ الـ BLOB في نظام الملفات الذاكرة للمعالجة. |
+| [AsposeFontPrepareBase64](./asposefontpreparebase64/) | حفظ تمثيل السلسلة كـ BLOB في نظام الملفات الذاكرة للمعالجة. |
 
 ## Detailed Description
 
-الدوال الأساسية للعمل مع ملفات Font.
+الدوال الأساسية للعمل مع ملفات الخط.
 
 ```js
 /* Web Worker*/

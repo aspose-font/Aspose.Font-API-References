@@ -1,7 +1,7 @@
 ---
 title: "DownloadFile"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "إنشاء رابط في HTML لتحميل الملف."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "إنشاء رابط في HTML لتنزيل الملف."
 type: docs
 url: /ar/javascript-cpp/misc/downloadfile/
 ---

@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToTTF"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "يقوم بتحويل الخط إلى تنسيق ttf"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "يحوِّل الخط إلى تنسيق ttf"
 type: docs
 weight: 10
 url: /ar/javascript-cpp/convert/asposefontconverttottf/
 ---
 ## AsposeFontConvertToTTF function
 
-يقوم بتحويل الخط إلى تنسيق TTF.
+يحوِّل الخط إلى تنسيق TTF.
 
 ```js
 function AsposeFontConvertToTTF(
@@ -31,7 +31,7 @@ function AsposeFontConvertToTTF(
 | ----- | ----------- |
 |  | errorCode | رمز الخطأ (0 لا خطأ) |
 |  | errorText | نص الخطأ ("" لا خطأ) |
-|  | fileNameResult | اسم ملف النتيجة |
+|  | اسم ملف النتيجة | انظر أيضًا |
 
 ### أمثلة
 
@@ -82,7 +82,7 @@ function AsposeFontConvertToTTF(
 
 ```
 
-### انظر أيضًا
+### AsposeFontGetInfo
 
 * function [AsposeFontConvert](../asposefontconvert/)
 * enum [FontType](../../enumerations/fonttype/)
