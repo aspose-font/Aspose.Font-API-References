@@ -1,9 +1,9 @@
 ---
 title: "TtcFontFileDefinition"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTC 字体的文件定义。"
 type: docs
-weight: 79
+weight: 87
 url: /zh/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
@@ -26,7 +26,7 @@ public class TtcFontFileDefinition extends FontFileDefinition
 | [getClass()](#getClass--) |  |
 | [getFileExtension()](#getFileExtension--) | 获取文件扩展名。 |
 | [getFileName()](#getFileName--) | 获取文件名。 |
-| [getFontIndex()](#getFontIndex--) | 获取 TTC Font 中的字体索引。 |
+| [getFontIndex()](#getFontIndex--) | 获取 TTC 字体内部的字体索引。 |
 | [getOffset()](#getOffset--) | 获取流中的偏移量。 |
 | [getStreamSource()](#getStreamSource--) | 获取流源。 |
 | [hashCode()](#hashCode--) |  |
@@ -47,10 +47,10 @@ public TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource s
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontIndex | int | TTC font collection 中字体的索引。 |
+| fontIndex | int | TTC 字体集合中字体的索引。 |
 | fileExtension | java.lang.String | 字体文件集合的扩展名。 |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | 字体文件集合的来源。 |
-| 偏移量 | long | 字体文件集合中字体数据的偏移量，参见 OpenType 字体文件规范中的 TTC 头部、偏移表。 |
+| offset | long | 字体文件集合中字体数据的偏移量，参见 OpenType 字体文件规范中的 TTC Header、Offset Table。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -103,7 +103,7 @@ public long getFontIndex()
 ```
 
 
-获取 TTC Font 中的字体索引。
+获取 TTC 字体内部的字体索引。
 
 **Returns:**
 long - TTC 字体中的字体索引。
@@ -116,7 +116,7 @@ public long getOffset()
 获取流中的偏移量。
 
 **Returns:**
-long - 流中的偏移量。
+long - 流内部的偏移量。
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()

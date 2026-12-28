@@ -1,9 +1,9 @@
 ---
 title: "EncodingException"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示编码异常。"
 type: docs
-weight: 30
+weight: 31
 url: /zh/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class EncodingException extends FontException
 ```
 
-表示编码异常。该异常可能在编码/解码文本出现问题时抛出。
+表示编码异常。若在编码/解码文本时出现问题，则可能抛出此异常。
 ## 构造函数
 
 | 构造函数 | 描述 |
 | --- | --- |
-| [EncodingException()](#EncodingException--) | 初始化新的  EncodingException  对象。 |
-| [EncodingException(String message)](#EncodingException-java.lang.String-) | 初始化新的  EncodingException  对象。 |
-| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | 初始化新的  EncodingException  对象。 |
+| [EncodingException()](#EncodingException--) | 初始化新的 EncodingException 对象。 |
+| [EncodingException(String message)](#EncodingException-java.lang.String-) | 初始化新的 EncodingException 对象。 |
+| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | 初始化新的 EncodingException 对象。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -51,7 +51,7 @@ public EncodingException()
 ```
 
 
-初始化新的  EncodingException  对象。
+初始化新的 EncodingException 对象。
 
 ### EncodingException(String message) {#EncodingException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public EncodingException(String message)
 ```
 
 
-初始化新的  EncodingException  对象。
+初始化新的 EncodingException 对象。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -72,13 +72,13 @@ public EncodingException(String message, RuntimeException innerException)
 ```
 
 
-初始化新的  EncodingException  对象。
+初始化新的 EncodingException 对象。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | message | java.lang.String | 描述错误的消息。 |
-| innerException | java.lang.RuntimeException | 导致当前异常的根本异常。 |
+| innerException | java.lang.RuntimeException | 导致当前异常的异常。 |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

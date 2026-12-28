@@ -1,9 +1,9 @@
 ---
 title: "Glyph"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示一个字体字形。"
 type: docs
-weight: 49
+weight: 51
 url: /zh/java/com.aspose.font/glyph/
 ---
 **Inheritance:**
@@ -24,8 +24,8 @@ public class Glyph implements Cloneable
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getGlyphBBox()](#getGlyphBBox--) | 获取字形的 BBox。 |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | 获取字形侧边距 x 坐标。 |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | 获取字形侧边距 y 坐标。 |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | 获取字形的侧边距 X 坐标。 |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | 获取字形的侧边距 Y 坐标。 |
 | [getPath()](#getPath--) | 获取字形路径。 |
 | [getSourceResolution()](#getSourceResolution--) | 获取源命令集的分辨率。 |
 | [getState()](#getState--) | 获取字形状态。 |
@@ -90,20 +90,20 @@ public double getLeftSidebearingX()
 ```
 
 
-获取字形侧边距 x 坐标。
+获取字形的侧边距 X 坐标。
 
 **Returns:**
-double - 字形侧边距 x 坐标。
+double - 字形侧位 x 坐标。
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-获取字形侧边距 y 坐标。
+获取字形的侧边距 Y 坐标。
 
 **Returns:**
-double - 字形侧边距 y 坐标。
+double - 字形侧位 y 坐标。
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()

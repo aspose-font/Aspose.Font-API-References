@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "指定字形 ID 的类型。"
 type: docs
-weight: 137
+weight: 148
 url: /zh/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**

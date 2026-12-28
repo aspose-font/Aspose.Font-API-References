@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Unicode 平台特定枚举。"
 type: docs
-weight: 143
+weight: 155
 url: /zh/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -17,10 +17,10 @@ public enum UnicodePlatformSpecificId extends Enum<UnicodePlatformSpecificId>
 
 | 字段 | 描述 |
 | --- | --- |
-| [Default](#Default) | 值 0 默认语义（Unicode 1.0）。 |
+| [Default](#Default) | 值 0 默认语义 (Unicode 1.0)。 |
 | [ISO10646_1993](#ISO10646-1993) | 值 2 ISO 10646 1993 语义（已弃用）。 |
 | [Unicode1_1](#Unicode1-1) | 值 1 Unicode 1.1 语义。 |
-| [Unicode2_0](#Unicode2-0) | 值 3 Unicode 2.0 或更高语义。 |
+| [Unicode2_0](#Unicode2-0) | 值 3 Unicode 2.0 或更高版本语义。 |
 | [Unicode2_0_Full](#Unicode2-0-Full) | 值 4 Unicode 2.0 及以后语义（允许非 BMP 字符），Unicode 完整字符集。 |
 ## 方法
 
@@ -49,7 +49,7 @@ public static final UnicodePlatformSpecificId Default
 ```
 
 
-值 0 默认语义（Unicode 1.0）。
+值 0 默认语义 (Unicode 1.0)。
 
 ### ISO10646_1993 {#ISO10646-1993}
 ```
@@ -73,7 +73,7 @@ public static final UnicodePlatformSpecificId Unicode2_0
 ```
 
 
-值 3 Unicode 2.0 或更高语义。仅限 Unicode BMP。
+值 3 Unicode 2.0 或更高版本语义。仅限 Unicode BMP。
 
 ### Unicode2_0_Full {#Unicode2-0-Full}
 ```

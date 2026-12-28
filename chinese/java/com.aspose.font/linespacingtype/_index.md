@@ -1,6 +1,6 @@
 ---
 title: "RenderingUtils.LineSpacingType"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "行间距类型。"
 type: docs
 weight: 10
@@ -17,8 +17,8 @@ public enum RenderingUtils.LineSpacingType extends Enum<RenderingUtils.LineSpaci
 
 | 字段 | 描述 |
 | --- | --- |
-| [PercentOfFontHeight](#PercentOfFontHeight) | 行间距的值以字体高度的百分比设置。 |
-| [Pixels](#Pixels) | 行间距的值以像素设置。 |
+| [PercentOfFontHeight](#PercentOfFontHeight) | 行间距值以字体高度的百分比设置。 |
+| [Pixels](#Pixels) | 行间距值以像素设置。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -46,7 +46,7 @@ public static final RenderingUtils.LineSpacingType PercentOfFontHeight
 ```
 
 
-行间距的值以字体高度的百分比设置。
+行间距值以字体高度的百分比设置。
 
 ### Pixels {#Pixels}
 ```
@@ -54,7 +54,7 @@ public static final RenderingUtils.LineSpacingType Pixels
 ```
 
 
-行间距的值以像素设置。
+行间距值以像素设置。
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

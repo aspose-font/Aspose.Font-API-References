@@ -1,9 +1,9 @@
 ---
 title: "TtfGaspTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 gasp 表。"
 type: docs
-weight: 97
+weight: 106
 url: /zh/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -19,12 +19,12 @@ public class TtfGaspTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGaspRanges()](#getGaspRanges--) | 获取 GaspRange 记录的列表，提供针对不同 ppem 大小的推荐行为。 |
+| [getGaspRanges()](#getGaspRanges--) | 获取 GaspRange 记录列表，提供针对不同 ppem 大小的推荐行为。 |
 | [getNumRanges()](#getNumRanges--) | 获取 GaspRange 记录。 |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
-| [getVersion()](#getVersion--) | 获取表版本。 |
+| [getVersion()](#getVersion--) | 获取表 \\_version。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,7 +63,7 @@ public List<GaspRange> getGaspRanges()
 ```
 
 
-获取 GaspRange 记录的列表，提供针对不同 ppem 大小的推荐行为。
+获取 GaspRange 记录列表，提供针对不同 ppem 大小的推荐行为。
 
 **Returns:**
 java.util.List<com.aspose.font.GaspRange> - GaspRange 的列表。
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-获取表版本。
+获取表 \\_version。
 
 **Returns:**
-int - 表版本。
+int - 表的 \_version。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

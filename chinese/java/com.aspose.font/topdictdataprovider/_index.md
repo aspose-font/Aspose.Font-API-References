@@ -1,9 +1,9 @@
 ---
 title: "TopDictDataProvider"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "声明用于读取/更新 CFF Top DICT 结构的功能。"
+second_title: "Aspose.Font for Java API 参考"
+description: "声明读取/更新 CFF Top DICT 结构的功能。"
 type: docs
-weight: 77
+weight: 85
 url: /zh/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class TopDictDataProvider
 ```
 
-声明用于读取/更新 CFF Top DICT 结构的功能。
+声明读取/更新 CFF Top DICT 结构的功能。
 ## 方法
 
 | 方法 | 描述 |
@@ -288,7 +288,7 @@ public void getRos(int[] registrySid, int[] orderingSid, int[] supplement)
 | --- | --- | --- |
 | registrySid | int[] |  |
 | orderingSid | int[] |  |
-| 补充 | int[] |  |
+| supplement | int[] |  |
 
 ### getRos(String[] registry, String[] ordering, int[] supplement) {#getRos-java.lang.String---java.lang.String---int---}
 ```
@@ -301,9 +301,9 @@ public void getRos(String[] registry, String[] ordering, int[] supplement)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 注册表 | java.lang.String[] |  |
-| 排序 | java.lang.String[] |  |
-| 补充 | int[] |  |
+| registry | java.lang.String[] |  |
+| ordering | java.lang.String[] |  |
+| supplement | int[] |  |
 
 ### getStrokeWidth() {#getStrokeWidth--}
 ```
@@ -755,9 +755,9 @@ public void setRos(int registry, int ordering, int supplement)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 注册表 | int |  |
-| 排序 | int |  |
-| 补充 | int |  |
+| registry | int |  |
+| ordering | int |  |
+| supplement | int |  |
 
 ### setRos(String registry, String ordering, int supplement) {#setRos-java.lang.String-java.lang.String-int-}
 ```
@@ -770,9 +770,9 @@ public void setRos(String registry, String ordering, int supplement)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 注册表 | java.lang.String |  |
-| 排序 | java.lang.String |  |
-| 补充 | int |  |
+| registry | java.lang.String |  |
+| ordering | java.lang.String |  |
+| supplement | int |  |
 
 ### setStrokeWidth(int value) {#setStrokeWidth-int-}
 ```

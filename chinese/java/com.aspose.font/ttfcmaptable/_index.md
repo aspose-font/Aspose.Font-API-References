@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 cmap 表。"
 type: docs
-weight: 89
+weight: 97
 url: /zh/java/com.aspose.font/ttfcmaptable/
 ---
 **Inheritance:**
@@ -19,10 +19,10 @@ public class TtfCMapTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findUnicodeTable()](#findUnicodeTable--) | 搜索并返回 Unicode CMap。 |
-| [getAllSubtables()](#getAllSubtables--) | 返回 CMap 表中的所有子表。 |
+| [getAllSubtables()](#getAllSubtables--) | 返回 CMap 表中的所有 \_subtables。 |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
-| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | 返回针对 platformId 和 platformSpecificId 的 CMap 子表。 |
+| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | 返回针对 planformId 和 platformSpecificId 的 CMap \_subtables。 |
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
 | [hashCode()](#hashCode--) |  |
@@ -63,7 +63,7 @@ public TtfCMapTable.TtfCMapSubtableDescription[] getAllSubtables()
 ```
 
 
-返回 CMap 表中的所有子表。
+返回 CMap 表中的所有 \_subtables。
 
 **Returns:**
 com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - TtfCmapSubtableDescription 对象数组
@@ -93,16 +93,16 @@ public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSp
 ```
 
 
-返回针对 platformId 和 platformSpecificId 的 CMap 子表。
+返回针对 planformId 和 platformSpecificId 的 CMap \_subtables。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| platformId | int | 平台标识。 |
-| platformSpecificId | int | 平台特定编码标识。 |
+| platformId | int | 平台 ID。 |
+| platformSpecificId | int | 平台特定编码 ID。 |
 
 **Returns:**
-com.aspose.font.TtfCMapFormatBaseTable[] - CMap 子表。
+com.aspose.font.TtfCMapFormatBaseTable[] - CMap \_subtables。
 ### getTag() {#getTag--}
 ```
 public static String getTag()

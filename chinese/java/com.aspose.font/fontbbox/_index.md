@@ -1,9 +1,9 @@
 ---
 title: "FontBBox"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字体边界框。"
 type: docs
-weight: 34
+weight: 35
 url: /zh/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**

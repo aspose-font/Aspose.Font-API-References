@@ -1,6 +1,6 @@
 ---
 title: "TtfCMapTable.TtfCMapSubtableDescription"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "提供关于 CMap 子表的简要信息。"
 type: docs
 weight: 10
@@ -21,7 +21,7 @@ public abstract static class TtfCMapTable.TtfCMapSubtableDescription
 | [getClass()](#getClass--) |  |
 | [getFormat()](#getFormat--) | 获取子表格式。 |
 | [getPlatformId()](#getPlatformId--) | 获取平台 ID。 |
-| [getPlatformSpecificId()](#getPlatformSpecificId--) | 获取平台特定的编码 ID。 |
+| [getPlatformSpecificId()](#getPlatformSpecificId--) | 获取平台特定编码 ID。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -80,10 +80,10 @@ public int getPlatformSpecificId()
 ```
 
 
-获取平台特定的编码 ID。
+获取平台特定编码 ID。
 
 **Returns:**
-int - 平台特定的编码 ID。
+int - 平台特定编码 ID。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

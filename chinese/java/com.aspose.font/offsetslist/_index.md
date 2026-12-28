@@ -1,6 +1,6 @@
 ---
 title: "TtfLocaTable.OffsetsList"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字形偏移列表。"
 type: docs
 weight: 10
@@ -18,12 +18,12 @@ public static class TtfLocaTable.OffsetsList
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | 按索引获取偏移。 |
+| [get(int index)](#get-int-) | 通过索引获取偏移。 |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | 获取字形偏移计数。 |
+| [size()](#size--) | 获取字形偏移数量。 |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -49,7 +49,7 @@ public long get(int index)
 ```
 
 
-按索引获取偏移。
+通过索引获取偏移。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -100,7 +100,7 @@ public int size()
 ```
 
 
-获取字形偏移计数。
+获取字形偏移数量。
 
 **Returns:**
 int - 字形偏移计数。

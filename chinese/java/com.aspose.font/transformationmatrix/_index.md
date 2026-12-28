@@ -1,9 +1,9 @@
 ---
 title: "TransformationMatrix"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示 3x3 矩阵  A   B   0   C   D   0   TX  TY  1 ."
+second_title: "Aspose.Font for Java API 参考"
+description: "表示 3x3 矩阵  A   B   0   C   D   0   TX  TY  1 。"
 type: docs
-weight: 78
+weight: 86
 url: /zh/java/com.aspose.font/transformationmatrix/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class TransformationMatrix
 ```
 
-表示 3x3 矩阵 | A B 0 | | C D 0 | | TX TY 1 |。以以下方式转换坐标：x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY。
+表示 3x3 矩阵 | A B 0 | | C D 0 | | TX TY 1 |。以如下方式转换坐标：x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY。
 ## 构造函数
 
 | 构造函数 | 描述 |
@@ -101,7 +101,7 @@ public double get(int index)
 | 索引 | int | 变换矩阵数组中的索引。 |
 
 **Returns:**
-double - 基础数组中索引对应的元素。
+double - 根据索引获取底层数组的元素。
 ### getA() {#getA--}
 ```
 public double getA()
@@ -111,7 +111,7 @@ public double getA()
 获取 A 变换矩阵的值。
 
 **Returns:**
-double - A 变换矩阵的值。
+double - 一个变换矩阵的值。
 ### getB() {#getB--}
 ```
 public double getB()
@@ -292,7 +292,7 @@ public void setTX(double value)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | TX 变换矩阵值。 |
+| 值 | double | TX 变换矩阵的值。 |
 
 ### setTY(double value) {#setTY-double-}
 ```
@@ -305,7 +305,7 @@ public void setTY(double value)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | TY 变换矩阵值。 |
+| 值 | double | TY 变换矩阵的值。 |
 
 ### toArray() {#toArray--}
 ```
@@ -356,8 +356,8 @@ public void unScale(double x1, double y1, double[] x, double[] y)
 | --- | --- | --- |
 | x1 | double | 坐标 x1 |
 | y1 | double | 坐标 y1 |
-| x | double[] | 坐标 x 缩放回原始。 |
-| y | double[] | 坐标 y 缩放回原始。 |
+| x | double[] | 坐标 x 已缩放回。 |
+| y | double[] | 坐标 y 已缩放回。 |
 
 ### unTransform(double x1, double y1, double[] x, double[] y) {#unTransform-double-double-double---double---}
 ```
@@ -372,8 +372,8 @@ public void unTransform(double x1, double y1, double[] x, double[] y)
 | --- | --- | --- |
 | x1 | double | 坐标 x1。 |
 | y1 | double | 坐标 y1。 |
-| x | double[] | 坐标 x 变换回原始。 |
-| y | double[] | 坐标 y 变换回原始。 |
+| x | double[] | 坐标 x 已恢复变换。 |
+| y | double[] | 坐标 y 已恢复变换。 |
 
 ### wait() {#wait--}
 ```

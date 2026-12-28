@@ -1,6 +1,6 @@
 ---
 title: "IFontMorseEncoder"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "声明通过莫尔斯电码对文本进行编码并将结果作为字体字形的功能。"
 type: docs
 weight: 12

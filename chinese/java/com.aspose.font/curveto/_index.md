@@ -1,9 +1,9 @@
 ---
 title: "CurveTo"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 CurveTo 操作。"
 type: docs
-weight: 29
+weight: 30
 url: /zh/java/com.aspose.font/curveto/
 ---
 **Inheritance:**
@@ -20,7 +20,7 @@ public class CurveTo implements IPathSegment
 
 | 方法 | 描述 |
 | --- | --- |
-| [clone()](#clone--) | 创建一个当前实例的副本的新对象。 |
+| [clone()](#clone--) | 创建一个新对象，该对象是当前实例的副本。 |
 | [copy()](#copy--) | 创建段对象的副本。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
@@ -33,7 +33,7 @@ public class CurveTo implements IPathSegment
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [shift(double dx, double dy)](#shift-double-double-) | 通过 x 和 y 坐标执行平移。 |
+| [shift(double dx, double dy)](#shift-double-double-) | 按 x 和 y 坐标执行平移。 |
 | [toString()](#toString--) |  |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | 使用变换矩阵转换坐标。 |
 | [wait()](#wait--) |  |
@@ -45,10 +45,10 @@ public Object clone()
 ```
 
 
-创建一个当前实例的副本的新对象。
+创建一个新对象，该对象是当前实例的副本。
 
 **Returns:**
-java.lang.Object - 一个该实例的副本新对象。
+java.lang.Object - 此实例的副本的新对象。
 ### copy() {#copy--}
 ```
 public IPathSegment copy()
@@ -176,7 +176,7 @@ public void shift(double dx, double dy)
 ```
 
 
-通过 x 和 y 坐标执行平移。
+按 x 和 y 坐标执行平移。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

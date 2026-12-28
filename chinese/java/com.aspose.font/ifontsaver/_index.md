@@ -1,9 +1,9 @@
 ---
 title: "IFontSaver"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "定义用于字体保存功能的接口。"
 type: docs
-weight: 126
+weight: 137
 url: /zh/java/com.aspose.font/ifontsaver/
 ---```
 public interface IFontSaver

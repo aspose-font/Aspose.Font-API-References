@@ -1,6 +1,6 @@
 ---
 title: "TtfHmtxTable.MetricList"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示度量列表"
 type: docs
 weight: 11
@@ -18,13 +18,13 @@ public static class TtfHmtxTable.MetricList
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int glyphIndex)](#get-int-) | 根据字形索引获取度量。 |
+| [get(int glyphIndex)](#get-int-) | 通过字形索引获取度量。 |
 | [getClass()](#getClass--) |  |
 | [getRawList()](#getRawList--) |  |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | 获取度量计数。 |
+| [size()](#size--) | 获取度量数量。 |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -50,12 +50,12 @@ public TtfHmtxTable.LongHorMetric get(int glyphIndex)
 ```
 
 
-根据字形索引获取度量。
+通过字形索引获取度量。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphIndex | int | 要获取度量的字形索引。 |
+| glyphIndex | int | 用于获取度量的字形索引。 |
 
 **Returns:**
 [LongHorMetric](../../com.aspose.font/longhormetric) - Metrics record.
@@ -111,10 +111,10 @@ public int size()
 ```
 
 
-获取度量计数。
+获取度量数量。
 
 **Returns:**
-int - 度量计数。
+int - 度量数量。
 ### toString() {#toString--}
 ```
 public String toString()

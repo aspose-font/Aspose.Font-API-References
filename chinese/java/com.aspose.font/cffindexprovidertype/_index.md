@@ -1,9 +1,9 @@
 ---
 title: "CffIndexProviderType"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "指定索引提供程序接口族支持的 INDEX 结构。"
 type: docs
-weight: 133
+weight: 144
 url: /zh/java/com.aspose.font/cffindexprovidertype/
 ---
 **Inheritance:**
@@ -17,8 +17,8 @@ public enum CffIndexProviderType extends Enum<CffIndexProviderType>
 
 | 字段 | 描述 |
 | --- | --- |
-| [NameIndex](#NameIndex) | Name INDEX |
-| [StringIndex](#StringIndex) | String INDEX |
+| [NameIndex](#NameIndex) | 名称 INDEX |
+| [StringIndex](#StringIndex) | 字符串 INDEX |
 ## 方法
 
 | 方法 | 描述 |
@@ -46,7 +46,7 @@ public static final CffIndexProviderType NameIndex
 ```
 
 
-Name INDEX
+名称 INDEX
 
 ### StringIndex {#StringIndex}
 ```
@@ -54,7 +54,7 @@ public static final CffIndexProviderType StringIndex
 ```
 
 
-String INDEX
+字符串 INDEX
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

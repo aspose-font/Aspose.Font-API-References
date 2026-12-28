@@ -1,9 +1,9 @@
 ---
 title: "FontStyle"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "Font 样式枚举"
+second_title: "Aspose.Font for Java API 参考"
+description: "字体样式枚举"
 type: docs
-weight: 47
+weight: 49
 url: /zh/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public final class FontStyle
 ```
 
-Font 样式枚举
+字体样式枚举
 ## 字段
 
 | 字段 | 描述 |

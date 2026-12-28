@@ -1,9 +1,9 @@
 ---
 title: "计量的"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "提供设置计量密钥的方法。"
 type: docs
-weight: 64
+weight: 67
 url: /zh/java/com.aspose.font/metered/
 ---
 **Inheritance:**

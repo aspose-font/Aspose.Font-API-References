@@ -1,9 +1,9 @@
 ---
 title: "TtfEncodingParameters"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 编码参数。"
 type: docs
-weight: 93
+weight: 101
 url: /zh/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -44,7 +44,7 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-初始化 TtfEncodingParameters 类的新实例。接受 Platform Id 和 Platform-specific 编码 id 作为参数。这些参数用于从主字体 CMap 表请求特殊的 CMap 子表，详见 OpenType 字体文件规范中的表 'CMap'、'name'。
+初始化 TtfEncodingParameters 类的新实例。接受 Platform Id 和 Platform-specific 编码 id 作为参数。这些参数用于从主字体 CMap 表请求特殊的 CMap 子表，参见 OpenType 字体文件规范中的表 'CMap'、'name'。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

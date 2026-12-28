@@ -1,9 +1,9 @@
 ---
 title: "FontSavingFormats"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "指定字体类型。"
 type: docs
-weight: 135
+weight: 146
 url: /zh/java/com.aspose.font/fontsavingformats/
 ---
 **Inheritance:**
@@ -18,9 +18,9 @@ public enum FontSavingFormats extends Enum<FontSavingFormats>
 | 字段 | 描述 |
 | --- | --- |
 | [OTF](#OTF) | OpenType 字体。 |
-| [SVG](#SVG) | SVG（可缩放矢量图形）字体格式 |
-| [TTF](#TTF) | TTF（TrueType）字体格式。 |
-| [WOFF](#WOFF) | WOFF（Web Open Font Format）。 |
+| [SVG](#SVG) | SVG(Scalable Vector Graphics) 字体格式 |
+| [TTF](#TTF) | TTF (TrueType) 字体格式。 |
+| [WOFF](#WOFF) | WOFF(Web Open Font Format)。 |
 | [WOFF2](#WOFF2) | WOFF 文件格式 2.0 |
 ## 方法
 
@@ -57,7 +57,7 @@ public static final FontSavingFormats SVG
 ```
 
 
-SVG（可缩放矢量图形）字体格式
+SVG(Scalable Vector Graphics) 字体格式
 
 ### TTF {#TTF}
 ```
@@ -65,7 +65,7 @@ public static final FontSavingFormats TTF
 ```
 
 
-TTF（TrueType）字体格式。
+TTF (TrueType) 字体格式。
 
 ### WOFF {#WOFF}
 ```
@@ -73,7 +73,7 @@ public static final FontSavingFormats WOFF
 ```
 
 
-WOFF（Web Open Font Format）。
+WOFF(Web Open Font Format)。
 
 ### WOFF2 {#WOFF2}
 ```

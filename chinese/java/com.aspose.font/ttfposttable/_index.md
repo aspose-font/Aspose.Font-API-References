@@ -1,9 +1,9 @@
 ---
 title: "TtfPostTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 post 表"
 type: docs
-weight: 107
+weight: 116
 url: /zh/java/com.aspose.font/ttfposttable/
 ---
 **Inheritance:**
@@ -12,31 +12,31 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfPostTable extends TtfTableBase
 ```
 
-表示 "post" 表的 TTF 字体文件
+表示 TTF 字体文件的 "post" 表
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | 通过字形名称获取字形索引数组 |
+| [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | 获取按字形名称的字形索引数组 |
 | [getClass()](#getClass--) |  |
-| [getFormat()](#getFormat--) | 获取此表的固定格式（版本）。 |
-| [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | 通过字形名称获取字形索引。 |
-| [getGlyphName(long glyphIndex)](#getGlyphName-long-) | 通过字形索引获取字形名称。 |
-| [getItalicAngle()](#getItalicAngle--) | 获取 fixed italicAngle（以度为单位的斜体角度）。 |
-| [getMaxMemType1()](#getMaxMemType1--) | 获取 uint32 maxMemType1（当 TrueType Font 以 Type 1 Font 下载时的最大内存使用量）。 |
-| [getMaxMemType42()](#getMaxMemType42--) | 获取 uint32 maxMemType42（当 TrueType font 以 Type 42 Font 下载时的最大内存使用量）。 |
-| [getMinMemType1()](#getMinMemType1--) | 获取 uint32 minMemType1（当 TrueType Font 以 Type 1 Font 下载时的最小内存使用量）。 |
-| [getMinMemType42()](#getMinMemType42--) | 获取 uint32 minMemType42（当 TrueType font 以 Type 42 Font 下载时的最小内存使用量）。 |
+| [getFormat()](#getFormat--) | 获取此表的固定格式（\_version） |
+| [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | 获取字形名称对应的字形索引。 |
+| [getGlyphName(long glyphIndex)](#getGlyphName-long-) | 获取字形索引对应的字形名称。 |
+| [getItalicAngle()](#getItalicAngle--) | 获取固定的 italicAngle（以度为单位的倾斜角度）。 |
+| [getMaxMemType1()](#getMaxMemType1--) | 获取 uint32 maxMemType1（当 TrueType 字体以 Type 1 字体下载时的最大内存使用量）。 |
+| [getMaxMemType42()](#getMaxMemType42--) | 获取 uint32 maxMemType42（当 TrueType 字体以 Type 42 字体下载时的最大内存使用量）。 |
+| [getMinMemType1()](#getMinMemType1--) | 获取 uint32 minMemType1（当 TrueType 字体以 Type 1 字体下载时的最小内存使用量）。 |
+| [getMinMemType42()](#getMinMemType42--) | 获取 uint32 minMemType42（当 TrueType 字体以 Type 42 字体下载时的最小内存使用量）。 |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
-| [getTableFormat()](#getTableFormat--) | 获取 fixed format（此表的版本）。 |
+| [getTableFormat()](#getTableFormat--) | 获取此表的固定格式（\_version）。 |
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
 | [getUnderlinePosition()](#getUnderlinePosition--) | 获取 FWord underlinePosition（下划线位置）。 |
 | [getUnderlineThickness()](#getUnderlineThickness--) | 获取 FWord underlineThickness（下划线粗细）。 |
-| [hasNoPostScriptNames()](#hasNoPostScriptNames--) | 指示此字体文件中的字形未提供 PostScript 名称信息。 |
+| [hasNoPostScriptNames()](#hasNoPostScriptNames--) | 指示此字体文件的字形未提供 PostScript 名称信息。 |
 | [hashCode()](#hashCode--) |  |
-| [isFixedPitch()](#isFixedPitch--) | 获取 uint32 isFixedPitch。若字体是比例间距则为 0，若字体不是比例间距（即等宽）则为非零。 |
+| [isFixedPitch()](#isFixedPitch--) | 获取 uint32 isFixedPitch。若字体为比例间距则为 0，若字体为非比例间距（即等宽）则为非零。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -64,7 +64,7 @@ public long[] getAllGlyphIndexesForGlyphName(String glyphName)
 ```
 
 
-通过字形名称获取字形索引数组
+获取按字形名称的字形索引数组
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -89,17 +89,17 @@ public float getFormat()
 ```
 
 
-获取此表的固定格式（版本）。
+获取此表的固定格式（\_version）
 
 **Returns:**
-float - Fixed format（此表的版本）。
+float - 此表的固定格式（\_version）。
 ### getGlyphIndex(String glyphName) {#getGlyphIndex-java.lang.String-}
 ```
 public long getGlyphIndex(String glyphName)
 ```
 
 
-通过字形名称获取字形索引。
+获取字形名称对应的字形索引。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -107,14 +107,14 @@ public long getGlyphIndex(String glyphName)
 | glyphName | java.lang.String | 字形名称。 |
 
 **Returns:**
-long - 字形索引。当此字体文件的字形未提供 PostScript 名称信息时，返回索引 0，即未定义字形或 ".notdef" 字形。
+long - 字形索引。当此字体文件的字形未提供 PostScript 名称信息时，返回索引 0，即未定义字形或 \".notdef\" 字形。
 ### getGlyphName(long glyphIndex) {#getGlyphName-long-}
 ```
 public String getGlyphName(long glyphIndex)
 ```
 
 
-通过字形索引获取字形名称。
+获取字形索引对应的字形名称。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -129,50 +129,50 @@ public float getItalicAngle()
 ```
 
 
-获取 fixed italicAngle（以度为单位的斜体角度）。
+获取固定的 italicAngle（以度为单位的倾斜角度）。
 
 **Returns:**
-float - Fixed italicAngle（以度为单位的斜体角度）。
+float - 固定的 italicAngle（以度为单位的倾斜角度）。
 ### getMaxMemType1() {#getMaxMemType1--}
 ```
 public long getMaxMemType1()
 ```
 
 
-获取 uint32 maxMemType1（当 TrueType Font 以 Type 1 Font 下载时的最大内存使用量）。
+获取 uint32 maxMemType1（当 TrueType 字体以 Type 1 字体下载时的最大内存使用量）。
 
 **Returns:**
-long - UInt32 maxMemType1（当 TrueType Font 以 Type 1 Font 下载时的最大内存使用量）。
+long - UInt32 maxMemType1（当 TrueType 字体以 Type 1 字体下载时的最大内存使用量）。
 ### getMaxMemType42() {#getMaxMemType42--}
 ```
 public long getMaxMemType42()
 ```
 
 
-获取 uint32 maxMemType42（当 TrueType font 以 Type 42 Font 下载时的最大内存使用量）。
+获取 uint32 maxMemType42（当 TrueType 字体以 Type 42 字体下载时的最大内存使用量）。
 
 **Returns:**
-long - UInt32 maxMemType42（当 TrueType font 以 Type 42 Font 下载时的最大内存使用量）。
+long - UInt32 maxMemType42（当 TrueType 字体以 Type 42 字体下载时的最大内存使用量）。
 ### getMinMemType1() {#getMinMemType1--}
 ```
 public long getMinMemType1()
 ```
 
 
-获取 uint32 minMemType1（当 TrueType Font 以 Type 1 Font 下载时的最小内存使用量）。
+获取 uint32 minMemType1（当 TrueType 字体以 Type 1 字体下载时的最小内存使用量）。
 
 **Returns:**
-long - UInt32 minMemType1（当 TrueType Font 以 Type 1 Font 下载时的最小内存使用量）。
+long - UInt32 minMemType1（当 TrueType 字体以 Type 1 字体下载时的最小内存使用量）。
 ### getMinMemType42() {#getMinMemType42--}
 ```
 public long getMinMemType42()
 ```
 
 
-获取 uint32 minMemType42（当 TrueType font 以 Type 42 Font 下载时的最小内存使用量）。
+获取 uint32 minMemType42（当 TrueType 字体以 Type 42 字体下载时的最小内存使用量）。
 
 **Returns:**
-long - UInt32 minMemType42（当 TrueType font 以 Type 42 Font 下载时的最小内存使用量）。
+long - UInt32 minMemType42 当 TrueType 字体以 Type 42 字体下载时的最小内存使用量。
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -189,10 +189,10 @@ public Version16Dot16 getTableFormat()
 ```
 
 
-获取 fixed format（此表的版本）。使用对象 Version16Dot16 的属性 MajorNumber 和 MinorNUmber（十六进制表示）来检测使用的版本。
+获取此表的固定格式 (\_version)。使用对象 Version16Dot16 的属性 MajorNumber 和 MinorNUmber 的十六进制表示来检测使用的 \_version。
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (version) of this table.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (\_version) of this table.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -222,7 +222,7 @@ public short getUnderlinePosition()
 获取 FWord underlinePosition（下划线位置）。
 
 **Returns:**
-short - FWord underlinePosition（下划线位置）。
+short - FWord underlinePosition 下划线位置。
 ### getUnderlineThickness() {#getUnderlineThickness--}
 ```
 public short getUnderlineThickness()
@@ -232,17 +232,17 @@ public short getUnderlineThickness()
 获取 FWord underlineThickness（下划线粗细）。
 
 **Returns:**
-short - FWord underlineThickness（下划线粗细）。
+short - FWord underlineThickness 下划线粗细。
 ### hasNoPostScriptNames() {#hasNoPostScriptNames--}
 ```
 public boolean hasNoPostScriptNames()
 ```
 
 
-指示此字体文件中的字形未提供 PostScript 名称信息。
+指示此字体文件的字形未提供 PostScript 名称信息。
 
 **Returns:**
-boolean - 若此字体文件的字形未提供 PostScript 名称信息则为 True，否则为 False。
+boolean - 如果此字体文件中的字形未提供 PostScript 名称信息则为 True，否则为 False。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -259,10 +259,10 @@ public long isFixedPitch()
 ```
 
 
-获取 uint32 isFixedPitch。若字体是比例间距则为 0，若字体不是比例间距（即等宽）则为非零。
+获取 uint32 isFixedPitch。若字体为比例间距则为 0，若字体为非比例间距（即等宽）则为非零。
 
 **Returns:**
-long - UInt32 isFixedPitch。若字体是比例间距则为 0，若字体不是比例间距（即等宽）则为非零。
+long - UInt32 isFixedPitch。如果字体是比例间距则为 0，非比例间距（即等宽）则为非零。
 ### notify() {#notify--}
 ```
 public final native void notify()

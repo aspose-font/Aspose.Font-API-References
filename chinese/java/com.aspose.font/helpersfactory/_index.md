@@ -1,9 +1,9 @@
 ---
 title: "HelpersFactory"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "创建与 TtfHelpers 命名空间相关的对象"
 type: docs
-weight: 56
+weight: 58
 url: /zh/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**

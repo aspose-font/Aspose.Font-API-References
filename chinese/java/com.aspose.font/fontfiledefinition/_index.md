@@ -1,9 +1,9 @@
 ---
 title: "FontFileDefinition"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Font 文件定义。"
 type: docs
-weight: 42
+weight: 44
 url: /zh/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -78,7 +78,7 @@ public FontFileDefinition(String fileExtension, StreamSource streamSource, long 
 | --- | --- | --- |
 | fileExtension | java.lang.String | 字体文件扩展名。 |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | 字体流源。 |
-| 偏移量 | long | 流源中字体数据的偏移量。 |
+| offset | long | 流源中字体数据的偏移量。 |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```
@@ -91,7 +91,7 @@ public FontFileDefinition(File fontFile)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontFile | java.io.File | File 对象。 |
+| fontFile | java.io.File | 文件对象。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -147,7 +147,7 @@ public long getOffset()
 获取流中的偏移量。
 
 **Returns:**
-long - 流中的偏移量。
+long - 流内部的偏移量。
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()

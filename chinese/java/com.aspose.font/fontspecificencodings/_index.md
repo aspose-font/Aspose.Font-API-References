@@ -1,9 +1,9 @@
 ---
 title: "FontSpecificEncodings"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示面向消费者的 Font 的特定编码。"
 type: docs
-weight: 46
+weight: 48
 url: /zh/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**

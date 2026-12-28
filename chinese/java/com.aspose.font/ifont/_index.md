@@ -1,9 +1,9 @@
 ---
 title: "IFont"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "声明所有字体格式的通用功能。"
 type: docs
-weight: 122
+weight: 133
 url: /zh/java/com.aspose.font/ifont/
 ---```
 public interface IFont

@@ -1,6 +1,6 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示垂直度量记录。"
 type: docs
 weight: 10
@@ -27,7 +27,7 @@ public static class TtfVmtxTable.LongVerMetric
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
 | [getAdvanceHeight()](#getAdvanceHeight--) | 获取前进高度值。 |
 | [getClass()](#getClass--) |  |
-| [getTopSideBearing()](#getTopSideBearing--) | 获取上侧间距值。 |
+| [getTopSideBearing()](#getTopSideBearing--) | 获取顶部侧边距值。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -108,10 +108,10 @@ public short getTopSideBearing()
 ```
 
 
-获取上侧间距值。
+获取顶部侧边距值。
 
 **Returns:**
-short - 上侧间距值。
+short - 顶部侧边距值。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

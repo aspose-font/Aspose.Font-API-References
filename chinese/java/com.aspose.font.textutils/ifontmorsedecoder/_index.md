@@ -1,7 +1,7 @@
 ---
 title: "IFontMorseDecoder"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "声明将莫尔斯电码解码为指定字体的字形的功能。"
+second_title: "Aspose.Font for Java API 参考"
+description: "声明将莫尔斯电码解码为指定字体字形的功能。"
 type: docs
 weight: 11
 url: /zh/java/com.aspose.font.textutils/ifontmorsedecoder/
