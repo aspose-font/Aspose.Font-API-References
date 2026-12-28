@@ -12,6 +12,7 @@ url: /ru/javascript-cpp/metadata/
 | -------------- | -------------- |
 | [AsposeFontGetInfo](./asposefontgetinfo/) | Получить информацию (метаданные) из файла шрифта. |
 | [AsposeFontSetInfo](./asposefontsetinfo/) | Установить информацию (метаданные) в файл шрифта. |
+| [AsposeFontGetBasicProperties](./asposefontgetbasicproperties/) | Возвращает базовые свойства шрифта: название семейства, стиль и тип шрифта. |
 
 ## Detailed Description
 

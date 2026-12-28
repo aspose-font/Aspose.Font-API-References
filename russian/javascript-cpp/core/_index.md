@@ -10,8 +10,8 @@ url: /ru/javascript-cpp/core/
 
 | Имя | Описание |
 | -------------- | -------------- |
-| [AsposeFontPrepare](./asposefontprepare/) | Сохранить BLOB в памяти FS для обработки. |
-| [AsposeFontPrepareBase64](./asposefontpreparebase64/) | Сохранить BLOB строкового представления в памяти FS для обработки. |
+| [AsposeFontPrepare](./asposefontprepare/) | Сохранить BLOB в памяти файловой системы для обработки. |
+| [AsposeFontPrepareBase64](./asposefontpreparebase64/) | Сохранить BLOB строкового представления в памяти файловой системы для обработки. |
 
 ## Detailed Description
 
