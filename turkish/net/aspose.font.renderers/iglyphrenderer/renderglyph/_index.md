@@ -1,129 +1,129 @@
 ---
-title: RenderGlyph
-second_title: Aspose.Font for .NET API Referansı
-description: Glif oluşturur.
+title: "IGlyphRenderer.RenderGlyph"
+second_title: "Aspose.Font for .NET API Referansı"
+description: "IGlyphRenderer yöntemi. Glifi render eder"
 type: docs
 weight: 10
 url: /tr/net/aspose.font.renderers/iglyphrenderer/renderglyph/
 ---
 ## RenderGlyph(IFont, uint) {#renderglyph_3}
 
-Glif oluşturur.
+Glifi işler.
 
 ```csharp
 public void RenderGlyph(IFont font, uint glyphIndex)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | IFont | Glif içeren yazı tipi. |
-| glyphIndex | UInt32 | Yazı tipi içindeki fiziksel glif dizini. Bunun bir unicode olmadığını unutmayın. |
+| font | IFont | Glifi içeren yazı tipi. |
+| glyphIndex | UInt32 | Font içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFont](../../../aspose.font/ifont)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* ad alanı [Aspose.Font.Renderers](../../iglyphrenderer)
-* toplantı [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, uint, TransformationMatrix) {#renderglyph_4}
 
-Glif oluşturur.
+Glifi işler.
 
 ```csharp
 public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphPlacementMatrix)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | IFont | Glif içeren yazı tipi. |
-| glyphIndex | UInt32 | Yazı tipi içindeki fiziksel glif dizini. Bunun bir unicode olmadığını unutmayın. |
+| font | IFont | Glifi içeren yazı tipi. |
+| glyphIndex | UInt32 | Font içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
 | glyphPlacementMatrix | TransformationMatrix | Glif koordinatlarına uygulanan matris. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [TransformationMatrix](../../../aspose.font/transformationmatrix)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* ad alanı [Aspose.Font.Renderers](../../iglyphrenderer)
-* toplantı [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, GlyphId) {#renderglyph}
 
-Glif oluşturur.
+Glifi işler.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | IFont | Glif içeren yazı tipi. |
-| glyphId | GlyphId | Yazı tipi içindeki fiziksel glif dizini. Bunun bir unicode olmadığını unutmayın. |
+| font | IFont | Glifi içeren yazı tipi. |
+| glyphId | GlyphId | Font içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* ad alanı [Aspose.Font.Renderers](../../iglyphrenderer)
-* toplantı [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, GlyphId, TransformationMatrix) {#renderglyph_2}
 
-Glif oluşturur.
+Glifi işler.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | IFont | Glif içeren yazı tipi. |
-| glyphId | GlyphId | Yazı tipi içindeki fiziksel glif dizini. Bunun bir unicode olmadığını unutmayın. |
+| font | IFont | Glifi içeren yazı tipi. |
+| glyphId | GlyphId | Font içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
 | glyphPlacementMatrix | TransformationMatrix | Glif koordinatlarına uygulanan matris. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [TransformationMatrix](../../../aspose.font/transformationmatrix)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* ad alanı [Aspose.Font.Renderers](../../iglyphrenderer)
-* toplantı [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, GlyphId, Glyph, TransformationMatrix) {#renderglyph_1}
 
-Bu aşırı yüklenmiş sürümün amacı olan glif oluşturur - glifler için önbellekle kullanılmak üzere.
+Glifi işler, bu aşırı yüklenmiş sürümün amacı - glif önbelleğiyle kullanılmak üzere.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId, Glyph glyph, 
     TransformationMatrix glyphPlacementMatrix)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | IFont | Glif içeren yazı tipi. |
-| glyphId | GlyphId | Yazı tipi içindeki fiziksel glif dizini. Bunun bir unicode olmadığını unutmayın. |
-| glyph | Glyph | Oluşturulacak glif. |
+| font | IFont | Glifi içeren yazı tipi. |
+| glyphId | GlyphId | Font içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
+| glyph | Glyph | Render edilecek glif. |
 | glyphPlacementMatrix | TransformationMatrix | Glif koordinatlarına uygulanan matris. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [TransformationMatrix](../../../aspose.font/transformationmatrix)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* ad alanı [Aspose.Font.Renderers](../../iglyphrenderer)
-* toplantı [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
