@@ -1,9 +1,9 @@
 ---
 title: "FontStyle"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Aufzählung der Schriftstilarten"
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Schriftstil-Aufzählung"
 type: docs
-weight: 47
+weight: 49
 url: /de/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object
 public final class FontStyle
 ```
 
-Aufzählung der Schriftstilarten
+Schriftstil-Aufzählung
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| [Bold](#Bold) | Gibt den fetten Schriftschnitt an. |
-| [Italic](#Italic) | Gibt den kursiven Schriftschnitt an. |
-| [Regular](#Regular) | Gibt den normalen Schriftschnitt an. |
+| [Bold](#Bold) | Gibt den fetten Schriftstil an. |
+| [Italic](#Italic) | Gibt den kursiven Schriftstil an. |
+| [Regular](#Regular) | Gibt den normalen Schriftstil an. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -39,7 +39,7 @@ public static final int Bold
 ```
 
 
-Gibt den fetten Schriftschnitt an.
+Gibt den fetten Schriftstil an.
 
 ### Italic {#Italic}
 ```
@@ -47,7 +47,7 @@ public static final int Italic
 ```
 
 
-Gibt den kursiven Schriftschnitt an.
+Gibt den kursiven Schriftstil an.
 
 ### Regular {#Regular}
 ```
@@ -55,7 +55,7 @@ public static final int Regular
 ```
 
 
-Gibt den normalen Schriftschnitt an.
+Gibt den normalen Schriftstil an.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "EncodingException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Kodierungs-Ausnahme dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Kodierungsausnahme dar."
 type: docs
-weight: 30
+weight: 31
 url: /de/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class EncodingException extends FontException
 ```
 
-Stellt eine Kodierungsausnahme dar. Die Ausnahme kann ausgelöst werden, wenn ein Problem mit der Kodierung/Dekodierung von Text auftritt.
+Stellt eine Kodierungsausnahme dar. Die Ausnahme kann ausgelöst werden, wenn ein Problem bei der Kodierung/Dekodierung von Text auftritt.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [EncodingException()](#EncodingException--) | Initialisiert ein neues  EncodingException  Objekt. |
-| [EncodingException(String message)](#EncodingException-java.lang.String-) | Initialisiert ein neues  EncodingException  Objekt. |
-| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues  EncodingException  Objekt. |
+| [EncodingException()](#EncodingException--) | Initialisiert ein neues EncodingException-Objekt. |
+| [EncodingException(String message)](#EncodingException-java.lang.String-) | Initialisiert ein neues EncodingException-Objekt. |
+| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues EncodingException-Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -51,7 +51,7 @@ public EncodingException()
 ```
 
 
-Initialisiert ein neues  EncodingException  Objekt.
+Initialisiert ein neues EncodingException-Objekt.
 
 ### EncodingException(String message) {#EncodingException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public EncodingException(String message)
 ```
 
 
-Initialisiert ein neues  EncodingException  Objekt.
+Initialisiert ein neues EncodingException-Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -72,7 +72,7 @@ public EncodingException(String message, RuntimeException innerException)
 ```
 
 
-Initialisiert ein neues  EncodingException  Objekt.
+Initialisiert ein neues EncodingException-Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

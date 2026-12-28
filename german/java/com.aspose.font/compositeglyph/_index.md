@@ -1,34 +1,34 @@
 ---
 title: "CompositeGlyph"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt ein zusammengesetztes Schriftzeichen dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt ein zusammengesetztes Glyph einer Schrift dar."
 type: docs
 weight: 25
 url: /de/java/com.aspose.font/compositeglyph/
 ---
 **Inheritance:**
-java.lang.Object, [com.aspose.font.Glyph](../../com.aspose.font/glyph)
+java.lang.Object, [com.aspose.font/Glyph](../../com.aspose.font/glyph)
 ```
 public class CompositeGlyph extends Glyph
 ```
 
-Stellt ein zusammengesetztes Schriftzeichen dar.
+Stellt ein zusammengesetztes Glyph einer Schrift dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
-| [clone()](#clone--) | Gibt eine Kopie des Glyph zurück. |
+| [clone()](#clone--) | Gibt eine Kopie des Glyphen zurück. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getComponents()](#getComponents--) | Liest Komponentenliste. |
-| [getGlyphBBox()](#getGlyphBBox--) | Liest das Glyph‑BBox. |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | Ermittelt die Glyph‑Seitenlage x‑Koordinate. |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | Ermittelt die Glyph‑Seitenlage y‑Koordinate. |
-| [getPath()](#getPath--) | Ermittelt den Glyph‑Pfad. |
-| [getSourceResolution()](#getSourceResolution--) | Ermittelt die Auflösung des Quellbefehlsatzes. |
-| [getState()](#getState--) | Ermittelt den Glyph‑Zustand. |
-| [getWidthVectorX()](#getWidthVectorX--) | Ermittelt den Glyph‑Breitenvektor. |
-| [getWidthVectorY()](#getWidthVectorY--) | Ermittelt den Glyph‑Breitenvektor. |
+| [getComponents()](#getComponents--) | Ruft Komponentenliste ab. |
+| [getGlyphBBox()](#getGlyphBBox--) | Gibt das Glyphen‑BBox zurück. |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | Gibt die x‑Koordinate des Glyphen‑Side‑Bearings zurück. |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | Gibt die y‑Koordinate des Glyphen‑Side‑Bearings zurück. |
+| [getPath()](#getPath--) | Gibt den Glyphen‑Pfad zurück. |
+| [getSourceResolution()](#getSourceResolution--) | Gibt die Auflösung des Quellbefehlsatzes zurück. |
+| [getState()](#getState--) | Gibt den Glyphen‑Zustand zurück. |
+| [getWidthVectorX()](#getWidthVectorX--) | Gibt den Glyphen‑Breitenvektor zurück. |
+| [getWidthVectorY()](#getWidthVectorY--) | Gibt den Glyphen‑Breitenvektor zurück. |
 | [hashCode()](#hashCode--) |  |
 | [isEmpty()](#isEmpty--) | Wahr, wenn das Glyph keine Zeichenanweisungen enthält. |
 | [notify()](#notify--) |  |
@@ -43,7 +43,7 @@ public Object clone()
 ```
 
 
-Gibt eine Kopie des Glyph zurück.
+Gibt eine Kopie des Glyphen zurück.
 
 **Returns:**
 java.lang.Object - Kopie von Glyph
@@ -78,7 +78,7 @@ public CompositeGlyphComponentList getComponents()
 ```
 
 
-Liest Komponentenliste.
+Ruft Komponentenliste ab.
 
 **Returns:**
 [CompositeGlyphComponentList](../../com.aspose.font/compositeglyphcomponentlist) - Components list.
@@ -88,7 +88,7 @@ public FontBBox getGlyphBBox()
 ```
 
 
-Liest das Glyph‑BBox.
+Gibt das Glyphen‑BBox zurück.
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - Glyph BBox
@@ -98,27 +98,27 @@ public double getLeftSidebearingX()
 ```
 
 
-Ermittelt die Glyph‑Seitenlage x‑Koordinate.
+Gibt die x‑Koordinate des Glyphen‑Side‑Bearings zurück.
 
 **Returns:**
-double - Glyph‑Seitenlage x‑Koordinate.
+double - x‑Koordinate des Glyphen‑Side‑Bearings.
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-Ermittelt die Glyph‑Seitenlage y‑Koordinate.
+Gibt die y‑Koordinate des Glyphen‑Side‑Bearings zurück.
 
 **Returns:**
-double - Glyph‑Seitenlage y‑Koordinate.
+double - y‑Koordinate des Glyphen‑Side‑Bearings.
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()
 ```
 
 
-Ermittelt den Glyph‑Pfad.
+Gibt den Glyphen‑Pfad zurück.
 
 **Returns:**
 [SegmentPath](../../com.aspose.font/segmentpath) - Glyph path.
@@ -128,7 +128,7 @@ public int getSourceResolution()
 ```
 
 
-Ermittelt die Auflösung des Quellbefehlsatzes.
+Gibt die Auflösung des Quellbefehlsatzes zurück.
 
 **Returns:**
 int - Auflösung des Quellbefehlsatzes.
@@ -138,7 +138,7 @@ public GlyphState getState()
 ```
 
 
-Ermittelt den Glyph‑Zustand.
+Gibt den Glyphen‑Zustand zurück.
 
 **Returns:**
 [GlyphState](../../com.aspose.font/glyphstate) - Glyph state.
@@ -148,20 +148,20 @@ public double getWidthVectorX()
 ```
 
 
-Ermittelt den Glyph‑Breitenvektor. Koordinate x.
+Gibt den Glyphen‑Breitenvektor zurück. Koordinate x.
 
 **Returns:**
-double - Glyph‑Breitenvektor. Koordinate x.
+double - Glyph-Breitenvektor. Koordinate x.
 ### getWidthVectorY() {#getWidthVectorY--}
 ```
 public double getWidthVectorY()
 ```
 
 
-Ermittelt den Glyph‑Breitenvektor. Koordinate y.
+Gibt Glyph-Breitenvektor zurück. Koordinate y.
 
 **Returns:**
-double - Glyph‑Breitenvektor. Koordinate y.
+double - Glyph-Breitenvektor. Koordinate y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

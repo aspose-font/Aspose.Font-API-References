@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.LongHorMetric"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt den Metrikdatensatz dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt einen Metrikdatensatz dar."
 type: docs
 weight: 10
 url: /de/java/com.aspose.font/ttfhmtxtable.longhormetric/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfHmtxTable.LongHorMetric
 ```
 
-Stellt den Metrikdatensatz dar.
+Stellt einen Metrikdatensatz dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -25,9 +25,9 @@ Stellt den Metrikdatensatz dar.
 | [clone()](#clone--) |  |
 | [equals(TtfHmtxTable.LongHorMetric obj1, TtfHmtxTable.LongHorMetric obj2)](#equals-com.aspose.font.TtfHmtxTable.LongHorMetric-com.aspose.font.TtfHmtxTable.LongHorMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceWidth()](#getAdvanceWidth--) | Liefert den Vorschubbreitenwert. |
+| [getAdvanceWidth()](#getAdvanceWidth--) | Ermittelt den Vorschubbreitenwert. |
 | [getClass()](#getClass--) |  |
-| [getLeftSideBearing()](#getLeftSideBearing--) | Liefert den Wert des linken Seitenabstands. |
+| [getLeftSideBearing()](#getLeftSideBearing--) | Ermittelt den Wert des linken Seitenrands. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -88,7 +88,7 @@ public int getAdvanceWidth()
 ```
 
 
-Liefert den Vorschubbreitenwert.
+Ermittelt den Vorschubbreitenwert.
 
 **Returns:**
 int - Vorschubbreitenwert.
@@ -108,10 +108,10 @@ public short getLeftSideBearing()
 ```
 
 
-Liefert den Wert des linken Seitenabstands.
+Ermittelt den Wert des linken Seitenrands.
 
 **Returns:**
-short - Wert des linken Seitenrandes.
+short - Wert des linken Seitenrands.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

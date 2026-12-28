@@ -1,9 +1,9 @@
 ---
 title: "ICffIndexDataProvider"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Grundlegende Schnittstelle zum Zugriff auf INDEX-Strukturen von CFF-Schriften."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Grundlegende Schnittstelle zum Zugriff auf INDEX-Strukturen von CFF-Schriftarten."
 type: docs
-weight: 120
+weight: 131
 url: /de/java/com.aspose.font/icffindexdataprovider/
 ---```
 public interface ICffIndexDataProvider

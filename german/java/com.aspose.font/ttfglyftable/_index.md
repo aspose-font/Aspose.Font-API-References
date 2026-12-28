@@ -1,9 +1,9 @@
 ---
 title: "TtfGlyfTable"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Glyf-Tabelle der TTF-Schriftdatei dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Glyf‑Tabelle der TTF‑Schriftdatei dar."
 type: docs
-weight: 98
+weight: 107
 url: /de/java/com.aspose.font/ttfglyftable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfGlyfTable extends TtfTableBase
 ```
 
-Stellt die "glyf" Tabelle der TTF Schriftdatei dar.
+Stellt die "glyf"-Tabelle der TTF-Schriftdatei dar.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -20,9 +20,9 @@ Stellt die "glyf" Tabelle der TTF Schriftdatei dar.
 | [containsGlyph(int glyphIndex)](#containsGlyph-int-) | Gibt true zurück, falls die Tabelle ein Glyph mit glyphIndex enthält. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyph(long glyphIndex)](#getGlyph-long-) | Gibt ein Glyph anhand des Glyph-Index zurück. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getGlyph(long glyphIndex)](#getGlyph-long-) | Gibt ein Glyph anhand des Glyph‑Index zurück. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -42,7 +42,7 @@ Gibt true zurück, falls die Tabelle ein Glyph mit glyphIndex enthält.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphIndex | int | Glyph-Index. |
+| glyphIndex | int | Glyph‑Index. |
 
 **Returns:**
 boolean - True, wenn die Tabelle ein Glyph für den angegebenen Index enthält, sonst false.
@@ -77,12 +77,12 @@ public Glyph getGlyph(long glyphIndex)
 ```
 
 
-Gibt ein Glyph anhand des Glyph-Index zurück.
+Gibt ein Glyph anhand des Glyph‑Index zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphIndex | long | Glyph-Index. |
+| glyphIndex | long | Glyph‑Index. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph Glyph related to index specified.
@@ -92,20 +92,20 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

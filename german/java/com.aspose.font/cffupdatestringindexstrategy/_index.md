@@ -1,9 +1,9 @@
 ---
 title: "CffUpdateStringIndexStrategy"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Gibt an, wie Zeichenketten zum CFF String INDEX Speicher hinzugefügt werden."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Gibt an, wie Zeichenketten zum CFF String INDEX-Speicher hinzugefügt werden."
 type: docs
-weight: 134
+weight: 145
 url: /de/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-Legt fest, wie Zeichenketten zum CFF String INDEX Speicher hinzugefügt werden. Wenn wir versuchen, eine Zeichenkette in den CFF String INDEX einzufügen, kann es vorkommen, dass diese Zeichenkette bereits im String INDEX vorhanden ist. Durch die Option SearchForDuplicates können wir eine Suche im String INDEX erzwingen, um zu erkennen, ob diese Zeichenkette bereits vorhanden ist oder nicht. Dieser Ansatz spart Speicherplatz in der String INDEX-Struktur, erfordert jedoch mehr Zeit zum Hinzufügen der Zeichenkette.
+Gibt an, wie Zeichenketten zum CFF String INDEX Speicher hinzugefügt werden. Wenn wir versuchen, eine Zeichenkette in den CFF String INDEX einzufügen, kann es vorkommen, dass diese Zeichenkette bereits im String INDEX vorhanden ist. Durch die Verwendung der Option SearchForDuplicates können wir die Suche im String INDEX erzwingen, um zu erkennen, ob diese Zeichenkette bereits vorhanden ist oder nicht. Dieser Ansatz spart Platz in der String INDEX Struktur, erfordert jedoch mehr Zeit zum Hinzufügen der Zeichenkette.
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| [AddStringAsIs](#AddStringAsIs) | Legt fest, dass beim Hinzufügen einer Zeichenkette keine Duplikatprüfungen durchgeführt werden sollen. |
-| [SearchForDuplicates](#SearchForDuplicates) | Legt fest, dass die Suche nach der hinzuzufügenden Zeichenkette in der String INDEX-Struktur durchgeführt werden soll, um das Hinzufügen von Duplikaten zu vermeiden. |
+| [AddStringAsIs](#AddStringAsIs) | Gibt an, dass beim Hinzufügen einer Zeichenkette keine Duplikatprüfungen durchgeführt werden sollen. |
+| [SearchForDuplicates](#SearchForDuplicates) | Gibt an, dass die Suche nach der hinzuzufügenden Zeichenkette in der String INDEX Struktur durchgeführt werden soll, um das Hinzufügen von Duplikaten zu vermeiden. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -46,7 +46,7 @@ public static final CffUpdateStringIndexStrategy AddStringAsIs
 ```
 
 
-Legt fest, dass beim Hinzufügen einer Zeichenkette keine Duplikatprüfungen durchgeführt werden sollen. Dieser Ansatz ist schneller, kann jedoch zu ineffizienter Speichernutzung für den String INDEX führen.
+Gibt an, dass beim Hinzufügen einer Zeichenkette keine Duplikatprüfungen durchgeführt werden sollen. Dieser Ansatz ist schneller, kann jedoch zu ineffizienter Speichernutzung für String INDEX führen.
 
 ### SearchForDuplicates {#SearchForDuplicates}
 ```
@@ -54,7 +54,7 @@ public static final CffUpdateStringIndexStrategy SearchForDuplicates
 ```
 
 
-Legt fest, dass die Suche nach der hinzuzufügenden Zeichenkette in der String INDEX-Struktur durchgeführt werden soll, um das Hinzufügen von Duplikaten zu vermeiden.
+Gibt an, dass die Suche nach der hinzuzufügenden Zeichenkette in der String INDEX Struktur durchgeführt werden soll, um das Hinzufügen von Duplikaten zu vermeiden.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

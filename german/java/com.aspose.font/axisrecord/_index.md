@@ -1,6 +1,6 @@
 ---
 title: "AxisRecord"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die Axis‑Record‑Struktur dar."
 type: docs
 weight: 10
@@ -12,7 +12,7 @@ java.lang.Object
 public class AxisRecord
 ```
 
-Stellt die Axis Record-Struktur dar. Spec: Der Axis Record liefert Informationen über eine einzelne Design-Achse.
+Stellt die Struktur des Axis Record dar. Spec: Der Axis Record liefert Informationen über eine einzelne Design-Achse.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -23,10 +23,10 @@ Stellt die Axis Record-Struktur dar. Spec: Der Axis Record liefert Informationen
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisNameId()](#getAxisNameId--) | Gibt das axisNameID-Feld zurück. |
-| [getAxisOrdering()](#getAxisOrdering--) | Gibt das axisOrdering-Feld zurück. |
+| [getAxisNameId()](#getAxisNameId--) | Gibt das Feld axisNameID zurück. |
+| [getAxisOrdering()](#getAxisOrdering--) | Gibt das Feld axisOrdering zurück. |
 | [getClass()](#getClass--) |  |
-| [getTag()](#getTag--) | Gibt einen Tag zurück, der die Achse der Design-Variation identifiziert. |
+| [getTag()](#getTag--) | Gibt ein Tag zurück, das die Achse der Design-Variation identifiziert. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -45,9 +45,9 @@ Konstruktor
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| tag | java.lang.String | Tag, spec: Ein Tag, der die Achse der Design-Variation identifiziert |
-| axisNameId | int | Die Namens-ID für Einträge in der 'name'-Tabelle, die eine Anzeigestring für diese Achse bereitstellen |
-| axisOrdering | int | Der Wert, den Anwendungen verwenden können, um die primäre Sortierung von Schriftartnamen zu bestimmen oder um Labels zu ordnen, wenn Familien- oder Schriftartnamen zusammengesetzt werden. |
+| tag | java.lang.String | Tag, spec: Ein Tag, das die Achse der Design-Variation identifiziert |
+| axisNameId | int | Die Namens-ID für Einträge in der 'name'-Tabelle, die eine Anzeigekette für diese Achse bereitstellen |
+| axisOrdering | int | Der Wert, den Anwendungen verwenden können, um die primäre Sortierung von Schriftartnamen zu bestimmen oder um Labels beim Zusammenstellen von Familien- oder Schriftartnamen zu ordnen. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -70,20 +70,20 @@ public int getAxisNameId()
 ```
 
 
-Gibt das axisNameID-Feld zurück. Spec: Das axisNameID-Feld liefert eine Namens-ID, die verwendet werden kann, um Zeichenketten aus der 'name'-Tabelle zu erhalten, die zur Bezeichnung der Achse in Benutzeroberflächen von Anwendungen genutzt werden können.
+Gibt das Feld axisNameID zurück. Spec: Das Feld axisNameID liefert eine Namens-ID, die verwendet werden kann, um Zeichenketten aus der 'name'-Tabelle zu erhalten, die zur Bezeichnung der Achse in Benutzeroberflächen von Anwendungen genutzt werden können.
 
 **Returns:**
-int - Das axisNameID-Feld.
+int - Das Feld axisNameID.
 ### getAxisOrdering() {#getAxisOrdering--}
 ```
 public int getAxisOrdering()
 ```
 
 
-Gibt das axisOrdering-Feld zurück. Spec:A Wert, den Anwendungen verwenden können, um die primäre Sortierung von Schriftartnamen zu bestimmen oder um Labels zu ordnen, wenn Familien- und Schriftartnamen zusammengesetzt werden.
+Gibt das Feld axisOrdering zurück. Spec: Ein Wert, den Anwendungen verwenden können, um die primäre Sortierung von Schriftartnamen zu bestimmen oder um Labels beim Zusammenstellen von Familien- oder Schriftartnamen zu ordnen.
 
 **Returns:**
-int - Das axisOrdering-Feld.
+int - Das Feld axisOrdering.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -100,10 +100,10 @@ public String getTag()
 ```
 
 
-Gibt einen Tag zurück, der die Achse der Design-Variation identifiziert. Spec: Jeder Axis Record hat einen Tag, der die Achse bezeichnet. Tag-Werte müssen den Regeln für Achsen-Tags folgen, die im OpenType Design-Variation Axis Tag Registry beschrieben sind.
+Gibt ein Tag zurück, das die Achse der Design-Variation identifiziert. Spec: Jeder Axis Record hat ein Tag, das die Achse bezeichnet. Tag-Werte müssen den in der OpenType Design-Variation Axis Tag Registry beschriebenen Regeln für Achsen-Tags entsprechen.
 
 **Returns:**
-java.lang.String - Ein Tag, der die Achse der Design-Variation identifiziert.
+java.lang.String - Ein Tag, das die Achse der Design-Variation identifiziert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,9 +1,9 @@
 ---
 title: "IFont"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Deklariert gemeinsame Funktionalität für alle Schriftformaten."
 type: docs
-weight: 122
+weight: 133
 url: /de/java/com.aspose.font/ifont/
 ---```
 public interface IFont

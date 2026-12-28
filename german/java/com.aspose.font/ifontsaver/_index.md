@@ -1,9 +1,9 @@
 ---
 title: "IFontSaver"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Definiert eine Schnittstelle für die Schrift-Speicherfunktionalität."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Definiert eine Schnittstelle für die Speicherfunktion von Schriftarten."
 type: docs
-weight: 126
+weight: 137
 url: /de/java/com.aspose.font/ifontsaver/
 ---```
 public interface IFontSaver

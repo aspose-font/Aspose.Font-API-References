@@ -1,9 +1,9 @@
 ---
 title: "SvgConversionException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Font-Konvertierungsausnahme für das SVG-Format dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Schriftkonvertierungsausnahme für das SVG-Format dar."
 type: docs
-weight: 76
+weight: 84
 url: /de/java/com.aspose.font/svgconversionexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class SvgConversionException extends FontException
 ```
 
-Stellt eine Schriftarten‑Konvertierungsausnahme für das SVG-Format dar. Die Ausnahme kann im Falle von Fehlern während des Schriftarten‑Konvertierungsprozesses ausgelöst werden.
+Stellt eine Schriftkonvertierungsausnahme für das SVG-Format dar. Die Ausnahme kann bei Fehlern während des Schriftkonvertierungsprozesses ausgelöst werden.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |

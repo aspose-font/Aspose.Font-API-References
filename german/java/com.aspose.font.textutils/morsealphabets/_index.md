@@ -1,7 +1,7 @@
 ---
 title: "MorseAlphabets"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden"
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden."
 type: docs
 weight: 15
 url: /de/java/com.aspose.font.textutils/morsealphabets/
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum MorseAlphabets extends Enum<MorseAlphabets>
 ```
 
-Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden
+Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden.
 ## Felder
 
 | Feld | Beschreibung |
@@ -22,7 +22,7 @@ Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden
 | [Greek](#Greek) | Das griechische Morse-Codealphabet. |
 | [Hebrew](#Hebrew) | Das hebräische Codealphabet. |
 | [Kurdish](#Kurdish) | Das kurdische Codealphabet. |
-| [Latin](#Latin) | Das lateinische Morse-Codealphabet. |
+| [Latin](#Latin) | Das lateinische Morsecode-Alphabet. |
 | [Persian](#Persian) | Das persische (Farsi) Codealphabet. |
 | [Portuguese](#Portuguese) | Das portugiesische Codealphabet. |
 ## Methoden
@@ -92,7 +92,7 @@ public static final MorseAlphabets Latin
 ```
 
 
-Das lateinische Morse-Codealphabet.
+Das lateinische Morsecode-Alphabet.
 
 ### Persian {#Persian}
 ```

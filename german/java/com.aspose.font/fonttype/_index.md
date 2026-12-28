@@ -1,9 +1,9 @@
 ---
 title: "FontType"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Gibt den Schrifttyp an."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Gibt den Schriftarttyp an."
 type: docs
-weight: 136
+weight: 147
 url: /de/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**
@@ -12,15 +12,15 @@ java.lang.Object, java.lang.Enum
 public enum FontType extends Enum<FontType>
 ```
 
-Gibt den Schrifttyp an.
+Gibt den Schriftarttyp an.
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| [CFF](#CFF) | CFF (Compact Font Format) Schriftarttyp. |
+| [CFF](#CFF) | CFF (Compact font format) Font-Typ. |
 | [OTF](#OTF) | OpenType-Schrift. |
-| [TTF](#TTF) | TTF (TrueType) Schriftart und zugehörig. |
-| [Type1](#Type1) | Type1-Schriftarttyp. |
+| [TTF](#TTF) | TTF (TrueType) Font-Typ und zugehörig. |
+| [Type1](#Type1) | Type1 Font-Typ. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -48,7 +48,7 @@ public static final FontType CFF
 ```
 
 
-CFF (Compact Font Format) Schriftarttyp.
+CFF (Compact font format) Font-Typ.
 
 ### OTF {#OTF}
 ```
@@ -64,7 +64,7 @@ public static final FontType TTF
 ```
 
 
-TTF (TrueType) Schriftart und zugehörig.
+TTF (TrueType) Font-Typ und zugehörig.
 
 ### Type1 {#Type1}
 ```
@@ -72,7 +72,7 @@ public static final FontType Type1
 ```
 
 
-Type1-Schriftarttyp.
+Type1 Font-Typ.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

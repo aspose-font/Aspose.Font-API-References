@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableFlags"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Gibt Achsenwert-Tabellen-Flags an."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Gibt Achsenwert-Tabellenflags an."
 type: docs
 weight: 10
 url: /de/java/com.aspose.font/ttfstattable.axisvaluetableflags/
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum TtfStatTable.AxisValueTableFlags extends Enum<TtfStatTable.AxisValueTableFlags>
 ```
 
-Gibt Achsenwert-Tabellen-Flags an.
+Gibt Achsenwert-Tabellenflags an.
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| [ElidableAxisValueName](#ElidableAxisValueName) | Wenn gesetzt, zeigt dies an, dass der Achsenwert den "normalen" Wert für die Achse darstellt und beim Zusammenstellen von Namenszeichenketten weggelassen werden kann. |
-| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Wenn gesetzt, liefert diese Achsenwerttabelle Achsenwertinformationen, die für andere Schriften derselben Schriftfamilie gelten. |
+| [ElidableAxisValueName](#ElidableAxisValueName) | Wenn gesetzt, zeigt dies an, dass der Achsenwert den \"normalen\" Wert für die Achse darstellt und beim Zusammenstellen von Namenszeichenketten weggelassen werden kann. |
+| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Wenn gesetzt, liefert diese Achsenwerttabelle Achsenwertinformationen, die für andere Schriften innerhalb derselben Schriftfamilie gelten. |
 | [Reserved](#Reserved) | Für zukünftige Verwendung reserviert |
 ## Methoden
 
@@ -47,7 +47,7 @@ public static final TtfStatTable.AxisValueTableFlags ElidableAxisValueName
 ```
 
 
-Wenn gesetzt, zeigt dies an, dass der Achsenwert den "normalen" Wert für die Achse darstellt und beim Zusammenstellen von Namenszeichenketten weggelassen werden kann.
+Wenn gesetzt, zeigt dies an, dass der Achsenwert den \"normalen\" Wert für die Achse darstellt und beim Zusammenstellen von Namenszeichenketten weggelassen werden kann.
 
 ### OlderSiblingFontAttribute {#OlderSiblingFontAttribute}
 ```
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-Wenn gesetzt, liefert diese Achsenwerttabelle Achsenwertinformationen, die für andere Schriften derselben Schriftfamilie gelten. Sie wird verwendet, wenn die anderen Schriften früher veröffentlicht wurden und keine Informationen über Werte für bestimmte Achsen enthalten. Wenn neuere Versionen der anderen Schriften die Informationen selbst enthalten und vorhanden sind, wird diese Tabelle ignoriert.
+Wenn gesetzt, liefert diese Achsenwerttabelle Achsenwertinformationen, die für andere Schriften innerhalb derselben Schriftfamilie gelten. Sie wird verwendet, wenn die anderen Schriften früher veröffentlicht wurden und keine Informationen zu Werten für einige Achsen enthalten. Wenn neuere Versionen der anderen Schriften die Informationen selbst enthalten und vorhanden sind, wird diese Tabelle ignoriert.
 
 ### Reserved {#Reserved}
 ```

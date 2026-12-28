@@ -1,9 +1,9 @@
 ---
 title: "FontCharactersMerger"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Deklariert Funktionalität zum Zusammenführen von Schriftarten verschiedener Typen."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Deklariert Funktionalität zum Zusammenführen von Schriften unterschiedlicher Typen."
 type: docs
-weight: 35
+weight: 36
 url: /de/java/com.aspose.font/fontcharactersmerger/
 ---
 **Inheritance:**
@@ -12,19 +12,19 @@ java.lang.Object
 public abstract class FontCharactersMerger
 ```
 
-Deklariert die Funktionalität zum Zusammenführen von Schriften verschiedener Typen. Ein Schriftpaar wird für den Merge‑Vorgang benötigt. Eine Schrift dieses Paares wird als primär betrachtet. Das bedeutet, dass viele Eigenschaften der endgültig zusammengeführten Schrift, wie Metriken, Kodierungsstruktur und weitere, von dieser primären Schrift übernommen werden. Die andere Schrift dieses Paares (sekundär) liefert nur Glyphen für die endgültig zusammengeführte Schrift.
+Deklariert die Funktionalität zum Zusammenführen von Schriften unterschiedlicher Typen. Ein Schriftpaar wird für den Merge-Vorgang benötigt. Eine Schrift dieses Paares wird als primär betrachtet. Das bedeutet, dass viele Eigenschaften der endgültig zusammengeführten Schrift, wie Metriken, Codierungsstruktur und weitere, von dieser primären Schrift übernommen werden. Die andere Schrift dieses Paares (sekundär) liefert nur Glyphen für die endgültig zusammengeführte Schrift.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getPrimaryFont()](#getPrimaryFont--) | Liest die primäre Schrift. |
-| [getSecondaryFont()](#getSecondaryFont--) | Erhält sekundäre Schriftart. |
+| [getPrimaryFont()](#getPrimaryFont--) | Liefert die primäre Schrift. |
+| [getSecondaryFont()](#getSecondaryFont--) | Ruft sekundäre Schriftart ab. |
 | [hashCode()](#hashCode--) |  |
 | [mergeFonts(GlyphId[] primaryFontGlyphs, GlyphId[] secondaryFontGlyphs, String newFontName)](#mergeFonts-com.aspose.font.GlyphId---com.aspose.font.GlyphId---java.lang.String-) | Führt Schriftarten basierend auf übergebenen Glyphenlisten zusammen. |
-| [mergeFonts(int[] primaryFontCharCodes, int[] secondaryFontCharCodes, String newFontName)](#mergeFonts-int---int---java.lang.String-) | Führt Schriftarten basierend auf übergebenen Zeichenkodierungslisten zusammen. |
-| [mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Integer,GlyphId> secondaryFontDict, String newFontName)](#mergeFonts-java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.lang.String-) | Diese Methodenvariante ist für Fälle gedacht, in denen Sie Zeichencodes für Glyphen in der resultierenden Schriftart explizit festlegen möchten. |
+| [mergeFonts(int[] primaryFontCharCodes, int[] secondaryFontCharCodes, String newFontName)](#mergeFonts-int---int---java.lang.String-) | Führt Schriftarten basierend auf übergebenen Zeichencodelisten zusammen. |
+| [mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Integer,GlyphId> secondaryFontDict, String newFontName)](#mergeFonts-java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.lang.String-) | Diese Methode \_version ist für Fälle gedacht, in denen Sie Zeichencodes für Glyphen in der resultierenden Schriftart explizit festlegen möchten. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -62,7 +62,7 @@ public abstract Font getPrimaryFont()
 ```
 
 
-Liest die primäre Schrift.
+Liefert die primäre Schrift.
 
 **Returns:**
 [Font](../../com.aspose.font/font) - The primary font.
@@ -72,7 +72,7 @@ public abstract Font getSecondaryFont()
 ```
 
 
-Erhält sekundäre Schriftart.
+Ruft sekundäre Schriftart ab.
 
 **Returns:**
 [Font](../../com.aspose.font/font) - The secondary font.
@@ -92,7 +92,7 @@ public abstract Font mergeFonts(GlyphId[] primaryFontGlyphs, GlyphId[] secondary
 ```
 
 
-Führt Schriftarten basierend auf übergebenen Glyphenlisten zusammen. Sucht für jede übergebene Glyphe nach einem Zeichencode und fügt den gefundenen Zeichencode mit der entsprechenden Glyphe in die neue resultierende Schriftart ein.
+Führt Schriftarten basierend auf übergebenen Glyphenlisten zusammen. Sucht für jede übergebene Glyphe einen Zeichencode und fügt den gefundenen Zeichencode mit der entsprechenden Glyphe in die neue resultierende Schriftart ein.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -109,7 +109,7 @@ public abstract Font mergeFonts(int[] primaryFontCharCodes, int[] secondaryFontC
 ```
 
 
-Führt Schriftarten basierend auf übergebenen Zeichenkodierungslisten zusammen. Um die gewünschte resultierende Schriftart zu erstellen, übergeben Sie einfach die Symbolcodes aus den Originalschriftarten, die Sie in die resultierende Schriftart aufnehmen möchten. Glyphen, die zu den übergebenen Codes gehören, werden automatisch gefunden. Beispiel: Wenn Sie Glyphen für die Buchstaben A und B aus der ersten Schriftart und Glyphen für die Buchstaben C und D aus der zweiten Schriftart einbeziehen möchten, rufen Sie diese Methode wie folgt auf: `mergeFonts(new uint[] { 'A', 'B' }, new uint[] { 'C', 'D' }, "NewFont")`
+Führt Schriftarten basierend auf übergebenen Zeichencodelisten zusammen. Um die gewünschte resultierende Schriftart zu erstellen, übergeben Sie einfach Symbolcodes aus den Originalschriftarten, die Sie in die resultierende Schriftart aufnehmen möchten. Glyphen, die zu den übergebenen Codes gehören, werden automatisch gefunden. Zum Beispiel, wenn Sie Glyphen für die Buchstaben A und B aus der ersten Schriftart und Glyphen für die Buchstaben C und D aus der zweiten Schriftart einbeziehen möchten, rufen Sie diese Methode wie folgt auf: `mergeFonts(new uint[] { 'A', 'B' }, new uint[] { 'C', 'D' }, \"NewFont\")`
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -126,7 +126,7 @@ public abstract Font mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Intege
 ```
 
 
-Diese Methodenvariante ist für Fälle gedacht, in denen Sie Zeichencodes für Glyphen in der resultierenden Schriftart explizit festlegen möchten. Es ist nicht zwingend erforderlich, dass der für die bereitgestellte Glyphe angegebene Code in der Originalschriftart enthalten ist. Der Zweck des übergebenen Codes besteht darin, ihn mit dem entsprechenden Glyphen‑Identifikator in der resultierenden Schriftart zu verknüpfen. Daher lautet die Regel zur Verarbeitung jedes Paars, das über den Wörterbuchparameter [code, glyph identifier] übergeben wird: Es wird nur der Glyphen‑Identifikator aus der Originalschriftart genommen und anschließend mit dem entsprechenden Code in der resultierenden Schriftart verknüpft. Dies kann hilfreich sein, wenn einige Codes der ersten Schriftart mit denselben Codes der zweiten Schriftart kollidieren.
+Diese Methode \_version ist für Fälle gedacht, in denen Sie Zeichencodes für Glyphen in der resultierenden Schriftart explizit festlegen möchten. Es ist nicht zwingend erforderlich, dass der für die bereitgestellte Glyphe angegebene Code in der Originalschriftart enthalten ist. Der Zweck des übergebenen Codes besteht darin, dass er mit dem entsprechenden Glyphen‑Identifier in der resultierenden Schriftart verknüpft wird. Daher lautet die Regel zur Verarbeitung jedes Paars, das über den Wörterbuchparameter [code, glyph identifier] übergeben wird: Es wird nur der Glyphen‑Identifier aus der Originalschriftart übernommen und anschließend mit dem entsprechenden Code in der resultierenden Schriftart verknüpft. Dies kann hilfreich sein, wenn einige Codes der ersten Schriftart mit denselben Codes der zweiten Schriftart kollidieren.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

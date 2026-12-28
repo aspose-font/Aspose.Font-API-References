@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponentList"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Liste von zusammengesetzten Glyph-Komponenten dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Liste von Composite‑Glyph‑Komponenten dar."
 type: docs
 weight: 27
 url: /de/java/com.aspose.font/compositeglyphcomponentlist/
@@ -12,7 +12,7 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class CompositeGlyphComponentList extends ArrayList<CompositeGlyphComponent>
 ```
 
-Stellt eine Liste von zusammengesetzten Glyph-Komponenten dar.
+Stellt eine Liste von Composite‑Glyph‑Komponenten dar.
 ## Methoden
 
 | Methode | Beschreibung |

@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormat12Table"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Format8 CMap Untertabelle der TTF Schriftdatei dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Format8-CMap-Untertabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 83
+weight: 91
 url: /de/java/com.aspose.font/ttfcmapformat12table/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfCMapFormatBaseTable](../../com.aspose.font
 public class TtfCMapFormat12Table extends TtfCMapFormatBaseTable
 ```
 
-Stellt die Format8 CMap Untertabelle der TTF Schriftdatei dar.
+Stellt die Format8-CMap-Untertabelle der TTF-Schriftdatei dar.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -20,7 +20,7 @@ Stellt die Format8 CMap Untertabelle der TTF Schriftdatei dar.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllCodes()](#getAllCodes--) | Ruft alle Codes aus der aktuellen CMap-Untertabelle ab. |
 | [getClass()](#getClass--) |  |
-| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Ruft einen Glyphenindex für einen angegebenen Zeichencode ab. |
+| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Ruft einen Glyphenindex für einen gegebenen Zeichencode ab. |
 | [getPlatformId()](#getPlatformId--) | Ruft PlatformId ab. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | Ruft PlatformSpecificId ab. |
 | [hashCode()](#hashCode--) |  |
@@ -71,7 +71,7 @@ public long getGlyphIndex(long charCode)
 ```
 
 
-Ruft einen Glyphenindex für einen angegebenen Zeichencode ab.
+Ruft einen Glyphenindex für einen gegebenen Zeichencode ab.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -89,7 +89,7 @@ public int getPlatformId()
 Ruft PlatformId ab.
 
 **Returns:**
-int - PlatformId.
+int - PlattformId.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()

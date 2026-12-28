@@ -1,9 +1,9 @@
 ---
 title: "TtfEncodingParameters"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die TTF Kodierungsparameter dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die TTF-Kodierungsparameter dar."
 type: docs
-weight: 93
+weight: 101
 url: /de/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -27,7 +27,7 @@ Stellt TTF-Codierungsparameter dar. Sollte verwendet werden, um eine bestimmte C
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getPlatformId()](#getPlatformId--) | Ruft den PlatformId-Wert ab. |
+| [getPlatformId()](#getPlatformId--) | Rufe den PlatformId-Wert ab. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | Ruft den PlatformSpecificId-Wert ab. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -44,13 +44,13 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-Initialisiert eine neue Instanz der Klasse TtfEncodingParameters. Nimmt Platform Id und Platform-spezifische Codierungs-ID als Parameter. Diese Parameter werden verwendet, um eine spezielle CMap-Untertabelle aus der Haupt‑CMap‑Tabelle der Schrift anzufordern, siehe Tabelle 'CMap', 'name' in der OpenType-Schriftdateispezifikation.
+Initialisiert eine neue Instanz der Klasse TtfEncodingParameters. Nimmt Platform Id und Platform-spezifische Codierungs-ID als Parameter. Diese Parameter werden verwendet, um eine spezielle CMap-Untertabelle aus der Hauptschrift-CMap-Tabelle anzufordern, siehe Tabelle 'CMap', 'name' in der OpenType Font File Spezifikation.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| platformId | int | Platform‑Id. |
-| platformSpecificId | int | Platform‑spezifische Codierungs‑ID. |
+| platformId | int | Platform-ID. |
+| platformSpecificId | int | Platform-spezifische Codierungs-ID. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -83,10 +83,10 @@ public int getPlatformId()
 ```
 
 
-Ruft den PlatformId-Wert ab.
+Rufe den PlatformId-Wert ab.
 
 **Returns:**
-int – PlatformId-Wert.
+int - PlatformId-Wert.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -96,7 +96,7 @@ public int getPlatformSpecificId()
 Ruft den PlatformSpecificId-Wert ab.
 
 **Returns:**
-int – PlatformSpecificId-Wert.
+int - PlatformSpecificId-Wert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

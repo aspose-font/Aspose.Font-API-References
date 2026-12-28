@@ -1,7 +1,7 @@
 ---
 title: "CffFontsSettings"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Einstellungen bereit, die für CFF‑Schriftarten gemein sind."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Einstellungen bereit, die für CFF‑Schriften gemeinsam sind."
 type: docs
 weight: 22
 url: /de/java/com.aspose.font/cfffontssettings/
@@ -12,7 +12,7 @@ java.lang.Object
 public class CffFontsSettings
 ```
 
-Stellt Einstellungen bereit, die für CFF‑Schriftarten gemein sind.
+Stellt Einstellungen bereit, die für CFF‑Schriften gemeinsam sind.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -28,7 +28,7 @@ Stellt Einstellungen bereit, die für CFF‑Schriftarten gemein sind.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | Gibt die Strategie zum Aktualisieren von Strings in der CFF String INDEX-Struktur an. |
+| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | Legt die Strategie zum Aktualisieren von Strings in der CFF String INDEX-Struktur fest. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -108,7 +108,7 @@ public void setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsSt
 ```
 
 
-Gibt die Strategie zum Aktualisieren von Strings in der CFF String INDEX-Struktur an.
+Legt die Strategie zum Aktualisieren von Strings in der CFF String INDEX-Struktur fest.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

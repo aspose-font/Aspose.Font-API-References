@@ -1,9 +1,9 @@
 ---
 title: "TtfVheaTable"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die hhea-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 112
+weight: 123
 url: /de/java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**
@@ -18,23 +18,23 @@ Stellt die "hhea"-Tabelle der TTF-Schriftdatei dar.
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdvanceHeightMax()](#getAdvanceHeightMax--) | Ruft AdvanceHeightMax ab. |
-| [getAscent()](#getAscent--) | Liest Ascent. |
-| [getCaretOffset()](#getCaretOffset--) | Liest CaretOffset. |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | Liest CaretSlopeRise. |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | Liest CaretSlopeRun. |
+| [getAdvanceHeightMax()](#getAdvanceHeightMax--) | Liefert AdvanceHeightMax. |
+| [getAscent()](#getAscent--) | Liefert Ascent. |
+| [getCaretOffset()](#getCaretOffset--) | Liefert CaretOffset. |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | Liefert CaretSlopeRise. |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | Liefert CaretSlopeRun. |
 | [getClass()](#getClass--) |  |
-| [getDescent()](#getDescent--) | Liest Descent. |
-| [getLineGap()](#getLineGap--) | Liest LineGap. |
-| [getMetricDataFormat()](#getMetricDataFormat--) | Liest MetricDataFormat. |
-| [getMinBottomSideBearing()](#getMinBottomSideBearing--) | Liest MinBottomSideBearing. |
-| [getMinTopSideBearing()](#getMinTopSideBearing--) | Liest MinTopSideBearing. |
-| [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | Liest MetricDataFormat. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getDescent()](#getDescent--) | Liefert Descent. |
+| [getLineGap()](#getLineGap--) | Liefert LineGap. |
+| [getMetricDataFormat()](#getMetricDataFormat--) | Liefert MetricDataFormat. |
+| [getMinBottomSideBearing()](#getMinBottomSideBearing--) | Liefert MinBottomSideBearing. |
+| [getMinTopSideBearing()](#getMinTopSideBearing--) | Liefert MinTopSideBearing. |
+| [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | Liefert MetricDataFormat. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
-| [getVersion()](#getVersion--) | Liest Versionsnummer der vertikalen Header-Tabelle. |
-| [getYMaxExtent()](#getYMaxExtent--) | Liest \_yMaxExtent. |
+| [getVersion()](#getVersion--) | Liefert Versionsnummer der vertikalen Header-Tabelle. |
+| [getYMaxExtent()](#getYMaxExtent--) | Liefert \_yMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,50 +63,50 @@ public short getAdvanceHeightMax()
 ```
 
 
-Liest AdvanceHeightMax. Die maximale Vorwärts-Höhenmessung in FUnits, die in der Schriftart gefunden wurde.
+Liefert AdvanceHeightMax. Die maximale Vorwärts-Höhenmessung in FUnits, die in der Schrift gefunden wurde.
 
 **Returns:**
-short - Der AdvanceHeightMax.
+short - Das AdvanceHeightMax.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
 ```
 
 
-Liest Ascent. Abstand in FUnits von der Mittellinie zur vorherigen Zeile\\u2019s \_descent.
+Liefert Ascent. Abstand in FUnits von der Mittellinie bis zum \_descent der vorherigen Zeile\\u2019s.
 
 **Returns:**
-short - Der Ascent.
+short - Das Ascent.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
 ```
 
 
-Liest CaretOffset.
+Liefert CaretOffset.
 
 **Returns:**
-short - Der CaretOffset.
+short - Das CaretOffset.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
 ```
 
 
-Liest CaretSlopeRise.
+Liefert CaretSlopeRise.
 
 **Returns:**
-short - Der CaretSlopeRise.
+short - Das CaretSlopeRise.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
 ```
 
 
-Liest CaretSlopeRun.
+Liefert CaretSlopeRun.
 
 **Returns:**
-short - Der CaretSlopeRun.
+short - Das CaretSlopeRun.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -123,57 +123,57 @@ public short getDescent()
 ```
 
 
-Liest Descent. Abstand in FUnits von der Mittellinie zur nächsten Zeile\\u2019s \_ascent.
+Liefert Descent. Abstand in FUnits von der Mittellinie bis zum \_ascent der nächsten Zeile\\u2019s.
 
 **Returns:**
-short - Der Descent.
+short - Das Descent.
 ### getLineGap() {#getLineGap--}
 ```
 public short getLineGap()
 ```
 
 
-Liest LineGap. Der vertikale typografische Abstand für diese Schriftart.
+Liefert LineGap. Der vertikale typografische Abstand für diese Schrift.
 
 **Returns:**
-short - Der LineGap.
+short - Das LineGap.
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
 ```
 
 
-Liest MetricDataFormat.
+Liefert MetricDataFormat.
 
 **Returns:**
-short - Der MetricDataFormat.
+short - Das MetricDataFormat.
 ### getMinBottomSideBearing() {#getMinBottomSideBearing--}
 ```
 public short getMinBottomSideBearing()
 ```
 
 
-Liest MinBottomSideBearing. Die minimale untere Seitenrandmessung, die in der Schriftart gefunden wurde, in FUnits.
+Liefert MinBottomSideBearing. Die minimale untere Seitenrandmessung, die in der Schrift gefunden wurde, in FUnits.
 
 **Returns:**
-short - Der MinBottomSideBearing.
+short - Das MinBottomSideBearing.
 ### getMinTopSideBearing() {#getMinTopSideBearing--}
 ```
 public short getMinTopSideBearing()
 ```
 
 
-Ermittelt MinTopSideBearing. Die minimale obere Seitenrandmessung, die in der Schrift gefunden wurde, in FUnits.
+Liest MinTopSideBearing. Die minimale obere Seitenrandmessung, die in der Schrift gefunden wurde, in FUnits.
 
 **Returns:**
-short - Das MinTopSideBearing.
+short - Der MinTopSideBearing.
 ### getNumOfLongVerMetrics() {#getNumOfLongVerMetrics--}
 ```
 public int getNumOfLongVerMetrics()
 ```
 
 
-Ermittelt MetricDataFormat. Anzahl der advance heights in der vertikalen Metriktabelle.
+Liest MetricDataFormat. Anzahl der Vorschubhöhen in der vertikalen Metriktabelle.
 
 **Returns:**
 int - Das MetricDataFormat.
@@ -183,17 +183,17 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
 java.lang.String - Das Tag.
@@ -213,7 +213,7 @@ public Version16Dot16 getVersion()
 ```
 
 
-Liest Versionsnummer der vertikalen Header-Tabelle.
+Liefert Versionsnummer der vertikalen Header-Tabelle.
 
 **Returns:**
 [Version16Dot16](../../com.aspose.font/version16dot16) - The Version number of the vertical header table.
@@ -223,10 +223,10 @@ public short getYMaxExtent()
 ```
 
 
-Liest \_yMaxExtent.
+Liefert \_yMaxExtent.
 
 **Returns:**
-short - Das \_yMaxExtent.
+short - Der \_yMaxExtent.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

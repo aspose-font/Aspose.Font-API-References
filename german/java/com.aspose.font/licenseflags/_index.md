@@ -1,9 +1,9 @@
 ---
 title: "LicenseFlags"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt einen Hilfs-Wrapper für Einbettungs-Flags aus dem OS/2-Tabellenfeld fsType dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt einen Hilfswrapper für Einbettungsflags aus dem OS/2-Tabellenfeld fsType dar."
 type: docs
-weight: 59
+weight: 62
 url: /de/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -12,23 +12,23 @@ java.lang.Object
 public class LicenseFlags
 ```
 
-Stellt einen Hilfs-Wrapper für Einbettungsflags aus der 'OS/2'-Tabelle (Feld fsType) dar.
+Stellt einen Hilfs‑Wrapper für Einbettungs‑Flags aus der 'OS/2'-Tabelle (Feld fsType) dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFSType()](#getFSType--) | Liefert den rohen fsType-Wert aus der OS/2-Tabelle oder 0, falls dieses Feld in der Tabelle nicht existiert. |
+| [getFSType()](#getFSType--) | Liest den rohen fsType-Wert aus der OS/2-Tabelle oder 0, wenn dieses Feld in der Tabelle nicht existiert. |
 | [hashCode()](#hashCode--) |  |
-| [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | Ermittelt, ob fsType das BitmapOnly-Einbetten zulässt. |
-| [isEditableEmbedding()](#isEditableEmbedding--) | Ermittelt, ob fsType das Editable-Einbetten zulässt. |
+| [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | Ermittelt, ob fsType das BitmapOnly-Einbetten erlaubt. |
+| [isEditableEmbedding()](#isEditableEmbedding--) | Ermittelt, ob fsType das Editable-Einbetten erlaubt. |
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | Gibt true zurück, wenn das fsType-Flag in der 'OS/2'-Tabelle fehlt. |
-| [isInstallableEmbedding()](#isInstallableEmbedding--) | Ermittelt, ob fsType Installable-Einbetten zulässt. |
-| [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | Ermittelt, ob fsType NoSubsetting-Einbetten zulässt. |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Ermittelt, ob fsType Preview- und Print-Einbetten zulässt. |
+| [isInstallableEmbedding()](#isInstallableEmbedding--) | Ermittelt, ob fsType ein Installable-Einbetten ist. |
+| [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | Ermittelt, ob fsType das NoSubsetting-Einbetten erlaubt. |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Ermittelt, ob fsType das Preview and Print-Einbetten erlaubt. |
 | [isReservedType()](#isReservedType--) | Ermittelt, ob das reservierte Bit (Bit 0) für fsType gesetzt ist. |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Ermittelt, ob fsType Restricted License-Einbetten ist. |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Ermittelt, ob fsType ein Restricted License-Einbetten ist. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -66,10 +66,10 @@ public int getFSType()
 ```
 
 
-Liefert den rohen fsType-Wert aus der OS/2-Tabelle oder 0, falls dieses Feld in der Tabelle nicht existiert.
+Liest den rohen fsType-Wert aus der OS/2-Tabelle oder 0, wenn dieses Feld in der Tabelle nicht existiert.
 
 **Returns:**
-int - Rohwert von fsType aus der OS/2-Tabelle oder 0, falls dieses Feld in der Tabelle nicht existiert.
+int - Rohwert von fsType aus der OS/2-Tabelle oder 0, wenn dieses Feld in der Tabelle nicht existiert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -86,20 +86,20 @@ public boolean isBitmapOnlyEmbedding()
 ```
 
 
-Ermittelt, ob fsType das BitmapOnly-Einbetten zulässt.
+Ermittelt, ob fsType das BitmapOnly-Einbetten erlaubt.
 
 **Returns:**
-boolean - Ermittelt, ob fsType BitmapOnly-Einbetten zulässt.
+boolean - Ermittelt, ob fsType das BitmapOnly-Einbetten erlaubt.
 ### isEditableEmbedding() {#isEditableEmbedding--}
 ```
 public boolean isEditableEmbedding()
 ```
 
 
-Ermittelt, ob fsType das Editable-Einbetten zulässt.
+Ermittelt, ob fsType das Editable-Einbetten erlaubt.
 
 **Returns:**
-boolean - Erkennt, ob fsType Editable-Einbettung erlaubt.
+boolean - Ermittelt, ob fsType das Editable-Einbetten erlaubt.
 ### isFSTypeAbsent() {#isFSTypeAbsent--}
 ```
 public boolean isFSTypeAbsent()
@@ -109,37 +109,37 @@ public boolean isFSTypeAbsent()
 Gibt true zurück, wenn das fsType-Flag in der 'OS/2'-Tabelle fehlt.
 
 **Returns:**
-boolean - Wahr, wenn das fsType-Flag in der 'OS/2'-Tabelle fehlt.
+boolean - True, wenn das fsType-Flag in der 'OS/2'-Tabelle fehlt.
 ### isInstallableEmbedding() {#isInstallableEmbedding--}
 ```
 public boolean isInstallableEmbedding()
 ```
 
 
-Ermittelt, ob fsType Installable-Einbetten zulässt.
+Ermittelt, ob fsType ein Installable-Einbetten ist.
 
 **Returns:**
-boolean - Erkennt, ob fsType Installable-Einbettung ist.
+boolean - Ermittelt, ob fsType ein Installable-Einbetten ist.
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
 ```
 
 
-Ermittelt, ob fsType NoSubsetting-Einbetten zulässt.
+Ermittelt, ob fsType das NoSubsetting-Einbetten erlaubt.
 
 **Returns:**
-boolean - Erkennt, ob fsType NoSubsetting-Einbettung erlaubt.
+boolean - Ermittelt, ob fsType das NoSubsetting-Einbetten erlaubt.
 ### isPreviewAndPrintEmbedding() {#isPreviewAndPrintEmbedding--}
 ```
 public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-Ermittelt, ob fsType Preview- und Print-Einbetten zulässt.
+Ermittelt, ob fsType das Preview and Print-Einbetten erlaubt.
 
 **Returns:**
-boolean - Erkennt, ob fsType Preview- und Print-Einbettung erlaubt.
+boolean - Ermittelt, ob fsType das Preview and Print-Einbetten erlaubt.
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
@@ -149,17 +149,17 @@ public boolean isReservedType()
 Ermittelt, ob das reservierte Bit (Bit 0) für fsType gesetzt ist.
 
 **Returns:**
-boolean - Erkennt, ob das reservierte Bit (Bit 0) für fsType gesetzt ist.
+boolean - Ermittelt, ob das reservierte Bit (Bit 0) für fsType gesetzt ist.
 ### isRestrictedLicenseEmbedding() {#isRestrictedLicenseEmbedding--}
 ```
 public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-Ermittelt, ob fsType Restricted License-Einbetten ist.
+Ermittelt, ob fsType ein Restricted License-Einbetten ist.
 
 **Returns:**
-boolean - Erkennt, ob fsType Restricted License-Einbettung ist.
+boolean - Ermittelt, ob fsType ein Restricted License-Einbetten ist.
 ### notify() {#notify--}
 ```
 public final native void notify()

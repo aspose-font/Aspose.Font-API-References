@@ -1,9 +1,9 @@
 ---
 title: "IGlyphAccessor"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Definiert Funktionalität zum Abrufen angegebener Glyphenkennungen und Glyphen."
 type: docs
-weight: 127
+weight: 138
 url: /de/java/com.aspose.font/iglyphaccessor/
 ---```
 public interface IGlyphAccessor
