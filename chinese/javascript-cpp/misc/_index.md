@@ -1,7 +1,7 @@
 ---
-title: "杂项功能"
+title: "杂项函数"
 second_title: "Aspose.Font 用于 JavaScript，通过 C++"
-description: "用于处理字体文件的次要功能。"
+description: "用于处理字体文件的次要函数."
 type: docs
 url: /zh/javascript-cpp/misc/
 ---
@@ -15,7 +15,7 @@ url: /zh/javascript-cpp/misc/
 
 ## Detailed Description
 
-用于处理字体文件的次要功能。
+用于处理字体文件的次要函数.
 
 ```js
 /* Web Worker*/
