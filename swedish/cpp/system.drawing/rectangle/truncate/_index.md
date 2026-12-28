@@ -1,0 +1,32 @@
+---
+title: "System::Drawing::Rectangle::Truncate‑metod"
+linktitle: "Truncate"
+second_title: "Aspose.Font för C++"
+description: "System::Drawing::Rectangle::Truncate‑metod. Skapar ett Rectangle‑objekt från det angivna RectangleF‑objektet genom att trunkera RectangleF‑objektets positions‑ och storleksvärden till närmaste lägre heltalsvärden i C++."
+type: docs
+weight: 3300
+url: /sv/cpp/system.drawing/rectangle/truncate/
+---
+## Rectangle::Truncate method
+
+
+Skapar ett [Rectangle](../)-objekt från det angivna [RectangleF](../../rectanglef/)-objektet genom att trunkera [RectangleF](../../rectanglef/)-objektets positions‑ och storleksvärden till närmaste lägre heltalsvärden.
+
+```cpp
+static Rectangle System::Drawing::Rectangle::Truncate(const RectangleF &rect)
+```
+
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| rect | const RectangleF\& | Det [RectangleF](../../rectanglef/) objektet att konvertera |
+
+### ReturnValue
+
+Det [Rectangle](../) objektet konstruerat från **rect**
+
+## Se även
+
+* Class [Rectangle](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

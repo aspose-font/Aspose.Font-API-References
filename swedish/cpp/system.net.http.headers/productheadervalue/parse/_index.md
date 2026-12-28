@@ -1,0 +1,34 @@
+---
+title: "System::Net::Http::Headers::ProductHeaderValue::Parse method"
+linktitle: "Analysera"
+second_title: "Aspose.Font för C++"
+description: "System::Net::Http::Headers::ProductHeaderValue::Parse method. Konverterar en given sträng till en instans av klassen ProductHeaderValue i C++."
+type: docs
+weight: 800
+url: /sv/cpp/system.net.http.headers/productheadervalue/parse/
+---
+## ProductHeaderValue::Parse method
+
+
+Konverterar en given sträng till en instans av klassen [ProductHeaderValue](../).
+
+```cpp
+static System::SharedPtr<ProductHeaderValue> System::Net::Http::Headers::ProductHeaderValue::Parse(String input)
+```
+
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| indata | Sträng | En sträng att tolka. |
+
+### ReturnValue
+
+En instans av klassen [ProductHeaderValue](../).
+
+## Se även
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [String](../../../system/string/)
+* Class [ProductHeaderValue](../)
+* Namespace [System::Net::Http::Headers](../../)
+* Library [Aspose.Font for C++](../../../)
