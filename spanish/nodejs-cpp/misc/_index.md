@@ -1,7 +1,7 @@
 ---
 title: "Funciones misceláneas"
-second_title: "Aspose.Font para Node.js mediante C++"
-description: "Funciones secundarias para trabajar con archivos de fuentes."
+second_title: "Aspose.Font para Node.js vía C++"
+description: "Funciones secundarias para trabajar con archivos de fuente."
 type: docs
 url: /es/nodejs-cpp/misc/
 ---
@@ -9,9 +9,9 @@ url: /es/nodejs-cpp/misc/
 
 | Nombre | Descripción |
 | -------------- | -------------- |
-| [AsposeFontAbout](./asposefontabout/) | Obtener información sobre el producto. |
+| [AsposeFontAbout](./asposefontabout/) | Obtener información sobre el Producto. |
 
 ## Detailed Description
 
-Funciones secundarias para trabajar con archivos de fuentes.
+Funciones secundarias para trabajar con archivos de fuente.
 

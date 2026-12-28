@@ -1,6 +1,6 @@
 ---
 title: "Enumeraciones"
-second_title: "Aspose.Font para Node.js mediante C++"
+second_title: "Aspose.Font para Node.js vía C++"
 description: "Funciones para convertir fuentes a formatos TrueType."
 type: docs
 url: /es/nodejs-cpp/enumerations/
@@ -17,8 +17,8 @@ url: /es/nodejs-cpp/enumerations/
 | [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Representa la enumeración MSPlatformSpecificId. |
 | [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Representa la enumeración MacPlatformSpecificId. |
 | [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Representa la enumeración UnicodePlatformSpecificId. |
-| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Enumeración de identificador de idioma de la plataforma Macintosh. |
-| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Enumeración de identificador de idioma de la plataforma Microsoft. |
+| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Enumeración de ID de idioma de la plataforma Macintosh. |
+| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Enumeración de ID de idioma de la plataforma Microsoft. |
 
 ### Example of using enumarations
 ```js

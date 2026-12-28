@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvert"
-second_title: "Aspose.Font para Node.js mediante C++"
-description: "Convierte la fuente a otro formato"
+second_title: "Aspose.Font para Node.js vía C++"
+description: "Convierte la Fuente a otro formato"
 type: docs
 weight: 10
 url: /es/nodejs-cpp/convert/asposefontconvert/
 ---
 ## AsposeFontConvert function
 
-Convierte la fuente a otro formato.
+Convierte la Fuente a otro formato.
 
 ```js
 function AsposeFontConvert(
@@ -24,18 +24,18 @@ function AsposeFontConvert(
 | fontType | FontType | Tipo de fuente a convertir. |
 | fontSavingFormat | FontSavingFormats | Formato de fuente al que convertir. |
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |
 | ----- | ----------- |
-|  | errorCode | error de código (0 sin error) |
-|  | errorText | error de texto (\"\" sin error) |
-|  | fileNameResult | nombre de archivo de resultado |
+|  | errorCode | código de error (0 sin error) |
+|  | errorText | texto de error ("" sin error) |
+|  | fileNameResult | nombre del archivo de resultado |
 
 ### Observaciones
 
-Nota: El tipo de fuente TTF ahora solo está soportado.
+Nota: el tipo de fuente TTF ahora solo es compatible.
 
 ### Ejemplos
 
