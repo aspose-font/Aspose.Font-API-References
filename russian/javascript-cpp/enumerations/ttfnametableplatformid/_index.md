@@ -1,5 +1,5 @@
 ---
-title: "Enum TtfNameTablePlatformId"
+title: "Перечисление TtfNameTablePlatformId"
 second_title: "Aspose.Font для JavaScript через C++"
 description: "Перечисление Aspose.Font.TtfNameTablePlatformId. Указывает PlatformId"
 type: docs
@@ -20,5 +20,5 @@ url: /ru/javascript-cpp/enumerations/ttfnametableplatformid/
 | --- | --- | --- |
 |  | Unicode | `0` | Unicode |
 |  | Macintosh | `1` | Код менеджера скриптов Macintosh. |
-|  | ISO | `2` | Спецификация Apple: (зарезервировано; не использовать) Спецификация MS: кодировка ISO. Обратите внимание, что platform ID 2 (ISO) устарела начиная со спецификации OpenType версии 1.3. Она предназначалась для представления ISO/IEC 10646, в отличие от Unicode; оба стандарта имеют одинаковые назначения кодов символов. |
+|  | ISO | `2` | Спецификация Apple: (зарезервировано; не использовать) Спецификация MS: кодировка ISO. Обратите внимание, что platform ID 2 (ISO) был устаревшим начиная со спецификации OpenType версии 1.3. Он был предназначен для представления ISO/IEC 10646, в отличие от Unicode; оба стандарта имеют одинаковые назначения кодов символов. |
 |  | Microsoft | `3` | Кодировка Microsoft. |

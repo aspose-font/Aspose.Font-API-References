@@ -31,22 +31,24 @@ is_root: true
 | -------- | ----------- |
 | [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Получить информацию (метаданные) из файла шрифта. |
 | [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Установить информацию (метаданные) в файл шрифта. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Возвращает базовые свойства шрифта: название семейства, стиль и тип шрифта. |
 
 
 ## Glyph Font functions
 
 | Функция | Описание |
 | -------- | ----------- |
-| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Получить количество глифов в шрифте. |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Получить количество глифов шрифта. |
 | [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Получить метрики шрифта. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Получить имена глифов шрифта. |
 
 
 ## Core Functions
 
 | Функция | Описание |
 | -------- | ----------- |
-| [AsposeFontPrepare](./core/asposefontprepare/) | Сохранить BLOB в памяти FS для обработки. |
-| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Сохранить BLOB строкового представления в памяти FS для обработки. |
+| [AsposeFontPrepare](./core/asposefontprepare/) | Сохранить BLOB в памяти файловой системы для обработки. |
+| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Сохранить BLOB строкового представления в памяти файловой системы для обработки. |
 
 
 ## Miscellaneous
