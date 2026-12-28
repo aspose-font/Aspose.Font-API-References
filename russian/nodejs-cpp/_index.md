@@ -29,8 +29,17 @@ is_root: true
 
 | Функция | Описание |
 | -------- | ----------- |
-| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Получить информацию (metadata) из файла шрифта. |
-| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Установить информацию (metadata) в файл шрифта. |
+| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Получить информацию (метаданные) из файла шрифта. |
+| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Установить информацию (метаданные) в файл шрифта. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Возвращает базовые свойства шрифта: название семейства, стиль и тип шрифта. |
+
+## Glyph Font functions
+
+| Функция | Описание |
+| -------- | ----------- |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Получить количество глифов в шрифте. |
+| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Получить метрики шрифта. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Получить названия глифов шрифта. |
 
 
 ## Miscellaneous
