@@ -1,9 +1,9 @@
 ---
-title: "Licencia"
+title: "License"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Proporciona métodos para licenciar el componente."
 type: docs
-weight: 58
+weight: 61
 url: /es/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -120,7 +120,7 @@ license.setLicense(myStream);
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| flujo | java.io.InputStream | Flujo de licencia |
+| stream | java.io.InputStream | Flujo de licencia |
 
 ### setLicense(String licenseName) {#setLicense-java.lang.String-}
 ```

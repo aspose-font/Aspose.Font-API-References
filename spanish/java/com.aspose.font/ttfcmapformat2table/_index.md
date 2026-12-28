@@ -3,7 +3,7 @@ title: "TtfCMapFormat2Table"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la subtabla Format2 CMap del archivo de fuente TTF."
 type: docs
-weight: 84
+weight: 92
 url: /es/java/com.aspose.font/ttfcmapformat2table/
 ---
 **Inheritance:**

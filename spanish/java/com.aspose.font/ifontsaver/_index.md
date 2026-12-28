@@ -3,7 +3,7 @@ title: "IFontSaver"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Define una interfaz para la funcionalidad de guardado de fuentes."
 type: docs
-weight: 126
+weight: 137
 url: /es/java/com.aspose.font/ifontsaver/
 ---```
 public interface IFontSaver

@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Especifica los tipos de identificador de glifo."
+description: "Especifica tipos de id de glifo."
 type: docs
-weight: 137
+weight: 148
 url: /es/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**
@@ -12,12 +12,12 @@ java.lang.Object, java.lang.Enum
 public enum GlyphIdType extends Enum<GlyphIdType>
 ```
 
-Especifica los tipos de identificador de glifo.
+Especifica tipos de id de glifo.
 ## Campos
 
 | Campo | Descripción |
 | --- | --- |
-| [ASCIIStringName](#ASCIIStringName) | Nombre de glifo en cadena ASCII. |
+| [ASCIIStringName](#ASCIIStringName) | Nombre de glifo de cadena ASCII. |
 | [Int32Index](#Int32Index) | Índice de glifo entero. |
 ## Métodos
 
@@ -46,7 +46,7 @@ public static final GlyphIdType ASCIIStringName
 ```
 
 
-Nombre de glifo en cadena ASCII.
+Nombre de glifo de cadena ASCII.
 
 ### Int32Index {#Int32Index}
 ```

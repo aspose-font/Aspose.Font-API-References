@@ -3,7 +3,7 @@ title: "FontStyle"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Enumeración de estilo de fuente"
 type: docs
-weight: 47
+weight: 49
 url: /es/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ Enumeración de estilo de fuente
 
 | Campo | Descripción |
 | --- | --- |
-| [Bold](#Bold) | Especifica el estilo de fuente en negrita. |
-| [Italic](#Italic) | Especifica el estilo de fuente en cursiva. |
-| [Regular](#Regular) | Especifica el estilo de fuente regular. |
+| [Bold](#Bold) | Especifica el estilo de Font en negrita. |
+| [Italic](#Italic) | Especifica el estilo de Font en cursiva. |
+| [Regular](#Regular) | Especifica el estilo de Font regular. |
 ## Métodos
 
 | Método | Descripción |
@@ -39,7 +39,7 @@ public static final int Bold
 ```
 
 
-Especifica el estilo de fuente en negrita.
+Especifica el estilo de Font en negrita.
 
 ### Italic {#Italic}
 ```
@@ -47,7 +47,7 @@ public static final int Italic
 ```
 
 
-Especifica el estilo de fuente en cursiva.
+Especifica el estilo de Font en cursiva.
 
 ### Regular {#Regular}
 ```
@@ -55,7 +55,7 @@ public static final int Regular
 ```
 
 
-Especifica el estilo de fuente regular.
+Especifica el estilo de Font regular.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

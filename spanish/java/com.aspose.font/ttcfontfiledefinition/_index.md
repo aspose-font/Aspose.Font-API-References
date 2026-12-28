@@ -3,7 +3,7 @@ title: "TtcFontFileDefinition"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la definición de archivo para la fuente TTC."
 type: docs
-weight: 79
+weight: 87
 url: /es/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
@@ -26,7 +26,7 @@ Representa la definición de archivo para la fuente TTC.
 | [getClass()](#getClass--) |  |
 | [getFileExtension()](#getFileExtension--) | Obtiene la extensión del archivo. |
 | [getFileName()](#getFileName--) | Obtiene el nombre del archivo. |
-| [getFontIndex()](#getFontIndex--) | Obtiene el índice de fuente dentro de la fuente TTC. |
+| [getFontIndex()](#getFontIndex--) | Obtiene el índice de la fuente dentro de la fuente TTC. |
 | [getOffset()](#getOffset--) | Obtiene el desplazamiento dentro del flujo. |
 | [getStreamSource()](#getStreamSource--) | Obtiene la fuente del flujo. |
 | [hashCode()](#hashCode--) |  |
@@ -47,10 +47,10 @@ Crea una definición de archivo usando solo el contenido del archivo.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fontIndex | int | Índice de fuente dentro de la colección de fuentes TTC. |
+| fontIndex | int | Índice de la fuente dentro de la colección de fuentes TTC. |
 | fileExtension | java.lang.String | Extensión de la colección de archivos de fuentes. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origen de la colección de archivos de fuentes. |
-| desplazamiento | long | Desplazamiento a los datos de la fuente en la colección de archivos de fuentes, ver Cabecera TTC, Tabla de Desplazamiento en la especificación del archivo de fuentes OpenType. |
+| offset | long | Desplazamiento a los datos de la fuente en la colección de archivos de fuentes, ver Cabecera TTC, Tabla de Desplazamientos en la especificación de archivo de fuente OpenType |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -103,10 +103,10 @@ public long getFontIndex()
 ```
 
 
-Obtiene el índice de fuente dentro de la fuente TTC.
+Obtiene el índice de la fuente dentro de la fuente TTC.
 
 **Returns:**
-long - Índice de fuente dentro del TTC.
+long - Índice de fuente dentro de la fuente TTC.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()

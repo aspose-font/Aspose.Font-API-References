@@ -3,7 +3,7 @@ title: "HelpersFactory"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Crea objetos relacionados con el espacio de nombres TtfHelpers"
 type: docs
-weight: 56
+weight: 58
 url: /es/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**
@@ -63,7 +63,7 @@ Crea una instancia de IFontCharactersMerger
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| font1 | [TtfFont](../../com.aspose.font/ttffont) | Primera fuente a combinar, esta fuente se considerará la fuente primaria |
+| font1 | [TtfFont](../../com.aspose.font/ttffont) | Primera fuente a combinar, esta fuente será considerada como fuente primaria |
 | font2 | [TtfFont](../../com.aspose.font/ttffont) | Segunda fuente a combinar |
 
 **Returns:**

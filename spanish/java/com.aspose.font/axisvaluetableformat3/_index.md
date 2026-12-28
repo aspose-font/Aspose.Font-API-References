@@ -1,7 +1,7 @@
 ---
 title: "AxisValueTableFormat3"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el formato 3 de la tabla de valores de eje"
+description: "Representa el formato 3 de la tabla de valores Axis"
 type: docs
 weight: 15
 url: /es/java/com.aspose.font/axisvaluetableformat3/
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axi
 public class AxisValueTableFormat3 extends AxisValueTableBase
 ```
 
-Representa el formato 3 de la tabla de valores de eje
+Representa el formato 3 de la tabla de valores Axis
 ## Constructores
 
 | Constructor | Descripción |
@@ -23,11 +23,11 @@ Representa el formato 3 de la tabla de valores de eje
 | Método | Descripción |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | Obtiene el índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. |
+| [getAxisIndex()](#getAxisIndex--) | Obtiene el índice Zero-base en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Obtiene el campo de indicadores de la tabla de valores del eje. |
-| [getFormat()](#getFormat--) | Obtiene el identificador de formato (número de versión). |
-| [getLinkedValue()](#getLinkedValue--) | El valor numérico para un mapeo vinculado al estilo a partir de este valor. |
+| [getFormat()](#getFormat--) | Obtiene el identificador de formato (número \_version). |
+| [getLinkedValue()](#getLinkedValue--) | El valor numérico para una asignación vinculada al estilo a partir de este valor. |
 | [getValue()](#getValue--) | El valor numérico para este valor de atributo. |
 | [getValueName()](#getValueName--) | Obtiene el nombre de la tabla 'name' que proporciona una cadena de visualización para este valor de atributo. |
 | [getValueNameId()](#getValueNameId--) | Obtiene el ID de nombre para las entradas en la tabla 'name' que proporcionan una cadena de visualización para este valor de atributo. |
@@ -51,9 +51,9 @@ Constructor
 | --- | --- | --- |
 | indicadores | int | Indicadores |
 | valueNameId | int | El ID de nombre para las entradas en la tabla 'name' que proporcionan una cadena de visualización para este valor de atributo |
-| axisIndex | int | Especificación: Índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. Debe ser menor que designAxisCount. |
+| axisIndex | int | Especificación: índice Zero-base en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. Debe ser menor que designAxisCount. |
 | valor | float | El valor numérico para este valor de atributo. |
-| linkedValue | float | El valor numérico para un mapeo vinculado al estilo a partir de este valor. |
+| linkedValue | float | El valor numérico para una asignación vinculada al estilo a partir de este valor. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -76,10 +76,10 @@ public int getAxisIndex()
 ```
 
 
-Obtiene el índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
+Obtiene el índice Zero-base en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
 
 **Returns:**
-int - Índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
+int - índice Zero-base en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -106,17 +106,17 @@ public int getFormat()
 ```
 
 
-Obtiene el identificador de formato (número de versión).
+Obtiene el identificador de formato (número \_version).
 
 **Returns:**
-int - El identificador de formato (número de versión).
+int - El identificador de formato (número \_version).
 ### getLinkedValue() {#getLinkedValue--}
 ```
 public float getLinkedValue()
 ```
 
 
-El valor numérico para un mapeo vinculado al estilo a partir de este valor.
+El valor numérico para una asignación vinculada al estilo a partir de este valor.
 
 **Returns:**
 float - El valor numérico para una asignación vinculada al estilo a partir de este valor.

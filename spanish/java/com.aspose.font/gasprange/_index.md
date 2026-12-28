@@ -1,9 +1,9 @@
 ---
 title: "GaspRange"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "La matriz de registros GaspRange proporciona comportamientos recomendados para varios tamaños ppem."
+description: "La matriz de registros GaspRange proporciona comportamientos recomendados para varios tamaños ppem"
 type: docs
-weight: 48
+weight: 50
 url: /es/java/com.aspose.font/gasprange/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class GaspRange
 ```
 
-La matriz de registros GaspRange proporciona comportamientos recomendados para varios tamaños ppem.
+La matriz de registros GaspRange proporciona comportamientos recomendados para varios tamaños ppem
 ## Constructores
 
 | Constructor | Descripción |

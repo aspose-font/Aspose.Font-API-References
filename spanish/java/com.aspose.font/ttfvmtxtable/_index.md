@@ -3,7 +3,7 @@ title: "TtfVmtxTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla vmtx del archivo de fuente TTF."
 type: docs
-weight: 113
+weight: 124
 url: /es/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -19,8 +19,8 @@ Representa la tabla "vmtx" del archivo de fuente TTF.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTopSideBearings()](#getTopSideBearings--) | Obtiene los Top Side Bearings. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [getVMetrics()](#getVMetrics--) | Obtiene métricas verticales. |
@@ -62,17 +62,17 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
 java.lang.String - La etiqueta de la tabla.
@@ -85,7 +85,7 @@ public short[] getTopSideBearings()
 Obtiene los Top Side Bearings. Matriz de top side bearings del glifo.
 
 **Returns:**
-short[] - Los rodamientos superiores.
+short[] - Los Top Side Bearings.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

@@ -3,7 +3,7 @@ title: "PlatformId"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la enumeración PlatformId."
 type: docs
-weight: 141
+weight: 152
 url: /es/java/com.aspose.font/platformid/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ Representa la enumeración PlatformId.
 
 | Campo | Descripción |
 | --- | --- |
-| [ISO](#ISO) | Value2 especificación de Apple: (reservado; no usar) especificación de MS: codificación ISO. |
+| [ISO](#ISO) | Valor2 especificación de Apple: (reservado; no usar) especificación de MS: codificación ISO. |
 | [Macintosh](#Macintosh) | Valor 1 código del Script Manager de Macintosh. |
 | [Microsoft](#Microsoft) | Valor 3 codificación de Microsoft. |
 | [Unicode](#Unicode) | Valor 0 Unicode |
@@ -48,7 +48,7 @@ public static final PlatformId ISO
 ```
 
 
-Value2 especificación de Apple: (reservado; no usar) especificación de MS: codificación ISO. Tenga en cuenta que la ID de plataforma 2 (ISO) ha sido obsoleta desde la Especificación OpenType v1.3. Se pretendía representar ISO/IEC 10646, a diferencia de Unicode; ambos estándares tienen asignaciones de códigos de caracteres idénticas.
+Valor2 especificación de Apple: (reservado; no usar) especificación de MS: codificación ISO. Tenga en cuenta que la ID de plataforma 2 (ISO) ha sido obsoleta desde la Especificación OpenType v1.3. Se pretendía representar ISO/IEC 10646, a diferencia de Unicode; ambos estándares tienen asignaciones de códigos de caracteres idénticas.
 
 ### Macintosh {#Macintosh}
 ```

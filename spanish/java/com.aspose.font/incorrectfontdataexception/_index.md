@@ -3,7 +3,7 @@ title: "IncorrectFontDataException"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa excepciones para casos en los que algunos valores del objeto Fuente son inválidos."
 type: docs
-weight: 57
+weight: 59
 url: /es/java/com.aspose.font/incorrectfontdataexception/
 ---
 **Inheritance:**

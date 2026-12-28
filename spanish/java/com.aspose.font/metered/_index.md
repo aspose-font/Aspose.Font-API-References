@@ -3,7 +3,7 @@ title: "Medido"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Proporciona métodos para establecer la clave medida."
 type: docs
-weight: 64
+weight: 67
 url: /es/java/com.aspose.font/metered/
 ---
 **Inheritance:**
@@ -16,7 +16,7 @@ Proporciona métodos para establecer la clave medida.
 
 --------------------
 
-En este ejemplo, se intentará establecer la clave pública y privada medida
+En este ejemplo, se intentará establecer la clave pública y privada medida.
 
 ```
 The component jar file:

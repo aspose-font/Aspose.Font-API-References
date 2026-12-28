@@ -3,7 +3,7 @@ title: "GlyphId"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa los IDs de glifo disponibles en la fuente."
 type: docs
-weight: 50
+weight: 52
 url: /es/java/com.aspose.font/glyphid/
 ---
 **Inheritance:**
@@ -17,13 +17,13 @@ Representa los IDs de glifo, disponibles en la fuente. El ID de glifo es un núm
 
 | Método | Descripción |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | Devuelve verdadero si dos ID de glifo no son iguales. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Devuelve verdadero si dos ID de glifos no son iguales. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) | Devuelve el código hash del objeto. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifo son iguales. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifo no son iguales. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifos son iguales. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifos no son iguales. |
 | [toGlyphStringId()](#toGlyphStringId--) | Conversión virtual a GlyphStringId. |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Conversión virtual a GlyphUInt32Id. |
 | [toString()](#toString--) | Devuelve la representación en cadena del ID de glifo. |
@@ -36,7 +36,7 @@ public boolean equals(Object obj)
 ```
 
 
-Devuelve verdadero si dos ID de glifo no son iguales.
+Devuelve verdadero si dos ID de glifos no son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -87,7 +87,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Devuelve verdadero si dos ID de glifo son iguales.
+Devuelve verdadero si dos ID de glifos son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -103,7 +103,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Devuelve verdadero si dos ID de glifo no son iguales.
+Devuelve verdadero si dos ID de glifos no son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

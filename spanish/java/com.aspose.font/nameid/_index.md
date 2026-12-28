@@ -3,7 +3,7 @@ title: "NameId"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la enumeración NameId."
 type: docs
-weight: 67
+weight: 70
 url: /es/java/com.aspose.font/nameid/
 ---
 **Inheritance:**
@@ -17,31 +17,31 @@ Representa la enumeración NameId.
 
 | Campo | Descripción |
 | --- | --- |
-| [CompatibleFull](#CompatibleFull) | 18 Compatible Full (solo Macintosh); En Macintosh, el nombre del menú se construye usando el recurso de Fuente. |
+| [CompatibleFull](#CompatibleFull) | 18 Compatible Full (solo Macintosh); En Macintosh, el nombre del menú se construye usando el recurso de fuente. |
 | [CopyrightNotice](#CopyrightNotice) | 0 Aviso de derechos de autor. |
-| [DarkBackground](#DarkBackground) | Este ID, si se usa en el CPAL table\\u2019s Palette Labels Array, especifica que la paleta de colores correspondiente en la tabla CPAL es apropiada para usar con la fuente al mostrarla en un fondo oscuro como negro. |
+| [DarkBackground](#DarkBackground) | Este ID, si se usa en la matriz de etiquetas de paleta de la tabla CPAL\\u2019s, especifica que la paleta de colores correspondiente en la tabla CPAL es adecuada para usar con la fuente al mostrarla en un fondo oscuro como negro |
 | [Description](#Description) | 10 Descripción; descripción del tipo de letra. |
 | [DesignerName](#DesignerName) | 9 Diseñador; nombre del diseñador del tipo de letra. |
 | [FontFamily](#FontFamily) | 1 Familia de fuente. |
 | [FontSubfamily](#FontSubfamily) | 2 Subfamilia de fuente. |
 | [FullName](#FullName) | 4 Nombre completo de la fuente. |
-| [LicenseDescription](#LicenseDescription) | 13 Descripción de la licencia; descripción de cómo se puede usar legalmente la fuente, o diferentes escenarios de ejemplo para el uso con licencia. |
+| [LicenseDescription](#LicenseDescription) | 13 Descripción de la licencia; descripción de cómo se puede usar legalmente la fuente, o diferentes escenarios de ejemplo para uso con licencia. |
 | [LicenseInfoUrl](#LicenseInfoUrl) | 14 URL de información de la licencia, donde se puede encontrar información adicional de la licencia. |
-| [LightBackground](#LightBackground) | Esta ID, si se usa en la matriz de etiquetas de paleta de la tabla CPAL\\u2019s, especifica que la paleta de colores correspondiente en la tabla CPAL es apropiada para usar con la fuente al mostrarla en un fondo claro como blanco |
+| [LightBackground](#LightBackground) | Este ID, si se usa en la matriz de etiquetas de paleta de la tabla CPAL\\u2019s, especifica que la paleta de colores correspondiente en la tabla CPAL es adecuada para usar con la fuente al mostrarla en un fondo claro como blanco |
 | [ManufacturerName](#ManufacturerName) | 8 Nombre del fabricante. |
 | [PostScriptCID](#PostScriptCID) | Su presencia en una fuente significa que el nameID 6 contiene un nombre de fuente PostScript que está destinado a usarse con la invocación \\u201ccomposefont\\u201d para invocar la fuente en un intérprete PostScript |
 | [PostScriptName](#PostScriptName) | 6 Nombre PostScript de la fuente. |
-| [PreferredFamily](#PreferredFamily) | 15 Reservado 16 Familia preferida (solo Windows); En Windows, el nombre de la familia se muestra en el menú de fuentes; el nombre de subfamilia se presenta como el nombre de estilo. |
-| [PreferredSubfamily](#PreferredSubfamily) | 17 Subfamilia preferida (solo Windows); En Windows, el nombre de la familia se muestra en el menú de fuentes; el nombre de subfamilia se presenta como el nombre de estilo. |
+| [PreferredFamily](#PreferredFamily) | 15 Reservado 16 Familia preferida (solo Windows); En Windows, el nombre de la familia se muestra en el menú de fuentes; el nombre de la subfamilia se presenta como el nombre de estilo. |
+| [PreferredSubfamily](#PreferredSubfamily) | 17 Subfamilia preferida (solo Windows); En Windows, el nombre de la familia se muestra en el menú de fuentes; el nombre de la subfamilia se presenta como el nombre de estilo. |
 | [SampleText](#SampleText) | 19 Texto de muestra. |
 | [TrademarkNotice](#TrademarkNotice) | 7 Aviso de marca registrada. |
-| [UniqueFontId](#UniqueFontId) | 3 Especificación Apple: Identificación única de subfamilia. 3 Especificación MS: Identificador único de fuente. |
-| [UrlDesigner](#UrlDesigner) | 12 URL del diseñador de la fuente (con protocolo, p.ej., http://, ftp://) |
-| [UrlVendor](#UrlVendor) | 11 URL del proveedor de la fuente (con protocolo, p.ej., http://, ftp://). |
+| [UniqueFontId](#UniqueFontId) | 3 Especificación de Apple: Identificación única de subfamilia. 3 Especificación de MS: Identificador único de fuente. |
+| [UrlDesigner](#UrlDesigner) | 12 URL del diseñador de la fuente (con protocolo, p. ej., http://, ftp://) |
+| [UrlVendor](#UrlVendor) | 11 URL del proveedor de la fuente (con protocolo, p. ej., http://, ftp://). |
 | [VariationsPostScriptNamePrefix](#VariationsPostScriptNamePrefix) | Si está presente en una fuente variable, puede usarse como prefijo de familia en el algoritmo de generación de nombres PostScript para fuentes de variación. |
 | [Version](#Version) | 5 Versión de la tabla de nombres. |
-| [WwsFamilyName](#WwsFamilyName) | Utilizado para proporcionar un nombre de familia conforme a WWS en caso de que las entradas para los IDs 16 y 17 no se ajusten al modelo WWS. |
-| [WwsSubfamilyName](#WwsSubfamilyName) | Usado junto con el ID 21, este ID proporciona un nombre de subfamilia conforme a WWS (reflejando solo atributos de peso, anchura y pendiente) en caso de que las entradas para los IDs 16 y 17 no se ajusten al modelo WWS. |
+| [WwsFamilyName](#WwsFamilyName) | Utilizado para proporcionar un nombre de familia conforme a WWS en caso de que las entradas para los ID 16 y 17 no se ajusten al modelo WWS. |
+| [WwsSubfamilyName](#WwsSubfamilyName) | Usado junto con el ID 21, este ID proporciona un nombre de subfamilia conforme a WWS (reflejando solo los atributos de peso, ancho y pendiente) en caso de que las entradas para los ID 16 y 17 no se ajusten al modelo WWS. |
 ## Métodos
 
 | Método | Descripción |
@@ -63,7 +63,7 @@ public static final NameId CompatibleFull
 ```
 
 
-18 Compatible Full (solo Macintosh); En Macintosh, el nombre del menú se construye usando el recurso de fuente. Normalmente coincide con el Nombre completo. Si deseas que el nombre de la fuente aparezca diferente al Nombre completo, puedes insertar el Nombre completo compatible en el ID 18. Este nombre no lo usa el propio Mac OS, pero puede ser usado por desarrolladores de aplicaciones (p.ej., Adobe).
+18 Compatible Full (solo Macintosh); En Macintosh, el nombre del menú se construye usando el recurso de la fuente. Esto suele coincidir con el Nombre completo. Si deseas que el nombre de la fuente aparezca diferente al Nombre completo, puedes insertar el Nombre completo compatible en el ID 18. Este nombre no lo usa el propio Mac OS, pero puede ser utilizado por los desarrolladores de aplicaciones (p. ej., Adobe).
 
 ### CopyrightNotice {#CopyrightNotice}
 ```
@@ -79,7 +79,7 @@ public static final NameId DarkBackground
 ```
 
 
-Este ID, si se usa en el CPAL table\\u2019s Palette Labels Array, especifica que la paleta de colores correspondiente en la tabla CPAL es apropiada para usar con la fuente al mostrarla en un fondo oscuro como negro.
+Este ID, si se usa en la matriz de etiquetas de paleta de la tabla CPAL\\u2019s, especifica que la paleta de colores correspondiente en la tabla CPAL es adecuada para usar con la fuente al mostrarla en un fondo oscuro como negro
 
 ### Description {#Description}
 ```
@@ -111,7 +111,7 @@ public static final NameId FontSubfamily
 ```
 
 
-2 Subfamilia de fuente. Esta cadena es la familia de fuentes que el usuario ve en plataformas Macintosh.
+2 Subfamilia de fuente. Esta cadena es la subfamilia de la fuente que el usuario ve en plataformas Macintosh.
 
 ### FullName {#FullName}
 ```
@@ -127,7 +127,7 @@ public static final NameId LicenseDescription
 ```
 
 
-13 Descripción de la licencia; descripción de cómo se puede usar legalmente la fuente, o diferentes escenarios de ejemplo para el uso con licencia. Este campo debe redactarse en lenguaje claro, no en jerga legal.
+13 Descripción de la licencia; descripción de cómo puede usarse legalmente la fuente, o diferentes escenarios de ejemplo para el uso con licencia. Este campo debe redactarse en lenguaje sencillo, no en jerga legal.
 
 ### LicenseInfoUrl {#LicenseInfoUrl}
 ```
@@ -143,7 +143,7 @@ public static final NameId LightBackground
 ```
 
 
-Esta ID, si se usa en la matriz de etiquetas de paleta de la tabla CPAL\\u2019s, especifica que la paleta de colores correspondiente en la tabla CPAL es apropiada para usar con la fuente al mostrarla en un fondo claro como blanco
+Este ID, si se usa en la matriz de etiquetas de paleta de la tabla CPAL\\u2019s, especifica que la paleta de colores correspondiente en la tabla CPAL es adecuada para usar con la fuente al mostrarla en un fondo claro como blanco
 
 ### ManufacturerName {#ManufacturerName}
 ```
@@ -167,7 +167,7 @@ public static final NameId PostScriptName
 ```
 
 
-6 Nombre PostScript de la fuente. Nota: Una fuente puede tener solo un nombre PostScript y ese nombre debe ser ASCII.
+6 Nombre PostScript de la fuente. Nota: Una fuente solo puede tener un nombre PostScript y ese nombre debe ser ASCII.
 
 ### PreferredFamily {#PreferredFamily}
 ```
@@ -175,7 +175,7 @@ public static final NameId PreferredFamily
 ```
 
 
-15 Reservado 16 Familia preferida (solo Windows); En Windows, el nombre de la familia se muestra en el menú de fuentes; el nombre de la subfamilia se presenta como el nombre de estilo. Por razones históricas, las familias de fuentes han contenido un máximo de cuatro estilos, pero los diseñadores de fuentes pueden agrupar más de cuatro fuentes en una sola familia. Los ID de familia preferida y subfamilia preferida permiten a los diseñadores de fuentes incluir los agrupamientos de familia/subfamilia preferidos. Estos ID solo están presentes si son diferentes de los ID 1 y 2.
+15 Reservado 16 Familia preferida (solo Windows); En Windows, el nombre de familia se muestra en el menú de fuentes; el nombre de subfamilia se presenta como el nombre de estilo. Por razones históricas, las familias de fuentes han contenido un máximo de cuatro estilos, pero los diseñadores de fuentes pueden agrupar más de cuatro fuentes en una sola familia. Los ID de Familia preferida y Subfamilia preferida permiten a los diseñadores incluir los agrupamientos de familia/subfamilia preferidos. Estos ID solo están presentes si difieren de los ID 1 y 2.
 
 ### PreferredSubfamily {#PreferredSubfamily}
 ```
@@ -183,7 +183,7 @@ public static final NameId PreferredSubfamily
 ```
 
 
-17 Subfamilia preferida (solo Windows); En Windows, el nombre de la familia se muestra en el menú de fuentes; el nombre de la subfamilia se presenta como el nombre de estilo. Por razones históricas, las familias de fuentes han contenido un máximo de cuatro estilos, pero los diseñadores de fuentes pueden agrupar más de cuatro fuentes en una sola familia. Los ID de familia preferida y subfamilia preferida permiten a los diseñadores de fuentes incluir los agrupamientos de familia/subfamilia preferidos. Estos ID solo están presentes si son diferentes de los ID 1 y 2.
+17 Subfamilia preferida (solo Windows); En Windows, el nombre de familia se muestra en el menú de fuentes; el nombre de subfamilia se presenta como el nombre de estilo. Por razones históricas, las familias de fuentes han contenido un máximo de cuatro estilos, pero los diseñadores de fuentes pueden agrupar más de cuatro fuentes en una sola familia. Los ID de Familia preferida y Subfamilia preferida permiten a los diseñadores incluir los agrupamientos de familia/subfamilia preferidos. Estos ID solo están presentes si difieren de los ID 1 y 2.
 
 ### SampleText {#SampleText}
 ```
@@ -207,7 +207,7 @@ public static final NameId UniqueFontId
 ```
 
 
-3 Especificación Apple: Identificación única de subfamilia. 3 Especificación MS: Identificador único de fuente.
+3 Especificación de Apple: Identificación única de subfamilia. 3 Especificación de MS: Identificador único de fuente.
 
 ### UrlDesigner {#UrlDesigner}
 ```
@@ -215,7 +215,7 @@ public static final NameId UrlDesigner
 ```
 
 
-12 URL del diseñador de la fuente (con protocolo, p.ej., http://, ftp://)
+12 URL del diseñador de la fuente (con protocolo, p. ej., http://, ftp://)
 
 ### UrlVendor {#UrlVendor}
 ```
@@ -223,7 +223,7 @@ public static final NameId UrlVendor
 ```
 
 
-11 URL del proveedor de la fuente (con protocolo, p. ej., http://, ftp://). Si se incrusta un número de serie único en la URL, puede usarse para registrar la fuente.
+11 URL del proveedor de la fuente (con protocolo, p. ej., http://, ftp://). Si se incorpora un número de serie único en la URL, puede usarse para registrar la fuente.
 
 ### VariationsPostScriptNamePrefix {#VariationsPostScriptNamePrefix}
 ```
@@ -247,7 +247,7 @@ public static final NameId WwsFamilyName
 ```
 
 
-Utilizado para proporcionar un nombre de familia conforme a WWS en caso de que las entradas para los IDs 16 y 17 no se ajusten al modelo WWS.
+Utilizado para proporcionar un nombre de familia conforme a WWS en caso de que las entradas para los ID 16 y 17 no se ajusten al modelo WWS.
 
 ### WwsSubfamilyName {#WwsSubfamilyName}
 ```
@@ -255,7 +255,7 @@ public static final NameId WwsSubfamilyName
 ```
 
 
-Usado junto con el ID 21, este ID proporciona un nombre de subfamilia conforme a WWS (reflejando solo atributos de peso, anchura y pendiente) en caso de que las entradas para los IDs 16 y 17 no se ajusten al modelo WWS.
+Usado junto con el ID 21, este ID proporciona un nombre de subfamilia conforme a WWS (reflejando solo los atributos de peso, ancho y pendiente) en caso de que las entradas para los ID 16 y 17 no se ajusten al modelo WWS.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

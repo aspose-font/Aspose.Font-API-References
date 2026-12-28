@@ -1,9 +1,9 @@
 ---
 title: "IGlyphOutlinePainter"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Define una forma esquemática de dibujar glifos."
+description: "Define una forma de contorno para dibujar glifos."
 type: docs
-weight: 128
+weight: 139
 url: /es/java/com.aspose.font/iglyphoutlinepainter/
 ---
 **All Implemented Interfaces:**
@@ -12,7 +12,7 @@ url: /es/java/com.aspose.font/iglyphoutlinepainter/
 public interface IGlyphOutlinePainter extends IGlyphPainter
 ```
 
-Define una forma esquemática de dibujar glifos.
+Define una forma de contorno para dibujar glifos.
 ## Métodos
 
 | Método | Descripción |

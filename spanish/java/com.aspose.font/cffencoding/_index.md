@@ -1,7 +1,7 @@
 ---
 title: "CffEncoding"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la codificación _font CFF."
+description: "Representa la codificación _font de CFF."
 type: docs
 weight: 18
 url: /es/java/com.aspose.font/cffencoding/
@@ -15,7 +15,7 @@ java.lang.Object
 public class CffEncoding implements IFontEncoding, ISupportsNameAddressing
 ```
 
-Representa la codificación \_font de CFF.
+Representa la codificación CFF \_font.
 ## Métodos
 
 | Método | Descripción |
@@ -25,9 +25,9 @@ Representa la codificación \_font de CFF.
 | [encode(long gid, long charCode)](#encode-long-long-) | Codifica el glifo. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Devuelve el mapa de codificación de nombre a código de carácter. |
-| [getNameToGidIndex()](#getNameToGidIndex--) | Devuelve el mapa de codificación de nombre a código de carácter. |
-| [getNameToSidIndex()](#getNameToSidIndex--) | Devuelve el mapa de codificación de nombre a código de carácter. |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Devuelve el mapa de nombre a codificación de código de carácter. |
+| [getNameToGidIndex()](#getNameToGidIndex--) | Devuelve el mapa de nombre a codificación de código de carácter. |
+| [getNameToSidIndex()](#getNameToSidIndex--) | Devuelve el mapa de nombre a codificación de código de carácter. |
 | [getSidName(int sid)](#getSidName-int-) | Obtiene el nombre para el SID especificado. |
 | [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | Decodifica Gid a unicode. |
 | [hashCode()](#hashCode--) |  |
@@ -44,7 +44,7 @@ public GlyphId decodeToGid(long charCode)
 ```
 
 
-Obtiene Gid para el charCode proporcionado. Este método está diseñado para CFF CIDFonts, donde charCode debe ser un valor CID válido. Glyph id es un número único para un glifo, que depende del tipo \_font. El glyph id de la fuente CFF puede ser una instancia de la clase ( GlyphStringId ) o de la clase ( GlyphUInt32Id ).
+Obtiene Gid para el charCode proporcionado. Este método está diseñado para CFF CIDFonts, donde charCode debe ser un valor CID válido. El id de glifo es un número único para un glifo, que depende del tipo \_font. El id de glifo de la fuente CFF puede ser una instancia de la clase ( GlyphStringId ) o de la clase ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -65,7 +65,7 @@ Método de decodificación parametrizado. No compatible con el tipo de fuente CF
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementación de la interfaz IEncodingParameters. |
-| charCode | long | Código de carácter para obtener el identificador del glifo. |
+| charCode | long | Código de carácter para obtener el identificador de glifo. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to charCode passed.
@@ -80,8 +80,8 @@ Codifica el glifo. No compatible con los tipos de fuente CFF.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| gid | long | ID de glifo |
-| charCode | long | CharCode asociado con el ID de glifo. |
+| gid | long | Id de glifo |
+| charCode | long | CharCode asociado con el id de glifo. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -114,7 +114,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-Devuelve el mapa de nombre a codificación de código de carácter. Nota: el código de carácter no es Unicode. El código de carácter es un índice de carácter en la "tabla" de codificación de la fuente.
+Devuelve el mapa de nombre a codificación de código de carácter. Nota: el código de carácter no es Unicode. El código de carácter es un índice de carácter en la \"table\" de codificación de la fuente.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -124,7 +124,7 @@ public NameToCodeMap getNameToGidIndex()
 ```
 
 
-Devuelve el mapa de nombre a codificación de código de carácter. Nota: el código de carácter no es Unicode. El código de carácter es un índice de carácter en la "tabla" de codificación de la fuente.
+Devuelve el mapa de nombre a codificación de código de carácter. Nota: el código de carácter no es Unicode. El código de carácter es un índice de carácter en la \"table\" de codificación de la fuente.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -134,7 +134,7 @@ public NameToCodeMap getNameToSidIndex()
 ```
 
 
-Devuelve el mapa de nombre a codificación de código de carácter. Nota: el código de carácter no es Unicode. El código de carácter es un índice de carácter en la "tabla" de codificación de la fuente.
+Devuelve el mapa de nombre a codificación de código de carácter. Nota: el código de carácter no es Unicode. El código de carácter es un índice de carácter en la \"table\" de codificación de la fuente.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -159,7 +159,7 @@ public long gidToUnicode(GlyphId gid)
 ```
 
 
-Decodifica Gid a Unicode. Glyph id es un número único para un glifo, que depende del tipo \_font. El glyph id de la fuente CFF puede ser una instancia de la clase ( GlyphStringId ) o de la clase ( GlyphUInt32Id ).
+Decodifica Gid a unicode. Glyph id es un número único para un glifo, que depende del tipo \_font. El glyph id de la fuente CFF puede ser una instancia de la clase ( GlyphStringId ) o de la clase ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -210,12 +210,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Decodifica un Unicode y devuelve el ID de glifo. Glyph id es un número único para un glifo, que depende del tipo \_font. El glyph id de la fuente CFF puede ser una instancia de la clase ( GlyphStringId ) o de la clase ( GlyphUInt32Id ).
+Decodifica un unicode y devuelve el glyph id. Glyph id es un número único para un glifo, que depende del tipo \_font. El glyph id de la fuente CFF puede ser una instancia de la clase ( GlyphStringId ) o de la clase ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| unicode | long | Unicode para obtener el identificador del glifo. |
+| unicode | long | Unicode para obtener el identificador de glifo. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

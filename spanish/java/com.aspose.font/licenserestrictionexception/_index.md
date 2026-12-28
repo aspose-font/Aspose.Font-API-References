@@ -1,9 +1,9 @@
 ---
 title: "LicenseRestrictionException"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa una excepción que se puede lanzar al intentar ejecutar una funcionalidad que está restringida en modo de evaluación."
+description: "Representa una excepción que puede lanzarse al intentar ejecutar una funcionalidad que está restringida en modo de evaluación."
 type: docs
-weight: 60
+weight: 63
 url: /es/java/com.aspose.font/licenserestrictionexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class LicenseRestrictionException extends FontException
 ```
 
-Representa una excepción que se puede lanzar al intentar ejecutar una funcionalidad que está restringida en modo de evaluación.
+Representa una excepción que puede lanzarse al intentar ejecutar una funcionalidad que está restringida en modo de evaluación.
 ## Constructores
 
 | Constructor | Descripción |
