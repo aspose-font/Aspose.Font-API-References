@@ -1,14 +1,14 @@
 ---
-title: IFontCharactersMerger
-second_title: Aspose.Font för .NET API-referens
-description: Deklarerar hjälpfunktioner för att slå samman TrueTypeteckensnitt. Teckensnitt som skickas av parametern font1 som anses vara primärt. Det betyder att många egenskaper relaterade till det slutliga sammanslagna teckensnittet såsom mätvärden kodningsstruktur och andra kommer att tas från detta primära teckensnitt.
+title: "Gränssnitt IFontCharactersMerger"
+second_title: "Aspose.Font för .NET API-referens"
+description: "Aspose.Font.TtfHelpers.IFontCharactersMerger‑gränssnitt. Deklarerar hjälpfunktionalitet för att slå samman TrueType‑teckensnitt. Teckensnittet som skickas som parameter font1 betraktas som primärt. Det innebär att många egenskaper relaterade till det slutliga sammanslagna teckensnittet, såsom metrisk kodningsstruktur och andra, tas från detta primära teckensnitt."
 type: docs
-weight: 750
+weight: 1030
 url: /sv/net/aspose.font.ttfhelpers/ifontcharactersmerger/
 ---
 ## IFontCharactersMerger interface
 
-Deklarerar hjälpfunktioner för att slå samman TrueType-teckensnitt. Teckensnitt som skickas av parametern font1 som anses vara primärt. Det betyder att många -egenskaper, relaterade till det slutliga sammanslagna teckensnittet, såsom mätvärden, kodningsstruktur och andra, kommer att tas från detta primära teckensnitt.
+Deklarerar hjälpfunktionalitet för att slå samman TrueType-teckensnitt. Teckensnittet som skickas som parameter font1 betraktas som primärt. Det innebär att många egenskaper, relaterade till det slutliga sammanslagna teckensnittet, såsom mått, kodningsstruktur och andra, kommer att tas från detta primära teckensnitt.
 
 ```csharp
 public interface IFontCharactersMerger
@@ -16,15 +16,15 @@ public interface IFontCharactersMerger
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [MergeFonts](../../aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts#mergefonts)(GlyphId[], GlyphId[], string) | Slår ihop teckensnitt baserat på glyflistor som passerats. Söker efter en teckenkod för varje glyf som skickas och lägger till hittad teckenkod med motsvarande glyph till ett resulterande nytt teckensnitt. |
-| [MergeFonts](../../aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts#mergefonts_1)(IDictionary&lt;uint, GlyphId&gt;, IDictionary&lt;uint, GlyphId&gt;, string) | Denna metodversion utformad för fall när du vill ställa in teckenkoder för glyfer i resulterande teckensnitt uttryckligen. Det är inte obligatoriskt att koden för glyph du angav ingår i det ursprungliga teckensnittet. Känslan av kod som skickas är att den kommer att associeras med motsvarande glyph-identifierare i resulterande teckensnitt. Så regeln för att bearbeta varje -par som skickas av ordboksparameter[kod, glyph-identifierare] är att endast glyph-identifierare kommer att tas från originalfont och sedan länkas den med motsvarande kod i resulterande font. Det kan vara till hjälp när vissa koder från första teckensnittet är i konflikt med samma koder från andra teckensnitt. |
-| [MergeFonts](../../aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts#mergefonts_2)(uint[], uint[], string) | Slår ihop teckensnitt baserat på teckenkodslistor som passerats. För att skapa önskat resulterande teckensnitt skickar du bara symbolkoder från originaltypsnitt som du vill inkludera till resulterande teckensnitt. Glyfer relaterade till koder som skickas kommer att hittas automatiskt. Om du till exempel vill inkludera glyfer relaterade till bokstäverna A och B från första teckensnittet och glyfer, relaterade till bokstäverna C och D från andra teckensnitt, kallar du bara den här metoden som detta: |
+| [MergeFonts](../../aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts/#mergefonts)(GlyphId[], GlyphId[], string) | Slår samman teckensnitt baserat på de överförda teckenlistorna. Söker efter en teckenkod för varje överfört tecken och lägger till den hittade teckenkoden med motsvarande tecken i det resulterande nya teckensnittet. |
+| [MergeFonts](../../aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts/#mergefonts_1)(IDictionary&lt;uint, GlyphId&gt;, IDictionary&lt;uint, GlyphId&gt;, string) | Denna metodversion är avsedd för fall då du vill ange teckenkoder för glyfer i den resulterande fonten explicit. Det är inte obligatoriskt att koden för den glyf du angav finns i originalfonten. Meningen med den överförda koden är att den kommer att associeras med motsvarande glyfid‑identifierare i den resulterande fonten. Så regeln för att bearbeta varje par som skickas via ordboksparametern[code, glyph ideitifier] är att endast glyfid‑identifieraren tas från originalfonten och sedan länkas till motsvarande kod i den resulterande fonten. Det kan vara hjälpsamt när vissa koder från den första fonten krockar med samma koder från den andra fonten. |
+| [MergeFonts](../../aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts/#mergefonts_2)(uint[], uint[], string) | Slår samman fonter baserat på de överförda teckenkodlistorna. För att skapa önskad resulterande font, skicka helt enkelt symbolkoder från originalfonterna som du vill inkludera i den resulterande fonten. Glyfer som är relaterade till de överförda koderna kommer att hittas automatiskt. Till exempel, om du vill inkludera i den resulterande fonten glyfer relaterade till bokstäverna A och B från den första fonten och glyfer relaterade till bokstäverna C och D från den andra fonten, anropa bara den här metoden så här: |
 
 ### Se även
 
-* namnutrymme [Aspose.Font.TtfHelpers](../../aspose.font.ttfhelpers)
-* hopsättning [Aspose.Font](../../)
+* namespace [Aspose.Font.TtfHelpers](../../aspose.font.ttfhelpers/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
