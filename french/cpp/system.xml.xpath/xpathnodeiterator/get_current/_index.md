@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNodeIterator::get_Current"
+title: "System::Xml::XPath::XPathNodeIterator::get_Current method"
 linktitle: "get_Current"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XPath::XPathNodeIterator::get_Current. Lorsqu'elle est remplacée dans une classe dérivée, obtient l'objet XPathNavigator pour cet XPathNodeIterator, positionné sur le nœud de contexte actuel en C++."

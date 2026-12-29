@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::HttpUtilities::DefaultResponseVersion поле"
+title: "поле System::Net::Http::HttpUtilities::DefaultResponseVersion"
 linktitle: "DefaultResponseVersion"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::HttpUtilities::DefaultResponseVersion поле. Версия HTTP по умолчанию для получения ответов в C++."

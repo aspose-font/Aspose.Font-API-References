@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::GetCharCount metodo"
+title: "Metodo System::Text::ICUEncoding::GetCharCount"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::ICUEncoding::GetCharCount metodo. Ottiene il numero di caratteri necessari per decodificare un buffer di byte in C++."
+description: "Metodo System::Text::ICUEncoding::GetCharCount. Ottieni il numero di caratteri necessari per decodificare un buffer di byte in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text/icuencoding/getcharcount/
@@ -44,7 +44,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int in
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | byte | ArrayPtr\<uint8_t\> | Byte da decodificare. |
-| indice | int | Inizio della slice. |
+| indice | int | Inizio della porzione. |
 | count | int | Dimensione della slice. |
 
 ### ReturnValue
@@ -70,7 +70,7 @@ int System::Text::ICUEncoding::GetCharCount(const uint8_t *bytes, int count) ove
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | byte | const uint8_t * | Byte da decodificare. |
-| count | int | Conteggio byte. |
+| count | int | Conteggio dei byte. |
 
 ### ReturnValue
 

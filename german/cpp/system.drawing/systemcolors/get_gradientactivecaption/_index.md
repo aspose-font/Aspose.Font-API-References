@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_GradientActiveCaption Methode"
 linktitle: "get_GradientActiveCaption"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SystemColors::get_GradientActiveCaption Methode. Gibt ein Color Objekt zurück, das die hellste Farbe im Farbverlauf der Titelleiste eines aktiven Fensters in C++ darstellt."
+description: "System::Drawing::SystemColors::get_GradientActiveCaption Methode. Gibt ein Color-Objekt zurück, das die hellste Farbe im Farbverlauf der Titelleiste eines aktiven Fensters in C++ darstellt."
 type: docs
 weight: 1500
 url: /de/cpp/system.drawing/systemcolors/get_gradientactivecaption/

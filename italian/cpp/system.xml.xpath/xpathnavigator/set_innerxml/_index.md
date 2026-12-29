@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::set_InnerXml"
+title: "System::Xml::XPath::XPathNavigator::set_InnerXml method"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::set_InnerXml. Imposta il markup che rappresenta i nodi figlio del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::set_InnerXml method. Imposta il markup che rappresenta i nodi figlio del nodo corrente in C++."
 type: docs
 weight: 7600
 url: /it/cpp/system.xml.xpath/xpathnavigator/set_innerxml/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DynamicWeakPtr::operator==."
+title: "System::DynamicWeakPtr::operator== metodo"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DynamicWeakPtr::operator==. Verifica se il puntatore intelligente è nullo in C++."
+description: "System::DynamicWeakPtr::operator== metodo. Verifica se il puntatore intelligente è nullo in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/dynamicweakptr/operator==/

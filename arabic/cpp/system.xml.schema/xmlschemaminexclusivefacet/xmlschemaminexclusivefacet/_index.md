@@ -2,7 +2,7 @@
 title: "منشئ System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet"
 linktitle: "XmlSchemaMinExclusiveFacet"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet. يهيئ مثيلاً جديداً من الفئة XmlSchemaMinExclusiveFacet في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet. يُنشئ مثيلاً جديداً من فئة XmlSchemaMinExclusiveFacet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaminexclusivefacet/xmlschemaminexclusivefacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaminexclusivefacet/xmlschemaminexclusivef
 ## XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [XmlSchemaMinExclusiveFacet](../).
+يُنشئ مثيلاً جديداً من الفئة [XmlSchemaMinExclusiveFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet()

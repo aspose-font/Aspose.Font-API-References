@@ -19,7 +19,7 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkt | const PointF\& | Der zu übersetzende Punkt |
+| Punkt | const PointF\& | Der zu verschiebende Punkt |
 | size | const Size\& | Das [Size](../../size/)-Objekt, das die Werte angibt, die von den Koordinatenwerten des **point** subtrahiert werden sollen |
 
 ### ReturnValue
@@ -28,7 +28,6 @@ Ein neues [PointF](../)-Objekt, dessen X-Koordinatenwert dem Ergebnis der Subtra
 
 ## Siehe auch
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -45,7 +44,7 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkt | const PointF\& | Der zu übersetzende Punkt |
+| Punkt | const PointF\& | Der zu verschiebende Punkt |
 | size | const SizeF\& | Das [SizeF](../../sizef/)-Objekt, das die Werte angibt, die von den Koordinatenwerten des **point** subtrahiert werden sollen |
 
 ### ReturnValue
@@ -54,7 +53,6 @@ Ein neues [PointF](../)-Objekt, dessen X-Koordinatenwert dem Ergebnis der Subtra
 
 ## Siehe auch
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

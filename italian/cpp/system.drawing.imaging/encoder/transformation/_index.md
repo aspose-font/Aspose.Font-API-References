@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::Transformation campo"
+title: "Campo System::Drawing::Imaging::Encoder::Transformation"
 linktitle: "Transformation"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::Encoder::Transformation campo. Un'istanza della classe Encoder che rappresenta la categoria del parametro Transformation in C++."
+description: "Campo System::Drawing::Imaging::Encoder::Transformation. Un'istanza della classe Encoder che rappresenta la categoria del parametro trasformazione in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing.imaging/encoder/transformation/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/encoder/transformation/
 ## Transformation field
 
 
-Un'istanza della classe [Encoder](../) che rappresenta la categoria del parametro Transformation.
+Un'istanza della classe [Encoder](../) che rappresenta la categoria del parametro trasformazione.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::Transformation

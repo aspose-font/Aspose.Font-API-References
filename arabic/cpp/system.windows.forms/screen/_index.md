@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Screen فئة"
-linktitle: "الشاشة"
+title: "الفئة System::Windows::Forms::Screen"
+linktitle: "Screen"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Screen class. يوفر معلومات عن الشاشات. Windows فقط. هذا نوع مفرد مع إدارة الذاكرة تتم عبر دالة (دوال) الوصول. يجب ألا تقوم بإنشاء مثيلات له مباشرةً في C++."
+description: "الفئة System::Windows::Forms::Screen. توفر معلومات عن الشاشات. لنظام Windows فقط. هذا نوع مفرد (Singleton) مع إدارة الذاكرة تتم عبر دوال الوصول. لا يجب أبدًا إنشاء نسخ منه مباشرة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.windows.forms/screen/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/screen/
 ## Screen class
 
 
-يوفر معلومات عن الشاشات. [Windows](../../system.windows/) فقط. هذا نوع مفرد مع إدارة الذاكرة تتم عبر دالة (دوال) الوصول. يجب ألا تقوم بإنشاء مثيلات له مباشرةً.
+توفر معلومات عن الشاشات. [Windows](../../system.windows/) فقط. هذا نوع مفرد مع إدارة الذاكرة تتم عبر دوال الوصول. لا يجب أبدًا إنشاء نسخ منه مباشرة.
 
 ```cpp
 class Screen : public System::Object

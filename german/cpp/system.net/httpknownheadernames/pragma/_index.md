@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/pragma/
 ## Pragma field
 
 
-Der 'Pragma'-Header-Name.
+Der 'Pragma'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Pragma

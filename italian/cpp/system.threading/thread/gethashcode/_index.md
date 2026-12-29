@@ -1,6 +1,6 @@
 ---
-title: "Metodo System::Threading::Thread::GetHashCode"
-linktitle: "OttieniCodiceHash"
+title: "System::Threading::Thread::GetHashCode metodo"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo GetHashCode della classe System::Threading::Thread in C++."
 type: docs

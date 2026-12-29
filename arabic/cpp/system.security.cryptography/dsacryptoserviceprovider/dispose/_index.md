@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/dispose/
 ## DSACryptoServiceProvider::Dispose method
 
 
-تحرير البيانات المرتبطة بالكائن.
+يفرغ البيانات المرتبطة بالكائن.
 
 ```cpp
 void System::Security::Cryptography::DSACryptoServiceProvider::Dispose() override

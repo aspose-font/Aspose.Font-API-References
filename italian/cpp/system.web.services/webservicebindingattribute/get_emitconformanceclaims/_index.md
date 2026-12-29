@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/webservicebindingattribute/get_emitconformancec
 ## WebServiceBindingAttribute::get_EmitConformanceClaims method
 
 
-Restituisce un valore che indica se il binding emette dichiarazioni di conformità.
+Ottiene un valore che indica se il binding emette dichiarazioni di conformità.
 
 ```cpp
 bool System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims()

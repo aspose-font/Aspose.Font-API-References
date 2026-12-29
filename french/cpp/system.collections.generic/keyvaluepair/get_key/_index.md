@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyValuePair::get_Key méthode"
-linktitle: "obtenir_Key"
+title: "Méthode System::Collections::Generic::KeyValuePair::get_Key"
+linktitle: "get_Key"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::KeyValuePair::get_Key méthode. Obtient la clé en C++."
+description: "Méthode System::Collections::Generic::KeyValuePair::get_Key. Obtient la clé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/keyvaluepair/get_key/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::SmartPtr::get_shared"
+title: "System::SmartPtr::get_shared طريقة"
 linktitle: "get_shared"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::get_shared. تحصل على الكائن المشار إليه، ولكنها تتحقق من أن المؤشر في وضع المشاركة في C++."
+description: "System::SmartPtr::get_shared طريقة. يحصل على الكائن المشار إليه، لكنه يتحقق من أن المؤشر في وضع المشاركة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system/smartptr/get_shared/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/get_shared/
 ## SmartPtr::get_shared method
 
 
-يحصل على الكائن المشار إليه، لكنه يؤكد أن المؤشر في وضع المشاركة.
+يحصل على الكائن المشار إليه، لكنه يتحقق من أن المؤشر في وضع مشترك.
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::get_shared() const

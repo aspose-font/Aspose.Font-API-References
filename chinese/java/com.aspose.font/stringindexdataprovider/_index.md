@@ -1,9 +1,9 @@
 ---
 title: "StringIndexDataProvider"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "声明用于访问 CFF String INDEX 结构的功能。"
+second_title: "Aspose.Font for Java API 参考"
+description: "声明访问 CFF String INDEX 结构的功能。"
 type: docs
-weight: 75
+weight: 83
 url: /zh/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public abstract class StringIndexDataProvider implements ICffIndexDataProvider
 ```
 
-声明用于访问 CFF String INDEX 结构的功能。
+声明访问 CFF String INDEX 结构的功能。
 ## 构造函数
 
 | 构造函数 | 描述 |
@@ -29,7 +29,7 @@ public abstract class StringIndexDataProvider implements ICffIndexDataProvider
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | 获取/设置 指定索引处的字符串。 |
 | [getClass()](#getClass--) |  |
-| [getCount()](#getCount--) | CFF INDEX 结构中对象的数量。 |
+| [getCount()](#getCount--) | CFF INDEX 结构中的对象数量。 |
 | [getRawBytes()](#getRawBytes--) | 获取 CFF INDEX 结构的所有字节。 |
 | [getString(int index)](#getString-int-) | 从 CFF String INDEX 结构中获取指定索引处的字符串。 |
 | [hashCode()](#hashCode--) |  |
@@ -107,7 +107,7 @@ public abstract int getCount()
 ```
 
 
-CFF INDEX 结构中对象的数量。
+CFF INDEX 结构中的对象数量。
 
 **Returns:**
 int

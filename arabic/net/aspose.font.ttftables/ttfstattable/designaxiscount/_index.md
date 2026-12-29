@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable/designaxiscount/
 public ushort DesignAxisCount { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfStatTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

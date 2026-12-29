@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::IsStartElement-Methode"
+title: "System::Xml::XmlReader::IsStartElement Methode"
 linktitle: "IsStartElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::IsStartElement-Methode. Ruft XmlReader::MoveToContent auf und prüft, ob der aktuelle Inhaltsknoten ein Start‑Tag oder ein leeres Element‑Tag in C++ ist."
+description: "System::Xml::XmlReader::IsStartElement-Methode. Ruft XmlReader::MoveToContent auf und prüft, ob der aktuelle Inhaltsknoten ein Start-Tag oder ein leeres Element-Tag ist in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml/xmlreader/isstartelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/isstartelement/
 ## XmlReader::IsStartElement() method
 
 
-Ruft [XmlReader::MoveToContent](../movetocontent/) auf und prüft, ob der aktuelle Inhaltsknoten ein Start‑Tag oder ein leeres Element‑Tag ist.
+Ruft [XmlReader::MoveToContent](../movetocontent/) auf und prüft, ob der aktuelle Inhaltsknoten ein Start-Tag oder ein leeres Element-Tag ist.
 
 ```cpp
 virtual bool System::Xml::XmlReader::IsStartElement()
@@ -29,7 +29,7 @@ virtual bool System::Xml::XmlReader::IsStartElement()
 ## XmlReader::IsStartElement(String, String) method
 
 
-Ruft [XmlReader::MoveToContent](../movetocontent/) auf und prüft, ob der aktuelle Inhaltsknoten ein Start‑Tag oder ein leeres Element‑Tag ist und ob die Werte von [XmlReader::get_LocalName](../get_localname/) und [XmlReader::get_NamespaceURI](../get_namespaceuri/) des gefundenen Elements mit den angegebenen Zeichenketten übereinstimmen.
+Ruft [XmlReader::MoveToContent](../movetocontent/) auf und prüft, ob der aktuelle Inhaltsknoten ein Start-Tag oder ein leeres Element-Tag ist und ob die Werte von [XmlReader::get_LocalName](../get_localname/) und [XmlReader::get_NamespaceURI](../get_namespaceuri/) des gefundenen Elements mit den angegebenen Zeichenketten übereinstimmen.
 
 ```cpp
 virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
@@ -38,8 +38,8 @@ virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| localname | String | Die Zeichenkette, die mit dem **LocalName**‑Wert des gefundenen Elements abgeglichen werden soll. |
-| ns | String | Die Zeichenkette, die mit dem **NamespaceURI**‑Wert des gefundenen Elements abgeglichen werden soll. |
+| localname | String | Die Zeichenkette, die mit dem **LocalName**-Wert des gefundenen Elements verglichen wird. |
+| ns | String | Die Zeichenkette, die mit dem **NamespaceURI**-Wert des gefundenen Elements verglichen wird. |
 
 ### ReturnValue
 
@@ -54,7 +54,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
 ## XmlReader::IsStartElement(String) method
 
 
-Ruft [XmlReader::MoveToContent](../movetocontent/) auf und prüft, ob der aktuelle Inhaltsknoten ein Start‑Tag oder ein leeres Element‑Tag ist und ob der Wert von [XmlReader::get_Name](../get_name/) des gefundenen Elements mit dem angegebenen Argument übereinstimmt.
+Ruft [XmlReader::MoveToContent](../movetocontent/) auf und prüft, ob der aktuelle Inhaltsknoten ein Start-Tag oder ein leeres Element-Tag ist und ob der Wert von [XmlReader::get_Name](../get_name/) des gefundenen Elements mit dem angegebenen Argument übereinstimmt.
 
 ```cpp
 virtual bool System::Xml::XmlReader::IsStartElement(String name)
@@ -63,7 +63,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Die Zeichenkette wurde mit dem **Name**-Wert des gefundenen Elements abgeglichen. |
+| Name | String | Die Zeichenkette, die mit dem **Name**-Wert des gefundenen Elements verglichen wird. |
 
 ### ReturnValue
 

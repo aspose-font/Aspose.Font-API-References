@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode method"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode method. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode method. Analogo del metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/gethashcode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/gethashcode/
 ## ContentDispositionHeaderValue::GetHashCode method
 
 
-Analogo del metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
+Analogo al metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
 
 ```cpp
 int32_t System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode() const override

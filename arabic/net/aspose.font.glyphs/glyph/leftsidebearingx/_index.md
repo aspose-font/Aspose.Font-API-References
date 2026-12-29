@@ -1,20 +1,20 @@
 ---
 title: "Glyph.LeftSidebearingX"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Glyph. تسترجع إحداثي x للجانب الجانبي للحرف"
+description: "خاصية Glyph. تحصل على إحداثي x للجانب الجانبي للرمز"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.glyphs/glyph/leftsidebearingx/
 ---
 ## Glyph.LeftSidebearingX property
 
-يحصل على إحداثي x للجانب الجانبي للحرف.
+يحصل على إحداثي x للـ side bearing للـ glyph.
 
 ```csharp
 public double LeftSidebearingX { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Glyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

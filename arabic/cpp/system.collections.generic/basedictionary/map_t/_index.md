@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::map_t تعريف نوع"
 linktitle: "map_t"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseDictionary::map_t typedef. نوع الخريطة الداخلي في C++."
+description: "System::Collections::Generic::BaseDictionary::map_t تعريف نوع. نوع الخريطة الداخلي في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.collections.generic/basedictionary/map_t/

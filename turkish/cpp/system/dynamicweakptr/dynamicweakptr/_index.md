@@ -1,8 +1,8 @@
 ---
 title: "System::DynamicWeakPtr::DynamicWeakPtr yapıcı"
 linktitle: "DynamicWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::DynamicWeakPtr::DynamicWeakPtr yapıcı. C++'ta akıllı göstericiyi kopya yapıcı ile oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::DynamicWeakPtr::DynamicWeakPtr yapıcı. C++'de akıllı göstericiyi kopya yapıcı ile oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/dynamicweakptr/dynamicweakptr/
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | const DynamicWeakPtr_\& | Pointee bilgilerini kopyalamak için akıllı işaretçi. |
+| ptr | const DynamicWeakPtr_\& | Nesne bilgisini kopyalamak için akıllı gösterici. |
 
 ## Ayrıca Bakınız
 
@@ -43,11 +43,10 @@ template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPt
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Pointee bilgilerini kopyalamak için akıllı işaretçi. |
+| x | const SmartPtr\<Q\>\& | Nesne bilgisini kopyalamak için akıllı gösterici. |
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +62,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Pointee bilgilerini kopyalamak için akıllı işaretçi. |
+| ptr | const SmartPtr_\& | Nesne bilgisini kopyalamak için akıllı gösterici. |
 
 ## Ayrıca Bakınız
 
@@ -74,7 +73,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 ## DynamicWeakPtr::DynamicWeakPtr(Pointee_ *) constructor
 
 
-Verilen nesneyi işaret eden akıllı gösterici oluşturur.
+Verilen nesneyi işaret eden bir akıllı gösterici oluşturur.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(Pointee_ *object)
@@ -103,7 +102,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Pointee bilgilerini taşımak için akıllı işaretçi. Çağrıdan sonra kullanılamaz hale gelir. |
+| x | SmartPtr_\&& | Nesne bilgisini taşımak için akıllı gösterici. Çağrıdan sonra kullanılamaz hâle gelir. |
 
 ## Ayrıca Bakınız
 
@@ -114,7 +113,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 ## DynamicWeakPtr::DynamicWeakPtr(std::nullptr_t) constructor
 
 
-Null akıllı gösterici oluşturur.
+Null bir akıllı gösterici oluşturur.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(std::nullptr_t=nullptr)

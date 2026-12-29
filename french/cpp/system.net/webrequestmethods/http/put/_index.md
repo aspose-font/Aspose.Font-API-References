@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::WebRequestMethods::Http::Put"
-linktitle: "Mettre"
+title: "System::Net::WebRequestMethods::Http::Put champ"
+linktitle: "Put"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::WebRequestMethods::Http::Put. La représentation sous forme de chaîne de la méthode ''PUT'' de HTTP en C++."
+description: "System::Net::WebRequestMethods::Http::Put champ. La représentation sous forme de chaîne de la méthode ''PUT'' du HTTP en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net/webrequestmethods/http/put/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/http/put/
 ## Put field
 
 
-La représentation sous forme de chaîne de la méthode 'PUT' du HTTP.
+La représentation sous forme de chaîne de la méthode 'PUT' de HTTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Http::Put

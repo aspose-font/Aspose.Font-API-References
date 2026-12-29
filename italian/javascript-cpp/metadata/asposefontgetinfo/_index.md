@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetInfo"
 second_title: "Aspose.Font per JavaScript via C++"
-description: "Ottieni informazioni (metadati) da un file Font."
+description: "Ottieni informazioni (metadata) da un file di font."
 type: docs
 url: /it/javascript-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_Ottieni informazioni (metadati) da un file Font._
+_Recupera le informazioni (metadati) da un file Font._
 
 ```js
 function AsposeFontGetInfo(
@@ -19,21 +19,21 @@ function AsposeFontGetInfo(
 | Parametro | Tipo | Descrizione |
 | --------- | ---- | ----------- |
 | fileBlob | Oggetto Blob | Contenuto del font sorgente per la conversione. |
-| fileName | stringa | Nome file. |
+| fileName | string | Nome file. |
 
 ### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
 |  | errorCode | codice errore (0 nessun errore) |
-|  | errorText | testo errore (\"\" nessun errore) |
+|  | errorText | (\"\" nessun errore) |
 |  | record | Array di oggetti JSON : |
 |  | * NameId | identificatore del nome |
 |  | * PlatformId | identificatore della piattaforma |
 |  | * PlatformSpecificId | identificatore specifico della piattaforma |
 |  | * LanguageId | identificatore della lingua |
-|  | * Info | contenuto del record del nome |
+|  | * Informazioni | contenuto del record dei nomi |
 
 ### Esempi
 

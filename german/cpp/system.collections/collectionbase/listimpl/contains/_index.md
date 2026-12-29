@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::Contains-Methode"
+title: "System::Collections::CollectionBase::ListImpl::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::Contains-Methode. Bestimmt, ob die Sammlung ein bestimmtes Element enthält in C++."
+description: "System::Collections::CollectionBase::ListImpl::Contains method. Bestimmt, ob die Sammlung ein bestimmtes Element in C++ enthält."
 type: docs
 weight: 200
 url: /de/cpp/system.collections/collectionbase/listimpl/contains/
@@ -19,7 +19,7 @@ bool System::Collections::CollectionBase<T>::ListImpl::Contains(const T &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const T\& | Das Element, das in der Sammlung gefunden werden soll. |
+| Wert | const T\& | Das zu findende Element in der Sammlung. |
 
 ### ReturnValue
 

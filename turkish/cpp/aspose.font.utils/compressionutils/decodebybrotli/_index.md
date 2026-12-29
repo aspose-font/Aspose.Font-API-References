@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli metodu"
 linktitle: "DecodeByBrotli"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli metodu. Verilen Brotli sıkıştırmalı bayt dizisini C++'ta açar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli metodu. Verilen Brotli ile sıkıştırılmış bayt dizisini C++'ta açar."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.utils/compressionutils/decodebybrotli/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.utils/compressionutils/decodebybrotli/
 ## CompressionUtils::DecodeByBrotli method
 
 
-Verilen Brotli ile sıkıştırılmış bayt dizisini açar.
+Verilen Brotli sıkıştırmalı bayt dizisini açar.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(System::ArrayPtr<uint8_t> input)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(const System::ArrayPtr<uint8_t> &input)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| girdi | System::ArrayPtr\<uint8_t\> | Sıkıştırılmış veri. |
+| girdi | const System::ArrayPtr\<uint8_t\>\& | Sıkıştırılmış veri. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::ToString method"
+title: "System::Drawing::Point::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Point::ToString method. Gibt die Zeichenkettenrepräsentation des Paares von X- und Y-Koordinatenwerten zurück, die vom aktuellen Objekt in C++ dargestellt werden."
+description: "System::Drawing::Point::ToString Methode. Gibt die Zeichenkettenrepräsentation des Paares von X‑ und Y‑Koordinatenwerten zurück, die vom aktuellen Objekt in C++ repräsentiert werden."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing/point/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/point/tostring/
 ## Point::ToString method
 
 
-Gibt die Zeichenkettenrepräsentation des Paares von X- und Y-Koordinatenwerten zurück, die vom aktuellen Objekt repräsentiert werden.
+Gibt die Zeichenkettenrepräsentation des Paares von X‑ und Y‑Koordinatenwerten zurück, die vom aktuellen Objekt repräsentiert werden.
 
 ```cpp
 String System::Drawing::Point::ToString() const

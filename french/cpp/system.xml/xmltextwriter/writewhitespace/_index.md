@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteWhitespace méthode"
+title: "Méthode System::Xml::XmlTextWriter::WriteWhitespace"
 linktitle: "WriteWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextWriter::WriteWhitespace méthode. Écrit l'espace blanc fourni en C++."
+description: "Méthode System::Xml::XmlTextWriter::WriteWhitespace. Écrit l'espace blanc fourni en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.xml/xmltextwriter/writewhitespace/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteWhitespace(String ws) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ws | String | La chaîne de caractères d'espaces blancs. |
+| ws | Chaîne | La chaîne de caractères d'espaces blancs. |
 
 ## Voir aussi
 

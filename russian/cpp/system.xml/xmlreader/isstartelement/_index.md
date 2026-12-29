@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::IsStartElement метод"
 linktitle: "IsStartElement"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::IsStartElement метод. Вызывает XmlReader::MoveToContent и проверяет, является ли текущий узел содержимого стартовым тегом или пустым элементом в C++."
+description: "System::Xml::XmlReader::IsStartElement метод. Вызывает XmlReader::MoveToContent и проверяет, является ли текущий узел содержимого стартовым тегом или тегом пустого элемента в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.xml/xmlreader/isstartelement/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/isstartelement/
 ## XmlReader::IsStartElement() method
 
 
-Вызывает [XmlReader::MoveToContent](../movetocontent/) и проверяет, является ли текущий узел содержимого стартовым тегом или пустым элементом.
+Вызывает [XmlReader::MoveToContent](../movetocontent/) и проверяет, является ли текущий узел содержимого стартовым тегом или тегом пустого элемента.
 
 ```cpp
 virtual bool System::Xml::XmlReader::IsStartElement()
@@ -29,7 +29,7 @@ virtual bool System::Xml::XmlReader::IsStartElement()
 ## XmlReader::IsStartElement(String, String) method
 
 
-Вызывает [XmlReader::MoveToContent](../movetocontent/) и проверяет, является ли текущий узел содержимого стартовым тегом или пустым элементом, а также совпадают ли значения [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/) найденного элемента с заданными строками.
+Вызывает [XmlReader::MoveToContent](../movetocontent/) и проверяет, является ли текущий узел содержимого стартовым тегом или тегом пустого элемента, а также совпадают ли значения [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/) найденного элемента с заданными строками.
 
 ```cpp
 virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
@@ -38,8 +38,8 @@ virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localname | String | Строка для сравнения со значением **LocalName** найденного элемента. |
-| ns | String | Строка для сравнения со значением **NamespaceURI** найденного элемента. |
+| localname | Строка | Строка для сравнения со значением **LocalName** найденного элемента. |
+| ns | Строка | Строка для сравнения со значением **NamespaceURI** найденного элемента. |
 
 ### ReturnValue
 
@@ -54,7 +54,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
 ## XmlReader::IsStartElement(String) method
 
 
-Вызывает [XmlReader::MoveToContent](../movetocontent/) и проверяет, является ли текущий узел содержимого стартовым тегом или пустым элементом, а также совпадает ли значение [XmlReader::get_Name](../get_name/) найденного элемента с заданным аргументом.
+Вызывает [XmlReader::MoveToContent](../movetocontent/) и проверяет, является ли текущий узел содержимого стартовым тегом или тегом пустого элемента, а также совпадает ли значение [XmlReader::get_Name](../get_name/) найденного элемента с заданным аргументом.
 
 ```cpp
 virtual bool System::Xml::XmlReader::IsStartElement(String name)
@@ -63,7 +63,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Строка сравнивается со значением **Name** найденного элемента. |
+| name | Строка | Строка, сравниваемая со значением **Name** найденного элемента. |
 
 ### ReturnValue
 

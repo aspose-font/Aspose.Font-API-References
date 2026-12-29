@@ -2,15 +2,15 @@
 title: "طريقة System::String::rbegin"
 linktitle: "rbegin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::rbegin. تُرجع مكرِّرًا عكسيًا إلى الحرف الأخير (إن وجد) من مخزن السلسلة الفعلي في C++."
+description: "طريقة System::String::rbegin. تُعيد مكرّرًا عكسيًا إلى الحرف الأخير (إن وجد) من مخزن السلسلة الفعلي في C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /ar/cpp/system/string/rbegin/
 ---
 ## String::rbegin method
 
 
-يرجع مكرّرًا عكسيًا إلى آخر حرف (إن وجد) في مخزن السلسلة الفعلي.
+يعيد مكررًا عكسيًا إلى آخر حرف (إن وجد) في مخزن السلسلة الفعلي.
 
 ```cpp
 reverse_iterator System::String::rbegin() const
@@ -19,7 +19,7 @@ reverse_iterator System::String::rbegin() const
 
 ### ReturnValue
 
-مكرِّر عكسي إلى الحرف الأخير من مخزن السلسلة الفعلي (إن وجد) أو نفس ما هو في [rend()](../rend/).
+مكرّر عكسي إلى الحرف الأخير من مخزن السلسلة الفعلي (إن وجد) أو نفس ما هو في [rend()](../rend/).
 
 ## انظر أيضًا
 

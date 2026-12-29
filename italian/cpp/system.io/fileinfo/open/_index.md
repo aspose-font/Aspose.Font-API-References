@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::Open metodo"
+title: "Metodo System::IO::FileInfo::Open"
 linktitle: "Open"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::Open metodo. Apre il file rappresentato dall'oggetto corrente nella modalità specificata per lettura e scrittura e senza condivisione in C++."
+description: "Metodo System::IO::FileInfo::Open. Apre il file rappresentato dall'oggetto corrente nella modalità specificata per lettura e scrittura e senza condivisione in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.io/fileinfo/open/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/fileinfo/open/
 ## FileInfo::Open(FileMode) method
 
 
-Apre il file rappresentato dall'oggetto corrente nella modalità specificata per lettura e scrittura senza condivisione.
+Apre il file rappresentato dall'oggetto corrente nella modalità specificata per lettura e scrittura e senza condivisione.
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::Open(FileMode mode)
@@ -19,7 +19,7 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | FileMode | Specifica la modalità in cui aprire il file |
+| modalità | FileMode | Specifica la modalità con cui aprire il file |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | FileMode | Specifica la modalità in cui aprire il file |
+| modalità | FileMode | Specifica la modalità con cui aprire il file |
 | access | FileAccess | Il tipo di accesso richiesto |
 
 ### ReturnValue
@@ -71,7 +71,7 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access, FileS
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | FileMode | Specifica la modalità in cui aprire il file |
+| modalità | FileMode | Specifica la modalità con cui aprire il file |
 | access | FileAccess | Il tipo di accesso richiesto |
 | share | FileShare | Il tipo di accesso che altri oggetti [FileStream](../../filestream/) hanno al file aperto |
 

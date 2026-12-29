@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::ToString méthode"
+title: "méthode System::Uri::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::ToString méthode. Retourne la représentation sous forme de chaîne de l'URI représenté par l'objet actuel en C++."
+description: "Méthode System::Uri::ToString. Retourne la représentation sous forme de chaîne de caractères de l'URI représenté par l'objet actuel en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system/uri/tostring/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::ToString méthode"
+title: "Méthode ToString de System::Net::Http::Headers::StringWithQualityHeaderValue"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne en C++."
+description: "Méthode ToString de System::Net::Http::Headers::StringWithQualityHeaderValue. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.http.headers/stringwithqualityheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/stringwithqualityheadervalue/tostring/
 ## StringWithQualityHeaderValue::ToString method
 
 
-Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne de caractères.
 
 ```cpp
 String System::Net::Http::Headers::StringWithQualityHeaderValue::ToString() const override

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::OperatingSystem::OperatingSystem"
+title: "System::OperatingSystem::OperatingSystem constructeur"
 linktitle: "OperatingSystem"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::OperatingSystem::OperatingSystem. Construit une instance qui représente un système d'exploitation spécifié par un identifiant de plateforme particulier et une version en C++."
+description: "System::OperatingSystem::OperatingSystem constructeur. Construit une instance qui représente un système d'exploitation spécifié par un identifiant de plateforme particulier et une version en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/operatingsystem/operatingsystem/
@@ -19,7 +19,7 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| plateforme | PlatformID | L'identifiant de plateforme du système d'exploitation à représenter par l'objet en cours de construction |
+| plateforme | PlatformID | L'identifiant de la plateforme du système d'exploitation à représenter par l'objet en cours de construction |
 | version | const Version\& | La version du système d'exploitation à représenter par l'objet en cours de construction |
 
 ## Voir aussi
@@ -41,7 +41,7 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| plateforme | PlatformID | L'identifiant de plateforme du système d'exploitation à représenter par l'objet en cours de construction |
+| plateforme | PlatformID | L'identifiant de la plateforme du système d'exploitation à représenter par l'objet en cours de construction |
 | version | const Version\& | La version du système d'exploitation à représenter par l'objet en cours de construction |
 | service_pack | const String\& | Le nom du service pack du système d'exploitation à représenter par l'objet en cours de construction |
 

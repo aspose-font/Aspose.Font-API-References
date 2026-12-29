@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontBBox::get_XMax метод"
-linktitle: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin метод"
+title: "Метод Aspose::Font::FontBBox::get_XMax"
+linktitle: "get_XMax"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontBBox::get_XMax метод. Получает значение XMax в C++."
+description: "Метод Aspose::Font::FontBBox::get_XMax. Получает значение XMax в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/fontbbox/get_xmax/

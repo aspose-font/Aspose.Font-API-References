@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours Methode"
 linktitle: "get_MaxContours"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours method. Gibt uint16 maxContours Konturen in nicht zusammengesetzten Glyphen in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours Methode. Gibt uint16 maxContours Konturen in nicht zusammengesetzten Glyphen in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcontours/

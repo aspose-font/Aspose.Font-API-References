@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase metodo"
 linktitle: "get_ReasonPhrase"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase metodo. Ottiene la Reason-Phrase inviata dai server insieme al codice di stato in C++."
+description: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase metodo. Restituisce la Reason-Phrase che viene inviata dai server insieme al codice di stato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http/httpresponsemessage/get_reasonphrase/
@@ -19,7 +19,7 @@ String System::Net::Http::HttpResponseMessage::get_ReasonPhrase() const
 
 ### ReturnValue
 
-La Reason-Phrase inviata dai server insieme al codice di stato.
+La Reason-Phrase che viene inviata dai server insieme al codice di stato.
 
 ## Vedi anche
 

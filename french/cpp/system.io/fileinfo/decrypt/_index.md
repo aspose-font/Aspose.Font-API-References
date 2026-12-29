@@ -1,6 +1,6 @@
 ---
 title: "System::IO::FileInfo::Decrypt méthode"
-linktitle: "Déchiffrer"
+linktitle: "Decrypt"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::FileInfo::Decrypt méthode. NON IMPLEMENTÉ en C++."
 type: docs

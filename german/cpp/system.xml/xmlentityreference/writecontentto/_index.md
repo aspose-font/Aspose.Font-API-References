@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntityReference::WriteContentTo Methode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntityReference::WriteContentTo Methode. Speichert alle Kinder des Knotens im angegebenen XmlWriter in C++."
+description: "System::Xml::XmlEntityReference::WriteContentTo Methode. Speichert alle Kindknoten des Knotens im angegebenen XmlWriter in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlentityreference/writecontentto/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DigitShapes Aufzählung"
+title: "System::Globalization::DigitShapes Enum"
 linktitle: "DigitShapes"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DigitShapes Aufzählung. Gibt die Anzeige von Ziffern in C++ an."
+description: "System::Globalization::DigitShapes Enum. Gibt die Anzeige von Ziffern in C++ an."
 type: docs
 weight: 3600
 url: /de/cpp/system.globalization/digitshapes/
@@ -20,9 +20,9 @@ enum class DigitShapes : int32_t
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Kontext | 0 | Die Ziffernform hängt vom vorherigen Text ab. |
-| Keine | 1 | Die Ziffernform wird nicht geändert. |
-| NativeNational | 2 | ASCII-Ziffern 0..9 werden durch einheimische nationale Ziffern ersetzt. |
+| Kontext | 0 | Ziffernform hängt vom vorherigen Text ab. |
+| None | 1 | Ziffernform wird nicht geändert. |
+| NativeNational | 2 | ASCII‑Ziffern 0..9 werden durch einheimische nationale Ziffern ersetzt. |
 
 ## Siehe auch
 

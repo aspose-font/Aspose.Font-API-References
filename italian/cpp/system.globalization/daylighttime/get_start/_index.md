@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::DaylightTime::get_Start"
+title: "System::Globalization::DaylightTime::get_Start metodo"
 linktitle: "get_Start"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::DaylightTime::get_Start. Ottiene data e ora in cui inizia l'ora legale in C++."
+description: "System::Globalization::DaylightTime::get_Start metodo. Ottiene la data e l'ora in cui inizia l'ora legale in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/daylighttime/get_start/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/daylighttime/get_start/
 ## DaylightTime::get_Start method
 
 
-Restituisce la data e l'ora in cui inizia l'ora legale.
+Restituisce data e ora in cui inizia l'ora legale.
 
 ```cpp
 DateTime System::Globalization::DaylightTime::get_Start() const

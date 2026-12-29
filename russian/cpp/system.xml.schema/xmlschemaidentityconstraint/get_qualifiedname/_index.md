@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName метод"
+title: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName метод. Возвращает квалифицированное имя ограничения идентичности, которое содержит посткомпиляционную интерпретацию значения QualifiedName в C++."

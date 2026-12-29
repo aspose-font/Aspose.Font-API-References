@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Gray méthode"
-linktitle: "get_Gris"
+linktitle: "get_Gray"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Gray méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF808080 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Gray()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

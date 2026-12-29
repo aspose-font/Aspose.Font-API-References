@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::ISet Klasse"
 linktitle: "ISet"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet Klasse. Schnittstelle einer Sammlung, die eine Menge eindeutiger Elemente enthält. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Collections::Generic::ISet Klasse. Schnittstelle einer Sammlung, die eine Menge eindeutiger Elemente enthält. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Umwickeln Sie diese Klasse immer mit einem System::SmartPtr‑Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 2700
+weight: 3100
 url: /de/cpp/system.collections.generic/iset/
 ---
 ## ISet class
 
 
-Schnittstelle einer Sammlung, die eine Menge eindeutiger Elemente enthält. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Schnittstelle einer Sammlung, die eine Menge eindeutiger Elemente enthält. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Umwickeln Sie diese Klasse immer mit dem [System::SmartPtr](../../system/smartptr/)-Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 template<typename T>class ISet : public System::Collections::Generic::ICollection<T>
@@ -32,12 +32,12 @@ template<typename T>class ISet : public System::Collections::Generic::ICollectio
 | virtual [IsSupersetOf](./issupersetof/)(IEnumerablePtr) | Prüft, ob die aktuelle Menge eine Obermenge des anderen Containers ist. |
 | virtual [Overlaps](./overlaps/)(IEnumerablePtr) | Prüft, ob sich die Menge mit dem anderen Container überschneidet. |
 | virtual [SetEquals](./setequals/)(IEnumerablePtr) | Prüft, ob Menge und Container dieselben Elemente enthalten. |
-| virtual [SymmetricExceptWith](./symmetricexceptwith/)(IEnumerablePtr) | Berechnet die symmetrische Differenz zweier Container. Entfernt alle Elemente, die in beiden Containern vorhanden sind, fügt jedoch gleichzeitig alle Elemente hinzu, die in **other** vorhanden sind, aber nicht in der aktuellen Menge. |
+| virtual [SymmetricExceptWith](./symmetricexceptwith/)(IEnumerablePtr) | Berechnet die symmetrische Ausnahme zweier Container. Entfernt alle Elemente, die in beiden Containern vorhanden sind, fügt jedoch gleichzeitig alle Elemente hinzu, die in **other** vorhanden sind, aber nicht in der aktuellen Menge. |
 | virtual [UnionWith](./unionwith/)(IEnumerablePtr) | Fügt Elemente aus der angegebenen Sammlung hinzu, die noch nicht in der aktuellen Menge vorhanden sind. |
 | virtual [~ISet](./~iset/)() | Destruktor. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | RTTI-Informationen. |
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::CredentialCache::CredentialCache"
+title: "System::Net::CredentialCache::CredentialCache منشئ"
 linktitle: "CredentialCache"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::CredentialCache::CredentialCache. ينشئ مثلاً جديداً في C++."
+description: "منشئ System::Net::CredentialCache::CredentialCache. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/credentialcache/credentialcache/

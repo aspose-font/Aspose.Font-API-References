@@ -1,5 +1,5 @@
 ---
-title: "System::Runtime::CompilerServices::ValueTaskAwaiter::OnCompleted Methode"
+title: "System::Runtime::CompilerServices::ValueTaskAwaiter::OnCompleted-Methode"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font für C++"
 description: "Wie man die OnCompleted-Methode der Klasse System::Runtime::CompilerServices::ValueTaskAwaiter in C++ verwendet."

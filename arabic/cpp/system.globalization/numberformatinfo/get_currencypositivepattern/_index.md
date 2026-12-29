@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern method"
 linktitle: "get_CurrencyPositivePattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern. يحصل على نمط العملة الإيجابي في C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern method. يحصل على نمط العملة الإيجابي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/numberformatinfo/get_currencypositivepattern/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/get_currencypositivepattern/
 ## NumberFormatInfo::get_CurrencyPositivePattern method
 
 
-يحصل على نمط موجب للعملة.
+يحصل على نمط العملة الموجب.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern() const
 
 ### ReturnValue
 
-فهرس النمط في المصفوفة {"$n", "n$", "$ n", "n $"}، حيث "n" هو الرقم و"$" هو رمز العملة.
+[Index](../../../system/index/) of the pattern in array {"$n", "n$", "$ n", "n $"}, where "n" is number and "$" is currency symbol.
 
 ## انظر أيضًا
 

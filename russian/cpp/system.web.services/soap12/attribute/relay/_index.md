@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Attribute::Relay field"
-linktitle: "Ретрансляция"
+title: "System::Web::Services::Soap12::Attribute::Relay поле"
+linktitle: "Реле"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Attribute::Relay field. Строковое представление имени атрибута ''relay'' в C++."
+description: "System::Web::Services::Soap12::Attribute::Relay поле. Строковое представление имени атрибута ''relay'' в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services/soap12/attribute/relay/

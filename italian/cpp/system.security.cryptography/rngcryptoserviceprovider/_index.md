@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider class"
+title: "System::Security::Cryptography::RNGCryptoServiceProvider classe"
 linktitle: "RNGCryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider class. Generatore di numeri casuali che segue la nozione CSP. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::RNGCryptoServiceProvider classe. Generatore di numeri casuali che segue la nozione CSP. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.security.cryptography/rngcryptoserviceprovider/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rngcryptoserviceprovider/
 ## RNGCryptoServiceProvider class
 
 
-Generatore di numeri casuali che segue la nozione CSP. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Generatore di numeri casuali che segue la nozione CSP. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class RNGCryptoServiceProvider : public System::Security::Cryptography::RandomNumberGenerator

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::DeleteRange"
+title: "System::Xml::XPath::XPathNavigator::DeleteRange метод"
 linktitle: "DeleteRange"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::DeleteRange. Удаляет диапазон соседних узлов от текущего узла до указанного узла в C++."
+description: "System::Xml::XPath::XPathNavigator::DeleteRange метод. Удаляет диапазон узлов‑соседей от текущего узла до указанного узла в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml.xpath/xpathnavigator/deleterange/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/deleterange/
 ## XPathNavigator::DeleteRange method
 
 
-Удаляет диапазон соседних узлов от текущего узла до указанного узла.
+Удаляет диапазон одноуровневых узлов от текущего узла до указанного узла.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::DeleteRange(SharedPtr<XPathNavigator> lastSiblingToDelete)
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::DeleteRange(SharedPtr<XPathNavi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| lastSiblingToDelete | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на последнем соседнем узле в диапазоне для удаления. |
+| lastSiblingToDelete | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), позиционированный на последнем узле‑соседе в диапазоне для удаления. |
 
 ## См. также
 

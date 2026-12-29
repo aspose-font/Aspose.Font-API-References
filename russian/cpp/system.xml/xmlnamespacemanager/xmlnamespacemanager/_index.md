@@ -19,7 +19,7 @@ System::Xml::XmlNamespaceManager::XmlNamespaceManager(const SharedPtr<XmlNameTab
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nameTable | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| nameTable | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeaderCollection classe"
+title: "Classe System::Web::Services::Protocols::SoapHeaderCollection"
 linktitle: "SoapHeaderCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHeaderCollection classe. Contiene una raccolta di istanze della classe SoapHeader in C++."
+description: "Classe System::Web::Services::Protocols::SoapHeaderCollection. Contiene una collezione di istanze della classe SoapHeader in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.web.services.protocols/soapheadercollection/

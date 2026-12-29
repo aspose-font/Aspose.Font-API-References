@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::set_Position method"
+title: "System::Net::Security::SslStream::set_Position metodo"
 linktitle: "set_Position"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Security::SslStream::set_Position method. Imposta la posizione del flusso in C++."
+description: "System::Net::Security::SslStream::set_Position metodo. Imposta la posizione del flusso in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.net.security/sslstream/set_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/set_position/
 ## SslStream::set_Position method
 
 
-Imposta la posizione del flusso.
+Imposta la posizione dello stream.
 
 ```cpp
 void System::Net::Security::SslStream::set_Position(int64_t value) override
@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::set_Position(int64_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | L'offset in byte a cui impostare la posizione del flusso |
+| valore | int64_t | L'offset in byte a cui impostare la posizione dello stream |
 
 ## Vedi anche
 

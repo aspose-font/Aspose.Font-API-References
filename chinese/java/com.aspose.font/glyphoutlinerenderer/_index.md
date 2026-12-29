@@ -1,9 +1,9 @@
 ---
 title: "GlyphOutlineRenderer"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字形轮廓渲染器。"
 type: docs
-weight: 52
+weight: 54
 url: /zh/java/com.aspose.font/glyphoutlinerenderer/
 ---
 **Inheritance:**
@@ -28,7 +28,7 @@ public class GlyphOutlineRenderer extends GlyphRendererBase
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | 渲染字形。 |
-| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | 渲染字形，此重载版本的目标是用于字形缓存。 |
+| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | 渲染字形，此重载 \_version 的目标是用于字形缓存。 |
 | [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | 渲染字形。 |
 | [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | 渲染字形 |
 | [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | 渲染字形。 |
@@ -121,7 +121,7 @@ public void renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, Transformation
 ```
 
 
-渲染字形，此重载版本的目标是用于字形缓存。
+渲染字形，此重载 \_version 的目标是用于字形缓存。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -181,7 +181,7 @@ public void renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph,
 ```
 
 
-使用独立的字形路径渲染字形。RenderGlyph() 函数族在渲染时会更改字形路径。这导致需要再次重新加载该字形。此函数使用字形路径的副本且不更改原始字形路径，因此同一字形可以多次重复使用。此函数版本旨在与字形缓存一起使用。
+使用独立的字形路径渲染字形。RenderGlyph() 函数系列在渲染时会更改字形路径，这导致需要再次重新加载该字形。此函数使用字形路径的副本且不更改原始字形路径，因此同一字形可以多次重复使用。此 \_version 函数旨在与字形缓存一起使用。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

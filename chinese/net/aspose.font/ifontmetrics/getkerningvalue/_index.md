@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.GetKerningValue"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IFontMetrics 方法。返回字形对的字距值。"
+description: "IFontMetrics 方法。返回字形对的字距值"
 type: docs
 weight: 150
 url: /zh/net/aspose.font/ifontmetrics/getkerningvalue/
@@ -21,9 +21,9 @@ public double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 
 ### 返回值
 
-Kerning 值。
+字距值。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFontMetrics](../)

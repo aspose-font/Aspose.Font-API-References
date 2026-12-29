@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated метод"
 linktitle: "get_RandomlyGenerated"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated метод. Возвращает флаг, указывающий, был ли ключ сгенерирован случайным образом в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated метод. Получает флаг, указывающий, был ли ключ сгенерирован случайным образом в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_randomlygenerated/

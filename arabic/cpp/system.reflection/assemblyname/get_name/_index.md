@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Reflection::AssemblyName::get_Name"
+title: "System::Reflection::AssemblyName::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::AssemblyName::get_Name. الحصول على اسم التجميع في C++."
+description: "System::Reflection::AssemblyName::get_Name طريقة. يحصل على اسم التجميع في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.reflection/assemblyname/get_name/

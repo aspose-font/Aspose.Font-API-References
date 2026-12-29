@@ -28,7 +28,6 @@ Das neu erstellte Zertifikat.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA1Managed::SHA1Managed constructor"
+title: "منشئ System::Security::Cryptography::SHA1Managed::SHA1Managed"
 linktitle: "SHA1Managed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SHA1Managed::SHA1Managed constructor. منشئ في C++."
+description: "منشئ System::Security::Cryptography::SHA1Managed::SHA1Managed. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/sha1managed/sha1managed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/sha1managed/sha1managed/
 ## SHA1Managed::SHA1Managed constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::SHA1Managed::SHA1Managed()

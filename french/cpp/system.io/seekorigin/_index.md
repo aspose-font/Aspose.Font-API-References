@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::IO::SeekOrigin"
+title: "System::IO::SeekOrigin énum"
 linktitle: "SeekOrigin"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::IO::SeekOrigin. Spécifie la position de référence dans le flux par rapport à laquelle la position à atteindre est indiquée en C++."
+description: "System::IO::SeekOrigin énum. Spécifie la position de référence dans le flux par rapport à laquelle la position à atteindre est spécifiée en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.io/seekorigin/

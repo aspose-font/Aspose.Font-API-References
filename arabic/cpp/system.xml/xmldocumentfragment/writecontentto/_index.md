@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::WriteContentTo طريقة"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocumentFragment::WriteContentTo طريقة. يحفظ جميع أطفال العقدة إلى XmlWriter المحدد في C++."
+description: "System::Xml::XmlDocumentFragment::WriteContentTo طريقة. يحفظ جميع أبناء العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmldocumentfragment/writecontentto/

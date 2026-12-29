@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Metered::SetMeteredKey"
 linktitle: "SetMeteredKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Metered::SetMeteredKey. تقوم بتعيين المفتاح العام والخاص المتقيد في C++."
+description: "طريقة Aspose::Font::Metered::SetMeteredKey. يضبط المفتاح العام والخاص المتري في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/metered/setmeteredkey/
@@ -13,14 +13,14 @@ url: /ar/cpp/aspose.font/metered/setmeteredkey/
 يضبط المفتاح العام والخاص المقاس.
 
 ```cpp
-void Aspose::Font::Metered::SetMeteredKey(System::String publicKey, System::String privateKey)
+void Aspose::Font::Metered::SetMeteredKey(const System::String &publicKey, const System::String &privateKey)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| publicKey | System::String | المفتاح العام |
-| privateKey | System::String | المفتاح الخاص |
+| publicKey | const System::String\& | المفتاح العام |
+| privateKey | const System::String\& | المفتاح الخاص |
 
 ## انظر أيضًا
 

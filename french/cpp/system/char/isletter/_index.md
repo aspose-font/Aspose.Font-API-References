@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsLetter méthode"
+title: "Méthode System::Char::IsLetter"
 linktitle: "IsLetter"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::IsLetter méthode. Détermine si le caractère spécifié est classé comme lettre Unicode en C++."
+description: "Méthode System::Char::IsLetter. Détermine si le caractère spécifié est classé comme lettre Unicode en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system/char/isletter/
@@ -23,7 +23,7 @@ static bool System::Char::IsLetter(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est une lettre Unicode, sinon - false
+Vrai si le caractère spécifié est une lettre Unicode, sinon - faux
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsLetter(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est une lettre Unicode, sinon - false
+Vrai si le caractère à l'index spécifié est une lettre Unicode, sinon - faux
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод set_Fallback класса System::Text::Encoder"
+title: "Метод System::Text::Encoder::set_Fallback"
 linktitle: "set_Fallback"
 second_title: "Aspose.Font для C++"
-description: "Метод set_Fallback класса System::Text::Encoder. Устанавливает резервный механизм обработки ошибок в C++."
+description: "Метод System::Text::Encoder::set_Fallback. Устанавливает обработку ошибок отката в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/encoder/set_fallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoder/set_fallback/
 ## Encoder::set_Fallback method
 
 
-Устанавливает откат обработки ошибок.
+Устанавливает fallback обработки ошибок.
 
 ```cpp
 void System::Text::Encoder::set_Fallback(const EncoderFallbackPtr &value)
@@ -19,7 +19,7 @@ void System::Text::Encoder::set_Fallback(const EncoderFallbackPtr &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const EncoderFallbackPtr\\& | Объект отката. |
+| value | const EncoderFallbackPtr\& | Объект отката. |
 
 ## См. также
 

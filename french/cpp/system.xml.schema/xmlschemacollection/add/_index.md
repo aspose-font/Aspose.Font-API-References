@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaCollection::Add"
-linktitle: "Add"
+title: "System::Xml::Schema::XmlSchemaCollection::Add method"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaCollection::Add. Ajoute le XmlSchema à la collection en C++."
+description: "System::Xml::Schema::XmlSchemaCollection::Add method. Ajoute le XmlSchema à la collection en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemacollection/add/
@@ -45,7 +45,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | schema | const SharedPtr\<XmlSchema\>\& | Le [XmlSchema](../../xmlschema/) à ajouter à la collection. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour résoudre les espaces de noms référencés dans les éléments **include** et **import**. Si c’est **nullptr**, les références externes ne sont pas résolues. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour résoudre les espaces de noms référencés dans les éléments **include** et **import**. Si c'est **nullptr**, les références externes ne sont pas résolues. |
 
 ### ReturnValue
 
@@ -77,7 +77,6 @@ void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaColl
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaCollection](../)
-* Class [XmlSchemaCollection](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
 ## XmlSchemaCollection::Add(const String\&, const SharedPtr\<XmlReader\>\&) method
@@ -97,7 +96,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 ### ReturnValue
 
-Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **nullptr** si le schéma ajouté est un schéma XDR ou s'il y a des erreurs de compilation dans le schéma.
+Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **nullptr** si le schéma ajouté est un schéma XDR ou s'il y a des erreurs de compilation dans le schéma.
 
 ## Voir aussi
 
@@ -122,11 +121,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 | --- | --- | --- |
 | ns | const String\& | L'URI d'espace de noms associé au schéma. Pour les schémas XML, il s'agit généralement du **targetNamespace**. |
 | reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) contenant le schéma à ajouter. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour résoudre les espaces de noms référencés dans les éléments **include** et **import** ou l'attribut **x-schema** (schémas XDR). Si c’est **nullptr**, les références externes ne sont pas résolues. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour résoudre les espaces de noms référencés dans les éléments **include** et **import** ou l'attribut **x-schema** (schémas XDR). Si c'est **nullptr**, les références externes ne sont pas résolues. |
 
 ### ReturnValue
 
-Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **nullptr** si le schéma ajouté est un schéma XDR ou s'il y a des erreurs de compilation dans le schéma.
+Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **nullptr** si le schéma ajouté est un schéma XDR ou s'il y a des erreurs de compilation dans le schéma.
 
 ## Voir aussi
 
@@ -141,7 +140,7 @@ Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **null
 ## XmlSchemaCollection::Add(const String\&, const String\&) method
 
 
-Ajoute le schéma situé à l'URL fournie dans la collection de schémas.
+Ajoute le schéma situé à l'URL donnée à la collection de schémas.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const String &uri)
@@ -155,7 +154,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 ### ReturnValue
 
-Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **nullptr** si le schéma ajouté est un schéma XDR ou s'il y a des erreurs de compilation dans le schéma.
+Le [XmlSchema](../../xmlschema/) ajouté à la collection de schémas ; **nullptr** si le schéma ajouté est un schéma XDR ou s'il y a des erreurs de compilation dans le schéma.
 
 ## Voir aussi
 

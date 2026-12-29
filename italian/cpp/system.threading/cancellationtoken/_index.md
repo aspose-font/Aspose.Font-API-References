@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::CancellationToken class"
+title: "System::Threading::CancellationToken classe"
 linktitle: "CancellationToken"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationToken class. Propaga una notifica che le operazioni dovrebbero essere annullate. Questa classe fornisce un meccanismo per la cancellazione cooperativa tra thread, consentendo a un thread di notificare gli altri che un'operazione dovrebbe essere annullata in C++."
+description: "System::Threading::CancellationToken classe. Propaga una notifica che le operazioni dovrebbero essere annullate. Questa classe fornisce un meccanismo per la cancellazione cooperativa tra thread, consentendo a un thread di notificare gli altri che un'operazione dovrebbe essere annullata in C++."
 type: docs
-weight: 200
+weight: 300
 url: /it/cpp/system.threading/cancellationtoken/
 ---
 ## CancellationToken class
 
 
-Propaga la notifica che le operazioni devono essere annullate. Questa classe fornisce un meccanismo per la cancellazione cooperativa tra thread, consentendo a un thread di notificare gli altri che un'operazione deve essere annullata.
+Propaga una notifica che le operazioni devono essere annullate. Questa classe fornisce un meccanismo per la cancellazione cooperativa tra thread, consentendo a un thread di notificare agli altri che un'operazione deve essere annullata.
 
 ```cpp
 class CancellationToken : public System::Details::BoxableObjectBase

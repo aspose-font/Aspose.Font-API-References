@@ -1,6 +1,6 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke метод"
-linktitle: "вызов"
+linktitle: "invoke"
 second_title: "Aspose.Font для C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke метод. Вызывает все делегаты, находящиеся в текущей коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Метод блокируется, пока делегаты выполняются в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/invoke/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke method
 
 
-Вызывает все делегаты, находящиеся в текущий момент в коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Метод блокируется, пока делегаты выполняются.
+Вызывает все делегаты, присутствующие в текущий момент в коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Метод блокируется, пока делегаты выполняются.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::invoke(ArgumentTypes... args) const

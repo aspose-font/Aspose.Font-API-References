@@ -23,12 +23,11 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 ### ReturnValue
 
-Der Wert des Elements im angeforderten Typ.
+Der Wert des Elements als der angeforderte Typ.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XPathItem](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ Der Wert des Elements im angeforderten Typ.
 ## XPathItem::ValueAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt sie den Wert des Elements als den mit dem [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) Objekt angegebenen Typ zurück, das zur Auflösung von Namensraumpräfixen verwendet wird.
+Wenn in einer abgeleiteten Klasse überschrieben, gibt den Wert des Elements als den mit dem [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) Objekt angegebenen Typ zurück, das zum Auflösen von Namensraumpräfixen verwendet wird.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -45,17 +44,16 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | Der Typ, in dem der Wert des Elements zurückgegeben werden soll. |
-| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Objekt, das zum Auflösen von Namensraumpräfixen verwendet wird. |
+| returnType | const TypeInfo\& | Der Typ, in dem der Wert des Elements zurückgegeben wird. |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) Objekt, das zum Auflösen von Namensraumpräfixen verwendet wird. |
 
 ### ReturnValue
 
-Der Wert des Elements im angeforderten Typ.
+Der Wert des Elements als der angeforderte Typ.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathItem](../)

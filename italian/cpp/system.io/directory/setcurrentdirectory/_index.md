@@ -19,7 +19,7 @@ static void System::IO::Directory::SetCurrentDirectory(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso della directory da rendere corrente |
+| percorso | const String\\& | Il percorso della directory da rendere corrente |
 
 ## Vedi anche
 

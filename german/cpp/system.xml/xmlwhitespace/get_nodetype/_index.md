@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlWhitespace::get_NodeType() override
 
 ### ReturnValue
 
-Für [XmlWhitespace](../)-Knoten ist der Wert [XmlNodeType::Whitespace](../../xmlnodetype/).
+Für [XmlWhitespace](../) Knoten ist der Wert [XmlNodeType::Whitespace](../../xmlnodetype/).
 
 ## Siehe auch
 

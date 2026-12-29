@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1metricfont/get_fontfamily/
 ## Type1MetricFont::get_FontFamily method
 
 
-Gibt die Familie des [Font](../../../aspose.font/font/) zurück.
+Gibt die [Font](../../../aspose.font/font/) Familie zurück.
 
 ```cpp
 System::String Aspose::Font::Type1::Type1MetricFont::get_FontFamily() override

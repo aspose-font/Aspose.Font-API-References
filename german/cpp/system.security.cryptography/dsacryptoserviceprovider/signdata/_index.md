@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Puffer](../../../system/buffer/) zum Lesen von Eingabedaten. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) zum Lesen von Eingabedaten. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Puffer](../../../system/buffer/) zum Lesen von Eingabedaten. |
-| Offset | int32_t | Startindex des Eingabepufferabschnitts. |
-| count | int32_t | Größe des Eingabepufferabschnitts. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) zum Lesen von Eingabedaten. |
+| Versatz | int32_t | Startindex des Eingabepufferabschnitts. |
+| Anzahl | int32_t | Größe des Eingabepufferabschnitts. |
 
 ### ReturnValue
 

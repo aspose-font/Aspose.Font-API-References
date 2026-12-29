@@ -32,7 +32,6 @@ Un riferimento a se stesso
 ## Vedi anche
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator=(const T1\&) method
@@ -60,13 +59,12 @@ Un riferimento a se stesso
 ## Vedi anche
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator=(std::nullptr_t) method
 
 
-Assegna un null all'oggetto corrente.
+Assegna null all'oggetto corrente.
 
 ```cpp
 template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::nullptr_t)
@@ -75,11 +73,10 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::n
 
 ### ReturnValue
 
-Un oggetto [Nullable](../) che rappresenta un valore null.
+Un oggetto [Nullable](../) che rappresenta un valore nullo.
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

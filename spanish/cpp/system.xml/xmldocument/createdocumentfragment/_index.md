@@ -1,0 +1,30 @@
+---
+title: "Método System::Xml::XmlDocument::CreateDocumentFragment"
+linktitle: "CreateDocumentFragment"
+second_title: "Aspose.Font para C++"
+description: "Método System::Xml::XmlDocument::CreateDocumentFragment. Crea un XmlDocumentFragment en C++."
+type: docs
+weight: 600
+url: /es/cpp/system.xml/xmldocument/createdocumentfragment/
+---
+## XmlDocument::CreateDocumentFragment method
+
+
+Crea un [XmlDocumentFragment](../../xmldocumentfragment/).
+
+```cpp
+virtual SharedPtr<XmlDocumentFragment> System::Xml::XmlDocument::CreateDocumentFragment()
+```
+
+
+### ReturnValue
+
+El nuevo [XmlDocumentFragment](../../xmldocumentfragment/).
+
+## Ver también
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XmlDocumentFragment](../../xmldocumentfragment/)
+* Class [XmlDocument](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

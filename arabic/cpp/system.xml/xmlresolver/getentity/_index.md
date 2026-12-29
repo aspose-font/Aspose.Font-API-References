@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlResolver::GetEntity"
+title: "System::Xml::XmlResolver::GetEntity طريقة"
 linktitle: "GetEntity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlResolver::GetEntity. عندما يتم تجاوزها في فئة مشتقة، تقوم بربط URI بكائن يحتوي على المورد الفعلي في C++."
+description: "System::Xml::XmlResolver::GetEntity طريقة. عند تجاوزها في فئة مشتقة، تقوم بربط URI بكائن يحتوي على المورد الفعلي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlresolver/getentity/
@@ -19,9 +19,9 @@ virtual SharedPtr<Object> System::Xml::XmlResolver::GetEntity(SharedPtr<Uri> abs
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | عنوان URI الذي تم إرجاعه من استدعاء [XmlResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
-| دور | String | غير مستخدم حالياً. |
-| ofObjectToReturn | const TypeInfo\& | نوع الكائن المراد إرجاعه. النسخة الحالية تُعيد فقط كائنات Stream. |
+| absoluteUri | SharedPtr\<Uri\> | URI الذي تم إرجاعه من استدعاء [XmlResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
+| دور | سلسلة | غير مستخدم حاليًا. |
+| ofObjectToReturn | const TypeInfo\& | نوع الكائن المراد إرجاعه. الإصدار الحالي يُعيد فقط كائنات Stream. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ virtual SharedPtr<Object> System::Xml::XmlResolver::GetEntity(SharedPtr<Uri> abs
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::set_Transform Methode"
 linktitle: "set_Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::TextureBrush::set_Transform Methode. Legt ein Matrix-Objekt fest, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel in C++ angibt."
+description: "System::Drawing::TextureBrush::set_Transform Methode. Legt ein Matrix-Objekt fest, das die geometrischen Transformationen für den durch das aktuelle Objekt repräsentierten Pinsel in C++ angibt."
 type: docs
 weight: 1100
 url: /de/cpp/system.drawing/texturebrush/set_transform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/texturebrush/set_transform/
 ## TextureBrush::set_Transform method
 
 
-Setzt ein Matrix‑Objekt, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel spezifiziert.
+Setzt ein Matrix-Objekt, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel angibt.
 
 ```cpp
 void System::Drawing::TextureBrush::set_Transform(const System::SharedPtr<Drawing2D::Matrix> &matrix)

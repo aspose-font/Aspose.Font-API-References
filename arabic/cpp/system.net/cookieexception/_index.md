@@ -4,7 +4,7 @@ linktitle: "CookieException"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام تعريف نوع System::Net::CookieException في C++."
 type: docs
-weight: 5200
+weight: 5300
 url: /ar/cpp/system.net/cookieexception/
 ---
 ## CookieException typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system.net/cookieexception/
 
 
 ```cpp
-using System::Net::CookieException =  System::ExceptionWrapper<Details_CookieException>
+using System::Net::CookieException = System::ExceptionWrapper<Details_CookieException>
 ```
 
 ## انظر أيضًا

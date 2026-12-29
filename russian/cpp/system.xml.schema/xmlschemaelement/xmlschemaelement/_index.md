@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement конструктор"
+title: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement constructor"
 linktitle: "XmlSchemaElement"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement конструктор. Инициализирует новый экземпляр класса XmlSchemaElement в C++."
+description: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement constructor. Инициализирует новый экземпляр класса XmlSchemaElement в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemaelement/xmlschemaelement/

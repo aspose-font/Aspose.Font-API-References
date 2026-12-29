@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteWhitespace Methode"
 linktitle: "WriteWhitespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteWhitespace Methode. Gibt die angegebenen Leerzeichen in C++ aus."
+description: "System::Xml::XmlTextWriter::WriteWhitespace Methode. Gibt den angegebenen Leerraum in C++ aus."
 type: docs
 weight: 4100
 url: /de/cpp/system.xml/xmltextwriter/writewhitespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writewhitespace/
 ## XmlTextWriter::WriteWhitespace method
 
 
-Schreibt das angegebene Leerzeichen.
+Gibt das angegebene Leerzeichen aus.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteWhitespace(String ws) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteWhitespace(String ws) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ws | String | Die Zeichenkette aus Leerzeichen. |
+| ws | String | Die Zeichenkette der Leerraumzeichen. |
 
 ## Siehe auch
 

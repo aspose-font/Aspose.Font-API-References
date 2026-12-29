@@ -24,7 +24,7 @@ bool System::TimeSpan::operator==(std::nullptr_t) const
 ## TimeSpan::operator==(TimeSpan) const method
 
 
-Определяет, равен ли интервал времени, представленный текущим объектом, интервалу времени, представленного указанным объектом.
+Определяет, равен ли временной интервал, представленный текущим объектом, интервалу, представленного указанным объектом.
 
 ```cpp
 bool System::TimeSpan::operator==(TimeSpan value) const
@@ -33,15 +33,14 @@ bool System::TimeSpan::operator==(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | TimeSpan | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| value | TimeSpan | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
-True если текущий объект и указанный объект представляют один и тот же интервал времени, иначе — false
+True, если текущий объект и указанный объект представляют один и тот же интервал времени, иначе - false
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -20,7 +20,7 @@ class ISupportsNameAddressing : public virtual System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [GetNameToCharCodeIndex](./getnametocharcodeindex/)() | Возвращает объект отображения имени в код. |
+| virtual [GetNameToCharCodeIndex](./getnametocharcodeindex/)() | Возвращает объект карты имени в код. |
 ## См. также
 
 * Class [Object](../../system/object/)

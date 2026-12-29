@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Cff::CffFont::get_FontNames"
-linktitle: "obtenir_NomsDePolice"
+title: "Aspose::Font::Cff::CffFont::get_FontNames méthode"
+linktitle: "get_FontNames"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Cff::CffFont::get_FontNames méthode. Obtenez les noms de police en C++."
+description: "Aspose::Font::Cff::CffFont::get_FontNames méthode. Obtient les noms de police en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.cff/cfffont/get_fontnames/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cff/cfffont/get_fontnames/
 ## CffFont::get_FontNames method
 
 
-Obtenez les noms de [Font](../../../aspose.font/font/)
+Obtenir les noms de [Font](../../../aspose.font/font/).
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Cff::CffFont::get_FontNames() override

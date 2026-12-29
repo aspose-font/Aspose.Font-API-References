@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/regioninfo/get_englishname/
 ## RegionInfo::get_EnglishName method
 
 
-Liefert den englischen Namen der Region.
+Liefert den englischen Regionsnamen.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_EnglishName() const

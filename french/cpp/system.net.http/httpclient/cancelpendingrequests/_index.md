@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpClient::CancelPendingRequests méthode"
-linktitle: "AnnulerRequêtesEnAttente"
+linktitle: "CancelPendingRequests"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpClient::CancelPendingRequests méthode. Annule toutes les requêtes en attente en C++."
 type: docs

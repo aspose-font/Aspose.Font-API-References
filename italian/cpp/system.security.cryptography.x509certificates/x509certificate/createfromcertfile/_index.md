@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile metodo"
 linktitle: "CreateFromCertFile"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile method. Crea certificato dal file PKCS7 specificato in C++."
@@ -19,7 +19,7 @@ static SharedPtr<X509Certificate> System::Security::Cryptography::X509Certificat
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Nome file del certificato. |
+| filename | const String\\& | Nome file del certificato. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Il certificato appena creato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::String::Contains"
+title: "Méthode System::String::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::String::Contains. Vérifie si la chaîne contient le caractère donné en C++."
+description: "Méthode System::String::Contains. Vérifie si la chaîne contient le caractère donné en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/string/contains/
@@ -19,11 +19,11 @@ bool System::String::Contains(char16_t value) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | char16_t | Caractère recherché. |
+| valeur | char16_t | Rechercher le caractère. |
 
 ### ReturnValue
 
-vrai si le caractère est présent, faux sinon.
+true si le caractère est présent, false sinon.
 
 ## Voir aussi
 
@@ -46,11 +46,10 @@ bool System::String::Contains(const String &str) const
 
 ### ReturnValue
 
-vrai si la sous-chaîne est présente, faux sinon.
+true si la sous-chaîne est présente, false sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

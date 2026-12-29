@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation метод"
 linktitle: "get_SchemaLocation"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation метод. Возвращает Uniform Resource Identifier (URI) расположение для схемы, которое сообщает процессору схемы, где схема физически находится в C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation метод. Возвращает расположение Uniform Resource Identifier (URI) для схемы, которое сообщает процессору схемы, где физически находится схема в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemaexternal/get_schemalocation/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaexternal/get_schemalocation/
 ## XmlSchemaExternal::get_SchemaLocation method
 
 
-Возвращает расположение Uniform Resource Identifier (URI) для схемы, которое указывает процессору схемы, где схема физически находится.
+Возвращает расположение Uniform Resource Identifier (URI) для схемы, которое указывает процессору схемы, где физически находится схема.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation()
 
 ### ReturnValue
 
-URI расположение для схемы. Необязательно для импортированных схем.
+Расположение URI для схемы. Необязательно для импортированных схем.
 
 ## См. также
 

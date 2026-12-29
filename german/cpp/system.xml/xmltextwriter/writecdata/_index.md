@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteCData Methode"
 linktitle: "WriteCData"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteCData Methode. Schreibt einen ...‑Block, der den angegebenen Text in C++ enthält."
+description: "System::Xml::XmlTextWriter::WriteCData Methode. Schreibt einen ...-Block, der den angegebenen Text in C++ enthält."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml/xmltextwriter/writecdata/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writecdata/
 ## XmlTextWriter::WriteCData method
 
 
-Schreibt einen **...**-Block, der den angegebenen Text enthält.
+Schreibt einen **...**‑Block, der den angegebenen Text enthält.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteCData(String text) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteCData(String text) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| text | String | [Text](../../../system.text/) zum Einfügen in den CDATA‑Block. |
+| text | String | [Text](../../../system.text/) zum Einfügen in den CDATA-Block. |
 
 ## Siehe auch
 

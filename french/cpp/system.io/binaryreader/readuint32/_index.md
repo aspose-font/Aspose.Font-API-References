@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadUInt32 méthode"
 linktitle: "ReadUInt32"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadUInt32 méthode. Lit 4 octets du flux d'entrée et les renvoie sous forme d'une valeur entière non signée de 32 bits en C++."
+description: "System::IO::BinaryReader::ReadUInt32 méthode. Lit 4 octets du flux d'entrée et les renvoie en tant que valeur entière non signée de 32 bits en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.io/binaryreader/readuint32/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/binaryreader/readuint32/
 ## BinaryReader::ReadUInt32 method
 
 
-Lit 4 octets du flux d'entrée et les renvoie sous forme de valeur entière non signée 32 bits.
+Lit 4 octets du flux d'entrée et les renvoie sous forme de valeur entière non signée sur 32 bits.
 
 ```cpp
 virtual uint32_t System::IO::BinaryReader::ReadUInt32()

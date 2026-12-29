@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers méthode"
+title: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddBeziers"
 linktitle: "AddBeziers"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers méthode. Ajoute une séquence de courbes de Bézier cubiques connectées à la figure actuelle en C++."
+description: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddBeziers. Ajoute une séquence de courbes de Bézier cubiques connectées à la figure actuelle en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/addbeziers/

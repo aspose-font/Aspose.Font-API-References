@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Decimal::MaxValue"
+title: "System::Decimal::MaxValue поле"
 linktitle: "MaxValue"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Decimal::MaxValue. Представляет наибольшее число, которое может быть представлено классом Decimal в C++."
+description: "System::Decimal::MaxValue поле. Представляет наибольшее число, которое может быть представлено классом Decimal в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system/decimal/maxvalue/

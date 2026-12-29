@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readcontentasdatetime/
 ## XmlReader::ReadContentAsDateTime method
 
 
-تقرأ محتوى النص في الموضع الحالي ككائن [DateTime](../../../system/datetime/).
+تقرأ محتوى النص في الموضع الحالي ككائن [DateTime](../../../system/datetime/)
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadContentAsDateTime()
@@ -19,7 +19,7 @@ virtual DateTime System::Xml::XmlReader::ReadContentAsDateTime()
 
 ### ReturnValue
 
-محتوى النص ككائن [DateTime](../../../system/datetime/).
+محتوى النص ككائن [DateTime](../../../system/datetime/)
 
 ## انظر أيضًا
 

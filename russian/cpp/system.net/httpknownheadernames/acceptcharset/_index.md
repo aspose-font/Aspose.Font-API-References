@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/acceptcharset/
 ## AcceptCharset field
 
 
-Заголовок 'Accept-Charset'.
+Имя заголовка 'Accept-Charset'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::AcceptCharset

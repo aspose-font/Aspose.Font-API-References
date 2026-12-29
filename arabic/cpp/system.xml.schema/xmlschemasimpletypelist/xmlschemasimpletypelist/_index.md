@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList مُنشئ"
 linktitle: "XmlSchemaSimpleTypeList"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList مُنشئ. يهيئ مثيلًا جديدًا من الفئة XmlSchemaSimpleTypeList في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList مُنشئ. يهيئ نسخة جديدة من فئة XmlSchemaSimpleTypeList في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemasimpletypelist/xmlschemasimpletypelist/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletypelist/xmlschemasimpletypelist/
 ## XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList constructor
 
 
-يهيئ مثيلًا جديدًا من الفئة [XmlSchemaSimpleTypeList](../).
+يهيئ نسخة جديدة من الفئة [XmlSchemaSimpleTypeList](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList()

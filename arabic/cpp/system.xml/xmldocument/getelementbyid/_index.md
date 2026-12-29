@@ -19,11 +19,11 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::GetElementById(String el
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| elementId | String | معرف السمة للمطابقة. |
+| elementId | سلسلة | معرف السمة للمطابقة. |
 
 ### ReturnValue
 
-العنصر [XmlElement](../../xmlelement/) بالمعرف المطابق أو **nullptr** إذا لم يُعثر على عنصر مطابق.
+الـ [XmlElement](../../xmlelement/) بالمعرف المطابق أو **nullptr** إذا لم يُعثر على عنصر مطابق.
 
 ## انظر أيضًا
 

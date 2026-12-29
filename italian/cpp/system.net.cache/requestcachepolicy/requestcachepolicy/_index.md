@@ -24,7 +24,7 @@ System::Net::Cache::RequestCachePolicy::RequestCachePolicy()
 ## RequestCachePolicy::RequestCachePolicy(RequestCacheLevel) constructor
 
 
-Crea una nuova istanza con il valore specificato [RequestCacheLevel](../../requestcachelevel/).
+Costruisci una nuova istanza con il valore [RequestCacheLevel](../../requestcachelevel/) specificato.
 
 ```cpp
 System::Net::Cache::RequestCachePolicy::RequestCachePolicy(RequestCacheLevel level)

@@ -2,9 +2,9 @@
 title: "Classe System::Text::EncodingDecoder"
 linktitle: "EncodingDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Text::EncodingDecoder. Décodeur qui utilise un objet d’encodage pour le décodage. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject() . Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu’argument en C++."
+description: "Classe System::Text::EncodingDecoder. Décodeur qui utilise un objet d'encodage pour le décodage. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /fr/cpp/system.text/encodingdecoder/
 ---
 ## EncodingDecoder class
@@ -20,8 +20,8 @@ class EncodingDecoder : public System::Text::Decoder
 
 | Méthode | Description |
 | --- | --- |
-| [Convert](./convert/)(const uint8_t *, int, char_t *, int, bool, int\&, int\&, bool\&) override | Convertit les octets en caractères. |
-| [Convert](./convert/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, int, bool, int\&, int\&, bool\&) override | Convertit les octets en caractères. |
+| [Convert](./convert/)(const uint8_t *, int, char_t *, int, bool, int\&, int\&, bool\&) override | Convertit des octets en caractères. |
+| [Convert](./convert/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, int, bool, int\&, int\&, bool\&) override | Convertit des octets en caractères. |
 ## Voir aussi
 
 * Class [Decoder](../decoder/)

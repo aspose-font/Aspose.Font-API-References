@@ -2,15 +2,15 @@
 title: "classe System::Net::CookieCollection"
 linktitle: "CookieCollection"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::CookieCollection. Représente une liste de cookies triés. Les objets de cette classe ne doivent être alloués qu'à l'aide de la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en argument en C++."
+description: "Classe System::Net::CookieCollection. Représente une liste de cookies triés. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 200
+weight: 300
 url: /fr/cpp/system.net/cookiecollection/
 ---
 ## CookieCollection class
 
 
-Représente une liste de cookies triés. Les objets de cette classe ne doivent être alloués qu'à l'aide de la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en argument.
+Représente une liste de cookies triés. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class CookieCollection : public System::Collections::Generic::ICollection<System::SharedPtr<System::Net::Cookie>>
@@ -26,7 +26,7 @@ class CookieCollection : public System::Collections::Generic::ICollection<System
 | Méthode | Description |
 | --- | --- |
 | [Add](./add/)(const System::SharedPtr\<Cookie\>\&) override | Ajoute un cookie à la collection. |
-| [Add](./add/)(System::SharedPtr\<CookieCollection\>) | Ajoute des cookies de la collection spécifiée à celle actuelle. |
+| [Add](./add/)(System::SharedPtr\<CookieCollection\>) | Ajoute des cookies de la collection spécifiée à celle en cours. |
 | [Clear](./clear/)() override | Supprime tous les cookies de la collection. |
 | [Contains](./contains/)(const System::SharedPtr\<Cookie\>\&) const override | Vérifie si la collection contient le cookie spécifié. |
 | [CookieCollection](./cookiecollection/)() | Construit une nouvelle instance. |

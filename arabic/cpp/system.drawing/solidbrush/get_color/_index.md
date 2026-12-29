@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SolidBrush::get_Color"
+title: "System::Drawing::SolidBrush::get_Color طريقة"
 linktitle: "get_Color"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SolidBrush::get_Color. تُرجِع لون هذه الفرشاة في C++."
+description: "System::Drawing::SolidBrush::get_Color طريقة. تُرجع لون هذه الفرشاة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/solidbrush/get_color/

@@ -2,7 +2,7 @@
 title: "Metodo System::String::LastIndexOf"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::LastIndexOf. Ricerca all'indietro del carattere in C++."
+description: "Metodo System::String::LastIndexOf. Ricerca all'indietro di un carattere in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system/string/lastindexof/
@@ -10,7 +10,7 @@ url: /it/cpp/system/string/lastindexof/
 ## String::LastIndexOf(char_t) const method
 
 
-Ricerca all'indietro del carattere.
+Ricerca all'indietro di carattere.
 
 ```cpp
 int System::String::LastIndexOf(char_t value) const
@@ -23,7 +23,7 @@ int System::String::LastIndexOf(char_t value) const
 
 ### ReturnValue
 
-Indice dell'ultima posizione del carattere o -1 se non trovato.
+[Index](../../index/) of last character position or -1 if not found.
 
 ## Vedi anche
 
@@ -33,7 +33,7 @@ Indice dell'ultima posizione del carattere o -1 se non trovato.
 ## String::LastIndexOf(char_t, int32_t) const method
 
 
-Ricerca all'indietro del carattere.
+Ricerca all'indietro di carattere.
 
 ```cpp
 int System::String::LastIndexOf(char_t value, int32_t startIndex) const
@@ -43,11 +43,11 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex) const
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | char_t | Carattere da cercare. |
-| startIndex | int32_t | Indice da cui iniziare la ricerca. |
+| startIndex | int32_t | [Index](../../index/) da cui avviare la ricerca. |
 
 ### ReturnValue
 
-Indice dell'ultima posizione del carattere a partire da startIndex o -1 se non trovato.
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
 ## Vedi anche
 
@@ -57,7 +57,7 @@ Indice dell'ultima posizione del carattere a partire da startIndex o -1 se non t
 ## String::LastIndexOf(char_t, int32_t, int32_t) const method
 
 
-Ricerca all'indietro del carattere.
+Ricerca all'indietro di carattere.
 
 ```cpp
 int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count) const
@@ -67,12 +67,12 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | char_t | Carattere da cercare. |
-| startIndex | int32_t | Indice da cui iniziare la ricerca. |
+| startIndex | int32_t | [Index](../../index/) da cui avviare la ricerca. |
 | count | int32_t | Numero di caratteri da esaminare |
 
 ### ReturnValue
 
-Indice dell'ultima posizione del carattere a partire da startIndex o -1 se non trovato.
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
 ## Vedi anche
 
@@ -82,7 +82,7 @@ Indice dell'ultima posizione del carattere a partire da startIndex o -1 se non t
 ## String::LastIndexOf(const String\&, int, System::StringComparison) const method
 
 
-Ricerca all'indietro della sottostringa.
+Ricerca all'indietro di sottostringa.
 
 ```cpp
 int System::String::LastIndexOf(const String &str, int startIndex, System::StringComparison comparison_type) const
@@ -91,17 +91,16 @@ int System::String::LastIndexOf(const String &str, int startIndex, System::Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| str | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 | comparison_type | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
 
-Indice dell'ultima sottostringa trovata o -1 se non trovata. Per una stringa di ricerca vuota, restituisce sempre la lunghezza della stringa.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -109,7 +108,7 @@ Indice dell'ultima sottostringa trovata o -1 se non trovata. Per una stringa di 
 ## String::LastIndexOf(const String\&, int) const method
 
 
-Ricerca all'indietro della sottostringa.
+Ricerca all'indietro di sottostringa.
 
 ```cpp
 int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) const
@@ -118,23 +117,22 @@ int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| str | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 
 ### ReturnValue
 
-Indice dell'ultima sottostringa trovata o -1 se non trovata. Per una stringa di ricerca vuota, restituisce sempre la lunghezza della stringa.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::LastIndexOf(const String\&, System::StringComparison) const method
 
 
-Ricerca all'indietro della sottostringa.
+Ricerca all'indietro di sottostringa.
 
 ```cpp
 int System::String::LastIndexOf(const String &str, System::StringComparison comparison_type) const
@@ -143,16 +141,15 @@ int System::String::LastIndexOf(const String &str, System::StringComparison comp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
+| str | const String\\& | Sottostringa da cercare. |
 | comparison_type | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
 
-Indice dell'ultima sottostringa trovata o -1 se non trovata. Per una stringa di ricerca vuota, restituisce sempre la lunghezza della stringa.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -160,7 +157,7 @@ Indice dell'ultima sottostringa trovata o -1 se non trovata. Per una stringa di 
 ## String::LastIndexOf(const String\&, int, int, StringComparison) const method
 
 
-Ricerca all'indietro della sottostringa.
+Ricerca all'indietro di sottostringa.
 
 ```cpp
 int System::String::LastIndexOf(const String &value, int startIndex, int count, StringComparison comparisonType) const
@@ -169,18 +166,17 @@ int System::String::LastIndexOf(const String &value, int startIndex, int count, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| valore | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 | count | int | Numero di caratteri da esaminare. |
 | comparisonType | StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
 
-Indice dell'ultima sottostringa trovata o -1 se non trovata. Per una stringa di ricerca vuota, restituisce sempre startIndex+count.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns startIndex+count.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::get_MaxAge метод"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_MaxAge method"
 linktitle: "get_MaxAge"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::get_MaxAge method. Возвращает максимальный возраст, разрешённый для ресурса в C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_MaxAge метод. Возвращает максимальный возраст, разрешённый для ресурса в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_maxage/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_maxage/
 ## HttpRequestCachePolicy::get_MaxAge method
 
 
-Получает максимальный возраст, разрешённый для ресурса.
+Возвращает максимальный возраст, разрешённый для ресурса.
 
 ```cpp
 TimeSpan System::Net::Cache::HttpRequestCachePolicy::get_MaxAge() const

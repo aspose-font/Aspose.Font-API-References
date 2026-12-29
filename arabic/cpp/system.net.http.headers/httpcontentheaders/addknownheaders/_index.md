@@ -19,7 +19,7 @@ static void System::Net::Http::Headers::HttpContentHeaders::AddKnownHeaders(Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | مجموعة ستتم إضافة الرؤوس المعروفة إليها. |
+| headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | مجموعة سيتم إضافة الرؤوس المعروفة إليها. |
 
 ## انظر أيضًا
 

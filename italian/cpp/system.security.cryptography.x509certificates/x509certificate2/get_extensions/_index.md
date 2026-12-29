@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_Extensions method
 
 
-Restituisce la collezione di oggetti di estensione associati al certificato.
+Restituisce la raccolta di oggetti di estensione associati al certificato.
 
 ```cpp
 X509ExtensionCollectionPtr System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions() const

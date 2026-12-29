@@ -1,9 +1,9 @@
 ---
 title: "MultiLanguageString"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل سلسلة متعددة اللغات."
 type: docs
-weight: 66
+weight: 69
 url: /ar/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -13,9 +13,9 @@ public class MultiLanguageString
 ```
 
 يمثل سلسلة متعددة اللغات.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [MultiLanguageString()](#MultiLanguageString--) | ينشئ سلسلة متعددة اللغات فارغة. |
 ## الطرق
@@ -25,11 +25,11 @@ public class MultiLanguageString
 | [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | يضيف سلسلة بلغة محددة |
 | [containsString(String str)](#containsString-java.lang.String-) | يرجع true إذا كانت السلسلة موجودة داخل جميع سلاسل اللغات. |
 | [equals(Object objToCompare)](#equals-java.lang.Object-) | يرجع true إذا تم اعتبار الكائنات متساوية. |
-| [getAllLanguageIds()](#getAllLanguageIds--) | يحصل على معرفات اللغة لجميع السلاسل أو مصفوفة فارغة إذا لم تكن هناك سلاسل. |
+| [getAllLanguageIds()](#getAllLanguageIds--) | يحصل على معرفات اللغات لجميع السلاسل أو مصفوفة فارغة إذا لم تكن هناك سلاسل. |
 | [getAllStrings()](#getAllStrings--) | يرجع جميع السلاسل لجميع اللغات. |
 | [getClass()](#getClass--) |  |
 | [getEnglishString()](#getEnglishString--) | يرجع السلسلة الإنجليزية إذا وجدت. |
-| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | يرجع السلسلة المتعلقة بمعرف اللغة الممرَّر، إذا وجدت. |
+| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | يرجع السلسلة المرتبطة بمعرف اللغة الممرَّر، إذا وجدت. |
 | [hashCode()](#hashCode--) | تنفيذ GetHashCode. |
 | [isEmpty()](#isEmpty--) | True، إذا لم يكن لدى MultiLanguageString سلاسل للغات. |
 | [notify()](#notify--) |  |
@@ -75,10 +75,10 @@ public boolean containsString(String str)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | java.lang.String | السلسلة للتحقق. |
+| str | java.lang.String | سلسلة للتحقق. |
 
 **Returns:**
-منطقي - True إذا كانت السلسلة موجودة داخل جميع سلاسل اللغة.
+منطقي - صحيح إذا كانت السلسلة موجودة داخل جميع سلاسل اللغة.
 ### equals(Object objToCompare) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object objToCompare)
@@ -90,7 +90,7 @@ public boolean equals(Object objToCompare)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| objToCompare | java.lang.Object | الكائن للمقارنة معه |
+| objToCompare | java.lang.Object | كائن للمقارنة معه |
 
 **Returns:**
 منطقي - نتيجة المقارنة
@@ -100,10 +100,10 @@ public int[] getAllLanguageIds()
 ```
 
 
-يحصل على معرفات اللغة لجميع السلاسل أو مصفوفة فارغة إذا لم تكن هناك سلاسل.
+يحصل على معرفات اللغات لجميع السلاسل أو مصفوفة فارغة إذا لم تكن هناك سلاسل.
 
 **Returns:**
-int[] - مصفوفة تحتوي على معرفات اللغة أو مصفوفة فارغة إذا لم تكن هناك سلاسل موجودة.
+int[] - مصفوفة بمعرفات اللغة أو مصفوفة فارغة إذا لم تكن هناك سلاسل.
 ### getAllStrings() {#getAllStrings--}
 ```
 public String[] getAllStrings()
@@ -113,7 +113,7 @@ public String[] getAllStrings()
 يرجع جميع السلاسل لجميع اللغات.
 
 **Returns:**
-java.lang.String[] - مصفوفة جميع السلاسل لجميع اللغات.
+java.lang.String[] - مصفوفة بجميع السلاسل لجميع اللغات.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -130,17 +130,17 @@ public String getEnglishString()
 ```
 
 
-يرجع السلسلة الإنجليزية إذا وجدت. وإلا يرجع أول سلسلة غير إنجليزية.
+يعيد السلسلة الإنجليزية إذا وجدت. وإلا يعيد أول سلسلة غير إنجليزية.
 
 **Returns:**
-java.lang.String - سلسلة إنجليزية إذا وجدت، وإلا أول سلسلة غير إنجليزية.
+java.lang.String - السلسلة الإنجليزية إذا وجدت، وإلا أول سلسلة غير إنجليزية.
 ### getStringForLanguageId(int languageId) {#getStringForLanguageId-int-}
 ```
 public String getStringForLanguageId(int languageId)
 ```
 
 
-يرجع السلسلة المتعلقة بمعرف اللغة الممرَّر، إذا وجدت. سلسلة فارغة وإلا.
+يعيد السلسلة المرتبطة بمعرف اللغة الممرَّر، إذا وجدت. وإلا سلسلة فارغة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -148,7 +148,7 @@ public String getStringForLanguageId(int languageId)
 | languageId | int | معرف اللغة. |
 
 **Returns:**
-java.lang.String - سلسلة مرتبطة بمعرف اللغة الممرَّر، إذا وجدت. سلسلة فارغة وإلا.
+java.lang.String - السلسلة المرتبطة بمعرف اللغة الممرَّر، إذا وجدت. وإلا سلسلة فارغة.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -168,7 +168,7 @@ public boolean isEmpty()
 True، إذا لم يكن لدى MultiLanguageString سلاسل للغات.
 
 **Returns:**
-منطقي - صحيح إذا كان MultiLanguageString لا يحتوي على سلاسل للغات.
+منطقي - صحيح إذا لم يكن لدى MultiLanguageString سلاسل للغات.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -212,7 +212,7 @@ public static boolean op_Equality(String obj1, MultiLanguageString obj2)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | java.lang.String | السلسلة للمقارنة |
+| obj1 | java.lang.String | سلسلة للمقارنة |
 | obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | سلسلة متعددة اللغات للمقارنة |
 
 **Returns:**
@@ -228,7 +228,7 @@ public static boolean op_Inequality(MultiLanguageString obj1, String obj2)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | السلسلة للمقارنة |
+| obj1 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | سلسلة للمقارنة |
 | obj2 | java.lang.String | سلسلة متعددة اللغات للمقارنة |
 
 **Returns:**
@@ -244,7 +244,7 @@ public static boolean op_Inequality(String obj1, MultiLanguageString obj2)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | java.lang.String | السلسلة للمقارنة |
+| obj1 | java.lang.String | سلسلة للمقارنة |
 | obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | سلسلة متعددة اللغات للمقارنة |
 
 **Returns:**

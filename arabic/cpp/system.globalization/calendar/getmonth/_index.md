@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::Calendar::GetMonth"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::GetMonth. يحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::Calendar::GetMonth. يحصل على الشهر لنقطة الوقت المحددة في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.globalization/calendar/getmonth/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetMonth(DateTime time) const
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

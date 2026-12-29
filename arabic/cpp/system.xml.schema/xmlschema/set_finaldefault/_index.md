@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::set_FinalDefault"
+title: "System::Xml::Schema::XmlSchema::set_FinalDefault طريقة"
 linktitle: "set_FinalDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::set_FinalDefault. تُعيّن سمة finalDefault التي تحدد القيمة الافتراضية لسمة final على العناصر والأنواع المركبة في مساحة الاسم المستهدفة للمخطط في C++."
+description: "System::Xml::Schema::XmlSchema::set_FinalDefault طريقة. يضبط سمة finalDefault التي تحدد القيمة الافتراضية لسمة final على العناصر والأنواع المركبة في مساحة الاسم الهدف للمخطط في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.xml.schema/xmlschema/set_finaldefault/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/set_finaldefault/
 ## XmlSchema::set_FinalDefault method
 
 
-يضبط السمة **finalDefault** التي تحدد القيمة الافتراضية للسمة **final** على العناصر والأنواع المركبة في مساحة الاسم الهدف للمخطط.
+يضبط الخاصية **finalDefault** التي تحدد القيمة الافتراضية للخاصية **final** على العناصر والأنواع المركبة في مجال اسم الهدف للمخطط.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_FinalDefault(XmlSchemaDerivationMethod value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_FinalDefault(XmlSchemaDerivationMethod 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaDerivationMethod | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaDerivationMethod | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

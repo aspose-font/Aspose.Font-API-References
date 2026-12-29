@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::get_Length metodo"
+title: "Metodo System::Collections::BitArray::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::get_Length metodo. Ottiene la dimensione del contenitore in C++."
+description: "Metodo System::Collections::BitArray::get_Length. Ottiene la dimensione del contenitore in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections/bitarray/get_length/

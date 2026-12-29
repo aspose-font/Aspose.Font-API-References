@@ -21,10 +21,10 @@ class TtfEncodingParameters : public Aspose::Font::IEncodingParameters
 | Metodo | Descrizione |
 | --- | --- |
 | [get_PlatformId](./get_platformid/)() const | Ottiene il valore PlatformId. |
-| [get_PlatformSpecificId](./get_platformspecificid/)() const | Ottiene il valore PlatformSpecificId. |
-| [set_PlatformId](./set_platformid/)(uint16_t) | Imposta il valore PlatformId. |
-| [set_PlatformSpecificId](./set_platformspecificid/)(uint16_t) | Imposta il valore PlatformSpecificId. |
-| [TtfEncodingParameters](./ttfencodingparameters/)(uint16_t, uint16_t) | Inizializza una nuova istanza della classe [TtfEncodingParameters](./). Accetta Platform Id e Platform-specific encoding id come parametri. Questi parametri vengono utilizzati per richiedere una sottotabella CMap speciale dalla tabella CMap principale del font, vedere la tabella 'CMap', 'name' nella specifica del file OpenType [Font](../../aspose.font/font/). |
+| [get_PlatformSpecificId](./get_platformspecificid/)() const | Ottiene il valore di PlatformSpecificId. |
+| [set_PlatformId](./set_platformid/)(uint16_t) | Imposta il valore di PlatformId. |
+| [set_PlatformSpecificId](./set_platformspecificid/)(uint16_t) | Imposta il valore di PlatformSpecificId. |
+| [TtfEncodingParameters](./ttfencodingparameters/)(uint16_t, uint16_t) | Inizializza una nuova istanza della classe [TtfEncodingParameters](./). Accetta Platform Id e Platform-specific encoding id come parametri. Questi parametri sono usati per richiedere una sottotabella CMap speciale dalla tabella CMap principale del font, vedere la tabella 'CMap', 'name' nella specifica del file OpenType [Font](../../aspose.font/font/). |
 ## Osservazioni
 
 

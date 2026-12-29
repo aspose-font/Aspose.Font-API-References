@@ -24,18 +24,18 @@ class RSACryptoServiceProvider : public System::Security::Cryptography::RSA,
 | [Decrypt](./decrypt/)(const ByteArrayPtr\&, bool) | Decripta il messaggio. Non implementato. |
 | [Decrypt](./decrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) override | Decripta i dati di input usando la modalità di padding specificata. |
 | [Dispose](./dispose/)() override | Libera i dati associati all'oggetto. |
-| [Encrypt](./encrypt/)(const ByteArrayPtr\&, bool) | Cripta il messaggio. Non implementato. |
+| [Encrypt](./encrypt/)(const ByteArrayPtr\&, bool) | Cifra il messaggio. Non implementato. |
 | [Encrypt](./encrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) override | Cripta i dati di input usando la modalità di padding specificata. |
-| [ExportCspBlob](./exportcspblob/)(bool) override | Esporta blob con informazioni sulla chiave. Non implementato. |
-| [ExportParameters](./exportparameters/)(bool) override | Esporta parametri CSP. |
+| [ExportCspBlob](./exportcspblob/)(bool) override | Esporta il blob con informazioni sulla chiave. Non implementato. |
+| [ExportParameters](./exportparameters/)(bool) override | Esporta i parametri CSP. |
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | Ottiene un oggetto [CspKeyContainerInfo](../cspkeycontainerinfo/). |
 | [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Verifica l'algoritmo di scambio chiavi associato all'oggetto. |
 | [get_KeySize](./get_keysize/)() override | Ottiene la dimensione della chiave utilizzata dall'algoritmo. |
 | [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Verifica se la chiave è persistita nell'oggetto CSP. |
 | [get_PublicOnly](./get_publiconly/)() const | Verifica se è presente solo la chiave pubblica nell'oggetto CSP. |
 | [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Restituisce l'algoritmo di firma associato all'oggetto CSP. |
-| static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | Verifica se la chiave persiste nello store della macchina anziché nello store dell'utente. |
-| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | Importa blob con informazioni sulla chiave. Non implementato. |
+| static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | Verifica se la chiave persiste nel deposito della macchina anziché in quello dell'utente. |
+| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | Importa il blob con informazioni sulla chiave. Non implementato. |
 | [ImportParameters](./importparameters/)(RSAParameters) override | Importa i parametri CSP. |
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)() | Informazioni RTTI. |
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(const SharedPtr\<CspParameters\>\&) | Costruttore. Non implementato. |
@@ -43,7 +43,7 @@ class RSACryptoServiceProvider : public System::Security::Cryptography::RSA,
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(int32_t) | Costruttore. |
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(int32_t, const SharedPtr\<CspParameters\>\&) | Costruttore. Non implementato. |
 | [set_PersistKeyInCsp](./set_persistkeyincsp/)(bool) | Definisce se la chiave è persistita nell'oggetto CSP. |
-| static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | Definisce se la chiave persiste nello store della macchina anziché nello store dell'utente. |
+| static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | Definisce se la chiave persiste nel deposito della macchina anziché in quello dell'utente. |
 | [SignData](./signdata/)(const ByteArrayPtr\&, const SharedPtr\<Object\>\&) | Calcola la firma del valore di input specificato. |
 | [SignData](./signdata/)(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<Object\>\&) | Calcola la firma del valore di input specificato. |
 | [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const SharedPtr\<Object\>\&) | Calcola la firma del valore di input specificato. |

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightGreen méthode"
-linktitle: "get_VertClair"
+linktitle: "get_LightGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF90EE90 en C++."
 type: docs

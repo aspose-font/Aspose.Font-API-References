@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::set_UseDefaultCredentials метод"
 linktitle: "set_UseDefaultCredentials"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::set_UseDefaultCredentials метод. Устанавливает значение, указывающее, должны ли отправляться учетные данные по умолчанию с запросами в C++."
+description: "System::Net::WebProxy::set_UseDefaultCredentials метод. Устанавливает значение, указывающее, должны ли стандартные учётные данные отправляться с запросами в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net/webproxy/set_usedefaultcredentials/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webproxy/set_usedefaultcredentials/
 ## WebProxy::set_UseDefaultCredentials method
 
 
-Устанавливает значение, указывающее, должны ли отправляться учётные данные по умолчанию вместе с запросами.
+Устанавливает значение, указывающее, должны ли отправляться учётные данные по умолчанию с запросами.
 
 ```cpp
 void System::Net::WebProxy::set_UseDefaultCredentials(bool value)
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_UseDefaultCredentials(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Хранилище для установки. |
+| value | bool | Хранилище для установки. |
 
 ## См. также
 

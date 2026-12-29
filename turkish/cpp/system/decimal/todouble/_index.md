@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::ToDouble yöntemi"
 linktitle: "ToDouble"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::ToDouble yöntemi. Decimal değerini C++'ta çift duyarlıklı kayan nokta sayısına dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::ToDouble yöntemi. Decimal değerini C++'da çift duyarlıklı kayan nokta sayısına dönüştürür."
 type: docs
 weight: 4700
 url: /tr/cpp/system/decimal/todouble/
@@ -18,7 +18,6 @@ static double System::Decimal::ToDouble(Decimal value)
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Sockets::UdpClient::UdpClient"
+title: "System::Net::Sockets::UdpClient::UdpClient constructeur"
 linktitle: "UdpClient"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Sockets::UdpClient::UdpClient. Initialise une nouvelle instance de la classe UdpClient en C++."
+description: "System::Net::Sockets::UdpClient::UdpClient constructeur. Initialise une nouvelle instance de la classe UdpClient en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.sockets/udpclient/udpclient/
@@ -33,7 +33,7 @@ System::Net::Sockets::UdpClient::UdpClient(AddressFamily family)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| famille | AddressFamily | Valeur qui spécifie le schéma d'adressage du socket. |
+| famille | AddressFamily | valeur qui spécifie le schéma d'adressage du socket. |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| port | int32_t | Le numéro de port local à partir duquel vous souhaitez communiquer. |
+| port | int32_t | le numéro de port local à partir duquel vous prévoyez de communiquer. |
 
 ## Voir aussi
 
@@ -72,8 +72,8 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port, AddressFamily family)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| port | int32_t | Le numéro de port local à partir duquel vous souhaitez communiquer. |
-| famille | AddressFamily | Valeur qui spécifie le schéma d'adressage du socket. |
+| port | int32_t | le numéro de port local à partir duquel vous prévoyez de communiquer. |
+| famille | AddressFamily | valeur qui spécifie le schéma d'adressage du socket. |
 
 ## Voir aussi
 
@@ -93,8 +93,8 @@ System::Net::Sockets::UdpClient::UdpClient(String hostname, int32_t port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom d'hôte | String | Le nom de l'hôte DNS distant auquel vous souhaitez vous connecter. |
-| port | int32_t | Le numéro de port local à partir duquel vous souhaitez communiquer. |
+| nom d'hôte | Chaîne | Le nom de l'hôte DNS distant auquel vous prévoyez de vous connecter. |
+| port | int32_t | Le numéro de port local à partir duquel vous prévoyez de communiquer. |
 
 ## Voir aussi
 

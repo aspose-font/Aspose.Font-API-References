@@ -1,28 +1,28 @@
 ---
 title: "System::EnvironmentVariableTarget enum"
 linktitle: "EnvironmentVariableTarget"
-second_title: "Aspose.Font için C++"
-description: "System::EnvironmentVariableTarget enum. C++'da ortam değişkeni konumunu belirtir."
+second_title: "Aspose.Font C++ için"
+description: "System::EnvironmentVariableTarget enum. C++'ta ortam değişkeni konumunu belirtir."
 type: docs
-weight: 8200
+weight: 9100
 url: /tr/cpp/system/environmentvariabletarget/
 ---
 ## EnvironmentVariableTarget enum
 
 
-Ortam değişkeni konumunu belirtir.
+Ortam değişkeninin konumunu belirtir.
 
 ```cpp
 enum class EnvironmentVariableTarget
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Process | 0 | [Environment](../environment/) bloğu mevcut işlemle ilişkilidir. |
-| User | 1 | Kayıt defteri anahtarı HKEY_CURRENT_USER\\[Environment](../environment/). |
-| Machine | 2 | Kayıt defteri anahtarı HKEY_LOCAL_MACHINE\\[System](../)\\CurrentControlSet\\Control\\Session Manager\\[Environment](../environment/). |
+| Process | 0 | [Environment](../environment/) bloğu mevcut süreçle ilişkilidir. |
+| User | 1 | Kayıt defteri anahtarı HKEY_CURRENT_USER\[Environment](../environment/). |
+| Machine | 2 | Kayıt defteri anahtarı HKEY_LOCAL_MACHINE\[System](../)\CurrentControlSet\Control\Session Manager\[Environment](../environment/). |
 
 ## Ayrıca Bakınız
 

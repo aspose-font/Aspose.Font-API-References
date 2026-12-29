@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::set_Y-Methode"
 linktitle: "set_Y"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Point::set_Y-Methode. Setzt den Wert der Y-Koordinate, die vom aktuellen Objekt repräsentiert wird, in C++."
+description: "System::Drawing::Point::set_Y-Methode. Setzt den Wert der Y-Koordinate, die vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing/point/set_y/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/point/set_y/
 ## Point::set_Y method
 
 
-Setzt den Wert der Y-Koordinate, die vom aktuellen Objekt repräsentiert wird.
+Setzt den Wert der Y‑Koordinate, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::Drawing::Point::set_Y(int value)

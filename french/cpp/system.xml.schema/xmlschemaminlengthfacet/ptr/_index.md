@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaminlengthfacet/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMinLengthFacet::Ptr =  SharedPtr<XmlSchemaMinLengthFacet>
+using System::Xml::Schema::XmlSchemaMinLengthFacet::Ptr = SharedPtr<XmlSchemaMinLengthFacet>
 ```
 
 ## Voir aussi

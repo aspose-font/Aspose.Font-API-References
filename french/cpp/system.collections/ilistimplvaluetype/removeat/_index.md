@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::IListImplValueType::RemoveAt"
-linktitle: "SupprimerÀ"
+title: "System::Collections::IListImplValueType::RemoveAt méthode"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::IListImplValueType::RemoveAt. Supprime l'élément à la position spécifiée en C++."
+description: "System::Collections::IListImplValueType::RemoveAt méthode. Supprime l'élément à la position spécifiée en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.collections/ilistimplvaluetype/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplValueType<T>::RemoveAt(int index) ove
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice de l'élément à supprimer. |
+| index | int | [Index](../../../system/index/) pour supprimer l'élément à. |
 
 ## Voir aussi
 

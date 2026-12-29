@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaChoice::get_Items method"
+title: "System::Xml::Schema::XmlSchemaChoice::get_Items метод"
 linktitle: "get_Items"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaChoice::get_Items method. Возвращает коллекцию элементов, содержащихся в композиторе (choice): XmlSchemaElement, XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaSequence или XmlSchemaAny в C++."
+description: "System::Xml::Schema::XmlSchemaChoice::get_Items метод. Возвращает коллекцию элементов, содержащихся в композиторе (choice): XmlSchemaElement, XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaSequence или XmlSchemaAny в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemachoice/get_items/

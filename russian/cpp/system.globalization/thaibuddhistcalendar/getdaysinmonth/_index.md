@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth метод"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth метод. Получает количество дней в конкретном месяце в C++."
+description: "Метод System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth. Получает количество дней в конкретном месяце в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdaysinmonth/
 ## ThaiBuddhistCalendar::GetDaysInMonth(int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## ThaiBuddhistCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth(int year, int mo
 
 ### ReturnValue
 
-Количество дней в указанном месяце указанного года указанной эры.
+Количество дней в указанном месяце указанного года указанной эпохи.
 
 ## См. также
 

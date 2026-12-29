@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteEndElement method"
+title: "طريقة System::Xml::XmlWriter::WriteEndElement"
 linktitle: "WriteEndElement"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriter::WriteEndElement method. عند تجاوزها في فئة مشتقة، تغلق عنصرًا واحدًا وتزيل نطاق الاسم المستعار المقابل في C++."
+description: "طريقة System::Xml::XmlWriter::WriteEndElement. عند تجاوزها في فئة مشتقة، تغلق عنصرًا واحدًا وتزيل نطاق الاسم المتطابق في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlwriter/writeendelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/writeendelement/
 ## XmlWriter::WriteEndElement method
 
 
-عند تجاوزها في فئة مشتقة، تغلق عنصرًا واحدًا وتزيل نطاق الاسم المقابل.
+عند تجاوزها في فئة مشتقة، يغلق عنصرًا واحدًا ويزيل نطاق مساحة الأسماء المقابل.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndElement()=0

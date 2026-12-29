@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Collections::Generic::Queue"
+title: "System::Collections::Generic::Queue فئة"
 linktitle: "Queue"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::Queue. إعلان مسبق لفئة Queue في C++."
+description: "System::Collections::Generic::Queue فئة. إعلان مسبق لفئة Queue في C++."
 type: docs
-weight: 3600
+weight: 4100
 url: /ar/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -29,15 +29,15 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | --- | --- |
 | virtual [Clear](./clear/)() | يحذف جميع العناصر في الطابور. |
 | virtual [Contains](./contains/)(const T\&) const | يتحقق مما إذا كان الطابور يحتوي على عنصر محدد باستخدام العامل == لمقارنة العناصر. |
-| [data](./data/)() | مُدخل للوصول إلى بنية البيانات الأساسية. |
-| [data](./data/)() const | مُدخل للوصول إلى بنية البيانات الأساسية. |
+| [data](./data/)() | مُستَخدِم بنية البيانات الأساسية. |
+| [data](./data/)() const | مُستَخدِم بنية البيانات الأساسية. |
 | [Dequeue](./dequeue/)() | يحصل على العنصر من بداية الطابور. |
 | [Enqueue](./enqueue/)(const T\&) | يضع العنصر في نهاية الطابور. |
 | virtual [get_Count](./get_count/)() const | يحصل على عدد العناصر في الطابور. |
-| [GetEnumerator](./getenumerator/)() override | يحصل على المُعدد للتنقل عبر الطابور. |
+| [GetEnumerator](./getenumerator/)() override | يحصل على المُعدِّد للتنقل عبر الطابور. |
 | [Peek](./peek/)() | يحصل على العنصر من بداية الطابور، لكنه لا يزيله من الطابور. |
-| [Queue](./queue/)() | ينشئ طابورًا فارغًا. |
-| [Queue](./queue/)(int) | ينشئ طابورًا فارغًا. |
+| [Queue](./queue/)() | يبني طابورًا فارغًا. |
+| [Queue](./queue/)(int) | يبني طابورًا فارغًا. |
 | [Queue](./queue/)(const SharedPtr\<IEnumerable\<T\>\>\&) | منشئ النسخ. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | يحصل على تنفيذ begin const iterator للحاوية الحالية. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | يحصل على تنفيذ begin iterator للحاوية الحالية. |
@@ -75,7 +75,7 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &queue)
 
 int main()
 {
-  // إنشاء مثيل فئة Queue.
+  // إنشاء مثيل فئة Queue-class.
   auto queue = MakeObject<Queue<int>>();
 
   // املأ الطابور.

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse method"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse method. Verilen bir dizeyi C++'ta ContentDispositionHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse metodu"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse metodu. Verilen bir dizeyi C++'ta ContentDispositionHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 2300
 url: /tr/cpp/system.net.http.headers/contentdispositionheadervalue/parse/
@@ -28,7 +28,6 @@ static System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Heade
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

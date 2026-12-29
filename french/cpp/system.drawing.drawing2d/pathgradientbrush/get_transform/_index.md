@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::get_Transform méthode"
 linktitle: "get_Transform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_Transform method. Retourne une copie d'un objet Matrix qui spécifie les transformations géométriques pour le pinceau représenté par l'objet actuel en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_Transform méthode. Retourne une copie d'un objet Matrix qui spécifie les transformations géométriques pour le pinceau représenté par l'objet actuel en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/get_transform/

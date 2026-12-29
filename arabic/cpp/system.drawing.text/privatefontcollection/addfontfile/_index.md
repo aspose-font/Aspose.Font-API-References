@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.text/privatefontcollection/addfontfile/
 ## PrivateFontCollection::AddFontFile method
 
 
-يضيف خطاً من الملف المحدد إلى المجموعة.
+يضيف خطًا من الملف المحدد إلى المجموعة.
 
 ```cpp
 void System::Drawing::Text::PrivateFontCollection::AddFontFile(const String &filename)

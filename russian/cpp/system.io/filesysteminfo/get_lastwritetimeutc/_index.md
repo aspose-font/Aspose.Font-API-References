@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::get_LastWriteTimeUtc метод"
 linktitle: "get_LastWriteTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileSystemInfo::get_LastWriteTimeUtc метод. Возвращает время последней записи сущности, представляемой текущим объектом, как время UTC в C++."
+description: "System::IO::FileSystemInfo::get_LastWriteTimeUtc метод. Возвращает время последней записи сущности, представленной текущим объектом, в виде времени UTC в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/filesysteminfo/get_lastwritetimeutc/

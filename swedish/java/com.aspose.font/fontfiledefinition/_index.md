@@ -3,7 +3,7 @@ title: "FontFileDefinition"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar definition av Font-fil."
 type: docs
-weight: 42
+weight: 44
 url: /sv/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -20,7 +20,7 @@ Representerar definition av Font-fil.
 | [FontFileDefinition(StreamSource streamSource)](#FontFileDefinition-com.aspose.font.StreamSource-) | Skapar en fildefinition som endast använder filinnehåll. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-) | Skapar en fildefinition som endast använder filinnehåll. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource, long offset)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-) | Skapar en fildefinition som endast använder filinnehåll. |
-| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Skapar en fildefinition med teckensnittfil (representerad av File) och filinnehåll. |
+| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Skapar en fildefinition med hjälp av teckensnittfil (representerad av File) och filinnehåll. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -49,7 +49,7 @@ Skapar en fildefinition som endast använder filinnehåll.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-}
 ```
@@ -62,8 +62,8 @@ Skapar en fildefinition som endast använder filinnehåll.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fileExtension | java.lang.String | Teckensnittfilens filändelse. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
+| fileExtension | java.lang.String | Font-filändelse. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource, long offset) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-}
 ```
@@ -76,9 +76,9 @@ Skapar en fildefinition som endast använder filinnehåll.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fileExtension | java.lang.String | Teckensnittfilens filändelse. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Teckensnittets strömkälla. |
-| förskjutning | long | Förskjutning till teckensnittsdata i strömkällan. |
+| fileExtension | java.lang.String | Font-filändelse. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittström. |
+| offset | long | Offset till teckensnittsdatan i strömkällan. |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```
@@ -86,7 +86,7 @@ public FontFileDefinition(File fontFile)
 ```
 
 
-Skapar en fildefinition med teckensnittfil (representerad av File) och filinnehåll.
+Skapar en fildefinition med hjälp av teckensnittfil (representerad av File) och filinnehåll.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -147,7 +147,7 @@ public long getOffset()
 Hämtar förskjutning i strömmen.
 
 **Returns:**
-long - Förskjutning i strömmen.
+long - Offset i strömmen.
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()

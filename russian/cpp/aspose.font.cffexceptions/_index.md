@@ -12,7 +12,7 @@ url: /ru/cpp/aspose.font.cffexceptions/
 
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [CffFontException](./cfffontexception/) |  |
 | [CffParsingException](./cffparsingexception/) |  |

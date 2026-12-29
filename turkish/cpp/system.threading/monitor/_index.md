@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Monitor sınıfı"
 linktitle: "Monitor"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Threading::Monitor sınıfı. Monitor sınıfı, C++'ta nesnelere erişimi senkronize eden bir mekanizma sağlar."
 type: docs
-weight: 800
+weight: 1100
 url: /tr/cpp/system.threading/monitor/
 ---
 ## Monitor class
@@ -24,19 +24,19 @@ class Monitor : public System::Object
 | static [Enter](./enter/)(const System::SharedPtr\<Object\>\&, bool\&) | Belirtilen nesne üzerinde münhasır kilit alır ve kilidin alınıp alınmadığını gösteren bir değeri atomik olarak ayarlar. |
 | static [Exit](./exit/)(const SharedPtr\<Object\>\&) | Belirtilen nesne üzerindeki münhasır kilidi serbest bırakır. |
 | static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | Mevcut iş parçacığının belirtilen nesne üzerindeki kilidi tutup tutmadığını belirler. |
-| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Bekleme kuyruğundaki bir iş parçacığını kilitli nesnenin durumundaki değişiklikten haberdar eder. Uygulanmadı. |
-| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Tüm bekleyen iş parçacıklarını nesnenin durumundaki değişiklikten haberdar eder. Uygulanmadı. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Belirtilen nesne üzerinde münhasır kilit almaya çalışır. Uygulanmadı. |
+| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Kilitli nesnenin durumundaki bir değişikliği bekleme kuyruğundaki bir iş parçacığına bildirir. Henüz uygulanmadı. |
+| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Nesnenin durumundaki bir değişikliği bekleyen tüm iş parçacıklarına bildirir. Henüz uygulanmadı. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Belirtilen nesne üzerinde münhasır kilit almaya çalışır. Henüz uygulanmadı. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | Belirtilen nesne üzerinde münhasır kilit almaya çalışır ve kilidin alınıp alınmadığını gösteren bir değeri atomik olarak ayarlar. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Belirtilen milisaniye sayısı kadar süreyle, belirtilen nesne üzerinde münhasır kilit almaya çalışır. Uygulanmadı. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Belirtilen süre boyunca, belirtilen nesne üzerinde münhasır kilit almaya çalışır. Uygulanmadı. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Belirtilen milisaniye sayısı kadar, belirtilen nesne üzerinde münhasır kilit almaya çalışır. Henüz uygulanmadı. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Belirtilen süre boyunca, belirtilen nesne üzerinde münhasır kilit almaya çalışır. Henüz uygulanmadı. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | Belirtilen süre boyunca, belirtilen nesne üzerinde münhasır kilit almaya çalışır ve kilidin alınıp alınmadığını gösteren bir değeri atomik olarak ayarlar. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | Belirtilen süre boyunca, belirtilen nesne üzerinde münhasır kilit almaya çalışır ve kilidin alınıp alınmadığını gösteren bir değeri atomik olarak ayarlar. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. İsteğe bağlı olarak, bekleme öncesinde senkronize bağlam için senkronizasyon alanından çıkar ve ardından alanı yeniden kazanır. Uygulanmadı. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. İsteğe bağlı olarak, bekleme öncesinde senkronize bağlam için senkronizasyon alanından çıkar ve ardından alanı yeniden kazanır. Uygulanmadı. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. Uygulanmadı. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. Uygulanmadı. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Uygulanmadı. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. İsteğe bağlı olarak, beklemeden önce senkronize bağlam için senkronizasyon alanından çıkılır ve ardından alan yeniden elde edilir. Henüz uygulanmadı. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. İsteğe bağlı olarak, beklemeden önce senkronize bağlam için senkronizasyon alanından çıkılır ve ardından alan yeniden elde edilir. Henüz uygulanmadı. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. Henüz uygulanmadı. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Belirtilen zaman aşımı süresi dolarsa, iş parçacığı hazır kuyruğuna girer. Henüz uygulanmadı. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Nesnedeki kilidi serbest bırakır ve mevcut iş parçacığını kilidi yeniden elde edene kadar engeller. Henüz uygulanmadı. |
 ## Açıklamalar
 
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/set_innertext/
 ## XmlNode::set_InnerText method
 
 
-Setzt die verketteten Werte des Knotens und aller seiner Kindknoten.
+Legt die verketteten Werte des Knotens und aller seiner Kindknoten fest.
 
 ```cpp
 virtual void System::Xml::XmlNode::set_InnerText(String value)

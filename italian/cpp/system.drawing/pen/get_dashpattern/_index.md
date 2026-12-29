@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_DashPattern metodo"
+title: "Metodo System::Drawing::Pen::get_DashPattern"
 linktitle: "get_DashPattern"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::get_DashPattern metodo. Restituisce un array che indica il modello di tratteggio personalizzato in una linea tratteggiata in C++."
+description: "Metodo System::Drawing::Pen::get_DashPattern. Restituisce un array che indica il modello di tratteggio personalizzato in una linea tratteggiata in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/pen/get_dashpattern/

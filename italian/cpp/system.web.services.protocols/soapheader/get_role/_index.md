@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapheader/get_role/
 ## SoapHeader::get_Role method
 
 
-Ottiene l'URI del destinatario dell'intestazione SOAP quando viene utilizzata la versione 1.2 di SOAP.
+Restituisce l'URI del destinatario dell'intestazione SOAP quando viene utilizzata la versione 1.2 di SOAP.
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_Role()

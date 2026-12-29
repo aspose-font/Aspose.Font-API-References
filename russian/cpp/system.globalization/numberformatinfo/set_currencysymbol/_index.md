@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencySymbol(const String &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Символ валюты. |
+| value | const String\& | Символ валюты. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos метод"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos method"
 linktitle: "GetRos"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos метод. Получает значения поля ROS (Registry Ordering Supplement) (оператор). Идентификаторы строк (SID) используются для типов выходных строк в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos method. Получает значения поля ROS (Registry Ordering Supplement) (оператор). Строковые идентификаторы (SID) используются для типов строк вывода в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/getros/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/getros/
 ## TopDictDataProvider::GetRos(int32_t\&, int32_t\&, int32_t\&) method
 
 
-Получает значения поля ROS(Registry Ordering Supplement) (оператор). Идентификаторы строк (SID) используются для типов выходных строк.
+Получает значения поля ROS(Registry Ordering Supplement) (operator). Идентификаторы строк (SID) используются для типов выходных строк.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &registrySid, int32_t &orderingSid, int32_t &supplement)
@@ -31,7 +31,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &regist
 ## TopDictDataProvider::GetRos(System::String\&, System::String\&, int32_t\&) method
 
 
-Получает значения поля ROS(Registry Ordering Supplement) (оператор).
+Получает значения поля ROS(Registry Ordering Supplement) (operator).
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(System::String &registry, System::String &ordering, int32_t &supplement)
@@ -40,8 +40,8 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(System::String 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| реестр | System::String\& | Значение поля Registry |
-| упорядочивание | System::String\& | Значение поля Ordering |
+| реестр | System::String\& | Значение поля реестра |
+| упорядочивание | System::String\& | Значение поля упорядочения |
 | дополнение | int32_t\& | Значение поля Supplement |
 
 ## См. также

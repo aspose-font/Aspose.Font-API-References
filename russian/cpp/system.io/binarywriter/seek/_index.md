@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Seek метод"
+title: "System::IO::BinaryWriter::Seek method"
 linktitle: "Seek"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryWriter::Seek метод. Устанавливает позицию потока, представленного текущим объектом, в C++."
+description: "System::IO::BinaryWriter::Seek method. Устанавливает позицию потока, представленного текущим объектом, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/binarywriter/seek/
@@ -19,7 +19,7 @@ int64_t System::IO::BinaryWriter::Seek(int offset, System::IO::SeekOrigin origin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | int | Смещение в байтах относительно позиции, указанной **origin** |
+| смещение | int | Байтовое смещение относительно позиции, указанной параметром **origin** |
 | origin | System::IO::SeekOrigin | Указывает позицию, от которой, и направление, в котором вычисляется смещение |
 
 ### ReturnValue

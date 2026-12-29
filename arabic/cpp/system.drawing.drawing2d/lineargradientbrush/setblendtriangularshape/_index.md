@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape طريقة"
 linktitle: "SetBlendTriangularShape"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape. غير مُنفَّذ في C++."
+description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape. غير مُنفَّذة في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/

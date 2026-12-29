@@ -2,7 +2,7 @@
 title: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback constructeur"
 linktitle: "EncoderReplacementFallback"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback constructeur. Constructeur qui utilise la chaîne de remplacement \"?\" par défaut en C++."
+description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback constructeur. Constructeur qui utilise la chaîne de remplacement par défaut \"?\" en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/
 ## EncoderReplacementFallback::EncoderReplacementFallback() constructor
 
 
-Constructeur qui utilise la chaîne de remplacement par défaut "?".
+Constructeur qui utilise la chaîne de remplacement par défaut \"?\".
 
 ```cpp
 System::Text::EncoderReplacementFallback::EncoderReplacementFallback()

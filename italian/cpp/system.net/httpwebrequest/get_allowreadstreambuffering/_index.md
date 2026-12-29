@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_AllowReadStreamBuffering metodo"
+title: "System::Net::HttpWebRequest::get_AllowReadStreamBuffering method"
 linktitle: "get_AllowReadStreamBuffering"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_AllowReadStreamBuffering metodo. Ottiene un valore che indica se i dati ricevuti dalla risorsa devono essere memorizzati in buffer in C++."
+description: "System::Net::HttpWebRequest::get_AllowReadStreamBuffering method. Ottiene un valore che indica se i dati ricevuti dalla risorsa devono essere memorizzati in buffer in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net/httpwebrequest/get_allowreadstreambuffering/

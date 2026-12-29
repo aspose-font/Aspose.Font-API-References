@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute метод"
 linktitle: "get_SchemaAttribute"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute. Возвращает скомпилированный XmlSchemaAttribute, соответствующий этому проверенному XML‑узлу в C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute метод. Возвращает скомпилированный XmlSchemaAttribute, соответствующий этому проверенному XML‑узлу в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/ixmlschemainfo/get_schemaattribute/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSchemaAttribute> System::Xml::Schema::IXmlSchemaInfo::get_S
 
 ### ReturnValue
 
-Элемент [XmlSchemaAttribute](../../xmlschemaattribute/), соответствующий этому проверенному XML‑узлу.
+Объект [XmlSchemaAttribute](../../xmlschemaattribute/), соответствующий этому проверенному XML‑узлу.
 
 ## См. также
 

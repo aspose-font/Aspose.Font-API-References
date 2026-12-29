@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset метод"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset метод. Сбрасывает перечислитель в начало коллекции в C++."
+description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset метод. Сбрасывает перечислитель к началу коллекции в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaobjectenumerator/reset/

@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUEncoding::operator== Methode. Vergleicht Kodierungen mithilfe von Codepages in C++."
+description: "System::Text::ICUEncoding::operator== Methode. Vergleicht Kodierungen mittels Codepages in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.text/icuencoding/operator==/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/icuencoding/operator==/
 ## ICUEncoding::operator== method
 
 
-Vergleicht Codierungen mithilfe von Codepages.
+Vergleicht Kodierungen anhand von Codepages.
 
 ```cpp
 bool System::Text::ICUEncoding::operator==(const ICUEncoding &other) const
@@ -27,7 +27,6 @@ Wahr, wenn Codepages übereinstimmen, sonst falsch.
 
 ## Siehe auch
 
-* Class [ICUEncoding](../)
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

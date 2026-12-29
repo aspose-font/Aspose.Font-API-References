@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_YearMonthPattern metodo"
 linktitle: "get_YearMonthPattern"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::get_YearMonthPattern method. Restituisce il modello anno-mese in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_YearMonthPattern metodo. Ottiene il modello anno e mese in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.globalization/datetimeformatinfo/get_yearmonthpattern/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/get_yearmonthpattern/
 ## DateTimeFormatInfo::get_YearMonthPattern method
 
 
-Ottiene il modello di anno e mese.
+Ottiene il modello anno e mese.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_YearMonthPattern() const

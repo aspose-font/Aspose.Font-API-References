@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::get_PathData method"
+title: "Metodo System::Drawing::Drawing2D::GraphicsPath::get_PathData"
 linktitle: "get_PathData"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PathData method. Restituisce un oggetto PathData contenente i punti che compongono un percorso rappresentato dall'oggetto corrente e i loro tipi in C++."
+description: "Metodo System::Drawing::Drawing2D::GraphicsPath::get_PathData. Restituisce un oggetto PathData contenente i punti che compongono un percorso rappresentato dall'oggetto corrente e i loro tipi in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.drawing.drawing2d/graphicspath/get_pathdata/

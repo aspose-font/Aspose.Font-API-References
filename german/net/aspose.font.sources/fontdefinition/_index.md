@@ -1,55 +1,55 @@
 ---
-title: FontDefinition
-second_title: Aspose.Font für .NET-API-Referenz
-description: Repräsentiert die Definition des Schriftdateisatzes. Diese Klasse enthält Felder die sich nicht auf interne Schriftartdaten beziehen. Diese Felder beschreiben die Platzierung der Schriftart und andere Daten die zum Laden der Schriftart aus einer Schriftartquelle Datei Speicher usw. erforderlich sind.
+title: "Klasse FontDefinition"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.Sources.FontDefinition-Klasse. Stellt die Definition eines Font-Dateisatzes dar. Diese Klasse enthält Felder, die nicht mit internen Font-Daten zusammenhängen. Diese Felder beschreiben die Font-Platzierung und weitere Daten, die zum Laden einer Font aus einer Font-Quelldatei, Speicher usw. benötigt werden."
 type: docs
-weight: 540
+weight: 770
 url: /de/net/aspose.font.sources/fontdefinition/
 ---
 ## FontDefinition class
 
-Repräsentiert die Definition des Schriftdateisatzes. Diese Klasse enthält Felder, die sich nicht auf interne Schriftartdaten beziehen. Diese Felder beschreiben die Platzierung der Schriftart und andere Daten, die zum Laden der Schriftart aus einer Schriftartquelle (Datei, Speicher usw.) erforderlich sind.
+Stellt die Definition eines Font-Dateisatzes dar. Diese Klasse enthält Felder, die nicht mit internen Font-Daten zusammenhängen. Diese Felder beschreiben die Font-Platzierung und weitere Daten, die zum Laden des Fonts aus einer Font-Quelle (Datei, Speicher usw.) benötigt werden.
 
 ```csharp
 public class FontDefinition
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [FontDefinition](fontdefinition#constructor)(FontType, FontFileDefinition) | Erstellt eine Schriftartdefinition für eine einzelne Datei. |
-| [FontDefinition](fontdefinition#constructor_1)(FontType, FontFileDefinition[]) | Erstellt eine Schriftartdefinition für mehrere Dateien. |
-| [FontDefinition](fontdefinition#constructor_2)(FontType, StreamSource) | Erstellt eine Schriftartdefinition für eine einzelne Datei. |
-| [FontDefinition](fontdefinition#constructor_3)(FontType, string, StreamSource) | Erstellt eine Schriftartdefinition für eine einzelne Datei. |
-| [FontDefinition](fontdefinition#constructor_6)(string, FontType, FontFileDefinition) | Erstellt eine Schriftartdefinition für eine einzelne Datei. |
-| [FontDefinition](fontdefinition#constructor_4)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) | Erstellt eine Schriftartdefinition für mehrere Dateien. |
-| [FontDefinition](fontdefinition#constructor_5)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) | Erstellt eine Schriftartdefinition für mehrere Dateien. |
-| [FontDefinition](fontdefinition#constructor_7)(string, FontType, string, StreamSource) | Erstellt eine Schriftartdefinition für eine einzelne Datei. |
-| [FontDefinition](fontdefinition#constructor_8)(string, string, FontType, FontFileDefinition) | Erstellt eine Schriftartdefinition für eine einzelne Datei. |
-| [FontDefinition](fontdefinition#constructor_9)(string, string, FontType, FontFileDefinition[]) | Erstellt eine Schriftartdefinition für mehrere Dateien. |
+| [FontDefinition](fontdefinition/#constructor)(FontType, FontFileDefinition) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_1)(FontType, FontFileDefinition[]) | Erstellt eine mehrdateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_2)(FontType, StreamSource) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_3)(FontType, string, StreamSource) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_6)(string, FontType, FontFileDefinition) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_4)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) | Erstellt eine mehrdateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_5)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) | Erstellt eine mehrdateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_7)(string, FontType, string, StreamSource) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_8)(string, string, FontType, FontFileDefinition) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition](fontdefinition/#constructor_9)(string, string, FontType, FontFileDefinition[]) | Erstellt eine mehrdateige Font-Definition. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [FileDefinitions](../../aspose.font.sources/fontdefinition/filedefinitions) { get; } | Ruft die Dateidefinitionssammlung ab. |
-| virtual [FontName](../../aspose.font.sources/fontdefinition/fontname) { get; } | Gibt den Namen der Schriftart zurück. |
-| virtual [FontNames](../../aspose.font.sources/fontdefinition/fontnames) { get; } | Ruft Schriftnamen als a ab[`MultiLanguageString`](../../aspose.font/multilanguagestring) . |
-| [FontType](../../aspose.font.sources/fontdefinition/fonttype) { get; } | Ruft den Schriftarttyp ab. |
-| virtual [PostscriptName](../../aspose.font.sources/fontdefinition/postscriptname) { get; } | Ruft den Namen der Postscript-Schriftart ab. |
-| [PostscriptNames](../../aspose.font.sources/fontdefinition/postscriptnames) { get; } | Ruft Postscript-Schriftartennamen als a ab[`MultiLanguageString`](../../aspose.font/multilanguagestring) . |
+| [FileDefinitions](../../aspose.font.sources/fontdefinition/filedefinitions/) { get; } | Liefert die Sammlung von Dateidefinitionen. |
+| virtual [FontName](../../aspose.font.sources/fontdefinition/fontname/) { get; } | Gibt den Font-Namen zurück. |
+| virtual [FontNames](../../aspose.font.sources/fontdefinition/fontnames/) { get; } | Liefert die Font-Namen als ein [`MultiLanguageString`](../../aspose.font/multilanguagestring/). |
+| [FontType](../../aspose.font.sources/fontdefinition/fonttype/) { get; } | Liefert den Font-Typ. |
+| virtual [PostscriptName](../../aspose.font.sources/fontdefinition/postscriptname/) { get; } | Liefert den Postscript-Font-Namen. |
+| [PostscriptNames](../../aspose.font.sources/fontdefinition/postscriptnames/) { get; } | Liefert die Postscript-Font-Namen als ein [`MultiLanguageString`](../../aspose.font/multilanguagestring/). |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| static [Open](../../aspose.font.sources/fontdefinition/open#open)(StreamSource, FontType) | Gibt FontDefinition für Font-Stream-Quelle und Font-Typ zurück. |
-| static [Open](../../aspose.font.sources/fontdefinition/open#open_1)(string, FontType) | Gibt FontDefinition für Schriftartdatei und Schriftarttyp zurück. |
+| static [Open](../../aspose.font.sources/fontdefinition/open/#open)(StreamSource, FontType) | Gibt die FontDefinition für die Font-Stream-Quelle und den Font-Typ zurück. |
+| static [Open](../../aspose.font.sources/fontdefinition/open/#open_1)(string, FontType) | Gibt die FontDefinition für die Font-Datei und den Font-Typ zurück. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Font.Sources](../../aspose.font.sources)
-* Montage [Aspose.Font](../../)
+* namespace [Aspose.Font.Sources](../../aspose.font.sources/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

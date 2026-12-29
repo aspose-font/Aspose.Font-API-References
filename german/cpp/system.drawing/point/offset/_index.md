@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Offset Methode"
-linktitle: "Offset"
+title: "System::Drawing::Point::Offset-Methode"
+linktitle: "Versatz"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Point::Offset Methode. Verschiebt den von dem aktuellen Objekt dargestellten X- und Y-Koordinatenwert um die angegebenen Werte in C++."
+description: "System::Drawing::Point::Offset-Methode. Verschiebt den X- und Y-Koordinatenwert, der vom aktuellen Objekt dargestellt wird, um die angegebenen Werte in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing/point/offset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/point/offset/
 ## Point::Offset(int, int) method
 
 
-Verschiebt die vom aktuellen Objekt dargestellten X‑ und Y‑Koordinatenwerte um die angegebenen Werte.
+Verschiebt den X‑ und Y‑Koordinatenwert, der durch das aktuelle Objekt dargestellt wird, um die angegebenen Werte.
 
 ```cpp
 void System::Drawing::Point::Offset(int dx, int dy)
@@ -30,7 +30,7 @@ void System::Drawing::Point::Offset(int dx, int dy)
 ## Point::Offset(Point) method
 
 
-Verschiebt die vom aktuellen Objekt dargestellten X- und Y-Koordinaten um die von dem angegebenen [Point](../)-Objekt dargestellten X- und Y-Koordinatenwerte entsprechend.
+Verschiebt die vom aktuellen Objekt dargestellten X- und Y-Koordinaten um die Werte der X- und Y-Koordinaten des angegebenen [Point](../)-Objekts entsprechend.
 
 ```cpp
 void System::Drawing::Point::Offset(Point point)
@@ -43,7 +43,6 @@ void System::Drawing::Point::Offset(Point point)
 
 ## Siehe auch
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

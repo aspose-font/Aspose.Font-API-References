@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebRequest::CreateDefault yöntemi"
 linktitle: "CreateDefault"
-second_title: "Aspose.Font için C++"
-description: "System::Net::WebRequest::CreateDefault yöntemi. C++'da belirtilen URI şeması için bir WebRequest türevi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::WebRequest::CreateDefault yöntemi. Belirtilen URI şeması için bir WebRequest türevi C++'da oluşturur."
 type: docs
 weight: 200
 url: /tr/cpp/system.net/webrequest/createdefault/
@@ -23,12 +23,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(Syst
 
 ### ReturnValue
 
-Yeni oluşturulmuş bir WebRequest sınıfı örneği.
+Yeni oluşturulmuş bir WebRequest-class örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

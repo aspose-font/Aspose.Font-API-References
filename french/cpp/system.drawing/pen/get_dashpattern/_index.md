@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_DashPattern méthode"
+title: "Méthode System::Drawing::Pen::get_DashPattern"
 linktitle: "get_DashPattern"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::get_DashPattern méthode. Renvoie un tableau indiquant le motif de tirets personnalisé dans une ligne pointillée en C++."
+description: "Méthode System::Drawing::Pen::get_DashPattern. Renvoie un tableau indiquant le motif de tirets personnalisé dans une ligne pointillée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/pen/get_dashpattern/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/get_dashpattern/
 ## Pen::get_DashPattern method
 
 
-Renvoie un tableau indiquant le motif de tirets personnalisé dans une ligne pointillée.
+Renvoie un tableau indiquant le motif de tirets personnalisé dans une ligne en pointillés.
 
 ```cpp
 System::ArrayPtr<float> System::Drawing::Pen::get_DashPattern() const

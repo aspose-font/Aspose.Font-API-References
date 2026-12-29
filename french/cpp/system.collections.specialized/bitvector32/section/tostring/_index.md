@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::ToString méthode"
+title: "Méthode System::Collections::Specialized::BitVector32::Section::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::BitVector32::Section::ToString méthode. Convertit la valeur représentée par l’objet actuel en chaîne de caractères en C++."
+description: "Méthode System::Collections::Specialized::BitVector32::Section::ToString. Convertit la valeur représentée par l'objet actuel en chaîne de caractères en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.specialized/bitvector32/section/tostring/

@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding(Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Text::Encoding\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<Text::Encoding\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

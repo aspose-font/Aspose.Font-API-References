@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::Oid::get_FriendlyName"
+title: "System::Security::Cryptography::Oid::get_FriendlyName метод"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::Oid::get_FriendlyName. Получает удобочитаемое имя объекта в C++."
+description: "System::Security::Cryptography::Oid::get_FriendlyName метод. Получает удобочитаемое имя объекта в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/oid/get_friendlyname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/oid/get_friendlyname/
 ## Oid::get_FriendlyName method
 
 
-Получает удобочитаемое имя объекта.
+Возвращает удобочитаемое имя объекта.
 
 ```cpp
 String System::Security::Cryptography::Oid::get_FriendlyName() const

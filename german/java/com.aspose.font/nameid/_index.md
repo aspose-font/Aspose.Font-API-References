@@ -1,9 +1,9 @@
 ---
 title: "NameId"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die NameId-Aufzählung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die NameId‑Aufzählung dar."
 type: docs
-weight: 67
+weight: 70
 url: /de/java/com.aspose.font/nameid/
 ---
 **Inheritance:**
@@ -12,22 +12,22 @@ java.lang.Object
 public final class NameId
 ```
 
-Stellt die NameId-Aufzählung dar.
+Stellt die NameId‑Aufzählung dar.
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| [CompatibleFull](#CompatibleFull) | 18 Kompatibel Voll (nur Macintosh); Auf dem Macintosh wird der Menüname mit der Font-Ressource erstellt. |
+| [CompatibleFull](#CompatibleFull) | 18 Kompatibel Voll (nur Macintosh); Auf dem Macintosh wird der Menüname mithilfe der Schriftressource erstellt. |
 | [CopyrightNotice](#CopyrightNotice) | 0 Urheberrechtshinweis. |
-| [DarkBackground](#DarkBackground) | Diese ID, wenn sie im CPAL table\\u2019s Palette Labels Array verwendet wird, gibt an, dass die entsprechende Farbpalette in der CPAL‑Tabelle für die Verwendung mit der Font geeignet ist, wenn sie auf einem dunklen Hintergrund wie Schwarz angezeigt wird. |
+| [DarkBackground](#DarkBackground) | Diese ID, wenn sie im CPAL table\\u2019s Palette Labels Array verwendet wird, gibt an, dass die entsprechende Farbpalette in der CPAL‑Tabelle geeignet ist, mit der Schriftart verwendet zu werden, wenn sie auf einem dunklen Hintergrund wie Schwarz angezeigt wird. |
 | [Description](#Description) | 10 Beschreibung; Beschreibung des Schriftsatzes. |
 | [DesignerName](#DesignerName) | 9 Designer; Name des Designers der Schriftart. |
 | [FontFamily](#FontFamily) | 1 Schriftfamilie. |
 | [FontSubfamily](#FontSubfamily) | 2 Schriftunterfamilie. |
 | [FullName](#FullName) | 4 Vollständiger Name der Schrift. |
-| [LicenseDescription](#LicenseDescription) | 13 Lizenzbeschreibung; Beschreibung, wie die Schrift rechtlich verwendet werden darf, oder verschiedene Beispielszenarien für die lizenzierte Nutzung. |
-| [LicenseInfoUrl](#LicenseInfoUrl) | 14 Lizenzinformationen-URL, wo zusätzliche Lizenzinformationen gefunden werden können. |
-| [LightBackground](#LightBackground) | Diese ID gibt, wenn sie im Palette Labels Array der CPAL\\u2019s verwendet wird, an, dass die entsprechende Farbpalette in der CPAL‑Tabelle geeignet ist, mit der Schrift verwendet zu werden, wenn sie auf einem hellen Hintergrund wie Weiß angezeigt wird. |
+| [LicenseDescription](#LicenseDescription) | 13 Lizenzbeschreibung; Beschreibung, wie die Schrift rechtlich verwendet werden darf, oder verschiedene Beispielszenarien für lizenzierte Nutzung. |
+| [LicenseInfoUrl](#LicenseInfoUrl) | 14 URL zu Lizenzinformationen, wo zusätzliche Lizenzinformationen gefunden werden können. |
+| [LightBackground](#LightBackground) | Diese ID gibt, wenn sie im Palette Labels Array der CPAL‑Tabelle\\u2019s verwendet wird, an, dass die entsprechende Farbpalette in der CPAL‑Tabelle für die Verwendung mit der Schrift geeignet ist, wenn sie auf einem hellen Hintergrund wie Weiß angezeigt wird. |
 | [ManufacturerName](#ManufacturerName) | 8 Herstellername. |
 | [PostScriptCID](#PostScriptCID) | Seine Anwesenheit in einer Schrift bedeutet, dass nameID 6 einen PostScript‑Schriftnamen enthält, der mit dem Aufruf \\u201ccomposefont\\u201d verwendet werden soll, um die Schrift in einem PostScript‑Interpreter zu aktivieren. |
 | [PostScriptName](#PostScriptName) | 6 PostScript‑Name der Schrift. |
@@ -36,10 +36,10 @@ Stellt die NameId-Aufzählung dar.
 | [SampleText](#SampleText) | 19 Beispieltext. |
 | [TrademarkNotice](#TrademarkNotice) | 7 Markenhinweis. |
 | [UniqueFontId](#UniqueFontId) | 3 Apple‑Spezifikation: Eindeutige Unterfamilienidentifikation. 3 MS‑Spezifikation: Eindeutiger Schriftidentifikator |
-| [UrlDesigner](#UrlDesigner) | 12 URL des Schrift‑Designers (mit Protokoll, z. B. http://, ftp://) |
-| [UrlVendor](#UrlVendor) | 11 URL des Schrift‑Anbieters (mit Protokoll, z. B. http://, ftp://). |
+| [UrlDesigner](#UrlDesigner) | 12 URL des Schriftgestalters (mit Protokoll, z. B. http://, ftp://) |
+| [UrlVendor](#UrlVendor) | 11 URL des Schriftanbieters (mit Protokoll, z. B. http://, ftp://). |
 | [VariationsPostScriptNamePrefix](#VariationsPostScriptNamePrefix) | Falls in einer variablen Schrift vorhanden, kann es als Familienpräfix im Algorithmus zur PostScript‑Namensgenerierung für Variationsschriften verwendet werden. |
-| [Version](#Version) | 5 Version der Namens‑Tabelle. |
+| [Version](#Version) | 5 Version der Namens­tabelle. |
 | [WwsFamilyName](#WwsFamilyName) | Wird verwendet, um einen WWS‑konformen Familiennamen bereitzustellen, falls die Einträge für IDs 16 und 17 nicht dem WWS‑Modell entsprechen. |
 | [WwsSubfamilyName](#WwsSubfamilyName) | In Kombination mit ID 21 liefert diese ID einen WWS‑konformen Unterfamiliennamen (der nur Gewicht-, Breiten- und Neigungsattribute widerspiegelt), falls die Einträge für IDs 16 und 17 nicht dem WWS‑Modell entsprechen. |
 ## Methoden
@@ -49,7 +49,7 @@ Stellt die NameId-Aufzählung dar.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [fromId(int id)](#fromId-int-) | Erstellt eine Namens‑ID aus einem ganzzahligen Wert. |
 | [getClass()](#getClass--) |  |
-| [getId()](#getId--) | Gib den ganzzahligen Wert zurück. |
+| [getId()](#getId--) | Gib den Ganzzahlwert zurück. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,7 +63,7 @@ public static final NameId CompatibleFull
 ```
 
 
-18 Kompatibler Vollname (nur Macintosh); Auf dem Macintosh wird der Menüname mithilfe der Schriftressource erstellt. Dieser stimmt in der Regel mit dem Vollständigen Namen überein. Wenn der Name der Schrift anders als der Vollständige Name angezeigt werden soll, kann der Kompatible Vollname in ID 18 eingefügt werden. Dieser Name wird vom Mac‑OS selbst nicht verwendet, kann aber von Anwendungsentwicklern (z. B. Adobe) genutzt werden.
+18 Kompatibler Vollname (nur Macintosh); Auf dem Macintosh wird der Menüname mithilfe der Schriftressource erstellt. Dieser stimmt in der Regel mit dem Vollnamen überein. Wenn der Name der Schrift anders als der Vollname angezeigt werden soll, kann der kompatible Vollname in ID 18 eingefügt werden. Dieser Name wird vom Mac‑OS selbst nicht verwendet, kann aber von Anwendungsentwicklern (z. B. Adobe) genutzt werden.
 
 ### CopyrightNotice {#CopyrightNotice}
 ```
@@ -79,7 +79,7 @@ public static final NameId DarkBackground
 ```
 
 
-Diese ID, wenn sie im CPAL table\\u2019s Palette Labels Array verwendet wird, gibt an, dass die entsprechende Farbpalette in der CPAL‑Tabelle für die Verwendung mit der Font geeignet ist, wenn sie auf einem dunklen Hintergrund wie Schwarz angezeigt wird.
+Diese ID, wenn sie im CPAL table\\u2019s Palette Labels Array verwendet wird, gibt an, dass die entsprechende Farbpalette in der CPAL‑Tabelle geeignet ist, mit der Schriftart verwendet zu werden, wenn sie auf einem dunklen Hintergrund wie Schwarz angezeigt wird.
 
 ### Description {#Description}
 ```
@@ -111,7 +111,7 @@ public static final NameId FontSubfamily
 ```
 
 
-2 Font Subfamily. Dieser String ist die Schriftfamilie, die der Benutzer auf Macintosh-Plattformen sieht.
+2 Font-Subfamilie. Dieser String ist die Font-Familie, die der Benutzer auf Macintosh-Plattformen sieht.
 
 ### FullName {#FullName}
 ```
@@ -127,7 +127,7 @@ public static final NameId LicenseDescription
 ```
 
 
-13 Lizenzbeschreibung; Beschreibung, wie die Schrift legal verwendet werden darf, oder verschiedene Beispielszenarien für lizenzierte Nutzung. Dieses Feld sollte in klarer Sprache verfasst sein, nicht in Rechtssprache.
+13 Lizenzbeschreibung; Beschreibung, wie die Font rechtlich verwendet werden darf, oder verschiedene Beispielszenarien für lizenzierte Nutzung. Dieses Feld sollte in klarer Sprache verfasst sein, nicht in Rechtssprache.
 
 ### LicenseInfoUrl {#LicenseInfoUrl}
 ```
@@ -135,7 +135,7 @@ public static final NameId LicenseInfoUrl
 ```
 
 
-14 Lizenzinformationen-URL, wo zusätzliche Lizenzinformationen gefunden werden können.
+14 URL zu Lizenzinformationen, wo zusätzliche Lizenzinformationen gefunden werden können.
 
 ### LightBackground {#LightBackground}
 ```
@@ -143,7 +143,7 @@ public static final NameId LightBackground
 ```
 
 
-Diese ID gibt, wenn sie im Palette Labels Array der CPAL\\u2019s verwendet wird, an, dass die entsprechende Farbpalette in der CPAL‑Tabelle geeignet ist, mit der Schrift verwendet zu werden, wenn sie auf einem hellen Hintergrund wie Weiß angezeigt wird.
+Diese ID gibt, wenn sie im Palette Labels Array der CPAL‑Tabelle\\u2019s verwendet wird, an, dass die entsprechende Farbpalette in der CPAL‑Tabelle für die Verwendung mit der Schrift geeignet ist, wenn sie auf einem hellen Hintergrund wie Weiß angezeigt wird.
 
 ### ManufacturerName {#ManufacturerName}
 ```
@@ -167,7 +167,7 @@ public static final NameId PostScriptName
 ```
 
 
-6 PostScript-Name der Schrift. Hinweis: Eine Schrift darf nur einen PostScript-Namen haben und dieser Name muss ASCII sein.
+6 PostScript-Name der Font. Hinweis: Eine Font darf nur einen PostScript-Namen haben und dieser Name muss ASCII sein.
 
 ### PreferredFamily {#PreferredFamily}
 ```
@@ -175,7 +175,7 @@ public static final NameId PreferredFamily
 ```
 
 
-15 Reserved 16 Preferred Family (nur Windows); In Windows wird der Familienname im Schriftmenü angezeigt; der Subfamilienname wird als Stilname dargestellt. Aus historischen Gründen enthielten Schriftfamilien maximal vier Stile, aber Schriftgestalter können mehr als vier Schriften zu einer einzigen Familie gruppieren. Die Preferred Family- und Preferred Subfamily-IDs ermöglichen es den Schriftgestaltern, die bevorzugten Familien‑/Subfamilien‑Gruppierungen anzugeben. Diese IDs sind nur vorhanden, wenn sie sich von den IDs 1 und 2 unterscheiden.
+15 Reserviert 16 Bevorzugte Familie (nur Windows); In Windows wird der Familienname im Font-Menü angezeigt; der Subfamilienname wird als Stilname dargestellt. Aus historischen Gründen enthalten Font-Familien maximal vier Stile, aber Font-Designer können mehr als vier Fonts zu einer einzigen Familie gruppieren. Die IDs für Bevorzugte Familie und Bevorzugte Subfamilie ermöglichen es Font-Designern, die bevorzugten Familien-/Subfamilien‑Gruppierungen anzugeben. Diese IDs sind nur vorhanden, wenn sie sich von den IDs 1 und 2 unterscheiden.
 
 ### PreferredSubfamily {#PreferredSubfamily}
 ```
@@ -183,7 +183,7 @@ public static final NameId PreferredSubfamily
 ```
 
 
-17 Preferred Subfamily (nur Windows); In Windows wird der Familienname im Schriftmenü angezeigt; der Subfamilienname wird als Stilname dargestellt. Aus historischen Gründen enthielten Schriftfamilien maximal vier Stile, aber Schriftgestalter können mehr als vier Schriften zu einer einzigen Familie gruppieren. Die Preferred Family- und Preferred Subfamily-IDs ermöglichen es den Schriftgestaltern, die bevorzugten Familien‑/Subfamilien‑Gruppierungen anzugeben. Diese IDs sind nur vorhanden, wenn sie sich von den IDs 1 und 2 unterscheiden.
+17 Bevorzugte Subfamilie (nur Windows); In Windows wird der Familienname im Font-Menü angezeigt; der Subfamilienname wird als Stilname dargestellt. Aus historischen Gründen enthalten Font-Familien maximal vier Stile, aber Font-Designer können mehr als vier Fonts zu einer einzigen Familie gruppieren. Die IDs für Bevorzugte Familie und Bevorzugte Subfamilie ermöglichen es Font-Designern, die bevorzugten Familien-/Subfamilien‑Gruppierungen anzugeben. Diese IDs sind nur vorhanden, wenn sie sich von den IDs 1 und 2 unterscheiden.
 
 ### SampleText {#SampleText}
 ```
@@ -191,7 +191,7 @@ public static final NameId SampleText
 ```
 
 
-19 Beispieltext. Dies kann der Schriftname sein oder jeder andere Text, den der Gestalter für den besten Beispieltext hält, um zu zeigen, wie die Schrift aussieht.
+19 Beispieltext. Dies kann der Font-Name sein oder jeder andere Text, den der Designer für den besten Beispieltext hält, um zu zeigen, wie die Font aussieht.
 
 ### TrademarkNotice {#TrademarkNotice}
 ```
@@ -215,7 +215,7 @@ public static final NameId UrlDesigner
 ```
 
 
-12 URL des Schrift‑Designers (mit Protokoll, z. B. http://, ftp://)
+12 URL des Schriftgestalters (mit Protokoll, z. B. http://, ftp://)
 
 ### UrlVendor {#UrlVendor}
 ```
@@ -223,7 +223,7 @@ public static final NameId UrlVendor
 ```
 
 
-11 URL des Schriftanbieters (mit Protokoll, z. B. http://, ftp://). Wenn eine eindeutige Seriennummer in der URL eingebettet ist, kann sie zur Registrierung der Schrift verwendet werden.
+11 URL des Font-Anbieters (mit Protokoll, z. B. http://, ftp://). Wenn eine eindeutige Seriennummer in der URL eingebettet ist, kann sie zur Registrierung der Font verwendet werden.
 
 ### VariationsPostScriptNamePrefix {#VariationsPostScriptNamePrefix}
 ```
@@ -239,7 +239,7 @@ public static final NameId Version
 ```
 
 
-5 Version der Namens‑Tabelle.
+5 Version der Namens­tabelle.
 
 ### WwsFamilyName {#WwsFamilyName}
 ```
@@ -303,10 +303,10 @@ public int getId()
 ```
 
 
-Gib den ganzzahligen Wert zurück.
+Gib den Ganzzahlwert zurück.
 
 **Returns:**
-int - Der ganzzahlige Wert.
+int - Der Ganzzahlwert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

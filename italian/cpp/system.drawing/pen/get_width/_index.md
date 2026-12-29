@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::get_Width"
+title: "System::Drawing::Pen::get_Width metodo"
 linktitle: "get_Width"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::get_Width. Restituisce la larghezza dell'oggetto Pen corrente in C++."
+description: "System::Drawing::Pen::get_Width metodo. Restituisce la larghezza dell'oggetto Pen corrente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/pen/get_width/

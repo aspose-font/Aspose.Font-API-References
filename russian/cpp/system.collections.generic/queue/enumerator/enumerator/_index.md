@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::Enumerator::Enumerator конструктор"
-linktitle: "Перечислитель"
+title: "Конструктор System::Collections::Generic::Queue::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Queue::Enumerator::Enumerator конструктор. Создаёт перечислитель, указывающий на конкретную очередь в C++."
+description: "Конструктор System::Collections::Generic::Queue::Enumerator::Enumerator. Создаёт перечислитель, указывающий на конкретную очередь в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/queue/enumerator/enumerator/

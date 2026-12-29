@@ -19,7 +19,7 @@ virtual TKey System::Collections::Generic::_KeyList<Dict>::idx_get(int index) co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, um den Schlüssel zu erhalten. |
+| index | int | [Index](../../../system/index/) um den Schlüssel zu erhalten. |
 
 ### ReturnValue
 

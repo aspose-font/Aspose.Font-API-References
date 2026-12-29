@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/get_writestate/
 ## XmlWriter::get_WriteState method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt den Zustand des Writers zurück.
+Wenn in einer abgeleiteten Klasse überschrieben, ermittelt es den Zustand des Writers.
 
 ```cpp
 virtual System::Xml::WriteState System::Xml::XmlWriter::get_WriteState()=0
@@ -19,7 +19,7 @@ virtual System::Xml::WriteState System::Xml::XmlWriter::get_WriteState()=0
 
 ### ReturnValue
 
-Einer der [WriteState](../../writestate/)-Werte.
+Einer der [WriteState](../../writestate/) Werte.
 
 ## Siehe auch
 

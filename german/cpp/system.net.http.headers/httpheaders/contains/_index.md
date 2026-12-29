@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::Contains-Methode"
+title: "System::Net::Http::Headers::HttpHeaders::Contains Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
 description: "Wie man die Contains-Methode der Klasse System::Net::Http::Headers::HttpHeaders in C++ verwendet."

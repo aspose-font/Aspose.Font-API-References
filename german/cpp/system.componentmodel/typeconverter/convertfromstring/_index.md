@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/typeconverter/convertfromstring/
 ## TypeConverter::ConvertFromString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::String\&) method
 
 
-Konvertiert Zeichenkette in Objekt.
+Konvertiert Zeichenfolge in ein Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFromString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::String &text)
@@ -40,7 +40,7 @@ konvertiertes Objekt.
 ## TypeConverter::ConvertFromString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::String\&) method
 
 
-Konvertiert Zeichenkette in Objekt.
+Konvertiert Zeichenfolge in ein Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFromString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::String &text)
@@ -68,7 +68,7 @@ konvertiertes Objekt.
 ## TypeConverter::ConvertFromString(const System::String\&) method
 
 
-Konvertiert Zeichenkette in Objekt.
+Konvertiert Zeichenfolge in ein Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFromString(const System::String &text)

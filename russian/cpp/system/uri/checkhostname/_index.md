@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::CheckHostName метод"
+title: "Метод System::Uri::CheckHostName"
 linktitle: "CheckHostName"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::CheckHostName метод. Определяет тип указанного имени хоста в C++."
+description: "Метод System::Uri::CheckHostName. Определяет тип указанного имени хоста в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system/uri/checkhostname/
@@ -19,7 +19,7 @@ static UriHostNameType System::Uri::CheckHostName(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя хоста для проверки |
+| name | Строка | Имя хоста для проверки |
 
 ### ReturnValue
 

@@ -24,7 +24,6 @@ System::Collections::BitArray::BitArray(const BitArray &bits)
 ## Vedi anche
 
 * Class [BitArray](../)
-* Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BitArray::BitArray(const BitArrayPtr\&) constructor

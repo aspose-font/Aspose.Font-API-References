@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Name метод"
+title: "System::Xml::XmlValidatingReader::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_Name метод. Возвращает квалифицированное имя текущего узла в C++."
+description: "System::Xml::XmlValidatingReader::get_Name method. Возвращает квалифицированное имя текущего узла в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_name/
@@ -30,8 +30,8 @@ String System::Xml::XmlValidatingReader::get_Name() override
 | Attribute | Имя атрибута. |
 | DocumentType | Имя типа документа. |
 | Element | Имя тега. |
-| EntityReference | Имя ссылки на сущность. |
-| ProcessingInstruction | Цель инструкции обработки. |
+| EntityReference | Имя ссылочной сущности. |
+| ProcessingInstruction | Цель инструкций обработки. |
 | XmlDeclaration | Буквальная строка xml. |
 
 ## См. также

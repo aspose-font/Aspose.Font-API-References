@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup Methode"
+title: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup-Methode"
 linktitle: "get_Markup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup Methode. Gibt ein Array von XmlNode‑Objekten zurück, das die Dokumentations‑Kindknoten in C++ darstellt."
+description: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup-Methode. Gibt ein Array von XmlNode-Objekten zurück, das die Dokumentations-Unterknoten in C++ darstellt."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemadocumentation/get_markup/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemadocumentation/get_markup/
 ## XmlSchemaDocumentation::get_Markup method
 
 
-Gibt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten zurück, das die Dokumentations‑Kindknoten darstellt.
+Gibt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten zurück, das die Dokumentations-Unterknoten darstellt.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaDocumentation::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaDocumentation::get_Ma
 
 ### ReturnValue
 
-Das Array, das die Dokumentations‑Kindknoten darstellt.
+Das Array, das die Dokumentations-Unterknoten darstellt.
 
 ## Siehe auch
 

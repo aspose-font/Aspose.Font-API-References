@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::FrameDimension::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::FrameDimension::Equals طريقة. تحدد ما إذا كان كائن FrameDimension المحدد مكافئًا للكائن الحالي في C++."
+description: "System::Drawing::Imaging::FrameDimension::Equals طريقة. يحدد ما إذا كان كائن FrameDimension المحدد مكافئًا للكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.imaging/framedimension/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/framedimension/equals/
 ## FrameDimension::Equals method
 
 
-تحدد ما إذا كان كائن [FrameDimension](../) المحدد مكافئًا للكائن الحالي.
+يحدد ما إذا كان كائن [FrameDimension](../) المحدد مكافئًا للكائن الحالي.
 
 ```cpp
 bool System::Drawing::Imaging::FrameDimension::Equals(FrameDimensionPtr format)
@@ -19,7 +19,7 @@ bool System::Drawing::Imaging::FrameDimension::Equals(FrameDimensionPtr format)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صيغة | FrameDimensionPtr | الكائن الذي يُقارن به الكائن الحالي |
+| صيغة | FrameDimensionPtr | الكائن للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 

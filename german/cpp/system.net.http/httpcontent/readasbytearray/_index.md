@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpcontent/readasbytearray/
 ## HttpContent::ReadAsByteArray method
 
 
-Serialisiert den Inhalt und gibt ein Byte-Array zurück.
+Serialisiert den Inhalt und gibt ein Byte‑Array zurück.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Http::HttpContent::ReadAsByteArray()
@@ -19,7 +19,7 @@ System::ArrayPtr<uint8_t> System::Net::Http::HttpContent::ReadAsByteArray()
 
 ### ReturnValue
 
-Ein Byte-Array, das serialisierten Inhalt darstellt.
+Ein Byte-Array, das den serialisierten Inhalt darstellt.
 
 ## Siehe auch
 

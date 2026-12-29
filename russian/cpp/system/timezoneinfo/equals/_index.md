@@ -39,7 +39,7 @@ bool System::TimeZoneInfo::Equals(TimeZoneInfoPtr other) override
 
 ### ReturnValue
 
-True если объекты равны, иначе — false
+True, если объекты равны, иначе — false
 
 ## См. также
 

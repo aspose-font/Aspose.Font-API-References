@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablebase/offset/
 public uint Offset { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

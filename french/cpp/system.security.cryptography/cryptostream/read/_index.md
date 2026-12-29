@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::CryptoStream::Read méthode. Lit des données depuis le flux en C++."
 type: docs

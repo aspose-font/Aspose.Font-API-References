@@ -1,26 +1,26 @@
 ---
-title: "Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph yöntemi"
+title: "Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph method"
 linktitle: "RenderGlyph"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph yöntemi. C++'da glifi renderler."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph method. C++'ta glifi render eder."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.renderers/glyphrendererbase/renderglyph/
 ---
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Glifi render eder.
+Glifi işler.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | Glifi içeren [Font](../../../aspose.font/font/). |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Fiziksel glif indeksi [Font](../../../aspose.font/font/) içinde. Not: bu bir unicode değildir. |
+| font | const System::SharedPtr\<IFont\>\& | Glifi içeren [Font](../../../aspose.font/font/). |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../../aspose.font/font/) içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
 
 ## Ayrıca Bakınız
 
@@ -30,22 +30,22 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::Glyph\>, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::Glyph\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
-Glifi render eder, bu aşırı yüklenmiş sürümün amacı - glif önbelleğiyle kullanılmak içindir.
+Glifi işler, bu aşırı yüklenmiş sürümün amacı - glif önbelleğiyle kullanılmak üzere.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<Glyphs::Glyph> glyph, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<Glyphs::Glyph> &glyph, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | Glifi içeren font. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Fiziksel glif indeksi [Font](../../../aspose.font/font/) içinde. Not: bu bir unicode değildir. |
-| glif | System::SharedPtr\<Glyphs::Glyph\> | Renderlenecek glif. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Glif koordinatlarına uygulanan matris. |
+| yazı tipi | const System::SharedPtr\<IFont\>\& | Glifi içeren yazı tipi. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../../aspose.font/font/) içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
+| glyph | const System::SharedPtr\<Glyphs::Glyph\>\& | Render edilecek glif. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Glif koordinatlarına uygulanan matris. |
 
 ## Ayrıca Bakınız
 
@@ -57,21 +57,21 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
-Glifi render eder.
+Glifi işler.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | Glifi içeren [Font](../../../aspose.font/font/). |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Fiziksel glif indeksi [Font](../../../aspose.font/font/) içinde. Not: bu bir unicode değildir. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Glif koordinatlarına uygulanan matris. |
+| font | const System::SharedPtr\<IFont\>\& | Glifi içeren [Font](../../../aspose.font/font/). |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../../aspose.font/font/) içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Glif koordinatlarına uygulanan matris. |
 
 ## Ayrıca Bakınız
 
@@ -82,20 +82,20 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t) method
 
 
-Glifi render eder.
+Glifi işler.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | Glifi içeren [Font](../../../aspose.font/font/). |
-| glyphIndex | uint32_t | Fiziksel glif indeksi [Font](../../../aspose.font/font/) içinde. Not: bu bir unicode değildir. |
+| font | const System::SharedPtr\<IFont\>\& | Glifi içeren [Font](../../../aspose.font/font/). |
+| glyphIndex | uint32_t | [Font](../../../aspose.font/font/) içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
 
 ## Ayrıca Bakınız
 
@@ -104,21 +104,21 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
-Glifi render eder.
+Glifi işler.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | Glifi içeren [Font](../../../aspose.font/font/). |
-| glyphIndex | uint32_t | Fiziksel glif indeksi [Font](../../../aspose.font/font/) içinde. Not: bu bir unicode değildir. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Glif koordinatlarına uygulanan matris. |
+| font | const System::SharedPtr\<IFont\>\& | Glifi içeren [Font](../../../aspose.font/font/). |
+| glyphIndex | uint32_t | [Font](../../../aspose.font/font/) içinde fiziksel glif indeksi. Bunun bir unicode olmadığını unutmayın. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Glif koordinatlarına uygulanan matris. |
 
 ## Ayrıca Bakınız
 

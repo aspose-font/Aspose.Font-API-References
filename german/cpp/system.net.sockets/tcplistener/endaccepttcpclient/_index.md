@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::EndAcceptTcpClient-Methode"
+title: "System::Net::Sockets::TcpListener::EndAcceptTcpClient Methode"
 linktitle: "EndAcceptTcpClient"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpListener::EndAcceptTcpClient-Methode. Wartet, bis die angegebene asynchrone Akzeptieroperation in C++ abgeschlossen ist."
+description: "System::Net::Sockets::TcpListener::EndAcceptTcpClient Methode. Wartet, bis die angegebene asynchrone Akzeptieroperation in C++ abgeschlossen ist."
 type: docs
 weight: 800
 url: /de/cpp/system.net.sockets/tcplistener/endaccepttcpclient/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcplistener/endaccepttcpclient/
 ## TcpListener::EndAcceptTcpClient method
 
 
-Wartet, bis die angegebene asynchrone Akzeptieroperation abgeschlossen ist.
+Wartet, bis der angegebene asynchrone Akzeptvorgang abgeschlossen ist.
 
 ```cpp
 System::SharedPtr<TcpClient> System::Net::Sockets::TcpListener::EndAcceptTcpClient(System::SharedPtr<IAsyncResult> asyncResult)

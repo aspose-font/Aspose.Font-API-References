@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::EncoderParameterPtr typedef"
 linktitle: "EncoderParameterPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::EncoderParameterPtr typedef. Ein Alias für einen Shared Pointer zu einer Instanz der Klasse EncoderParameter in C++."
+description: "System::Drawing::Imaging::EncoderParameterPtr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz der Klasse EncoderParameter in C++."
 type: docs
 weight: 3100
 url: /de/cpp/system.drawing.imaging/encoderparameterptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoderparameterptr/
 ## EncoderParameterPtr typedef
 
 
-Ein Alias für einen Shared Pointer zu einer Instanz der Klasse [EncoderParameter](../encoderparameter/).
+Ein Alias für einen Shared‑Pointer auf eine Instanz der Klasse [EncoderParameter](../encoderparameter/).
 
 ```cpp
 typedef SharedPtr<EncoderParameter> System::Drawing::Imaging::EncoderParameterPtr

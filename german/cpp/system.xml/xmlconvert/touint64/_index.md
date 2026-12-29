@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::ToUInt64 Methode"
 linktitle: "ToUInt64"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToUInt64 Methode. Konvertiert den String in ein UInt64‑Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToUInt64 Methode. Konvertiert den String in ein UInt64-Äquivalent in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.xml/xmlconvert/touint64/
@@ -19,11 +19,11 @@ static uint64_t System::Xml::XmlConvert::ToUInt64(const String &s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
-Ein [UInt64](../../../system/uint64/)‑Äquivalent des Strings.
+Ein [UInt64](../../../system/uint64/) Äquivalent des Strings.
 
 ## Siehe auch
 

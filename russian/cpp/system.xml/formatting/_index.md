@@ -20,7 +20,7 @@ enum class Formatting
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Специальное форматирование не применяется. Это значение по умолчанию. |
+| None | 0 | Специальное форматирование не применяется. Это значение по умолчанию. |
 | Indented | 1 | Вызывает отступ дочерних элементов в соответствии с настройками [XmlTextWriter::set_Indentation](../xmltextwriter/set_indentation/) и [XmlTextWriter::set_IndentChar](../xmltextwriter/set_indentchar/). |
 
 ## См. также

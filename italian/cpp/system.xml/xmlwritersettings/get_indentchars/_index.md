@@ -19,7 +19,7 @@ String System::Xml::XmlWriterSettings::get_IndentChars()
 
 ### ReturnValue
 
-La stringa di caratteri da utilizzare per l'indentazione. Può essere impostata su qualsiasi valore di stringa. Tuttavia, per garantire XML valido, dovresti specificare solo caratteri di spazio bianco validi, come spazi, tabulazioni, ritorni a capo o interruzioni di riga. Il valore predefinito è due spazi.
+La stringa di caratteri da utilizzare per l'indentazione. Può essere impostata a qualsiasi valore di stringa. Tuttavia, per garantire XML valido, dovresti specificare solo caratteri di spazio bianco validi, come spazi, tabulazioni, ritorni a capo o interruzioni di riga. Il valore predefinito è due spazi.
 
 ## Vedi anche
 

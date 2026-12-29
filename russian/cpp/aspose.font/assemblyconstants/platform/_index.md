@@ -1,6 +1,6 @@
 ---
-title: "Поле Platform класса Aspose::Font::AssemblyConstants"
-linktitle: "Platform"
+title: "Aspose::Font::AssemblyConstants::Platform field"
+linktitle: "Платформа"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле Platform класса Aspose::Font::AssemblyConstants в C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::Encoding::get_IsReadOnly"
+title: "System::Text::Encoding::get_IsReadOnly метод"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::Encoding::get_IsReadOnly. Проверяет, является ли кодировка только для чтения в C++."
+description: "System::Text::Encoding::get_IsReadOnly метод. Проверяет, является ли кодировка только для чтения в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.text/encoding/get_isreadonly/
@@ -19,7 +19,7 @@ bool System::Text::Encoding::get_IsReadOnly()
 
 ### ReturnValue
 
-True, если кодировка только для чтения, false в противном случае.
+True, если кодировка только для чтения, иначе false.
 
 ## См. также
 

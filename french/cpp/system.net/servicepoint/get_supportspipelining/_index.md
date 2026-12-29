@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::ServicePoint::get_SupportsPipelining"
-linktitle: "obtenir_SupportsPipelining"
+linktitle: "get_SupportsPipelining"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::ServicePoint::get_SupportsPipelining. Retourne une valeur indiquant si l'instance actuelle prend en charge les connexions en pipeline en C++."
 type: docs

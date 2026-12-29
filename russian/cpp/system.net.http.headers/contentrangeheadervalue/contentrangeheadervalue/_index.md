@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue конструктор"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue constructor"
 linktitle: "ContentRangeHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue конструктор. Создаёт новый экземпляр в C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue constructor. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/contentrangeheadervalue/contentrangeheadervalue/
@@ -19,8 +19,8 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| from | int64_t | Позиция, с которой должно начаться отправление данных. |
-| to | int64_t | Позиция, при которой отправка данных должна s |
+| из | int64_t | Позиция, с которой должна начинаться передача данных. |
+| до | int64_t | Позиция, с которой должна s |
 
 ## См. также
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| from | int64_t | Позиция, с которой должно начаться отправление данных. |
-| to | int64_t | Позиция, при которой отправка данных должна остановиться. |
+| из | int64_t | Позиция, с которой должна начинаться передача данных. |
+| до | int64_t | Позиция, на которой должна остановиться передача данных. |
 | длина | int64_t | Длина тела сущности. |
 
 ## См. также

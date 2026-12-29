@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Array::data"
-linktitle: "البيانات"
+title: "System::Array::data method"
+linktitle: "بيانات"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::data. تُرجع مرجعًا إلى بنية البيانات الداخلية المستخدمة لتخزين عناصر المصفوفة في C++."
+description: "System::Array::data method. تُرجِع مرجعًا إلى بنية البيانات الداخلية المستخدمة لتخزين عناصر المصفوفة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system/array/data/

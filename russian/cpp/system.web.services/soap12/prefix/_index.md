@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Prefix field"
-linktitle: "Prefix"
+title: "System::Web::Services::Soap12::Prefix поле"
+linktitle: "Префикс"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Prefix field. Префикс версии SOAP 1.2 в C++."
+description: "System::Web::Services::Soap12::Prefix поле. Префикс SOAP версии 1.2 в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.web.services/soap12/prefix/

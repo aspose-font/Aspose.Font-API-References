@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetBytes method"
+title: "Метод System::Security::Cryptography::RandomNumberGenerator::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetBytes method. Заполняет существующие элементы массива случайными байтами в C++."
+description: "Метод System::Security::Cryptography::RandomNumberGenerator::GetBytes. Заполняет существующие элементы массива случайными байтами в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Массив байтов для заполнения. |
+| байты | ArrayPtr\<uint8_t\> | Массив байтов для заполнения. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Массив байтов, в котором заполняется срез. |
+| байты | ArrayPtr\<uint8_t\> | Массив байтов, срез которого нужно заполнить. |
 | смещение | int | Индекс начала среза. |
 | count | int | Размер среза. |
 
@@ -80,7 +80,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | System::Details::ArrayView\<uint8_t\> | Представление массива байтов для заполнения среза. |
+| байты | System::Details::ArrayView\<uint8_t\> | Представление массива байтов, срез которого нужно заполнить. |
 | смещение | int | Индекс начала среза. |
 | count | int | Размер среза. |
 
@@ -120,7 +120,7 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | System::Details::StackArray\<uint8_t, N\>\& | Стековый массив байтов для заполнения среза. |
+| байты | System::Details::StackArray\<uint8_t, N\>\& | Стековый массив байтов, срез которого нужно заполнить. |
 | смещение | int | Индекс начала среза. |
 | count | int | Размер среза. |
 

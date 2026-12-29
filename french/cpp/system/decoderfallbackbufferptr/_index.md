@@ -1,10 +1,10 @@
 ---
-title: "System::DecoderFallbackBufferPtr typedef"
+title: "typedef System::DecoderFallbackBufferPtr"
 linktitle: "DecoderFallbackBufferPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::DecoderFallbackBufferPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Text::DecoderFallbackBuffer en C++."
+description: "typedef System::DecoderFallbackBufferPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Text::DecoderFallbackBuffer en C++."
 type: docs
-weight: 10100
+weight: 11300
 url: /fr/cpp/system/decoderfallbackbufferptr/
 ---
 ## DecoderFallbackBufferPtr typedef

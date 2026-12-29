@@ -20,7 +20,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | punti | const ArrayPtr\<Point\>\& | Punti che specificano la curva |
-| tension | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
+| tensione | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
 
 ## Vedi anche
 
@@ -43,8 +43,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 | --- | --- | --- |
 | punti | const ArrayPtr\<Point\>\& | Punti che specificano la curva |
 | offset | int | L'indice del punto in **points** che è usato come punto di partenza della curva |
-| number_of_segments | int | Il numero di segmenti usati per disegnare la curva |
-| tension | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
+| number_of_segments | int | Il numero di segmenti utilizzati per disegnare la curva |
+| tensione | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
 
 ## Vedi anche
 
@@ -66,7 +66,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | punti | const ArrayPtr\<PointF\>\& | Punti che specificano la curva |
-| tension | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
+| tensione | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
 
 ## Vedi anche
 
@@ -89,8 +89,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 | --- | --- | --- |
 | punti | const ArrayPtr\<PointF\>\& | Punti che specificano la curva |
 | offset | int | L'indice del punto in **points** che è usato come punto di partenza della curva |
-| number_of_segments | int | Il numero di segmenti usati per disegnare la curva |
-| tension | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
+| number_of_segments | int | Il numero di segmenti utilizzati per disegnare la curva |
+| tensione | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
 
 ## Vedi anche
 

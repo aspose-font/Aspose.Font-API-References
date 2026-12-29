@@ -28,7 +28,5 @@ L'oggetto [Rectangle](../) costruito da **rect**
 ## Vedi anche
 
 * Class [Rectangle](../)
-* Class [RectangleF](../../rectanglef/)
-* Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_MistyRose metodu"
+title: "System::Drawing::Color::get_MistyRose yöntemi"
 linktitle: "get_MistyRose"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_MistyRose metodu. C++'de onaltılık gösterimde ARGB değeri #FFFFE4E1 olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_MistyRose metodu. #FFFFE4E1 hexadecimal gösteriminde ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 11400
 url: /tr/cpp/system.drawing/color/get_mistyrose/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_mistyrose/
 ## Color::get_MistyRose method
 
 
-ARGB değeri onaltılık gösterimde #FFFFE4E1 olan bir rengi döndürür.
+#FFFFE4E1 hexadecimal gösteriminde ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_MistyRose()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MistyRose()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

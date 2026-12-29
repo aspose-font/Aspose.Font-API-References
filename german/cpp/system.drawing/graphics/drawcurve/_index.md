@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/drawcurve/
 ## Graphics::DrawCurve(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&, float) method
 
 
-Zeichnet eine Kurve mit dem angegebenen Stift.
+Zeichnet einen Spline mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const ArrayPtr<Point> &points, float tension=0.5f)
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird. |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) von Punkten, die die Spline bestimmen |
-| tension | float | Wert, der die Spannung der Spline angibt. |
+| Spannung | float | Wert, der die Spannung der Spline angibt |
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 ## Graphics::DrawCurve(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&, int32_t, int32_t, float) method
 
 
-Zeichnet eine Kurve mit dem angegebenen Stift.
+Zeichnet einen Spline mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const ArrayPtr<Point> &points, int32_t offset, int32_t numberOfSegments, float tension=0.5f)
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird. |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) von Punkten, die die Spline bestimmen |
-| Offset | int32_t | Versatz vom ersten Element im **points**-Array |
+| Versatz | int32_t | Versatz vom ersten Element im **points** Array |
 | numberOfSegments | int32_t | Anzahl der Segmente, die in die Kurve aufgenommen werden sollen |
-| tension | float | Wert, der die Spannung der Spline angibt. |
+| Spannung | float | Wert, der die Spannung der Spline angibt |
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 ## Graphics::DrawCurve(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&, float) method
 
 
-Zeichnet eine Kurve mit dem angegebenen Stift.
+Zeichnet einen Spline mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const ArrayPtr<PointF> &points, float tension=0.5f)
@@ -71,9 +71,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird. |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) von Punkten, die die Spline bestimmen |
-| tension | float | Wert, der die Spannung der Spline angibt. |
+| Spannung | float | Wert, der die Spannung der Spline angibt |
 
 ## Siehe auch
 
@@ -87,7 +87,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 ## Graphics::DrawCurve(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&, int32_t, int32_t, float) method
 
 
-Zeichnet eine Kurve mit dem angegebenen Stift.
+Zeichnet einen Spline mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const ArrayPtr<PointF> &points, int32_t offset, int32_t numberOfSegments, float tension=0.5f)
@@ -96,11 +96,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird. |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) von Punkten, die die Spline bestimmen |
-| Offset | int32_t | Versatz vom ersten Element im **points**-Array |
+| Versatz | int32_t | Versatz vom ersten Element im **points** Array |
 | numberOfSegments | int32_t | Anzahl der Segmente, die in die Kurve aufgenommen werden sollen |
-| tension | float | Wert, der die Spannung der Spline angibt. |
+| Spannung | float | Wert, der die Spannung der Spline angibt |
 
 ## Siehe auch
 

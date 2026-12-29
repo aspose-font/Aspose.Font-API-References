@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Drawing::Drawing2D::ColorBlend::ColorBlend"
+title: "System::Drawing::Drawing2D::ColorBlend::ColorBlend costruttore"
 linktitle: "ColorBlend"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Drawing::Drawing2D::ColorBlend::ColorBlend. Crea una nuova istanza della classe ColorBlend in C++."
+description: "System::Drawing::Drawing2D::ColorBlend::ColorBlend costruttore. Crea una nuova istanza della classe ColorBlend in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.drawing2d/colorblend/colorblend/

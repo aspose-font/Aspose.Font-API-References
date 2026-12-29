@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ValueTask::operator!=."
+title: "System::Threading::Tasks::ValueTask::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ValueTask::operator!=. Оператор неравенства для ValueTask в C++."
+description: "System::Threading::Tasks::ValueTask::operator!= метод. Оператор неравенства для ValueTask в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.threading.tasks/valuetask/operator!=/
@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ValueTask::operator!=(const ValueTask &other) con
 
 ### ReturnValue
 
-bool True если экземпляры не равны; иначе false.
+bool True, если экземпляры не равны; иначе — false.
 
 ## См. также
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

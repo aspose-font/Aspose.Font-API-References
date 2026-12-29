@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::ICollection yapıcı"
+title: "System::Collections::Generic::ICollection::ICollection constructor"
 linktitle: "ICollection"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::ICollection::ICollection yapıcı. C++'da varsayılan yapıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::ICollection::ICollection constructor. C++'de varsayılan yapıcı."
 type: docs
 weight: 100
 url: /tr/cpp/system.collections.generic/icollection/icollection/
@@ -33,13 +33,12 @@ System::Collections::Generic::ICollection<T>::ICollection(const ICollection &)
 ## Ayrıca Bakınız
 
 * Class [ICollection](../)
-* Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ICollection::ICollection(ICollection\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::Collections::Generic::ICollection<T>::ICollection(ICollection &&) noexcept
@@ -47,7 +46,6 @@ System::Collections::Generic::ICollection<T>::ICollection(ICollection &&) noexce
 
 ## Ayrıca Bakınız
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

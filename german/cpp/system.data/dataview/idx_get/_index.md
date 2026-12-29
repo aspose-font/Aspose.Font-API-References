@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Data::DataView::idx_get"
+title: "System::Data::DataView::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Data::DataView::idx_get. Ermittelt Zeilenansichten in C++."
+description: "System::Data::DataView::idx_get Methode. Ermittelt Zeilenansichten in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.data/dataview/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data/dataview/idx_get/
 ## DataView::idx_get method
 
 
-Ermittelt Zeilenansichten.
+Gibt Zeilenansichten zurück.
 
 ```cpp
 System::SharedPtr<System::Data::DataRowView> System::Data::DataView::idx_get(const int32_t recordIndex)

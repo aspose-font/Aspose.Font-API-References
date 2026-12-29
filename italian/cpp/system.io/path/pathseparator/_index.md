@@ -2,7 +2,7 @@
 title: "System::IO::Path::PathSeparator campo"
 linktitle: "PathSeparator"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Path::PathSeparator campo. Un carattere separatore usato per separare le stringhe di percorso nelle variabili d'ambiente in C++."
+description: "System::IO::Path::PathSeparator field. Un carattere separatore usato per separare le stringhe di percorso nelle variabili d'ambiente in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.io/path/pathseparator/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Serialization::XmlSerializer::Deserialize"
-linktitle: "Désérialiser"
+title: "méthode Deserialize de System::Xml::Serialization::XmlSerializer"
+linktitle: "Deserialize"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Serialization::XmlSerializer::Deserialize. Désérialise le document XML en objet en C++."
+description: "méthode Deserialize de System::Xml::Serialization::XmlSerializer. Désérialise le document XML en objet en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.serialization/xmlserializer/deserialize/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.serialization/xmlserializer/deserialize/
 ## XmlSerializer::Deserialize(System::SharedPtr\<IO::Stream\>) method
 
 
-Désérialise le document XML en objet.
+Désérialise le document XML en un objet.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<IO::Stream> stream)
@@ -28,7 +28,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Stream](../../../system.io/stream/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -36,7 +35,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<IO::TextReader\>) method
 
 
-Désérialise le document XML en objet.
+Désérialise le document XML en un objet.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<IO::TextReader> textReader)
@@ -54,7 +53,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextReader](../../../system.io/textreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -62,7 +60,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<XmlReader\>) method
 
 
-Désérialise le document XML en objet.
+Désérialise le document XML en un objet.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<XmlReader> xmlReader)
@@ -80,7 +78,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -88,7 +85,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<XmlReader\>, String) method
 
 
-Désérialise le document XML en objet.
+Désérialise le document XML en un objet.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<XmlReader> xmlReader, String encodingStyle)
@@ -98,7 +95,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | xmlReader | System::SharedPtr\<XmlReader\> | Lecteur à partir duquel lire le document. |
-| encodingStyle | String | Style utilisé pour sérialiser l'objet. |
+| encodingStyle | Chaîne | Style utilisé pour sérialiser l'objet. |
 
 ### ReturnValue
 
@@ -107,7 +104,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

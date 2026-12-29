@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::get_Width metodo"
 linktitle: "get_Width"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::get_Width metodo. Restituisce il valore di larghezza rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::SizeF::get_Width metodo. Restituisce il valore della larghezza rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing/sizef/get_width/

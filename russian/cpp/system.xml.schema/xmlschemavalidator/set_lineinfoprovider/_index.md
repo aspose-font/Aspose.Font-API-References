@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider"
+title: "System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider method"
 linktitle: "set_LineInfoProvider"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider. Устанавливает информацию о номере строки для проверяемого XML‑узла в C++."
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<IXmlLineInfo\>\& | Значение для установки. |
+| value | const SharedPtr\<IXmlLineInfo\>\& | Значение для установки. |
 
 ## См. также
 

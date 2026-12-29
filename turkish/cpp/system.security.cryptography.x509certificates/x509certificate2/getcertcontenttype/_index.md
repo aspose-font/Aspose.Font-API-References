@@ -1,16 +1,16 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType metodu"
 linktitle: "GetCertContentType"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType metodu. Belirtilen bayt dizisinde bulunan sertifikanın türünü C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType metodu. Belirtilen bayt dizisinde bulunan sertifikanın tipini C++'da alır."
 type: docs
-weight: 3100
+weight: 2500
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2/getcertcontenttype/
 ---
 ## X509Certificate2::GetCertContentType(const ByteArrayPtr\&) method
 
 
-Belirtilen bayt dizisinde bulunan sertifika türünü alır.
+Belirtilen bayt dizisinde bulunan sertifika tipini alır.
 
 ```cpp
 static X509ContentType System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType(const ByteArrayPtr &raw_data)
@@ -19,7 +19,7 @@ static X509ContentType System::Security::Cryptography::X509Certificates::X509Cer
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | Sertifika verisi. |
+| raw_data | const ByteArrayPtr\& | Sertifika verileri. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ X.509 sertifikasının türü.
 ## X509Certificate2::GetCertContentType(const String\&) method
 
 
-Belirtilen dosyada bulunan sertifika türünü alır.
+Belirtilen dosyada bulunan sertifika tipini alır.
 
 ```cpp
 static X509ContentType System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType(const String &filename)

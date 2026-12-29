@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::get_Headers طريقة"
+title: "طريقة System::Net::FileWebResponse::get_Headers"
 linktitle: "get_Headers"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::FileWebResponse::get_Headers طريقة. يرجع مجموعة الرؤوس المرتبطة بالاستجابة الحالية في C++."
+description: "طريقة System::Net::FileWebResponse::get_Headers. تُرجع مجموعة الرؤوس المرتبطة بالاستجابة الحالية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/filewebresponse/get_headers/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/filewebresponse/get_headers/
 ## FileWebResponse::get_Headers method
 
 
-يعيد مجموعة الرؤوس المرتبطة بالاستجابة الحالية.
+إرجاع مجموعة الرؤوس المرتبطة بالاستجابة الحالية.
 
 ```cpp
 System::SharedPtr<WebHeaderCollection> System::Net::FileWebResponse::get_Headers() override

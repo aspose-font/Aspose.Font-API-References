@@ -1,16 +1,16 @@
 ---
-title: "Classe System::ValueType"
+title: "classe System::ValueType"
 linktitle: "ValueType"
 second_title: "Aspose.Font per C++"
-description: "Classe System::ValueType. Classe base per i tipi valore con ereditarietà Object troncata per motivi di prestazioni. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
+description: "Classe System::ValueType. Classe base per i tipi valore con ereditarietà da Object troncata per motivi di prestazioni. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
-weight: 7200
+weight: 8100
 url: /it/cpp/system/valuetype/
 ---
 ## ValueType class
 
 
-Classe base per i tipi valore con ereditarietà [Object](../object/) troncata per motivi di prestazioni. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe [System::SmartPtr](../smartptr/) per gestire oggetti di questo tipo.
+Classe base per i tipi valore con ereditarietà da [Object](../object/) troncata per motivi di prestazioni. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe [System::SmartPtr](../smartptr/) per gestire oggetti di questo tipo.
 
 ```cpp
 class ValueType

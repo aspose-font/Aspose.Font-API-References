@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::GetAttributeNode Methode"
+title: "System::Xml::XmlElement::GetAttributeNode‑Methode"
 linktitle: "GetAttributeNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::GetAttributeNode Methode. Gibt das XmlAttribute mit dem angegebenen lokalen Namen und Namespace‑URI in C++ zurück."
+description: "System::Xml::XmlElement::GetAttributeNode‑Methode. Gibt das XmlAttribute mit dem angegebenen lokalen Namen und Namespace‑URI in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml/xmlelement/getattributenode/
@@ -24,7 +24,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 ### ReturnValue
 
-Das angegebene [XmlAttribute](../../xmlattribute/) oder **nullptr**, falls kein passendes Attribut gefunden wurde.
+Das angegebene [XmlAttribute](../../xmlattribute/) oder **nullptr**, wenn kein passendes Attribut gefunden wurde.
 
 ## Siehe auch
 
@@ -46,11 +46,11 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name des abzurufenden Attributs. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**-Wert des passenden Knotens abgeglichen. |
+| Name | String | Der Name des abzurufenden Attributs. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**‑Wert des passenden Knotens abgeglichen. |
 
 ### ReturnValue
 
-Das angegebene [XmlAttribute](../../xmlattribute/) oder **nullptr**, falls kein passendes Attribut gefunden wurde.
+Das angegebene [XmlAttribute](../../xmlattribute/) oder **nullptr**, wenn kein passendes Attribut gefunden wurde.
 
 ## Siehe auch
 

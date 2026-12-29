@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ImageConverter classe"
+title: "classe System::Drawing::ImageConverter"
 linktitle: "ImageConverter"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::ImageConverter classe. Converte gli oggetti Image da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Drawing::ImageConverter. Converte gli oggetti Image da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/imageconverter/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/imageconverter/
 ## ImageConverter class
 
 
-Converte gli oggetti [Image](../image/) da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Converte gli oggetti [Image](../image/) da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class ImageConverter : public System::ComponentModel::TypeConverter

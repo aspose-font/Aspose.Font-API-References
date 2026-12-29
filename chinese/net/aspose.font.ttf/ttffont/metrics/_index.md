@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.Metrics"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfFont 属性。获取 字体 指标"
+description: "TtfFont 属性。获取字体度量"
 type: docs
 weight: 110
 url: /zh/net/aspose.font.ttf/ttffont/metrics/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/metrics/
 public override IFontMetrics Metrics { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontMetrics](../../../aspose.font/ifontmetrics/)
 * class [TtfFont](../)

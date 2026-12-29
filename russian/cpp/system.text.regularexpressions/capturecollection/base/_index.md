@@ -1,6 +1,6 @@
 ---
 title: "System::Text::RegularExpressions::CaptureCollection::Base typedef"
-linktitle: "Base"
+linktitle: "База"
 second_title: "Aspose.Font для C++"
 description: "System::Text::RegularExpressions::CaptureCollection::Base typedef. Базовый тип в C++."
 type: docs

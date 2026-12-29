@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentPositivePattern-Methode"
+title: "System::Globalization::NumberFormatInfo::set_PercentPositivePattern Methode"
 linktitle: "set_PercentPositivePattern"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::NumberFormatInfo::set_PercentPositivePattern Methode. Setzt das positive Prozentmuster in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_percentpositivepattern/
 ## NumberFormatInfo::set_PercentPositivePattern method
 
 
-Legt das positive Prozentmuster fest.
+Legt das positive Prozentformat fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentPositivePattern(int value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentPositivePattern(int val
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int | Index des Musters im Array {"n %", "n%", "%n", "% n"}, wobei "n" die Zahl und "%" das Prozentzeichen ist. |
+| value | int | [Index](../../../system/index/) des Musters im Array {"n %", "n%", "%n", "% n"}, wobei "n" die Zahl und "%" das Prozentzeichen ist. |
 
 ## Siehe auch
 

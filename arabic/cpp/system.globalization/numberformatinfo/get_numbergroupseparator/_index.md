@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::get_NumberGroupSeparator"
 linktitle: "get_NumberGroupSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator طريقة. يحصل على فاصل تجميع الأرقام في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::get_NumberGroupSeparator. تحصل على فاصل مجموعة الأرقام في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.globalization/numberformatinfo/get_numbergroupseparator/

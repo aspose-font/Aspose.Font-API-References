@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lightyellow/
 ## Color::get_LightYellow method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFFFFE0.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFFFFFE0.
 
 ```cpp
 static Color System::Drawing::Color::get_LightYellow()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightYellow()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

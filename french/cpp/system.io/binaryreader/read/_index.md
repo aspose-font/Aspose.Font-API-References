@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BinaryReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::Read méthode. Lit un caractère unique du flux d'entrée en C++."
+description: "System::IO::BinaryReader::Read méthode. Lit un seul caractère depuis le flux d'entrée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.io/binaryreader/read/
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::Read()
 
 ### ReturnValue
 
-Caractère lu encodé en UTF-16 ; si le caractère lu est représenté par deux points de code en UTF-16, alors seul le surragate haut est renvoyé.
+Lire le caractère encodé en UTF-16 ; si le caractère lu est représenté par deux points de code en UTF-16, seul le surrogat haut est renvoyé.
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Caractère lu encodé en UTF-16 ; si le caractère lu est représenté par deux 
 ## BinaryReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Lit le nombre spécifié de caractères du flux d'entrée, les convertit en encodage UTF-16 et écrit les caractères UTF-16 résultants dans le tableau de caractères spécifié à partir de la position spécifiée.
+Lit le nombre spécifié de caractères du flux d'entrée, les convertit en encodage UTF-16 et écrit les caractères UTF-16 résultants dans le tableau de caractères spécifié en commençant à la position indiquée.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, int count)
@@ -65,7 +65,7 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<uint8_t> buffer, int index, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | ArrayPtr\<uint8_t\> | Le tableau d'octets où écrire les octets lus |
-| indice | int | Une position basée sur 0 dans **buffer** où commencer l'écriture |
+| indice | int | Une position basée à 0 dans **buffer** où commencer l'écriture |
 | count | int | Le nombre d'octets à lire |
 
 ### ReturnValue

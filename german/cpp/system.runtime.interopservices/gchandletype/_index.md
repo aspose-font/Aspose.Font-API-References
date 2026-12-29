@@ -4,7 +4,7 @@ linktitle: "GCHandleType"
 second_title: "Aspose.Font für C++"
 description: "System::Runtime::InteropServices::GCHandleType Enum. Definiert, wie der Handle vom Garbage Collector in C++ behandelt wird."
 type: docs
-weight: 200
+weight: 500
 url: /de/cpp/system.runtime.interopservices/gchandletype/
 ---
 ## GCHandleType enum
@@ -20,10 +20,10 @@ enum class GCHandleType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Weak | 0 | Weak-Zeiger. |
-| WeakTrackResurrection | 1 | Weak-Zeiger mit verfolgter Wiederauferstehung. |
-| Normal | 2 | Strong-Zeiger. |
-| Pinned | 3 | Pinned (nicht löschbarer) Zeiger. |
+| Weak | 0 | Schwacher Zeiger. |
+| WeakTrackResurrection | 1 | Schwacher Zeiger mit verfolgter Wiederbelebung. |
+| Normal | 2 | Starker Zeiger. |
+| Gepinnt | 3 | Gepinnt (nicht löschbarer) Zeiger. |
 
 ## Siehe auch
 

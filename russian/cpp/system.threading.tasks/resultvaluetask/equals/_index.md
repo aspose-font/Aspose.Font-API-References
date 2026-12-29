@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ResultValueTask::Equals"
+title: "System::Threading::Tasks::ResultValueTask::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ResultValueTask::Equals. Определяет, равен ли этот экземпляр другому экземпляру ResultValueTask в C++."
+description: "System::Threading::Tasks::ResultValueTask::Equals метод. Определяет, равен ли этот экземпляр другому экземпляру ResultValueTask в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading.tasks/resultvaluetask/equals/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | ResultValueTask | Другой [ResultValueTask](../) для сравнения с этим экземпляром. |
+| other | ResultValueTask | Другой [ResultValueTask](../), с которым сравнивается этот экземпляр. |
 
 ### ReturnValue
 
@@ -28,13 +28,12 @@ bool True, если экземпляры равны; иначе false.
 ## См. также
 
 * Class [ResultValueTask](../)
-* Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ResultValueTask::Equals(System::SharedPtr\<System::Object\>) method
 
 
-Определяет, равен ли данный экземпляр другому объекту.
+Определяет, равен ли этот экземпляр другому объекту.
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<System::Object> obj) override
@@ -47,7 +46,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<Syst
 
 ### ReturnValue
 
-bool True, если объект является [ResultValueTask](../) и равен этому экземпляру; иначе false.
+bool True если объект является [ResultValueTask](../) и равен этому экземпляру; иначе false.
 
 ## См. также
 

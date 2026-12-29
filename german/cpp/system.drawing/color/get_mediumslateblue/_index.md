@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_MediumSlateBlue Methode"
 linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_MediumSlateBlue Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF7B68EE ist, in C++."
+description: "System::Drawing::Color::get_MediumSlateBlue Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF7B68EE in C++ ist."
 type: docs
 weight: 10800
 url: /de/cpp/system.drawing/color/get_mediumslateblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumSlateBlue()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

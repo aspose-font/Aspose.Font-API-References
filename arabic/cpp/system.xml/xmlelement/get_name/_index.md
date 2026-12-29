@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::get_Name. تُرجع الاسم المؤهل للعقدة في C++."
+description: "طريقة System::Xml::XmlElement::get_Name. تُعيد الاسم المؤهل للعقدة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlelement/get_name/

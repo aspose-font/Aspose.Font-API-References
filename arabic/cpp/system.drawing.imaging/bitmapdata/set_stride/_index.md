@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::BitmapData::set_Stride"
+title: "System::Drawing::Imaging::BitmapData::set_Stride طريقة"
 linktitle: "set_Stride"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::BitmapData::set_Stride. تحدد عرض الخطوة (stride) للصورة بالبايت في C++."
+description: "System::Drawing::Imaging::BitmapData::set_Stride طريقة. يضبط عرض الخطوة (stride) للصورة بالبايت في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.imaging/bitmapdata/set_stride/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/bitmapdata/set_stride/
 ## BitmapData::set_Stride method
 
 
-يضبط عرض الخطوة (stride) للصورة بالبايت.
+يضبط عرض الخط (stride) للصورة بالبايت.
 
 ```cpp
 void System::Drawing::Imaging::BitmapData::set_Stride(int value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::BitmapData::set_Stride(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

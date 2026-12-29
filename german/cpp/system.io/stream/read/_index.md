@@ -1,6 +1,6 @@
 ---
 title: "System::IO::Stream::Read Methode"
-linktitle: "Read"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
 description: "System::IO::Stream::Read Methode. Liest die angegebene Anzahl von Bytes aus dem Stream und schreibt sie in das angegebene Byte-Array in C++."
 type: docs
@@ -19,9 +19,9 @@ virtual int32_t System::IO::Stream::Read(const ArrayPtr<uint8_t> &buffer, int32_
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Byte-Array, in das die gelesenen Bytes geschrieben werden sollen |
-| Offset | int32_t | Eine 0-basierte Position in **buffer**, an der das Schreiben beginnen soll |
-| count | int32_t | Die Anzahl der zu lesenden Bytes |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Byte-Array, in das die gelesenen Bytes geschrieben werden sollen |
+| Versatz | int32_t | Eine nullbasierte Position in **buffer**, an der das Schreiben beginnen soll |
+| Anzahl | int32_t | Die Anzahl der zu lesenden Bytes |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ virtual int32_t System::IO::Stream::Read(const System::Details::ArrayView<uint8_
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Die Byte-Array-Ansicht, in die die gelesenen Bytes geschrieben werden sollen |
-| Offset | int32_t | Eine 0-basierte Position in **buffer**, an der das Schreiben beginnen soll |
-| count | int32_t | Die Anzahl der zu lesenden Bytes |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Die Byte‑Array‑Ansicht, in die die gelesenen Bytes geschrieben werden sollen |
+| Versatz | int32_t | Eine nullbasierte Position in **buffer**, an der das Schreiben beginnen soll |
+| Anzahl | int32_t | Die Anzahl der zu lesenden Bytes |
 
 ### ReturnValue
 
@@ -74,9 +74,9 @@ template<std::size_t> int32_t System::IO::Stream::Read(const System::Details::St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Stack-Array, in das die gelesenen Bytes geschrieben werden sollen |
-| Offset | int32_t | Eine 0-basierte Position in **buffer**, an der das Schreiben beginnen soll |
-| count | int32_t | Die Anzahl der zu lesenden Bytes |
+| Puffer | const System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Stack-Array, in das die gelesenen Bytes geschrieben werden sollen |
+| Versatz | int32_t | Eine nullbasierte Position in **buffer**, an der das Schreiben beginnen soll |
+| Anzahl | int32_t | Die Anzahl der zu lesenden Bytes |
 
 ### ReturnValue
 
@@ -84,6 +84,30 @@ Die Anzahl der gelesenen Bytes
 
 ## Siehe auch
 
+* Class [Stream](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## Stream::Read(const System::Span\<uint8_t\>\&) method
+
+
+Liest die angegebene Anzahl von Bytes aus dem Stream und schreibt sie in den angegebenen Byte‑Span.
+
+```cpp
+virtual int32_t System::IO::Stream::Read(const System::Span<uint8_t> &buffer)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Puffer | const System::Span\<uint8_t\>\& | Der Byte-Span, in den die gelesenen Bytes geschrieben werden sollen |
+
+### ReturnValue
+
+Die Anzahl der gelesenen Bytes
+
+## Siehe auch
+
+* Class [Span](../../../system/span/)
 * Class [Stream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

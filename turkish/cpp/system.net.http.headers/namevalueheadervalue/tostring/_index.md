@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::ToString method"
+title: "System::Net::Http::Headers::NameValueHeaderValue::ToString yöntemi"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::ToString yöntemi. C# Object.ToString() yönteminin benzeri. Özel nesnelerin C++'ta dizeye dönüştürülmesini sağlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::NameValueHeaderValue::ToString yöntemi. C# Object.ToString() yönteminin analoğu. Özel nesnelerin C++'ta dizeye dönüştürülmesini sağlar."
 type: docs
 weight: 700
 url: /tr/cpp/system.net.http.headers/namevalueheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/namevalueheadervalue/tostring/
 ## NameValueHeaderValue::ToString() const method
 
 
-C# [Object.ToString()](../../../system/object/tostring/) metodunun analoğu. Özel nesnelerin dizeye dönüştürülmesini sağlar.
+C# [Object.ToString()](../../../system/object/tostring/) metodunun benzeri. Özel nesneleri stringe dönüştürmeyi sağlar.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::ToString() const override
@@ -30,7 +30,7 @@ String System::Net::Http::Headers::NameValueHeaderValue::ToString() const overri
 ## NameValueHeaderValue::ToString(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>, char16_t, bool) method
 
 
-NameValueHeaderValue-class örneklerinin koleksiyonunun bir dize temsilini döndürür.
+NameValueHeaderValue-sınıfı örneklerinin koleksiyonunun dize temsili döndürür.
 
 ```cpp
 static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, char16_t separator, bool leadingSeparator)
@@ -53,13 +53,12 @@ NameValueHeaderValue-sınıfı örneklerinin koleksiyonunun dize temsili.
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
 * Class [NameValueHeaderValue](../)
-* Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
 ## NameValueHeaderValue::ToString(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>, char16_t, bool, System::SharedPtr\<Text::StringBuilder\>) method
 
 
-NameValueHeaderValue-class örneklerinin koleksiyonunun bir dize temsilini döndürür.
+NameValueHeaderValue-sınıfı örneklerinin koleksiyonunun dize temsili döndürür.
 
 ```cpp
 static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, char16_t separator, bool leadingSeparator, System::SharedPtr<Text::StringBuilder> destination)
@@ -71,13 +70,12 @@ static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::S
 | değerler | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | NameValueHeaderValue-sınıfı örneklerinin koleksiyonu. |
 | ayırıcı | char16_t | Bir dize ayırıcı. |
 | leadingSeparator | bool | Dize ayırıcıyının ilk koleksiyon öğesinden önce eklenip eklenmeyeceğini gösteren değer. |
-| destination | System::SharedPtr\<Text::StringBuilder\> | Dize temsili atanacak bir örnek. |
+| destination | System::SharedPtr\<Text::StringBuilder\> | Bir dize temsili atanacak örnek. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [StringBuilder](../../../system.text/stringbuilder/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

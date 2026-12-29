@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate method"
 linktitle: "set_MustRevalidate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate method. Устанавливает значение, определяющее, требует ли сервер повторной проверки кэш‑записи, когда она становится устаревшей, в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate method. Устанавливает значение, определяющее, требует ли сервер повторной проверки кэш‑записи, когда она становится устаревшей, на C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_mustrevalidate/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate(boo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

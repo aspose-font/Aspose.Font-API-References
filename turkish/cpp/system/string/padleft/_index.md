@@ -1,16 +1,16 @@
 ---
-title: "System::String::PadLeft yöntemi"
+title: "System::String::PadLeft method"
 linktitle: "PadLeft"
-second_title: "Aspose.Font için C++"
-description: "System::String::PadLeft yöntemi. Orijinal string'in sol tarafına C++'da dolgu ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::String::PadLeft yöntemi. C++'da orijinal dizenin sol tarafına doldurma ekler."
 type: docs
-weight: 3500
+weight: 3600
 url: /tr/cpp/system/string/padleft/
 ---
 ## String::PadLeft method
 
 
-Orijinal dizgenin sol tarafına doldurma ekler.
+Orijinal dizenin sol tarafına doldurma ekler.
 
 ```cpp
 String System::String::PadLeft(int totalWidth, char_t c=u' ') const
@@ -19,8 +19,8 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| totalWidth | int | Eklenecek doldurma karakterlerinin sayısı. |
-| c | char_t | Doldurma karakteri. |
+| totalWidth | int | Eklenecek dolgu karakterlerinin sayısı. |
+| c | char_t | Dolgu karakteri. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,19 +1,19 @@
 ---
-title: "تعريف نوع System::Collections::Generic::BaseSet::IEnumerablePtr"
+title: "System::Collections::Generic::BaseSet::IEnumerablePtr تعريف نوع"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Collections::Generic::BaseSet::IEnumerablePtr. مؤشر واجهة التعداد في C++."
+description: "System::Collections::Generic::BaseSet::IEnumerablePtr تعريف نوع. مؤشر واجهة القابل للتعداد في C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /ar/cpp/system.collections.generic/baseset/ienumerableptr/
 ---
 ## IEnumerablePtr typedef
 
 
-مؤشر واجهة قابلة للتعداد.
+مؤشر واجهة Enumerable.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::IEnumerablePtr =  SharedPtr<IEnumerable<T>>
+using System::Collections::Generic::BaseSet< T, SET_T >::IEnumerablePtr = SharedPtr<IEnumerable<T>>
 ```
 
 ## انظر أيضًا

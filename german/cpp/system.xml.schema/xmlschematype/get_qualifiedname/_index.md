@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_QualifiedName-Methode"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaType::get_QualifiedName-Methode. Gibt den qualifizierten Namen für den Typ zurück, der aus dem **Name**-Attribut dieses Typs erstellt wurde. Dies ist ein nach Schema-Kompilierung-Wert in C++."
+description: "System::Xml::Schema::XmlSchemaType::get_QualifiedName-Methode. Gibt den qualifizierten Namen für den Typ zurück, der aus dem **Name**-Attribut dieses Typs erstellt wurde. Dies ist ein post-schema-kompilations-Wert in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.schema/xmlschematype/get_qualifiedname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/get_qualifiedname/
 ## XmlSchemaType::get_QualifiedName method
 
 
-Gibt den qualifizierten Namen für den Typ zurück, der aus dem **Name**‑Attribut dieses Typs erstellt wurde. Dies ist ein Wert nach der Schema‑Kompilierung.
+Gibt den qualifizierten Namen für den Typ zurück, der aus dem **Name**-Attribut dieses Typs erstellt wurde. Dies ist ein nach Schema‑Kompilierung erzeugter Wert.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaType::get_QualifiedName()

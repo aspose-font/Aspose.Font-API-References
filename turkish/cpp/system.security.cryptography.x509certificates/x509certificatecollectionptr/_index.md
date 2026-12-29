@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509CertificateCollectionPtr sınıf"
+title: "System::Security::Cryptography::X509Certificates::X509CertificateCollectionPtr sınıfı"
 linktitle: "X509CertificateCollectionPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509CertificateCollectionPtr sınıf. X509 sertifikalarının koleksiyonuna işaretçi. Bu tür, diğer object''s silinmesini yönetmek için bir işaretçidir. Yığın üzerinde ayrılmalı ve C++'da fonksiyonlara değer olarak ya da const reference ile geçirilmelidir."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509CertificateCollectionPtr sınıfı. X509 sertifikalarının koleksiyonuna işaretçi. Bu tip, diğer object''s silinmesini yönetmek için bir işaretçidir. Yığın üzerinde allocate edilmeli ve C++'ta fonksiyonlara değer olarak ya da const referansla geçirilmelidir."
 type: docs
-weight: 800
+weight: 1100
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificatecollectionptr/
 ---
 ## X509CertificateCollectionPtr class
 
 
-X509 sertifikalarının koleksiyonuna işaretçi. Bu tür, diğer nesnelerin silinmesini yönetmek için bir işaretçidir. Yığıt üzerinde (stack) ayrılmalı ve fonksiyonlara değer olarak ya da const referansla geçirilmelidir.
+X509 sertifikalarının koleksiyonuna işaretçi. Bu tip, diğer nesnenin silinmesini yönetmek için bir işaretçidir. Yığıt üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da const referansla geçirilmelidir.
 
 ```cpp
 class X509CertificateCollectionPtr : public System::SmartPtr<T0>

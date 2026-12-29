@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::CffPrivateDictDataProvider::CffPrivateDictDataProvider конструктор"
+title: "Конструктор Aspose::Font::CffDataProviders::CffPrivateDictDataProvider::CffPrivateDictDataProvider"
 linktitle: "CffPrivateDictDataProvider"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор CffPrivateDictDataProvider класса Aspose::Font::CffDataProviders::CffPrivateDictDataProvider в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/cffprivatedictdataprovider/cffprivated
 
 
 ```cpp
-Aspose::Font::CffDataProviders::CffPrivateDictDataProvider::CffPrivateDictDataProvider(System::SharedPtr<Cff::Internals::CffCidChildFont> font)
+Aspose::Font::CffDataProviders::CffPrivateDictDataProvider::CffPrivateDictDataProvider(const System::SharedPtr<Cff::Internals::CffCidChildFont> &font)
 ```
 
 ## См. также

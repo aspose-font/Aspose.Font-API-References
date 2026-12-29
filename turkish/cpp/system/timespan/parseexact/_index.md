@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::ParseExact yöntemi"
 linktitle: "ParseExact"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::TimeSpan sınıfının ParseExact yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'de System::TimeSpan sınıfının ParseExact yöntemi nasıl kullanılır."
 type: docs
 weight: 4300
 url: /tr/cpp/system/timespan/parseexact/
@@ -18,7 +18,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -60,9 +58,9 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | girdi | const String\& | Girdi dizesi. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) biçim dizesi. |
+| formats | const ArrayPtr\<String\>\& | Biçim dizgelerinin [Array](../../array/) |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| styles | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
+| stil | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
 
 ### ReturnValue
 
@@ -70,7 +68,6 @@ Dizeye karşılık gelen zaman aralığı.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
@@ -108,7 +104,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -150,7 +144,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 | girdi | const String\& | Girdi dizesi. |
 | biçim | const String\& | Standart veya özel biçim dizesi. |
 | sağlayıcı | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçimlendirme bilgilerini sağlayan biçim sağlayıcı. |
-| styles | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
+| stil | Globalization::TimeSpanStyles | Girdi dizesinde bulunabilecek öğeleri tanımlar. |
 
 ### ReturnValue
 
@@ -158,7 +152,6 @@ Dizeye karşılık gelen zaman aralığı.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)

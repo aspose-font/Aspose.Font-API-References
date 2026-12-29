@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Threading::Mutex::Mutex"
+title: "System::Threading::Mutex::Mutex конструктор"
 linktitle: "Mutex"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Threading::Mutex::Mutex. Информация RTTI в C++."
+description: "System::Threading::Mutex::Mutex конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/mutex/mutex/
@@ -19,7 +19,7 @@ System::Threading::Mutex::Mutex()
 ## Примечания
 
 
-Создаёт мьютекс без владения.
+Создаёт не принадлежащий мьютекс.
 ## См. также
 
 * Class [Mutex](../)
@@ -37,7 +37,7 @@ System::Threading::Mutex::Mutex(bool initiallyOwned)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| initiallyOwned | bool | Если true, создаваемый мьютекс будет изначально захвачен. |
+| initiallyOwned | bool | Если true, создаваемый мьютекс изначально принадлежит. |
 
 ## См. также
 
@@ -56,8 +56,8 @@ System::Threading::Mutex::Mutex(bool initiallyOwned, const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| initiallyOwned | bool | Если true, создаваемый мьютекс будет изначально захвачен. |
-| имя | const String\& | Имя мьютекса. |
+| initiallyOwned | bool | Если true, создаваемый мьютекс изначально принадлежит. |
+| name | const String\& | Имя мьютекса. |
 
 ## См. также
 

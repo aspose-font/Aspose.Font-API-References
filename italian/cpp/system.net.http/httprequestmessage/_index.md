@@ -1,8 +1,8 @@
 ---
-title: "classe System::Net::Http::HttpRequestMessage"
+title: "System::Net::Http::HttpRequestMessage class"
 linktitle: "HttpRequestMessage"
 second_title: "Aspose.Font per C++"
-description: "classe System::Net::Http::HttpRequestMessage. Rappresenta un messaggio di richiesta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Net::Http::HttpRequestMessage class. Rappresenta un messaggio di richiesta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http/httprequestmessage/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httprequestmessage/
 ## HttpRequestMessage class
 
 
-Rappresenta un messaggio di richiesta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Rappresenta un messaggio di richiesta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpRequestMessage : public System::IDisposable
@@ -20,7 +20,7 @@ class HttpRequestMessage : public System::IDisposable
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Dispose](./dispose/)() override | Rilascia l'istanza corrente. Questo metodo rilascia anche il contenuto della richiesta HTTP. |
+| [Dispose](./dispose/)() override | Elimina l'istanza corrente. Questo metodo elimina anche il contenuto della richiesta HTTP. |
 | [get_Content](./get_content/)() | Ottiene il contenuto della richiesta HTTP. |
 | [get_Headers](./get_headers/)() | Restituisce le intestazioni del contenuto HTTP. |
 | [get_Method](./get_method/)() | Ottiene il metodo della richiesta HTTP. |
@@ -35,7 +35,7 @@ class HttpRequestMessage : public System::IDisposable
 | [set_Method](./set_method/)(System::SharedPtr\<HttpMethod\>) | Imposta il metodo della richiesta HTTP. |
 | [set_RequestUri](./set_requesturi/)(System::SharedPtr\<Uri\>) | Imposta l'URI della risorsa richiesta. |
 | [set_Version](./set_version/)(System::Version) | Imposta la versione HTTP. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
 ## Vedi anche
 
 * Class [IDisposable](../../system/idisposable/)

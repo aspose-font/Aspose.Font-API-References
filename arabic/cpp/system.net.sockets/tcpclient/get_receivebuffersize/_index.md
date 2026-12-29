@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_ReceiveBufferSize طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::get_ReceiveBufferSize"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::get_ReceiveBufferSize طريقة. يحصل على حجم المخزن المؤقت المستخدم لاستلام البيانات في C++."
+description: "طريقة System::Net::Sockets::TcpClient::get_ReceiveBufferSize. تحصل على حجم الذاكرة المؤقتة المستخدمة لاستقبال البيانات في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.sockets/tcpclient/get_receivebuffersize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/tcpclient/get_receivebuffersize/
 ## TcpClient::get_ReceiveBufferSize method
 
 
-يحصل على حجم المخزن المستخدم لاستقبال البيانات.
+يحصل على حجم المخزن المؤقت المستخدم لاستلام البيانات.
 
 ```cpp
 int32_t System::Net::Sockets::TcpClient::get_ReceiveBufferSize()
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::TcpClient::get_ReceiveBufferSize()
 
 ### ReturnValue
 
-حجم المخزن المؤقت المستخدم لاستلام البيانات.
+حجم الذاكرة المؤقتة المستخدمة لاستقبال البيانات.
 
 ## انظر أيضًا
 

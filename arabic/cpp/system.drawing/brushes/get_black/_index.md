@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Black"
+title: "System::Drawing::Brushes::get_Black طريقة"
 linktitle: "get_Black"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Black. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF000000 في C++."
+description: "System::Drawing::Brushes::get_Black طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF000000 في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing/brushes/get_black/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_black/
 ## Brushes::get_Black method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FF000000.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF000000.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Black()

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stemsnaph/
 ## PrivateDictDataProvider::get_StemSnapH method
 
 
-Liest/Schreibt StemSnapH.
+Liest/Setzt StemSnapH.
 
 ```cpp
 System::ArrayPtr<int32_t> Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH()

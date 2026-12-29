@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element::FaultString campo"
+title: "Campo System::Web::Services::Soap::Element::FaultString"
 linktitle: "FaultString"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Element::FaultString campo. La rappresentazione stringa del nome dell'elemento ''faultstring'' in C++."
+description: "Campo System::Web::Services::Soap::Element::FaultString. La rappresentazione stringa del nome dell'elemento ''faultstring'' in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.web.services/soap/element/faultstring/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::ToString-Methode"
+title: "System::Net::Http::Headers::NameValueHeaderValue::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::ToString-Methode. Analog zur C# Object.ToString()-Methode. Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::ToString Methode. Analog zur C# Object.ToString() Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/namevalueheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevalueheadervalue/tostring/
 ## NameValueHeaderValue::ToString() const method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::ToString() const override
@@ -30,7 +30,7 @@ String System::Net::Http::Headers::NameValueHeaderValue::ToString() const overri
 ## NameValueHeaderValue::ToString(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>, char16_t, bool) method
 
 
-Gibt eine String‑Darstellung der Sammlung von NameValueHeaderValue‑Klasseninstanzen zurück.
+Gibt eine String-Darstellung der Sammlung von NameValueHeaderValue-Klasseninstanzen zurück.
 
 ```cpp
 static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, char16_t separator, bool leadingSeparator)
@@ -40,12 +40,12 @@ static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System:
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Werte | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Die Sammlung der NameValueHeaderValue-Klasseninstanzen. |
-| Trennzeichen | char16_t | Ein Zeichenketten‑Trennzeichen. |
+| Trennzeichen | char16_t | Ein Trennzeichen für Zeichenketten. |
 | leadingSeparator | bool | Der Wert, der angibt, ob das Zeichenketten‑Trennzeichen vor dem ersten Sammlungs‑Element hinzugefügt werden muss. |
 
 ### ReturnValue
 
-Eine Zeichenkettenrepräsentation der Sammlung der NameValueHeaderValue-Klasseninstanzen.
+Eine Zeichenkettenrepräsentation der Sammlung der NameValueHeaderValue‑Klasseninstanzen.
 
 ## Siehe auch
 
@@ -53,13 +53,12 @@ Eine Zeichenkettenrepräsentation der Sammlung der NameValueHeaderValue-Klasseni
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
 * Class [NameValueHeaderValue](../)
-* Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
 ## NameValueHeaderValue::ToString(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>, char16_t, bool, System::SharedPtr\<Text::StringBuilder\>) method
 
 
-Gibt eine String‑Darstellung der Sammlung von NameValueHeaderValue‑Klasseninstanzen zurück.
+Gibt eine String-Darstellung der Sammlung von NameValueHeaderValue-Klasseninstanzen zurück.
 
 ```cpp
 static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, char16_t separator, bool leadingSeparator, System::SharedPtr<Text::StringBuilder> destination)
@@ -69,7 +68,7 @@ static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Werte | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Die Sammlung der NameValueHeaderValue-Klasseninstanzen. |
-| Trennzeichen | char16_t | Ein Zeichenketten‑Trennzeichen. |
+| Trennzeichen | char16_t | Ein Trennzeichen für Zeichenketten. |
 | leadingSeparator | bool | Der Wert, der angibt, ob das Zeichenketten‑Trennzeichen vor dem ersten Sammlungs‑Element hinzugefügt werden muss. |
 | destination | System::SharedPtr\<Text::StringBuilder\> | Eine Instanz, der eine Zeichenkettenrepräsentation zugewiesen wird. |
 
@@ -77,7 +76,6 @@ static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::S
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [StringBuilder](../../../system.text/stringbuilder/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

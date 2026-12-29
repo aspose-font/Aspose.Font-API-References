@@ -1,6 +1,6 @@
 ---
 title: "TtfHmtxTable.LongHorMetric"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示度量记录。"
 type: docs
 weight: 10
@@ -27,7 +27,7 @@ public static class TtfHmtxTable.LongHorMetric
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
 | [getAdvanceWidth()](#getAdvanceWidth--) | 获取前进宽度值。 |
 | [getClass()](#getClass--) |  |
-| [getLeftSideBearing()](#getLeftSideBearing--) | 获取左侧留白值。 |
+| [getLeftSideBearing()](#getLeftSideBearing--) | 获取左侧间距值。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -108,7 +108,7 @@ public short getLeftSideBearing()
 ```
 
 
-获取左侧留白值。
+获取左侧间距值。
 
 **Returns:**
 short - 左侧间距值。

@@ -1,8 +1,8 @@
 ---
-title: "System::Span::Clear метод"
-linktitle: "Clear"
+title: "Метод System::Span::Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Span::Clear метод. Очищает содержимое span, устанавливая все элементы в значение по умолчанию в C++."
+description: "Метод System::Span::Clear. Очищает содержимое span, устанавливая все элементы в значение по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/span/clear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/span/clear/
 ## Span::Clear method
 
 
-Очищает содержимое спана, устанавливая все элементы в значение по умолчанию.
+Очищает содержимое span, устанавливая все элементы в значение по умолчанию.
 
 ```cpp
 void System::Span<T>::Clear() const

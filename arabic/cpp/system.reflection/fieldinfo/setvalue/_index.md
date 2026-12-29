@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/fieldinfo/setvalue/
 ## FieldInfo::SetValue method
 
 
-يضبط قيمة الخاصية إلى كائن محدد.
+يعيّن قيمة الخاصية لكائن محدد.
 
 ```cpp
 void System::Reflection::FieldInfo::SetValue(const System::SharedPtr<System::Object> &obj, const System::SharedPtr<System::Object> &value)
@@ -19,8 +19,8 @@ void System::Reflection::FieldInfo::SetValue(const System::SharedPtr<System::Obj
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) لكتابة الخاصية إليه. |
-| قيمة | const System::SharedPtr\<System::Object\>\& | قيمة الخاصية التي سيتم تعيينها. |
+| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) للكتابة إلى الخاصية. |
+| القيمة | const System::SharedPtr\<System::Object\>\& | قيمة الخاصية التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

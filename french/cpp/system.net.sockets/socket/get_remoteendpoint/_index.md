@@ -19,7 +19,7 @@ System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_RemoteEndPoint()
 
 ### ReturnValue
 
-L'endpoint distant.
+L'extrémité distante.
 
 ## Voir aussi
 

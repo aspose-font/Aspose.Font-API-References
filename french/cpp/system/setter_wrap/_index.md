@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::setter_wrap"
+title: "méthode System::setter_wrap"
 linktitle: "setter_wrap"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::setter_wrap. Surcharge pour les fonctions setter d'instance avec conversion de type en C++."
+description: "méthode System::setter_wrap. Surcharge pour les fonctions d'accesseur d'instance avec conversion de type en C++."
 type: docs
-weight: 38300
+weight: 40300
 url: /fr/cpp/system/setter_wrap/
 ---
 ## System::setter_wrap(Host *const, void(HostSet::*)(T2), T) method
 
 
-Surcharge pour les fonctions setter d'instance avec conversion de type.
+Surcharge pour les fonctions d'accesseur d'instance avec conversion de type.
 
 ```cpp
 template<typename T,typename T2,typename Host,typename HostSet> std::enable_if<std::is_base_of<HostSet, Host>::value, T>::type System::setter_wrap(Host *const host, void(HostSet::*pSetter)(T2), T value)
@@ -20,7 +20,7 @@ template<typename T,typename T2,typename Host,typename HostSet> std::enable_if<s
 | Paramètre | Description |
 | --- | --- |
 | T | Type valeur. |
-| T2 | Type attendu par la fonction setter. |
+| T2 | Type attendu par la fonction d'accesseur. |
 | Host | Type d'instance. |
 | HostSet | - L'hôte lui-même, ou son type de base, où le setter de la propriété est défini. |
 
@@ -36,7 +36,6 @@ définir la valeur.
 
 ## Voir aussi
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_wrap(void(*)(T2), T) method
@@ -52,7 +51,7 @@ template<typename T,typename T2> T System::setter_wrap(void(*pSetter)(T2), T val
 | Paramètre | Description |
 | --- | --- |
 | T | Type valeur. |
-| T2 | Type attendu par la fonction setter. |
+| T2 | Type attendu par la fonction d'accesseur. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Stream::Write"
-linktitle: "Write"
+title: "System::IO::Stream::Write méthode"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Stream::Write. Écrit la sous-plage spécifiée d'octets du tableau d'octets spécifié vers le flux en C++."
+description: "System::IO::Stream::Write méthode. Écrit la sous-plage spécifiée d'octets du tableau d'octets spécifié vers le flux en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.io/stream/write/
@@ -20,7 +20,7 @@ virtual void System::IO::Stream::Write(const ArrayPtr<uint8_t> &buffer, int32_t 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau contenant les octets à écrire |
-| décalage | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| décalage | int32_t | Un indice basé à 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
 | count | int32_t | Le nombre d'éléments dans la sous-plage à écrire |
 
 ## Voir aussi
@@ -41,8 +41,8 @@ virtual void System::IO::Stream::Write(const System::Details::ArrayView<uint8_t>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue du tableau contenant les octets à écrire |
-| décalage | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue de tableau contenant les octets à écrire |
+| décalage | int32_t | Un indice basé à 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
 | count | int32_t | Le nombre d'éléments dans la sous-plage à écrire |
 
 ## Voir aussi
@@ -66,12 +66,32 @@ template<std::size_t> void System::IO::Stream::Write(const System::Details::Stac
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | const System::Details::StackArray\<uint8_t, N\>\& | Le tableau empilé contenant les octets à écrire |
-| décalage | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| tampon | const System::Details::StackArray\<uint8_t, N\>\& | Le tableau de pile contenant les octets à écrire |
+| décalage | int32_t | Un indice basé à 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
 | count | int32_t | Le nombre d'éléments dans la sous-plage à écrire |
 
 ## Voir aussi
 
+* Class [Stream](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## Stream::Write(const System::ReadOnlySpan\<uint8_t\>\&) method
+
+
+Écrit la sous-plage d'octets spécifiée de la plage d'octets spécifiée dans le flux.
+
+```cpp
+virtual void System::IO::Stream::Write(const System::ReadOnlySpan<uint8_t> &buffer)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| tampon | const System::ReadOnlySpan\<uint8_t\>\& | La plage d'octets pour lire les octets écrits |
+
+## Voir aussi
+
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [Stream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

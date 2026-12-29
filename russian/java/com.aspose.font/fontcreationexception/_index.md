@@ -1,9 +1,9 @@
 ---
 title: "FontCreationException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение создания Font."
 type: docs
-weight: 37
+weight: 39
 url: /ru/java/com.aspose.font/fontcreationexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class FontCreationException extends FontException
 
 | Конструктор | Описание |
 | --- | --- |
-| [FontCreationException()](#FontCreationException--) | Инициализирует новый объект  FontCreationException  . |
-| [FontCreationException(String message)](#FontCreationException-java.lang.String-) | Инициализирует новый объект  FontCreationException  . |
-| [FontCreationException(String message, RuntimeException innerException)](#FontCreationException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект  FontCreationException  . |
+| [FontCreationException()](#FontCreationException--) | Инициализирует новый объект FontCreationException. |
+| [FontCreationException(String message)](#FontCreationException-java.lang.String-) | Инициализирует новый объект FontCreationException. |
+| [FontCreationException(String message, RuntimeException innerException)](#FontCreationException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект FontCreationException. |
 ## Методы
 
 | Метод | Описание |
@@ -51,7 +51,7 @@ public FontCreationException()
 ```
 
 
-Инициализирует новый объект  FontCreationException  .
+Инициализирует новый объект FontCreationException.
 
 ### FontCreationException(String message) {#FontCreationException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontCreationException(String message)
 ```
 
 
-Инициализирует новый объект  FontCreationException  .
+Инициализирует новый объект FontCreationException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -72,13 +72,13 @@ public FontCreationException(String message, RuntimeException innerException)
 ```
 
 
-Инициализирует новый объект  FontCreationException  .
+Инициализирует новый объект FontCreationException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

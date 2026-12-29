@@ -3,7 +3,7 @@ title: "SegmentPath"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar renderingsväg."
 type: docs
-weight: 73
+weight: 81
 url: /sv/java/com.aspose.font/segmentpath/
 ---
 **Inheritance:**
@@ -23,7 +23,7 @@ Representerar renderingsväg.
 | [clone()](#clone--) | Klonar sökväg. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getSegments()](#getSegments--) | Hämtar sökvägssegmenten. |
+| [getSegments()](#getSegments--) | Hämtar sökvägssegment. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -40,7 +40,7 @@ public Object clone()
 Klonar sökväg.
 
 **Returns:**
-java.lang.Object – kopia av sökväg.
+java.lang.Object – Kopia av sökväg.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -72,7 +72,7 @@ public PathSegmentCollection getSegments()
 ```
 
 
-Hämtar sökvägssegmenten.
+Hämtar sökvägssegment.
 
 **Returns:**
 [PathSegmentCollection](../../com.aspose.font/pathsegmentcollection) - Path segments.

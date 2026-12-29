@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_EnglishName metodo"
 linktitle: "get_EnglishName"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::RegionInfo::get_EnglishName metodo. Restituisce il nome inglese della regione in C++."
+description: "System::Globalization::RegionInfo::get_EnglishName metodo. Ottiene il nome della regione in inglese in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.globalization/regioninfo/get_englishname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_englishname/
 ## RegionInfo::get_EnglishName method
 
 
-Restituisce il nome inglese della regione.
+Ottiene il nome della regione in inglese.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_EnglishName() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator float метод"
+title: "Метод System::Decimal::operator float"
 linktitle: "operator float"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::operator float метод. Преобразует значение, представленное текущим объектом, в значение с одинарной точностью (float) в C++."
+description: "Метод System::Decimal::operator float. Преобразует значение, представленное текущим объектом, в число с одинарной точностью (float) в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system/decimal/operatorfloat/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/decimal/operatorfloat/
 ## Decimal::operator float method
 
 
-Преобразует значение, представленное текущим объектом, в число с плавающей точкой одинарной точности.
+Преобразует значение, представленное текущим объектом, в число одинарной точности с плавающей запятой.
 
 ```cpp
 System::Decimal::operator float() const

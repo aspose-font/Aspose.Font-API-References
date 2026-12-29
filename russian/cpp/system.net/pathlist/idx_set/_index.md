@@ -1,8 +1,8 @@
 ---
-title: "System::Net::PathList::idx_set метод"
+title: "System::Net::PathList::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::PathList::idx_set. Устанавливает коллекцию cookie по указанному пути в C++."
+description: "System::Net::PathList::idx_set method. Устанавливает коллекцию cookie по указанному пути в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/pathlist/idx_set/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/pathlist/idx_set/
 ## PathList::idx_set method
 
 
-Устанавливает коллекцию cookie по указанному пути.
+Устанавливает коллекцию cookies по указанному пути.
 
 ```cpp
 void System::Net::PathList::idx_set(String s, System::SharedPtr<CookieCollection> value)
@@ -19,8 +19,8 @@ void System::Net::PathList::idx_set(String s, System::SharedPtr<CookieCollection
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Путь. |
-| значение | System::SharedPtr\<CookieCollection\> | Коллекция cookie для установки. |
+| s | Строка | Путь. |
+| value | System::SharedPtr\<CookieCollection\> | Коллекция cookie для установки. |
 
 ## См. также
 

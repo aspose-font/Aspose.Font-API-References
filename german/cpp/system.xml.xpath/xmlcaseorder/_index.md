@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XmlCaseOrder enum"
 linktitle: "XmlCaseOrder"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XmlCaseOrder enum. Gibt die Sortierreihenfolge für Groß‑ und Kleinbuchstaben in C++ an."
+description: "System::Xml::XPath::XmlCaseOrder enum. Gibt die Sortierreihenfolge für Groß- und Kleinbuchstaben in C++ an."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.xpath/xmlcaseorder/
@@ -20,7 +20,7 @@ enum class XmlCaseOrder
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Ignoriere die Groß‑/Kleinschreibung. |
+| None | 0 | Groß-/Kleinschreibung ignorieren. |
 | UpperFirst | 1 | Großbuchstaben werden vor Kleinbuchstaben sortiert. |
 | LowerFirst | 2 | Kleinbuchstaben werden vor Großbuchstaben sortiert. |
 

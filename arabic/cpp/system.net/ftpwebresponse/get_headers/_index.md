@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::FtpWebResponse::get_Headers"
+title: "System::Net::FtpWebResponse::get_Headers طريقة"
 linktitle: "get_Headers"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FtpWebResponse::get_Headers. غير مُنفّذة في C++."
+description: "System::Net::FtpWebResponse::get_Headers طريقة. غير مُنفّذ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/ftpwebresponse/get_headers/

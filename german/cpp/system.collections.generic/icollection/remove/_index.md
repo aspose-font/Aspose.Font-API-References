@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ICollection::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ICollection::Remove-Methode. Löscht ein Element aus der Sammlung in C++."
+description: "System::Collections::Generic::ICollection::Remove Methode. Löscht ein Element aus der Sammlung in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections.generic/icollection/remove/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ICollection<T>::Remove(const T &item)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu entfernendes Element. |
+| Element | const T\& | Element zum Entfernen. |
 
 ### ReturnValue
 

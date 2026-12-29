@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle"
+title: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle constructor"
 linktitle: "XmlSchemaParticle"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle. يهيئ مثالًا جديدًا من الفئة XmlSchemaParticle في C++."
+description: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle constructor. يُنشئ مثيلاً جديدًا من الفئة XmlSchemaParticle في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaparticle/xmlschemaparticle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaparticle/xmlschemaparticle/
 ## XmlSchemaParticle::XmlSchemaParticle constructor
 
 
-يهيئ مثالًا جديدًا من الفئة [XmlSchemaParticle](../).
+يُنشئ مثيلاً جديدًا من الفئة [XmlSchemaParticle](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle()

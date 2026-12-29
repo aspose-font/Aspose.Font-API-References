@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Glyphs::GlyphStringId::get_Value"
+title: "Aspose::Font::Glyphs::GlyphStringId::get_Value méthode"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Glyphs::GlyphStringId::get_Value. Obtient la valeur de chaîne en C++."
+description: "Aspose::Font::Glyphs::GlyphStringId::get_Value méthode. Obtient la valeur de chaîne en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.glyphs/glyphstringid/get_value/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyphstringid/get_value/
 ## GlyphStringId::get_Value method
 
 
-Obtient la valeur de la chaîne.
+Obtient la valeur de chaîne.
 
 ```cpp
 System::String Aspose::Font::Glyphs::GlyphStringId::get_Value() const

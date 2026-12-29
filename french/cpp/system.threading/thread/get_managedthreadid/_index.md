@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/thread/get_managedthreadid/
 ## Thread::get_ManagedThreadId method
 
 
-Obtient l'identifiant du thread. Il peut être récupéré auprès du système d'exploitation, mais si l'identifiant du thread OS dépasse les limites d'un int, les identifiants des threads peuvent se chevaucher.
+Obtient l'identifiant du thread. Peut être récupéré depuis le système d'exploitation, mais si l'identifiant du thread du système d'exploitation dépasse les limites d'un int, les identifiants des threads peuvent se chevaucher.
 
 ```cpp
 int System::Threading::Thread::get_ManagedThreadId() const

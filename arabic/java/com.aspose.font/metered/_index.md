@@ -1,9 +1,9 @@
 ---
 title: "مقاس"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يوفر طرقًا لتعيين المفتاح المقيس."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يوفر طرقًا لتعيين المفتاح المقاس."
 type: docs
-weight: 64
+weight: 67
 url: /ar/java/com.aspose.font/metered/
 ---
 **Inheritance:**
@@ -12,11 +12,11 @@ java.lang.Object
 public final class Metered
 ```
 
-يوفر طرقًا لتعيين المفتاح المقيس.
+يوفر طرقًا لتعيين المفتاح المقاس.
 
 --------------------
 
-في هذا المثال، سيتم محاولة ضبط المفتاح العام والخاص المقيس
+في هذا المثال، سيتم محاولة تعيين المفتاح العام والخاص المقاس.
 
 ```
 The component jar file:
@@ -24,9 +24,9 @@ The component jar file:
  	Metered metered = new Metered();
  	matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [Metered()](#Metered--) | يقوم بتهيئة نسخة جديدة من هذه الفئة. |
 ## الطرق

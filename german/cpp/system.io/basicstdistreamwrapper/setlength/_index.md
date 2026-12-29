@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicstdistreamwrapper/setlength/
 ## BasicSTDIStreamWrapper::SetLength method
 
 
-Setzt die Länge des vom aktuellen Objekt dargestellten Streams. Nicht unterstützt!
+Setzt die Länge des vom aktuellen Objekt repräsentierten Streams. Nicht unterstützt!
 
 ```cpp
 virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::SetLength(int64_t value) override
@@ -19,7 +19,7 @@ virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::SetLength(int64_t 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Die Länge in Bytes, die gesetzt werden soll |
+| Wert | int64_t | Die in Bytes zu setzende Länge |
 
 ## Siehe auch
 

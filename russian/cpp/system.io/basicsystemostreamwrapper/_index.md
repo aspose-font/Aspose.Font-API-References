@@ -1,8 +1,8 @@
 ---
-title: "Класс System::IO::BasicSystemOStreamWrapper"
+title: "System::IO::BasicSystemOStreamWrapper класс"
 linktitle: "BasicSystemOStreamWrapper"
 second_title: "Aspose.Font для C++"
-description: "Класс System::IO::BasicSystemOStreamWrapper. Представляет обёртку, похожую на std::ostream, которая использует BasicSystemIOStreamBuf в качестве внутреннего буфера в C++."
+description: "System::IO::BasicSystemOStreamWrapper класс. Представляет обёртку, похожую на std::ostream, которая использует BasicSystemIOStreamBuf в качестве внутреннего буфера в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/basicsystemostreamwrapper/
@@ -24,12 +24,12 @@ template<typename Elem,typename Traits>class BasicSystemOStreamWrapper : public 
 | [BasicSystemOStreamWrapper](./basicsystemostreamwrapper/)(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) | Создаёт новый экземпляр [BasicSystemOStreamWrapper](./). |
 | [BasicSystemOStreamWrapper](./basicsystemostreamwrapper/)(const BasicSystemOStreamWrapper\&) | Конструктор копирования. Удалён. |
 | [BasicSystemOStreamWrapper](./basicsystemostreamwrapper/)(BasicSystemOStreamWrapper\&&) | Конструктор перемещения. |
-| [operator=](./operator=/)(const BasicSystemOStreamWrapper\&) | Оператор копирующего присваивания. Удалён. |
+| [operator=](./operator=/)(const BasicSystemOStreamWrapper\&) | Оператор присваивания копированием. Удалён. |
 | [operator=](./operator=/)(BasicSystemOStreamWrapper\&&) | Оператор перемещающего присваивания. |
 | [swap](./swap/)(BasicSystemOStreamWrapper\&) | Вызов swap *this и **right**, если они не равны. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [char_type](./char_type/) |  |
 | [Mybase](./mybase/) |  |

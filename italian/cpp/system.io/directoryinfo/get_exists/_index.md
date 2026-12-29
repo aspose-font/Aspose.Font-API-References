@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::DirectoryInfo::get_Exists"
+title: "System::IO::DirectoryInfo::get_Exists metodo"
 linktitle: "get_Exists"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::DirectoryInfo::get_Exists. Determina se il percorso rappresentato dall'oggetto corrente si riferisce a una directory esistente in C++."
+description: "System::IO::DirectoryInfo::get_Exists metodo. Determina se il percorso rappresentato dall'oggetto corrente si riferisce a una directory esistente in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/directoryinfo/get_exists/

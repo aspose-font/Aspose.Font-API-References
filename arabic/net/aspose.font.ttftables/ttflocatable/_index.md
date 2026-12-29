@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfLocaTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfLocaTable. تمثل جدول loca لملف خط TTF."
+description: "الفئة Aspose.Font.TtfTables.TtfLocaTable. تمثل جدول loca لملف الخط TTF."
 type: docs
-weight: 1140
+weight: 1180
 url: /ar/net/aspose.font.ttftables/ttflocatable/
 ---
 ## TtfLocaTable class
@@ -19,11 +19,11 @@ public class TtfLocaTable : TtfTableBase
 | الاسم | الوصف |
 | --- | --- |
 | [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | يحصل على الإزاحة من بداية sfnt. |
-| virtual [Offsets](../../aspose.font.ttftables/ttflocatable/offsets/) { get; } | يحصل على قائمة إزاحات الحروف. |
+| virtual [Offsets](../../aspose.font.ttftables/ttflocatable/offsets/) { get; } | يحصل على قائمة إزاحات الحرف. |
 | [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | إشارة إلى مستودع جدول TTF. |
 | static [Tag](../../aspose.font.ttftables/ttflocatable/tag/) { get; } | يحصل على علامة الجدول. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

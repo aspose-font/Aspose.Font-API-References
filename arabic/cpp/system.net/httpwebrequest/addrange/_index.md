@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/addrange/
 ## HttpWebRequest::AddRange(int32_t) method
 
 
-يضيف رأس 'Range' إلى الطلب الحالي.
+يضيف رأس '[Range](../../../system/range/)' إلى الطلب الحالي.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النطاق | int32_t | بداية أو نهاية نطاق الطلب. |
+| range | int32_t | بداية أو نهاية نطاق الطلب. |
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 ## HttpWebRequest::AddRange(System::String, int32_t, int32_t) method
 
 
-يضيف رأس 'Range' إلى الطلب الحالي.
+يضيف رأس '[Range](../../../system/range/)' إلى الطلب الحالي.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier, int32_t from, int32_t to)
@@ -38,9 +38,9 @@ virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rangeSpecifier | System::String | الوحدة التي يتم تحديد النطاقات بها. |
-| from | int32_t | بداية نطاق الطلب. |
-| to | int32_t | نهاية نطاق الطلب. |
+| rangeSpecifier | System::String | الوحدة التي يتم فيها تحديد النطاقات. |
+| من | int32_t | بداية نطاق الطلب. |
+| إلى | int32_t | نهاية نطاق الطلب. |
 
 ## انظر أيضًا
 

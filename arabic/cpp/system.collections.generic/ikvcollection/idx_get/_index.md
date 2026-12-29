@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::IKVCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IKVCollection::idx_get. دالة الحصول في C++."
+description: "طريقة System::Collections::Generic::IKVCollection::idx_get. دالة جالب في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/ikvcollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/ikvcollection/idx_get/
 ## IKVCollection::idx_get method
 
 
-دالة جلب.
+دالة جالب.
 
 ```cpp
 virtual T System::Collections::Generic::IKVCollection<T>::idx_get(int index) const override=0
@@ -19,7 +19,7 @@ virtual T System::Collections::Generic::IKVCollection<T>::idx_get(int index) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على العنصر من. |
+| index | int | [Index](../../../system/index/) للحصول على العنصر من. |
 
 ### ReturnValue
 

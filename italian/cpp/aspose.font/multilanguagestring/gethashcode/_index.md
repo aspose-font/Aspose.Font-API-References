@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "metodo Aspose::Font::MultiLanguageString::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::MultiLanguageString::GetHashCode metodo. Implementazione di GetHashCode in C++."
+description: "metodo Aspose::Font::MultiLanguageString::GetHashCode. Implementazione di GetHashCode in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font/multilanguagestring/gethashcode/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyNumber طريقة"
+title: "طريقة System::Security::Cryptography::CspKeyContainerInfo::get_KeyNumber"
 linktitle: "get_KeyNumber"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyNumber طريقة. يحصل على كائن KeyNumber في C++."
+description: "طريقة System::Security::Cryptography::CspKeyContainerInfo::get_KeyNumber. يحصل على كائن KeyNumber في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/get_keynumber/

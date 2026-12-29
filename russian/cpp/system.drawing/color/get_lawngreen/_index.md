@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lawngreen/
 ## Color::get_LawnGreen method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF7CFC00.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF7CFC00.
 
 ```cpp
 static Color System::Drawing::Color::get_LawnGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LawnGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

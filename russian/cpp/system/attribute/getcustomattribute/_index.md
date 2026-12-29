@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Attribute::GetCustomAttribute"
+title: "System::Attribute::GetCustomAttribute method"
 linktitle: "GetCustomAttribute"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Attribute::GetCustomAttribute. Возвращает пользовательский атрибут указанного типа, применённый к указанному типу в C++."
+description: "System::Attribute::GetCustomAttribute method. Возвращает пользовательский атрибут указанного типа, применённый к указанному типу в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/attribute/getcustomattribute/
@@ -19,12 +19,12 @@ static Object::ptr System::Attribute::GetCustomAttribute(const TypeInfo &type, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тип | const TypeInfo\& | Тип атрибута, который извлекается |
-| attributeType | const TypeInfo\& | Тип атрибута для извлечения |
+| тип | const TypeInfo\& | Атрибут типа, который извлекается |
+| attributeType | const TypeInfo\& | Тип атрибута для получения |
 
 ### ReturnValue
 
-Извлечённый атрибут или null, если указанный тип не имеет атрибута указанного типа.
+Полученный атрибут или null, если указанный тип не имеет атрибута указанного типа.
 
 ## См. также
 

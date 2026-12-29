@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::Clone метод"
-linktitle: "Клонировать"
+title: "System::Xml::Schema::XmlAtomicValue::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlAtomicValue::Clone метод. Возвращает копию этого объекта XmlAtomicValue в C++."
+description: "System::Xml::Schema::XmlAtomicValue::Clone method. Возвращает копию этого объекта XmlAtomicValue в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlatomicvalue/clone/

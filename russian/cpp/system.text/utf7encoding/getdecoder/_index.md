@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF7Encoding::GetDecoder"
+title: "System::Text::UTF7Encoding::GetDecoder метод"
 linktitle: "GetDecoder"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF7Encoding::GetDecoder. Получить декодер, который перенаправляет запросы к этому объекту в C++."
+description: "System::Text::UTF7Encoding::GetDecoder метод. Получить декодер, который перенаправляет запросы к этому объекту в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.text/utf7encoding/getdecoder/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/utf7encoding/getdecoder/
 ## UTF7Encoding::GetDecoder method
 
 
-Получить декодер, который перенаправляет запросы к этому объекту.
+Получите декодер, который перенаправляет запросы к этому объекту.
 
 ```cpp
 DecoderPtr System::Text::UTF7Encoding::GetDecoder() override
@@ -19,7 +19,7 @@ DecoderPtr System::Text::UTF7Encoding::GetDecoder() override
 
 ### ReturnValue
 
-Новосозданный декодер.
+Недавно созданный декодер.
 
 ## См. также
 

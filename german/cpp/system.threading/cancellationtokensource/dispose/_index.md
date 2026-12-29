@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::Dispose Methode"
+title: "System::Threading::CancellationTokenSource::Dispose-Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationTokenSource::Dispose Methode. Gibt alle von der CancellationTokenSource in C++ verwendeten Ressourcen frei."
+description: "System::Threading::CancellationTokenSource::Dispose-Methode. Gibt alle von dem CancellationTokenSource in C++ genutzten Ressourcen frei."
 type: docs
 weight: 300
 url: /de/cpp/system.threading/cancellationtokensource/dispose/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/cancellationtokensource/dispose/
 ## CancellationTokenSource::Dispose method
 
 
-Gibt alle von der [CancellationTokenSource](../) verwendeten Ressourcen frei.
+Gibt alle von dem [CancellationTokenSource](../) genutzten Ressourcen frei.
 
 ```cpp
 void System::Threading::CancellationTokenSource::Dispose() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseEnumerator::MoveNext метод"
+title: "System::Collections::Generic::BaseEnumerator::MoveNext method"
 linktitle: "MoveNext"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseEnumerator::MoveNext метод. Инкремент в стиле перечислителя в C++."
+description: "System::Collections::Generic::BaseEnumerator::MoveNext method. Инкремент в стиле перечислителя в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/baseenumerator/movenext/

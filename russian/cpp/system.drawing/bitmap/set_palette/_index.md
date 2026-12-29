@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/bitmap/set_palette/
 ## Bitmap::set_Palette method
 
 
-Устанавливает цветовую палитру, используемую изображением, представленным текущим объектом.
+Устанавливает цветовую палитру, используемую изображением, представляемым текущим объектом.
 
 ```cpp
 void System::Drawing::Bitmap::set_Palette(Imaging::ColorPalettePtr value) override
@@ -19,7 +19,7 @@ void System::Drawing::Bitmap::set_Palette(Imaging::ColorPalettePtr value) overri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Imaging::ColorPalettePtr | Значение для установки |
+| value | Imaging::ColorPalettePtr | Значение для установки |
 
 ## См. также
 

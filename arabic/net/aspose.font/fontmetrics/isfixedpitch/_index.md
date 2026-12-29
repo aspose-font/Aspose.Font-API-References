@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontmetrics/isfixedpitch/
 public bool IsFixedPitch { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

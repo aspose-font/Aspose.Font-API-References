@@ -1,6 +1,6 @@
 ---
 title: "TtfCMapTable.TtfCMapSubtableDescription"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Fornisce brevi informazioni sulla sottotabella CMap."
 type: docs
 weight: 10
@@ -63,7 +63,7 @@ public int getFormat()
 Ottiene il formato della sottotabella.
 
 **Returns:**
-int - formato della sottotabella.
+int - Formato della sottotabella.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()

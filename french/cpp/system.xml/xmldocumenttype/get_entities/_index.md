@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocumentType::get_Entities"
-linktitle: "obtenir_Entités"
+title: "System::Xml::XmlDocumentType::get_Entities méthode"
+linktitle: "get_Entities"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocumentType::get_Entities. Retourne la collection de nœuds XmlEntity déclarés dans la déclaration du type de document en C++."
+description: "System::Xml::XmlDocumentType::get_Entities méthode. Renvoie la collection des nœuds XmlEntity déclarés dans la déclaration de type de document en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmldocumenttype/get_entities/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmldocumenttype/get_entities/
 ## XmlDocumentType::get_Entities method
 
 
-Retourne la collection de nœuds [XmlEntity](../../xmlentity/) déclarés dans la déclaration du type de document.
+Renvoie la collection des nœuds [XmlEntity](../../xmlentity/) déclarés dans la déclaration de type de document.
 
 ```cpp
 SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Entities()

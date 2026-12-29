@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_version/
 ## TtfOs2Table::get_Version method
 
 
-Ottiene il valore di Version.
+Ottiene il valore Version.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_Version() const

@@ -1,8 +1,8 @@
 ---
-title: "classe System::Drawing::Imaging::ImageFormat"
+title: "System::Drawing::Imaging::ImageFormat classe"
 linktitle: "ImageFormat"
 second_title: "Aspose.Font per C++"
-description: "classe System::Drawing::Imaging::ImageFormat. Rappresenta il formato file di un'immagine. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Drawing::Imaging::ImageFormat classe. Rappresenta il formato file di un'immagine. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing.imaging/imageformat/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/imageformat/
 ## ImageFormat class
 
 
-Rappresenta il formato file di un'immagine. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta il formato file di un'immagine. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class ImageFormat : public System::Object
@@ -22,7 +22,7 @@ class ImageFormat : public System::Object
 | --- | --- |
 | [Equals](./equals/)(ImageFormatPtr) const | Determina se i formati immagine rappresentati dagli oggetti corrente e specificato sono uguali. |
 | static [get_Bmp](./get_bmp/)() | Restituisce un puntatore condiviso a un oggetto [ImageFormat](./) che rappresenta il formato immagine bitmap. |
-| static [get_Emf](./get_emf/)() | Restituisce un puntatore condiviso a un oggetto [ImageFormat](./) che rappresenta il formato metafile avanzato. |
+| static [get_Emf](./get_emf/)() | Restituisce un puntatore condiviso a un oggetto [ImageFormat](./) che rappresenta il formato metafile migliorato. |
 | static [get_Exif](./get_exif/)() | Restituisce un puntatore condiviso a un oggetto [ImageFormat](./) che rappresenta il formato Exchangeable [Image](../../system.drawing/image/) File (Exif). |
 | static [get_Gif](./get_gif/)() | Restituisce un puntatore condiviso a un oggetto [ImageFormat](./) che rappresenta il formato immagine [Graphics](../../system.drawing/graphics/) Interchange Format (GIF). |
 | [get_Guid](./get_guid/)() const | Restituisce il GUID associato al formato immagine rappresentato dall'oggetto corrente. |

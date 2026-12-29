@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::WriteByte method"
+title: "System::IO::BasicSTDIOStreamWrapper::WriteByte طريقة"
 linktitle: "WriteByte"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BasicSTDIOStreamWrapper::WriteByte method. إذا كان وضع التغليف ثنائيًا، يكتب إلى الدفق القيمة الصحيحة غير الموقعة ذات 8 بت المحددة، وإلا يحولها إلى نوع char_type ثم يكتب النتيجة إلى الدفق في C++."
+description: "System::IO::BasicSTDIOStreamWrapper::WriteByte طريقة. إذا كان وضع التغليف ثنائيًا، يكتب إلى الدفق القيمة الصحيحة غير الموقعة ذات 8 بت المحددة، وإلا يحولها إلى نوع char_type ثم يكتب النتيجة إلى الدفق في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/basicstdiostreamwrapper/writebyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicstdiostreamwrapper/writebyte/
 ## BasicSTDIOStreamWrapper::WriteByte method
 
 
-إذا كان وضع الالتفاف ثنائيًا، يكتب إلى الدفق القيمة الصحيحة غير الموقعة ذات 8 بت المحددة، وإلا يحولها إلى النوع [char_type](../char_type/) ثم يكتب النتيجة إلى الدفق.
+إذا كان وضع التغليف ثنائيًا، يكتب إلى الدفق القيمة الصحيحة غير الموقعة ذات 8 بت المحددة، وإلا يتم تحويلها إلى نوع [char_type](../char_type/) ثم كتابة النتيجة إلى الدفق.
 
 ```cpp
 virtual void System::IO::BasicSTDIOStreamWrapper<T, typename>::WriteByte(uint8_t value) override
@@ -19,7 +19,7 @@ virtual void System::IO::BasicSTDIOStreamWrapper<T, typename>::WriteByte(uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint8_t | القيمة المراد كتابتها |
+| القيمة | uint8_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 

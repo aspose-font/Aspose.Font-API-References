@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNode::get_OuterXml méthode"
+title: "méthode System::Xml::XmlNode::get_OuterXml"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::get_OuterXml méthode. Retourne le balisage contenant ce nœud et tous ses nœuds enfants en C++."

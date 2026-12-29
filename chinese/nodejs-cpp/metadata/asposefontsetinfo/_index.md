@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontSetInfo"
-second_title: "Aspose.Font 用于 Node.js，通过 C++"
-description: "将信息（元数据）写入字体文件。"
+second_title: "Aspose.Font for Node.js via C++"
+description: "将信息（元数据）写入字体文件."
 type: docs
 url: /zh/nodejs-cpp/metadata/asposefontsetinfo/
 ---
@@ -22,20 +22,20 @@ function AsposeFontSetInfo(
 
 | 参数 | 类型 | 描述 |
 | --------- | ---- | ----------- |
-| fileName | string | 文件名。 |
-| nameId | TtfNameTableNameId | 名称标识符，逻辑字符串类别，由[`NameId`](../../enumerations/ttfnametablenameid/) 枚举指定 |
+| fileName | 字符串 | 文件名。 |
+| nameId | TtfNameTableNameId | 名称标识符，逻辑字符串类别，由[`NameId`](../../enumerations/ttfnametablenameid/)枚举指定 |
 |  | platformId | TtfNameTablePlatformId | 平台标识符 |
-| platformSpecificId | int | 平台特定的编码标识符。请使用以下枚举之一的值 - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/)、[`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/)、[`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/)。使用哪种枚举取决于上下文（*platformId* 参数）。 |
-| languageId | int | 语言标识符。请根据上下文使用 [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) 或 [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) 枚举的值，*platformId* 参数定义了上下文。 |
-|  | 文本 | string | 实际字符串数据 |
+| platformSpecificId | int | 平台特定编码标识符。请使用以下枚举之一的值 - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/)、[`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/)、[`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/)。应使用哪种枚举由上下文（*platformId* 参数）决定 |
+| languageId | int | 语言标识符。请根据上下文使用[`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/)或[`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/)枚举的值，由 *platformId* 参数定义。 |
+|  | 文本 | 字符串 | 实际字符串数据 |
 
 ### 返回值
 
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 代码错误 (0 无错误) |
-|  | errorText | 文本错误 (\"\" 无错误) |
+|  | errorCode | 错误代码（0 表示无错误） |
+|  | errorText | 错误文本（"" 表示无错误） |
 |  | fileNameResult | 结果文件名 |
 
 ### 示例
@@ -82,7 +82,7 @@ const json = AsposeFontModule.AsposeFontSetInfo(font_file, nameId, platformId, p
 console.log("AsposeFontSetInfo => %O",  json.errorCode == 0 ? json.fileNameResult : json.errorText);
 ```
 
-### 另请参见
+### 另请参阅
 
 * enum [TtfNameTableNameId](../../enumerations/ttfnametablenameid/)
 * enum [TtfNameTablePlatformId](../../enumerations/ttfnametableplatformid/)

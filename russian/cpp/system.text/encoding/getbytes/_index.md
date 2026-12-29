@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getbytes/
 ## Encoding::GetBytes(ArrayPtr\<char_t\>) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars)
@@ -34,7 +34,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 ## Encoding::GetBytes(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int char_index, int char_count, ArrayPtr<uint8_t> bytes, int byte_index)
@@ -62,7 +62,7 @@ virtual int System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int char_in
 ## Encoding::GetBytes(ArrayPtr\<char_t\>, int, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int index, int count)
@@ -88,7 +88,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 ## Encoding::GetBytes(const char_t *, int, uint8_t *, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetBytes(const char_t *chars, int char_count, uint8_t *bytes, int byte_count)
@@ -114,7 +114,7 @@ virtual int System::Text::Encoding::GetBytes(const char_t *chars, int char_count
 ## Encoding::GetBytes(const String\&) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
@@ -139,7 +139,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
 ## Encoding::GetBytes(const String\&, int, int, ArrayPtr\<uint8_t\>, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetBytes(const String &s, int char_index, int char_count, ArrayPtr<uint8_t> bytes, int byte_index)
@@ -168,7 +168,7 @@ virtual int System::Text::Encoding::GetBytes(const String &s, int char_index, in
 ## Encoding::GetBytes(const System::Details::ArrayView\<char_t\>\&, int, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details::ArrayView<char_t> &chars, int index, int count)
@@ -194,7 +194,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 ## Encoding::GetBytes(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details::StackArray<char_t, N> &chars, int index, int count)
@@ -220,7 +220,7 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 ## Encoding::GetBytes(System::Details::ArrayView\<char_t\>, int, int, System::Details::ArrayView\<uint8_t\>, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> chars, int char_index, int char_count, System::Details::ArrayView<uint8_t> bytes, int byte_index)
@@ -247,7 +247,7 @@ virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> 
 ## Encoding::GetBytes(System::Details::StackArray\<char_t, SC\>\&, int, int, System::Details::StackArray\<uint8_t, SB\>\&, int) method
 
 
-Получить байты, полученные в результате кодирования буфера символов.
+Получите байты, полученные в результате кодирования буфера символов.
 
 ```cpp
 template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::Details::StackArray<char_t, SC> &chars, int char_index, int char_count, System::Details::StackArray<uint8_t, SB> &bytes, int byte_index)

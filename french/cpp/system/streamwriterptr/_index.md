@@ -4,7 +4,7 @@ linktitle: "StreamWriterPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::StreamWriterPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::StreamWriter en C++."
 type: docs
-weight: 13100
+weight: 14400
 url: /fr/cpp/system/streamwriterptr/
 ---
 ## StreamWriterPtr typedef

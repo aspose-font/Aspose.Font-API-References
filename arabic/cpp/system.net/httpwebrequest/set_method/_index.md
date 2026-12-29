@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_Method طريقة"
+title: "طريقة System::Net::HttpWebRequest::set_Method"
 linktitle: "set_Method"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_Method طريقة. يحدد طريقة HTTP في C++."
+description: "System::Net::HttpWebRequest::set_Method method. يضبط طريقة HTTP في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/system.net/httpwebrequest/set_method/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Method(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | طريقة HTTP التي يجب تحديدها. |
+| القيمة | سلسلة | طريقة HTTP التي يجب ضبطها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator[] méthode"
+title: "Méthode System::SmartPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::operator[] méthode. Accesseur des éléments du tableau. Ne compile que si SmartPtr_ est une spécialisation de System::Array en C++."
+description: "Méthode System::SmartPtr::operator[]. Accesseur pour les éléments du tableau. Ne compile que si SmartPtr_ est une spécialisation de System::Array en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system/smartptr/operator[]/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/operator[]/
 ## SmartPtr::operator[] method
 
 
-Accesseur des éléments du tableau. Ne compile que si [SmartPtr_](../smartptr_/) est une spécialisation de [System::Array](../../array/).
+Accesseur pour les éléments du tableau. Ne compile que si [SmartPtr_](../smartptr_/) est une spécialisation de [System::Array](../../array/).
 
 ```cpp
 template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<const SmartPtr_ *>(), std::declval<IdxType>())) System::SmartPtr<T>::operator[](IdxType idx) const
@@ -23,7 +23,7 @@ template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idx | IdxType | Index dans le tableau. |
+| idx | IdxType | [Index](../../index/) dans le tableau. |
 
 ### ReturnValue
 

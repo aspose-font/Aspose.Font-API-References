@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix03 Methode"
 linktitle: "get_Matrix03"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix03 Methode. Gibt einen Wert in der 0. Zeile und der 3. Spalte in C++ zurück."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix03 Methode. Gibt einen Wert in der 0. Zeile und 3. Spalte in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix03/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix03/
 ## ColorMatrix::get_Matrix03 method
 
 
-Gibt einen Wert in Zeile 0 und Spalte 3 zurück.
+Gibt einen Wert in der 0. Zeile und der 3. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix03() const

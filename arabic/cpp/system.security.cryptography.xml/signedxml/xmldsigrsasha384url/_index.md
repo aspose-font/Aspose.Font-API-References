@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigRSASHA384Url حقل"
+title: "حقل System::Security::Cryptography::Xml::SignedXml::XmlDsigRSASHA384Url"
 linktitle: "XmlDsigRSASHA384Url"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل XmlDsigRSASHA384Url لفئة System::Security::Cryptography::Xml::SignedXml في C++."
+description: "كيفية استخدام حقل XmlDsigRSASHA384Url من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.security.cryptography.xml/signedxml/xmldsigrsasha384url/

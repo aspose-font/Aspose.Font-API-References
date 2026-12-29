@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.sources/filesystemstreamsource/set_filename/
 Setzt den Dateinamen.
 
 ```cpp
-void Aspose::Font::Sources::FileSystemStreamSource::set_FileName(System::String value)
+void Aspose::Font::Sources::FileSystemStreamSource::set_FileName(const System::String &value)
 ```
 
 ## Siehe auch

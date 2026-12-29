@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::ObjectExt::CoalesceInternal"
+title: "System::ObjectExt::CoalesceInternal method"
 linktitle: "CoalesceInternal"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::CoalesceInternal. Implementazione della traduzione dell'operatore ''??'' per i tipi non nullable. Sovraccarico per il caso in cui RT2 è convertibile in RT1 in C++."
+description: "System::ObjectExt::CoalesceInternal method. Implementazione della traduzione dell'operatore ''??'' per tipi non nullable. Sovraccarico per il caso in cui RT2 è convertibile in RT1 in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/objectext/coalesceinternal/
@@ -10,7 +10,7 @@ url: /it/cpp/system/objectext/coalesceinternal/
 ## ObjectExt::CoalesceInternal method
 
 
-Implementazione della traduzione dell'operatore '??' per i tipi non nullable. Sovraccarico per il caso in cui RT2 è convertibile in RT1.
+Implementazione della traduzione dell'operatore '??' per tipi non nullable. Sovraccarico per il caso in cui RT2 è convertibile in RT1.
 
 ```cpp
 template<typename RT1,typename RT2,typename F> static std::conditional<std::is_convertible<RT2, RT1>::value, RT1, RT2>::type System::ObjectExt::CoalesceInternal(RT1 value, F func)
@@ -20,7 +20,7 @@ template<typename RT1,typename RT2,typename F> static std::conditional<std::is_c
 | Parametro | Descrizione |
 | --- | --- |
 | T0 | Tipo di valore LHS. |
-| T1 | Tipo di lambda che incapsula l'espressione RHS. |
+| T1 | Tipo della lambda che incapsula l'espressione RHS. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

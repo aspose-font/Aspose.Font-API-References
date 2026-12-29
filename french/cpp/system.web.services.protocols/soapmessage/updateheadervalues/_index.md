@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| target | System::SharedPtr\<Object\> | L’objet à partir duquel récupérer les en-têtes SOAP. |
-| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Une collection d'en-têtes à partir de laquelle la collection interne sera mise à jour. |
+| target | System::SharedPtr\<Object\> | L'objet à partir duquel obtenir les en-têtes SOAP. |
+| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Une collection d’en-têtes à partir de laquelle la collection interne sera mise à jour. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

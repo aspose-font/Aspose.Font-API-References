@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::EndSend method"
+title: "System::Net::Sockets::Socket::EndSend метод"
 linktitle: "EndSend"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Sockets::Socket::EndSend метод. Ожидает завершения указанной асинхронной операции отправки в C++."
@@ -45,7 +45,7 @@ int32_t System::Net::Sockets::Socket::EndSend(System::SharedPtr<IAsyncResult> as
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию отправки. |
-| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки при сбое операции отправки. |
+| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция отправки завершится неудачей. |
 
 ### ReturnValue
 

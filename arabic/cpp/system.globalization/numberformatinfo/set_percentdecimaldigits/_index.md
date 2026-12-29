@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits طريقة"
+title: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits method"
 linktitle: "set_PercentDecimalDigits"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits طريقة. يحدد عدد المنازل العشرية في قيم النسبة المئوية في C++."
+description: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits method. يحدد عدد الأرقام العشرية في قيم النسبة المئوية في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/system.globalization/numberformatinfo/set_percentdecimaldigits/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentDecimalDigits(int value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | عدد المنازل العشرية في قيم النسبة المئوية. |
+| القيمة | int | عدد المنازل العشرية في القيم النسبية. |
 
 ## انظر أيضًا
 

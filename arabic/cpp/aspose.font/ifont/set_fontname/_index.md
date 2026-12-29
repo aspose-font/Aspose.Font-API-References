@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::set_FontName"
+title: "Aspose::Font::IFont::set_FontName طريقة"
 linktitle: "set_FontName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::set_FontName. يحدد اسم وجه الخط في C++."
+description: "طريقة Aspose::Font::IFont::set_FontName. يضبط اسم خط الواجهة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font/ifont/set_fontname/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifont/set_fontname/
 ## IFont::set_FontName method
 
 
-يحدد اسم وجه [Font](../../font/)
+يضبط اسم واجهة [Font](../../font/).
 
 ```cpp
 virtual void Aspose::Font::IFont::set_FontName(System::String value)=0

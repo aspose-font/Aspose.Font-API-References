@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName метод"
 linktitle: "set_MemberName"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName метод. Устанавливает имя переменной‑члена XML‑службы SOAP, используемое для получения содержимого SOAP‑заголовка в C++."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName метод. Устанавливает имя переменной‑члена службы XML SOAP, используемое для получения содержимого SOAP‑заголовка в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
 ## SoapHeaderAttribute::set_MemberName method
 
 
-Устанавливает имя переменной‑члена XML SOAP сервиса, используемой для получения содержимого заголовка SOAP.
+Устанавливает имя переменной‑члена XML SOAP сервиса, которое используется для получения содержимого заголовка SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

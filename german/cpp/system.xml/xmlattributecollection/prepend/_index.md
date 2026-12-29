@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::Prepend Methode"
 linktitle: "Voranstellen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttributeCollection::Prepend Methode. Fügt das angegebene Attribut als ersten Knoten in die Sammlung ein, in C++."
+description: "System::Xml::XmlAttributeCollection::Prepend Methode. Fügt das angegebene Attribut als ersten Knoten in die Sammlung in C++ ein."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlattributecollection/prepend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlattributecollection/prepend/
 ## XmlAttributeCollection::Prepend method
 
 
-Fügt das angegebene Attribut als erstes Element in die Sammlung ein.
+Fügt das angegebene Attribut als ersten Knoten in die Sammlung ein.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Prepend(const SharedPtr<XmlAttribute> &node)
@@ -19,11 +19,11 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Prepend(const Share
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Knoten | const SharedPtr\<XmlAttribute\>\& | Das Attribut zum Einfügen. |
+| Knoten | const SharedPtr\<XmlAttribute\>\& | Das einzufügende Attribut. |
 
 ### ReturnValue
 
-Das zur Sammlung hinzugefügte [XmlAttribute](../../xmlattribute/).
+Das [XmlAttribute](../../xmlattribute/) zur Sammlung hinzugefügt.
 
 ## Siehe auch
 

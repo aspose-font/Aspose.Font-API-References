@@ -19,7 +19,7 @@ virtual bool System::Object::FastCast(const Details::FastRttiBase &helper, void 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Hilfsmittel | const Details::FastRttiBase\& | FastRttiBase-Struktur, spezialisiert auf einen gewünschten Typ. |
+| Hilfsfunktion | const Details::FastRttiBase\& | FastRttiBase-Struktur, spezialisiert auf einen gewünschten Typ. |
 | out_ptr | void ** | Ein Zeiger auf einen gewünschten Typ, falls eine Konvertierung verfügbar ist. |
 
 ### ReturnValue

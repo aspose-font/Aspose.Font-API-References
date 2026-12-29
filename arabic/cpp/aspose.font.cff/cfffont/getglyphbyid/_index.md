@@ -2,28 +2,28 @@
 title: "Aspose::Font::Cff::CffFont::GetGlyphById طريقة"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::GetGlyphById طريقة. يُرجِع الحرف بناءً على معرف الحرف. معرف الحرف هو رقم فريد للحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف خط CFF مثالاً على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id) في C++."
+description: "Aspose::Font::Cff::CffFont::GetGlyphById طريقة. يعيد الحرف بناءً على معرف الحرف. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف CFF Font مثالًا على فئة (GlyphStringId) أو فئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font.cff/cfffont/getglyphbyid/
 ---
-## CffFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## CffFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-يُرجِع الحرف بناءً على معرف الحرف. معرف الحرف هو رقم فريد للحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف CFF [Font](../../../aspose.font/font/) مثالاً على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)).
+يعيد الحرف بناءً على معرف الحرف. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف CFF [Font](../../../aspose.font/font/) مثالًا على فئة ([GlyphStringId](../)) أو فئة ([GlyphUInt32Id](../)).
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | System::SharedPtr\<Glyphs::GlyphId\> | معرّف الشكل. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الحرف. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 
@@ -33,23 +33,23 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)
 * Library [Aspose.Font for C++](../../../)
-## CffFont::GetGlyphById(System::String) method
+## CffFont::GetGlyphById(const System::String\&) method
 
 
-تُرجع الحرف بحسب اسم الحرف.
+يرجع الرمز حسب اسم الرمز.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System::String glyphName)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const System::String &glyphName)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | System::String | اسم الشكل. |
+| glyphName | const System::String\& | اسم الحرف. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 
@@ -59,23 +59,23 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)
 * Library [Aspose.Font for C++](../../../)
-## CffFont::GetGlyphById(uint32_t) method
+## CffFont::GetGlyphById(const uint32_t\&) method
 
 
-يرجع الرمز بناءً على معرف الرمز.
+يرجع الحرف حسب معرف الحرف.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const uint32_t &id)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | uint32_t | معرّف الشكل. |
+| id | const uint32_t\& | معرف الحرف. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 

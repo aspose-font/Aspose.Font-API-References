@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::IO::File::ReadAllBytes"
+title: "System::IO::File::ReadAllBytes طريقة"
 linktitle: "ReadAllBytes"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::File::ReadAllBytes. يقرأ محتوى الملف الثنائي المحدد إلى مصفوفة بايت في C++."
@@ -19,7 +19,7 @@ static ArrayPtr<uint8_t> System::IO::File::ReadAllBytes(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم قراءته |
+| مسار | const String\& | مسار الملف للقراءة |
 
 ### ReturnValue
 

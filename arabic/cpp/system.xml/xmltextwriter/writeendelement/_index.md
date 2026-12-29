@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::WriteEndElement"
+title: "System::Xml::XmlTextWriter::WriteEndElement method"
 linktitle: "WriteEndElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteEndElement. يغلق عنصراً واحداً ويزيل نطاق الاسم المقابل في C++."
+description: "System::Xml::XmlTextWriter::WriteEndElement method. يغلق عنصرًا واحدًا ويزيل نطاق الفضاء الاسمي المقابل في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.xml/xmltextwriter/writeendelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/writeendelement/
 ## XmlTextWriter::WriteEndElement method
 
 
-يغلق عنصرًا واحدًا ويزيل نطاق النطاق المقابل.
+يغلق عنصرًا واحدًا ويزيل نطاق الاسم المقابل.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteEndElement() override

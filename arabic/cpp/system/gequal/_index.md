@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::GEqual"
-linktitle: "أكبر أو يساوي"
+linktitle: "مساوي_G"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::GEqual. تنفذ ''>='' ترجمة نمط نسبي في C++."
+description: "طريقة System::GEqual. تنفذ ترجمة النمط النسبي ''>='' في C++."
 type: docs
-weight: 20700
+weight: 22200
 url: /ar/cpp/system/gequal/
 ---
 ## System::GEqual method
 
 
-ينفذ ترجمة نمط نسبي '>='.
+ينفذ ترجمة النمط النسبي '>='.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::GEqual(const ExpressionT &left, const ConstantT &constant)
@@ -24,8 +24,8 @@ template<class ExpressionT,class ConstantT> bool System::GEqual(const Expression
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
-| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته بالجانب الأيسر. |
+| اليسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
+| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته مع التعبير الأيسر. |
 
 ### ReturnValue
 

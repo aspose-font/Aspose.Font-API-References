@@ -1,6 +1,6 @@
 ---
 title: "IMorseDecoder"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يعلن عن وظائف لفك شفرة مورس."
 type: docs
 weight: 13

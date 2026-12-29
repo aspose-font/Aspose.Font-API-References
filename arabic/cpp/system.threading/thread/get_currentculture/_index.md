@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_CurrentCulture طريقة"
+title: "طريقة System::Threading::Thread::get_CurrentCulture"
 linktitle: "get_CurrentCulture"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::get_CurrentCulture طريقة. يحصل على ثقافة الخيط في C++."
+description: "طريقة System::Threading::Thread::get_CurrentCulture. يحصل على ثقافة الخيط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading/thread/get_currentculture/
@@ -19,7 +19,7 @@ SharedPtr<Globalization::CultureInfo> System::Threading::Thread::get_CurrentCult
 
 ### ReturnValue
 
-الثقافة المستخدمة من قبل الخيط.
+الثقافة المستخدمة بواسطة الخيط.
 
 ## انظر أيضًا
 

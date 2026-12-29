@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette méthode"
-linktitle: "ObtenirPaletteAjustée"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette"
+linktitle: "GetAdjustedPalette"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.drawing.imaging/imageattributes/getadjustedpalette/

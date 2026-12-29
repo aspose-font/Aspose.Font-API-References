@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_ulcodepagerange/
 ## TtfOs2Table::get_ULCodePageRange method
 
 
-Liefert den ULCodePageRange-Wert.
+Liest den ULCodePageRange-Wert.
 
 ```cpp
 System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfOs2Table::get_ULCodePageRange() const

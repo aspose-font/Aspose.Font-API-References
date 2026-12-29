@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectTable classe"
-linktitle: "TableauObjetXmlSchema"
+linktitle: "XmlSchemaObjectTable"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaObjectTable classe. Fournit les collections pour les éléments contenus dans la classe XmlSchema (par exemple, Attributes, AttributeGroups, Elements, etc.) en C++."
 type: docs
@@ -35,7 +35,7 @@ class XmlSchemaObjectTable : public System::Collections::Generic::IEnumerable<Sy
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

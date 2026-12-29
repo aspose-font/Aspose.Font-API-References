@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetLastWriteTime-Methode"
+title: "System::IO::Directory::GetLastWriteTime Methode"
 linktitle: "GetLastWriteTime"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::GetLastWriteTime-Methode. Gibt die letzte Schreibzeit des angegebenen Elements als lokale Zeit in C++ zurück."
+description: "System::IO::Directory::GetLastWriteTime Methode. Gibt die letzte Schreibzeit der angegebenen Entität als lokale Zeit in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.io/directory/getlastwritetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/getlastwritetime/
 ## Directory::GetLastWriteTime method
 
 
-Gibt die letzte Schreibzeit des angegebenen Elements als lokale Zeit zurück.
+Gibt die letzte Schreibzeit der angegebenen Entität als lokale Zeit zurück.
 
 ```cpp
 static DateTime System::IO::Directory::GetLastWriteTime(const String &path)
@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetLastWriteTime(const String &path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Die Entität, deren letzte Schreibzeit abgerufen werden soll |
+| Pfad | const String\& | Das Element, dessen letzte Schreibzeit abgerufen werden soll |
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Objekt, das die letzte Schreibzeit der angegebenen Entität als lokale Zeit darstellt
+Ein [DateTime](../../../system/datetime/) Objekt, das die letzte Schreibzeit der angegebenen Entität als lokale Zeit darstellt
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection конструктор"
+title: "Конструктор System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection"
 linktitle: "HttpHeaderValueCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection конструктор. Создаёт новый экземпляр в C++."
+description: "Конструктор System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/httpheadervaluecollection/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
+| headerName | Строка | Имя заголовка. |
 | хранилище | System::SharedPtr\<HttpHeaders\> | Коллекция HTTP-заголовков. |
 
 ## См. также
@@ -42,9 +42,9 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
+| headerName | Строка | Имя заголовка. |
 | хранилище | System::SharedPtr\<HttpHeaders\> | Коллекция HTTP-заголовков. |
-| валидатор | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Делегат, который используется для проверки добавленных элементов. |
+| валидатор | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Делегат, используемый для проверки добавляемых элементов. |
 
 ## См. также
 
@@ -52,7 +52,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,7 +67,7 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
+| headerName | Строка | Имя заголовка. |
 | хранилище | System::SharedPtr\<HttpHeaders\> | Коллекция HTTP-заголовков. |
 | specialValue | T | «специальное значение». |
 
@@ -92,10 +91,10 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
+| headerName | Строка | Имя заголовка. |
 | хранилище | System::SharedPtr\<HttpHeaders\> | Коллекция HTTP-заголовков. |
 | specialValue | T | «специальное значение». |
-| валидатор | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Делегат, который используется для проверки добавленных элементов. |
+| валидатор | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Делегат, используемый для проверки добавляемых элементов. |
 
 ## См. также
 
@@ -103,7 +102,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

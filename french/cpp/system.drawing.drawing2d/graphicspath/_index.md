@@ -1,8 +1,8 @@
 ---
-title: "classe System::Drawing::Drawing2D::GraphicsPath"
+title: "System::Drawing::Drawing2D::GraphicsPath classe"
 linktitle: "GraphicsPath"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Drawing::Drawing2D::GraphicsPath. Représente un ensemble de lignes et de courbes connectées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath classe. Représente un ensemble de lignes et de courbes connectées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/graphicspath/
 ## GraphicsPath class
 
 
-Représente un ensemble de lignes et de courbes connectées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente un ensemble de lignes et de courbes connectées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class GraphicsPath : public System::Object
@@ -60,36 +60,37 @@ class GraphicsPath : public System::Object
 | [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, PointF, const SharedPtr\<StringFormat\>\&) | Ajoute une chaîne de texte au chemin représenté par l'objet actuel. |
 | [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Rectangle, const SharedPtr\<StringFormat\>\&) | Ajoute une chaîne de texte au chemin représenté par l'objet actuel. |
 | [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, RectangleF, const SharedPtr\<StringFormat\>\&) | Ajoute une chaîne de texte au chemin représenté par l'objet actuel. |
-| virtual [Clone](./clone/)() | Crée une copie de l'objet actuel. |
+| virtual [Clone](./clone/)() | Crée une copie de l’objet actuel. |
 | [CloseAllFigures](./closeallfigures/)() | Ferme toutes les figures ouvertes et en démarre une nouvelle. |
 | [CloseFigure](./closefigure/)() | Ferme la figure actuelle et en démarre une nouvelle. |
 | [Dispose](./dispose/)() | Libère toutes les ressources du système d'exploitation acquises par l'objet actuel. |
-| [Flatten](./flatten/)() | Aplati chaque courbe du chemin en les convertissant en une série de lignes connectées. La valeur de platitude de 0.25 est utilisée. |
-| [Flatten](./flatten/)(const MatrixPtr\&) | Aplati chaque courbe du chemin en les convertissant en une série de lignes connectées. La valeur de platitude de 0.25 est utilisée. |
+| [Flatten](./flatten/)() | Aplati chaque courbe du chemin en les convertissant en une série de lignes connectées. La valeur de planéité de 0,25 est utilisée. |
+| [Flatten](./flatten/)(const MatrixPtr\&) | Aplati chaque courbe du chemin en les convertissant en une série de lignes connectées. La valeur de planéité de 0,25 est utilisée. |
 | [Flatten](./flatten/)(const MatrixPtr\&, float) | Aplati chaque courbe du chemin en les convertissant en une série de lignes connectées. |
 | [get_FillMode](./get_fillmode/)() | Renvoie le mode de remplissage de l'objet actuel. |
-| [get_PathData](./get_pathdata/)() | Renvoie un objet [PathData](../pathdata/) contenant les points qui composent le chemin représenté par l'objet actuel ainsi que leurs types. |
-| [get_PathPoints](./get_pathpoints/)() const | Renvoie un tableau contenant les points qui composent le chemin représenté par l'objet actuel. |
+| [get_PathData](./get_pathdata/)() | Renvoie un objet [PathData](../pathdata/) contenant les points qui composent un chemin représenté par l'objet actuel ainsi que leurs types. |
+| [get_PathPoints](./get_pathpoints/)() const | Renvoie un tableau contenant les points qui composent un chemin représenté par l'objet actuel. |
 | [get_PathTypes](./get_pathtypes/)() const | Renvoie un tableau contenant des valeurs indiquant les types des points qui composent un chemin représenté par l'objet actuel. |
-| [get_PointCount](./get_pointcount/)() const | Renvoie le nombre de points du chemin représenté par l'objet actuel. |
-| [GetBounds](./getbounds/)(const MatrixPtr\&, const SharedPtr\<Pen\>\&) const | Renvoie un objet [RectangleF](../../system.drawing/rectanglef/) qui représente un rectangle englobant le chemin représenté par l'objet actuel lorsqu'il est transformé avec la matrice spécifiée. |
-| [GetFigureFlags](./getfigureflags/)() | Renvoie une valeur qui est une combinaison binaire des valeurs Detail::FigureType indiquant quels types de figures sont contenus dans le chemin représenté par l'objet actuel. |
-| [GetLastPoint](./getlastpoint/)() const | Renvoie un objet [PointF](../../system.drawing/pointf/) représentant le dernier point du chemin. |
+| [get_PointCount](./get_pointcount/)() const | Renvoie le nombre de points dans le tracé représenté par l'objet actuel. |
+| [GetBounds](./getbounds/)(const MatrixPtr\&, const SharedPtr\<Pen\>\&) const | Renvoie un objet [RectangleF](../../system.drawing/rectanglef/) qui représente un rectangle englobant le tracé représenté par l'objet actuel lorsqu'il est transformé avec la matrice spécifiée. |
+| [GetFigureFlags](./getfigureflags/)() | Renvoie une valeur qui est une combinaison binaire des valeurs Detail::FigureType indiquant quels types de figures sont contenus dans le tracé représenté par l'objet actuel. |
+| [GetLastPoint](./getlastpoint/)() const | Renvoie un objet [PointF](../../system.drawing/pointf/) représentant le dernier point du tracé. |
 | [GraphicsPath](./graphicspath/)(FillMode) | Construit une nouvelle instance de la classe [GraphicsPath](./) avec le mode de remplissage spécifié. |
-| [GraphicsPath](./graphicspath/)(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Construit une nouvelle instance de l'objet [GraphicsPath](./) qui représente le chemin spécifié. |
-| [GraphicsPath](./graphicspath/)(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Construit une nouvelle instance de l'objet [GraphicsPath](./) qui représente le chemin spécifié. |
+| [GraphicsPath](./graphicspath/)(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Construit une nouvelle instance de l'objet [GraphicsPath](./) qui représente le tracé spécifié. |
+| [GraphicsPath](./graphicspath/)(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Construit une nouvelle instance de l'objet [GraphicsPath](./) qui représente le tracé spécifié. |
 | [GraphicsPath](./graphicspath/)(const SkPath\&) |  |
 | [IsOutlineVisible](./isoutlinevisible/)(const PointF\&, const SharedPtr\<Pen\>\&) | Indique si le point spécifié est contenu à l'intérieur (ou sous) du contour de ce [GraphicsPath](./) lorsqu'il est dessiné avec le [Pen](../../system.drawing/pen/) spécifié. NON IMPLEMENTÉ. |
-| [IsVisible](./isvisible/)(const PointF\&) | Détermine si le point spécifié est contenu dans le chemin représenté par l'objet actuel. |
-| [IsVisible](./isvisible/)(float, float) | Détermine si le point spécifié est contenu dans le chemin représenté par l'objet actuel. |
-| [Reset](./reset/)() | Vide le chemin en supprimant tous les points qu'il contient. |
+| [IsVisible](./isvisible/)(const PointF\&) | Détermine si le point spécifié est contenu dans le tracé représenté par l'objet actuel. |
+| [IsVisible](./isvisible/)(float, float) | Détermine si le point spécifié est contenu dans le tracé représenté par l'objet actuel. |
+| [Reset](./reset/)() | Vide le tracé en supprimant tous les points qu'il contient. |
 | [Reverse](./reverse/)() | Inverse l'ordre des points dans le tableau PathPoints de ce [GraphicsPath](./). |
 | [set_FillMode](./set_fillmode/)(FillMode) | Définit le mode de remplissage de l'objet actuel. |
 | [SetMarkers](./setmarkers/)() | NON IMPLEMENTÉ. |
 | [StartFigure](./startfigure/)() | Démarre une nouvelle figure. |
-| [Transform](./transform/)(const MatrixPtr\&) | Transforme le chemin représenté par l'objet actuel en appliquant la matrice de transformation spécifiée. |
+| [Transform](./transform/)(const MatrixPtr\&) | Transforme le tracé représenté par l'objet actuel en appliquant la matrice de transformation spécifiée. |
 | [Transform](./transform/)(const SkMatrix\&) |  |
-| [Widen](./widen/)(const SharedPtr\<Pen\>\&) | Remplace ce chemin par un contour autour du chemin original. |
+| [Widen](./widen/)(const SharedPtr\<Pen\>\&) | Remplace ce tracé par un contour autour du tracé original. |
+| [Widen](./widen/)(const SharedPtr\<Pen\>\&, const MatrixPtr\&) | Remplace ce tracé par un contour autour du tracé original puis applique la matrice de transformation spécifiée. |
 | [~GraphicsPath](./~graphicspath/)() | Destructeur. |
 ## Voir aussi
 

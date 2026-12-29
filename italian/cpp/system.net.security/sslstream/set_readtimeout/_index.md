@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/set_readtimeout/
 ## SslStream::set_ReadTimeout method
 
 
-Imposta un valore che determina se il flusso corrente può scadere.
+Imposta un valore che determina se lo stream corrente può scadere.
 
 ```cpp
 void System::Net::Security::SslStream::set_ReadTimeout(int32_t value) override

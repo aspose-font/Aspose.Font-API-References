@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::RenderingPath::CurveTo::CompareTo méthode"
+title: "Méthode CompareTo de Aspose::Font::RenderingPath::CurveTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode CompareTo de la classe Aspose::Font::RenderingPath::CurveTo en C++."

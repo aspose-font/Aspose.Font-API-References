@@ -1,9 +1,9 @@
 ---
 title: "CffUpdateStringIndexStrategy"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "指定如何将字符串添加到 CFF String INDEX 存储中。"
+second_title: "Aspose.Font for Java API 参考"
+description: "指定如何向 CFF String INDEX 存储添加字符串。"
 type: docs
-weight: 134
+weight: 145
 url: /zh/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-指定向 CFF String INDEX 存储添加字符串的方式。当我们尝试向 CFF String INDEX 添加某个字符串时，可能出现该字符串已经存在于 String INDEX 中的情况。使用 SearchForDuplicates 选项可以强制在 String INDEX 中搜索，以检测该字符串是否已存在。此方法可以节省 String INDEX 结构的空间，但会增加添加字符串的时间。
+指定如何向 CFF String INDEX 存储添加字符串。当我们尝试将某个字符串添加到 CFF String INDEX 时，可能出现该字符串已经存在于 String INDEX 中的情况。使用选项 SearchForDuplicates 可以强制在 String INDEX 中搜索，以检测该字符串是否已存在。此方法可节省 String INDEX 结构的空间，但会增加添加字符串的时间。
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
 | [AddStringAsIs](#AddStringAsIs) | 指定在添加字符串时不应执行重复检查。 |
-| [SearchForDuplicates](#SearchForDuplicates) | 指定应在 String INDEX 结构中搜索待添加的字符串，以避免添加重复项。 |
+| [SearchForDuplicates](#SearchForDuplicates) | 指定应在 String INDEX 结构中执行对待添加字符串的搜索，以避免添加重复项。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -46,7 +46,7 @@ public static final CffUpdateStringIndexStrategy AddStringAsIs
 ```
 
 
-指定在添加字符串时不执行重复检查。此方法速度更快，但可能导致 String INDEX 的内存使用效率低下。
+指定在添加字符串时不应执行重复检查。此方法速度更快，但可能导致 String INDEX 的内存使用效率低下。
 
 ### SearchForDuplicates {#SearchForDuplicates}
 ```
@@ -54,7 +54,7 @@ public static final CffUpdateStringIndexStrategy SearchForDuplicates
 ```
 
 
-指定应在 String INDEX 结构中搜索待添加的字符串，以避免添加重复项。
+指定应在 String INDEX 结构中执行对待添加字符串的搜索，以避免添加重复项。
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

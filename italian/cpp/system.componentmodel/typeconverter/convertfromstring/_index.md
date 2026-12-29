@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::ComponentModel::TypeConverter::ConvertFromString"
+title: "System::ComponentModel::TypeConverter::ConvertFromString metodo"
 linktitle: "ConvertFromString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ComponentModel::TypeConverter::ConvertFromString. Converte la stringa in oggetto in C++."
+description: "System::ComponentModel::TypeConverter::ConvertFromString metodo. Converte la stringa in oggetto in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.componentmodel/typeconverter/convertfromstring/

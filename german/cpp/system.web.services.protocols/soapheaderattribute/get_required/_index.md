@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::get_Required Methode"
 linktitle: "get_Required"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_Required Methode. Gibt einen Wert zurück, der angibt, ob der SOAP-Header vom empfangenden XML-Webdienst oder XML-Webdienst-Client in C++ verstanden und verarbeitet werden muss."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_Required Methode. Gibt einen Wert zurück, der angibt, ob der SOAP-Header vom empfangenden XML-Webservice oder XML-Webservice-Client in C++ verstanden und verarbeitet werden muss."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services.protocols/soapheaderattribute/get_required/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheaderattribute/get_required/
 ## SoapHeaderAttribute::get_Required method
 
 
-Gibt einen Wert zurück, der angibt, ob der SOAP-Header vom empfangenden XML [Web](../../../system.web/) Dienst oder XML [Web](../../../system.web/) Dienstclient verstanden und verarbeitet werden muss.
+Gibt einen Wert zurück, der angibt, ob der SOAP-Header vom empfangenden XML [Web](../../../system.web/) Service oder XML [Web](../../../system.web/) Service-Client verstanden und verarbeitet werden muss.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapHeaderAttribute::get_Required()
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::SoapHeaderAttribute::get_Required()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob der SOAP-Header vom empfangenden XML [Web](../../../system.web/) Dienst oder XML [Web](../../../system.web/) Dienstclient verstanden und verarbeitet werden muss.
+Ein Wert, der angibt, ob der SOAP-Header vom empfangenden XML [Web](../../../system.web/) Service oder XML [Web](../../../system.web/) Service-Client verstanden und verarbeitet werden muss.
 
 ## Deprecated
 

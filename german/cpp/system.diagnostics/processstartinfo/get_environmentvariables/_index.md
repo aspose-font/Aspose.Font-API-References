@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables Methode"
 linktitle: "get_EnvironmentVariables"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables Methode. Ruft Prozess‑Umgebungsvariablen in C++ ab."
+description: "System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables Methode. Ruft Prozess-Umgebungsvariablen in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.diagnostics/processstartinfo/get_environmentvariables/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/get_environmentvariables/
 ## ProcessStartInfo::get_EnvironmentVariables method
 
 
-Liest Prozess-Umgebungsvariablen.
+Liest Prozessumgebungsvariablen.
 
 ```cpp
 SharedPtr<System::Collections::Generic::Dictionary<String, String>> System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables() const

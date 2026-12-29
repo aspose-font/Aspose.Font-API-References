@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_PreAuthenticate طريقة"
+title: "طريقة System::Net::HttpWebRequest::set_PreAuthenticate"
 linktitle: "set_PreAuthenticate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_PreAuthenticate طريقة. يضبط قيمة تشير إلى ما إذا كان يجب أن يتم توثيق الطلب مسبقًا في C++."
+description: "طريقة System::Net::HttpWebRequest::set_PreAuthenticate. تحدد قيمة تشير إلى ما إذا كان يجب المصادقة المسبقة للطلب في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.net/httpwebrequest/set_preauthenticate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/set_preauthenticate/
 ## HttpWebRequest::set_PreAuthenticate method
 
 
-يضبط قيمة تشير إلى ما إذا كان يجب أن يتم المصادقة المسبقة للطلب.
+يضبط قيمة تشير إلى ما إذا كان يجب أن يكون الطلب مُصادَقًا مسبقًا.
 
 ```cpp
 void System::Net::HttpWebRequest::set_PreAuthenticate(bool value) override
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_PreAuthenticate(bool value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | قيمة لتعيينها. |
+| القيمة | bool | قيمة لضبطها. |
 
 ## انظر أيضًا
 

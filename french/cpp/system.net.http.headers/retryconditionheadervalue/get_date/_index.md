@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::Http::Headers::RetryConditionHeaderValue::get_Date"
-linktitle: "obtenir_Date"
+linktitle: "get_Date"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::Http::Headers::RetryConditionHeaderValue::get_Date. Informations RTTI en C++."
 type: docs

@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::Collections::ObjectModel::Collection::reverse_iterator_prototype::reverse_iterator_prototype"
+title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::reverse_iterator_prototype конструктор"
 linktitle: "reverse_iterator_prototype"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор reverse_iterator_prototype класса System::Collections::ObjectModel::Collection::reverse_iterator_prototype в C++."

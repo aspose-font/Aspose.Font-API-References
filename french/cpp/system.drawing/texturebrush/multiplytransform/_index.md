@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::MultiplyTransform méthode"
+title: "System::Drawing::TextureBrush::MultiplyTransform method"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::TextureBrush::MultiplyTransform méthode. Multiplie la matrice de transformation de l'objet actuel par la matrice spécifiée en C++."
+description: "Méthode System::Drawing::TextureBrush::MultiplyTransform. Multiplie la matrice de transformation de l'objet actuel par la matrice spécifiée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/texturebrush/multiplytransform/

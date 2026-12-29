@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemagroupbase/
 ## XmlSchemaGroupBase class
 
 
-Une classe abstraite pour [XmlSchemaAll](../xmlschemaall/), [XmlSchemaChoice](../xmlschemachoice/), ou [XmlSchemaSequence](../xmlschemasequence/).
+Une classe abstraite pour [XmlSchemaAll](../xmlschemaall/), [XmlSchemaChoice](../xmlschemachoice/) ou [XmlSchemaSequence](../xmlschemasequence/).
 
 ```cpp
 class XmlSchemaGroupBase : public System::Xml::Schema::XmlSchemaParticle

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue costruttore"
+title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue constructor"
 linktitle: "ViaHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue constructor. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
@@ -20,7 +20,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | protocolVersion | Stringa | La versione del protocollo. |
-| receivedBy | Stringa | L'host e la porta a cui la richiesta o la risposta è stata ricevuta. |
+| receivedBy | Stringa | L'host e la porta a cui è stata ricevuta la richiesta o la risposta. |
 
 ## Vedi anche
 
@@ -41,7 +41,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | protocolVersion | Stringa | La versione del protocollo. |
-| receivedBy | Stringa | L'host e la porta a cui la richiesta o la risposta è stata ricevuta. |
+| receivedBy | Stringa | L'host e la porta a cui è stata ricevuta la richiesta o la risposta. |
 | protocolName | Stringa | Il nome del protocollo. |
 
 ## Vedi anche
@@ -63,7 +63,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | protocolVersion | Stringa | La versione del protocollo. |
-| receivedBy | Stringa | L'host e la porta a cui la richiesta o la risposta è stata ricevuta. |
+| receivedBy | Stringa | L'host e la porta a cui è stata ricevuta la richiesta o la risposta. |
 | protocolName | Stringa | Il nome del protocollo. |
 | comment | Stringa | Il commento. |
 

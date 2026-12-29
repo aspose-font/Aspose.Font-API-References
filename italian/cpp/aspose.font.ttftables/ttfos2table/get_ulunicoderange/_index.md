@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange metodo"
 linktitle: "get_ULUnicodeRange"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange method. Ottiene il valore ULUnicodeRange in C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange metodo. Ottiene il valore ULUnicodeRange in C++."
 type: docs
 weight: 1400
 url: /it/cpp/aspose.font.ttftables/ttfos2table/get_ulunicoderange/

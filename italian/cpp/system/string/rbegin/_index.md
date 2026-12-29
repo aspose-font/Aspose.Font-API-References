@@ -2,15 +2,15 @@
 title: "Metodo System::String::rbegin"
 linktitle: "rbegin"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::rbegin. Restituisce un iteratore inverso all'ultimo carattere (se presente) del buffer della stringa effettiva in C++."
+description: "Metodo System::String::rbegin. Restituisce un iteratore inverso all'ultimo carattere (se presente) del buffer della stringa reale in C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /it/cpp/system/string/rbegin/
 ---
 ## String::rbegin method
 
 
-Restituisce l'iteratore inverso all'ultimo carattere (se presente) del buffer della stringa attuale.
+Restituisce un iteratore inverso all'ultimo carattere (se presente) del buffer della stringa reale.
 
 ```cpp
 reverse_iterator System::String::rbegin() const
@@ -19,7 +19,7 @@ reverse_iterator System::String::rbegin() const
 
 ### ReturnValue
 
-Iteratore inverso all'ultimo carattere del buffer della stringa effettiva (se presente) o identico a [rend()](../rend/).
+Iteratore inverso all'ultimo carattere del buffer della stringa reale (se presente) o identico a [rend()](../rend/).
 
 ## Vedi anche
 

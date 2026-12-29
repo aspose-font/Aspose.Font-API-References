@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::get_CurrentRegion طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_CurrentRegion"
 linktitle: "get_CurrentRegion"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Globalization::RegionInfo::get_CurrentRegion. يحصل على المنطقة المحددة في النظام في C++."
@@ -19,7 +19,7 @@ static RegionInfoPtr System::Globalization::RegionInfo::get_CurrentRegion()
 
 ### ReturnValue
 
-كائن المنطقة المُنشأ حديثًا.
+كائن المنطقة الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

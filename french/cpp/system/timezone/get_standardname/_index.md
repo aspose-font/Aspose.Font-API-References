@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZone::get_StandardName"
+title: "System::TimeZone::get_StandardName méthode"
 linktitle: "get_StandardName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZone::get_StandardName. Retourne un nom pour l'heure standard du fuseau horaire représenté par l'objet actuel en C++."
+description: "Méthode System::TimeZone::get_StandardName. Renvoie un nom pour l'heure standard du fuseau horaire représenté par l'objet actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/timezone/get_standardname/

@@ -10,7 +10,7 @@ url: /it/cpp/system.net/ipendpoint/set_port/
 ## IPEndPoint::set_Port method
 
 
-Imposta il numero della porta.
+Imposta il numero di porta.
 
 ```cpp
 void System::Net::IPEndPoint::set_Port(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::IPEndPoint::set_Port(int32_t value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int32_t | Il numero di porta che deve essere impostato. |
+| valore | int32_t | Il numero di porta da impostare. |
 
 ## Vedi anche
 

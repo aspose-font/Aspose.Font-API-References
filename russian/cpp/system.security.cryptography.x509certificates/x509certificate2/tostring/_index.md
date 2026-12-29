@@ -4,7 +4,7 @@ linktitle: "ToString"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate2::ToString method. Возвращает информацию о сертификате в текстовом формате в C++."
 type: docs
-weight: 2900
+weight: 2300
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/tostring/
 ---
 ## X509Certificate2::ToString() const method

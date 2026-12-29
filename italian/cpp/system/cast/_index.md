@@ -4,7 +4,7 @@ linktitle: "Cast"
 second_title: "Aspose.Font per C++"
 description: "System::Cast metodo. Esegue il cast su oggetti SmartPtr in C++."
 type: docs
-weight: 15400
+weight: 16700
 url: /it/cpp/system/cast/
 ---
 ## System::Cast method
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-Risultato del cast se il cast è consentito.
+Esegui il cast del risultato se il cast è consentito.
 
 ## Vedi anche
 

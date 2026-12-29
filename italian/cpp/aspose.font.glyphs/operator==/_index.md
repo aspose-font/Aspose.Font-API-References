@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::operator== metodo"
+title: "metodo Aspose::Font::Glyphs::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::operator== metodo. Restituisce true se due ID di glifo sono uguali in C++."
+description: "metodo Aspose::Font::Glyphs::operator==. Restituisce true se due ID di glifo sono uguali in C++."
 type: docs
 weight: 1600
 url: /it/cpp/aspose.font.glyphs/operator==/

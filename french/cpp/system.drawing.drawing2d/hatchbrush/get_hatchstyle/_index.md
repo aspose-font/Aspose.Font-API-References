@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle méthode"
-linktitle: "obtenir_StyleHachure"
+linktitle: "get_HatchStyle"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle méthode. Retourne une valeur qui indique le style de hachure de ce pinceau en C++."
 type: docs

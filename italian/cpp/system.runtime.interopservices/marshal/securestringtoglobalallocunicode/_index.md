@@ -1,10 +1,10 @@
 ---
-title: "metodo System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode"
+title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode metodo"
 linktitle: "SecureStringToGlobalAllocUnicode"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode. Copia il contenuto della stringa sicura specificata nella memoria non gestita in C++."
+description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode metodo. Copia il contenuto della stringa sicura specificata nella memoria non gestita in C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /it/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocunicode/
 ---
 ## Marshal::SecureStringToGlobalAllocUnicode method

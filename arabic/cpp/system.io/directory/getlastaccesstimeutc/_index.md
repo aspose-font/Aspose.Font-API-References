@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetLastAccessTimeUtc طريقة"
+title: "طريقة System::IO::Directory::GetLastAccessTimeUtc"
 linktitle: "GetLastAccessTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Directory::GetLastAccessTimeUtc طريقة. تُرجع وقت الوصول الأخير للكيان المحدد كوقت UTC في C++."
+description: "طريقة System::IO::Directory::GetLastAccessTimeUtc. تُرجع وقت الوصول الأخير للكيان المحدد كوقت UTC في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.io/directory/getlastaccesstimeutc/
@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetLastAccessTimeUtc(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | الكيان الذي يُسترجع منه وقت آخر وصول |
+| مسار | const String\& | الكيان الذي يُراد استرجاع وقت الوصول الأخير له |
 
 ### ReturnValue
 
-كائن [DateTime](../../../system/datetime/) يمثل وقت آخر وصول للكيان المحدد كوقت UTC
+كائن [DateTime](../../../system/datetime/) يمثل وقت الوصول الأخير للكيان المحدد كوقت UTC
 
 ## انظر أيضًا
 

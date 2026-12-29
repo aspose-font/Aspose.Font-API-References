@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlnamednodemap/iterator/
 Tipo di iteratore.
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::iterator =  SmallXmlNodeList::Iterator
+using System::Xml::XmlNamedNodeMap::iterator = SmallXmlNodeList::Iterator
 ```
 
 ## Vedi anche

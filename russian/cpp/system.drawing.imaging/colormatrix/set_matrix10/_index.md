@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix10(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

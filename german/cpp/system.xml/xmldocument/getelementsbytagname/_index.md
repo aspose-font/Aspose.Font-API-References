@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::GetElementsByTagName Methode"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::GetElementsByTagName Methode. Gibt eine XmlNodeList zurück, die eine Liste aller Nachfahren‑Elemente enthält, die den angegebenen XmlDocument::get_LocalName und XmlNode::get_NamespaceURI in C++ entsprechen."
+description: "System::Xml::XmlDocument::GetElementsByTagName Methode. Gibt eine XmlNodeList zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen XmlDocument::get_LocalName und XmlNode::get_NamespaceURI in C++ entsprechen."
 type: docs
 weight: 3200
 url: /de/cpp/system.xml/xmldocument/getelementsbytagname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocument/getelementsbytagname/
 ## XmlDocument::GetElementsByTagName(String, String) method
 
 
-Gibt eine [XmlNodeList](../../xmlnodelist/) zurück, die eine Liste aller Nachfahren‑Elemente enthält, die den angegebenen [XmlDocument::get_LocalName](../get_localname/) und [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) entsprechen.
+Gibt eine [XmlNodeList](../../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen [XmlDocument::get_LocalName](../get_localname/) und [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) entsprechen.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(String localName, String namespaceURI)
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| localName | String | Der zu matchende LocalName. Der Sonderwert **\"*\"** stimmt mit allen Tags überein. |
+| localName | String | Der zu matchende LocalName. Der Sonderwert **\"*\"** entspricht allen Tags. |
 | namespaceURI | String | NamespaceURI zum Abgleichen. |
 
 ### ReturnValue
@@ -37,7 +37,7 @@ Eine [XmlNodeList](../../xmlnodelist/) mit einer Liste aller passenden Knoten. W
 ## XmlDocument::GetElementsByTagName(String) method
 
 
-Gibt eine [XmlNodeList](../../xmlnodelist/) zurück, die eine Liste aller Nachfahren‑Elemente enthält, die den angegebenen Namen entsprechen.
+Gibt eine [XmlNodeList](../../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die dem angegebenen Namen entsprechen.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(String name)
@@ -46,11 +46,11 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der qualifizierte Name zum Abgleichen. Er wird mit dem **get_Name**-Wert des passenden Knotens verglichen. Der Sonderwert **\"*\"** stimmt mit allen Tags überein. |
+| Name | String | Der zu matchende qualifizierte Name. Er wird mit dem **get_Name**-Wert des passenden Knotens verglichen. Der Sonderwert **\"*\"** entspricht allen Tags. |
 
 ### ReturnValue
 
-Eine [XmlNodeList](../../xmlnodelist/) mit einer Liste aller passenden Knoten. Wenn keine Knoten **name** entsprechen, ist die zurückgegebene Sammlung leer.
+Eine [XmlNodeList](../../xmlnodelist/) mit einer Liste aller passenden Knoten. Wenn kein Knoten **name** entspricht, ist die zurückgegebene Sammlung leer.
 
 ## Siehe auch
 

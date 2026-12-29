@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSACryptoServiceProvider::ExportCspBlob méthode"
-linktitle: "ExporterCspBlob"
+linktitle: "ExportCspBlob"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportCspBlob méthode. Exporte un blob contenant des informations sur la clé. Non implémenté en C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportCspBlob méthode. Exporte le blob contenant des informations sur la clé. Non implémenté en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography/rsacryptoserviceprovider/exportcspblob/
@@ -19,11 +19,11 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::ExportCsp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| include_private_parameters | bool | Indique s'il faut inclure les paramètres de clé privée dans le blob. |
+| include_private_parameters | bool | Indique s'il faut inclure les paramètres de la clé privée dans le blob. |
 
 ### ReturnValue
 
-Blob contenant les informations de clé.
+Blob contenant les informations de la clé.
 
 ## Voir aussi
 

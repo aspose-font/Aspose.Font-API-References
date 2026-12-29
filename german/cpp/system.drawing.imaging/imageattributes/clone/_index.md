@@ -25,6 +25,5 @@ Ein [ImageAttributes](../)-Objekt, das eine exakte Kopie des aktuellen Objekts i
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ImageAttributes](../)
-* Class [ImageAttributes](../)
 * Namespace [System::Drawing::Imaging](../../)
 * Library [Aspose.Font for C++](../../../)

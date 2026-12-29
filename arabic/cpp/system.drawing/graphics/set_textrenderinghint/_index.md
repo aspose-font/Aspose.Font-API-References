@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::set_TextRenderingHint"
 linktitle: "set_TextRenderingHint"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::set_TextRenderingHint. يضبط قيمة تحدد جودة عرض النص في C++."
+description: "طريقة System::Drawing::Graphics::set_TextRenderingHint. تُعيّن قيمة تُحدّد جودة عرض النص في C++."
 type: docs
 weight: 8400
 url: /ar/cpp/system.drawing/graphics/set_textrenderinghint/

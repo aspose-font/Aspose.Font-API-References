@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Invalidatable::Invalidate Methode"
+title: "System::Collections::Invalidatable::Invalidate-Methode"
 linktitle: "Invalidieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Invalidatable::Invalidate Methode. Ändert den aktuellen Zustand und invalidiert alle zuvor erstellten Tracker in C++."
+description: "System::Collections::Invalidatable::Invalidate-Methode. Ändert den aktuellen Zustand und macht alle zuvor erstellten Tracker in C++ ungültig."
 type: docs
 weight: 200
 url: /de/cpp/system.collections/invalidatable/invalidate/

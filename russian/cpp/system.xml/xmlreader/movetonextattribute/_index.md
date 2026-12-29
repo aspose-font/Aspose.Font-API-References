@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlReader::MoveToNextAttribute метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlReader::MoveToNextAttribute метод. При переопределении в производном классе переходит к следующему атрибуту в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/movetonextattribute/
 ## XmlReader::MoveToNextAttribute method
 
 
-При переопределении в производном классе переходит к следующему атрибуту.
+Когда переопределяется в производном классе, переходит к следующему атрибуту.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToNextAttribute()=0

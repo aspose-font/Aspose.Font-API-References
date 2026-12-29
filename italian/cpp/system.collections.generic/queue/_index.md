@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Collections::Generic::Queue"
-linktitle: "Coda"
+title: "System::Collections::Generic::Queue class"
+linktitle: "Queue"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Queue classe. Dichiarazione anticipata della classe Queue in C++."
+description: "System::Collections::Generic::Queue class. Dichiarazione in avanti della classe Queue in C++."
 type: docs
-weight: 3600
+weight: 4100
 url: /it/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -19,7 +19,7 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di elemento. |
+| T | Tipo elemento. |
 ## Nested classes
 
 * Class [Enumerator](./enumerator/)
@@ -36,8 +36,8 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | virtual [get_Count](./get_count/)() const | Ottiene il numero di elementi nella coda. |
 | [GetEnumerator](./getenumerator/)() override | Ottiene l'enumeratore per iterare attraverso la coda. |
 | [Peek](./peek/)() | Ottiene l'elemento dall'inizio della coda, ma non lo rimuove dalla coda. |
-| [Queue](./queue/)() | Crea una coda vuota. |
-| [Queue](./queue/)(int) | Crea una coda vuota. |
+| [Queue](./queue/)() | Costruisce una coda vuota. |
+| [Queue](./queue/)(int) | Costruisce una coda vuota. |
 | [Queue](./queue/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Costruttore di copia. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Ottiene l'implementazione dell'iteratore const begin per il contenitore corrente. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Ottiene l'implementazione dell'iteratore begin per il contenitore corrente. |
@@ -45,7 +45,7 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Ottiene l'implementazione dell'iteratore end per il contenitore corrente. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Contenitore di elementi dello stesso tipo. |
 | [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) tipo. |
@@ -75,10 +75,10 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &queue)
 
 int main()
 {
-  // Crea l'istanza della classe Queue-class.
+  // Crea l'istanza della classe Queue.
   auto queue = MakeObject<Queue<int>>();
 
-  // Riempi la coda.
+  // Riempire la coda.
   queue->Enqueue(1);
   queue->Enqueue(2);
   queue->Enqueue(3);

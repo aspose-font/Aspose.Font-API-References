@@ -3,7 +3,7 @@ title: Type1FontMetrics
 second_title: Aspose.Font for Java API Reference
 description: Represents Type1 Font metrics.
 type: docs
-weight: 116
+weight: 127
 url: /java/com.aspose.font/type1fontmetrics/
 ---
 **Inheritance:**
@@ -461,7 +461,7 @@ public void setGlyphWidth(GlyphId glyphId, double value)
 ```
 
 
-Sets glyph width.
+Sets glyph width. Currently supported is not supported.
 
 **Parameters:**
 | Parameter | Type | Description |

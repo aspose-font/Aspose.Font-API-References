@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/transformationmatrix/transformationmatrix/
 public TransformationMatrix()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)
@@ -34,7 +34,7 @@ public TransformationMatrix(double[] matrixArray)
 | --- | --- | --- |
 | matrixArray | Double[] | مصفوفة تحتوي على قيم مصفوفة التحويل، يجب أن تحتوي على 6 عناصر. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)
@@ -59,7 +59,7 @@ public TransformationMatrix(double a, double b, double c, double d, double tx, d
 | tx | Double | TX. |
 | ty | Double | TY. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern метод"
 linktitle: "get_RFC1123Pattern"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern метод. Возвращает шаблон RFC1123 в C++."
+description: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern метод. Получает шаблон RFC1123 в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_rfc1123pattern/

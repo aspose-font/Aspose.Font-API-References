@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::SignData метод"
+title: "Метод System::Security::Cryptography::DSACryptoServiceProvider::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::SignData метод. Вычисляет подпись указанного входного значения в C++."
+description: "Метод System::Security::Cryptography::DSACryptoServiceProvider::SignData. Вычисляет подпись указанного входного значения в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/signdata/
@@ -44,8 +44,8 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) для чтения входных данных. |
-| смещение | int32_t | Начальный индекс фрагмента входного буфера. |
-| count | int32_t | Размер фрагмента входного буфера. |
+| смещение | int32_t | Начальный индекс среза входного буфера. |
+| count | int32_t | Размер среза входного буфера. |
 
 ### ReturnValue
 
@@ -99,7 +99,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input_stream | const SharedPtr\<IO::Stream\>\& | Поток для чтения данных, которые подписываются. |
+| input_stream | const SharedPtr\<IO::Stream\>\& | Поток для чтения подписываемых данных. |
 
 ### ReturnValue
 

@@ -1,9 +1,9 @@
 ---
 title: "الفئة CurveTo"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.RenderingPath.CurveTo. تمثل عملية CurveTo"
+description: "فئة Aspose.Font.RenderingPath.CurveTo. تمثل عملية CurveTo"
 type: docs
-weight: 650
+weight: 690
 url: /ar/net/aspose.font.renderingpath/curveto/
 ---
 ## CurveTo class
@@ -29,12 +29,12 @@ public class CurveTo : IPathSegment
 
 | الاسم | الوصف |
 | --- | --- |
-| [Clone](../../aspose.font.renderingpath/curveto/clone/)() | ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي. |
-| [Copy](../../aspose.font.renderingpath/curveto/copy/)() | ينشئ نسخة من كائن المقطع. |
-| [Shift](../../aspose.font.renderingpath/curveto/shift/)(double, double) | ينفّذ إزاحة بواسطة إحداثيات x و y. |
+| [Clone](../../aspose.font.renderingpath/curveto/clone/)() | ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي. |
+| [Copy](../../aspose.font.renderingpath/curveto/copy/)() | ينشئ نسخة من كائن القطعة. |
+| [Shift](../../aspose.font.renderingpath/curveto/shift/)(double, double) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [Transform](../../aspose.font.renderingpath/curveto/transform/)(TransformationMatrix) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

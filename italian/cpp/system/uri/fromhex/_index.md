@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::FromHex"
+title: "System::Uri::FromHex metodo"
 linktitle: "FromHex"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::FromHex. Ottiene il valore decimale di una cifra esadecimale in C++."
+description: "System::Uri::FromHex metodo. Ottiene il valore decimale di una cifra esadecimale in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system/uri/fromhex/
@@ -23,7 +23,7 @@ static int32_t System::Uri::FromHex(char16_t digit)
 
 ### ReturnValue
 
-Un valore che contiene un numero corrispondente alla cifra esadecimale specificata
+Un valore che contiene un numero che corrisponde alla cifra esadecimale specificata
 
 ## Vedi anche
 

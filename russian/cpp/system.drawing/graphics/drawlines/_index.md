@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawLines метод"
 linktitle: "DrawLines"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawLines метод. Рисует серию отрезков линий, используя указанный перо в C++."
+description: "Метод System::Drawing::Graphics::DrawLines. Рисует серию отрезков линий, используя указанное перо в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing/graphics/drawlines/

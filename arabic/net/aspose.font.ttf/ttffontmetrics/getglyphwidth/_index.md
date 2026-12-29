@@ -1,14 +1,14 @@
 ---
 title: "TtfFontMetrics.GetGlyphWidth"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfFontMetrics. تُعيد عرض الحروف حسب معرف الحرف"
+description: "طريقة TtfFontMetrics. تعيد عرض الحروف حسب معرف الحرف"
 type: docs
 weight: 100
 url: /ar/net/aspose.font.ttf/ttffontmetrics/getglyphwidth/
 ---
 ## TtfFontMetrics.GetGlyphWidth method
 
-يعيد عرض الحرف حسب معرفه.
+يعيد عرض glyphs حسب معرف glyph.
 
 ```csharp
 public override double GetGlyphWidth(GlyphId glyphId)
@@ -16,13 +16,13 @@ public override double GetGlyphWidth(GlyphId glyphId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | GlyphId | معرف الحرف. |
+| glyphId | GlyphId | معرف glyph. |
 
 ### قيمة الإرجاع
 
 عرض الحرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfFontMetrics](../)

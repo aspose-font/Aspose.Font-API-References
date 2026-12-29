@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/metafileheader/set_bounds/
 ## MetafileHeader::set_Bounds method
 
 
-Setzt ein Begrenzungsrechteck einer mit dem aktuellen Objekt verbundenen Metadatei.
+Legt ein Begrenzungsrechteck einer Metadatei fest, das dem aktuellen Objekt zugeordnet ist.
 
 ```cpp
 void System::Drawing::Imaging::MetafileHeader::set_Bounds(const Rectangle &bounds)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::MetafileHeader::set_Bounds(const Rectangle &bound
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Grenzen | const Rectangle\& | Ein Begrenzungsrechteck zum Festlegen |
+| Grenzen | const Rectangle\& | Ein zu setzendes Begrenzungsrechteck |
 
 ## Siehe auch
 

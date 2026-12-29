@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccurs метод"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccurs method"
 linktitle: "get_MaxOccurs"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccurs метод. Возвращает максимальное количество раз, которое частица может встречаться в C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccurs method. Возвращает максимальное количество раз, которое частица может возникать в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemaparticle/get_maxoccurs/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaparticle/get_maxoccurs/
 ## XmlSchemaParticle::get_MaxOccurs method
 
 
-Возвращает максимальное количество повторений частицы.
+Возвращает максимальное количество раз, которое может возникнуть частица.
 
 ```cpp
 Decimal System::Xml::Schema::XmlSchemaParticle::get_MaxOccurs()
@@ -19,7 +19,7 @@ Decimal System::Xml::Schema::XmlSchemaParticle::get_MaxOccurs()
 
 ### ReturnValue
 
-Максимальное количество раз, которое частица может встречаться. Значение по умолчанию — 1.
+Максимальное количество раз, которое может возникать частица. По умолчанию равно 1.
 
 ## См. также
 

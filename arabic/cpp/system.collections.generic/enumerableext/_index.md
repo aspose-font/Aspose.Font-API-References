@@ -1,5 +1,5 @@
 ---
-title: "فئة System::Collections::Generic::EnumerableExt"
+title: "System::Collections::Generic::EnumerableExt فئة"
 linktitle: "EnumerableExt"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام فئة System::Collections::Generic::EnumerableExt في C++."

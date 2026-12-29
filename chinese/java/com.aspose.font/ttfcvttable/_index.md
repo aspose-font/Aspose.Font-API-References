@@ -1,9 +1,9 @@
 ---
 title: "TtfCvtTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的控制值表 CVT。"
 type: docs
-weight: 91
+weight: 99
 url: /zh/java/com.aspose.font/ttfcvttable/
 ---
 **Inheritance:**

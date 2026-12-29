@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlcharacterdata/replacedata/
 ## XmlCharacterData::ReplaceData method
 
 
-يستبدل عدد الأحرف المحدد بدءاً من الإزاحة المحددة بالسلسلة المحددة.
+يستبدل العدد المحدد من الأحرف بدءًا من الإزاحة المحددة بالسلسلة المحددة.
 
 ```cpp
 virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t count, String strData)
@@ -19,9 +19,9 @@ virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int32_t | الموضع داخل السلسلة لبدء الاستبدال. |
-| count | int32_t | عدد الأحرف التي سيتم استبدالها. |
-| strData | String | البيانات الجديدة التي تستبدل بيانات السلسلة القديمة. |
+| الإزاحة | int32_t | الموضع داخل السلسلة لبدء الاستبدال. |
+| عدد | int32_t | عدد الأحرف التي سيتم استبدالها. |
+| strData | سلسلة | البيانات الجديدة التي تستبدل بيانات السلسلة القديمة. |
 
 ## انظر أيضًا
 

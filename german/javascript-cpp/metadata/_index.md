@@ -10,8 +10,9 @@ url: /de/javascript-cpp/metadata/
 
 | Name | Beschreibung |
 | -------------- | -------------- |
-| [AsposeFontGetInfo](./asposefontgetinfo/) | Lese Informationen (Metadaten) aus einer Schriftdatei. |
-| [AsposeFontSetInfo](./asposefontsetinfo/) | Informationen (Metadaten) in eine Font-Datei setzen. |
+| [AsposeFontGetInfo](./asposefontgetinfo/) | Rufe Informationen (Metadaten) aus einer Schriftdatei ab. |
+| [AsposeFontSetInfo](./asposefontsetinfo/) | Setze Informationen (Metadaten) in eine Font-Datei. |
+| [AsposeFontGetBasicProperties](./asposefontgetbasicproperties/) | Gibt grundlegende Schriftart-Eigenschaften zurück: Familienname, Stil und Schrifttyp. |
 
 ## Detailed Description
 

@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Text::RegularExpressions::GroupCollection::GroupCollection"
+title: "System::Text::RegularExpressions::GroupCollection::GroupCollection costruttore"
 linktitle: "GroupCollection"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Text::RegularExpressions::GroupCollection::GroupCollection. Costruttore in C++."
+description: "System::Text::RegularExpressions::GroupCollection::GroupCollection costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text.regularexpressions/groupcollection/groupcollection/

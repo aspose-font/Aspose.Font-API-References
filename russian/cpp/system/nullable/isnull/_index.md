@@ -1,5 +1,5 @@
 ---
-title: "System::Nullable::IsNull метод"
+title: "Метод System::Nullable::IsNull"
 linktitle: "IsNull"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Nullable::IsNull. Определяет, представляет ли текущий объект нулевое значение в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system/nullable/isnull/
 ## Nullable::IsNull method
 
 
-Определяет, представляет ли текущий объект значение null.
+Определяет, представляет ли текущий объект null-значение.
 
 ```cpp
 bool System::Nullable<T>::IsNull() const
@@ -19,7 +19,7 @@ bool System::Nullable<T>::IsNull() const
 
 ### ReturnValue
 
-True, если текущий объект представляет нулевое значение, иначе — false
+Истина, если текущий объект представляет нулевое значение, иначе — ложь
 
 ## См. также
 

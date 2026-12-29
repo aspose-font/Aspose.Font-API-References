@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo class"
+title: "الفئة System::Security::Cryptography::CspKeyContainerInfo"
 linktitle: "CspKeyContainerInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo class. معلومات إضافية حول زوج مفاتيح تشفير في C++."
+description: "الفئة System::Security::Cryptography::CspKeyContainerInfo. معلومات إضافية حول زوج مفاتيح تشفير في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/
 ## CspKeyContainerInfo class
 
 
-معلومات إضافية حول زوج مفاتيح تشفير. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../system/makeobject/). لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+معلومات إضافية حول زوج مفاتيح تشفيرية.
 
 ```cpp
 class CspKeyContainerInfo : public virtual System::Object
@@ -26,11 +26,11 @@ class CspKeyContainerInfo : public virtual System::Object
 | [get_HardwareDevice](./get_hardwaredevice/)() const | يحصل على علم يشير إلى ما إذا كان المفتاح مفتاحًا ماديًا. |
 | [get_KeyContainerName](./get_keycontainername/)() const | يحصل على اسم حاوية المفتاح. |
 | [get_KeyNumber](./get_keynumber/)() const | يحصل على كائن [KeyNumber](../keynumber/). |
-| [get_MachineKeyStore](./get_machinekeystore/)() const | يحصل على علامة تشير إلى ما إذا كان المفتاح محملاً من مخزن مفاتيح الجهاز. |
-| [get_Protected](./get_protected/)() const | يحصل على علامة تشير إلى ما إذا كان المفتاح محمياً من النسخ. |
-| [get_ProviderName](./get_providername/)() const | يحصل على اسم الموفر. |
+| [get_MachineKeyStore](./get_machinekeystore/)() const | يحصل على علم يشير إلى ما إذا كان المفتاح محملاً من مخزن مفاتيح الجهاز. |
+| [get_Protected](./get_protected/)() const | يحصل على علم يشير إلى ما إذا كان المفتاح محميًا من النسخ. |
+| [get_ProviderName](./get_providername/)() const | يحصل على اسم المزود. |
 | [get_ProviderType](./get_providertype/)() const | يحصل على نوع الموفر. |
-| [get_RandomlyGenerated](./get_randomlygenerated/)() const | يحصل على علامة تشير إلى ما إذا كان المفتاح قد تم توليده عشوائياً. |
+| [get_RandomlyGenerated](./get_randomlygenerated/)() const | يحصل على علامة تشير إلى ما إذا تم إنشاء المفتاح عشوائيًا. |
 | [get_Removable](./get_removable/)() const | يحصل على علامة تشير إلى ما إذا كان يمكن إزالة المفتاح من الحاوية. |
 | [get_UniqueKeyContainerName](./get_uniquekeycontainername/)() const | يحصل على اسم حاوية فريد. |
 ## انظر أيضًا

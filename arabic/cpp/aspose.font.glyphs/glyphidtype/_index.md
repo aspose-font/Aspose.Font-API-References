@@ -20,8 +20,8 @@ enum class GlyphIdType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| ASCIIStringName | 0 | اسم glyph السلسلة ASCII. |
-| Int32Index | 1 | فهرس glyph عدد صحيح. |
+| ASCIIStringName | 0 | اسم الحرف لسلسلة ASCII. |
+| Int32Index | 1 | فهرس الحرف عدد صحيح. |
 
 ## انظر أيضًا
 

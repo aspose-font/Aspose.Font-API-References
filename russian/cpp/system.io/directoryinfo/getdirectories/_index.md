@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetDirectories метод"
+title: "Метод System::IO::DirectoryInfo::GetDirectories"
 linktitle: "GetDirectories"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::GetDirectories метод. Возвращает массив, содержащий shared pointers к объектам DirectoryInfo, представляющим все каталоги, находящиеся в директории, представленной текущим объектом, в C++."
+description: "Метод System::IO::DirectoryInfo::GetDirectories. Возвращает массив, содержащий умные указатели на объекты DirectoryInfo, представляющие все каталоги, расположенные в каталоге, представляемом текущим объектом, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/directoryinfo/getdirectories/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/getdirectories/
 ## DirectoryInfo::GetDirectories() method
 
 
-Возвращает массив, содержащий shared pointers к объектам [DirectoryInfo](../), представляющим все каталоги, находящиеся в директории, представленной текущим объектом.
+Возвращает массив, содержащий умные указатели на объекты [DirectoryInfo](../), представляющие все каталоги, расположенные в каталоге, представляемом текущим объектом.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories()
@@ -26,7 +26,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories()
 ## DirectoryInfo::GetDirectories(const String\&) method
 
 
-Ищет каталоги, соответствующие указанным критериям поиска, в каталоге, представленном текущим объектом.
+Ищет каталоги, соответствующие указанным критериям поиска, в каталоге, представляемом текущим объектом.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern)
@@ -39,7 +39,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 
 ### ReturnValue
 
-Массив разделяемых указателей на объекты [DirectoryInfo](../), представляющие найденные каталоги, имена которых соответствуют **searchPattern**
+Массив умных указателей на объекты [DirectoryInfo](../), представляющие найденные каталоги, имена которых соответствуют **searchPattern**
 
 ## См. также
 
@@ -52,7 +52,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 ## DirectoryInfo::GetDirectories(const String\&, SearchOption) method
 
 
-Ищет каталоги, соответствующие указанным критериям поиска, либо в каталоге, представленном текущим объектом, либо во всём дереве каталогов, корнем которого является каталог, представленный текущим объектом.
+Ищет каталоги, соответствующие указанным критериям поиска, либо в каталоге, представляемом текущим объектом, либо во всём дереве каталогов, корнем которого является каталог, представляемый текущим объектом.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern, SearchOption searchOption)
@@ -62,11 +62,11 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | searchPattern | const String\& | Шаблон имени каталогов для поиска |
-| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представленном текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представленный текущим объектом |
+| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представляемом текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представляемый текущим объектом |
 
 ### ReturnValue
 
-Массив разделяемых указателей на объекты [DirectoryInfo](../), представляющие найденные каталоги, имена которых соответствуют **searchPattern**
+Массив умных указателей на объекты [DirectoryInfo](../), представляющие найденные каталоги, имена которых соответствуют **searchPattern**
 
 ## См. также
 

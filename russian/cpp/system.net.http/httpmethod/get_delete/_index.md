@@ -19,12 +19,11 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Delete()
 
 ### ReturnValue
 
-HTTP‑метод 'DELETE'.
+Метод HTTP 'DELETE'.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

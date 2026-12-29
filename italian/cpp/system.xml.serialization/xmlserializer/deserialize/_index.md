@@ -19,7 +19,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | System::SharedPtr\<IO::Stream\> | Flusso da cui leggere il documento. |
+| flusso | System::SharedPtr\<IO::Stream\> | Stream per leggere il documento da. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Stream](../../../system.io/stream/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -45,7 +44,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| textReader | System::SharedPtr\<IO::TextReader\> | Lettore da cui leggere il documento. |
+| textReader | System::SharedPtr\<IO::TextReader\> | Lettore per leggere il documento da. |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextReader](../../../system.io/textreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -71,7 +69,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xmlReader | System::SharedPtr\<XmlReader\> | Lettore da cui leggere il documento. |
+| xmlReader | System::SharedPtr\<XmlReader\> | Lettore per leggere il documento da. |
 
 ### ReturnValue
 
@@ -80,7 +78,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -97,7 +94,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xmlReader | System::SharedPtr\<XmlReader\> | Lettore da cui leggere il documento. |
+| xmlReader | System::SharedPtr\<XmlReader\> | Lettore per leggere il documento da. |
 | encodingStyle | Stringa | Stile usato per serializzare l'oggetto. |
 
 ### ReturnValue
@@ -107,7 +104,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

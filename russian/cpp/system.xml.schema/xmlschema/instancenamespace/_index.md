@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::InstanceNamespace поле"
+title: "Поле System::Xml::Schema::XmlSchema::InstanceNamespace"
 linktitle: "InstanceNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::InstanceNamespace поле. Пространство имён экземпляра XML‑схемы. Это поле является константой в C++."
+description: "Поле System::Xml::Schema::XmlSchema::InstanceNamespace. Пространство имён экземпляра XML‑схемы. Это поле является константой в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.xml.schema/xmlschema/instancenamespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschema/instancenamespace/
 ## InstanceNamespace field
 
 
-Пространство имён экземпляра XML‑схемы. Это поле является константой.
+Пространство имён экземпляра XML-схемы. Это поле является константой.
 
 ```cpp
 static const String System::Xml::Schema::XmlSchema::InstanceNamespace

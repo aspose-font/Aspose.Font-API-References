@@ -4,13 +4,13 @@ linktitle: "const_iterator"
 second_title: "Aspose.Font für C++"
 description: "System::Array::const_iterator typedef. Const-Iterator-Typ in C++."
 type: docs
-weight: 6000
+weight: 6200
 url: /de/cpp/system/array/const_iterator/
 ---
 ## const_iterator typedef
 
 
-Typ des konstanten Iterators.
+Konstanter Iterator-Typ.
 
 ```cpp
 typedef vector_t::const_iterator System::Array< T >::const_iterator

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IList::IndexOf méthode"
-linktitle: "IndexDe"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::IList::IndexOf méthode. Obtient le premier index de l'élément spécifié en C++."
 type: docs

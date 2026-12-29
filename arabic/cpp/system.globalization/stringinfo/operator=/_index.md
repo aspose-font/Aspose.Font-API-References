@@ -19,6 +19,5 @@ StringInfo & System::Globalization::StringInfo::operator=(const StringInfo &)=de
 ## انظر أيضًا
 
 * Class [StringInfo](../)
-* Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::get_WrapMode metodo"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::TextureBrush::get_WrapMode method. Restituisce un valore che specifica come il pennello rappresentato dall'oggetto corrente è ripetuto in C++."
+description: "System::Drawing::TextureBrush::get_WrapMode metodo. Restituisce un valore che specifica come il pennello rappresentato dall'oggetto corrente è ripetuto in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/texturebrush/get_wrapmode/

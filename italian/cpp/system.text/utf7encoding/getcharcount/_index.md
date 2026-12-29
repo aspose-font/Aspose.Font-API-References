@@ -44,7 +44,7 @@ int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | byte | ArrayPtr\<uint8_t\> | Byte da decodificare. |
-| indice | int | Inizio della slice. |
+| indice | int | Inizio della porzione. |
 | count | int | Dimensione della slice. |
 
 ### ReturnValue
@@ -70,7 +70,7 @@ int System::Text::UTF7Encoding::GetCharCount(const uint8_t *bytes, int count) ov
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | byte | const uint8_t * | Byte da decodificare. |
-| count | int | Conteggio byte. |
+| count | int | Conteggio dei byte. |
 
 ### ReturnValue
 

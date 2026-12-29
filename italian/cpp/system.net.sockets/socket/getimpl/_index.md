@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::GetImpl method"
+title: "System::Net::Sockets::Socket::GetImpl metodo"
 linktitle: "GetImpl"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::GetImpl method. Restituisce un puntatore all'implementazione in C++."
+description: "System::Net::Sockets::Socket::GetImpl metodo. Restituisce un puntatore all'implementazione in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.net.sockets/socket/getimpl/

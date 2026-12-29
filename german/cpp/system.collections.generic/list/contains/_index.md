@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/contains/
 ## List::Contains method
 
 
-Überprüft, ob das Element in der Liste vorhanden ist.
+Prüft, ob ein Element in der Liste vorhanden ist.
 
 ```cpp
 bool System::Collections::Generic::List<T>::Contains(const T &item) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::List<T>::Contains(const T &item) const overri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 

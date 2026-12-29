@@ -1,5 +1,5 @@
 ---
-title: "System::Int32::Parse metodo"
+title: "Metodo System::Int32::Parse"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo Parse della classe System::Int32 in C++."
@@ -67,7 +67,7 @@ static int32_t System::Int32::Parse(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 
@@ -125,7 +125,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormat
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 
 ### ReturnValue
@@ -188,8 +188,8 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
-| stili | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione testuale di un numero. |
+| valore | const String\\& | La stringa da convertire. |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione stringa di un numero. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 
 ### ReturnValue

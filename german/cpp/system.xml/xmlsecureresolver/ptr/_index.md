@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlSecureResolver::Ptr-Typedef"
+title: "System::Xml::XmlSecureResolver::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlSecureResolver::Ptr-Typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::XmlSecureResolver::Ptr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmlsecureresolver/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlsecureresolver/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlSecureResolver::Ptr =  SharedPtr<XmlSecureResolver>
+using System::Xml::XmlSecureResolver::Ptr = SharedPtr<XmlSecureResolver>
 ```
 
 ## Siehe auch

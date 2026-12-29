@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::String::TrimEnd"
+title: "System::String::TrimEnd méthode"
 linktitle: "TrimEnd"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::String::TrimEnd. Supprime tous les caractères d'espacement à la fin de la chaîne en C++."
 type: docs
-weight: 5900
+weight: 6000
 url: /fr/cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
 
 
-Supprime tous les caractères d'espace blanc de la fin de la chaîne.
+Supprime tous les caractères d'espacement de la fin de la chaîne.
 
 ```cpp
 String System::String::TrimEnd() const
@@ -24,13 +24,12 @@ String System::String::TrimEnd() const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(char_t) const method
 
 
-Supprime toutes les occurrences du caractère passé de la fin de la chaîne.
+Supprime toutes les occurrences du caractère fourni de la fin de la chaîne.
 
 ```cpp
 String System::String::TrimEnd(char_t ch) const
@@ -48,13 +47,12 @@ Résultat de la suppression.
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
 
 
-Supprime toutes les occurrences des caractères passés de la fin de la chaîne.
+Supprime toutes les occurrences des caractères fournis de la fin de la chaîne.
 
 ```cpp
 String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
@@ -71,7 +69,6 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 ## String::TrimEnd(const String\&) const method
 
 
-Supprime toutes les occurrences des caractères passés de la fin de la chaîne.
+Supprime toutes les occurrences des caractères fournis de la fin de la chaîne.
 
 ```cpp
 String System::String::TrimEnd(const String &anyOf) const
@@ -96,7 +93,6 @@ String System::String::TrimEnd(const String &anyOf) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

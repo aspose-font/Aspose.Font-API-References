@@ -3,7 +3,7 @@ title: "TtcFontFileDefinition"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar fildefinition för TTC-typsnitt."
 type: docs
-weight: 79
+weight: 87
 url: /sv/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
@@ -50,7 +50,7 @@ Skapar en fildefinition som endast använder filinnehåll.
 | fontIndex | int | Index för teckensnitt i TTC-teckensnittssamling. |
 | fileExtension | java.lang.String | Filändelse för teckensnittssamling. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | Källa för teckensnittssamling. |
-| förskjutning | long | Förskjutning till teckensnittsdata i teckensnittssamlingen, se TTC‑huvud, Offset‑tabell i OpenType-teckensnittsfilspecifikationen |
+| offset | long | Förskjutning till teckensnittsdata i teckensnittssamling, se TTC-huvud, förskjutningstabell i OpenType-teckensnittsspecifikationen. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -106,7 +106,7 @@ public long getFontIndex()
 Hämtar teckensnittets index i TTC-teckensnittet.
 
 **Returns:**
-long - Teckensnittindex i TTC‑teckensnitt.
+long - Typsnittindex i TTC-typsnitt.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -116,7 +116,7 @@ public long getOffset()
 Hämtar förskjutning i strömmen.
 
 **Returns:**
-long - Förskjutning i strömmen.
+long - Offset i strömmen.
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()

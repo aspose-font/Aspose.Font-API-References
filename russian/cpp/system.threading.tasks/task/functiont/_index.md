@@ -4,7 +4,7 @@ linktitle: "FunctionT"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::FunctionT typedef. Внутренняя реализация. Не предназначено для пользовательского кода в C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /ru/cpp/system.threading.tasks/task/functiont/
 ---
 ## FunctionT typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.threading.tasks/task/functiont/
 Внутренняя реализация. Не предназначено для пользовательского кода.
 
 ```cpp
-using System::Threading::Tasks::Task::FunctionT =  std::function<void()>
+using System::Threading::Tasks::Task::FunctionT = std::function<void()>
 ```
 
 ## Примечания

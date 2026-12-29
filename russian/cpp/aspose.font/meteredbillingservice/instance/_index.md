@@ -1,5 +1,5 @@
 ---
-title: "Поле instance класса Aspose::Font::MeteredBillingService"
+title: "поле Aspose::Font::MeteredBillingService::instance"
 linktitle: "instance"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле instance класса Aspose::Font::MeteredBillingService в C++."

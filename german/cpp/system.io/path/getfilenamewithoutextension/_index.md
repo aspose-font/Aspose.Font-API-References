@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetFileNameWithoutExtension Methode"
 linktitle: "GetFileNameWithoutExtension"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::GetFileNameWithoutExtension Methode. Gibt den Namen ohne Erweiterung der Datei zurück, auf die der angegebene Pfad in C++ verweist."
+description: "System::IO::Path::GetFileNameWithoutExtension Methode. Gibt den Namen ohne Erweiterung der Datei zurück, auf die über den angegebenen Pfad in C++ verwiesen wird."
 type: docs
 weight: 700
 url: /de/cpp/system.io/path/getfilenamewithoutextension/
@@ -23,7 +23,7 @@ static String System::IO::Path::GetFileNameWithoutExtension(const String &path)
 
 ### ReturnValue
 
-Der Dateiname ohne Erweiterung
+Der Name der Datei ohne Erweiterung
 
 ## Siehe auch
 

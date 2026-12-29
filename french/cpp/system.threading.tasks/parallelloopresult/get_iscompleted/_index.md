@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted méthode"
+title: "Méthode System::Threading::Tasks::ParallelLoopResult::get_IsCompleted"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted méthode. Obtient si la boucle s'est exécutée jusqu'à son terme en C++."
+description: "Méthode System::Threading::Tasks::ParallelLoopResult::get_IsCompleted. Détermine si la boucle s'est exécutée jusqu'à son terme en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.threading.tasks/parallelloopresult/get_iscompleted/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/parallelloopresult/get_iscompleted/
 ## ParallelLoopResult::get_IsCompleted method
 
 
-Obtient si la boucle s'est exécutée jusqu'à son achèvement.
+Obtient si la boucle s'est exécutée jusqu'à son terme.
 
 ```cpp
 bool System::Threading::Tasks::ParallelLoopResult::get_IsCompleted()

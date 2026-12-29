@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/datetimeformatinfo/
 ## DateTimeFormatInfo::DateTimeFormatInfo constructor
 
 
-Standardkonstruktor, erstellt unveränderliche Formatinformationen.
+Standardkonstruktor, erstellt invariante Formatinformationen.
 
 ```cpp
 System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo()

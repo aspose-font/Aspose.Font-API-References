@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved method"
 linktitle: "get_BlockResolved"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved Methode. Gibt die nach der Kompilierung interpretierte Block-Wert zurück in C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved method. Gibt die nach der Kompilierung interpretierte Block-Wert-Interpretation in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_blockresolved/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/get_blockresolved/
 ## XmlSchemaElement::get_BlockResolved method
 
 
-Gibt die nach der Kompilierung erfolgte Interpretation des **Block**-Werts zurück.
+Gibt die Interpretation des **Block**-Wertes nach der Kompilierung zurück.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_BlockResolved()

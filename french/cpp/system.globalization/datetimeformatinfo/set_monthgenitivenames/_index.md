@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames méthode"
-linktitle: "définir_NomsMoisGénitifs"
+linktitle: "set_MonthGenitiveNames"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames méthode. Définit les noms des mois au génitif en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames méthode. Définit les noms de mois au génitif en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_monthgenitivenames/

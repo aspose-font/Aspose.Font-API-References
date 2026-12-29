@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_ClientCertificates طريقة"
 linktitle: "set_ClientCertificates"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_ClientCertificates طريقة. يضبط مجموعة الشهادات المرتبطة بالطلب الحالي في C++."
+description: "System::Net::HttpWebRequest::set_ClientCertificates طريقة. يحدد مجموعة الشهادات المرتبطة بالطلب الحالي في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.net/httpwebrequest/set_clientcertificates/
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_ClientCertificates(System::SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::With"
+title: "الطريقة System::With"
 linktitle: "With"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::With. تستنسخ سجل الإشارة وتطبّق الدالة المبدئية عليه في C++."
+description: "الطريقة System::With. تنسخ سجل المرجع وتطبق دالة التهيئة عليه في C++."
 type: docs
-weight: 40200
+weight: 42200
 url: /ar/cpp/system/with/
 ---
 ## System::With(const SharedPtr\<T\>\&, const A\&) method
 
 
-تستنسخ سجل الإشارة وتطبّق الدالة المبدئية عليه.
+ينسخ سجل المرجع ويطبق دالة التهيئة عليه.
 
 ```cpp
 template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &record, const A &initializer)
@@ -19,17 +19,17 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع السجل لاستنساخه. |
-| A | نوع الدالة المبدئية. |
+| T | نوع السجل للنسخ. |
+| أ | نوع دالة التهيئة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| سجل | const SharedPtr\<T\>\& | مؤشر مشترك إلى الكائن المراد استنساخه وتهيئته. |
-| المهيئ | const A\& | يتم تطبيق دالة التهيئة على نسخة السجل. |
+| سجل | const SharedPtr\<T\>\& | مؤشر مشترك إلى الكائن المراد نسخه وتهيئته. |
+| المُهيئ | const A\& | دالة التهيئة التي تُطبق على نسخة السجل. |
 
 ### ReturnValue
 
-مؤشر مشترك إلى السجل المستنسخ.
+مؤشر مشترك إلى السجل المنسوخ.
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 ## System::With(const T\&, const A\&) method
 
 
-ينسخ هيكل السجل ويطبق دالة المهيئ عليه.
+ينسخ سجل البنية ويطبق دالة التهيئة عليه.
 
 ```cpp
 template<typename T,typename A> T System::With(const T &record, const A &initializer)
@@ -49,16 +49,16 @@ template<typename T,typename A> T System::With(const T &record, const A &initial
 | معامل | الوصف |
 | --- | --- |
 | T | نوع السجل للنسخ. |
-| A | نوع الدالة المبدئية. |
+| أ | نوع دالة التهيئة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | سجل | const T\& | السجل للنسخ والتهيئة. |
-| المهيئ | const A\& | يتم تطبيق دالة التهيئة على نسخة السجل. |
+| المُهيئ | const A\& | تطبيق functor التهيئة على نسخة السجل. |
 
 ### ReturnValue
 
-السجل المنسوخ.
+تم نسخ السجل.
 
 ## انظر أيضًا
 

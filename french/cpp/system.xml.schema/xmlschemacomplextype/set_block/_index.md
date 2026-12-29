@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::set_Block méthode"
 linktitle: "set_Block"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_Block méthode. Définit l'attribut block en C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::set_Block méthode. Définit l’attribut block en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml.schema/xmlschemacomplextype/set_block/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_Block(XmlSchemaDerivationMet
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | MéthodeDeDérivationXmlSchema | La valeur à définir. |
+| valeur | XmlSchemaDerivationMethod | La valeur à définir. |
 
 ## Voir aussi
 

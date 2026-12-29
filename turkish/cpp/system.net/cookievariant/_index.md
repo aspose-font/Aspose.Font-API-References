@@ -1,29 +1,29 @@
 ---
 title: "System::Net::CookieVariant enum"
 linktitle: "CookieVariant"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::CookieVariant enum. C++'ta çerez spesifikasyonlarını sıralar."
 type: docs
-weight: 4200
+weight: 4300
 url: /tr/cpp/system.net/cookievariant/
 ---
 ## CookieVariant enum
 
 
-Çerez (cookie) spesifikasyonlarını numaralandırır.
+Çerez spesifikasyonlarını listeler.
 
 ```cpp
 enum class CookieVariant
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Bilinmiyor | 0 | Bilinmeyen çerez spesifikasyonu. |
-| Plain | 1 | Düz çerez spesifikasyonu. |
-| Rfc2109 | 2 | 'RFC 2109' çerez spesifikasyonu. |
-| Rfc2965 | 3 | 'RFC 2965' çerez spesifikasyonu. |
+| Unknown | 0 | Bilinmeyen çerez spesifikasyonu. |
+| Düz | 1 | Düz çerez spesifikasyonu. |
+| Rfc2109 | 2 | ‘RFC 2109’ çerez spesifikasyonu. |
+| Rfc2965 | 3 | ‘RFC 2965’ çerez spesifikasyonu. |
 | Varsayılan | n/a | Varsayılan değer 'Rfc2109' eşittir. |
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_IsNillable метод"
+title: "Метод System::Xml::Schema::XmlSchemaElement::get_IsNillable"
 linktitle: "get_IsNillable"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_IsNillable метод. Возвращает информацию, указывающую, может ли xsi:nil встречаться в данных экземпляра. Указывает, может ли явное значение nil быть назначено элементу в C++."
+description: "Метод System::Xml::Schema::XmlSchemaElement::get_IsNillable. Возвращает информацию, указывающую, может ли xsi:nil появляться в данных экземпляра. Указывает, может ли явное значение nil быть назначено элементу в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml.schema/xmlschemaelement/get_isnillable/

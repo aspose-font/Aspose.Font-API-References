@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlReader::get_NodeType"
+title: "System::Xml::XmlReader::get_NodeType méthode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::get_NodeType. Lorsqu'elle est remplacée dans une classe dérivée, elle obtient le type du nœud actuel en C++."
+description: "System::Xml::XmlReader::get_NodeType méthode. Lorsqu'elle est remplacée dans une classe dérivée, obtient le type du nœud actuel en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.xml/xmlreader/get_nodetype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/get_nodetype/
 ## XmlReader::get_NodeType method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient le type du nœud actuel.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient le type du nœud actuel.
 
 ```cpp
 virtual XmlNodeType System::Xml::XmlReader::get_NodeType()=0

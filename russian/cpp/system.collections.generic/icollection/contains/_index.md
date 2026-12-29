@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ICollection<T>::Contains(const T &ite
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 

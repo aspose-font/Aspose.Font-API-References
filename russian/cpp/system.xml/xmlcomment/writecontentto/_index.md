@@ -2,7 +2,7 @@
 title: "System::Xml::XmlComment::WriteContentTo метод"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlComment::WriteContentTo. Сохраняет всех дочерних узлов узла в указанный XmlWriter. Поскольку узлы комментариев не имеют дочерних элементов, этот метод не оказывает эффекта в C++."
+description: "System::Xml::XmlComment::WriteContentTo метод. Сохраняет всех дочерних узлов в указанный XmlWriter. Поскольку узлы комментариев не имеют дочерних элементов, этот метод не оказывает влияния в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlcomment/writecontentto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlcomment/writecontentto/
 ## XmlComment::WriteContentTo method
 
 
-Сохраняет всех дочерних узлов узла в указанный [XmlWriter](../../xmlwriter/). Поскольку узлы комментариев не имеют дочерних элементов, этот метод не оказывает эффекта.
+Сохраняет всех дочерних узлов в указанный [XmlWriter](../../xmlwriter/). Поскольку узлы комментариев не имеют дочерних элементов, этот метод не оказывает влияния.
 
 ```cpp
 void System::Xml::XmlComment::WriteContentTo(const SharedPtr<XmlWriter> &w) override
@@ -19,7 +19,7 @@ void System::Xml::XmlComment::WriteContentTo(const SharedPtr<XmlWriter> &w) over
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

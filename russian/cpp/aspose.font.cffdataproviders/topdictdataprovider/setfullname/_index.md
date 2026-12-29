@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfullname/
 Устанавливает строковое значение поля FullName и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля FullName |
+| value | const System::String\& | Значение для поля FullName |
 
 ### ReturnValue
 

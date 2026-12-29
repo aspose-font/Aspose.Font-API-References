@@ -1,6 +1,6 @@
 ---
 title: "System::IO::StringReader::Read طريقة"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
 description: "System::IO::StringReader::Read طريقة. يقرأ حرفًا واحدًا من الدفق في C++."
 type: docs
@@ -29,7 +29,7 @@ virtual int System::IO::StringReader::Read() override
 ## StringReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-يقرأ العدد المحدد من الأحرف من الدفق إلى مصفوفة الأحرف المحددة بدءًا من الموضع المحدد.
+يقرأ العدد المحدد من الأحرف من التدفق إلى مصفوفة الأحرف المحددة بدءًا من الموضع المحدد.
 
 ```cpp
 virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, int count) override
@@ -38,9 +38,9 @@ virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | مصفوفة الأحرف لكتابة الأحرف المقروءة من الدفق إليها |
-| الفهرس | int | فهرس يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int | عدد الأحرف التي يجب قراءتها من التدفق |
+| الذاكرة المؤقتة | ArrayPtr\<char_t\> | مصفوفة الأحرف لكتابة الأحرف المقروءة من الدفق إليها |
+| المؤشر | int | فهرس يبدأ من الصفر في **buffer** لتحديد موقع بدء الكتابة |
+| عدد | int | عدد الأحرف التي يجب قراءتها من الدفق |
 
 ### ReturnValue
 

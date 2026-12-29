@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable::GetAwaiter"
+title: "System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable::GetAwaiter méthode"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetAwaiter de la classe System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable en C++."

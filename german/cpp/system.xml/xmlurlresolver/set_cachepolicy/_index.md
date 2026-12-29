@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlurlresolver/set_cachepolicy/
 ## XmlUrlResolver::set_CachePolicy method
 
 
-Setzt die Cache-Richtlinie für das zugrunde liegende WebRequest-Objekt.
+Legt die Cache-Richtlinie für das zugrunde liegende WebRequest-Objekt fest.
 
 ```cpp
 void System::Xml::XmlUrlResolver::set_CachePolicy(const SharedPtr<Net::Cache::RequestCachePolicy> &value)

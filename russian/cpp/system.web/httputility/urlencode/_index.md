@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlEncode метод"
+title: "Метод System::Web::HttpUtility::UrlEncode"
 linktitle: "UrlEncode"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::UrlEncode метод. Кодирует фрагмент URI в C++."
+description: "Метод System::Web::HttpUtility::UrlEncode. Кодирует фрагмент URI в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.web/httputility/urlencode/
@@ -45,8 +45,8 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | байты | const System::ArrayPtr\<uint8_t\>\& | Фрагмент URI для кодирования. |
-| смещение | int32_t | Смещение в данном массиве байтов. |
-| count | int32_t | Количество байтов для чтения. |
+| смещение | int32_t | Смещение в указанном массиве байтов. |
+| count | int32_t | Количество байтов для чтения из. |
 
 ### ReturnValue
 
@@ -71,7 +71,7 @@ static String System::Web::HttpUtility::UrlEncode(String str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | String | Фрагмент URI для кодирования. |
+| str | Строка | Фрагмент URI для кодирования. |
 
 ### ReturnValue
 
@@ -95,7 +95,7 @@ static String System::Web::HttpUtility::UrlEncode(String str, const System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | String | Фрагмент URI для кодирования. |
+| str | Строка | Фрагмент URI для кодирования. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Кодировка для использования. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::Close"
+title: "System::Xml::XmlReader::Close metodo"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::Close. Quando sovrascritto in una classe derivata, modifica XmlReader::get_ReadState in ReadState::Closed in C++."
+description: "System::Xml::XmlReader::Close method. Quando sovrascritto in una classe derivata, modifica XmlReader::get_ReadState in ReadState::Closed in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlreader/close/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/close/
 ## XmlReader::Close method
 
 
-Quando sovrascritto in una classe derivata, modifica [XmlReader::get_ReadState](../get_readstate/) in [ReadState::Closed](../../readstate/).
+Quando sovrascritto in una classe derivata, modifica il [XmlReader::get_ReadState](../get_readstate/) in [ReadState::Closed](../../readstate/).
 
 ```cpp
 virtual void System::Xml::XmlReader::Close()

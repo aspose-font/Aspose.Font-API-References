@@ -2,9 +2,9 @@
 title: "System::Text::StringBuilder::set_Capacity méthode"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::StringBuilder::set_Capacity méthode. Définit la capacité actuelle du constructeur de chaîne en C++."
+description: "System::Text::StringBuilder::set_Capacity méthode. Définit la capacité actuelle du StringBuilder en C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /fr/cpp/system.text/stringbuilder/set_capacity/
 ---
 ## StringBuilder::set_Capacity method

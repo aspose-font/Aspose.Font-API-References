@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/rectanglef/get_bottom/
 ## RectangleF::get_Bottom method
 
 
-Возвращает координату y нижней стороны прямоугольника, представленного текущим объектом.
+Возвращает координату y нижней границы прямоугольника, представленного текущим объектом.
 
 ```cpp
 float System::Drawing::RectangleF::get_Bottom() const

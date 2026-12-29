@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::rbegin metodo"
+title: "Metodo System::Collections::Generic::LinkedList::rbegin"
 linktitle: "rbegin"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedList::rbegin metodo. Ottiene un iteratore inverso all'ultimo elemento della collezione qualificata come const (primo in ordine inverso) in C++."
+description: "Metodo System::Collections::Generic::LinkedList::rbegin. Ottiene un iteratore inverso all'ultimo elemento della collezione qualificata const (primo in ordine inverso) in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.collections.generic/linkedlist/rbegin/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/linkedlist/rbegin/
 ## LinkedList::rbegin() const method
 
 
-Ottiene un iteratore inverso all'ultimo elemento della raccolta qualificata const (primo in ordine inverso).
+Ottiene un iteratore inverso all'ultimo elemento della collezione qualificata come const (primo in ordine inverso).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() con
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'ultimo elemento nella lista collegata qualificata come const (primo in ordine inverso).
+Un iteratore inverso che punta all'ultimo elemento nella lista collegata qualificata const (primo in ordine inverso).
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore inverso che punta all'ultimo elemento nella lista collegata qualifi
 ## LinkedList::rbegin() method
 
 
-Ottiene un iteratore inverso all'ultimo elemento della raccolta (primo in ordine inverso).
+Ottiene un iteratore inverso all'ultimo elemento della collezione (primo in ordine inverso).
 
 ```cpp
 reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() noexcept

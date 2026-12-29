@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::AuthenticationHeaderValue::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetHashCode method. Аналог метода C# Object.GetHashCode() метод. Позволяет хешировать пользовательские объекты в C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http.headers/authenticationheadervalue/gethashcode/

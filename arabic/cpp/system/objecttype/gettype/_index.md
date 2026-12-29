@@ -2,7 +2,7 @@
 title: "طريقة System::ObjectType::GetType"
 linktitle: "GetType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectType::GetType. تنفّذ ترجمة typeof(). تحميل زائد للأنواع الأولية في C++."
+description: "طريقة System::ObjectType::GetType. تنفّذ ترجمة typeof(). تحميل زائد لـ Void في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/objecttype/gettype/
@@ -10,20 +10,110 @@ url: /ar/cpp/system/objecttype/gettype/
 ## ObjectType::GetType() method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد للأنواع الأولية.
+تنفّذ ترجمة typeof(). تحميل زائد لـ [Void](../../void/).
 
 ```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## انظر أيضًا
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+تنفّذ ترجمة typeof(). تحميل زائد لـ bool.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## انظر أيضًا
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+تنفّذ ترجمة typeof(). تحميل زائد لـ int64_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## انظر أيضًا
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+تنفّذ ترجمة typeof(). تحميل زائد لـ int32_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## انظر أيضًا
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+تنفّذ ترجمة typeof(). تحميل زائد لـ char16_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## انظر أيضًا
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+تنفّذ ترجمة typeof(). تحميل زائد لـ uint8_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## انظر أيضًا
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+ينفّذ ترجمة typeof(). نسخة مخصصة للهياكل والمؤشرات.
+
+```cpp
+template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع أولي. |
+| T | نوع بدائي. |
 
 ### ReturnValue
 
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف النوع المحدد.
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف البنية المحددة أو نوع المؤشر إذا تم استدعاؤها لـ [SmartPtr](../../smartptr/).
 
 ## انظر أيضًا
 
@@ -33,39 +123,16 @@ template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std:
 ## ObjectType::GetType() method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد لأنواع التعداد.
+ينفّذ ترجمة typeof(). تحميل زائد لـ MutlicastDelegate.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع أولي. |
-
-### ReturnValue
-
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف النوع المحدد.
-
-## انظر أيضًا
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-يُنفّذ ترجمة typeof(). تحميل زائد للهياكل والمؤشرات.
-
-```cpp
-template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | نوع أولي. |
+| T | نوع MutlicastDelegate. |
 
 ### ReturnValue
 
@@ -102,16 +169,16 @@ template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::Ty
 ## ObjectType::GetType() method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد لـMutlicastDelegate.
+ينفّذ ترجمة typeof(). نسخة مخصصة للهياكل والمؤشرات.
 
 ```cpp
-template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع MutlicastDelegate. |
+| T | نوع بدائي. |
 
 ### ReturnValue
 
@@ -125,20 +192,20 @@ template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::v
 ## ObjectType::GetType() method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد للهياكل والمؤشرات.
+ينفّذ ترجمة typeof(). نسخة مخصصة لأنواع التعداد.
 
 ```cpp
-template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع أولي. |
+| T | نوع بدائي. |
 
 ### ReturnValue
 
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف البنية المحددة أو نوع المؤشر إذا تم استدعاؤه لـ [SmartPtr](../../smartptr/).
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف النوع المحدد.
 
 ## انظر أيضًا
 
@@ -148,97 +215,30 @@ template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std
 ## ObjectType::GetType() method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد لـuint8_t.
+ينفّذ ترجمة typeof(). نسخة مخصصة للأنواع الأولية.
 
 ```cpp
-const System::TypeInfo & System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع بدائي. |
+
+### ReturnValue
+
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف النوع المحدد.
 
 ## انظر أيضًا
 
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-تنفّذ ترجمة typeof(). تحميل زائد لـ char16_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## انظر أيضًا
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-تنفّذ ترجمة typeof(). تحميل زائد لـ int32_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## انظر أيضًا
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-تنفّذ ترجمة typeof(). تحميل زائد لـ int64_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## انظر أيضًا
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-تنفّذ ترجمة typeof(). تحميل زائد لـ bool.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## انظر أيضًا
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-تنفّذ ترجمة typeof(). تحميل زائد لـ [Void](../../void/).
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## انظر أيضًا
-
-* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ObjectType::GetType(const String\&) method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد لنوع السلسلة.
+ينفّذ ترجمة typeof(). تحميل زائد لنوع string.
 
 ```cpp
 static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
@@ -247,7 +247,7 @@ static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع أولي. |
+| T | نوع بدائي. |
 
 ### ReturnValue
 
@@ -263,24 +263,24 @@ static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
 ## ObjectType::GetType(const T\&) method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد للمؤشرات الذكية.
+ينفّذ ترجمة typeof(). نسخة مخصصة للاستثناءات.
 
 ```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع كائن المؤشر. |
+| T | نوع [Exception](../../exception/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) للحصول على [TypeInfo](../../typeinfo/). |
+| obj | const T\& | [Object](../../object/) للحصول على [TypeInfo](../../typeinfo/) الخاص به. |
 
 ### ReturnValue
 
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف الصنف النهائي للكائن الممرَّر.
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف الفئة النهائية للكائن الممرّر.
 
 ## انظر أيضًا
 
@@ -290,7 +290,7 @@ template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::Ty
 ## ObjectType::GetType(const T\&) method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد للهياكل.
+ينفّذ ترجمة typeof(). نسخة مخصصة للهياكل.
 
 ```cpp
 template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSmartPtr<T>::value &&!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
@@ -303,11 +303,11 @@ template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSm
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) للحصول على [TypeInfo](../../typeinfo/). |
+| obj | const T\& | [Object](../../object/) للحصول على [TypeInfo](../../typeinfo/) الخاص به. |
 
 ### ReturnValue
 
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف الصنف النهائي للكائن الممرَّر.
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف الفئة النهائية للكائن الممرّر.
 
 ## انظر أيضًا
 
@@ -317,24 +317,24 @@ template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSm
 ## ObjectType::GetType(const T\&) method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد للاستثناءات.
+ينفّذ ترجمة typeof(). نسخة مخصصة للمؤشرات الذكية.
 
 ```cpp
-template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | [Exception](../../exception/) نوع. |
+| T | نوع كائن المؤشر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) للحصول على [TypeInfo](../../typeinfo/). |
+| obj | const T\& | [Object](../../object/) للحصول على [TypeInfo](../../typeinfo/) الخاص به. |
 
 ### ReturnValue
 
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف الصنف النهائي للكائن الممرَّر.
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف الفئة النهائية للكائن الممرّر.
 
 ## انظر أيضًا
 
@@ -344,34 +344,7 @@ template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSy
 ## ObjectType::GetType(const T) method
 
 
-يُنفّذ ترجمة typeof(). تحميل زائد للأنواع الأولية.
-
-```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | نوع أولي. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| obj | const T | متجاهل |
-
-### ReturnValue
-
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف نوع الكائن الممرَّر.
-
-## انظر أيضًا
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType(const T) method
-
-
-تنفيذ ترجمة typeof(). تحميل زائد لأنواع [Nullable](../../nullable/).
+تنفّذ ترجمة typeof(). تحميل زائد لـ أنواع [Nullable](../../nullable/).
 
 ```cpp
 template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
@@ -388,7 +361,34 @@ template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::Ty
 
 ### ReturnValue
 
-إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف نوع الكائن الممرَّر.
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف نوع الكائن الممرّر.
+
+## انظر أيضًا
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType(const T) method
+
+
+ينفّذ ترجمة typeof(). نسخة مخصصة للأنواع الأولية.
+
+```cpp
+template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع بدائي. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| obj | const T | متجاهل |
+
+### ReturnValue
+
+إشارة ثابتة إلى بنية [TypeInfo](../../typeinfo/) التي تصف نوع الكائن الممرّر.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Xml::Serialization::XmlSerializer::WsdlTypesNamespace"
+title: "champ WsdlTypesNamespace de System::Xml::Serialization::XmlSerializer"
 linktitle: "WsdlTypesNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Xml::Serialization::XmlSerializer::WsdlTypesNamespace. Nom d'espace de noms des types WSDL en C++."
+description: "champ WsdlTypesNamespace de System::Xml::Serialization::XmlSerializer. Nom de l'espace de noms des types WSDL en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.serialization/xmlserializer/wsdltypesnamespace/

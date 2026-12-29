@@ -19,7 +19,7 @@ virtual int System::Globalization::RegionInfo::get_GeoId() const
 
 ### ReturnValue
 
-32-битный уникальный идентификатор.
+32‑битный уникальный идентификатор.
 
 ## См. также
 

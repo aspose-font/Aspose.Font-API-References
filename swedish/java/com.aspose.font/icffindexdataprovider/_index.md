@@ -3,7 +3,7 @@ title: "ICffIndexDataProvider"
 second_title: "Aspose.Font för Java API-referens"
 description: "Grundläggande gränssnitt för åtkomst till INDEX-strukturer i CFF-typsnitt."
 type: docs
-weight: 120
+weight: 131
 url: /sv/java/com.aspose.font/icffindexdataprovider/
 ---```
 public interface ICffIndexDataProvider

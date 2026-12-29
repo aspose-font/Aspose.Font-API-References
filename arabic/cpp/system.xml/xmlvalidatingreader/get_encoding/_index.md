@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Encoding طريقة"
+title: "System::Xml::XmlValidatingReader::get_Encoding method"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_Encoding طريقة. تُرجع سمة الترميز للمستند في C++."
+description: "System::Xml::XmlValidatingReader::get_Encoding method. يعيد سمة الترميز للوثيقة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_encoding/

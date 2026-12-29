@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_ietflanguagetag/
 ## CultureInfo::get_IetfLanguageTag method
 
 
-Restituisce il nome RFC 4646 per una lingua.
+Ottiene il nome RFC 4646 per una lingua.
 
 ```cpp
 String System::Globalization::CultureInfo::get_IetfLanguageTag() const

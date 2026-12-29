@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/asciiencoding/asciiencoding/
 ## ASCIIEncoding::ASCIIEncoding constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::ASCIIEncoding::ASCIIEncoding()

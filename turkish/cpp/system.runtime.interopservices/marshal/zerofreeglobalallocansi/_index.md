@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi yöntemi"
+title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi metodu"
 linktitle: "ZeroFreeGlobalAllocAnsi"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi yöntemi. C++'ta SecureStringToGlobalAllocAnsi yöntemiyle ayrılan yönetilmeyen dize işaretçisini serbest bırakır."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi metodu. C++'de SecureStringToGlobalAllocAnsi metodu kullanılarak ayrılan yönetilmeyen dize işaretçisini serbest bırakır."
 type: docs
-weight: 2100
+weight: 2400
 url: /tr/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocansi/
 ---
 ## Marshal::ZeroFreeGlobalAllocAnsi method

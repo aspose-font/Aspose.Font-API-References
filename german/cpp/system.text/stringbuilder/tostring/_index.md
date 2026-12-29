@@ -2,15 +2,15 @@
 title: "System::Text::StringBuilder::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Text::StringBuilder::ToString Methode. Erhält die aktuell im Builder enthaltene Zeichenkette in C++."
+description: "System::Text::StringBuilder::ToString Methode. Gibt die aktuell im Builder enthaltene Zeichenkette in C++ zurück."
 type: docs
-weight: 1800
+weight: 1900
 url: /de/cpp/system.text/stringbuilder/tostring/
 ---
 ## StringBuilder::ToString() const method
 
 
-Ermittelt die derzeit im Builder enthaltene Zeichenkette.
+Gibt die aktuell im Builder enthaltene Zeichenkette zurück.
 
 ```cpp
 String System::Text::StringBuilder::ToString() const override
@@ -30,7 +30,7 @@ String System::Text::StringBuilder::ToString() const override
 ## StringBuilder::ToString(int, int) const method
 
 
-Ermittelt die derzeit im Builder enthaltene Teilzeichenkette.
+Gibt die aktuell im Builder enthaltene Teilzeichenfolge zurück.
 
 ```cpp
 String System::Text::StringBuilder::ToString(int startIndex, int length) const

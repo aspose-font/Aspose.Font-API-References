@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_DashPattern méthode"
+title: "Méthode System::Drawing::Pen::set_DashPattern"
 linktitle: "set_DashPattern"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::set_DashPattern méthode. Définit un tableau spécifiant le motif de tirets personnalisé dans une ligne pointillée. Le tableau est composé de nombres qui indiquent les longueurs des tirets et des espaces alternés en C++."
+description: "Méthode System::Drawing::Pen::set_DashPattern. Définit un tableau spécifiant le motif de tirets personnalisé dans une ligne pointillée. Le tableau est composé de nombres qui indiquent les longueurs des tirets et des espaces alternés en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.drawing/pen/set_dashpattern/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/set_dashpattern/
 ## Pen::set_DashPattern method
 
 
-Définit un tableau spécifiant un motif de tirets personnalisé dans une ligne en pointillés. Le tableau est composé de nombres qui indiquent les longueurs des tirets et espaces alternés.
+Définit un tableau spécifiant un motif de tirets personnalisé dans une ligne pointillée. Le tableau est composé de nombres qui indiquent les longueurs des tirets et des espaces alternés.
 
 ```cpp
 void System::Drawing::Pen::set_DashPattern(const System::ArrayPtr<float> &value)

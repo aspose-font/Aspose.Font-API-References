@@ -3,7 +3,7 @@ title: "TtfCMapTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla cmap del archivo de fuente TTF."
 type: docs
-weight: 89
+weight: 97
 url: /es/java/com.aspose.font/ttfcmaptable/
 ---
 **Inheritance:**
@@ -18,12 +18,12 @@ Representa la tabla "cmap" del archivo de fuente TTF.
 | Método | Descripción |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [findUnicodeTable()](#findUnicodeTable--) | Busca y devuelve el CMap Unicode. |
-| [getAllSubtables()](#getAllSubtables--) | Devuelve todas las subtablas de la tabla CMap. |
+| [findUnicodeTable()](#findUnicodeTable--) | Busca y devuelve el CMap unicode. |
+| [getAllSubtables()](#getAllSubtables--) | Devuelve todas las \_subtables de la tabla CMap. |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Devuelve las subtablas CMap para planformId y platformSpecificId. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Devuelve las \_subtables del CMap para planformId y platformSpecificId. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -53,7 +53,7 @@ public TtfCMapFormatBaseTable findUnicodeTable()
 ```
 
 
-Busca y devuelve el CMap Unicode. Si hay un CMap ucs-4, lo devuelve primero; de lo contrario, devuelve cualquier CMap Unicode que pueda encontrar.
+Busca y devuelve el CMap unicode. Si hay un CMap ucs-4, lo devuelve primero; de lo contrario, devuelve cualquier CMap unicode que pueda encontrar.
 
 **Returns:**
 [TtfCMapFormatBaseTable](../../com.aspose.font/ttfcmapformatbasetable) - Unicode subtable.
@@ -63,7 +63,7 @@ public TtfCMapTable.TtfCMapSubtableDescription[] getAllSubtables()
 ```
 
 
-Devuelve todas las subtablas de la tabla CMap.
+Devuelve todas las \_subtables de la tabla CMap.
 
 **Returns:**
 com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - matriz de objetos TtfCmapSubtableDescription
@@ -83,36 +83,36 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getPlatformTables(int platformId, int platformSpecificId) {#getPlatformTables-int-int-}
 ```
 public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSpecificId)
 ```
 
 
-Devuelve las subtablas CMap para planformId y platformSpecificId.
+Devuelve las \_subtables del CMap para planformId y platformSpecificId.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| platformId | int | Id de plataforma. |
-| platformSpecificId | int | Id de codificación específica de la plataforma. |
+| platformId | int | Identificador de plataforma. |
+| platformSpecificId | int | Identificador de codificación específico de la plataforma. |
 
 **Returns:**
-com.aspose.font.TtfCMapFormatBaseTable[] - subtablas CMap.
+com.aspose.font.TtfCMapFormatBaseTable[] - subtablas CMap \_subtables.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

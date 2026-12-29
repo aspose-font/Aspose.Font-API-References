@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Image::get_Size"
+title: "System::Drawing::Image::get_Size طريقة"
 linktitle: "get_Size"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::get_Size. تُرجع كائن Size يمثل عرض وارتفاع الصورة بالبكسل في C++."
+description: "System::Drawing::Image::get_Size طريقة. تُرجع كائن Size يمثل عرض وارتفاع الصورة بالبكسل في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing/image/get_size/

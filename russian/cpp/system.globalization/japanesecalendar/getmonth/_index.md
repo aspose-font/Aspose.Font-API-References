@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/japanesecalendar/getmonth/
 ## JapaneseCalendar::GetMonth method
 
 
-Получает месяц для указанной точки во времени.
+Возвращает месяц для указанного момента времени.
 
 ```cpp
 int System::Globalization::JapaneseCalendar::GetMonth(DateTime time) const override

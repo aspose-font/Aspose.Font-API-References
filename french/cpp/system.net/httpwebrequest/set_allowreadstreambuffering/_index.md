@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::set_AllowReadStreamBuffering méthode"
-linktitle: "définir_AutoriserMiseEnTamponLectureFlux"
+linktitle: "set_AllowReadStreamBuffering"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::set_AllowReadStreamBuffering méthode. Définit une valeur indiquant si les données reçues de la ressource doivent être mises en mémoire tampon en C++."
 type: docs

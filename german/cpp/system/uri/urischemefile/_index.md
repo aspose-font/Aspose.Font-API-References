@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/urischemefile/
 ## UriSchemeFile field
 
 
-Gibt an, dass das [Uri](../) ein Zeiger auf eine Datei ist.
+Gibt an, dass die [Uri](../) ein Zeiger auf eine Datei ist.
 
 ```cpp
 static const String System::Uri::UriSchemeFile

@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/cultureinfo/get_nativename/
 ## CultureInfo::get_NativeName method
 
 
-Получает родное название культуры.
+Получает родное имя культуры.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_NativeName() const

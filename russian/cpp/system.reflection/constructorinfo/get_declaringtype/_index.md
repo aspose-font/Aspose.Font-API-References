@@ -2,7 +2,7 @@
 title: "System::Reflection::ConstructorInfo::get_DeclaringType метод"
 linktitle: "get_DeclaringType"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::ConstructorInfo::get_DeclaringType метод. Возвращает класс, объявляющий данный член. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::Reflection::ConstructorInfo::get_DeclaringType метод. Получает класс, объявляющий этот член. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.reflection/constructorinfo/get_declaringtype/

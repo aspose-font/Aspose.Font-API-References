@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::Remove метод"
-linktitle: "Удалить"
+title: "Метод System::Net::WebHeaderCollection::Remove"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::Remove метод. Удаляет указанный заголовок запроса''s в C++."
+description: "Метод System::Net::WebHeaderCollection::Remove. Удаляет указанный заголовок запроса в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net/webheadercollection/remove/
@@ -59,7 +59,7 @@ void System::Net::WebHeaderCollection::Remove(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 
 ## См. также
 

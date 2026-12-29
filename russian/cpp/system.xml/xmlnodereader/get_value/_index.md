@@ -32,9 +32,9 @@ String System::Xml::XmlNodeReader::get_Value() override
 | Comment | Содержимое комментария. |
 | DocumentType | Внутреннее подмножество. |
 | ProcessingInstruction | Весь контент, за исключением цели. |
-| SignificantWhitespace | Пробелы между разметкой в модели смешанного контента. |
+| SignificantWhitespace | Пробельные символы между разметкой в модели смешанного контента. |
 | Text | Содержимое текстового узла. |
-| Whitespace | Пробелы между разметкой. |
+| Whitespace | Пробельные символы между разметкой. |
 | XmlDeclaration | Содержимое декларации. |
 
 ## См. также

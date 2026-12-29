@@ -20,14 +20,14 @@ class RijndaelCryptoProvider : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [Decrypt](./decrypt/)(System::SharedPtr\<System::IO::Stream\>) | Déchiffre un flux. |
-| [Encrypt](./encrypt/)(System::SharedPtr\<System::IO::Stream\>) | Chiffre un flux. |
+| [Decrypt](./decrypt/)(const System::SharedPtr\<System::IO::Stream\>\&) | Déchiffre un flux. |
+| [Encrypt](./encrypt/)(const System::SharedPtr\<System::IO::Stream\>\&) | Chiffre un flux. |
 | [get_IV](./get_iv/)() const | Obtient la valeur du vecteur. |
 | [get_Mode](./get_mode/)() const | Obtient le mode de chiffrement (CBC, ECB). |
 | [get_Padding](./get_padding/)() const | Obtient le drapeau de remplissage. |
-| [InitKey](./initkey/)(System::ArrayPtr\<uint8_t\>) | Initialise l'expansion de la clé. |
+| [InitKey](./initkey/)(const System::ArrayPtr\<uint8_t\>\&) | Initialise l'expansion de clé. |
 | [RijndaelCryptoProvider](./rijndaelcryptoprovider/)() |  |
-| [set_IV](./set_iv/)(System::ArrayPtr\<uint8_t\>) | Définit la valeur du vecteur. |
+| [set_IV](./set_iv/)(const System::ArrayPtr\<uint8_t\>\&) | Définit la valeur du vecteur. |
 | [set_Mode](./set_mode/)(System::Security::Cryptography::CipherMode) | Définit le mode de chiffrement (CBC, ECB). |
 | [set_Padding](./set_padding/)(bool) | Définit le drapeau de remplissage. |
 ## Voir aussi

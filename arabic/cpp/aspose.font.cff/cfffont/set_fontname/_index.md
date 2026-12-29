@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/set_fontname/
 ## CffFont::set_FontName method
 
 
-يضبط اسم واجهة [Font](../../../aspose.font/font/) .
+يضبط اسم واجهة [Font](../../../aspose.font/font/)
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_FontName(System::String value) override

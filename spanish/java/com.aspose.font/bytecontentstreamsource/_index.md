@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa una fuente de flujo basada en _content stream."
+description: "Representa una fuente de flujo basada en el flujo _content."
 type: docs
 weight: 17
 url: /es/java/com.aspose.font/bytecontentstreamsource/
@@ -17,7 +17,7 @@ Representa una fuente de flujo basada en el flujo \_content.
 
 | Constructor | Descripción |
 | --- | --- |
-| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Inicializa un nuevo objeto ByteContentStreamSource. |
+| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Inicializa un nuevo objeto  ByteContentStreamSource . |
 ## Métodos
 
 | Método | Descripción |
@@ -25,10 +25,10 @@ Representa una fuente de flujo basada en el flujo \_content.
 | [deepClone()](#deepClone--) | Clona el objeto ByteContentStreamSource. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontStream()](#getFontStream--) | Devuelve el flujo del archivo de fuente. |
+| [getFontStream()](#getFontStream--) | Devuelve el flujo de archivo de fuente. |
 | [getOffset()](#getOffset--) | Obtiene el desplazamiento dentro de la fuente. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Los herederos pueden evitar que el flujo se cierre. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Los herederos pueden impedir que el flujo se cierre. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setOffset(long value)](#setOffset-long-) | Establece el desplazamiento dentro de la fuente. |
@@ -42,7 +42,7 @@ public ByteContentStreamSource(byte[] fileContent)
 ```
 
 
-Inicializa un nuevo objeto ByteContentStreamSource.
+Inicializa un nuevo objeto  ByteContentStreamSource .
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -90,10 +90,10 @@ public InputStream getFontStream()
 ```
 
 
-Devuelve el flujo del archivo de fuente. No olvides cerrar el flujo después de usarlo.
+Devuelve el flujo de archivo de fuente. No olvides cerrar el flujo después de usarlo.
 
 **Returns:**
-java.io.InputStream - Flujo del archivo de fuente.
+java.io.InputStream - Flujo de archivo de fuente.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -120,10 +120,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Los herederos pueden evitar que el flujo se cierre. Devuelve verdadero si la fuente de flujo desea que el flujo se cierre después de su uso. De lo contrario, devuelve falso.
+Los herederos pueden impedir que el flujo se cierre. Devuelve true si la fuente del flujo desea que el flujo se cierre después de su uso. De lo contrario, devuelve false.
 
 **Returns:**
-boolean - Verdadero si la fuente de flujo desea que el flujo se cierre después de su uso, de lo contrario falso.
+boolean - True si la fuente del flujo desea que el flujo se cierre después de su uso, de lo contrario false.
 ### notify() {#notify--}
 ```
 public final native void notify()

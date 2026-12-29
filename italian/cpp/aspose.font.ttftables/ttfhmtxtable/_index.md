@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable classe"
+title: "Aspose::Font::TtfTables::TtfHmtxTable class"
 linktitle: "TtfHmtxTable"
 second_title: "Aspose.Font per C++"
-description: "classe Aspose::Font::TtfTables::TtfHmtxTable. Rappresenta la tabella \"hmtx\" del file Font TTF in C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable class. Rappresenta la tabella \"hmtx\" del file Font TTF in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/
@@ -24,9 +24,9 @@ class TtfHmtxTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Metodo | Descrizione |
 | --- | --- |
-| [get_AdditionalAdvanceWidth](./get_additionaladvancewidth/)() | Nella tabella hmtx possono verificarsi casi in cui il numero totale di glifi non è uguale a hhea.numberOfHMetrics. Per questi casi la tabella hmtx contiene un array aggiuntivo 'leftSideBearing' che corrisponde alla proprietà [LeftSidebearings](../). Tuttavia i glifi con indici da hhea.numOfLongHorMetrics a maxp.numGlyphs hanno anche larghezze. E queste larghezze, secondo la specifica per la tabella hmtx, hanno i seguenti valori: "Qui l'advanceWidth è considerato uguale all'advanceWidth per l'ultima voce sopra". |
+| [get_AdditionalAdvanceWidth](./get_additionaladvancewidth/)() | Nella tabella hmtx possono verificarsi casi in cui il numero totale di glifi non è uguale a hhea.numberOfHMetrics. Per questi casi la tabella hmtx contiene un array aggiuntivo 'leftSideBearing' che corrisponde alla proprietà [LeftSidebearings](../). Tuttavia i glifi con indici da hhea.numOfLongHorMetrics a maxp.numGlyphs hanno anche larghezze. E queste larghezze, secondo la specifica per la tabella hmtx, hanno i seguenti valori: "Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above". |
 | [get_HMetrics](./get_hmetrics/)() | Ottiene le metriche orizzontali. |
-| [get_LeftSidebearings](./get_leftsidebearings/)() | Ottiene le sporgenze laterali sinistre. |
+| [get_LeftSidebearings](./get_leftsidebearings/)() | Ottiene i left side bearings. |
 | static [get_Tag](./get_tag/)() | Ottiene il tag della tabella. |
 ## Vedi anche
 

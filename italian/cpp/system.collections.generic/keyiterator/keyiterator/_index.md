@@ -19,8 +19,8 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| iteratore | const typename Dict::map_t::const_iterator\\& | Iteratore da tenere. |
-| end | const typename Dict::map_t::const_iterator\\& | Iteratore alla fine del contenitore. |
+| iteratore | const typename Dict::map_t::const_iterator\& | Iteratore da mantenere. |
+| end | const typename Dict::map_t::const_iterator\& | Iteratore alla fine del contenitore. |
 
 ## Vedi anche
 
@@ -39,11 +39,10 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| altro | KeyIterator\\&& | Iteratore da cui spostare i dati. |
+| altro | KeyIterator\&& | Iteratore da cui spostare i dati. |
 
 ## Vedi anche
 
-* Class [KeyIterator](../)
 * Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,8 +58,8 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(typename Dict::map_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| iteratore | typename Dict::map_t::const_iterator\\&& | Iteratore da tenere. |
-| end | typename Dict::map_t::const_iterator\\&& | Iteratore alla fine del contenitore. |
+| iteratore | typename Dict::map_t::const_iterator\&& | Iteratore da mantenere. |
+| end | typename Dict::map_t::const_iterator\&& | Iteratore alla fine del contenitore. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_LightSalmon metodu"
 linktitle: "get_LightSalmon"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LightSalmon metodu. C++'de onaltılık gösterimde ARGB değeri #FFFFA07A olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LightSalmon metodu. #FFFFA07A hexadecimal gösteriminde ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 9200
 url: /tr/cpp/system.drawing/color/get_lightsalmon/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_lightsalmon/
 ## Color::get_LightSalmon method
 
 
-ARGB değeri onaltılık gösterimde #FFFFA07A olan bir rengi döndürür.
+#FFFFA07A hexadecimal gösteriminde ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_LightSalmon()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSalmon()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

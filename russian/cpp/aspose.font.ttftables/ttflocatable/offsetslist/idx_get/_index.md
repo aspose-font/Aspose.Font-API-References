@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get метод"
+title: "метод Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get метод. Получает смещение по индексу в C++."
+description: "метод Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get. Получает смещение по индексу в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttflocatable/offsetslist/idx_get/

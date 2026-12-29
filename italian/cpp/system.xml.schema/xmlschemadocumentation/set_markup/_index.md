@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup method"
+title: "Metodo System::Xml::Schema::XmlSchemaDocumentation::set_Markup"
 linktitle: "set_Markup"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup method. Imposta un array di oggetti XmlNode che rappresentano i nodi figlio della documentazione in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaDocumentation::set_Markup. Imposta un array di oggetti XmlNode che rappresentano i nodi figlio della documentazione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemadocumentation/set_markup/

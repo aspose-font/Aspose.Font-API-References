@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::DSA::Create"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSA::Create method. Создает реализацию алгоритма DSA по умолчанию в C++."
+description: "Метод System::Security::Cryptography::DSA::Create. Создает реализацию алгоритма DSA по умолчанию в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography/dsa/create/
@@ -25,7 +25,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../)
-* Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const DSAParameters\&) method
@@ -40,12 +39,11 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | const DSAParameters\& | Параметры алгоритма [DSA](../). |
+| parameters | const DSAParameters\& | Параметры для алгоритма [DSA](../). |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -70,7 +68,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -92,7 +89,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_si
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

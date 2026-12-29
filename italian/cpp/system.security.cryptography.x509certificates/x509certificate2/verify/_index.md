@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify method"
-linktitle: "Verifica"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify metodo"
+linktitle: "Verify"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify method. Verifica la catena di certificati in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify metodo. Verifica la catena del certificato in C++."
 type: docs
-weight: 3000
+weight: 2400
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/verify/
 ---
 ## X509Certificate2::Verify method

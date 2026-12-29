@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::DynamicWeakPtr::DynamicWeakPtr."
+title: "System::DynamicWeakPtr::DynamicWeakPtr costruttore"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::DynamicWeakPtr::DynamicWeakPtr. Costruisce per copia il puntatore intelligente in C++."
+description: "System::DynamicWeakPtr::DynamicWeakPtr costruttore. Copia-costruisce il puntatore intelligente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/dynamicweakptr/dynamicweakptr/
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | const DynamicWeakPtr_\& | Smart pointer da cui copiare le informazioni del puntato. |
+| ptr | const DynamicWeakPtr_\& | Puntatore intelligente da cui copiare le informazioni del puntato. |
 
 ## Vedi anche
 
@@ -39,15 +39,14 @@ template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPt
 
 | Parametro | Descrizione |
 | --- | --- |
-| Q | Tipo dell'oggetto puntato dal puntatore di origine. |
+| Q | Tipo dell'oggetto puntato dal puntatore sorgente. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Smart pointer da cui copiare le informazioni del puntato. |
+| x | const SmartPtr\<Q\>\& | Puntatore intelligente da cui copiare le informazioni del puntato. |
 
 ## Vedi anche
 
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +62,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Smart pointer da cui copiare le informazioni del puntato. |
+| ptr | const SmartPtr_\& | Puntatore intelligente da cui copiare le informazioni del puntato. |
 
 ## Vedi anche
 
@@ -83,7 +82,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(Pointee_ *object
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oggetto | Pointee_ * | Pointee. |
+| oggetto | Pointee_ * | Puntato. |
 
 ## Vedi anche
 
@@ -103,7 +102,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Smart pointer da cui spostare le informazioni del puntato. Diventa inutilizzabile dopo la chiamata. |
+| x | SmartPtr_\&& | Puntatore intelligente da cui spostare le informazioni del puntato. Diventa inutilizzabile dopo la chiamata. |
 
 ## Vedi anche
 

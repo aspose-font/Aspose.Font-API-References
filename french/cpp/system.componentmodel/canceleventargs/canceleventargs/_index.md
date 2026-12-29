@@ -2,7 +2,7 @@
 title: "Constructeur System::ComponentModel::CancelEventArgs::CancelEventArgs"
 linktitle: "CancelEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::ComponentModel::CancelEventArgs::CancelEventArgs. Constructeur ; définit la propriété Cancel sur false en C++."
+description: "Constructeur System::ComponentModel::CancelEventArgs::CancelEventArgs. Constructeur ; définit la propriété Cancel à false en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.componentmodel/canceleventargs/canceleventargs/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.componentmodel/canceleventargs/canceleventargs/
 ## CancelEventArgs::CancelEventArgs() constructor
 
 
-Constructeur ; définit la propriété Cancel à false.
+Constructeur ; définit la propriété Cancel à false.
 
 ```cpp
 System::ComponentModel::CancelEventArgs::CancelEventArgs()
@@ -33,7 +33,7 @@ System::ComponentModel::CancelEventArgs::CancelEventArgs(bool cancel)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| cancel | bool | Valeur de la propriété Cancel. |
+| annuler | bool | Valeur de la propriété Cancel. |
 ## Remarques
 
 

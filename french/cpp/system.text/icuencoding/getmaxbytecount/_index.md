@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUEncoding::GetMaxByteCount"
+title: "System::Text::ICUEncoding::GetMaxByteCount méthode"
 linktitle: "GetMaxByteCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUEncoding::GetMaxByteCount. Obtient le nombre maximal d'octets nécessaires pour encoder un nombre spécifié de caractères en C++."
+description: "System::Text::ICUEncoding::GetMaxByteCount méthode. Obtient le nombre maximal d'octets nécessaires pour encoder un nombre spécifié de caractères en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text/icuencoding/getmaxbytecount/
@@ -23,7 +23,7 @@ int System::Text::ICUEncoding::GetMaxByteCount(int char_count) override
 
 ### ReturnValue
 
-Nombre d’octets suffisant pour encoder toute chaîne d’une longueur de caractères donnée.
+Nombre d'octets suffisants pour encoder toute chaîne de longueur de caractères donnée.
 
 ## Voir aussi
 

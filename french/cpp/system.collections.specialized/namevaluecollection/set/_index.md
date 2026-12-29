@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Set méthode"
+title: "Méthode System::Collections::Specialized::NameValueCollection::Set"
 linktitle: "Set"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::Set méthode. Définit la valeur d'une entrée en C++."
+description: "Méthode System::Collections::Specialized::NameValueCollection::Set. Définit la valeur d’une entrée en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.collections.specialized/namevaluecollection/set/

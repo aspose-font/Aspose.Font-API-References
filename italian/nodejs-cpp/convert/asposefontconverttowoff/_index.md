@@ -22,14 +22,14 @@ function AsposeFontConvertToWOFF(
 | fileName | string | Nome file. |
 | fontType | FontType | Tipo di Font da convertire. |
 
-### Valore restituito
+### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
-|  | errorCode | codice errore (0 nessun errore) |
+|  | errorCode | errore di codice (0 nessun errore) |
 |  | errorText | errore di testo ("" nessun errore) |
-|  | fileNameResult | nome file risultato |
+|  | fileNameResult | nome file del risultato |
 
 ### Esempi
 

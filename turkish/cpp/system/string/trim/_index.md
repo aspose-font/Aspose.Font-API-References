@@ -1,10 +1,10 @@
 ---
 title: "System::String::Trim yöntemi"
 linktitle: "Kırp"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::String::Trim yöntemi. C++'da dizeyi baştan ve sondan tüm boşluk karakterlerini kaldırır."
 type: docs
-weight: 5800
+weight: 5900
 url: /tr/cpp/system/string/trim/
 ---
 ## String::Trim() const method
@@ -23,7 +23,6 @@ String System::String::Trim() const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Kaldırma sonucu.
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(const ArrayPtr\<char_t\>\&) const method
@@ -63,7 +61,7 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | Kaldırılacak karakterlerin [Array](../../array/) dizisi. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) kaldırılacak karakterler. |
 
 ### ReturnValue
 
@@ -71,7 +69,6 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::Trim(const String &anyOf) const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

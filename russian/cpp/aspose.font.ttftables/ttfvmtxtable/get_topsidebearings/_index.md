@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings метод"
 linktitle: "get_TopSideBearings"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings метод. Получает верхние боковые отступы. Массив верхних боковых отступов глифов в C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings метод. Получает верхние боковые отступы. Массив верхних боковых отступов глифа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfvmtxtable/get_topsidebearings/

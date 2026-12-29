@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Decimal::operator bool"
-linktitle: "opérateur bool"
+title: "System::Decimal::operator bool méthode"
+linktitle: "operator bool"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Decimal::operator bool. Convertit la valeur représentée par l'objet actuel en une valeur booléenne en C++."
+description: "System::Decimal::operator bool méthode. Convertit la valeur représentée par l'objet actuel en une valeur booléenne en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/decimal/operatorbool/

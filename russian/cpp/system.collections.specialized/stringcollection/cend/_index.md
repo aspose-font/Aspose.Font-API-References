@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::cend метод"
 linktitle: "cend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::cend метод. Возвращает итератор на элемент, следующий за последним элементом контейнера. Этот элемент служит заполнителем; попытка доступа к нему приводит к неопределённому поведению в C++."
+description: "System::Collections::Specialized::StringCollection::cend метод. Возвращает итератор на элемент, следующий за последним элементом контейнера. Этот элемент служит заполнителем; попытка доступа к нему приводит к неопределенному поведению в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.specialized/stringcollection/cend/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/cend/
 ## StringCollection::cend method
 
 
-Возвращает итератор на элемент, следующий за последним элементом контейнера. Этот элемент служит заполнительным; попытка доступа к нему приводит к неопределённому поведению.
+Возвращает итератор к элементу, следующему за последним элементом контейнера. Этот элемент служит заполнителем; попытка доступа к нему приводит к неопределённому поведению.
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::cend() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::cend() const 
 
 ### ReturnValue
 
-Итератор, указывающий на теоретический константный элемент, расположенный после последнего элемента контейнера.
+Итератор, указывающий на теоретический const‑квалифицированный элемент, расположенный после последнего элемента контейнера.
 
 ## См. также
 

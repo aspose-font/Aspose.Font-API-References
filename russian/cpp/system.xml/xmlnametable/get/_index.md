@@ -19,8 +19,8 @@ virtual const String & System::Xml::XmlNameTable::Get(const ArrayPtr<char16_t> &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий имя для поиска. |
-| смещение | int32_t | Нулевой индекс в массиве, указывающий первый символ имени. |
+| массив | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий имя для поиска. |
+| смещение | int32_t | Индекс в массиве, начинающийся с нуля, указывающий первый символ имени. |
 | длина | int32_t | Количество символов в имени. |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ virtual const String & System::Xml::XmlNameTable::Get(const String &array)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const String\& | Имя для поиска. |
+| массив | const String\& | Имя для поиска. |
 
 ### ReturnValue
 

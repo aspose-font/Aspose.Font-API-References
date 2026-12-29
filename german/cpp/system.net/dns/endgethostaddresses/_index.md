@@ -2,7 +2,7 @@
 title: "System::Net::Dns::EndGetHostAddresses-Methode"
 linktitle: "EndGetHostAddresses"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Dns::EndGetHostAddresses-Methode. Wartet, bis die angegebene asynchrone Operation zur Erstellung einer neuen Instanz der IPHostEntry-Klasse in C++ abgeschlossen ist."
+description: "System::Net::Dns::EndGetHostAddresses-Methode. Wartet, bis die angegebene asynchrone Operation zur Erstellung einer neuen IPHostEntry-Klasseninstanz in C++ abgeschlossen ist."
 type: docs
 weight: 500
 url: /de/cpp/system.net/dns/endgethostaddresses/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dns/endgethostaddresses/
 ## Dns::EndGetHostAddresses method
 
 
-Wartet, bis die angegebene asynchrone Operation zur Erstellung einer neuen IPHostEntry-class-Instanz abgeschlossen ist.
+Wartet, bis die angegebene asynchrone Operation zum Erstellen einer neuen IPHostEntry-Klasse-Instanz abgeschlossen ist.
 
 ```cpp
 static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::EndGetHostAddresses(System::SharedPtr<IAsyncResult> asyncResult)

@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/element/fault/
 ## Fault field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'Fault'.
+Die String-Darstellung des Elementnamens 'Fault'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::Fault

@@ -1,16 +1,16 @@
 ---
 title: "System::ReadOnlySpan sınıfı"
 linktitle: "ReadOnlySpan"
-second_title: "Aspose.Font için C++"
-description: "System::ReadOnlySpan sınıfı. C++'da Span sınıfı içinde kullanılmak üzere yönlendirme."
+second_title: "Aspose.Font C++ için"
+description: "System::ReadOnlySpan sınıfı. C++'ta Span sınıfı içinde kullanılmak üzere yönlendirilir."
 type: docs
-weight: 5300
+weight: 6100
 url: /tr/cpp/system/readonlyspan/
 ---
 ## ReadOnlySpan class
 
 
-[Span](../span/) sınıfı içinde kullanılmak üzere yönlendirme.
+[Span](../span/) sınıfı içinde kullanılmak üzere yönlendirilir.
 
 ```cpp
 template<typename T>class ReadOnlySpan : public System::Details::SpanCore<const T, ReadOnlySpan<T>, Span<T>>
@@ -19,13 +19,15 @@ template<typename T>class ReadOnlySpan : public System::Details::SpanCore<const 
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Span içindeki öğelerin türü. Bu sınıf, nesnelerin ardışık dizileriyle yalnızca okuma modunda çalışmak için tip-güvenli bir yol sağlar. Dizileri, yığın dizilerini veya ham işaretçileri, sınır kontrolünü koruyarak sarmak için kullanılabilir. [ReadOnlySpan](./) işaret ettiği belleği sahiplenmez - sadece mevcut belleğe bir görünüm sağlar. |
+| T | Span içindeki öğelerin türü. Bu sınıf, nesnelerin ardışık dizileriyle yalnızca okuma amaçlı, tip güvenli bir şekilde çalışmayı sağlar. Dizileri, yığın dizilerini veya ham işaretçileri, sınır denetimini koruyarak sarmak için kullanılabilir. [ReadOnlySpan](./) işaret ettiği belleği sahiplenmez - yalnızca mevcut belleğe bir görünüm sunar. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [ReadOnlySpan](./readonlyspan/)(const Span\<T\>\&) | Normal bir span'den yalnızca okuma span'i oluşturur. |
-| static [to_ReadOnlySpan](./to_readonlyspan/)(const typename BaseType::ArrayPtrT\&) | Bir diziyi [ReadOnlySpan](./) biçimine dönüştürür. |
+| [ReadOnlySpan](./readonlyspan/)() | Boş bir yalnızca okuma span'ı oluşturur. |
+| [ReadOnlySpan](./readonlyspan/)(const Span\<T\>\&) | Normal bir span'dan yalnızca okuma span'ı oluşturur. |
+| [ReadOnlySpan](./readonlyspan/)(const typename std::enable_if\<std::is_same\<T1, uint8_t\>::value, char\>::type(&)) | Bir dize sabitinden yalnızca okuma span'ı oluşturur. |
+| static [to_ReadOnlySpan](./to_readonlyspan/)(const typename BaseType::ArrayPtrT\&) | Bir diziyi [ReadOnlySpan](./) tipine dönüştürür. |
 ## Açıklamalar
 
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase classe"
+title: "System::Collections::CollectionBase class"
 linktitle: "CollectionBase"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::CollectionBase classe. Fornisce una classe base astratta per una collezione tipizzata in modo forte in C++."
+description: "System::Collections::CollectionBase class. Fornisce una classe base astratta per una collezione tipizzata in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections/collectionbase/
@@ -33,10 +33,10 @@ template<typename T>class CollectionBase : public virtual System::Collections::G
 | [GetEnumerator](./getenumerator/)() override | Restituisce un enumeratore che itera attraverso l'istanza della collezione. |
 | [RemoveAt](./removeat/)(int32_t) | Rimuove l'elemento all'indice specificato dell'istanza della collezione. Questo metodo non è sovrascrivibile. |
 | [set_Capacity](./set_capacity/)(int32_t) | Imposta il numero di elementi che la collezione può contenere. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Imposta il n‑esimo argomento del template a un puntatore debole (invece di condiviso). Consente di passare i puntatori nei contenitori alla modalità debole. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Imposta il n‑esimo argomento del modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 

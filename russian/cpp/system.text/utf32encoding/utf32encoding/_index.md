@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF32Encoding::UTF32Encoding конструктор"
+title: "Конструктор System::Text::UTF32Encoding::UTF32Encoding"
 linktitle: "UTF32Encoding"
 second_title: "Aspose.Font для C++"
-description: "System::Text::UTF32Encoding::UTF32Encoding конструктор. Конструктор в C++."
+description: "Конструктор System::Text::UTF32Encoding::UTF32Encoding. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/utf32encoding/utf32encoding/
@@ -33,8 +33,8 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| big_endian | bool | Определяет, является ли кодовая страница big endian в отличие от little endian. |
-| byte_order_mark | bool | Вставлять ли BOM. |
+| big_endian | bool | Указывает, является ли кодовая страница big endian в отличие от little endian. |
+| byte_order_mark | bool | Нужно ли вставлять BOM. |
 
 ## См. также
 
@@ -53,9 +53,9 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| big_endian | bool | Определяет, является ли кодовая страница big endian в отличие от little endian. |
-| byte_order_mark | bool | Вставлять ли BOM. |
-| throw_on_invalid_characters | bool | Выбрасывать ли исключение при недопустимых байтах вместо их замены. |
+| big_endian | bool | Указывает, является ли кодовая страница big endian в отличие от little endian. |
+| byte_order_mark | bool | Нужно ли вставлять BOM. |
+| throw_on_invalid_characters | bool | Нужно ли генерировать исключение при недопустимых байтах вместо их замены. |
 
 ## См. также
 

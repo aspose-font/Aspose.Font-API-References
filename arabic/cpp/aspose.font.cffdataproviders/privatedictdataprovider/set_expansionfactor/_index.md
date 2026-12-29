@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_expansionf
 ## PrivateDictDataProvider::set_ExpansionFactor method
 
 
-الحصول على/تعيين ExpansionFactor.
+الحصول/التعيين ExpansionFactor.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_ExpansionFactor(double value)

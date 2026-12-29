@@ -1,10 +1,10 @@
 ---
-title: "méthode System::TypeInfo::get_IsGenericTypeDefinition"
+title: "System::TypeInfo::get_IsGenericTypeDefinition méthode"
 linktitle: "get_IsGenericTypeDefinition"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::TypeInfo::get_IsGenericTypeDefinition. Obtient une valeur indiquant si le Type actuel représente une définition de type générique, à partir de laquelle d'autres types génériques peuvent être construits en C++."
+description: "System::TypeInfo::get_IsGenericTypeDefinition méthode. Obtient une valeur indiquant si le Type actuel représente une définition de type générique, à partir de laquelle d'autres types génériques peuvent être construits en C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /fr/cpp/system/typeinfo/get_isgenerictypedefinition/
 ---
 ## TypeInfo::get_IsGenericTypeDefinition method

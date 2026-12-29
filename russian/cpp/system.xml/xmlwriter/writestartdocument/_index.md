@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::WriteStartDocument"
+title: "System::Xml::XmlWriter::WriteStartDocument метод"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::WriteStartDocument. При переопределении в производном классе записывает объявление XML с версией \\\"1.0\\\" в C++."
+description: "System::Xml::XmlWriter::WriteStartDocument метод. При переопределении в производном классе записывает объявление XML с версией \"1.0\" в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.xml/xmlwriter/writestartdocument/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writestartdocument/
 ## XmlWriter::WriteStartDocument() method
 
 
-При переопределении в производном классе, записывает объявление XML с версией "1.0".
+При переопределении в производном классе записывает объявление XML с версией "1.0".
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartDocument()=0
@@ -25,7 +25,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument()=0
 ## XmlWriter::WriteStartDocument(bool) method
 
 
-При переопределении в производном классе, записывает объявление XML с версией "1.0" и атрибутом standalone.
+При переопределении в производном классе записывает объявление XML с версией "1.0" и атрибутом standalone.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartDocument(bool standalone)=0
@@ -34,7 +34,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument(bool standalone)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| standalone | bool | Если **true**, записывает \"standalone=yes\"; если **false**, записывает \"standalone=no\". |
+| standalone | bool | Если **true**, записывает "standalone=yes"; если **false**, записывает "standalone=no". |
 
 ## См. также
 

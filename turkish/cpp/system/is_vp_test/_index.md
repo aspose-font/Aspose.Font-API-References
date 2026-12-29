@@ -1,10 +1,10 @@
 ---
 title: "System::is_vp_test yöntemi"
 linktitle: "vp_test_mi"
-second_title: "Aspose.Font için C++"
-description: "C++'ta is_vp_test yöntemini sınıfta nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta  sınıfının is_vp_test yöntemini nasıl kullanılır?"
 type: docs
-weight: 22400
+weight: 24100
 url: /tr/cpp/system/is_vp_test/
 ---
 ## System::is_vp_test method

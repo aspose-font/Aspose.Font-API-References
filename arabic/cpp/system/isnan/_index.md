@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::IsNaN"
-linktitle: "IsNaN"
+linktitle: "هل ليس رقم"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IsNaN. تحدد ما إذا كانت القيمة المحددة قيمة Not-A-Number في C++."
+description: "طريقة System::IsNaN. تحدد ما إذا كانت القيمة المحددة هي قيمة Not-A-Number في C++."
 type: docs
-weight: 22800
+weight: 24500
 url: /ar/cpp/system/isnan/
 ---
 ## System::IsNaN method
 
 
-تحدد ما إذا كانت القيمة المحددة قيمة Not-A-Number.
+تحدد ما إذا كانت القيمة المحددة هي قيمة Not-A-Number.
 
 ```cpp
 template<typename T> bool System::IsNaN(const T &value)
@@ -23,7 +23,7 @@ template<typename T> bool System::IsNaN(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة المراد فحصها |
+| القيمة | const T\& | القيمة للتحقق منها |
 
 ### ReturnValue
 

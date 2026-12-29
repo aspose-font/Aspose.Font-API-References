@@ -2,7 +2,7 @@
 title: "System::Threading::AutoResetEvent Klasse"
 linktitle: "AutoResetEvent"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::AutoResetEvent Klasse. Ereignis, das wartende Threads benachrichtigt und sich automatisch zurücksetzt. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Threading::AutoResetEvent Klasse. Ereignis, um wartende Threads zu benachrichtigen, das sich automatisch zurücksetzt. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 100
 url: /de/cpp/system.threading/autoresetevent/
@@ -25,7 +25,7 @@ class AutoResetEvent : public System::Threading::EventWaitHandle
 
 | Feld | Beschreibung |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Spezialwert, der von der Funktion zurückgegeben wird, andernfalls wird der Index des signalisierten Objekts im Array zurückgegeben, wenn das Zeitlimit überschritten wird und nichts signalisiert. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Spezialwert, der von der Funktion zurückgegeben wird, andernfalls wird der Index des signalisierten Objekts im Array zurückgegeben, wenn die Zeitüberschreitung überschritten wird und nichts signalisiert. |
 ## Hinweise
 
 

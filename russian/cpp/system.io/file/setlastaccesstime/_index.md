@@ -2,7 +2,7 @@
 title: "System::IO::File::SetLastAccessTime метод"
 linktitle: "SetLastAccessTime"
 second_title: "Aspose.Font для C++"
-description: "System::IO::File::SetLastAccessTime метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::IO::File::SetLastAccessTime метод. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.io/file/setlastaccesstime/

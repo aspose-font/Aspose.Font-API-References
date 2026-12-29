@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::idx_set metodo"
+title: "System::Collections::Specialized::BitVector32::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::idx_set metodo. Imposta il valore per la sezione specificata in C++."
+description: "System::Collections::Specialized::BitVector32::idx_set method. Imposta il valore per la sezione specificata in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.specialized/bitvector32/idx_set/

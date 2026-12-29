@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::IsLeapDay méthode"
+title: "Méthode System::Globalization::JapaneseCalendar::IsLeapDay"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::JapaneseCalendar::IsLeapDay method. Vérifie si le jour est bissextile en C++."
+description: "Méthode System::Globalization::JapaneseCalendar::IsLeapDay. Vérifie si le jour est bissextile en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.globalization/japanesecalendar/isleapday/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/japanesecalendar/isleapday/
 ## JapaneseCalendar::IsLeapDay(int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -35,7 +35,7 @@ Vrai si la date spécifiée est bissextile, faux sinon.
 ## JapaneseCalendar::IsLeapDay(int, int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 bool System::Globalization::JapaneseCalendar::IsLeapDay(int year, int month, int day, int era) const override

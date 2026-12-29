@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Uri::get_PathAndQuery"
+title: "System::Uri::get_PathAndQuery method"
 linktitle: "get_PathAndQuery"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Uri::get_PathAndQuery. Restituisce il percorso assoluto e le componenti di query dell'URI rappresentato dall'oggetto corrente, separati da un punto interrogativo (?) in C++."
+description: "System::Uri::get_PathAndQuery method. Restituisce il percorso assoluto e le componenti di query dell'URI rappresentato dall'oggetto corrente, separati da un punto interrogativo (?) in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system/uri/get_pathandquery/
@@ -10,7 +10,7 @@ url: /it/cpp/system/uri/get_pathandquery/
 ## Uri::get_PathAndQuery method
 
 
-Restituisce il percorso assoluto e le componenti di query dell'URI rappresentato dall'oggetto corrente, separati da un punto interrogativo (?).
+Restituisce il percorso assoluto e le componenti della query dell'URI rappresentato dall'oggetto corrente separati da un punto interrogativo (?).
 
 ```cpp
 String System::Uri::get_PathAndQuery() const

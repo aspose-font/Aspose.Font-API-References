@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::Ptr typedef"
+title: "System::Collections::Generic::SortedDictionary::Ptr تعريف نوع"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedDictionary::Ptr typedef. نوع المؤشر في C++."
+description: "System::Collections::Generic::SortedDictionary::Ptr تعريف نوع. نوع المؤشر في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.collections.generic/sorteddictionary/ptr/

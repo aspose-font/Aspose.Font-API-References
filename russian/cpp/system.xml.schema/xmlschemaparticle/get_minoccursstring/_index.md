@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaParticle::get_MinOccursString"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString method"
 linktitle: "get_MinOccursString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaParticle::get_MinOccursString. Возвращает число в виде строкового значения. Минимальное количество раз, которое частица может появляться в C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString method. Возвращает число в виде строкового значения. Минимальное количество раз, которое частица может возникать в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaparticle/get_minoccursstring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaparticle/get_minoccursstring/
 ## XmlSchemaParticle::get_MinOccursString method
 
 
-Возвращает число в виде строкового значения. Минимальное количество повторений частицы.
+Возвращает число в виде строкового значения. Минимальное количество раз, которое может возникнуть частица.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaParticle::get_MinOccursString()

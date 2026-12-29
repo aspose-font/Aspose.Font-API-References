@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::GetValues طريقة"
+title: "System::Net::WebHeaderCollection::GetValues method"
 linktitle: "GetValues"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::GetValues طريقة. يرجع مجموعة قيم الرأس في C++."
+description: "System::Net::WebHeaderCollection::GetValues method. يرجع مجموعة قيم الرؤوس في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/webheadercollection/getvalues/
@@ -19,11 +19,11 @@ System::ArrayPtr<System::String> System::Net::WebHeaderCollection::GetValues(Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | String | الرأس الذي يجب إرجاع قيمه. |
+| الرأس | سلسلة | الرأس الذي يجب إرجاع القيم له. |
 
 ### ReturnValue
 
-مجموعة قيم الرأس.
+مجموعة قيم الرؤوس.
 
 ## انظر أيضًا
 

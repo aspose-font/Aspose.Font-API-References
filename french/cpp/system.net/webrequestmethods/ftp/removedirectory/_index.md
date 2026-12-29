@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequestMethods::Ftp::RemoveDirectory champ"
-linktitle: "SupprimerRépertoire"
+linktitle: "RemoveDirectory"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::WebRequestMethods::Ftp::RemoveDirectory champ. La représentation sous forme de chaîne de la méthode ''RMD'' du FTP en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/ftp/removedirectory/
 ## RemoveDirectory field
 
 
-La représentation sous forme de chaîne de la méthode 'RMD' du FTP.
+La représentation sous forme de chaîne de la méthode 'RMD' de FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::RemoveDirectory

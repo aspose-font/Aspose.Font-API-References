@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Sort yöntemi"
+title: "System::Array::Sort metodu"
 linktitle: "Sırala"
-second_title: "Aspose.Font için C++"
-description: "System::Array::Sort yöntemi. C++'ta operator< kullanılarak karşılaştırılan anahtar değerlerine göre, birincisi anahtarları ve diğeri karşılık gelen öğeleri içeren iki diziyi sıralar."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::Sort metodu. **keys** dizisini ve **items** dizisini, **keys** dizisinin değerlerine göre, C++'ta operator< kullanılarak karşılaştırılan elemanlar temel alınarak sıralar."
 type: docs
-weight: 5800
+weight: 6000
 url: /tr/cpp/system/array/sort/
 ---
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&) method
 
 
-Anahtarları içeren bir dizi ve diğer dizi - karşılık gelen öğeler, anahtarları içeren dizinin değerlerine göre, öğeleri operator< kullanılarak karşılaştırılarak iki diziyi sıralar.
+Anahtarları içeren bir dizi ve diğer dizi - karşılık gelen öğeler - anahtarları içeren dizinin değerlerine göre, öğeler operator< kullanılarak karşılaştırılarak iki diziyi sıralar.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items)
@@ -24,8 +24,8 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| keys | const ArrayPtr\<TKey\>\& | Anahtar değerlerini içeren [Array](../) |
-| items | const ArrayPtr\<TValue\>\& | Anahtar değerlerine eşlenen öğeleri içeren [Array](../) (**keys** dizisinde) |
+| keys | const ArrayPtr\<TKey\>\& | [Array](../) anahtar değerlerini içeren |
+| items | const ArrayPtr\<TValue\>\& | [Array](../) **keys** dizisindeki anahtar değerlerine eşlenen öğeleri içeren |
 
 ## Ayrıca Bakınız
 
@@ -36,7 +36,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&, int, int) method
 
 
-Anahtarları içeren bir dizi ve diğer dizi - karşılık gelen öğeler, anahtarları içeren dizinin değerlerine göre, öğeleri varsayılan karşılaştırıcıyı kullanarak karşılaştırılarak iki diziyi sıralar.
+Anahtarları içeren bir dizi ve diğer dizi - karşılık gelen öğeler - anahtarları içeren dizinin değerlerine göre, öğeler varsayılan karşılaştırıcıyla karşılaştırılarak iki diziyi sıralar.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items, int index, int length)
@@ -50,8 +50,8 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| keys | const ArrayPtr\<TKey\>\& | Anahtar değerlerini içeren [Array](../) |
-| items | const ArrayPtr\<TValue\>\& | Anahtar değerlerine eşlenen öğeleri içeren [Array](../) (**keys** dizisinde) |
+| keys | const ArrayPtr\<TKey\>\& | [Array](../) anahtar değerlerini içeren |
+| items | const ArrayPtr\<TValue\>\& | [Array](../) **keys** dizisindeki anahtar değerlerine eşlenen öğeleri içeren |
 | indeks | int | Sıralanacak aralığın başlangıcını belirten indeks |
 | uzunluk | int | Sıralanacak aralıktaki öğe sayısı |
 
@@ -122,6 +122,22 @@ template<typename Type,typename Y> static void System::Array<T>::Sort(const Arra
 * Class [Array](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## Array::Sort(const ArrayPtr\<Type\>\&, const System::Comparison\<T\>\&) method
+
+
+Belirtilen dizideki öğeleri belirtilen karşılaştırmayı kullanarak sıralar.
+
+```cpp
+template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const System::Comparison<T> &comparison)
+```
+
+## Ayrıca Bakınız
+
+* Typedef [ArrayPtr](../../arrayptr/)
+* Class [Comparison](../../comparison/)
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Array::Sort(const ArrayPtr\<Type\>\&, int, int) method
 
 
@@ -136,7 +152,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Hedef dizi |
 | startIndex | int | Sıralanacak öğe aralığının başlangıcını belirten indeks |
-| count | int | Sıralanacak öğe aralığının boyutu |
+| sayım | int | Sıralanacak öğe aralığının boyutu |
 
 ## Ayrıca Bakınız
 

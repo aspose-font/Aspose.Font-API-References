@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ValueTask::AsTask."
+title: "System::Threading::Tasks::ValueTask::AsTask метод"
 linktitle: "AsTask"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ValueTask::AsTask. Преобразует этот ValueTask в указатель shared_ptr на Task в C++."
+description: "System::Threading::Tasks::ValueTask::AsTask метод. Преобразует этот ValueTask в shared pointer на Task в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading.tasks/valuetask/astask/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/valuetask/astask/
 ## ValueTask::AsTask method
 
 
-Преобразует этот [ValueTask](../) в указатель shared_ptr на [Task](../../task/).
+Преобразует этот [ValueTask](../) в shared pointer к [Task](../../task/).
 
 ```cpp
 TaskPtr System::Threading::Tasks::ValueTask::AsTask() const

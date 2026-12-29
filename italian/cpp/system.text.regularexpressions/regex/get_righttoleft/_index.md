@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Regex::get_RightToLeft metodo"
 linktitle: "get_RightToLeft"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Regex::get_RightToLeft metodo. Verifica se la corrispondenza avviene in modalità da destra a sinistra in C++."
+description: "System::Text::RegularExpressions::Regex::get_RightToLeft metodo. Verifica se la corrispondenza è eseguita in modalità da destra a sinistra in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text.regularexpressions/regex/get_righttoleft/

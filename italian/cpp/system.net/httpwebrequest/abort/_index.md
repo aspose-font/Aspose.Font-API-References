@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::Abort metodo"
-linktitle: "Abort"
+title: "Metodo System::Net::HttpWebRequest::Abort"
+linktitle: "Interrompi"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::Abort metodo. Annulla la richiesta corrente in C++."
+description: "Metodo System::Net::HttpWebRequest::Abort. Annulla la richiesta corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/httpwebrequest/abort/

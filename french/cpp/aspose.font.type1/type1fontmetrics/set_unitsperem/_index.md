@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.type1/type1fontmetrics/set_unitsperem/
 ## Type1FontMetrics::set_UnitsPerEM method
 
 
-Obtient la valeur UnitsPerEM du soulignement.
+Obtient la valeur de UnitsPerEM du soulignement.
 
 ```cpp
 void Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM(uint32_t value) override

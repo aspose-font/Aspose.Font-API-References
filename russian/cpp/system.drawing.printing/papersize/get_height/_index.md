@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::get_Height метод"
 linktitle: "get_Height"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Printing::PaperSize::get_Height метод. Возвращает высоту бумаги в сотых дюйма в C++."
+description: "System::Drawing::Printing::PaperSize::get_Height метод. Возвращает высоту бумаги в сотых долях дюйма в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.printing/papersize/get_height/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.printing/papersize/get_height/
 ## PaperSize::get_Height method
 
 
-Возвращает высоту бумаги в сотых долях дюйма.
+Получает высоту бумаги в сотых долях дюйма.
 
 ```cpp
 int32_t System::Drawing::Printing::PaperSize::get_Height() const
@@ -19,7 +19,7 @@ int32_t System::Drawing::Printing::PaperSize::get_Height() const
 
 ### ReturnValue
 
-Высота бумаги в сотых дюйма.
+Высота бумаги в сотых долях дюйма.
 
 ## См. также
 

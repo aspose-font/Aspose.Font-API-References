@@ -2,7 +2,7 @@
 title: "System::DefaultBoxedValue::GetType méthode"
 linktitle: "GetType"
 second_title: "Aspose.Font pour C++"
-description: "System::DefaultBoxedValue::GetType méthode. Obtient le type réel de l'objet en C++."
+description: "Méthode System::DefaultBoxedValue::GetType. Obtient le type réel de l'objet en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/defaultboxedvalue/gettype/

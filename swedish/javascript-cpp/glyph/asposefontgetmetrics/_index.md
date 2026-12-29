@@ -5,12 +5,12 @@ description: "Hämta information (metadata) från en teckensnittsfil."
 type: docs
 url: /sv/javascript-cpp/glyph/asposefontgetmetrics/
 ---
-## FontGetFontMetrics function
+## AsposeFontGetMetrics function
 
-_Hämta teckenantal för teckensnitt._
+_Hämta antalet tecken för teckensnitt._
 
 ```js
-function FontGetFontMetrics(
+function AsposeFontGetMetrics(
     fileBlob,
     fileName
 )
@@ -18,24 +18,24 @@ function FontGetFontMetrics(
 
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
-| fileBlob | Blob-objekt | Innehåll i källfont för konvertering. |
-| fileName | string | Filnamn. |
+| fileBlob | Blob-objekt | Innehåll för källteckensnitt för konvertering. |
+| fileName | sträng | Filnamn. |
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | kodfel (0 inget fel) |
-|  | errorText | textfel (\"\" inget fel) |
-|  | mått | JSON‑objekt |
-| * höjd |
+|  | errorCode | felkod (0 inget fel) |
+|  | errorText | feltext ("" inget fel) |
+|  | mått | JSON-objekt |
+| * uppstigning |
 | * nedstigning |
 | * radavstånd |
-| * maximal framstegsbredd |
-| * minsta vänstra sidobäring |
-| * minsta högra sidobäring |
-| * maximal x-utsträckning |
+| * maximal förskjutningsbredd |
+| * minsta vänstra sidbäring |
+| * minsta högra sidbäring |
+| * maximalt x-omfång |
 
 ### Exempel
 
@@ -68,7 +68,7 @@ JSON‑objekt
   var ffileFontGetGlyphCount = function (e) {
     const file_reader = new FileReader();
     file_reader.onload = (event) => {
-      const json = FontGetFontMetrics(event.target.result, e.target.files[0].name);
+      const json = AsposeFontGetMetrics(event.target.result, e.target.files[0].name);
       if (json.errorCode == 0) {
         document.getElementById('output').textContent = "Glyph count: " + json.glyphCount;
       }

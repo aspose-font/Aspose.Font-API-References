@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Code::MustUnderstand поле"
 linktitle: "MustUnderstand"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap::Code::MustUnderstand поле. Строковое представление ''MustUnderstand'' SOAP кода в C++."
+description: "System::Web::Services::Soap::Code::MustUnderstand поле. Строковое представление SOAP‑кода ''MustUnderstand'' в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services/soap/code/mustunderstand/

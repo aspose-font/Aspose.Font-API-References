@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredCountService::IncreaseCredit method"
+title: "метод Aspose::Font::MeteredCountService::IncreaseCredit"
 linktitle: "IncreaseCredit"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MeteredCountService::IncreaseCredit method. Увеличивает кредит потребления клиента и пытается выполнить загрузку в C++."
+description: "Метод Aspose::Font::MeteredCountService::IncreaseCredit. Увеличивает кредит потребления клиента и пытается выполнить загрузку в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font/meteredcountservice/increasecredit/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/meteredcountservice/increasecredit/
 ## MeteredCountService::IncreaseCredit(int64_t) method
 
 
-Увеличить кредит потребления клиента и попытаться загрузить.
+Увеличивает кредит потребления клиента и пытается загрузить.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit)
@@ -29,7 +29,7 @@ void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit)
 ## MeteredCountService::IncreaseCredit(int64_t, bool) method
 
 
-Увеличить кредит потребления клиента.
+Увеличивает кредит потребления клиента.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit, bool isSend)
@@ -39,7 +39,7 @@ void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit, bool isSe
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | кредит | int64_t | увеличенный кредит |
-| isSend | bool | загружать ли данные |
+| isSend | bool | нужно ли загружать данные |
 
 ## См. также
 

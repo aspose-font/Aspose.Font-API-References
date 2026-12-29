@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::WhenAll"
+title: "System::Threading::Tasks::WhenAll metodo"
 linktitle: "WhenAll"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::WhenAll. Crea un task che verrà completato quando tutti i task forniti saranno completati in C++."
+description: "System::Threading::Tasks::WhenAll metodo. Crea un task che si completerà quando tutti i task forniti saranno completati in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.threading.tasks/whenall/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/whenall/
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-Crea un task che verrà completato quando tutti i task forniti saranno completati.
+Crea un task che si completerà quando tutti i task forniti saranno completati.
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -23,7 +23,7 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | I task su cui attendere per il completamento. |
+| task | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
@@ -38,7 +38,7 @@ Un task che restituisce un array di tutti i risultati quando tutti i task sono c
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<TaskPtr\>\&) method
 
 
-Crea un task che verrà completato quando tutti i task forniti saranno completati.
+Crea un task che si completerà quando tutti i task forniti saranno completati.
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
@@ -47,7 +47,7 @@ TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const ArrayPtr\<TaskPtr\>\& | I task su cui attendere per il completamento. |
+| task | const ArrayPtr\<TaskPtr\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Un task che rappresenta il completamento di tutti i task forniti.
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-Crea un task che verrà completato quando tutti i task forniti saranno completati.
+Crea un task che si completerà quando tutti i task forniti saranno completati.
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -75,7 +75,7 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | I task su cui attendere per il completamento. |
+| task | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
@@ -92,7 +92,7 @@ Un task che restituisce un array di tutti i risultati quando tutti i task sono c
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-Crea un task che verrà completato quando tutti i task forniti saranno completati.
+Crea un task che si completerà quando tutti i task forniti saranno completati.
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -101,7 +101,7 @@ TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | I task su cui attendere per il completamento. |
+| task | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 

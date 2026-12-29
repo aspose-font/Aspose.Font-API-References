@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerator::~IEnumerator"
+title: "System::Collections::Generic::IEnumerator::~IEnumerator method"
 linktitle: "~IEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة ~IEnumerator في فئة System::Collections::Generic::IEnumerator في C++."
+description: "كيفية استخدام طريقة ~IEnumerator لفئة System::Collections::Generic::IEnumerator في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/ienumerator/~ienumerator/

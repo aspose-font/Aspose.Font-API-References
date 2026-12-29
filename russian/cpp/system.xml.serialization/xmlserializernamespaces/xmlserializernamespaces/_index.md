@@ -55,12 +55,11 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | Экземпляр [Serialization::XmlSerializerNamespaces](../), содержащий пары пространства имён и префикса. |
+| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | Экземпляр [Serialization::XmlSerializerNamespaces](../), содержащий пары пространств имён и префиксов. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

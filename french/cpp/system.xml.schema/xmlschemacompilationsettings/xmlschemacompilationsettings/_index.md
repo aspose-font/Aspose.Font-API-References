@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings constructeur"
-linktitle: "ParamètresCompilationXmlSchema"
+linktitle: "XmlSchemaCompilationSettings"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings constructeur. Initialise une nouvelle instance de la classe XmlSchemaCompilationSettings en C++."
 type: docs

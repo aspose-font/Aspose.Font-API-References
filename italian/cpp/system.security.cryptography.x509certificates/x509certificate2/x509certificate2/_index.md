@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certificate2 constructor"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certificate2 costruttore"
 linktitle: "X509Certificate2"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certificate2 constructor. Crea un X509Certificate2 vuoto in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certificate2 costruttore. Costruisce un X509Certificate2 vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/x509certificate2/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/x509
 ## X509Certificate2::X509Certificate2() constructor
 
 
-Crea un [X509Certificate2](../) vuoto.
+Costruisce un [X509Certificate2](../) vuoto.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certificate2()
@@ -123,7 +123,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Sequenza di byte che rappresenta il certificato codificato. |
-| password | const String\& | Password del certificato. |
+| password | const String\\& | Password del certificato. |
 
 ## Vedi anche
 
@@ -145,7 +145,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Sequenza di byte che rappresenta il certificato codificato. |
-| password | const String\& | Password del certificato. |
+| password | const String\\& | Password del certificato. |
 | key_storage_flags | X509KeyStorageFlags | Flag che indicano come memorizzare la chiave. |
 
 ## Vedi anche
@@ -173,7 +173,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../../x509certificate/)
 * Class [X509Certificate2](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -189,7 +188,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
 
 ## Vedi anche
 
@@ -209,7 +208,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
 | password | const SecureStringPtr\& | Password del certificato. |
 
 ## Vedi anche
@@ -231,7 +230,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
 | password | const SecureStringPtr\& | Password del certificato. |
 | key_storage_flags | X509KeyStorageFlags | Flag che indicano come memorizzare la chiave. |
 
@@ -255,8 +254,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
-| password | const String\& | Password del certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
+| password | const String\\& | Password del certificato. |
 
 ## Vedi anche
 
@@ -276,8 +275,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate2::X509Certific
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
-| password | const String\& | Password del certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
+| password | const String\\& | Password del certificato. |
 | key_storage_flags | X509KeyStorageFlags | Flag che indicano come memorizzare la chiave. |
 
 ## Vedi anche

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Guid::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Guid::GetHashCode. تُرجع رمز تجزئة للكائن الحالي في C++."
 type: docs

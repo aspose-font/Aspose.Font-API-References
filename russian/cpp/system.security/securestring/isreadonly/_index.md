@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::IsReadOnly method"
+title: "System::Security::SecureString::IsReadOnly метод"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureString::IsReadOnly method. Получает флаг, указывающий, помечен ли этот объект как только для чтения в C++."
+description: "System::Security::SecureString::IsReadOnly метод. Получает флаг, указывающий, помечен ли этот объект как только для чтения в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security/securestring/isreadonly/

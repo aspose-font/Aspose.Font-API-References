@@ -37,13 +37,12 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoded_key_usage | const SharedPtr\<AsnEncodedData\>\& | Закодированные данные использований ключа. |
-| критический | bool | Знак критичности. |
+| encoded_key_usage | const SharedPtr\<AsnEncodedData\>\& | Закодированные данные назначений ключа. |
+| критический | bool | Признак критичности. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509KeyUsageExtension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,8 +58,8 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| key_usages | X509KeyUsageFlags | Использования ключа. |
-| критический | bool | Знак критичности. |
+| key_usages | X509KeyUsageFlags | Назначения ключа. |
+| критический | bool | Признак критичности. |
 
 ## См. также
 

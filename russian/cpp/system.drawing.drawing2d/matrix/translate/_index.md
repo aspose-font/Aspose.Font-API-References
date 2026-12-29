@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Translate метод"
+title: "Метод System::Drawing::Drawing2D::Matrix::Translate"
 linktitle: "Translate"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Matrix::Translate метод. Применяет указанный вектор переноса к матрице, представленной текущим объектом, в C++."
+description: "Метод System::Drawing::Drawing2D::Matrix::Translate. Применяет указанный вектор переноса к матрице, представленной текущим объектом, в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing.drawing2d/matrix/translate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/matrix/translate/
 ## Matrix::Translate(float, float) method
 
 
-Применяет указанный вектор преобразования к матрице, представленной текущим объектом.
+Применяет указанный вектор перемещения к матрице, представленной текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| offsetX | float | Значение X, на которое происходит трансляция матрицы |
-| offsetY | float | Значение Y, на которое происходит трансляция матрицы |
+| offsetX | float | Значение X, на которое матрица переводится |
+| offsetY | float | Значение Y, на которое матрица переводится |
 
 ## См. также
 
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY)
 ## Matrix::Translate(float, float, MatrixOrder) method
 
 
-Применяет указанный вектор преобразования к матрице, представленной текущим объектом.
+Применяет указанный вектор перемещения к матрице, представленной текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY, MatrixOrder order)
@@ -39,9 +39,9 @@ void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| offsetX | float | Значение X, на которое происходит трансляция матрицы |
-| offsetY | float | Значение Y, на которое происходит трансляция матрицы |
-| order | MatrixOrder | Порядок, в котором вектор трансляции применяется к матрице |
+| offsetX | float | Значение X, на которое матрица переводится |
+| offsetY | float | Значение Y, на которое матрица переводится |
+| порядок | MatrixOrder | Порядок, в котором вектор трансляции применяется к матрице |
 
 ## См. также
 

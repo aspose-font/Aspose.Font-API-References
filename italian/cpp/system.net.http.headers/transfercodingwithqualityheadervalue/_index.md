@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue classe"
+title: "classe System::Net::Http::Headers::TransferCodingWithQualityHeaderValue"
 linktitle: "TransferCodingWithQualityHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue classe. Rappresenta un valore con una qualità aggiuntiva dell'intestazione ''Accept-Encoding''. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::Net::Http::Headers::TransferCodingWithQualityHeaderValue. Rappresenta un valore con una qualità aggiuntiva dell'intestazione ''Accept-Encoding''. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/
 ## TransferCodingWithQualityHeaderValue class
 
 
-Rappresenta un valore con una qualità aggiuntiva dell'intestazione 'Accept-Encoding'. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
+Rappresenta un valore con una qualità aggiuntiva dell'intestazione 'Accept-Encoding'. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class TransferCodingWithQualityHeaderValue : public System::Net::Http::Headers::TransferCodingHeaderValue
@@ -26,7 +26,7 @@ class TransferCodingWithQualityHeaderValue : public System::Net::Http::Headers::
 | [TransferCodingWithQualityHeaderValue](./transfercodingwithqualityheadervalue/)() | Crea una nuova istanza. |
 | [TransferCodingWithQualityHeaderValue](./transfercodingwithqualityheadervalue/)(String) | Crea una nuova istanza. |
 | [TransferCodingWithQualityHeaderValue](./transfercodingwithqualityheadervalue/)(String, double) | Crea una nuova istanza. |
-| static [TryParse](./tryparse/)(String, System::SharedPtr\<TransferCodingWithQualityHeaderValue\>\&) | Tenta di convertire una stringa passata in un'istanza della classe [TransferCodingWithQualityHeaderValue](./). |
+| static [TryParse](./tryparse/)(String, System::SharedPtr\<TransferCodingWithQualityHeaderValue\>\&) | Prova a convertire una stringa passata in un'istanza della classe [TransferCodingWithQualityHeaderValue](./). |
 ## Vedi anche
 
 * Class [TransferCodingHeaderValue](../transfercodingheadervalue/)

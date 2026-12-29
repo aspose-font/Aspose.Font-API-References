@@ -22,7 +22,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -40,7 +39,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
@@ -55,20 +53,19 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFor
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Fournisseur de format qui fournit des informations de formatage spécifiques à la culture. |
 | résultat | TimeSpan\& | Intervalle de temps qui correspond à la chaîne. |
 
 ### ReturnValue
 
-Vrai si la chaîne a été convertie avec succès ; sinon, false.
+Vrai si la chaîne a été convertie avec succès ; sinon, faux.
 
 ## Voir aussi
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -85,7 +82,6 @@ static bool System::TimeSpan::TryParse(const String &input, std::nullptr_t, Time
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, TimeSpan\&) method
@@ -100,17 +96,16 @@ static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | résultat | TimeSpan\& | Intervalle de temps qui correspond à la chaîne. |
 
 ### ReturnValue
 
-Vrai si la chaîne a été convertie avec succès ; sinon, false.
+Vrai si la chaîne a été convertie avec succès ; sinon, faux.
 
 ## Voir aussi
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,14 +1,14 @@
 ---
 title: "TextUtilsFactory.GetMorseDecoder"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TextUtilsFactory. يحصل على نسخة من IMorseDecoder"
+description: "طريقة TextUtilsFactory. يحصل على كائن IMorseDecoder"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.factories/textutilsfactory/getmorsedecoder/
 ---
 ## TextUtilsFactory.GetMorseDecoder method
 
-يحصل على نسخة من [`IMorseDecoder`](../../../aspose.font.textutils/imorsedecoder/)
+يحصل على كائن [`IMorseDecoder`](../../../aspose.font.textutils/imorsedecoder/).
 
 ```csharp
 public IMorseDecoder GetMorseDecoder()
@@ -18,7 +18,7 @@ public IMorseDecoder GetMorseDecoder()
 
 [`IMorseDecoder`](../../../aspose.font.textutils/imorsedecoder/)instance
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IMorseDecoder](../../../aspose.font.textutils/imorsedecoder/)
 * class [TextUtilsFactory](../)

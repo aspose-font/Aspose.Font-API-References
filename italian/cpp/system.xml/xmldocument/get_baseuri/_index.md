@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_BaseURI metodo"
+title: "Metodo System::Xml::XmlDocument::get_BaseURI"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::get_BaseURI metodo. Restituisce l'URI di base del nodo corrente in C++."
+description: "Metodo System::Xml::XmlDocument::get_BaseURI. Restituisce l'URI di base del nodo corrente in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml/xmldocument/get_baseuri/

@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::GetAttribute(int32_t i) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | int32_t | L'indice dell'attributo. L'indice parte da zero. (Il primo attributo ha indice 0.) |
+| i | int32_t | L'indice dell'attributo. L'indice è basato su zero. (Il primo attributo ha indice 0.) |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ String System::Xml::XmlTextReader::GetAttribute(String localName, String namespa
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

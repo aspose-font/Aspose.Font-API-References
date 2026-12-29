@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::set_DualMode méthode"
-linktitle: "définir_ModeDouble"
+linktitle: "set_DualMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::set_DualMode méthode. Définit une valeur qui indique si le socket est en mode double en C++."
+description: "System::Net::Sockets::Socket::set_DualMode méthode. Définit une valeur indiquant si le socket est en mode double en C++."
 type: docs
 weight: 5100
 url: /fr/cpp/system.net.sockets/socket/set_dualmode/

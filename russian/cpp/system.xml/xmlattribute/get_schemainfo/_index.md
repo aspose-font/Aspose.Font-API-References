@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_SchemaInfo метод"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlAttribute::get_SchemaInfo метод. Возвращает post-schema-validation-infoset, присвоенный этому узлу в результате проверки схемы в C++."
+description: "System::Xml::XmlAttribute::get_SchemaInfo метод. Возвращает post-schema-validation-infoset, который был назначен этому узлу в результате проверки схемы в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmlattribute/get_schemainfo/

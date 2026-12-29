@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkGreen Methode"
+title: "System::Drawing::Pens::get_DarkGreen-Methode"
 linktitle: "get_DarkGreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_DarkGreen Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF006400 in C++ hat."
+description: "System::Drawing::Pens::get_DarkGreen-Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF006400 in C++ hat."
 type: docs
 weight: 2600
 url: /de/cpp/system.drawing/pens/get_darkgreen/

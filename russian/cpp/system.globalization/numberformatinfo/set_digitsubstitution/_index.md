@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_DigitSubstitution(DigitShapes 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | DigitShapes | Значение, которое определяет, как отображать форму цифры. |
+| value | DigitShapes | Значение, которое определяет, как отображать форму цифры. |
 
 ## См. также
 

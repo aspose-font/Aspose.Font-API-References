@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::set_ConnectionLimit méthode"
-linktitle: "définir_ConnectionLimit"
+title: "Méthode System::Net::ServicePoint::set_ConnectionLimit"
+linktitle: "set_ConnectionLimit"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePoint::set_ConnectionLimit méthode. Définit le nombre maximal de connexions autorisées par l'instance actuelle en C++."
+description: "Méthode System::Net::ServicePoint::set_ConnectionLimit. Définit le nombre maximal de connexions autorisées par l'instance actuelle en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.net/servicepoint/set_connectionlimit/

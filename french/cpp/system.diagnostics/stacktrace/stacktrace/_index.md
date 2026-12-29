@@ -33,7 +33,7 @@ System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| isFileInfoNeeded | bool | Vrai pour capturer le nom du fichier, le numéro de ligne et le numéro de colonne ; sinon, faux |
+| isFileInfoNeeded | bool | Vrai pour capturer le nom du fichier, le numéro de ligne et le numéro de colonne ; sinon, faux |
 
 ## Voir aussi
 
@@ -51,7 +51,6 @@ System::Diagnostics::StackTrace::StackTrace(const StackTrace &)=delete
 
 ## Voir aussi
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "classe Aspose::Font::Renderers::GlyphOutlineRenderer"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer classe"
 linktitle: "GlyphOutlineRenderer"
 second_title: "Aspose.Font pour C++"
-description: "classe Aspose::Font::Renderers::GlyphOutlineRenderer. Représente le rendu du contour de glyphe en C++."
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer classe. Représente le rendu du contour de glyphe en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.renderers/glyphoutlinerenderer/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.renderers/glyphoutlinerenderer/
 ## GlyphOutlineRenderer class
 
 
-Représente le rendu du contour des glyphes.
+Représente le rendu du contour de glyphe.
 
 ```cpp
 class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
@@ -20,7 +20,7 @@ class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
 
 | Méthode | Description |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(System::SharedPtr\<Rendering::IGlyphOutlinePainter\>) | Initialise un nouvel objet [GlyphOutlineRenderer](./). |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\&) | Initialise un nouvel objet [GlyphOutlineRenderer](./). |
 ## Voir aussi
 
 * Class [GlyphRendererBase](../glyphrendererbase/)

@@ -1,9 +1,9 @@
 ---
 title: "FontConversionException"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет исключение преобразования Font."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет исключение конвертации Font."
 type: docs
-weight: 36
+weight: 37
 url: /ru/java/com.aspose.font/fontconversionexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class FontConversionException extends FontException
 
 | Конструктор | Описание |
 | --- | --- |
-| [FontConversionException()](#FontConversionException--) | Инициализирует новый  FontConversionException  объект. |
-| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | Инициализирует новый  FontConversionException  объект. |
-| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый  FontConversionException  объект. |
+| [FontConversionException()](#FontConversionException--) | Инициализирует новый объект FontConversionException. |
+| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | Инициализирует новый объект FontConversionException. |
+| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект FontConversionException. |
 ## Методы
 
 | Метод | Описание |
@@ -51,7 +51,7 @@ public FontConversionException()
 ```
 
 
-Инициализирует новый  FontConversionException  объект.
+Инициализирует новый объект FontConversionException.
 
 ### FontConversionException(String message) {#FontConversionException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontConversionException(String message)
 ```
 
 
-Инициализирует новый  FontConversionException  объект.
+Инициализирует новый объект FontConversionException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -72,13 +72,13 @@ public FontConversionException(String message, RuntimeException innerException)
 ```
 
 
-Инициализирует новый  FontConversionException  объект.
+Инициализирует новый объект FontConversionException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

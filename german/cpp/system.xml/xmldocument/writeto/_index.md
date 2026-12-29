@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::WriteTo Methode"
+title: "System::Xml::XmlDocument::WriteTo-Methode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::WriteTo Methode. Speichert den XmlDocument-Knoten im angegebenen XmlWriter in C++."
+description: "System::Xml::XmlDocument::WriteTo-Methode. Speichert den XmlDocument-Knoten in den angegebenen XmlWriter in C++."
 type: docs
 weight: 4500
 url: /de/cpp/system.xml/xmldocument/writeto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocument/writeto/
 ## XmlDocument::WriteTo method
 
 
-Speichert den [XmlDocument](../)-Knoten im angegebenen [XmlWriter](../../xmlwriter/).
+Speichert den [XmlDocument](../)-Knoten in den angegebenen [XmlWriter](../../xmlwriter/).
 
 ```cpp
 void System::Xml::XmlDocument::WriteTo(const SharedPtr<XmlWriter> &w) override

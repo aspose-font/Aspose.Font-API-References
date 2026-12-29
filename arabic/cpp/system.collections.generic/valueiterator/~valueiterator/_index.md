@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::~ValueIterator طريقة"
+title: "System::Collections::Generic::ValueIterator::~ValueIterator method"
 linktitle: "~ValueIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ValueIterator::~ValueIterator طريقة. المُدمّر في C++."
+description: "System::Collections::Generic::ValueIterator::~ValueIterator method. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/valueiterator/~valueiterator/

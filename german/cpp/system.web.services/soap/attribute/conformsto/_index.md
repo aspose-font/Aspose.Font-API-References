@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/attribute/conformsto/
 ## ConformsTo field
 
 
-Die Zeichenkettenrepräsentation des Attributnamens 'conformsTo'.
+Die String-Darstellung des Attributnamens 'conformsTo'.
 
 ```cpp
 static const String System::Web::Services::Soap::Attribute::ConformsTo

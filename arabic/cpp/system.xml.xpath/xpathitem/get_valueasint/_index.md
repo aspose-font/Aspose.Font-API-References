@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsInt طريقة"
+title: "طريقة System::Xml::XPath::XPathItem::get_ValueAsInt"
 linktitle: "get_ValueAsInt"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsInt طريقة. عندما يتم تجاوزها في فئة مشتقة، يحصل على قيمة العنصر كـ Int32 في C++."
+description: "طريقة System::Xml::XPath::XPathItem::get_ValueAsInt. عندما يتم تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ Int32 في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.xpath/xpathitem/get_valueasint/

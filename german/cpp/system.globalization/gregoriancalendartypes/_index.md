@@ -20,12 +20,12 @@ enum class GregorianCalendarTypes : int32_t
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Lokalisiert | n/a | Länderspezifischer gregorianischer Kalender. |
-| USEnglish | n/a | US-englischer gregorianischer Kalender. |
-| MiddleEastFrench | n/a | Gregorianischer Kalender für Französisch im Nahen Osten. |
-| Arabic | n/a | Arabischer gregorianischer Kalender. |
-| TransliteratedEnglish | n/a | Transliterierter englischer gregorianischer Kalender. |
-| TransliteratedFrench | n/a | Transliterierter französischer gregorianischer Kalender. |
+| Lokalisiert | n/a | Ortsabhängiger gregorianischer Kalender. |
+| USEnglish | n/a | US‑englischer gregorianischer Kalender. |
+| MiddleEastFrench | n/a | Nahost Französischer Gregorianischer Kalender. |
+| Arabisch | n/a | Arabischer Gregorianischer Kalender. |
+| Transliteriertes Englisch | n/a | Transliterierter Englischer Gregorianischer Kalender. |
+| Transliteriertes Französisch | n/a | Transliterierter Französischer Gregorianischer Kalender. |
 
 ## Siehe auch
 

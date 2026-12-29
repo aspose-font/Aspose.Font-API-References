@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::SetBaseType yöntemi"
 linktitle: "SetBaseType"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::SetBaseType yöntemi. C++'ta temel tip tanımlayıcısını ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::SetBaseType yöntemi. C++'da temel tür tanımlayıcısını ayarlar."
 type: docs
-weight: 5100
+weight: 5500
 url: /tr/cpp/system/typeinfo/setbasetype/
 ---
 ## TypeInfo::SetBaseType method
@@ -19,7 +19,7 @@ void System::TypeInfo::SetBaseType(GetTypeInfoFunPtr basetype)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| basetype | GetTypeInfoFunPtr | Ayarlanacak temel tip tanımlayıcısına işaretçi. |
+| basetype | GetTypeInfoFunPtr | Ayarlamak için temel tür tanımlayıcısına işaretçi. |
 
 ## Ayrıca Bakınız
 

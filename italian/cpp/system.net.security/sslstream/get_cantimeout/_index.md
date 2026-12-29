@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/get_cantimeout/
 ## SslStream::get_CanTimeout method
 
 
-Ottiene un valore che determina se il flusso corrente può scadere.
+Ottiene un valore che determina se lo stream corrente può scadere.
 
 ```cpp
 bool System::Net::Security::SslStream::get_CanTimeout() const override

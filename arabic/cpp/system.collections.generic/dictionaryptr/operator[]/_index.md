@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::DictionaryPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::DictionaryPtr::operator[] . عامل الوصول في C++."
+description: "طريقة System::Collections::Generic::DictionaryPtr::operator[]. عامل الوصول في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/dictionaryptr/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionaryptr/operator[]/
 ## DictionaryPtr::operator[](const T\&) const method
 
 
-مشغل الوصول.
+عامل الوصول.
 
 ```cpp
 V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const T &key) const
@@ -33,7 +33,7 @@ V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const T &key) 
 ## DictionaryPtr::operator[](const X\&) const method
 
 
-مشغل الوصول للعمل مع تحويل نوع المفتاح.
+عامل الوصول للعمل مع تحويل نوع المفتاح.
 
 ```cpp
 template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const X &key) const
@@ -42,7 +42,7 @@ template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operato
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع مفتاح المصدر. |
+| X | نوع المفتاح المصدر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |

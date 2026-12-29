@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::set_Height Methode"
+title: "System::Drawing::SizeF::set_Height‑Methode"
 linktitle: "set_Height"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SizeF::set_Height Methode. Setzt den von dem aktuellen Objekt in C++ repräsentierten Höhenwert."
+description: "System::Drawing::SizeF::set_Height‑Methode. Setzt den von dem aktuellen Objekt dargestellten Höhenwert in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing/sizef/set_height/

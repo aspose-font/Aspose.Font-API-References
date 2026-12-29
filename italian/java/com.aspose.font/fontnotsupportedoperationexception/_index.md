@@ -1,9 +1,9 @@
 ---
 title: "FontNotSupportedOperationException"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un'eccezione di operazione non supportata."
 type: docs
-weight: 45
+weight: 47
 url: /it/java/com.aspose.font/fontnotsupportedoperationexception/
 ---
 **Inheritance:**

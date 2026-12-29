@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.sources/filesystemstreamsource/filename/
 public string FileName { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FileSystemStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_mediumaquamarine/
 ## Brushes::get_MediumAquamarine method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF66CDAA.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF66CDAA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumAquamarine()

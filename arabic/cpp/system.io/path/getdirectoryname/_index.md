@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetDirectoryName method"
+title: "System::IO::Path::GetDirectoryName طريقة"
 linktitle: "GetDirectoryName"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Path::GetDirectoryName method. تُرجع اسم الدليل المشار إليه بواسطة المسار المحدد في C++."
+description: "System::IO::Path::GetDirectoryName طريقة. يُرجِع اسم الدليل المشار إليه بالمسار المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/path/getdirectoryname/

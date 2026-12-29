@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/httprequestmessage/set_method/
 ## HttpRequestMessage::set_Method method
 
 
-Définit la méthode de la requête HTTP.
+Définit la méthode de requête HTTP.
 
 ```cpp
 void System::Net::Http::HttpRequestMessage::set_Method(System::SharedPtr<HttpMethod> value)

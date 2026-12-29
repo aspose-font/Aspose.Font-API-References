@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_White Methode"
 linktitle: "get_White"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_White Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFFFFF in C++ ist."
+description: "System::Drawing::Brushes::get_White Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFFFFFF in C++ ist."
 type: docs
 weight: 13800
 url: /de/cpp/system.drawing/brushes/get_white/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_white/
 ## Brushes::get_White method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFFFFF ist.
+Gibt die Vollfüllfarbe zurück, deren hexadezimaler Wert #FFFFFFFF ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_White()

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Split méthode"
+title: "Méthode System::Text::RegularExpressions::Regex::Split"
 linktitle: "Diviser"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Regex::Split méthode. Divise la chaîne par les correspondances du regex en C++."
+description: "Méthode System::Text::RegularExpressions::Regex::Split. Divise la chaîne selon les correspondances d'expressions régulières en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.text.regularexpressions/regex/split/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/regex/split/
 ## Regex::Split(const String\&) method
 
 
-Divise la chaîne selon les correspondances d'expressions régulières.
+Divise la chaîne par les correspondances de regex.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input)
@@ -35,7 +35,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int) method
 
 
-Divise la chaîne selon les correspondances d'expressions régulières.
+Divise la chaîne par les correspondances de regex.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count)
@@ -61,7 +61,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int, int) method
 
 
-Divise une chaîne d'entrée un nombre maximum spécifié de fois en un tableau de sous‑chaînes, aux positions définies par une expression régulière spécifiée dans le constructeur [Regex](../). La recherche du motif d'expression régulière commence à une position de caractère spécifiée dans la chaîne d'entrée.
+Divise une chaîne d'entrée un nombre maximal spécifié de fois en un tableau de sous-chaînes, aux positions définies par une expression régulière spécifiée dans le constructeur [Regex](../). La recherche du motif d'expression régulière commence à une position de caractère spécifiée dans la chaîne d'entrée.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count, int startat)
@@ -70,8 +70,8 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | La chaîne à diviser. |
-| count | int | Le nombre maximum de fois que la division peut se produire. |
+| entrée | const String\& | La chaîne à diviser. |
+| count | int | Le nombre maximal de fois que la division peut se produire. |
 | startat | int | La position du caractère dans la chaîne d'entrée où la recherche commencera. |
 
 ### ReturnValue
@@ -88,7 +88,7 @@ Un tableau de chaînes.
 ## Regex::Split(const String\&, const String\&, int, RegexOptions, TimeSpan) method
 
 
-Divise la chaîne selon l'expression régulière.
+Divise la chaîne par une expression régulière.
 
 ```cpp
 static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, const String &pattern, int count, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout)
@@ -97,11 +97,11 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| motif | const String\& | Modèle Regexp. |
-| count | int | Limite du nombre de [Match](../../match/). |
+| entrée | const String\& | Chaîne d'entrée. |
+| motif | const String\& | Motif d’expression régulière. |
+| count | int | [Match](../../match/) limite du nombre. |
 | options | RegexOptions | Options de correspondance. |
-| matchTimeout | TimeSpan | Délai d'attente. |
+| matchTimeout | TimeSpan | Délai d’attente. |
 
 ### ReturnValue
 
@@ -119,7 +119,7 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 ## Regex::Split(const String\&, const String\&, RegexOptions, TimeSpan) method
 
 
-Divise la chaîne selon l'expression régulière.
+Divise la chaîne par une expression régulière.
 
 ```cpp
 static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, const String &pattern, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout)
@@ -128,10 +128,10 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| motif | const String\& | Modèle Regexp. |
+| entrée | const String\& | Chaîne d'entrée. |
+| motif | const String\& | Motif d’expression régulière. |
 | options | RegexOptions | Options de correspondance. |
-| matchTimeout | TimeSpan | Délai d'attente. |
+| matchTimeout | TimeSpan | Délai d’attente. |
 
 ### ReturnValue
 

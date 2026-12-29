@@ -3,7 +3,7 @@ title: "TtfHmtxTable"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar hmtx-tabellen i TTF-typsnittsfilen."
 type: docs
-weight: 101
+weight: 110
 url: /sv/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -18,13 +18,13 @@ Representerar "hmtx"-tabellen i TTF-typsnittsfilen.
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | I hmtx-tabellen kan det finnas fall där det totala antalet tecken inte är lika med hhea.numberOfHMetrics. |
+| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | I hmtx-tabellen kan det finnas fall där det totala antalet glyfer inte är lika med hhea.numberOfHMetrics. |
 | [getClass()](#getClass--) |  |
 | [getHMetrics()](#getHMetrics--) | Hämtar horisontella mått. |
-| [getLeftSidebearings()](#getLeftSidebearings--) | Hämtar vänstra sidobäringar. |
+| [getLeftSidebearings()](#getLeftSidebearings--) | Hämtar vänstra sidbäringar. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -53,10 +53,10 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-I hmtx-tabellen kan det finnas fall där det totala antalet tecken inte är lika med hhea.numberOfHMetrics. För dessa fall innehåller hmtx-tabellen en extra array 'leftSideBearing' som motsvarar egenskapen LeftSidebearings. Men tecken med index från hhea.numOfLongHorMetrics till maxp.numGlyphs har också bredd. Och dessa bredder, i enlighet med specifikationen för hmtx-tabellen, har följande värden: "Här antas advanceWidth vara densamma som advanceWidth för det sista elementet ovan".
+In hmtx‑tabellen kan det finnas fall då det totala antalet glyfer inte är lika med hhea.numberOfHMetrics. För dessa fall innehåller hmtx‑tabellen en extra array 'leftSideBearing' som motsvarar egenskapen LeftSidebearings. Men glyfer med index från hhea.numOfLongHorMetrics till maxp.numGlyphs har också bredd. Och dessa bredder enligt specifikationen för hmtx‑tabellen har följande värden: "Här antas advanceWidth vara densamma som advanceWidth för det sista postet ovan".
 
 **Returns:**
-int – Ytterligare advance width.
+int - Ytterligare förskjutningsbredd.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -83,10 +83,10 @@ public short[] getLeftSidebearings()
 ```
 
 
-Hämtar vänstra sidobäringar.
+Hämtar vänstra sidbäringar.
 
 **Returns:**
-short[] – Vänstra sidobäringar.
+short[] - Vänstra sidbäringar.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -103,17 +103,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

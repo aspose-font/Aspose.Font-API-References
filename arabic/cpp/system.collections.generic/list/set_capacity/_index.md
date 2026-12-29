@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::List::set_Capacity"
+title: "System::Collections::Generic::List::set_Capacity طريقة"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::set_Capacity. تُحدد سعة القائمة في C++."
+description: "System::Collections::Generic::List::set_Capacity طريقة. يحدد سعة القائمة في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.collections.generic/list/set_capacity/
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::set_Capacity(int capacity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السعة | int | السعة التي سيتم تعيينها (لا يمكن أن تكون أقل من الحجم الحالي). |
+| السعة | int | السعة لتعيينها (لا يمكن أن تكون أقل من الحجم الحالي). |
 
 ## انظر أيضًا
 

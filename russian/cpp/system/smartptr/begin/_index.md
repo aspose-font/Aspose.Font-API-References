@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::begin метод"
+title: "Метод System::SmartPtr::begin"
 linktitle: "begin"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::begin метод. Доступ к методу begin() базовой коллекции. Компилируется только если SmartPtr_ является типом специализации с методом begin() в C++."
+description: "Метод System::SmartPtr::begin. Доступ к методу begin() базовой коллекции. Компилируется только если SmartPtr_ является специализированным типом с методом begin() в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/smartptr/begin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/begin/
 ## SmartPtr::begin() method
 
 
-Доступ к методу [begin()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является типом специализации с [begin()](./) методом.
+Доступ к методу [begin()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является специализированным типом с методом [begin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::begin()
@@ -29,7 +29,7 @@ template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::be
 ## SmartPtr::begin() const method
 
 
-Доступ к методу [begin()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является типом специализации с [begin()](./) методом.
+Доступ к методу [begin()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является специализированным типом с методом [begin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().begin()) System::SmartPtr<T>::begin() const

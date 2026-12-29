@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::SecurityElement::Equal"
+title: "System::Security::SecurityElement::Equal méthode"
 linktitle: "Equal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::SecurityElement::Equal. Vérifie l'égalité des paramètres en C++."
+description: "System::Security::SecurityElement::Equal méthode. Vérifie l'égalité des paramètres en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.security/securityelement/equal/
@@ -27,7 +27,6 @@ Vrai si les balises correspondent, faux sinon.
 
 ## Voir aussi
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

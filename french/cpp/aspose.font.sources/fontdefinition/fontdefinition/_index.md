@@ -1,26 +1,26 @@
 ---
-title: "Constructeur Aspose::Font::Sources::FontDefinition::FontDefinition"
+title: "Aspose::Font::Sources::FontDefinition::FontDefinition constructeur"
 linktitle: "FontDefinition"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur Aspose::Font::Sources::FontDefinition::FontDefinition. Crée une définition de police multi-fichiers en C++."
+description: "Aspose::Font::Sources::FontDefinition::FontDefinition constructeur. Crée une définition de police multi‑fichiers en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.sources/fontdefinition/fontdefinition/
 ---
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
-Crée une définition de [Font](../../../aspose.font/font/) multi-fichiers.
+Crée une définition de [Font](../../../aspose.font/font/) multi‑fichiers.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | Tableau d'objets [FontFileDefinition](../../fontfiledefinition/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | Tableau d'objets [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 
@@ -31,20 +31,20 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Crée une définition de [Font](../../../aspose.font/font/) à fichier unique.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 
@@ -54,20 +54,20 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 Crée une définition de [Font](../../../aspose.font/font/) à fichier unique.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| streamSource | System::SharedPtr\<StreamSource\> | Source de flux de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | Source du flux du [Font](../../../aspose.font/font/). |
 
 ## Voir aussi
 
@@ -77,21 +77,21 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::String, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::String\&, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 Crée une définition de [Font](../../../aspose.font/font/) à fichier unique.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::String fileExtension, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::String &fileExtension, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileExtension | System::String | extension de fichier [Font](../../../aspose.font/font/). |
-| streamSource | System::SharedPtr\<StreamSource\> | Source de flux de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileExtension | const System::String\& | extension de fichier [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | Source du flux du [Font](../../../aspose.font/font/). |
 
 ## Voir aussi
 
@@ -102,22 +102,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::SharedPtr\<MultiLanguageString\>, System::SharedPtr\<MultiLanguageString\>, Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(const System::SharedPtr\<MultiLanguageString\>\&, const System::SharedPtr\<MultiLanguageString\>\&, Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
-Crée une définition de [Font](../../../aspose.font/font/) multi-fichiers.
+Crée une définition de [Font](../../../aspose.font/font/) multi‑fichiers.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLanguageString> fontNames, System::SharedPtr<MultiLanguageString> postscriptNames, Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::SharedPtr<MultiLanguageString> &fontNames, const System::SharedPtr<MultiLanguageString> &postscriptNames, Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontNames | System::SharedPtr\<MultiLanguageString\> | noms [Font](../../../aspose.font/font/). |
-| postscriptNames | System::SharedPtr\<MultiLanguageString\> | Noms Postscript [Font](../../../aspose.font/font/). |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | Tableau d'objets [FontFileDefinition](../../fontfiledefinition/). |
+| fontNames | const System::SharedPtr\<MultiLanguageString\>\& | noms de [Font](../../../aspose.font/font/). |
+| postscriptNames | const System::SharedPtr\<MultiLanguageString\>\& | Noms Postscript de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | Tableau d'objets [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 
@@ -129,22 +129,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLan
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::SharedPtr\<MultiLanguageString\>, System::SharedPtr\<MultiLanguageString\>, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::SharedPtr\<MultiLanguageString\>\&, const System::SharedPtr\<MultiLanguageString\>\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
-Crée une définition de [Font](../../../aspose.font/font/) multi-fichiers.
+Crée une définition de [Font](../../../aspose.font/font/) multi‑fichiers.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLanguageString> fontNames, System::SharedPtr<MultiLanguageString> postscriptNames, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::SharedPtr<MultiLanguageString> &fontNames, const System::SharedPtr<MultiLanguageString> &postscriptNames, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontNames | System::SharedPtr\<MultiLanguageString\> | noms [Font](../../../aspose.font/font/). |
-| postscriptNames | System::SharedPtr\<MultiLanguageString\> | Noms Postscript [Font](../../../aspose.font/font/). |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fontNames | const System::SharedPtr\<MultiLanguageString\>\& | noms de [Font](../../../aspose.font/font/). |
+| postscriptNames | const System::SharedPtr\<MultiLanguageString\>\& | Noms Postscript de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 
@@ -155,21 +155,21 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLan
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Crée une définition de [Font](../../../aspose.font/font/) à fichier unique.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontName | System::String | nom [Font](../../../aspose.font/font/). |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fontName | const System::String\& | nom de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 
@@ -180,22 +180,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, A
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, Aspose::Font::FontType, System::String, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, Aspose::Font::FontType, const System::String\&, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 Crée une définition de [Font](../../../aspose.font/font/) à fichier unique.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, Aspose::Font::FontType fontType, System::String fileExtension, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, Aspose::Font::FontType fontType, const System::String &fileExtension, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontName | System::String | nom [Font](../../../aspose.font/font/). |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileExtension | System::String | extension de fichier [Font](../../../aspose.font/font/). |
-| streamSource | System::SharedPtr\<StreamSource\> | Source de flux de [Font](../../../aspose.font/font/). |
+| fontName | const System::String\& | nom de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileExtension | const System::String\& | extension de fichier [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | Source du flux du [Font](../../../aspose.font/font/). |
 
 ## Voir aussi
 
@@ -206,22 +206,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, A
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, System::String, Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, const System::String\&, Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
-Crée une définition de [Font](../../../aspose.font/font/) multi-fichiers.
+Crée une définition de [Font](../../../aspose.font/font/) multi‑fichiers.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, System::String postscriptName, Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, const System::String &postscriptName, Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontName | System::String | nom [Font](../../../aspose.font/font/). |
-| postscriptName | System::String | Nom Postscript [Font](../../../aspose.font/font/). |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | Tableau d'objets [FontFileDefinition](../../fontfiledefinition/). |
+| fontName | const System::String\& | nom de [Font](../../../aspose.font/font/). |
+| postscriptName | const System::String\& | Nom Postscript de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | Tableau d'objets [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 
@@ -233,22 +233,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, S
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, System::String, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, const System::String\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Crée une définition de [Font](../../../aspose.font/font/) à fichier unique.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, System::String postscriptName, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, const System::String &postscriptName, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontName | System::String | nom [Font](../../../aspose.font/font/). |
-| postscriptName | System::String | Nom Postscript [Font](../../../aspose.font/font/). |
-| fontType | Aspose::Font::FontType | Type de [Font](../../../aspose.font/font/). |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fontName | const System::String\& | nom de [Font](../../../aspose.font/font/). |
+| postscriptName | const System::String\& | Nom Postscript de [Font](../../../aspose.font/font/). |
+| fontType | Aspose::Font::FontType | Type du [Font](../../../aspose.font/font/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Voir aussi
 

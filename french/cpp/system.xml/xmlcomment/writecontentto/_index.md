@@ -2,7 +2,7 @@
 title: "System::Xml::XmlComment::WriteContentTo méthode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlComment::WriteContentTo. Enregistre tous les enfants du nœud dans le XmlWriter spécifié. Comme les nœuds de commentaire n'ont pas d'enfants, cette méthode n'a aucun effet en C++."
+description: "System::Xml::XmlComment::WriteContentTo méthode. Enregistre tous les enfants du nœud dans le XmlWriter spécifié. Comme les nœuds de commentaire n'ont pas d'enfants, cette méthode n'a aucun effet en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlcomment/writecontentto/

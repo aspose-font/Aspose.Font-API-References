@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::IXsltContextVariable::get_VariableType metodo"
 linktitle: "get_VariableType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType metodo. Restituisce il XPathResultType che rappresenta il tipo del Linguaggio di Percorso XML (XPath) della variabile in C++."
+description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType metodo. Restituisce l'XPathResultType che rappresenta il tipo XML Path Language (XPath) della variabile in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.xsl/ixsltcontextvariable/get_variabletype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xsl/ixsltcontextvariable/get_variabletype/
 ## IXsltContextVariable::get_VariableType method
 
 
-Restituisce il XPathResultType che rappresenta il tipo del Linguaggio di Percorso XML ([XPath](../../../system.xml.xpath/)) della variabile.
+Restituisce l'XPathResultType che rappresenta il tipo XML Path Language ([XPath](../../../system.xml.xpath/)) della variabile.
 
 ```cpp
 virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextVariable::get_VariableType()=0
@@ -19,7 +19,7 @@ virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextVariab
 
 ### ReturnValue
 
-Il XPathResultType che rappresenta il tipo [XPath](../../../system.xml.xpath/) della variabile.
+L'XPathResultType che rappresenta il tipo [XPath](../../../system.xml.xpath/) della variabile.
 
 ## Vedi anche
 

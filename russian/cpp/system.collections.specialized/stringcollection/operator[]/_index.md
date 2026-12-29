@@ -19,7 +19,7 @@ System::String & System::Collections::Specialized::StringCollection::operator[](
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс для получения элемента. |
+| index | int | [Index](../../../system/index/) для получения элемента. |
 
 ### ReturnValue
 

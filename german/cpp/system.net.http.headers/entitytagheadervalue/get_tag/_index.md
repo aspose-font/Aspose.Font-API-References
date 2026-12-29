@@ -19,11 +19,11 @@ String System::Net::Http::Headers::EntityTagHeaderValue::get_Tag()
 
 ### ReturnValue
 
-Eine String-Darstellung einer EntityTagHeaderValue-Instanz.
+Eine String-Darstellung einer EntityTagHeaderValue-Klasseninstanz.
 ## Hinweise
 
 
-Gibt eine Zeichenkettenrepräsentation einer EntityTagHeaderValue-Klasseninstanz zurück.
+Erhält eine Zeichenkettenrepräsentation einer EntityTagHeaderValue-Klasseninstanz zurück.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/xpoweredby/
 ## XPoweredBy field
 
 
-اسم الرأس 'X-Powered-By'.
+اسم رأس 'X-Powered-By'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::XPoweredBy

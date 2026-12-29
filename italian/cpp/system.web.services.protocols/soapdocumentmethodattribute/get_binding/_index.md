@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding method"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding metodo"
 linktitle: "get_Binding"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding method. Ottiene il binding per il quale un metodo di servizio web XML sta implementando un'operazione in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding metodo. Ottiene il binding per il quale un metodo di servizio web XML sta implementando un'operazione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_binding/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_bindi
 ## SoapDocumentMethodAttribute::get_Binding method
 
 
-Ottiene il binding per il quale un metodo di servizio web XML implementa un'operazione.
+Ottiene il binding per il quale un metodo di servizio web XML sta implementando un'operazione.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding()

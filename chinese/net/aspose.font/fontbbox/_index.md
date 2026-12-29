@@ -3,7 +3,7 @@ title: "类 FontBBox"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.FontBBox 类。表示字体的边界框 BBox"
 type: docs
-weight: 280
+weight: 320
 url: /zh/net/aspose.font/fontbbox/
 ---
 ## FontBBox class
@@ -23,7 +23,7 @@ public class FontBBox
 | [YMax](../../aspose.font/fontbbox/ymax/) { get; } | 获取 YMax 值。 |
 | [YMin](../../aspose.font/fontbbox/ymin/) { get; } | 获取 YMin 值。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

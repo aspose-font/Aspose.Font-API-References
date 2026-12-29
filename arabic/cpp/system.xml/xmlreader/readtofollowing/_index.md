@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::ReadToFollowing"
 linktitle: "ReadToFollowing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadToFollowing. تقرأ حتى يتم العثور على عنصر بالاسم المحلي المحدد ومعرف مساحة الاسم في C++."
+description: "طريقة System::Xml::XmlReader::ReadToFollowing. تقرأ حتى يتم العثور على عنصر بالاسم المحلي ومسار مساحة الاسم المحددين في C++."
 type: docs
 weight: 7200
 url: /ar/cpp/system.xml/xmlreader/readtofollowing/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readtofollowing/
 ## XmlReader::ReadToFollowing(String, String) method
 
 
-يقرأ حتى يتم العثور على عنصر بالاسم المحلي وURI مساحة الاسم المحددين.
+يقرأ حتى يتم العثور على عنصر يحمل الاسم المحلي المحدد ومعرف مساحة الاسم.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 ## XmlReader::ReadToFollowing(String) method
 
 
-يقرأ حتى يتم العثور على عنصر بالاسم المؤهل المحدد.
+يقرأ حتى يتم العثور على عنصر يحمل الاسم المؤهل المحدد.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String name)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للعنصر. |
+| name | سلسلة | الاسم المؤهل للعنصر. |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::ECDsa::SignHash method"
+title: "طريقة System::Security::Cryptography::ECDsa::SignHash"
 linktitle: "SignHash"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Security::Cryptography::ECDsa::SignHash. تحسب توقيع القيمة المدخلة المحددة في C++."
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignHash(const ByteA
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | const ByteArrayPtr\& | قيمة التجزئة للبيانات التي سيتم توقيعها. |
+| تجزئة | const ByteArrayPtr\& | قيمة التجزئة للبيانات التي سيتم توقيعها. |
 
 ### ReturnValue
 

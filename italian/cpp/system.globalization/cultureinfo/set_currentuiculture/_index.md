@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_CurrentUICulture(const Cultu
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const CultureInfoPtr\& | Oggetto cultura. |
+| valore | const CultureInfoPtr\& | Oggetto Culture. |
 
 ## Vedi anche
 

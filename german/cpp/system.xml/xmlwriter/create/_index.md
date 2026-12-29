@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::Create-Methode"
+title: "System::Xml::XmlWriter::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::Create-Methode. Erstellt eine neue XmlWriter-Instanz unter Verwendung des angegebenen Streams in C++."
+description: "System::Xml::XmlWriter::Create Methode. Erstellt eine neue XmlWriter-Instanz unter Verwendung des angegebenen Streams in C++."
 type: docs
 weight: 3700
 url: /de/cpp/system.xml/xmlwriter/create/
@@ -46,7 +46,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | output | const SharedPtr\<IO::Stream\>\& | Der Stream, in den Sie schreiben möchten. Der [XmlWriter](../) schreibt XML‑1.0‑Textsyntax und fügt sie dem angegebenen Stream hinzu. |
-| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zum Konfigurieren der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings nutzen, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
+| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zur Konfiguration der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings verwenden, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
 
 ### ReturnValue
 
@@ -100,7 +100,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | output | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den Sie schreiben möchten. Der [XmlWriter](../) schreibt XML‑1.0‑Textsyntax und fügt sie dem angegebenen TextWriter hinzu. |
-| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zum Konfigurieren der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings nutzen, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
+| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zur Konfiguration der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings verwenden, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
 
 ### ReturnValue
 
@@ -154,7 +154,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | output | const SharedPtr\<Text::StringBuilder\>\& | Der [Text::StringBuilder](../../../system.text/stringbuilder/), in den geschrieben werden soll. Der vom [XmlWriter](../) geschriebene Inhalt wird an den [Text::StringBuilder](../../../system.text/stringbuilder/) angehängt. |
-| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zum Konfigurieren der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings nutzen, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
+| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zur Konfiguration der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings verwenden, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
 
 ### ReturnValue
 
@@ -197,7 +197,7 @@ Ein [XmlWriter](../)-Objekt, das um das angegebene [XmlWriter](../)-Objekt gewic
 ## XmlWriter::Create(const SharedPtr\<XmlWriter\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-Erstellt eine neue [XmlWriter](../)-Instanz unter Verwendung der angegebenen [XmlWriter](../)- und [XmlWriterSettings](../../xmlwritersettings/)-Objekte.
+Erstellt eine neue [XmlWriter](../)-Instanz unter Verwendung des angegebenen [XmlWriter](../) und der [XmlWriterSettings](../../xmlwritersettings/)-Objekte.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWriter> &output, SharedPtr<XmlWriterSettings> settings)
@@ -207,7 +207,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | output | const SharedPtr\<XmlWriter\>\& | Das [XmlWriter](../)-Objekt, das Sie als zugrunde liegenden Writer verwenden möchten. |
-| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zum Konfigurieren der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings nutzen, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
+| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zur Konfiguration der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings verwenden, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
 
 ### ReturnValue
 
@@ -233,7 +233,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| outputFileName | const String\& | Die Datei, in die Sie schreiben möchten. Der [XmlWriter](../) erstellt eine Datei am angegebenen Pfad und schreibt in XML‑1.0‑Textsyntax hinein. Der **outputFileName** muss ein Dateisystempfad sein. |
+| outputFileName | const String\& | Die Datei, in die Sie schreiben möchten. Der [XmlWriter](../) erstellt eine Datei am angegebenen Pfad und schreibt in XML‑1.0‑Textsyntax. Der **outputFileName** muss ein Dateisystempfad sein. |
 
 ### ReturnValue
 
@@ -259,8 +259,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| outputFileName | const String\& | Die Datei, in die Sie schreiben möchten. Der [XmlWriter](../) erstellt eine Datei am angegebenen Pfad und schreibt in XML‑1.0‑Textsyntax hinein. Der **outputFileName** muss ein Dateisystempfad sein. |
-| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zum Konfigurieren der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings nutzen, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
+| outputFileName | const String\& | Die Datei, in die Sie schreiben möchten. Der [XmlWriter](../) erstellt eine Datei am angegebenen Pfad und schreibt in XML‑1.0‑Textsyntax. Der **outputFileName** muss ein Dateisystempfad sein. |
+| settings | SharedPtr\<XmlWriterSettings\> | Das [XmlWriterSettings](../../xmlwritersettings/)-Objekt, das zur Konfiguration der neuen [XmlWriter](../)-Instanz verwendet wird. Wenn dies **nullptr** ist, wird ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit Standardeinstellungen verwendet. Wenn der [XmlWriter](../) mit der Methode XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) verwendet wird, sollten Sie den Wert XslCompiledTransform::get_OutputSettings verwenden, um ein [XmlWriterSettings](../../xmlwritersettings/)-Objekt mit den korrekten Einstellungen zu erhalten. Dies stellt sicher, dass das erstellte [XmlWriter](../)-Objekt die richtigen Ausgabeeinstellungen hat. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Net::CookieContainer::GetCookieHeader Methode"
 linktitle: "GetCookieHeader"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieContainer::GetCookieHeader Methode. Gibt einen HTTP-Header zurück, der Cookies enthält, die mit der angegebenen URI verknüpft sind, in C++."
+description: "System::Net::CookieContainer::GetCookieHeader Methode. Gibt einen HTTP-Header zurück, der Cookies enthält, die mit der angegebenen URI in C++ verknüpft sind."
 type: docs
 weight: 800
 url: /de/cpp/system.net/cookiecontainer/getcookieheader/

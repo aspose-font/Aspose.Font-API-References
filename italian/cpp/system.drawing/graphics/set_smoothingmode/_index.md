@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/set_smoothingmode/
 ## Graphics::set_SmoothingMode method
 
 
-Imposta un valore che specifica una modalità di smoothing utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente.
+Imposta un valore che specifica una modalità di smorzamento utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Graphics::set_SmoothingMode(Drawing2D::SmoothingMode mode)
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::set_SmoothingMode(Drawing2D::SmoothingMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | Drawing2D::SmoothingMode | Il valore da impostare |
+| modalità | Drawing2D::SmoothingMode | Il valore da impostare |
 
 ## Vedi anche
 

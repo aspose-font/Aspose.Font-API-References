@@ -19,7 +19,7 @@ int32_t System::Xml::XmlNodeReader::get_AttributeCount() override
 
 ### ReturnValue
 
-The number of attributes on the current node. This number includes default attributes.
+Количество атрибутов текущего узла. Это число включает атрибуты по умолчанию.
 
 ## См. также
 

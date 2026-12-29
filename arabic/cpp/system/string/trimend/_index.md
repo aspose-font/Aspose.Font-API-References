@@ -2,9 +2,9 @@
 title: "طريقة System::String::TrimEnd"
 linktitle: "TrimEnd"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::TrimEnd. يزيل جميع أحرف الفراغ من نهاية السلسلة في C++."
+description: "طريقة System::String::TrimEnd. تُزيل جميع أحرف المسافة البيضاء من نهاية السلسلة في C++."
 type: docs
-weight: 5900
+weight: 6000
 url: /ar/cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
@@ -23,7 +23,6 @@ String System::String::TrimEnd() const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ String System::String::TrimEnd(char_t ch) const
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -88,7 +85,7 @@ String System::String::TrimEnd(const String &anyOf) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| anyOf | const String\& | [String](../) من الأحرف للإزالة. |
+| anyOf | const String\& | [String](../) من الأحرف لإزالتها. |
 
 ### ReturnValue
 
@@ -96,7 +93,6 @@ String System::String::TrimEnd(const String &anyOf) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

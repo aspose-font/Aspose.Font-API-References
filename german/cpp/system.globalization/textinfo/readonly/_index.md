@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::ReadOnly-Methode"
+title: "System::Globalization::TextInfo::ReadOnly Methode"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::ReadOnly-Methode. Gibt eine schreibgeschützte Version der Kultur in C++ zurück."
+description: "System::Globalization::TextInfo::ReadOnly Methode. Gibt eine schreibgeschützte Version der Kultur in C++ zurück."
 type: docs
 weight: 2000
 url: /de/cpp/system.globalization/textinfo/readonly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/readonly/
 ## TextInfo::ReadOnly method
 
 
-Ermittelt eine schreibgeschützte Version der Kultur.
+Liefert eine schreibgeschützte Version der Kultur.
 
 ```cpp
 static TextInfoPtr System::Globalization::TextInfo::ReadOnly(const TextInfoPtr &text_info)

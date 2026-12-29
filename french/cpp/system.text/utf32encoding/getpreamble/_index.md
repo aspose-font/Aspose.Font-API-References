@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF32Encoding::GetPreamble méthode"
+title: "Méthode System::Text::UTF32Encoding::GetPreamble"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::UTF32Encoding::GetPreamble méthode. Obtient le préambule du jeu de caractères en C++."
+description: "Méthode System::Text::UTF32Encoding::GetPreamble. Obtient le préambule du jeu de caractères en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/utf32encoding/getpreamble/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Text::UTF32Encoding::GetPreamble() override
 
 ### ReturnValue
 
-Si l'émission du BOM est activée, renvoie un tableau avec les caractères BOM, sinon renvoie un tableau vide.
+Si l’émission du BOM est activée, renvoie un tableau contenant les caractères BOM, sinon renvoie un tableau vide.
 
 ## Voir aussi
 

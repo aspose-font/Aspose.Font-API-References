@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/bitmap/set_palette/
 ## Bitmap::set_Palette method
 
 
-Legt die vom aktuellen Objekt dargestellte Bild verwendete Farbpalette fest.
+Setzt die Farbpalette, die vom Bild des aktuellen Objekts verwendet wird.
 
 ```cpp
 void System::Drawing::Bitmap::set_Palette(Imaging::ColorPalettePtr value) override

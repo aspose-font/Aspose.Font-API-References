@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ToString-Methode"
+title: "System::DateTime::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::ToString-Methode. Gibt die Zeichenkettenrepräsentation des Datums- und Uhrzeitwerts zurück, der vom aktuellen Objekt dargestellt wird, und verwendet dabei die von der aktuellen Kultur definierten Formatierungskonventionen in C++."
+description: "System::DateTime::ToString Methode. Gibt die Zeichenkettenrepräsentation des von dem aktuellen Objekt dargestellten Datums- und Uhrzeitwertes zurück, wobei die von der aktuellen Kultur definierten Formatierungskonventionen in C++ verwendet werden."
 type: docs
 weight: 5200
 url: /de/cpp/system/datetime/tostring/
@@ -19,7 +19,7 @@ String System::DateTime::ToString() const
 
 ### ReturnValue
 
-Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Werts
+Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Wertes
 
 ## Siehe auch
 
@@ -73,11 +73,11 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Objekt, das die Formatinformationen darstellt |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Objekt, das die Formatinformationen darstellt |
 
 ### ReturnValue
 
-Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Werts, formatiert gemäß den von **formatProvider** bereitgestellten Formatinformationen.
+Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Wertes, formatiert gemäß den von **formatProvider** bereitgestellten Formatinformationen.
 
 ## Siehe auch
 
@@ -103,7 +103,7 @@ String System::DateTime::ToString(const String &format) const
 
 ### ReturnValue
 
-Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Werts, formatiert nach dem durch **format** definierten Format und der aktuellen Kultur.
+Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Wertes, formatiert nach dem von **format** definierten Format und der aktuellen Kultur.
 
 ## Siehe auch
 
@@ -158,11 +158,11 @@ String System::DateTime::ToString(const String &format, const SharedPtr<IFormatP
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Format | const String\& | Eine Formatzeichenkette |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Objekt, das die Formatinformationen darstellt |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Objekt, das die Formatinformationen darstellt |
 
 ### ReturnValue
 
-Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Werts, formatiert gemäß den von **provider** bereitgestellten Formatinformationen und der Formatzeichenkette **format**.
+Die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Wertes, formatiert gemäß den von **provider** bereitgestellten Formatinformationen und der Formatzeichenkette **format**.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Linen méthode"
-linktitle: "obtenir_Lin"
+linktitle: "get_Linen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Linen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFAF0E6 en C++."
+description: "System::Drawing::Brushes::get_Linen méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFAF0E6 en C++."
 type: docs
 weight: 7900
 url: /fr/cpp/system.drawing/brushes/get_linen/

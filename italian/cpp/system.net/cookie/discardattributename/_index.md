@@ -1,8 +1,8 @@
 ---
-title: "campo System::Net::Cookie::DiscardAttributeName"
+title: "System::Net::Cookie::DiscardAttributeName campo"
 linktitle: "DiscardAttributeName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::DiscardAttributeName campo. Il nome dell'attributo ''Discard'' in C++."
+description: "System::Net::Cookie::DiscardAttributeName field. Il nome dell'attributo ''Discard'' in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.net/cookie/discardattributename/

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies method"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies طريقة"
 linktitle: "CheckForCookies"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies method. يضيف ملفات تعريف الارتباط من الطلب المحدد إلى حاوية ملفات تعريف الارتباط الداخلية في C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies طريقة. يضيف ملفات تعريف الارتباط من الطلب المحدد إلى حاوية ملفات تعريف الارتباط الداخلية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/checkforcookies/
@@ -19,7 +19,7 @@ virtual void System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاستجابة | System::SharedPtr\<Net::HttpWebResponse\> | الاستجابة التي سيتم أخذ ملفات تعريف الارتباط منها. |
+| استجابة | System::SharedPtr\<Net::HttpWebResponse\> | الاستجابة التي سيتم أخذ ملفات تعريف الارتباط منها. |
 
 ## انظر أيضًا
 

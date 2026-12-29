@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::get_IV метод"
+title: "Метод System::Security::Cryptography::SymmetricAlgorithm::get_IV"
 linktitle: "get_IV"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_IV метод. Получает начальное значение криптографической операции. Создаёт новое, если ещё не создано, в C++."
+description: "Метод System::Security::Cryptography::SymmetricAlgorithm::get_IV. Получает начальное значение криптографической операции. Создаёт новое, если ещё не создано, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/get_iv/

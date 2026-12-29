@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog طريقة"
 linktitle: "get_InitialCatalog"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_InitialCatalog. يحصل على اسم قاعدة البيانات المرتبطة بالاتصال في C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog طريقة. يحصل على اسم قاعدة البيانات المرتبطة بالاتصال في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_initialcatalog/

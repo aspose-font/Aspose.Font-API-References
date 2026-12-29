@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid method"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfEncoding::UnicodeToGid. تقوم بفك ترميز يونيكود وتعيد معرف الشكل في C++."
+description: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid method. يفك تشفير Unicode ويعيد معرف الشكل في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttf/ttfencoding/unicodetogid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/ttfencoding/unicodetogid/
 ## TtfEncoding::UnicodeToGid method
 
 
-يفك تشفير Unicode ويعيد معرف الشكل.
+يفك ترميز Unicode ويعيد معرف الحرف.
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::UnicodeToGid(uint32_t unicode) override
@@ -19,11 +19,11 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::UnicodeToGid(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | uint32_t | يونيكود للحصول على معرف الشكل له. |
+| unicode | uint32_t | Unicode للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الشكل المرتبط بيونيكود الممرَّر.
+معرف الشكل المتعلق بـ Unicode الممرَّة.
 
 ## انظر أيضًا
 

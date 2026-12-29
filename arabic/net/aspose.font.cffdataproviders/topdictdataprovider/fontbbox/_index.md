@@ -1,20 +1,20 @@
 ---
 title: "TopDictDataProvider.FontBBox"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. تحصّل/تضبط FontBBox"
+description: "خاصية TopDictDataProvider. يحصل/يضبط FontBBox"
 type: docs
 weight: 80
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/fontbbox/
 ---
 ## TopDictDataProvider.FontBBox property
 
-يحصل/يضبط FontBBox.
+الحصول/التعيين FontBBox.
 
 ```csharp
 public FontBBox FontBBox { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../../../aspose.font/fontbbox/)
 * class [TopDictDataProvider](../)

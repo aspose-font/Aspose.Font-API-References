@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_reque
 ## SoapDocumentMethodAttribute::get_RequestNamespace method
 
 
-يحصل على مساحة الاسم المرتبطة بطلب SOAP.
+يحصل على النطاق (namespace) المرتبط بطلب SOAP.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace()

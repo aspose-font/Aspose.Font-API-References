@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompleted() const
 
 ### ReturnValue
 
-bool true si la tâche sous-jacente est terminée ou contient un résultat direct ; sinon, false.
+bool Vrai si la tâche sous‑jacent est terminée ou contient un résultat direct ; sinon, faux.
 
 ## Voir aussi
 

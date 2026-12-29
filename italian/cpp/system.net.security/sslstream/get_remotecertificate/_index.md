@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_RemoteCertificate metodo"
 linktitle: "get_RemoteCertificate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Security::SslStream::get_RemoteCertificate metodo. Restituisce il certificato utilizzato per autenticare il punto finale remoto in C++."
+description: "System::Net::Security::SslStream::get_RemoteCertificate metodo. Restituisce il certificato che viene utilizzato per autenticare il punto finale remoto in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.net.security/sslstream/get_remotecertificate/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 ### ReturnValue
 
-Il certificato utilizzato per autenticare il punto finale remoto.
+Il certificato che viene utilizzato per autenticare il punto finale remoto.
 
 ## Vedi anche
 

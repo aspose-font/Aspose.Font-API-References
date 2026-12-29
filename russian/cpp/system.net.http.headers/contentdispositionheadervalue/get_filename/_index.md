@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName метод"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName method"
 linktitle: "get_FileName"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName метод. Получает значение, определяющее, как сформировать имя файла для сохранения полезной нагрузки сообщения. Оно используется, когда сущность отсоединена и сохраняется в отдельном файле на C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName method. Получает значение, определяющее, как сформировать имя файла для сохранения полезной нагрузки сообщения. Оно используется, когда сущность отсоединена и сохраняется в отдельном файле в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/get_filename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/get_filename/
 ## ContentDispositionHeaderValue::get_FileName method
 
 
-Получает значение, определяющее, как сформировать имя файла для сохранения полезной нагрузки сообщения. Используется, когда сущность отсоединена и сохраняется в отдельном файле.
+Получает значение, определяющее, как сформировать имя файла для сохранения полезной нагрузки сообщения. Используется, когда сущность отсоединена и сохраняется в отдельный файл.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName()

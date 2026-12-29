@@ -27,11 +27,10 @@ template<typename T1> bool System::Nullable<T>::operator<=(const Nullable<T1> &o
 
 ### ReturnValue
 
-True se il valore rappresentato dall'oggetto corrente è minore o uguale al valore rappresentato dall'oggetto [Nullable](../) specificato, altrimenti - false
+Vero se il valore rappresentato dall'oggetto corrente è minore o uguale al valore rappresentato dall'oggetto [Nullable](../) specificato, altrimenti - falso
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,11 +46,11 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore con cui confrontare |
+| T1 | Il tipo del valore da confrontare con |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| altro | const T1\& | Un riferimento costante al valore con cui confrontare |
+| altro | const T1\& | Un riferimento costante al valore da confrontare con |
 
 ### ReturnValue
 
@@ -77,12 +76,12 @@ bool System::Nullable<T>::operator<=(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titolo: System::Nullable::operator>= metodo
-linktitle: operator>=
-second_title: Aspose.Font for C++
+title: System::Nullable::operator>= metodo
+titolo collegamento: operator>=
+secondo_titolo: Aspose.Font per C++
 description: 'System::Nullable::operator>= metodo. Determina se il valore rappresentato dall'oggetto corrente è maggiore o uguale al valore rappresentato dall'oggetto Nullable specificato applicando operator>=() a questi valori in C++.'
-type: docs
-peso: 2100
+tipo: docs
+weight: 2100
 url: /cpp/system/nullable/operator_=/
 ---
 ## Nullable::operator>=(const Nullable\<T1\>\&) const method
@@ -110,7 +109,6 @@ Vero se il valore rappresentato dall'oggetto corrente è maggiore o uguale al va
 ## Vedi anche
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator>=(const T1\&) const method
@@ -125,7 +123,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo di base del valore con cui confrontare il valore rappresentato dall'oggetto corrente |
+| T1 | Il tipo di base del valore da confrontare con il valore rappresentato dall'oggetto corrente |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -161,10 +159,10 @@ Sempre - falso
 * Library [Aspose.Font for C++](../../../)
 ---
 titolo: System::Nullable::operator|= metodo
-titolo collegamento: operator|=
-second_title: Aspose.Font for C++
-description: 'System::Nullable::operator|= metodo. Applica operator|=() al valore rappresentato dall'oggetto corrente usando il valore specificato come argomento a destra in C++.'
-type: docs
+titoloLink: operator|=
+secondo_titolo: Aspose.Font per C++
+descrizione: 'System::Nullable::operator|= metodo. Applica operator|=() al valore rappresentato dall'oggetto corrente usando il valore specificato come argomento a destra in C++.'
+tipo: docs
 peso: 2200
 url: /cpp/system/nullable/operator_=/
 ---
@@ -192,7 +190,6 @@ Un riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

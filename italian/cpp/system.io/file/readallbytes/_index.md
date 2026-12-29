@@ -19,7 +19,7 @@ static ArrayPtr<uint8_t> System::IO::File::ReadAllBytes(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da leggere |
+| percorso | const String\\& | Il percorso del file da leggere |
 
 ### ReturnValue
 

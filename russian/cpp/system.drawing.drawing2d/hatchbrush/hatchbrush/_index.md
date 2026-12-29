@@ -20,8 +20,8 @@ System::Drawing::Drawing2D::HatchBrush::HatchBrush(HatchStyle hatch_style, Color
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | hatch_style | HatchStyle | Указывает стиль штриховки для кисти |
-| fore_color | Color | Цвет переднего плана кисти |
-| back_color | Color | Цвет фона кисти |
+| fore_color | Цвет | Цвет переднего плана кисти |
+| back_color | Цвет | Цвет фона кисти |
 ## Примечания
 
 

@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_HttpOnly Methode"
 linktitle: "get_HttpOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::get_HttpOnly Methode. Liefert den Wert des ''HttpOnly''-Attributs in C++."
+description: "System::Net::Cookie::get_HttpOnly Methode. Gibt den Wert des ''HttpOnly''-Attributs in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.net/cookie/get_httponly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_httponly/
 ## Cookie::get_HttpOnly method
 
 
-Liefert den Wert des Attributs 'HttpOnly'.
+Ermittelt den Wert des 'HttpOnly'-Attributs.
 
 ```cpp
 bool System::Net::Cookie::get_HttpOnly() const

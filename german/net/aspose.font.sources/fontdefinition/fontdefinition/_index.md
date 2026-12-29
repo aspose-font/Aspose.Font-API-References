@@ -1,14 +1,14 @@
 ---
-title: FontDefinition
-second_title: Aspose.Font für .NET-API-Referenz
-description: Erstellt eine Schriftartdefinition für eine einzelne Datei.
+title: "FontDefinition.FontDefinition"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "FontDefinition-Konstruktor. Erstellt eine eindateige Font-Definition"
 type: docs
 weight: 10
 url: /de/net/aspose.font.sources/fontdefinition/fontdefinition/
 ---
 ## FontDefinition(FontType, string, StreamSource) {#constructor_3}
 
-Erstellt eine Schriftartdefinition für eine einzelne Datei.
+Erstellt eine eindateige Font-Definition.
 
 ```csharp
 public FontDefinition(FontType fontType, string fileExtension, StreamSource streamSource)
@@ -16,23 +16,23 @@ public FontDefinition(FontType fontType, string fileExtension, StreamSource stre
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | FontType | Schriftart. |
-| fileExtension | String | Font-Dateierweiterung. |
-| streamSource | StreamSource | Font-Stream-Quelle. |
+| fontType | FontType | Schrifttyp. |
+| fileExtension | String | Schriftdateierweiterung. |
+| streamSource | StreamSource | Schriftstromquelle. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, StreamSource) {#constructor_2}
 
-Erstellt eine Schriftartdefinition für eine einzelne Datei.
+Erstellt eine eindateige Font-Definition.
 
 ```csharp
 public FontDefinition(FontType fontType, StreamSource streamSource)
@@ -40,22 +40,22 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | FontType | Schriftart. |
-| streamSource | StreamSource | Font-Stream-Quelle. |
+| fontType | FontType | Schrifttyp. |
+| streamSource | StreamSource | Schriftstromquelle. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, FontType, string, StreamSource) {#constructor_7}
 
-Erstellt eine Schriftartdefinition für eine einzelne Datei.
+Erstellt eine eindateige Font-Definition.
 
 ```csharp
 public FontDefinition(string fontName, FontType fontType, string fileExtension, 
@@ -64,24 +64,24 @@ public FontDefinition(string fontName, FontType fontType, string fileExtension,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontName | String | Schriftartenname. |
-| fontType | FontType | Schriftart. |
-| fileExtension | String | Font-Dateierweiterung. |
-| streamSource | StreamSource | Font-Stream-Quelle. |
+| fontName | String | Schriftname. |
+| fontType | FontType | Schrifttyp. |
+| fileExtension | String | Schriftdateierweiterung. |
+| streamSource | StreamSource | Schriftstromquelle. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, FontFileDefinition) {#constructor}
 
-Erstellt eine Schriftartdefinition für eine einzelne Datei.
+Erstellt eine eindateige Font-Definition.
 
 ```csharp
 public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
@@ -89,22 +89,22 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | FontType | Schriftart. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, FontType, FontFileDefinition) {#constructor_6}
 
-Erstellt eine Schriftartdefinition für eine einzelne Datei.
+Erstellt eine eindateige Font-Definition.
 
 ```csharp
 public FontDefinition(string fontName, FontType fontType, FontFileDefinition fileDefinition)
@@ -112,23 +112,23 @@ public FontDefinition(string fontName, FontType fontType, FontFileDefinition fil
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontName | String | Schriftartenname. |
-| fontType | FontType | Schriftart. |
+| fontName | String | Schriftname. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, string, FontType, FontFileDefinition) {#constructor_8}
 
-Erstellt eine Schriftartdefinition für eine einzelne Datei.
+Erstellt eine eindateige Font-Definition.
 
 ```csharp
 public FontDefinition(string fontName, string postscriptName, FontType fontType, 
@@ -137,24 +137,24 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontName | String | Schriftartenname. |
-| postscriptName | String | Name der Postscript-Schriftart. |
-| fontType | FontType | Schriftart. |
+| fontName | String | Schriftname. |
+| postscriptName | String | Postscript-Schriftname. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, FontFileDefinition[]) {#constructor_1}
 
-Erstellt eine Schriftartdefinition für mehrere Dateien.
+Erstellt eine mehrdateige Font-Definition.
 
 ```csharp
 public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
@@ -162,22 +162,22 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | FontType | Schriftart. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinitions | FontFileDefinition[] | Array von FontFileDefinition-Objekten. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, string, FontType, FontFileDefinition[]) {#constructor_9}
 
-Erstellt eine Schriftartdefinition für mehrere Dateien.
+Erstellt eine mehrdateige Font-Definition.
 
 ```csharp
 public FontDefinition(string fontName, string postscriptName, FontType fontType, 
@@ -186,24 +186,24 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontName | String | Schriftartenname. |
-| postscriptName | String | Name der Postscript-Schriftart. |
-| fontType | FontType | Schriftart. |
+| fontName | String | Schriftname. |
+| postscriptName | String | Postscript-Schriftname. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinitions | FontFileDefinition[] | Array von FontFileDefinition-Objekten. |
 
 ### Siehe auch
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) {#constructor_4}
 
-Erstellt eine Schriftartdefinition für mehrere Dateien.
+Erstellt eine mehrdateige Font-Definition.
 
 ```csharp
 public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, 
@@ -212,25 +212,25 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontNames | MultiLanguageString | Schriftnamen. |
-| postscriptNames | MultiLanguageString | Postscript-Schriftnamen. |
-| fontType | FontType | Schriftart. |
+| fontNames | MultiLanguageString | Schriftartnamen. |
+| postscriptNames | MultiLanguageString | Postscript-Schriftartnamen. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Siehe auch
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) {#constructor_5}
 
-Erstellt eine Schriftartdefinition für mehrere Dateien.
+Erstellt eine mehrdateige Font-Definition.
 
 ```csharp
 public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, 
@@ -239,18 +239,18 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontNames | MultiLanguageString | Schriftnamen. |
-| postscriptNames | MultiLanguageString | Postscript-Schriftnamen. |
-| fontType | FontType | Schriftart. |
+| fontNames | MultiLanguageString | Schriftartnamen. |
+| postscriptNames | MultiLanguageString | Postscript-Schriftartnamen. |
+| fontType | FontType | Schrifttyp. |
 | fileDefinitions | FontFileDefinition[] | Array von FontFileDefinition-Objekten. |
 
 ### Siehe auch
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namensraum [Aspose.Font.Sources](../../fontdefinition)
-* Montage [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

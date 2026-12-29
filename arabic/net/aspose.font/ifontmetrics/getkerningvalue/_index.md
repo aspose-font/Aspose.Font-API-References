@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/ifontmetrics/getkerningvalue/
 ---
 ## IFontMetrics.GetKerningValue method
 
-يعيد قيمة الترصيع للزوج من الرموز.
+يعيد قيمة kerning للزوج glyph.
 
 ```csharp
 public double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
@@ -21,9 +21,9 @@ public double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 
 ### قيمة الإرجاع
 
-قيمة التتباعد.
+قيمة التباعد.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFontMetrics](../)

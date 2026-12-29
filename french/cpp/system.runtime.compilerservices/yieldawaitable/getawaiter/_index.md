@@ -19,7 +19,7 @@ YieldAwaiter System::Runtime::CompilerServices::YieldAwaitable::GetAwaiter() con
 
 ### ReturnValue
 
-Une instance de [YieldAwaiter](../yieldawaiter/).
+Une instance [YieldAwaiter](../yieldawaiter/) .
 
 ## Voir aussi
 

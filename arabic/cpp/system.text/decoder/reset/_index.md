@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Decoder::Reset"
-linktitle: "إعادة تعيين"
+title: "System::Text::Decoder::Reset طريقة"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Decoder::Reset. ينظف الحالة الداخلية للمُفكك في C++."
+description: "System::Text::Decoder::Reset طريقة. ينظّف الحالة الداخلية للمُفكك في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/decoder/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoder/reset/
 ## Decoder::Reset method
 
 
-ينظف الحالة الداخلية للمُفكك.
+ينظف الحالة الداخلية للمفكك.
 
 ```cpp
 virtual void System::Text::Decoder::Reset()

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_AntiqueWhite méthode"
-linktitle: "obtenir_BlancAntique"
+linktitle: "get_AntiqueWhite"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_AntiqueWhite méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFAEBD7 en C++."
 type: docs

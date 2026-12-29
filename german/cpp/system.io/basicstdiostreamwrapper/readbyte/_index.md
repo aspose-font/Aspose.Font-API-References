@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::ReadByte method"
+title: "System::IO::BasicSTDIOStreamWrapper::ReadByte Methode"
 linktitle: "ReadByte"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSTDIOStreamWrapper::ReadByte method. Wenn der Wrapper-Modus binär ist, liest er ein einzelnes Byte aus dem zuletzt dekodierten Zeichenspeicher, andernfalls liest er ein einzelnes Zeichen aus dem Stream und konvertiert es in den Typ uint8_t in C++."
+description: "System::IO::BasicSTDIOStreamWrapper::ReadByte Methode. Wenn der Wrapper-Modus binär ist, liest er ein einzelnes Byte aus dem zuletzt dekodierten Zeichenpuffer, andernfalls liest er ein einzelnes Zeichen aus dem Stream und konvertiert es in den Typ uint8_t in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/basicstdiostreamwrapper/readbyte/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicstdiostreamwrapper/readbyte/
 ## BasicSTDIOStreamWrapper::ReadByte method
 
 
-Wenn der Wrap‑Modus binär ist, liest er ein einzelnes Byte aus dem Speicher des zuletzt dekodierten Zeichens, andernfalls liest er ein einzelnes Zeichen aus dem Stream und konvertiert es in den Typ uint8_t.
+Wenn der Wrapper-Modus binär ist, liest er ein einzelnes Byte aus dem zuletzt dekodierten Zeichenpuffer, andernfalls liest er ein einzelnes Zeichen aus dem Stream und konvertiert es in den Typ uint8_t.
 
 ```cpp
 virtual int System::IO::BasicSTDIOStreamWrapper<T, typename>::ReadByte() override

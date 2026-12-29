@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::UriShim::IsHexEncoding"
-linktitle: "IsHexEncoding"
+title: "Metodo System::UriShim::IsHexEncoding."
+linktitle: "IsHexEncoding."
 second_title: "Aspose.Font per C++"
-description: "Metodo System::UriShim::IsHexEncoding. Verifica se il modello fornito è una forma esadecimale escapata in C++."
+description: "System::UriShim::IsHexEncoding metodo. Verifica se il modello fornito è una forma esadecimale escapata in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/urishim/ishexencoding/
@@ -24,7 +24,7 @@ static bool System::UriShim::IsHexEncoding(const String &pattern, int32_t index)
 
 ### ReturnValue
 
-True se esiste un modello esadecimale escapato nella posizione data, false altrimenti.
+Vero se esiste un modello esadecimale escapato nella posizione data, falso altrimenti.
 
 ## Vedi anche
 

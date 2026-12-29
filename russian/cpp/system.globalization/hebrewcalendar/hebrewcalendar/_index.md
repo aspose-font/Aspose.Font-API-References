@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar::HebrewCalendar конструктор"
+title: "System::Globalization::HebrewCalendar::HebrewCalendar constructor"
 linktitle: "HebrewCalendar"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::HebrewCalendar::HebrewCalendar конструктор. Конструктор в C++."
+description: "System::Globalization::HebrewCalendar::HebrewCalendar constructor. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/hebrewcalendar/hebrewcalendar/

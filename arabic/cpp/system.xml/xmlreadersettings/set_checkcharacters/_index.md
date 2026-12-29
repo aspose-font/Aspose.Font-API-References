@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::set_CheckCharacters"
+title: "System::Xml::XmlReaderSettings::set_CheckCharacters طريقة"
 linktitle: "set_CheckCharacters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::set_CheckCharacters. تعيين قيمة تشير إلى ما إذا كان يجب إجراء فحص الأحرف في C++."
+description: "System::Xml::XmlReaderSettings::set_CheckCharacters طريقة. تُعيّن قيمة تُشير إلى ما إذا كان يجب إجراء فحص الأحرف في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlreadersettings/set_checkcharacters/
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_CheckCharacters(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

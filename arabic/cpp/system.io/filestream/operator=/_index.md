@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::IO::FileStream::operator="
+title: "System::IO::FileStream::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator= لفئة System::IO::FileStream في C++."
@@ -18,7 +18,6 @@ FileStream & System::IO::FileStream::operator=(const FileStream &)=delete
 
 ## انظر أيضًا
 
-* Class [FileStream](../)
 * Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::LinkedList::begin méthode"
-linktitle: "début"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::LinkedList::begin méthode. Obtient l'itérateur vers le premier élément de la collection const-qualifiée en C++."
+description: "System::Collections::Generic::LinkedList::begin méthode. Obtient un itérateur vers le premier élément de la collection const‑qualifiée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.generic/linkedlist/begin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/begin/
 ## LinkedList::begin() const method
 
 
-Obtient un itérateur vers le premier élément de la collection qualifiée const.
+Obtient un itérateur vers le premier élément de la collection const‑qualifiée.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::begin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::begin() const noexce
 
 ### ReturnValue
 
-Un itérateur pointant vers le premier élément de l'instance const-qualifiée de la liste chaînée.
+Un itérateur pointant vers le premier élément de l'instance const‑qualifiée de la liste chaînée.
 
 ## Voir aussi
 

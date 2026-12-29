@@ -2,7 +2,7 @@
 title: "System::IO::StringWriter::GetStringBuilder метод"
 linktitle: "GetStringBuilder"
 second_title: "Aspose.Font для C++"
-description: "метод System::IO::StringWriter::GetStringBuilder. Возвращает текущий используемый StringBuilder в C++."
+description: "System::IO::StringWriter::GetStringBuilder метод. Возвращает текущий используемый StringBuilder в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/stringwriter/getstringbuilder/

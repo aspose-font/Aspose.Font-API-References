@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1font/metrics/
 public override IFontMetrics Metrics { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontMetrics](../../../aspose.font/ifontmetrics/)
 * class [Type1Font](../)

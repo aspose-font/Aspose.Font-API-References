@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap::ContainsKey طريقة"
+title: "طريقة Aspose::Font::NameToCodeMap::ContainsKey"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::NameToCodeMap::ContainsKey طريقة. يرجع true إذا كان المفتاح موجودًا بالفعل في الخريطة في C++."
+description: "طريقة Aspose::Font::NameToCodeMap::ContainsKey. تُعيد true إذا كان المفتاح موجودًا بالفعل في الخريطة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/nametocodemap/containskey/
@@ -10,20 +10,20 @@ url: /ar/cpp/aspose.font/nametocodemap/containskey/
 ## NameToCodeMap::ContainsKey method
 
 
-يرجع true إذا كان المفتاح موجودًا بالفعل في الخريطة.
+يرجع true في حالة وجود المفتاح بالفعل في الخريطة.
 
 ```cpp
-bool Aspose::Font::NameToCodeMap::ContainsKey(System::String name)
+bool Aspose::Font::NameToCodeMap::ContainsKey(const System::String &name)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | System::String | اسم الشكل. |
+| name | const System::String\& | اسم الحرف. |
 
 ### ReturnValue
 
-صحيح أو خطأ.
+صحيح أم خطأ.
 
 ## انظر أيضًا
 

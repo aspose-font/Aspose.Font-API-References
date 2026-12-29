@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PixelOffsetMode enum"
 linktitle: "PixelOffsetMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PixelOffsetMode enum. يحدد كيفية إزاحة البكسلات عند عرضها في C++."
+description: "System::Drawing::Drawing2D::PixelOffsetMode enum. يحدد كيفية إزاحة البكسلات عند تصييرها في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.drawing.drawing2d/pixeloffsetmode/
@@ -20,12 +20,12 @@ enum class PixelOffsetMode
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Invalid | غير متوفر | قيمة غير صالحة. |
-| الافتراضي | غير متوفر | الوضع الافتراضي. |
-| HighSpeed | غير متوفر | وضع منخفض الجودة (أداء عالي). |
-| HighQuality | غير متوفر | وضع عالي الجودة (أداء أقل). |
-| None | غير متوفر | بدون إزاحة بكسل. |
-| نصف | غير متوفر | يتم إزاحة البكسلات بمقدار -0.5 وحدة أفقياً وعمودياً لتقنية إلغاء التعرجات ذات الأداء العالي. |
+| Invalid | n/a | قيمة غير صالحة. |
+| افتراضي | n/a | الوضع الافتراضي. |
+| HighSpeed | n/a | وضع منخفض الجودة (أداء عالي). |
+| HighQuality | n/a | وضع عالي الجودة (أداء أقل). |
+| بدون | n/a | بدون إزاحة بكسل. |
+| Half | n/a | يتم إزاحة البكسلات بمقدار -0.5 وحدة أفقيًا وعموديًا لتقنية مضاد التعرج ذات الأداء العالي. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontenvironmentsettings/set_enforcehinting/
 ## IFontEnvironmentSettings::set_EnforceHinting method
 
 
-تتحكم هذه العلامة في منطق استخدام توجيه البايت كود. إذا كانت true، يجب على الخط تمكين توجيه البايت كود؛ إذا كانت false—سيتم تشغيل/إيقاف توجيه البايت كود بناءً على المنطق الافتراضي. القيمة الافتراضية هي false.
+هذه العلامة تتحكم في منطق استخدام إرشاد البايتكود. إذا كانت صحيحة، يجب على الخط تمكين إرشاد البايتكود؛ إذا كانت خاطئة—سيتم تشغيل/إيقاف إرشاد البايتكود اعتمادًا على المنطق الافتراضي. القيمة الافتراضية خاطئة.
 
 ```cpp
 virtual void Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting(bool value)=0

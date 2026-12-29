@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName"
+title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName méthode"
 linktitle: "set_MemberName"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName. Définit le nom d’une variable membre du service SOAP XML utilisé pour recevoir le contenu de l’en-tête SOAP en C++."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName méthode. Définit le nom d’une variable membre du service XML SOAP utilisé pour recevoir le contenu de l’en-tête SOAP en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
 ## SoapHeaderAttribute::set_MemberName method
 
 
-Définit le nom d'une variable membre du service SOAP XML utilisé pour recevoir le contenu de l'en-tête SOAP.
+Définit le nom d'une variable membre du service XML SOAP qui est utilisé pour recevoir le contenu de l'en-tête SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

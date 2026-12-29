@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::get_Length метод"
+title: "Метод System::Security::SecureString::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureString::get_Length метод. Получает количество символов в этой защищённой строке в C++."
+description: "Метод System::Security::SecureString::get_Length. Получает количество символов в этой защищённой строке в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security/securestring/get_length/

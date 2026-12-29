@@ -23,7 +23,7 @@ Il nome host.
 ## Osservazioni
 
 
-Ottiene il nome host.
+Ottiene il nome dell'host.
 ## Vedi anche
 
 * Class [String](../../../system/string/)

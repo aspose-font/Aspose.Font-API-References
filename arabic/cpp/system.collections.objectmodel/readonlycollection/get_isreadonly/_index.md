@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly method"
+title: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly method. يتحقق مما إذا كانت المجموعة للقراءة فقط في C++."
+description: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly. يتحقق مما إذا كانت المجموعة للقراءة فقط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/get_isreadonly/
@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::ReadOnlyCollection<T>::get_IsReadOnly() c
 
 ### ReturnValue
 
-صحيح لمجموعة قراءة فقط.
+صحيح لمجموعة للقراءة فقط.
 
 ## انظر أيضًا
 

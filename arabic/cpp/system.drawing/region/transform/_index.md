@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Drawing::Region::Transform"
-linktitle: "تحويل"
+linktitle: "Transform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Region::Transform. تُحوِّل هذه المنطقة بالمصفوفة المحددة في C++."
+description: "طريقة System::Drawing::Region::Transform. تحول هذه المنطقة بالمصفوفة المحددة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing/region/transform/
@@ -19,7 +19,7 @@ void System::Drawing::Region::Transform(const SharedPtr<Drawing2D::Matrix> &matr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const SharedPtr\<Drawing2D::Matrix\>\& | مصفوفة التحويل |
+| المصفوفة | const SharedPtr\<Drawing2D::Matrix\>\& | مصفوفة التحويل |
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ void System::Drawing::Region::Transform(const SkMatrix &matrix)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const SkMatrix\& | مصفوفة التحويل |
+| المصفوفة | const SkMatrix\& | مصفوفة التحويل |
 
 ## انظر أيضًا
 

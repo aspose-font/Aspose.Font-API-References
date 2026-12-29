@@ -1,9 +1,9 @@
 ---
 title: "Version16Dot16"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل نوع البيانات Version16Dot16"
 type: docs
-weight: 118
+weight: 129
 url: /ar/java/com.aspose.font/version16dot16/
 ---
 **Inheritance:**
@@ -16,28 +16,28 @@ public class Version16Dot16 implements Cloneable
 ```
 
 يمثل نوع البيانات Version16Dot16
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [Version16Dot16()](#Version16Dot16--) | منشئ |
-| [Version16Dot16(int majorNumber, int minorNumber)](#Version16Dot16-int-int-) | منشئ |
+| [Version16Dot16()](#Version16Dot16--) | المُنشئ |
+| [Version16Dot16(int majorNumber, int minorNumber)](#Version16Dot16-int-int-) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [clone()](#clone--) | إنشاء نسخة من كائن  Version16Dot16 . |
+| [clone()](#clone--) | إنشاء نسخة من كائن Version16Dot16. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMajorNumber()](#getMajorNumber--) | يحصل على رقم الإصدار الرئيسي. |
-| [getMinorNumber()](#getMinorNumber--) | يحصل على رقم الإصدار الفرعي. |
-| [getRawBytes()](#getRawBytes--) | يحصل على جميع البتات الخام لرقم إصدار Version16Dot16 كمصفوفة بايت بحجم 4 بايت. |
+| [getMajorNumber()](#getMajorNumber--) | يحصل على رقم الإصدار الرئيسي \_version. |
+| [getMinorNumber()](#getMinorNumber--) | يحصل على رقم الإصدار الفرعي \_version. |
+| [getRawBytes()](#getRawBytes--) | يحصل على جميع البتات الخام لرقم الإصدار Version16Dot16 \_version كمصفوفة بايت بحجم 4 بايت. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setMajorNumber(int value)](#setMajorNumber-int-) | يضبط رقم الإصدار الرئيسي. |
-| [setMinorNumber(int value)](#setMinorNumber-int-) | يضبط رقم الإصدار الفرعي. |
-| [toString()](#toString--) | إرجاع قيمة الإصدار كسلسلة منسقة على سبيل المثال \"0.5\", \"1.1\", \"3.0\" إلخ. |
+| [setMajorNumber(int value)](#setMajorNumber-int-) | يضبط رقم الإصدار الرئيسي \_version. |
+| [setMinorNumber(int value)](#setMinorNumber-int-) | يضبط رقم الإصدار الفرعي \_version. |
+| [toString()](#toString--) | يعيد قيمة \_version كسلسلة منسقة، على سبيل المثال "0.5", "1.1", "3.0" وغيرها. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -47,7 +47,7 @@ public Version16Dot16()
 ```
 
 
-منشئ
+المُنشئ
 
 ### Version16Dot16(int majorNumber, int minorNumber) {#Version16Dot16-int-int-}
 ```
@@ -55,13 +55,13 @@ public Version16Dot16(int majorNumber, int minorNumber)
 ```
 
 
-منشئ
+المُنشئ
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| majorNumber | int | رقم الإصدار الرئيسي |
-| minorNumber | int | رقم الإصدار الفرعي |
+| majorNumber | int | رقم الإصدار الرئيسي \_version |
+| minorNumber | int | رقم الإصدار الفرعي \_version |
 
 ### clone() {#clone--}
 ```
@@ -69,10 +69,10 @@ public Object clone()
 ```
 
 
-إنشاء نسخة من كائن  Version16Dot16 .
+إنشاء نسخة من كائن Version16Dot16.
 
 **Returns:**
-java.lang.Object - كائن من النوع  Version16Dot16
+java.lang.Object - كائن من النوع Version16Dot16
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -104,30 +104,30 @@ public int getMajorNumber()
 ```
 
 
-يحصل على رقم الإصدار الرئيسي. القيمة لها معنى فقط في التدوين السداسي عشري، على سبيل المثال الإصدار 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \\{0, 0, 80, 0\\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا الإصدار من ملف الخط، سيكون رقم الإصدار الرئيسي والفرعي للكائن  Version16Dot16  هو 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
+يحصل على رقم الإصدار \_version الرئيسي. القيمة لها معنى فقط في التدوين السداسي العشري، على سبيل المثال \_version 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \{0, 0, 80, 0\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا \_version من ملف الخط، ستكون أرقام الإصدار الرئيسي والفرعي للكائن Version16Dot16 هي 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
 
 **Returns:**
-int - رقم الإصدار الرئيسي.
+int - رقم الإصدار \_version الرئيسي.
 ### getMinorNumber() {#getMinorNumber--}
 ```
 public int getMinorNumber()
 ```
 
 
-يحصل على رقم الإصدار الفرعي. القيمة لها معنى فقط في التدوين السداسي عشري، على سبيل المثال الإصدار 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \\{0, 0, 80, 0\\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا الإصدار من ملف الخط، سيكون رقم الإصدار الرئيسي والفرعي للكائن  Version16Dot16  هو 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
+يحصل على رقم الإصدار \_version الفرعي. القيمة لها معنى فقط في التدوين السداسي العشري، على سبيل المثال \_version 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \{0, 0, 80, 0\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا \_version من ملف الخط، ستكون أرقام الإصدار الرئيسي والفرعي للكائن Version16Dot16 هي 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
 
 **Returns:**
-int - رقم الإصدار الفرعي.
+int - رقم الإصدار \_version الفرعي.
 ### getRawBytes() {#getRawBytes--}
 ```
 public byte[] getRawBytes()
 ```
 
 
-يحصل على جميع البتات الخام لرقم إصدار Version16Dot16 كمصفوفة بايت بحجم 4 بايت.
+يحصل على جميع البتات الخام لرقم الإصدار Version16Dot16 \_version كمصفوفة بايت بحجم 4 بايت.
 
 **Returns:**
-byte[] - جميع البتات الخام لرقم إصدار Version16Dot16 كمصفوفة بايت بحجم 4 بايت.
+byte[] - جميع البتات الخام لرقم الإصدار \_version الخاص بـ Version16Dot16 كمصفوفة بايت بحجم 4 بايت.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -160,12 +160,12 @@ public void setMajorNumber(int value)
 ```
 
 
-يضبط رقم الإصدار الرئيسي. القيمة لها معنى فقط في التدوين السداسي عشري، على سبيل المثال الإصدار 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \\{0, 0, 80, 0\\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا الإصدار من ملف الخط، سيكون رقم الإصدار الرئيسي والفرعي للكائن  Version16Dot16  هو 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
+يضبط رقم الإصدار \_version الرئيسي. القيمة لها معنى فقط في التدوين السداسي العشري، على سبيل المثال \_version 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \{0, 0, 80, 0\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا \_version من ملف الخط، ستكون أرقام الإصدار الرئيسي والفرعي للكائن Version16Dot16 هي 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | int | رقم الإصدار الرئيسي. |
+| القيمة | int | رقم الإصدار \_version الرئيسي. |
 
 ### setMinorNumber(int value) {#setMinorNumber-int-}
 ```
@@ -173,12 +173,12 @@ public void setMinorNumber(int value)
 ```
 
 
-يضبط رقم الإصدار الفرعي. القيمة لها معنى فقط في التدوين السداسي عشري، على سبيل المثال الإصدار 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \\{0, 0, 80, 0\\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا الإصدار من ملف الخط، سيكون رقم الإصدار الرئيسي والفرعي للكائن  Version16Dot16  هو 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
+يضبط رقم الإصدار \_version الفرعي. القيمة لها معنى فقط في التدوين السداسي العشري، على سبيل المثال \_version 0.5 لـ 'maxp' في ملفات الخط الفعلية هو 4 بايت: \{0, 0, 80, 0\}، والذي له تمثيل سداسي عشري 0x00005000. بعد قراءة هذا \_version من ملف الخط، ستكون أرقام الإصدار الرئيسي والفرعي للكائن Version16Dot16 هي 0 و 20480 على التوالي. وهذه القيم في الشكل السداسي العشري هي 0x0000 و 0x5000.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | int | رقم الإصدار الفرعي. |
+| القيمة | int | رقم الإصدار \_version الفرعي. |
 
 ### toString() {#toString--}
 ```
@@ -186,10 +186,10 @@ public String toString()
 ```
 
 
-إرجاع قيمة الإصدار كسلسلة منسقة على سبيل المثال \"0.5\", \"1.1\", \"3.0\" إلخ.
+يعيد قيمة \_version كسلسلة منسقة، على سبيل المثال "0.5", "1.1", "3.0" وغيرها.
 
 **Returns:**
-java.lang.String - كائن من النوع  String
+java.lang.String - كائن من نوع String
 ### wait() {#wait--}
 ```
 public final void wait()

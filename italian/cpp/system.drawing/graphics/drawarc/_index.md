@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawArc metodo"
 linktitle: "DrawArc"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::DrawArc metodo. Disegna l'arco specificato utilizzando la penna specificata sulla superficie rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Graphics::DrawArc. Disegna l'arco specificato usando la penna specificata sulla superficie rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/graphics/drawarc/
@@ -24,7 +24,7 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, float x, floa
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | float | La larghezza del rettangolo che definisce l'ellisse |
 | altezza | float | L'altezza del rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza dell'arco |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto iniziale dell'arco |
 | sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale dell'arco |
 
 ## Vedi anche
@@ -51,7 +51,7 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, int32_t x, in
 | y | int32_t | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | int32_t | La larghezza del rettangolo che definisce l'ellisse |
 | altezza | int32_t | L'altezza del rettangolo che definisce l'ellisse |
-| startAngle | int32_t | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza dell'arco |
+| startAngle | int32_t | Angolo in gradi misurato in senso orario dall'asse X al punto iniziale dell'arco |
 | sweepAngle | int32_t | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale dell'arco |
 
 ## Vedi anche
@@ -75,7 +75,7 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, Rectangle rec
 | --- | --- | --- |
 | penna | const SharedPtr\<Pen\>\& | Una penna da utilizzare durante il disegno dell'arco |
 | rect | Rectangle | Il rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza dell'arco |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto iniziale dell'arco |
 | sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale dell'arco |
 
 ## Vedi anche
@@ -100,7 +100,7 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, RectangleF re
 | --- | --- | --- |
 | penna | const SharedPtr\<Pen\>\& | Una penna da utilizzare durante il disegno dell'arco |
 | rect | RectangleF | Il rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza dell'arco |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto iniziale dell'arco |
 | sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale dell'arco |
 
 ## Vedi anche

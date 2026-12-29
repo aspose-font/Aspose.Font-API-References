@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::SortKey::Equals"
+title: "System::Globalization::SortKey::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::SortKey::Equals. Vérifie si l'objet spécifié est égal à l'objet SortKey actuel en C++."
+description: "System::Globalization::SortKey::Equals méthode. Vérifie si l'objet spécifié est égal à l'objet SortKey actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.globalization/sortkey/equals/
@@ -28,7 +28,6 @@ true si les objets sont égaux, sinon - false.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SortKey](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

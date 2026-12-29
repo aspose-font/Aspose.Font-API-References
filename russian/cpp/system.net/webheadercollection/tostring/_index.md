@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::ToString метод"
+title: "Метод System::Net::WebHeaderCollection::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "Метод System::Net::WebHeaderCollection::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net/webheadercollection/tostring/

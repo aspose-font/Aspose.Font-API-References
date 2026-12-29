@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Drawing::Point::Offset"
-linktitle: "إزاحة"
+linktitle: "Offset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Point::Offset. تُزاح قيمة إحداثيات X و Y التي يمثلها الكائن الحالي بالقيم المحددة في C++."
+description: "طريقة System::Drawing::Point::Offset. تُزاح قيم إحداثيات X و Y التي يمثلها الكائن الحالي بالقيم المحددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/point/offset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/point/offset/
 ## Point::Offset(int, int) method
 
 
-يُضيف إزاحة إلى قيم إحداثيات X و Y الممثلة بالكائن الحالي بالقيم المحددة.
+يضيف إزاحة إلى قيم إحداثيات X و Y الممثلة بالكائن الحالي بالقيم المحددة.
 
 ```cpp
 void System::Drawing::Point::Offset(int dx, int dy)
@@ -19,8 +19,8 @@ void System::Drawing::Point::Offset(int dx, int dy)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dx | int | القيمة التي تُزاح بها قيمة إحداثي X |
-| dy | int | القيمة التي تُزاح بها قيمة إحداثي Y |
+| dx | int | القيمة التي يُزاح بها إحداثي X |
+| dy | int | القيمة التي يُزاح بها إحداثي Y |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ void System::Drawing::Point::Offset(int dx, int dy)
 ## Point::Offset(Point) method
 
 
-تُزاح إحداثيات X و Y التي يمثلها الكائن الحالي بقيم إحداثيات X و Y التي يمثلها كائن [Point](../) المحدد على التوالي.
+يُزاح إحداثيات X و Y التي يمثلها الكائن الحالي بقيم إحداثيات X و Y التي يمثلها كائن [Point](../) المحدد على التوالي.
 
 ```cpp
 void System::Drawing::Point::Offset(Point point)
@@ -39,11 +39,10 @@ void System::Drawing::Point::Offset(Point point)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | Point | كائن [Point](../) الذي يحدد القيم التي تُزاح بها إحداثيات X و Y |
+| point | Point | كائن [Point](../) الذي يحدد القيم التي يُزاح بها إحداثاى X و Y |
 
 ## انظر أيضًا
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

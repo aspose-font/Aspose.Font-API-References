@@ -10,10 +10,10 @@ url: /ar/cpp/system.collections/collectionbase/listimpl/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Collections::CollectionBase< T >::ListImpl::Ptr =  SharedPtr<ListImpl>
+using System::Collections::CollectionBase< T >::ListImpl::Ptr = SharedPtr<ListImpl>
 ```
 
 ## انظر أيضًا

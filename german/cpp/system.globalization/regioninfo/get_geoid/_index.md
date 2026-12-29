@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_GeoId Methode"
 linktitle: "get_GeoId"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::RegionInfo::get_GeoId Methode. Gibt einen eindeutigen Identifikator für eine Region in C++ zurück."
+description: "System::Globalization::RegionInfo::get_GeoId-Methode. Gibt einen eindeutigen Identifikator für eine Region in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/regioninfo/get_geoid/

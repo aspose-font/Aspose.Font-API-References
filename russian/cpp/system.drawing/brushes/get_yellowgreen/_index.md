@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_yellowgreen/
 ## Brushes::get_YellowGreen method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF9ACD32.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF9ACD32.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_YellowGreen()

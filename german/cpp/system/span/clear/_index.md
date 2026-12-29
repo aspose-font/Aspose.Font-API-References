@@ -1,6 +1,6 @@
 ---
 title: "System::Span::Clear-Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Span::Clear-Methode. Löscht den Inhalt des Span, indem alle Elemente auf den Standardwert in C++ gesetzt werden."
 type: docs

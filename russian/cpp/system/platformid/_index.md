@@ -1,10 +1,10 @@
 ---
-title: "Перечисление System::PlatformID"
+title: "System::PlatformID enum"
 linktitle: "PlatformID"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::PlatformID. Представляет платформу операционной системы в C++."
+description: "System::PlatformID enum. Представляет платформу операционной системы в C++."
 type: docs
-weight: 8400
+weight: 9400
 url: /ru/cpp/system/platformid/
 ---
 ## PlatformID enum

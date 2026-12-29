@@ -2,7 +2,7 @@
 title: "System::Text::DecoderExceptionFallback::get_MaxCharCount metodo"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::DecoderExceptionFallback::get_MaxCharCount metodo. Ottiene il conteggio massimo di caratteri che l'istanza può restituire in C++."
+description: "System::Text::DecoderExceptionFallback::get_MaxCharCount metodo. Restituisce il conteggio massimo di caratteri che l'istanza può restituire in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/decoderexceptionfallback/get_maxcharcount/

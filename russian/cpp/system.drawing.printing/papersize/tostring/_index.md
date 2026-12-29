@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Printing::PaperSize::ToString"
+title: "System::Drawing::Printing::PaperSize::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PaperSize::ToString. Предоставляет информацию о System::Drawing::Printing::PaperSize в виде строки в C++."
+description: "System::Drawing::Printing::PaperSize::ToString метод. Предоставляет информацию о System::Drawing::Printing::PaperSize в виде строки в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.drawing.printing/papersize/tostring/

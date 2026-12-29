@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Security::Cryptography::KeyNumber"
+title: "System::Security::Cryptography::KeyNumber énum"
 linktitle: "KeyNumber"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Security::Cryptography::KeyNumber. Type de clé en C++."
+description: "System::Security::Cryptography::KeyNumber énum. Type de clé en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.security.cryptography/keynumber/

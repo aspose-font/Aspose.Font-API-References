@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight méthode"
-linktitle: "définir_Weight"
+linktitle: "set_Weight"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight méthode. Obtient/definit Weight en C++."
 type: docs
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_weight/
 Obtient/Définit Weight.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight(const System::String &value)
 ```
 
 ## Voir aussi

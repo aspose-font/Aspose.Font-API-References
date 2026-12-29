@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/image/get_rawformat/
 ## Image::get_RawFormat method
 
 
-Возвращает файловый формат изображения, представленного текущим объектом.
+Возвращает формат файла изображения, представленного текущим объектом.
 
 ```cpp
 virtual Imaging::ImageFormatPtr System::Drawing::Image::get_RawFormat() const =0

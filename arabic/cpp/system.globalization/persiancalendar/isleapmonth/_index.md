@@ -1,8 +1,8 @@
 ---
-title: "طريقة IsLeapMonth في System::Globalization::PersianCalendar"
+title: "طريقة System::Globalization::PersianCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة IsLeapMonth في System::Globalization::PersianCalendar. تتحقق مما إذا كان الشهر كبيسًا في C++."
+description: "طريقة System::Globalization::PersianCalendar::IsLeapMonth. يتحقق مما إذا كان الشهر كبيسًا في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/persiancalendar/isleapmonth/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/persiancalendar/isleapmonth/
 ## PersianCalendar::IsLeapMonth(int, int) const method
 
 
-يتحقق مما إذا كان الشهر كبيسًا.
+يتحقق مما إذا كان الشهر كبيساً.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-صحيح إذا كان الشهر المحدد كبيس، وإلا خطأ.
+صحيح إذا كان الشهر المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 ## PersianCalendar::IsLeapMonth(int, int, int) const method
 
 
-يتحقق مما إذا كان الشهر كبيسًا.
+يتحقق مما إذا كان الشهر كبيساً.
 
 ```cpp
 bool System::Globalization::PersianCalendar::IsLeapMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ bool System::Globalization::PersianCalendar::IsLeapMonth(int year, int month, in
 
 ### ReturnValue
 
-صحيح إذا كان الشهر المحدد كبيس، وإلا خطأ.
+صحيح إذا كان الشهر المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 

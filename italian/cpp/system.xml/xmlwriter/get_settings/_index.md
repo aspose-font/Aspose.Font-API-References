@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::get_Settings"
+title: "System::Xml::XmlWriter::get_Settings metodo"
 linktitle: "get_Settings"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::get_Settings. Restituisce l'oggetto XmlWriterSettings utilizzato per creare questa istanza di XmlWriter in C++."
+description: "System::Xml::XmlWriter::get_Settings metodo. Restituisce l'oggetto XmlWriterSettings utilizzato per creare questa istanza di XmlWriter in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlwriter/get_settings/

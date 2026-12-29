@@ -2,7 +2,7 @@
 title: "System::Resources::ResourceManager::ResourceManager конструктор"
 linktitle: "ResourceManager"
 second_title: "Aspose.Font для C++"
-description: "System::Resources::ResourceManager::ResourceManager конструктор. Информация RTTI в C++."
+description: "Конструктор System::Resources::ResourceManager::ResourceManager. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.resources/resourcemanager/resourcemanager/
@@ -19,8 +19,8 @@ System::Resources::ResourceManager::ResourceManager(const String &baseName, cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| baseName | const String\& | Корневое имя файла ресурса. |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Сборка, владеющая ресурсами. |
+| baseName | const String\& | Корневое имя файла ресурсов. |
+| сборка | const SharedPtr\<Reflection::Assembly\>\& | Сборка, владеющая ресурсами. |
 ## Примечания
 
 

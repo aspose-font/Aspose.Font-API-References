@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNodeIterator::Clone"
-linktitle: "استنساخ"
+title: "System::Xml::XPath::XPathNodeIterator::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNodeIterator::Clone. عند تجاوزها في فئة مشتقة، تُرجع نسخة من كائن XPathNodeIterator هذا في C++."
+description: "System::Xml::XPath::XPathNodeIterator::Clone طريقة. عندما يتم تجاوزها في فئة مشتقة، تُعيد نسخة من كائن XPathNodeIterator هذا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xpath/xpathnodeiterator/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnodeiterator/clone/
 ## XPathNodeIterator::Clone method
 
 
-عند تجاوزها في فئة مشتقة، تُرجع نسخة من كائن [XPathNodeIterator](../) هذا.
+عند تجاوزها في فئة مشتقة، تُعيد نسخة من كائن [XPathNodeIterator](../) هذا.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNodeIterator::Clone()=0
@@ -24,7 +24,6 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNodeIterator::Clon
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XPathNodeIterator](../)
 * Class [XPathNodeIterator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

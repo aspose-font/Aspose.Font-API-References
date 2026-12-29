@@ -1,28 +1,20 @@
 ---
-title: "System::IO::Compression::CompressionLevel enum"
+title: "Типовое определение System::IO::Compression::CompressionLevel"
 linktitle: "CompressionLevel"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Compression::CompressionLevel enum. Указывает значения, которые показывают, ориентирована ли операция сжатия на скорость или размер сжатия в C++."
+description: "System::IO::Compression::CompressionLevel typedef. Псевдоним для перечисления Aspose::Zip::CompressionLevel в C++."
 type: docs
-weight: 100
+weight: 200
 url: /ru/cpp/system.io.compression/compressionlevel/
 ---
-## CompressionLevel enum
+## CompressionLevel typedef
 
 
-Указывает значения, определяющие, ориентирована ли операция сжатия на скорость или на размер сжатого результата.
+Псевдоним для перечисления **Aspose::Zip::CompressionLevel**.
 
 ```cpp
-enum class CompressionLevel
+using System::IO::Compression::CompressionLevel = Aspose::Zip::CompressionLevel
 ```
-
-### Значения
-
-| Имя | Значение | Описание |
-| --- | --- | --- |
-| Оптимальный | 0 |  |
-| Самый быстрый | 1 |  |
-| БезСжатия | 2 |  |
 
 ## См. также
 

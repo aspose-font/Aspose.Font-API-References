@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::set_NumberFormat метод"
 linktitle: "set_NumberFormat"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::set_NumberFormat. Получает информацию о формате числа в C++."
+description: "System::Globalization::CultureInfo::set_NumberFormat метод. Получает информацию о формате чисел в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.globalization/cultureinfo/set_numberformat/
@@ -19,7 +19,7 @@ virtual void System::Globalization::CultureInfo::set_NumberFormat(NumberFormatIn
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | NumberFormatInfoPtr | Информация о формате числа. |
+| value | NumberFormatInfoPtr | Информация о формате чисел. |
 
 ## См. также
 

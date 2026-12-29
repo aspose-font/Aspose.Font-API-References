@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::EncodeLocalName метод"
 linktitle: "EncodeLocalName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::EncodeLocalName метод. Преобразует имя в допустимое локальное имя XML в C++."
+description: "System::Xml::XmlConvert::EncodeLocalName method. Преобразует имя в допустимое локальное имя XML в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlconvert/encodelocalname/
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeLocalName(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя, которое нужно закодировать. |
+| name | const String\& | Имя, которое нужно закодировать. |
 
 ### ReturnValue
 

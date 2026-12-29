@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::GetCookies méthode"
+title: "Méthode System::Net::CookieContainer::GetCookies"
 linktitle: "GetCookies"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::GetCookies méthode. Renvoie une collection de cookies associés à l'URI spécifié en C++."
+description: "Méthode System::Net::CookieContainer::GetCookies. Retourne une collection de cookies associés à l'URI spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net/cookiecontainer/getcookies/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/cookiecontainer/getcookies/
 ## CookieContainer::GetCookies method
 
 
-Renvoie une collection de cookies associés à l'URI spécifié.
+Renvoie une collection de cookies associés à l'URI spécifiée.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::CookieContainer::GetCookies(System::SharedPtr<Uri> uri)
@@ -23,7 +23,7 @@ System::SharedPtr<CookieCollection> System::Net::CookieContainer::GetCookies(Sys
 
 ### ReturnValue
 
-Une collection de cookies associés à l'URI spécifié.
+Une collection de cookies associés à l'URI spécifiée.
 
 ## Voir aussi
 

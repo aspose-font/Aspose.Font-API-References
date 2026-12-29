@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/set_targetnamespace/
 ## XmlSchema::set_TargetNamespace method
 
 
-Setzt den Uniform Resource Identifier (URI) des Zielnamensraums des Schemas.
+Legt den Uniform Resource Identifier (URI) des Zielnamensraums des Schemas fest.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_TargetNamespace(const String &value)

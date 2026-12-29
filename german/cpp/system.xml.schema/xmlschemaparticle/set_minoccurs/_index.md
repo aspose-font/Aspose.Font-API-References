@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs‑Methode"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs Methode"
 linktitle: "set_MinOccurs"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs‑Methode. Legt die minimale Anzahl fest, wie oft das Partikel in C++ auftreten kann."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs Methode. Legt die minimale Anzahl fest, wie oft das Partikel in C++ auftreten kann."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemaparticle/set_minoccurs/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaparticle/set_minoccurs/
 ## XmlSchemaParticle::set_MinOccurs method
 
 
-Setzt die minimale Anzahl an Wiederholungen des Partikels.
+Legt die minimale Anzahl von Vorkommen des Partikels fest.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MinOccurs(Decimal value)

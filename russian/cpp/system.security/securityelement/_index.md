@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement class"
+title: "System::Security::SecurityElement класс"
 linktitle: "SecurityElement"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecurityElement class. XML-модель объектов для кодирования объекта безопасности. Не реализовано. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::SecurityElement класс. XML-модель объекта для кодирования объекта безопасности. Не реализовано. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security/securityelement/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/
 ## SecurityElement class
 
 
-XML-модель объектов для кодирования объекта безопасности. Не реализовано. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+XML-модель объекта для кодирования объекта безопасности. Не реализовано. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class SecurityElement : public System::Object
@@ -22,14 +22,14 @@ class SecurityElement : public System::Object
 | --- | --- |
 | [AddAttribute](./addattribute/)(const String\&, const String\&) | Добавляет атрибут к тегу. |
 | [AddChild](./addchild/)(SecurityElement) | Добавляет дочерний тег. |
-| [Attribute](./attribute/)(const String\&) | Возвращает значение атрибута. |
+| [Attribute](./attribute/)(const String\&) | Получает значение атрибута. |
 | [Copy](./copy/)() | Клонирует тег. |
 | [Equal](./equal/)(SecurityElement) | Проверяет равенство параметров. |
-| static [Escape](./escape/)(const String\&) | Экранирует символы в XML-строке. |
-| static [FromString](./fromstring/)(const String\&) | Создаёт элемент из XML-кода. |
-| [get_Attributes](./get_attributes/)() | Возвращает атрибуты тега. |
-| [get_Children](./get_children/)() | Возвращает дочерние объекты тега. |
-| [get_Tag](./get_tag/)() | Возвращает имя тега. |
+| static [Escape](./escape/)(const String\&) | Экранирует символы в строке XML. |
+| static [FromString](./fromstring/)(const String\&) | Создаёт элемент из кода XML. |
+| [get_Attributes](./get_attributes/)() | Получает атрибуты тега. |
+| [get_Children](./get_children/)() | Получает дочерние объекты тега. |
+| [get_Tag](./get_tag/)() | Получает имя тега. |
 | [get_Text](./get_text/)() | Получает внутренний текст тега. |
 | static [IsValidAttributeName](./isvalidattributename/)(const String\&) | Проверяет, является ли имя атрибута допустимым. |
 | static [IsValidAttributeValue](./isvalidattributevalue/)(const String\&) | Проверяет, является ли значение атрибута допустимым. |

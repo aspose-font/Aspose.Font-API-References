@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlTextWriter::WriteFullEndElement"
+title: "Méthode System::Xml::XmlTextWriter::WriteFullEndElement"
 linktitle: "WriteFullEndElement"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlTextWriter::WriteFullEndElement. Ferme un élément et dépile la portée de l'espace de noms correspondant en C++."
+description: "Méthode System::Xml::XmlTextWriter::WriteFullEndElement. Ferme un élément et retire la portée de l’espace de noms correspondant en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.xml/xmltextwriter/writefullendelement/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextwriter/writefullendelement/
 ## XmlTextWriter::WriteFullEndElement method
 
 
-Ferme un élément et dépile la portée d'espace de noms correspondante.
+Ferme un élément et supprime la portée d'espace de noms correspondante.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteFullEndElement() override

@@ -1,8 +1,8 @@
 ---
-title: "System::NullableUtils::GetUnderlyingType metodo"
+title: "Metodo System::NullableUtils::GetUnderlyingType"
 linktitle: "GetUnderlyingType"
 second_title: "Aspose.Font per C++"
-description: "System::NullableUtils::GetUnderlyingType metodo. Restituisce l'argomento del tipo sottostante del tipo nullable specificato in C++."
+description: "Metodo System::NullableUtils::GetUnderlyingType. Restituisce l'argomento di tipo sottostante del tipo nullable specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/nullableutils/getunderlyingtype/
@@ -23,7 +23,7 @@ static const System::TypeInfo & System::NullableUtils::GetUnderlyingType(const S
 
 ### ReturnValue
 
-L'argomento del tipo del parametro nullableType, se il parametro nullableType è un tipo nullable generico chiuso; altrimenti, null
+L'argomento di tipo del parametro nullableType, se il parametro nullableType è un tipo nullable generico chiuso; altrimenti, null
 
 ## Vedi anche
 

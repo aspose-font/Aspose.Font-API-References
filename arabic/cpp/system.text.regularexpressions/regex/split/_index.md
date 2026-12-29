@@ -2,7 +2,7 @@
 title: "طريقة System::Text::RegularExpressions::Regex::Split"
 linktitle: "تقسيم"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Regex::Split. تقسم السلسلة حسب مطابقات التعبير النمطي في C++."
+description: "طريقة System::Text::RegularExpressions::Regex::Split. تقسم السلسلة وفقًا لتطابقات regex في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.text.regularexpressions/regex/split/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/regex/split/
 ## Regex::Split(const String\&) method
 
 
-يقسم السلسلة حسب تطابقات التعبير النمطي.
+يقسم السلسلة وفق مطابقات التعبير النمطي.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input)
@@ -19,7 +19,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const String\& | [String](../../../system/string/) لتقسيم. |
+| input | const String\& | [String](../../../system/string/) للتقسيم. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int) method
 
 
-يقسم السلسلة حسب تطابقات التعبير النمطي.
+يقسم السلسلة وفق مطابقات التعبير النمطي.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count)
@@ -44,8 +44,8 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const String\& | [String](../../../system/string/) لتقسيم. |
-| count | int | حد عدد السلاسل الفرعية. |
+| input | const String\& | [String](../../../system/string/) للتقسيم. |
+| عدد | int | حد عدد السلاسل الفرعية. |
 
 ### ReturnValue
 
@@ -61,7 +61,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int, int) method
 
 
-يقسم سلسلة الإدخال عددًا محددًا كحد أقصى من المرات إلى مصفوفة من السلاسل الفرعية، في المواضع المحددة بواسطة تعبير نمطي محدد في مُنشئ [Regex](../). يبدأ البحث عن نمط التعبير النمطي من موضع حرف محدد في سلسلة الإدخال.
+تقسم سلسلة الإدخال عددًا محددًا أقصى من المرات إلى مصفوفة من السلاسل الفرعية، في المواقع التي يحددها تعبير نمطي regular expression المحدد في مُنشئ [Regex](../). يبدأ البحث عن نمط التعبير النمطي من موضع حرف محدد في سلسلة الإدخال.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count, int startat)
@@ -71,7 +71,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الإدخال | const String\& | السلسلة التي سيتم تقسيمها. |
-| count | int | الحد الأقصى لعدد المرات التي يمكن أن يحدث فيها التقسيم. |
+| عدد | int | الحد الأقصى لعدد مرات حدوث التقسيم. |
 | startat | int | موضع الحرف في سلسلة الإدخال حيث سيبدأ البحث. |
 
 ### ReturnValue
@@ -88,7 +88,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, const String\&, int, RegexOptions, TimeSpan) method
 
 
-يقسم السلسلة حسب regexp.
+يقسم السلسلة باستخدام تعبير نمطي.
 
 ```cpp
 static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, const String &pattern, int count, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout)
@@ -97,10 +97,10 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
-| pattern | const String\& | نمط التعبير النمطي. |
-| count | int | حد عدد [Match](../../match/). |
-| الخيارات | RegexOptions | خيارات المطابقة. |
+| الإدخال | const String\& | السلسلة المدخلة. |
+| نمط | const String\& | نمط Regexp. |
+| count | int | [Match](../../match/) حد العدد. |
+| خيارات | RegexOptions | خيارات المطابقة. |
 | matchTimeout | TimeSpan | مهلة. |
 
 ### ReturnValue
@@ -119,7 +119,7 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 ## Regex::Split(const String\&, const String\&, RegexOptions, TimeSpan) method
 
 
-يقسم السلسلة حسب regexp.
+يقسم السلسلة باستخدام تعبير نمطي.
 
 ```cpp
 static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, const String &pattern, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout)
@@ -128,9 +128,9 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
-| pattern | const String\& | نمط التعبير النمطي. |
-| الخيارات | RegexOptions | خيارات المطابقة. |
+| الإدخال | const String\& | السلسلة المدخلة. |
+| نمط | const String\& | نمط Regexp. |
+| خيارات | RegexOptions | خيارات المطابقة. |
 | matchTimeout | TimeSpan | مهلة. |
 
 ### ReturnValue

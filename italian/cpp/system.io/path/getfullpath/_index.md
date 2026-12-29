@@ -19,11 +19,11 @@ static String System::IO::Path::GetFullPath(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso da convertire |
+| percorso | const String\\& | Il percorso da convertire |
 
 ### ReturnValue
 
-Il percorso assoluto che fa riferimento alla stessa entità (che non deve necessariamente esistere) di **path**
+Il percorso assoluto che fa riferimento alla stessa entità (che non deve esistere) come **path**
 
 ## Vedi anche
 

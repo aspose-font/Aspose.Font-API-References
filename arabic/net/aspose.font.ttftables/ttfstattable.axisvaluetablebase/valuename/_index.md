@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableBase.ValueName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية AxisValueTableBase. تحصل على الاسم من جدول الاسم الذي يوفر سلسلة عرض لهذه القيمة"
+description: "خاصية AxisValueTableBase. تحصل على الاسم من جدول الاسم الذي يوفر سلسلة عرض لهذه القيمة السمة"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetablebase/valuename/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetablebase/valuename/
 public string ValueName { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableBase](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

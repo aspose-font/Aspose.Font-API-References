@@ -2,7 +2,7 @@
 title: "System::SmartPtrInfo::operator! метод"
 linktitle: "operator!"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtrInfo::operator! метод. Проверяет, не указывает ли объект информации на ненулевой указатель в C++."
+description: "System::SmartPtrInfo::operator! метод. Проверяет, указывает ли объект info не на ненулевой указатель, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/smartptrinfo/operator!/
@@ -19,7 +19,7 @@ bool System::SmartPtrInfo::operator!() const
 
 ### ReturnValue
 
-False если объект информации не указывает ни на какой указатель или если ссылочный указатель равен null, true в противном случае.
+Ложно, если объект info не указывает ни на какой указатель или если ссылочный указатель равен null, иначе истинно.
 
 ## См. также
 

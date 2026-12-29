@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/taiwanlunisolarcalendar/getera/
 ## TaiwanLunisolarCalendar::GetEra method
 
 
-Restituisce l'era per il punto temporale specificato.
+Ottiene l'era per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::TaiwanLunisolarCalendar::GetEra(DateTime time) const override

@@ -1,9 +1,9 @@
 ---
 title: "Version16Dot16"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Version16Dot16 数据类型"
 type: docs
-weight: 118
+weight: 129
 url: /zh/java/com.aspose.font/version16dot16/
 ---
 **Inheritance:**
@@ -29,15 +29,15 @@ public class Version16Dot16 implements Cloneable
 | [clone()](#clone--) | 创建 Version16Dot16 对象的副本。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMajorNumber()](#getMajorNumber--) | 获取主版本号。 |
-| [getMinorNumber()](#getMinorNumber--) | 获取次版本号。 |
-| [getRawBytes()](#getRawBytes--) | 获取 Version16Dot16 版本号的所有原始位，以大小为 4 字节的字节数组形式。 |
+| [getMajorNumber()](#getMajorNumber--) | 获取主 \_version 编号。 |
+| [getMinorNumber()](#getMinorNumber--) | 获取次 \_version 编号。 |
+| [getRawBytes()](#getRawBytes--) | 获取 Version16Dot16 \_version 编号的所有原始位，作为大小为 4 字节的字节数组。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setMajorNumber(int value)](#setMajorNumber-int-) | 设置主版本号。 |
-| [setMinorNumber(int value)](#setMinorNumber-int-) | 设置次版本号。 |
-| [toString()](#toString--) | 返回格式化的版本值字符串，例如 \"0.5\"、\"1.1\"、\"3.0\" 等。 |
+| [setMajorNumber(int value)](#setMajorNumber-int-) | 设置主 \_version 编号。 |
+| [setMinorNumber(int value)](#setMinorNumber-int-) | 设置次 \_version 编号。 |
+| [toString()](#toString--) | 返回 \_version 值的格式化字符串，例如 \"0.5\"、\"1.1\"、\"3.0\" 等。 |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -60,8 +60,8 @@ public Version16Dot16(int majorNumber, int minorNumber)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| majorNumber | int | 主版本号 |
-| minorNumber | int | 次版本号 |
+| majorNumber | int | 主 \_version 编号 |
+| minorNumber | int | 次 \_version 编号 |
 
 ### clone() {#clone--}
 ```
@@ -104,30 +104,30 @@ public int getMajorNumber()
 ```
 
 
-获取主版本号。该值仅在十六进制表示中有意义，例如实际字体文件中 'maxp' 的版本 0.5 为 4 字节：\\{0, 0, 80, 0\\}，其十六进制表示为 0x00005000。读取该版本自字体文件后，对象 Version16Dot16 的主次版本号分别为 0 和 20480。这些值的十六进制形式为 0x0000 和 0x5000。
+获取主 \_version 编号。该值仅在十六进制表示中有意义，例如实际字体文件中 'maxp' 的 \_version 0.5 为 4 字节：\{0, 0, 80, 0\}，其十六进制表示为 0x00005000。从字体文件读取此 \_version 后，Version16Dot16 对象的主、次编号分别为 0 和 20480。这些值的十六进制形式为 0x0000 和 0x5000。
 
 **Returns:**
-int - 主版本号。
+int - 主 \_version 编号。
 ### getMinorNumber() {#getMinorNumber--}
 ```
 public int getMinorNumber()
 ```
 
 
-获取次版本号。该值仅在十六进制表示中有意义，例如实际字体文件中 'maxp' 的版本 0.5 为 4 字节：\\{0, 0, 80, 0\\}，其十六进制表示为 0x00005000。读取该版本自字体文件后，对象 Version16Dot16 的主次版本号分别为 0 和 20480。这些值的十六进制形式为 0x0000 和 0x5000。
+获取次要 \_version 编号。该值仅在十六进制表示下有意义，例如实际字体文件中 'maxp' 的 \_version 0.5 为 4 字节：\{0, 0, 80, 0\}，其十六进制表示为 0x00005000。读取此 \_version 后，对象 Version16Dot16 的主版本和次版本号分别为 0 和 20480。这些值的十六进制形式分别是 0x0000 和 0x5000。
 
 **Returns:**
-int - 次版本号。
+int - 次要 \_version 编号。
 ### getRawBytes() {#getRawBytes--}
 ```
 public byte[] getRawBytes()
 ```
 
 
-获取 Version16Dot16 版本号的所有原始位，以大小为 4 字节的字节数组形式。
+获取 Version16Dot16 \_version 编号的所有原始位，作为大小为 4 字节的字节数组。
 
 **Returns:**
-byte[] - Version16Dot16 版本号的所有原始位，以大小为 4 字节的字节数组形式。
+byte[] - Version16Dot16 \_version 编号的所有原始位，以大小为 4 字节的字节数组表示。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -160,12 +160,12 @@ public void setMajorNumber(int value)
 ```
 
 
-设置主版本号。该值仅在十六进制表示中有意义，例如实际字体文件中 'maxp' 的版本 0.5 为 4 字节：\\{0, 0, 80, 0\\}，其十六进制表示为 0x00005000。读取该版本自字体文件后，对象 Version16Dot16 的主次版本号分别为 0 和 20480。这些值的十六进制形式为 0x0000 和 0x5000。
+设置主 \_version 编号。该值仅在十六进制表示下有意义，例如实际字体文件中 'maxp' 的 \_version 0.5 为 4 字节：\{0, 0, 80, 0\}，其十六进制表示为 0x00005000。读取此 \_version 后，对象 Version16Dot16 的主版本和次版本号分别为 0 和 20480。这些值的十六进制形式分别是 0x0000 和 0x5000。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 主版本号。 |
+| 值 | int | 主 \_version 编号。 |
 
 ### setMinorNumber(int value) {#setMinorNumber-int-}
 ```
@@ -173,12 +173,12 @@ public void setMinorNumber(int value)
 ```
 
 
-设置次版本号。该值仅在十六进制表示中有意义，例如实际字体文件中 'maxp' 的版本 0.5 为 4 字节：\\{0, 0, 80, 0\\}，其十六进制表示为 0x00005000。读取该版本自字体文件后，对象 Version16Dot16 的主次版本号分别为 0 和 20480。这些值的十六进制形式为 0x0000 和 0x5000。
+设置次要 \_version 编号。该值仅在十六进制表示下有意义，例如实际字体文件中 'maxp' 的 \_version 0.5 为 4 字节：\{0, 0, 80, 0\}，其十六进制表示为 0x00005000。读取此 \_version 后，对象 Version16Dot16 的主版本和次版本号分别为 0 和 20480。这些值的十六进制形式分别是 0x0000 和 0x5000。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 次版本号。 |
+| 值 | int | 次要 \_version 编号。 |
 
 ### toString() {#toString--}
 ```
@@ -186,7 +186,7 @@ public String toString()
 ```
 
 
-返回格式化的版本值字符串，例如 \"0.5\"、\"1.1\"、\"3.0\" 等。
+返回 \_version 值的格式化字符串，例如 \"0.5\"、\"1.1\"、\"3.0\" 等。
 
 **Returns:**
 java.lang.String - String 类型的对象

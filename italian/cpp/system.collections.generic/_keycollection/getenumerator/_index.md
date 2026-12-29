@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::GetEnumerator metodo"
+title: "Metodo System::Collections::Generic::_KeyCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_KeyCollection::GetEnumerator metodo. Ottiene l'enumeratore che itera le chiavi in C++."
+description: "Metodo System::Collections::Generic::_KeyCollection::GetEnumerator. Ottiene l'enumeratore che itera attraverso le chiavi in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/_keycollection/getenumerator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/_keycollection/getenumerator/
 ## _KeyCollection::GetEnumerator method
 
 
-Restituisce l'enumeratore che itera le chiavi.
+Ottiene l'enumeratore che itera attraverso le chiavi.
 
 ```cpp
 SharedPtr<IEnumerator<TKey>> System::Collections::Generic::_KeyCollection<Dict>::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<IEnumerator<TKey>> System::Collections::Generic::_KeyCollection<Dict>:
 
 ### ReturnValue
 
-Puntatore all'enumeratore appena creato.
+Puntatore al nuovo enumeratore creato.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::Ptr typedef"
+title: "Typedef System::Collections::Generic::SortedList::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedList::Ptr typedef. Type de pointeur en C++."
+description: "Typedef System::Collections::Generic::SortedList::Ptr. Type de pointeur en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.collections.generic/sortedlist/ptr/

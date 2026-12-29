@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/read/
 ## XmlReader::Read method
 
 
-При переопределении в производном классе считывает следующий узел из потока.
+Когда переопределяется в производном классе, считывает следующий узел из потока.
 
 ```cpp
 virtual bool System::Xml::XmlReader::Read()=0

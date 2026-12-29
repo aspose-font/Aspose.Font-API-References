@@ -1,10 +1,10 @@
 ---
 title: "System::Text::ICUEncoder sınıfı"
 linktitle: "ICUEncoder"
-second_title: "Aspose.Font için C++"
-description: "System::Text::ICUEncoder sınıfı. Kodlama için ICU kullanan bir kodlayıcı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak allocate edilmelidir. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::ICUEncoder sınıfı. Kodlama için ICU kullanan bir kodlayıcı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Yığını üzerinde veya operator new ile bu tipin örneğini oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2100
+weight: 2300
 url: /tr/cpp/system.text/icuencoder/
 ---
 ## ICUEncoder class
@@ -27,7 +27,7 @@ class ICUEncoder : public System::Text::Encoder
 | virtual [GetBytes](./getbytes/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) | Bir tamponun kodlanmasından elde edilen baytları al. |
 | virtual [GetBytes](./getbytes/)(const char_t *, int, uint8_t *, int, bool) | Bir tamponun kodlanmasından elde edilen baytları al. |
 | [ICUEncoder](./icuencoder/)(ICUEncoding *) | Yapıcı. |
-| virtual [Reset](./reset/)() | İç değişkenleri başlangıç durumuna ayarlar. |
+| virtual [Reset](./reset/)() | Dahili değişkenleri başlangıç durumuna ayarlar. |
 | [~ICUEncoder](./~icuencoder/)() | Yıkıcı. |
 ## Typedefs
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::FillClosedCurve"
+title: "System::Drawing::Graphics::FillClosedCurve metodo"
 linktitle: "FillClosedCurve"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::FillClosedCurve. Disegna una spline chiusa usando il pennello specificato in C++."
+description: "System::Drawing::Graphics::FillClosedCurve metodo. Disegna una spline chiusa usando il brush specificato in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.drawing/graphics/fillclosedcurve/
@@ -19,10 +19,10 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un pennello da utilizzare durante il disegno della spline |
+| brush | const SharedPtr\<Brush\>\& | Un brush da usare durante il disegno della spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) di punti che determinano la spline |
 | fillmode | Drawing2D::FillMode | IGNORED |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 
 ## Vedi anche
 
@@ -46,10 +46,10 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un pennello da utilizzare durante il disegno della spline |
+| brush | const SharedPtr\<Brush\>\& | Un brush da usare durante il disegno della spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) di punti che determinano la spline |
 | fillmode | Drawing2D::FillMode | IGNORED |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 
 ## Vedi anche
 

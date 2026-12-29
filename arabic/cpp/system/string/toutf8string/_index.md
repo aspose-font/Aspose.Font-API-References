@@ -4,7 +4,7 @@ linktitle: "ToUtf8String"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::ToUtf8String. تحول السلسلة إلى std::string. تستخدم ترميز UTF-8 في C++."
 type: docs
-weight: 5600
+weight: 5700
 url: /ar/cpp/system/string/toutf8string/
 ---
 ## String::ToUtf8String method

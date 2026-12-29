@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::GetDescender метод"
+title: "Метод Aspose::Font::FontMetrics::GetDescender"
 linktitle: "GetDescender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontMetrics::GetDescender метод. Возвращает нижний вынос для конкретного размера шрифта в C++."
+description: "Метод Aspose::Font::FontMetrics::GetDescender. Возвращает значение descender для конкретного размера шрифта в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/aspose.font/fontmetrics/getdescender/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/fontmetrics/getdescender/
 ## FontMetrics::GetDescender method
 
 
-Возвращает значение нижнего выносного знака для конкретного размера [Font](../../font/).
+Возвращает нижний вынос для конкретного размера [Font](../../font/)
 
 ```cpp
 double Aspose::Font::FontMetrics::GetDescender(double fontSize) override
@@ -19,11 +19,11 @@ double Aspose::Font::FontMetrics::GetDescender(double fontSize) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontSize | double | [Font](../../font/) размер. |
+| fontSize | double | Размер [Font](../../font/). |
 
 ### ReturnValue
 
-Значение нижнего выносного знака.
+Значение нижнего выноса.
 
 ## См. также
 

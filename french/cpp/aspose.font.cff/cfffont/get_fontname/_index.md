@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Cff::CffFont::get_FontName méthode"
-linktitle: "obtenir_NomDePolice"
+linktitle: "get_FontName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Cff::CffFont::get_FontName méthode. Obtient le nom de la face de police en C++."
 type: docs

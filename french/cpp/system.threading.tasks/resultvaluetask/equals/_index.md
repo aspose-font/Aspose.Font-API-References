@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other)
 
 ### ReturnValue
 
-bool Vrai si les instances sont égales ; sinon, false.
+bool True si les instances sont égales ; sinon, false.
 
 ## Voir aussi
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,11 +42,11 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<Syst
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | L'objet à comparer avec cette instance. |
+| obj | System::SharedPtr\<System::Object\> | L’objet à comparer avec cette instance. |
 
 ### ReturnValue
 
-bool true si l'objet est un [ResultValueTask](../) et égal à cette instance ; sinon, false.
+bool Vrai si l’objet est un [ResultValueTask](../) et égal à cette instance ; sinon, faux.
 
 ## Voir aussi
 

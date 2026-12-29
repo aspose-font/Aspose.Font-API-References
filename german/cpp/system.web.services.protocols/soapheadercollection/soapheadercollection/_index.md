@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection-Konstruktor"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect-Methode"
 linktitle: "SoapHeaderCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection-Konstruktor. Initialisiert eine neue Instanz der SoapHeaderCollection-Klasse in C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect-Methode. Legt einen Wert fest, der angibt, ob der Client Server-Weiterleitungen in C++ folgt."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services.protocols/soapheadercollection/soapheadercollection/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheadercollection/soapheadercollec
 ## SoapHeaderCollection::SoapHeaderCollection constructor
 
 
-Initialisiert eine neue Instanz der [SoapHeaderCollection](../)-Klasse.
+System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent-Methode
 
 ```cpp
 System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection()

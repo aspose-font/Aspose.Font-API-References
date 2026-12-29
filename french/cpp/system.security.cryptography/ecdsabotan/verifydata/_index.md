@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::ECDsaBotan::VerifyData"
+title: "System::Security::Cryptography::ECDsaBotan::VerifyData méthode"
 linktitle: "VerifyData"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::ECDsaBotan::VerifyData. Vérifie que la signature des données spécifiées est valide en C++."
+description: "System::Security::Cryptography::ECDsaBotan::VerifyData méthode. Vérifie que la signature des données spécifiées est valide en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.security.cryptography/ecdsabotan/verifydata/
@@ -20,7 +20,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Données signées. |
-| signature | const ByteArrayPtr\& | Données de signature. Retourne true si la signature est valide, sinon false. |
+| signature | const ByteArrayPtr\& | Données de signature. renvoie vrai si la signature est valide, sinon - faux. |
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -65,7 +65,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | données | const ByteArrayPtr\& | Données signées. |
 | décalage | int32_t | Décalage dans **data**. |
 | count | int32_t | Nombre d'octets à hacher. |
-| signature | const ByteArrayPtr\& | Données de signature. Retourne true si la signature est valide, sinon false. |
+| signature | const ByteArrayPtr\& | Données de signature. renvoie vrai si la signature est valide, sinon - faux. |
 
 ## Voir aussi
 
@@ -89,7 +89,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | décalage | int32_t | Décalage dans **data**. |
 | count | int32_t | Nombre d'octets à hacher. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -110,7 +110,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &str
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | const StreamPtr\& | Données signées. |
-| signature | const ByteArrayPtr\& | Données de signature. Retourne true si la signature est valide, sinon false. |
+| signature | const ByteArrayPtr\& | Données de signature. renvoie vrai si la signature est valide, sinon - faux. |
 
 ## Voir aussi
 
@@ -133,7 +133,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, 
 | --- | --- | --- |
 | flux | const StreamPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 

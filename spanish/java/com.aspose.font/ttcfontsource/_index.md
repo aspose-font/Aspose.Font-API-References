@@ -3,7 +3,7 @@ title: "TtcFontSource"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la fuente TTC."
 type: docs
-weight: 80
+weight: 88
 url: /es/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -28,7 +28,7 @@ Representa la fuente TTC.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontDefinitions()](#getFontDefinitions--) | Devuelve una matriz de definiciones de fuentes de la fuente TTC. |
+| [getFontDefinitions()](#getFontDefinitions--) | Devuelve una matriz de definiciones de fuente de la fuente TTC. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -47,7 +47,7 @@ Crea una fuente TTC basada en el objeto que proporciona la secuencia IStreamSour
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| source | [StreamSource](../../com.aspose.font/streamsource) | Secuencia de origen de la cual extraer los datos de la colección de fuentes TTC. |
+| source | [StreamSource](../../com.aspose.font/streamsource) | Secuencia de origen para extraer los datos de la colección de fuentes TTC. |
 
 ### TtcFontSource(String filePath) {#TtcFontSource-java.lang.String-}
 ```
@@ -93,10 +93,10 @@ public FontDefinition[] getFontDefinitions()
 ```
 
 
-Devuelve una matriz de definiciones de fuentes de la fuente TTC.
+Devuelve una matriz de definiciones de fuente de la fuente TTC.
 
 **Returns:**
-com.aspose.font.FontDefinition[] - Todas las definiciones de fuentes del origen de fuente TTC.
+com.aspose.font.FontDefinition[] - Todas las definiciones de fuentes del origen TTC Font.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

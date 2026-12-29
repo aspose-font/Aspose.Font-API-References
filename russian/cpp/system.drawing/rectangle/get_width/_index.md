@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_Width method"
+title: "System::Drawing::Rectangle::get_Width метод"
 linktitle: "get_Width"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::get_Width method. Возвращает ширину прямоугольника, представленного текущим объектом, в C++."
+description: "System::Drawing::Rectangle::get_Width метод. Возвращает ширину прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing/rectangle/get_width/

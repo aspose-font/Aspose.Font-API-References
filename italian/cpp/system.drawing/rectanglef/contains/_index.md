@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Contains metodo"
+title: "Metodo System::Drawing::RectangleF::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::Contains metodo. Determina se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::RectangleF::Contains. Determina se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing/rectanglef/contains/
@@ -23,7 +23,7 @@ bool System::Drawing::RectangleF::Contains(const PointF &point)
 
 ### ReturnValue
 
-Vero se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - falso
+True se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - false
 
 ## Vedi anche
 
@@ -47,11 +47,10 @@ bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
 
 ### ReturnValue
 
-Vero se il rettangolo specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - falso
+True se il rettangolo specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - false
 
 ## Vedi anche
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,7 +71,7 @@ bool System::Drawing::RectangleF::Contains(float x, float y)
 
 ### ReturnValue
 
-Vero se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - falso
+True se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - false
 
 ## Vedi anche
 

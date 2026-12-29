@@ -22,13 +22,13 @@ class CffFontMetrics : public Aspose::Font::FontMetrics
 | --- | --- |
 | [get_Ascender](./get_ascender/)() override | Liefert Ascender-Wert. |
 | [get_Descender](./get_descender/)() override | Liefert Descender-Wert. |
-| [get_FontBBox](./get_fontbbox/)() override | Gibt den Wert von [FontBBox](../../aspose.font/fontbbox/) zurück. |
+| [get_FontBBox](./get_fontbbox/)() override | Liefert den Wert von [FontBBox](../../aspose.font/fontbbox/). |
 | [get_FontMatrix](./get_fontmatrix/)() override | Liefert FontMatrix-Wert. |
-| [get_UnitsPerEM](./get_unitsperem/)() override | Gibt den UnitsPerEM-Wert zurück. |
-| [GetFontMatrixForGlyph](./getfontmatrixforglyph/)(System::SharedPtr\<Glyphs::GlyphId\>) | Berechnet die Transformationsmatrix für das Glyph, das durch die ID angegeben ist. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Gibt die Glyph-Breite zurück. Kann von spezifischen [Font](../../aspose.font/font/) Kodierungsableitungen überschrieben werden. |
-| [MeasureString](./measurestring/)(System::String, double) override | Misst die Zeichenkette und gibt die Zeichenkettenbreite zurück. |
-| [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) override | Setzt die Glyph-Breite. |
+| [get_UnitsPerEM](./get_unitsperem/)() override | Liefert den UnitsPerEM-Wert. |
+| [GetFontMatrixForGlyph](./getfontmatrixforglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) | Berechnet die Transformationsmatrix für das Glyph, das durch die ID angegeben wird. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Gibt die Glyph-Breite zurück. Kann von spezifischen [Font](../../aspose.font/font/) Kodierungsvererbungen überschrieben werden. |
+| [MeasureString](./measurestring/)(const System::String\&, double) override | Misst die Zeichenkette und gibt die Breite der Zeichenkette zurück. |
+| [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) override | Setzt die Glyph-Breite. |
 ## Siehe auch
 
 * Class [FontMetrics](../../aspose.font/fontmetrics/)

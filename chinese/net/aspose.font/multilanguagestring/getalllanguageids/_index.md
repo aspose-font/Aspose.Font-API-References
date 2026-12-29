@@ -16,9 +16,9 @@ public int[] GetAllLanguageIds()
 
 ### 返回值
 
-包含语言标识符的数组，如果没有字符串则为空数组
+包含语言标识符的数组，如果没有字符串则返回空数组
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

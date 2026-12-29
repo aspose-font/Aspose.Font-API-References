@@ -1,20 +1,20 @@
 ---
 title: "PrivateDictDataProvider.StemSnapH"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "PrivateDictDataProvider خاصية. تحصل/تضبط StemSnapH"
+description: "خاصية PrivateDictDataProvider. تحصل/تضبط StemSnapH"
 type: docs
 weight: 160
 url: /ar/net/aspose.font.cffdataproviders/privatedictdataprovider/stemsnaph/
 ---
 ## PrivateDictDataProvider.StemSnapH property
 
-يحصل/يضبط StemSnapH.
+الحصول/التعيين StemSnapH.
 
 ```csharp
 public int[] StemSnapH { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [PrivateDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

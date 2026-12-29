@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/timer/dispose/
 ## Timer::Dispose method
 
 
-Annulla la programmazione del timer.
+Rimuove la programmazione del timer.
 
 ```cpp
 void System::Threading::Timer::Dispose()

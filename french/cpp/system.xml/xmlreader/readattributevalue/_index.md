@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlReader::ReadAttributeValue méthode"
-linktitle: "LireValeurAttribut"
+linktitle: "ReadAttributeValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReader::ReadAttributeValue méthode. Lorsqu'elle est remplacée dans une classe dérivée, analyse la valeur d'attribut en un ou plusieurs nœuds Text, EntityReference ou EndEntity en C++."
+description: "System::Xml::XmlReader::ReadAttributeValue méthode. Lorsqu'elle est remplacée dans une classe dérivée, analyse la valeur de l'attribut en un ou plusieurs nœuds Text, EntityReference ou EndEntity en C++."
 type: docs
 weight: 3800
 url: /fr/cpp/system.xml/xmlreader/readattributevalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readattributevalue/
 ## XmlReader::ReadAttributeValue method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, analyse la valeur d'attribut en un ou plusieurs nœuds **[Text](../../../system.text/)**, **EntityReference**, ou **EndEntity**.
+Lorsqu'elle est remplacée dans une classe dérivée, analyse la valeur de l'attribut en un ou plusieurs nœuds **[Text](../../../system.text/)**, **EntityReference** ou **EndEntity**.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadAttributeValue()=0

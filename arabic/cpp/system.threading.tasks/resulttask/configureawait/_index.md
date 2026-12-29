@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultTask::ConfigureAwait"
+title: "System::Threading::Tasks::ResultTask::ConfigureAwait method"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultTask::ConfigureAwait. تُكوّن كيفية تصرف عمليات الانتظار على هذه المهمة بالنسبة لالتقاط السياق في C++."
+description: "System::Threading::Tasks::ResultTask::ConfigureAwait method. يضبط كيفية تصرف عمليات الانتظار على هذه المهمة نتيجة فيما يتعلق بالتقاط السياق في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading.tasks/resulttask/configureawait/
@@ -19,7 +19,7 @@ Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | ما إذا كان يجب الاستمرار في السياق الملتقط |
+| continueOnCapturedContext | bool | ما إذا كان يجب الاستمرار على السياق الملتقط |
 
 ### ReturnValue
 

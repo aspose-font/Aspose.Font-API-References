@@ -2,7 +2,7 @@
 title: "طريقة System::IO::FileStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileStream::get_CanWrite. تحدد ما إذا كان المجرى قابلًا للكتابة في C++."
+description: "طريقة System::IO::FileStream::get_CanWrite. تحدد ما إذا كان التدفق قابلًا للكتابة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/filestream/get_canwrite/
@@ -19,7 +19,7 @@ bool System::IO::FileStream::get_CanWrite() const override
 
 ### ReturnValue
 
-صحيح إذا كان المجرى قابلًا للكتابة؛ وإلا - خطأ.
+صحيح إذا كان التدفق قابلًا للكتابة؛ وإلا - خطأ.
 
 ## انظر أيضًا
 

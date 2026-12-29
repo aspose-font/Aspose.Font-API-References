@@ -21,16 +21,16 @@ function AsposeFontConvert(
 | Параметр | Тип | Описание |
 | --------- | ---- | ----------- |
 | fileName | string | Имя файла. |
-| fontType | FontType | Тип шрифта для преобразования. |
-| fontSavingFormat | FontSavingFormats | Формат шрифта для преобразования. |
+| fontType | FontType | Тип шрифта для конвертации. |
+| fontSavingFormat | FontSavingFormats | Формат шрифта для конвертации. |
 
 ### Возвращаемое значение
 
-JSON-объект
+Объект JSON
 | Поле | Описание |
 | ----- | ----------- |
-|  | errorCode | код ошибки (0 нет ошибки) |
-|  | errorText | текстовая ошибка (\"\" нет ошибки) |
+|  | errorCode | код ошибки (0 — нет ошибки) |
+|  | errorText | текст ошибки ("" — нет ошибки) |
 |  | fileNameResult | имя результирующего файла |
 
 ### Примечания

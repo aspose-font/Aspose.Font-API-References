@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontBBox класс"
+title: "Класс Aspose::Font::FontBBox"
 linktitle: "FontBBox"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontBBox класс. Представляет ограничивающий прямоугольник шрифта (BBox) в C++."
+description: "Класс Aspose::Font::FontBBox. Представляет ограничивающий прямоугольник шрифта (BBox) в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font/fontbbox/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/fontbbox/
 ## FontBBox class
 
 
-Представляет [Font](../font/) ограничивающий прямоугольник (BBox).
+Представляет ограничивающий прямоугольник [Font](../font/) (BBox).
 
 ```cpp
 class FontBBox : public System::Object

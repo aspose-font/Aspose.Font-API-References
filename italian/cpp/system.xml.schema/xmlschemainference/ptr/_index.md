@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInference::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaInference::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Schema::XmlSchemaInference::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemainference/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemainference/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInference::Ptr =  SharedPtr<XmlSchemaInference>
+using System::Xml::Schema::XmlSchemaInference::Ptr = SharedPtr<XmlSchemaInference>
 ```
 
 ## Vedi anche

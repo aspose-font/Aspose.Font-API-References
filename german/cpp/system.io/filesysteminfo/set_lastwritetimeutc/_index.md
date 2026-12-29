@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::set_LastWriteTimeUtc Methode"
+title: "System::IO::FileSystemInfo::set_LastWriteTimeUtc-Methode"
 linktitle: "set_LastWriteTimeUtc"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::set_LastWriteTimeUtc Methode. Setzt die letzte Schreibzeit der vom aktuellen Objekt dargestellten Entität als UTC-Zeit in C++."
+description: "System::IO::FileSystemInfo::set_LastWriteTimeUtc-Methode. Legt die letzte Schreibzeit des durch das aktuelle Objekt dargestellten Elements als UTC-Zeit in C++ fest."
 type: docs
 weight: 2100
 url: /de/cpp/system.io/filesysteminfo/set_lastwritetimeutc/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filesysteminfo/set_lastwritetimeutc/
 ## FileSystemInfo::set_LastWriteTimeUtc method
 
 
-Setzt die letzte Schreibzeit der Entität, die vom aktuellen Objekt repräsentiert wird, als UTC-Zeit.
+Setzt die letzte Schreibzeit des vom aktuellen Objekt dargestellten Elements als UTC‑Zeit.
 
 ```cpp
 void System::IO::FileSystemInfo::set_LastWriteTimeUtc(DateTime value)
@@ -19,7 +19,7 @@ void System::IO::FileSystemInfo::set_LastWriteTimeUtc(DateTime value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als UTC-Zeit zu setzende Zeit darstellt |
+| value | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als UTC-Zeit zu setzende Zeit repräsentiert |
 
 ## Siehe auch
 

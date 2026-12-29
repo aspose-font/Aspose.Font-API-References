@@ -2,15 +2,15 @@
 title: "Класс System::Collections::IListWrapper"
 linktitle: "IListWrapper"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::IListWrapper. Интерфейс для поддержки приведения из обобщённой в не обобщённую коллекцию в C++."
+description: "Класс System::Collections::IListWrapper. Интерфейс для поддержки приведения из обобщенной в не обобщенную коллекцию в C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /ru/cpp/system.collections/ilistwrapper/
 ---
 ## IListWrapper class
 
 
-Интерфейс для поддержки приведения из обобщённой в неуниверсальную коллекцию.
+Интерфейс для поддержки приведения от обобщённой к необобщённой коллекции.
 
 ```cpp
 class IListWrapper
@@ -20,7 +20,7 @@ class IListWrapper
 
 | Метод | Описание |
 | --- | --- |
-| virtual [CreateIListWrapper](./createilistwrapper/)() | Создаёт объект, работающий с оригинальной коллекцией через не обобщённый интерфейс. |
+| virtual [CreateIListWrapper](./createilistwrapper/)() | Создает объект, работающий с оригинальной коллекцией через не обобщенный интерфейс. |
 ## См. также
 
 * Namespace [System::Collections](../)

@@ -1,5 +1,5 @@
 ---
-title: "حقل System::Uri::UriSchemeGopher"
+title: "System::Uri::UriSchemeGopher حقل"
 linktitle: "UriSchemeGopher"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::Uri::UriSchemeGopher. يحدد أن الـ Uri يتم الوصول إليه عبر بروتوكول Gopher في C++."

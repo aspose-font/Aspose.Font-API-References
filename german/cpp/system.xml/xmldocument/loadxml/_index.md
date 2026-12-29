@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::LoadXml-Methode"
+title: "System::Xml::XmlDocument::LoadXml method"
 linktitle: "LoadXml"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::LoadXml-Methode. Lädt das XML-Dokument aus dem angegebenen String in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocument/loadxml/
 ## XmlDocument::LoadXml method
 
 
-Lädt das XML-Dokument aus der angegebenen Zeichenkette.
+Lädt das XML-Dokument von der angegebenen Zeichenkette.
 
 ```cpp
 virtual void System::Xml::XmlDocument::LoadXml(String xml)
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlDocument::LoadXml(String xml)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| xml | String | [String](../../../system/string/) enthält das zu ladende XML-Dokument. |
+| xml | String | Ein [String](../../../system/string/) der das zu ladende XML-Dokument enthält. |
 
 ## Siehe auch
 

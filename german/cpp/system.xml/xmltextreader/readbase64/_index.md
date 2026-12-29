@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::ReadBase64 Methode"
 linktitle: "ReadBase64"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::ReadBase64 Methode. Dekodiert Base64 und gibt die dekodierten Binärbytes in C++ zurück."
+description: "System::Xml::XmlTextReader::ReadBase64 Methode. Dekodiert Base64 und gibt die dekodierten Binärbytes zurück in C++."
 type: docs
 weight: 4400
 url: /de/cpp/system.xml/xmltextreader/readbase64/
@@ -20,7 +20,7 @@ int32_t System::Xml::XmlTextReader::ReadBase64(const ArrayPtr<uint8_t> &array, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Array | const ArrayPtr\<uint8_t\>\& | Das Zeichenarray, das als Puffer dient, in den die Textinhalte geschrieben werden. |
-| Offset | int32_t | Der nullbasierte Index im Array, der angibt, wo die Methode mit dem Schreiben in den Puffer beginnen kann. |
+| Versatz | int32_t | Der nullbasierte Index im Array, der angibt, wo die Methode mit dem Schreiben in den Puffer beginnen kann. |
 | len | int32_t | Die Anzahl der Bytes, die in den Puffer geschrieben werden sollen. |
 
 ### ReturnValue

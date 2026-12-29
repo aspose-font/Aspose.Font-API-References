@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode"
-linktitle: "Décoder"
+title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method"
+linktitle: "Decode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode. Décode le nom en utilisant les paramètres spécifiés par les drapeaux en C++."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method. Décode le nom en utilisant les paramètres spécifiés par les drapeaux en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography.x509certificates/x500distinguishedname/decode/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indicateurs | X500DistinguishedNameFlags | Jonction binaire des drapeaux à utiliser. |
+| drapeaux | X500DistinguishedNameFlags | Jonction bit à bit des drapeaux à utiliser. |
 
 ### ReturnValue
 

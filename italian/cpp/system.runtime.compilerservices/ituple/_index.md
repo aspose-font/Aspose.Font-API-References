@@ -2,15 +2,15 @@
 title: "System::Runtime::CompilerServices::ITuple classe"
 linktitle: "ITuple"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::CompilerServices::ITuple classe. Definisce un'implementazione generale di Tuple che consente l'accesso ai membri dell'istanza Tuple senza conoscere il tipo di Tuple sottostante in C++."
+description: "System::Runtime::CompilerServices::ITuple classe. Definisce un'implementazione generica di Tuple che consente l'accesso ai membri dell'istanza Tuple senza conoscere il tipo Tuple sottostante in C++."
 type: docs
-weight: 500
+weight: 600
 url: /it/cpp/system.runtime.compilerservices/ituple/
 ---
 ## ITuple class
 
 
-Definisce un'implementazione generale di [Tuple](../../system/tuple/) che consente l'accesso ai membri dell'istanza [Tuple](../../system/tuple/) senza conoscere il tipo di [Tuple](../../system/tuple/) sottostante.
+Definisce un'implementazione generica di [Tuple](../../system/tuple/) che consente l'accesso ai membri dell'istanza [Tuple](../../system/tuple/) senza conoscere il tipo [Tuple](../../system/tuple/) sottostante.
 
 ```cpp
 class ITuple : public virtual System::Object

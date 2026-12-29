@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::set_WrapMode méthode"
+title: "System::Drawing::TextureBrush::set_WrapMode method"
 linktitle: "set_WrapMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::TextureBrush::set_WrapMode méthode. Définit une valeur qui spécifie comment le pinceau représenté par l'objet actuel est disposé en mosaïque en C++."
+description: "System::Drawing::TextureBrush::set_WrapMode méthode. Définit une valeur qui spécifie comment le pinceau représenté par l'objet actuel est répété en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/texturebrush/set_wrapmode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/texturebrush/set_wrapmode/
 ## TextureBrush::set_WrapMode method
 
 
-Définit une valeur qui spécifie la façon dont le pinceau représenté par l'objet actuel est répété.
+Définit une valeur qui spécifie comment le pinceau représenté par l'objet actuel est disposé en mosaïque.
 
 ```cpp
 void System::Drawing::TextureBrush::set_WrapMode(Drawing2D::WrapMode wrap_mode)

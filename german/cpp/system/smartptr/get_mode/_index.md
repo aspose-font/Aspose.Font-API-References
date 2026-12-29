@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::get_Mode-Methode"
+title: "System::SmartPtr::get_Mode Methode"
 linktitle: "get_Mode"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::get_Mode-Methode. Gibt den Zeigermodus in C++ zurück."
+description: "System::SmartPtr::get_Mode Methode. Gibt den Zeigermodus in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system/smartptr/get_mode/

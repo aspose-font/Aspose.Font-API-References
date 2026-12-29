@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::operator!= metodo"
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Color::operator!= method. Determina se l'oggetto Color corrente e quello specificato rappresentano colori distinti in C++."
+description: "System::Drawing::Color::operator!= metodo. Determina se l'oggetto Color corrente e quello specificato rappresentano colori distinti in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.drawing/color/operator!=/
@@ -23,11 +23,10 @@ bool System::Drawing::Color::operator!=(const Color &r) const
 
 ### ReturnValue
 
-True se l'oggetto corrente e quello specificato rappresentano colori distinti, altrimenti - false
+Vero se l'oggetto corrente e quello specificato rappresentano colori distinti, altrimenti - falso
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

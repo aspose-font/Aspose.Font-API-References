@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Point::get_IsEmpty méthode"
+title: "System::Drawing::Point::get_IsEmpty method"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Point::get_IsEmpty method. Détermine si les valeurs des coordonnées X et Y sont toutes deux égales à 0 en C++."
@@ -19,7 +19,7 @@ bool System::Drawing::Point::get_IsEmpty() const
 
 ### ReturnValue
 
-Vrai si les coordonnées X et Y représentées par l'objet actuel sont 0 ; sinon - faux
+Vrai si les coordonnées X et Y représentées par l'objet actuel sont à 0 ; sinon - faux
 
 ## Voir aussi
 

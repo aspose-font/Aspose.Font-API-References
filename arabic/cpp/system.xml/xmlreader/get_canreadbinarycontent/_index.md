@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::get_CanReadBinaryContent"
 linktitle: "get_CanReadBinaryContent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::get_CanReadBinaryContent. تُعيد قيمة تشير إلى ما إذا كان XmlReader يطبق طرق قراءة المحتوى الثنائي في C++."
+description: "طريقة System::Xml::XmlReader::get_CanReadBinaryContent. تُرجع قيمة تشير إلى ما إذا كان XmlReader ينفّذ طرق قراءة المحتوى الثنائي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlreader/get_canreadbinarycontent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_canreadbinarycontent/
 ## XmlReader::get_CanReadBinaryContent method
 
 
-تُعيد قيمة تشير إلى ما إذا كان [XmlReader](../) يطبق طرق قراءة المحتوى الثنائي.
+تُرجع قيمة تشير إلى ما إذا كان [XmlReader](../) ينفّذ طرق قراءة المحتوى الثنائي.
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_CanReadBinaryContent()

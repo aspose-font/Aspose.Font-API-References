@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::CreateNavigator طريقة"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::CreateNavigator طريقة. تُرجع نسخة من XPathNavigator في C++."
+description: "System::Xml::XPath::XPathNavigator::CreateNavigator طريقة. تُرجِع نسخة من XPathNavigator في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.xpath/xpathnavigator/createnavigator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/createnavigator/
 ## XPathNavigator::CreateNavigator method
 
 
-تُرجع نسخة من [XPathNavigator](../).
+تُرجِع نسخة من [XPathNavigator](../).
 
 ```cpp
 SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::CreateNavigator() override

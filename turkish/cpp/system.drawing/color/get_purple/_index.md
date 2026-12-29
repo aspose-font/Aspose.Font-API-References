@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_Purple yöntemi"
 linktitle: "get_Purple"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Purple yöntemi. ARGB değeri onaltılık gösterimde #FF800080 olan bir renk döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Purple yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FF800080 olan bir rengi döndürür."
 type: docs
 weight: 13400
 url: /tr/cpp/system.drawing/color/get_purple/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Purple()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/filewebrequest/get_method/
 ## FileWebRequest::get_Method method
 
 
-Получает HTTP‑метод.
+Возвращает HTTP‑метод.
 
 ```cpp
 String System::Net::FileWebRequest::get_Method() override
@@ -19,7 +19,7 @@ String System::Net::FileWebRequest::get_Method() override
 
 ### ReturnValue
 
-HTTP-метод.
+Метод HTTP.
 
 ## См. также
 

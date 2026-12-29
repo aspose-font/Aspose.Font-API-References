@@ -1,16 +1,16 @@
 ---
-title: "System::Text::EncoderFallbackBuffer sınıfı"
+title: "System::Text::EncoderFallbackBuffer class"
 linktitle: "EncoderFallbackBuffer"
-second_title: "Aspose.Font için C++"
-description: "System::Text::EncoderFallbackBuffer sınıfı. Geri dönüş uygulaması için tampon sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına veya operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::EncoderFallbackBuffer sınıfı. Geri dönüş (fallback) uygulaması için bir tampon sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) veya operator new ile oluşturmayın, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 1300
+weight: 1400
 url: /tr/cpp/system.text/encoderfallbackbuffer/
 ---
 ## EncoderFallbackBuffer class
 
 
-Geri dönüş uygulaması için tampon sağlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına veya operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Geri dönüş (fallback) uygulaması için bir tampon sağlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) veya operator new ile oluşturmayın, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 class EncoderFallbackBuffer : public System::Object

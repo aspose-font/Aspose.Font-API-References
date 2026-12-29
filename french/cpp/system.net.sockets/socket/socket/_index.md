@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::Socket constructeur"
 linktitle: "Socket"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::Socket constructeur. Construit une nouvelle instance en C++."
+description: "System::Net::Sockets::Socket::Socket constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.sockets/socket/socket/
@@ -19,9 +19,9 @@ System::Net::Sockets::Socket::Socket(System::Net::Sockets::AddressFamily address
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| familleAdresse | System::Net::Sockets::AddressFamily | La famille d'adresses. |
-| typeSocket | System::Net::Sockets::SocketType | Le type de socket. |
-| typeProtocole | System::Net::Sockets::ProtocolType | Le type de protocole. |
+| addressFamily | System::Net::Sockets::AddressFamily | La famille d'adresses. |
+| socketType | System::Net::Sockets::SocketType | Le type de socket. |
+| protocolType | System::Net::Sockets::ProtocolType | Le type de protocole. |
 
 ## Voir aussi
 
@@ -43,8 +43,8 @@ System::Net::Sockets::Socket::Socket(System::Net::Sockets::SocketType socketType
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| typeSocket | System::Net::Sockets::SocketType | Le type de socket. |
-| typeProtocole | System::Net::Sockets::ProtocolType | Le type de protocole. |
+| socketType | System::Net::Sockets::SocketType | Le type de socket. |
+| protocolType | System::Net::Sockets::ProtocolType | Le type de protocole. |
 
 ## Voir aussi
 

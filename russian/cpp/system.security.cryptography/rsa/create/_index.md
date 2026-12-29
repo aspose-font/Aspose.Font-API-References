@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSA::Create метод. Создаёт реализацию алгоритма RSA по умолчанию в C++."
+description: "System::Security::Cryptography::RSA::Create метод. Создает реализацию алгоритма RSA по умолчанию на C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.security.cryptography/rsa/create/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/rsa/create/
 ## RSA::Create() method
 
 
-Создаёт реализацию алгоритма [RSA](../) по умолчанию.
+Создает реализацию алгоритма [RSA](../) по умолчанию.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
@@ -20,13 +20,12 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const RSAParameters\&) method
 
 
-Создаёт реализацию алгоритма [RSA](../) по умолчанию с указанными параметрами.
+Создает реализацию алгоритма [RSA](../) по умолчанию с указанными параметрами.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParameters &parameters)
@@ -35,19 +34,18 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | const RSAParameters\& | Параметры алгоритма [RSA](../). |
+| parameters | const RSAParameters\& | Параметры для алгоритма [RSA](../). |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const String\&) method
 
 
-Создаёт реализацию алгоритма [RSA](../) по умолчанию.
+Создает реализацию алгоритма [RSA](../) по умолчанию.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &alg_name)
@@ -61,7 +59,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -69,7 +66,7 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## RSA::Create(int32_t) method
 
 
-Создаёт реализацию алгоритма [RSA](../) по умолчанию с указанным размером ключа.
+Создает реализацию алгоритма [RSA](../) по умолчанию с указанным размером ключа.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_size_in_bits)
@@ -83,7 +80,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_si
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

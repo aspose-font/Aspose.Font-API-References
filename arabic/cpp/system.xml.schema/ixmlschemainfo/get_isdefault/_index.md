@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_IsDefault"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault طريقة"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_IsDefault. تُعيد قيمة تشير إلى ما إذا تم تعيين هذا العقدة XML التي تم التحقق منها نتيجة لتطبيق قيمة افتراضية أثناء تحقق مخطط تعريف XML (XSD) في C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault طريقة. تُرجع قيمة تشير إلى ما إذا تم تعيين هذه العقدة XML التي تم التحقق منها نتيجة لتطبيق قيمة افتراضية أثناء التحقق من مخطط لغة تعريف XML (XSD) في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_isdefault/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_isdefault/
 ## IXmlSchemaInfo::get_IsDefault method
 
 
-تُرجع قيمة تشير إلى ما إذا تم تعيين هذه العقدة XML التي تم التحقق منها نتيجة لتطبيق قيمة افتراضية أثناء التحقق من [Schema](../../) تعريف اللغة (XSD).
+تُرجع قيمة تشير إلى ما إذا تم تعيين عقدة XML التي تم التحقق منها كنتيجة لتطبيق قيمة افتراضية أثناء التحقق من [Schema](../../) Definition Language (XSD).
 
 ```cpp
 virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsDefault()=0

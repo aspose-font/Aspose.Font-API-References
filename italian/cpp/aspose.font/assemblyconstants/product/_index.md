@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::AssemblyConstants::Product campo"
-linktitle: "Product"
+linktitle: "Prodotto"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::AssemblyConstants::Product campo. Questo è usato dal codice di licenza Aspose per verificare che la licenza sia per il prodotto corretto in C++."
 type: docs

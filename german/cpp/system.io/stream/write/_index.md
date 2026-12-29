@@ -1,6 +1,6 @@
 ---
 title: "System::IO::Stream::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::IO::Stream::Write Methode. Schreibt den angegebenen Teilbereich von Bytes aus dem angegebenen Byte-Array in den Stream in C++."
 type: docs
@@ -19,9 +19,9 @@ virtual void System::IO::Stream::Write(const ArrayPtr<uint8_t> &buffer, int32_t 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ virtual void System::IO::Stream::Write(const System::Details::ArrayView<uint8_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Die Array-Ansicht, die die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Die Array‑Ansicht, die die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 
@@ -66,12 +66,32 @@ template<std::size_t> void System::IO::Stream::Write(const System::Details::Stac
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::StackArray\<uint8_t, N\>\& | Das Stack-Array, das die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const System::Details::StackArray\<uint8_t, N\>\& | Das Stack-Array, das die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 
+* Class [Stream](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## Stream::Write(const System::ReadOnlySpan\<uint8_t\>\&) method
+
+
+Schreibt den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Span in den Stream.
+
+```cpp
+virtual void System::IO::Stream::Write(const System::ReadOnlySpan<uint8_t> &buffer)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Puffer | const System::ReadOnlySpan\<uint8_t\>\& | Der Byte-Span, aus dem die geschriebenen Bytes gelesen werden |
+
+## Siehe auch
+
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [Stream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -24,8 +24,8 @@ enum class TextRenderingHint
 | SingleBitPerPixelGridFit | 1 | Bitmap del glifo con hinting. |
 | SingleBitPerPixel | 2 | Bitmap del glifo senza hinting. |
 | AntiAliasGridFit | 3 | Anti-aliasing con hinting. |
-| AntiAlias | 4 | Bitmap anti-alias del glifo senza hinting. |
-| ClearTypeGridFit | 5 | Bitmap CT del glifo con hinting. |
+| AntiAlias | 4 | Bitmap anti-alias dei glifi senza hinting. |
+| ClearTypeGridFit | 5 | Bitmap CT dei glifi con hinting. |
 
 ## Vedi anche
 

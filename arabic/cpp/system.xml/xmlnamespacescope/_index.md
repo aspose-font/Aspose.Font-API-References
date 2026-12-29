@@ -1,8 +1,8 @@
 ---
-title: "تعداد System::Xml::XmlNamespaceScope"
+title: "System::Xml::XmlNamespaceScope تعداد"
 linktitle: "XmlNamespaceScope"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Xml::XmlNamespaceScope. يحدد نطاق الفضاء الاسمي في C++."
+description: "System::Xml::XmlNamespaceScope تعداد. يحدد نطاق مساحة الاسم في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.xml/xmlnamespacescope/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacescope/
 ## XmlNamespaceScope enum
 
 
-يعرف نطاق الفضاء الاسمي.
+يحدد نطاق المساحة الاسمية.
 
 ```cpp
 enum class XmlNamespaceScope
@@ -20,9 +20,9 @@ enum class XmlNamespaceScope
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الكل | 0 | جميع الفضاءات الاسمية المعرفة ضمن نطاق العقدة الحالية. يتضمن ذلك مساحة الاسم xmlns:xml التي تُعلن دائمًا ضمنيًا. ترتيب الفضاءات الاسمية المُرجعة غير محدد. |
-| ExcludeXml | 1 | جميع الفضاءات الاسمية المعرفة ضمن نطاق العقدة الحالية، باستثناء مساحة الاسم xmlns:xml التي تُعلن دائمًا ضمنيًا. ترتيب الفضاءات الاسمية المُرجعة غير محدد. |
-| Local | 2 | جميع الفضاءات الاسمية التي تُعرف محليًا في العقدة الحالية. |
+| الكل | 0 | جميع مساحات الاسم المعرفة في نطاق العقدة الحالية. يتضمن ذلك مساحة الاسم xmlns:xml التي يتم إعلانها دائمًا ضمنيًا. ترتيب مساحات الاسم المسترجعة غير محدد. |
+| ExcludeXml | 1 | جميع مساحات الاسم المعرفة في نطاق العقدة الحالية، باستثناء مساحة الاسم xmlns:xml التي يتم إعلانها دائمًا ضمنيًا. ترتيب مساحات الاسم المسترجعة غير محدد. |
+| Local | 2 | جميع مساحات الاسم التي تم تعريفها محليًا في العقدة الحالية. |
 
 ## انظر أيضًا
 

@@ -3,7 +3,7 @@ title: TtfLtshTable
 second_title: Aspose.Font for Java API Reference
 description: Represents Linear Threshold table of the TTF Font file.
 type: docs
-weight: 103
+weight: 112
 url: /java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -23,7 +23,7 @@ Represents Linear Threshold table of the TTF Font file.
 | [getOffset()](#getOffset--) | Gets offset from beginning of sfnt. |
 | [getTag()](#getTag--) | Gets the table tag. |
 | [getTtfTables()](#getTtfTables--) | Reference to TTF table repository. |
-| [getVersion()](#getVersion--) | Gets the table version. |
+| [getVersion()](#getVersion--) | Gets the table \_version. |
 | [getYPel(int glyphNum)](#getYPel-int-) | Returns the vertical pel height for glyph/zero if glyph number is incorrect. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -103,10 +103,10 @@ public int getVersion()
 ```
 
 
-Gets the table version.
+Gets the table \_version.
 
 **Returns:**
-int - The table version.
+int - The table \_version.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)

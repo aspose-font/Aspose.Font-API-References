@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::TimeZoneInfo::TransitionTime::get_DayOfWeek"
+title: "System::TimeZoneInfo::TransitionTime::get_DayOfWeek طريقة"
 linktitle: "get_DayOfWeek"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeZoneInfo::TransitionTime::get_DayOfWeek. تُرجع القيمة التي تمثل يوم الأسبوع الذي يحدث فيه تغيير الوقت في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/transitiontime/get_dayofweek/
 ## TransitionTime::get_DayOfWeek method
 
 
-يعيد القيمة التي تمثل يوم الأسبوع الذي يحدث فيه تغيير الوقت.
+يرجع القيمة التي تمثل يوم الأسبوع الذي يحدث فيه تغيير الوقت.
 
 ```cpp
 DayOfWeek System::TimeZoneInfo::TransitionTime::get_DayOfWeek() const

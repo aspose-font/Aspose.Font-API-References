@@ -1,8 +1,8 @@
 ---
 title: "System::Text::EncoderReplacementFallbackBuffer::Fallback méthode"
-linktitle: "Fallback"
+linktitle: "Repli"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::Fallback méthode. Gère les échecs d'encodage en C++."
+description: "System::Text::EncoderReplacementFallbackBuffer::Fallback méthode. Gère l'échec d'encodage en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/encoderreplacementfallbackbuffer/fallback/
@@ -19,8 +19,8 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| charUnknown | char_t | Caractère inconnu ; ignoré. |
-| indice | int | Position de caractère inconnue ; ignorée. |
+| charUnknown | char_t | Caractère inconnu; ignoré. |
+| indice | int | Position de caractère inconnue; ignorée. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| charUnknownHigh | char_t | Partie haute de la paire de substitution qui a déclenché l'erreur. |
-| charUnknownLow | char_t | Partie basse de la paire de substitution qui a déclenché l'erreur. |
-| indice | int | Position de caractère inconnue ; ignorée. |
+| charUnknownHigh | char_t | Partie haute de la paire de substituts qui a déclenché l'erreur. |
+| charUnknownLow | char_t | Partie basse de la paire de substituts qui a déclenché l'erreur. |
+| indice | int | Position de caractère inconnue; ignorée. |
 
 ### ReturnValue
 

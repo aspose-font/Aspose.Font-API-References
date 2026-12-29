@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_SupportsIPv4 Methode"
+title: "System::Net::Sockets::Socket::get_SupportsIPv4-Methode"
 linktitle: "get_SupportsIPv4"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_SupportsIPv4 Methode. RTTI-Informationen in C++."
+description: "System::Net::Sockets::Socket::get_SupportsIPv4-Methode. RTTI-Informationen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net.sockets/socket/get_supportsipv4/
@@ -19,11 +19,11 @@ static bool System::Net::Sockets::Socket::get_SupportsIPv4()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob der aktuelle Host IPv4 unterstützt.
+Ein Wert, der anzeigt, ob der aktuelle Host IPv4 unterstützt.
 ## Hinweise
 
 
-Gibt einen Wert zurück, der angibt, ob der aktuelle Host IPv4 unterstützt.
+Gibt einen Wert zurück, der anzeigt, ob der aktuelle Host IPv4 unterstützt.
 ## Siehe auch
 
 * Class [Socket](../)

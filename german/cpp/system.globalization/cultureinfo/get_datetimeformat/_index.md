@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_DateTimeFormat Methode"
 linktitle: "get_DateTimeFormat"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_DateTimeFormat method. Gibt Datumsformatinformationen in C++ zurück."
+description: "System::Globalization::CultureInfo::get_DateTimeFormat Methode. Ruft die Datumsformatinformationen in C++ ab."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/cultureinfo/get_datetimeformat/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_datetimeformat/
 ## CultureInfo::get_DateTimeFormat method
 
 
-Gibt Datumsformatinformationen zurück.
+Liefert Datumsformatinformationen.
 
 ```cpp
 virtual DateTimeFormatInfoPtr System::Globalization::CultureInfo::get_DateTimeFormat() const
@@ -19,7 +19,7 @@ virtual DateTimeFormatInfoPtr System::Globalization::CultureInfo::get_DateTimeFo
 
 ### ReturnValue
 
-Datumsformat-Info-Struktur, die mit der Kultur verknüpft ist.
+Datumsformat‑Info‑Struktur, die mit der Kultur verknüpft ist.
 
 ## Siehe auch
 

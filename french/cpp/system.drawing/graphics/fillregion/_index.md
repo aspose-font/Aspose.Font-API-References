@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillRegion méthode"
-linktitle: "RemplirRégion"
+title: "System::Drawing::Graphics::FillRegion method"
+linktitle: "FillRegion"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::FillRegion méthode. Remplit l'intérieur de la région spécifiée en utilisant le pinceau spécifié en C++."
+description: "System::Drawing::Graphics::FillRegion method. Remplit l'intérieur de la région spécifiée en utilisant le pinceau spécifié en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.drawing/graphics/fillregion/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/fillregion/
 ## Graphics::FillRegion method
 
 
-Remplit les intérieurs de la région spécifiée en utilisant le pinceau spécifié.
+Remplit les intérieurs de la région spécifiée en utilisant la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRegion(const SharedPtr<Brush> &brush, const SharedPtr<Region> &region)
@@ -26,7 +26,6 @@ void System::Drawing::Graphics::FillRegion(const SharedPtr<Brush> &brush, const 
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

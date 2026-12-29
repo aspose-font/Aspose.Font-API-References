@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax metodo"
 linktitle: "get_AdvanceHeightMax"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax metodo. Ottiene AdvanceHeightMax. La misura massima dell'altezza di avanzamento in FUnits trovata nel font in C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax metodo. Restituisce AdvanceHeightMax. La misurazione massima dell'altezza di avanzamento in FUnits trovata nel font in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfvheatable/get_advanceheightmax/

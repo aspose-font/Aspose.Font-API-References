@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::Equals méthode"
+title: "Méthode System::Collections::Specialized::BitVector32::Section::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::BitVector32::Section::Equals méthode. Détermine si l’objet spécifié est le même que l’actuel en C++."
+description: "Méthode System::Collections::Specialized::BitVector32::Section::Equals. Détermine si l'objet spécifié est le même que l'actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.specialized/bitvector32/section/equals/

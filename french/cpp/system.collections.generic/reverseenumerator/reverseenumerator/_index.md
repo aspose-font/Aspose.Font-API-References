@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::ReverseEnumerator constructeur"
+title: "Constructeur System::Collections::Generic::ReverseEnumerator::ReverseEnumerator"
 linktitle: "ReverseEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ReverseEnumerator::ReverseEnumerator constructeur. Initialise l'itérateur en C++."
+description: "Constructeur System::Collections::Generic::ReverseEnumerator::ReverseEnumerator. Initialise l'itérateur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/reverseenumerator/reverseenumerator/

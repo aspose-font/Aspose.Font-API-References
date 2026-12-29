@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_FloralWhite yöntemi"
 linktitle: "get_FloralWhite"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_FloralWhite yöntemi. ARGB değeri onaltılık gösterimde #FFFFFAF0 olan bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_FloralWhite yöntemi. #FFFFFAF0 hexadecimal gösteriminde ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 6500
 url: /tr/cpp/system.drawing/color/get_floralwhite/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_floralwhite/
 ## Color::get_FloralWhite method
 
 
-ARGB değeri onaltılık gösterimde #FFFFFAF0 olan bir rengi döndürür.
+#FFFFFAF0 hexadecimal gösteriminde ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_FloralWhite()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_FloralWhite()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

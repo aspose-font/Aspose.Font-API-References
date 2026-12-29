@@ -1,8 +1,8 @@
 ---
-title: "metodo System::ArraySegment::GetHashCode"
-linktitle: "OttieniCodiceHash"
+title: "System::ArraySegment::GetHashCode metodo"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "metodo System::ArraySegment::GetHashCode. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
+description: "System::ArraySegment::GetHashCode metodo. Analogo del metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/arraysegment/gethashcode/

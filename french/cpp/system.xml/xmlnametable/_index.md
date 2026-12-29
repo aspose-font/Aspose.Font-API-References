@@ -22,8 +22,8 @@ class XmlNameTable : public System::Object
 | --- | --- |
 | virtual [Add](./add/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | Lorsqu'elle est remplacée dans une classe dérivée, atomise la chaîne spécifiée et l'ajoute à la [XmlNameTable](./). |
 | virtual [Add](./add/)(const String\&) | Lorsqu'elle est remplacée dans une classe dérivée, atomise la chaîne spécifiée et l'ajoute à la [XmlNameTable](./). |
-| virtual [Get](./get/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | Lorsqu'elle est remplacée dans une classe dérivée, récupère la chaîne atomisée contenant les mêmes caractères que la plage de caractères spécifiée dans le tableau donné. |
-| virtual [Get](./get/)(const String\&) | Lorsqu'elle est remplacée dans une classe dérivée, récupère la chaîne atomisée contenant la même valeur que la chaîne spécifiée. |
+| virtual [Get](./get/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | Lorsqu'elle est remplacée dans une classe dérivée, obtient la chaîne atomisée contenant les mêmes caractères que la plage de caractères spécifiée dans le tableau donné. |
+| virtual [Get](./get/)(const String\&) | Lorsqu'elle est remplacée dans une classe dérivée, obtient la chaîne atomisée contenant la même valeur que la chaîne spécifiée. |
 ## Typedefs
 
 | Typedef | Description |

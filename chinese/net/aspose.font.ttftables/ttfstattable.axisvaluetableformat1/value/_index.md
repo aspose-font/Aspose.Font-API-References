@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat1/value/
 public float Value { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [AxisValueTableFormat1](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

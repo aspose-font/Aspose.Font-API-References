@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_IsReadOnly méthode"
+title: "Méthode System::Array::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::get_IsReadOnly méthode. Indique si le tableau est en lecture seule en C++."
+description: "Méthode System::Array::get_IsReadOnly. Indique si le tableau est en lecture seule en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system/array/get_isreadonly/

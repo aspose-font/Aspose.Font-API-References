@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::KnownColor enum"
+title: "System::Drawing::KnownColor énum"
 linktitle: "KnownColor"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::KnownColor enum. Spécifie les couleurs système connues en C++."
+description: "System::Drawing::KnownColor énum. Spécifie les couleurs système connues en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system.drawing/knowncolor/
@@ -24,9 +24,9 @@ enum class KnownColor
 | ActiveCaption | 2 | La couleur de l'arrière-plan de la barre de titre de la fenêtre active. |
 | ActiveCaptionText | 3 | La couleur du texte dans la barre de titre de la fenêtre active. |
 | AppWorkspace | 4 | La couleur de l'espace de travail de l'application. |
-| Control | 5 | La couleur de la face d'un élément tridimensionnel. |
+| Contrôle | 5 | La couleur de la face d'un élément tridimensionnel. |
 | ControlDark | 6 | La couleur de l'ombre d'un élément tridimensionnel. |
-| ControlDarkDark | 7 | La couleur de l'ombre foncée d'un élément tridimensionnel. |
+| ControlDarkDark | 7 | La couleur de l'ombre sombre d'un élément tridimensionnel. |
 | ControlLight | 8 | La couleur de la lumière d'un élément tridimensionnel. |
 | ControlLightLight | 9 | La couleur du surlignage d'un élément tridimensionnel. |
 | ControlText | 10 | La couleur du texte dans un élément tridimensionnel. |
@@ -36,26 +36,26 @@ enum class KnownColor
 | HighlightText | 14 | La couleur du texte des éléments sélectionnés. |
 | HotTrack | 15 | La couleur d'un élément survolé. |
 | InactiveBorder | 16 | La couleur de la bordure d'une fenêtre inactive. |
-| InactiveCaption | 17 | La couleur d'arrière-plan de la barre de titre d'une fenêtre inactive. |
+| InactiveCaption | 17 | La couleur de l'arrière-plan de la barre de titre d'une fenêtre inactive. |
 | InactiveCaptionText | 18 | La couleur du texte dans la barre de titre d'une fenêtre inactive. |
-| Info | 19 | La couleur d'arrière-plan de l'infobulle. |
-| InfoTexte | 20 | La couleur du texte d'une infobulle. |
-| Menu | 21 | La couleur d'arrière-plan d'un menu. |
-| MenuTexte | 22 | La couleur du texte dans un menu. |
-| BarreDeDéfilement | 23 | La couleur d'arrière-plan d'une barre de défilement. |
-| Fenêtre | 24 | La couleur de l'arrière-plan dans la zone client d'une fenêtre. |
-| CadreDeFenêtre | 25 | La couleur d'un cadre de fenêtre. |
-| TexteDeFenêtre | 26 | La couleur du texte dans la zone client d'une fenêtre. |
+| Info | 19 | La couleur de l'arrière-plan du ToolTip. |
+| InfoText | 20 | La couleur du texte d'un ToolTip. |
+| Menu | 21 | La couleur de l'arrière-plan d'un menu. |
+| MenuText | 22 | La couleur du texte dans un menu. |
+| ScrollBar | 23 | La couleur de l'arrière-plan d'une barre de défilement. |
+| Window | 24 | La couleur de l'arrière-plan dans la zone client d'une fenêtre. |
+| WindowFrame | 25 | La couleur d'un cadre de fenêtre. |
+| WindowText | 26 | La couleur du texte dans la zone client d'une fenêtre. |
 | Transparent | 27 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #00FFFFFF. |
-| BleuAlice | 28 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0F8FF. |
-| BlancAntique | 29 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFAEBD7. |
+| AliceBlue | 28 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0F8FF. |
+| AntiqueWhite | 29 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFAEBD7. |
 | Aqua | 30 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FFFF. |
-| Aigue-Marine | 31 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF7FFFD4. |
-| Azur | 32 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0FFFF. |
+| Aquamarine | 31 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF7FFFD4. |
+| Azure | 32 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0FFFF. |
 | Beige | 33 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5F5DC. |
 | Bisque | 34 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFE4C4. |
-| Noir | 35 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF000000. |
-| AmandeBlanchie | 36 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFEBCD. |
+| Black | 35 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF000000. |
+| BlanchedAlmond | 36 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFEBCD. |
 | Bleu | 37 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF0000FF. |
 | Bleu violet | 38 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8A2BE2. |
 | Marron | 39 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFA52A2A. |
@@ -69,131 +69,131 @@ enum class KnownColor
 | Cramoisi | 47 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDC143C. |
 | Cyan | 48 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FFFF. |
 | Bleu foncé | 49 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00008B. |
-| CyanFoncé | 50 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF008B8B. |
-| VergeDoréeFoncé | 51 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB8860B. |
-| GrisFoncé | 52 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFA9A9A9. |
-| VertFoncé | 53 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF006400. |
-| KakiFoncé | 54 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFBDB76B. |
-| Magenta foncé | 55 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8B008B. |
-| Vert olive foncé | 56 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF556B2F. |
-| Orange foncé | 57 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF8C00. |
-| Orchidée foncée | 58 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9932CC. |
-| Rouge foncé | 59 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8B0000. |
-| Saumon foncé | 60 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFE9967A. |
-| Vert de mer foncé | 61 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8FBC8F. |
-| Bleu ardoise foncé | 62 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF483D8B. |
-| Gris ardoise foncé | 63 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF2F4F4F. |
-| Turquoise foncé | 64 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00CED1. |
-| Violet foncé | 65 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9400D3. |
-| Rose profond | 66 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF1493. |
-| Bleu ciel profond | 67 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00BFFF. |
-| Gris terne | 68 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF696969. |
-| Bleu Dodger | 69 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF1E90FF. |
-| Brique | 70 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB22222. |
-| Blanc floral | 71 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFAF0. |
-| Vert forêt | 72 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF228B22. |
+| Cyan foncé | 50 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF008B8B. |
+| Goldenrod foncé | 51 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB8860B. |
+| Gris foncé | 52 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFA9A9A9. |
+| Vert foncé | 53 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF006400. |
+| Kaki foncé | 54 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFBDB76B. |
+| DarkMagenta | 55 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8B008B. |
+| DarkOliveGreen | 56 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF556B2F. |
+| DarkOrange | 57 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF8C00. |
+| DarkOrchid | 58 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9932CC. |
+| DarkRed | 59 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8B0000. |
+| DarkSalmon | 60 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFE9967A. |
+| DarkSeaGreen | 61 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8FBC8F. |
+| DarkSlateBlue | 62 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF483D8B. |
+| DarkSlateGray | 63 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF2F4F4F. |
+| DarkTurquoise | 64 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00CED1. |
+| DarkViolet | 65 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9400D3. |
+| DeepPink | 66 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF1493. |
+| DeepSkyBlue | 67 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00BFFF. |
+| DimGray | 68 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF696969. |
+| DodgerBlue | 69 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF1E90FF. |
+| Firebrick | 70 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB22222. |
+| FloralWhite | 71 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFAF0. |
+| ForestGreen | 72 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF228B22. |
 | Fuchsia | 73 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF00FF. |
 | Gainsboro | 74 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDCDCDC. |
-| Blanc fantôme | 75 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF8F8FF. |
-| Or | 76 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFD700. |
-| Or pâle | 77 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDAA520. |
-| Gris | 78 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF808080. |
-| Vert | 79 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF008000. |
-| VertJaune | 80 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFADFF2F. |
-| Miel | 81 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0FFF0. |
-| RoseVif | 82 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF69B4. |
-| RougeIndien | 83 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFCD5C5C. |
+| GhostWhite | 75 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF8F8FF. |
+| Gold | 76 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFD700. |
+| Goldenrod | 77 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDAA520. |
+| Gray | 78 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF808080. |
+| Green | 79 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF008000. |
+| GreenYellow | 80 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFADFF2F. |
+| Honeydew | 81 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0FFF0. |
+| HotPink | 82 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF69B4. |
+| IndianRed | 83 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFCD5C5C. |
 | Indigo | 84 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF4B0082. |
-| Ivoire | 85 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFFF0. |
-| Kaki | 86 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0E68C. |
-| Lavande | 87 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFE6E6FA. |
-| LavandeÉclat | 88 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFF0F5. |
-| VertPelouse | 89 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF7CFC00. |
-| ChiffonCitron | 90 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFACD. |
-| BleuClair | 91 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFADD8E6. |
-| CorailClair | 92 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF08080. |
-| CyanClair | 93 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFE0FFFF. |
-| JauneChrysantèmeClair | 94 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFAFAD2. |
-| GrisClair | 95 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFD3D3D3. |
-| VertClair | 96 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF90EE90. |
-| RoseClair | 97 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFB6C1. |
-| SaumonClair | 98 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFA07A. |
-| VertMerClair | 99 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF20B2AA. |
-| BleuCielClair | 100 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF87CEFA. |
-| GrisArdoiseClair | 101 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF778899. |
-| BleuAcierClair | 102 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB0C4DE. |
-| JauneClair | 103 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFFE0. |
-| VertCitron | 104 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FF00. |
-| VertLime | 105 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF32CD32. |
-| Lin | 106 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFAF0E6. |
+| Ivory | 85 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFFF0. |
+| Khaki | 86 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF0E68C. |
+| Lavender | 87 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFE6E6FA. |
+| LavenderBlush | 88 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFF0F5. |
+| LawnGreen | 89 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF7CFC00. |
+| LemonChiffon | 90 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFACD. |
+| LightBlue | 91 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFADD8E6. |
+| LightCoral | 92 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF08080. |
+| LightCyan | 93 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFE0FFFF. |
+| LightGoldenrodYellow | 94 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFAFAD2. |
+| LightGray | 95 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFD3D3D3. |
+| LightGreen | 96 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF90EE90. |
+| LightPink | 97 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFB6C1. |
+| LightSalmon | 98 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFA07A. |
+| LightSeaGreen | 99 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF20B2AA. |
+| LightSkyBlue | 100 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF87CEFA. |
+| LightSlateGray | 101 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF778899. |
+| LightSteelBlue | 102 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB0C4DE. |
+| LightYellow | 103 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFFE0. |
+| Lime | 104 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FF00. |
+| LimeGreen | 105 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF32CD32. |
+| Linen | 106 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFAF0E6. |
 | Magenta | 107 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF00FF. |
-| Bordeaux | 108 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF800000. |
-| AigueMarineMoyenne | 109 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF66CDAA. |
-| BleuMoyen | 110 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF0000CD. |
-| OrchidéeMoyenne | 111 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFBA55D3. |
-| VioletMoyen | 112 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9370DB. |
-| Vert mer moyen | 113 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF3CB371. |
-| Bleu ardoise moyen | 114 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF7B68EE. |
-| Vert printemps moyen | 115 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FA9A. |
-| Turquoise moyen | 116 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF48D1CC. |
-| Rouge violet moyen | 117 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFC71585. |
-| Bleu nuit | 118 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF191970. |
-| Crème menthe | 119 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5FFFA. |
-| Rose brumeuse | 120 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFE4E1. |
-| Mocassin | 121 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFE4B5. |
-| Blanc Navajo | 122 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFDEAD. |
-| Marine | 123 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF000080. |
-| Dentelle ancienne | 124 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFDF5E6. |
+| Marron | 108 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF800000. |
+| MediumAquamarine | 109 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF66CDAA. |
+| MediumBlue | 110 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF0000CD. |
+| MediumOrchid | 111 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFBA55D3. |
+| MediumPurple | 112 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9370DB. |
+| MediumSeaGreen | 113 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF3CB371. |
+| MediumSlateBlue | 114 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF7B68EE. |
+| MediumSpringGreen | 115 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FA9A. |
+| MediumTurquoise | 116 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF48D1CC. |
+| MediumVioletRed | 117 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFC71585. |
+| MidnightBlue | 118 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF191970. |
+| MintCream | 119 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5FFFA. |
+| MistyRose | 120 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFE4E1. |
+| Moccasin | 121 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFE4B5. |
+| NavajoWhite | 122 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFDEAD. |
+| Navy | 123 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF000080. |
+| OldLace | 124 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFDF5E6. |
 | Olive | 125 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF808000. |
-| OliveTerne | 126 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF6B8E23. |
+| OliveDrab | 126 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF6B8E23. |
 | Orange | 127 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFA500. |
-| OrangeRouge | 128 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF4500. |
-| Orchidée | 129 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDA70D6. |
-| PâleVergeDor | 130 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFEEE8AA. |
-| PâleVert | 131 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF98FB98. |
-| PâleTurquoise | 132 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFAFEEEE. |
-| PâleVioletRouge | 133 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDB7093. |
-| PapayeFouet | 134 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFEFD5. |
-| PêcheSoufflé | 135 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFDAB9. |
-| Pérou | 136 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFCD853F. |
-| Rose | 137 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFC0CB. |
-| Prune | 138 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDDA0DD. |
-| PoudreBleu | 139 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB0E0E6. |
-| Violet | 140 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF800080. |
+| OrangeRed | 128 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF4500. |
+| Orchid | 129 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDA70D6. |
+| PaleGoldenrod | 130 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFEEE8AA. |
+| PaleGreen | 131 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF98FB98. |
+| PaleTurquoise | 132 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFAFEEEE. |
+| PaleVioletRed | 133 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDB7093. |
+| PapayaWhip | 134 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFEFD5. |
+| PeachPuff | 135 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFDAB9. |
+| Peru | 136 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFCD853F. |
+| Pink | 137 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFC0CB. |
+| Plum | 138 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFDDA0DD. |
+| PowderBlue | 139 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFB0E0E6. |
+| Purple | 140 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF800080. |
 | Rouge | 141 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF0000. |
-| RoséMarron | 142 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFBC8F8F. |
-| RoyalBleu | 143 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF4169E1. |
-| SelleMarron | 144 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8B4513. |
+| Marron rosé | 142 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFBC8F8F. |
+| Bleu royal | 143 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF4169E1. |
+| Marron selle | 144 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF8B4513. |
 | Saumon | 145 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFA8072. |
-| SabléMarron | 146 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF4A460. |
+| Marron sable | 146 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF4A460. |
 | Vert mer | 147 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF2E8B57. |
 | Coquillage | 148 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFF5EE. |
-| Sienne | 149 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFA0522D. |
-| Argent | 150 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFC0C0C0. |
-| Bleu ciel | 151 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF87CEEB. |
-| Bleu ardoise | 152 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF6A5ACD. |
-| Gris ardoise | 153 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF708090. |
-| Neige | 154 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFAFA. |
-| Vert printemps | 155 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FF7F. |
-| Bleu acier | 156 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF4682B4. |
-| Beige | 157 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFD2B48C. |
-| Sarcelle | 158 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF008080. |
-| Chardon | 159 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFD8BFD8. |
-| Tomate | 160 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF6347. |
+| Sienna | 149 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFA0522D. |
+| Silver | 150 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFC0C0C0. |
+| SkyBlue | 151 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF87CEEB. |
+| SlateBlue | 152 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF6A5ACD. |
+| SlateGray | 153 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF708090. |
+| Snow | 154 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFAFA. |
+| SpringGreen | 155 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF00FF7F. |
+| SteelBlue | 156 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF4682B4. |
+| Tan | 157 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFD2B48C. |
+| Teal | 158 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF008080. |
+| Thistle | 159 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFD8BFD8. |
+| Tomato | 160 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFF6347. |
 | Turquoise | 161 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF40E0D0. |
 | Violet | 162 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFEE82EE. |
-| Blé | 163 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5DEB3. |
-| Blanc | 164 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFFFF. |
-| FuméeBlanche | 165 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5F5F5. |
+| Wheat | 163 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5DEB3. |
+| White | 164 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFFFF. |
+| WhiteSmoke | 165 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFF5F5F5. |
 | Jaune | 166 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FFFFFF00. |
-| VertJaune | 167 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9ACD32. |
-| FaceBouton | 168 | La couleur de face d'un élément tridimensionnel. |
-| MiseEnÉvidenceBouton | 169 | La couleur de surbrillance d'un élément tridimensionnel. |
-| OmbreBouton | 170 | La couleur de l'ombre d'un élément tridimensionnel. |
-| LégendeActiveDégradé | 171 | La couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre active. |
-| LégendeInactiveDégradé | 172 | La couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre inactive. |
-| BarreDeMenu | 173 | La couleur d'arrière-plan de la barre de menu. |
-| MiseEnÉvidenceMenu | 174 | La couleur utilisée pour mettre en surbrillance les éléments du menu lorsque le menu apparaît sous forme de menu plat. |
+| Vert Jaune | 167 | La couleur définie par le système dont la valeur ARGB en notation hexadécimale est #FF9ACD32. |
+| ButtonFace | 168 | La couleur de face d'un élément tridimensionnel. |
+| ButtonHighlight | 169 | La couleur de surbrillance d'un élément tridimensionnel. |
+| ButtonShadow | 170 | La couleur de l'ombre d'un élément tridimensionnel. |
+| GradientActiveCaption | 171 | La couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre active. |
+| GradientInactiveCaption | 172 | La couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre inactive. |
+| MenuBar | 173 | La couleur d'arrière-plan de la barre de menus. |
+| MenuHighlight | 174 | La couleur utilisée pour mettre en évidence les éléments du menu lorsque le menu apparaît sous forme de menu plat. |
 
 ## Voir aussi
 

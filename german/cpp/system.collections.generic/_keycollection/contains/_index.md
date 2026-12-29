@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_keycollection/contains/
 ## _KeyCollection::Contains method
 
 
-Überprüft, ob das Element im Container vorhanden ist.
+Prüft, ob ein Element im Container vorhanden ist.
 
 ```cpp
 bool System::Collections::Generic::_KeyCollection<Dict>::Contains(const TKey &item) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::_KeyCollection<Dict>::Contains(const TKey &it
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const TKey\& | Zu suchendes Element. |
+| Element | const TKey\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Aqua метод"
 linktitle: "get_Aqua"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Aqua метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF00FFFF в C++."
+description: "System::Drawing::Pens::get_Aqua метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF00FFFF в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing/pens/get_aqua/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_aqua/
 ## Pens::get_Aqua method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF00FFFF.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF00FFFF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Aqua()

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider-Konstruktor"
+title: "Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider Konstruktor"
 linktitle: "CffTopDictDataProvider"
 second_title: "Aspose.Font für C++"
-description: "Wie man den CffTopDictDataProvider‑Konstruktor der Klasse Aspose::Font::CffDataProviders::CffTopDictDataProvider in C++ verwendet."
+description: "Wie man den Konstruktor CffTopDictDataProvider der Klasse Aspose::Font::CffDataProviders::CffTopDictDataProvider in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.cffdataproviders/cfftopdictdataprovider/cfftopdictdataprovider/
@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.cffdataproviders/cfftopdictdataprovider/cfftopdictdatap
 
 
 ```cpp
-Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider(System::SharedPtr<Cff::Internals::CffCidChildFont> font)
+Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider(const System::SharedPtr<Cff::Internals::CffCidChildFont> &font)
 ```
 
 ## Siehe auch

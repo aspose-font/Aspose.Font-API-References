@@ -2,7 +2,7 @@
 title: "System::Collections::IList::IndexOf metodo"
 linktitle: "IndexOf"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IList::IndexOf metodo. Restituisce il primo indice dell'elemento specificato in C++."
+description: "System::Collections::IList::IndexOf metodo. Ottiene il primo indice dell'elemento specificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections/ilist/indexof/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintPageEventArgs::ptr Typedef"
+title: "System::Drawing::Printing::PrintPageEventArgs::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PrintPageEventArgs::ptr Typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::ptr typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.printing/printpageeventargs/ptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/printpageeventargs/ptr/
 ## ptr typedef
 
 
-Ein Alias für einen Shared‑Pointer zu einer Instanz dieser Klasse.
+Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse.
 
 ```cpp
 typedef SharedPtr<PrintPageEventArgs> System::Drawing::Printing::PrintPageEventArgs::ptr

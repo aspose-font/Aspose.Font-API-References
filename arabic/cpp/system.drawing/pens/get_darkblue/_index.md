@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkBlue طريقة"
+title: "طريقة System::Drawing::Pens::get_DarkBlue"
 linktitle: "get_DarkBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_DarkBlue طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF00008B في C++."
+description: "طريقة System::Drawing::Pens::get_DarkBlue. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية العشرية له قيمة #FF00008B في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.drawing/pens/get_darkblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_darkblue/
 ## Pens::get_DarkBlue method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF00008B.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية العشرية له قيمة #FF00008B.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkBlue()

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlAttributeOverrides فئة"
+title: "الفئة System::Xml::Serialization::XmlAttributeOverrides"
 linktitle: "XmlAttributeOverrides"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlAttributeOverrides فئة. يسمح بتجاوز السمات عندما يُستخدم XmlSerializer لتسلسل أو تفكيك كائن. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "الفئة System::Xml::Serialization::XmlAttributeOverrides. تسمح بتجاوز السمات عندما يتم استخدام XmlSerializer لتسلسل أو إلغاء تسلسل كائن. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.serialization/xmlattributeoverrides/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlattributeoverrides/
 ## XmlAttributeOverrides class
 
 
-يسمح بتجاوز السمات عندما يُستخدم [XmlSerializer](../xmlserializer/) لتسلسل أو تفكيك كائن. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يسمح بتجاوز السمات عندما يتم استخدام [XmlSerializer](../xmlserializer/) لتسلسل أو إلغاء تسلسل كائن. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class XmlAttributeOverrides : public System::Object
@@ -20,7 +20,7 @@ class XmlAttributeOverrides : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [XmlAttributeOverrides](./xmlattributeoverrides/)() | المُنشئ. |
+| [XmlAttributeOverrides](./xmlattributeoverrides/)() | منشئ. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

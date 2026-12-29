@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddCurve Methode"
 linktitle: "AddCurve"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddCurve Methode. Fügt die angegebene Kurve zum Pfad hinzu, der vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddCurve Methode. Fügt die angegebene Kurve zum Pfad hinzu, der durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addcurve/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<Point\>\& | Punkte, die die Kurve definieren |
-| tension | float | Gibt an, wie stark die Kurve zwischen den Kontrollpunkten gebogen wird |
+| points | const ArrayPtr\<Point\>\& | Punkte, die die Kurve angeben |
+| Spannung | float | Gibt an, wie stark die Kurve zwischen den Steuerpunkten gebogen wird |
 
 ## Siehe auch
 
@@ -41,10 +41,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<Point\>\& | Punkte, die die Kurve definieren |
-| Offset | int | Der Index des Punktes in **points**, der als Startpunkt der Kurve verwendet wird |
+| points | const ArrayPtr\<Point\>\& | Punkte, die die Kurve angeben |
+| Versatz | int | Der Index des Punktes in **points**, der als Startpunkt der Kurve verwendet wird |
 | number_of_segments | int | Die Anzahl der Segmente, die zum Zeichnen der Kurve verwendet werden |
-| tension | float | Gibt an, wie stark die Kurve zwischen den Kontrollpunkten gebogen wird |
+| Spannung | float | Gibt an, wie stark die Kurve zwischen den Steuerpunkten gebogen wird |
 
 ## Siehe auch
 
@@ -65,8 +65,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<PointF\>\& | Punkte, die die Kurve definieren |
-| tension | float | Gibt an, wie stark die Kurve zwischen den Kontrollpunkten gebogen wird |
+| points | const ArrayPtr\<PointF\>\& | Punkte, die die Kurve angeben |
+| Spannung | float | Gibt an, wie stark die Kurve zwischen den Steuerpunkten gebogen wird |
 
 ## Siehe auch
 
@@ -87,10 +87,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<PointF\>\& | Punkte, die die Kurve definieren |
-| Offset | int | Der Index des Punktes in **points**, der als Startpunkt der Kurve verwendet wird |
+| points | const ArrayPtr\<PointF\>\& | Punkte, die die Kurve angeben |
+| Versatz | int | Der Index des Punktes in **points**, der als Startpunkt der Kurve verwendet wird |
 | number_of_segments | int | Die Anzahl der Segmente, die zum Zeichnen der Kurve verwendet werden |
-| tension | float | Gibt an, wie stark die Kurve zwischen den Kontrollpunkten gebogen wird |
+| Spannung | float | Gibt an, wie stark die Kurve zwischen den Steuerpunkten gebogen wird |
 
 ## Siehe auch
 

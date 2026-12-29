@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::AddSchema(const SharedPtr<XmlSchem
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Ein [XmlSchema](../../xmlschema/)-Objekt, das zum Satz von für die Validierung verwendeten Schemata hinzugefügt werden soll. |
+| schema | const SharedPtr\<XmlSchema\>\& | Ein [XmlSchema](../../xmlschema/) Objekt, das zum Satz von für die Validierung verwendeten Schemata hinzugefügt werden soll. |
 
 ## Siehe auch
 

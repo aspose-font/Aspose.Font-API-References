@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_DarkOrchid metodu"
+title: "System::Drawing::Color::get_DarkOrchid yöntemi"
 linktitle: "get_DarkOrchid"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_DarkOrchid metodu. ARGB değeri onaltılık gösterimde #FF9932CC olan bir renk döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_DarkOrchid yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FF9932CC olan bir rengi döndürür."
 type: docs
 weight: 5200
 url: /tr/cpp/system.drawing/color/get_darkorchid/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_darkorchid/
 ## Color::get_DarkOrchid method
 
 
-ARGB değeri onaltılık gösterimde #FF9932CC olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FF9932CC olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_DarkOrchid()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkOrchid()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

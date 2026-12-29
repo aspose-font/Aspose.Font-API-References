@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::get_Comment طريقة"
+title: "طريقة System::Net::Cookie::get_Comment"
 linktitle: "get_Comment"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::get_Comment طريقة. يحصل على قيمة السمة ''Comment'' في C++."
+description: "طريقة System::Net::Cookie::get_Comment. تحصل على قيمة السمة ''Comment'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/cookie/get_comment/

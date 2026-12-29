@@ -21,11 +21,11 @@ enum class CompositingQuality
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Invalid | n/a | Valore non valido. |
-| Predefinito | n/a | Valore predefinito. |
-| HighSpeed | n/a | Bassa qualità, alta velocità. |
-| HighQuality | n/a | Alta qualità, bassa velocità. |
-| GammaCorrected | n/a | La correzione gamma è utilizzata. |
-| AssumeLinear | n/a | Assumere valori lineari. |
+| Default | n/a | Valore predefinito. |
+| AltaVelocità | n/a | Bassa qualità, alta velocità. |
+| AltaQualità | n/a | Alta qualità, bassa velocità. |
+| GammaCorretto | n/a | Viene utilizzata la correzione gamma. |
+| AssumiLineare | n/a | Assumi valori lineari. |
 
 ## Vedi anche
 

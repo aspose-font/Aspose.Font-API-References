@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_IsSpecialValueSet طريقة"
+title: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_IsSpecialValueSet"
 linktitle: "get_IsSpecialValueSet"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_IsSpecialValueSet في فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
+description: "كيفية استخدام طريقة get_IsSpecialValueSet لفئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http.headers/string_/get_isspecialvalueset/

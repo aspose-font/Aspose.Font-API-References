@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RC2Managed::GenerateKey méthode"
-linktitle: "GénérerClé"
+linktitle: "GenerateKey"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RC2Managed::GenerateKey méthode. Crée une clé aléatoire et la stocke dans les internes de l'algorithme en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rc2managed/generatekey/
 ## RC2Managed::GenerateKey method
 
 
-Crée une clé aléatoire et la stocke dans les internes de l'algorithme.
+Crée une clé aléatoire et la stocke dans les données internes de l'algorithme.
 
 ```cpp
 void System::Security::Cryptography::RC2Managed::GenerateKey() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_Block method"
+title: "Metodo System::Xml::Schema::XmlSchemaComplexType::get_Block"
 linktitle: "get_Block"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_Block method. Restituisce l'attributo block in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaComplexType::get_Block. Restituisce l'attributo block in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemacomplextype/get_block/

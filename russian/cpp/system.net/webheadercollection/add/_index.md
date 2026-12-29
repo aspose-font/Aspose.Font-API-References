@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Net::WebHeaderCollection::Add"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Net::WebHeaderCollection::Add. Добавляет указанную пару заголовка и значения заголовка в коллекцию в C++."
 type: docs
@@ -20,7 +20,7 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | заголовок | HttpRequestHeader | Заголовок. |
-| значение | String | Значение заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 
@@ -42,7 +42,7 @@ void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String val
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | заголовок | HttpResponseHeader | Заголовок. |
-| значение | String | Значение заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 
@@ -63,8 +63,8 @@ void System::Net::WebHeaderCollection::Add(String header, String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| заголовок | String | Имя заголовка. |
-| значение | String | Значение заголовка. |
+| заголовок | Строка | Имя заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 

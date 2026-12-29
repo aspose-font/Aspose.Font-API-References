@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Region-Konstruktor"
+title: "System::Drawing::Region::Region Konstruktor"
 linktitle: "Region"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::Region-Konstruktor. Erstellt eine neue Instanz der Region-Klasse in C++."
+description: "System::Drawing::Region::Region Konstruktor. Erstellt eine neue Instanz der Region-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/region/region/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/region/
 ## Region::Region() constructor
 
 
-Erstellt eine neue Instanz der Klasse [Region](../).
+Erstellt eine neue Instanz der [Region](../)-Klasse.
 
 ```cpp
 System::Drawing::Region::Region()
@@ -24,7 +24,7 @@ System::Drawing::Region::Region()
 ## Region::Region(const Rectangle\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [Region](../), die eine durch das angegebene Rechteck definierte Region darstellt.
+Erstellt eine neue Instanz der [Region](../)-Klasse, die eine durch das angegebene Rechteck definierte Region darstellt.
 
 ```cpp
 System::Drawing::Region::Region(const Rectangle &rect)
@@ -33,7 +33,7 @@ System::Drawing::Region::Region(const Rectangle &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das die Region definiert. |
+| rect | const Rectangle\& | Ein Rechteck, das die Region definiert |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ System::Drawing::Region::Region(const Rectangle &rect)
 ## Region::Region(const RectangleF\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [Region](../), die eine durch das angegebene Rechteck definierte Region darstellt.
+Erstellt eine neue Instanz der [Region](../)-Klasse, die eine durch das angegebene Rechteck definierte Region darstellt.
 
 ```cpp
 System::Drawing::Region::Region(const RectangleF &rect)
@@ -53,7 +53,7 @@ System::Drawing::Region::Region(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein Rechteck, das die Region definiert. |
+| rect | const RectangleF\& | Ein Rechteck, das die Region definiert |
 
 ## Siehe auch
 
@@ -64,7 +64,7 @@ System::Drawing::Region::Region(const RectangleF &rect)
 ## Region::Region(const SharedPtr\<Drawing2D::GraphicsPath\>\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [Region](../), die eine durch den angegebenen Pfad definierte Region darstellt.
+Erstellt eine neue Instanz der [Region](../)-Klasse, die eine durch den angegebenen Pfad definierte Region darstellt.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -73,7 +73,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der die Region definiert. |
+| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der die Region definiert |
 
 ## Siehe auch
 
@@ -85,7 +85,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
 ## Region::Region(const SharedPtr\<Drawing2D::RegionData\>\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [Region](../), die eine durch das angegebene RegionData-Objekt definierte Region darstellt.
+Erstellt eine neue Instanz der [Region](../)-Klasse, die eine durch das angegebene RegionData-Objekt definierte Region darstellt.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::RegionData> &region_data)
@@ -94,7 +94,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::RegionData> &region_d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| region_data | const SharedPtr\<Drawing2D::RegionData\>\& | Ein RegionData-Objekt, das die Region definiert. |
+| region_data | const SharedPtr\<Drawing2D::RegionData\>\& | Ein RegionData-Objekt, das die Region definiert |
 
 ## Siehe auch
 

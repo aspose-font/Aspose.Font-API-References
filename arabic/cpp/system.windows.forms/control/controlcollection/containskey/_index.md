@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::ContainsKey طريقة"
+title: "طريقة System::Windows::Forms::Control::ControlCollection::ContainsKey"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::ContainsKey طريقة. يتحقق مما إذا كان هناك عنصر تحكم بالاسم المحدد موجودًا في المجموعة في C++."
+description: "طريقة System::Windows::Forms::Control::ControlCollection::ContainsKey. يتحقق مما إذا كان التحكم بالاسم المحدد موجوداً في المجموعة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.windows.forms/control/controlcollection/containskey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/containskey/
 ## ControlCollection::ContainsKey method
 
 
-يتحقق مما إذا كان التحكم بالاسم المحدد موجودًا في المجموعة.
+يتحقق مما إذا كان عنصر التحكم ذو الاسم المحدد موجودًا في المجموعة.
 
 ```cpp
 virtual bool System::Windows::Forms::Control::ControlCollection::ContainsKey(System::String key) const

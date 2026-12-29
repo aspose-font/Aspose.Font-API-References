@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/contains/
 ## LinkedList::Contains method
 
 
-Prüft, ob **element** in der Liste vorhanden ist.
+Überprüft, ob **element** in der Liste vorhanden ist.
 
 ```cpp
 bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht wird. |
 
 ### ReturnValue
 

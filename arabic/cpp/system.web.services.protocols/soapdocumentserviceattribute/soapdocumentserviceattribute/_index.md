@@ -33,7 +33,7 @@ System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServ
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استخدام | Description::SoapBindingUse | تنسيق المعلمات. |
+| استخدام | Description::SoapBindingUse | تنسيق المعاملات. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServ
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استخدام | Description::SoapBindingUse | تنسيق المعلمات. |
-| paramStyle | SoapParameterStyle | قيمة تشير إلى ما إذا كانت المعلمات مُحاطة داخل عنصر XML واحد تحت عنصر 'Body'. |
+| استخدام | Description::SoapBindingUse | تنسيق المعاملات. |
+| paramStyle | SoapParameterStyle | قيمة تشير إلى ما إذا كانت المعاملات مُحاطة داخل عنصر XML واحد تحت عنصر 'Body'. |
 
 ## انظر أيضًا
 

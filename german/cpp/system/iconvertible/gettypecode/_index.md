@@ -19,7 +19,7 @@ virtual System::TypeCode System::IConvertible::GetTypeCode()=0
 
 ### ReturnValue
 
-Die aufzählende Konstante, die der [System::TypeCode](../../typecode/) der Klasse oder des Werttyps ist, die dieses Interface implementiert.
+Die aufzählbare Konstante, die das [System::TypeCode](../../typecode/) der Klasse oder des Werttyps ist, die dieses Interface implementiert.
 
 ## Siehe auch
 

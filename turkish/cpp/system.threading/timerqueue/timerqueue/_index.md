@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::TimerQueue::TimerQueue yapıcı"
 linktitle: "TimerQueue"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::TimerQueue::TimerQueue yapıcı. C++'da kopyalama yok."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::TimerQueue::TimerQueue yapıcı. C++'ta kopyalama yok."
 type: docs
 weight: 300
 url: /tr/cpp/system.threading/timerqueue/timerqueue/
@@ -18,7 +18,6 @@ System::Threading::TimerQueue::TimerQueue(const TimerQueue &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [TimerQueue](../)
 * Class [TimerQueue](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

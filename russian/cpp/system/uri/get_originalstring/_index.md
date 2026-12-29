@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_OriginalString метод"
+title: "Метод System::Uri::get_OriginalString"
 linktitle: "get_OriginalString"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::get_OriginalString метод. Возвращает строку URI, переданную конструктору при создании текущего объекта в C++."
+description: "Метод System::Uri::get_OriginalString. Возвращает строку URI, переданную конструктору при создании текущего объекта в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/uri/get_originalstring/

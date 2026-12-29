@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse Methode"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse-Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse Methode. Versucht, eine übergebene Zeichenkette in eine Instanz der Klasse AuthenticationHeaderValue in C++ zu konvertieren."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der Klasse AuthenticationHeaderValue in C++ zu konvertieren."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http.headers/authenticationheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/authenticationheadervalue/tryparse/
 ## AuthenticationHeaderValue::TryParse method
 
 
-Versucht, eine übergebene Zeichenkette in eine Instanz der [AuthenticationHeaderValue](../)-Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [AuthenticationHeaderValue](../)-Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::AuthenticationHeaderValue::TryParse(String input, System::SharedPtr<AuthenticationHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::AuthenticationHeaderValue::TryParse(Stri
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AuthenticationHeaderValue](../)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

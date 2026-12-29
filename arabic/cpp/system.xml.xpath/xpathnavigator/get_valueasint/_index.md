@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::get_ValueAsInt"
+title: "System::Xml::XPath::XPathNavigator::get_ValueAsInt طريقة"
 linktitle: "get_ValueAsInt"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::get_ValueAsInt method. تُرجع قيمة العقدة الحالية كـ Int32 في C++."
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsInt طريقة. تُرجع قيمة العقدة الحالية كـ Int32 في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_valueasint/

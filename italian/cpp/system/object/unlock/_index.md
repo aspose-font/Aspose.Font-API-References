@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Unlock method"
+title: "Metodo System::Object::Unlock"
 linktitle: "Sblocca"
 second_title: "Aspose.Font per C++"
-description: "System::Object::Unlock method. Implementa lo sblocco dell'istruzione C# lock(). Chiamare direttamente o usare l'oggetto sentinella LockContext in C++."
+description: "System::Object::Unlock metodo. Implementa lo sblocco dell'istruzione C# lock(). Chiamare direttamente o usare l'oggetto sentinella LockContext in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system/object/unlock/

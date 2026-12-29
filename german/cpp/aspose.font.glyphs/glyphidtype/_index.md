@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphIdType enum"
 linktitle: "GlyphIdType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphIdType enum. Gibt die Typen von Glyph-ID in C++ an."
+description: "Aspose::Font::Glyphs::GlyphIdType enum. Gibt die Typen von Glyph-IDs in C++ an."
 type: docs
 weight: 1100
 url: /de/cpp/aspose.font.glyphs/glyphidtype/
@@ -20,7 +20,7 @@ enum class GlyphIdType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| ASCIIStringName | 0 | ASCII-Zeichenkette Glyph-Name. |
+| ASCIIStringName | 0 | ASCII-String-Glyph-Name. |
 | Int32Index | 1 | Ganzzahliger Glyph-Index. |
 
 ## Siehe auch

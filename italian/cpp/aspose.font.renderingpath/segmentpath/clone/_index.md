@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::SegmentPath::Clone metodo"
-linktitle: "Clona"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::RenderingPath::SegmentPath::Clone metodo. Clona il Path in C++."
+description: "Aspose::Font::RenderingPath::SegmentPath::Clone metodo. Clona il percorso in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.renderingpath/segmentpath/clone/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.renderingpath/segmentpath/clone/
 ## SegmentPath::Clone method
 
 
-Clona Path.
+Clona il percorso.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::RenderingPath::SegmentPath::Clone() override

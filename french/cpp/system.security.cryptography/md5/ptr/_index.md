@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::MD5::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::MD5::ptr typedef. Informations RTTI en C++."
+description: "System::Security::Cryptography::MD5::ptr typedef. Information RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography/md5/ptr/

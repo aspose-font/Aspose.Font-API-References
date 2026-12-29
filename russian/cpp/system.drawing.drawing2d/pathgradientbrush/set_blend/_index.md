@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_Blend метод"
 linktitle: "set_Blend"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_Blend метод. Устанавливает градиент, который задает коэффициенты и позиции базовых цветов для этой кисти в C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_Blend метод. Устанавливает смешивание, которое задает коэффициенты и позиции базовых цветов для этой кисти в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/set_blend/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/set_blend/
 ## PathGradientBrush::set_Blend method
 
 
-Устанавливает градиент, который задает коэффициенты и позиции базовых цветов для этой кисти.
+Устанавливает градиент, определяющий коэффициенты и позиции базовых цветов для этой кисти.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_Blend(const SharedPtr<Blend> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_Blend(const SharedPtr<Bl
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Blend\>\& | Новое значение blend |
+| value | const SharedPtr\<Blend\>\& | Новое значение blend |
 
 ## См. также
 

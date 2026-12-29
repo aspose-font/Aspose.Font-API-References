@@ -2,7 +2,7 @@
 title: "Aspose::Font::Renderers::RenderingUtils::RenderingUtils Konstruktor"
 linktitle: "RenderingUtils"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man den RenderingUtils-Konstruktor der Klasse Aspose::Font::Renderers::RenderingUtils in C++."
+description: "Wie man den RenderingUtils-Konstruktor der Klasse Aspose::Font::Renderers::RenderingUtils in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.renderers/renderingutils/renderingutils/

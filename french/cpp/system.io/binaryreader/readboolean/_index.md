@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadBoolean méthode"
+title: "Méthode System::IO::BinaryReader::ReadBoolean"
 linktitle: "ReadBoolean"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadBoolean méthode. Lit un octet unique depuis le flux d'entrée et renvoie sa représentation booléenne en C++."
+description: "Méthode System::IO::BinaryReader::ReadBoolean. Lit un octet unique depuis le flux d'entrée et renvoie sa représentation booléenne en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/binaryreader/readboolean/

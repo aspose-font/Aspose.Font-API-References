@@ -1,14 +1,14 @@
 ---
 title: "FontMetrics.GetGlyphWidth"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontMetrics 方法。返回字形宽度。可能被特定字体编码的继承者覆盖"
+description: "FontMetrics 方法。返回字形宽度。可能会被特定字体编码的继承者覆盖"
 type: docs
 weight: 140
 url: /zh/net/aspose.font/fontmetrics/getglyphwidth/
 ---
 ## FontMetrics.GetGlyphWidth method
 
-返回字形宽度。可能会被特定字体编码的继承者覆盖。
+返回字形宽度。可能被特定字体编码的继承者覆盖。
 
 ```csharp
 public virtual double GetGlyphWidth(GlyphId glyphId)
@@ -22,7 +22,7 @@ public virtual double GetGlyphWidth(GlyphId glyphId)
 
 字形宽度。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [FontMetrics](../)

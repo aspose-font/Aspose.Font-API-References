@@ -2,7 +2,7 @@
 title: "System::EnumValuesBase::ToObject-Methode"
 linktitle: "ToObject"
 second_title: "Aspose.Font für C++"
-description: "System::EnumValuesBase::ToObject-Methode. Konvertiert das angegebene Objekt mit einem ganzzahligen Wert in ein Aufzählungsmitglied in C++."
+description: "System::EnumValuesBase::ToObject-Methode. Konvertiert das angegebene Objekt mit einem Ganzzahlwert in ein Aufzählungsmitglied in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/enumvaluesbase/toobject/
@@ -10,7 +10,7 @@ url: /de/cpp/system/enumvaluesbase/toobject/
 ## EnumValuesBase::ToObject(const TypeInfo\&, const SharedPtr\<Object\>\&) method
 
 
-Konvertiert das angegebene Objekt mit einem Ganzzahlwert in ein Aufzählungsmitglied.
+Konvertiert das angegebene Objekt mit einem Integer‑Wert in ein Aufzählungsmitglied.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, const SharedPtr<Object> &value)
@@ -19,7 +19,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Typ | const TypeInfo\& | Der Aufzählungstyp, der zurückgegeben werden soll. |
+| Typ | const TypeInfo\& | Der zurückzugebende Aufzählungstyp. |
 | Wert | const SharedPtr\<Object\>\& | Der Wert, der in ein Aufzählungsmitglied konvertiert wird. |
 
 ### ReturnValue
@@ -37,7 +37,7 @@ Ein Aufzählungsobjekt, dessen Wert value ist.
 ## EnumValuesBase::ToObject(const TypeInfo\&, uint64_t) method
 
 
-Konvertiert den angegebenen 64‑Bit‑vorzeichenlosen Ganzzahlwert in ein Aufzählungsmitglied.
+Konvertiert den angegebenen 64‑Bit‑Unsigned‑Integer‑Wert in ein Aufzählungsmitglied.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, uint64_t value)
@@ -46,7 +46,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Typ | const TypeInfo\& | Der Aufzählungstyp, der zurückgegeben werden soll. |
+| Typ | const TypeInfo\& | Der zurückzugebende Aufzählungstyp. |
 | Wert | uint64_t | Der Wert, der in ein Aufzählungsmitglied konvertiert werden soll. |
 
 ### ReturnValue

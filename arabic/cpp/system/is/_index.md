@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::Is"
-linktitle: "هو"
+linktitle: "هل"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Is. دالة مطابقة على المستوى الأعلى. تطبق نمطًا على قيمة في C++."
 type: docs
-weight: 22000
+weight: 23700
 url: /ar/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
@@ -19,13 +19,13 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 
 | معامل | الوصف |
 | --- | --- |
-| A | نوع النمط (يجب أن يرث من Details::Pattern). |
-| E | نوع القيمة التي سيتم مطابقتها. |
+| أ | نوع النمط (يجب أن يرث من Details::Pattern). |
+| ه | نوع القيمة التي سيتم مطابقتها. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | e | const E\& | القيمة للمطابقة ضدها. |
-| أ | const A\& | النمط لتطبيقه. |
+| a | const A\& | النمط لتطبيقه. |
 
 ### ReturnValue
 
@@ -38,7 +38,7 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 ## System::Is(const ExpressionT\&, const ConstantT\&) method
 
 
-ينفّذ ترجمة نمط ثابت 'is'.
+ينفذ ترجمة نمط ثابت 'is'.
 
 ```cpp
 template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<Details::Pattern, ConstantT>::value, bool> System::Is(const ExpressionT &left, const ConstantT &constant)
@@ -52,8 +52,8 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
-| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته بالجانب الأيسر. |
+| اليسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
+| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته مع التعبير الأيسر. |
 
 ### ReturnValue
 
@@ -66,7 +66,7 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 ## System::Is(const ExpressionT\&, ResultT\&) method
 
 
-ينفّذ ترجمة نمط إعلان 'is'.
+ينفذ ترجمة نمط إعلان 'is'.
 
 ```cpp
 template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const ExpressionT &left, ResultT &result)
@@ -81,8 +81,8 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
-| result | ResultT\& | المتغيّر الذي سيُعيّن إلى النوع المفحوص. |
+| اليسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
+| result | ResultT\& | المتغير الذي سيُعيّن إلى النوع المفحوص. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::GetHashCode метод"
+title: "Метод System::TimeSpan::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::GetHashCode метод. Возвращает хеш-код для текущего объекта в C++."
+description: "System::TimeSpan::GetHashCode метод. Возвращает хеш‑код текущего объекта в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/timespan/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/gethashcode/
 ## TimeSpan::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int System::TimeSpan::GetHashCode() const

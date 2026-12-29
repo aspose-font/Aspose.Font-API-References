@@ -2,7 +2,7 @@
 title: "System::Random::Random конструктор"
 linktitle: "Random"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Random::Random. Инициализирует новый экземпляр, используя зависящее от времени значение seed по умолчанию в C++."
+description: "System::Random::Random конструктор. Инициализирует новый экземпляр, используя зависящее от времени значение seed по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/random/random/
@@ -33,7 +33,7 @@ System::Random::Random(int32_t seed)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| seed | int32_t | Зерно, используемое для генерации последовательности псевдослучайных чисел |
+| seed | int32_t | Значение seed, используемое для генерации псевдослучайной последовательности чисел |
 
 ## См. также
 

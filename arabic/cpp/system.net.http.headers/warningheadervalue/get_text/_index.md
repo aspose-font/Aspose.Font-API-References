@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::get_Text طريقة"
+title: "طريقة System::Net::Http::Headers::WarningHeaderValue::get_Text"
 linktitle: "get_Text"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::get_Text طريقة. تُرجع نص التحذير في C++."
+description: "طريقة System::Net::Http::Headers::WarningHeaderValue::get_Text. تُرجع نص التحذير في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/warningheadervalue/get_text/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/warningheadervalue/get_text/
 ## WarningHeaderValue::get_Text method
 
 
-يرجع نص التحذير.
+يعيد نص التحذير.
 
 ```cpp
 String System::Net::Http::Headers::WarningHeaderValue::get_Text()

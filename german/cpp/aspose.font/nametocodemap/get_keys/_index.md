@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap::get_Keys Methode"
+title: "Aspose::Font::NameToCodeMap::get_Keys-Methode"
 linktitle: "get_Keys"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::NameToCodeMap::get_Keys Methode. Gibt eine Sammlung von Zeichenkettennamen in C++ zurück."
+description: "Aspose::Font::NameToCodeMap::get_Keys-Methode. Gibt die Sammlung von Zeichenkettennamen in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/nametocodemap/get_keys/

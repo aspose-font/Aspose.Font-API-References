@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::EndGetRequestStream method"
+title: "System::Net::WebRequest::EndGetRequestStream Methode"
 linktitle: "EndGetRequestStream"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::EndGetRequestStream method. Wartet, bis die angegebene asynchrone Operation zum Abrufen eines Streams in C++ abgeschlossen ist."
+description: "System::Net::WebRequest::EndGetRequestStream Methode. Wartet, bis der angegebene asynchrone Vorgang zum Abrufen eines Streams in C++ abgeschlossen ist."
 type: docs
 weight: 1200
 url: /de/cpp/system.net/webrequest/endgetrequeststream/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/endgetrequeststream/
 ## WebRequest::EndGetRequestStream method
 
 
-Wartet, bis der angegebene asynchrone Vorgang zum Abrufen eines Streams abgeschlossen ist.
+Wartet, bis die angegebene asynchrone Operation zum Abrufen eines Streams abgeschlossen ist.
 
 ```cpp
 virtual System::SharedPtr<IO::Stream> System::Net::WebRequest::EndGetRequestStream(System::SharedPtr<IAsyncResult> asyncResult)=0
@@ -19,7 +19,7 @@ virtual System::SharedPtr<IO::Stream> System::Net::WebRequest::EndGetRequestStre
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das eine asynchrone Operation zum Abrufen eines Streams darstellt. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das eine asynchrone Operation zum Abrufen eines Streams darstellt. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Contains méthode"
+title: "Méthode System::Collections::IListImplRefType::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IListImplRefType::Contains méthode. Vérifie si l'élément est présent dans la liste en C++."
+description: "Méthode System::Collections::IListImplRefType::Contains. Vérifie si l'élément est présent dans la liste en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections/ilistimplreftype/contains/

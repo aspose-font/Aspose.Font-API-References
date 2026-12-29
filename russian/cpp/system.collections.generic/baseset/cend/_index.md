@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::cend метод"
+title: "System::Collections::Generic::BaseSet::cend method"
 linktitle: "cend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::cend метод. Возвращает итератор для несуществующего константного элемента, расположенного за концом коллекции в C++."
+description: "System::Collections::Generic::BaseSet::cend method. Получает итератор для несуществующего const-квалифицированного элемента, находящегося за концом коллекции в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/baseset/cend/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseset/cend/
 ## BaseSet::cend method
 
 
-Получает итератор для несуществующего константно-квалифицированного элемента за пределами коллекции.
+Получает итератор для несуществующего константно-квалифицированного элемента за концом коллекции.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::cend() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::cend() const noe
 
 ### ReturnValue
 
-Итератор, указывающий на теоретический константный элемент, расположенный после конечного элемента в наборе хэшей.
+Итератор, указывающий на теоретический const-квалифицированный элемент, расположенный после конечного элемента в хеш-множества.
 
 ## См. также
 

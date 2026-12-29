@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::get_DefaultNamespace method"
+title: "طريقة System::Xml::XmlNamespaceManager::get_DefaultNamespace"
 linktitle: "get_DefaultNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNamespaceManager::get_DefaultNamespace method. تُرجع معرف مساحة الاسم للمساحة الافتراضية في C++."
+description: "طريقة System::Xml::XmlNamespaceManager::get_DefaultNamespace. إرجاع معرف URI للمساحة الاسمية الافتراضية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlnamespacemanager/get_defaultnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/get_defaultnamespace/
 ## XmlNamespaceManager::get_DefaultNamespace method
 
 
-يعيد URI مساحة الاسم للمساحة الافتراضية.
+يعيد عنوان URI لمساحة الاسم الافتراضية.
 
 ```cpp
 virtual String System::Xml::XmlNamespaceManager::get_DefaultNamespace()
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNamespaceManager::get_DefaultNamespace()
 
 ### ReturnValue
 
-معرف مساحة الاسم للمساحة الافتراضية، أو سلسلة فارغة إذا لم تكن هناك مساحة اسم افتراضية.
+معرف URI للمساحة الاسمية الافتراضية، أو سلسلة فارغة إذا لم توجد مساحة اسمية افتراضية.
 
 ## انظر أيضًا
 

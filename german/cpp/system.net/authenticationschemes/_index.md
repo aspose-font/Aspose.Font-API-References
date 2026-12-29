@@ -1,10 +1,10 @@
 ---
-title: "System::Net::AuthenticationSchemes Enum"
+title: "System::Net::AuthenticationSchemes Aufzählung"
 linktitle: "AuthenticationSchemes"
 second_title: "Aspose.Font für C++"
-description: "System::Net::AuthenticationSchemes-Enum. Enumeriert die Authentifizierungsschemata in C++."
+description: "System::Net::AuthenticationSchemes Aufzählung. Listet die Authentifizierungsschemata in C++ auf."
 type: docs
-weight: 4100
+weight: 4200
 url: /de/cpp/system.net/authenticationschemes/
 ---
 ## AuthenticationSchemes enum
@@ -20,11 +20,11 @@ enum class AuthenticationSchemes
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Keine Authentifizierung ist erforderlich. |
-| Digest | 1 | Digest-Zugriffsauthentifizierung. |
+| None | 0 | Keine Authentifizierung erforderlich. |
+| Digest | 1 | Digest‑Zugriffsauthentifizierung. |
 | Negotiate | 2 | Verhandelt mit dem Client, welches Authentifizierungsschema verwendet wird (NTML oder Kerberos). |
-| Ntlm | 4 | NTLM-Authentifizierung. |
-| Basic | 8 | Basis-Authentifizierung. |
+| Ntlm | 4 | NTLM‑Authentifizierung. |
+| Basic | 8 | Basis‑Authentifizierung. |
 | Anonymous | 32768 | Anonyme Authentifizierung. |
 | IntegratedWindowsAuthentication | n/a | [Windows](../../system.windows/) Authentifizierung. |
 

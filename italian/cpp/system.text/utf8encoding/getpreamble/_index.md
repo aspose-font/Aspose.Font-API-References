@@ -10,7 +10,7 @@ url: /it/cpp/system.text/utf8encoding/getpreamble/
 ## UTF8Encoding::GetPreamble method
 
 
-Ottiene il preambolo della pagina di codice.
+Ottieni il preambolo della pagina di codice.
 
 ```cpp
 ArrayPtr<uint8_t> System::Text::UTF8Encoding::GetPreamble() override

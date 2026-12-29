@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::PropertyInfo::GetValue method"
+title: "System::Reflection::PropertyInfo::GetValue طريقة"
 linktitle: "GetValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::PropertyInfo::GetValue method. يحصل على قيمة الخاصية من كائن محدد في C++."
+description: "System::Reflection::PropertyInfo::GetValue طريقة. يحصل على قيمة الخاصية من كائن محدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.reflection/propertyinfo/getvalue/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) لقراءة الخاصية منه. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) لقراءة الخاصية من |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) لقراءة الخاصية منه. |
-| فهرس | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | هذه قيم فهرسة اختيارية للخصائص المفهرسة. بالنسبة للخصائص غير المفهرسة، يجب أن تكون هذه القيمة فارغة. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) لقراءة الخاصية من |
+| فهرس | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | هذه قيم فهرسة اختيارية للخصائص المفهرسة. بالنسبة للخصائص غير المفهرسة، يجب أن تكون هذه القيمة null. |
 
 ### ReturnValue
 

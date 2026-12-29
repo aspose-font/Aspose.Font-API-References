@@ -34,7 +34,7 @@ String System::Xml::XmlValidatingReader::GetAttribute(int32_t i) override
 ## XmlValidatingReader::GetAttribute(String, String) method
 
 
-Возвращает значение атрибута с указанным локальным именем и унифицированным идентификатором ресурса (URI) пространства имён.
+Возвращает значение атрибута с указанным локальным именем и пространством имён Uniform Resource Identifier (URI).
 
 ```cpp
 String System::Xml::XmlValidatingReader::GetAttribute(String localName, String namespaceURI) override
@@ -43,12 +43,12 @@ String System::Xml::XmlValidatingReader::GetAttribute(String localName, String n
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 
-Значение указанного атрибута. Если атрибут не найден, возвращается **nullptr**. Этот метод не перемещает читатель.
+Значение указанного атрибута. Если атрибут не найден, возвращается **nullptr**. Этот метод не перемещает считыватель.
 
 ## См. также
 
@@ -68,7 +68,7 @@ String System::Xml::XmlValidatingReader::GetAttribute(String name) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 

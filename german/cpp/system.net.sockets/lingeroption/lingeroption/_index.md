@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/lingeroption/lingeroption/
 ## LingerOption::LingerOption constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::LingerOption::LingerOption(bool enable, int32_t seconds)
@@ -19,7 +19,7 @@ System::Net::Sockets::LingerOption::LingerOption(bool enable, int32_t seconds)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| aktivieren | bool | Ein Wert, der angibt, ob das Socket das Schließen verzögert, um zu versuchen, alle ausstehenden Daten zu senden. |
+| aktivieren | bool | Ein Wert, der angibt, ob das Socket das Schließen verzögert, um alle ausstehenden Daten zu senden. |
 | Sekunden | int32_t | Ein Verzögerungs-Timeout in Sekunden. |
 
 ## Siehe auch

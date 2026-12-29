@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::ValueType typedef"
+title: "System::Collections::Generic::Stack::ValueType-Typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::ValueType typedef. Werttyp in C++."
+description: "System::Collections::Generic::Stack::ValueType-Typedef. Werttyp in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.collections.generic/stack/valuetype/

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action طريقة"
 linktitle: "set_Action"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action طريقة. تعيين قيمة الخاصية ''SOAPAction'' في C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action طريقة. يضبط قيمة السمة ''SOAPAction'' في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_action/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_actio
 ## SoapDocumentMethodAttribute::set_Action method
 
 
-يضبط قيمة السمة 'SOAPAction'.
+يضبط قيمة سمة 'SOAPAction'.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action(S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

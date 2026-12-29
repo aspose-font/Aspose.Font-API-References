@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform Klasse"
 linktitle: "XmlDsigC14NTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Xml::XmlDsigC14NTransform Klasse. Stellt die C14N XML-Kanonisierungs-Transformation für eine digitale Signatur ohne Kommentare dar. Objekte dieser Klasse sollten ausschließlich über die System::MakeObject() Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führen kann. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::Xml::XmlDsigC14NTransform Klasse. Stellt die C14N‑XML‑Kanonisierungs-Transformation für eine digitale Signatur ohne Kommentare dar. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() erstellt werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Pointer ein und verwenden Sie diesen Pointer, um sie als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1400
 url: /de/cpp/system.security.cryptography.xml/xmldsigc14ntransform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.xml/xmldsigc14ntransform/
 ## XmlDsigC14NTransform class
 
 
-Stellt die C14N XML-Kanonisierungs-Transformation für eine digitale Signatur ohne Kommentare dar. Objekte dieser Klasse sollten ausschließlich über die [System::MakeObject()](../../system/makeobject/) Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führen kann. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Stellt die C14N‑XML‑Kanonisierungs-Transformation für eine digitale Signatur ohne Kommentare dar. Objekte dieser Klasse sollten ausschließlich mit der Funktion [System::MakeObject()](../../system/makeobject/) erstellt werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Pointer ein und verwenden Sie diesen Pointer, um sie als Argument an Funktionen zu übergeben.
 
 ```cpp
 class XmlDsigC14NTransform : public System::Security::Cryptography::Xml::Transform

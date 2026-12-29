@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/element/body/
 ## Body field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'Body'.
+Die String-Darstellung des Elementnamens 'Body'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::Body

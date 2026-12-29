@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Coral méthode"
-linktitle: "obtenir_Corail"
+linktitle: "get_Coral"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Coral méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFF7F50 en C++."
 type: docs

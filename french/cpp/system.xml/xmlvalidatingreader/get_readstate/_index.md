@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlValidatingReader::get_ReadState méthode"
-linktitle: "obtenir_ÉtatLecture"
+linktitle: "get_ReadState"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::get_ReadState méthode. Retourne l'état du lecteur en C++."
+description: "System::Xml::XmlValidatingReader::get_ReadState méthode. Renvoie l'état du lecteur en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml/xmlvalidatingreader/get_readstate/

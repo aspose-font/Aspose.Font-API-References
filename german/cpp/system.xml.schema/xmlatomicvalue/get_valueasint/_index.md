@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsInt-Methode"
+title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsInt Methode"
 linktitle: "get_ValueAsInt"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsInt-Methode. Gibt den Wert des validierten XML-Elements oder Attributs als Int32 in C++ zurück."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsInt Methode. Gibt den Wert des validierten XML-Elements oder Attributs als Int32 in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlatomicvalue/get_valueasint/

@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates méthode"
-linktitle: "obtenir_ClientCertificates"
+linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates méthode. Retourne la collection des certificats client en C++."
 type: docs

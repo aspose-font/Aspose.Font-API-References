@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttf/ttffont/get_cfffont/
 ## TtfFont::get_CffFont method
 
 
-Получает CFF [Font](../../../aspose.font/font/) если присутствует.
+Получает CFF [Font](../../../aspose.font/font/), если присутствует.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::Ttf::TtfFont::get_CffFont()
@@ -19,7 +19,6 @@ virtual System::SharedPtr<Font> Aspose::Font::Ttf::TtfFont::get_CffFont()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)

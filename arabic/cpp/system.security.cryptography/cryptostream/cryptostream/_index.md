@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::CryptoStream::CryptoStream"
+title: "System::Security::Cryptography::CryptoStream::CryptoStream مُنشئ"
 linktitle: "CryptoStream"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CryptoStream::CryptoStream منشئ. المنشئ في C++."
+description: "System::Security::Cryptography::CryptoStream::CryptoStream مُنشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/cryptostream/cryptostream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/cryptostream/
 ## CryptoStream::CryptoStream constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::CryptoStream::CryptoStream(const SharedPtr<System::IO::Stream> &stream, const SharedPtr<ICryptoTransform> &transform, CryptoStreamMode mode)
@@ -20,7 +20,7 @@ System::Security::Cryptography::CryptoStream::CryptoStream(const SharedPtr<Syste
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | دفق | const SharedPtr\<System::IO::Stream\>\& | دفق للتغليف. |
-| تحويل | const SharedPtr\<ICryptoTransform\>\& | دالة التحويل لمعالجة البيانات عند الإرسال/القراءة إلى/من الدفق. |
+| تحويل | const SharedPtr\<ICryptoTransform\>\& | دالة التحويل لمعالجة البيانات عند إرسالها/قراءتها إلى/من الدفق. |
 | mode | CryptoStreamMode | اتجاه الدفق. |
 
 ## انظر أيضًا

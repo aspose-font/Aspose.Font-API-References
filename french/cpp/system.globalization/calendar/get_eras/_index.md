@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::Calendar::get_Eras"
+title: "System::Globalization::Calendar::get_Eras méthode"
 linktitle: "get_Eras"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::get_Eras méthode. Obtient la liste des ères existantes dans le calendrier en C++."

@@ -1,6 +1,6 @@
 ---
 title: "تعداد FontType"
-second_title: "مرجع Aspose.Font لـ .NET API"
+second_title: "مرجع API لـ Aspose.Font لـ .NET"
 description: "تعداد Aspose.Font.FontType. يحدد نوع الخط"
 type: docs
 weight: 100

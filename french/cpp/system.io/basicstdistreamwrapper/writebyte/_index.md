@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIStreamWrapper::WriteByte method"
+title: "System::IO::BasicSTDIStreamWrapper::WriteByte méthode"
 linktitle: "WriteByte"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSTDIStreamWrapper::WriteByte method. Si le mode d'encapsulation est binaire, écrit dans le flux la valeur entière non signée de 8 bits spécifiée, sinon la convertit en type char_type puis écrit le résultat dans le flux. Non pris en charge ! en C++."
+description: "System::IO::BasicSTDIStreamWrapper::WriteByte méthode. Si le mode d'encapsulation est binaire, écrit dans le flux la valeur entière non signée de 8 bits spécifiée, sinon la convertit en type char_type puis écrit le résultat dans le flux. Non pris en charge ! en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/basicstdistreamwrapper/writebyte/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/basicstdistreamwrapper/writebyte/
 ## BasicSTDIStreamWrapper::WriteByte method
 
 
-Si le mode d'encapsulation est binaire, écrit dans le flux la valeur entière non signée de 8 bits spécifiée, sinon la convertit en type [char_type](../char_type/) puis écrit le résultat dans le flux. Non pris en charge !
+Si le mode d'encapsulation est binaire, écrit dans le flux la valeur entière non signée de 8 bits spécifiée, sinon la convertit en type [char_type](../char_type/) puis écrit le résultat dans le flux. Non pris en charge !
 
 ```cpp
 virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::WriteByte(uint8_t value) override

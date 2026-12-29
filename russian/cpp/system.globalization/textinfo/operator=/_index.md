@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::TextInfo::operator= метод"
+title: "Метод System::Globalization::TextInfo::operator="
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator= класса System::Globalization::TextInfo в C++."
@@ -18,7 +18,6 @@ TextInfo & System::Globalization::TextInfo::operator=(const TextInfo &)=delete
 
 ## См. также
 
-* Class [TextInfo](../)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

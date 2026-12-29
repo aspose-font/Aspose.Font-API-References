@@ -44,7 +44,7 @@ Aspose::Font::TransformationMatrix::TransformationMatrix(const System::ArrayPtr<
 ## TransformationMatrix::TransformationMatrix(double, double, double, double, double, double) constructor
 
 
-Erstellt Transformationsmatrix [ A B C D TX TY ].
+Erstellt die Transformationsmatrix [ A B C D TX TY ].
 
 ```cpp
 Aspose::Font::TransformationMatrix::TransformationMatrix(double a, double b, double c, double d, double tx, double ty)

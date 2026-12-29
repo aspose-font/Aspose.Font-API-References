@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TextUtils::IMorseDecoder::Decode метод"
+title: "Метод Aspose::Font::TextUtils::IMorseDecoder::Decode"
 linktitle: "Decode"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TextUtils::IMorseDecoder::Decode метод. Расшифровывает код Морзе в C++."
+description: "Метод Aspose::Font::TextUtils::IMorseDecoder::Decode. Расшифровывает азбуку Морзе в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.textutils/imorsedecoder/decode/
@@ -13,20 +13,20 @@ url: /ru/cpp/aspose.font.textutils/imorsedecoder/decode/
 Расшифровывает код Морзе.
 
 ```cpp
-virtual System::String Aspose::Font::TextUtils::IMorseDecoder::Decode(System::String morseText, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u'/', char16_t outputSeparator=u' ')=0
+virtual System::String Aspose::Font::TextUtils::IMorseDecoder::Decode(const System::String &morseText, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u'/', char16_t outputSeparator=u' ')=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| morseText | System::String | Текст, закодированный кодом Морзе, например текст "... --- ..." (SOS) |
-| алфавит | MorseAlphabets | Алфавит кода Морзе |
+| morseText | const System::String\& | Текст, закодированный азбукой Морзе, например "... --- ..." (SOS) |
+| alphabet | MorseAlphabets | Алфавит азбуки Морзе |
 | inputSeparator | char16_t | Символ, используемый для разделения слов в закодированном тексте |
-| outputSeparator | char16_t | Символ, используемый для разделения слов в раскодированном тексте |
+| outputSeparator | char16_t | Символ, используемый для разделения слов в декодированном тексте |
 
 ### ReturnValue
 
-Расшифрованный текст
+Декодированный текст
 
 ## См. также
 

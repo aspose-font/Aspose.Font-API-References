@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphIdList::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Remove méthode. Supprime l'identifiant de glyphe de la liste en C++."
+description: "Aspose::Font::Glyphs::GlyphIdList::Remove méthode. Supprime l'identifiant du glyphe de la liste en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.glyphs/glyphidlist/remove/
@@ -19,7 +19,7 @@ bool Aspose::Font::Glyphs::GlyphIdList::Remove(const System::SharedPtr<GlyphId> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idGlyph | const System::SharedPtr\<GlyphId\>\& | identifiant de glyphe |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | identifiant de glyphe |
 
 ### ReturnValue
 

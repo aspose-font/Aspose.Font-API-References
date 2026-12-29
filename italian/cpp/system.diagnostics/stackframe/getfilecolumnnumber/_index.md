@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::StackFrame::GetFileColumnNumber"
+title: "System::Diagnostics::StackFrame::GetFileColumnNumber metodo"
 linktitle: "GetFileColumnNumber"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::StackFrame::GetFileColumnNumber. Ottiene il numero colnum in C++."
+description: "System::Diagnostics::StackFrame::GetFileColumnNumber metodo. Ottiene il numero colnum in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.diagnostics/stackframe/getfilecolumnnumber/

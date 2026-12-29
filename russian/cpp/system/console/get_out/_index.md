@@ -10,7 +10,7 @@ url: /ru/cpp/system/console/get_out/
 ## Console::get_Out method
 
 
-Возвращает общий указатель, указывающий на объект, представляющий стандартный поток вывода.
+Возвращает shared pointer, указывающий на объект, представляющий стандартный поток вывода.
 
 ```cpp
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Out()

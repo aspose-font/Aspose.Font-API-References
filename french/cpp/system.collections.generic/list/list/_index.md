@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::List constructeur"
-linktitle: "List"
+title: "Constructeur System::Collections::Generic::List::List"
+linktitle: "Liste"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::List constructeur. Crée une liste vide en C++."
+description: "Constructeur System::Collections::Generic::List::List. Crée une liste vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/list/list/
@@ -33,7 +33,7 @@ System::Collections::Generic::List<T>::List(IEnumerablePtr collection)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| collection | IEnumerablePtr | Collection à partir de laquelle copier les données. |
+| collection | IEnumerablePtr | Collection dont il faut copier les données. |
 
 ## Voir aussi
 
@@ -44,7 +44,7 @@ System::Collections::Generic::List<T>::List(IEnumerablePtr collection)
 ## List::List(int) constructor
 
 
-Crée une liste avec une capacité prédéfinie.
+Crée une liste avec une capacité pré‑définie.
 
 ```cpp
 System::Collections::Generic::List<T>::List(int capacity)

@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/eckeyxmlformat/
 ## ECKeyXmlFormat enum
 
 
-XML-Format für elliptische Kurven-Schlüssel.
+XML-Format für elliptische Kurven‑Schlüssel.
 
 ```cpp
 enum class ECKeyXmlFormat
@@ -20,7 +20,7 @@ enum class ECKeyXmlFormat
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Rfc4050 | 0 | RFC-4050-Format. |
+| Rfc4050 | 0 | RFC-4050 Format. |
 
 ## Siehe auch
 

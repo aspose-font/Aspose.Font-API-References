@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey metodo"
 linktitle: "set_PrivateKey"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey method. Imposta o cancella la chiave privata associata al certificato in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey metodo. Imposta o cancella la chiave privata associata al certificato in C++."
 type: docs
-weight: 2800
+weight: 2200
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/set_privatekey/
 ---
 ## X509Certificate2::set_PrivateKey method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Pri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const SharedPtr\<AsymmetricAlgorithm\>\& | Oggetto chiave privata (o nullptr per rimuovere). |
+| valore | const SharedPtr\<AsymmetricAlgorithm\>\& | Oggetto chiave privata (o nullptr per annullare). |
 
 ## Vedi anche
 

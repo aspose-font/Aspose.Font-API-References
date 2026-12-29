@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Graphics::MeasureString"
+title: "System::Drawing::Graphics::MeasureString method"
 linktitle: "MeasureString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Graphics::MeasureString. Возвращает размер указанной строки при отрисовке её в указанном шрифте и указанном формате в C++."
+description: "System::Drawing::Graphics::MeasureString method. Возвращает размер указанной строки при отрисовке в указанном шрифте в указанном формате в C++."
 type: docs
 weight: 6500
 url: /ru/cpp/system.drawing/graphics/measurestring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/measurestring/
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-Возвращает размер указанной строки при отрисовке заданным шрифтом в указанном формате.
+Возвращает размер указанной строки при отрисовке указанным шрифтом в указанном формате.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, int width, System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -21,19 +21,18 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | --- | --- | --- |
 | str | String const\& | Строка, размер которой нужно вычислить |
 | шрифт | System::SharedPtr\<Font\> const\& | Шрифт, используемый для отрисовки строки |
-| width | int | Максимальная ширина строки |
+| ширина | int | Максимальная ширина строки |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Указывает формат строки |
 
 ### ReturnValue
 
-Объект [SizeF](../../sizef/) представляет размер строки в единицах измерения, указанных свойством PageUnit текущего объекта Graphics.
+Объект [SizeF](../../sizef/), представляющий размер строки в единицах измерения, указанных свойством PageUnit текущего объекта Graphics.
 
 ## См. также
 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -41,7 +40,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-Возвращает размер указанной строки при отрисовке заданным шрифтом в указанном формате.
+Возвращает размер указанной строки при отрисовке указанным шрифтом в указанном формате.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, PointF const &origin=PointF(0, 0), System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -57,14 +56,13 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 
 ### ReturnValue
 
-Объект [SizeF](../../sizef/) представляет размер строки в единицах измерения, указанных свойством PageUnit текущего объекта Graphics.
+Объект [SizeF](../../sizef/), представляющий размер строки в единицах измерения, указанных свойством PageUnit текущего объекта Graphics.
 
 ## См. также
 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -85,7 +83,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -93,7 +90,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-Возвращает размер указанной строки при отрисовке заданным шрифтом в указанном формате.
+Возвращает размер указанной строки при отрисовке указанным шрифтом в указанном формате.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, SizeF const &layoutArea, System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -109,14 +106,13 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 
 ### ReturnValue
 
-Объект [SizeF](../../sizef/) представляет размер строки в единицах измерения, указанных свойством PageUnit текущего объекта Graphics.
+Объект [SizeF](../../sizef/), представляющий размер строки в единицах измерения, указанных свойством PageUnit текущего объекта Graphics.
 
 ## См. также
 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

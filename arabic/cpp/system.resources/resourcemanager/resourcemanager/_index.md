@@ -19,12 +19,12 @@ System::Resources::ResourceManager::ResourceManager(const String &baseName, cons
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| baseName | const String\& | الاسم الجذري لملف المورد. |
+| baseName | const String\& | اسم الجذر لملف الموارد. |
 | التجميع | const SharedPtr\<Reflection::Assembly\>\& | التجميع الذي يمتلك الموارد. |
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_datestart/
 ## AdjustmentRule::get_DateStart method
 
 
-تُرجع كائن [DateTime](../../../datetime/) يمثل التاريخ والوقت الذي يبدأ فيه سريان قاعدة التعديل.
+تُرجع كائنًا من نوع [DateTime](../../../datetime/) يمثل التاريخ والوقت الذي يبدأ فيه سريان قاعدة التعديل.
 
 ```cpp
 DateTime System::TimeZoneInfo::AdjustmentRule::get_DateStart() const

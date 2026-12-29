@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::virtualizeBeginIterator метод"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieCollection::virtualizeBeginIterator метод. Получает реализацию начального итератора для текущего контейнера в C++."
+description: "System::Net::CookieCollection::virtualizeBeginIterator method. Получает реализацию начального итератора для текущего контейнера в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.net/cookiecollection/virtualizebeginiterator/

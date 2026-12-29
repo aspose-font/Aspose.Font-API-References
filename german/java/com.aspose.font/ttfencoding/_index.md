@@ -1,9 +1,9 @@
 ---
 title: "TtfEncoding"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die TTF Schriftkodierung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die TTF-Schriftkodierung dar."
 type: docs
-weight: 92
+weight: 100
 url: /de/java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -15,14 +15,14 @@ java.lang.Object
 public class TtfEncoding implements IFontEncoding
 ```
 
-Stellt die TTF Schriftkodierung dar.
+Stellt die TTF-Schriftkodierung dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
-| [decodeToGid(long unicode)](#decodeToGid-long-) | Die DecodeToGlyphId-Implementierung der TTF-Schrift findet die Unicode-Tabelle und gibt die Glyph-ID für das Unicode-Zeichen zurück. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Die parametrische Version ermöglicht die Verwendung einer spezifischen CMap-Tabelle (nicht Unicode). |
-| [encode(long gid, long charCode)](#encode-long-long-) | Kodiert den Glyph. |
+| [decodeToGid(long unicode)](#decodeToGid-long-) | Die DecodeToGlyphId-Implementierung der TTF-Schrift findet die Unicode‑Tabelle und gibt die Glyph-ID für das Unicode‑Zeichen zurück. |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametrisierte \_version ermöglicht die Verwendung einer spezifischen CMap‑Tabelle (nicht Unicode). |
+| [encode(long gid, long charCode)](#encode-long-long-) | Kodiert das Glyph. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | Dekodiert Glyph-ID zu Unicode. |
@@ -30,7 +30,7 @@ Stellt die TTF Schriftkodierung dar.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Dekodiert ein Unicode-Zeichen und gibt die Glyph-ID zurück. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Dekodiert ein Unicode und gibt die Glyph-ID zurück. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -40,7 +40,7 @@ public GlyphId decodeToGid(long unicode)
 ```
 
 
-Die DecodeToGlyphId-Implementierung der TTF-Schrift findet die Unicode-Tabelle und gibt die Glyph-ID für das Unicode-Zeichen zurück. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schrifttyp abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der Klasse ( GlyphStringId ). Die ID von TTF ist ein int-Index, eine Instanz der Klasse ( GlyphUInt32Id ).
+Die DecodeToGlyphId-Implementierung der TTF-Schrift findet die Unicode‑Tabelle und gibt die Glyph-ID für das Unicode‑Zeichen zurück. Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schrifttyp abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der Klasse ( GlyphStringId ) class. Die ID von TTF ist ein int‑Index, eine Instanz der Klasse ( GlyphUInt32Id ) class.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -55,12 +55,12 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Die parametrische Version ermöglicht die Verwendung einer spezifischen CMap-Tabelle (nicht Unicode).
+Parametrisierte \_version ermöglicht die Verwendung einer spezifischen CMap‑Tabelle (nicht Unicode).
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementierung des Interfaces IEncodingParameters. |
+| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Implementierung des IEncodingParameters-Interfaces. |
 | charCode | long | Zeichencode, um den Glyph-Bezeichner zu erhalten. |
 
 **Returns:**
@@ -76,7 +76,7 @@ Kodiert das Glyph. Bei TTF-Schriften ist der Zeichencode Unicode.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| gid | long | Glyph‑Bezeichner. |
+| gid | long | Glyph-Identifikator. |
 | charCode | long | Zeichencode. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -110,7 +110,7 @@ public long gidToUnicode(GlyphId glyphId)
 ```
 
 
-Dekodiert Glyph-ID zu Unicode. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schrifttyp abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der Klasse ( GlyphStringId ). Die ID von TTF ist ein int-Index, eine Instanz der Klasse ( GlyphUInt32Id ).
+Dekodiert Glyph-ID zu Unicode. Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schrifttyp abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der Klasse ( GlyphStringId ) class. Die ID von TTF ist ein int‑Index, eine Instanz der Klasse ( GlyphUInt32Id ) class.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -118,7 +118,7 @@ Dekodiert Glyph-ID zu Unicode. Die Glyph-ID ist eine eindeutige Nummer für ein 
 | glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑Bezeichner des zu dekodierenden Symbols. |
 
 **Returns:**
-long – Unicode‑Wert, der zur übergebenen Glyph‑Id gehört.
+long – Unicode‑Wert, der zur übergebenen Glyph-ID gehört.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -161,12 +161,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Dekodiert ein Unicode-Zeichen und gibt die Glyph-ID zurück.
+Dekodiert ein Unicode und gibt die Glyph-ID zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| unicode | long | Unicode, für den der Glyph‑Bezeichner ermittelt werden soll. |
+| unicode | long | Unicode, für das der Glyph‑Bezeichner ermittelt werden soll. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

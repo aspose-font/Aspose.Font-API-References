@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::ThreadPoolImpl::GetInitialized"
+title: "System::Threading::ThreadPoolImpl::GetInitialized méthode"
 linktitle: "GetInitialized"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::ThreadPoolImpl::GetInitialized. Obtient le singleton d'état d'initialisation en C++."
+description: "System::Threading::ThreadPoolImpl::GetInitialized méthode. Obtient l'instance singleton de l'état d'initialisation en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.threading/threadpoolimpl/getinitialized/
@@ -19,7 +19,7 @@ static bool & System::Threading::ThreadPoolImpl::GetInitialized()
 
 ### ReturnValue
 
-Référence à la variable qui contient true si l'initialisation a déjà été effectuée et false sinon.
+Référence à une variable qui contient vrai si l'initialisation a déjà été effectuée et faux sinon.
 
 ## Voir aussi
 

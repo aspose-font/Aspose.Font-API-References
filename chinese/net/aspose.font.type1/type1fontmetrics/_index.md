@@ -1,9 +1,9 @@
 ---
 title: "类 Type1FontMetrics"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Type1.Type1FontMetrics 类。表示 Type1 字体度量。"
+description: "Aspose.Font.Type1.Type1FontMetrics 类。表示 Type1 字体度量"
 type: docs
-weight: 1470
+weight: 1510
 url: /zh/net/aspose.font.type1/type1fontmetrics/
 ---
 ## Type1FontMetrics class
@@ -18,9 +18,9 @@ public class Type1FontMetrics : FontMetrics
 
 | 名称 | 描述 |
 | --- | --- |
-| override [Ascender](../../aspose.font.type1/type1fontmetrics/ascender/) { get; } | 获取升部值。 |
+| override [Ascender](../../aspose.font.type1/type1fontmetrics/ascender/) { get; } | 获取 ascender 值。 |
 | [CapHeight](../../aspose.font.type1/type1fontmetrics/capheight/) { get; } | 获取大写字母高度值。 |
-| override [Descender](../../aspose.font.type1/type1fontmetrics/descender/) { get; } | 获取降部值。 |
+| override [Descender](../../aspose.font.type1/type1fontmetrics/descender/) { get; } | 获取 descender 值。 |
 | override [FontBBox](../../aspose.font.type1/type1fontmetrics/fontbbox/) { get; } | 获取 FontBBox 值。 |
 | override [FontMatrix](../../aspose.font.type1/type1fontmetrics/fontmatrix/) { get; } | 获取字体变换矩阵。 |
 | [IsFixedPitch](../../aspose.font/fontmetrics/isfixedpitch/) { get; } | 获取 IsFixedPitch 值。 |
@@ -41,18 +41,18 @@ public class Type1FontMetrics : FontMetrics
 
 | 名称 | 描述 |
 | --- | --- |
-| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | 返回特定字体大小的升部值。 |
-| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | 返回特定字体大小的降部值。 |
-| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | 返回字形 BBox。若字形未定义 BBox，则返回 FontBBox。可能会被特定字体编码的继承者覆盖。 |
+| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | 返回特定字体大小的 ascender。 |
+| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | 返回特定字体大小的 descender。 |
+| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | 返回字形 BBox。如果字形未定义 BBox，则返回 FontBBox。可能会被特定字体编码的继承者覆盖。 |
 | override [GetGlyphWidth](../../aspose.font.type1/type1fontmetrics/getglyphwidth/)(GlyphId) | 返回字形宽度。可能会被特定字体编码的继承者覆盖。 |
 | virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue/)(GlyphId, GlyphId) | 返回字形对的字距值。 |
-| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | 返回特定字体大小的降部值。 |
-| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | 返回特定字体大小的降部值。 |
-| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | 返回特定字体大小的行间距值。 |
+| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | 返回特定字体大小的 descender。 |
+| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | 返回特定字体大小的 descender。 |
+| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | 返回特定字体大小的行间距。 |
 | override [MeasureString](../../aspose.font.type1/type1fontmetrics/measurestring/)(string, double) | 测量字符串并返回字符串宽度。 |
-| override [SetGlyphWidth](../../aspose.font.type1/type1fontmetrics/setglyphwidth/)(GlyphId, double) | 设置字形宽度。 |
+| override [SetGlyphWidth](../../aspose.font.type1/type1fontmetrics/setglyphwidth/)(GlyphId, double) | 设置字形宽度。目前不支持。 |
 
-### 另见
+### 另请参阅
 
 * class [FontMetrics](../../aspose.font/fontmetrics/)
 * namespace [Aspose.Font.Type1](../../aspose.font.type1/)

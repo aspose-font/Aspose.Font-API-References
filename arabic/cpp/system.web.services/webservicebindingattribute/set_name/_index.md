@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_Name method"
+title: "System::Web::Services::WebServiceBindingAttribute::set_Name طريقة"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Name method. يضبط اسم الارتباط في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_Name طريقة. يضبط اسم الربط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.web.services/webservicebindingattribute/set_name/
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_Name(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

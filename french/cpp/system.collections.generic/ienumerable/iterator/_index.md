@@ -4,7 +4,7 @@ linktitle: "itérateur"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::iterator typedef. Type d'itérateur en C++."
 type: docs
-weight: 3800
+weight: 4600
 url: /fr/cpp/system.collections.generic/ienumerable/iterator/
 ---
 ## iterator typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.generic/ienumerable/iterator/
 Type d'itérateur.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::iterator =  System::Details::VirtualizedIterator<T>
+using System::Collections::Generic::IEnumerable< T >::iterator = System::Details::VirtualizedIterator<T>
 ```
 
 ## Voir aussi

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIStreamWrapper::Mybase typedef"
+title: "Typedef Mybase de System::IO::BasicSystemIStreamWrapper"
 linktitle: "Mybase"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser le typedef System::IO::BasicSystemIStreamWrapper::Mybase de la classe System::IO::BasicSystemIStreamWrapper en C++."
+description: "Comment utiliser le typedef Mybase de la classe System::IO::BasicSystemIStreamWrapper en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/basicsystemistreamwrapper/mybase/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicsystemistreamwrapper/mybase/
 
 
 ```cpp
-using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::Mybase =  std::basic_istream<char_type, traits_type>
+using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::Mybase = std::basic_istream<char_type, traits_type>
 ```
 
 ## Voir aussi

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_MediumVioletRed metodu"
 linktitle: "get_MediumVioletRed"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_MediumVioletRed metodu. ARGB değeri onaltılık gösterimde #FFC71585 olan bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_MediumVioletRed metodu. Hexadecimal gösterimde ARGB değeri #FFC71585 olan bir rengi C++'da döndürür."
 type: docs
 weight: 11100
 url: /tr/cpp/system.drawing/color/get_mediumvioletred/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_mediumvioletred/
 ## Color::get_MediumVioletRed method
 
 
-ARGB değeri onaltılık gösterimde #FFC71585 olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FFC71585 olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_MediumVioletRed()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumVioletRed()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

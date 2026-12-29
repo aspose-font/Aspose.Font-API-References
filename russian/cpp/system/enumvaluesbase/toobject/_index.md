@@ -20,7 +20,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | тип | const TypeInfo\& | Тип перечисления для возврата. |
-| значение | const SharedPtr\<Object\>\& | Значение, преобразуемое в член перечисления. |
+| value | const SharedPtr\<Object\>\& | Значение преобразуется в член перечисления. |
 
 ### ReturnValue
 
@@ -47,11 +47,11 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | тип | const TypeInfo\& | Тип перечисления для возврата. |
-| значение | uint64_t | Значение для преобразования в член перечисления. |
+| value | uint64_t | Значение для преобразования в член перечисления. |
 
 ### ReturnValue
 
-Экземпляр перечисления, установленный в value.
+Экземпляр перечисления, установленный в значение value.
 
 ## См. также
 

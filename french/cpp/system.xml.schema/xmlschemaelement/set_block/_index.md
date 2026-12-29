@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_Block méthode"
+title: "System::Xml::Schema::XmlSchemaElement::set_Block method"
 linktitle: "set_Block"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Block méthode. Définit une dérivation Block en C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_Block method. Définit une dérivation Block en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml.schema/xmlschemaelement/set_block/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Block(XmlSchemaDerivationMethod 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | MéthodeDeDérivationXmlSchema | La valeur à définir. |
+| valeur | XmlSchemaDerivationMethod | La valeur à définir. |
 
 ## Voir aussi
 

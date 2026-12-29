@@ -1,16 +1,16 @@
 ---
-title: "System::TaskPtr تعريف نوع"
+title: "System::TaskPtr تعريف typedef"
 linktitle: "TaskPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::TaskPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Threading::Tasks::Task في C++."
+description: "System::TaskPtr تعريف typedef. اختصار لمؤشر ذكي يشير إلى نسخة من فئة System::Threading::Tasks::Task في C++."
 type: docs
-weight: 13300
+weight: 14600
 url: /ar/cpp/system/taskptr/
 ---
 ## TaskPtr typedef
 
 
-اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة [System::Threading::Tasks::Task](../../system.threading.tasks/task/).
+اختصار لمؤشر ذكي يشير إلى نسخة من فئة [System::Threading::Tasks::Task](../../system.threading.tasks/task/).
 
 ```cpp
 typedef System::SmartPtr<System::Threading::Tasks::Task> System::TaskPtr

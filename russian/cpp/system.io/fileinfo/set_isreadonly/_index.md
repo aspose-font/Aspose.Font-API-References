@@ -19,7 +19,7 @@ void System::IO::FileInfo::set_IsReadOnly(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | True, если атрибут ReadOnly должен быть установлен, false, если атрибут ReadOnly должен быть снят. |
+| value | bool | True, если атрибут ReadOnly должен быть установлен, false, если атрибут ReadOnly должен быть снят |
 
 ## См. также
 

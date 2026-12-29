@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ICallbackStartEndOperations classe"
+title: "Classe Aspose::Font::ICallbackStartEndOperations"
 linktitle: "ICallbackStartEndOperations"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::ICallbackStartEndOperations classe. Progettata per essere utilizzata in scenari in cui una logica deve essere eseguita prima dell'inizio del metodo e dopo la fine del metodo. I parametri per StartCallbackOperation(ICallbackOperationParams) e EndCallbackOperation(ICallbackOperationParams) devono essere definiti dalle classi che devono ereditare l'interfaccia ICallbackOperationParams in C++."
+description: "Classe Aspose::Font::ICallbackStartEndOperations. Progettata per essere utilizzata in scenari in cui una logica deve essere eseguita prima dell'inizio del metodo e dopo la fine del metodo. I parametri per StartCallbackOperation(ICallbackOperationParams) e EndCallbackOperation(ICallbackOperationParams) devono essere definiti dalle classi che devono ereditare l'interfaccia ICallbackOperationParams in C++."
 type: docs
 weight: 1000
 url: /it/cpp/aspose.font/icallbackstartendoperations/
@@ -20,8 +20,8 @@ class ICallbackStartEndOperations : public virtual System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| virtual [EndCallbackOperation](./endcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
-| virtual [StartCallbackOperation](./startcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
+| virtual [EndCallbackOperation](./endcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
+| virtual [StartCallbackOperation](./startcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

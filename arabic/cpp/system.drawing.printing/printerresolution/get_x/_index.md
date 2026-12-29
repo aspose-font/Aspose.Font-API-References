@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PrinterResolution::get_X"
+title: "System::Drawing::Printing::PrinterResolution::get_X طريقة"
 linktitle: "get_X"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PrinterResolution::get_X. تُرجِع الدقة الأفقية في C++."
+description: "System::Drawing::Printing::PrinterResolution::get_X طريقة. تُرجِع الدقة الأفقية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.printing/printerresolution/get_x/

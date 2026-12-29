@@ -2,7 +2,7 @@
 title: "System::Security::SecureStringMarshal class"
 linktitle: "SecureStringMarshal"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecureStringMarshal class. Sammlung von Methoden zum Zuweisen und Kopieren von nicht verwalteten Speicherblöcken in C++."
+description: "System::Security::SecureStringMarshal class. Sammlung von Methoden zum Reservieren und Kopieren von nicht verwalteten Speicherblöcken in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security/securestringmarshal/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securestringmarshal/
 ## SecureStringMarshal class
 
 
-Sammlung von Methoden zum Zuweisen und Kopieren von nicht verwalteten Speicherblöcken.
+Sammlung von Methoden zum Allozieren und Kopieren von nicht verwalteten Speicherblöcken.
 
 ```cpp
 class SecureStringMarshal
@@ -20,8 +20,8 @@ class SecureStringMarshal
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [SecureStringToGlobalAllocAnsi](./securestringtoglobalallocansi/)(const SharedPtr\<Security::SecureString\>\&) | Kopiert den Inhalt der angegebenen SecureString in nicht verwalteten Speicher und konvertiert ihn in das ANSI-Format. |
-| static [SecureStringToGlobalAllocUnicode](./securestringtoglobalallocunicode/)(const SharedPtr\<Security::SecureString\>\&) | Kopiert den Inhalt der angegebenen SecureString in nicht verwalteten Speicher. |
+| static [SecureStringToGlobalAllocAnsi](./securestringtoglobalallocansi/)(const SharedPtr\<Security::SecureString\>\&) | Kopiert den Inhalt des angegebenen SecureString in nicht verwalteten Speicher und konvertiert ihn in das ANSI-Format. |
+| static [SecureStringToGlobalAllocUnicode](./securestringtoglobalallocunicode/)(const SharedPtr\<Security::SecureString\>\&) | Kopiert den Inhalt des angegebenen SecureString in nicht verwalteten Speicher. |
 ## Siehe auch
 
 * Namespace [System::Security](../)

@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnection::get_ConnectionString méthode"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::Common::DbConnection::get_ConnectionString. Informations RTTI en C++."
+description: "System::Data::Common::DbConnection::get_ConnectionString méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data.common/dbconnection/get_connectionstring/
@@ -23,7 +23,7 @@ Chaîne de connexion.
 ## Remarques
 
 
-Obtient les informations de connexion (par ex. serveur et port).
+Obtient les informations de connexion (p. ex. serveur et port).
 ## Voir aussi
 
 * Class [String](../../../system/string/)

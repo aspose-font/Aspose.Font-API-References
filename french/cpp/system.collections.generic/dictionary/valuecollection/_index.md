@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Collections::Generic::Dictionary::ValueCollection"
+title: "System::Collections::Generic::Dictionary::ValueCollection typedef"
 linktitle: "ValueCollection"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Collections::Generic::Dictionary::ValueCollection. Collection de valeurs à extraire en C++."
+description: "System::Collections::Generic::Dictionary::ValueCollection typedef. Collection de valeurs à extraire en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.generic/dictionary/valuecollection/

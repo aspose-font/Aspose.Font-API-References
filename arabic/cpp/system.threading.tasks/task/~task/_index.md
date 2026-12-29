@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::~Task method"
+title: "System::Threading::Tasks::Task::~Task طريقة"
 linktitle: "~Task"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::~Task method. المُدمّر في C++."
+description: "طريقة System::Threading::Tasks::Task::~Task. المدمر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading.tasks/task/~task/

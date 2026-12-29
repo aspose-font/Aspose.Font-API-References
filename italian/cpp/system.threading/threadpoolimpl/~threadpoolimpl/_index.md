@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl metodo"
+title: "Metodo System::Threading::ThreadPoolImpl::~ThreadPoolImpl"
 linktitle: "~ThreadPoolImpl"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl metodo. Distruttore. Unisce tutti i thread se non sono ancora stati terminati in C++."
+description: "Metodo System::Threading::ThreadPoolImpl::~ThreadPoolImpl. Distruttore. Unisce tutti i thread se non erano ancora terminati in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/threadpoolimpl/~threadpoolimpl/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/threadpoolimpl/~threadpoolimpl/
 ## ThreadPoolImpl::~ThreadPoolImpl method
 
 
-Distruttore. Unisce tutti i thread se non sono ancora stati terminati.
+Distruttore. Unisce tutti i thread se non sono ancora terminati.
 
 ```cpp
 System::Threading::ThreadPoolImpl::~ThreadPoolImpl()

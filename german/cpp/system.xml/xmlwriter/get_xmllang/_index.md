@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/get_xmllang/
 ## XmlWriter::get_XmlLang method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt den aktuellen **xml:lang**‑Geltungsbereich zurück.
+Wird in einer abgeleiteten Klasse überschrieben, liefert den aktuellen **xml:lang**‑Bereich.
 
 ```cpp
 virtual String System::Xml::XmlWriter::get_XmlLang()

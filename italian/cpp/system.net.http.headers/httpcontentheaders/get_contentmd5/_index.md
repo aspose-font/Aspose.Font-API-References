@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentMD5 method"
 linktitle: "get_ContentMD5"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentMD5 method. Recupera un valore dell'intestazione ''Content-MD5'' in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentMD5 method. Ottiene un valore dell'intestazione ''Content-MD5'' in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contentmd5/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contentmd5/
 ## HttpContentHeaders::get_ContentMD5 method
 
 
-Ottiene un valore dell'intestazione 'Content-MD5'.
+Ottiene il valore dell'intestazione 'Content-MD5'.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Http::Headers::HttpContentHeaders::get_ContentMD5()

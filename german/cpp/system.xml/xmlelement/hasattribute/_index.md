@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::HasAttribute Methode"
+title: "System::Xml::XmlElement::HasAttribute‑Methode"
 linktitle: "HasAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::HasAttribute Methode. Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen lokalen Namen und der Namespace-URI in C++ hat."
+description: "System::Xml::XmlElement::HasAttribute‑Methode. Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen lokalen Namen und Namespace‑URI in C++ besitzt."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml/xmlelement/hasattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/hasattribute/
 ## XmlElement::HasAttribute(String, String) method
 
 
-Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen lokalen Namen und Namespace-URI hat.
+Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen lokalen Namen und der Namespace-URI hat.
 
 ```cpp
 virtual bool System::Xml::XmlElement::HasAttribute(String localName, String namespaceURI)
@@ -20,7 +20,7 @@ virtual bool System::Xml::XmlElement::HasAttribute(String localName, String name
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localName | String | Der lokale Name des zu findenden Attributs. |
-| namespaceURI | String | Die Namespace-URI des zu findenden Attributs. |
+| namespaceURI | String | Der Namespace‑URI des zu findenden Attributs. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlElement::HasAttribute(String name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name des zu findenden Attributs. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**-Wert des passenden Knotens abgeglichen. |
+| Name | String | Der Name des zu findenden Attributs. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**‑Wert des passenden Knotens abgeglichen. |
 
 ### ReturnValue
 

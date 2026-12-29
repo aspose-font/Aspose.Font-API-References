@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.PostTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول post"
+description: "خاصية TtfTableRepository. يحصل على جدول post"
 type: docs
 weight: 150
 url: /ar/net/aspose.font.ttftables/ttftablerepository/posttable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/posttable/
 public TtfPostTable PostTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfPostTable](../../ttfposttable/)
 * class [TtfTableRepository](../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_DarkBlue metodo"
 linktitle: "get_DarkBlue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Color::get_DarkBlue method. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF00008B in C++."
+description: "System::Drawing::Color::get_DarkBlue metodo. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF00008B in C++."
 type: docs
 weight: 4300
 url: /it/cpp/system.drawing/color/get_darkblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkBlue()
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

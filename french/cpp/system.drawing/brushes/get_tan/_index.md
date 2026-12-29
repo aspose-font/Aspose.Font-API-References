@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Tan méthode"
-linktitle: "obtenir_Bronze"
+linktitle: "get_Tan"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Tan méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFD2B48C en C++."
+description: "System::Drawing::Brushes::get_Tan méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFD2B48C en C++."
 type: docs
 weight: 13000
 url: /fr/cpp/system.drawing/brushes/get_tan/

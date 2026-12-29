@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_RemoteCertificate метод"
 linktitle: "get_RemoteCertificate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_RemoteCertificate метод. Возвращает сертификат, используемый для аутентификации удалённого конечного узла в C++."
+description: "System::Net::Security::SslStream::get_RemoteCertificate метод. Возвращает сертификат, который используется для аутентификации удалённого конечного узла в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.net.security/sslstream/get_remotecertificate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslstream/get_remotecertificate/
 ## SslStream::get_RemoteCertificate method
 
 
-Возвращает сертификат, используемый для аутентификации удалённой конечной точки.
+Возвращает сертификат, используемый для аутентификации удалённого конечного узла.
 
 ```cpp
 virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate> System::Net::Security::SslStream::get_RemoteCertificate()
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 ### ReturnValue
 
-Сертификат, используемый для аутентификации удалённого конечного узла.
+Сертификат, который используется для аутентификации удалённого конечного узла.
 
 ## См. также
 

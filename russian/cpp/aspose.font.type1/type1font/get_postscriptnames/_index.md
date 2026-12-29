@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1font/get_postscriptnames/
 ## Type1Font::get_PostscriptNames method
 
 
-Получает имена postscript [Font](../../../aspose.font/font/) 
+Получает имена postscript [Font](../../../aspose.font/font/) шрифтов.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Type1::Type1Font::get_PostscriptNames() override

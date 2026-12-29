@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpUtilities::IsHttpUri méthode"
 linktitle: "IsHttpUri"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpUtilities::IsHttpUri method. Vérifie si l'URI spécifié est l'URI HTTP en C++."
+description: "System::Net::Http::HttpUtilities::IsHttpUri méthode. Vérifie si l'URI spécifié est l'URI HTTP en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http/httputilities/ishttpuri/

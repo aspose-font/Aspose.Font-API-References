@@ -2,7 +2,7 @@
 title: "System::IO::FileAccess enum"
 linktitle: "FileAccess"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileAccess enum. Gibt den Zugriffstyp beim Öffnen der Datei in C++ an."
+description: "System::IO::FileAccess enum. Gibt den Zugriffstyp an, wenn die Datei in C++ geöffnet wird."
 type: docs
 weight: 2900
 url: /de/cpp/system.io/fileaccess/
@@ -20,8 +20,8 @@ enum class FileAccess
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Read | 1 | Nur-Lesezugriff. |
-| Write | 2 | Nur-Schreibzugriff. |
+| Lesen | 1 | Nur-Lesezugriff. |
+| Schreiben | 2 | Nur-Schreibzugriff. |
 | ReadWrite | n/a | Lese- und Schreibzugriff. |
 
 ## Siehe auch

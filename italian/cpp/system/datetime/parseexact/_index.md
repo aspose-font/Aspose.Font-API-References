@@ -1,5 +1,5 @@
 ---
-title: "metodo System::DateTime::ParseExact"
+title: "Metodo System::DateTime::ParseExact"
 linktitle: "ParseExact"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo ParseExact della classe System::DateTime in C++."
@@ -18,7 +18,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -50,7 +48,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 ## DateTime::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Converte la rappresentazione stringa specificata di un valore data e ora nell'oggetto [DateTime](../) equivalente utilizzando i formati specificati, le informazioni di formato specifiche della cultura e lo stile. Il formato della rappresentazione stringa deve corrispondere esattamente a uno o più dei formati specificati. Genera un'eccezione se la conversione fallisce.
+Converte la rappresentazione stringa specificata di un valore di data e ora nell'oggetto [DateTime](../) equivalente utilizzando i formati specificati, le informazioni di formato specifiche della cultura e lo stile. Il formato della rappresentazione stringa deve corrispondere esattamente a uno o più dei formati specificati. Genera un'eccezione se la conversione fallisce.
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles)
@@ -59,18 +57,17 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La rappresentazione stringa di un valore data e ora da convertire. |
+| s | const String\\& | La rappresentazione stringa di un valore di data e ora da convertire. |
 | formati | const ArrayPtr\<String\>\& | L'array di formati stringa. |
 | provider | const SharedPtr\<IFormatProvider\>\& | L'oggetto [IFormatProvider](../../iformatprovider/) che fornisce informazioni di formato specifiche della cultura. |
-| styles | Globalization::DateTimeStyles | Una combinazione bitwise dei valori dell'enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [DateTime](../). |
+| styles | Globalization::DateTimeStyles | Una combinazione bitwise dei valori di enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [DateTime](../). |
 
 ### ReturnValue
 
-Una nuova istanza della classe [DateTime](../) che rappresenta il valore data e ora equivalente a quello rappresentato dalla stringa specificata.
+Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora equivalente a quello rappresentato dalla stringa specificata.
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
@@ -108,7 +104,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -138,7 +132,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 ## DateTime::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Converte la rappresentazione stringa specificata di un valore data e ora nell'oggetto [DateTime](../) equivalente utilizzando il formato specificato e le informazioni di formato specifiche della cultura. Il formato della rappresentazione stringa deve corrispondere esattamente al formato specificato. Genera un'eccezione se la conversione fallisce.
+Converte la rappresentazione stringa specificata di un valore di data e ora nell'oggetto [DateTime](../) equivalente utilizzando il formato specificato e le informazioni di formato specifiche della cultura. Il formato della rappresentazione stringa deve corrispondere esattamente al formato specificato. Genera un'eccezione se la conversione fallisce.
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -147,18 +141,17 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La rappresentazione stringa di un valore data e ora da convertire. |
-| formato | const String\& | Il formato stringa. |
+| s | const String\\& | La rappresentazione stringa di un valore di data e ora da convertire. |
+| formato | const String\\& | Il formato stringa. |
 | provider | const SharedPtr\<IFormatProvider\>\& | L'oggetto [IFormatProvider](../../iformatprovider/) che fornisce informazioni di formato specifiche della cultura. |
-| styles | Globalization::DateTimeStyles | Una combinazione bitwise dei valori dell'enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [DateTime](../). |
+| styles | Globalization::DateTimeStyles | Una combinazione bitwise dei valori di enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [DateTime](../). |
 
 ### ReturnValue
 
-Una nuova istanza della classe [DateTime](../) che rappresenta il valore data e ora equivalente a quello rappresentato dalla stringa specificata.
+Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora equivalente a quello rappresentato dalla stringa specificata.
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

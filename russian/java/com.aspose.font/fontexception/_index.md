@@ -1,9 +1,9 @@
 ---
 title: "FontException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет общее исключение, связанное с обработкой Font."
 type: docs
-weight: 40
+weight: 42
 url: /ru/java/com.aspose.font/fontexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class FontException extends IllegalStateException
 
 | Конструктор | Описание |
 | --- | --- |
-| [FontException()](#FontException--) | Инициализирует новый  FontException  объект. |
-| [FontException(String message)](#FontException-java.lang.String-) | Инициализирует новый  FontException  объект. |
-| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый  FontException  объект. |
+| [FontException()](#FontException--) | Инициализирует новый объект FontException. |
+| [FontException(String message)](#FontException-java.lang.String-) | Инициализирует новый объект FontException. |
+| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект FontException. |
 ## Методы
 
 | Метод | Описание |
@@ -51,7 +51,7 @@ public FontException()
 ```
 
 
-Инициализирует новый  FontException  объект.
+Инициализирует новый объект FontException.
 
 ### FontException(String message) {#FontException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontException(String message)
 ```
 
 
-Инициализирует новый  FontException  объект.
+Инициализирует новый объект FontException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -72,13 +72,13 @@ public FontException(String message, RuntimeException innerException)
 ```
 
 
-Инициализирует новый  FontException  объект.
+Инициализирует новый объект FontException.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

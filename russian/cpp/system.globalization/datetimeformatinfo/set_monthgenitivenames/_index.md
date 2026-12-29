@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames"
 linktitle: "set_MonthGenitiveNames"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames метод. Устанавливает названия месяцев в родительном падеже в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::set_MonthGenitiveNames. Устанавливает названия месяцев в родительном падеже в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.globalization/datetimeformatinfo/set_monthgenitivenames/

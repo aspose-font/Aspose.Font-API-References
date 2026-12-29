@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerator::InitializeIterator méthode"
+title: "Méthode System::Collections::Generic::IEnumerator::InitializeIterator"
 linktitle: "InitializeIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerator::InitializeIterator méthode. Effectue le premier appel à MoveNext() et prépare l'objet énumérateur à être utilisé par VirtualizedIterator en C++."
+description: "Méthode System::Collections::Generic::IEnumerator::InitializeIterator. Effectue le premier appel à MoveNext() et prépare l'objet énumérateur à être utilisé par VirtualizedIterator en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/ienumerator/initializeiterator/

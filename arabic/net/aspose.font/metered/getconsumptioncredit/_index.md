@@ -1,7 +1,7 @@
 ---
 title: "Metered.GetConsumptionCredit"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة Metered. يحصل على رصيد الاستهلاك"
+description: "طريقة Metered. تحصل على رصيد الاستهلاك"
 type: docs
 weight: 30
 url: /ar/net/aspose.font/metered/getconsumptioncredit/
@@ -18,7 +18,7 @@ public static decimal GetConsumptionCredit()
 
 كمية الاستهلاك
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Metered](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -1,8 +1,8 @@
 ---
 title: "Classe System::Windows::Forms::Control"
-linktitle: "Control"
+linktitle: "Contrôle"
 second_title: "Aspose.Font pour C++"
-description: "Classe factice pour rendre le code traduit qui utilise la classe Control compilable. Les méthodes ne sont pas implémentées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des assertions. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Windows::Forms::Control. Classe factice pour rendre le code traduit qui utilise la classe Control compilable. Les méthodes ne sont pas implémentées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.windows.forms/control/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.windows.forms/control/
 ## Control class
 
 
-Classe factice pour rendre le code traduit qui utilise la classe [Control](./) compilable. Les méthodes ne sont pas implémentées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des assertions. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Classe factice pour rendre le code traduit qui utilise la classe [Control](./) compilable. Les méthodes ne sont pas implémentées. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
 
 ```cpp
 class Control : public System::Object

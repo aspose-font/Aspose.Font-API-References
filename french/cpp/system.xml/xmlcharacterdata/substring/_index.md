@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlCharacterData::Substring méthode"
-linktitle: "SousChaîne"
+linktitle: "Sous-chaîne"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlCharacterData::Substring méthode. Récupère une sous-chaîne de la chaîne complète à partir de la plage spécifiée en C++."
+description: "System::Xml::XmlCharacterData::Substring méthode. Récupère une sous‑chaîne de la chaîne complète à partir de la plage spécifiée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmlcharacterdata/substring/
@@ -24,7 +24,7 @@ virtual String System::Xml::XmlCharacterData::Substring(int32_t offset, int32_t 
 
 ### ReturnValue
 
-La sous-chaîne correspondant à la plage spécifiée.
+La sous‑chaîne correspondant à la plage spécifiée.
 
 ## Voir aussi
 

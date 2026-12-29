@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontStyle enum"
+title: "Перечисление Aspose::Font::FontStyle"
 linktitle: "FontStyle"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontStyle enum. Указывает стиль шрифта в C++."
+description: "Перечисление Aspose::Font::FontStyle. Указывает стиль шрифта в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/aspose.font/fontstyle/
@@ -21,7 +21,7 @@ enum class FontStyle
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | Regular | n/a | Указывает обычный стиль [Font](../font/). |
-| Bold | n/a | Указывает жирный стиль [Font](../font/). |
+| Bold | n/a | Указывает полужирный стиль [Font](../font/). |
 | Italic | n/a | Указывает курсивный стиль [Font](../font/). |
 
 ## См. также

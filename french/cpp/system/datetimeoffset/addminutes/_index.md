@@ -1,6 +1,6 @@
 ---
 title: "System::DateTimeOffset::AddMinutes méthode"
-linktitle: "AjouterMinutes"
+linktitle: "AddMinutes"
 second_title: "Aspose.Font pour C++"
 description: "System::DateTimeOffset::AddMinutes méthode. Ajoute un nombre spécifié de minutes à l'objet DateTimeOffset en C++."
 type: docs
@@ -27,7 +27,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

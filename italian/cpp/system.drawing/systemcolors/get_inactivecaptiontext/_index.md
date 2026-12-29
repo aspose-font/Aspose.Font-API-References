@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::SystemColors::get_InactiveCaptionText"
+title: "System::Drawing::SystemColors::get_InactiveCaptionText method"
 linktitle: "get_InactiveCaptionText"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::SystemColors::get_InactiveCaptionText. Restituisce un oggetto Color che rappresenta il colore del testo nella barra del titolo di una finestra inattiva in C++."
+description: "System::Drawing::SystemColors::get_InactiveCaptionText method. Restituisce un oggetto Color che rappresenta il colore del testo nella barra del titolo di una finestra inattiva in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.drawing/systemcolors/get_inactivecaptiontext/

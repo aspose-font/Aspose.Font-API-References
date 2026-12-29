@@ -1,14 +1,14 @@
 ---
 title: "类 CffParsingException"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.CffExceptions.CffParsingException 类。表示 cff 格式字体的解析异常。该异常可在字体解析过程中出现错误时抛出"
+description: "Aspose.Font.CffExceptions.CffParsingException 类。表示 cff 格式字体的解析异常。当字体解析过程中出现错误时可能抛出此异常"
 type: docs
 weight: 140
 url: /zh/net/aspose.font.cffexceptions/cffparsingexception/
 ---
 ## CffParsingException class
 
-表示针对 cff 格式字体的解析异常。该异常可在字体解析过程中出现错误时抛出。
+表示 CFF 格式字体的解析异常。该异常可在字体解析过程中出现错误时抛出。
 
 ```csharp
 public class CffParsingException : CffFontException
@@ -23,7 +23,7 @@ public class CffParsingException : CffFontException
 | [CffParsingException](cffparsingexception/#constructor_1)(SerializationInfo, StreamingContext) | 初始化新的 `CffParsingException` 对象。 |
 | [CffParsingException](cffparsingexception/#constructor_3)(string, Exception) | 初始化新的 `CffParsingException` 对象。 |
 
-### 另见
+### 另请参阅
 
 * class [CffFontException](../cfffontexception/)
 * namespace [Aspose.Font.CffExceptions](../../aspose.font.cffexceptions/)

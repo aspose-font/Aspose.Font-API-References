@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfoPtr typedef"
+title: "System::Globalization::RegionInfoPtr تعريف نوع"
 linktitle: "RegionInfoPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::RegionInfoPtr typedef. نوع مؤشر RegionInfo في C++."
+description: "System::Globalization::RegionInfoPtr تعريف نوع. نوع مؤشر RegionInfo في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.globalization/regioninfoptr/

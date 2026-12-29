@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Printing::PrintDocument::get_PrinterSettings"
+title: "System::Drawing::Printing::PrintDocument::get_PrinterSettings метод"
 linktitle: "get_PrinterSettings"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PrintDocument::get_PrinterSettings. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Printing::PrintDocument::get_PrinterSettings метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.printing/printdocument/get_printersettings/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextFunction::Invoke Methode"
-linktitle: "Invoke"
+title: "System::Xml::Xsl::IXsltContextFunction::Invoke-Methode"
+linktitle: "Aufrufen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::IXsltContextFunction::Invoke Methode. Stellt die Methode bereit, um die Funktion mit den angegebenen Argumenten im angegebenen Kontext in C++ aufzurufen."
+description: "System::Xml::Xsl::IXsltContextFunction::Invoke-Methode. Stellt die Methode bereit, um die Funktion mit den angegebenen Argumenten im angegebenen Kontext in C++ aufzurufen."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.xsl/ixsltcontextfunction/invoke/
@@ -25,12 +25,11 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextFunction::Invoke(SharedP
 
 ### ReturnValue
 
-Ein [Object](../../../system/object/) repräsentiert den Rückgabewert der Funktion.
+Ein [Object](../../../system/object/), das den Rückgabewert der Funktion darstellt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)

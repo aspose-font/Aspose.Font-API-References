@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::set_IgnoreWhitespace"
+title: "System::Xml::XmlReaderSettings::set_IgnoreWhitespace طريقة"
 linktitle: "set_IgnoreWhitespace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::set_IgnoreWhitespace. تعيين قيمة تشير إلى ما إذا كان يجب تجاهل المسافات البيضاء غير المهمة في C++."
+description: "System::Xml::XmlReaderSettings::set_IgnoreWhitespace طريقة. تُعيّن قيمة تُشير إلى ما إذا كان يجب تجاهل الفراغات غير المهمة في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml/xmlreadersettings/set_ignorewhitespace/
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_IgnoreWhitespace(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

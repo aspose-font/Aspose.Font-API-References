@@ -2,7 +2,7 @@
 title: "Aspose::Font::Rijndael::RijndaelCryptoProvider Klasse"
 linktitle: "RijndaelCryptoProvider"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die Klasse Aspose::Font::Rijndael::RijndaelCryptoProvider in C++."
+description: "Wie man die Aspose::Font::Rijndael::RijndaelCryptoProvider Klasse in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/
@@ -20,16 +20,16 @@ class RijndaelCryptoProvider : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Decrypt](./decrypt/)(System::SharedPtr\<System::IO::Stream\>) | Entschlüsselt einen Stream. |
-| [Encrypt](./encrypt/)(System::SharedPtr\<System::IO::Stream\>) | Verschlüsselt einen Stream. |
-| [get_IV](./get_iv/)() const | Liest Vektorwert. |
-| [get_Mode](./get_mode/)() const | Liest den Cipher-Modus (CBC, ECB). |
-| [get_Padding](./get_padding/)() const | Liest das Padding-Flag. |
-| [InitKey](./initkey/)(System::ArrayPtr\<uint8_t\>) | Initialisiert die Schlüssel-Expansion. |
+| [Decrypt](./decrypt/)(const System::SharedPtr\<System::IO::Stream\>\&) | Entschlüsselt einen Stream. |
+| [Encrypt](./encrypt/)(const System::SharedPtr\<System::IO::Stream\>\&) | Verschlüsselt einen Stream. |
+| [get_IV](./get_iv/)() const | Ermittelt Vektorwert. |
+| [get_Mode](./get_mode/)() const | Ermittelt den Chiffriermodus (CBC, ECB). |
+| [get_Padding](./get_padding/)() const | Ermittelt das Auffüllungs-Flag. |
+| [InitKey](./initkey/)(const System::ArrayPtr\<uint8_t\>\&) | Initialisiert die Schlüsselerweiterung. |
 | [RijndaelCryptoProvider](./rijndaelcryptoprovider/)() |  |
-| [set_IV](./set_iv/)(System::ArrayPtr\<uint8_t\>) | Setzt Vektorwert. |
-| [set_Mode](./set_mode/)(System::Security::Cryptography::CipherMode) | Setzt den Cipher-Modus (CBC, ECB). |
-| [set_Padding](./set_padding/)(bool) | Setzt das Padding-Flag. |
+| [set_IV](./set_iv/)(const System::ArrayPtr\<uint8_t\>\&) | Setzt Vektorwert. |
+| [set_Mode](./set_mode/)(System::Security::Cryptography::CipherMode) | Setzt den Chiffriermodus (CBC, ECB). |
+| [set_Padding](./set_padding/)(bool) | Setzt das Auffüllungs-Flag. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

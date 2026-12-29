@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteEndAttribute Methode"
 linktitle: "WriteEndAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteEndAttribute Methode. Schließt den vorherigen XmlTextWriter::WriteStartAttribute-Aufruf in C++."
+description: "System::Xml::XmlTextWriter::WriteEndAttribute Methode. Schließt den vorherigen Aufruf von XmlTextWriter::WriteStartAttribute in C++."
 type: docs
 weight: 2600
 url: /de/cpp/system.xml/xmltextwriter/writeendattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writeendattribute/
 ## XmlTextWriter::WriteEndAttribute method
 
 
-Schließt den vorherigen [XmlTextWriter::WriteStartAttribute](../writestartattribute/) Aufruf.
+Schließt den vorherigen Aufruf von [XmlTextWriter::WriteStartAttribute](../writestartattribute/).
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteEndAttribute() override

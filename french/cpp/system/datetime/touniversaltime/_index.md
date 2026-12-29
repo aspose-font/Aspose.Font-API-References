@@ -19,6 +19,5 @@ DateTime System::DateTime::ToUniversalTime() const
 ## Voir aussi
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

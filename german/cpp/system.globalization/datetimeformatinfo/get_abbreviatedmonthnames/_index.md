@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthNames Methode"
 linktitle: "get_AbbreviatedMonthNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthNames Methode. Ermittelt die abgekürzten Monatsnamen in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthNames Methode. Gibt die abgekürzten Monatsnamen in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.globalization/datetimeformatinfo/get_abbreviatedmonthnames/

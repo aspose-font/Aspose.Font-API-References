@@ -7,20 +7,20 @@ type: docs
 weight: 100
 url: /it/cpp/aspose.font.textutils/ifontmorseencoder/encode/
 ---
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, char16_t, char16_t) method
 
 
 Codifica il testo in codice Morse e restituisce il risultato come insieme di glifi (glyphId). Viene utilizzata un'analisi euristica per calcolare l'alfabeto del testo di input.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | System::String | Testo da codificare in codice Morse |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
+| testo | const System::String\& | Testo da codificare in codice Morse |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
 | inputSeparator | char16_t | Simbolo usato per separare le parole nel testo di input |
 | outputSeparator | char16_t | Simbolo usato per separare le parole nel testo codificato |
 
@@ -38,22 +38,22 @@ virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextU
 * Class [IFontMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, char16_t, char16_t) method
 
 
 Codifica il testo in codice Morse e disegna il risultato in formato PNG. Viene utilizzata un'analisi euristica per calcolare l'alfabeto del testo di input.
 
 ```cpp
-virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | System::String | Testo da codificare in codice Morse |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
+| testo | const System::String\& | Testo da codificare in codice Morse |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
 | fontSize | double | [Font](../../../aspose.font/font/) dimensione |
-| lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Tipo di interlinea. Numero di pixel o percentuale dell'altezza del font |
+| lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Tipo di interlinea. Numero di pixel o percentuale dell'altezza del carattere |
 | lineSpacingValue | int32_t | Valore dell'interlinea |
 | maxWidth | int32_t | Larghezza massima in pixel per l'immagine |
 | inputSeparator | char16_t | Simbolo usato per separare le parole nel testo di input |
@@ -73,22 +73,22 @@ Testo, codificato in codice Morse, in formato PNG come flusso di byte
 * Class [IFontMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) method
 
 
 Codifica il testo in codice Morse e disegna il risultato in formato PNG.
 
 ```cpp
-virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | System::String | Testo da codificare in codice Morse |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
+| testo | const System::String\& | Testo da codificare in codice Morse |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
 | fontSize | double | [Font](../../../aspose.font/font/) dimensione |
-| lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Tipo di interlinea. Numero di pixel o percentuale dell'altezza del font |
+| lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Tipo di interlinea. Numero di pixel o percentuale dell'altezza del carattere |
 | lineSpacingValue | int32_t | Valore dell'interlinea |
 | maxWidth | int32_t | Larghezza massima in pixel per l'immagine |
 | alfabeto | MorseAlphabets | Alfabeto del codice Morse |
@@ -110,20 +110,20 @@ Testo, codificato in codice Morse, in formato PNG come flusso di byte
 * Class [IFontMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, MorseAlphabets, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, MorseAlphabets, char16_t, char16_t) method
 
 
-Codifica il testo in codice Morse e restituisce il risultato come insieme di glifi (identificatori dei glifi).
+Codifica il testo in codice Morse e restituisce il risultato come insieme di glifi (identificatori di glifo).
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | System::String | Testo da codificare in codice Morse |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
+| testo | const System::String\& | Testo da codificare in codice Morse |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) per prendere i glifi relativi ai simboli punto e trattino da |
 | alfabeto | MorseAlphabets | Alfabeto del codice Morse |
 | inputSeparator | char16_t | Simbolo usato per separare le parole nel testo di input |
 | outputSeparator | char16_t | Simbolo usato per separare le parole nel testo codificato |

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos metodo"
 linktitle: "GetRos"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos metodo. Ottiene i valori del campo ROS (Registry Ordering Supplement) (operatore). Gli identificatori di stringa (SID) sono usati per i tipi di stringa di output in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos metodo. Ottiene i valori del campo ROS(Registry Ordering Supplement) (operatore). Gli identificatori di stringa (SID) sono usati per i tipi di stringa di output in C++."
 type: docs
 weight: 2700
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/getros/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/getros/
 ## TopDictDataProvider::GetRos(int32_t\&, int32_t\&, int32_t\&) method
 
 
-Ottiene i valori del campo ROS(Registry Ordering Supplement) (operatore). Gli identificatori di stringa (SID) sono usati per i tipi di stringa di output.
+Ottiene i valori del campo ROS(Registry Ordering Supplement) (operator). Gli identificatori di stringa (SID) sono usati per i tipi di stringa di output.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &registrySid, int32_t &orderingSid, int32_t &supplement)
@@ -20,8 +20,8 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &regist
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | registrySid | int32_t\& | SID del campo registry |
-| orderingSid | int32_t\& | SID del campo ordering |
-| supplemento | int32_t\& | Valore del campo Supplement |
+| orderingSid | int32_t\& | SID del campo di ordinamento |
+| supplemento | int32_t\& | Valore del campo supplemento |
 
 ## Vedi anche
 
@@ -31,7 +31,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &regist
 ## TopDictDataProvider::GetRos(System::String\&, System::String\&, int32_t\&) method
 
 
-Ottiene i valori del campo ROS(Registry Ordering Supplement) (operatore).
+Ottiene i valori del campo ROS(Registry Ordering Supplement) (operator).
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(System::String &registry, System::String &ordering, int32_t &supplement)
@@ -40,9 +40,9 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(System::String 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| registry | System::String\& | Valore del campo Registry |
-| ordering | System::String\& | Valore del campo Ordering |
-| supplemento | int32_t\& | Valore del campo Supplement |
+| registro | System::String\& | Valore del campo registro |
+| ordinamento | System::String\& | Valore del campo ordinamento |
+| supplemento | int32_t\& | Valore del campo supplemento |
 
 ## Vedi anche
 

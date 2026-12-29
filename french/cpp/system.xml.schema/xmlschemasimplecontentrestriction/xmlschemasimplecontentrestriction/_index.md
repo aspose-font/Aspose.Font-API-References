@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::XmlSchemaSimpleContentRestriction constructeur"
-linktitle: "RestrictionDeContenuSimpleXmlSchema"
+linktitle: "XmlSchemaSimpleContentRestriction"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::XmlSchemaSimpleContentRestriction constructeur. Initialise une nouvelle instance de la classe XmlSchemaSimpleContentRestriction en C++."
 type: docs

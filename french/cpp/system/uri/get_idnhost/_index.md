@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_IdnHost méthode"
+title: "Méthode System::Uri::get_IdnHost"
 linktitle: "get_IdnHost"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_IdnHost méthode. Retourne un nom de domaine international (IDN) de l'hôte en C++."
+description: "Méthode System::Uri::get_IdnHost. Retourne un nom de domaine international (IDN) de l'hôte en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/uri/get_idnhost/

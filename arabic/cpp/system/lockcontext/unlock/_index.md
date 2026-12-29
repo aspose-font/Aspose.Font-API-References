@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::LockContext::unlock"
+title: "System::LockContext::unlock طريقة"
 linktitle: "unlock"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::LockContext::unlock. تفتح القفل عن الكائن في C++."
+description: "System::LockContext::unlock طريقة. يفتح القفل عن الكائن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/lockcontext/unlock/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/lockcontext/unlock/
 ## LockContext::unlock method
 
 
-يفك قفل الكائن.
+يفك القفل عن الكائن.
 
 ```cpp
 void System::LockContext::unlock()

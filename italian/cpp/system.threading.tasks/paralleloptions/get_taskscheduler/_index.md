@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::get_TaskScheduler metodo"
 linktitle: "get_TaskScheduler"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ParallelOptions::get_TaskScheduler metodo. Restituisce il TaskScheduler associato a questa istanza di ParallelOptions in C++."
+description: "System::Threading::Tasks::ParallelOptions::get_TaskScheduler metodo. Ottiene il TaskScheduler associato a questa istanza di ParallelOptions in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading.tasks/paralleloptions/get_taskscheduler/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/paralleloptions/get_taskscheduler/
 ## ParallelOptions::get_TaskScheduler method
 
 
-Restituisce il [TaskScheduler](../../taskscheduler/) associato a questa istanza di [ParallelOptions](../).
+Ottiene il [TaskScheduler](../../taskscheduler/) associato a questa istanza di [ParallelOptions](../).
 
 ```cpp
 const SharedPtr<TaskScheduler> & System::Threading::Tasks::ParallelOptions::get_TaskScheduler()
@@ -19,7 +19,7 @@ const SharedPtr<TaskScheduler> & System::Threading::Tasks::ParallelOptions::get_
 
 ### ReturnValue
 
-Il [TaskScheduler](../../taskscheduler/) usato per la pianificazione delle attività.
+Il [TaskScheduler](../../taskscheduler/) usato per la pianificazione dei task.
 
 ## Vedi anche
 

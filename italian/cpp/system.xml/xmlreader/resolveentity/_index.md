@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ResolveEntity metodo"
+title: "Metodo System::Xml::XmlReader::ResolveEntity"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ResolveEntity metodo. Quando sovrascritto in una classe derivata, risolve il riferimento all'entità per i nodi EntityReference in C++."
+description: "Metodo System::Xml::XmlReader::ResolveEntity. Quando sovrascritto in una classe derivata, risolve il riferimento dell'entità per i nodi EntityReference in C++."
 type: docs
 weight: 7500
 url: /it/cpp/system.xml/xmlreader/resolveentity/

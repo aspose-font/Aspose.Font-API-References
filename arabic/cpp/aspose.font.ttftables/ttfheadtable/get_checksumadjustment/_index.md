@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_CheckSumAdjustment طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_CheckSumAdjustment"
 linktitle: "get_CheckSumAdjustment"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_CheckSumAdjustment طريقة. يحصل على uint32 checkSumAdjustment. للحساب: اضبطه على 0، احسب المجموع الاختباري لجدول ''head'' وضعه في دليل الجدول، اجمع الخط بأكمله كـ uint32، ثم خزن B1B0AFBA - المجموع. المجموع الاختباري لجدول ''head'' لن يكون خاطئًا. هذا مقبول في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_CheckSumAdjustment. يحصل على uint32 checkSumAdjustment. للحساب: اضبطه إلى 0، احسب المجموع الاختباري لجدول ''head'' وضعه في دليل الجداول، اجمع الخط بالكامل كـ uint32، ثم خزن B1B0AFBA - المجموع. المجموع الاختباري لجدول ''head'' لن يكون خاطئًا. هذا مقبول في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_checksumadjustment/

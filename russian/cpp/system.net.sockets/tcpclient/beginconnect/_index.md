@@ -19,14 +19,14 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Имя удалённого хоста. |
-| port | int32_t | Порт удалённого хоста. |
-| requestCallback | AsyncCallback | Обратный вызов, который будет выполнен, когда операция завершится. |
+| хост | Строка | Имя удалённого хоста. |
+| порт | int32_t | Порт удалённого хоста. |
+| requestCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
 | состояние | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции подключения. |
 
 ### ReturnValue
 
-Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий инициированную асинхронную операцию подключения.
+Объект [IAsyncResult](../../../system/iasyncresult/), представляющий инициированную асинхронную операцию подключения.
 
 ## См. также
 
@@ -34,7 +34,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(St
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,14 +49,14 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| addresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | IP-адреса удалённого хоста. |
-| port | int32_t | Порт удалённого хоста. |
-| requestCallback | AsyncCallback | Обратный вызов, который будет выполнен, когда операция завершится. |
+| адреса | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | IP‑адреса удалённого хоста. |
+| порт | int32_t | Порт удалённого хоста. |
+| requestCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
 | состояние | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции подключения. |
 
 ### ReturnValue
 
-Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий инициированную асинхронную операцию подключения.
+Объект [IAsyncResult](../../../system/iasyncresult/), представляющий инициированную асинхронную операцию подключения.
 
 ## См. также
 
@@ -66,7 +65,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(Sy
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -82,14 +80,14 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | IP-адрес удалённого хоста. |
-| port | int32_t | Порт удалённого хоста. |
-| requestCallback | AsyncCallback | Обратный вызов, который будет выполнен, когда операция завершится. |
+| address | System::SharedPtr\<IPAddress\> | IP‑адрес удалённого хоста. |
+| порт | int32_t | Порт удалённого хоста. |
+| requestCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
 | состояние | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции подключения. |
 
 ### ReturnValue
 
-Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий инициированную асинхронную операцию подключения.
+Объект [IAsyncResult](../../../system/iasyncresult/), представляющий инициированную асинхронную операцию подключения.
 
 ## См. также
 
@@ -97,7 +95,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(Sy
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

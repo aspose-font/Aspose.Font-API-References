@@ -1,16 +1,16 @@
 ---
-title: "System::operator- method"
+title: "System::operator- yöntemi"
 linktitle: "operator-"
-second_title: "Aspose.Font için C++"
-description: "System::operator- yöntemi. Belirtilen değerden, belirtilen Decimal nesnesi tarafından temsil edilen değerin çıkarılması sonucunda oluşan değeri temsil eden Decimal sınıfının yeni bir örneğini döndürür C++ içinde."
+second_title: "Aspose.Font C++ için"
+description: "System::operator- yöntemi. C++'ta belirtilen Decimal nesnesi tarafından temsil edilen değerin, belirtilen değerden çıkarılması sonucunu temsil eden yeni bir Decimal sınıfı örneği döndürür."
 type: docs
-weight: 28200
+weight: 30200
 url: /tr/cpp/system/operator-/
 ---
 ## System::operator-(const T\&, const Decimal\&) method
 
 
-Belirtilen değerden, belirtilen [Decimal](../decimal/) nesnesi tarafından temsil edilen değerin çıkarılması sonucunda oluşan değeri temsil eden [Decimal](../decimal/) sınıfının yeni bir örneğini döndürür.
+Belirtilen değerden, belirtilen [Decimal](../decimal/) nesnesi tarafından temsil edilen değerin çıkarılması sonucunu temsil eden yeni bir [Decimal](../decimal/) sınıfı örneği döndürür.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator-(const T &x, const Decimal &d)
@@ -24,7 +24,7 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 
 ### ReturnValue
 
-Yeni bir [Decimal](../decimal/) sınıfı örneği, **x**'den **d** tarafından temsil edilen değerin çıkarılması sonucunda oluşan değeri temsil eder.
+**x**'den **d** tarafından temsil edilen değerin çıkarılması sonucunu temsil eden yeni bir [Decimal](../decimal/) sınıfı örneği.
 
 ## Ayrıca Bakınız
 
@@ -34,7 +34,7 @@ Yeni bir [Decimal](../decimal/) sınıfı örneği, **x**'den **d** tarafından 
 ## System::operator-(const T1\&, const Nullable\<T2\>\&) method
 
 
-Null olmayan ve nullable değerleri çıkarır.
+Null olmayan ve null olabilen değerleri çıkarır.
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some - other.get_Value())> System::operator-(const T1 &some, const Nullable<T2> &other)
@@ -43,8 +43,8 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some - othe
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Sol operand türü. |
-| T2 | Sağ operand türü. |
+| T1 | Sol operand tipi. |
+| T2 | Sağ operand tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some - othe
 
 ### ReturnValue
 
-Çıkarma sonucu.
+Alt istasyon sonucu.
 
 ## Ayrıca Bakınız
 
@@ -77,7 +77,7 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 
 ### ReturnValue
 
-**a** ve **b** hafta içi günleri arasındaki gün sayısı; dönüş değeri, *goes* sonrasında ise negatif bir sayı olur ****
+Haftaiçi günler **a** ve **b** arasındaki gün sayısı; dönüş değeri, *goes* sonrasında **** ise negatif bir sayı olur.
 
 ## Ayrıca Bakınız
 
@@ -87,7 +87,7 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 ## System::operator-(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-Sağ el delegesindeki tüm geri çağırmaları, sol el delegesinin geri çağırma listesinin sonundan itibaren kaldırır.
+Sağ el delegesindeki tüm geri çağrıları, sol el delegesinin geri çağrı listesinin sonundan kaldırır.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)
@@ -96,12 +96,12 @@ template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T>
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| lhv | MulticastDelegate\<T\> | Geri çağırmaların kaldırılacağı delege. |
-| rhv | MulticastDelegate\<T\> | Geri çağırmaları kaldırılacak delege. |
+| lhv | MulticastDelegate\<T\> | Geri çağrılarının kaldırılacağı delega. |
+| rhv | MulticastDelegate\<T\> | Geri çağrıları kaldırılacak delega. |
 
 ### ReturnValue
 
-Sağ el değerinin geri çağırmaları olmadan, sol el değerinin geri çağırmalarını içeren bir delege döndürür.
+Sol el değerinin geri çağrılarını içeren, ancak sağ el değerinin geri çağrılarını içermeyen bir delega döndürür.
 
 ## Ayrıca Bakınız
 

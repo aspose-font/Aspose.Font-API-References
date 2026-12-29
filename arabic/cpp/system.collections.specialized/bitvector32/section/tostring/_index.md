@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::ToString طريقة"
+title: "طريقة System::Collections::Specialized::BitVector32::Section::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::BitVector32::Section::ToString طريقة. يحوّل القيمة التي يمثلها الكائن الحالي إلى سلسلة نصية في C++."
+description: "طريقة System::Collections::Specialized::BitVector32::Section::ToString. تُحوِّل القيمة الممثلة بواسطة الكائن الحالي إلى سلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.specialized/bitvector32/section/tostring/
@@ -26,7 +26,7 @@ String System::Collections::Specialized::BitVector32::Section::ToString() const
 ## Section::ToString(BitVector32::Section) method
 
 
-يحول القيمة التي يمثلها معامل القيمة إلى سلسلة.
+يحول القيمة الممثلة بواسطة معامل value إلى سلسلة.
 
 ```cpp
 static String System::Collections::Specialized::BitVector32::Section::ToString(BitVector32::Section value)
@@ -35,7 +35,7 @@ static String System::Collections::Specialized::BitVector32::Section::ToString(B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | BitVector32::Section | الكائن الذي سيتم تحويله |
+| القيمة | BitVector32::Section | الكائن المراد تحويله |
 
 ## انظر أيضًا
 

@@ -19,7 +19,7 @@ void System::Xml::Xsl::Runtime::StringConcat::Concat(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Un valore **string** da concatenare al risultato. |
+| valore | const String\\& | Un valore **string** da concatenare al risultato. |
 
 ## Vedi anche
 

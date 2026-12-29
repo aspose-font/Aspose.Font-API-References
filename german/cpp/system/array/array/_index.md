@@ -24,7 +24,7 @@ System::Array<T>::Array()
 ## Array::Array(const std::array\<UnderlyingType, InitArraySize\>\&) constructor
 
 
-Konstruiert ein [Array](../)-Objekt und füllt es mit Werten aus dem angegebenen Array, das Elemente vom Typ **[UnderlyingType](../underlyingtype/)** enthält.
+Erstellt ein [Array](../)-Objekt und füllt es mit Werten aus dem angegebenen Array, das Elemente des Typs **[UnderlyingType](../underlyingtype/)** enthält.
 
 ```cpp
 template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, InitArraySize> &init)
@@ -33,11 +33,11 @@ template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, I
 
 | Parameter | Beschreibung |
 | --- | --- |
-| InitArraySize | Anzahl der Elemente des **init** Arrays. |
+| InitArraySize | Anzahl der Elemente des **init**-Arrays. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| init | const std::array\<UnderlyingType, InitArraySize\>\& | [Array](../) zum Kopieren in das zu konstruierende Array. |
+| init | const std::array\<UnderlyingType, InitArraySize\>\& | [Array](../) zum Kopieren in das zu erstellende Array. |
 
 ## Siehe auch
 
@@ -48,7 +48,7 @@ template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, I
 ## Array::Array(const std::vector\<Q\>\&) constructor
 
 
-Konstruiert ein [Array](../)-Objekt und füllt es mit Werten, die aus einem std::vector-Objekt kopiert wurden, dessen Werttyp derselbe ist wie **T**, aber sich von **[UnderlyingType](../underlyingtype/)** unterscheidet.
+Erstellt ein [Array](../)-Objekt und füllt es mit Werten, die aus einem std::vector-Objekt kopiert wurden, dessen Werttyp derselbe wie **T** ist, aber sich von **[UnderlyingType](../underlyingtype/)** unterscheidet.
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &value)
@@ -90,7 +90,7 @@ System::Array<T>::Array(const vector_t &assgn)
 ## Array::Array(int, const T\&) constructor
 
 
-Füllkonstruktor.
+Füllender Konstruktor.
 
 ```cpp
 System::Array<T>::Array(int count, const T &init=T())
@@ -99,7 +99,7 @@ System::Array<T>::Array(int count, const T &init=T())
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| count | int | Initiale Größe des Arrays |
+| Anzahl | int | Anfangsgröße des Arrays |
 | init | const T\& | Der Anfangswert, mit dem das Array gefüllt wird |
 
 ## Siehe auch
@@ -110,7 +110,7 @@ System::Array<T>::Array(int count, const T &init=T())
 ## Array::Array(int, const T) constructor
 
 
-Füllkonstruktor.
+Füllender Konstruktor.
 
 ```cpp
 System::Array<T>::Array(int count, const T inits[])
@@ -119,8 +119,8 @@ System::Array<T>::Array(int count, const T inits[])
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| count | int | Initiale Größe des Arrays |
-| initialisiert | const T | Werte, mit denen das Array gefüllt wird |
+| Anzahl | int | Anfangsgröße des Arrays |
+| inits | const T | Werte, mit denen das Array gefüllt wird |
 
 ## Siehe auch
 
@@ -130,7 +130,7 @@ System::Array<T>::Array(int count, const T inits[])
 ## Array::Array(std::initializer_list\<bool\>, int) constructor
 
 
-Konstruiert ein [Array](../)-Objekt und füllt es mit Werten aus der angegebenen Initialisierungsliste, die Elemente vom Typ bool enthält.
+Erstellt ein [Array](../)-Objekt und füllt es mit Werten aus der angegebenen Initialisierungsliste, die Elemente vom Typ bool enthält.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<bool> init, int=0)
@@ -149,7 +149,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 ## Array::Array(std::initializer_list\<UnderlyingType\>) constructor
 
 
-Konstruiert ein [Array](../)-Objekt und füllt es mit Werten aus der angegebenen Initialisierungsliste, die Elemente vom Typ **[UnderlyingType](../underlyingtype/)** enthält.
+Erstellt ein [Array](../)-Objekt und füllt es mit Werten aus der angegebenen Initialisierungsliste, die Elemente des Typs **[UnderlyingType](../underlyingtype/)** enthält.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
@@ -169,7 +169,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 ## Array::Array(std::vector\<Q\>\&&) constructor
 
 
-Konstruiert ein [Array](../)-Objekt und füllt es mit Werten, die aus einem std::vector-Objekt verschoben wurden, dessen Werttyp derselbe ist wie **T**, aber sich von **[UnderlyingType](../underlyingtype/)** unterscheidet.
+Erstellt ein [Array](../)-Objekt und füllt es mit Werten, die aus einem std::vector-Objekt verschoben wurden, dessen Werttyp derselbe wie **T** ist, aber sich von **[UnderlyingType](../underlyingtype/)** unterscheidet.
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
@@ -178,7 +178,7 @@ template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Q | Der Typ der Elemente des std::vector-Objekts, aus dem die Elemente verschoben werden sollen. |
+| Q | Der Typ der Elemente des std::vector-Objekts, aus dem die Elemente verschoben werden sollen |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -192,7 +192,7 @@ template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
 ## Array::Array(typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type, ValueType) constructor
 
 
-Füllkonstruktor.
+Füllender Konstruktor.
 
 ```cpp
 template<typename ValueType> System::Array<T>::Array(typename std::enable_if<std::is_arithmetic<T>::value &&std::is_arithmetic<ValueType>::value &&std::is_convertible<ValueType, T>::value, int>::type count, ValueType init)
@@ -205,7 +205,7 @@ template<typename ValueType> System::Array<T>::Array(typename std::enable_if<std
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| count | typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type | Initiale Größe des Arrays |
+| Anzahl | typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type | Anfangsgröße des Arrays |
 | init | ValueType | Der Anfangswert, mit dem das Array gefüllt wird |
 
 ## Siehe auch
@@ -217,7 +217,7 @@ template<typename ValueType> System::Array<T>::Array(typename std::enable_if<std
 ## Array::Array(vector_t\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::Array<T>::Array(vector_t &&value)
@@ -226,7 +226,7 @@ System::Array<T>::Array(vector_t &&value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | vector_t\&& | std::vector, dessen Elemente vom Array übernommen werden |
+| Wert | vector_t\&& | std::vector, Elemente, die vom Array bezogen werden |
 
 ## Siehe auch
 

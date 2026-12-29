@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::set_Name Methode"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_Name Methode. Setzt den Namen des Attributs in C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_Name Methode. Legt den Namen des Attributs in C++ fest."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml.schema/xmlschemaattribute/set_name/

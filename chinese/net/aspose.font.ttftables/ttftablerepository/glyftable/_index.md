@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.GlyfTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 glyf 表"
+description: "TtfTableRepository 属性。获取 glyf 表"
 type: docs
 weight: 60
 url: /zh/net/aspose.font.ttftables/ttftablerepository/glyftable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/glyftable/
 public TtfGlyfTable GlyfTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfGlyfTable](../../ttfglyftable/)
 * class [TtfTableRepository](../)

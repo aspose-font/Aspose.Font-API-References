@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/stackframe/getfilecolumnnumber/
 ## StackFrame::GetFileColumnNumber method
 
 
-Ruft die Spaltennummer ab.
+Liefert die Spaltennummer.
 
 ```cpp
 virtual int System::Diagnostics::StackFrame::GetFileColumnNumber()

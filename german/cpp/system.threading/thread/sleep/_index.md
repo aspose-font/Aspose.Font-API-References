@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::Sleep-Methode"
-linktitle: "Sleep"
+title: "System::Threading::Thread::Sleep method"
+linktitle: "Schlafen"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::Sleep-Methode. Stoppt den aktuellen Thread für den angegebenen Timeout in C++."
+description: "System::Threading::Thread::Sleep method. Stoppt den aktuellen Thread für die angegebene Zeitüberschreitung in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.threading/thread/sleep/

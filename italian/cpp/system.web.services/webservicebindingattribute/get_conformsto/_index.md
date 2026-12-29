@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_ConformsTo metodo"
+title: "metodo System::Web::Services::WebServiceBindingAttribute::get_ConformsTo"
 linktitle: "get_ConformsTo"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_ConformsTo metodo. Ottiene la specifica WSI in C++."
+description: "metodo System::Web::Services::WebServiceBindingAttribute::get_ConformsTo. Ottiene la specifica WSI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services/webservicebindingattribute/get_conformsto/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/webservicebindingattribute/get_conformsto/
 ## WebServiceBindingAttribute::get_ConformsTo method
 
 
-Restituisce la specifica WSI.
+Ottiene la specifica WSI.
 
 ```cpp
 System::SharedPtr<WsiProfiles> System::Web::Services::WebServiceBindingAttribute::get_ConformsTo()

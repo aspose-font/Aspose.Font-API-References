@@ -2,7 +2,7 @@
 title: "طريقة System::Net::FileWebRequest::GetResponse"
 linktitle: "GetResponse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FileWebRequest::GetResponse. تُرجِع استجابة الويب المرتبطة بطلب الويب الحالي في C++."
+description: "طريقة System::Net::FileWebRequest::GetResponse. تُرجع استجابة الويب المرتبطة بطلب الويب الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/filewebrequest/getresponse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/filewebrequest/getresponse/
 ## FileWebRequest::GetResponse method
 
 
-يعيد استجابة الويب المرتبطة بالطلب الويب الحالي.
+يعيد استجابة الويب المرتبطة بطلب الويب الحالي.
 
 ```cpp
 System::SharedPtr<WebResponse> System::Net::FileWebRequest::GetResponse() override
@@ -19,7 +19,7 @@ System::SharedPtr<WebResponse> System::Net::FileWebRequest::GetResponse() overri
 
 ### ReturnValue
 
-استجابة الويب المرتبطة بطلب الويب الحالي.
+استجابة الويب المرتبطة بالطلب الويب الحالي.
 
 ## انظر أيضًا
 

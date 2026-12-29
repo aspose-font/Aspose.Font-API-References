@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Region::Union"
+title: "System::Drawing::Region::Union méthode"
 linktitle: "Union"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Region::Union. Remplace la région représentée par l'objet actuel par le résultat de l'union de cette région et d'une région définie par le rectangle spécifié en C++."
+description: "System::Drawing::Region::Union méthode. Remplace la région représentée par l'objet actuel par le résultat de l'union de cette région et d'une région définie par le rectangle spécifié en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.drawing/region/union/
@@ -19,7 +19,7 @@ void System::Drawing::Region::Union(const Rectangle &rect)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rect | const Rectangle\& | Un rectangle qui définit une région pour unir cette région avec |
+| rect | const Rectangle\& | Un rectangle qui définit une région à unir avec cette région |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ void System::Drawing::Region::Union(const RectangleF &rect)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rect | const RectangleF\& | Un rectangle qui définit une région pour unir cette région avec |
+| rect | const RectangleF\& | Un rectangle qui définit une région à unir avec cette région |
 
 ## Voir aussi
 
@@ -59,7 +59,7 @@ void System::Drawing::Region::Union(const SharedPtr<Drawing2D::GraphicsPath> &pa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un chemin qui définit une région pour unir cette région avec |
+| chemin | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un chemin qui définit une région à unir avec cette région |
 
 ## Voir aussi
 
@@ -80,12 +80,11 @@ void System::Drawing::Region::Union(const SharedPtr<Region> &region)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| région | const SharedPtr\<Region\>\& | Une région pour unir cette région avec |
+| région | const SharedPtr\<Region\>\& | Une région avec laquelle unir cette région |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

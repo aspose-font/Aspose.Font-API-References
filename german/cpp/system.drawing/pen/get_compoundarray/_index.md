@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/get_compoundarray/
 ## Pen::get_CompoundArray method
 
 
-Gibt ein Array von Werten zurück, das einen zusammengesetzten Stift spezifiziert.
+Gibt ein Array von Werten zurück, das einen zusammengesetzten Stift definiert.
 
 ```cpp
 System::ArrayPtr<float> System::Drawing::Pen::get_CompoundArray() const

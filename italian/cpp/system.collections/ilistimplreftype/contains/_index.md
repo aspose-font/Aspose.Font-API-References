@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Contains method"
+title: "Metodo System::Collections::IListImplRefType::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplRefType::Contains method. Verifica se l'elemento è presente nella lista in C++."
+description: "Metodo System::Collections::IListImplRefType::Contains. Verifica se l'elemento è presente nella lista in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections/ilistimplreftype/contains/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/ilistimplreftype/contains/
 ## IListImplRefType::Contains method
 
 
-Verifica se l'elemento è presente nell'elenco.
+Verifica se l'elemento è presente nella lista.
 
 ```cpp
 virtual bool System::Collections::IListImplRefType<T>::Contains(SharedPtr<System::Object> item) const override

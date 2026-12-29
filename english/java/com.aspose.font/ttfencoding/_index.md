@@ -3,7 +3,7 @@ title: TtfEncoding
 second_title: Aspose.Font for Java API Reference
 description: Represents TTF Font encoding.
 type: docs
-weight: 92
+weight: 100
 url: /java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -21,7 +21,7 @@ Represents TTF Font encoding.
 | Method | Description |
 | --- | --- |
 | [decodeToGid(long unicode)](#decodeToGid-long-) | TTF Font's DecodeToGlyphId implementation finds unicode table and returns glyph id for unicode char. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametrized version allows to use specific CMap table (not unicode). |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametrized \_version allows to use specific CMap table (not unicode). |
 | [encode(long gid, long charCode)](#encode-long-long-) | Encodes the glyph. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
@@ -55,7 +55,7 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Parametrized version allows to use specific CMap table (not unicode).
+Parametrized \_version allows to use specific CMap table (not unicode).
 
 **Parameters:**
 | Parameter | Type | Description |

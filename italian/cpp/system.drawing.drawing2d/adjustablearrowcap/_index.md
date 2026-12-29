@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap class"
 linktitle: "AdjustableArrowCap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap class. Rappresenta un cappuccio di linea a forma di freccia regolabile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Drawing::Drawing2D::AdjustableArrowCap class. Rappresenta un cappuccio di linea a forma di freccia regolabile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.drawing2d/adjustablearrowcap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/adjustablearrowcap/
 ## AdjustableArrowCap class
 
 
-Rappresenta un cappuccio di linea a forma di freccia regolabile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un cappuccio di linea a forma di freccia regolabile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class AdjustableArrowCap : public System::Drawing::Drawing2D::CustomLineCap
@@ -20,7 +20,7 @@ class AdjustableArrowCap : public System::Drawing::Drawing2D::CustomLineCap
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AdjustableArrowCap](./adjustablearrowcap/)(float, float, bool) | Costruisce una nuova istanza di [AdjustableArrowCap](./) con la larghezza e l'altezza specificate. |
+| [AdjustableArrowCap](./adjustablearrowcap/)(float, float, bool) | Crea una nuova istanza di [AdjustableArrowCap](./) con la larghezza e l'altezza specificate. |
 | [get_Filled](./get_filled/)() const | Restituisce un valore che indica se la freccia rappresentata dall'oggetto corrente è riempita. |
 | [get_Height](./get_height/)() const | Restituisce l'altezza della freccia rappresentata dall'oggetto corrente. |
 | [get_MiddleInset](./get_middleinset/)() const | Imposta la distanza tra la linea e il cappuccio rappresentato dall'oggetto corrente. |

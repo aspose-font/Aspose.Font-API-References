@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Collections::Generic::BaseEnumerator"
+title: "System::Collections::Generic::BaseEnumerator classe"
 linktitle: "BaseEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::BaseEnumerator. Définition d’un énumérateur pour encapsuler les types de style STL afin d’une utilisation de style C#. Ne fait aucune assertion sur la structure du conteneur sauf l’existence d’un itérateur séquentiel. Utilise les fonctions begin() et end(). Les objets de cette classe doivent être alloués uniquement à l’aide de la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument en C++."
+description: "System::Collections::Generic::BaseEnumerator classe. Définition d'énumérateur pour encapsuler les types de style STL afin d'une utilisation de style C#. Ne fait aucune assertion sur la structure du conteneur sauf l'existence d'un itérateur séquentiel. Utilise les fonctions begin() et end(). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.generic/baseenumerator/
@@ -20,7 +20,7 @@ template<typename Container,typename Element>class BaseEnumerator : public Syste
 | Paramètre | Description |
 | --- | --- |
 | Conteneur | Type de conteneur de style STL. |
-| Élément | Type d'élément. |
+| Element | Type d'élément. |
 ## Méthodes
 
 | Méthode | Description |

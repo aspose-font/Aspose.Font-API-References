@@ -2,7 +2,7 @@
 title: "System::DateTime::GetDateComponents Methode"
 linktitle: "GetDateComponents"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::GetDateComponents Methode. Ruft Datumsteile ab. FÜR INTERNEN GEBRAUCH in C++."
+description: "System::DateTime::GetDateComponents Methode. Gibt Datumsteile zurück. FÜR INTERNEN GEBRAUCH in C++."
 type: docs
 weight: 2600
 url: /de/cpp/system/datetime/getdatecomponents/

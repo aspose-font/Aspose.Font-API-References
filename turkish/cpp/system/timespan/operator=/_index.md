@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::operator= yöntemi"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan::operator= yöntemi. Belirtilen TimeSpan nesnesi tarafından temsil edilen zaman aralığını C++'da mevcut TimeSpan nesnesine ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan::operator= yöntemi. Belirtilen TimeSpan nesnesi tarafından temsil edilen zaman aralığını mevcut TimeSpan nesnesine ayarlar (C++)."
 type: docs
 weight: 2900
 url: /tr/cpp/system/timespan/operator=/
@@ -23,7 +23,6 @@ Kendine bir referans
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

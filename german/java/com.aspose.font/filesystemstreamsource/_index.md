@@ -1,9 +1,9 @@
 ---
 title: "FileSystemStreamSource"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Stream-Quelle basierend auf dem Dateisystem dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Stream‑Quelle basierend auf dem Dateisystem dar."
 type: docs
-weight: 31
+weight: 32
 url: /de/java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**
@@ -12,21 +12,21 @@ java.lang.Object, [com.aspose.font.StreamSource](../../com.aspose.font/streamsou
 public class FileSystemStreamSource extends StreamSource
 ```
 
-Stellt eine Stream-Quelle basierend auf dem Dateisystem dar.
+Stellt eine Stream‑Quelle basierend auf dem Dateisystem dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | Initialisiert ein neues FileSystemStreamSource-Objekt. |
+| [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | Initialisiert ein neues FileSystemStreamSource‑Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
-| [deepClone()](#deepClone--) | Klont das FileSystemStreamSource-Objekt. |
+| [deepClone()](#deepClone--) | Klonen des FileSystemStreamSource‑Objekts. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFileName()](#getFileName--) | Liefert den Dateinamen. |
-| [getFontStream()](#getFontStream--) | Gibt den Font-Dateistream zurück. |
+| [getFontStream()](#getFontStream--) | Gibt den Font‑Dateistream zurück. |
 | [getOffset()](#getOffset--) | Liefert den Offset innerhalb der Quelle. |
 | [hashCode()](#hashCode--) |  |
 | [mustCloseAfterUse()](#mustCloseAfterUse--) | Die Erben können verhindern, dass der Stream geschlossen wird. |
@@ -44,7 +44,7 @@ public FileSystemStreamSource(String fileName)
 ```
 
 
-Initialisiert ein neues FileSystemStreamSource-Objekt.
+Initialisiert ein neues FileSystemStreamSource‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -57,10 +57,10 @@ public Object deepClone()
 ```
 
 
-Klont das FileSystemStreamSource-Objekt.
+Klonen des FileSystemStreamSource‑Objekts.
 
 **Returns:**
-java.lang.Object – Kopie des FileSystemStreamSource-Objekts.
+java.lang.Object – Kopie des FileSystemStreamSource‑Objekts.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -102,10 +102,10 @@ public InputStream getFontStream()
 ```
 
 
-Gibt den Font-Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen.
+Gibt den Font‑Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen.
 
 **Returns:**
-java.io.InputStream - Font-Dateistream.
+java.io.InputStream - Font‑Dateistream.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -115,7 +115,7 @@ public long getOffset()
 Liefert den Offset innerhalb der Quelle.
 
 **Returns:**
-long - Offset innerhalb der Quelle.
+long – Offset innerhalb der Quelle.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -132,10 +132,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Die Erben können verhindern, dass der Stream geschlossen wird. Gibt true zurück, wenn die StreamSource den Stream nach der Verwendung schließen möchte. Andernfalls wird false zurückgegeben.
+Die Erben können verhindern, dass der Stream geschlossen wird. Gibt true zurück, wenn die Stream-Quelle möchte, dass der Stream nach der Verwendung geschlossen wird. Andernfalls wird false zurückgegeben.
 
 **Returns:**
-boolean - true, wenn die StreamSource den Stream nach der Verwendung schließen möchte, sonst false.
+boolean – True, wenn die Stream-Quelle möchte, dass der Stream nach der Verwendung geschlossen wird, sonst false.
 ### notify() {#notify--}
 ```
 public final native void notify()

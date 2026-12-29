@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/persiancalendar/get_algorithmtype/
 ## PersianCalendar::get_AlgorithmType method
 
 
-Restituisce il tipo di algoritmo.
+Ottiene il tipo di algoritmo.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::PersianCalendar::get_AlgorithmType() const override

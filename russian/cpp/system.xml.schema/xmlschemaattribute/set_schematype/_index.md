@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaAttribute::set_SchemaType"
+title: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaType метод"
 linktitle: "set_SchemaType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaAttribute::set_SchemaType. Устанавливает тип атрибута как простой тип в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaType метод. Устанавливает тип атрибута в простой тип в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/set_schematype/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_SchemaType(const SharedPtr<Xml
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
 
 ## См. также
 

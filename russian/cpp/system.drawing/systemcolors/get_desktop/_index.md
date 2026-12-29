@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_desktop/
 ## SystemColors::get_Desktop method
 
 
-Возвращает объект [Color](../../color/) , который представляет цвет рабочего стола.
+Возвращает объект [Color](../../color/), который представляет цвет рабочего стола.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Desktop()

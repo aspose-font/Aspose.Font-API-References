@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude класс"
+title: "System::Xml::Schema::XmlSchemaInclude class"
 linktitle: "XmlSchemaInclude"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInclude класс. Представляет элемент include из XML Schema, как указано World Wide Web Consortium (W3C). Этот класс используется для включения объявлений и определений из внешней схемы. Включённые объявления и определения затем доступны для обработки в содержащей схеме в C++."
+description: "System::Xml::Schema::XmlSchemaInclude class. Представляет элемент include из XML Schema, определённый World Wide Web Consortium (W3C). Этот класс используется для включения объявлений и определений из внешней схемы. Включённые объявления и определения затем доступны для обработки в содержащей схеме в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.xml.schema/xmlschemainclude/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemainclude/
 ## XmlSchemaInclude class
 
 
-Представляет элемент **include** из XML [Schema](../), как указано World Wide [Web](../../system.web/) Consortium (W3C). Этот класс используется для включения объявлений и определений из внешней схемы. Включённые объявления и определения затем доступны для обработки в содержащей схеме.
+Представляет элемент **include** из XML [Schema](../), определённый World Wide [Web](../../system.web/) Consortium (W3C). Этот класс используется для включения объявлений и определений из внешней схемы. Включённые объявления и определения затем доступны для обработки в содержащей схеме.
 
 ```cpp
 class XmlSchemaInclude : public System::Xml::Schema::XmlSchemaExternal
@@ -25,14 +25,14 @@ class XmlSchemaInclude : public System::Xml::Schema::XmlSchemaExternal
 | [XmlSchemaInclude](./xmlschemainclude/)() | Инициализирует новый экземпляр класса [XmlSchemaInclude](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyph/get_leftsidebearingx/
 ## Glyph::get_LeftSidebearingX method
 
 
-Ottiene la coordinata x del margine laterale del glifo.
+Ottiene la coordinata x del side bearing del glifo.
 
 ```cpp
 double Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX()

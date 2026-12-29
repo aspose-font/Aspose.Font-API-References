@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_LocalName()=0
 
 ### ReturnValue
 
-Une [String](../../../system/string/) qui contient le nom local du nœud actuel, ou [String::Empty](../../../system/string/empty/) si le nœud actuel n'a pas de nom (par exemple, des nœuds de texte ou de commentaire).
+Une [String](../../../system/string/) qui contient le nom local du nœud actuel, ou [String::Empty](../../../system/string/empty/) si le nœud actuel n'a pas de nom (par exemple, des nœuds texte ou commentaire).
 
 ## Voir aussi
 

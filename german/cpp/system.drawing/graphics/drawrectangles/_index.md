@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawRectangles method"
+title: "System::Drawing::Graphics::DrawRectangles Methode"
 linktitle: "DrawRectangles"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawRectangles method. Zeichnet eine Reihe von Rechtecken mit dem angegebenen Stift in C++."
+description: "System::Drawing::Graphics::DrawRectangles Methode. Zeichnet eine Reihe von Rechtecken mit dem angegebenen Stift in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.drawing/graphics/drawrectangles/
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Rechtecke verwendet wird. |
-| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) von Rechtecken zum Zeichnen |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Rechtecke verwendet wird |
+| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) von zu zeichnenden Rechtecken |
 
 ## Siehe auch
 
@@ -43,8 +43,8 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Rechtecke verwendet wird. |
-| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) von Rechtecken zum Zeichnen |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Rechtecke verwendet wird |
+| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) von zu zeichnenden Rechtecken |
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "Metodo Fallback di System::Text::DecoderExceptionFallbackBuffer"
+title: "System::Text::DecoderExceptionFallbackBuffer::Fallback metodo"
 linktitle: "Fallback"
 second_title: "Aspose.Font per C++"
 description: "Metodo Fallback di System::Text::DecoderExceptionFallbackBuffer. Gestisce il fallimento della decodifica in C++."
@@ -24,7 +24,7 @@ virtual bool System::Text::DecoderExceptionFallbackBuffer::Fallback(ArrayPtr<uin
 
 ### ReturnValue
 
-Non restituisce mai realmente, lancia invece un'eccezione.
+Non restituisce mai realmente, lancia invece.
 
 ## Vedi anche
 

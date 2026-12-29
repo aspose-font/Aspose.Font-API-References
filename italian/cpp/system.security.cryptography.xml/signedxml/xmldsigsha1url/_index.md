@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA1Url campo"
+title: "campo System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA1Url"
 linktitle: "XmlDsigSHA1Url"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il campo XmlDsigSHA1Url della classe System::Security::Cryptography::Xml::SignedXml in C++."

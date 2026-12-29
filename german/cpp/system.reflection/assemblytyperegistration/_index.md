@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::AssemblyTypeRegistration-Klasse"
+title: "System::Reflection::AssemblyTypeRegistration Klasse"
 linktitle: "AssemblyTypeRegistration"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::AssemblyTypeRegistration-Klasse. Singleton zum Registrieren eines Typs in der ausführenden Assembly in C++."
+description: "System::Reflection::AssemblyTypeRegistration Klasse. Singleton zum Registrieren des Typs in der ausführenden Assembly in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.reflection/assemblytyperegistration/
@@ -19,7 +19,7 @@ template<typename T>class AssemblyTypeRegistration : public System::Reflection::
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ zum Registrieren. |
+| T | Zu registrierender Typ. |
 ## Methoden
 
 | Methode | Beschreibung |

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::LookupNamespace метод"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlNamespaceManager::LookupNamespace. Возвращает URI пространства имён для указанного префикса в C++."
+description: "System::Xml::XmlNamespaceManager::LookupNamespace метод. Возвращает URI пространства имён для указанного префикса в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml/xmlnamespacemanager/lookupnamespace/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::RemoveAll method"
+title: "System::Xml::XmlAttributeCollection::RemoveAll metodo"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttributeCollection::RemoveAll method. Rimuove tutti gli attributi dalla raccolta in C++."
+description: "System::Xml::XmlAttributeCollection::RemoveAll metodo. Rimuove tutti gli attributi dalla collezione in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmlattributecollection/removeall/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattributecollection/removeall/
 ## XmlAttributeCollection::RemoveAll method
 
 
-Rimuove tutti gli attributi dalla raccolta.
+Rimuove tutti gli attributi dalla collezione.
 
 ```cpp
 void System::Xml::XmlAttributeCollection::RemoveAll()

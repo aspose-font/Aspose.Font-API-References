@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebRequest::get_PrefixList"
+title: "System::Net::WebRequest::get_PrefixList طريقة"
 linktitle: "get_PrefixList"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::get_PrefixList. تسترجع قائمة البادئات في C++."
+description: "System::Net::WebRequest::get_PrefixList طريقة. يحصل على قائمة البادئات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/webrequest/get_prefixlist/

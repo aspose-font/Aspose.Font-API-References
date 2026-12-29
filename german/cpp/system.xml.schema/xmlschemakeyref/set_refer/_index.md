@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaKeyref::set_Refer Methode"
 linktitle: "set_Refer"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer Methode. Legt den Namen des Schlüssels fest, auf den diese Beschränkung in einem anderen einfachen oder komplexen Typ in C++ verweist."
+description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer Methode. Setzt den Namen des Schlüssels, auf den diese Beschränkung in einem anderen einfachen oder komplexen Typ in C++ verweist."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemakeyref/set_refer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemakeyref/set_refer/
 ## XmlSchemaKeyref::set_Refer method
 
 
-Legt den Namen des Schlüssels fest, auf den diese Beschränkung in einem anderen einfachen oder komplexen Typ verweist.
+Setzt den Namen des Schlüssels, auf den diese Einschränkung in einem anderen einfachen oder komplexen Typ verweist.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaKeyref::set_Refer(const SharedPtr<XmlQualifiedName> &value)

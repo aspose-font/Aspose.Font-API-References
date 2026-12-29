@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlDeclaration::set_Value"
+title: "System::Xml::XmlDeclaration::set_Value метод"
 linktitle: "set_Value"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDeclaration::set_Value. Устанавливает значение XmlDeclaration в C++."
+description: "System::Xml::XmlDeclaration::set_Value метод. Устанавливает значение XmlDeclaration в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmldeclaration/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlDeclaration::set_Value(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

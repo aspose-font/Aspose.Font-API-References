@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::Clone Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Bitmap::Clone-Methode. Erstellt eine Kopie des aktuellen Objekts in C++."
+description: "System::Drawing::Bitmap::Clone Methode. Erstellt eine Kopie des aktuellen Objekts in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/bitmap/clone/
@@ -31,7 +31,7 @@ Eine Kopie des aktuellen Objekts.
 ## Bitmap::Clone(Rectangle, Imaging::PixelFormat) method
 
 
-Erstellt ein [Bitmap](../)-Objekt, das eine Kopie eines Bereichs des vom aktuellen Objekt dargestellten Bitmap-Bildes darstellt.
+Erstellt ein [Bitmap](../)-Objekt, das eine Kopie eines Bereichs des vom aktuellen Objekt dargestellten Bitmap-Bildes repräsentiert.
 
 ```cpp
 SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelFormat format)
@@ -40,8 +40,8 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelF
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | Rechteck | Das Rechteck, das den zu kopierenden Bereich angibt |
-| format | Imaging::PixelFormat | Das Pixelformat für das neue [Bitmap](../) |
+| rect | Rectangle | Das Rechteck, das den zu kopierenden Bereich angibt |
+| format | Imaging::PixelFormat | Das Pixel-Format für das neue [Bitmap](../) |
 
 ### ReturnValue
 
@@ -50,7 +50,6 @@ Das erstellte [Bitmap](../)-Objekt
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [Rectangle](../../rectangle/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)
@@ -59,7 +58,7 @@ Das erstellte [Bitmap](../)-Objekt
 ## Bitmap::Clone(RectangleF, Imaging::PixelFormat) method
 
 
-Erstellt ein [Bitmap](../)-Objekt, das eine Kopie eines Bereichs des vom aktuellen Objekt dargestellten Bitmap-Bildes darstellt.
+Erstellt ein [Bitmap](../)-Objekt, das eine Kopie eines Bereichs des vom aktuellen Objekt dargestellten Bitmap-Bildes repräsentiert.
 
 ```cpp
 SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(RectangleF rect, Imaging::PixelFormat format)
@@ -69,7 +68,7 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(RectangleF rect, Imaging::Pixel
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rect | RectangleF | Das Rechteck, das den zu kopierenden Bereich angibt |
-| format | Imaging::PixelFormat | Das Pixelformat für das neue [Bitmap](../) |
+| format | Imaging::PixelFormat | Das Pixel-Format für das neue [Bitmap](../) |
 
 ### ReturnValue
 
@@ -78,7 +77,6 @@ Das erstellte [Bitmap](../)-Objekt
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [RectangleF](../../rectanglef/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

@@ -3,7 +3,7 @@ title: "StringIndexDataProvider"
 second_title: "Aspose.Font för Java API-referens"
 description: "Deklarerar funktionalitet för att komma åt CFF String INDEX-struktur."
 type: docs
-weight: 75
+weight: 83
 url: /sv/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -25,12 +25,12 @@ Deklarerar funktionalitet för att komma åt CFF String INDEX-struktur.
 
 | Metod | Beskrivning |
 | --- | --- |
-| [addString(String value)](#addString-java.lang.String-) | Lägger till sträng i CFF String INDEX-struktur. |
+| [addString(String value)](#addString-java.lang.String-) | Lägger till en sträng i CFF String INDEX-struktur. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | Hämtar/sätter sträng på det angivna indexet. |
 | [getClass()](#getClass--) |  |
 | [getCount()](#getCount--) | Antalet objekt i CFF INDEX-strukturen. |
-| [getRawBytes()](#getRawBytes--) | Hämtar alla byte i CFF INDEX-strukturen. |
+| [getRawBytes()](#getRawBytes--) | Hämtar alla byte i CFF INDEX‑strukturen. |
 | [getString(int index)](#getString-int-) | Hämtar sträng på det angivna indexet från CFF String INDEX-struktur. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -54,7 +54,7 @@ public abstract void addString(String value)
 ```
 
 
-Lägger till sträng i CFF String INDEX-struktur.
+Lägger till en sträng i CFF String INDEX-struktur.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -87,7 +87,7 @@ Hämtar/sätter sträng på det angivna indexet.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Index för sträng, index betyder ett ordinalt nummer i CFF INDEX-struktur, inte SID |
+| index | int | Index för sträng, index betyder ett ordinalnummer i CFF INDEX-strukturen, inte SID |
 
 **Returns:**
 java.lang.String - Sträng
@@ -117,10 +117,10 @@ public abstract byte[] getRawBytes()
 ```
 
 
-Hämtar alla byte i CFF INDEX-strukturen.
+Hämtar alla byte i CFF INDEX‑strukturen.
 
 **Returns:**
-byte[] - Byte i CFF INDEX-strukturen
+byte[] - Byte i CFF INDEX‑strukturen
 ### getString(int index) {#getString-int-}
 ```
 public abstract String getString(int index)
@@ -132,7 +132,7 @@ Hämtar sträng på det angivna indexet från CFF String INDEX-struktur.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Index för sträng, index betyder ett ordinalt nummer i CFF INDEX-struktur, inte SID |
+| index | int | Index för sträng, index betyder ordinalnummer i CFF INDEX-strukturen, inte SID |
 
 **Returns:**
 java.lang.String - Sträng
@@ -173,7 +173,7 @@ Tar bort sträng från CFF String Index-struktur på det angivna indexet.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Index för sträng, index betyder ett ordinalt nummer i CFF INDEX-struktur, inte SID |
+| index | int | Index för sträng, index betyder ett ordinalnummer i CFF INDEX-strukturen, inte SID |
 
 ### set(int index, String value) {#set-int-java.lang.String-}
 ```
@@ -201,7 +201,7 @@ Sätter sträng i CFF String Index-struktur på det angivna indexet.
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | värde | java.lang.String | Strängvärde |
-| index | int | Index för sträng, index betyder ett ordinalt nummer i CFF INDEX-struktur, inte SID |
+| index | int | Index för sträng, index betyder ordinalnummer i CFF INDEX-strukturen, inte SID |
 
 ### toString() {#toString--}
 ```

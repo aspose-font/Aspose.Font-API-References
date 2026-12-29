@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet méthode"
-linktitle: "obtenir_CharSet"
+linktitle: "get_CharSet"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet méthode. Information RTTI en C++."
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet méthode. Informations RTTI en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/mediatypeheadervalue/get_charset/

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::Abort Methode"
-linktitle: "Abort"
+linktitle: "Abbruch"
 second_title: "Aspose.Font für C++"
 description: "System::Net::HttpWebRequest::Abort Methode. Bricht die aktuelle Anforderung in C++ ab."
 type: docs

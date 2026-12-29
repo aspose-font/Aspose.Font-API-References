@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoding::GetCharCount"
+title: "System::Text::Encoding::GetCharCount méthode"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoding::GetCharCount. Obtient le nombre de caractères nécessaires pour décoder un tampon d'octets en C++."
+description: "System::Text::Encoding::GetCharCount méthode. Obtient le nombre de caractères nécessaires pour décoder un tampon d'octets en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.text/encoding/getcharcount/

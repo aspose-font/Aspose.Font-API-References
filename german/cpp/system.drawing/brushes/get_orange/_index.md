@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_orange/
 ## Brushes::get_Orange method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFA500 ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FFFFA500 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Orange()

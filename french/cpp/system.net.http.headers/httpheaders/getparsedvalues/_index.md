@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::GetParsedValues méthode"
-linktitle: "ObtenirValeursAnalysees"
+linktitle: "GetParsedValues"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetParsedValues méthode. Retourne les valeurs analysées pour le nom d'en-tête spécifié en C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetParsedValues méthode. Retourne les valeurs analysées pour le nom d'en‑tête spécifié en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net.http.headers/httpheaders/getparsedvalues/
@@ -19,16 +19,15 @@ System::SharedPtr<Object> System::Net::Http::Headers::HttpHeaders::GetParsedValu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 
 ### ReturnValue
 
-Valeurs d'en-tête analysées le cas échéant, sinon nullptr.
+Valeurs d'en‑tête analysées le cas échéant, sinon nullptr.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

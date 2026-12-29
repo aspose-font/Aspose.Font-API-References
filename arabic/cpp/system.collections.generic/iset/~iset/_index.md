@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::~ISet طريقة"
+title: "System::Collections::Generic::ISet::~ISet method"
 linktitle: "~ISet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ISet::~ISet طريقة. المُدمّر في C++."
+description: "System::Collections::Generic::ISet::~ISet method. المُدمّر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/iset/~iset/

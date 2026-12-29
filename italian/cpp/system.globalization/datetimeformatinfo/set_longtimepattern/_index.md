@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_LongTimePattern(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di formato. |
+| valore | const String\\& | Stringa di formato. |
 
 ## Vedi anche
 

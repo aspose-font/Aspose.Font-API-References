@@ -1,10 +1,10 @@
 ---
-title: "System::Predicate typedef"
+title: "typedef System::Predicate"
 linktitle: "Predicate"
 second_title: "Aspose.Font pour C++"
 description: "System::Predicate typedef. Représente un pointeur vers un prédicat - une entité invoquable qui accepte un seul argument et renvoie une valeur booléenne en C++."
 type: docs
-weight: 12600
+weight: 13900
 url: /fr/cpp/system/predicate/
 ---
 ## Predicate typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/predicate/
 Représente un pointeur vers un prédicat - une entité invoquable qui accepte un seul argument et renvoie une valeur booléenne.
 
 ```cpp
-using System::Predicate =  MulticastDelegate<bool(T)>
+using System::Predicate = MulticastDelegate<bool(T)>
 ```
 
 ## Remarques

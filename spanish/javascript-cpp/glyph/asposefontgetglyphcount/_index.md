@@ -7,7 +7,7 @@ url: /es/javascript-cpp/glyph/asposefontgetglyphcount/
 ---
 ## AsposeFontGetGlyphCount function
 
-_Obtener el recuento de glifos de la fuente._
+_Obtener recuento de glifos de la fuente._
 
 ```js
 function AsposeFontGetGlyphCount(
@@ -18,10 +18,10 @@ function AsposeFontGetGlyphCount(
 
 | Parámetro | Tipo | Descripción |
 | --------- | ---- | ----------- |
-| fileBlob | Objeto Blob | Contenido de la fuente de origen para convertir. |
+| fileBlob | Objeto Blob | Contenido de la fuente de origen para la conversión. |
 | fileName | string | Nombre de archivo. |
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |

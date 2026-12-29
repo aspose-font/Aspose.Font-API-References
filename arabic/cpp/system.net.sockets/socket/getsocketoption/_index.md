@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::Socket::GetSocketOption"
+title: "System::Net::Sockets::Socket::GetSocketOption طريقة"
 linktitle: "GetSocketOption"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::GetSocketOption. تُعيد القيمة التي تتطابق مع اسم الخيار المحدد في C++."
+description: "System::Net::Sockets::Socket::GetSocketOption طريقة. تُرجع القيمة التي تتطابق مع اسم الخيار المحدد في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.net.sockets/socket/getsocketoption/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/getsocketoption/
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName) method
 
 
-يرجع القيمة التي تتطابق مع اسم الخيار المحدد.
+يعيد القيمة التي تتطابق مع اسم الخيار المحدد.
 
 ```cpp
 System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName)
@@ -29,7 +29,6 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Class [Socket](../)
@@ -38,7 +37,7 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName, int32_t) method
 
 
-يرجع القيمة التي تتطابق مع اسم الخيار المحدد.
+يعيد القيمة التي تتطابق مع اسم الخيار المحدد.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName, int32_t optionLength)

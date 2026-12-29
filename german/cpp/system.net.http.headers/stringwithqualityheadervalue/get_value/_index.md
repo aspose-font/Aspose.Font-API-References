@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value-Methode"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value Methode"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value-Methode. RTTI-Informationen in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value Methode. RTTI-Informationen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/stringwithqualityheadervalue/get_value/

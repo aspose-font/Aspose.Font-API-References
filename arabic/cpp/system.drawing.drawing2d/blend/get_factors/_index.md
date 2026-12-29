@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::get_Factors method"
+title: "طريقة System::Drawing::Drawing2D::Blend::get_Factors"
 linktitle: "get_Factors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Blend::get_Factors method. يعيد مصفوفة عوامل المزج للمتدرج في C++."
+description: "طريقة System::Drawing::Drawing2D::Blend::get_Factors. تُرجع مصفوفة عوامل المزج للتدرج في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.drawing2d/blend/get_factors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/blend/get_factors/
 ## Blend::get_Factors method
 
 
-يرجع المصفوفة التي تحتوي على عوامل الدمج للمتدرج.
+يعيد المصفوفة الخاصة بعوامل الدمج للمتدرج.
 
 ```cpp
 ArrayPtr<float> System::Drawing::Drawing2D::Blend::get_Factors() const

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap::get_Count طريقة"
+title: "طريقة Aspose::Font::NameToCodeMap::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::NameToCodeMap::get_Count طريقة. يحصل على عدد أزواج الاسم-الرمز في الخريطة في C++."
+description: "طريقة Aspose::Font::NameToCodeMap::get_Count. يحصل على عدد أزواج الاسم-الرمز في الخريطة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/nametocodemap/get_count/

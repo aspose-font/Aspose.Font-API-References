@@ -1,10 +1,10 @@
 ---
-title: "System::Array::BinarySearch method"
+title: "Метод System::Array::BinarySearch"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font для C++"
-description: "System::Array::BinarySearch method. Выполняет бинарный поиск в отсортированном массиве в C++."
+description: "Метод System::Array::BinarySearch. Выполняет бинарный поиск в отсортированном массиве в C++."
 type: docs
-weight: 4600
+weight: 4800
 url: /ru/cpp/system/array/binarysearch/
 ---
 ## Array::BinarySearch(System::ArrayPtr\<T\>, const T\&) method
@@ -19,12 +19,12 @@ static int System::Array<T>::BinarySearch(System::ArrayPtr<T> arr, const T &item
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | Отсортированный массив для выполнения поиска |
-| элемент | const T\& | Элемент для поиска |
+| arr | System::ArrayPtr\<T\> | Отсортированный массив, в котором выполнять поиск |
+| item | const T\& | Элемент для поиска |
 
 ### ReturnValue
 
-Индекс найденного элемента, если он найден; в противном случае — отрицательное целое число, являющееся побитовым дополнением индекса следующего элемента, большего найденного, или, если большего элемента нет, побитовым дополнением количества элементов в массиве.
+[Index](../../index/) of the searched item if one is found, otherwise, a negative integer that is the bitwise complement of the index of the next item greater than searched item or, if there is no greater item, the bitwise complement of the number of elements in the array.
 
 ## См. также
 

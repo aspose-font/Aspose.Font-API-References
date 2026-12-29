@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::MoveToAttribute"
+title: "System::Xml::XmlReader::MoveToAttribute طريقة"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::MoveToAttribute. عند تجاوزها في فئة مشتقة، تنتقل إلى السمة ذات الفهرس المحدد في C++."
+description: "System::Xml::XmlReader::MoveToAttribute طريقة. عند تجاوزها في فئة مشتقة، تنتقل إلى السمة ذات الفهرس المحدد في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmlreader/movetoattribute/
@@ -38,7 +38,7 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 
@@ -62,8 +62,8 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name, String ns)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي للخاصية. |
-| ns | String | مسار URI للمساحة الاسمية للخاصية. |
+| name | سلسلة | الاسم المحلي للخاصية. |
+| ns | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 

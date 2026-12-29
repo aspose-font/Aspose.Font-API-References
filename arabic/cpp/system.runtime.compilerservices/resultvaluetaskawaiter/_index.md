@@ -4,7 +4,7 @@ linktitle: "ResultValueTaskAwaiter"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام الفئة System::Runtime::CompilerServices::ResultValueTaskAwaiter في C++."
 type: docs
-weight: 700
+weight: 800
 url: /ar/cpp/system.runtime.compilerservices/resultvaluetaskawaiter/
 ---
 ## ResultValueTaskAwaiter class
@@ -24,6 +24,11 @@ template<typename T>class ResultValueTaskAwaiter
 | [GetResult](./getresult/)() const |  |
 | [OnCompleted](./oncompleted/)(const Action<>\&) |  |
 | [ResultValueTaskAwaiter](./resultvaluetaskawaiter/)(Threading::Tasks::ResultValueTask\<T\>) |  |
+## الحقول
+
+| حقل | الوصف |
+| --- | --- |
+| [continueOnCapturedContext](./continueoncapturedcontext/) |  |
 ## انظر أيضًا
 
 * Namespace [System::Runtime::CompilerServices](../)

@@ -1,10 +1,10 @@
 ---
 title: "System::MakeYieldEnumerable yöntemi"
-linktitle: "MakeYieldEnumerable"
-second_title: "Aspose.Font için C++"
+linktitle: "YieldEnumerableOluştur"
+second_title: "Aspose.Font C++ için"
 description: "System::MakeYieldEnumerable yöntemi. C++'da bir yield işlevinden IEnumerable oluşturur."
 type: docs
-weight: 25400
+weight: 27400
 url: /tr/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method

@@ -20,10 +20,10 @@ enum class DialogResult
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | In esecuzione. |
+| Nessuno | 0 | In esecuzione. |
 | OK | 1 | Pulsante OK premuto. |
 | Annulla | 2 | Pulsante Annulla premuto. |
-| Abort | 3 | Pulsante Interrompi premuto. |
+| Interrompi | 3 | Pulsante Interrompi premuto. |
 | Riprova | 4 | Pulsante Riprova premuto. |
 | Ignora | 5 | Pulsante Ignora premuto. |
 | Sì | 6 | Pulsante Sì premuto. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::CloneNode طريقة"
+title: "طريقة System::Xml::XmlEntityReference::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntityReference::CloneNode طريقة. ينشئ نسخة مكررة من هذه العقدة في C++."
+description: "طريقة System::Xml::XmlEntityReference::CloneNode. تُنشئ نسخة مكررة من هذه العقدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlentityreference/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlEntityReference::CloneNode(bool deep) overrid
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| deep | bool | **true** لتكرار استنساخ الشجرة الفرعية تحت العقدة المحددة؛ **false** لاستنساخ العقدة نفسها فقط. بالنسبة لعقد [XmlEntityReference](../)، هذه الطريقة تُرجِع دائمًا عقدة إشارة كيان بدون أطفال. يتم تعيين نص الاستبدال عندما تُدرج العقدة في أصل. |
+| deep | bool | **true** لتكرار استنساخ الشجرة الفرعية تحت العقدة المحددة؛ **false** لاستنساخ العقدة نفسها فقط. بالنسبة لعقد [XmlEntityReference](../)، تُرجع هذه الطريقة دائمًا عقدة إشارة كيان بدون أطفال. يتم تعيين نص الاستبدال عندما تُدرج العقدة في أصل. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "حقل Aspose::Font::AssemblyConstants::Platform"
 linktitle: "المنصة"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل Platform في فئة Aspose::Font::AssemblyConstants في C++."
+description: "كيفية استخدام حقل Platform من الفئة Aspose::Font::AssemblyConstants في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/assemblyconstants/platform/

@@ -24,12 +24,12 @@ template<typename Elem,typename Traits>class BasicSystemIStreamWrapper : public 
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) | Создаёт новый экземпляр [BasicSystemIStreamWrapper](./). |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(const BasicSystemIStreamWrapper\&) | Конструктор копирования. Удалён. |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(BasicSystemIStreamWrapper\&&) | Конструктор перемещения. |
-| [operator=](./operator=/)(const BasicSystemIStreamWrapper\&) | Оператор копирующего присваивания. Удалён. |
+| [operator=](./operator=/)(const BasicSystemIStreamWrapper\&) | Оператор присваивания копированием. Удалён. |
 | [operator=](./operator=/)(BasicSystemIStreamWrapper\&&) | Оператор перемещающего присваивания. |
 | [swap](./swap/)(BasicSystemIStreamWrapper\&) | Вызов swap *this и **right**, если они не равны. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [char_type](./char_type/) |  |
 | [Mybase](./mybase/) |  |

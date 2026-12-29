@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::ThisPtr typedef"
 linktitle: "ThisPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::ThisPtr typedef. Tipo puntatore in C++."
+description: "typedef System::Collections::Generic::BaseSet::ThisPtr. Tipo di puntatore in C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /it/cpp/system.collections.generic/baseset/thisptr/
 ---
 ## ThisPtr typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/baseset/thisptr/
 Tipo puntatore.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Vedi anche

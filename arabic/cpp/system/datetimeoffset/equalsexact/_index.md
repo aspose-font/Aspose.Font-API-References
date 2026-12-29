@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::EqualsExact طريقة"
 linktitle: "EqualsExact"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::EqualsExact طريقة. يتحقق مما إذا كان كائِبان من DateTimeOffset يمثلان نفس نقطة الزمن ولهما نفس الإزاحة في C++."
+description: "طريقة System::DateTimeOffset::EqualsExact. تتحقق مما إذا كان كائنان من DateTimeOffset يمثلان نفس نقطة الزمن ولديهما نفس الإزاحة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system/datetimeoffset/equalsexact/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/equalsexact/
 ## DateTimeOffset::EqualsExact(const DateTimeOffset\&) const method
 
 
-يتحقق مما إذا كان كائِبان من [DateTimeOffset](../) يمثلان نفس نقطة الزمن ولهما نفس الإزاحة.
+يتحقق مما إذا كان كائنان من [DateTimeOffset](../) يمثلان نفس نقطة الزمن ولديهما نفس الإزاحة.
 
 ```cpp
 bool System::DateTimeOffset::EqualsExact(const DateTimeOffset &other) const
@@ -23,18 +23,17 @@ bool System::DateTimeOffset::EqualsExact(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي مساويًا تمامًا لـ **other**، وإلا - خطأ.
+صحيح إذا كان الكائن الحالي يساوي تمامًا **other**، وإلا - خطأ.
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::EqualsExact(const SharedPtr\<Object\>\&) const method
 
 
-يتحقق مما إذا كان كائِبان من [DateTimeOffset](../) يمثلان نفس نقطة الزمن ولهما نفس الإزاحة.
+يتحقق مما إذا كان كائنان من [DateTimeOffset](../) يمثلان نفس نقطة الزمن ولديهما نفس الإزاحة.
 
 ```cpp
 bool System::DateTimeOffset::EqualsExact(const SharedPtr<Object> &obj) const
@@ -47,7 +46,7 @@ bool System::DateTimeOffset::EqualsExact(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي مساويًا تمامًا لـ **obj**، وإلا - خطأ.
+صحيح إذا كان الكائن الحالي يساوي تمامًا **obj**، وإلا - خطأ.
 
 ## انظر أيضًا
 

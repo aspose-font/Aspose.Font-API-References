@@ -24,7 +24,7 @@ int32_t System::Net::CookieContainer::get_MaxCookieSize()
 
 
 
-Новый cookie будет усечён, если его размер превысит максимальный размер cookie.
+Новый cookie будет обрезан, когда его размер превысит максимальный размер cookie.
 
 ## См. также
 

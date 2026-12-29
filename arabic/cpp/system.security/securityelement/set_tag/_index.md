@@ -2,7 +2,7 @@
 title: "طريقة System::Security::SecurityElement::set_Tag"
 linktitle: "set_Tag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::set_Tag. تعيين اسم العلامة في C++."
+description: "طريقة System::Security::SecurityElement::set_Tag. تُعيّن اسم العلامة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security/securityelement/set_tag/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/set_tag/
 ## SecurityElement::set_Tag method
 
 
-يضبط اسم العلامة.
+يضبط اسم الوسم.
 
 ```cpp
 void System::Security::SecurityElement::set_Tag(const String &value)
@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Tag(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | اسم العلامة. |
+| القيمة | const String\& | اسم العلامة. |
 
 ## انظر أيضًا
 

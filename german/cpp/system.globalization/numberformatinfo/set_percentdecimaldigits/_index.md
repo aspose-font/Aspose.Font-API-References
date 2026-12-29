@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits-Methode"
+title: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits Methode"
 linktitle: "set_PercentDecimalDigits"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits-Methode. Legt die Anzahl der Dezimalstellen für Prozentwerte in C++ fest."
+description: "System::Globalization::NumberFormatInfo::set_PercentDecimalDigits Methode. Legt die Anzahl der Dezimalstellen in Prozentwerten in C++ fest."
 type: docs
 weight: 5000
 url: /de/cpp/system.globalization/numberformatinfo/set_percentdecimaldigits/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_percentdecimaldigits/
 ## NumberFormatInfo::set_PercentDecimalDigits method
 
 
-Legt die Anzahl der Dezimalstellen für Prozentwerte fest.
+Legt die Anzahl der Dezimalstellen in Prozentwerten fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentDecimalDigits(int value)

@@ -1,12 +1,31 @@
 ---
-title: "Метод System::Collections::Generic::IEnumerable::LINQ_Min"
+title: "System::Collections::Generic::IEnumerable::LINQ_Min метод"
 linktitle: "LINQ_Min"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод LINQ_Min класса System::Collections::Generic::IEnumerable в C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Min метод. Возвращает минимальный элемент последовательности в C++."
 type: docs
-weight: 2100
+weight: 2300
 url: /ru/cpp/system.collections.generic/ienumerable/linq_min/
 ---
+## IEnumerable::LINQ_Min() method
+
+
+Возвращает минимальный элемент последовательности.
+
+```cpp
+Source System::Collections::Generic::IEnumerable<Source>::LINQ_Min()
+```
+
+
+### ReturnValue
+
+Минимальное значение в последовательности.
+
+## См. также
+
+* Class [IEnumerable](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
 ## IEnumerable::LINQ_Min(const Func\<Source, ResultType\>\&) method
 
 

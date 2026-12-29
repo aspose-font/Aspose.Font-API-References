@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext метод"
+title: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext"
 linktitle: "get_USMaxContext"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext метод. Получает значение USMaxContext в C++."

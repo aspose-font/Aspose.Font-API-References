@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::CopyTo metodo"
+title: "Metodo System::Windows::Forms::Control::ControlCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Control::ControlCollection::CopyTo metodo. Copia il contenuto della collezione negli elementi di un array esistente in C++."
+description: "Metodo System::Windows::Forms::Control::ControlCollection::CopyTo. Copia il contenuto della collezione negli elementi di un array esistente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.windows.forms/control/controlcollection/copyto/
@@ -10,7 +10,7 @@ url: /it/cpp/system.windows.forms/control/controlcollection/copyto/
 ## ControlCollection::CopyTo method
 
 
-Copia il contenuto della collezione negli elementi dell'array esistenti.
+Copia il contenuto della collezione negli elementi esistenti dell'array.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::CopyTo(System::ArrayPtr<System::SharedPtr<Control>> array, int arrayIndex) override

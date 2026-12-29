@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_NumberNegativePattern-Methode"
+title: "System::Globalization::NumberFormatInfo::set_NumberNegativePattern Methode"
 linktitle: "set_NumberNegativePattern"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_NumberNegativePattern-Methode. Legt das negative Zahlenformat in C++ fest."
+description: "System::Globalization::NumberFormatInfo::set_NumberNegativePattern Methode. Legt das Zahlen‑Negativmuster in C++ fest."
 type: docs
 weight: 4900
 url: /de/cpp/system.globalization/numberformatinfo/set_numbernegativepattern/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberNegativePattern(int valu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int | Index des Musters im Array {"(n)", "-n", "- n", "n-", "n -"}, wobei "n" die Zahl und "-" das Minuszeichen ist. |
+| value | int | [Index](../../../system/index/) des Musters im Array {"(n)", "-n", "- n", "n-", "n -"}, wobei "n" eine Zahl ist und "-" ein Minuszeichen ist. |
 
 ## Siehe auch
 

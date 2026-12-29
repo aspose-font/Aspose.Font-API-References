@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writeenddocument/
 ## XmlWriter::WriteEndDocument method
 
 
-Quando sovrascritto in una classe derivata, chiude tutti gli elementi o gli attributi aperti e riporta lo scrittore allo stato Start.
+Quando sovrascritto in una classe derivata, chiude tutti gli elementi o gli attributi aperti e riporta il writer allo stato Start.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndDocument()=0

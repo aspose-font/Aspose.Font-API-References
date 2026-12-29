@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::ToUpperInvariant"
+title: "System::Char::ToUpperInvariant method"
 linktitle: "ToUpperInvariant"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::ToUpperInvariant. Преобразует указанный символ в верхний регистр в C++."
+description: "System::Char::ToUpperInvariant method. Преобразует указанный символ в верхний регистр в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system/char/toupperinvariant/

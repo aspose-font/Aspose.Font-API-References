@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::MoveToAttribute méthode"
+title: "Méthode System::Xml::XmlNodeReader::MoveToAttribute"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::MoveToAttribute méthode. Déplace vers l'attribut avec l'index spécifié en C++."
+description: "Méthode System::Xml::XmlNodeReader::MoveToAttribute. Se déplace vers l'attribut avec l'index spécifié en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.xml/xmlnodereader/movetoattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodereader/movetoattribute/
 ## XmlNodeReader::MoveToAttribute(int32_t) method
 
 
-Se déplace vers l'attribut avec l'index spécifié.
+Se déplace vers l'attribut à l'index spécifié.
 
 ```cpp
 void System::Xml::XmlNodeReader::MoveToAttribute(int32_t attributeIndex) override
@@ -38,7 +38,7 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'attribut. |
+| nom | Chaîne | Le nom qualifié de l'attribut. |
 
 ### ReturnValue
 
@@ -62,8 +62,8 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceUR
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
+| nom | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 

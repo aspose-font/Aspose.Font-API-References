@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::IsSeparator"
+title: "System::Char::IsSeparator method"
 linktitle: "IsSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::IsSeparator méthode. Détermine si le caractère spécifié est classé comme caractère séparateur en C++."
+description: "System::Char::IsSeparator method. Détermine si le caractère spécifié est classé comme caractère séparateur en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/char/isseparator/
@@ -23,7 +23,7 @@ static bool System::Char::IsSeparator(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est un caractère séparateur, sinon - false
+Vrai si le caractère spécifié est un caractère séparateur, sinon - faux
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsSeparator(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un caractère séparateur, sinon - false
+Vrai si le caractère à l'indice spécifié est un caractère séparateur, sinon - faux
 
 ## Voir aussi
 

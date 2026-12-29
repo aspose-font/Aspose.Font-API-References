@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::Enumerator Klasse"
+title: "System::Collections::Generic::_ValueCollection::Enumerator-Klasse"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::Enumerator Klasse. Enumerator zum Durchlaufen von Werten in C++."
+description: "System::Collections::Generic::_ValueCollection::Enumerator-Klasse. Enumerator zum Durchlaufen von Werten in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.generic/_valuecollection/enumerator/
@@ -20,8 +20,8 @@ class Enumerator : public System::Collections::Generic::BaseEnumerator<Dict::map
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Enumerator](./enumerator/)(const typename Dict::Ptr\&) | Erstellt einen Wertenumerator für das angegebene Wörterbuch. |
-| [get_Current](./get_current/)() const override | Gibt den aktuellen Wert zurück. |
+| [Enumerator](./enumerator/)(const typename Dict::Ptr\&) | Erstellt einen Werte-Enumerator für das angegebene Wörterbuch. |
+| [get_Current](./get_current/)() const override | Liefert den aktuellen Wert. |
 ## Siehe auch
 
 * Class [BaseEnumerator](../../baseenumerator/)

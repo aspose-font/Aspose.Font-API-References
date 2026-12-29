@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf طريقة"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf طريقة. يرجع فهرس المجموعة المقابل لـ XmlSchemaObject المحدد في C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf طريقة. يُعيد فهرس المجموعة المقابل لـ XmlSchemaObject المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/indexof/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/indexof/
 ## XmlSchemaObjectCollection::IndexOf method
 
 
-يرجع فهرس المجموعة المقابل لـ [XmlSchemaObject](../../xmlschemaobject/).
+يُعيد فهرس المجموعة المقابل لـ [XmlSchemaObject](../../xmlschemaobject/).
 
 ```cpp
 int32_t System::Xml::Schema::XmlSchemaObjectCollection::IndexOf(const SharedPtr<XmlSchemaObject> &item)
@@ -19,11 +19,11 @@ int32_t System::Xml::Schema::XmlSchemaObjectCollection::IndexOf(const SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/) الذي تريد إرجاع فهرسه. |
+| item | const SharedPtr\<XmlSchemaObject\>\& | الـ [XmlSchemaObject](../../xmlschemaobject/) الذي تريد إرجاع فهرسه. |
 
 ### ReturnValue
 
-الفهرس المقابل لـ [XmlSchemaObject](../../xmlschemaobject/).
+الفهرس المقابل لـ [XmlSchemaObject](../../xmlschemaobject/) المحدد.
 
 ## انظر أيضًا
 

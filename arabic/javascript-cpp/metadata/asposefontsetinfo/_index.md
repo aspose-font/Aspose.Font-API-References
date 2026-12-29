@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontSetInfo"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "تعيين المعلومات (metadata) إلى ملف Font-file."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "تعيين معلومات (بيانات وصفية) في ملف الخط."
 type: docs
 url: /ar/javascript-cpp/metadata/asposefontsetinfo/
 ---
 ## AsposeFontSetInfo function
 
-_ضع المعلومات (البيانات الوصفية) في ملف خط._
+_إعداد المعلومات (البيانات الوصفية) في ملف خط._
 
 ```js
 function AsposeFontSetInfo(
@@ -25,11 +25,11 @@ function AsposeFontSetInfo(
 | --------- | ---- | ----------- |
 | fileBlob | كائن Blob | محتوى الخط المصدر للتحويل. |
 | fileName | string | اسم الملف. |
-| nameId | TtfNameTableNameId | معرف الاسم، فئة السلسلة المنطقية، محدد بواسطة تعداد [`NameId`](../../enumerations/ttfnametablenameid/). |
-|  | platformId | TtfNameTablePlatformId | معرف المنصة |
-| platformSpecificId | int | معرف الترميز الخاص بالمنصة. يرجى استخدام قيمة من أحد هذه التعدادات - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). التعداد الذي يجب استخدامه يُحدَّد حسب السياق (*platformId* parameter) |
-| languageId | int | معرف اللغة. يرجى استخدام قيمة من تعداد [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) أو تعداد [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) حسب السياق، المحدد بواسطة معلمة *platformId*. |
-|  | text | string | بيانات السلسلة الفعلية |
+| nameId | TtfNameTableNameId | معرف الاسم، فئة السلسلة المنطقية، محدد بواسطة تعداد [`NameId`](../../enumerations/ttfnametablenameid/) |
+|  | `platformId` | `TtfNameTablePlatformId` | معرف الترميز الخاص بالمنصة. يرجى استخدام قيمة من أحد هذه التعدادات - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). يتم تحديد أي تعداد يُستخدم بناءً على السياق (*platformId* parameter) |
+| platformSpecificId | int | معرف اللغة. يرجى استخدام قيمة من تعداد [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) أو تعداد [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/). يعتمد ذلك على السياق، المحدد بواسطة *platformId* parameter. |
+| languageId | int | `text` |
+|  | بيانات السلسلة الفعلية | string | `fileNameResult` |
 
 ### قيمة الإرجاع
 
@@ -38,7 +38,7 @@ function AsposeFontSetInfo(
 | ----- | ----------- |
 |  | errorCode | رمز الخطأ (0 لا خطأ) |
 |  | errorText | نص الخطأ ("" لا خطأ) |
-|  | fileNameResult | اسم ملف النتيجة |
+|  | اسم ملف النتيجة | انظر أيضًا |
 
 ### أمثلة
 
@@ -91,7 +91,7 @@ function AsposeFontSetInfo(
   }
 ```
 
-### انظر أيضًا
+### AsposeFontGetInfo
 
 * enum [TtfNameTableNameId](../../enumerations/ttfnametablenameid/)
 * enum [TtfNameTablePlatformId](../../enumerations/ttfnametableplatformid/)

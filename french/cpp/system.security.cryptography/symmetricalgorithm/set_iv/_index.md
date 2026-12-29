@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_IV méthode"
-linktitle: "définir_IV"
+title: "Méthode System::Security::Cryptography::SymmetricAlgorithm::set_IV"
+linktitle: "set_IV"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_IV méthode. Définit la valeur initiale de l'opération cryptographique en C++."
+description: "Méthode System::Security::Cryptography::SymmetricAlgorithm::set_IV. Définit la valeur initiale de l'opération cryptographique en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.security.cryptography/symmetricalgorithm/set_iv/

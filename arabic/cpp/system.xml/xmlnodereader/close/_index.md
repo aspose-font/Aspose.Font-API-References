@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodereader/close/
 ## XmlNodeReader::Close method
 
 
-تُغيّر [XmlNodeReader::get_ReadState](../get_readstate/) إلى [ReadState::Closed](../../readstate/).
+يُغيّر [XmlNodeReader::get_ReadState](../get_readstate/) إلى [ReadState::Closed](../../readstate/).
 
 ```cpp
 void System::Xml::XmlNodeReader::Close() override

@@ -1,8 +1,8 @@
 ---
-title: "метод Aspose::Font::TtfTables::TtfHheaTable::get_LineGap"
+title: "Aspose::Font::TtfTables::TtfHheaTable::get_LineGap метод"
 linktitle: "get_LineGap"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_LineGap method. Получает lineGap в C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_LineGap метод. Получает lineGap в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_linegap/

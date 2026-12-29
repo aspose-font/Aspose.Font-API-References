@@ -1,6 +1,6 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::Add method"
-linktitle: "Add"
+title: "Метод System::Collections::CollectionBase::ListImpl::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::CollectionBase::ListImpl::Add method. Добавляет элемент в конец коллекции в C++."
 type: docs
@@ -19,7 +19,7 @@ int32_t System::Collections::CollectionBase<T>::ListImpl::Add(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Элемент, который будет добавлен в конец коллекции. |
+| value | const T\& | Элемент, который будет добавлен в конец коллекции. |
 
 ### ReturnValue
 

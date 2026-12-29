@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToUInt32 metodo"
+title: "Metodo ToUInt32 di System::Runtime::Serialization::IFormatterConverter"
 linktitle: "ToUInt32"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToUInt32 metodo. Converte un valore in un uint32_t in C++."
+description: "Metodo ToUInt32 di System::Runtime::Serialization::IFormatterConverter. Converte un valore in un uint32_t in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.runtime.serialization/iformatterconverter/touint32/
@@ -28,7 +28,6 @@ Il valore convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebresponse/getresponsestream/
 ## FileWebResponse::GetResponseStream method
 
 
-Gibt den Antwort-Stream zurück.
+Gibt den Antwort‑Stream zurück.
 
 ```cpp
 System::SharedPtr<IO::Stream> System::Net::FileWebResponse::GetResponseStream() override

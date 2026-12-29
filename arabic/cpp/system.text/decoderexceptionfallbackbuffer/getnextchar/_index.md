@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderExceptionFallbackBuffer::GetNextChar طريقة"
+title: "طريقة System::Text::DecoderExceptionFallbackBuffer::GetNextChar"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderExceptionFallbackBuffer::GetNextChar طريقة. يحصل على الحرف المتاح التالي في C++."
+description: "طريقة System::Text::DecoderExceptionFallbackBuffer::GetNextChar. يحصل على الحرف المتاح التالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/decoderexceptionfallbackbuffer/getnextchar/
@@ -19,7 +19,7 @@ virtual char_t System::Text::DecoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-دائمًا يُعيد قيمة نائب لأنه لا يتم تخزين أي شيء فعليًا.
+دائمًا يُعيد قيمة نائب لأن لا شيء مخزن فعليًا.
 
 ## انظر أيضًا
 

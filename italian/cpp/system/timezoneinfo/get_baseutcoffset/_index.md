@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_BaseUtcOffset metodo"
+title: "Metodo System::TimeZoneInfo::get_BaseUtcOffset"
 linktitle: "get_BaseUtcOffset"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::get_BaseUtcOffset metodo. Restituisce un'istanza di TimeSpan che rappresenta un intervallo di tempo tra l'ora standard del fuso orario corrente e l'ora UTC in C++."
+description: "Metodo System::TimeZoneInfo::get_BaseUtcOffset. Restituisce un'istanza di TimeSpan che rappresenta un intervallo di tempo tra l'ora standard del fuso orario corrente e l'ora UTC in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/timezoneinfo/get_baseutcoffset/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::get_Position metodo"
 linktitle: "get_Position"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CryptoStream::get_Position metodo. Ottiene la posizione corrente nel flusso. Non supportato in C++."
+description: "System::Security::Cryptography::CryptoStream::get_Position metodo. Ottiene la posizione corrente nello stream. Non supportato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.security.cryptography/cryptostream/get_position/

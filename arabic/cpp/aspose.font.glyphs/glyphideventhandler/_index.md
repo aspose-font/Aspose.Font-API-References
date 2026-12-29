@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdEventHandler typedef"
+title: "تعريف نوع Aspose::Font::Glyphs::GlyphIdEventHandler"
 linktitle: "GlyphIdEventHandler"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع Aspose::Font::Glyphs::GlyphIdEventHandler typedef في C++."
+description: "كيفية استخدام تعريف نوع Aspose::Font::Glyphs::GlyphIdEventHandler في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.glyphs/glyphideventhandler/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphideventhandler/
 
 
 ```cpp
-using Aspose::Font::Glyphs::GlyphIdEventHandler =  System::MulticastDelegate<void(System::SharedPtr<System::Object>, System::SharedPtr<Aspose::Font::Glyphs::GlyphIdEventArgs>)>
+using Aspose::Font::Glyphs::GlyphIdEventHandler = System::MulticastDelegate<void(const System::SharedPtr<System::Object>&, const System::SharedPtr<Aspose::Font::Glyphs::GlyphIdEventArgs>&)>
 ```
 
 ## انظر أيضًا

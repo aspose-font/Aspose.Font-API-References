@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobject/set_linenumber/
 ## XmlSchemaObject::set_LineNumber method
 
 
-Setzt die Zeilennummer in der Datei, auf die das **schema**-Element verweist.
+Setzt die Zeilennummer in der Datei, auf die das **schema**‑Element verweist.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObject::set_LineNumber(int32_t value)

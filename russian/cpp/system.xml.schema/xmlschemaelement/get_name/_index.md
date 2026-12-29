@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaElement::get_Name()
 
 ### ReturnValue
 
-Имя элемента. По умолчанию — [String::Empty](../../../system/string/empty/).
+Имя элемента. Значение по умолчанию — [String::Empty](../../../system/string/empty/).
 
 ## См. также
 

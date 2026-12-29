@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::get_IsEmpty method"
+title: "System::Xml::XmlElement::get_IsEmpty метод"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::get_IsEmpty method. Возвращает формат тега элемента в C++."
+description: "System::Xml::XmlElement::get_IsEmpty метод. Возвращает формат тега элемента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlelement/get_isempty/

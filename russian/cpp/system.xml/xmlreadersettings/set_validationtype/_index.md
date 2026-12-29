@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_ValidationType(System::Xml::ValidationT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::ValidationType | Значение для установки. |
+| value | System::Xml::ValidationType | Значение для установки. |
 
 ## См. также
 

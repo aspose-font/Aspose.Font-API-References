@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::WriteContentTo метод"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlAttribute::WriteContentTo метод. Сохраняет все дочерние узлы в указанный XmlWriter в C++."
+description: "System::Xml::XmlAttribute::WriteContentTo метод. Сохраняет всех дочерних узлов в указанный XmlWriter в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.xml/xmlattribute/writecontentto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattribute/writecontentto/
 ## XmlAttribute::WriteContentTo method
 
 
-Сохраняет всех дочерних узлов в указанный [XmlWriter](../../xmlwriter/).
+Сохраняет все дочерние элементы узла в указанный [XmlWriter](../../xmlwriter/).
 
 ```cpp
 void System::Xml::XmlAttribute::WriteContentTo(const SharedPtr<XmlWriter> &w) override
@@ -19,7 +19,7 @@ void System::Xml::XmlAttribute::WriteContentTo(const SharedPtr<XmlWriter> &w) ov
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

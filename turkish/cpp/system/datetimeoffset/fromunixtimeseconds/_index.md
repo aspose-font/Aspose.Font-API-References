@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::FromUnixTimeSeconds yöntemi"
+title: "System::DateTimeOffset::FromUnixTimeSeconds metodu"
 linktitle: "FromUnixTimeSeconds"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::FromUnixTimeSeconds yöntemi. Unix zamanını C++'ta DateTimeOffset nesnesine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::FromUnixTimeSeconds metodu. Unix zamanını DateTimeOffset nesnesine C++'ta dönüştürür."
 type: docs
 weight: 5200
 url: /tr/cpp/system/datetimeoffset/fromunixtimeseconds/
@@ -19,7 +19,7 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeSeconds(int64_t second
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| saniyeler | int64_t | Unix zamanı (1970-01-01 tarihinden itibaren geçen saniye sayısı). |
+| saniye | int64_t | Unix zamanı (1970-01-01 tarihinden itibaren geçen saniye sayısı). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Sıfır ofsetli tarih ve saat.
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

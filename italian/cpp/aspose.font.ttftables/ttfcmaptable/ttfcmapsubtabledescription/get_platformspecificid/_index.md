@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId metodo"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId metodo. Restituisce l'ID di codifica specifico della piattaforma in C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId metodo. Ottiene l'ID di codifica specifico della piattaforma in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_platformspecificid/

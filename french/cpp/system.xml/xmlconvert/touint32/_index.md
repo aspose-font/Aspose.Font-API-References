@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToUInt32 méthode"
-linktitle: "VersUInt32"
+title: "Méthode System::Xml::XmlConvert::ToUInt32"
+linktitle: "ToUInt32"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::ToUInt32 méthode. Convertit la String en un équivalent UInt32 en C++."
+description: "Méthode System::Xml::XmlConvert::ToUInt32. Convertit le String en un équivalent UInt32 en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml/xmlconvert/touint32/

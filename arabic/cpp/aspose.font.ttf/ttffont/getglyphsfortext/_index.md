@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText طريقة"
 linktitle: "GetGlyphsForText"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText طريقة. احصل على تمثيل الحروف للنص في C++."
+description: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText طريقة. احصل على تمثيل الرموز للنص في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/aspose.font.ttf/ttffont/getglyphsfortext/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.ttf/ttffont/getglyphsfortext/
 ## TtfFont::GetGlyphsForText method
 
 
-احصل على تمثيل الرموز للنص.
+احصل على تمثيل الحروف للنص.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | System::String | نص الإدخال. |
+| نص | const System::String\& | نص الإدخال. |
 
 ### ReturnValue
 

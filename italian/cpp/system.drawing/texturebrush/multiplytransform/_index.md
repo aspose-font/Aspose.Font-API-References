@@ -19,7 +19,7 @@ void System::Drawing::TextureBrush::MultiplyTransform(const SharedPtr<Drawing2D:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrice | const SharedPtr\<Drawing2D::Matrix\>\& | La matrice con cui la matrice di trasformazione dell'oggetto corrente viene moltiplicata |
+| matrice | const SharedPtr\<Drawing2D::Matrix\>\& | La matrice con cui la matrice di trasformazione dell'oggetto corrente è moltiplicata |
 | ordine | Drawing2D::MatrixOrder | Specifica l'ordine dell'operazione |
 
 ## Vedi anche

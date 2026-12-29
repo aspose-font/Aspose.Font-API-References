@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_ismailnewsdisplay/
 ## Encoding::get_IsMailNewsDisplay method
 
 
-Проверяет, можно ли использовать кодировку в почтовом клиенте для отображения содержимого.
+Проверяет, может ли кодировка использоваться в почтовом клиенте для отображения содержимого.
 
 ```cpp
 virtual bool System::Text::Encoding::get_IsMailNewsDisplay()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlProcessingInstruction::get_Data"
+title: "System::Xml::XmlProcessingInstruction::get_Data طريقة"
 linktitle: "get_Data"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlProcessingInstruction::get_Data. تُرجع محتوى تعليمات المعالجة، مستثنياً الهدف في C++."
+description: "System::Xml::XmlProcessingInstruction::get_Data طريقة. تُرجع محتوى تعليمات المعالجة، باستثناء الهدف في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlprocessinginstruction/get_data/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlprocessinginstruction/get_data/
 ## XmlProcessingInstruction::get_Data method
 
 
-يعيد محتوى التعليمة المعالجة، مستثنياً الهدف.
+يعيد محتوى تعليمة المعالجة، مستثنياً الهدف.
 
 ```cpp
 String System::Xml::XmlProcessingInstruction::get_Data()
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Data()
 
 ### ReturnValue
 
-محتوى تعليمات المعالجة، مستثنياً الهدف.
+محتوى تعليمات المعالجة، باستثناء الهدف.
 
 ## انظر أيضًا
 

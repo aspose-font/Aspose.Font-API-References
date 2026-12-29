@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::ValueTuple::Item"
-linktitle: "Item"
+linktitle: "Elemento"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::ValueTuple::Item. Ottiene il riferimento al valore del componente dell'oggetto ValueTuple in C++."
 type: docs
@@ -19,10 +19,11 @@ template<std::size_t> std::tuple_element_t<Index, tuple_t> & System::ValueTuple<
 
 | Parametro | Descrizione |
 | --- | --- |
-| Indice | Il numero di elementi che la classe dovrebbe restituire. |
+| Index | Il numero di elementi che la classe dovrebbe restituire. |
 
 ## Vedi anche
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,10 +39,11 @@ template<std::size_t> const std::tuple_element_t<Index, tuple_t> & System::Value
 
 | Parametro | Descrizione |
 | --- | --- |
-| Indice | Il numero di elementi che la classe dovrebbe restituire. |
+| Index | Il numero di elementi che la classe dovrebbe restituire. |
 
 ## Vedi anche
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

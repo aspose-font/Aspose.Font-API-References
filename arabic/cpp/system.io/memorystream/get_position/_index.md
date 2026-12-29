@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_Position طريقة"
+title: "طريقة System::IO::MemoryStream::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::get_Position طريقة. تُرجِع الموضع الحالي للدفق في C++."
+description: "طريقة System::IO::MemoryStream::get_Position. تُرجع الموقع الحالي للتدفق في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/memorystream/get_position/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoX509Data::get_SubjectNames Methode"
 linktitle: "get_SubjectNames"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die get_SubjectNames‑Methode der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++."
+description: "Wie man die get_SubjectNames Methode der System::Security::Cryptography::Xml::KeyInfoX509Data Klasse in C++ verwendet."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography.xml/keyinfox509data/get_subjectnames/

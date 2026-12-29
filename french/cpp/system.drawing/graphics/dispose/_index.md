@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Dispose méthode"
+title: "Méthode System::Drawing::Graphics::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::Dispose méthode. Libère toutes les ressources du système d'exploitation acquises par l'objet actuel en C++."
+description: "Méthode System::Drawing::Graphics::Dispose. Libère toutes les ressources du système d'exploitation acquises par l'objet actuel en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/graphics/dispose/

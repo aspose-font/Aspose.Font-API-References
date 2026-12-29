@@ -16,9 +16,9 @@ public object Clone()
 
 ### 返回值
 
-一个新对象，是此实例的副本。
+一个该实例的副本对象。
 
-### 另见
+### 另请参阅
 
 * class [CurveTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

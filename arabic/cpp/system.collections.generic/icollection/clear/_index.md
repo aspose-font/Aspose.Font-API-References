@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::ICollection::Clear"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::Clear method. يحذف جميع العناصر من المجموعة في C++."
+description: "طريقة System::Collections::Generic::ICollection::Clear. تحذف جميع العناصر من المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/icollection/clear/

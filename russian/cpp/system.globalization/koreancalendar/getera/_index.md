@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/koreancalendar/getera/
 ## KoreanCalendar::GetEra method
 
 
-Получает эпоху для указанной точки во времени.
+Возвращает эпоху для указанного момента времени.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetEra(DateTime time) const override

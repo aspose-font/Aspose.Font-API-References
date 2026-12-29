@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListWrapper::CreateIListWrapper метод"
+title: "Метод System::Collections::IListWrapper::CreateIListWrapper"
 linktitle: "CreateIListWrapper"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListWrapper::CreateIListWrapper метод. Создает объект, который работает с оригинальной коллекцией через необобщённый интерфейс в C++."
+description: "Метод System::Collections::IListWrapper::CreateIListWrapper. Создаёт объект, работающий с оригинальной коллекцией через негeneric-интерфейс в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/ilistwrapper/createilistwrapper/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/ilistwrapper/createilistwrapper/
 ## IListWrapper::CreateIListWrapper method
 
 
-Создаёт объект, работающий с оригинальной коллекцией через не обобщённый интерфейс.
+Создает объект, работающий с оригинальной коллекцией через не обобщенный интерфейс.
 
 ```cpp
 virtual SmartPtr<System::Collections::IList> System::Collections::IListWrapper::CreateIListWrapper()

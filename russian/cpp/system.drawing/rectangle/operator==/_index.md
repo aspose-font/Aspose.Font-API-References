@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::operator== method"
+title: "System::Drawing::Rectangle::operator== метод"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::operator== method. Всегда возвращает false в C++."
+description: "System::Drawing::Rectangle::operator== метод. Всегда возвращает false в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing/rectangle/operator==/

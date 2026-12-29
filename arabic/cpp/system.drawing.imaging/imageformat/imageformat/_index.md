@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::ImageFormat constructor"
+title: "منشئ System::Drawing::Imaging::ImageFormat::ImageFormat"
 linktitle: "ImageFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageFormat::ImageFormat constructor. يُنشئ مثيلًا من فئة ImageFormat التي تمثل تنسيق صورة مرتبط بالمعرف العالمي المحدد (GUID) في C++."
+description: "منشئ System::Drawing::Imaging::ImageFormat::ImageFormat. يُنشئ نسخة من فئة ImageFormat التي تمثل تنسيق صورة مرتبط بالمعرف العالمي (GUID) المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/imageformat/imageformat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imageformat/imageformat/
 ## ImageFormat::ImageFormat constructor
 
 
-يُنشئ مثيلًا من فئة [ImageFormat](../) التي تمثل تنسيق صورة مرتبط بالمعرف العالمي المحدد (GUID).
+يُنشئ نسخة من فئة [ImageFormat](../) التي تمثل تنسيق صورة مرتبط بالمعرف العالمي (GUID) المحدد.
 
 ```cpp
 System::Drawing::Imaging::ImageFormat::ImageFormat(const System::Guid &guid)
@@ -19,7 +19,7 @@ System::Drawing::Imaging::ImageFormat::ImageFormat(const System::Guid &guid)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف GUID | const System::Guid\& | معرف GUID الذي يحدد تنسيق الصورة |
+| guid | const System::Guid\& | المعرف العالمي (GUID) الذي يحدد تنسيق الصورة |
 
 ## انظر أيضًا
 

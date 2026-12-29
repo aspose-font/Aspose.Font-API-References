@@ -19,6 +19,6 @@ Gibt PlatformId an.
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 |  | Unicode | `0` | Unicode |
-|  | Macintosh | `1` | Macintosh Script Manager-Code. |
-|  | ISO | `2` | Apple-Spezifikation: (reserviert; nicht verwenden) MS-Spezifikation: ISO-Codierung. Hinweis: Die Plattform-ID 2 (ISO) wurde mit der OpenType-Spezifikation v1.3 veraltet. Sie sollte ISO/IEC 10646 darstellen, im Gegensatz zu Unicode; beide Standards haben identische Zeichenkodierungszuweisungen. |
-|  | Microsoft | `3` | Microsoft-Codierung. |
+|  | Macintosh | `1` | Macintosh Script Manager‑Code. |
+|  | ISO | `2` | Apple‑Spezifikation: (reserviert; nicht verwenden) MS‑Spezifikation: ISO‑Kodierung. Hinweis: Die Plattform‑ID 2 (ISO) wurde mit der OpenType‑Spezifikation v1.3 als veraltet markiert. Sie sollte ISO/IEC 10646 darstellen, im Gegensatz zu Unicode; beide Standards haben identische Zeichenkodierungszuweisungen. |
+|  | Microsoft | `3` | Microsoft‑Kodierung. |

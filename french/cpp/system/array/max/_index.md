@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Max méthode"
+title: "Méthode System::Array::Max"
 linktitle: "Max"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Max méthode. Trouve l'élément le plus grand du tableau en utilisant operator<() pour comparer les éléments en C++."
+description: "Méthode System::Array::Max. Trouve le plus grand élément du tableau en utilisant operator<() pour comparer les éléments en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system/array/max/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/array/max/
 ## Array::Max method
 
 
-Trouve l'élément le plus grand du tableau en utilisant [operator<()](../../operator_/) pour comparer les éléments.
+Trouve le plus grand élément du tableau en utilisant [operator<()](../../operator_/) pour comparer les éléments.
 
 ```cpp
 UnderlyingType System::Array<T>::Max() const
@@ -19,7 +19,7 @@ UnderlyingType System::Array<T>::Max() const
 
 ### ReturnValue
 
-Une copie de l'élément le plus grand du tableau.
+Une copie du plus grand élément du tableau.
 
 ## Voir aussi
 

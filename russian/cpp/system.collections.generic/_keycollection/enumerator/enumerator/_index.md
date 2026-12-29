@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator конструктор"
-linktitle: "Перечислитель"
+title: "Конструктор System::Collections::Generic::_KeyCollection::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator конструктор. Создает перечислитель ключей для указанного словаря в C++."
+description: "Конструктор System::Collections::Generic::_KeyCollection::Enumerator::Enumerator. Создаёт перечислитель ключей для указанного словаря в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/_keycollection/enumerator/enumerator/

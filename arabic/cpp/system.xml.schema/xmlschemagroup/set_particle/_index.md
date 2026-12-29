@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaGroup::set_Particle"
+title: "System::Xml::Schema::XmlSchemaGroup::set_Particle method"
 linktitle: "set_Particle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaGroup::set_Particle. تُعيّن إحدى فئات XmlSchemaChoice أو XmlSchemaAll أو XmlSchemaSequence في C++."
+description: "System::Xml::Schema::XmlSchemaGroup::set_Particle method. يضبط أحد أصناف XmlSchemaChoice أو XmlSchemaAll أو XmlSchemaSequence في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemagroup/set_particle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemagroup/set_particle/
 ## XmlSchemaGroup::set_Particle method
 
 
-تُعيّن إحدى فئات [XmlSchemaChoice](../../xmlschemachoice/)، [XmlSchemaAll](../../xmlschemaall/)، أو [XmlSchemaSequence](../../xmlschemasequence/).
+يضبط أحد أصناف [XmlSchemaChoice](../../xmlschemachoice/)، [XmlSchemaAll](../../xmlschemaall/)، أو [XmlSchemaSequence](../../xmlschemasequence/).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaGroup::set_Particle(const SharedPtr<XmlSchemaGroupBase> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaGroup::set_Particle(const SharedPtr<XmlSchema
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaGroupBase\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaGroupBase\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

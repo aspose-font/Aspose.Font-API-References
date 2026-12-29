@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction classe"
-linktitle: "RestrictionDeContenuSimpleXmlSchema"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction class"
+linktitle: "XmlSchemaSimpleContentRestriction"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction classe. Représente l'élément de restriction pour le contenu simple du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par restriction. De telles dérivations peuvent être utilisées pour restreindre l'intervalle de valeurs de l'élément à un sous-ensemble des valeurs spécifiées dans le type simple hérité en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction class. Représente l'élément de restriction pour le contenu simple du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par restriction. De telles dérivations peuvent être utilisées pour restreindre l'étendue des valeurs de l'élément à un sous-ensemble des valeurs spécifiées dans le type simple hérité en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/
 ## XmlSchemaSimpleContentRestriction class
 
 
-Représente l'élément **restriction** pour le contenu simple du XML [Schema](../) tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par restriction. De telles dérivations peuvent être utilisées pour restreindre l'intervalle de valeurs de l'élément à un sous-ensemble des valeurs spécifiées dans le type simple hérité.
+Représente l'élément **restriction** pour le contenu simple du XML [Schema](../) tel que spécifié par le consortium World Wide [Web](../../system.web/) (W3C). Cette classe peut être utilisée pour dériver des types simples par restriction. De telles dérivations peuvent être utilisées pour restreindre l'étendue des valeurs de l'élément à un sous-ensemble des valeurs spécifiées dans le type simple hérité.
 
 ```cpp
 class XmlSchemaSimpleContentRestriction : public System::Xml::Schema::XmlSchemaContent
@@ -38,7 +38,7 @@ class XmlSchemaSimpleContentRestriction : public System::Xml::Schema::XmlSchemaC
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

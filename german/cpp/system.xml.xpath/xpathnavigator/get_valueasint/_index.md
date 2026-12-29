@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_ValueAsInt Methode"
+title: "System::Xml::XPath::XPathNavigator::get_ValueAsInt-Methode"
 linktitle: "get_ValueAsInt"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XPath::XPathNavigator::get_ValueAsInt-Methode. Gibt den Wert des aktuellen Knotens als Int32 in C++ zurück."

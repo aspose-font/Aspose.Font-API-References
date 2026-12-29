@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobyt
 ## RNGCryptoServiceProvider::GetNonZeroBytes(ArrayPtr\<uint8_t\>) method
 
 
-Füllt vorhandene Array-Elemente mit zufälligen Nicht‑Null‑Bytes.
+Füllt vorhandene Array-Elemente mit zufälligen, nicht‑null Bytes.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(ArrayPtr<uint8_t> bytes) override
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(A
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | ArrayPtr\<uint8_t\> | Byte-Array zum Füllen. |
+| Bytes | ArrayPtr\<uint8_t\> | Byte-Array zum Befüllen. |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(A
 ## RNGCryptoServiceProvider::GetNonZeroBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-Füllt vorhandene Array‑View-Elemente mit zufälligen Nicht‑Null‑Bytes.
+Füllt vorhandene Array‑View-Elemente mit zufälligen, nicht‑null Bytes.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(System::Details::ArrayView<uint8_t> bytes) override
@@ -39,7 +39,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | System::Details::ArrayView\<uint8_t\> | Byte-Array-Ansicht zum Füllen. |
+| Bytes | System::Details::ArrayView\<uint8_t\> | Byte-Array-Ansicht zum Befüllen. |
 
 ## Siehe auch
 

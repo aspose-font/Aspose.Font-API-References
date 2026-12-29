@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/screen/rectangle_/get_x/
 ## Rectangle_::get_X method
 
 
-يحصل على الموضع الأيسر.
+يحصل على موضع اليسار.
 
 ```cpp
 int System::Windows::Forms::Screen::Rectangle_::get_X() const

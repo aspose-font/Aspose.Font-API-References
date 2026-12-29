@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger"
+title: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger metodo"
 linktitle: "GetFontCharactersMerger"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger. Ottiene un'istanza della classe FontCharactersMerger in C++."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger metodo. Ottiene l'istanza della classe FontCharactersMerger in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
@@ -13,19 +13,19 @@ url: /it/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
 Ottiene un'istanza della classe [FontCharactersMerger](../).
 
 ```cpp
-System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(System::SharedPtr<Font> primaryFont, System::SharedPtr<Font> secondaryFont, FontType outType)
+System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(const System::SharedPtr<Font> &primaryFont, const System::SharedPtr<Font> &secondaryFont, FontType outType)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| primaryFont | System::SharedPtr\<Font\> | Font principale da cui prendere i glifi |
-| secondaryFont | System::SharedPtr\<Font\> | Font secondario da cui prendere i glifi |
+| primaryFont | const System::SharedPtr\<Font\>\& | Font primario da cui prendere i glifi |
+| secondaryFont | const System::SharedPtr\<Font\>\& | Font secondario da cui prendere i glifi |
 | outType | FontType | Il formato del font unito in output. |
 
 ### ReturnValue
 
-Interfaccia di fusione dei font o null se non è stato trovato un fuso appropriato per il formato del font di input.
+Interfaccia di fusione dei font o null se non viene trovato alcun fuso appropriato per il formato del font di input
 
 ## Vedi anche
 

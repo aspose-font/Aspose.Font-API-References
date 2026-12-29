@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaattribute/set_form/
 ## XmlSchemaAttribute::set_Form method
 
 
-Устанавливает форму атрибута.
+Устанавливает форму для атрибута.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAttribute::set_Form(XmlSchemaForm value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_Form(XmlSchemaForm value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaForm | Значение для установки. |
+| value | XmlSchemaForm | Значение для установки. |
 
 ## См. также
 

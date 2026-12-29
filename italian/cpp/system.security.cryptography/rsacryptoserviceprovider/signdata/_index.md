@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::SignData metodo"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::SignData method"
 linktitle: "SignData"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::SignData metodo. Calcola la firma del valore di input specificato in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::SignData method. Calcola la firma del valore di input specificato in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/signdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) da cui leggere i dati di input. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) per leggere i dati di input da. |
 | halg | const SharedPtr\<Object\>\& | Algoritmo di hash da utilizzare. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,7 +45,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) da cui leggere i dati di input. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) per leggere i dati di input da. |
 | offset | int32_t | Indice di inizio della porzione del buffer di input. |
 | count | int32_t | Dimensione della porzione del buffer di input. |
 | halg | const SharedPtr\<Object\>\& | Algoritmo di hash da utilizzare. |
@@ -59,7 +58,6 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -87,7 +85,6 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

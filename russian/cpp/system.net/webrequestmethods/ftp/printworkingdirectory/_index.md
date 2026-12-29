@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory поле"
 linktitle: "PrintWorkingDirectory"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory поле. Строковое представление метода ''PWD'' протокола FTP в C++."
+description: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory поле. Строковое представление метода ''PWD'' FTP в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net/webrequestmethods/ftp/printworkingdirectory/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/printworkingdirectory/
 ## PrintWorkingDirectory field
 
 
-Строковое представление метода 'PWD' для FTP.
+Строковое представление метода 'PWD' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory

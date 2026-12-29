@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::CookieCollection::InternalAdd"
+title: "System::Net::CookieCollection::InternalAdd méthode"
 linktitle: "InternalAdd"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::CookieCollection::InternalAdd. Ajoute le cookie spécifié à la collection en C++."
+description: "System::Net::CookieCollection::InternalAdd méthode. Ajoute le cookie spécifié à la collection en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net/cookiecollection/internaladd/

@@ -1,19 +1,19 @@
 ---
-title: "System::ExceptionPtr تعريف نوع"
+title: "System::ExceptionPtr typedef"
 linktitle: "ExceptionPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::ExceptionPtr تعريف نوع. اسم مستعار للنوع يستخدمه أغلفة الاستثناءات في C++."
+description: "System::ExceptionPtr typedef. اسم مستعار للنوع يُستخدم بواسطة أغطية الاستثناءات في C++."
 type: docs
-weight: 11700
+weight: 12900
 url: /ar/cpp/system/exceptionptr/
 ---
 ## ExceptionPtr typedef
 
 
-اسم نوع يُستخدم بواسطة أغلفة الاستثناءات.
+اسم نوع مستعار يستخدمه أغلفة الاستثناءات.
 
 ```cpp
-using System::ExceptionPtr =  System::SmartPtr<Details_Exception>
+using System::ExceptionPtr = System::SmartPtr<Details_Exception>
 ```
 
 ## انظر أيضًا

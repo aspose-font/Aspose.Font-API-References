@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsProperSupersetOf Methode"
+title: "System::Collections::Generic::ISet::IsProperSupersetOf-Methode"
 linktitle: "IsProperSupersetOf"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet::IsProperSupersetOf Methode. Prüft, ob das aktuelle Set eine strenge Obermenge des anderen Containers in C++ ist."
+description: "System::Collections::Generic::ISet::IsProperSupersetOf-Methode. Prüft, ob die aktuelle Menge eine strenge Obermenge des anderen Containers in C++ ist."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/iset/ispropersupersetof/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ISet<T>::IsProperSupersetOf(IEnumerab
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | IEnumerablePtr | Teilmenge, gegen die geprüft wird. |
+| anderes | IEnumerablePtr | Teilmenge, gegen die geprüft wird. |
 
 ### ReturnValue
 
-Wahr, wenn alle Elemente in **other** im Set vorhanden sind und das Set mehr Elemente als **other** enthält, sonst falsch.
+Wahr, wenn alle Elemente in **other** in der Menge vorhanden sind und die Menge mehr Elemente als **other** enthält, sonst falsch.
 
 ## Siehe auch
 

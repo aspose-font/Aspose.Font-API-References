@@ -1,9 +1,9 @@
 ---
 title: "MacPlatformSpecificId"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Macintosh 平台的 PlatformSpecificId 枚举。"
 type: docs
-weight: 140
+weight: 151
 url: /zh/java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**
@@ -17,39 +17,39 @@ public enum MacPlatformSpecificId extends Enum<MacPlatformSpecificId>
 
 | 字段 | 描述 |
 | --- | --- |
-| [Arabic](#Arabic) | 阿拉伯平台特定值。 |
-| [Armenian](#Armenian) | 亚美尼亚平台特定值。 |
-| [Bengali](#Bengali) | 孟加拉平台特定值。 |
-| [Burmese](#Burmese) | 缅甸平台特定值。 |
+| [Arabic](#Arabic) | 阿拉伯语平台特定值。 |
+| [Armenian](#Armenian) | 亚美尼亚语平台特定值。 |
+| [Bengali](#Bengali) | 孟加拉语平台特定值。 |
+| [Burmese](#Burmese) | 缅甸语平台特定值。 |
 | [Devanagari](#Devanagari) | 天城文平台特定值。 |
-| [Geez](#Geez) | 吉兹平台特定值。 |
-| [Georgian](#Georgian) | 格鲁吉亚平台特定值。 |
-| [Greek](#Greek) | 希腊平台特定值。 |
-| [Gujarati](#Gujarati) | 古吉拉特平台特定值。 |
-| [Gurmukhi](#Gurmukhi) | 古鲁穆奇平台特定值。 |
-| [Hebrew](#Hebrew) | 希伯来平台特定值。 |
+| [Geez](#Geez) | 吉兹文平台特定值。 |
+| [Georgian](#Georgian) | 格鲁吉亚语平台特定值。 |
+| [Greek](#Greek) | 希腊语平台特定值。 |
+| [Gujarati](#Gujarati) | 古吉拉特语平台特定值。 |
+| [Gurmukhi](#Gurmukhi) | 古木基文平台特定值。 |
+| [Hebrew](#Hebrew) | 希伯来语平台特定值。 |
 | [Japanese](#Japanese) | 日语平台特定值。 |
-| [Kannada](#Kannada) | 卡纳达平台特定值。 |
-| [Khmer](#Khmer) | 高棉平台特定值。 |
+| [Kannada](#Kannada) | 卡纳达语平台特定值。 |
+| [Khmer](#Khmer) | 高棉语平台特定值。 |
 | [Korean](#Korean) | 韩语平台特定值。 |
-| [Laotian](#Laotian) | 老挝平台特定值。 |
-| [Malayalam](#Malayalam) | 马拉雅拉姆平台特定值。 |
+| [Laotian](#Laotian) | 老挝语平台特定值。 |
+| [Malayalam](#Malayalam) | 马拉雅拉姆语平台特定值。 |
 | [Mongolian](#Mongolian) | 蒙古平台特定值。 |
 | [Oriya](#Oriya) | 奥里亚平台特定值。 |
 | [RSymbol](#RSymbol) | RSymbol 平台特定值。 |
 | [Roman](#Roman) | 罗马平台特定值。 |
 | [Russian](#Russian) | 俄语平台特定值。 |
 | [Simplified_Chinese](#Simplified-Chinese) | 简体中文平台特定值。 |
-| [Sindhi](#Sindhi) | Sindhi 平台特定值。 |
-| [Sinhalese](#Sinhalese) | Sinhalese 平台特定值。 |
-| [Slavic](#Slavic) | Slavic 平台特定值。 |
-| [Tamil](#Tamil) | Tamil 平台特定值。 |
-| [Telugu](#Telugu) | Telugu 平台特定值。 |
-| [Thai](#Thai) | Thai 平台特定值。 |
-| [Tibetan](#Tibetan) | Tibetan 平台特定值。 |
+| [Sindhi](#Sindhi) | 信德语平台特定值。 |
+| [Sinhalese](#Sinhalese) | 僧伽罗语平台特定值。 |
+| [Slavic](#Slavic) | 斯拉夫平台特定值。 |
+| [Tamil](#Tamil) | 泰米尔语平台特定值。 |
+| [Telugu](#Telugu) | 泰卢固语平台特定值。 |
+| [Thai](#Thai) | 泰语平台特定值。 |
+| [Tibetan](#Tibetan) | 藏语平台特定值。 |
 | [Traditional_Chinese](#Traditional-Chinese) | 繁体中文平台特定值。 |
 | [Uninterpreted](#Uninterpreted) | 未解释的平台特定值。 |
-| [Vietnamese](#Vietnamese) | Vietnamese 平台特定值。 |
+| [Vietnamese](#Vietnamese) | 越南语平台特定值。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -77,7 +77,7 @@ public static final MacPlatformSpecificId Arabic
 ```
 
 
-阿拉伯平台特定值。
+阿拉伯语平台特定值。
 
 ### Armenian {#Armenian}
 ```
@@ -85,7 +85,7 @@ public static final MacPlatformSpecificId Armenian
 ```
 
 
-亚美尼亚平台特定值。
+亚美尼亚语平台特定值。
 
 ### Bengali {#Bengali}
 ```
@@ -93,7 +93,7 @@ public static final MacPlatformSpecificId Bengali
 ```
 
 
-孟加拉平台特定值。
+孟加拉语平台特定值。
 
 ### Burmese {#Burmese}
 ```
@@ -101,7 +101,7 @@ public static final MacPlatformSpecificId Burmese
 ```
 
 
-缅甸平台特定值。
+缅甸语平台特定值。
 
 ### Devanagari {#Devanagari}
 ```
@@ -117,7 +117,7 @@ public static final MacPlatformSpecificId Geez
 ```
 
 
-吉兹平台特定值。
+吉兹文平台特定值。
 
 ### Georgian {#Georgian}
 ```
@@ -125,7 +125,7 @@ public static final MacPlatformSpecificId Georgian
 ```
 
 
-格鲁吉亚平台特定值。
+格鲁吉亚语平台特定值。
 
 ### Greek {#Greek}
 ```
@@ -133,7 +133,7 @@ public static final MacPlatformSpecificId Greek
 ```
 
 
-希腊平台特定值。
+希腊语平台特定值。
 
 ### Gujarati {#Gujarati}
 ```
@@ -141,7 +141,7 @@ public static final MacPlatformSpecificId Gujarati
 ```
 
 
-古吉拉特平台特定值。
+古吉拉特语平台特定值。
 
 ### Gurmukhi {#Gurmukhi}
 ```
@@ -149,7 +149,7 @@ public static final MacPlatformSpecificId Gurmukhi
 ```
 
 
-古鲁穆奇平台特定值。
+古木基文平台特定值。
 
 ### Hebrew {#Hebrew}
 ```
@@ -157,7 +157,7 @@ public static final MacPlatformSpecificId Hebrew
 ```
 
 
-希伯来平台特定值。
+希伯来语平台特定值。
 
 ### Japanese {#Japanese}
 ```
@@ -173,7 +173,7 @@ public static final MacPlatformSpecificId Kannada
 ```
 
 
-卡纳达平台特定值。
+卡纳达语平台特定值。
 
 ### Khmer {#Khmer}
 ```
@@ -181,7 +181,7 @@ public static final MacPlatformSpecificId Khmer
 ```
 
 
-高棉平台特定值。
+高棉语平台特定值。
 
 ### Korean {#Korean}
 ```
@@ -197,7 +197,7 @@ public static final MacPlatformSpecificId Laotian
 ```
 
 
-老挝平台特定值。
+老挝语平台特定值。
 
 ### Malayalam {#Malayalam}
 ```
@@ -205,7 +205,7 @@ public static final MacPlatformSpecificId Malayalam
 ```
 
 
-马拉雅拉姆平台特定值。
+马拉雅拉姆语平台特定值。
 
 ### Mongolian {#Mongolian}
 ```
@@ -261,7 +261,7 @@ public static final MacPlatformSpecificId Sindhi
 ```
 
 
-Sindhi 平台特定值。
+信德语平台特定值。
 
 ### Sinhalese {#Sinhalese}
 ```
@@ -269,7 +269,7 @@ public static final MacPlatformSpecificId Sinhalese
 ```
 
 
-Sinhalese 平台特定值。
+僧伽罗语平台特定值。
 
 ### Slavic {#Slavic}
 ```
@@ -277,7 +277,7 @@ public static final MacPlatformSpecificId Slavic
 ```
 
 
-Slavic 平台特定值。
+斯拉夫平台特定值。
 
 ### Tamil {#Tamil}
 ```
@@ -285,7 +285,7 @@ public static final MacPlatformSpecificId Tamil
 ```
 
 
-Tamil 平台特定值。
+泰米尔语平台特定值。
 
 ### Telugu {#Telugu}
 ```
@@ -293,7 +293,7 @@ public static final MacPlatformSpecificId Telugu
 ```
 
 
-Telugu 平台特定值。
+泰卢固语平台特定值。
 
 ### Thai {#Thai}
 ```
@@ -301,7 +301,7 @@ public static final MacPlatformSpecificId Thai
 ```
 
 
-Thai 平台特定值。
+泰语平台特定值。
 
 ### Tibetan {#Tibetan}
 ```
@@ -309,7 +309,7 @@ public static final MacPlatformSpecificId Tibetan
 ```
 
 
-Tibetan 平台特定值。
+藏语平台特定值。
 
 ### Traditional_Chinese {#Traditional-Chinese}
 ```
@@ -333,7 +333,7 @@ public static final MacPlatformSpecificId Vietnamese
 ```
 
 
-Vietnamese 平台特定值。
+越南语平台特定值。
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

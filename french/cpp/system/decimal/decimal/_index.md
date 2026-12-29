@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Decimal constructeur"
-linktitle: "Décimal"
+title: "Constructeur System::Decimal::Decimal"
+linktitle: "Decimal"
 second_title: "Aspose.Font pour C++"
-description: "System::Decimal::Decimal constructeur. Construit une instance qui représente 0 en C++."
+description: "Constructeur System::Decimal::Decimal. Crée une instance qui représente 0 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/decimal/decimal/
@@ -33,7 +33,7 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bits | const ArrayPtr\\<int32_t\\>\\& | Un tableau d'entiers contenant une représentation binaire. |
+| bits | const ArrayPtr\<int32_t\>\& | Un tableau d'entiers contenant une représentation binaire. |
 
 ## Voir aussi
 
@@ -53,11 +53,10 @@ System::Decimal::Decimal(const Decimal &d)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| d | const Decimal\& | Un objet [Decimal](../) dont la valeur doit être copiée |
+| d | const Decimal\& | Un objet [Decimal](../) dont copier la valeur |
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -107,7 +106,7 @@ System::Decimal::Decimal(double d)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| d | double | La valeur en virgule flottante double précision à représenter par l'objet [Decimal](../) en cours de construction |
+| d | double | La valeur à virgule flottante double précision à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -126,7 +125,7 @@ System::Decimal::Decimal(float f)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| f | float | La valeur en virgule flottante simple précision à représenter par l'objet [Decimal](../) en cours de construction |
+| f | float | La valeur à virgule flottante simple précision à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -148,8 +147,8 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 | lo | int32_t | Les 32 bits de poids faible de la valeur |
 | mid | int32_t | Les 32 bits du milieu de la valeur |
 | hi | int32_t | Les 32 bits de poids fort de la valeur |
-| isNegative | bool | Indique si la valeur est négative |
-| scale | uint8_t | Une puissance de 10 allant de 0 à 28 |
+| isNegative | bool | Spécifie si la valeur est négative |
+| échelle | uint8_t | Une puissance de 10 allant de 0 à 28 |
 
 ## Voir aussi
 
@@ -168,7 +167,7 @@ System::Decimal::Decimal(std::int16_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::int16_t | Valeur entière de 16 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::int16_t | Valeur entière 16 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -187,7 +186,7 @@ System::Decimal::Decimal(std::int32_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::int32_t | Valeur entière de 32 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::int32_t | Valeur entière 32 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -206,7 +205,7 @@ System::Decimal::Decimal(std::int64_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::int64_t | Valeur entière de 64 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::int64_t | Valeur entière 64 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -225,7 +224,7 @@ System::Decimal::Decimal(std::int8_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::int8_t | Valeur entière de 8 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::int8_t | Valeur entière 8 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -258,7 +257,7 @@ System::Decimal::Decimal(std::uint16_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::uint16_t | Valeur entière non signée de 16 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::uint16_t | Valeur entière non signée 16 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -277,7 +276,7 @@ System::Decimal::Decimal(std::uint32_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::uint32_t | valeur entière non signée de 32 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::uint32_t | Valeur entière non signée 32 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -296,7 +295,7 @@ System::Decimal::Decimal(std::uint64_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::uint64_t | valeur entière non signée de 64 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::uint64_t | Valeur entière non signée 64 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 
@@ -315,7 +314,7 @@ System::Decimal::Decimal(std::uint8_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | std::uint8_t | valeur entière non signée de 8 bits à représenter par l'objet [Decimal](../) en cours de construction |
+| i | std::uint8_t | Valeur entière non signée 8 bits à représenter par l'objet [Decimal](../) en cours de construction |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::set_DecoderFallback طريقة"
+title: "طريقة System::Text::Encoding::set_DecoderFallback"
 linktitle: "set_DecoderFallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::Encoding::set_DecoderFallback method. تقوم بتعيين بديل فك الترميز في C++."
+description: "طريقة System::Text::Encoding::set_DecoderFallback. يضبط احتياطي الفك في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.text/encoding/set_decoderfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/set_decoderfallback/
 ## Encoding::set_DecoderFallback method
 
 
-يضبط تعويض المفكك.
+يضبط احتياطي المُفكك.
 
 ```cpp
 void System::Text::Encoding::set_DecoderFallback(const DecoderFallbackPtr &value)
@@ -19,7 +19,7 @@ void System::Text::Encoding::set_DecoderFallback(const DecoderFallbackPtr &value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const DecoderFallbackPtr\& | كائن بديل [Decoder](../../decoder/). |
+| value | const DecoderFallbackPtr\& | [Decoder](../../decoder/) كائن احتياطي. |
 
 ## انظر أيضًا
 

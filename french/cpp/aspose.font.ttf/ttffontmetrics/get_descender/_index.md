@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFontMetrics::get_Descender méthode"
 linktitle: "get_Descender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::get_Descender méthode. Obtient la valeur du descender en C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics::get_Descender méthode. Obtient la valeur descender en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttf/ttffontmetrics/get_descender/

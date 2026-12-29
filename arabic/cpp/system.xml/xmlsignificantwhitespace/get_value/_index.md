@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlSignificantWhitespace::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlSignificantWhitespace::get_Value. تُعيد قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlSignificantWhitespace::get_Value. تُرجع قيمة العقدة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlsignificantwhitespace/get_value/

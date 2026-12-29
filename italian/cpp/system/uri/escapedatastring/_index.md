@@ -10,7 +10,7 @@ url: /it/cpp/system/uri/escapedatastring/
 ## Uri::EscapeDataString method
 
 
-Converte una stringa nella sua rappresentazione escaped.
+Converte una stringa nella sua rappresentazione con escape.
 
 ```cpp
 static String System::Uri::EscapeDataString(const String &stringToEscape)
@@ -19,11 +19,11 @@ static String System::Uri::EscapeDataString(const String &stringToEscape)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stringToEscape | const String\& | La stringa da codificare |
+| stringToEscape | const String\\& | La stringa da escapare |
 
 ### ReturnValue
 
-Una nuova stringa contenente la rappresentazione codificata di **stringToEscape**
+Una nuova stringa contenente la rappresentazione escapata di **stringToEscape**
 
 ## Vedi anche
 

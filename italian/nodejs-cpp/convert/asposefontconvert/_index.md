@@ -22,20 +22,20 @@ function AsposeFontConvert(
 | --------- | ---- | ----------- |
 | fileName | string | Nome file. |
 | fontType | FontType | Tipo di Font da convertire. |
-| fontSavingFormat | FontSavingFormats | Formato del Font in cui convertire. |
+| fontSavingFormat | FontSavingFormats | Formato di Font in cui convertire. |
 
-### Valore restituito
+### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
-|  | errorCode | codice errore (0 nessun errore) |
+|  | errorCode | errore di codice (0 nessun errore) |
 |  | errorText | errore di testo ("" nessun errore) |
-|  | fileNameResult | nome file risultato |
+|  | fileNameResult | nome file del risultato |
 
 ### Osservazioni
 
-Nota: il tipo di Font TTF è ora supportato solo.
+Nota: il tipo di carattere TTF è ora supportato solo.
 
 ### Esempi
 

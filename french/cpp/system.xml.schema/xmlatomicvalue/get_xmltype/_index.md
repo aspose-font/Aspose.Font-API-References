@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlAtomicValue::get_XmlType méthode"
-linktitle: "obtenir_TypeXml"
+linktitle: "get_XmlType"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlAtomicValue::get_XmlType méthode. Retourne le XmlSchemaType pour l'élément ou l'attribut XML validé en C++."
 type: docs

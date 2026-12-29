@@ -2,7 +2,7 @@
 title: "طريقة System::DateTimeOffset::AddDays"
 linktitle: "AddDays"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::AddDays. تضيف عددًا محددًا من الأيام إلى كائن DateTimeOffset في C++."
+description: "طريقة System::DateTimeOffset::AddDays. يضيف عددًا محددًا من الأيام إلى كائن DateTimeOffset في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/datetimeoffset/adddays/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/adddays/
 ## DateTimeOffset::AddDays method
 
 
-تضيف عددًا محددًا من الأيام إلى كائن [DateTimeOffset](../).
+يضيف عددًا محددًا من الأيام إلى كائن [DateTimeOffset](../).
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddDays(double days) const
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddDays(double days) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

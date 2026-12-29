@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::get_Value méthode"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlProcessingInstruction::get_Value méthode. Retourne la valeur du nœud en C++."
+description: "System::Xml::XmlProcessingInstruction::get_Value méthode. Renvoie la valeur du nœud en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlprocessinginstruction/get_value/

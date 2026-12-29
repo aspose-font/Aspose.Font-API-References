@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Text::StringBuilder::get_Length"
+title: "System::Text::StringBuilder::get_Length طريقة"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::StringBuilder::get_Length. يحصل على طول السلسلة الحالية في الـ builder في C++."
+description: "System::Text::StringBuilder::get_Length طريقة. يحصل على طول السلسلة الحالية في المُنشئ في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.text/stringbuilder/get_length/
 ---
 ## StringBuilder::get_Length method

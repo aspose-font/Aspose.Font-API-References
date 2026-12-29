@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::UnboxValue метод"
+title: "Метод System::Collections::IListImplRefType::UnboxValue"
 linktitle: "UnboxValue"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListImplRefType::UnboxValue метод. Преобразование значения объекта в ссылку определённого типа в C++."
+description: "Метод System::Collections::IListImplRefType::UnboxValue. Преобразование значения объекта в ссылку конкретного типа в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections/ilistimplreftype/unboxvalue/

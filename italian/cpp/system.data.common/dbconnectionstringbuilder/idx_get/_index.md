@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::Common::DbConnectionStringBuilder::idx_get"
+title: "System::Data::Common::DbConnectionStringBuilder::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::Common::DbConnectionStringBuilder::idx_get. Informazioni RTTI in C++."
+description: "System::Data::Common::DbConnectionStringBuilder::idx_get metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data.common/dbconnectionstringbuilder/idx_get/
@@ -23,11 +23,11 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_get(Str
 
 ### ReturnValue
 
-Valore incapsulato della proprietà denominata.
+Valore boxed della proprietà nominata.
 ## Osservazioni
 
 
-Ottiene il valore denominato.
+Ottiene il valore nominato.
 ## Vedi anche
 
 * Typedef [ptr](../../../system/object/ptr/)

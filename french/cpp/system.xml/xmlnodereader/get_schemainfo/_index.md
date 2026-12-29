@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlNodeReader::get_SchemaInfo"
+title: "System::Xml::XmlNodeReader::get_SchemaInfo méthode"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlNodeReader::get_SchemaInfo. Renvoie les informations de schéma qui ont été assignées au nœud actuel en C++."
+description: "System::Xml::XmlNodeReader::get_SchemaInfo méthode. Retourne les informations de schéma qui ont été assignées au nœud actuel en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml/xmlnodereader/get_schemainfo/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodereader/get_schemainfo/
 ## XmlNodeReader::get_SchemaInfo method
 
 
-Renvoie les informations de schéma qui ont été assignées au nœud actuel.
+Renvoie les informations de schéma qui ont été attribuées au nœud actuel.
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlNodeReader::get_SchemaInfo() override

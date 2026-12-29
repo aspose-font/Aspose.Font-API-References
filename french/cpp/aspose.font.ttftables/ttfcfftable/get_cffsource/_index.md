@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource méthode"
-linktitle: "obtenir_CffSource"
+title: "Méthode Aspose::Font::TtfTables::TtfCffTable::get_CffSource"
+linktitle: "get_CffSource"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource méthode. Octets bruts pour les contours dans la représentation Compact Font Format en C++."
+description: "Méthode Aspose::Font::TtfTables::TtfCffTable::get_CffSource. Octets bruts pour les contours dans la représentation du Compact Font Format en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfcfftable/get_cffsource/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfcfftable/get_cffsource/
 ## TtfCffTable::get_CffSource method
 
 
-Octets bruts pour les contours dans la représentation Compact [Font](../../../aspose.font/font/) Format.
+Octets bruts pour les contours dans la représentation du Compact [Font](../../../aspose.font/font/) Format.
 
 ```cpp
 System::SharedPtr<Sources::StreamSource> Aspose::Font::TtfTables::TtfCffTable::get_CffSource()

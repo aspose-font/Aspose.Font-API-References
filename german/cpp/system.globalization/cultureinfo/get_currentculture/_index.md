@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_CurrentCulture Methode"
+title: "System::Globalization::CultureInfo::get_CurrentCulture-Methode"
 linktitle: "get_CurrentCulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_CurrentCulture Methode. Gibt die für den aktuellen Thread eingestellte Kultur in C++ zurück."
+description: "System::Globalization::CultureInfo::get_CurrentCulture-Methode. Gibt die für den aktuellen Thread festgelegte Kultur in C++ zurück."
 type: docs
 weight: 3600
 url: /de/cpp/system.globalization/cultureinfo/get_currentculture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_currentculture/
 ## CultureInfo::get_CurrentCulture method
 
 
-Gibt die für den aktuellen Thread festgelegte Kultur zurück.
+Liefert die für den aktuellen Thread eingestellte Kultur.
 
 ```cpp
 static const CultureInfoPtr & System::Globalization::CultureInfo::get_CurrentCulture()

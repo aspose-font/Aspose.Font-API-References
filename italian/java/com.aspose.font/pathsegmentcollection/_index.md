@@ -1,9 +1,9 @@
 ---
 title: "PathSegmentCollection"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta una collezione di segmenti di percorso."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta una raccolta di segmenti di percorso."
 type: docs
-weight: 71
+weight: 78
 url: /it/java/com.aspose.font/pathsegmentcollection/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class PathSegmentCollection extends ArrayList<IPathSegment>
 ```
 
-Rappresenta una collezione di segmenti di percorso.
+Rappresenta una raccolta di segmenti di percorso.
 ## Metodi
 
 | Metodo | Descrizione |

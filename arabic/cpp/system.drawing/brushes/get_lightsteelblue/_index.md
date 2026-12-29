@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_lightsteelblue/
 ## Brushes::get_LightSteelBlue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFB0C4DE.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FFB0C4DE.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSteelBlue()

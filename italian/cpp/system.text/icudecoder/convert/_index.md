@@ -1,8 +1,8 @@
 ---
 title: "Metodo System::Text::ICUDecoder::Convert"
-linktitle: "Convert"
+linktitle: "Converti"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::ICUDecoder::Convert. Converte byte in caratteri in C++."
+description: "Metodo System::Text::ICUDecoder::Convert. Converte i byte in caratteri in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/icudecoder/convert/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/icudecoder/convert/
 ## ICUDecoder::Convert(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, int, bool, int\&, int\&, bool\&) method
 
 
-Converte i byte in caratteri.
+Converte byte in caratteri.
 
 ```cpp
 virtual void System::Text::ICUDecoder::Convert(ArrayPtr<uint8_t> bytes, int byteIndex, int byteCount, ArrayPtr<char_t> chars, int charIndex, int charCount, bool flush, int &bytesUsed, int &charsUsed, bool &completed)
@@ -25,7 +25,7 @@ virtual void System::Text::ICUDecoder::Convert(ArrayPtr<uint8_t> bytes, int byte
 | chars | ArrayPtr\<char_t\> | Buffer di caratteri di destinazione. |
 | charIndex | int | Offset dell'array di destinazione. |
 | charCount | int | Dimensione dell'array di destinazione. |
-| flush | bool | Se vero, pulisce lo stato interno del decodificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno del decodificatore dopo il calcolo. |
 | bytesUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei byte letti. |
 | charsUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei caratteri scritti. |
 | completed | bool\& | Riferimento a una variabile da impostare a true se il buffer di input è stato esaurito e a false altrimenti. |
@@ -39,7 +39,7 @@ virtual void System::Text::ICUDecoder::Convert(ArrayPtr<uint8_t> bytes, int byte
 ## ICUDecoder::Convert(const uint8_t *, int, char_t *, int, bool, int\&, int\&, bool\&) method
 
 
-Converte i byte in caratteri.
+Converte byte in caratteri.
 
 ```cpp
 virtual void System::Text::ICUDecoder::Convert(const uint8_t *bytes, int byteCount, char_t *chars, int charCount, bool flush, int &bytesUsed, int &charsUsed, bool &completed)
@@ -52,7 +52,7 @@ virtual void System::Text::ICUDecoder::Convert(const uint8_t *bytes, int byteCou
 | byteCount | int | Dimensione del buffer di input. |
 | chars | char_t * | Buffer di caratteri di destinazione. |
 | charCount | int | Dimensione dell'array di destinazione. |
-| flush | bool | Se vero, pulisce lo stato interno del decodificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno del decodificatore dopo il calcolo. |
 | bytesUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei byte letti. |
 | charsUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei caratteri scritti. |
 | completed | bool\& | Riferimento a una variabile da impostare a true se il buffer di input è stato esaurito e a false altrimenti. |

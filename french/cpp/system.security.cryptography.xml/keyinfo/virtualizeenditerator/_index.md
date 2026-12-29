@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

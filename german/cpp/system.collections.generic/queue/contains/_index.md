@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/queue/contains/
 ## Queue::Contains method
 
 
-Überprüft, ob die Warteschlange ein bestimmtes Element enthält, indem der Operator == zum Vergleichen der Elemente verwendet wird.
+Prüft, ob die Warteschlange ein bestimmtes Element enthält, indem der Operator == zum Vergleich der Elemente verwendet wird.
 
 ```cpp
 virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) const
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Drawing::Drawing2D::CompositingQuality"
+title: "System::Drawing::Drawing2D::CompositingQuality enum"
 linktitle: "CompositingQuality"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Drawing::Drawing2D::CompositingQuality. Spécifie le niveau de qualité à utiliser lors du compositing en C++."
+description: "System::Drawing::Drawing2D::CompositingQuality enum. Spécifie le niveau de qualité à utiliser lors du compositing en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.drawing2d/compositingquality/
@@ -20,12 +20,12 @@ enum class CompositingQuality
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Invalide | n/a | Valeur invalide. |
+| Invalid | n/a | Valeur invalide. |
 | Default | n/a | Valeur par défaut. |
-| HighSpeed | n/a | Basse qualité, haute vitesse. |
-| HighQuality | n/a | Haute qualité, faible vitesse. |
-| GammaCorrected | n/a | La correction gamma est utilisée. |
-| AssumeLinear | n/a | Supposer des valeurs linéaires. |
+| HauteVitesse | n/a | Qualité basse, vitesse élevée. |
+| HauteQualité | n/a | Qualité élevée, vitesse basse. |
+| GammaCorrigé | n/a | La correction gamma est utilisée. |
+| SupposerLinéaire | n/a | Supposer des valeurs linéaires. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::set_EntityHandling Methode"
+title: "System::Xml::XmlTextReader::set_EntityHandling-Methode"
 linktitle: "set_EntityHandling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::set_EntityHandling Methode. Legt einen Wert fest, der angibt, wie der Reader Entitäten in C++ verarbeitet."
+description: "System::Xml::XmlTextReader::set_EntityHandling-Methode. Legt einen Wert fest, der bestimmt, wie der Reader Entitäten in C++ behandelt."
 type: docs
 weight: 5500
 url: /de/cpp/system.xml/xmltextreader/set_entityhandling/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Version::get_Build"
+title: "System::Version::get_Build metodo"
 linktitle: "get_Build"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Version::get_Build. Restituisce il numero di build in C++."
+description: "System::Version::get_Build metodo. Restituisce il numero di build in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/version/get_build/

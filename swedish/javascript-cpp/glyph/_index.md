@@ -1,7 +1,7 @@
 ---
-title: "Glyph Font-funktioner"
+title: "Glyph Font‑funktioner"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Funktioner för att arbeta med Glyphs i Font-filer"
+description: "Funktioner för att arbeta med Glyphs i Font‑filer"
 type: docs
 url: /sv/javascript-cpp/glyph/
 ---
@@ -12,11 +12,12 @@ url: /sv/javascript-cpp/glyph/
 | -------------- | -------------- |
 | [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Hämta antalet glyfer i teckensnittet. |
 | [AsposeFontGetMetrics](./asposefontgetmetrics/) | Hämta mått för teckensnittet. |
+| [AsposeFontGetGlyphNames](./asposefontgetglyphnames/) | Hämta glyfnamn för teckensnittet. |
 
 
 ## Detailed Description
 
-Funktioner för att arbeta med Font-Glyphs.
+Funktioner för att arbeta med Font‑Glyphs.
 
 ```js
 /* Web Worker*/

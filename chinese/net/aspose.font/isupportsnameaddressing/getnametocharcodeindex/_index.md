@@ -18,7 +18,7 @@ public NameToCodeMap GetNameToCharCodeIndex()
 
 名称到代码映射对象
 
-### 另见
+### 另请参阅
 
 * class [NameToCodeMap](../../nametocodemap/)
 * interface [ISupportsNameAddressing](../)

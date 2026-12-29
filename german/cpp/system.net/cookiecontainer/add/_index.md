@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::Add-Methode"
-linktitle: "Add"
+title: "System::Net::CookieContainer::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieContainer::Add-Methode. Fügt ein Cookie zur Sammlung in C++ hinzu."
+description: "System::Net::CookieContainer::Add Methode. Fügt ein Cookie zur Sammlung in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.net/cookiecontainer/add/
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Cookie | System::SharedPtr\<Cookie\> | Der Cookie, der hinzugefügt werden soll. |
+| Cookie | System::SharedPtr\<Cookie\> | Das Cookie zum Hinzufügen. |
 
 ## Siehe auch
 
@@ -40,8 +40,8 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie, bool th
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Cookie | System::SharedPtr\<Cookie\> | Der Cookie, der hinzugefügt werden soll. |
-| throwOnError | bool | Ein Wert, der angibt, ob bei einem Fehler eine Ausnahme ausgelöst wird. |
+| Cookie | System::SharedPtr\<Cookie\> | Das Cookie zum Hinzufügen. |
+| throwOnError | bool | Ein Wert, der angibt, ob eine Ausnahme ausgelöst wird, wenn ein Fehler auftritt. |
 
 ## Siehe auch
 
@@ -84,7 +84,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::Share
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | Ein URI des Cookies. |
-| Cookie | System::SharedPtr\<Cookie\> | Der Cookie, der hinzugefügt werden soll. |
+| Cookie | System::SharedPtr\<Cookie\> | Das Cookie zum Hinzufügen. |
 
 ## Siehe auch
 

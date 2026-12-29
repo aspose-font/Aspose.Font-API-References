@@ -1,8 +1,8 @@
 ---
-title: "Метод System::SmartPtr::cbegin"
+title: "System::SmartPtr::cbegin метод"
 linktitle: "cbegin"
 second_title: "Aspose.Font для C++"
-description: "Метод System::SmartPtr::cbegin. Доступ к методу cbegin() базовой коллекции. Компилируется только если SmartPtr_ является специализированным типом с методом cbegin() в C++."
+description: "System::SmartPtr::cbegin метод. Аксессор для метода cbegin() базовой коллекции. Компилируется только если SmartPtr_ является специализацией с методом cbegin() в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/smartptr/cbegin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/cbegin/
 ## SmartPtr::cbegin method
 
 
-Доступ к методу [cbegin()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является специализированным типом с методом [cbegin()](./).
+Аксессор для метода [cbegin()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является специализацией с методом [cbegin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().cbegin()) System::SmartPtr<T>::cbegin() const

@@ -1,16 +1,16 @@
 ---
-title: "تعداد System::Diagnostics::TraceLevel"
+title: "System::Diagnostics::TraceLevel enum"
 linktitle: "TraceLevel"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Diagnostics::TraceLevel. يحدد الرسائل التي يجب إخراجها لفئات System.Diagnostics.Debug و System.Diagnostics.Trace و System.Diagnostics.TraceSwitch في C++."
+description: "System::Diagnostics::TraceLevel enum. يحدد الرسائل التي يجب إخراجها لـ System.Diagnostics.Debug و System.Diagnostics.Trace و System.Diagnostics.TraceSwitch في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system.diagnostics/tracelevel/
 ---
 ## TraceLevel enum
 
 
-يحدد الرسائل التي يجب إخراجها لفئات [System.Diagnostics.Debug](../debug/)، [System.Diagnostics.Trace](../trace/) و System.Diagnostics.TraceSwitch.
+يحدد الرسائل التي يجب إخراجها لـ [System.Diagnostics.Debug](../debug/)، [System.Diagnostics.Trace](../trace/) و System.Diagnostics.TraceSwitch.
 
 ```cpp
 enum class TraceLevel
@@ -20,11 +20,11 @@ enum class TraceLevel
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Off | 0 | لا تُخرج أي رسائل تتبع أو تصحيح. |
+| متوقف | 0 | لا يُخرج أي رسائل تتبع أو تصحيح. |
 | Error | 1 | يُخرج رسائل معالجة الأخطاء. |
-| Warning | 2 | يُخرج رسائل التحذير ومعالجة الأخطاء. |
-| Info | 3 | يُخرج رسائل معلوماتية، وتحذيرات، ومعالجة الأخطاء. |
-| Verbose | 4 | يُخرج جميع رسائل التصحيح والتتبع. |
+| Warning | 2 | يُخرج تحذيرات ورسائل معالجة الأخطاء. |
+| Info | 3 | يُخرج رسائل معلوماتية، وتحذيرات، ورسائل معالجة الأخطاء. |
+| مفصل | 4 | يُخرج جميع رسائل التصحيح والتتبع. |
 
 ## انظر أيضًا
 

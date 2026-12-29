@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.renderingpath/closepath/
 ## ClosePath class
 
 
-Представляет [ClosePath](./) операцию.
+Представляет операцию [ClosePath](./).
 
 ```cpp
 class ClosePath : public Aspose::Font::RenderingPath::IPathSegment
@@ -27,7 +27,7 @@ class ClosePath : public Aspose::Font::RenderingPath::IPathSegment
 | [get_X](./get_x/)() const | Получает координату x. |
 | [get_Y](./get_y/)() const | Получает координату y. |
 | [Shift](./shift/)(double, double) override | Выполняет сдвиг по координатам x и y. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Преобразует координаты с помощью матрицы преобразования. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Преобразует координаты с помощью матрицы преобразования. |
 ## См. также
 
 * Class [IPathSegment](../ipathsegment/)

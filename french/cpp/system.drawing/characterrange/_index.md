@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::CharacterRange classe"
-linktitle: "PlageDeCaractères"
+title: "System::Drawing::CharacterRange class"
+linktitle: "CharacterRange"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::CharacterRange classe. Représente une plage de positions de caractères dans une chaîne. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
+description: "System::Drawing::CharacterRange class. Représente une plage de positions de caractères dans une chaîne. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing/characterrange/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::~TcpClient method"
+title: "Metodo System::Net::Sockets::TcpClient::~TcpClient"
 linktitle: "~TcpClient"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient::~TcpClient method. Distrugge l'istanza corrente in C++."
+description: "Metodo System::Net::Sockets::TcpClient::~TcpClient. Distrugge l'istanza corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.sockets/tcpclient/~tcpclient/

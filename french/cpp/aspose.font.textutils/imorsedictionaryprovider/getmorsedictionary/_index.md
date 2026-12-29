@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary méthode"
 linktitle: "GetMorseDictionary"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary method. Fournit le dictionnaire Morse pour la langue sélectionnée en C++."
+description: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary méthode. Fournit le dictionnaire Morse pour la langue sélectionnée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.textutils/imorsedictionaryprovider/getmorsedictionary/
@@ -23,7 +23,7 @@ virtual System::SharedPtr<Utils::Morse::MorseTranslationDictionary> Aspose::Font
 
 ### ReturnValue
 
-Dictionnaire du code Morse
+Dictionnaire de code Morse
 
 ## Voir aussi
 

@@ -43,7 +43,7 @@ virtual GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom [Group](../../group/). |
+| name | String | Nom du [Group](../../group/). |
 
 ### ReturnValue
 

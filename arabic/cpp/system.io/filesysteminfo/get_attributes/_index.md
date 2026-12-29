@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_Attributes method"
+title: "طريقة System::IO::FileSystemInfo::get_Attributes"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::get_Attributes method. يُرجِع سمات الكيان الممثل بواسطة الكائن الحالي في C++."
+description: "System::IO::FileSystemInfo::get_Attributes طريقة. تُرجع سمات الكيان المُمَثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/filesysteminfo/get_attributes/

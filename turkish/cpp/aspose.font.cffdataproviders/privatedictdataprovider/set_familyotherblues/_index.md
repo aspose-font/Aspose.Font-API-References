@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues metodu"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues method"
 linktitle: "set_FamilyOtherBlues"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues metodu. C++'ta FamilyOtherBlues'ı alır/ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues method. C++'da FamilyOtherBlues değerini alır/ayarlar."
 type: docs
 weight: 2500
 url: /tr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyotherblues/
@@ -10,10 +10,10 @@ url: /tr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyothe
 ## PrivateDictDataProvider::set_FamilyOtherBlues method
 
 
-FamilyOtherBlues değerini alır/ayarlar.
+FamilyOtherBlues değerini alır/ayar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Ayrıca Bakınız

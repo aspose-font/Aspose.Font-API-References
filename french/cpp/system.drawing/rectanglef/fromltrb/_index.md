@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::RectangleF::FromLTRB"
+title: "System::Drawing::RectangleF::FromLTRB méthode"
 linktitle: "FromLTRB"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::FromLTRB. Crée un nouvel objet RectangleF qui représente un rectangle avec les emplacements de bord spécifiés en C++."
+description: "System::Drawing::RectangleF::FromLTRB méthode. Construit un nouvel objet RectangleF qui représente un rectangle avec les emplacements de bord spécifiés en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.drawing/rectanglef/fromltrb/
@@ -30,7 +30,6 @@ Une instance de la classe [RectangleF](../) qui représente le rectangle spécif
 
 ## Voir aussi
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

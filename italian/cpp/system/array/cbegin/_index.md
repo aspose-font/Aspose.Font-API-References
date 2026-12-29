@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::cbegin"
+title: "System::Array::cbegin metodo"
 linktitle: "cbegin"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::cbegin. Restituisce un iteratore al primo elemento qualificato const del contenitore. Se il contenitore è vuoto, l'iteratore restituito sarà uguale a cend() in C++."
+description: "System::Array::cbegin metodo. Restituisce un iteratore al primo elemento qualificato const del contenitore. Se il contenitore è vuoto, l'iteratore restituito sarà uguale a cend() in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/array/cbegin/
@@ -10,7 +10,7 @@ url: /it/cpp/system/array/cbegin/
 ## Array::cbegin method
 
 
-Restituisce un iteratore al primo elemento qualificato const del contenitore. Se il contenitore è vuoto, l'iteratore restituito sarà uguale a [cend()](../cend/).
+Restituisce un iteratore al primo elemento qualificato come const del contenitore. Se il contenitore è vuoto, l'iteratore restituito sarà uguale a [cend()](../cend/).
 
 ```cpp
 const_iterator System::Array<T>::cbegin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Array<T>::cbegin() const noexcept
 
 ### ReturnValue
 
-Un iteratore che punta al primo elemento qualificato const del contenitore.
+Un iteratore che punta al primo elemento qualificato come const del contenitore.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator"
 linktitle: "get_NumberDecimalSeparator"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator metodo. Ottiene il separatore decimale in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator. Ottiene il separatore decimale in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.globalization/numberformatinfo/get_numberdecimalseparator/

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Collections::Generic::_ValueCollection::Enumerator"
-linktitle: "Énumérateur"
+title: "System::Collections::Generic::_ValueCollection::Enumerator classe"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::_ValueCollection::Enumerator. Énumérateur pour parcourir les valeurs en C++."
+description: "System::Collections::Generic::_ValueCollection::Enumerator classe. Énumérateur pour parcourir les valeurs en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.generic/_valuecollection/enumerator/

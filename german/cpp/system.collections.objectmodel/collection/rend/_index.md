@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::rend Methode"
 linktitle: "rend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::rend Methode. Gibt einen Reverse-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung in C++ zurück."
+description: "System::Collections::ObjectModel::Collection::rend Methode. Gibt einen Reverse-Iterator für ein nicht existierendes Element vor dem Beginn der const-qualifizierten Sammlung in C++ zurück."
 type: docs
 weight: 1900
 url: /de/cpp/system.collections.objectmodel/collection/rend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/rend/
 ## Collection::rend() const method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der const‑qualifizierten Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung.
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rend() const noexcept
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Ele
 ## Collection::rend() method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung.
 
 ```cpp
 reverse_iterator System::Collections::ObjectModel::Collection<T>::rend() noexcept

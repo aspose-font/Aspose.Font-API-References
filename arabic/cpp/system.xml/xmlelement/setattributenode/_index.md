@@ -23,7 +23,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(Shared
 
 ### ReturnValue
 
-إذا استبدلت السمة سمة موجودة بنفس الاسم، تُرجع [XmlAttribute](../../xmlattribute/) القديمة؛ وإلا، تُرجع **nullptr**.
+إذا استبدلت السمة سمة موجودة بنفس الاسم، يتم إرجاع [XmlAttribute](../../xmlattribute/) القديمة؛ وإلا يتم إرجاع **nullptr**.
 
 ## انظر أيضًا
 
@@ -44,8 +44,8 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 

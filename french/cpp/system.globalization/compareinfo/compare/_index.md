@@ -21,11 +21,11 @@ virtual int System::Globalization::CompareInfo::Compare(const String &a, const S
 | --- | --- | --- |
 | a | const String\& | Chaîne LHS. |
 | b | const String\& | Chaîne RHS. |
-| options | CompareOptions | [String](../../../system/string/) type de comparaison. |
+| options | CompareOptions | type de comparaison [String](../../../system/string/). |
 
 ### ReturnValue
 
-Valeur négative si la chaîne LHS précède celle RHS, zéro si elles correspondent, valeur positive sinon.
+Valeur négative si la chaîne LHS précède celle du RHS, zéro si elles correspondent, valeur positive sinon.
 
 ## Voir aussi
 
@@ -51,7 +51,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, c
 
 ### ReturnValue
 
-Valeur négative si la chaîne LHS précède celle RHS, zéro si elles correspondent, valeur positive sinon.
+Valeur négative si la chaîne LHS précède celle du RHS, zéro si elles correspondent, valeur positive sinon.
 
 ## Voir aussi
 
@@ -62,7 +62,7 @@ Valeur négative si la chaîne LHS précède celle RHS, zéro si elles correspon
 ## CompareInfo::Compare(const String\&, int, const String\&, int) const method
 
 
-Compare la section finale d'une chaîne avec la section finale d'une deuxième chaîne. Non implémenté.
+Compare la partie finale d'une chaîne avec la partie finale d'une deuxième chaîne. Non implémenté.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, const String &string2, int offset2) const
@@ -78,7 +78,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 ### ReturnValue
 
-Valeur négative si la première section de chaîne précède la seconde, zéro si elles correspondent, valeur positive sinon.
+Valeur négative si la première section de chaîne précède la seconde section de chaîne, zéro si elles correspondent, valeur positive sinon.
 
 ## Voir aussi
 
@@ -106,7 +106,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 ### ReturnValue
 
-Valeur négative si la première section de chaîne précède la seconde, zéro si elles correspondent, valeur positive sinon.
+Valeur négative si la première section de chaîne précède la seconde section de chaîne, zéro si elles correspondent, valeur positive sinon.
 
 ## Voir aussi
 
@@ -136,7 +136,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 ### ReturnValue
 
-Valeur négative si la première section de chaîne précède la seconde, zéro si elles correspondent, valeur positive sinon.
+Valeur négative si la première section de chaîne précède la seconde section de chaîne, zéro si elles correspondent, valeur positive sinon.
 
 ## Voir aussi
 
@@ -166,7 +166,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 ### ReturnValue
 
-Valeur négative si la première section de chaîne précède la seconde, zéro si elles correspondent, valeur positive sinon.
+Valeur négative si la première section de chaîne précède la seconde section de chaîne, zéro si elles correspondent, valeur positive sinon.
 
 ## Voir aussi
 

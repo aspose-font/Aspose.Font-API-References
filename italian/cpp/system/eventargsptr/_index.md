@@ -1,10 +1,10 @@
 ---
-title: "System::EventArgsPtr typedef"
+title: "typedef System::EventArgsPtr"
 linktitle: "EventArgsPtr"
 second_title: "Aspose.Font per C++"
-description: "System::EventArgsPtr typedef. Puntatore condiviso a un'istanza della classe EventArgs in C++."
+description: "typedef System::EventArgsPtr. Puntatore condiviso a un'istanza della classe EventArgs in C++."
 type: docs
-weight: 11400
+weight: 12600
 url: /it/cpp/system/eventargsptr/
 ---
 ## EventArgsPtr typedef

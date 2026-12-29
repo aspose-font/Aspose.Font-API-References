@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::MoveToRoot"
+title: "System::Xml::XPath::XPathNavigator::MoveToRoot метод"
 linktitle: "MoveToRoot"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::MoveToRoot. Перемещает XPathNavigator к корневому узлу, к которому принадлежит текущий узел, в C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToRoot метод. Перемещает XPathNavigator к корневому узлу, к которому принадлежит текущий узел в C++."
 type: docs
 weight: 6500
 url: /ru/cpp/system.xml.xpath/xpathnavigator/movetoroot/

@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidAttributeValue metodo"
 linktitle: "IsValidAttributeValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::IsValidAttributeValue. Verifica se il valore dell'attributo è valido in C++."
+description: "System::Security::SecurityElement::IsValidAttributeValue metodo. Verifica se il valore dell'attributo è valido in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.security/securityelement/isvalidattributevalue/
@@ -19,7 +19,7 @@ static bool System::Security::SecurityElement::IsValidAttributeValue(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Valore da verificare. |
+| valore | const String\\& | Valore da verificare. |
 
 ### ReturnValue
 

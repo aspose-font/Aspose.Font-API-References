@@ -13,7 +13,7 @@ url: /fr/cpp/system.drawing/graphics/drawimageabort/
 Le type d'un objet fonction de rappel utilisé comme argument pour la méthode DrawImage.
 
 ```cpp
-using System::Drawing::Graphics::DrawImageAbort =  std::function<bool(IntPtr ptr)>
+using System::Drawing::Graphics::DrawImageAbort = std::function<bool(IntPtr ptr)>
 ```
 
 ## Voir aussi

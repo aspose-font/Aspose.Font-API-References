@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator constructeur"
-linktitle: "Énumérateur"
+title: "Constructeur System::Collections::Generic::_KeyCollection::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator constructeur. Crée un énumérateur de clés pour le dictionnaire spécifié en C++."
+description: "Constructeur System::Collections::Generic::_KeyCollection::Enumerator::Enumerator. Crée un énumérateur de clés pour le dictionnaire spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/_keycollection/enumerator/enumerator/
@@ -19,7 +19,7 @@ System::Collections::Generic::_KeyCollection<Dict>::Enumerator::Enumerator(const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) à référencer. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) pour référencer. |
 
 ## Voir aussi
 

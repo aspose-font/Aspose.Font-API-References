@@ -1,10 +1,10 @@
 ---
 title: "System::String::Empty Feld"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
-description: "System::String::Empty Feld. Leerer String in C++."
+description: "System::String::Empty Feld. Leere Zeichenkette in C++."
 type: docs
-weight: 7400
+weight: 7500
 url: /de/cpp/system/string/empty/
 ---
 ## Empty field

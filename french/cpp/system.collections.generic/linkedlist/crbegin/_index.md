@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/crbegin/
 ## LinkedList::crbegin method
 
 
-Obtient un itérateur inverse vers le dernier élément const de la collection (premier en sens inverse).
+Obtient un itérateur inverse vers le dernier élément const-qualified de la collection (premier en sens inverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::crbegin() const noexcept

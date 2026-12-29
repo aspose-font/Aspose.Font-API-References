@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_PeachPuff metodu"
 linktitle: "get_PeachPuff"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_PeachPuff metodu. ARGB değeri onaltılık gösterimde #FFFFDAB9 olan bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_PeachPuff metodu. Hexadecimal gösterimde ARGB değeri #FFFFDAB9 olan bir rengi C++'da döndürür."
 type: docs
 weight: 12900
 url: /tr/cpp/system.drawing/color/get_peachpuff/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PeachPuff()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

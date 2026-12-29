@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ISet::ExceptWith méthode"
 linktitle: "ExceptWith"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ISet::ExceptWith méthode. Supprime un groupe d'éléments en C++."
+description: "Méthode System::Collections::Generic::ISet::ExceptWith. Supprime un groupe d'éléments en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/iset/exceptwith/

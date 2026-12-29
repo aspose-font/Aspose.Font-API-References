@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Image::GetFrameCount"
+title: "System::Drawing::Image::GetFrameCount method"
 linktitle: "GetFrameCount"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Image::GetFrameCount. Restituisce il numero di fotogrammi della dimensione di frame specificata in C++."
+description: "System::Drawing::Image::GetFrameCount method. Restituisce il numero di fotogrammi della dimensione di fotogramma specificata in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing/image/getframecount/
@@ -19,11 +19,11 @@ int System::Drawing::Image::GetFrameCount(const Imaging::FrameDimensionPtr &dime
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dimensione | const Imaging::FrameDimensionPtr\& | Una dimensione del frame |
+| dimensione | const Imaging::FrameDimensionPtr\& | Una dimensione di fotogramma |
 
 ### ReturnValue
 
-Il numero di fotogrammi della dimensione del frame **dimension**.
+Il numero di fotogrammi della dimensione **dimension**.
 
 ## Vedi anche
 

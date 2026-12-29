@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/multilanguagestring/getallstrings/
 ---
 ## MultiLanguageString.GetAllStrings method
 
-يعيد جميع السلاسل لجميع اللغات.
+يرجع جميع السلاسل لجميع اللغات.
 
 ```csharp
 public string[] GetAllStrings()
@@ -18,7 +18,7 @@ public string[] GetAllStrings()
 
 مصفوفة جميع السلاسل لجميع اللغات.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

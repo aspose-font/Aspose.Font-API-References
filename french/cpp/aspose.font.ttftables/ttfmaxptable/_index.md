@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfMaxpTable"
+title: "Aspose::Font::TtfTables::TtfMaxpTable class"
 linktitle: "TtfMaxpTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfMaxpTable. Représente la table \"maxp\" du fichier de police TTF en C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable class. Représente la table \"maxp\" du fichier de police TTF en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/aspose.font.ttftables/ttfmaxptable/
@@ -26,14 +26,14 @@ class TtfMaxpTable : public Aspose::Font::TtfTables::TtfTableBase
 | [get_MaxComponentPoints](./get_maxcomponentpoints/)() const | Obtient uint16 maxComponentPoints points dans un glyphe composé. |
 | [get_MaxContours](./get_maxcontours/)() const | Obtient uint16 maxContours contours dans un glyphe non composé. |
 | [get_MaxFunctionDefs](./get_maxfunctiondefs/)() const | Obtient uint16 maxFunctionDefs nombre de FDEFs. |
-| [get_MaxInstructionDefs](./get_maxinstructiondefs/)() const | Obtient le nombre uint16 maxInstructionDefs d'IDEFs. |
-| [get_MaxPoints](./get_maxpoints/)() const | Obtient le nombre uint16 maxPoints de points dans un glyphe non composé. |
-| [get_MaxSizeOfInstructions](./get_maxsizeofinstructions/)() const | Obtient le nombre d'octets uint16 maxSizeOfInstructions pour les instructions du glyphe. |
-| [get_MaxStackElements](./get_maxstackelements/)() const | Obtient la profondeur maximale de pile uint16 maxStackElements. |
-| [get_MaxStorage](./get_maxstorage/)() const | Obtient le nombre uint16 maxStorage d'emplacements de la zone de stockage. |
-| [get_MaxTwilightPoints](./get_maxtwilightpoints/)() const | Obtient le nombre uint16 maxTwilightPoints de points utilisés dans la zone crépusculaire (Z0). |
-| [get_MaxZones](./get_maxzones/)() const | Obtient le nombre uint16 maxZones fixé à 2. |
-| [get_NumGlyphs](./get_numglyphs/)() const | Obtient le nombre uint16 numGlyphs de glyphes dans le [Font](../../aspose.font/font/). |
+| [get_MaxInstructionDefs](./get_maxinstructiondefs/)() const | Obtient uint16 maxInstructionDefs nombre de IDEFs. |
+| [get_MaxPoints](./get_maxpoints/)() const | Obtient uint16 maxPoints points dans un glyphe non composé. |
+| [get_MaxSizeOfInstructions](./get_maxsizeofinstructions/)() const | Obtient uint16 maxSizeOfInstructions nombre d'octets pour les instructions de glyphe. |
+| [get_MaxStackElements](./get_maxstackelements/)() const | Obtient uint16 maxStackElements profondeur maximale de la pile. |
+| [get_MaxStorage](./get_maxstorage/)() const | Obtient uint16 maxStorage nombre d'emplacements de la zone de stockage. |
+| [get_MaxTwilightPoints](./get_maxtwilightpoints/)() const | Obtient uint16 maxTwilightPoints points utilisés dans la zone crépusculaire (Z0). |
+| [get_MaxZones](./get_maxzones/)() const | Obtient uint16 maxZones fixé à 2. |
+| [get_NumGlyphs](./get_numglyphs/)() const | Obtient uint16 numGlyphs le nombre de glyphes dans le [Font](../../aspose.font/font/). |
 | [get_TableVersion](./get_tableversion/)() const | Obtient la version du format. Utilisez les propriétés MajorNumber et MinorNUmber de l'objet [Version16Dot16](../) en notation hexadécimale pour détecter la version utilisée. |
 | static [get_Tag](./get_tag/)() | Obtient le tag de la table. |
 | [get_Version](./get_version/)() const | Obtient la version fixe 0x00010000 si (version 1.0). Obsolète, utilisez la propriété [TableVersion](../) à la place. |

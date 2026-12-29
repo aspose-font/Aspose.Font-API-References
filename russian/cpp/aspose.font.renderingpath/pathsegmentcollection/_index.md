@@ -20,7 +20,7 @@ class PathSegmentCollection : public System::Collections::Generic::List<System::
 
 | Метод | Описание |
 | --- | --- |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й аргумент шаблона как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й шаблонный аргумент как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
 ## См. также
 
 * Class [List](../../system.collections.generic/list/)

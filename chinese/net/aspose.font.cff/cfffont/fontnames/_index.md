@@ -1,7 +1,7 @@
 ---
 title: "CffFont.FontNames"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CffFont 属性。获取字体名称"
+description: "CffFont 属性。获取字体名称。"
 type: docs
 weight: 60
 url: /zh/net/aspose.font.cff/cfffont/fontnames/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffont/fontnames/
 public override MultiLanguageString FontNames { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * class [CffFont](../)

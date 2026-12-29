@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm طريقة"
+title: "طريقة System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm"
 linktitle: "set_DigestAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm طريقة. يحدد خوارزمية التجزئة المستخدمة مع التوقيع في C++."
+description: "طريقة System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm. يحدد خوارزمية التجزئة المستخدمة مع التوقيع في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.pkcs/cmssigner/set_digestalgorithm/

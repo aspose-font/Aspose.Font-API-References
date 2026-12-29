@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetMonthsInYear في System::Globalization::PersianCalendar"
+title: "طريقة System::Globalization::PersianCalendar::GetMonthsInYear"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetMonthsInYear في System::Globalization::PersianCalendar. يحصل على عدد الأشهر في السنة المحددة في C++."
+description: "طريقة System::Globalization::PersianCalendar::GetMonthsInYear. يحصل على عدد الشهور في السنة المحددة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.globalization/persiancalendar/getmonthsinyear/
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 
 ### ReturnValue
 
@@ -42,12 +42,12 @@ int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-عدد الأشهر في السنة المحددة للحقبة المحددة.
+عدد الأشهر في السنة المحددة من العصر المحدد.
 
 ## انظر أيضًا
 

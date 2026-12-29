@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::StringComparer::Compare"
-linktitle: "Compare"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::StringComparer::Compare. تقارن سلسلتين باستخدام الإعدادات الحالية في C++."
 type: docs
@@ -19,8 +19,8 @@ virtual int System::StringComparer::Compare(args_type x, args_type y) const over
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | args_type | قيمة السلسلة اليسرى (LHS). |
-| y | args_type | قيمة السلسلة اليمنى (RHS). |
+| x | args_type | قيمة السلسلة اليسرى. |
+| y | args_type | قيمة السلسلة اليمنى. |
 
 ### ReturnValue
 

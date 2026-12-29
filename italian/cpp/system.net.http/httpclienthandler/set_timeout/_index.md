@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::HttpClientHandler::set_Timeout"
+title: "System::Net::Http::HttpClientHandler::set_Timeout metodo"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpClientHandler::set_Timeout. Ottiene una quantità di tempo in millisecondi dopo la quale la richiesta scadrà in C++."
+description: "System::Net::Http::HttpClientHandler::set_Timeout metodo. Ottiene una quantità di tempo in millisecondi dopo il quale la richiesta scadrà in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http/httpclienthandler/set_timeout/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_Timeout(int32_t timeout)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| timeout | int32_t | Una quantità di tempo in millisecondi dopo la quale la richiesta scadrà. |
+| timeout | int32_t | Una quantità di tempo in millisecondi dopo il quale la richiesta scadrà. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaXPath::get_XPath method"
+title: "System::Xml::Schema::XmlSchemaXPath::get_XPath méthode"
 linktitle: "get_XPath"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaXPath::get_XPath method. Retourne l'attribut de l'expression XPath en C++."
+description: "System::Xml::Schema::XmlSchemaXPath::get_XPath méthode. Retourne l'attribut pour l'expression XPath en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaxpath/get_xpath/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaxpath/get_xpath/
 ## XmlSchemaXPath::get_XPath method
 
 
-Retourne l'attribut de l'expression [XPath](../../../system.xml.xpath/).
+Retourne l'attribut pour l'expression [XPath](../../../system.xml.xpath/).
 
 ```cpp
 String System::Xml::Schema::XmlSchemaXPath::get_XPath()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaXPath::get_XPath()
 
 ### ReturnValue
 
-La valeur d'attribut chaîne pour l'expression [XPath](../../../system.xml.xpath/).
+La valeur de chaîne de l'attribut pour l'expression [XPath](../../../system.xml.xpath/).
 
 ## Voir aussi
 

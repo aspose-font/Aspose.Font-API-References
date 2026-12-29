@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ImportParameters طريقة"
+title: "طريقة System::Security::Cryptography::ECDsaBotan::ImportParameters"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::ECDsaBotan::ImportParameters طريقة. يستورد جميع المعلمات من بنية البيانات في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::ImportParameters. تستورد جميع المعلمات من بنية البيانات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography/ecdsabotan/importparameters/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::ImportParameters(const ECParame
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | const ECParameters\& | الهيكل لاستيراد المعلمات منه. |
+| معلمات | const ECParameters\& | بنية لاستيراد المعلمات منها. |
 
 ## انظر أيضًا
 

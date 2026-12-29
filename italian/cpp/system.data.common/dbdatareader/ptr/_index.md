@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::Ptr typedef"
+title: "Typedef System::Data::Common::DbDataReader::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Data::Common::DbDataReader::Ptr typedef. Informazioni RTTI in C++."
+description: "Typedef System::Data::Common::DbDataReader::Ptr. Informazioni RTTI in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.data.common/dbdatareader/ptr/

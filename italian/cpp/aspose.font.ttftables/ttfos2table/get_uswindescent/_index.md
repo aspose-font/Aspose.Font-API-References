@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_uswindescent/
 ## TtfOs2Table::get_USWinDescent method
 
 
-Ottiene il valore di USWinDescent.
+Ottiene il valore USWinDescent.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USWinDescent() const

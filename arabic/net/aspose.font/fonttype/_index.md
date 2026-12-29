@@ -1,9 +1,9 @@
 ---
 title: "تعداد FontType"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.FontType تعداد. يحدد نوع الخط"
+description: "تعداد Aspose.Font.FontType. يحدد نوع الخط."
 type: docs
-weight: 350
+weight: 390
 url: /ar/net/aspose.font/fonttype/
 ---
 ## FontType enumeration
@@ -23,7 +23,7 @@ public enum FontType
 | CFF | `2` | نوع الخط CFF (Compact font format). |
 | OTF | `3` | خط OpenType. تنسيق خط OpenType هو امتداد لتنسيق خط TrueType، يضيف دعمًا لبيانات خط PostScript. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Attribute class"
-linktitle: "Attribute"
+title: "System::Web::Services::Soap12::Attribute Klasse"
+linktitle: "Attribut"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Attribute class. Enthält die Namen der Attribute der SOAP-Version 1.2 in C++."
+description: "System::Web::Services::Soap12::Attribute Klasse. Enthält die Namen der Attribute der SOAP-Version 1.2 in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.web.services/soap12/attribute/

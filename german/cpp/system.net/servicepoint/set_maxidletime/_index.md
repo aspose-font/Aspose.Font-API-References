@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::set_MaxIdleTime Methode"
 linktitle: "set_MaxIdleTime"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePoint::set_MaxIdleTime Methode. Legt eine Zeitdauer in Millisekunden fest, nach der eine Leerlaufverbindung in C++ geschlossen wird."
+description: "System::Net::ServicePoint::set_MaxIdleTime Methode. Legt eine Zeitdauer in Millisekunden fest, nach der eine inaktive Verbindung in C++ geschlossen wird."
 type: docs
 weight: 2100
 url: /de/cpp/system.net/servicepoint/set_maxidletime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepoint/set_maxidletime/
 ## ServicePoint::set_MaxIdleTime method
 
 
-Setzt eine Zeitspanne in Millisekunden, nach der eine Leerlaufverbindung geschlossen wird.
+Legt eine Zeitdauer in Millisekunden fest, nach der eine Leerlaufverbindung geschlossen wird.
 
 ```cpp
 void System::Net::ServicePoint::set_MaxIdleTime(int32_t value)

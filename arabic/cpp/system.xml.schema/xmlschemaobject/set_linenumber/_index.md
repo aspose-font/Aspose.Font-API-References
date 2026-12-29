@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::set_LineNumber طريقة"
+title: "System::Xml::Schema::XmlSchemaObject::set_LineNumber method"
 linktitle: "set_LineNumber"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObject::set_LineNumber طريقة. يضبط رقم السطر في الملف الذي يشير إليه عنصر المخطط في C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_LineNumber method. يضبط رقم السطر في الملف الذي يشير إليه عنصر المخطط في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaobject/set_linenumber/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObject::set_LineNumber(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي سيتم تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

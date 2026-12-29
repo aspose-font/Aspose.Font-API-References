@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphPainter class"
+title: "Aspose::Font::Rendering::IGlyphPainter класс"
 linktitle: "IGlyphPainter"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Rendering::IGlyphPainter класс. Определяет способ отрисовки глифов в C++."

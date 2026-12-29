@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IUnicodeList::UnicodeToName méthode"
+title: "Méthode Aspose::Font::IUnicodeList::UnicodeToName"
 linktitle: "UnicodeToName"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode UnicodeToName de la classe Aspose::Font::IUnicodeList en C++."

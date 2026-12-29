@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_SchemaType метод"
+title: "System::Xml::XmlValidatingReader::get_SchemaType method"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_SchemaType метод. Возвращает объект типа схемы в C++."
+description: "System::Xml::XmlValidatingReader::get_SchemaType method. Возвращает объект типа схемы в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_schematype/
@@ -24,7 +24,6 @@ XmlSchemaDatatype, XmlSchemaSimpleType или XmlSchemaComplexType в завис
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

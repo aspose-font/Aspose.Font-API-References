@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::get_Style طريقة"
 linktitle: "get_Style"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_Style طريقة. يحصل على نمط الخط. هذه قيمة سلسلة خام يتم توفيرها بواسطة ملف الخط في C++."
+description: "Aspose::Font::Cff::CffFont::get_Style طريقة. يحصل على نمط الخط. هذه قيمة سلسلة خام مقدمة من ملف الخط في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/aspose.font.cff/cfffont/get_style/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/get_style/
 ## CffFont::get_Style method
 
 
-يحصل على نمط [Font](../../../aspose.font/font/) . هذه قيمة سلسلة خام يتم توفيرها بواسطة ملف [Font](../../../aspose.font/font/) .
+يحصل على نمط [Font](../../../aspose.font/font/). هذه قيمة سلسلة خام مقدمة من ملف [Font](../../../aspose.font/font/).
 
 ```cpp
 System::String Aspose::Font::Cff::CffFont::get_Style() override

@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::Equals metodo"
-linktitle: "Uguali"
+title: "System::Drawing::Imaging::ImageFormat::Equals method"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Imaging::ImageFormat::Equals metodo. Determina se i formati immagine rappresentati dall'oggetto corrente e da quello specificato sono uguali in C++."
 type: docs
@@ -19,11 +19,11 @@ bool System::Drawing::Imaging::ImageFormat::Equals(ImageFormatPtr format) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | ImageFormatPtr | L'oggetto formato immagine con cui confrontare l'oggetto corrente |
+| formato | ImageFormatPtr | L'oggetto formato immagine da confrontare con l'oggetto corrente |
 
 ### ReturnValue
 
-True se gli oggetti corrente e specificato rappresentano lo stesso formato immagine, altrimenti - false
+True se l'oggetto corrente e quello specificato rappresentano lo stesso formato immagine, altrimenti - false
 
 ## Vedi anche
 

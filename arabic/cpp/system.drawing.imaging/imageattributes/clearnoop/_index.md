@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearNoOp طريقة"
+title: "طريقة System::Drawing::Imaging::ImageAttributes::ClearNoOp"
 linktitle: "ClearNoOp"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Imaging::ImageAttributes::ClearNoOp. غير مُنفَّذة في C++."

@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::get_Value() override
 
 ### ReturnValue
 
-Der zurückgegebene Wert hängt vom [XmlTextReader::get_NodeType](../get_nodetype/) Wert des Knotens ab.
+Der zurückgegebene Wert hängt vom Wert des [XmlTextReader::get_NodeType](../get_nodetype/) des Knotens ab.
 ## Hinweise
 
 
@@ -27,14 +27,14 @@ Der zurückgegebene Wert hängt vom [XmlTextReader::get_NodeType](../get_nodetyp
 Die folgende Tabelle listet Knotentypen auf, die einen zurückzugebenden Wert haben. Alle anderen Knotentypen geben [String::Empty](../../../system/string/empty/) zurück. |||
 |-|-|
 | Knotentyp | Wert |
-| Attribute | Der Wert des Attributs. |
+| Attribut | Der Wert des Attributs. |
 | CDATA | Der Inhalt des CDATA-Abschnitts. |
 | Comment | Der Inhalt des Kommentars. |
-| DocumentType | Der interne Teilbereich. |
+| DocumentType | Der interne Subset. |
 | ProcessingInstruction | Der gesamte Inhalt, ohne das Ziel. |
 | SignificantWhitespace | Der Leerraum innerhalb eines xml:space='preserve'-Bereichs. |
 | Text | Der Inhalt des Textknotens. |
-| Whitespace | Der Leerraum zwischen Markup. |
+| Leerzeichen | Der Leerraum zwischen Markup. |
 | XmlDeclaration | Der Inhalt der Deklaration. |
 
 ## Siehe auch

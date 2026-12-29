@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetMonthsInYear في System::Globalization::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear طريقة"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetMonthsInYear في System::Globalization::ThaiBuddhistCalendar. معلومات RTTI في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear طريقة. معلومات RTTI في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/getmonthsinyear/
@@ -33,12 +33,12 @@ int System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear(int year, int e
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-عدد الأشهر في السنة المحددة للحقبة المحددة.
+عدد الأشهر في السنة المحددة من العصر المحدد.
 
 ## انظر أيضًا
 

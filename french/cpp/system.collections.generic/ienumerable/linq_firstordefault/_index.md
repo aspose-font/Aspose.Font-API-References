@@ -4,7 +4,7 @@ linktitle: "LINQ_FirstOrDefault"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault méthode. Retourne le premier élément d'une séquence, ou une valeur par défaut si la séquence est vide en C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /fr/cpp/system.collections.generic/ienumerable/linq_firstordefault/
 ---
 ## IEnumerable::LINQ_FirstOrDefault() method
@@ -29,7 +29,7 @@ Premier élément de la séquence ou valeur construite par défaut si la séquen
 ## IEnumerable::LINQ_FirstOrDefault(std::function\<bool(T)>) method
 
 
-Renvoie le premier élément de la séquence qui satisfait une condition ou une valeur par défaut si aucun élément de ce type n'est trouvé.
+Renvoie le premier élément de la séquence qui satisfait une condition ou une valeur par défaut si aucun élément correspondant n'est trouvé.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault(std::function<bool(T)> predicate)
@@ -38,7 +38,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault(std::functio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prédicat | std::function\<bool(T)> | Une fonction pour tester chaque élément selon une condition. |
+| predicate | std::function\<bool(T)> | Une fonction pour tester chaque élément selon une condition. |
 
 ### ReturnValue
 

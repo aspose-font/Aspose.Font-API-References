@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::operator[](const Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | Nom [Group](../../group/). |
+| name | const String\& | Nom du [Group](../../group/). |
 
 ### ReturnValue
 

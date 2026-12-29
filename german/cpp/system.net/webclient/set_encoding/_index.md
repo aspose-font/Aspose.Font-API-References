@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webclient/set_encoding/
 ## WebClient::set_Encoding method
 
 
-Legt die Codierung fest, die zum Herunterladen oder Hochladen von Zeichenketten verwendet wird.
+Setzt die Kodierung, die zum Herunterladen oder Hochladen von Zeichenketten verwendet wird.
 
 ```cpp
 void System::Net::WebClient::set_Encoding(const SharedPtr<Text::Encoding> &encoding)

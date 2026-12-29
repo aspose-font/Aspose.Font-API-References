@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorPalette::get_Flags Methode"
 linktitle: "get_Flags"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorPalette::get_Flags Methode. Gibt einen Wert zurück, der angibt, wie die Farbwerte im Farbfeld-Array in C++ interpretiert werden sollen."
+description: "System::Drawing::Imaging::ColorPalette::get_Flags Methode. Gibt einen Wert zurück, der angibt, wie die Farbwerte im Farbarray in C++ interpretiert werden sollen."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing.imaging/colorpalette/get_flags/
@@ -19,7 +19,7 @@ int System::Drawing::Imaging::ColorPalette::get_Flags() const
 
 ### ReturnValue
 
-1 - Die Farbwerte enthalten Alphainformationen; 2 - Die Farben sind Graustufenwerte; 3 - Die Farben sind Halbtonwerte
+1 - Die Farbwerte enthalten Alphainformationen; 2 - Die Farben sind Graustufenwerte; 3 - Die Farben sind Halftone‑Werte
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::LoadInput"
+title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::LoadInput метод"
 linktitle: "LoadInput"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод LoadInput класса System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform в C++."
@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::Lo
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

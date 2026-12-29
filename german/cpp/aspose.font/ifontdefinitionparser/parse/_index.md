@@ -10,10 +10,10 @@ url: /de/cpp/aspose.font/ifontdefinitionparser/parse/
 ## IFontDefinitionParser::Parse method
 
 
-Parst Schriftdatei.
+Parst Font-Datei.
 
 ```cpp
-virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(System::SharedPtr<Sources::StreamSource> fontStreamSource)=0
+virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(const System::SharedPtr<Sources::StreamSource> &fontStreamSource)=0
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::get_TypoDescender method"
+title: "Méthode Aspose::Font::IFontMetrics::get_TypoDescender"
 linktitle: "get_TypoDescender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontMetrics::get_TypoDescender method. Obtient la valeur du descendeur typographique de la Font en unités de Font en C++."
+description: "Méthode Aspose::Font::IFontMetrics::get_TypoDescender. Obtient la valeur du descendant typographique de la police en unités de police en C++."
 type: docs
 weight: 800
 url: /fr/cpp/aspose.font/ifontmetrics/get_typodescender/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontmetrics/get_typodescender/
 ## IFontMetrics::get_TypoDescender method
 
 
-Obtient la valeur du descendeur typographique du [Font](../../font/) en unités de [Font](../../font/).
+Obtient la valeur du descendant typographique de la [Font](../../font/) en unités de [Font](../../font/).
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::get_TypoDescender()=0

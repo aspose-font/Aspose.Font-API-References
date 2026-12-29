@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptYSize"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptYSize طريقة"
 linktitle: "get_YSubscriptYSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptYSize. يحصل على قيمة YSubscriptYSize في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptYSize طريقة. يحصل على قيمة YSubscriptYSize في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptysize/

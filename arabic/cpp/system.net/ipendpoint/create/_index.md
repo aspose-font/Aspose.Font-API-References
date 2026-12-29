@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPEndPoint::Create طريقة. إنشاء نسخة جديدة من الفئة EndPoint باستخدام عنوان المقبس المحدد في C++."
+description: "System::Net::IPEndPoint::Create طريقة. إنشاء مثيل جديد من الفئة EndPoint باستخدام عنوان المقبس المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/ipendpoint/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipendpoint/create/
 ## IPEndPoint::Create method
 
 
-إنشاء نسخة جديدة من الفئة [EndPoint](../../endpoint/) باستخدام عنوان المقبس المحدد.
+إنشاء مثيل جديد من الفئة [EndPoint](../../endpoint/) باستخدام عنوان المقبس المحدد.
 
 ```cpp
 System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<SocketAddress> socketAddress) override
@@ -23,7 +23,7 @@ System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<So
 
 ### ReturnValue
 
-نسخة من الفئة EndPoint تم إنشاؤها حديثًا.
+مثال جديد تم إنشاؤه من فئة EndPoint-class.
 
 ## انظر أيضًا
 

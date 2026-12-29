@@ -19,7 +19,7 @@ void System::Globalization::StringInfo::set_String(const String &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const String\& | [String](../../../system/string/) valeur. |
+| value | const String\& | Valeur [String](../../../system/string/). |
 
 ## Voir aussi
 

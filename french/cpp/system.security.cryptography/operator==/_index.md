@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::operator== méthode"
+title: "Méthode System::Security::Cryptography::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator== de la classe en C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject metodu"
+title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject method"
 linktitle: "GetExtensionObject"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject metodu. Verilen namespace ile ilişkili nesneyi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject method. C++'da verilen namespace ile ilişkilendirilen nesneyi döndürür."
 type: docs
 weight: 500
 url: /tr/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
 ## XsltArgumentList::GetExtensionObject method
 
 
-Verilen ad alanıyla ilişkili nesneyi döndürür.
+Verilen ad alanıyla ilişkilendirilmiş nesneyi döndürür.
 
 ```cpp
 SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetExtensionObject(const String &namespaceUri)
@@ -28,7 +28,6 @@ Namespace URI nesnesi veya bulunamazsa **nullptr**.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

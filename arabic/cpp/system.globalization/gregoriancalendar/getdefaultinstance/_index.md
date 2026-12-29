@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::GetDefaultInstance"
+title: "System::Globalization::GregorianCalendar::GetDefaultInstance طريقة"
 linktitle: "GetDefaultInstance"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::GetDefaultInstance. يحصل على نسخة التقويم الغريغوري الافتراضية في C++."
+description: "System::Globalization::GregorianCalendar::GetDefaultInstance طريقة. يحصل على نسخة التقويم الغريغوري الافتراضية في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.globalization/gregoriancalendar/getdefaultinstance/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/gregoriancalendar/getdefaultinstance/
 ## GregorianCalendar::GetDefaultInstance method
 
 
-يحصل على نسخة التقويم الميلادي الافتراضية.
+يحصل على نسخة التقويم الغريغوري الافتراضية.
 
 ```cpp
 static CalendarPtr System::Globalization::GregorianCalendar::GetDefaultInstance()

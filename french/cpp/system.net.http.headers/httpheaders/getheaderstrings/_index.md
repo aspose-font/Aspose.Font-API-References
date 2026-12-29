@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::Http::Headers::HttpHeaders::GetHeaderStrings"
-linktitle: "ObtenirChaînesEn-tête"
+linktitle: "GetHeaderStrings"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::Http::Headers::HttpHeaders::GetHeaderStrings. Retourne une collection qui contient les représentations sous forme de chaîne des valeurs des en-têtes en C++."
 type: docs

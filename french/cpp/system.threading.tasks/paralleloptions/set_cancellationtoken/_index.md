@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::set_CancellationToken méthode"
 linktitle: "set_CancellationToken"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ParallelOptions::set_CancellationToken méthode. Définit le CancellationToken associé à cette instance de ParallelOptions en C++."
+description: "System::Threading::Tasks::ParallelOptions::set_CancellationToken méthode. Définit le CancellationToken associé à cette instance ParallelOptions en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading.tasks/paralleloptions/set_cancellationtoken/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/paralleloptions/set_cancellationtoken/
 ## ParallelOptions::set_CancellationToken method
 
 
-Définit le [CancellationToken](../../../system.threading/cancellationtoken/) associé à cette instance de [ParallelOptions](../).
+Définit le [CancellationToken](../../../system.threading/cancellationtoken/) associé à cette instance [ParallelOptions](../).
 
 ```cpp
 void System::Threading::Tasks::ParallelOptions::set_CancellationToken(const CancellationToken &value)
@@ -19,7 +19,7 @@ void System::Threading::Tasks::ParallelOptions::set_CancellationToken(const Canc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const CancellationToken\& | Le [CancellationToken](../../../system.threading/cancellationtoken/) à utiliser pour l'annulation. |
+| value | const CancellationToken\& | Le [CancellationToken](../../../system.threading/cancellationtoken/) à utiliser pour l’annulation. |
 
 ## Voir aussi
 

@@ -1,14 +1,14 @@
 ---
-title: TtfNameTable.MSLanguageId
-second_title: Référence de l'API Aspose.Font pour .NET
-description: Énumération de lID de langue de la plateforme Microsoft.
+title: "Enum TtfNameTable.MSLanguageId"
+second_title: "Référence de l'API Aspose.Font pour .NET"
+description: "Aspose.Font.TtfTables.TtfNameTableMSLanguageId enum. Énumération des identifiants de langue de la plateforme Microsoft"
 type: docs
-weight: 910
+weight: 1230
 url: /fr/net/aspose.font.ttftables/ttfnametable.mslanguageid/
 ---
 ## TtfNameTable.MSLanguageId enumeration
 
-Énumération de l'ID de langue de la plate-forme Microsoft.
+Énumération des identifiants de langue de la plateforme Microsoft.
 
 ```csharp
 public enum MSLanguageId
@@ -16,218 +16,218 @@ public enum MSLanguageId
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
-| Afrikaans | `1078` | Afrikaans (Région : Afrique du Sud, Afrique du Sud) LanguageId value |
-| Albanian | `1052` | Albanais (Région : Albanie, SQI) LanguageId value |
-| Alsatian | `1156` | Alsacien (Région : France) LanguageId value |
-| Amharic | `1118` | Amharique (Région : Éthiopie) LanguageId value |
-| Arabic_Algeria | `5121` | Arabe (Région : Algérie) LanguageId value |
-| Arabic_Bahrain | `15361` | Arabe (Région : Bahreïn) LanguageId value |
-| Arabic_Egypt | `3073` | Arabe (Région : Égypte) LanguageId value |
-| Arabic_Iraq | `2049` | Arabe (Région : Irak) LanguageId value |
-| Arabic_Jordan | `11265` | Arabe (Région : Jordanie) LanguageId value |
-| Arabic_Kuwait | `13313` | Arabe (Région : Koweït) LanguageId value |
-| Arabic_Lebanon | `12289` | Arabe (Région : Liban) LanguageId value |
-| Arabic_Libya | `4097` | Arabe (Région : Libye) LanguageId value |
-| Arabic_Morocco | `6145` | Arabe (Région : Maroc) LanguageId value |
-| Arabic_Oman | `8193` | Arabe (Région : Oman) LanguageId value |
-| Arabic_Qatar | `16385` | Arabe (Région : Qatar) LanguageId value |
-| Arabic_Saudi_Arabia | `1025` | Arabe (Région : Arabie saoudite) LanguageId value |
-| Arabic_Syria | `10241` | Arabe (Région : Syrie) LanguageId value |
-| Arabic_Tunisia | `7169` | Arabe (Région : Tunisie) LanguageId value |
-| Arabic_U_A_E | `14337` | Arabe (Région : EAU) LanguageId value |
-| Arabic_Yemen | `9217` | Arabe (Région : Yémen) LanguageId value |
-| Armenian | `1067` | Arménien (Région : Arménie) LanguageId value |
-| Assamese | `1101` | Assamais (Région : Inde) LanguageId value |
-| Azeri_Cyrillic | `2092` | Azéri (Cyrillique, Région : Azerbaïdjan) LanguageId value |
-| Azeri_Latin | `1068` | Azéri (Latin, Région : Azerbaïdjan) LanguageId value |
-| Bashkir | `1133` | Bashkir (Région : Russie) LanguageId value |
-| Basque | `1069` | Basque (Région : Basque, EUQ) LanguageId value |
-| Belarusian | `1059` | Biélorusse (Région : Biélorussie, BEL) LanguageId value |
-| Bengali_Bangladesh | `2117` | Bengali (Région : Bangladesh) LanguageId value |
-| Bengali_India | `1093` | Bengali (Région : Inde) LanguageId value |
-| Bosnian_Cyrillic | `8218` | bosniaque (cyrillique, région : Bosnie-Herzégovine) LanguageId value |
-| Bosnian_Latin | `5146` | bosniaque (latin, région : Bosnie-Herzégovine) LanguageId value |
-| Breton | `1150` | Breton (Région : France) LanguageId value |
-| Bulgarian | `1026` | Bulgare (Région : Bulgarie, BGR) LanguageId value |
-| Catalan | `1027` | Catalan (Région : Catalan, CAT) LanguageId value |
-| Chinese_Hong_Kong | `3076` | Chinois (Région : Hong Kong SAR) LanguageId value |
-| Chinese_Macao | `5124` | Chinois (Région : RAS de Macao) LanguageId value |
-| Chinese_PRC | `2052` | Chinois (Région : République populaire de Chine) LanguageId value |
-| Chinese_Singapore | `4100` | Chinois (Région : Singapour) LanguageId value |
-| Chinese_Taiwan | `1028` | Chinois (Région : Taïwan) LanguageId value |
-| Corsican | `1155` | Corse (Région : France) LanguageId value |
-| Croatian | `1050` | Croate (Région : Croatie, SHL) LanguageId value |
-| Croatian_Latin | `4122` | croate (latin, région : Bosnie-Herzégovine) LanguageId value |
-| Czech | `1029` | Tchèque (Région : République tchèque, CSY) LanguageId value |
-| Danish | `1030` | Danois (Région : Danemark, DAN) LanguageId value |
-| Dari | `1164` | Dari (Région : Afghanistan) LanguageId value |
-| Divehi | `1125` | Divehi (Région : Maldives) LanguageId value |
-| Dutch_Belgium | `2067` | néerlandais (flamand, région : Belgique, NLB) LanguageId value |
-| Dutch_Netherlands | `1043` | Néerlandais (Standard, Région : Pays-Bas, NLD) LanguageId value |
-| English_Australia | `3081` | Anglais (Australien, Région : Australie, ENA) LanguageId value |
-| English_Belize | `10249` | Anglais (Région : Belize) LanguageId value |
-| English_Canada | `4105` | Anglais (Canadien, Région : Canada, ENC) LanguageId value |
-| English_Caribbean | `9225` | Anglais (Région : Caraïbes) LanguageId value |
-| English_India | `16393` | Anglais (Région : Inde) LanguageId value |
-| English_Ireland | `6153` | Anglais (Région : Irlande, ENI) LanguageId value |
-| English_Jamaica | `8201` | Anglais (Région : Jamaïque) LanguageId value |
-| English_Malaysia | `17417` | Anglais (Région : Malaisie) LanguageId value |
-| English_New_Zealand | `5129` | Anglais (Région : Nouvelle-Zélande, ENZ) LanguageId value |
-| English_ROP | `13321` | Anglais (Région : République des Philippines, ROP) LanguageId value |
-| English_Singapore | `18441` | Anglais (Région : Singapour) LanguageId value |
-| English_South_Africa | `7177` | Anglais (Région : Afrique du Sud, Afrique du Sud) LanguageId value |
-| English_TT | `11273` | Anglais (Région : Trinité-et-Tobago, TT) LanguageId value |
-| English_United_Kingdom | `2057` | Anglais (Britannique, Région : Royaume-Uni, ENG) LanguageId value |
-| English_United_States | `1033` | anglais (américain, région : États-Unis, ENU) LanguageId value |
-| English_Zimbabwe | `12297` | Anglais (Région : Zimbabwe) LanguageId value |
-| Estonian | `1061` | Estonien (Région : Estonie, ETI) LanguageId value |
-| Faroese | `1080` | Féroïen (Région : Îles Féroé) LanguageId value |
-| Filipino | `1124` | Philippin (Région : Philippines) LanguageId value |
-| Finnish | `1035` | Finnois (Région : Finlande, FIN) LanguageId value |
-| French_Belgium | `2060` | Français (Belge, Région : Belgique, FRB) LanguageId value |
-| French_Canada | `3084` | Français (Canadien, Région : Canada, FRC) LanguageId value |
-| French_France | `1036` | Français (Standard, Région : France, FRA) LanguageId value |
-| French_Luxembourg | `5132` | Français (Région : Luxembourg, FRL) LanguageId value |
-| French_MC | `6156` | Français (Région : Principauté de Monaco, MC) LanguageId value |
-| French_Switzerland | `4108` | Français (Suisse, Région : Suisse, FRS) LanguageId value |
-| Frisian | `1122` | Frison (Région : Pays-Bas, NLD) LanguageId value |
-| Galician | `1110` | Galicien (Région : Galicien) LanguageId value |
-| Georgian | `1079` | Géorgien (Région : Géorgie) LanguageId value |
-| German_Austria | `3079` | allemand (autrichien, région : Autriche, DEA) LanguageId value |
-| German_Germany | `1031` | Allemand (Standard, Région : Allemagne, DEU) LanguageId value |
-| German_Liechtenstein | `5127` | Allemand (Région : Liechtenstein, DEC) LanguageId value |
-| German_Luxembourg | `4103` | Allemand (Région : Luxembourg, DEL) LanguageId value |
-| German_Switzerland | `2055` | Allemand (Suisse, Région : Suisse, DES) LanguageId value |
-| Greek | `1032` | Grec (Région : Grèce, ELL) LanguageId value |
-| Greenlandic | `1135` | Groenlandais (Région : Groenland) LanguageId value |
-| Gujarati | `1095` | Gujarati (Région : Inde) LanguageId value |
-| Hausa | `1128` | haoussa (latin, région : Nigeria) LanguageId value |
-| Hebrew | `1037` | Hébreu (Région : Israël) LanguageId value |
-| Hindi | `1081` | Hindi (Région : Inde) LanguageId value |
-| Hungarian | `1038` | Hongrois (Région : Hongrie, HUN) LanguageId value |
-| Icelandic | `1039` | Islandais (Région : Islande, ISL) LanguageId value |
-| Igbo | `1136` | Igbo (Région : Nigeria) LanguageId value |
-| Indonesian | `1057` | Indonésien (Région : Indonésie) LanguageId value |
-| Inuktitut | `1117` | Inuktitut (Région : Canada) LanguageId value |
-| Inuktitut_Latin | `2141` | Inuktitut (latin, région : Canada) LanguageId value |
-| Irish | `2108` | Irlandais (Région : Irlande) LanguageId value |
-| isiXhosa | `1076` | isiXhosa (Région : Afrique du Sud, Afrique du Sud) LanguageId value |
-| isiZulu | `1077` | isiZulu (Région : Afrique du Sud, Afrique du Sud) LanguageId value |
-| Italian_Italy | `1040` | Italien (Standard, Région : Italie, ITA) LanguageId value |
-| Italian_Switzerland | `2064` | Italien (Suisse, Région : Suisse, ITS) LanguageId value |
-| Japanese | `1041` | Japonais (Région : Japon) LanguageId value |
-| Kannada | `1099` | Kannada (Région : Inde) LanguageId value |
-| Kazakh | `1087` | Kazakh (Région : Kazakhstan) LanguageId value |
-| Khmer | `1107` | Khmer (Région : Cambodge) LanguageId value |
-| Kiche | `1158` | K'iche (Région : Guatemala) LanguageId value |
-| Kinyarwanda | `1159` | Kinyarwanda (Région : Rwanda) LanguageId value |
-| Kiswahili | `1089` | Kiswahili (Région : Kenya) LanguageId value |
-| Konkani | `1111` | Konkani (Région : Inde) LanguageId value |
-| Korean | `1042` | Coréen (Région : Corée) LanguageId value |
-| Kyrgyz | `1088` | Kirghize (Région : Kirghizistan) LanguageId value |
-| Lao | `1108` | Laos (Région : RDP lao) LanguageId value |
-| Latvian | `1062` | Letton (Région : Lettonie, LVI) LanguageId value |
-| Lithuanian | `1063` | Lituanien (Région : Lituanie, LTH) LanguageId value |
-| Lower_Sorbian | `2094` | Bas sorabe (Région : Allemagne) LanguageId value |
-| Luxembourgish | `1134` | luxembourgeois (Région : Luxembourg) LanguageId value |
-| Macedonian | `1071` | Macédonien (Région : Macédoine du Nord) LanguageId value |
-| Malay_Brunei_Darussalam | `2110` | Malais (Région : Brunéi Darussalam) LanguageId value |
-| Malay_Malaysia | `1086` | Malay (Région : Malaisie) LanguageId value |
-| Malayalam | `1100` | Malayalam (Région : Inde) LanguageId value |
-| Maltese | `1082` | Maltais (Région : Malte) LanguageId value |
-| Maori | `1153` | Maori (Région : Nouvelle-Zélande) LanguageId value |
-| Mapudungun | `1146` | Mapudungun (Région : Chili) LanguageId value |
-| Marathi | `1102` | Marathi (Région : Inde) LanguageId value |
-| Mohawk | `1148` | Mohawk (Région : Mohawk) LanguageId value |
-| Mongolian_Cyrillic | `1104` | mongol (cyrillique, région : Mongolie) LanguageId value |
-| Mongolian_Traditional | `2128` | mongol (traditionnel, région : République populaire de Chine) LanguageId value |
-| Nepali | `1121` | Népalais (Région : Népal) LanguageId value |
-| Norwegian_Bokmal | `1044` | Norvégien (Bokmal, Région : Norvège, NOR) LanguageId value |
-| Norwegian_Nynorsk | `2068` | Norvégien (Nynorsk, Région : Norvège, NON) LanguageId value |
-| Occitan | `1154` | Occitan (Région : France) LanguageId value |
-| Odia | `1096` | Odia (anciennement Oriya, Région : Inde) LanguageId value |
-| Pashto | `1123` | Pashto (Région : Afghanistan) LanguageId value |
-| Polish | `1045` | Polonais (Région : Pologne, PLK) LanguageId value |
-| Portuguese_Brazil | `1046` | Portugais (Brésil, Région : Brésil, PTB) LanguageId value |
-| Portuguese_Portugal | `2070` | Portugais (Standard, Région : Portugal, PTG) LanguageId value |
-| Punjabi | `1094` | Punjabi (Région : Inde) LanguageId value |
-| Quechua_Bolivia | `1131` | Quechua (Région : Bolivie) LanguageId value |
-| Quechua_Ecuador | `2155` | Quechua (Région : Équateur) LanguageId value |
-| Quechua_Peru | `3179` | Quechua (Région : Pérou) LanguageId value |
-| Romanian | `1048` | Roumain (Région : Roumanie, ROM) LanguageId value |
-| Romansh | `1047` | Romanche (Région : Suisse) LanguageId value |
-| Russian | `1049` | Russe (Région : Russie, RUS) LanguageId value |
-| Sami_Inari | `9275` | Sami (Inari, Région : Finlande) LanguageId value |
-| Sami_Lule_Norway | `4155` | Sami (Lule, Région : Norvège) LanguageId value |
-| Sami_Lule_Sweden | `5179` | Sami (Lule, Région : Suède) LanguageId value |
-| Sami_Northern_Finland | `3131` | Sami (Nord, Région : Finlande) LanguageId value |
-| Sami_Northern_Norway | `1083` | Sami (nord, région : Norvège) LanguageId value |
-| Sami_Northern_Sweden | `2107` | Sami (nord, région : Suède) LanguageId value |
-| Sami_Skolt | `8251` | Sami (Skolt, Région : Finlande) LanguageId value |
-| Sami_Southern_Norway | `6203` | Sami (Sud, Région : Norvège) LanguageId value |
-| Sami_Southern_Sweden | `7227` | Sami (Sud, Région : Suède) LanguageId value |
-| Sanskrit | `1103` | Sanskrit (Région : Inde) LanguageId value |
-| Serbian_Cyrillic_BIH | `7194` | serbe (cyrillique, région : Bosnie-Herzégovine) LanguageId value |
-| Serbian_Cyrillic_Serbia | `3098` | serbe (cyrillique, région : Serbie) LanguageId value |
-| Serbian_Latin_BIH | `6170` | serbe (latin, région : Bosnie-Herzégovine) LanguageId value |
-| Serbian_Latin_Serbia | `2074` | serbe (latin, région : Serbie) LanguageId value |
-| Sesotho_Sa_Leboa | `1132` | Sesotho sa Leboa (Northern Sotho, Région : Afrique du Sud, Afrique du Sud) LanguageId value |
-| Setswana | `1074` | Setswana (Région : Afrique du Sud, Afrique du Sud) LanguageId value |
-| Sinhala | `1115` | Cinghalais (Région : Sri Lanka) LanguageId value |
-| Slovak | `1051` | Slovaque (Région : Slovaquie, SKY) LanguageId value |
-| Slovenian | `1060` | Slovène (Région : Slovénie, SLV) LanguageId value |
-| Spanish_Argentina | `11274` | Espagnol (Région : Argentine) LanguageId value |
-| Spanish_Bolivia | `16394` | Espagnol (Région : Bolivie) LanguageId value |
-| Spanish_Chile | `13322` | Espagnol (Région : Chili) LanguageId value |
-| Spanish_Colombia | `9226` | Espagnol (Région : Colombie) LanguageId value |
-| Spanish_Costa_Rica | `5130` | Espagnol (Région : Costa Rica) LanguageId value |
-| Spanish_Dominican_Republic | `7178` | Espagnol (Région : République dominicaine) LanguageId value |
-| Spanish_Ecuador | `12298` | Espagnol (Région : Équateur) LanguageId value |
-| Spanish_El_Salvador | `17418` | Espagnol (Région : El Salvador) LanguageId value |
-| Spanish_Guatemala | `4106` | Espagnol (Région : Guatemala) LanguageId value |
-| Spanish_Honduras | `18442` | Espagnol (Région : Honduras) LanguageId value |
-| Spanish_Mexico | `2058` | Espagnol (Mexicain, Région : Mexique, ESM) LanguageId value |
-| Spanish_Nicaragua | `19466` | Espagnol (Région : Nicaragua) LanguageId value |
-| Spanish_Panama | `6154` | Espagnol (Région : Panama) LanguageId value |
-| Spanish_Paraguay | `15370` | Espagnol (Région : Paraguay) LanguageId value |
-| Spanish_Peru | `10250` | Espagnol (Région : Pérou) LanguageId value |
-| Spanish_Puerto_Rico | `20490` | Espagnol (Région : Porto Rico) LanguageId value |
-| Spanish_Modern_Sort | `3082` | Espagnol (Tri moderne, Région : Espagne, ESN) LanguageId value |
-| Spanish_Traditional_Sort | `1034` | Espagnol (Tri traditionnel, Région : Espagne, ESP) LanguageId value |
-| Spanish_United_States | `21514` | Espagnol (Région : États-Unis) LanguageId value |
-| Spanish_Uruguay | `14346` | Espagnol (Région : Uruguay) LanguageId value |
-| Spanish_Venezuela | `8202` | Espagnol (Région : Venezuela) LanguageId value |
-| Swedish_Finland | `2077` | Suédois (Région : Finlande) LanguageId value |
-| Swedish_Sweden | `1053` | Suédois (Région : Suède, SVE) LanguageId value |
-| Syriac | `1114` | Syriaque (Région : Syrie) LanguageId value |
-| Tajik | `1064` | tadjik (cyrillique, région : Tadjikistan) LanguageId value |
-| Tamazight | `2143` | tamazight (latin, région : Algérie) LanguageId value |
-| Tamil | `1097` | Tamoul (Région : Inde) LanguageId value |
-| Tatar | `1092` | Tatar (Région : Russie) LanguageId value |
-| Telugu | `1098` | Telugu (Région : Inde) LanguageId value |
-| Thai | `1054` | Thai (Région : Thaïlande) LanguageId value |
-| Tibetan | `1105` | Tibétain (Région : RPC) LanguageId value |
-| Turkish | `1055` | Turc (Région : Turquie, TRK) LanguageId value |
-| Turkmen | `1090` | Turkmène (Région : Turkménistan) LanguageId value |
-| Uighur | `1152` | Ouïghour (Région : RPC) LanguageId value |
-| Ukrainian | `1058` | Ukrainien (Région : Ukraine, UKR) LanguageId value |
-| Upper_Sorbian | `1070` | Haut-sorabe (Région : Allemagne) LanguageId value |
-| Urdu | `1056` | Ourdou (Région : République islamique du Pakistan) LanguageId value |
-| Uzbek_Cyrillic | `2115` | ouzbek (cyrillique, région : Ouzbékistan) LanguageId value |
-| Uzbek_Latin | `1091` | Ouzbek (Latin, Région : Ouzbékistan) LanguageId value |
-| Vietnamese | `1066` | Vietnamien (Région : Vietnam) LanguageId value |
-| Welsh | `1106` | Gallois (Région : Royaume-Uni) LanguageId value |
-| Wolof | `1160` | Wolof (Région : Sénégal) LanguageId value |
-| Yakut | `1157` | Iakoute (Région : Russie) LanguageId value |
-| Yi | `1144` | Yi (Région : RPC) LanguageId value |
-| Yoruba | `1130` | Yoruba (Région : Nigeria) LanguageId value |
+| Afrikaans | `1078` | Afrikaans (Région : Afrique du Sud, SA) valeur LanguageId |
+| Albanian | `1052` | Albanais (Région : Albanie, SQI) valeur LanguageId |
+| Alsatian | `1156` | Alsacien (Région : France) valeur LanguageId |
+| Amharic | `1118` | Amharique (Région : Éthiopie) valeur LanguageId |
+| Arabic_Algeria | `5121` | Arabe (Région : Algérie) valeur LanguageId |
+| Arabic_Bahrain | `15361` | Arabe (Région : Bahreïn) valeur LanguageId |
+| Arabic_Egypt | `3073` | Arabe (Région : Égypte) valeur LanguageId |
+| Arabic_Iraq | `2049` | Arabe (Région : Irak) valeur LanguageId |
+| Arabic_Jordan | `11265` | Arabe (Région : Jordanie) valeur LanguageId |
+| Arabic_Kuwait | `13313` | Arabe (Région : Koweït) valeur LanguageId |
+| Arabic_Lebanon | `12289` | Arabe (Région : Liban) valeur LanguageId |
+| Arabic_Libya | `4097` | Arabe (Région : Libye) valeur LanguageId |
+| Arabic_Morocco | `6145` | Arabe (Région : Maroc) valeur LanguageId |
+| Arabic_Oman | `8193` | Arabe (Région : Oman) valeur LanguageId |
+| Arabic_Qatar | `16385` | Arabe (Région : Qatar) valeur LanguageId |
+| Arabic_Saudi_Arabia | `1025` | Arabe (Région : Arabie Saoudite) valeur LanguageId |
+| Arabic_Syria | `10241` | Arabe (Région : Syrie) valeur LanguageId |
+| Arabic_Tunisia | `7169` | Arabe (Région : Tunisie) valeur LanguageId |
+| Arabic_U_A_E | `14337` | Arabe (Région : Émirats arabes unis) valeur LanguageId |
+| Arabic_Yemen | `9217` | Arabe (Région : Yémen) valeur LanguageId |
+| Armenian | `1067` | Arménien (Région : Arménie) valeur LanguageId |
+| Assamese | `1101` | Assamais (Région : Inde) valeur LanguageId |
+| Azeri_Cyrillic | `2092` | Azéri (cyrillique, Région : Azerbaïdjan) valeur LanguageId |
+| Azeri_Latin | `1068` | Azéri (latin, Région : Azerbaïdjan) valeur LanguageId |
+| Bashkir | `1133` | Bachkir (Région : Russie) valeur LanguageId |
+| Basque | `1069` | Basque (Région : Basque, EUQ) valeur LanguageId |
+| Belarusian | `1059` | Biélorusse (Région : Biélorussie, BEL) valeur LanguageId |
+| Bengali_Bangladesh | `2117` | Bengali (Région : Bangladesh) valeur LanguageId |
+| Bengali_India | `1093` | Bengali (Région : Inde) valeur LanguageId |
+| Bosnian_Cyrillic | `8218` | Bosniaque (cyrillique, Région : Bosnie-Herzégovine) valeur LanguageId |
+| Bosnian_Latin | `5146` | Bosniaque (latin, Région : Bosnie-Herzégovine) valeur LanguageId |
+| Breton | `1150` | Breton (Région : France) valeur LanguageId |
+| Bulgarian | `1026` | Bulgare (Région : Bulgarie, BGR) valeur LanguageId |
+| Catalan | `1027` | Catalan (Région : Catalan, CAT) valeur LanguageId |
+| Chinese_Hong_Kong | `3076` | Chinois (Région : Hong Kong S.A.R.) valeur LanguageId |
+| Chinese_Macao | `5124` | Chinois (Région : Macao S.A.R.) valeur LanguageId |
+| Chinese_PRC | `2052` | Chinois (Région : République populaire de Chine) valeur LanguageId |
+| Chinese_Singapore | `4100` | Chinois (Région : Singapour) valeur LanguageId |
+| Chinese_Taiwan | `1028` | Chinois (Région : Taïwan) valeur LanguageId |
+| Corsican | `1155` | Corse (Région : France) valeur LanguageId |
+| Croatian | `1050` | Croate (Région : Croatie, SHL) valeur LanguageId |
+| Croatian_Latin | `4122` | Croate (latin, Région : Bosnie-Herzégovine) valeur LanguageId |
+| Czech | `1029` | Tchèque (Région : République tchèque, CSY) valeur LanguageId |
+| Danish | `1030` | Danois (Région : Danemark, DAN) valeur LanguageId |
+| Dari | `1164` | Dari (Région : Afghanistan) valeur LanguageId |
+| Divehi | `1125` | Divehi (Région : Maldives) valeur LanguageId |
+| Dutch_Belgium | `2067` | Néerlandais (flamand, Région : Belgique, NLB) valeur LanguageId |
+| Dutch_Netherlands | `1043` | Néerlandais (standard, Région : Pays-Bas, NLD) valeur LanguageId |
+| English_Australia | `3081` | Anglais (australien, Région : Australie, ENA) valeur LanguageId |
+| English_Belize | `10249` | Anglais (Région : Belize) valeur LanguageId |
+| English_Canada | `4105` | Anglais (Canadien, Région : Canada, ENC) LanguageId valeur |
+| English_Caribbean | `9225` | Anglais (Région : Caraïbes) LanguageId valeur |
+| English_India | `16393` | Anglais (Région : Inde) LanguageId valeur |
+| English_Ireland | `6153` | Anglais (Région : Irlande, ENI) LanguageId valeur |
+| English_Jamaica | `8201` | Anglais (Région : Jamaïque) LanguageId valeur |
+| English_Malaysia | `17417` | Anglais (Région : Malaisie) LanguageId valeur |
+| English_New_Zealand | `5129` | Anglais (Région : Nouvelle-Zélande, ENZ) LanguageId valeur |
+| English_ROP | `13321` | Anglais (Région : République des Philippines, ROP) LanguageId valeur |
+| English_Singapore | `18441` | Anglais (Région : Singapour) LanguageId valeur |
+| English_South_Africa | `7177` | Anglais (Région : Afrique du Sud, SA) LanguageId valeur |
+| English_TT | `11273` | Anglais (Région : Trinité-et-Tobago, TT) LanguageId valeur |
+| English_United_Kingdom | `2057` | Anglais (Britannique, Région : Royaume-Uni, ENG) LanguageId valeur |
+| English_United_States | `1033` | Anglais (Américain, Région : États-Unis, ENU) LanguageId valeur |
+| English_Zimbabwe | `12297` | Anglais (Région : Zimbabwe) LanguageId valeur |
+| Estonian | `1061` | Estonien (Région : Estonie, ETI) LanguageId valeur |
+| Faroese | `1080` | Féroïen (Région : Îles Féroé) LanguageId valeur |
+| Filipino | `1124` | Philippin (Région : Philippines) LanguageId valeur |
+| Finnish | `1035` | Finnois (Région : Finlande, FIN) LanguageId valeur |
+| French_Belgium | `2060` | Français (Belge, Région : Belgique, FRB) LanguageId valeur |
+| French_Canada | `3084` | Français (Canadien, Région : Canada, FRC) LanguageId valeur |
+| French_France | `1036` | Français (Standard, Région : France, FRA) LanguageId valeur |
+| French_Luxembourg | `5132` | Français (Région : Luxembourg, FRL) LanguageId valeur |
+| French_MC | `6156` | Français (Région : Principauté de Monaco, MC) LanguageId valeur |
+| French_Switzerland | `4108` | Français (Suisse, Région : Suisse, FRS) LanguageId valeur |
+| Frisian | `1122` | Frison (Région : Pays-Bas, NLD) LanguageId valeur |
+| Galician | `1110` | Galician (Région: Galician) valeur LanguageId |
+| Georgian | `1079` | Georgian (Région: Georgia) valeur LanguageId |
+| German_Austria | `3079` | German (Austrian, Région: Austria, DEA) valeur LanguageId |
+| German_Germany | `1031` | German (Standard, Région: Germany, DEU) valeur LanguageId |
+| German_Liechtenstein | `5127` | German (Région: Liechtenstein, DEC) valeur LanguageId |
+| German_Luxembourg | `4103` | German (Région: Luxembourg, DEL) valeur LanguageId |
+| German_Switzerland | `2055` | German (Swiss, Région: Switzerland, DES) valeur LanguageId |
+| Greek | `1032` | Greek (Région: Greece, ELL) valeur LanguageId |
+| Greenlandic | `1135` | Greenlandic (Région: Greenland) valeur LanguageId |
+| Gujarati | `1095` | Gujarati (Région: India) valeur LanguageId |
+| Hausa | `1128` | Hausa (Latin, Région: Nigeria) valeur LanguageId |
+| Hebrew | `1037` | Hebrew (Région: Israel) valeur LanguageId |
+| Hindi | `1081` | Hindi (Région: India) valeur LanguageId |
+| Hungarian | `1038` | Hungarian (Région: Hungary, HUN) valeur LanguageId |
+| Icelandic | `1039` | Icelandic (Région: Iceland, ISL) valeur LanguageId |
+| Igbo | `1136` | Igbo (Région: Nigeria) valeur LanguageId |
+| Indonesian | `1057` | Indonesian (Région: Indonesia) valeur LanguageId |
+| Inuktitut | `1117` | Inuktitut (Région: Canada) valeur LanguageId |
+| Inuktitut_Latin | `2141` | Inuktitut (Latin, Région: Canada) valeur LanguageId |
+| Irish | `2108` | Irish (Région: Ireland) valeur LanguageId |
+| isiXhosa | `1076` | isiXhosa (Région: South Africa, SA) valeur LanguageId |
+| isiZulu | `1077` | isiZulu (Région: South Africa, SA) valeur LanguageId |
+| Italian_Italy | `1040` | Italian (Standard, Région: Italy, ITA) valeur LanguageId |
+| Italian_Switzerland | `2064` | Italian (Swiss, Région: Switzerland, ITS) valeur LanguageId |
+| Japanese | `1041` | Japanese (Région: Japan) valeur LanguageId |
+| Kannada | `1099` | Kannada (Région : Inde) valeur LanguageId |
+| Kazakh | `1087` | Kazakh (Région : Kazakhstan) valeur LanguageId |
+| Khmer | `1107` | Khmer (Région : Cambodge) valeur LanguageId |
+| Kiche | `1158` | K’iche (Région : Guatemala) valeur LanguageId |
+| Kinyarwanda | `1159` | Kinyarwanda (Région : Rwanda) valeur LanguageId |
+| Kiswahili | `1089` | Kiswahili (Région : Kenya) valeur LanguageId |
+| Konkani | `1111` | Konkani (Région : Inde) valeur LanguageId |
+| Korean | `1042` | Korean (Région : Corée) valeur LanguageId |
+| Kyrgyz | `1088` | Kyrgyz (Région : Kirghizistan) valeur LanguageId |
+| Lao | `1108` | Lao (Région : Lao P.D.R.) valeur LanguageId |
+| Latvian | `1062` | Latvian (Région : Lettonie, LVI) valeur LanguageId |
+| Lithuanian | `1063` | Lithuanian (Région : Lituanie, LTH) valeur LanguageId |
+| Lower_Sorbian | `2094` | Lower Sorbian (Région : Allemagne) valeur LanguageId |
+| Luxembourgish | `1134` | Luxembourgish (Région : Luxembourg) valeur LanguageId |
+| Macedonian | `1071` | Macedonian (Région : Macédoine du Nord) valeur LanguageId |
+| Malay_Brunei_Darussalam | `2110` | Malay (Région : Brunei Darussalam) valeur LanguageId |
+| Malay_Malaysia | `1086` | Malay (Région : Malaisie) valeur LanguageId |
+| Malayalam | `1100` | Malayalam (Région : Inde) valeur LanguageId |
+| Maltese | `1082` | Maltese (Région : Malte) valeur LanguageId |
+| Maori | `1153` | Maori (Région : Nouvelle-Zélande) valeur LanguageId |
+| Mapudungun | `1146` | Mapudungun (Région : Chili) valeur LanguageId |
+| Marathi | `1102` | Marathi (Région : Inde) valeur LanguageId |
+| Mohawk | `1148` | Mohawk (Région : Mohawk) valeur LanguageId |
+| Mongolian_Cyrillic | `1104` | Mongolian (cyrillique, Région : Mongolie) valeur LanguageId |
+| Mongolian_Traditional | `2128` | Mongolian (traditionnel, Région : République populaire de Chine) valeur LanguageId |
+| Nepali | `1121` | Népalais (Région : Népal) LanguageId valeur |
+| Norwegian_Bokmal | `1044` | Norvégien (Bokmal, Région : Norvège, NOR) LanguageId valeur |
+| Norwegian_Nynorsk | `2068` | Norvégien (Nynorsk, Région : Norvège, NON) LanguageId valeur |
+| Occitan | `1154` | Occitan (Région : France) LanguageId valeur |
+| Odia | `1096` | Odia (anciennement Oriya, Région : Inde) LanguageId valeur |
+| Pashto | `1123` | Pachto (Région : Afghanistan) LanguageId valeur |
+| Polish | `1045` | Polonais (Région : Pologne, PLK) LanguageId valeur |
+| Portuguese_Brazil | `1046` | Portugais (brésilien, Région : Brésil, PTB) LanguageId valeur |
+| Portuguese_Portugal | `2070` | Portugais (standard, Région : Portugal, PTG) LanguageId valeur |
+| Punjabi | `1094` | Pendjabi (Région : Inde) LanguageId valeur |
+| Quechua_Bolivia | `1131` | Quechua (Région : Bolivie) LanguageId valeur |
+| Quechua_Ecuador | `2155` | Quechua (Région : Équateur) LanguageId valeur |
+| Quechua_Peru | `3179` | Quechua (Région : Pérou) LanguageId valeur |
+| Romanian | `1048` | Roumain (Région : Roumanie, ROM) LanguageId valeur |
+| Romansh | `1047` | Romanche (Région : Suisse) LanguageId valeur |
+| Russian | `1049` | Russe (Région : Russie, RUS) LanguageId valeur |
+| Sami_Inari | `9275` | Sami (Inari, Région : Finlande) LanguageId valeur |
+| Sami_Lule_Norway | `4155` | Sami (Lule, Région : Norvège) LanguageId valeur |
+| Sami_Lule_Sweden | `5179` | Sami (Lule, Région : Suède) LanguageId valeur |
+| Sami_Northern_Finland | `3131` | Sami (du Nord, Région : Finlande) LanguageId valeur |
+| Sami_Northern_Norway | `1083` | Sami (du Nord, Région : Norvège) LanguageId valeur |
+| Sami_Northern_Sweden | `2107` | Sami (du Nord, Région : Suède) LanguageId valeur |
+| Sami_Skolt | `8251` | Sami (Skolt, Région : Finlande) LanguageId valeur |
+| Sami_Southern_Norway | `6203` | Sami (du Sud, Région : Norvège) LanguageId valeur |
+| Sami_Southern_Sweden | `7227` | Sami (du Sud, Région : Suède) LanguageId valeur |
+| Sanskrit | `1103` | Sanskrit (Région : Inde) valeur LanguageId |
+| Serbian_Cyrillic_BIH | `7194` | Serbe (cyrillique, Région : Bosnie-Herzégovine) valeur LanguageId |
+| Serbian_Cyrillic_Serbia | `3098` | Serbe (cyrillique, Région : Serbie) valeur LanguageId |
+| Serbian_Latin_BIH | `6170` | Serbe (latin, Région : Bosnie-Herzégovine) valeur LanguageId |
+| Serbian_Latin_Serbia | `2074` | Serbe (latin, Région : Serbie) valeur LanguageId |
+| Sesotho_Sa_Leboa | `1132` | Sesotho sa Leboa (Sotho du Nord, Région : Afrique du Sud, SA) valeur LanguageId |
+| Setswana | `1074` | Setswana (Région : Afrique du Sud, SA) valeur LanguageId |
+| Sinhala | `1115` | Sinhala (Région : Sri Lanka) valeur LanguageId |
+| Slovak | `1051` | Slovaque (Région : Slovaquie, SKY) valeur LanguageId |
+| Slovenian | `1060` | Slovène (Région : Slovénie, SLV) valeur LanguageId |
+| Spanish_Argentina | `11274` | Espagnol (Région : Argentine) valeur LanguageId |
+| Spanish_Bolivia | `16394` | Espagnol (Région : Bolivie) valeur LanguageId |
+| Spanish_Chile | `13322` | Espagnol (Région : Chili) valeur LanguageId |
+| Spanish_Colombia | `9226` | Espagnol (Région : Colombie) valeur LanguageId |
+| Spanish_Costa_Rica | `5130` | Espagnol (Région : Costa Rica) valeur LanguageId |
+| Spanish_Dominican_Republic | `7178` | Espagnol (Région : République dominicaine) valeur LanguageId |
+| Spanish_Ecuador | `12298` | Espagnol (Région : Équateur) valeur LanguageId |
+| Spanish_El_Salvador | `17418` | Espagnol (Région : El Salvador) valeur LanguageId |
+| Spanish_Guatemala | `4106` | Espagnol (Région : Guatemala) valeur LanguageId |
+| Spanish_Honduras | `18442` | Espagnol (Région : Honduras) valeur LanguageId |
+| Spanish_Mexico | `2058` | Espagnol (mexicain, Région : Mexique, ESM) valeur LanguageId |
+| Spanish_Nicaragua | `19466` | Espagnol (Région : Nicaragua) valeur LanguageId |
+| Spanish_Panama | `6154` | Espagnol (Région : Panama) valeur LanguageId |
+| Spanish_Paraguay | `15370` | Espagnol (Région : Paraguay) valeur LanguageId |
+| Spanish_Peru | `10250` | Espagnol (Région : Pérou) valeur LanguageId |
+| Spanish_Puerto_Rico | `20490` | Espagnol (Région : Porto Rico) valeur LanguageId |
+| Spanish_Modern_Sort | `3082` | Espagnol (Tri moderne, Région : Espagne, ESN) valeur LanguageId |
+| Spanish_Traditional_Sort | `1034` | Espagnol (Tri traditionnel, Région : Espagne, ESP) valeur LanguageId |
+| Spanish_United_States | `21514` | Espagnol (Région : États‑Unis) valeur LanguageId |
+| Spanish_Uruguay | `14346` | Espagnol (Région : Uruguay) valeur LanguageId |
+| Spanish_Venezuela | `8202` | Espagnol (Région : Venezuela) valeur LanguageId |
+| Swedish_Finland | `2077` | Suédois (Région : Finlande) valeur LanguageId |
+| Swedish_Sweden | `1053` | Suédois (Région : Suède, SVE) valeur LanguageId |
+| Syriac | `1114` | Syriaque (Région : Syrie) valeur LanguageId |
+| Tajik | `1064` | Tadjik (Cyrillique, Région : Tadjikistan) valeur LanguageId |
+| Tamazight | `2143` | Tamazight (Latin, Région : Algérie) valeur LanguageId |
+| Tamil | `1097` | Tamoul (Région : Inde) valeur LanguageId |
+| Tatar | `1092` | Tatar (Région : Russie) valeur LanguageId |
+| Telugu | `1098` | Télougou (Région : Inde) valeur LanguageId |
+| Thai | `1054` | Thaï (Région : Thaïlande) valeur LanguageId |
+| Tibetan | `1105` | Tibétain (Région : RPC) valeur LanguageId |
+| Turkish | `1055` | Turc (Région : Turquie, TRK) valeur LanguageId |
+| Turkmen | `1090` | Turkmène (Région : Turkménistan) valeur LanguageId |
+| Uighur | `1152` | Ouïghour (Région : RPC) valeur LanguageId |
+| Ukrainian | `1058` | Ukrainien (Région : Ukraine, UKR) valeur LanguageId |
+| Upper_Sorbian | `1070` | Sorabe supérieur (Région : Allemagne) valeur LanguageId |
+| Urdu | `1056` | Ourdou (Région : République islamique du Pakistan) valeur LanguageId |
+| Uzbek_Cyrillic | `2115` | Ouzbek (Cyrillique, Région : Ouzbékistan) valeur LanguageId |
+| Uzbek_Latin | `1091` | Ouzbek (Latin, Région : Ouzbékistan) valeur LanguageId |
+| Vietnamese | `1066` | Vietnamien (Région : Vietnam) valeur LanguageId |
+| Welsh | `1106` | Gallois (Région : Royaume-Uni) valeur LanguageId |
+| Wolof | `1160` | Wolof (Région : Sénégal) valeur LanguageId |
+| Yakut | `1157` | Yakoute (Région : Russie) valeur LanguageId |
+| Yi | `1144` | Yi (Région : RPC) valeur LanguageId |
+| Yoruba | `1130` | Yoruba (Région : Nigeria) valeur LanguageId |
 
-### Voir également
+### Voir aussi
 
-* class [TtfNameTable](../ttfnametable)
-* espace de noms [Aspose.Font.TtfTables](../../aspose.font.ttftables)
-* Assemblée [Aspose.Font](../../)
+* class [TtfNameTable](../ttfnametable/)
+* namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

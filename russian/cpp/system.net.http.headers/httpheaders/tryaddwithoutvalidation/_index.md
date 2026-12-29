@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation метод"
 linktitle: "TryAddWithoutValidation"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation метод. Пытается добавить новую пару имя-значение в текущую коллекцию в C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation метод. Пытается добавить новую пару имя‑значение в текущую коллекцию в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.net.http.headers/httpheaders/tryaddwithoutvalidation/
@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | String | Значение заголовка. |
+| name | Строка | Имя заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 
@@ -40,7 +40,7 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 | значения | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | Значения заголовка. |
 
 ## См. также

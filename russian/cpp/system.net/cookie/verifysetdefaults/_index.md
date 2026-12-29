@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::VerifySetDefaults метод"
 linktitle: "VerifySetDefaults"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::VerifySetDefaults метод. Проверяет и задает значения атрибутов по умолчанию в C++."
+description: "System::Net::Cookie::VerifySetDefaults метод. Проверяет и устанавливает значения атрибута по умолчанию в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.net/cookie/verifysetdefaults/
@@ -19,16 +19,16 @@ bool System::Net::Cookie::VerifySetDefaults(CookieVariant variant, System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| variant | CookieVariant | Спецификация cookie. |
+| variant | CookieVariant | Спецификация куки. |
 | uri | System::SharedPtr\<Uri\> | Экземпляр класса Uri, который используется для инициализации внутренних полей. |
 | isLocalDomain | bool | Значение, указывающее, помещается ли cookie в локальный домен. |
-| localDomain | String | Локальное имя домена. |
+| localDomain | Строка | Имя локального домена. |
 | setDefault | bool | Значение, указывающее, должны ли атрибуты cookie быть инициализированы с использованием их значений по умолчанию. |
 | shouldThrow | bool | Значение, указывающее, должно ли быть выброшено исключение, когда указанные значения недействительны. |
 
 ### ReturnValue
 
-Истина, когда все значения действительны, иначе ложь.
+True, когда все значения действительны, иначе false.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "метод System::IO::StringWriter::Write"
+title: "System::IO::StringWriter::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "метод System::IO::StringWriter::Write. Записывает указанный символ в поток в C++."
+description: "System::IO::StringWriter::Write метод. Записывает указанный символ в поток в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/stringwriter/write/
@@ -19,7 +19,7 @@ virtual void System::IO::StringWriter::Write(char_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для записи |
+| value | char_t | Значение для записи |
 
 ## См. также
 
@@ -29,7 +29,7 @@ virtual void System::IO::StringWriter::Write(char_t value) override
 ## StringWriter::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Записывает указанный поддиапазон символов из заданного массива символов в поток.
+Записывает указанный поддиапазон символов из указанного массива символов в поток.
 
 ```cpp
 virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -38,8 +38,8 @@ virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
-| индекс | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| индекс | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество символов в поддиапазоне для записи |
 
 ## См. также
@@ -60,7 +60,7 @@ virtual void System::IO::StringWriter::Write(const String &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для записи |
+| value | const String\& | Строка для записи |
 
 ## См. также
 

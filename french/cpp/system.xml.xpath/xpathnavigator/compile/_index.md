@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::Compile"
-linktitle: "Compile"
+title: "System::Xml::XPath::XPathNavigator::Compile méthode"
+linktitle: "Compiler"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::Compile. Compile une chaîne représentant une expression XPath et retourne un objet XPathExpression en C++."
+description: "System::Xml::XPath::XPathNavigator::Compile méthode. Compile une chaîne représentant une expression XPath et retourne un objet XPathExpression en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.xpath/xpathnavigator/compile/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/compile/
 ## XPathNavigator::Compile method
 
 
-Compile une chaîne représentant une expression [XPath](../../) et retourne un objet [XPathExpression](../../xpathexpression/).
+Compile une chaîne représentant une expression [XPath](../../) et renvoie un objet [XPathExpression](../../xpathexpression/).
 
 ```cpp
 virtual SharedPtr<XPathExpression> System::Xml::XPath::XPathNavigator::Compile(String xpath)

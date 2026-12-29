@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::ReadInt16"
+title: "System::Runtime::InteropServices::Marshal::ReadInt16 طريقة"
 linktitle: "ReadInt16"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::ReadInt16. تقرأ قيمة short من الذاكرة في C++."
+description: "System::Runtime::InteropServices::Marshal::ReadInt16 طريقة. يقرأ short من الذاكرة في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system.runtime.interopservices/marshal/readint16/
 ---
 ## Marshal::ReadInt16 method
@@ -19,8 +19,8 @@ static int16_t System::Runtime::InteropServices::Marshal::ReadInt16(IntPtr ptr, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | IntPtr | مخزن الذاكرة. |
-| إزاحة | int | الإزاحة إلى مخزن الذاكرة. |
+| ptr | IntPtr | [الذاكرة](../../../system/memory/) مخزن. |
+| الإزاحة | int | الإزاحة إلى مخزن الذاكرة. |
 
 ### ReturnValue
 

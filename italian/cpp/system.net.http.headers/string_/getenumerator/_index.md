@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::GetEnumerator metodo"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::metodo GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::GetEnumerator metodo. Ottiene l'enumeratore in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::metodo GetEnumerator. Restituisce l'enumeratore in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/string_/getenumerator/

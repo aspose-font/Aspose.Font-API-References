@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaDerivationMethod | Значение для установки. |
+| value | XmlSchemaDerivationMethod | Значение для установки. |
 
 ## См. также
 

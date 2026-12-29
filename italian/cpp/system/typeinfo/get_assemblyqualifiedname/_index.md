@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::TypeInfo::get_AssemblyQualifiedName"
+title: "System::TypeInfo::get_AssemblyQualifiedName metodo"
 linktitle: "get_AssemblyQualifiedName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::get_AssemblyQualifiedName. NON IMPLEMENTATO. Restituisce il nome completamente qualificato, inclusa il nome dell'assembly, del tipo rappresentato dall'oggetto corrente in C++."
+description: "System::TypeInfo::get_AssemblyQualifiedName metodo. NON IMPLEMENTATO. Restituisce il nome completamente qualificato, inclusa il nome dell'assembly, del tipo rappresentato dall'oggetto corrente in C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /it/cpp/system/typeinfo/get_assemblyqualifiedname/
 ---
 ## TypeInfo::get_AssemblyQualifiedName method
 
 
-NON IMPLEMENTATO. Restituisce il nome completo includendo il nome dell'assembly del tipo rappresentato dall'oggetto corrente.
+NON IMPLEMENTATO. Restituisce il nome completo, inclusa il nome dell'assembly, del tipo rappresentato dall'oggetto corrente.
 
 ```cpp
 String System::TypeInfo::get_AssemblyQualifiedName() const

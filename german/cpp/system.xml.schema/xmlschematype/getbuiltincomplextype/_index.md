@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType-Methode"
+title: "System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType Methode"
 linktitle: "GetBuiltInComplexType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType-Methode. Gibt einen XmlSchemaComplexType zurück, der den integrierten komplexen Typ des durch einen qualifizierten Namen angegebenen komplexen Typs in C++ darstellt."
+description: "System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType Methode. Gibt einen XmlSchemaComplexType zurück, der den integrierten komplexen Typ des durch qualifizierten Namen angegebenen komplexen Typs in C++ darstellt."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml.schema/xmlschematype/getbuiltincomplextype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/getbuiltincomplextype/
 ## XmlSchemaType::GetBuiltInComplexType(const SharedPtr\<XmlQualifiedName\>\&) method
 
 
-Gibt einen [XmlSchemaComplexType](../../xmlschemacomplextype/) zurück, der den integrierten komplexen Typ des durch einen qualifizierten Namen angegebenen komplexen Typs darstellt.
+Gibt einen [XmlSchemaComplexType](../../xmlschemacomplextype/) zurück, der den integrierten komplexen Typ des durch qualifizierten Namen angegebenen komplexen Typs darstellt.
 
 ```cpp
 static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType(const SharedPtr<XmlQualifiedName> &qualifiedName)
@@ -23,7 +23,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 ### ReturnValue
 
-Der [XmlSchemaComplexType](../../xmlschemacomplextype/), der den integrierten komplexen Typ darstellt.
+Der [XmlSchemaComplexType](../../xmlschemacomplextype/) der den integrierten komplexen Typ darstellt.
 
 ## Siehe auch
 
@@ -45,11 +45,11 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| typeCode | XmlTypeCode | Einer der [XmlTypeCode](../../xmltypecode/)-Werte, der den komplexen Typ darstellt. |
+| typeCode | XmlTypeCode | Einer der [XmlTypeCode](../../xmltypecode/) Werte, die den komplexen Typ darstellen. |
 
 ### ReturnValue
 
-Der [XmlSchemaComplexType](../../xmlschemacomplextype/), der den integrierten komplexen Typ darstellt.
+Der [XmlSchemaComplexType](../../xmlschemacomplextype/) der den integrierten komplexen Typ darstellt.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Guid::ToByteArray"
+title: "Metodo System::Guid::ToByteArray"
 linktitle: "ToByteArray"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Guid::ToByteArray. Converte il GUID rappresentato dall'oggetto corrente in un array di byte in C++."
+description: "Metodo System::Guid::ToByteArray. Converte il GUID rappresentato dall'oggetto corrente in un array di byte in C++."
 type: docs
 weight: 900
 url: /it/cpp/system/guid/tobytearray/

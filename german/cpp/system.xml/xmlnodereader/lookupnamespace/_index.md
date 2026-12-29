@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::LookupNamespace Methode"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::LookupNamespace Methode. Löst ein Namespace-Präfix im Gültigkeitsbereich des aktuellen Elements in C++ auf."
+description: "System::Xml::XmlNodeReader::LookupNamespace Methode. Löst ein Namespace-Präfix im Geltungsbereich des aktuellen Elements in C++ auf."
 type: docs
 weight: 2500
 url: /de/cpp/system.xml/xmlnodereader/lookupnamespace/
@@ -23,7 +23,7 @@ String System::Xml::XmlNodeReader::LookupNamespace(const String &prefix) overrid
 
 ### ReturnValue
 
-Der Namespace‑URI, auf den das Präfix abbildet, oder **nullptr**, wenn kein passendes Präfix gefunden wird.
+Der Namespace‑URI, dem das Präfix zugeordnet ist, oder **nullptr**, wenn kein passendes Präfix gefunden wird.
 
 ## Siehe auch
 

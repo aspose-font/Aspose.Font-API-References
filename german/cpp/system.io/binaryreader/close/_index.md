@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::Close Methode"
 linktitle: "Close"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryReader::Close Methode. Schließt das aktuelle BinaryReader‑Objekt und den zugrunde liegenden Eingabestream in C++."
+description: "System::IO::BinaryReader::Close Methode. Schließt das aktuelle BinaryReader-Objekt und den zugrunde liegenden Eingabestream in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/binaryreader/close/

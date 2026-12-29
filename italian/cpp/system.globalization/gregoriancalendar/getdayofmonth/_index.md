@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/getdayofmonth/
 ## GregorianCalendar::GetDayOfMonth method
 
 
-Restituisce il giorno del mese per il punto temporale specificato.
+Ottiene il giorno del mese per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetDayOfMonth(DateTime time) const override

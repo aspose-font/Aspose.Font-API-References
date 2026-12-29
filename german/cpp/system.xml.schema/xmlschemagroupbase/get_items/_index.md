@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method"
+title: "System::Xml::Schema::XmlSchemaGroupBase::get_Items Methode"
 linktitle: "get_Items"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method. Diese Sammlung wird verwendet, um neue Elemente zum Kompositor in C++ hinzuzufügen."
+description: "System::Xml::Schema::XmlSchemaGroupBase::get_Items Methode. Diese Sammlung wird verwendet, um neue Elemente zum Kompositor hinzuzufügen, in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemagroupbase/get_items/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaGroup
 
 ### ReturnValue
 
-Eine [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/).
+Ein [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/).
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_VmtxTable metod"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_VmtxTable metodu"
 linktitle: "get_VmtxTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_VmtxTable metod. C++'de vmtx tablosunu alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_VmtxTable metodu. C++'ta vmtx tablosunu alır."
 type: docs
 weight: 1900
 url: /tr/cpp/aspose.font.ttftables/ttftablerepository/get_vmtxtable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfVmtxTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfVmtxTable](../../ttfvmtxtable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

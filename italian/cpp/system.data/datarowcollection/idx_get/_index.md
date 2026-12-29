@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::DataRowCollection::idx_get"
+title: "System::Data::DataRowCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::DataRowCollection::idx_get. Informazioni RTTI in C++."
+description: "System::Data::DataRowCollection::idx_get metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/datarowcollection/idx_get/
@@ -19,11 +19,11 @@ System::SharedPtr<DataRow> System::Data::DataRowCollection::idx_get(const int32_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | const int32_t | Indice della riga nella collezione. |
+| indice | const int32_t | Indice della riga nella raccolta. |
 
 ### ReturnValue
 
-Oggetto riga di dati richiesto.
+Oggetto riga dati richiesto.
 ## Osservazioni
 
 

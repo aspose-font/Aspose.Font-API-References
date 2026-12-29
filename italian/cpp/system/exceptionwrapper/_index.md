@@ -2,15 +2,15 @@
 title: "classe System::ExceptionWrapper"
 linktitle: "ExceptionWrapper"
 second_title: "Aspose.Font per C++"
-description: "Classe System::ExceptionWrapper. Modello che rappresenta un involucro per le eccezioni derivate dalla classe Exception in C++."
+description: "classe System::ExceptionWrapper. Modello che rappresenta un wrapper di eccezioni derivate dalla classe Exception in C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /it/cpp/system/exceptionwrapper/
 ---
 ## ExceptionWrapper class
 
 
-Modello che rappresenta un involucro per le eccezioni derivate dalla classe [Exception](../exception/).
+Modello che rappresenta un wrapper di eccezioni derivate dalla classe [Exception](../exception/).
 
 ```cpp
 template<typename T>class ExceptionWrapper
@@ -27,16 +27,16 @@ template<typename T>class ExceptionWrapper
 | explicit [ExceptionWrapper](./exceptionwrapper/)(Args\&&...) | Costruttore che inoltra i parametri ai costruttori della classe [Exception](../exception/) e crea uno smart pointer che contiene una nuova istanza della classe [Exception](../exception/). |
 | static [operator new](./operatornew/)(std::size_t) |  |
 | static [operator new[]](./operatornew[]/)(std::size_t) |  |
-| [operator SharedPtr< Object >](./operatorsharedptr_object_/)() | Operatore di cast implicito a [SharedPtr<Object>](../sharedptr/) |
+| [operator SharedPtr< Object >](./operatorsharedptr_object_/)() | Operatore di cast implicito a [SharedPtr<Object>](../sharedptr/). |
 | [operator->](./operator-_/)() const | Consente di accedere ai membri dell'oggetto [Exception](../exception/). |
 | [operator=](./operator=/)(const ExceptionWrapper\&) | Operatore di assegnazione. |
 | [operator=](./operator=/)(ExceptionWrapper\&&) | Operatore di assegnazione di spostamento. |
 | static [Type](./type/)() | Scorciatoia per ottenere l'oggetto [System::TypeInfo](../typeinfo/) per il tipo [Exception](../exception/). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
-| [ExceptionType](./exceptiontype/) | Utilizzato per funzioni di casting. |
+| [ExceptionType](./exceptiontype/) | Utilizzato per funzioni di cast. |
 ## Vedi anche
 
 * Namespace [System](../)

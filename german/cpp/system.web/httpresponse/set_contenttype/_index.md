@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpResponse::set_ContentType-Methode"
+title: "System::Web::HttpResponse::set_ContentType Methode"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpResponse::set_ContentType-Methode. Nicht in C++ implementiert."
+description: "System::Web::HttpResponse::set_ContentType Methode. Nicht implementiert in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.web/httpresponse/set_contenttype/

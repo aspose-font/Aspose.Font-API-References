@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::Collection::operator[]"
+title: "System::Collections::ObjectModel::Collection::operator[] метод"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::operator[] . Получает значение по указанному индексу в C++."
+description: "System::Collections::ObjectModel::Collection::operator[] метод. Получает значение по указанному индексу в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.collections.objectmodel/collection/operator[]/
@@ -19,7 +19,7 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получать значение. |
+| index | int | [Index](../../../system/index/) для получения значения. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ const T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получать значение. |
+| index | int | [Index](../../../system/index/) для получения значения. |
 
 ### ReturnValue
 

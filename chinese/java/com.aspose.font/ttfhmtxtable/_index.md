@@ -1,9 +1,9 @@
 ---
 title: "TtfHmtxTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 hmtx 表。"
 type: docs
-weight: 101
+weight: 110
 url: /zh/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHmtxTable extends TtfTableBase
 ```
 
-表示 "hmtx" 表的 TTF 字体文件。
+表示 TTF 字体文件的 "hmtx" 表。
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | 在 hmtx 表中，可能出现字形总数不等于 hhea.numberOfHMetrics 的情况。 |
+| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | 在 hmtx 表中可能出现字形总数不等于 hhea.numberOfHMetrics 的情况。 |
 | [getClass()](#getClass--) |  |
 | [getHMetrics()](#getHMetrics--) | 获取水平度量。 |
 | [getLeftSidebearings()](#getLeftSidebearings--) | 获取左侧间距。 |
@@ -53,10 +53,10 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-在 hmtx 表中，可能出现字形总数不等于 hhea.numberOfHMetrics 的情况。对于这些情况，hmtx 表包含额外的数组 'leftSideBearing'，该数组对应属性 LeftSidebearings。但索引从 hhea.numOfLongHorMetrics 到 maxp.numGlyphs 的字形也有宽度。根据 hmtx 表规范，这些宽度的取值为："此处的 advanceWidth 被假定为与上面最后一个条目的 advanceWidth 相同"。
+在 hmtx 表中可能出现字形总数不等于 hhea.numberOfHMetrics 的情况。对于这些情况，hmtx 表包含额外数组 'leftSideBearing'，该数组对应属性 LeftSidebearings。但从 hhea.numOfLongHorMetrics 到 maxp.numGlyphs 的索引的字形也具有宽度。根据 hmtx 表的规范，这些宽度的取值为："此处的 advanceWidth 被假定为与上述最后一个条目的 advanceWidth 相同"。
 
 **Returns:**
-int - 附加的 advance width。
+int - 附加前进宽度。
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType method"
+title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType Methode"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType method. Erhält einen Wert des ''Content-Type''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType Methode. Gibt einen Wert des ''Content-Type''-Headers in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contenttype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contenttype/
 ## HttpContentHeaders::get_ContentType method
 
 
-Liest einen Wert des 'Content-Type'-Headers.
+Liest den Wert des 'Content-Type'-Headers.
 
 ```cpp
 System::SharedPtr<MediaTypeHeaderValue> System::Net::Http::Headers::HttpContentHeaders::get_ContentType()

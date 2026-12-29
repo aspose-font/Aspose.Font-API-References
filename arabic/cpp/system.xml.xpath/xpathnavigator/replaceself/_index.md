@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::ReplaceSelf طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::ReplaceSelf"
 linktitle: "ReplaceSelf"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::ReplaceSelf طريقة. يستبدل العقدة الحالية بمحتويات كائن XmlReader المحدد في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::ReplaceSelf. تستبدل العقدة الحالية بمحتويات كائن XmlReader المحدد في C++."
 type: docs
 weight: 7000
 url: /ar/cpp/system.xml.xpath/xpathnavigator/replaceself/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/replaceself/
 ## XPathNavigator::ReplaceSelf(SharedPtr\<XmlReader\>) method
 
 
-يستبدل العقدة الحالية بمحتويات كائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
+تستبدل العقدة الحالية بمحتويات كائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XmlReader> newNode)
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XmlReader
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newNode | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضع على بيانات XML للعقدة الجديدة. |
+| newNode | SharedPtr\<XmlReader\> | [XmlReader](../../../system.xml/xmlreader/) موضع على بيانات XML للعقدة الجديدة. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XmlReader
 ## XPathNavigator::ReplaceSelf(SharedPtr\<XPathNavigator\>) method
 
 
-يستبدل العقدة الحالية بمحتويات كائن [XPathNavigator](../) المحدد.
+تستبدل العقدة الحالية بمحتويات كائن [XPathNavigator](../) المحدد.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XPathNavigator> newNode)
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XPathNavi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newNode | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضع على العقدة الجديدة. |
+| newNode | SharedPtr\<XPathNavigator\> | [XPathNavigator](../) موضع على العقدة الجديدة. |
 
 ## انظر أيضًا
 
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(String newNode)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newNode | String | سلسلة بيانات XML للعقدة الجديدة. |
+| newNode | سلسلة | سلسلة بيانات XML للعقدة الجديدة. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::SignData. تحسب قيمة التجزئة للمصفوفة البيانات المحددة، وتوقّع النتيجة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::SignData. تحسب قيمة التجزئة للمصفوفة البيانات المحددة، وتوقع النتيجة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography/ecdsabotan/signdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. تُعيد توقيع ECDSA للبيانات المدخلة. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. إرجاع توقيع ECDSA للبيانات المدخلة. |
 
 ## انظر أيضًا
 
@@ -54,9 +54,9 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات المستخدمة كبيانات مدخلة. تُعيد توقيع ECDSA للبيانات المدخلة. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لاستخدامها كبيانات مدخلة. إرجاع توقيع ECDSA للبيانات المدخلة. |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsaBotan::SignData(const StreamPtr\&) method
 
 
-يحسب قيمة التجزئة لتدفق البيانات الثنائي المحدد، ويوقع النتيجة.
+يحسب قيمة التجزئة لتدفق البيانات الثنائية المحدد، ويوقع النتيجة.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPtr &stream)
@@ -91,7 +91,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | تدفق ثنائي. تُعيد توقيع ECDSA للبيانات المدخلة. |
+| دفق | const StreamPtr\& | دفق ثنائي. إرجاع توقيع ECDSA للبيانات المدخلة. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_RawData method
 
 
-Ottiene i dati grezzi del certificato.
+Restituisce i dati grezzi del certificato.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData() const
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2:
 
 ### ReturnValue
 
-Dati grezzi del certificato in byte.
+Dati grezzi in byte del certificato.
 
 ## Vedi anche
 

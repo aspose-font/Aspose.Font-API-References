@@ -1,5 +1,5 @@
 ---
-title: "Поле System::Security::Cryptography::Xml::SignedXml::XmlDsigXPathTransformUrl"
+title: "поле System::Security::Cryptography::Xml::SignedXml::XmlDsigXPathTransformUrl"
 linktitle: "XmlDsigXPathTransformUrl"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле XmlDsigXPathTransformUrl класса System::Security::Cryptography::Xml::SignedXml в C++."

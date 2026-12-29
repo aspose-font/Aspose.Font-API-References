@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue"
+title: "System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue конструктор"
 linktitle: "DSAKeyValue"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор DSAKeyValue класса System::Security::Cryptography::Xml::DSAKeyValue в C++."

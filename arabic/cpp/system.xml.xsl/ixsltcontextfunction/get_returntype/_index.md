@@ -19,7 +19,7 @@ virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextFuncti
 
 ### ReturnValue
 
-XPathResultType تمثّل نوع [XPath](../../../system.xml.xpath/) الذي تُعيده الدالة.
+XPathResultType تمثل نوع [XPath](../../../system.xml.xpath/) الذي تُعيده الدالة.
 
 ## انظر أيضًا
 

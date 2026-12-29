@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrintDocument::set_PrintController"
+title: "System::Drawing::Printing::PrintDocument::set_PrintController méthode"
 linktitle: "set_PrintController"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrintDocument::set_PrintController. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Printing::PrintDocument::set_PrintController méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.printing/printdocument/set_printcontroller/

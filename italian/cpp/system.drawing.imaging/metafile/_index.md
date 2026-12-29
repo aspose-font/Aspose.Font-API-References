@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile class"
 linktitle: "Metafile"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::Metafile class. Rappresenta un metafile grafico. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::Imaging::Metafile class. Rappresenta un metafile grafico. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing.imaging/metafile/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/metafile/
 ## Metafile class
 
 
-Rappresenta un metafile grafico. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Rappresenta un metafile grafico. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class Metafile : public System::Drawing::Image
@@ -22,7 +22,7 @@ class Metafile : public System::Drawing::Image
 | --- | --- |
 | [Clone](./clone/)() override | Restituisce una copia dell'oggetto corrente. |
 | [get_Height](./get_height/)() const override | Restituisce le altezze dell'immagine in pixel. |
-| [get_PixelFormat](./get_pixelformat/)() const override | Restituisce un valore che indica il formato dei pixel. |
+| [get_PixelFormat](./get_pixelformat/)() const override | Restituisce un valore che indica il formato pixel. |
 | [get_RawFormat](./get_rawformat/)() const override | Restituisce un valore che indica il formato dell'immagine. |
 | [get_Width](./get_width/)() const override | Restituisce la larghezza dell'immagine in pixel. |
 | [GetHenhmetafile](./gethenhmetafile/)() | NON IMPLEMENTATO. |

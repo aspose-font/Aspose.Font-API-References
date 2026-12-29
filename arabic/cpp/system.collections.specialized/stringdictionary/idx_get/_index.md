@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringdictionary/idx_get/
 ## StringDictionary::idx_get method
 
 
-يحصل على القيمة عند المفتاح المحدد.
+يحصل على القيمة للمفتاح المحدد.
 
 ```cpp
 virtual String System::Collections::Specialized::StringDictionary::idx_get(const String &key) const override
@@ -19,7 +19,7 @@ virtual String System::Collections::Specialized::StringDictionary::idx_get(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const String\& | المفتاح للنظر إليه. |
+| key | const String\& | المفتاح للنظر إليه. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_DarkSlateBlue метод"
 linktitle: "get_DarkSlateBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_DarkSlateBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF483D8B в C++."
+description: "System::Drawing::Pens::get_DarkSlateBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF483D8B в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.drawing/pens/get_darkslateblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_darkslateblue/
 ## Pens::get_DarkSlateBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF483D8B.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF483D8B.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkSlateBlue()

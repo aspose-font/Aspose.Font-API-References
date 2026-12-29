@@ -2,7 +2,7 @@
 title: "Метод System::DateTimeOffset::operator<"
 linktitle: "operator<"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTimeOffset::operator<. Определяет, представляет ли текущий объект значение даты и времени, которое раньше, чем значение, представленное указанным объектом DateTimeOffset, в C++."
+description: "Метод System::DateTimeOffset::operator<. Определяет, представляет ли текущий объект значение даты и времени, которое ранее, чем значение, представленное указанным объектом DateTimeOffset в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system/datetimeoffset/operator_/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetimeoffset/operator_/
 ## DateTimeOffset::operator<(const DateTimeOffset\&) const method
 
 
-Определяет, представляет ли текущий объект значение даты и времени, которое раньше, чем значение, представленное указанным объектом [DateTimeOffset](../).
+Определяет, представляет ли текущий объект значение даты и времени, которое ранее, чем значение, представленное указанным объектом [DateTimeOffset](../).
 
 ```cpp
 bool System::DateTimeOffset::operator<(const DateTimeOffset &other) const
@@ -23,11 +23,10 @@ bool System::DateTimeOffset::operator<(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-Истина, если значение даты и времени, представленное текущим объектом, раньше, чем значение, представленное **other**, иначе — false
+Истина, если значение даты и времени, представленное текущим объектом, ранее, чем значение, представленное **other**, иначе — false
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,11 +45,11 @@ bool System::DateTimeOffset::operator<(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-заголовок: Метод System::DateTimeOffset::operator>
-linktitle: operator>
+заголовок: System::DateTimeOffset::operator> метод
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
-description: 'System::DateTimeOffset::operator> method. Определяет, представляет ли текущий объект значение даты и времени, которое позже значения, представленного указанным объектом DateTimeOffset в C++.'
-тип: docs
+описание: 'System::DateTimeOffset::operator> метод. Определяет, представляет ли текущий объект значение даты и времени, которое позже, чем значение, представленное указанным объектом DateTimeOffset в C++.'
+тип: документы
 вес: 3900
 url: /cpp/system/datetimeoffset/operator_/
 ---
@@ -74,7 +73,6 @@ bool System::DateTimeOffset::operator>(const DateTimeOffset &other) const
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

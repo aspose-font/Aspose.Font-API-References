@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::Enumerator class"
 linktitle: "Enumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::Enumerator class. Classe enumeratore. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Collections::Generic::BaseSet::Enumerator class. Classe Enumerator. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /it/cpp/system.collections.generic/baseset/enumerator/
 ---
 ## Enumerator class

@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToTTF"
 second_title: "Aspose.Font per JavaScript via C++"
-description: "Converte il Font in formato ttf"
+description: "Converte il Font nel formato ttf"
 type: docs
 weight: 10
 url: /it/javascript-cpp/convert/asposefontconverttottf/
 ---
 ## AsposeFontConvertToTTF function
 
-Converte il Font in formato TTF.
+Converte il Font nel formato TTF.
 
 ```js
 function AsposeFontConvertToTTF(
@@ -21,16 +21,16 @@ function AsposeFontConvertToTTF(
 | Parametro | Tipo | Descrizione |
 | --------- | ---- | ----------- |
 | fileBlob | Oggetto Blob | Contenuto del font sorgente per la conversione. |
-| fileName | stringa | Nome file. |
+| fileName | string | Nome file. |
 | fontType | FontType | Tipo di Font da convertire. |
 
 ### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
 |  | errorCode | codice errore (0 nessun errore) |
-|  | errorText | testo errore (\"\" nessun errore) |
+|  | errorText | (\"\" nessun errore) |
 |  | fileNameResult | nome file risultato |
 
 ### Esempi

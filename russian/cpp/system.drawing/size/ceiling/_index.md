@@ -2,7 +2,7 @@
 title: "System::Drawing::Size::Ceiling метод"
 linktitle: "Ceiling"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Size::Ceiling метод. Создает объект Size из указанного объекта SizeF, округляя значения ширины и высоты объекта SizeF до следующего большего целого значения в C++."
+description: "System::Drawing::Size::Ceiling метод. Создаёт объект Size из указанного объекта SizeF, округляя значения ширины и высоты объекта SizeF до следующего большего целого значения в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/size/ceiling/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/ceiling/
 ## Size::Ceiling method
 
 
-Создает объект [Size](../) из указанного объекта [SizeF](../../sizef/), округляя значения ширины и высоты объекта [SizeF](../../sizef/) до следующего большего целого значения.
+Создаёт объект [Size](../) из указанного объекта [SizeF](../../sizef/), округляя значения его ширины и высоты до следующего большего целого значения.
 
 ```cpp
 static Size System::Drawing::Size::Ceiling(const SizeF &size)
@@ -27,7 +27,6 @@ static Size System::Drawing::Size::Ceiling(const SizeF &size)
 
 ## См. также
 
-* Class [Size](../)
 * Class [SizeF](../../sizef/)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

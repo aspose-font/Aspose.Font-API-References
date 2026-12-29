@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek"
+title: "System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek metodo"
 linktitle: "get_FirstDayOfWeek"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek. Restituisce il primo giorno della settimana in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek metodo. Ottiene il primo giorno della settimana in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/datetimeformatinfo/get_firstdayofweek/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Add Methode"
-linktitle: "Add"
+title: "System::Collections::Generic::LinkedList::Add-Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::Add Methode. Fügt ein Element am Ende der Liste in C++ hinzu."
+description: "System::Collections::Generic::LinkedList::Add-Methode. Fügt ein Element am Ende der Liste in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/linkedlist/add/

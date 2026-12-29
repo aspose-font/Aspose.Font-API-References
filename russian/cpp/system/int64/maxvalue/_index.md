@@ -1,8 +1,8 @@
 ---
-title: "System::Int64::MaxValue поле"
+title: "Поле System::Int64::MaxValue"
 linktitle: "MaxValue"
 second_title: "Aspose.Font для C++"
-description: "System::Int64::MaxValue поле. Наибольшее возможное значение в C++."
+description: "Поле System::Int64::MaxValue. Наибольшее возможное значение в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/int64/maxvalue/

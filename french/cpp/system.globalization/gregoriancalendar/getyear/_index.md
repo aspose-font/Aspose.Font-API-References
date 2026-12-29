@@ -23,7 +23,7 @@ int System::Globalization::GregorianCalendar::GetYear(DateTime time) const overr
 
 ### ReturnValue
 
-Année dans le point temporel fourni.
+Année dans le point temporel passé.
 
 ## Voir aussi
 

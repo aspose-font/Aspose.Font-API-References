@@ -13,7 +13,7 @@ url: /ar/cpp/system.drawing.printing/printeventhandler/
 نوع كائن دالة يتعامل مع أحداث BeginPrint و EndPrint.
 
 ```cpp
-using System::Drawing::Printing::PrintEventHandler =  System::EventHandler<System::SharedPtr<PrintEventArgs>>
+using System::Drawing::Printing::PrintEventHandler = System::EventHandler<System::SharedPtr<PrintEventArgs>>
 ```
 
 ## انظر أيضًا

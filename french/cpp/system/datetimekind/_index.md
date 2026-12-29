@@ -1,16 +1,16 @@
 ---
-title: "enum System::DateTimeKind"
+title: "System::DateTimeKind enum"
 linktitle: "DateTimeKind"
 second_title: "Aspose.Font pour C++"
-description: "enum System::DateTimeKind. Les valeurs d'énumération représentent les différents types de date et d'heure en C++."
+description: "System::DateTimeKind enum. Les valeurs d'énumération qui représentent les types de date et d'heure en C++."
 type: docs
-weight: 8000
+weight: 8900
 url: /fr/cpp/system/datetimekind/
 ---
 ## DateTimeKind enum
 
 
-Valeurs d'énumération qui représentent les types de date et d'heure.
+Valeurs d’énumération qui représentent les types de date et d’heure.
 
 ```cpp
 enum class DateTimeKind
@@ -21,7 +21,7 @@ enum class DateTimeKind
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Non spécifié | 0 | Type non spécifié. |
-| UTC | 1 | Heure UTC. |
+| Utc | 1 | Heure UTC. |
 | Local | 2 | Heure locale. |
 
 ## Voir aussi

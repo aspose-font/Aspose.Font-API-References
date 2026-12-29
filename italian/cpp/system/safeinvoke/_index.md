@@ -1,10 +1,10 @@
 ---
-title: "System::SafeInvoke method"
+title: "System::SafeInvoke metodo"
 linktitle: "SafeInvoke"
 second_title: "Aspose.Font per C++"
-description: "System::SafeInvoke method. Implementazione della traduzione dell'operatore ''?.'' in C++."
+description: "System::SafeInvoke metodo. Implementazione della traduzione dell'operatore ''?.'' in C++."
 type: docs
-weight: 37000
+weight: 39000
 url: /it/cpp/system/safeinvoke/
 ---
 ## System::SafeInvoke method
@@ -19,13 +19,13 @@ template<typename T0,typename T1> static auto System::SafeInvoke(T0 &&expr, T1 &
 
 | Parametro | Descrizione |
 | --- | --- |
-| T0 | tipo di espressione. |
-| T1 | Tipo di lambda che incapsula l'espressione 'WhenTrue'. |
+| T0 | tipo dell'espressione. |
+| T1 | Tipo della lambda che incapsula l'espressione 'WhenTrue'. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | expr | T0\&& | valore dell'espressione. |
-| func | T1\&& | 'WhenTrue' espressione legata al functor. |
+| func | T1\&& | Espressione 'WhenTrue' legata al functor. |
 
 ### ReturnValue
 

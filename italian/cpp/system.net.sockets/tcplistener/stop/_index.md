@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::TcpListener::Stop metodo"
-linktitle: "Stop"
+linktitle: "Arresta"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::TcpListener::Stop metodo. Interrompe l'ascolto delle connessioni in ingresso in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/tcplistener/stop/
 ## TcpListener::Stop method
 
 
-Interrompe l'ascolto delle connessioni in arrivo.
+Interrompe l'ascolto delle connessioni in ingresso.
 
 ```cpp
 void System::Net::Sockets::TcpListener::Stop()

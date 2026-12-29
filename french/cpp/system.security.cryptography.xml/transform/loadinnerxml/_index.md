@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::LoadInnerXml méthode"
+title: "Méthode System::Security::Cryptography::Xml::Transform::LoadInnerXml"
 linktitle: "LoadInnerXml"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode LoadInnerXml de la classe System::Security::Cryptography::Xml::Transform en C++."

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Maroon"
+title: "System::Drawing::Brushes::get_Maroon طريقة"
 linktitle: "get_Maroon"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Maroon. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF800000 في C++."
+description: "System::Drawing::Brushes::get_Maroon طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF800000 في C++."
 type: docs
 weight: 8100
 url: /ar/cpp/system.drawing/brushes/get_maroon/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_maroon/
 ## Brushes::get_Maroon method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF800000.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FF800000.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Maroon()

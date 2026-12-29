@@ -1,5 +1,5 @@
 ---
-title: "Costruttore DSAKeyValue di System::Security::Cryptography::Xml::DSAKeyValue."
+title: "Costruttore System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue"
 linktitle: "DSAKeyValue"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore DSAKeyValue della classe System::Security::Cryptography::Xml::DSAKeyValue in C++."

@@ -2,7 +2,7 @@
 title: "Aspose::Font::MultiLanguageString::GetStringForLanguageId méthode"
 linktitle: "GetStringForLanguageId"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::MultiLanguageString::GetStringForLanguageId méthode. Retourne la chaîne liée à l'identifiant de langue fourni, si trouvé. Chaîne vide sinon en C++."
+description: "Aspose::Font::MultiLanguageString::GetStringForLanguageId méthode. Retourne la chaîne liée à l'identifiant de langue fourni, si trouvée. Chaîne vide sinon en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font/multilanguagestring/getstringforlanguageid/
@@ -23,7 +23,7 @@ System::String Aspose::Font::MultiLanguageString::GetStringForLanguageId(int32_t
 
 ### ReturnValue
 
-Chaîne liée à l'identifiant de langue fourni, si trouvé. Chaîne vide sinon.
+Chaîne liée à l'identifiant de langue fourni, si trouvée. Chaîne vide sinon.
 
 ## Voir aussi
 

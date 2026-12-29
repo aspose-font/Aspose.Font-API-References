@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.cffdataproviders/privatedictdataprovider/bluescale/
 ---
 ## PrivateDictDataProvider.BlueScale property
 
-يحصل/يضبط BlueScale.
+يحصل على/يضبط BlueScale.
 
 ```csharp
 public double BlueScale { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [PrivateDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -1,10 +1,10 @@
 ---
 title: "System::FlagsAttribute sınıfı"
 linktitle: "FlagsAttribute"
-second_title: "Aspose.Font için C++"
-description: "System::FlagsAttribute sınıfı. Bir enum'un bit alanı olarak ele alınabileceğini gösterir; yani C++'da bir bayrak kümesi."
+second_title: "Aspose.Font C++ için"
+description: "System::FlagsAttribute sınıfı. Bir enumun bit alanı olarak ele alınabileceğini gösterir; yani C++'da bir bayrak kümesi."
 type: docs
-weight: 2700
+weight: 2900
 url: /tr/cpp/system/flagsattribute/
 ---
 ## FlagsAttribute class

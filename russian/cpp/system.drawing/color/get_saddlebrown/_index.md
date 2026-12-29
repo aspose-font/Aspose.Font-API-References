@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_saddlebrown/
 ## Color::get_SaddleBrown method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF8B4513.
+Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FF8B4513.
 
 ```cpp
 static Color System::Drawing::Color::get_SaddleBrown()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SaddleBrown()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

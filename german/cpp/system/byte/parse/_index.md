@@ -2,7 +2,7 @@
 title: "System::Byte::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Byte::Parse Methode. Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in die entsprechende 8‑Bit‑vorzeichenlose Ganzzahl in C++."
+description: "System::Byte::Parse Methode. Konvertiert die angegebene Zeichenkette, die die Stringdarstellung einer Zahl enthält, in die entsprechende 8‑Bit‑vorzeichenlose Ganzzahl in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/byte/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system/byte/parse/
 ## Byte::Parse(const String\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende vorzeichenlose 8‑Bit‑Integer.
+Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 8‑Bit‑unsigned Integer.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value)
@@ -19,7 +19,7 @@ static uint8_t System::Byte::Parse(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
@@ -68,7 +68,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<Globaliz
 ## Byte::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende vorzeichenlose 8‑Bit‑Integer unter Verwendung der bereitgestellten Formatierungsinformationen.
+Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 8‑Bit‑unsigned Integer unter Verwendung der bereitgestellten Formatierungsinformationen.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -77,8 +77,8 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
 
 ### ReturnValue
 
@@ -131,7 +131,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 ## Byte::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende vorzeichenlose 8‑Bit‑Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
+Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 8‑Bit‑unsigned Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -140,9 +140,9 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Stile | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettenrepräsentation einer Zahl festlegt. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| styles | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettendarstellung einer Zahl angibt. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::get_Count метод"
+title: "Метод System::Collections::CollectionBase::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::get_Count метод. Возвращает количество элементов, содержащихся в экземпляре коллекции. Этот метод нельзя переопределить в C++."
+description: "Метод System::Collections::CollectionBase::get_Count. Возвращает количество элементов, содержащихся в экземпляре коллекции. Этот метод нельзя переопределить в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections/collectionbase/get_count/
@@ -19,7 +19,7 @@ int32_t System::Collections::CollectionBase<T>::get_Count()
 
 ### ReturnValue
 
-Количество элементов, содержащихся в экземпляре коллекции. Получение значения этого метода является операцией O(1).
+Количество элементов, содержащихся в экземпляре коллекции. Получение значения этого метода выполняется за O(1).
 
 ## См. также
 

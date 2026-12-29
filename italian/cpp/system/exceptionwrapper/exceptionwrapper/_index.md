@@ -1,8 +1,8 @@
 ---
-title: "System::ExceptionWrapper::ExceptionWrapper costruttore"
+title: "Costruttore ExceptionWrapper di System::ExceptionWrapper"
 linktitle: "ExceptionWrapper"
 second_title: "Aspose.Font per C++"
-description: "System::ExceptionWrapper::ExceptionWrapper costruttore. Costruttore che inoltra i parametri ai costruttori della classe Exception e crea uno smart pointer che contiene una nuova istanza della classe Exception in C++."
+description: "Costruttore ExceptionWrapper di System::ExceptionWrapper. Costruttore che inoltra i parametri ai costruttori della classe Exception e crea uno smart pointer che contiene una nuova istanza della classe Exception in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/exceptionwrapper/exceptionwrapper/
@@ -58,7 +58,6 @@ System::ExceptionWrapper<T>::ExceptionWrapper(const ExceptionWrapper &other)
 ## Vedi anche
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::ExceptionWrapper(ExceptionWrapper\&&) constructor
@@ -77,7 +76,6 @@ System::ExceptionWrapper<T>::ExceptionWrapper(ExceptionWrapper &&other) noexcept
 
 ## Vedi anche
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

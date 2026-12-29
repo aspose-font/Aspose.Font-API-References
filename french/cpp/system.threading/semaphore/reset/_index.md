@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Reset méthode"
+title: "méthode Reset de System::Threading::Semaphore"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Semaphore::Reset method. Met le sémaphore à l'état non signalé. Non pris en charge en C++."
+description: "méthode Reset de System::Threading::Semaphore. Met le sémaphore dans un état non signalé. Non pris en charge en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.threading/semaphore/reset/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/semaphore/reset/
 ## Semaphore::Reset method
 
 
-Met le sémaphore à l’état non signalé. Non pris en charge.
+Met le sémaphore en état non signalé. Non pris en charge.
 
 ```cpp
 virtual bool System::Threading::Semaphore::Reset()

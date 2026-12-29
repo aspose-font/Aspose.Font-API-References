@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::MoveToElement-Methode"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::MoveToElement-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, springt sie zum Element, das den aktuellen Attributknoten in C++ enthält."
+description: "System::Xml::XmlReader::MoveToElement-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, springt sie zum Element, das den aktuellen Attributknoten enthält, in C++."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmlreader/movetoelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/movetoelement/
 ## XmlReader::MoveToElement method
 
 
-Wird in einer abgeleiteten Klasse überschrieben, wechselt es zum Element, das den aktuellen Attributknoten enthält.
+Wird in einer abgeleiteten Klasse überschrieben, wechselt zum Element, das den aktuellen Attributknoten enthält.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToElement()=0

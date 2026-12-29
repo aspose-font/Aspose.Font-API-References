@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICryptoTransform::TransformBlock metodo"
+title: "Metodo TransformBlock di System::Security::Cryptography::ICryptoTransform"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ICryptoTransform::TransformBlock metodo. Informazioni RTTI in C++."
+description: "System::Security::Cryptography::ICryptoTransform::TransformBlock method. Informazioni RTTI in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/icryptotransform/transformblock/
@@ -22,7 +22,7 @@ virtual int System::Security::Cryptography::ICryptoTransform::TransformBlock(Arr
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) da cui leggere i dati. |
 | inputOffset | int | Offset del buffer di input. |
 | inputCount | int | Numero di byte da elaborare. |
-| outputBuffer | ArrayPtr\<uint8_t\> | Buffer di output in cui copiare i dati; nullptr per non effettuare copie. |
+| outputBuffer | ArrayPtr\<uint8_t\> | Buffer di output in cui copiare i dati; nullptr per non copiare. |
 | outputOffset | int | Offset del buffer di output. |
 
 ### ReturnValue

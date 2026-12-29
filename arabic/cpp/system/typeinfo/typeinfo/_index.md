@@ -10,7 +10,7 @@ url: /ar/cpp/system/typeinfo/typeinfo/
 ## TypeInfo::TypeInfo() constructor
 
 
-منشئ افتراضي (لم يتم تعيين أي نوع).
+المنشئ الافتراضي (لم يتم تعيين نوع).
 
 ```cpp
 System::TypeInfo::TypeInfo()
@@ -24,7 +24,7 @@ System::TypeInfo::TypeInfo()
 ## TypeInfo::TypeInfo(const char_t *) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::TypeInfo::TypeInfo(const char_t *name)
@@ -43,7 +43,7 @@ System::TypeInfo::TypeInfo(const char_t *name)
 ## TypeInfo::TypeInfo(const char_t *, uint32_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::TypeInfo::TypeInfo(const char_t *name, uint32_t hash)
@@ -53,7 +53,7 @@ System::TypeInfo::TypeInfo(const char_t *name, uint32_t hash)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const char_t * | اسم النوع. |
-| الهاش | uint32_t | تجزئة اسم النوع. |
+| تجزئة | uint32_t | تجزئة اسم النوع. |
 
 ## انظر أيضًا
 
@@ -63,7 +63,7 @@ System::TypeInfo::TypeInfo(const char_t *name, uint32_t hash)
 ## TypeInfo::TypeInfo(const std::type_info\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::TypeInfo::TypeInfo(const std::type_info &info)
@@ -82,7 +82,7 @@ System::TypeInfo::TypeInfo(const std::type_info &info)
 ## TypeInfo::TypeInfo(std::nullptr_t) constructor
 
 
-منشئ كائن فارغ (لم يتم تعيين أي نوع).
+منشئ كائن فارغ (لم يتم تعيين نوع).
 
 ```cpp
 System::TypeInfo::TypeInfo(std::nullptr_t)

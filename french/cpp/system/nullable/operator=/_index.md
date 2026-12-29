@@ -2,7 +2,7 @@
 title: "System::Nullable::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::Nullable::operator= méthode. Remplace la valeur actuellement représentée de l'objet'' par celle spécifiée en C++."
+description: "System::Nullable::operator= méthode. Remplace la valeur actuellement représentée de l'objet par celle spécifiée en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system/nullable/operator=/
@@ -32,7 +32,6 @@ Une référence à l'objet lui-même
 ## Voir aussi
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator=(const T1\&) method
@@ -60,13 +59,12 @@ Une référence à l'objet lui-même
 ## Voir aussi
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator=(std::nullptr_t) method
 
 
-Assigne une valeur nulle à l'objet actuel.
+Assigne null à l'objet actuel.
 
 ```cpp
 template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::nullptr_t)
@@ -75,11 +73,10 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::n
 
 ### ReturnValue
 
-Un objet [Nullable](../) qui représente une valeur nulle.
+Un objet [Nullable](../) qui représente une valeur null.
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

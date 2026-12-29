@@ -4,7 +4,7 @@ linktitle: "System::Threading::Tasks"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::Threading::Tasks в C++."
 type: docs
-weight: 7000
+weight: 8200
 url: /ru/cpp/system.threading.tasks/
 ---
 
@@ -18,9 +18,9 @@ url: /ru/cpp/system.threading.tasks/
 | [ParallelLoopResult](./parallelloopresult/) | Предоставляет статус завершения [Parallel](./parallel/) цикла. |
 | [ParallelOptions](./paralleloptions/) | Сохраняет параметры, которые настраивают работу методов класса [Parallel](./parallel/). |
 | [ResultTask](./resulttask/) | Специализация [Task](./task/), возвращающая значение результата после завершения. |
-| [ResultValueTask](./resultvaluetask/) | Представляет гибридный тип, похожий на задачу, который может обернуть либо прямое значение результата, либо [ResultTask<T>](./resulttask/). |
+| [ResultValueTask](./resultvaluetask/) | Представляет гибридный тип, похожий на задачу, который может оборачивать либо прямое значение результата, либо [ResultTask<T>](./resulttask/). |
 | [Task](./task/) | Представляет асинхронную операцию, которую можно ожидать и комбинировать с другими задачами. |
-| [TaskScheduler](./taskscheduler/) | Представляет объект, который обрабатывает низкоуровневую работу по постановке задач в очередь на потоки. |
+| [TaskScheduler](./taskscheduler/) | Представляет объект, который обрабатывает низкоуровневую работу по постановке задач в очередь потоков. |
 | [ValueTask](./valuetask/) | Предоставляет ожидаемый результат асинхронной операции. |
 ## Enums
 

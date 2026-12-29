@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlnametable/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlNameTable::Ptr =  SharedPtr<XmlNameTable>
+using System::Xml::XmlNameTable::Ptr = SharedPtr<XmlNameTable>
 ```
 
 ## Vedi anche

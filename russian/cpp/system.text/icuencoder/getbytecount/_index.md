@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/icuencoder/getbytecount/
 ## ICUEncoder::GetByteCount(ArrayPtr\<char_t\>, int, int, bool) method
 
 
-Возвращает количество байтов, необходимое для кодирования буфера.
+Получает количество байтов, необходимых для кодирования буфера.
 
 ```cpp
 virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int index, int count, bool flush)
@@ -22,7 +22,7 @@ virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int i
 | chars | ArrayPtr\<char_t\> | Символы для кодирования. |
 | index | int | [Buffer](../../../system/buffer/) смещение. |
 | count | int | Количество символов для кодирования. |
-| сброс | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int i
 ## ICUEncoder::GetByteCount(const char_t *, int, bool) method
 
 
-Возвращает количество байтов, необходимое для кодирования буфера.
+Получает количество байтов, необходимых для кодирования буфера.
 
 ```cpp
 virtual int System::Text::ICUEncoder::GetByteCount(const char_t *chars, int count, bool flush)
@@ -48,7 +48,7 @@ virtual int System::Text::ICUEncoder::GetByteCount(const char_t *chars, int coun
 | --- | --- | --- |
 | chars | const char_t * | Символы для кодирования. |
 | count | int | Количество символов для кодирования. |
-| сброс | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
 
 ### ReturnValue
 

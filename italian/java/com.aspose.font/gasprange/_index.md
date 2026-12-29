@@ -1,9 +1,9 @@
 ---
 title: "GaspRange"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "L'array di record GaspRange fornisce comportamenti consigliati per varie dimensioni ppem"
 type: docs
-weight: 48
+weight: 50
 url: /it/java/com.aspose.font/gasprange/
 ---
 **Inheritance:**
@@ -24,8 +24,8 @@ L'array di record GaspRange fornisce comportamenti consigliati per varie dimensi
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getRangeGaspBehaviorFlags()](#getRangeGaspBehaviorFlags--) | Restituisce i flag che descrivono il comportamento desiderato del rasterizzatore. |
-| [getRangeMaxPPEM()](#getRangeMaxPPEM--) | Restituisce il limite superiore dell'intervallo, in PPEM. |
+| [getRangeGaspBehaviorFlags()](#getRangeGaspBehaviorFlags--) | Ottiene i flag che descrivono il comportamento desiderato del rasterizzatore. |
+| [getRangeMaxPPEM()](#getRangeMaxPPEM--) | Ottiene il limite superiore dell'intervallo, in PPEM. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -76,7 +76,7 @@ public AsFoEnumSet<RangeGaspBehaviorFlags> getRangeGaspBehaviorFlags()
 ```
 
 
-Restituisce i flag che descrivono il comportamento desiderato del rasterizzatore.
+Ottiene i flag che descrivono il comportamento desiderato del rasterizzatore.
 
 **Returns:**
 [AsFoEnumSet](../../com.aspose.font.util/asfoenumset) - The flags describing desired rasterizer behavior.
@@ -86,7 +86,7 @@ public int getRangeMaxPPEM()
 ```
 
 
-Restituisce il limite superiore dell'intervallo, in PPEM.
+Ottiene il limite superiore dell'intervallo, in PPEM.
 
 **Returns:**
 int - Il limite superiore dell'intervallo, in PPEM.

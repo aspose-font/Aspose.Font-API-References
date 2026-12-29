@@ -1,6 +1,6 @@
 ---
-title: "System::Globalization::SortVersion::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::Globalization::SortVersion::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::SortVersion::Equals metodo. Verifica se l'istanza corrente di SortVersion è uguale a un oggetto SortVersion specificato in C++."
 type: docs
@@ -28,7 +28,6 @@ true se gli oggetti rappresentano la stessa versione, altrimenti - false.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -53,7 +52,6 @@ true se gli oggetti rappresentano la stessa versione, altrimenti - false.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

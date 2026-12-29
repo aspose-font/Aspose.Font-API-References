@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ToLongDateString metodo"
+title: "Metodo System::DateTime::ToLongDateString"
 linktitle: "ToLongDateString"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::ToLongDateString metodo. Restituisce una stringa che contiene la rappresentazione della data lunga dell'oggetto corrente in C++."
+description: "Metodo System::DateTime::ToLongDateString. Restituisce una stringa che contiene la rappresentazione della data lunga dell'oggetto corrente in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system/datetime/tolongdatestring/

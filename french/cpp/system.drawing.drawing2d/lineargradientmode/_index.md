@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Drawing::Drawing2D::LinearGradientMode"
-linktitle: "ModeDégradéLinéaire"
+title: "System::Drawing::Drawing2D::LinearGradientMode enum"
+linktitle: "LinearGradientMode"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Drawing::Drawing2D::LinearGradientMode. Représente une direction de dégradé linéaire en C++."
+description: "System::Drawing::Drawing2D::LinearGradientMode enum. Représente une direction de dégradé linéaire en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing.drawing2d/lineargradientmode/
@@ -22,8 +22,8 @@ enum class LinearGradientMode
 | --- | --- | --- |
 | Horizontal | 0 | De gauche à droite. |
 | Vertical | 1 | De bas en haut. |
-| DiagonalAvant | 2 | Du coin supérieur gauche au coin inférieur droit. |
-| DiagonalArrière | 3 | Du coin supérieur droit au coin inférieur gauche. |
+| ForwardDiagonal | 2 | Du coin supérieur gauche au coin inférieur droit. |
+| BackwardDiagonal | 3 | Du coin supérieur droit au coin inférieur gauche. |
 
 ## Voir aussi
 

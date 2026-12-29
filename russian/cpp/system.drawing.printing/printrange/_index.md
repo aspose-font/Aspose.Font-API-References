@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintRange enum"
+title: "System::Drawing::Printing::PrintRange перечисление"
 linktitle: "PrintRange"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Printing::PrintRange enum. Указывает, какие страницы печатаются в C++."
+description: "System::Drawing::Printing::PrintRange перечисление. Указывает, какие страницы печатаются в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing.printing/printrange/

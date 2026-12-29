@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob"
+title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob metodo"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob. Importa le informazioni della chiave da un blob di dati in C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob metodo. Importa le informazioni della chiave dal blob di dati in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/icspasymmetricalgorithm/importcspblob/

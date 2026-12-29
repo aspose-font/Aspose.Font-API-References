@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/juliancalendar/getleapmonth/
 ## JulianCalendar::GetLeapMonth(int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## JulianCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetLeapMonth(int year, int era) const override

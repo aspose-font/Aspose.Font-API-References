@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::TryParse yöntemi"
+title: "System::Net::Http::Headers::ProductHeaderValue::TryParse metodu"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::TryParse yöntemi. Geçirilen bir dizeyi C++'ta ProductHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::ProductHeaderValue::TryParse metodu. Verilen bir dizeyi C++'ta ProductHeaderValue sınıfının bir örneğine dönüştürmeyi dener."
 type: docs
 weight: 900
 url: /tr/cpp/system.net.http.headers/productheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/productheadervalue/tryparse/
 ## ProductHeaderValue::TryParse method
 
 
-Geçirilen bir dizeyi [ProductHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
+Verilen bir dizeyi [ProductHeaderValue](../) sınıfının bir örneğine dönüştürmeyi dener.
 
 ```cpp
 static bool System::Net::Http::Headers::ProductHeaderValue::TryParse(String input, System::SharedPtr<ProductHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::ProductHeaderValue::TryParse(String inpu
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

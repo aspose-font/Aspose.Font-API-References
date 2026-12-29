@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::TextInfo::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextInfo::get_IsReadOnly. يتحقق مما إذا كان التنسيق للقراءة فقط في C++."
+description: "System::Globalization::TextInfo::get_IsReadOnly طريقة. يتحقق مما إذا كان التنسيق للقراءة فقط في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/textinfo/get_isreadonly/

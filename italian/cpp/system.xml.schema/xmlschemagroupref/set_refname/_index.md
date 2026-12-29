@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaGroupRef::set_RefName"
+title: "System::Xml::Schema::XmlSchemaGroupRef::set_RefName method"
 linktitle: "set_RefName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaGroupRef::set_RefName. Imposta il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato) in C++."
+description: "System::Xml::Schema::XmlSchemaGroupRef::set_RefName method. Imposta il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato) in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemagroupref/set_refname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemagroupref/set_refname/
 ## XmlSchemaGroupRef::set_RefName method
 
 
-Imposta il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato).
+Imposta il nome di un group definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaGroupRef::set_RefName(const SharedPtr<XmlQualifiedName> &value)

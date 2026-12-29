@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::MakeReadOnly Methode"
 linktitle: "MakeReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecureString::MakeReadOnly Methode. Macht diese SecureString in C++ schreibgeschützt."
+description: "System::Security::SecureString::MakeReadOnly method. Macht diese sichere Zeichenkette in C++ schreibgeschützt."
 type: docs
 weight: 1000
 url: /de/cpp/system.security/securestring/makereadonly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securestring/makereadonly/
 ## SecureString::MakeReadOnly method
 
 
-Macht diese sichere Zeichenkette schreibgeschützt.
+Macht diesen Secure-String schreibgeschützt.
 
 ```cpp
 void System::Security::SecureString::MakeReadOnly()

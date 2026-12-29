@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/isname/
 ## XmlReader::IsName method
 
 
-Renvoie une valeur indiquant si l'argument de chaîne est un nom XML valide.
+Renvoie une valeur indiquant si l'argument chaîne est un nom XML valide.
 
 ```cpp
 static bool System::Xml::XmlReader::IsName(const String &str)

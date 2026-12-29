@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_ClipBounds metodo"
+title: "Metodo System::Drawing::Graphics::get_ClipBounds"
 linktitle: "get_ClipBounds"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::get_ClipBounds metodo. Restituisce un rettangolo che delimita l'area di ritaglio della superficie rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Graphics::get_ClipBounds. Restituisce un rettangolo che delimita l'area di ritaglio della superficie rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.drawing/graphics/get_clipbounds/

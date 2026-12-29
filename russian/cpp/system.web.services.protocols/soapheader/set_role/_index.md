@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheader/set_role/
 ## SoapHeader::set_Role method
 
 
-Устанавливает URI получателя заголовка SOAP при использовании версии SOAP 1.2.
+Устанавливает URI получателя заголовка SOAP, когда используется версия SOAP 1.2.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_Role(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_Role(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

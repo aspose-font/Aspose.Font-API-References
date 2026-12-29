@@ -1,9 +1,9 @@
 ---
 title: "TtfGaspTable"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Gasp‑Tabelle der TTF‑Font‑Datei dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Gasp-Tabelle der TTF‑Fontdatei dar."
 type: docs
-weight: 97
+weight: 106
 url: /de/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -12,19 +12,19 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfGaspTable extends TtfTableBase
 ```
 
-Stellt die "gasp" Tabelle der TTF Schriftdatei dar.
+Stellt die "gasp"-Tabelle der TTF-Schriftdatei dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGaspRanges()](#getGaspRanges--) | Ruft die Liste der GaspRange‑Datensätze ab und liefert empfohlene Verhaltensweisen für verschiedene ppem‑Größen. |
-| [getNumRanges()](#getNumRanges--) | Ruft GaspRange‑Datensätze ab. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Ruft das Tabellen-Tag ab. |
+| [getGaspRanges()](#getGaspRanges--) | Liefert die Liste der GaspRange‑Einträge, die empfohlene Verhaltensweisen für verschiedene ppem‑Größen bereitstellt. |
+| [getNumRanges()](#getNumRanges--) | Liefert GaspRange‑Einträge. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Liefert das Tabellentag. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
-| [getVersion()](#getVersion--) | Ruft die Tabellen-Version ab. |
+| [getVersion()](#getVersion--) | Liefert die Tabellen\_Version. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,40 +63,40 @@ public List<GaspRange> getGaspRanges()
 ```
 
 
-Ruft die Liste der GaspRange‑Datensätze ab und liefert empfohlene Verhaltensweisen für verschiedene ppem‑Größen.
+Liefert die Liste der GaspRange‑Einträge, die empfohlene Verhaltensweisen für verschiedene ppem‑Größen bereitstellt.
 
 **Returns:**
-java.util.List<com.aspose.font.GaspRange> - Die Liste der GaspRange.
+java.util.List<com.aspose.font.GaspRange> – Die Liste der GaspRange.
 ### getNumRanges() {#getNumRanges--}
 ```
 public int getNumRanges()
 ```
 
 
-Ruft GaspRange‑Datensätze ab.
+Liefert GaspRange‑Einträge.
 
 **Returns:**
-int - GaspRange‑Datensätze.
+int – GaspRange‑Einträge.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Ruft das Tabellen-Tag ab.
+Liefert das Tabellentag.
 
 **Returns:**
-java.lang.String - Das Tabellen-Tag.
+java.lang.String - Das Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-Ruft die Tabellen-Version ab.
+Liefert die Tabellen\_Version.
 
 **Returns:**
-int - Die Tabellenversion.
+int - Die Tabellen\_Version.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::SetAttributes"
+title: "System::IO::File::SetAttributes method"
 linktitle: "SetAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::SetAttributes. تُعيّن الخصائص المحددة على الملف المحدد في C++."
+description: "System::IO::File::SetAttributes method. يحدد الخصائص المحددة للملف المحدد في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.io/file/setattributes/
@@ -19,8 +19,8 @@ static void System::IO::File::SetAttributes(const String &path, FileAttributes f
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي ستُعيّن عليه الخصائص |
-| fileAttributes | FileAttributes | تركيبة بتية من قيم [FileAttributes](../../fileattributes/) تمثل الخصائص التي سيتم تعيينها |
+| مسار | const String\& | مسار الملف الذي ستُحدَّد عليه الخصائص |
+| fileAttributes | FileAttributes | تركيبة بتية من قيم [FileAttributes](../../fileattributes/) تمثل الخصائص التي ستُحدَّد |
 
 ## انظر أيضًا
 

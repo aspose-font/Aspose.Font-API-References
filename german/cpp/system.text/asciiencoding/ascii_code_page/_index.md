@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ASCIIEncoding::ASCII_CODE_PAGE‑Feld"
+title: "System::Text::ASCIIEncoding::ASCII_CODE_PAGE Feld"
 linktitle: "ASCII_CODE_PAGE"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ASCIIEncoding::ASCII_CODE_PAGE‑Feld. RTTI in C++."
+description: "System::Text::ASCIIEncoding::ASCII_CODE_PAGE Feld. RTTI in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.text/asciiencoding/ascii_code_page/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore metodo"
 linktitle: "set_UseMachineKeyStore"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore. Definisce se la chiave persiste nel negozio della macchina invece che in quello dell'utente in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore metodo. Definisce se la chiave persiste nel deposito della macchina invece che in quello dell'utente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/set_usemachinekeystore/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/set_usemachin
 ## RSACryptoServiceProvider::set_UseMachineKeyStore method
 
 
-Definisce se la chiave persiste nello store della macchina anziché nello store dell'utente.
+Definisce se la chiave persiste nel deposito della macchina anziché in quello dell'utente.
 
 ```cpp
 static void System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore(bool value)

@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_SubjectName method
 
 
-Ottiene il nome del soggetto da un certificato.
+Restituisce il nome del soggetto da un certificato.
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName() const

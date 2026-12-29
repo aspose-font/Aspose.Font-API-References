@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlDocument::GetElementById"
 linktitle: "GetElementById"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::GetElementById. Retourne le XmlElement avec l'ID spécifié en C++."
+description: "Méthode System::Xml::XmlDocument::GetElementById. Retourne l'XmlElement avec l'ID spécifié en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.xml/xmldocument/getelementbyid/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::GetElementById(String el
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| elementId | String | L'attribut ID à correspondre. |
+| elementId | Chaîne | L'attribut ID à faire correspondre. |
 
 ### ReturnValue
 

@@ -1,14 +1,14 @@
 ---
-title: "بنية TtfGaspTable.GaspRange"
+title: "هيكل TtfGaspTable.GaspRange"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.TtfTables.TtfGaspTableGaspRange بنية. مصفوفة سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة"
+description: "Aspose.Font.TtfTables.TtfGaspTableGaspRange هيكل. المصفوفة من سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة"
 type: docs
-weight: 1060
+weight: 1100
 url: /ar/net/aspose.font.ttftables/ttfgasptable.gasprange/
 ---
 ## TtfGaspTable.GaspRange structure
 
-مصفوفة سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة
+المصفوفة من سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة
 
 ```csharp
 public struct GaspRange
@@ -18,10 +18,10 @@ public struct GaspRange
 
 | الاسم | الوصف |
 | --- | --- |
-| [RangeGaspBehaviorFlags](../../aspose.font.ttftables/ttfgasptable.gasprange/rangegaspbehaviorflags) { get; } | العلامات التي تصف سلوك المُسطّر المطلوب. |
-| [RangeMaxPPEM](../../aspose.font.ttftables/ttfgasptable.gasprange/rangemaxppem) { get; } | الحد الأعلى للنطاق، بوحدة PPEP |
+| [RangeGaspBehaviorFlags](../../aspose.font.ttftables/ttfgasptable.gasprange/rangegaspbehaviorflags) { get; } | العلامات التي تصف سلوك rasterizer المطلوب. |
+| [RangeMaxPPEM](../../aspose.font.ttftables/ttfgasptable.gasprange/rangemaxppem) { get; } | الحد الأعلى للنطاق، بوحدة PPEM |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfGaspTable](../ttfgasptable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

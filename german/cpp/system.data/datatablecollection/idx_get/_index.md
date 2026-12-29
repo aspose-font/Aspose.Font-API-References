@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTableCollection::idx_get-Methode"
+title: "System::Data::DataTableCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Data::DataTableCollection::idx_get-Methode. RTTI-Informationen in C++."
+description: "System::Data::DataTableCollection::idx_get Methode. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.data/datatablecollection/idx_get/
@@ -27,7 +27,7 @@ Tabelle mit angegebenem Namen.
 ## Hinweise
 
 
-Liefert Tabelle nach Namen.
+Ruft Tabelle nach Namen ab.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -19,6 +19,5 @@ static DateTime System::DateTime::get_Now()
 ## Voir aussi
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

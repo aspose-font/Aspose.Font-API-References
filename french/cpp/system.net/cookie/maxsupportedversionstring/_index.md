@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::MaxSupportedVersionString champ"
+title: "Champ System::Net::Cookie::MaxSupportedVersionString"
 linktitle: "MaxSupportedVersionString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cookie::MaxSupportedVersionString champ. La représentation sous forme de chaîne de la version maximale prise en charge en C++."
+description: "Champ System::Net::Cookie::MaxSupportedVersionString. La représentation sous forme de chaîne de la version maximale prise en charge en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.net/cookie/maxsupportedversionstring/

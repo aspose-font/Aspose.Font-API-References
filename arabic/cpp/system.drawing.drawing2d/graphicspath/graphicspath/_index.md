@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath"
+title: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath منشئ"
 linktitle: "GraphicsPath"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath. ينشئ نسخة جديدة من كائن GraphicsPath الذي يمثل المسار المحدد في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath منشئ. ينشئ نسخة جديدة من كائن GraphicsPath الذي يمثل المسار المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/graphicspath/
@@ -19,9 +19,9 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط التي تحدد المسار الذي سيُمثل بواسطة الكائن الذي يتم إنشاؤه |
+| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط التي تحدد المسار الذي سيمثله الكائن الذي يتم إنشاؤه |
 | أنواع | const ArrayPtr\<uint8_t\>\& | مصفوفة تحتوي على القيم التي تحدد أنواع النقاط المقابلة في مصفوفة **pts** |
-| fillMode | FillMode | يحدد كيفية ملء داخل المسار المغلق الذي يمثله الكائن الذي يتم إنشاؤه |
+| fillMode | FillMode | يحدد كيفية ملء داخل المسار المغلق الممثل بواسطة الكائن الذي يتم إنشاؤه |
 
 ## انظر أيضًا
 
@@ -43,9 +43,9 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &p
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<PointF\>\& | مصفوفة تحتوي على النقاط التي تحدد المسار الذي سيُمثل بواسطة الكائن الذي يتم إنشاؤه |
+| pts | const ArrayPtr\\<PointF\\>\\& | مصفوفة تحتوي على النقاط التي تحدد المسار الذي سيمثله الكائن الذي يتم إنشاؤه |
 | أنواع | const ArrayPtr\<uint8_t\>\& | مصفوفة تحتوي على القيم التي تحدد أنواع النقاط المقابلة في مصفوفة **pts** |
-| fillMode | FillMode | يحدد كيفية ملء داخل المسار المغلق الذي يمثله الكائن الذي يتم إنشاؤه |
+| fillMode | FillMode | يحدد كيفية ملء داخل المسار المغلق الممثل بواسطة الكائن الذي يتم إنشاؤه |
 
 ## انظر أيضًا
 
@@ -72,7 +72,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const SkPath &path)
 ## GraphicsPath::GraphicsPath(FillMode) constructor
 
 
-ينشئ نسخة جديدة من فئة [GraphicsPath](../) مع وضع التعبئة المحدد.
+ينشئ مثيلاً جديدًا من الفئة [GraphicsPath](../) مع وضع التعبئة المحدد.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(FillMode fillMode=FillMode::Alternate)
@@ -81,7 +81,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(FillMode fillMode=FillMod
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fillMode | FillMode | يحدد كيفية ملء داخل المسار المغلق الذي يمثله الكائن الذي يتم إنشاؤه |
+| fillMode | FillMode | يحدد كيفية ملء داخل المسار المغلق الممثل بواسطة الكائن الذي يتم إنشاؤه |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash. Проверяет, что подпись указанного хэша действительна, в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash. Проверяет, действительна ли подпись указанного хеша, в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/verifyhash/
@@ -19,10 +19,10 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(ByteAr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Хеш‑значение подписанных данных. |
-| signature | ByteArrayPtr | Данные подписи. |
+| хеш | ByteArrayPtr | Хеш‑значение подписанных данных. |
+| подпись | ByteArrayPtr | Данные подписи. |
 | hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. |
-| padding | SharedPtr\<RSASignaturePadding\> | Режим заполнения. возвращает true, если подпись действительна, иначе — false. |
+| заполнение | SharedPtr\<RSASignaturePadding\> | Режим заполнения. возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -46,11 +46,11 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(const 
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Хеш, вычисленный для полученных данных. |
 | str | const String\& | Имя используемого алгоритма хеширования. |
-| rgb_signature | const ByteArrayPtr\& | Подпись в полученном виде. |
+| rgb_signature | const ByteArrayPtr\& | Подпись как получена. |
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 

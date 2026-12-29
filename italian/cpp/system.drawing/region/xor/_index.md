@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Region::Xor"
+title: "System::Drawing::Region::Xor metodo"
 linktitle: "Xor"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Region::Xor. Sostituisce la regione rappresentata dall'oggetto corrente con le parti di questa regione e della regione definita dal rettangolo specificato che non si intersecano in C++."
+description: "System::Drawing::Region::Xor metodo. Sostituisce la regione rappresentata dall'oggetto corrente con le parti di questa regione e la regione definita dal rettangolo specificato che non si intersecano in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.drawing/region/xor/
@@ -19,7 +19,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const Rectangle\& | Un rettangolo che definisce una regione da xorare con la regione rappresentata dall'oggetto corrente |
+| rect | const Rectangle\& | Un rettangolo che definisce una regione da xor con la regione rappresentata dall'oggetto corrente |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const RectangleF\& | Un rettangolo che definisce una regione da xorare con la regione rappresentata dall'oggetto corrente |
+| rect | const RectangleF\& | Un rettangolo che definisce una regione da xor con la regione rappresentata dall'oggetto corrente |
 
 ## Vedi anche
 
@@ -59,7 +59,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un percorso che definisce una regione da xorare con la regione rappresentata dall'oggetto corrente |
+| percorso | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un percorso che definisce una regione da xor con la regione rappresentata dall'oggetto corrente |
 
 ## Vedi anche
 
@@ -80,12 +80,11 @@ void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| regione | const SharedPtr\<Region\>\& | Una regione da xorare con la regione rappresentata dall'oggetto corrente |
+| regione | const SharedPtr\<Region\>\& | Una regione da xor con la regione rappresentata dall'oggetto corrente |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

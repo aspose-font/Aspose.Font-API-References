@@ -1,6 +1,6 @@
 ---
 title: "System::Text::StringBuilder::Clear metodo"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
 description: "System::Text::StringBuilder::Clear metodo. Rimuove tutti i caratteri dal builder in C++."
 type: docs
@@ -19,11 +19,10 @@ StringBuilder * System::Text::StringBuilder::Clear()
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Set метод"
+title: "Метод System::Collections::BitArray::Set"
 linktitle: "Set"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArray::Set метод. Устанавливает элемент BitArray в C++."
+description: "Метод System::Collections::BitArray::Set. Устанавливает элемент BitArray в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.collections/bitarray/set/
@@ -19,7 +19,7 @@ void System::Collections::BitArray::Set(int index, bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс бита для установки. |
+| index | int | [Index](../../../system/index/) бита для установки. |
 | value | bool | [Boolean](../../../system/boolean/) представление устанавливаемого значения. |
 
 ## См. также

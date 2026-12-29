@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/commenturlattributename/
 ## CommentUrlAttributeName field
 
 
-اسم سمة 'CommentURL'.
+اسم السمة 'CommentURL'.
 
 ```cpp
 static const String System::Net::Cookie::CommentUrlAttributeName

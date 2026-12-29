@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::set_CloseOutput"
+title: "System::Xml::XmlWriterSettings::set_CloseOutput метод"
 linktitle: "set_CloseOutput"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlWriterSettings::set_CloseOutput метод. Устанавливает значение, указывающее, должен ли XmlWriter также закрывать базовый поток или TextWriter, когда вызывается метод XmlWriter::Close в C++."
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_CloseOutput(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

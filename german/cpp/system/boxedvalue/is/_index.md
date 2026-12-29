@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::is Methode"
+title: "System::BoxedValue::is-Methode"
 linktitle: "ist"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedValue::is Methode. Bestimmt, ob der Typ des verpackten Werts, der vom aktuellen Objekt repräsentiert wird, **V** in C++ ist."
+description: "System::BoxedValue::is-Methode. Bestimmt, ob der Typ des verpackten Werts, der vom aktuellen Objekt dargestellt wird, V in C++ ist."
 type: docs
 weight: 700
 url: /de/cpp/system/boxedvalue/is/
@@ -19,11 +19,11 @@ template<class V> bool System::BoxedValue<T>::is() const
 
 | Parameter | Beschreibung |
 | --- | --- |
-| V | Der Typ, der mit dem Typ des verpackten Werts verglichen wird, der vom aktuellen Objekt repräsentiert wird. |
+| V | Der Typ, der mit dem Typ des verpackten Werts, der vom aktuellen Objekt dargestellt wird, verglichen wird. |
 
 ### ReturnValue
 
-Wahr, wenn der Typ des verpackten Werts, der vom aktuellen Objekt repräsentiert wird, **V** ist, andernfalls - falsch
+Wahr, wenn der Typ des verpackten Werts, der vom aktuellen Objekt dargestellt wird, **V** ist, andernfalls - falsch
 
 ## Siehe auch
 

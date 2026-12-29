@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::Copy"
-linktitle: "Copy"
+title: "System::IO::File::Copy méthode"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::Copy. Copie le fichier spécifié vers l'emplacement spécifié. Si le fichier de destination existe déjà, un paramètre indique s'il doit être écrasé en C++."
+description: "System::IO::File::Copy method. Copie le fichier spécifié vers l'emplacement spécifié. Si le fichier de destination existe déjà, un paramètre indique s'il doit être écrasé en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.io/file/copy/
@@ -21,7 +21,7 @@ static void System::IO::File::Copy(const String &sourceFileName, const String &d
 | --- | --- | --- |
 | sourceFileName | const String\& | Un chemin du fichier à copier |
 | destFileName | const String\& | Un chemin du nouvel emplacement du fichier à copier |
-| écraser | bool | Vrai si le fichier de destination existant doit être écrasé, faux si la copie doit échouer lorsque le fichier de destination existe déjà |
+| overwrite | bool | Vrai si le fichier de destination existant doit être écrasé, faux si la copie doit échouer lorsque le fichier de destination existe déjà |
 
 ## Voir aussi
 

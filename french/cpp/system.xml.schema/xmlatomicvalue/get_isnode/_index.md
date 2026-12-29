@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlAtomicValue::get_IsNode méthode"
-linktitle: "obtenir_EstNœud"
+linktitle: "get_IsNode"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlAtomicValue::get_IsNode méthode. Retourne une valeur indiquant si l'élément ou l'attribut XML validé est un nœud XPath ou une valeur atomique en C++."
 type: docs

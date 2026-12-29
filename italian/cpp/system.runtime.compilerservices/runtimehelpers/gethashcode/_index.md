@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode. Ottiene il codice hash per un tipo arbitrario. Chiama Object::GetHashCode() per farlo in C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId method"
 linktitle: "DeleteRecordsByNameId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId-Methode. Löscht alle Datensätze, die mit dem übergebenen nameId-Parameter in C++ zusammenhängen."
+description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId‑Methode. Löscht alle Datensätze, die zum übergebenen nameId‑Parameter in C++ gehören."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.ttftables/ttfnametable/deleterecordsbynameid/
@@ -19,7 +19,7 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId(TtfNameTable::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | Namensidentifikator, logische Zeichenkettenkategorie, angegeben durch die [NameId](../nameid/)‑Aufzählung |
+| nameId | TtfNameTable::NameId | Namensidentifikator, logische Zeichenkettenkategorie, angegeben durch die [NameId](../nameid/) Aufzählung |
 
 ## Siehe auch
 

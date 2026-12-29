@@ -19,11 +19,11 @@ static bool System::IO::Path::IsPathRooted(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso da verificare |
+| percorso | const String\\& | Un percorso da verificare |
 
 ### ReturnValue
 
-Vero se **path** contiene una radice, altrimenti - false
+Vero se **path** contiene una radice, altrimenti - falso
 
 ## Vedi anche
 

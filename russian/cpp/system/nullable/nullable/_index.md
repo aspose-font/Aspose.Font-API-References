@@ -2,7 +2,7 @@
 title: "System::Nullable::Nullable конструктор"
 linktitle: "Nullable"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::Nullable конструктор. Создаёт экземпляр, представляющий null-значение, в C++."
+description: "System::Nullable::Nullable конструктор. Создаёт экземпляр, представляющий null‑значение в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/nullable/nullable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/nullable/nullable/
 ## Nullable::Nullable() constructor
 
 
-Создаёт экземпляр, представляющий значение null.
+Создаёт экземпляр, представляющий null-значение.
 
 ```cpp
 System::Nullable<T>::Nullable()
@@ -24,7 +24,7 @@ System::Nullable<T>::Nullable()
 ## Nullable::Nullable(const Nullable\<T1\>\&) constructor
 
 
-Создаёт экземпляр, представляющий значение, которое представлено указанным объектом [Nullable](../). Указанный объект nullable может представлять значение другого типа, чем базовый тип создаваемого экземпляра, в этом случае представленное значение преобразуется к типу T.
+Создаёт экземпляр, представляющий значение, которое представлено указанным объектом [Nullable](../). Указанный nullable‑объект может представлять значение другого типа, чем базовый тип создаваемого экземпляра, в этом случае представляемое значение преобразуется к типу T.
 
 ```cpp
 template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
@@ -37,7 +37,6 @@ template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -57,7 +56,7 @@ template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const T1\& | Константная ссылка на значение, которое будет представлено вновь созданным объектом [Nullable](../) |
+| value | const T1\& | Постоянная ссылка на значение, которое будет представлено вновь созданным объектом [Nullable](../) |
 
 ## См. также
 

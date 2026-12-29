@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_BlueViolet yöntemi"
+title: "System::Drawing::Color::get_BlueViolet metodu"
 linktitle: "get_BlueViolet"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_BlueViolet yöntemi. #FF8A2BE2 hexadecimal gösteriminde ARGB değerine sahip bir renk döndürür C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_BlueViolet metodu. C++'da onaltılık gösterimde ARGB değeri #FF8A2BE2 olan bir rengi döndürür."
 type: docs
 weight: 3200
 url: /tr/cpp/system.drawing/color/get_blueviolet/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_BlueViolet()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

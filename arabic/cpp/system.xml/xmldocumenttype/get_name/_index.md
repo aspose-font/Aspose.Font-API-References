@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_Name() override
 
 ### ReturnValue
 
-بالنسبة لعقد DocumentType، تُرجع هذه الطريقة اسم نوع المستند.
+بالنسبة لعقد DocumentType، تُعيد هذه الطريقة اسم نوع المستند.
 
 ## انظر أيضًا
 

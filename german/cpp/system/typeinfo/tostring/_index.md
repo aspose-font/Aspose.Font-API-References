@@ -1,10 +1,10 @@
 ---
-title: "Methode System::TypeInfo::ToString"
+title: "System::TypeInfo::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "Methode System::TypeInfo::ToString. Gibt eine Zeichenkette zurück, die den Namen des vom aktuellen Objekt in C++ dargestellten Typs enthält."
+description: "System::TypeInfo::ToString-Methode. Gibt eine Zeichenkette zurück, die den Namen des vom aktuellen Objekt in C++ dargestellten Typs enthält."
 type: docs
-weight: 5300
+weight: 5700
 url: /de/cpp/system/typeinfo/tostring/
 ---
 ## TypeInfo::ToString method

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/get_nametable/
 ## XmlDocument::get_NameTable method
 
 
-تُرجِع الـ [XmlNameTable](../../xmlnametable/) المرتبط بهذا التنفيذ.
+تُرجع الـ [XmlNameTable](../../xmlnametable/) المرتبط بهذا التنفيذ.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlDocument::get_NameTable()

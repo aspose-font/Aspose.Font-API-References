@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableFormat3"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta il formato 3 della tabella Axis value."
 type: docs
 weight: 15
@@ -23,14 +23,14 @@ Rappresenta il formato 3 della tabella Axis value.
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | Restituisce l'indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse. |
+| [getAxisIndex()](#getAxisIndex--) | Ottiene l'indice Zero-base nell'array dei record dell'asse che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse. |
 | [getClass()](#getClass--) |  |
-| [getFlags()](#getFlags--) | Restituisce il campo dei flag della tabella dei valori dell'asse. |
-| [getFormat()](#getFormat--) | Restituisce l'identificatore del formato (numero di versione). |
+| [getFlags()](#getFlags--) | Ottiene il campo dei flag della tabella dei valori dell'asse. |
+| [getFormat()](#getFormat--) | Ottiene l'identificatore del formato (\_version number). |
 | [getLinkedValue()](#getLinkedValue--) | Il valore numerico per una mappatura collegata allo stile da questo valore. |
 | [getValue()](#getValue--) | Il valore numerico per questo valore di attributo. |
-| [getValueName()](#getValueName--) | Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo. |
-| [getValueNameId()](#getValueNameId--) | Restituisce l'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo. |
+| [getValueName()](#getValueName--) | Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo. |
+| [getValueNameId()](#getValueNameId--) | Ottiene l'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -50,8 +50,8 @@ Costruttore
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | flag | int | Flag |
-| valueNameId | int | L'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo |
-| axisIndex | int | Spec: Indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse. Deve essere inferiore a designAxisCount. |
+| valueNameId | int | L'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo |
+| axisIndex | int | Spec: indice Zero-base nell'array dei record dell'asse che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse. Deve essere inferiore a designAxisCount. |
 | valore | float | Il valore numerico per questo valore di attributo. |
 | linkedValue | float | Il valore numerico per una mappatura collegata allo stile da questo valore. |
 
@@ -76,10 +76,10 @@ public int getAxisIndex()
 ```
 
 
-Restituisce l'indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse.
+Ottiene l'indice Zero-base nell'array dei record dell'asse che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse.
 
 **Returns:**
-int - Indice a base zero nell'array di record dell'asse che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse.
+int - indice Zero-base nell'array dei record dell'asse che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -96,7 +96,7 @@ public int getFlags()
 ```
 
 
-Restituisce il campo dei flag della tabella dei valori dell'asse.
+Ottiene il campo dei flag della tabella dei valori dell'asse.
 
 **Returns:**
 int - Il campo dei flag della tabella dei valori dell'asse.
@@ -106,10 +106,10 @@ public int getFormat()
 ```
 
 
-Restituisce l'identificatore del formato (numero di versione).
+Ottiene l'identificatore del formato (\_version number).
 
 **Returns:**
-int - L'identificatore del formato (numero di versione).
+int - L'identificatore del formato (\_version number).
 ### getLinkedValue() {#getLinkedValue--}
 ```
 public float getLinkedValue()
@@ -136,20 +136,20 @@ public String getValueName()
 ```
 
 
-Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
+Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
 
 **Returns:**
-java.lang.String - Il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+java.lang.String - Il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
 ```
 
 
-Restituisce l'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo.
+Ottiene l'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo.
 
 **Returns:**
-int - L'ID nome per le voci nella tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+int - L'ID nome per le voci nella tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

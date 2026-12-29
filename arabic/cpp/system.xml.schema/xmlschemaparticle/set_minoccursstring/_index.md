@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaParticle::set_MinOccursString"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString طريقة"
 linktitle: "set_MinOccursString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaParticle::set_MinOccursString. تُعيّن العدد كقيمة نصية. الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString طريقة. يضبط العدد كقيمة نصية. الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschemaparticle/set_minoccursstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaparticle/set_minoccursstring/
 ## XmlSchemaParticle::set_MinOccursString method
 
 
-يضبط العدد كقيمة نصية. الحد الأدنى لعدد مرات ظهور الجسيم.
+يضبط الرقم كقيمة نصية. الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MinOccursString(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MinOccursString(const String &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

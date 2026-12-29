@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid طريقة"
 linktitle: "SetFontNameSid"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid طريقة. يقوم بتحديث قيمة SID(string identifier) لحقل FontName في بيانات CFF Top DICT في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid طريقة. يحدث قيمة SID(string identifier) لحقل FontName في بيانات CFF Top DICT في C++."
 type: docs
 weight: 6000
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontnamesid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontnamesid/
 ## TopDictDataProvider::SetFontNameSid method
 
 
-يحدّث قيمة SID(معرف السلسلة) لحقل FontName في بيانات CFF Top DICT.
+يحدّث قيمة SID (معرف السلسلة) لحقل FontName في بيانات CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid(int32_t sid)
@@ -19,7 +19,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid(int32_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | int32_t | قيمة SID جديدة لحقل FontName (المعامل) |
+| sid | int32_t | قيمة SID الجديدة لحقل FontName (المعامل) |
 
 ## انظر أيضًا
 

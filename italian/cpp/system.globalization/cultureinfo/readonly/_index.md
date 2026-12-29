@@ -1,8 +1,8 @@
 ---
-title: "Metodo ReadOnly di System::Globalization::CultureInfo"
+title: "System::Globalization::CultureInfo::ReadOnly metodo"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font per C++"
-description: "Metodo ReadOnly di System::Globalization::CultureInfo. Ottiene una versione di sola lettura della cultura in C++."
+description: "System::Globalization::CultureInfo::ReadOnly metodo. Ottiene una versione di sola lettura della cultura in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.globalization/cultureinfo/readonly/

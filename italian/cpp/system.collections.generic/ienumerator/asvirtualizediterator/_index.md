@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerator::AsVirtualizedIterator metodo"
+title: "Metodo System::Collections::Generic::IEnumerator::AsVirtualizedIterator"
 linktitle: "AsVirtualizedIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::IEnumerator::AsVirtualizedIterator metodo. Prepara l'iteratore per essere usato dalla classe VirtualizedIterator in C++."
+description: "Metodo System::Collections::Generic::IEnumerator::AsVirtualizedIterator. Prepara l'iteratore per essere usato dalla classe VirtualizedIterator in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/ienumerator/asvirtualizediterator/
@@ -19,11 +19,10 @@ IEnumerator * System::Collections::Generic::IEnumerator<T>::AsVirtualizedIterato
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [IEnumerator](../)
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

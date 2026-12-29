@@ -1,6 +1,6 @@
 ---
 title: "System::TimeSpan::Zero champ"
-linktitle: "Zero"
+linktitle: "Zéro"
 second_title: "Aspose.Font pour C++"
 description: "System::TimeSpan::Zero champ. L'objet TimeSpan qui représente un intervalle nul en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontBBox::get_YMax метод"
+title: "Метод Aspose::Font::FontBBox::get_YMax"
 linktitle: "get_YMax"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontBBox::get_YMax метод. Получает значение YMax в C++."
+description: "Метод Aspose::Font::FontBBox::get_YMax. Получает значение YMax в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font/fontbbox/get_ymax/

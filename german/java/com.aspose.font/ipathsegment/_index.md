@@ -1,9 +1,9 @@
 ---
 title: "IPathSegment"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die Schnittstelle eines beliebigen Pfadsegments dar."
 type: docs
-weight: 131
+weight: 142
 url: /de/java/com.aspose.font/ipathsegment/
 ---
 **All Implemented Interfaces:**
@@ -18,7 +18,7 @@ Stellt die Schnittstelle eines beliebigen Pfadsegments dar.
 | Methode | Beschreibung |
 | --- | --- |
 | [copy()](#copy--) | Erstellt eine Kopie des Segmentobjekts. |
-| [shift(double dx, double dy)](#shift-double-double-) | Führt Verschiebung um x- und y-Koordinaten durch. |
+| [shift(double dx, double dy)](#shift-double-double-) | Führt eine Verschiebung um die x- und y-Koordinaten durch. |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | Transformiert Koordinaten mit der Transformationsmatrix. |
 ### copy() {#copy--}
 ```
@@ -36,7 +36,7 @@ public abstract void shift(double dx, double dy)
 ```
 
 
-Führt Verschiebung um x- und y-Koordinaten durch.
+Führt eine Verschiebung um die x- und y-Koordinaten durch.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

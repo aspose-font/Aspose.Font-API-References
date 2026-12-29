@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::GetSidName метод"
+title: "Метод Aspose::Font::Cff::CffEncoding::GetSidName"
 linktitle: "GetSidName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffEncoding::GetSidName метод. Получает имя для указанного SID в C++."
+description: "Метод Aspose::Font::Cff::CffEncoding::GetSidName. Получает имя для указанного SID в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.cff/cffencoding/getsidname/
@@ -19,11 +19,11 @@ System::String Aspose::Font::Cff::CffEncoding::GetSidName(int32_t sid)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sid | int32_t | Строковый идентификатор. |
+| sid | int32_t | Идентификатор строки. |
 
 ### ReturnValue
 
-Имя из строкового ИНДЕКСА, если найдено.
+Имя из индекса строки, если найдено.
 
 ## См. также
 

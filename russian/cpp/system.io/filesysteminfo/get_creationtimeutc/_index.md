@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::FileSystemInfo::get_CreationTimeUtc"
+title: "System::IO::FileSystemInfo::get_CreationTimeUtc метод"
 linktitle: "get_CreationTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::FileSystemInfo::get_CreationTimeUtc. Возвращает время создания сущности, представленной текущим объектом, в виде UTC-времени в C++."
+description: "System::IO::FileSystemInfo::get_CreationTimeUtc метод. Возвращает время создания сущности, представленной текущим объектом, в виде UTC‑времени в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/filesysteminfo/get_creationtimeutc/

@@ -2,7 +2,7 @@
 title: "System::Random::IsNull метод"
 linktitle: "IsNull"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Random::IsNull. Всегда возвращает false в C++."
+description: "System::Random::IsNull метод. Всегда возвращает false в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/random/isnull/

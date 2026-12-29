@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::SetTcpKeepAlive Methode"
+title: "System::Net::ServicePointManager::SetTcpKeepAlive-Methode"
 linktitle: "SetTcpKeepAlive"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::SetTcpKeepAlive Methode. Setzt den Wert, der angibt, ob die ''Keep-Alive''-Option in C++ aktiviert ist."
+description: "System::Net::ServicePointManager::SetTcpKeepAlive-Methode. Legt den Wert fest, der angibt, ob die ''Keep-Alive''-Option in C++ aktiviert ist."
 type: docs
 weight: 2600
 url: /de/cpp/system.net/servicepointmanager/settcpkeepalive/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepointmanager/settcpkeepalive/
 ## ServicePointManager::SetTcpKeepAlive method
 
 
-Setzt den Wert, der angibt, ob die Option 'Keep-Alive' aktiviert ist.
+Legt den Wert fest, der angibt, ob die Option 'Keep-Alive' aktiviert ist.
 
 ```cpp
 static void System::Net::ServicePointManager::SetTcpKeepAlive(bool enabled, int32_t keepAliveTime, int32_t keepAliveInterval)

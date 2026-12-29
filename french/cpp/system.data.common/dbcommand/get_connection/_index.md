@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::Common::DbCommand::get_Connection"
+title: "System::Data::Common::DbCommand::get_Connection méthode"
 linktitle: "get_Connection"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::Common::DbCommand::get_Connection. Obtient la connexion à la base de données associée à la commande en C++."
+description: "System::Data::Common::DbCommand::get_Connection méthode. Obtient la connexion à la base de données associée à la commande en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.data.common/dbcommand/get_connection/

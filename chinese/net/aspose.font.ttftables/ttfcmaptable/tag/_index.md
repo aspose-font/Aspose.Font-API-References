@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfcmaptable/tag/
 public static string Tag { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

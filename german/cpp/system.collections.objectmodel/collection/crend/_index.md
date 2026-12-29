@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::crend Methode"
 linktitle: "crend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::crend Methode. Gibt einen Reverse-Iterator für ein nicht vorhandenes const-qualifiziertes Element vor dem Beginn der Sammlung in C++ zurück."
+description: "System::Collections::ObjectModel::Collection::crend Methode. Gibt einen Reverse-Iterator für ein nicht existierendes const-qualifiziertes Element vor dem Beginn der Sammlung in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.objectmodel/collection/crend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/crend/
 ## Collection::crend method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes const‑qualifiziertes Element vor dem Beginn der Sammlung zurück.
+Ruft einen Reverse-Iterator für ein nicht vorhandenes const-qualifiziertes Element vor dem Beginn der Sammlung ab.
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crend() const noexcept

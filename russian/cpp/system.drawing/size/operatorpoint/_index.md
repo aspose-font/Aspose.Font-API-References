@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Size::operator Point"
+title: "System::Drawing::Size::operator Point метод"
 linktitle: "operator Point"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Size::operator Point. Создаёт экземпляр объекта Point и инициализирует его координаты X и Y соответственно значениями ширины и высоты текущего объекта в C++."
+description: "System::Drawing::Size::operator Point метод. Создаёт экземпляр объекта Point и инициализирует его координаты X и Y соответствующими значениями ширины и высоты текущего объекта в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing/size/operatorpoint/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/operatorpoint/
 ## Size::operator Point method
 
 
-Создаёт экземпляр объекта [Point](../../point/) и инициализирует его координаты X и Y соответственно значениями ширины и высоты текущего объекта.
+Создаёт экземпляр объекта [Point](../../point/) и инициализирует его координаты X и Y соответствующими значениями ширины и высоты текущего объекта.
 
 ```cpp
 System::Drawing::Size::operator Point() const

@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplValueType::IListImplValueType конструктор"
 linktitle: "IListImplValueType"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListImplValueType::IListImplValueType конструктор. Создаёт новый экземпляр объекта в C++."
+description: "System::Collections::IListImplValueType::IListImplValueType конструктор. Создает новый экземпляр объекта в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/ilistimplvaluetype/ilistimplvaluetype/

@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetName méthode"
+title: "Méthode System::Reflection::Assembly::GetName"
 linktitle: "GetName"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::Assembly::GetName méthode. Obtient le nom de l'assembly en C++."
+description: "Méthode System::Reflection::Assembly::GetName. Obtient le nom de l'assembly en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.reflection/assembly/getname/

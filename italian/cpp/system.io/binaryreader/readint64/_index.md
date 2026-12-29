@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readint64/
 ## BinaryReader::ReadInt64 method
 
 
-Legge 8 byte dallo stream di input e li restituisce come valore intero a 64 bit.
+Legge 8 byte dal flusso di input e li restituisce come valore intero a 64 bit.
 
 ```cpp
 virtual int64_t System::IO::BinaryReader::ReadInt64()

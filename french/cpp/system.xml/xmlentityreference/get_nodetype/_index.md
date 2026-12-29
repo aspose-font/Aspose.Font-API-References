@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_NodeType méthode"
+title: "Méthode System::Xml::XmlEntityReference::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlEntityReference::get_NodeType méthode. Retourne le type du nœud en C++."
+description: "Méthode System::Xml::XmlEntityReference::get_NodeType. Retourne le type du nœud en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmlentityreference/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlEntityReference::get_NodeType() override
 
 ### ReturnValue
 
-Le type de nœud. Pour les nœuds [XmlEntityReference](../), la valeur est [XmlNodeType::EntityReference](../../xmlnodetype/).
+Le type du nœud. Pour les nœuds [XmlEntityReference](../), la valeur est [XmlNodeType::EntityReference](../../xmlnodetype/).
 
 ## Voir aussi
 

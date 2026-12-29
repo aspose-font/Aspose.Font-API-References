@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/bitarray/enumerator/get_current/
 ## Enumerator::get_Current method
 
 
-Ottiene il bit indicizzato in forma booleana.
+Ottiene il bit indirizzato in forma booleana.
 
 ```cpp
 bool System::Collections::BitArray::Enumerator::get_Current() const override

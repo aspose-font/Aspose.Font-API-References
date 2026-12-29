@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlschemamaxinclusivefacet/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxInclusiveFacet::Ptr =  SharedPtr<XmlSchemaMaxInclusiveFacet>
+using System::Xml::Schema::XmlSchemaMaxInclusiveFacet::Ptr = SharedPtr<XmlSchemaMaxInclusiveFacet>
 ```
 
 ## انظر أيضًا

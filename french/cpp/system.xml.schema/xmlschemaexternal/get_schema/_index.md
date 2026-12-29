@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaExternal::get_Schema méthode"
-linktitle: "obtenir_Schema"
+linktitle: "get_Schema"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaExternal::get_Schema méthode. Retourne le XmlSchema pour le schéma référencé en C++."
 type: docs

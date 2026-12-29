@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::Equals méthode"
+title: "Méthode Equals de System::Net::Http::Headers::AuthenticationHeaderValue"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::Equals method. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
+description: "Méthode Equals de System::Net::Http::Headers::AuthenticationHeaderValue. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/authenticationheadervalue/equals/
@@ -19,16 +19,15 @@ virtual bool System::Net::Http::Headers::AuthenticationHeaderValue::Equals(Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) à comparer avec l'actuel. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) pour comparer à l'actuel. |
 
 ### ReturnValue
 
-Vrai si les objets sont considérés égaux et faux sinon.
+Vrai si les objets sont considérés comme égaux et faux sinon.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

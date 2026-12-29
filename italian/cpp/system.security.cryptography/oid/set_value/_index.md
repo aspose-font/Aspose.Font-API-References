@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::Oid::set_Value"
+title: "System::Security::Cryptography::Oid::set_Value method"
 linktitle: "set_Value"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::Oid::set_Value. Imposta la stringa dell'identificatore dell'oggetto in C++."
+description: "System::Security::Cryptography::Oid::set_Value method. Imposta la stringa dell'identificatore dell'oggetto in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security.cryptography/oid/set_value/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::Oid::set_Value(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const String\& | Identificatore [Object](../../../system/object/). |
+| value | const String\& | identificatore di [Object](../../../system/object/). |
 
 ## Vedi anche
 

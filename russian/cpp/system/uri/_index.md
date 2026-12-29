@@ -4,13 +4,13 @@ linktitle: "Uri"
 second_title: "Aspose.Font для C++"
 description: "Класс System::Uri. Унифицированный идентификатор ресурса. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 6700
+weight: 7600
 url: /ru/cpp/system/uri/
 ---
 ## Uri class
 
 
-Унифицированный идентификатор ресурса. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Always wrap this class into [System::SmartPtr](../smartptr/) pointer and use this pointer to pass it to functions as argument.
+Унифицированный идентификатор ресурса. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class Uri : public System::Object
@@ -22,7 +22,7 @@ class Uri : public System::Object
 | --- | --- |
 | static [CheckHostName](./checkhostname/)(String) | Определяет тип указанного имени хоста. |
 | static [CheckSchemeName](./checkschemename/)(const String\&) | Определяет, является ли указанная схема действительной. |
-| static [Compare](./compare/)(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&, UriComponents, UriFormat, StringComparison) | Сравнивает указанные объекты [Uri](./), используя заданные правила сравнения. |
+| static [Compare](./compare/)(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&, UriComponents, UriFormat, StringComparison) | Сравнивает указанные объекты [Uri](./) с использованием заданных правил сравнения. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Определяет, равны ли URI, представленные текущим и указанным объектами. |
 | static [EscapeDataString](./escapedatastring/)(const String\&) | Преобразует строку в её экранированное представление. |
 | static [EscapeUriString](./escapeuristring/)(const String\&) | Преобразует строку URI в её экранированное представление. |
@@ -30,19 +30,19 @@ class Uri : public System::Object
 | [get_AbsolutePath](./get_absolutepath/)() const | Возвращает абсолютный путь URI. |
 | [get_AbsoluteUri](./get_absoluteuri/)() const | Возвращает абсолютный URI. |
 | [get_Authority](./get_authority/)() const | Возвращает имя хоста и номер порта сервера. |
-| [get_DnsSafeHost](./get_dnssafehost/)() const | Возвращает необработанное имя хоста. |
+| [get_DnsSafeHost](./get_dnssafehost/)() const | Возвращает неэкранированное имя хоста. |
 | [get_Fragment](./get_fragment/)() const | Возвращает экранированный фрагмент URI. |
 | [get_Host](./get_host/)() const | Возвращает имя хоста. |
 | [get_HostNameType](./get_hostnametype/)() const | Возвращает тип имени хоста. |
 | [get_IdnHost](./get_idnhost/)() const | Возвращает международное доменное имя хоста. |
 | [get_IsAbsoluteUri](./get_isabsoluteuri/)() const | Определяет, является ли URI, представленный текущим объектом, абсолютным. |
-| [get_IsDefaultPort](./get_isdefaultport/)() const | Определяет, использует ли URI, представленный текущим объектом, порт по умолчанию для схемы URI. |
+| [get_IsDefaultPort](./get_isdefaultport/)() const | Определяет, имеет ли URI, представленный текущим объектом, порт по умолчанию для схемы URI. |
 | [get_IsFile](./get_isfile/)() const | Определяет, является ли URI, представленный текущим объектом, файлом. |
 | [get_IsLoopback](./get_isloopback/)() const | Определяет, ссылается ли URI, представленный текущим объектом, на локальный хост. |
 | [get_IsUnc](./get_isunc/)() const | Определяет, является ли URI, представленный текущим объектом, UNC‑путём. |
-| [get_LocalPath](./get_localpath/)() const | Возвращает представление имени файла, на которое ссылается URI, представленный текущим объектом, в виде, используемом операционной системой. |
+| [get_LocalPath](./get_localpath/)() const | Возвращает представление операционной системы имени файла, на которое ссылается URI, представленный текущим объектом. |
 | [get_OriginalString](./get_originalstring/)() const | Возвращает строку URI, переданную конструктору при создании текущего объекта. |
-| [get_PathAndQuery](./get_pathandquery/)() const | Возвращает абсолютный путь и компоненты запроса URI, представленного текущим объектом, разделённые знаком вопроса (?). |
+| [get_PathAndQuery](./get_pathandquery/)() const | Возвращает абсолютный путь и компоненты запроса URI, представленного текущим объектом, разделённые вопросительным знаком (?). |
 | [get_Port](./get_port/)() const | Возвращает номер порта URI, представленного текущим объектом. |
 | [get_Query](./get_query/)() const | Возвращает информацию запроса, включённую в URI, представленный текущим объектом. |
 | [get_Scheme](./get_scheme/)() const | Возвращает схему URI, представленного текущим объектом. |
@@ -54,10 +54,10 @@ class Uri : public System::Object
 | [GetLeftPart](./getleftpart/)(UriPartial) | Возвращает указанную часть URI, представленного текущим объектом. |
 | static [HexEscape](./hexescape/)(char16_t) | Возвращает шестнадцатеричный эквивалент указанного символа. |
 | static [HexUnescape](./hexunescape/)(const String\&, int32_t\&) | Преобразует указанное шестнадцатеричное представление символа в символ. |
-| [IsBaseOf](./isbaseof/)(const SharedPtr\<Uri\>\&) const | Определяет, является ли URI, представленный текущим [Uri](./) объектом, базовым URI, представленным указанным [Uri](./) объектом. |
+| [IsBaseOf](./isbaseof/)(const SharedPtr\<Uri\>\&) const | Определяет, является ли URI, представленный текущим [Uri](./) объектом, базой URI, представленного указанным [Uri](./) объектом. |
 | static [IsHexDigit](./ishexdigit/)(char16_t) | Определяет, представляет ли указанный символ допустимую шестнадцатеричную цифру. |
 | static [IsHexEncoding](./ishexencoding/)(const String\&, int32_t) | Определяет, закодирован ли символ в указанной строке на заданной позиции в шестнадцатеричном виде. |
-| [IsWellFormedOriginalString](./iswellformedoriginalstring/)() const | Указывает, является ли строка, использованная для создания этого [Uri](./), корректно сформированной и не требует дополнительного экранирования. |
+| [IsWellFormedOriginalString](./iswellformedoriginalstring/)() const | Указывает, является ли строка, использованная для создания этого [Uri](./), корректно сформированной и не требует дальнейшего экранирования. |
 | static [IsWellFormedUriString](./iswellformeduristring/)(const String\&, UriKind) | Определяет, является ли указанная строка корректно сформированным URI. |
 | [MakeRelative](./makerelative/)(const SharedPtr\<Uri\>\&) | Определяет разницу между двумя экземплярами [Uri](./). |
 | [MakeRelativeUri](./makerelativeuri/)(const SharedPtr\<Uri\>\&) | Определяет разницу между URI, представленными текущим и указанным объектами [Uri](./). |
@@ -65,10 +65,10 @@ class Uri : public System::Object
 | static [TryCreate](./trycreate/)(const String\&, UriKind, SharedPtr\<Uri\>\&) | Создаёт объект [Uri](./), представляющий указанный URI; аргумент определяет тип URI. |
 | static [TryCreate](./trycreate/)(const SharedPtr\<Uri\>\&, const String\&, SharedPtr\<Uri\>\&) | Создаёт объект [Uri](./) из указанного объекта [Uri](./), представляющего базовый URI, и строкового представления относительного URI. |
 | static [TryCreate](./trycreate/)(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&, SharedPtr\<Uri\>\&) | Создаёт объект [Uri](./) из указанных базового и относительного URI. |
-| static [UnescapeDataString](./unescapedatastring/)(const String\&) | Удаляет экранирование из указанной экранированной строки. |
+| static [UnescapeDataString](./unescapedatastring/)(const String\&) | Декодирует указанную экранированную строку. |
 | [Uri](./uri/)(const String\&) | Создаёт объект [Uri](./), представляющий указанный URI. |
-| [Uri](./uri/)(const String\&, bool) | Создаёт объект [Uri](./), представляющий указанный URI; аргумент указывает, следует ли экранировать URI. |
-| [Uri](./uri/)(const SharedPtr\<Uri\>\&, const String\&, bool) | Создаёт объект [Uri](./) из указанного объекта [Uri](./), представляющего базовый URI, и строкового представления относительного URI; аргумент указывает, следует ли экранировать URI. |
+| [Uri](./uri/)(const String\&, bool) | Создаёт объект [Uri](./), представляющий указанный URI; аргумент определяет, следует ли экранировать URI. |
+| [Uri](./uri/)(const SharedPtr\<Uri\>\&, const String\&, bool) | Создаёт объект [Uri](./) из указанного объекта [Uri](./), представляющего базовый URI, и строкового представления относительного URI; аргумент определяет, следует ли экранировать URI. |
 | [Uri](./uri/)(const String\&, UriKind) | Создаёт объект [Uri](./), представляющий указанный URI; аргумент определяет тип URI. |
 | [Uri](./uri/)(const SharedPtr\<Uri\>\&, const String\&) | Создаёт объект [Uri](./) из указанных базового и относительного URI. |
 | [Uri](./uri/)(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) | Создаёт объект [Uri](./) из указанных базового и относительного URI. |
@@ -78,15 +78,15 @@ class Uri : public System::Object
 | --- | --- |
 | static [SchemeDelimiter](./schemedelimiter/) | Указывает символы, разделяющие схему коммуникационного протокола и часть адреса [Uri](./). |
 | static [UriSchemeFile](./urischemefile/) | Указывает, что [Uri](./) является указателем на файл. |
-| static [UriSchemeFtp](./urischemeftp/) | Указывает, что [Uri](./) доступен через протокол передачи файлов (File Transfer Protocol). |
+| static [UriSchemeFtp](./urischemeftp/) | Указывает, что [Uri](./) доступен через протокол передачи файлов. |
 | static [UriSchemeGopher](./urischemegopher/) | Указывает, что [Uri](./) доступен через протокол Gopher. |
-| static [UriSchemeHttp](./urischemehttp/) | Указывает, что [Uri](./) доступен через протокол гипертекстовой передачи (Hypertext Transfer Protocol). |
-| static [UriSchemeHttps](./urischemehttps/) | Указывает, что [Uri](./) доступен через защищённый протокол гипертекстовой передачи (Secure Hypertext Transfer Protocol). |
-| static [UriSchemeMailto](./urischememailto/) | Указывает, что [Uri](./) является адресом электронной почты и доступен через простой протокол передачи почты (Simple Mail Transport Protocol). |
+| static [UriSchemeHttp](./urischemehttp/) | Указывает, что [Uri](./) доступен через протокол Hypertext Transfer Protocol. |
+| static [UriSchemeHttps](./urischemehttps/) | Указывает, что [Uri](./) доступен через протокол Secure Hypertext Transfer Protocol. |
+| static [UriSchemeMailto](./urischememailto/) | Указывает, что [Uri](./) является адресом электронной почты и доступен через протокол Simple Mail Transport Protocol. |
 | static [UriSchemeNetPipe](./urischemenetpipe/) | Указывает, что [Uri](./) доступен через схему NetPipe, используемую [Windows](../../system.windows/) Communication Foundation. |
 | static [UriSchemeNetTcp](./urischemenettcp/) | Указывает, что [Uri](./) доступен через схему NetTcp, используемую [Windows](../../system.windows/) Communication Foundation. |
-| static [UriSchemeNews](./urischemenews/) | Указывает, что [Uri](./) является группой новостей в Интернете и доступен через протокол передачи сетевых новостей (Network News Transport Protocol). |
-| static [UriSchemeNntp](./urischemenntp/) | Указывает, что [Uri](./) является группой новостей в Интернете и доступен через протокол передачи сетевых новостей (Network News Transport Protocol). |
+| static [UriSchemeNews](./urischemenews/) | Указывает, что [Uri](./) является интернет‑группой новостей и доступен через протокол Network News Transport Protocol. |
+| static [UriSchemeNntp](./urischemenntp/) | Указывает, что [Uri](./) является интернет‑группой новостей и доступен через протокол Network News Transport Protocol. |
 ## Примечания
 
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Tasks::ValueTask::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::Tasks::ValueTask::Equals metodo. Determina se questa istanza è uguale a un altro oggetto in C++."
 type: docs
@@ -23,7 +23,7 @@ bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Objec
 
 ### ReturnValue
 
-bool True se l'oggetto è un [ValueTask](../) ed è uguale a questa istanza; altrimenti, false.
+bool true se l'oggetto è un [ValueTask](../) e uguale a questa istanza; altrimenti, false.
 
 ## Vedi anche
 
@@ -48,11 +48,10 @@ bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
 
 ### ReturnValue
 
-bool True se le istanze sono uguali; altrimenti, false.
+bool true se le istanze sono uguali; altrimenti, false.
 
 ## Vedi anche
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

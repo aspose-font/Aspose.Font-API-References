@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor metodo"
+title: "Metodo CreateDecryptor di System::Security::Cryptography::RijndaelManaged"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor metodo. Crea un oggetto decryptor con i parametri definiti dall'oggetto algoritmo in C++."
+description: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor method. Crea un oggetto decryptor con i parametri definiti dall'oggetto algoritmo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/rijndaelmanaged/createdecryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::Cre
 
 ### ReturnValue
 
-Oggetto decryptor appena creato.
+Nuovo oggetto decryptor creato.
 
 ## Vedi anche
 

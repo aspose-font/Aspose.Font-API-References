@@ -19,7 +19,7 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | سلسلة الإدخال. |
+| str | const String\& | السلسلة المدخلة. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 ## StringInfo::GetNextTextElement(const String\&, int) method
 
 
-يحصل على العنصر عند الفهرس المحدد في السلسلة المحددة.
+يحصل على العنصر في الفهرس المحدد للسلسلة المحددة.
 
 ```cpp
 static String System::Globalization::StringInfo::GetNextTextElement(const String &str, int index)
@@ -43,8 +43,8 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | سلسلة الإدخال. |
-| الفهرس | int | فهرس البداية. |
+| str | const String\& | السلسلة المدخلة. |
+| المؤشر | int | فهرس البداية. |
 
 ### ReturnValue
 

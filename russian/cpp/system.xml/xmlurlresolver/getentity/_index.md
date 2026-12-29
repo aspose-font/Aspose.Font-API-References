@@ -20,7 +20,7 @@ SharedPtr<Object> System::Xml::XmlUrlResolver::GetEntity(SharedPtr<Uri> absolute
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | absoluteUri | SharedPtr\<Uri\> | URI, возвращаемый вызовом [XmlResolver::ResolveUri(SharedPtr<Uri>, String)](../../xmlresolver/resolveuri/). |
-| роль | String | В настоящее время не используется. |
+| role | Строка | В настоящее время не используется. |
 | ofObjectToReturn | const TypeInfo\& | Тип возвращаемого объекта. Текущая реализация возвращает только объекты Stream. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ SharedPtr<Object> System::Xml::XmlUrlResolver::GetEntity(SharedPtr<Uri> absolute
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

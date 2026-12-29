@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_BaseURI метод"
+title: "Метод System::Xml::XmlNodeReader::get_BaseURI"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeReader::get_BaseURI метод. Возвращает базовый URI текущего узла в C++."
+description: "Метод System::Xml::XmlNodeReader::get_BaseURI. Возвращает базовый URI текущего узла в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlnodereader/get_baseuri/

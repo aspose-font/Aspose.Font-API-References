@@ -1,8 +1,8 @@
 ---
 title: "System::IO::Compression::CompressionMode typedef"
 linktitle: "CompressionMode"
-second_title: "Aspose.Font için C++"
-description: "System::IO::Compression::CompressionMode typedef. C++'de Aspose::Zip::CompressionMode enum için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::Compression::CompressionMode typedef. C++'ta Aspose::Zip::CompressionMode enumu için bir takma addır."
 type: docs
 weight: 300
 url: /tr/cpp/system.io.compression/compressionmode/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.io.compression/compressionmode/
 ## CompressionMode typedef
 
 
-**Aspose::Zip::CompressionMode** enumu için bir takma addır.
+**Aspose::Zip::CompressionMode** enumu için bir takma ad.
 
 ```cpp
-using System::IO::Compression::CompressionMode =  Aspose::Zip::CompressionMode
+using System::IO::Compression::CompressionMode = Aspose::Zip::CompressionMode
 ```
 
 ## Ayrıca Bakınız

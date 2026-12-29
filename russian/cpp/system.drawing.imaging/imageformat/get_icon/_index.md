@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::get_Icon метод"
 linktitle: "get_Icon"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Icon метод. Возвращает умный указатель на объект ImageFormat, который представляет формат значка Windows в C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Icon метод. Возвращает разделяемый указатель на объект ImageFormat, который представляет формат значка Windows в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing.imaging/imageformat/get_icon/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/imageformat/get_icon/
 ## ImageFormat::get_Icon method
 
 
-Возвращает умный указатель на объект [ImageFormat](../), который представляет формат значка [Windows](../../../system.windows/).
+Возвращает разделяемый указатель на объект [ImageFormat](../), который представляет формат значка [Windows](../../../system.windows/).
 
 ```cpp
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Icon()

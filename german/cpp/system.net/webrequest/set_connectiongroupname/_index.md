@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/set_connectiongroupname/
 ## WebRequest::set_ConnectionGroupName method
 
 
-Setzt den Namen der Verbindungsgruppe.
+Legt den Namen der Verbindungsgruppe fest.
 
 ```cpp
 virtual void System::Net::WebRequest::set_ConnectionGroupName(System::String value)

@@ -1,16 +1,16 @@
 ---
-title: "System::InitObject method"
-linktitle: "NesneBaşlat"
-second_title: "Aspose.Font için C++"
-description: "System::InitObject yöntemi. C++'da paylaşımlı sahiplikle bir nesnenin başlatılmasını başlatır."
+title: "System::InitObject yöntemi"
+linktitle: "NesneyiBaşlat"
+second_title: "Aspose.Font C++ için"
+description: "System::InitObject yöntemi. C++'ta paylaşımlı sahiplikle bir nesnenin başlatılmasını gerçekleştirir."
 type: docs
-weight: 21900
+weight: 23600
 url: /tr/cpp/system/initobject/
 ---
 ## System::InitObject method
 
 
-Paylaşımlı sahiplikle bir nesnenin başlatılmasını başlatır.
+Paylaşımlı sahiplikle bir nesnenin başlatılmasını gerçekleştirir.
 
 ```cpp
 template<typename T> Details::ObjectBuilder<T, SharedPtr<T>> System::InitObject(const SharedPtr<T> &object)
@@ -23,11 +23,11 @@ template<typename T> Details::ObjectBuilder<T, SharedPtr<T>> System::InitObject(
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| object | const SharedPtr\<T\>\& | [Object](../object/) başlatmak için |
+| object | const SharedPtr\<T\>\& | [Object](../object/) başlatılacak |
 
 ### ReturnValue
 
-Paylaşımlı gösterici oluşturma için yapılandırılmış ObjectBuilder
+Paylaşımlı gösterici oluşturmak için yapılandırılmış ObjectBuilder
 ## Açıklamalar
 
 

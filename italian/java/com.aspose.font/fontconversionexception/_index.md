@@ -1,9 +1,9 @@
 ---
 title: "FontConversionException"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un'eccezione di conversione Font."
 type: docs
-weight: 36
+weight: 37
 url: /it/java/com.aspose.font/fontconversionexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontConversionException extends FontException
 ```
 
-Rappresenta un'eccezione di conversione del font. L'eccezione può essere generata in caso di errori durante il processo di conversione del font.
+Rappresenta l'eccezione di conversione del font. L'eccezione può essere generata in caso di errori durante il processo di conversione del font.
 ## Costruttori
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [FontConversionException()](#FontConversionException--) | Inizializza un nuovo oggetto  FontConversionException  . |
-| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | Inizializza un nuovo oggetto  FontConversionException  . |
-| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | Inizializza un nuovo oggetto  FontConversionException  . |
+| [FontConversionException()](#FontConversionException--) | Inizializza un nuovo  FontConversionException  oggetto. |
+| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | Inizializza un nuovo  FontConversionException  oggetto. |
+| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | Inizializza un nuovo  FontConversionException  oggetto. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -51,7 +51,7 @@ public FontConversionException()
 ```
 
 
-Inizializza un nuovo oggetto  FontConversionException  .
+Inizializza un nuovo  FontConversionException  oggetto.
 
 ### FontConversionException(String message) {#FontConversionException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontConversionException(String message)
 ```
 
 
-Inizializza un nuovo oggetto  FontConversionException  .
+Inizializza un nuovo  FontConversionException  oggetto.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -72,7 +72,7 @@ public FontConversionException(String message, RuntimeException innerException)
 ```
 
 
-Inizializza un nuovo oggetto  FontConversionException  .
+Inizializza un nuovo  FontConversionException  oggetto.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

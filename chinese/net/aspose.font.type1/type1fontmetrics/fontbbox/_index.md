@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1fontmetrics/fontbbox/
 public override FontBBox FontBBox { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontBBox](../../../aspose.font/fontbbox/)
 * class [Type1FontMetrics](../)

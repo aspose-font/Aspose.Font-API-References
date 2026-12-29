@@ -3,7 +3,7 @@ title: "TtfEncodingParameters"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar TTF-kodningsparametrar."
 type: docs
-weight: 93
+weight: 101
 url: /sv/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -44,13 +44,13 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-Initierar en ny instans av klassen TtfEncodingParameters. Tar Platform Id och Platform-specific encoding id som parametrar. Dessa parametrar används för att begära en speciell CMap-undertabell från huvudtypsnittets CMap-tabell, se tabellen 'CMap', 'name' i OpenType Font File-specifikationen.
+Initierar en ny instans av klassen TtfEncodingParameters. Tar Platform Id och plattformspecifik kodnings-id som parametrar. Dessa parametrar används för att begära en speciell CMap-undertabell från huvudtypsnittets CMap-tabell, se tabellen 'CMap', 'name' i OpenType Font File-specifikationen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| platformId | int | Platform-id. |
-| platformSpecificId | int | Platform-specifik kodnings-id. |
+| platformId | int | Plattforms-id. |
+| platformSpecificId | int | Plattformspecifik kodnings-id. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -86,7 +86,7 @@ public int getPlatformId()
 Hämta PlatformId-värdet.
 
 **Returns:**
-int - PlatformId-värdet.
+int - PlatformId-värde.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -96,7 +96,7 @@ public int getPlatformSpecificId()
 Hämtar PlatformSpecificId-värdet.
 
 **Returns:**
-int - PlatformSpecificId-värdet.
+int - PlatformSpecificId-värde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -134,7 +134,7 @@ Ställer in PlatformId-värdet.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | int | PlatformId-värdet. |
+| värde | int | PlatformId-värde. |
 
 ### setPlatformSpecificId(int value) {#setPlatformSpecificId-int-}
 ```
@@ -147,7 +147,7 @@ Ställer in PlatformSpecificId-värdet.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | int | PlatformSpecificId-värdet. |
+| värde | int | PlatformSpecificId-värde. |
 
 ### toString() {#toString--}
 ```

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::Parse"
+title: "System::Char::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::Parse. Convertit le premier et unique caractère de la chaîne spécifiée en une valeur char_t en C++."
+description: "System::Char::Parse méthode. Convertit le premier et unique caractère de la chaîne spécifiée en une valeur char_t en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system/char/parse/
@@ -23,7 +23,7 @@ static char_t System::Char::Parse(const String &value)
 
 ### ReturnValue
 
-Le premier et unique caractère de la chaîne spécifiée s'il comporte exactement 1 caractère.
+Le premier et unique caractère de la chaîne spécifiée si elle fait exactement 1 caractère.
 
 ## Voir aussi
 

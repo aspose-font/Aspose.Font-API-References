@@ -1,10 +1,10 @@
 ---
-title: "System::EnvironmentVariableTarget تعداد"
+title: "تعداد System::EnvironmentVariableTarget"
 linktitle: "EnvironmentVariableTarget"
 second_title: "Aspose.Font لـ C++"
-description: "System::EnvironmentVariableTarget تعداد. يحدد موقع متغير البيئة في C++."
+description: "تعداد System::EnvironmentVariableTarget. يحدد موقع متغير البيئة في C++."
 type: docs
-weight: 8200
+weight: 9100
 url: /ar/cpp/system/environmentvariabletarget/
 ---
 ## EnvironmentVariableTarget enum

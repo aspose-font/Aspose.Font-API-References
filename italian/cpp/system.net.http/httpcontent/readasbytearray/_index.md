@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::ReadAsByteArray method"
+title: "Metodo System::Net::Http::HttpContent::ReadAsByteArray"
 linktitle: "ReadAsByteArray"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpContent::ReadAsByteArray method. Serializza il contenuto e restituisce un array di byte in C++."
+description: "Metodo System::Net::Http::HttpContent::ReadAsByteArray. Serializza il contenuto e restituisce un array di byte in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http/httpcontent/readasbytearray/

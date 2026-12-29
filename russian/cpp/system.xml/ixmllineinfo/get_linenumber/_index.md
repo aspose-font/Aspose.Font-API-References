@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::IXmlLineInfo::get_LineNumber"
+title: "System::Xml::IXmlLineInfo::get_LineNumber метод"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::IXmlLineInfo::get_LineNumber. Возвращает текущий номер строки в C++."
+description: "System::Xml::IXmlLineInfo::get_LineNumber метод. Возвращает текущий номер строки в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/ixmllineinfo/get_linenumber/

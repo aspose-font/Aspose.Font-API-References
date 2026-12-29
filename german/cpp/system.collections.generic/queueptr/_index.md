@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::QueuePtr Klasse"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::QueuePtr Klasse. Queue‑Zeiger. Dieser Typ ist ein Zeiger, der die Löschung anderer Objekte verwaltet. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const‑Referenz in C++ übergeben werden."
+description: "System::Collections::Generic::QueuePtr Klasse. Queue‑Zeiger. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const‑Referenz in C++ übergeben werden."
 type: docs
-weight: 3700
+weight: 4200
 url: /de/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class

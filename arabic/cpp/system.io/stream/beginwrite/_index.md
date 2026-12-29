@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Stream::BeginWrite"
 linktitle: "BeginWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Stream::BeginWrite. تُبدأ عملية كتابة غير متزامنة في C++."
+description: "طريقة System::IO::Stream::BeginWrite. تبدأ عملية كتابة غير متزامنة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/stream/beginwrite/
@@ -19,11 +19,11 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مخزن مؤقت يحتوي على البيانات التي سيتم كتابتها |
-| إزاحة | int | إزاحة تبدأ من الصفر في **buffer** تشير إلى الموضع الذي تبدأ منه البيانات للكتابة |
-| count | int | عدد البايتات التي سيتم كتابتها |
-| استدعاء رد | System::AsyncCallback | استدعاء رد نداء يُستدعى عند إكمال العملية |
-| الحالة | System::SharedPtr\<System::Object\> | البيانات التي يقدمها المستخدم وتُستخدم لتحديد كل عملية كتابة غير متزامنة بشكل فريد |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مخزن مؤقت يحتوي على البيانات التي سيتم كتابتها |
+| الإزاحة | int | إزاحة تبدأ من الصفر في **buffer** تشير إلى الموضع الذي تبدأ منه البيانات للكتابة |
+| عدد | int | عدد البايتات التي سيتم كتابتها |
+| دالة رد الاتصال | System::AsyncCallback | استدعاء رد نداء يُستدعى عند إكمال العملية |
+| الحالة | System::SharedPtr\<System::Object\> | البيانات المقدمة من المستخدم المستخدمة لتحديد كل عملية كتابة غير متزامنة بشكل فريد |
 
 ### ReturnValue
 

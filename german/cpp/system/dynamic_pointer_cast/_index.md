@@ -1,16 +1,16 @@
 ---
-title: "System::dynamic_pointer_cast Methode"
+title: "System::dynamic_pointer_cast-Methode"
 linktitle: "dynamic_pointer_cast"
 second_title: "Aspose.Font für C++"
-description: "System::dynamic_pointer_cast Methode. Castet Smart-Pointer mittels dynamic_cast in C++."
+description: "System::dynamic_pointer_cast-Methode. Castet Smart-Pointer mit dynamic_cast in C++."
 type: docs
-weight: 16900
+weight: 18400
 url: /de/cpp/system/dynamic_pointer_cast/
 ---
 ## System::dynamic_pointer_cast method
 
 
-Castet Smart-Pointer mittels dynamic_cast.
+Wandelt Smart-Pointer mit dynamic_cast um.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> const &x)
@@ -19,8 +19,8 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigers, auf den der Quell-Pointer zeigt. |
-| Y | Typ des Zeigers, auf den der Ziel-Pointer zeigt. |
+| X | Typ des Zeigers, auf den der Quellzeiger zeigt. |
+| Y | Typ des Zeigers, auf den der Zielzeiger zeigt. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 ### ReturnValue
 
-Pointer nach dem Cast.
+Zeiger nach dem Cast.
 
 ## Siehe auch
 

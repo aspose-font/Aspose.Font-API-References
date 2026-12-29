@@ -1,5 +1,5 @@
 ---
-title: "System::DateTime::TryParse Methode"
+title: "System::DateTime::TryParse‑Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
 description: "Wie man die TryParse‑Methode der System::DateTime‑Klasse in C++ verwendet."
@@ -23,7 +23,6 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -42,7 +41,6 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -57,10 +55,10 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes, die konvertiert werden soll. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)‑Objekt, das kulturspezifische Formatinformationen bereitstellt. |
-| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Enumerationswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** zu einem [DateTime](../)‑Objekt liefert. |
-| result | DateTime\\& | Das Ausgabeargument, das bei erfolgreicher Konvertierung das Ergebnis der Konvertierung enthält. |
+| s | const String\& | Die Zeichenketten­darstellung eines Datums‑ und Zeitwerts, die konvertiert werden soll. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)-Objekt, das kulturspezifische Formatinformationen bereitstellt. |
+| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Aufzählungswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** in ein [DateTime](../)-Objekt liefert. |
+| Ergebnis | DateTime\& | Das Ausgabeargument, das bei erfolgreicher Konvertierung das Ergebnis der Konvertierung enthält. |
 
 ### ReturnValue
 
@@ -73,13 +71,12 @@ Wahr, wenn die Konvertierung erfolgreich ist, sonst - falsch.
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, DateTime\&) method
 
 
-Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums- und Uhrzeitwerts in das entsprechende [DateTime](../)-Objekt.
+Konvertiert die angegebene Zeichenfolgendarstellung eines Datums- und Uhrzeitwerts in das entsprechende [DateTime](../)-Objekt.
 
 ```cpp
 static bool System::DateTime::TryParse(const String &s, DateTime &result)
@@ -88,8 +85,8 @@ static bool System::DateTime::TryParse(const String &s, DateTime &result)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes, die konvertiert werden soll. |
-| result | DateTime\\& | Das Ausgabeargument, das bei erfolgreicher Konvertierung das Ergebnis der Konvertierung enthält. |
+| s | const String\& | Die Zeichenketten­darstellung eines Datums‑ und Zeitwerts, die konvertiert werden soll. |
+| Ergebnis | DateTime\& | Das Ausgabeargument, das bei erfolgreicher Konvertierung das Ergebnis der Konvertierung enthält. |
 
 ### ReturnValue
 
@@ -98,7 +95,6 @@ Wahr, wenn die Konvertierung erfolgreich ist, sonst - falsch.
 ## Siehe auch
 
 * Class [String](../../string/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,7 +111,6 @@ static bool System::DateTime::TryParse(const String &s, std::nullptr_t, Globaliz
 
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

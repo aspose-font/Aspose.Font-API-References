@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Exclude-Methode"
-linktitle: "Ausschließen"
+title: "System::Drawing::Region::Exclude Methode"
+linktitle: "Exclude"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::Exclude-Methode. Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis des Ausschließens der durch das angegebene Rechteck definierten Region von ihr in C++."
+description: "System::Drawing::Region::Exclude Methode. Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis des Ausschlusses der durch das angegebene Rechteck definierten Region von ihr in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing/region/exclude/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/exclude/
 ## Region::Exclude(const Rectangle\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch das Ergebnis des Ausschlusses der durch das angegebene Rechteck definierten Region.
+Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Ausschließung der durch das angegebene Rechteck definierten Region von ihr.
 
 ```cpp
 void System::Drawing::Region::Exclude(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Exclude(const Rectangle &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das eine auszuschließende Region definiert |
+| rect | const Rectangle\& | Ein Rechteck, das einen auszuschließenden Bereich definiert |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Exclude(const Rectangle &rect)
 ## Region::Exclude(const RectangleF\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch das Ergebnis des Ausschlusses der durch das angegebene Rechteck definierten Region.
+Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Ausschließung der durch das angegebene Rechteck definierten Region von ihr.
 
 ```cpp
 void System::Drawing::Region::Exclude(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Exclude(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein Rechteck, das eine auszuschließende Region definiert |
+| rect | const RectangleF\& | Ein Rechteck, das einen auszuschließenden Bereich definiert |
 
 ## Siehe auch
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Exclude(const RectangleF &rect)
 ## Region::Exclude(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch das Ergebnis des Ausschlusses der durch den angegebenen Pfad definierten Region.
+Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Ausschließung der durch den angegebenen Pfad definierten Region von ihr.
 
 ```cpp
 void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine auszuschließende Region definiert |
+| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der einen auszuschließenden Bereich definiert |
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &
 ## Region::Exclude(const SharedPtr\<Region\>\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch das Ergebnis des Ausschlusses der angegebenen Region.
+Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Ausschließung der angegebenen Region von ihr.
 
 ```cpp
 void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Region | const SharedPtr\<Region\>\& | Eine auszuschließende Region |
+| Region | const SharedPtr\<Region\>\& | Ein auszuschließender Bereich |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

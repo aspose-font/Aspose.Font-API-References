@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlvalidatingreader/readelementcontentasbinhex/
 ## XmlValidatingReader::ReadElementContentAsBinHex method
 
 
-Lit l'élément et décode le contenu BinHex.
+Lit l'élément et décode le contenu en BinHex.
 
 ```cpp
 int32_t System::Xml::XmlValidatingReader::ReadElementContentAsBinHex(ArrayPtr<uint8_t> buffer, int32_t index, int32_t count) override

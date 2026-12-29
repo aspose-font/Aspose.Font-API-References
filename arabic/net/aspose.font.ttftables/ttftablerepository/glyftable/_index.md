@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/glyftable/
 public TtfGlyfTable GlyfTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfGlyfTable](../../ttfglyftable/)
 * class [TtfTableRepository](../)

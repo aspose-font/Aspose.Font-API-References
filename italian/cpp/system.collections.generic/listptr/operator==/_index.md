@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListPtr::operator== metodo"
+title: "System::Collections::Generic::ListPtr::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ListPtr::operator== metodo. Verifica se il puntatore List è nullo in C++."
+description: "System::Collections::Generic::ListPtr::operator== method. Verifica se il puntatore List è nullo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/listptr/operator==/

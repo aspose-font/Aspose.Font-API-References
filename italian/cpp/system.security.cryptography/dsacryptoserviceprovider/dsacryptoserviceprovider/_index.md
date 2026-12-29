@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider costruttore"
 linktitle: "DSACryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider costruttore. Costruttore. Usa parametri predefiniti in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider costruttore. Costruttore. Utilizza i parametri predefiniti in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/dsacryptoserviceprovider/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/dsacryptoserv
 ## DSACryptoServiceProvider::DSACryptoServiceProvider() constructor
 
 
-Costruttore. Usa i parametri predefiniti.
+Costruttore. Utilizza i parametri predefiniti.
 
 ```cpp
 System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider()

@@ -2,7 +2,7 @@
 title: "فئة System::Security::Cryptography::DSACryptoServiceProvider"
 linktitle: "DSACryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::DSACryptoServiceProvider. خوارزمية DSA في شكل CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Security::Cryptography::DSACryptoServiceProvider. خوارزمية DSA في شكل CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاءً وقت التشغيل أو أعطال تأكيدية. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/
@@ -22,13 +22,13 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | طريقة | الوصف |
 | --- | --- |
 | [CreateSignature](./createsignature/)(ByteArrayPtr) override | إنشاء توقيع [DSA](../dsa/) للبيانات المحددة. |
-| [Dispose](./dispose/)() override | تحرير البيانات المرتبطة بالكائن. |
+| [Dispose](./dispose/)() override | يفرغ البيانات المرتبطة بالكائن. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)() | منشئ. يستخدم المعلمات الافتراضية. |
-| [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(const DSAParameters\&) | المُنشئ. |
+| [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(const DSAParameters\&) | منشئ. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(const SharedPtr\<CspParameters\>\&) | منشئ. غير مُنفّذ. |
-| [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(int32_t) | المُنشئ. |
+| [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(int32_t) | منشئ. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(int32_t, const SharedPtr\<CspParameters\>\&) | منشئ. غير مُنفّذ. |
-| [ExportCspBlob](./exportcspblob/)(bool) override | يصدّر كتلة بيانات تحتوي على معلومات عن المفتاح. غير مُنفّذ. |
+| [ExportCspBlob](./exportcspblob/)(bool) override | يصدّر كتلة بيانات تحتوي على معلومات حول المفتاح. غير مُنفّذ. |
 | [ExportParameters](./exportparameters/)(bool) override | يصدّر معلمات CSP. |
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | يحصل على كائن [CspKeyContainerInfo](../cspkeycontainerinfo/). |
 | [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | يفحص خوارزمية تبادل المفاتيح المرتبطة بالكائن. |
@@ -37,7 +37,7 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | [get_PublicOnly](./get_publiconly/)() const | يفحص ما إذا كان المفتاح العام فقط موجودًا في كائن CSP. |
 | [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | يحصل على خوارزمية التوقيع للاستخدام. |
 | static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | يفحص ما إذا كان المفتاح محفوظًا في مخزن الجهاز بدلاً من مخزن المستخدم. |
-| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | يستورد كتلة بيانات تحتوي على معلومات عن المفتاح. غير مُنفّذ. |
+| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | يستورد كتلة بيانات تحتوي على معلومات حول المفتاح. غير مُنفّذ. |
 | [ImportParameters](./importparameters/)(DSAParameters) override | يستورد جميع المعلمات من بنية البيانات. |
 | [set_PersistKeyInCsp](./set_persistkeyincsp/)(bool) | يحدد ما إذا كان المفتاح محفوظًا في كائن CSP. |
 | static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | يحدد ما إذا كان المفتاح محفوظًا في مخزن الجهاز بدلاً من مخزن المستخدم. |
@@ -51,7 +51,7 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, const ByteArrayPtr\&) | يفحص توقيع البيانات. |
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | يتحقق من أن توقيع البيانات المحددة صالح. |
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, int32_t, int32_t, const ByteArrayPtr\&, const HashAlgorithmName\&) | يتحقق من أن توقيع البيانات المحددة صالح. |
-| [VerifyData](./verifydata/)(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | يتحقق من أن توقيع تدفق البيانات الثنائية المحدد صالح. |
+| [VerifyData](./verifydata/)(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | يتحقق من أن توقيع تدفق الباينري المحدد صالح. |
 | [VerifyHash](./verifyhash/)(const ByteArrayPtr\&, const String\&, const ByteArrayPtr\&) | يفحص توقيع البيانات. |
 | [VerifySignature](./verifysignature/)(ByteArrayPtr, ByteArrayPtr) override | تحقق من توقيع [DSA](../dsa/) للبيانات المحددة. |
 ## انظر أيضًا

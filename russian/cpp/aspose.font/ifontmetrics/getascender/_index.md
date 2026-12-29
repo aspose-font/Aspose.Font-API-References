@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::GetAscender"
+title: "Aspose::Font::IFontMetrics::GetAscender method"
 linktitle: "GetAscender"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::GetAscender. Возвращает высоту восходящего знака для конкретного размера шрифта Font в C++."
+description: "Aspose::Font::IFontMetrics::GetAscender method. Возвращает верхний вынос для конкретного размера шрифта в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font/ifontmetrics/getascender/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontmetrics/getascender/
 ## IFontMetrics::GetAscender method
 
 
-Возвращает высоту восходящего знака для конкретного размера [Font](../../font/).
+Возвращает верхний вынос для конкретного размера [Font](../../font/)
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::GetAscender(double fontSize)=0
@@ -19,11 +19,11 @@ virtual double Aspose::Font::IFontMetrics::GetAscender(double fontSize)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontSize | double | [Font](../../font/) размер. |
+| fontSize | double | Размер [Font](../../font/). |
 
 ### ReturnValue
 
-Значение восходящего знака.
+Значение верхнего выноса.
 
 ## См. также
 

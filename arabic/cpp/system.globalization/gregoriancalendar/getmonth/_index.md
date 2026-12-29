@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::GetMonth"
+title: "System::Globalization::GregorianCalendar::GetMonth طريقة"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::GetMonth. يحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::GregorianCalendar::GetMonth طريقة. يحصل على الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.globalization/gregoriancalendar/getmonth/
@@ -23,7 +23,7 @@ int System::Globalization::GregorianCalendar::GetMonth(DateTime time) const over
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

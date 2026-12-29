@@ -19,7 +19,7 @@ void System::Net::FileWebRequest::set_Headers(System::SharedPtr<WebHeaderCollect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<WebHeaderCollection\> | Коллекция HTTP‑заголовков для установки. |
+| value | System::SharedPtr\<WebHeaderCollection\> | Коллекция HTTP-заголовков для установки. |
 
 ## См. также
 

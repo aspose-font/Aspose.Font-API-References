@@ -1,9 +1,9 @@
 ---
 title: "GlyphUInt32Id"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el ID de glifo entero."
+description: "Representa el identificador de glifo entero."
 type: docs
-weight: 55
+weight: 57
 url: /es/java/com.aspose.font/glyphuint32id/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 public class GlyphUInt32Id extends GlyphId
 ```
 
-Representa el ID de glifo entero.
+Representa el identificador de glifo entero.
 ## Constructores
 
 | Constructor | Descripción |
@@ -29,9 +29,9 @@ Representa el ID de glifo entero.
 | [hashCode()](#hashCode--) | Implementación de GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifo son iguales. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifos son iguales. |
 | [op_Equality(GlyphUInt32Id obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Implementación del operador de igualdad. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifo no son iguales. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifos no son iguales. |
 | [op_Inequality(GlyphUInt32Id obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Implementación del operador de desigualdad. |
 | [setValue(long value)](#setValue-long-) | Establece el valor int del ID. |
 | [toGlyphStringId()](#toGlyphStringId--) | Conversión virtual a GlyphStringId. |
@@ -97,7 +97,7 @@ public long getValue()
 Obtiene el valor int del ID.
 
 **Returns:**
-long - Valor Int del ID.
+long - Valor int del ID.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -130,7 +130,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Devuelve verdadero si dos ID de glifo son iguales.
+Devuelve verdadero si dos ID de glifos son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -162,7 +162,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Devuelve verdadero si dos ID de glifo no son iguales.
+Devuelve verdadero si dos ID de glifos no son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -199,7 +199,7 @@ Establece el valor int del ID.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | long | Valor entero del ID. |
+| valor | long | Valor int del ID. |
 
 ### toGlyphStringId() {#toGlyphStringId--}
 ```

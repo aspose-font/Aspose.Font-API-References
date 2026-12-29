@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_Version метод"
 linktitle: "get_Version"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpResponseMessage::get_Version метод. RTTI информация в C++."
+description: "System::Net::Http::HttpResponseMessage::get_Version метод. Информация RTTI в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http/httpresponsemessage/get_version/

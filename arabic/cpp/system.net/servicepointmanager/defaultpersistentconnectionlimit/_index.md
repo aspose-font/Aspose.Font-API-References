@@ -1,5 +1,5 @@
 ---
-title: "System::Net::ServicePointManager::DefaultPersistentConnectionLimit field"
+title: "حقل System::Net::ServicePointManager::DefaultPersistentConnectionLimit"
 linktitle: "DefaultPersistentConnectionLimit"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::Net::ServicePointManager::DefaultPersistentConnectionLimit. العدد الافتراضي للاتصالات المستمرة في C++."

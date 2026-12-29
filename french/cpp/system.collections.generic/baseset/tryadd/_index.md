@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::TryAdd méthode"
+title: "méthode System::Collections::Generic::BaseSet::TryAdd"
 linktitle: "TryAdd"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::TryAdd méthode. Ajoute un élément dans l'ensemble en C++."
+description: "méthode System::Collections::Generic::BaseSet::TryAdd. Ajoute un élément dans le set en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.collections.generic/baseset/tryadd/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/baseset/tryadd/
 ## BaseSet::TryAdd method
 
 
-Ajoute un élément dans l’ensemble.
+Ajoute un élément dans l'ensemble.
 
 ```cpp
 bool System::Collections::Generic::BaseSet<T, SET_T>::TryAdd(const T &item)

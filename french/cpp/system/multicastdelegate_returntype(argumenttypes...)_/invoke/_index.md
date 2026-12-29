@@ -10,7 +10,7 @@ url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/invoke/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke method
 
 
-Exécute tous les délégués actuellement présents dans la collection de délégués. Les délégués sont exécutés dans le même ordre que celui dans lequel ils ont été ajoutés à la collection. La méthode se bloque pendant l'exécution des délégués.
+Exécute tous les délégués actuellement présents dans la collection de délégués. Les délégués sont exécutés dans le même ordre que celui dans lequel ils ont été ajoutés à la collection. La méthode bloque pendant l'exécution des délégués.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::invoke(ArgumentTypes... args) const
@@ -19,7 +19,7 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::invoke(Argum
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| args | ArgumentTypes... | Arguments à transmettre aux délégués à invoquer |
+| args | ArgumentTypes... | Arguments à passer aux délégués à invoquer |
 
 ### ReturnValue
 

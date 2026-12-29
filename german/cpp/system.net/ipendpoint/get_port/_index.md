@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::get_Port Methode"
 linktitle: "get_Port"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPEndPoint::get_Port Methode. Ruft die Portnummer in C++ ab."
+description: "System::Net::IPEndPoint::get_Port Methode. Gibt die Portnummer in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.net/ipendpoint/get_port/

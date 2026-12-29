@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/set_percentdecimaldigits/
 ## NumberFormatInfo::set_PercentDecimalDigits method
 
 
-Imposta il numero di posizioni decimali nei valori percentuali.
+Imposta il numero di cifre decimali nei valori percentuali.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentDecimalDigits(int value)

@@ -1,9 +1,9 @@
 ---
 title: "IGlyphOutlinePainter"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Определяет контурный способ отрисовки глифов."
 type: docs
-weight: 128
+weight: 139
 url: /ru/java/com.aspose.font/iglyphoutlinepainter/
 ---
 **All Implemented Interfaces:**

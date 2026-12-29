@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute طريقة"
 linktitle: "get_SchemaAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute. تُعيد XmlSchemaAttribute المجمّع الذي يتطابق مع هذا العقدة XML التي تم التحقق منها في C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute طريقة. تُرجع XmlSchemaAttribute المجمّع الذي يتطابق مع هذه العقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_schemaattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_schemaattribute/
 ## IXmlSchemaInfo::get_SchemaAttribute method
 
 
-تُعيد [XmlSchemaAttribute](../../xmlschemaattribute/) المجمّع الذي يتطابق مع هذا العقدة XML التي تم التحقق منها.
+تُرجع [XmlSchemaAttribute](../../xmlschemaattribute/) المجمّع الذي يتطابق مع هذه العقدة XML التي تم التحقق منها.
 
 ```cpp
 virtual SharedPtr<XmlSchemaAttribute> System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSchemaAttribute> System::Xml::Schema::IXmlSchemaInfo::get_S
 
 ### ReturnValue
 
-[XmlSchemaAttribute](../../xmlschemaattribute/) يتطابق مع هذا العقدة XML التي تم التحقق منها.
+[XmlSchemaAttribute](../../xmlschemaattribute/) الذي يتطابق مع هذه العقدة XML التي تم التحقق منها.
 
 ## انظر أيضًا
 

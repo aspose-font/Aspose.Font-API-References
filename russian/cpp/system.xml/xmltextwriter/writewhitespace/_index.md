@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writewhitespace/
 ## XmlTextWriter::WriteWhitespace method
 
 
-Записывает указанные пробельные символы.
+Выводит указанное пробельное пространство.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteWhitespace(String ws) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteWhitespace(String ws) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ws | String | Строка пробельных символов. |
+| ws | Строка | Строка пробельных символов. |
 
 ## См. также
 

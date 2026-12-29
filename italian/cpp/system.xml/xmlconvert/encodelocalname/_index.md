@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::EncodeLocalName"
+title: "System::Xml::XmlConvert::EncodeLocalName metodo"
 linktitle: "EncodeLocalName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::EncodeLocalName. Converte il nome in un nome locale XML valido in C++."
+description: "System::Xml::XmlConvert::EncodeLocalName metodo. Converte il nome in un nome locale XML valido in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmlconvert/encodelocalname/
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeLocalName(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome da codificare. |
+| nome | const String\\& | Il nome da codificare. |
 
 ### ReturnValue
 

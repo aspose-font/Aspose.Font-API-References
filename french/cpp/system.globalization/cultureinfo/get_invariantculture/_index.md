@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_InvariantCulture méthode"
+title: "Méthode System::Globalization::CultureInfo::get_InvariantCulture"
 linktitle: "get_InvariantCulture"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CultureInfo::get_InvariantCulture méthode. Obtient la culture invariante en C++."
+description: "Méthode System::Globalization::CultureInfo::get_InvariantCulture. Obtient la culture invariante en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.globalization/cultureinfo/get_invariantculture/
@@ -19,7 +19,7 @@ static const CultureInfoPtr & System::Globalization::CultureInfo::get_InvariantC
 
 ### ReturnValue
 
-Objet de culture.
+Objet Culture.
 
 ## Voir aussi
 

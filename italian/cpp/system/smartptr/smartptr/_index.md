@@ -1,43 +1,16 @@
 ---
-title: "System::SmartPtr::SmartPtr costruttore"
+title: "Costruttore System::SmartPtr::SmartPtr"
 linktitle: "SmartPtr"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::SmartPtr costruttore. Converte il tipo dell'array referenziato creando un nuovo array di tipo diverso. Utile se in C# c'è un cast di tipo di array non supportato in C++."
+description: "Costruttore System::SmartPtr::SmartPtr. Costruisce uno SmartPtr che condivide le informazioni di proprietà con il valore iniziale di ptr, ma contiene un puntatore non correlato e non gestito p in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/smartptr/smartptr/
 ---
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>\&, SmartPtrMode) constructor
-
-
-Converte il tipo dell'array referenziato creando un nuovo array di tipo diverso. Utile se in C# esiste un cast di tipo array non supportato in C++.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| Y | Tipo dell'array sorgente. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| src | const SmartPtr\<Array\<Y\>\>\& | Puntatore all'array di cui creare una copia, ma con tipo di elementi diverso. |
-| mode | SmartPtrMode | Modalità puntatore. |
-
-## Vedi anche
-
-* Class [SmartPtr](../)
-* Class [Array](../../array/)
-* Enum [SmartPtrMode](../../smartptrmode/)
-* Class [SmartPtr](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## SmartPtr::SmartPtr(const SmartPtr\<P\>\&, Pointee_ *, SmartPtrMode) constructor
 
 
-Costruisce un [SmartPtr](../) che condivide le informazioni di proprietà con il valore iniziale di ptr, ma contiene un puntatore p non correlato e non gestito.
+Costruisce un [SmartPtr](../) che condivide le informazioni di proprietà con il valore iniziale di ptr, ma contiene un puntatore non correlato e non gestito p.
 
 ```cpp
 template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Pointee_ *p, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -48,11 +21,10 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 | --- | --- | --- |
 | ptr | const SmartPtr\<P\>\& | Un altro smart pointer per condividere la proprietà con quella di. |
 | p | Pointee_ * | Puntatore a un oggetto da gestire. |
-| mode | SmartPtrMode | Modalità puntatore. |
+| modalità | SmartPtrMode | Modalità puntatore. |
 
 ## Vedi anche
 
-* Class [SmartPtr](../)
 * Typedef [Pointee_](../pointee_/)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
@@ -61,7 +33,7 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 ## SmartPtr::SmartPtr(const SmartPtr\<Q\>\&, SmartPtrMode) constructor
 
 
-Costruisce una copia dell'oggetto [SmartPtr](../). Entrambi i puntatori puntano allo stesso oggetto successivamente. Esegue la conversione di tipo se consentita.
+Copia costruisce l'oggetto [SmartPtr](../). Entrambi i puntatori puntano allo stesso oggetto successivamente. Esegue la conversione di tipo se consentita.
 
 ```cpp
 template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -74,12 +46,11 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Puntatore da copiare. |
-| mode | SmartPtrMode | Modalità puntatore. |
+| x | const SmartPtr\<Q\>\& | Puntatore da copiare. |
+| modalità | SmartPtrMode | Modalità puntatore. |
 
 ## Vedi anche
 
-* Class [SmartPtr](../)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -87,7 +58,7 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 ## SmartPtr::SmartPtr(const SmartPtr_\&, SmartPtrMode) constructor
 
 
-Costruisce una copia dell'oggetto [SmartPtr](../). Entrambi i puntatori puntano allo stesso oggetto successivamente.
+Copia costruisce l'oggetto [SmartPtr](../). Entrambi i puntatori puntano allo stesso oggetto successivamente.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -96,8 +67,8 @@ System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Puntatore da copiare. |
-| mode | SmartPtrMode | Modalità puntatore. |
+| ptr | const SmartPtr_\& | Puntatore da copiare. |
+| modalità | SmartPtrMode | Modalità puntatore. |
 
 ## Vedi anche
 
@@ -137,8 +108,8 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oggetto | Pointee_ * | Pointee. |
-| mode | SmartPtrMode | Modalità puntatore. |
+| oggetto | Pointee_ * | Puntato. |
+| modalità | SmartPtrMode | Modalità puntatore. |
 
 ## Vedi anche
 
@@ -150,7 +121,7 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 ## SmartPtr::SmartPtr(SmartPtr_\&&, SmartPtrMode) constructor
 
 
-Costruisce tramite spostamento l'oggetto [SmartPtr](../). Effettivamente, scambia due puntatori, se entrambi sono della stessa modalità. x potrebbe diventare inutilizzabile dopo la chiamata.
+Sposta costruisce l'oggetto [SmartPtr](../). In pratica, scambia due puntatori, se entrambi sono della stessa modalità. x potrebbe diventare inutilizzabile dopo la chiamata.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Shared) noexcept
@@ -160,7 +131,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Sha
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | x | SmartPtr_\&& | Puntatore da spostare. |
-| mode | SmartPtrMode | Modalità puntatore. |
+| modalità | SmartPtrMode | Modalità puntatore. |
 
 ## Vedi anche
 
@@ -181,7 +152,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtrMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | SmartPtrMode | Modalità puntatore. |
+| modalità | SmartPtrMode | Modalità puntatore. |
 
 ## Vedi anche
 
@@ -201,7 +172,7 @@ System::SmartPtr<T>::SmartPtr(std::nullptr_t=nullptr, SmartPtrMode mode=SmartPtr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | std::nullptr_t | Modalità puntatore. |
+| modalità | std::nullptr_t | Modalità puntatore. |
 
 ## Vedi anche
 

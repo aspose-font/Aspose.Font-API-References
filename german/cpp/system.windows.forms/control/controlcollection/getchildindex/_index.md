@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::GetChildIndex Methode"
+title: "System::Windows::Forms::Control::ControlCollection::GetChildIndex-Methode"
 linktitle: "GetChildIndex"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::GetChildIndex Methode. Sucht nach einem bestimmten Steuerelement in C++."
+description: "System::Windows::Forms::Control::ControlCollection::GetChildIndex-Methode. Sucht nach einem bestimmten Steuerelement in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.windows.forms/control/controlcollection/getchildindex/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/getchildindex/
 ## ControlCollection::GetChildIndex(const System::SharedPtr\<Control\>\&) const method
 
 
-Sucht ein bestimmtes Steuerelement.
+Zugriff per Name.
 
 ```cpp
 int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const System::SharedPtr<Control> &child) const
@@ -27,7 +27,7 @@ int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const Syst
 ## ControlCollection::GetChildIndex(const System::SharedPtr\<Control\>\&, bool) const method
 
 
-Sucht ein bestimmtes Steuerelement.
+Zugriff per Name.
 
 ```cpp
 virtual int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const System::SharedPtr<Control> &child, bool throwException) const

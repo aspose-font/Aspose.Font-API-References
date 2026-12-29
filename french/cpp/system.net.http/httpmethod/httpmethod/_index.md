@@ -19,7 +19,7 @@ System::Net::Http::HttpMethod::HttpMethod(String method)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| méthode | String | Une représentation sous forme de chaîne de la méthode HTTP. |
+| méthode | Chaîne | Une représentation sous forme de chaîne de caractères de la méthode HTTP. |
 
 ## Voir aussi
 

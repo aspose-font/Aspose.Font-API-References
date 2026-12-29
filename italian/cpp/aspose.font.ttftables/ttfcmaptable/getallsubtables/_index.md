@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::GetAllSubtables metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfCMapTable::GetAllSubtables"
 linktitle: "GetAllSubtables"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::GetAllSubtables metodo. Restituisce tutte le sottotabelle dalla tabella CMap in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfCMapTable::GetAllSubtables. Restituisce tutte le sottotabelle dalla tabella CMap in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfcmaptable/getallsubtables/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfcmaptable/getallsubtables/
 ## TtfCMapTable::GetAllSubtables method
 
 
-Restituisce tutte le sotto-tabelle dalla tabella CMap.
+Restituisce tutte le sottotabelle dalla tabella CMap.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfCMapTable::TtfCMapSubtableDescription>> Aspose::Font::TtfTables::TtfCMapTable::GetAllSubtables()

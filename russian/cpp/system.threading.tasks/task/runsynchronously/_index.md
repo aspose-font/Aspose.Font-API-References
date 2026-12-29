@@ -2,15 +2,15 @@
 title: "System::Threading::Tasks::Task::RunSynchronously метод"
 linktitle: "RunSynchronously"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Task::RunSynchronously метод. Запускает задачу синхронно на текущем потоке в C++."
+description: "System::Threading::Tasks::Task::RunSynchronously метод. Запускает задачу синхронно в текущем потоке в C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /ru/cpp/system.threading.tasks/task/runsynchronously/
 ---
 ## Task::RunSynchronously() method
 
 
-Запускает задачу синхронно в текущем потоке.
+Выполняет задачу синхронно в текущем потоке.
 
 ```cpp
 void System::Threading::Tasks::Task::RunSynchronously()
@@ -25,7 +25,7 @@ void System::Threading::Tasks::Task::RunSynchronously()
 ## Task::RunSynchronously(const SharedPtr\<TaskScheduler\>\&) method
 
 
-Запускает задачу синхронно, используя указанный планировщик.
+Выполняет задачу синхронно, используя указанный планировщик.
 
 ```cpp
 void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskScheduler> &scheduler)
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskSchedu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | Планировщик, используемый для выполнения. |
+| scheduler | const SharedPtr\<TaskScheduler\>\& | Планировщик, используемый для выполнения |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_ListSeparator méthode"
+title: "Méthode System::Globalization::TextInfo::get_ListSeparator"
 linktitle: "get_ListSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TextInfo::get_ListSeparator méthode. Obtient le séparateur de liste en C++."
+description: "Méthode System::Globalization::TextInfo::get_ListSeparator. Obtient le séparateur de liste en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.globalization/textinfo/get_listseparator/

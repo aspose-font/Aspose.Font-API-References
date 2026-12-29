@@ -19,12 +19,11 @@ virtual SharedPtr<Object> System::Drawing::TextureBrush::Clone() override
 
 ### ReturnValue
 
-Ein Shared‑Pointer auf die Kopie des aktuellen Objekts.
+Ein Shared Pointer auf die Kopie des aktuellen Objekts.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextureBrush](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

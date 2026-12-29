@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult"
+title: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult costruttore"
 linktitle: "ParallelLoopResult"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult costruttore. Costruisce un ParallelLoopResult in C++."

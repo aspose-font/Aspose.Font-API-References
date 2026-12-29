@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/movetonextattribute/
 ## XmlTextReader::MoveToNextAttribute method
 
 
-Si sposta sul prossimo attributo.
+Sposta al prossimo attributo.
 
 ```cpp
 bool System::Xml::XmlTextReader::MoveToNextAttribute() override

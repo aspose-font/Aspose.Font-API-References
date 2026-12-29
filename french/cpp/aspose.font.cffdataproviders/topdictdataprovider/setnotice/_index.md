@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice méthode"
-linktitle: "DéfinirNotice"
+linktitle: "SetNotice"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice méthode. Définit la valeur de chaîne pour le champ Notice (opérateur) et renvoie le SID associé à la nouvelle valeur de chaîne définie en C++."
 type: docs
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setnotice/
 Définit la valeur de chaîne pour le champ Notice (opérateur) et renvoie le SID associé à la nouvelle valeur de chaîne.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(const System::String &value)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | System::String | Valeur pour le champ Notice (opérateur) |
+| valeur | const System::String\& | Valeur pour le champ Notice (opérateur) |
 
 ### ReturnValue
 

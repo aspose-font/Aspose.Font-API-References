@@ -1,5 +1,5 @@
 ---
-title: "System::Net::NetworkInformation::IPGlobalProperties::GetIPGlobalProperties Methode"
+title: "System::Net::NetworkInformation::IPGlobalProperties::GetIPGlobalProperties method"
 linktitle: "GetIPGlobalProperties"
 second_title: "Aspose.Font für C++"
 description: "System::Net::NetworkInformation::IPGlobalProperties::GetIPGlobalProperties Methode. RTTI-Informationen in C++."
@@ -23,7 +23,7 @@ Eine neu erstellte Klasseninstanz.
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

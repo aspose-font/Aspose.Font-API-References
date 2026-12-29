@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_languagegr
 ## PrivateDictDataProvider::get_LanguageGroup method
 
 
-Liest/Schreibt LanguageGroup.
+Liest/Setzt LanguageGroup.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_LanguageGroup()

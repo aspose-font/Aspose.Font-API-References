@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::Substring طريقة"
+title: "طريقة System::Xml::XmlCharacterData::Substring"
 linktitle: "Substring"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlCharacterData::Substring طريقة. يسترجع جزءًا من السلسلة الكاملة من النطاق المحدد في C++."
+description: "طريقة System::Xml::XmlCharacterData::Substring. تسترجع جزءًا من السلسلة الكاملة من النطاق المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlcharacterdata/substring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlcharacterdata/substring/
 ## XmlCharacterData::Substring method
 
 
-يسترجع جزءاً من السلسلة الكاملة من النطاق المحدد.
+يسترجع جزءًا من السلسلة الكاملة من النطاق المحدد.
 
 ```cpp
 virtual String System::Xml::XmlCharacterData::Substring(int32_t offset, int32_t count)
@@ -19,12 +19,12 @@ virtual String System::Xml::XmlCharacterData::Substring(int32_t offset, int32_t 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int32_t | الموضع داخل السلسلة لبدء الاسترجاع. إزاحة صفرية تشير إلى أن نقطة البدء هي في بداية البيانات. |
-| count | int32_t | عدد الأحرف المراد استرجاعها. |
+| الإزاحة | int32_t | الموضع داخل السلسلة لبدء الاسترجاع. إزاحة صفر تشير إلى أن نقطة البدء هي في بداية البيانات. |
+| عدد | int32_t | عدد الأحرف المراد استرجاعها. |
 
 ### ReturnValue
 
-السلسلة الفرعية المقابلة للنطاق المحدد.
+الجزء المتطابق مع النطاق المحدد.
 
 ## انظر أيضًا
 

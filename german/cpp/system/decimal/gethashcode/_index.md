@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::GetHashCode-Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::Decimal::GetHashCode Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::GetHashCode-Methode. Gibt einen Hash-Code für das aktuelle Objekt in C++ zurück."
+description: "System::Decimal::GetHashCode Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system/decimal/gethashcode/

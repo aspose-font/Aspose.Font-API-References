@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/oid/get_value/
 ## Oid::get_Value method
 
 
-Obtient la chaîne d'identifiant de l'objet.
+Obtient la chaîne d'identifiant d'objet.
 
 ```cpp
 String System::Security::Cryptography::Oid::get_Value() const

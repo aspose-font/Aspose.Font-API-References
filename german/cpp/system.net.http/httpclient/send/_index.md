@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpClient::Send Methode"
-linktitle: "Send"
+linktitle: "Senden"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Http::HttpClient::Send Methode. Sendet die angegebene HTTP-Anfrage in C++."
 type: docs

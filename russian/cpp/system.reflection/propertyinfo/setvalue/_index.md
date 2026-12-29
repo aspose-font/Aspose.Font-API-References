@@ -19,8 +19,8 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для записи свойства в. |
-| значение | System::SharedPtr\<System::Object\> | Значение свойства для установки. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для записи свойства. |
+| value | System::SharedPtr\<System::Object\> | Значение свойства для установки. |
 
 ## См. также
 
@@ -41,9 +41,9 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для записи свойства в. |
-| индексатор | System::SharedPtr\<System::Object\> | Это необязательные значения индекса для индексированных свойств. Для неиндексированных свойств это значение должно быть null. |
-| значение | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Значение свойства для установки. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для записи свойства. |
+| индексатор | System::SharedPtr\<System::Object\> | Это необязательные индексы для индексированных свойств. Для неиндексированных свойств это значение должно быть null. |
+| value | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Значение свойства для установки. |
 
 ## См. также
 

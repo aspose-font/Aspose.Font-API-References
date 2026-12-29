@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_PostscriptNames metodo"
+title: "Aspose::Font::IFont::get_PostscriptNames method"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFont::get_PostscriptNames metodo. Ottiene i nomi postscript del Font in C++."
+description: "Aspose::Font::IFont::get_PostscriptNames method. Ottiene i nomi postscript del Font in C++."
 type: docs
 weight: 1300
 url: /it/cpp/aspose.font/ifont/get_postscriptnames/

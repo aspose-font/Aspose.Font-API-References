@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::get_Kind"
+title: "System::DateTime::get_Kind طريقة"
 linktitle: "get_Kind"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::get_Kind. تُرجع القيمة التي تمثل ما إذا كان التاريخ والوقت الممثلين بواسطة الكائن الحالي محليًا أو بتوقيت UTC أو لا شيء منهما في C++."
+description: "System::DateTime::get_Kind طريقة. تُرجع القيمة التي تمثل ما إذا كان التاريخ والوقت الذي يمثله الكائن الحالي هو تاريخ ووقت محلي أو UTC أو لا شيء منهما في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/datetime/get_kind/

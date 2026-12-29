@@ -1,10 +1,10 @@
 ---
-title: "System::FlagsAttribute class"
+title: "System::FlagsAttribute Klasse"
 linktitle: "FlagsAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::FlagsAttribute class. Gibt an, dass eine Aufzählung als Bitfeld behandelt werden kann; das heißt, als Menge von Flags in C++."
+description: "System::FlagsAttribute Klasse. Gibt an, dass eine Aufzählung als Bitfeld behandelt werden kann; das heißt, ein Satz von in C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /de/cpp/system/flagsattribute/
 ---
 ## FlagsAttribute class

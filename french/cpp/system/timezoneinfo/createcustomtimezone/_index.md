@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::CreateCustomTimeZone méthode"
 linktitle: "CreateCustomTimeZone"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::CreateCustomTimeZone. Crée un fuseau horaire personnalisé en C++."
+description: "System::TimeZoneInfo::CreateCustomTimeZone method. Crée un fuseau horaire personnalisé en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/timezoneinfo/createcustomtimezone/
@@ -53,7 +53,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 | display_name | const String\& | Nom d'affichage. |
 | standard_display_name | const String\& | Nom de l'heure standard. |
 | daylight_display_name | const String\& | Nom de l'heure d'été. |
-| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) des règles d'ajustement. |
+| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) de règles d'ajustement. |
 
 ### ReturnValue
 
@@ -86,7 +86,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 | display_name | const String\& | Nom d'affichage. |
 | standard_display_name | const String\& | Nom de l'heure standard. |
 | daylight_display_name | const String\& | Nom de l'heure d'été. |
-| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) des règles d'ajustement. |
+| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) de règles d'ajustement. |
 | disable_daylight_saving_time | bool | Vrai pour ignorer toute information d'heure d'été présente dans adjustment_rules. |
 
 ### ReturnValue

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH metodo"
 linktitle: "set_StemSnapH"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH metodo. Ottiene/imposta StemSnapH in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH metodo. Ottiene/Imposta StemSnapH in C++."
 type: docs
 weight: 3300
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnaph/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnaph/
 Ottiene/imposta StemSnapH.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Vedi anche

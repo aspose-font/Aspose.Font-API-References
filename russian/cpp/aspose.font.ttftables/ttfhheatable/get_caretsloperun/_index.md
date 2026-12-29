@@ -1,8 +1,8 @@
 ---
-title: "метод Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun"
+title: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun метод"
 linktitle: "get_CaretSlopeRun"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun method. Получает наклон курсора в C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun метод. Получает caret slop run в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperun/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperun/
 ## TtfHheaTable::get_CaretSlopeRun method
 
 
-Получает горизонтальное отклонение наклона каретки.
+Получает caret slop run.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun() const
@@ -19,7 +19,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun() const
 ## Примечания
 
 
-Наклон курсора.
+caret slop run.
 ## См. также
 
 * Class [TtfHheaTable](../)

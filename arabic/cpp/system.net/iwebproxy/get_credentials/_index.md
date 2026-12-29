@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IWebProxy::get_Credentials"
+title: "System::Net::IWebProxy::get_Credentials طريقة"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IWebProxy::get_Credentials. معلومات RTTI في C++."
+description: "System::Net::IWebProxy::get_Credentials طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/iwebproxy/get_credentials/
@@ -23,7 +23,7 @@ virtual System::SharedPtr<ICredentials> System::Net::IWebProxy::get_Credentials(
 ## ملاحظات
 
 
-يحصل على بيانات الاعتماد للمصادقة على خادم الوكيل.
+يجلب بيانات الاعتماد للمصادقة على خادم الوكيل.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

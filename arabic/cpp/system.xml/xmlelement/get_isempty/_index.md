@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/get_isempty/
 ## XmlElement::get_IsEmpty method
 
 
-يعيد تنسيق الوسم للعنصر.
+يرجع تنسيق الوسم للعنصر.
 
 ```cpp
 bool System::Xml::XmlElement::get_IsEmpty()

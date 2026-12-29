@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Security::Cryptography::HashAlgorithm::TransformBlock"
+title: "System::Security::Cryptography::HashAlgorithm::TransformBlock method"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Security::Cryptography::HashAlgorithm::TransformBlock. تعالج كتلة من البيانات وتنسخ البيانات إلى مصفوفة الإخراج في C++."
@@ -21,9 +21,9 @@ int System::Security::Cryptography::HashAlgorithm::TransformBlock(ArrayPtr<uint8
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البيانات من. |
 | inputOffset | int | إزاحة مخزن الإدخال. |
-| inputCount | int | عدد البايتات للمعالجة. |
-| outputBuffer | ArrayPtr\<uint8_t\> | المخزن المؤقت للإخراج لنسخ البيانات إليه؛ nullptr لعدم النسخ. |
-| outputOffset | int | إزاحة المخزن المؤقت للإخراج. |
+| inputCount | int | عدد البايتات التي سيتم معالجتها. |
+| outputBuffer | ArrayPtr\<uint8_t\> | مخزن الإخراج لنسخ البيانات إليه؛ nullptr لعدم النسخ. |
+| outputOffset | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 

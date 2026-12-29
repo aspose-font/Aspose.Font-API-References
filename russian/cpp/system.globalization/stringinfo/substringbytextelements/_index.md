@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::StringInfo::SubstringByTextElements"
+title: "System::Globalization::StringInfo::SubstringByTextElements метод"
 linktitle: "SubstringByTextElements"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::StringInfo::SubstringByTextElements. Получает подстроку текстовых элементов от указанного текстового элемента до последнего текстового элемента в C++."
+description: "System::Globalization::StringInfo::SubstringByTextElements метод. Получает подстроку текстовых элементов от указанного текстового элемента до последнего текстового элемента в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/stringinfo/substringbytextelements/
@@ -19,7 +19,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| starting_text_element | int | Индекс текстового элемента. |
+| starting_text_element | int | [Index](../../../system/index/) текстового элемента. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 ## StringInfo::SubstringByTextElements(int, int) const method
 
 
-Получает подстроку текстовых элементов от указанного текстового элемента до указанного количества текстовых элементов.
+Получает подстроку текстовых элементов от указанного текстового элемента через указанное количество текстовых элементов.
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element, int length_in_text_elements) const
@@ -43,7 +43,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| starting_text_element | int | Индекс текстового элемента. |
+| starting_text_element | int | [Index](../../../system/index/) текстового элемента. |
 | length_in_text_elements | int | Количество текстовых элементов. |
 
 ### ReturnValue

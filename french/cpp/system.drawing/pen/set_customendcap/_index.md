@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/set_customendcap/
 ## Pen::set_CustomEndCap method
 
 
-Définit le cap de fin de ligne personnalisé.
+Définit le cap de ligne de fin personnalisé.
 
 ```cpp
 void System::Drawing::Pen::set_CustomEndCap(const SharedPtr<Drawing2D::CustomLineCap> &value)

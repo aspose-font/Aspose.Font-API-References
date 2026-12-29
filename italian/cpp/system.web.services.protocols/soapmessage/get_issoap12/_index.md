@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapmessage/get_issoap12/
 ## SoapMessage::get_IsSoap12 method
 
 
-Restituisce un valore che indica se è utilizzata la versione SOAP 1.2.
+Restituisce un valore che indica se è utilizzata la versione 1.2 di SOAP.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapMessage::get_IsSoap12()

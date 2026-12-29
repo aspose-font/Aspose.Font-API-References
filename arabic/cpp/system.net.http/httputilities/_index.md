@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpUtilities الفئة"
+title: "System::Net::Http::HttpUtilities class"
 linktitle: "HttpUtilities"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpUtilities الفئة. يحتوي على طرق المساعدة في C++."
+description: "System::Net::Http::HttpUtilities class. يحتوي على الأساليب المساعدة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http/httputilities/
@@ -20,7 +20,7 @@ class HttpUtilities : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| static [IsHttpUri](./ishttpuri/)(System::SharedPtr\<Uri\>) | يتحقق مما إذا كان عنوان URI المحدد هو عنوان URI HTTP. |
+| static [IsHttpUri](./ishttpuri/)(System::SharedPtr\<Uri\>) | يتحقق مما إذا كان عنوان URI المحدد هو عنوان HTTP. |
 ## الحقول
 
 | حقل | الوصف |

@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory"
-linktitle: "AfficherRépertoireDeTravail"
+title: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory champ"
+linktitle: "PrintWorkingDirectory"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory. La représentation sous forme de chaîne de la méthode ''PWD'' de FTP en C++."
+description: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory champ. La représentation sous forme de chaîne de la méthode ''PWD'' du FTP en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net/webrequestmethods/ftp/printworkingdirectory/

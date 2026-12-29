@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/fileinfo/createtext/
 ## FileInfo::CreateText method
 
 
-Crée un fichier à l'emplacement spécifié par le chemin représenté par l'objet actuel et l'ouvre pour écrire du texte en utilisant l'encodage UTF-8 sans partage.
+Crée un fichier à l'emplacement indiqué par le chemin représenté par l'objet actuel et l'ouvre pour écrire du texte en utilisant l'encodage UTF-8 sans partage.
 
 ```cpp
 StreamWriterPtr System::IO::FileInfo::CreateText()

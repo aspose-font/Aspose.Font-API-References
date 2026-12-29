@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentextension/get_anyattribute/
 ## XmlSchemaSimpleContentExtension::get_AnyAttribute method
 
 
-Возвращает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/), используемый для значения атрибута.
+Возвращает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) для использования в качестве значения атрибута.
 
 ```cpp
 SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute()

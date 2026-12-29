@@ -1,10 +1,10 @@
 ---
-title: "Пространство имён System::Net::Cache"
+title: "namespace System::Net::Cache"
 linktitle: "System::Net::Cache"
 second_title: "Aspose.Font для C++"
-description: "Как использовать пространство имён System::Net::Cache в C++."
+description: "Как использовать namespace System::Net::Cache в C++."
 type: docs
-weight: 4700
+weight: 5100
 url: /ru/cpp/system.net.cache/
 ---
 

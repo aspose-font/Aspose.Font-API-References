@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator метод"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator метод. Получает реализацию константного итератора begin для текущего контейнера в C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator метод. Получает реализацию начального константного итератора для текущего контейнера в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginconstiterator/

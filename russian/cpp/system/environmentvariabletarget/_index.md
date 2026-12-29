@@ -4,7 +4,7 @@ linktitle: "EnvironmentVariableTarget"
 second_title: "Aspose.Font для C++"
 description: "Перечисление System::EnvironmentVariableTarget. Указывает расположение переменной окружения в C++."
 type: docs
-weight: 8200
+weight: 9100
 url: /ru/cpp/system/environmentvariabletarget/
 ---
 ## EnvironmentVariableTarget enum
@@ -20,9 +20,9 @@ enum class EnvironmentVariableTarget
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Process | 0 | [Environment](../environment/) блок, связанный с текущим процессом. |
-| User | 1 | Ключ реестра HKEY_CURRENT_USER\\[Environment](../environment/). |
-| Machine | 2 | Ключ реестра HKEY_LOCAL_MACHINE\\[System](../)\\CurrentControlSet\\Control\\Session Manager\\[Environment](../environment/). |
+| Process | 0 | Блок [Environment](../environment/), связанный с текущим процессом. |
+| User | 1 | Ключ реестра HKEY_CURRENT_USER\[Environment](../environment/). |
+| Machine | 2 | Ключ реестра HKEY_LOCAL_MACHINE\[System](../)\CurrentControlSet\Control\Session Manager\[Environment](../environment/). |
 
 ## См. также
 

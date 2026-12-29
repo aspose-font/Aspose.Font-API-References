@@ -19,7 +19,7 @@ int System::Security::Cryptography::HashAlgorithm::get_OutputBlockSize() overrid
 
 ### ReturnValue
 
-Anzahl der Bytes im Ausgabeblock.
+Anzahl der Bytes im Ausgabe-Block.
 
 ## Siehe auch
 

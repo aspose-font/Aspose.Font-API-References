@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::set_InnerXml طريقة"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntity::set_InnerXml طريقة. تُعيّن الترميز الذي يمثل أبناء هذه العقدة في C++."
+description: "System::Xml::XmlEntity::set_InnerXml طريقة. يضبط الترميز الذي يمثل أبناء هذه العقدة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlentity/set_innerxml/
@@ -19,7 +19,7 @@ void System::Xml::XmlEntity::set_InnerXml(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

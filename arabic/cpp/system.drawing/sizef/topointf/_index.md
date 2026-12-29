@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SizeF::ToPointF"
+title: "System::Drawing::SizeF::ToPointF طريقة"
 linktitle: "ToPointF"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SizeF::ToPointF. تُحوّل الكائن الحالي إلى نسخة من كائن Point عن طريق تهيئة إحداثيات X و Y بقيم العرض والارتفاع للكائن الحالي على التوالي في C++."
+description: "System::Drawing::SizeF::ToPointF طريقة. يُحوِّل الكائن الحالي إلى نسخة من كائن Point عن طريق تهيئة إحداثي X وY بقيم العرض والارتفاع الخاصة بالكائن الحالي على التوالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/sizef/topointf/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/sizef/topointf/
 ## SizeF::ToPointF method
 
 
-يُحوّل الكائن الحالي إلى نسخة من كائن [Point](../../point/) عن طريق تهيئة إحداثيات X و Y بقيم العرض والارتفاع للكائن الحالي على التوالي.
+يحوِّل الكائن الحالي إلى نسخة من كائن [Point](../../point/) عن طريق تهيئة إحداثي X وY بقيم العرض والارتفاع الخاصة بالكائن الحالي على التوالي.
 
 ```cpp
 PointF System::Drawing::SizeF::ToPointF() const

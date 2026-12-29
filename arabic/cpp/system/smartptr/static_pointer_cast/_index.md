@@ -23,11 +23,10 @@ template<class Y> SmartPtr<Y> System::SmartPtr<T>::static_pointer_cast() const
 
 ### ReturnValue
 
-مؤشر من نوع متغيّر يكون دائمًا في وضع المشاركة.
+مؤشر من نوع متغير يكون دائمًا في وضع المشاركة.
 
 ## انظر أيضًا
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

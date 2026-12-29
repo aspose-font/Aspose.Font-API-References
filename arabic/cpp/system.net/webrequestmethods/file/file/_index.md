@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::WebRequestMethods::File::File"
-linktitle: "ملف"
+title: "منشئ File في System::Net::WebRequestMethods::File"
+linktitle: "File"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::WebRequestMethods::File::File. المنشئ الافتراضي المحذوف في C++."
+description: "منشئ File في System::Net::WebRequestMethods::File. المنشئ الافتراضي المحذوف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webrequestmethods/file/file/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequestmethods/file/file/
 ## File::File constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::WebRequestMethods::File::File()=delete

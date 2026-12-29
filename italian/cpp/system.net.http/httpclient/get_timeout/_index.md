@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClient::get_Timeout metodo"
+title: "Metodo System::Net::Http::HttpClient::get_Timeout"
 linktitle: "get_Timeout"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpClient::get_Timeout metodo. Ottiene l'intervallo di tempo da attendere prima che la richiesta scada in C++."
+description: "Metodo System::Net::Http::HttpClient::get_Timeout. Ottiene l'intervallo di tempo da attendere prima che la richiesta scada in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http/httpclient/get_timeout/

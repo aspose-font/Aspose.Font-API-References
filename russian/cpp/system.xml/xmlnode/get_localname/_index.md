@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_LocalName method"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::get_LocalName method. Возвращает локальное имя узла, когда оно переопределено в производном классе, в C++."
+description: "System::Xml::XmlNode::get_LocalName method. Возвращает локальное имя узла, когда переопределено в производном классе в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml/xmlnode/get_localname/
@@ -35,9 +35,9 @@ virtual String System::Xml::XmlNode::get_LocalName()=0
 | DocumentType | Имя типа документа. |
 | Element | Локальное имя элемента. |
 | Entity | Имя сущности. |
-| EntityReference | Имя ссылки на сущность. |
+| EntityReference | Имя ссылочной сущности. |
 | Notation | Имя нотации. |
-| ProcessingInstruction | Цель инструкции обработки. |
+| ProcessingInstruction | Цель инструкций обработки. |
 | Text | #text |
 | Whitespace | #whitespace |
 | SignificantWhitespace | #significant-whitespace |

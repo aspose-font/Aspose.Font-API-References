@@ -28,7 +28,6 @@ true si l'objet actuel est exactement égal à **other**, sinon - false.
 ## Voir aussi
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::EqualsExact(const SharedPtr\<Object\>\&) const method

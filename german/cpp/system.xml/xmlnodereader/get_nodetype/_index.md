@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_NodeType Methode"
+title: "System::Xml::XmlNodeReader::get_NodeType method"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::get_NodeType Methode. Gibt den Typ des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XmlNodeReader::get_NodeType method. Gibt den Typ des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml/xmlnodereader/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlNodeReader::get_NodeType() override
 
 ### ReturnValue
 
-Einer der [XmlNodeType](../../xmlnodetype/)-Werte, der den Typ des aktuellen Knotens darstellt.
+Einer der [XmlNodeType](../../xmlnodetype/) Werte, die den Typ des aktuellen Knotens darstellen.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Thread::get_CurrentThread"
 linktitle: "get_CurrentThread"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::get_CurrentThread. تحصل على الكائن الذي يصف الخيط الحالي في C++."
+description: "طريقة System::Threading::Thread::get_CurrentThread. يحصل على الكائن الذي يصف الخيط الحالي في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.threading/thread/get_currentthread/
@@ -24,7 +24,6 @@ static System::SharedPtr<Thread> System::Threading::Thread::get_CurrentThread()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

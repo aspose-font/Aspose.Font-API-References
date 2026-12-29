@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues metodo"
 linktitle: "get_OtherBlues"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues metodo. Ottiene/imposta OtherBlues in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues metodo. Ottiene/Imposta OtherBlues in C++."
 type: docs
 weight: 1300
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_otherblues/

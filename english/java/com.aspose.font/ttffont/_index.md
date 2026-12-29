@@ -3,7 +3,7 @@ title: TtfFont
 second_title: Aspose.Font for Java API Reference
 description: Represents TrueType Font TTF.
 type: docs
-weight: 94
+weight: 102
 url: /java/com.aspose.font/ttffont/
 ---
 **Inheritance:**
@@ -18,7 +18,9 @@ Represents TrueType Font (TTF).
 | Method | Description |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Converts the Font into another format. |
-| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | Converts the Font into another format with limiting character set  *Note: TTF Font type is now supported only.* |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Converts the font into another format using the specified conversion options. |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | Converts the Font into another format with limiting character set |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-) | Converts the font into another format with limiting character set using the specified conversion options. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIds()](#getAllGlyphIds--) | Returns array of all glyph ids, available in the Font. |
 | [getCffFont()](#getCffFont--) | Gets CFF Font if present. |
@@ -69,7 +71,7 @@ public Font convert(FontType fontType)
 ```
 
 
-Converts the Font into another format. Note: TTF Font type is now supported only.
+Converts the Font into another format. Note: TTF and CFF font types are now supported only.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -78,22 +80,59 @@ Converts the Font into another format. Note: TTF Font type is now supported only
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Converts the font into another format using the specified conversion options.
+
+Note: TTF and CFF font types are now supported only.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Font format type to convert into. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Options that control the conversion process. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### convert(FontType fontType, Collection<Integer> limitingCharacterSet) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--}
 ```
 public Font convert(FontType fontType, Collection<Integer> limitingCharacterSet)
 ```
 
 
-Converts the Font into another format with limiting character set  *Note: TTF Font type is now supported only.*
+Converts the Font into another format with limiting character set
+
+Note: TTF and CFF font types are now supported only.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Font format type to convert into. |
-| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Limiting character set. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | A collection of character codes that determines which glyphs are included in the resulting font. Pass null to convert the font without restricting the glyph set. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)
+```
+
+
+Converts the font into another format with limiting character set using the specified conversion options.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Font format type to convert into. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | A collection of character codes that determines which glyphs are included in the resulting font. Pass null to convert the font without restricting the glyph set. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Options that control the conversion process. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

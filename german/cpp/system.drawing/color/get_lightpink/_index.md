@@ -19,6 +19,5 @@ static Color System::Drawing::Color::get_LightPink()
 ## Siehe auch
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

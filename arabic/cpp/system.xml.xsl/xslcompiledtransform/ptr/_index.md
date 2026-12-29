@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::Ptr typedef"
+title: "System::Xml::Xsl::XslCompiledTransform::Ptr تعريف النوع"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::XslCompiledTransform::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
+description: "System::Xml::Xsl::XslCompiledTransform::Ptr تعريف النوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xsl/xslcompiledtransform/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.xsl/xslcompiledtransform/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Xsl::XslCompiledTransform::Ptr =  SharedPtr<XslCompiledTransform>
+using System::Xml::Xsl::XslCompiledTransform::Ptr = SharedPtr<XslCompiledTransform>
 ```
 
 ## انظر أيضًا

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy method"
+title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy yöntemi"
 linktitle: "LINQ_OrderBy"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::Collections::Generic::IEnumerable sınıfının LINQ_OrderBy yönteminin nasıl kullanılacağını."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Collections::Generic::IEnumerable sınıfının LINQ_OrderBy yöntemini nasıl kullanılır."
 type: docs
-weight: 2300
+weight: 2500
 url: /tr/cpp/system.collections.generic/ienumerable/linq_orderby/
 ---
 ## IEnumerable::LINQ_OrderBy(const Func\<Source, Key\>\&) method
@@ -36,11 +36,11 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 | Parametre | Açıklama |
 | --- | --- |
-| keySelector | Bir öğeden anahtar çıkarmak için bir işlev. |
+| keySelector | Bir elemandan anahtar çıkarmak için bir fonksiyon. |
 
 ### ReturnValue
 
-Bir anahtara göre sıralanmış öğelere sahip IOrderedEnumerable.
+Bir IOrderedEnumerable, öğeleri bir anahtara göre sıralanmış olur.
 
 ## Ayrıca Bakınız
 

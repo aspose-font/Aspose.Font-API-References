@@ -1,6 +1,6 @@
 ---
 title: "System::Net::CredentialCache::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Net::CredentialCache::Add Methode. Fügt die angegebenen Netzwerk-Anmeldeinformationen dem Cache in C++ hinzu."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/credentialcache/add/
 ## CredentialCache::Add(String, int32_t, String, System::SharedPtr\<NetworkCredential\>) method
 
 
-Fügt die angegebenen Netzwerk-Anmeldedaten dem Cache hinzu.
+Fügt die angegebenen Netzwerk-Anmeldeinformationen dem Cache hinzu.
 
 ```cpp
 void System::Net::CredentialCache::Add(String host, int32_t port, String authenticationType, System::SharedPtr<NetworkCredential> credential)
@@ -20,9 +20,9 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | host | String | Der Hostname, dem die Anmeldeinformationen zugeordnet sind. |
-| port | int32_t | Die Portnummer. |
+| Port | int32_t | Die Portnummer. |
 | authenticationType | String | Das Authentifizierungsschema. |
-| credential | System::SharedPtr\<NetworkCredential\> | Die hinzuzufügenden Anmeldeinformationen. |
+| Anmeldeinformation | System::SharedPtr\<NetworkCredential\> | Die hinzuzufügenden Anmeldeinformationen. |
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 ## CredentialCache::Add(System::SharedPtr\<Uri\>, String, System::SharedPtr\<NetworkCredential\>) method
 
 
-Fügt die angegebenen Netzwerk-Anmeldedaten dem Cache hinzu.
+Fügt die angegebenen Netzwerk-Anmeldeinformationen dem Cache hinzu.
 
 ```cpp
 void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String authenticationType, System::SharedPtr<NetworkCredential> credential)
@@ -44,9 +44,9 @@ void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uriPrefix | System::SharedPtr\<Uri\> | Der URI-Präfix der Ressource, dem die Anmeldeinformationen zugeordnet sind. |
+| uriPrefix | System::SharedPtr\<Uri\> | Das URI-Präfix der Ressource, dem die Anmeldeinformationen zugeordnet sind. |
 | authenticationType | String | Das Authentifizierungsschema. |
-| credential | System::SharedPtr\<NetworkCredential\> | Die hinzuzufügenden Anmeldeinformationen. |
+| Anmeldeinformation | System::SharedPtr\<NetworkCredential\> | Die hinzuzufügenden Anmeldeinformationen. |
 
 ## Siehe auch
 

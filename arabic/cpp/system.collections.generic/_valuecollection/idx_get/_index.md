@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::idx_get طريقة"
+title: "System::Collections::Generic::_ValueCollection::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_ValueCollection::idx_get طريقة. ينفّذ طريقة IList. غير مدعوم في C++."
+description: "System::Collections::Generic::_ValueCollection::idx_get method. ينفّذ طريقة IList. غير مدعوم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/_valuecollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/_valuecollection/idx_get/
 ## _ValueCollection::idx_get method
 
 
-ينفّذ طريقة [IList](../../ilist/) . غير مدعوم.
+ينفذ طريقة [IList](../../ilist/) . غير مدعوم.
 
 ```cpp
 TValue System::Collections::Generic::_ValueCollection<Dict>::idx_get(int index) const override

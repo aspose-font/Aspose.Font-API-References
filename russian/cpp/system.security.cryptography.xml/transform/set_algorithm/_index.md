@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::set_Algorithm метод"
+title: "Метод System::Security::Cryptography::Xml::Transform::set_Algorithm"
 linktitle: "set_Algorithm"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод set_Algorithm класса System::Security::Cryptography::Xml::Transform в C++."

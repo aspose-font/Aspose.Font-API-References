@@ -2,7 +2,7 @@
 title: "System::Net::CookieParser::GetServer Methode"
 linktitle: "GetServer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieParser::GetServer Methode. Ruft das Server-Cookie in C++ ab."
+description: "System::Net::CookieParser::GetServer Methode. Holt das Server-Cookie in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net/cookieparser/getserver/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookieparser/getserver/
 ## CookieParser::GetServer method
 
 
-Liest das Server-Cookie.
+Liest das Server‑Cookie.
 
 ```cpp
 System::SharedPtr<Cookie> System::Net::CookieParser::GetServer()

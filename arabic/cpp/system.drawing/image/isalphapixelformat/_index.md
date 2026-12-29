@@ -4,7 +4,7 @@ linktitle: "IsAlphaPixelFormat"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Image::IsAlphaPixelFormat. تحدد ما إذا كان تنسيق البكسل المحدد يحتوي على معلومات ألفا في C++."
 type: docs
-weight: 3100
+weight: 3300
 url: /ar/cpp/system.drawing/image/isalphapixelformat/
 ---
 ## Image::IsAlphaPixelFormat method

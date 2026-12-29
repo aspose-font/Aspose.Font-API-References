@@ -23,11 +23,10 @@ bool System::Guid::Equals(const Guid &g) const
 
 ### ReturnValue
 
-Истина, если GUID, представленные текущим и указанным объектами, равны, иначе — ложь
+True, если GUID, представленные текущим и указанным объектами, равны, иначе — false
 
 ## См. также
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

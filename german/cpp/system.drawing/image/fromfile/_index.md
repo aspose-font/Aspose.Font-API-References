@@ -4,7 +4,7 @@ linktitle: "FromFile"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Image::FromFile Methode. Erstellt ein Image-Objekt aus der angegebenen Datei in C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /de/cpp/system.drawing/image/fromfile/
 ---
 ## Image::FromFile method
@@ -24,7 +24,7 @@ static SharedPtr<Image> System::Drawing::Image::FromFile(const String &filename,
 
 ### ReturnValue
 
-Ein Shared-Pointer auf das erstellte [Image](../)-Objekt.
+Ein Shared‑Pointer auf das erstellte [Image](../)-Objekt.
 
 ## Siehe auch
 

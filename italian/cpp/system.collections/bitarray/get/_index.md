@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Get metodo"
-linktitle: "Ottieni"
+title: "Metodo System::Collections::BitArray::Get"
+linktitle: "Get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::Get metodo. Ottiene l'elemento BitArray in C++."
+description: "Metodo System::Collections::BitArray::Get. Ottiene l'elemento BitArray in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections/bitarray/get/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::Get(int index) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del bit da ottenere. |
+| index | int | [Index](../../../system/index/) del bit da ottenere. |
 
 ### ReturnValue
 

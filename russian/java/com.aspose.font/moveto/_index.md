@@ -1,9 +1,9 @@
 ---
 title: "MoveTo"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет операцию MoveTo."
 type: docs
-weight: 65
+weight: 68
 url: /ru/java/com.aspose.font/moveto/
 ---
 **Inheritance:**
@@ -20,8 +20,8 @@ public class MoveTo implements IPathSegment
 
 | Метод | Описание |
 | --- | --- |
-| [clone()](#clone--) | Создаёт новый объект, являющийся копией текущего экземпляра. |
-| [copy()](#copy--) | Создаёт копию объекта сегмента. |
+| [clone()](#clone--) | Создает новый объект, являющийся копией текущего экземпляра. |
+| [copy()](#copy--) | Создает копию объекта сегмента. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getX()](#getX--) | Получает координату x. |
@@ -41,7 +41,7 @@ public Object clone()
 ```
 
 
-Создаёт новый объект, являющийся копией текущего экземпляра.
+Создает новый объект, являющийся копией текущего экземпляра.
 
 **Returns:**
 java.lang.Object - Новый объект, являющийся копией этого экземпляра.
@@ -51,7 +51,7 @@ public IPathSegment copy()
 ```
 
 
-Создаёт копию объекта сегмента.
+Создает копию объекта сегмента.
 
 **Returns:**
 [IPathSegment](../../com.aspose.font/ipathsegment) - Copy of the segment object.

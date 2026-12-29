@@ -2,7 +2,7 @@
 title: "System::Data::DataView::get_Table метод"
 linktitle: "get_Table"
 second_title: "Aspose.Font для C++"
-description: "System::Data::DataView::get_Table метод. Возвращает таблицу, к которой принадлежит представление, в C++."
+description: "System::Data::DataView::get_Table метод. Получает таблицу, к которой принадлежит представление, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data/dataview/get_table/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data/dataview/get_table/
 ## DataView::get_Table method
 
 
-Возвращает таблицу, к которой принадлежит представление.
+Получает таблицу, к которой принадлежит представление.
 
 ```cpp
 System::SharedPtr<System::Data::DataTable> System::Data::DataView::get_Table()
@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataView::get_Table()
 
 ### ReturnValue
 
-Объект Table.
+Объект таблицы.
 
 ## См. также
 

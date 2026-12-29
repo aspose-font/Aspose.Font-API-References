@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebRequest::GetResponse"
+title: "System::Net::WebRequest::GetResponse طريقة"
 linktitle: "GetResponse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::GetResponse. تُرجع استجابة الويب المرتبطة بطلب الويب الحالي في C++."
+description: "System::Net::WebRequest::GetResponse طريقة. يُرجِع استجابة الويب المرتبطة بطلب الويب الحالي في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.net/webrequest/getresponse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequest/getresponse/
 ## WebRequest::GetResponse method
 
 
-يعيد استجابة الويب المرتبطة بالطلب الويب الحالي.
+يعيد استجابة الويب المرتبطة بطلب الويب الحالي.
 
 ```cpp
 virtual System::SharedPtr<WebResponse> System::Net::WebRequest::GetResponse()
@@ -19,7 +19,7 @@ virtual System::SharedPtr<WebResponse> System::Net::WebRequest::GetResponse()
 
 ### ReturnValue
 
-استجابة الويب المرتبطة بطلب الويب الحالي.
+استجابة الويب المرتبطة بالطلب الويب الحالي.
 
 ## انظر أيضًا
 

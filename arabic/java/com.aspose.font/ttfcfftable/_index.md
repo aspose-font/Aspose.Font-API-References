@@ -1,9 +1,9 @@
 ---
 title: "TtfCffTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول cff لملف خط TTF."
 type: docs
-weight: 90
+weight: 98
 url: /ar/java/com.aspose.font/ttfcfftable/
 ---
 **Inheritance:**
@@ -75,7 +75,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

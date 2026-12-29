@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XPath::XPathNavigator::MoveToFirstChild"
+title: "System::Xml::XPath::XPathNavigator::MoveToFirstChild méthode"
 linktitle: "MoveToFirstChild"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XPath::XPathNavigator::MoveToFirstChild. Lorsqu'elle est remplacée dans une classe dérivée, déplace le XPathNavigator vers le premier nœud enfant du nœud actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstChild méthode. Lorsqu'elle est remplacée dans une classe dérivée, déplace le XPathNavigator vers le premier nœud enfant du nœud actuel en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/system.xml.xpath/xpathnavigator/movetofirstchild/

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::List::Reverse"
-linktitle: "Reverse"
+linktitle: "عكس"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::List::Reverse. تعكس ترتيب العناصر في القائمة بأكملها في C++."
 type: docs
@@ -33,8 +33,8 @@ void System::Collections::Generic::List<T>::Reverse(int index, int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس بداية الجزء. |
-| count | int | حجم القطعة. |
+| المؤشر | int | فهرس بداية الجزء. |
+| عدد | int | حجم الجزء. |
 
 ## انظر أيضًا
 

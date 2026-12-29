@@ -1,9 +1,9 @@
 ---
-title: "Glyph"
+title: "Glifo"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa un glifo de fuente."
+description: "Representa un glifo de Fuente."
 type: docs
-weight: 49
+weight: 51
 url: /es/java/com.aspose.font/glyph/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Cloneable
 public class Glyph implements Cloneable
 ```
 
-Representa un glifo de fuente.
+Representa un glifo de Fuente.
 ## Métodos
 
 | Método | Descripción |
@@ -24,10 +24,10 @@ Representa un glifo de fuente.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getGlyphBBox()](#getGlyphBBox--) | Obtiene el BBox del glifo. |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | Obtiene la coordenada x del margen lateral del glifo. |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | Obtiene la coordenada y del margen lateral del glifo. |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | Obtiene la coordenada x del side bearing del glifo. |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | Obtiene la coordenada y del side bearing del glifo. |
 | [getPath()](#getPath--) | Obtiene la ruta del glifo. |
-| [getSourceResolution()](#getSourceResolution--) | Obtiene la resolución del conjunto de comandos fuente. |
+| [getSourceResolution()](#getSourceResolution--) | Obtiene la resolución del conjunto de comandos de origen. |
 | [getState()](#getState--) | Obtiene el estado del glifo. |
 | [getWidthVectorX()](#getWidthVectorX--) | Obtiene el vector de ancho del glifo. |
 | [getWidthVectorY()](#getWidthVectorY--) | Obtiene el vector de ancho del glifo. |
@@ -90,20 +90,20 @@ public double getLeftSidebearingX()
 ```
 
 
-Obtiene la coordenada x del margen lateral del glifo.
+Obtiene la coordenada x del side bearing del glifo.
 
 **Returns:**
-double - Coordenada x del margen lateral del glifo.
+double - coordenada x del side bearing del glifo.
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-Obtiene la coordenada y del margen lateral del glifo.
+Obtiene la coordenada y del side bearing del glifo.
 
 **Returns:**
-double - Coordenada y del margen lateral del glifo.
+double - coordenada y del side bearing del glifo.
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()
@@ -120,10 +120,10 @@ public int getSourceResolution()
 ```
 
 
-Obtiene la resolución del conjunto de comandos fuente.
+Obtiene la resolución del conjunto de comandos de origen.
 
 **Returns:**
-int - Resolución del conjunto de comandos fuente.
+int - Resolución del conjunto de comandos de origen.
 ### getState() {#getState--}
 ```
 public GlyphState getState()
@@ -143,7 +143,7 @@ public double getWidthVectorX()
 Obtiene el vector de ancho del glifo. Coordenada x.
 
 **Returns:**
-double - Vector de ancho del glifo. Coordenada x.
+doble - Vector de ancho del glifo. Coordenada x.
 ### getWidthVectorY() {#getWidthVectorY--}
 ```
 public double getWidthVectorY()
@@ -153,7 +153,7 @@ public double getWidthVectorY()
 Obtiene el vector de ancho del glifo. Coordenada y.
 
 **Returns:**
-double - Vector de ancho del glifo. Coordenada y.
+doble - Vector de ancho del glifo. Coordenada y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -173,7 +173,7 @@ public boolean isEmpty()
 Verdadero si el glifo no contiene instrucciones de dibujo.
 
 **Returns:**
-boolean - Verdadero si el glifo no contiene instrucciones de dibujo.
+booleano - Verdadero si el glifo no contiene instrucciones de dibujo.
 ### notify() {#notify--}
 ```
 public final native void notify()

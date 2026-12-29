@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::IPathSegment::CompareTo"
+title: "Aspose::Font::RenderingPath::IPathSegment::CompareTo طريقة"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CompareTo لفئة Aspose::Font::RenderingPath::IPathSegment في C++."
+description: "كيفية استخدام طريقة CompareTo في فئة Aspose::Font::RenderingPath::IPathSegment في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/ipathsegment/compareto/

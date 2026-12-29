@@ -10,16 +10,16 @@ url: /de/cpp/aspose.font.rendering/iglyphoutlinepainter/lineto/
 ## IGlyphOutlinePainter::LineTo method
 
 
-Verarbeitet die LineTo‑Operation.
+Verarbeitet die LineTo-Operation.
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::LineTo(System::SharedPtr<Aspose::Font::RenderingPath::LineTo> lineTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::LineTo(const System::SharedPtr<Aspose::Font::RenderingPath::LineTo> &lineTo)=0
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| lineTo | System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\> | LineTo-Referenz |
+| lineTo | const System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>\& | LineTo-Referenz |
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/idictionary/get_values/
 ## IDictionary::get_Values method
 
 
-Accède à la collection de valeurs.
+Accède à la collection des valeurs.
 
 ```cpp
 virtual SharedPtr<ICollection<TValue>> System::Collections::Generic::IDictionary<TKey, TValue>::get_Values() const
@@ -24,7 +24,6 @@ Pointeur vers l'interface fournissant l'accès aux valeurs stockées via l'inter
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

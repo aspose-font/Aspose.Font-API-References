@@ -1,6 +1,6 @@
 ---
 title: "System::Text::UTF8Encoding::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Text::UTF8Encoding::Equals metodo. Confronta con l'oggetto in C++."
 type: docs
@@ -28,7 +28,6 @@ Vero se **obj** è [UTF8Encoding](../) con gli stessi parametri, falso altriment
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

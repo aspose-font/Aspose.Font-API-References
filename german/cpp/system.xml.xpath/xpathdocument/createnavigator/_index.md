@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathDocument::CreateNavigator Methode"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathDocument::CreateNavigator Methode. Initialisiert ein schreibgeschütztes XPathNavigator-Objekt zum Navigieren durch Knoten in diesem XPathDocument in C++."
+description: "System::Xml::XPath::XPathDocument::CreateNavigator Methode. Initialisiert ein schreibgeschütztes XPathNavigator‑Objekt zum Durchlaufen von Knoten in diesem XPathDocument in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.xpath/xpathdocument/createnavigator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathdocument/createnavigator/
 ## XPathDocument::CreateNavigator method
 
 
-Initialisiert ein schreibgeschütztes [XPathNavigator](../../xpathnavigator/) Objekt zum Navigieren durch Knoten in diesem [XPathDocument](../).
+Initialisiert ein schreibgeschütztes [XPathNavigator](../../xpathnavigator/)‑Objekt zum Durchlaufen von Knoten in diesem [XPathDocument](../).
 
 ```cpp
 SharedPtr<XPathNavigator> System::Xml::XPath::XPathDocument::CreateNavigator() override
@@ -19,7 +19,7 @@ SharedPtr<XPathNavigator> System::Xml::XPath::XPathDocument::CreateNavigator() o
 
 ### ReturnValue
 
-Ein schreibgeschütztes [XPathNavigator](../../xpathnavigator/) Objekt.
+Ein schreibgeschütztes [XPathNavigator](../../xpathnavigator/)‑Objekt.
 
 ## Siehe auch
 

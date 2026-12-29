@@ -2,7 +2,7 @@
 title: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator==. Сравнивает два объекта делегата, чтобы проверить, указывают ли они на одну и ту же сущность в C++."
+description: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator==. Сравнивает два объекта делегата, чтобы проверить, указывают ли они на один и тот же объект в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/delegate_returntype(argumenttypes...)_/operator==/

@@ -2,9 +2,9 @@
 title: "System::Threading::WaitCallback typedef"
 linktitle: "WaitCallback"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::WaitCallback typedef. Элемент обратного вызова, который будет выполнен, как только появится место в C++."
+description: "System::Threading::WaitCallback typedef. Элемент обратного вызова, который будет выполнен, когда появится место в C++."
 type: docs
-weight: 2600
+weight: 2900
 url: /ru/cpp/system.threading/waitcallback/
 ---
 ## WaitCallback typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.threading/waitcallback/
 Элемент обратного вызова, который будет выполнен, когда появится место.
 
 ```cpp
-using System::Threading::WaitCallback =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::WaitCallback = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## См. также

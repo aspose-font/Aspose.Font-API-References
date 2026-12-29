@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::ParseExact طريقة"
 linktitle: "ParseExact"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::ParseExact. يحول السلسلة المحددة إلى كائن DateTimeOffset باستخدام الصيغ المحددة، ومزود الصيغة، ونمط التنسيق في C++."
+description: "System::DateTimeOffset::ParseExact طريقة. يحول السلسلة المحددة إلى كائن DateTimeOffset باستخدام الصيغ المحددة ومزود الصيغة ونمط التنسيق في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system/datetimeoffset/parseexact/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/parseexact/
 ## DateTimeOffset::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-يحول السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغ المحددة، ومزود الصيغة، ونمط التنسيق.
+يحول السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغ المحددة ومزود الصيغة ونمط التنسيق.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles)
@@ -21,8 +21,8 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) من سلاسل الصيغ. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
-| الأنماط | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
+| styles | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -42,7 +41,7 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 ## DateTimeOffset::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-يحول السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغة المحددة، ومزود الصيغة، ونمط التنسيق.
+يقوم بتحويل السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام التنسيق المحدد، ومقدم التنسيق، ونمط التنسيق.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -53,8 +52,8 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
 | صيغة | const String\& | سلسلة التنسيق. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
-| الأنماط | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
+| styles | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
 
 ### ReturnValue
 
@@ -62,7 +61,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

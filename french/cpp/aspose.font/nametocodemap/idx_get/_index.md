@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font/nametocodemap/idx_get/
 ## NameToCodeMap::idx_get method
 
 
-Obtient le code par nom.
+Obtient le code à partir du nom.
 
 ```cpp
-int32_t Aspose::Font::NameToCodeMap::idx_get(System::String name)
+int32_t Aspose::Font::NameToCodeMap::idx_get(const System::String &name)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | System::String | Nom du glyphe. |
+| nom | const System::String\& | Nom du glyphe. |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes Methode"
 linktitle: "get_CurrencyGroupSizes"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes Methode. Gibt die Anzahl der Dezimalstellen pro Währungsgruppe in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes Methode. Gibt die Anzahl der Währungsdezimalstellen pro Gruppe in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.globalization/numberformatinfo/get_currencygroupsizes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_currencygroupsizes/
 ## NumberFormatInfo::get_CurrencyGroupSizes method
 
 
-Gibt die Anzahl der Dezimalstellen pro Gruppe für die Währung zurück.
+Liefert die Anzahl der Dezimalstellen der Währung pro Gruppe.
 
 ```cpp
 ArrayPtr<int> System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes() const

@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IList::BaseType typedef"
 linktitle: "BaseType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IList::BaseType typedef. C++'ta RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IList::BaseType typedef. C++'da RTTI bilgisi."
 type: docs
-weight: 700
+weight: 800
 url: /tr/cpp/system.collections.generic/ilist/basetype/
 ---
 ## BaseType typedef

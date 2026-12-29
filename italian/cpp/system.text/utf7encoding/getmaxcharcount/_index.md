@@ -23,7 +23,7 @@ int System::Text::UTF7Encoding::GetMaxCharCount(int byte_count) override
 
 ### ReturnValue
 
-Numero di byte sufficiente per decodificare qualsiasi stringa di data lunghezza di caratteri.
+Numero di byte sufficienti per decodificare qualsiasi stringa di data lunghezza di caratteri.
 
 ## Vedi anche
 

@@ -1,16 +1,16 @@
 ---
-title: "Метод System::DynamicCast_noexcept"
+title: "System::DynamicCast_noexcept method"
 linktitle: "DynamicCast_noexcept"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DynamicCast_noexcept. Старые устаревшие приведения. Будут удалены в будущих версиях C++."
+description: "System::DynamicCast_noexcept method. Старые устаревшие приведения. Будут удалены в будущих версиях C++."
 type: docs
-weight: 17700
+weight: 19200
 url: /ru/cpp/system/dynamiccast_noexcept/
 ---
 ## System::DynamicCast_noexcept(const TFrom\&) method
 
 
-Старые устаревшие приведения типов. Будут удалены в будущих версиях.
+Старые устаревшие приведения. Будут удалены в будущих версиях.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::DynamicCast_noexcept(const TFrom &obj) noexcept
@@ -19,12 +19,12 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
-| TFrom | Тип исходного [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
+| TFrom | Исходный тип [Exception](../exception/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const TFrom\& | Указатель на источник. |
+| obj | const TFrom\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -32,7 +32,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## Примечания
 
 
-Выполняет динамическое приведение к объектам [Exception](../exception/). ## Устарело
+Выполняет динамическое приведение объектов [Exception](../exception/). ## Устарело
 Оставлено для обратной совместимости. Используйте AsCast вместо этого.
 
 ## См. также
@@ -42,7 +42,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## System::DynamicCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-Выполняет динамическое приведение к объектам [SmartPtr](../smartptr/).
+Выполняет динамическое приведение объектов [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::DynamicCast_noexcept(SmartPtr<TFrom> const &obj) noexcept
@@ -51,12 +51,12 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> const\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -82,12 +82,12 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
 | TFrom | Тип [Object](../object/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> | Указатель источника. |
 
 ### ReturnValue
 

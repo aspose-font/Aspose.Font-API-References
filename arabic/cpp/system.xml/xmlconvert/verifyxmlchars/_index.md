@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::VerifyXmlChars"
 linktitle: "VerifyXmlChars"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::VerifyXmlChars. تُرجع السلسلة المُمرَّرة إذا كانت جميع الأحرف وأحرف أزواج الاستبدال في وسيط السلسلة صالحة كأحرف XML، وإلا يتم إلقاء XmlException مع معلومات عن أول حرف غير صالح تم العثور عليه في C++."
+description: "طريقة System::Xml::XmlConvert::VerifyXmlChars. تُرجع السلسلة المُمرَّرة إذا كانت جميع الأحرف وأحرف أزواج البدائل في وسيط السلسلة صالحة كأحرف XML، وإلا يتم إلقاء XmlException مع معلومات عن أول حرف غير صالح تم العثور عليه في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.xml/xmlconvert/verifyxmlchars/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/verifyxmlchars/
 ## XmlConvert::VerifyXmlChars method
 
 
-تُرجع السلسلة المُمرَّرة إذا كانت جميع الأحرف وأحرف أزواج الاستبدال في وسيط السلسلة صالحة كأحرف XML، وإلا يتم إلقاء [XmlException](../../xmlexception/) مع معلومات عن أول حرف غير صالح تم العثور عليه.
+تُرجع السلسلة المُمرَّرة إذا كانت جميع الأحرف وأحرف أزواج البدائل في وسيط السلسلة صالحة كأحرف XML، وإلا يتم إلقاء [XmlException](../../xmlexception/) مع معلومات عن أول حرف غير صالح تم العثور عليه.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyXmlChars(const String &content)
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyXmlChars(const String &content)
 
 ### ReturnValue
 
-السلسلة المُمرَّرة إذا كانت جميع الأحرف وأحرف أزواج الاستبدال في وسيط السلسلة صالحة كأحرف XML، وإلا يتم إلقاء [XmlException](../../xmlexception/) مع معلومات عن أول حرف غير صالح تم العثور عليه.
+السلسلة المُمرَّرة إذا كانت جميع الأحرف وأحرف أزواج البدائل في وسيط السلسلة صالحة كأحرف XML، وإلا يتم إلقاء [XmlException](../../xmlexception/) مع معلومات عن أول حرف غير صالح تم العثور عليه.
 
 ## انظر أيضًا
 

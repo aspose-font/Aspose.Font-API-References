@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric Klasse"
+title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric-Klasse"
 linktitle: "LongVerMetric"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric Klasse. Stellt einen vertikalen Metrikdatensatz in C++ dar."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric-Klasse. Stellt einen vertikalen Metrikdatensatz in C++ dar."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/
@@ -21,7 +21,7 @@ class LongVerMetric : public System::Object,
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_AdvanceHeight](./get_advanceheight/)() const | Gibt den Vorschubhöhenwert zurück. |
+| [get_AdvanceHeight](./get_advanceheight/)() const | Gibt den Vorschub-Höhenwert zurück. |
 | [get_TopSideBearing](./get_topsidebearing/)() const | Gibt den oberen Seitenabstandswert zurück. |
 | [LongVerMetric](./longvermetric/)() |  |
 ## Siehe auch

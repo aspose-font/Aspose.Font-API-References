@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::Task::Cancel метод"
 linktitle: "Отмена"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Task::Cancel метод. Помечает задачу как отменённую и завершает её в C++."
+description: "System::Threading::Tasks::Task::Cancel метод. Отмечает задачу как отменённую и завершает задачу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading.tasks/task/cancel/

@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::idx_set(int index, T value) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, an dem das Element gesetzt wird. |
-| Wert | T | Wert, der an der angegebenen Position gesetzt werden soll. |
+| index | int | [Index](../../../system/index/) zum Setzen des Elements an. |
+| Wert | T | Wert, der an die angegebene Position gesetzt werden soll. |
 
 ## Siehe auch
 

@@ -4,7 +4,7 @@ linktitle: "MakeYieldEnumerator"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::MakeYieldEnumerator. Crea un IEnumerator da una funzione yield in C++."
 type: docs
-weight: 25500
+weight: 27500
 url: /it/cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method
@@ -23,11 +23,11 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerator<T>> System::Mak
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\\<T\\>\\& | La funzione yield da eseguire |
+| fnc | const Details::YieldFunction\<T\>\& | La funzione yield da eseguire |
 
 ### ReturnValue
 
-Puntatore condiviso a IEnumerator
+Puntatore condiviso all'IEnumerator
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/transitiontime/get_dayofweek/
 ## TransitionTime::get_DayOfWeek method
 
 
-Restituisce il valore che rappresenta il giorno della settimana in cui avviene il cambio di orario.
+Restituisce il valore che rappresenta il giorno della settimana in cui si verifica il cambio di orario.
 
 ```cpp
 DayOfWeek System::TimeZoneInfo::TransitionTime::get_DayOfWeek() const

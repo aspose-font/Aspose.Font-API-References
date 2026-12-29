@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlCharacterData::set_Data"
+title: "System::Xml::XmlCharacterData::set_Data metodo"
 linktitle: "set_Data"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlCharacterData::set_Data. Imposta i dati del nodo in C++."
+description: "System::Xml::XmlCharacterData::set_Data metodo. Imposta i dati del nodo in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml/xmlcharacterdata/set_data/

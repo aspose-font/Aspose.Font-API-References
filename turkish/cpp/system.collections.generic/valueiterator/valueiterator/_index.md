@@ -1,7 +1,7 @@
 ---
 title: "System::Collections::Generic::ValueIterator::ValueIterator yapıcı"
 linktitle: "ValueIterator"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::Generic::ValueIterator::ValueIterator yapıcı. C++'da yapıcı."
 type: docs
 weight: 100
@@ -19,8 +19,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | Tutmak için yineleyici. |
-| end | const typename Dict::map_t::const_iterator\& | Konteynerin sonundaki yineleyici. |
+| yineleyici | const typename Dict::map_t::const_iterator\& | Tutmak için yineleyici. |
+| end | const typename Dict::map_t::const_iterator\& | Konteynerin sonuna olan yineleyici. |
 
 ## Ayrıca Bakınız
 
@@ -39,8 +39,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | Tutmak için yineleyici. |
-| end | typename Dict::map_t::const_iterator\&& | Konteynerin sonundaki yineleyici. |
+| yineleyici | typename Dict::map_t::const_iterator\&& | Tutmak için yineleyici. |
+| end | typename Dict::map_t::const_iterator\&& | Konteynerin sonuna olan yineleyici. |
 
 ## Ayrıca Bakınız
 
@@ -50,7 +50,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 ## ValueIterator::ValueIterator(ValueIterator\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &&other) noexcept
@@ -59,11 +59,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | ValueIterator\&& | Veri taşımak için yineleyici. |
+| diğer | ValueIterator\&& | Veriyi taşımak için yineleyici. |
 
 ## Ayrıca Bakınız
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Port method"
+title: "System::Net::Cookie::set_Port метод"
 linktitle: "set_Port"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::set_Port method. Устанавливает значение атрибута ''Port'' в C++."
+description: "System::Net::Cookie::set_Port метод. Устанавливает значение атрибута ''Port'' в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.net/cookie/set_port/
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Port(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

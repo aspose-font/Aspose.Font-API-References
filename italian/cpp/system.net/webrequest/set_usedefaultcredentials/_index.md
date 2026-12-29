@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_UseDefaultCredentials metodo"
+title: "Metodo System::Net::WebRequest::set_UseDefaultCredentials"
 linktitle: "set_UseDefaultCredentials"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::set_UseDefaultCredentials metodo. Imposta un valore che indica se la proprietà ''Credential'' è uguale alla proprietà ''DefaultCredentials'' in C++."
+description: "Metodo System::Net::WebRequest::set_UseDefaultCredentials. Imposta un valore che indica se la proprietà ''Credential'' è uguale alla proprietà ''DefaultCredentials'' in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.net/webrequest/set_usedefaultcredentials/

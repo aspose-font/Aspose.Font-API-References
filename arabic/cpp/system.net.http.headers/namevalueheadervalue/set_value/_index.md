@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::NameValueHeaderValue::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::NameValueHeaderValue::set_Value. تعيين قيمة للكائن الحالي في C++."
+description: "طريقة System::Net::Http::Headers::NameValueHeaderValue::set_Value. تعيين قيمة للنسخة الحالية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/namevalueheadervalue/set_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/namevalueheadervalue/set_value/
 ## NameValueHeaderValue::set_Value method
 
 
-يضبط قيمة الكائن الحالي.
+تعيين قيمة للنسخة الحالية.
 
 ```cpp
 void System::Net::Http::Headers::NameValueHeaderValue::set_Value(String value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::NameValueHeaderValue::set_Value(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
 title: "System::SmartPtrInfo::operator< yöntemi"
 linktitle: "operator<"
-second_title: "Aspose.Font için C++"
-description: "System::SmartPtrInfo::operator< metodu. C++'ta iki bilgi nesnesi tarafından referans verilen işaretçilerin değerlerini daha az karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::SmartPtrInfo::operator< yöntemi. C++'de iki bilgi nesnesi tarafından referans verilen işaretçilerin değerlerini < operatörüyle karşılaştırır."
 type: docs
 weight: 800
 url: /tr/cpp/system/smartptrinfo/operator_/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/smartptrinfo/operator_/
 ## SmartPtrInfo::operator< method
 
 
-İki info nesnesi tarafından referans verilen işaretçilerin değerlerini < operatörüyle karşılaştırır.
+İki info nesnesi tarafından referans verilen işaretçilerin değerlerini less karşılaştırır.
 
 ```cpp
 bool System::SmartPtrInfo::operator<(const SmartPtrInfo &other) const
@@ -23,11 +23,10 @@ bool System::SmartPtrInfo::operator<(const SmartPtrInfo &other) const
 
 ### ReturnValue
 
-Geçerli bilgi nesnesi tarafından referans verilen işaretçinin değeri diğerinin değerinden önce geliyorsa doğru, aksi takdirde yanlış..
+Geçerli bilgi nesnesi tarafından referans verilen işaretçi değeri diğerinin değerinden önce geliyorsa doğru, aksi takdirde yanlıştır.
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtrInfo](../)
 * Class [SmartPtrInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebresponse/getresponseheader/
 ## HttpWebResponse::GetResponseHeader method
 
 
-Gibt den entsprechenden Wert für den angegebenen Header-Namen zurück.
+Gibt den entsprechenden Wert für den angegebenen Header‑Namen zurück.
 
 ```cpp
 String System::Net::HttpWebResponse::GetResponseHeader(String headerName)

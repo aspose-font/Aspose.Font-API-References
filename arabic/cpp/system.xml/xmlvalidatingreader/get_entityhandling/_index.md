@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::get_EntityHandling"
+title: "System::Xml::XmlValidatingReader::get_EntityHandling طريقة"
 linktitle: "get_EntityHandling"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::get_EntityHandling. تُرجع قيمة تحدد كيفية تعامل القارئ مع الكيانات في C++."
+description: "System::Xml::XmlValidatingReader::get_EntityHandling طريقة. تُرجِع قيمة تحدد كيفية تعامل القارئ مع الكيانات في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_entityhandling/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlvalidatingreader/get_entityhandling/
 ## XmlValidatingReader::get_EntityHandling method
 
 
-يعيد قيمة تحدد كيفية معالجة القارئ للكيانات.
+يرجع قيمة تحدد كيفية تعامل القارئ مع الكيانات.
 
 ```cpp
 System::Xml::EntityHandling System::Xml::XmlValidatingReader::get_EntityHandling()

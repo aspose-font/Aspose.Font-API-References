@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::get_FontFamily"
+title: "Aspose::Font::IFont::get_FontFamily طريقة"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::get_FontFamily. يحصل على عائلة الخط في C++."
+description: "Aspose::Font::IFont::get_FontFamily طريقة. يحصل على عائلة الخط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/ifont/get_fontfamily/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::get_HasNoPostScriptNames method"
+title: "Aspose::Font::TtfTables::TtfPostTable::get_HasNoPostScriptNames méthode"
 linktitle: "get_HasNoPostScriptNames"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_HasNoPostScriptNames method. Indique qu’aucune information de nom PostScript n’est fournie pour les glyphes dans ce fichier de police en C++."
+description: "Aspose::Font::TtfTables::TtfPostTable::get_HasNoPostScriptNames méthode. Indique qu'aucune information de nom PostScript n'est fournie pour les glyphes dans ce fichier de police en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttftables/ttfposttable/get_hasnopostscriptnames/

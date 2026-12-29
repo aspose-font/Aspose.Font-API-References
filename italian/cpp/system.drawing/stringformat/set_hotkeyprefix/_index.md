@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::set_HotkeyPrefix metodo"
 linktitle: "set_HotkeyPrefix"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::set_HotkeyPrefix metodo. Imposta il valore che specifica come il prefisso di tasto di scelta rapida deve essere visualizzato in C++."
+description: "System::Drawing::StringFormat::set_HotkeyPrefix metodo. Imposta il valore che specifica come il prefisso hotkey deve essere visualizzato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.drawing/stringformat/set_hotkeyprefix/

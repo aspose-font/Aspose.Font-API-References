@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleType::get_Content metodo"
 linktitle: "get_Content"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSimpleType::get_Content metodo. Restituisce uno tra XmlSchemaSimpleTypeUnion, XmlSchemaSimpleTypeList o XmlSchemaSimpleTypeRestriction in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleType::get_Content metodo. Restituisce uno dei XmlSchemaSimpleTypeUnion, XmlSchemaSimpleTypeList o XmlSchemaSimpleTypeRestriction in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemasimpletype/get_content/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemasimpletype/get_content/
 ## XmlSchemaSimpleType::get_Content method
 
 
-Restituisce uno tra [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), o [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
+Restituisce uno dei [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), o [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
 
 ```cpp
 SharedPtr<XmlSchemaSimpleTypeContent> System::Xml::Schema::XmlSchemaSimpleType::get_Content()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaSimpleTypeContent> System::Xml::Schema::XmlSchemaSimpleType::
 
 ### ReturnValue
 
-Uno tra [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), o [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
+Uno dei [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), o [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
 
 ## Vedi anche
 

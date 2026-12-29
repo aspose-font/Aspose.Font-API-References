@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroupRef classe"
+title: "classe System::Xml::Schema::XmlSchemaGroupRef"
 linktitle: "XmlSchemaGroupRef"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaGroupRef classe. Rappresenta l'elemento group con attributo ref dallo XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe è utilizzata all'interno dei tipi complessi che referenziano un gruppo definito a livello di schema in C++."
+description: "classe System::Xml::Schema::XmlSchemaGroupRef. Rappresenta l'elemento group con attributo ref dallo XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe è usata all'interno di tipi complessi che fanno riferimento a un group definito a livello di schema in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.xml.schema/xmlschemagroupref/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemagroupref/
 ## XmlSchemaGroupRef class
 
 
-Rappresenta l'elemento **group** con attributo **ref** dallo XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe è utilizzata all'interno dei tipi complessi che referenziano un **group** definito a livello di **schema**.
+Rappresenta l'elemento **group** con attributo **ref** dallo XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe è usata all'interno di tipi complessi che fanno riferimento a un **group** definito a livello di **schema**.
 
 ```cpp
 class XmlSchemaGroupRef : public System::Xml::Schema::XmlSchemaParticle
@@ -20,20 +20,20 @@ class XmlSchemaGroupRef : public System::Xml::Schema::XmlSchemaParticle
 
 | Metodo | Descrizione |
 | --- | --- |
-| [get_Particle](./get_particle/)() | Restituisce una delle classi [XmlSchemaChoice](../xmlschemachoice/), [XmlSchemaAll](../xmlschemaall/) e [XmlSchemaSequence](../xmlschemasequence/), che contiene l'interpretazione post-compilazione del valore **Particle**. |
-| [get_RefName](./get_refname/)() | Restituisce il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato). |
-| [set_RefName](./set_refname/)(const SharedPtr\<XmlQualifiedName\>\&) | Imposta il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato). |
+| [get_Particle](./get_particle/)() | Restituisce una delle classi [XmlSchemaChoice](../xmlschemachoice/), [XmlSchemaAll](../xmlschemaall/) o [XmlSchemaSequence](../xmlschemasequence/), che contiene l'interpretazione post-compilazione del valore **Particle**. |
+| [get_RefName](./get_refname/)() | Restituisce il nome di un group definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato). |
+| [set_RefName](./set_refname/)(const SharedPtr\<XmlQualifiedName\>\&) | Imposta il nome di un group definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato). |
 | [XmlSchemaGroupRef](./xmlschemagroupref/)() | Inizializza una nuova istanza della classe [XmlSchemaGroupRef](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

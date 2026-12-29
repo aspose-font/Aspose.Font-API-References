@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::get_Count метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::get_Count метод. Информация RTTI в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::get_Count метод. RTTI информация в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/get_count/

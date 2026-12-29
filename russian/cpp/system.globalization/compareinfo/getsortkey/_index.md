@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::GetSortKey метод"
+title: "System::Globalization::CompareInfo::GetSortKey method"
 linktitle: "GetSortKey"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo::GetSortKey метод. Получает объект SortKey для указанной строки в C++."
+description: "System::Globalization::CompareInfo::GetSortKey method. Получает объект SortKey для указанной строки в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/compareinfo/getsortkey/
@@ -19,7 +19,7 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Входная строка. |
+| value | const String\& | Входная строка. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Входная строка. |
-| опции | CompareOptions | Параметры сравнения. |
+| value | const String\& | Входная строка. |
+| options | CompareOptions | Параметры сравнения. |
 
 ### ReturnValue
 

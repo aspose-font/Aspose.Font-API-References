@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Web::HttpResponse::Clear"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Web::HttpResponse::Clear. غير مُنفّذة في C++."
 type: docs

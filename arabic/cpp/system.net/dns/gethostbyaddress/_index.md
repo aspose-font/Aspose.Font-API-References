@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Dns::GetHostByAddress"
 linktitle: "GetHostByAddress"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Dns::GetHostByAddress. تُنشئ مثيلًا جديدًا من الفئة IPHostEntry‑class باستخدام تمثيل السلسلة المحدد لعنوان IP في C++."
+description: "طريقة System::Net::Dns::GetHostByAddress. تنشئ مثيلًا جديدًا من الفئة IPHostEntry-class باستخدام تمثيل السلسلة المحدد لعنوان IP في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/dns/gethostbyaddress/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/dns/gethostbyaddress/
 ## Dns::GetHostByAddress(String) method
 
 
-ينشئ نسخة جديدة من IPHostEntry-class باستخدام تمثيل السلسلة المحدد لعنوان IP.
+ينشئ نسخة جديدة من فئة IPHostEntry باستخدام تمثيل السلسلة المحدد لعنوان IP.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String address)
@@ -19,11 +19,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | String | تمثيل السلسلة لعنوان IP. |
+| address | سلسلة | تمثيل السلسلة لعنوان IP. |
 
 ### ReturnValue
 
-كائن جديد تم إنشاؤه من فئة IPHostEntry-class.
+مثيل جديد من فئة IPHostEntry.
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String 
 ## Dns::GetHostByAddress(System::SharedPtr\<IPAddress\>) method
 
 
-ينشئ نسخة جديدة من IPHostEntry-class باستخدام عنوان IP المحدد.
+ينشئ نسخة جديدة من فئة IPHostEntry باستخدام عنوان IP المحدد.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System::SharedPtr<IPAddress> address)
@@ -45,11 +45,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | System::SharedPtr\<IPAddress\> | عنوان IP. |
+| address | System::SharedPtr\<IPAddress\> | عنوان IP. |
 
 ### ReturnValue
 
-كائن جديد تم إنشاؤه من فئة IPHostEntry-class.
+مثيل جديد من فئة IPHostEntry.
 
 ## انظر أيضًا
 

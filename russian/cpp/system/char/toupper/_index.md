@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::ToUpper"
+title: "System::Char::ToUpper method"
 linktitle: "ToUpper"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::ToUpper. Преобразует указанный символ в верхний регистр в C++."
+description: "System::Char::ToUpper method. Преобразует указанный символ в верхний регистр в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system/char/toupper/

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/getexpectedattributes/
 ## XmlSchemaValidator::GetExpectedAttributes method
 
 
-Gibt die erwarteten Attribute für den aktuellen Elementkontext zurück.
+Gibt die erwarteten Attribute für den aktuellen Element‑Kontext zurück.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlSchemaAttribute>> System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlSchemaAttribute>> System::Xml::Schema::XmlSchemaValidator:
 
 ### ReturnValue
 
-Ein Array von [XmlSchemaAttribute](../../xmlschemaattribute/) Objekten oder ein leeres Array, wenn keine erwarteten Attribute vorhanden sind.
+Ein Array von [XmlSchemaAttribute](../../xmlschemaattribute/) Objekten oder ein leeres Array, falls keine erwarteten Attribute vorhanden sind.
 
 ## Siehe auch
 

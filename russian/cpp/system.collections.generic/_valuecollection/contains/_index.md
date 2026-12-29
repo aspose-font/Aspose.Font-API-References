@@ -19,11 +19,11 @@ bool System::Collections::Generic::_ValueCollection<Dict>::Contains(const TValue
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const TValue\& | Элемент для поиска. |
+| item | const TValue\& | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

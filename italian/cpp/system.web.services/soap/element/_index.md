@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element classe"
-linktitle: "Element"
+linktitle: "Elemento"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Soap::Element classe. Contiene i nomi degli elementi SOAP in C++."
 type: docs

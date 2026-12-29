@@ -2,15 +2,15 @@
 title: "System::Text::StringBuilder::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::ToString метод. Получает строку, в данный момент содержащуюся в builder в C++."
+description: "System::Text::StringBuilder::ToString метод. Получает строку, в данный момент содержащуюся в построителе в C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ru/cpp/system.text/stringbuilder/tostring/
 ---
 ## StringBuilder::ToString() const method
 
 
-Получает строку, содержащуюся в построителе.
+Получает строку, текущо содержащуюся в построителе.
 
 ```cpp
 String System::Text::StringBuilder::ToString() const override
@@ -30,7 +30,7 @@ String System::Text::StringBuilder::ToString() const override
 ## StringBuilder::ToString(int, int) const method
 
 
-Получает подстроку, содержащуюся в построителе.
+Получает подстроку, текущо содержащуюся в построителе.
 
 ```cpp
 String System::Text::StringBuilder::ToString(int startIndex, int length) const

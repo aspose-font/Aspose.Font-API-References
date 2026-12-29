@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::PropertyItem::get_Id metodo"
+title: "Metodo System::Drawing::Imaging::PropertyItem::get_Id"
 linktitle: "get_Id"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::PropertyItem::get_Id metodo. Restituisce l'ID della proprietà rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Imaging::PropertyItem::get_Id. Restituisce l'ID della proprietà rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.imaging/propertyitem/get_id/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::ChangeExtension méthode"
+title: "System::IO::Path::ChangeExtension method"
 linktitle: "ChangeExtension"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Path::ChangeExtension méthode. Modifie l'extension dans le chemin de fichier spécifié en C++."
+description: "System::IO::Path::ChangeExtension method. Modifie l'extension dans le chemin de fichier spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/path/changeextension/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/path/changeextension/
 ## Path::ChangeExtension method
 
 
-Modifie l'extension du chemin de fichier spécifié.
+Modifie l'extension dans le chemin de fichier spécifié.
 
 ```cpp
 static String System::IO::Path::ChangeExtension(const String &path, const String &extension)
@@ -20,7 +20,7 @@ static String System::IO::Path::ChangeExtension(const String &path, const String
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Un chemin de fichier |
-| extension | const String\& | L'extension à remplacer celle de **path** |
+| extension | const String\& | L'extension pour remplacer celle de **path** |
 
 ### ReturnValue
 

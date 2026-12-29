@@ -10,7 +10,7 @@ url: /it/cpp/system/smartptr/get_mode/
 ## SmartPtr::get_Mode method
 
 
-Ottiene la modalità del puntatore.
+Restituisce la modalità del puntatore.
 
 ```cpp
 SmartPtrMode System::SmartPtr<T>::get_Mode() const

@@ -10,7 +10,7 @@ url: /de/cpp/system/iasyncresult/get_iscompleted/
 ## IAsyncResult::get_IsCompleted method
 
 
-Gibt einen Wert zurück, der angibt, ob der asynchrone Vorgang abgeschlossen ist.
+Gibt einen Wert zurück, der angibt, ob die asynchrone Operation abgeschlossen ist.
 
 ```cpp
 virtual bool System::IAsyncResult::get_IsCompleted()=0
@@ -19,7 +19,7 @@ virtual bool System::IAsyncResult::get_IsCompleted()=0
 
 ### ReturnValue
 
-True, wenn der asynchrone Vorgang abgeschlossen ist, sonst - false
+Wahr, wenn der asynchrone Vorgang abgeschlossen ist, andernfalls - false
 
 ## Siehe auch
 

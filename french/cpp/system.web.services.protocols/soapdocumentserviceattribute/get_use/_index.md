@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use method"
+title: "Méthode System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use"
 linktitle: "get_Use"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use method. Obtient le format des paramètres en C++."
+description: "Méthode System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use. Obtient le format des paramètres en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_use/

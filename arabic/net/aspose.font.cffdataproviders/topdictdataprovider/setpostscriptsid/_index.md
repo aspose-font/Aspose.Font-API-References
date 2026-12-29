@@ -18,7 +18,7 @@ public void SetPostScriptSid(int sid)
 | --- | --- | --- |
 | sid | Int32 | قيمة SID جديدة لحقل PostScript (المعامل) |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

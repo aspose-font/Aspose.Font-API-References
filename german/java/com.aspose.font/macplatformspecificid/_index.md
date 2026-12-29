@@ -1,9 +1,9 @@
 ---
 title: "MacPlatformSpecificId"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Macintosh-Plattform PlatformSpecificId‑Aufzählung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die PlatformSpecificId-Aufzählung der Macintosh-Plattform dar."
 type: docs
-weight: 140
+weight: 151
 url: /de/java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum MacPlatformSpecificId extends Enum<MacPlatformSpecificId>
 ```
 
-Stellt die Macintosh-Plattform PlatformSpecificId‑Aufzählung dar.
+Stellt die PlatformSpecificId-Aufzählung der Macintosh-Plattform dar.
 ## Felder
 
 | Feld | Beschreibung |
@@ -37,19 +37,19 @@ Stellt die Macintosh-Plattform PlatformSpecificId‑Aufzählung dar.
 | [Mongolian](#Mongolian) | Mongolischer plattformspezifischer Wert. |
 | [Oriya](#Oriya) | Oriya plattformspezifischer Wert. |
 | [RSymbol](#RSymbol) | RSymbol plattformspezifischer Wert. |
-| [Roman](#Roman) | Römischer plattformspezifischer Wert. |
+| [Roman](#Roman) | Roman plattformspezifischer Wert. |
 | [Russian](#Russian) | Russischer plattformspezifischer Wert. |
 | [Simplified_Chinese](#Simplified-Chinese) | Vereinfachtes Chinesisch plattformspezifischer Wert. |
 | [Sindhi](#Sindhi) | Sindhi plattformspezifischer Wert. |
-| [Sinhalese](#Sinhalese) | Singhalesischer plattformspezifischer Wert. |
-| [Slavic](#Slavic) | Slawischer plattformspezifischer Wert. |
-| [Tamil](#Tamil) | Tamilischer plattformspezifischer Wert. |
+| [Sinhalese](#Sinhalese) | Singhalesisch plattformspezifischer Wert. |
+| [Slavic](#Slavic) | Slawisch plattformspezifischer Wert. |
+| [Tamil](#Tamil) | Tamilisch plattformspezifischer Wert. |
 | [Telugu](#Telugu) | Telugu plattformspezifischer Wert. |
-| [Thai](#Thai) | Thailändischer plattformspezifischer Wert. |
-| [Tibetan](#Tibetan) | Tibetischer plattformspezifischer Wert. |
-| [Traditional_Chinese](#Traditional-Chinese) | Traditioneller chinesischer plattformspezifischer Wert. |
-| [Uninterpreted](#Uninterpreted) | Nicht interpretierter plattformspezifischer Wert. |
-| [Vietnamese](#Vietnamese) | Vietnamesischer plattformspezifischer Wert. |
+| [Thai](#Thai) | Thailändisch plattformspezifischer Wert. |
+| [Tibetan](#Tibetan) | Tibetisch plattformspezifischer Wert. |
+| [Traditional_Chinese](#Traditional-Chinese) | Traditionelles Chinesisch plattformspezifischer Wert. |
+| [Uninterpreted](#Uninterpreted) | Nicht interpretiert plattformspezifischer Wert. |
+| [Vietnamese](#Vietnamese) | Vietnamesisch plattformspezifischer Wert. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -237,7 +237,7 @@ public static final MacPlatformSpecificId Roman
 ```
 
 
-Römischer plattformspezifischer Wert.
+Roman plattformspezifischer Wert.
 
 ### Russian {#Russian}
 ```
@@ -269,7 +269,7 @@ public static final MacPlatformSpecificId Sinhalese
 ```
 
 
-Singhalesischer plattformspezifischer Wert.
+Singhalesisch plattformspezifischer Wert.
 
 ### Slavic {#Slavic}
 ```
@@ -277,7 +277,7 @@ public static final MacPlatformSpecificId Slavic
 ```
 
 
-Slawischer plattformspezifischer Wert.
+Slawisch plattformspezifischer Wert.
 
 ### Tamil {#Tamil}
 ```
@@ -285,7 +285,7 @@ public static final MacPlatformSpecificId Tamil
 ```
 
 
-Tamilischer plattformspezifischer Wert.
+Tamilisch plattformspezifischer Wert.
 
 ### Telugu {#Telugu}
 ```
@@ -301,7 +301,7 @@ public static final MacPlatformSpecificId Thai
 ```
 
 
-Thailändischer plattformspezifischer Wert.
+Thailändisch plattformspezifischer Wert.
 
 ### Tibetan {#Tibetan}
 ```
@@ -309,7 +309,7 @@ public static final MacPlatformSpecificId Tibetan
 ```
 
 
-Tibetischer plattformspezifischer Wert.
+Tibetisch plattformspezifischer Wert.
 
 ### Traditional_Chinese {#Traditional-Chinese}
 ```
@@ -317,7 +317,7 @@ public static final MacPlatformSpecificId Traditional_Chinese
 ```
 
 
-Traditioneller chinesischer plattformspezifischer Wert.
+Traditionelles Chinesisch plattformspezifischer Wert.
 
 ### Uninterpreted {#Uninterpreted}
 ```
@@ -325,7 +325,7 @@ public static final MacPlatformSpecificId Uninterpreted
 ```
 
 
-Nicht interpretierter plattformspezifischer Wert.
+Nicht interpretiert plattformspezifischer Wert.
 
 ### Vietnamese {#Vietnamese}
 ```
@@ -333,7 +333,7 @@ public static final MacPlatformSpecificId Vietnamese
 ```
 
 
-Vietnamesischer plattformspezifischer Wert.
+Vietnamesisch plattformspezifischer Wert.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

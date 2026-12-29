@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/webservicebindingattribute/get_name/
 ## WebServiceBindingAttribute::get_Name method
 
 
-Restituisce il nome del binding.
+Ottiene il nome del binding.
 
 ```cpp
 String System::Web::Services::WebServiceBindingAttribute::get_Name()

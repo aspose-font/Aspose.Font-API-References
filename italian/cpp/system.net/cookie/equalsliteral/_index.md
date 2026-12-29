@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::EqualsLiteral field"
+title: "System::Net::Cookie::EqualsLiteral campo"
 linktitle: "EqualsLiteral"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::EqualsLiteral field. Il separatore usato per separare il nome e il valore di un attributo in C++."
+description: "System::Net::Cookie::EqualsLiteral campo. Il separatore usato per separare il nome e il valore di un attributo in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system.net/cookie/equalsliteral/

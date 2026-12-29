@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightGreen Methode"
 linktitle: "get_LightGreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightGreen Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF90EE90 in C++ ist."
+description: "System::Drawing::Brushes::get_LightGreen Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF90EE90 ist, in C++."
 type: docs
 weight: 6900
 url: /de/cpp/system.drawing/brushes/get_lightgreen/

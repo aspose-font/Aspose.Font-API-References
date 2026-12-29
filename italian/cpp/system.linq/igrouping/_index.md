@@ -1,5 +1,5 @@
 ---
-title: "classe System::Linq::IGrouping"
+title: "Classe System::Linq::IGrouping"
 linktitle: "IGrouping"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare la classe System::Linq::IGrouping in C++."

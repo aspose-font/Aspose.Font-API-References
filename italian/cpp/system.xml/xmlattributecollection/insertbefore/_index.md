@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::InsertBefore method"
+title: "System::Xml::XmlAttributeCollection::InsertBefore metodo"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttributeCollection::InsertBefore method. Inserisce l'attributo specificato immediatamente prima dell'attributo di riferimento specificato in C++."
+description: "System::Xml::XmlAttributeCollection::InsertBefore metodo. Inserisce l'attributo specificato immediatamente prima dell'attributo di riferimento specificato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlattributecollection/insertbefore/
@@ -20,11 +20,11 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertBefore(const 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | newNode | const SharedPtr\<XmlAttribute\>\& | L'attributo da inserire. |
-| refNode | const SharedPtr\<XmlAttribute\>\& | L'attributo di riferimento. **newNode** è posizionato prima di **refNode**. |
+| refNode | const SharedPtr\<XmlAttribute\>\& | L'attributo di riferimento. **newNode** è posizionato prima del **refNode**. |
 
 ### ReturnValue
 
-Il [XmlAttribute](../../xmlattribute/) da inserire nella raccolta.
+Il [XmlAttribute](../../xmlattribute/) da inserire nella collezione.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId"
 linktitle: "get_AchVendId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId طريقة. يحصل على قيمة AchVendId في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId. يحصل على قيمة AchVendId في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_achvendid/

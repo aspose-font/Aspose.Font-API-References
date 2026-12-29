@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlSecureResolver::set_Credentials"
+title: "System::Xml::XmlSecureResolver::set_Credentials méthode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlSecureResolver::set_Credentials. Définit les informations d’identification utilisées pour authentifier les requêtes Web en C++."
+description: "System::Xml::XmlSecureResolver::set_Credentials méthode. Définit les informations d’identification utilisées pour authentifier les requêtes Web en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlsecureresolver/set_credentials/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlsecureresolver/set_credentials/
 ## XmlSecureResolver::set_Credentials method
 
 
-Définit les informations d’identification utilisées pour authentifier les requêtes web.
+Définit les informations d'identification utilisées pour authentifier les requêtes web.
 
 ```cpp
 void System::Xml::XmlSecureResolver::set_Credentials(SharedPtr<Net::ICredentials> value) override

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Invert طريقة"
-linktitle: "عكس"
+title: "طريقة System::Drawing::Drawing2D::Matrix::Invert"
+linktitle: "Invert"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Matrix::Invert طريقة. يعكس المصفوفة التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::Matrix::Invert. تعكس المصفوفة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing.drawing2d/matrix/invert/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/invert/
 ## Matrix::Invert method
 
 
-يعكس المصفوفة الممثلة بواسطة الكائن الحالي.
+يعكس المصفوفة التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Invert()

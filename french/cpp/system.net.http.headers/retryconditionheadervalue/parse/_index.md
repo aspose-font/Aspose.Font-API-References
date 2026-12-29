@@ -19,7 +19,7 @@ static System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [RangeHeaderValue](../../rangeheadervalue/).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

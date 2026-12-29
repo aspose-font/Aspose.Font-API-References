@@ -16,10 +16,10 @@ public void Shift(double dx, double dy)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dx | Double | dx 的值。 |
-| dy | Double | dy 的值。 |
+| dx | 双精度 | dx 的值. |
+| dy | 双精度 | dy 的值. |
 
-### 另见
+### 另请参阅
 
 * class [ClosePath](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

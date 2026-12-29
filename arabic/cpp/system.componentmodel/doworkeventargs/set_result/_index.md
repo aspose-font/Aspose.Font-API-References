@@ -2,7 +2,7 @@
 title: "System::ComponentModel::DoWorkEventArgs::set_Result method"
 linktitle: "set_Result"
 second_title: "Aspose.Font لـ C++"
-description: "System::ComponentModel::DoWorkEventArgs::set_Result method. يضبط خاصية Result؛ غير مُنفّذة في C++."
+description: "System::ComponentModel::DoWorkEventArgs::set_Result method. يضبط خاصية Result؛ غير مُنفّذ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.componentmodel/doworkeventargs/set_result/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/doworkeventargs/set_result/
 ## DoWorkEventArgs::set_Result method
 
 
-يضبط خاصية Result؛ غير مُنفَّذة.
+يضبط خاصية Result؛ غير مُنفّذة.
 
 ```cpp
 void System::ComponentModel::DoWorkEventArgs::set_Result(const SharedPtr<System::Object> &)

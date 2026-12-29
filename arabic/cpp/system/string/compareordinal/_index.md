@@ -1,16 +1,16 @@
 ---
-title: "System::String::CompareOrdinal طريقة"
+title: "طريقة System::String::CompareOrdinal"
 linktitle: "CompareOrdinal"
 second_title: "Aspose.Font لـ C++"
-description: "System::String::CompareOrdinal طريقة. يقارن بين سلسلتين باستخدام وضع الترتيب (أقل-مساوي-أكبر) في C++."
+description: "طريقة System::String::CompareOrdinal. يقارن بين سلسلتين باستخدام وضع الترتيب (أقل-مساوي-أكبر) في C++."
 type: docs
-weight: 6300
+weight: 6400
 url: /ar/cpp/system/string/compareordinal/
 ---
 ## String::CompareOrdinal(const String\&, const String\&) method
 
 
-Less-equal-greater-يقارن سلسلتين باستخدام وضع ترتيبي.
+يقارن أقل-يساوي-أكبر بين سلسلتين باستخدام الوضع الترتيبي.
 
 ```cpp
 static int System::String::CompareOrdinal(const String &strA, const String &strB)
@@ -24,18 +24,17 @@ static int System::String::CompareOrdinal(const String &strA, const String &strB
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::CompareOrdinal(const String\&, int, const String\&, int, int) method
 
 
-Less-equal-greater-يقارن سلسلتين باستخدام وضع ترتيبي.
+يقارن أقل-يساوي-أكبر بين سلسلتين باستخدام الوضع الترتيبي.
 
 ```cpp
 static int System::String::CompareOrdinal(const String &strA, int indexA, const String &strB, int indexB, int length)
@@ -48,15 +47,14 @@ static int System::String::CompareOrdinal(const String &strA, int indexA, const 
 | indexA | int | بداية الجزء الفرعي الأول من السلسلة. |
 | strB | const String\& | السلسلة الثانية للمقارنة. |
 | indexB | int | بداية الجزء الفرعي الثاني من السلسلة. |
-| الطول | int | عدد الأحرف للمقارنة. |
+| الطول | int | عدد الأحرف التي سيتم مقارنتها. |
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

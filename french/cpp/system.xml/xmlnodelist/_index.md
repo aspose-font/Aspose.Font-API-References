@@ -22,9 +22,9 @@ class XmlNodeList : public System::Collections::Generic::IEnumerable<SharedPtr<S
 | Méthode | Description |
 | --- | --- |
 | virtual [get_Count](./get_count/)() | Renvoie le nombre de nœuds dans le [XmlNodeList](./). |
-| virtual [GetEnumerator](./getenumerator/)() | Fournit un support pour l'itération sur la collection de nœuds du [XmlNodeList](./). |
-| virtual [idx_get](./idx_get/)(int32_t) | Renvoie un nœud à l'index indiqué. |
-| virtual [Item](./item/)(int32_t) | Récupère un nœud à l'index indiqué. |
+| virtual [GetEnumerator](./getenumerator/)() | Fournit un support pour l'itération sur la collection de nœuds dans le [XmlNodeList](./). |
+| virtual [idx_get](./idx_get/)(int32_t) | Renvoie un nœud à l'index donné. |
+| virtual [Item](./item/)(int32_t) | Récupère un nœud à l'index donné. |
 ## Typedefs
 
 | Typedef | Description |

@@ -19,7 +19,7 @@ void System::IO::FileInfo::MoveTo(const String &destFileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| destFileName | const String\& | Имя целевого файла |
+| destFileName | const String\& | Имя файла назначения |
 
 ## См. также
 

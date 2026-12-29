@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::FillClosedCurve метод"
 linktitle: "FillClosedCurve"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::FillClosedCurve метод. Рисует замкнутый сплайн, используя указанную кисть в C++."
+description: "System::Drawing::Graphics::FillClosedCurve метод. Рисует закрытый сплайн, используя указанную brush в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.drawing/graphics/fillclosedcurve/
@@ -19,10 +19,10 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| кисть | const SharedPtr\<Brush\>\& | Кисть, используемая при рисовании сплайна |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
+| brush | const SharedPtr\<Brush\>\& | Кисть для использования при рисовании сплайна |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
 | fillmode | Drawing2D::FillMode | IGNORED |
-| tension | float | Значение, определяющее натяжение сплайна |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 
 ## См. также
 
@@ -46,10 +46,10 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| кисть | const SharedPtr\<Brush\>\& | Кисть, используемая при рисовании сплайна |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
+| brush | const SharedPtr\<Brush\>\& | Кисть для использования при рисовании сплайна |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
 | fillmode | Drawing2D::FillMode | IGNORED |
-| tension | float | Значение, определяющее натяжение сплайна |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 
 ## См. также
 

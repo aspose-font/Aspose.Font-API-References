@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode méthode"
+title: "Méthode System::Net::Http::Headers::NameValueHeaderValue::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::Http::Headers::NameValueHeaderValue::GetHashCode. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
@@ -48,7 +48,6 @@ Un code de hachage de tous les éléments de la collection.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

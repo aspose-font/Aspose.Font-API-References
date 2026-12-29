@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::DecoderExceptionFallback::CreateFallbackBuffer"
+title: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer طريقة"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::DecoderExceptionFallback::CreateFallbackBuffer. تنشئ مخزن احتياطي في C++."
+description: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer طريقة. ينشئ مخزن احتياطي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/decoderexceptionfallback/createfallbackbuffer/

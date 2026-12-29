@@ -2,7 +2,7 @@
 title: "طريقة System::Reflection::ConstructorInfo::get_DeclaringType"
 linktitle: "get_DeclaringType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::ConstructorInfo::get_DeclaringType. تحصل على الفئة التي تُعلن هذا العضو. غير مُنفَّذ في C++."
+description: "طريقة System::Reflection::ConstructorInfo::get_DeclaringType. يحصل على الفئة التي تعلن هذا العضو. غير مُنفَّذ في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.reflection/constructorinfo/get_declaringtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/constructorinfo/get_declaringtype/
 ## ConstructorInfo::get_DeclaringType method
 
 
-يحصل على الفئة التي تُعلن هذا العضو. غير مُنفَّذ.
+يحصل على الفئة التي تعلن هذا العضو. غير مُنفّذ.
 
 ```cpp
 TypeInfo System::Reflection::ConstructorInfo::get_DeclaringType()

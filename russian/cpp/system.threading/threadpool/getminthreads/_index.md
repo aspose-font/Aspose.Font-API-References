@@ -2,7 +2,7 @@
 title: "System::Threading::ThreadPool::GetMinThreads метод"
 linktitle: "GetMinThreads"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ThreadPool::GetMinThreads метод. Возвращает минимальное количество потоков, создаваемых пулом в C++."
+description: "System::Threading::ThreadPool::GetMinThreads метод. Получает минимальное количество потоков, создаваемых пулом, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading/threadpool/getminthreads/

@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Mutex class"
+title: "System::Threading::Mutex classe"
 linktitle: "Mutex"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Mutex class. Implementazione del mutex. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Threading::Mutex classe. Implementazione del mutex. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 900
+weight: 1200
 url: /it/cpp/system.threading/mutex/
 ---
 ## Mutex class

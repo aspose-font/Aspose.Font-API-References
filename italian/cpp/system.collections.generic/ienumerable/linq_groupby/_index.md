@@ -4,7 +4,7 @@ linktitle: "LINQ_GroupBy"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo LINQ_GroupBy della classe System::Collections::Generic::IEnumerable in C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /it/cpp/system.collections.generic/ienumerable/linq_groupby/
 ---
 ## IEnumerable::LINQ_GroupBy(System::Func\<Source, Key\>) method
@@ -55,7 +55,7 @@ template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::L
 
 | Parametro | Descrizione |
 | --- | --- |
-| Chiave | Il tipo della chiave restituita da keyPredicate |
+| Key | Il tipo della chiave restituita da keyPredicate |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -86,13 +86,13 @@ template<typename Key,typename Element> System::SharedPtr<IEnumerable<System::Sh
 
 | Parametro | Descrizione |
 | --- | --- |
-| Chiave | Il tipo della chiave restituita da keyPredicate |
-| Element | Il tipo dell'elemento restituito da elementSelector |
+| Key | Il tipo della chiave restituita da keyPredicate |
+| Elemento | Il tipo dell'elemento restituito da elementSelector |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | keyPredicate | System::Func\<T, Key\> | Una funzione per estrarre la chiave per ogni elemento. |
-| elementSelector | System::Func\<T, Element\> | Una funzione per estrarre il valore chiave per ogni elemento. |
+| elementSelector | System::Func\<T, Element\> | Una funzione per estrarre la chiave del valore per ogni elemento. |
 
 ### ReturnValue
 

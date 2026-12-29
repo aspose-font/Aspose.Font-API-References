@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::set_Context Methode"
+title: "System::Security::Cryptography::Xml::Transform::set_Context-Methode"
 linktitle: "set_Context"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode set_Context der Klasse System::Security::Cryptography::Xml::Transform in C++ verwendet."
+description: "Wie man die set_Context-Methode der Klasse System::Security::Cryptography::Xml::Transform in C++ verwendet."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography.xml/transform/set_context/

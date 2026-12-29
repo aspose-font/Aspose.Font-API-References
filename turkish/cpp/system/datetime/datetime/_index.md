@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::DateTime yapıcı"
 linktitle: "DateTime"
-second_title: "Aspose.Font için C++"
-description: "System::DateTime::DateTime yapıcı. C++'da MinValue'ye eşit en küçük olası tarih ve saat değerini temsil eden bir örnek oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTime::DateTime yapıcı. C++'da MinValue'e eşit en küçük olası tarih ve saat değerini temsil eden bir örnek oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/datetime/datetime/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetime/datetime/
 ## DateTime::DateTime() constructor
 
 
-MinValue değerine eşit olan mümkün olan en küçük tarih ve saat değerini temsil eden bir örnek oluşturur.
+En küçük olası tarih ve saat değeri olan MinValue'ye eşit bir örnek oluşturur.
 
 ```cpp
 System::DateTime::DateTime()
@@ -33,11 +33,10 @@ System::DateTime::DateTime(const DateTime &dt)=default
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dt | const DateTime\& | Temsil edilen tarih ve saat değerini kopyalamak için bir [DateTime](../) sınıfı örneği |
+| dt | const DateTime\& | Temsil edilen tarih ve saat değerini kopyalamak için [DateTime](../) sınıfının bir örneği |
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -54,8 +53,8 @@ System::DateTime::DateTime(int year, int month, int day)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 
 ## Ayrıca Bakınız
 
@@ -75,8 +74,8 @@ System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globali
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 | takvim | const SharedPtr\<Globalization::Calendar\>\& | Belirtilen **year**, **month** ve **day** değerlerini yorumlamak için kullanılan takvim. |
 
 ## Ayrıca Bakınız
@@ -99,11 +98,11 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek **day** gününün saati. |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek **hour** saatinin dakikası. |
-| saniye | int | Oluşturulan örnek tarafından temsil edilecek **minute**'ın saniyesi. |
+| ikinci | int | Oluşturulan örnek tarafından temsil edilecek **minute** dakikasının saniyesi. |
 
 ## Ayrıca Bakınız
 
@@ -123,11 +122,11 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek **day** gününün saati. |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek **hour** saatinin dakikası. |
-| saniye | int | Oluşturulan örnek tarafından temsil edilecek **minute**'ın saniyesi. |
+| ikinci | int | Oluşturulan örnek tarafından temsil edilecek **minute** dakikasının saniyesi. |
 | takvim | const SharedPtr\<Globalization::Calendar\>\& | Belirtilen **year**, **month** ve **day** değerlerini yorumlamak için kullanılan takvim. |
 
 ## Ayrıca Bakınız
@@ -150,11 +149,11 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek **day** gününün saati. |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek **hour** saatinin dakikası. |
-| saniye | int | Oluşturulan örnek tarafından temsil edilecek **minute**'ın saniyesi. |
+| ikinci | int | Oluşturulan örnek tarafından temsil edilecek **minute** dakikasının saniyesi. |
 | tür | DateTimeKind | Sağlanan tarih ve saat parametrelerinin yerel zaman, UTC zamanı veya hiçbirini belirtip belirtmediğini gösteren değer. |
 
 ## Ayrıca Bakınız
@@ -176,12 +175,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek **day** gününün saati. |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek **hour** saatinin dakikası. |
-| saniye | int | Oluşturulan örnek tarafından temsil edilecek **minute**'ın saniyesi. |
-| milisaniye | int | Oluşturulan örnek tarafından temsil edilecek **second**'ın milisaniyesi. |
+| ikinci | int | Oluşturulan örnek tarafından temsil edilecek **minute** dakikasının saniyesi. |
+| milisaniye | int | Oluşturulan örnek tarafından temsil edilecek **second** saniyesinin milisaniyesi. |
 | tür | const SharedPtr\<Globalization::Calendar\>\& | Sağlanan tarih ve saat parametrelerinin yerel zaman, UTC zamanı veya hiçbirini belirtip belirtmediğini gösteren değer. |
 | takvim | DateTimeKind | Belirtilen **year**, **month** ve **day** değerlerini yorumlamak için kullanılan takvim. |
 
@@ -206,12 +205,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | yıl | int | Oluşturulan örnek tarafından temsil edilecek yıl. |
-| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** yılının ayı. |
-| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** ayının günü. |
+| ay | int | Oluşturulan örnek tarafından temsil edilecek **year** ayı. |
+| gün | int | Oluşturulan örnek tarafından temsil edilecek **month** gün. |
 | saat | int | Oluşturulan örnek tarafından temsil edilecek **day** gününün saati. |
 | dakika | int | Oluşturulan örnek tarafından temsil edilecek **hour** saatinin dakikası. |
-| saniye | int | Oluşturulan örnek tarafından temsil edilecek **minute**'ın saniyesi. |
-| milisaniye | int | Oluşturulan örnek tarafından temsil edilecek **second**'ın milisaniyesi. |
+| ikinci | int | Oluşturulan örnek tarafından temsil edilecek **minute** dakikasının saniyesi. |
+| milisaniye | int | Oluşturulan örnek tarafından temsil edilecek **second** saniyesinin milisaniyesi. |
 | tür | DateTimeKind | Sağlanan tarih ve saat parametrelerinin yerel zaman, UTC zamanı veya hiçbirini belirtip belirtmediğini gösteren değer. |
 
 ## Ayrıca Bakınız
@@ -223,7 +222,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int64_t, DateTimeKind, bool) constructor
 
 
-Tik sayısı olarak belirtilen bir tarih ve saat değerini temsil eden bir örnek oluşturur. DAHİL KULLANIM İÇİN.
+Bir dizi tik olarak belirtilen bir tarih ve saat değerini temsil eden bir örnek oluşturur. DAHİLİ KULLANIM İÇİN.
 
 ```cpp
 System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_local_dst)
@@ -233,8 +232,8 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_l
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | ticks | int64_t | Gregoryen takvimde 1 Ocak 0001 00:00:00.000 tarihinden itibaren geçen 100 ns aralıklarının sayısı. |
-| tür | DateTimeKind | **ticks** parametresinin yerel zaman, UTC zamanı veya hiçbirini belirtip belirtmediğini gösteren değer. |
-| is_ambiguous_local_dst | bool | Belirtilen tarih ve saat belirsizse ve birden çok UTC zamanına eşlenebiliyorsa True. |
+| tür | DateTimeKind | **ticks** parametresinin yerel zaman, UTC zamanı veya hiçbirini belirttiğini gösteren değer. |
+| is_ambiguous_local_dst | bool | Belirtilen tarih ve saat belirsizse ve birden çok UTC zamanına eşlenebiliyorsa doğru. |
 
 ## Ayrıca Bakınız
 
@@ -245,7 +244,7 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_l
 ## DateTime::DateTime(int64_t, DateTimeKind) constructor
 
 
-Tik sayısı olarak belirtilen bir tarih ve saat değerini temsil eden bir örnek oluşturur.
+Bir dizi tik olarak belirtilen bir tarih ve saat değerini temsil eden bir örnek oluşturur.
 
 ```cpp
 System::DateTime::DateTime(int64_t ticks, DateTimeKind kind=DateTimeKind::Unspecified)
@@ -255,7 +254,7 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind=DateTimeKind::Unspec
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | ticks | int64_t | Gregoryen takvimde 1 Ocak 0001 00:00:00.000 tarihinden itibaren geçen 100 ns aralıklarının sayısı. |
-| tür | DateTimeKind | **ticks** parametresinin yerel zaman, UTC zamanı veya hiçbirini belirtip belirtmediğini gösteren değer. |
+| tür | DateTimeKind | **ticks** parametresinin yerel zaman, UTC zamanı veya hiçbirini belirttiğini gösteren değer. |
 
 ## Ayrıca Bakınız
 

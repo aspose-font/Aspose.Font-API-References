@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_expires/
 ## HttpContentHeaders::set_Expires method
 
 
-Définit une valeur de l'en-tête 'Expires'.
+Définit une valeur pour l'en-tête 'Expires'.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_Expires(Nullable<DateTimeOffset> value)

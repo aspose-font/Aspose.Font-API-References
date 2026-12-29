@@ -1,8 +1,8 @@
 ---
-title: "System::String::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::String::GetHashCode-Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::String::GetHashCode Methode. Erzeugt einen Hash des enthaltenen Strings. Implementiert in ICU, stimmt nicht mit den Hashes in C# in C++ überein."
+description: "System::String::GetHashCode-Methode. Erzeugt einen Hashwert der enthaltenen Zeichenkette. Implementiert in ICU, stimmt in C++ nicht mit den Hashes in C# überein."
 type: docs
 weight: 1400
 url: /de/cpp/system/string/gethashcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/gethashcode/
 ## String::GetHashCode method
 
 
-Hasht die enthaltene Zeichenkette. Implementiert in ICU, stimmt nicht mit den Hashes in C# überein.
+Hashwert der enthaltenen Zeichenkette. Implementiert in ICU, stimmt nicht mit den Hashwerten in C# überein.
 
 ```cpp
 int System::String::GetHashCode() const

@@ -3,7 +3,7 @@ title: "FontSavingFormats"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Especifica el tipo de fuente."
 type: docs
-weight: 135
+weight: 146
 url: /es/java/com.aspose.font/fontsavingformats/
 ---
 **Inheritance:**
@@ -18,7 +18,7 @@ Especifica el tipo de fuente.
 | Campo | Descripción |
 | --- | --- |
 | [OTF](#OTF) | Fuente OpenType. |
-| [SVG](#SVG) | Formato de fuente SVG (Scalable Vector Graphics) |
+| [SVG](#SVG) | Formato de fuente SVG(Scalable Vector Graphics) |
 | [TTF](#TTF) | Formato de fuente TTF (TrueType). |
 | [WOFF](#WOFF) | WOFF (Web Open Font Format). |
 | [WOFF2](#WOFF2) | Formato de archivo WOFF 2.0 |
@@ -49,7 +49,7 @@ public static final FontSavingFormats OTF
 ```
 
 
-Fuente OpenType. El formato de fuente OpenType es una extensión del formato de fuente TrueType, añadiendo soporte para datos de fuentes PostScript.
+Fuente OpenType. El formato de fuente OpenType es una extensión del formato de fuente TrueType, añadiendo soporte para datos de fuente PostScript.
 
 ### SVG {#SVG}
 ```
@@ -57,7 +57,7 @@ public static final FontSavingFormats SVG
 ```
 
 
-Formato de fuente SVG (Scalable Vector Graphics)
+Formato de fuente SVG(Scalable Vector Graphics)
 
 ### TTF {#TTF}
 ```

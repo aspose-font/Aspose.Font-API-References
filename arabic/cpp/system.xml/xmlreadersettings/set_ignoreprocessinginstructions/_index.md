@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::set_IgnoreProcessingInstructions"
+title: "System::Xml::XmlReaderSettings::set_IgnoreProcessingInstructions طريقة"
 linktitle: "set_IgnoreProcessingInstructions"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::set_IgnoreProcessingInstructions. يحدد قيمة تشير إلى ما إذا كان يجب تجاهل تعليمات المعالجة في C++."
+description: "System::Xml::XmlReaderSettings::set_IgnoreProcessingInstructions طريقة. تُعيّن قيمة تُشير إلى ما إذا كان يجب تجاهل تعليمات المعالجة في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml/xmlreadersettings/set_ignoreprocessinginstructions/
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_IgnoreProcessingInstructions(bool value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

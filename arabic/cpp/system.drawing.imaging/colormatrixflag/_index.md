@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrixFlag تعداد"
+title: "System::Drawing::Imaging::ColorMatrixFlag enum"
 linktitle: "ColorMatrixFlag"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ColorMatrixFlag تعداد. يحدد أنواع الصور والألوان التي سيتأثر بها إعدادات تعديل اللون والدرجات الرمادية لكائن ImageAttributes في C++."
+description: "System::Drawing::Imaging::ColorMatrixFlag enum. يحدد أنواع الصور والألوان التي سيتأثر بها إعدادات تعديل اللون وتدرج الرمادي لكائن ImageAttributes في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing.imaging/colormatrixflag/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrixflag/
 ## ColorMatrixFlag enum
 
 
-يحدد أنواع الصور والألوان التي سيتأثر بها إعدادات تعديل اللون والدرجات الرمادية لكائن [ImageAttributes](../imageattributes/).
+يحدد أنواع الصور والألوان التي سيتأثر بها إعدادات تعديل اللون وتدرج الرمادي لكائن [ImageAttributes](../imageattributes/).
 
 ```cpp
 enum class ColorMatrixFlag
@@ -20,9 +20,9 @@ enum class ColorMatrixFlag
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الافتراضي | 0 | كلا اللونين وقيم الدرجات الرمادية يتم تعديلهما لونيًا. |
-| SkipGrays | 1 | قيم الدرجات الرمادية لا يتم تعديلها لونيًا. |
-| AltGrays | 2 | فقط قيم الدرجات الرمادية يتم تعديلها لونيًا. |
+| افتراضي | 0 | كلا اللونين وقيم تدرج الرمادي تم تعديلها اللون. |
+| SkipGrays | 1 | قيم تدرج الرمادي لا يتم تعديلها اللون. |
+| AltGrays | 2 | فقط قيم تدرج الرمادي يتم تعديلها اللون. |
 
 ## انظر أيضًا
 

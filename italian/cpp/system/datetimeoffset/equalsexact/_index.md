@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::EqualsExact metodo"
+title: "Metodo System::DateTimeOffset::EqualsExact"
 linktitle: "EqualsExact"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::EqualsExact metodo. Verifica se due oggetti DateTimeOffset rappresentano lo stesso istante temporale e hanno lo stesso offset in C++."
+description: "Metodo System::DateTimeOffset::EqualsExact. Verifica se due oggetti DateTimeOffset rappresentano lo stesso istante temporale e hanno lo stesso offset in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system/datetimeoffset/equalsexact/
@@ -27,7 +27,6 @@ true se l'oggetto corrente è esattamente uguale a **other**, altrimenti - false
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

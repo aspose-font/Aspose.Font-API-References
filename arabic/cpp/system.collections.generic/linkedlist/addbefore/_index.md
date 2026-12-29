@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::LinkedList::AddBefore"
 linktitle: "AddBefore"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedList::AddBefore. تُضيف newNode قبل عقدة القائمة في C++."
+description: "طريقة System::Collections::Generic::LinkedList::AddBefore. يضيف newNode قبل عقدة القائمة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/linkedlist/addbefore/
@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::AddBefore(const SharedPtr<Link
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي سيُضاف قبلها |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي يتم الإدراج قبلها |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة الجديدة للإضافة |
 
 ## انظر أيضًا
@@ -41,8 +41,8 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddBef
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي سيُضاف قبلها |
-| عنصر | const T\& | العنصر للإضافة |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي يتم الإدراج قبلها |
+| element | const T\& | العنصر للإضافة |
 
 ### ReturnValue
 

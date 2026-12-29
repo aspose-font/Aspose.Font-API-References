@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::XmlNamedNodeMap::begin"
-linktitle: "début"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XmlNamedNodeMap::begin. Obtient un itérateur vers le premier élément de la collection en C++."
 type: docs

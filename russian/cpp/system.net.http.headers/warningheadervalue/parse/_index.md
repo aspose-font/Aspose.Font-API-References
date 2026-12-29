@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::Parse method"
+title: "System::Net::Http::Headers::WarningHeaderValue::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::Parse method. Преобразует переданную строку в экземпляр класса WarningHeaderValue в C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса WarningHeaderValue в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http.headers/warningheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::Warning
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::Warning
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

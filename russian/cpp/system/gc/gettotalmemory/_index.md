@@ -2,7 +2,7 @@
 title: "System::GC::GetTotalMemory метод"
 linktitle: "GetTotalMemory"
 second_title: "Aspose.Font для C++"
-description: "System::GC::GetTotalMemory метод. Возвращает количество байтов частной памяти, в данный момент выделенной текущим процессом в C++."
+description: "System::GC::GetTotalMemory метод. Возвращает количество байтов частной памяти, в данный момент выделенной текущим процессом, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/gc/gettotalmemory/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/gc/gettotalmemory/
 ## GC::GetTotalMemory method
 
 
-Возвращает количество байтов частной памяти, в данный момент выделенной текущим процессом.
+Возвращает количество байтов приватной памяти, в данный момент выделенной текущим процессом.
 
 ```cpp
 static int64_t System::GC::GetTotalMemory(bool force_full_collection)
@@ -23,7 +23,7 @@ static int64_t System::GC::GetTotalMemory(bool force_full_collection)
 
 ### ReturnValue
 
-Количество байтов частной памяти, в данный момент выделенной текущим процессом.
+Количество байтов приватной памяти, в настоящее время выделенной текущим процессом.
 
 ## См. также
 

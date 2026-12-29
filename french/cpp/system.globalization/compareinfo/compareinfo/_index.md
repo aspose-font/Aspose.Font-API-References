@@ -19,6 +19,5 @@ System::Globalization::CompareInfo::CompareInfo(const CompareInfo &)=delete
 ## Voir aussi
 
 * Class [CompareInfo](../)
-* Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

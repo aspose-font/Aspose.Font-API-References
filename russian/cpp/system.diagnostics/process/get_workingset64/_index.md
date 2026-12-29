@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/get_workingset64/
 ## Process::get_WorkingSet64 method
 
 
-Получает размер рабочей области памяти процесса.
+Получает размер рабочего набора памяти процесса.
 
 ```cpp
 int64_t System::Diagnostics::Process::get_WorkingSet64() const

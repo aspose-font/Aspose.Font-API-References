@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::WoffExceptions"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::WoffExceptions в C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /ru/cpp/aspose.font.woffexceptions/
 ---
 
@@ -12,6 +12,6 @@ url: /ru/cpp/aspose.font.woffexceptions/
 
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [WoffFormatException](./woffformatexception/) |  |

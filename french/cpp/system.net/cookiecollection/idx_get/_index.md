@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieCollection::idx_get méthode. Retourne un cookie de la collection de cookies à l'index spécifié en C++."
+description: "System::Net::CookieCollection::idx_get méthode. Renvoie un cookie de la collection de cookies à l'index spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net/cookiecollection/idx_get/
@@ -19,7 +19,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int32_t | L'index d'un cookie qui doit être retourné. |
+| indice | int32_t | L'index d'un cookie qui doit être renvoyé. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom d'un cookie qui doit être retourné. |
+| nom | Chaîne | Le nom d'un cookie qui doit être renvoyé. |
 
 ### ReturnValue
 

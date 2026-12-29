@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlWriterSettings::get_ConformanceLevel"
 linktitle: "get_ConformanceLevel"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_ConformanceLevel. تُرجع مستوى التوافق الذي يتحقق منه كاتب XML لنتيجة XML في C++."
+description: "طريقة System::Xml::XmlWriterSettings::get_ConformanceLevel. تُرجع مستوى التوافق الذي يتحقق منه كاتب XML للنتيجة XML في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlwritersettings/get_conformancelevel/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::BitArray::Or"
+title: "System::Collections::BitArray::Or метод"
 linktitle: "Или"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::Or. Вычисляет побитовое ''or'' между двумя BitSet в C++."
+description: "System::Collections::BitArray::Or метод. Вычисляет побитовое ''or'' между двумя BitSet в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.collections/bitarray/or/
@@ -19,7 +19,7 @@ BitArrayPtr System::Collections::BitArray::Or(const BitArrayPtr &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const BitArrayPtr\& | Операнд RHS. |
+| value | const BitArrayPtr\& | Операнд справа. |
 
 ### ReturnValue
 

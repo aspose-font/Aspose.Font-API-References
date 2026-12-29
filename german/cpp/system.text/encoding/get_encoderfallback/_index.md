@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_EncoderFallback Methode"
 linktitle: "get_EncoderFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_EncoderFallback Methode. Gibt den Encoder-Fallback in C++ zurück."
+description: "System::Text::Encoding::get_EncoderFallback Methode. Gibt den Encoder‑Fallback in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.text/encoding/get_encoderfallback/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_encoderfallback/
 ## Encoding::get_EncoderFallback method
 
 
-Ruft Encoder‑Fallback ab.
+Liefert den Encoder‑Fallback.
 
 ```cpp
 const EncoderFallbackPtr System::Text::Encoding::get_EncoderFallback() const

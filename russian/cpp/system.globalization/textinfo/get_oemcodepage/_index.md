@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/textinfo/get_oemcodepage/
 ## TextInfo::get_OEMCodePage method
 
 
-Возвращает кодовую страницу OEM.
+Получает OEM‑кодовую страницу.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_OEMCodePage() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_Referer метод"
+title: "Метод System::Net::HttpWebRequest::get_Referer"
 linktitle: "get_Referer"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebRequest::get_Referer метод. Получает значение заголовка ''Referer'' в C++."
+description: "Метод System::Net::HttpWebRequest::get_Referer. Получает значение заголовка ''Referer'' в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.net/httpwebrequest/get_referer/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_referer/
 ## HttpWebRequest::get_Referer method
 
 
-Получает значение заголовка 'Referer'.
+Возвращает значение заголовка 'Referer'.
 
 ```cpp
 virtual System::String System::Net::HttpWebRequest::get_Referer()

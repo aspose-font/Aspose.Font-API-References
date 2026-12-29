@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::IsNaN"
-linktitle: "EstNaN"
+title: "méthode System::IsNaN"
+linktitle: "IsNaN"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IsNaN. Détermine si la valeur spécifiée est une valeur Not-A-Number en C++."
+description: "méthode System::IsNaN. Détermine si la valeur spécifiée est une valeur Not-A-Number en C++."
 type: docs
-weight: 22800
+weight: 24500
 url: /fr/cpp/system/isnan/
 ---
 ## System::IsNaN method

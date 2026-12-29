@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/ilistimplvaluetype/contains/
 ## IListImplValueType::Contains method
 
 
-Verifica se l'elemento è presente nell'elenco.
+Verifica se l'elemento è presente nella lista.
 
 ```cpp
 virtual bool System::Collections::IListImplValueType<T>::Contains(SharedPtr<System::Object> item) const override

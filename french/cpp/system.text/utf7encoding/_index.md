@@ -1,16 +1,16 @@
 ---
-title: "classe System::Text::UTF7Encoding"
+title: "Classe System::Text::UTF7Encoding"
 linktitle: "UTF7Encoding"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Text::UTF7Encoding. Encodage UTF-7. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Text::UTF7Encoding. Encodage UTF-7. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /fr/cpp/system.text/utf7encoding/
 ---
 ## UTF7Encoding class
 
 
-Encodage UTF-7. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Encodage UTF-7. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class UTF7Encoding : public System::Text::Encoding
@@ -52,6 +52,7 @@ class UTF7Encoding : public System::Text::Encoding
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Obtient le nombre maximal de caractères nécessaires pour décoder un nombre spécifié d'octets. |
 | [GetString](./getstring/)(ArrayPtr\<uint8_t\>, int, int) override | Décode un tampon d'octets en une chaîne. |
 | virtual [GetString](./getstring/)(uint8_t *, int) | Décode un tampon d'octets en une chaîne. |
+| [GetString](./getstring/)(const ReadOnlySpan\<uint8_t\>\&) | Décode un tampon d'octets en une chaîne. |
 | virtual [GetString](./getstring/)(ArrayPtr\<uint8_t\>) | Décode un tampon d'octets en une chaîne. |
 | virtual [GetString](./getstring/)(const System::Details::ArrayView\<uint8_t\>\&) | Décode un tampon d'octets en une chaîne. |
 | [GetString](./getstring/)(System::Details::StackArray\<uint8_t, N\>\&) | Décode un tampon d'octets en une chaîne. |
@@ -65,7 +66,7 @@ class UTF7Encoding : public System::Text::Encoding
 | Champ | Description |
 | --- | --- |
 | static constexpr [DEFAULT_CODE_PAGE](../encoding/default_code_page/) | Valeur par défaut de la page de codes. |
-| static constexpr [UTF7_CODE_PAGE](./utf7_code_page/) | Nombre magique utilisé par [Windows](../../system.windows/) pour l'identifiant de la page de code UTF-7. |
+| static constexpr [UTF7_CODE_PAGE](./utf7_code_page/) | Nombre magique utilisé par [Windows](../../system.windows/) pour l'identifiant de page de code UTF-7. |
 ## Voir aussi
 
 * Class [Encoding](../encoding/)

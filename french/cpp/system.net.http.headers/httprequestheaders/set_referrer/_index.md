@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer méthode"
-linktitle: "définir_Referrer"
+linktitle: "set_Referrer"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer méthode. Définit une valeur de l'en-tête ''Referer'' en C++."
 type: docs

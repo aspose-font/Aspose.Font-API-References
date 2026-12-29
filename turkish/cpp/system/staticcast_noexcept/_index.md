@@ -1,10 +1,10 @@
 ---
 title: "System::StaticCast_noexcept yöntemi"
 linktitle: "StaticCast_noexcept"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::StaticCast_noexcept yöntemi. C++'ta Exception nesneleri üzerinde statik dönüşüm gerçekleştirir."
 type: docs
-weight: 39500
+weight: 41500
 url: /tr/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
@@ -20,18 +20,18 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 | Parametre | Açıklama |
 | --- | --- |
 | TTo | Hedef [Exception](../exception/) türü. |
-| TFrom | Kaynak [İstisna](../exception/) türü. |
+| TFrom | Kaynak [Exception](../exception/) türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const TFrom\& | Kaynak işaretçisi. |
+| obj | const TFrom\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüştürme izinliyse dönüş sonucu, aksi takdirde nullptr.
+Dönüşüm izinliyse dönüşüm sonucunu, aksi takdirde nullptr döndürür.
 
 ## Deprecated
-Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
+Geriye dönük uyumluluk için bırakılmıştır. Bunun yerine AsCast kullanın.
 
 ## Ayrıca Bakınız
 
@@ -40,7 +40,7 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-Statik dönüşüm [SmartPtr](../smartptr/) nesneleri üzerinde gerçekleştirilir.
+[SmartPtr](../smartptr/) nesneleri üzerinde statik dönüşüm gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast_noexcept(SmartPtr<TFrom> const &obj)
@@ -49,19 +49,19 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüştürme izinliyse dönüş sonucu, aksi takdirde nullptr.
+Dönüşüm izinliyse dönüşüm sonucunu, aksi takdirde nullptr döndürür.
 
 ## Deprecated
-Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
+Geriye dönük uyumluluk için bırakılmıştır. Bunun yerine AsCast kullanın.
 
 ## Ayrıca Bakınız
 
@@ -71,7 +71,7 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-Statik dönüşüm Nesnelerden [İstisna](../exception/) nesnelerine gerçekleştirilir.
+Objects üzerinde statik dönüşüm gerçekleştirir ve [Exception](../exception/) nesnelerine dönüştürür.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -81,18 +81,18 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 | Parametre | Açıklama |
 | --- | --- |
 | TTo | Hedef [Exception](../exception/) türü. |
-| TFrom | [Nesne](../object/) türü. |
+| TFrom | [Object](../object/) türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüştürme izinliyse dönüş sonucu, aksi takdirde nullptr.
+Dönüşüm izinliyse dönüşüm sonucunu, aksi takdirde nullptr döndürür.
 
 ## Deprecated
-Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
+Geriye dönük uyumluluk için bırakılmıştır. Bunun yerine AsCast kullanın.
 
 ## Ayrıca Bakınız
 
@@ -103,7 +103,7 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
 ## System::StaticCast_noexcept(WeakPtr\<TFrom\> const\&) method
 
 
-Statik dönüşüm [WeakPtr](../weakptr/) nesneleri üzerinde gerçekleştirilir.
+[WeakPtr](../weakptr/) nesneleri üzerinde statik dönüşüm gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_noexcept(WeakPtr<TFrom> const &obj)
@@ -112,19 +112,19 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | WeakPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | WeakPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüştürme izinliyse dönüş sonucu, aksi takdirde nullptr.
+Dönüşüm izinliyse dönüşüm sonucunu, aksi takdirde nullptr döndürür.
 
 ## Deprecated
-Geriye dönük uyumluluk için bırakıldı. Bunun yerine AsCast kullanın.
+Geriye dönük uyumluluk için bırakılmıştır. Bunun yerine AsCast kullanın.
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDeclaration::WriteContentTo طريقة"
+title: "طريقة System::Xml::XmlDeclaration::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDeclaration::WriteContentTo طريقة. يحفظ أبناء العقدة إلى XmlWriter المحدد. لأن عقد XmlDeclaration لا تحتوي على أبناء، هذه الطريقة لا تؤثر في C++."
+description: "طريقة System::Xml::XmlDeclaration::WriteContentTo. يقوم بحفظ أبناء العقدة إلى XmlWriter المحدد. لأن عقد XmlDeclaration لا تحتوي على أبناء، فإن هذه الطريقة لا تأثير لها في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmldeclaration/writecontentto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldeclaration/writecontentto/
 ## XmlDeclaration::WriteContentTo method
 
 
-يحفظ أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. لأن عقد [XmlDeclaration](../) لا تحتوي على أبناء، هذه الطريقة لا تؤثر.
+يقوم بحفظ أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. لأن عقد [XmlDeclaration](../) لا تحتوي على أبناء، فإن هذه الطريقة لا تأثير لها.
 
 ```cpp
 void System::Xml::XmlDeclaration::WriteContentTo(const SharedPtr<XmlWriter> &w) override

@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

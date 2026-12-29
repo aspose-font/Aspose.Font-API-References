@@ -19,7 +19,6 @@ System::Globalization::RegionInfo::RegionInfo(const RegionInfo &)=delete
 ## Vedi anche
 
 * Class [RegionInfo](../)
-* Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RegionInfo::RegionInfo(const String\&) constructor
@@ -34,7 +33,7 @@ System::Globalization::RegionInfo::RegionInfo(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Coppia Lingua & Regione (non solo regione). Per esempio: "en-US" o "en_US". |
+| nome | const String\\& | Coppia Lingua e Regione (non solo regione). Per esempio: "en-US" o "en_US". |
 ## Osservazioni
 
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType метод"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType method"
 linktitle: "set_BaseType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType метод. Устанавливает информацию о базовом типе в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType method. Устанавливает информацию о базовом типе в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemasimpletyperestriction/set_basetype/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType(const Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
 
 ## См. также
 

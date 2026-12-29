@@ -10,7 +10,7 @@ url: /ar/cpp/system/operatingsystem/operatingsystem/
 ## OperatingSystem::OperatingSystem(PlatformID, const Version\&) constructor
 
 
-ينشئ مثيلاً يمثل نظام تشغيل محدد بمعرف منصة وإصدار معينين.
+ينشئ مثيلًا يمثل نظام تشغيل محدد بمعرف منصة وإصدار معين.
 
 ```cpp
 System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &version)
@@ -19,8 +19,8 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المنصة | PlatformID | معرف المنصة لنظام التشغيل الذي سيُمثَّل بواسطة الكائن الجاري إنشاؤه |
-| إصدار | const Version\& | إصدار نظام التشغيل الذي سيُمثَّل بواسطة الكائن الجاري إنشاؤه |
+| المنصة | PlatformID | معرف المنصة لنظام التشغيل الذي سيمثله الكائن الجاري إنشاؤه |
+| إصدار | const Version\& | إصدار نظام التشغيل الذي سيمثله الكائن الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 ## OperatingSystem::OperatingSystem(PlatformID, const Version\&, const String\&) constructor
 
 
-ينشئ مثيلاً يمثل نظام تشغيل محدد بمعرف منصة وإصدار وحزمة خدمات معينة.
+ينشئ مثيلاً يمثل نظام تشغيل محدد بمعرف منصة معين، وإصدار، وحزمة خدمات.
 
 ```cpp
 System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &version, const String &service_pack)
@@ -41,9 +41,9 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المنصة | PlatformID | معرف المنصة لنظام التشغيل الذي سيُمثَّل بواسطة الكائن الجاري إنشاؤه |
-| إصدار | const Version\& | إصدار نظام التشغيل الذي سيُمثَّل بواسطة الكائن الجاري إنشاؤه |
-| service_pack | const String\& | اسم حزمة الخدمة لنظام التشغيل الذي سيُمثَّل بواسطة الكائن الجاري إنشاؤه |
+| المنصة | PlatformID | معرف المنصة لنظام التشغيل الذي سيمثله الكائن الجاري إنشاؤه |
+| إصدار | const Version\& | إصدار نظام التشغيل الذي سيمثله الكائن الجاري إنشاؤه |
+| service_pack | const String\& | اسم حزمة الخدمة لنظام التشغيل الذي سيمثله الكائن الجاري إنشاؤه |
 
 ## انظر أيضًا
 

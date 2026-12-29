@@ -20,14 +20,14 @@ class FontFileDefinition : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [FontFileDefinition](./fontfiledefinition/)(System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
-| [FontFileDefinition](./fontfiledefinition/)(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
-| [FontFileDefinition](./fontfiledefinition/)(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
-| [FontFileDefinition](./fontfiledefinition/)(System::SharedPtr\<System::IO::FileInfo\>) | Erstellt eine Dateidefinition unter Verwendung der Schriftdatei (dargestellt durch FileInfo) und des Dateiinhalts. |
-| [get_FileExtension](./get_fileextension/)() const | Ruft die Dateierweiterung des [Font](../../aspose.font/font/) ab. |
-| [get_FileName](./get_filename/)() const | Ruft den Dateinamen des [Font](../../aspose.font/font/) ab. |
-| [get_Offset](./get_offset/)() const | Ruft den Versatz innerhalb des Streams ab. |
-| [get_StreamSource](./get_streamsource/)() const | Ruft die Stream-Quelle ab. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::SharedPtr\<System::IO::FileInfo\>\&) | Erstellt eine Dateidefinition mithilfe einer Font-Datei (repräsentiert durch FileInfo) und deren Inhalt. |
+| [get_FileExtension](./get_fileextension/)() const | Liefert die Dateierweiterung des [Font](../../aspose.font/font/). |
+| [get_FileName](./get_filename/)() const | Liefert den Dateinamen des [Font](../../aspose.font/font/). |
+| [get_Offset](./get_offset/)() const | Liefert den Offset innerhalb des Streams. |
+| [get_StreamSource](./get_streamsource/)() const | Liefert die Stream-Quelle. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

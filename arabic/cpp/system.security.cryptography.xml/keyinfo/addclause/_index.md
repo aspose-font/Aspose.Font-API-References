@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::AddClause طريقة"
 linktitle: "AddClause"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة AddClause في فئة System::Security::Cryptography::Xml::KeyInfo بلغة C++."
+description: "كيفية استخدام طريقة AddClause من فئة System::Security::Cryptography::Xml::KeyInfo في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.xml/keyinfo/addclause/

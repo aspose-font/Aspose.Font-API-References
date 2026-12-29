@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNamespaceManager::HasNamespace"
 linktitle: "HasNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNamespaceManager::HasNamespace. تُرجع قيمة تُشير إلى ما إذا كان البادئة المُعطاة لديها مساحة اسم معرفة للنطاق الحالي المدفوع في C++."
+description: "طريقة System::Xml::XmlNamespaceManager::HasNamespace. تُرجع قيمة تشير إلى ما إذا كان البادئة المقدمة لديها مساحة اسم معرفة للنطاق الحالي المدفوع في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlnamespacemanager/hasnamespace/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XmlNamespaceManager::HasNamespace(String prefix)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البادئة | String | البادئة الخاصة بمساحة الاسم التي تريد العثور عليها. |
+| البادئة | سلسلة | البادئة الخاصة بمساحة الاسم التي تريد العثور عليها. |
 
 ### ReturnValue
 

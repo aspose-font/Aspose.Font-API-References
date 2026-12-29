@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::MatchPtr typedef"
+title: "تعريف النوع System::Text::RegularExpressions::MatchPtr"
 linktitle: "MatchPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::MatchPtr typedef. مؤشر المطابقة في C++."
+description: "تعريف النوع System::Text::RegularExpressions::MatchPtr. مؤشر المطابقة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.text.regularexpressions/matchptr/

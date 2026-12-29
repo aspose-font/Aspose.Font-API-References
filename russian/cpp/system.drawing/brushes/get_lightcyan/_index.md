@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightcyan/
 ## Brushes::get_LightCyan method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFE0FFFF.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFE0FFFF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightCyan()

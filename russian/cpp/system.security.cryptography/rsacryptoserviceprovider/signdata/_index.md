@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::SignData метод"
+title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::SignData метод. Вычисляет подпись указанного входного значения в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::SignData. Вычисляет подпись указанного входного значения в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/signdata/
@@ -30,7 +30,6 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,8 +46,8 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) для чтения входных данных. |
-| смещение | int32_t | Начальный индекс фрагмента входного буфера. |
-| count | int32_t | Размер фрагмента входного буфера. |
+| смещение | int32_t | Начальный индекс среза входного буфера. |
+| count | int32_t | Размер среза входного буфера. |
 | halg | const SharedPtr\<Object\>\& | Алгоритм хеширования для использования. |
 
 ### ReturnValue
@@ -59,7 +58,6 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +73,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input_stream | const SharedPtr\<IO::Stream\>\& | Поток для чтения данных, которые подписываются. |
+| input_stream | const SharedPtr\<IO::Stream\>\& | Поток для чтения подписываемых данных. |
 | halg | const SharedPtr\<Object\>\& | Алгоритм хеширования для использования. |
 
 ### ReturnValue
@@ -87,7 +85,6 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

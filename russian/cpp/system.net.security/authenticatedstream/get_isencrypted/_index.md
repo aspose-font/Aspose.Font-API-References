@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::AuthenticatedStream::get_IsEncrypted метод"
+title: "Метод System::Net::Security::AuthenticatedStream::get_IsEncrypted"
 linktitle: "get_IsEncrypted"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::AuthenticatedStream::get_IsEncrypted метод. Возвращает значение, указывающее, зашифрованы ли данные, отправленные через этот поток, в C++."
+description: "Метод System::Net::Security::AuthenticatedStream::get_IsEncrypted. Возвращает значение, указывающее, зашифрованы ли данные, отправляемые через этот поток, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.security/authenticatedstream/get_isencrypted/
@@ -19,7 +19,7 @@ virtual bool System::Net::Security::AuthenticatedStream::get_IsEncrypted() const
 
 ### ReturnValue
 
-Значение, указывающее, зашифрованы ли данные, отправленные через этот поток.
+Значение, указывающее, зашифрованы ли данные, отправляемые через этот поток.
 
 ## См. также
 

@@ -1,7 +1,7 @@
 ---
-title: "Enum TtfNameTableMSPlatformSpecificId"
+title: "Перечисление TtfNameTableMSPlatformSpecificId"
 second_title: "Aspose.Font для JavaScript через C++"
-description: "Перечисление Aspose.Font.TtfNameTableMSPlatformSpecificId. Указывает MSPlatformSpecificId"
+description: "Aspose.Font.TtfNameTableMSPlatformSpecificId перечисление. Указывает MSPlatformSpecificId"
 type: docs
 weight: 132
 url: /ru/javascript-cpp/enumerations/ttfnametablemsplatformspecificid/
@@ -18,7 +18,7 @@ url: /ru/javascript-cpp/enumerations/ttfnametablemsplatformspecificid/
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-|  | Symbol | `0` | Symbol MS PlatformSpecificId. |
+|  | Symbol | `0` | Символ MS PlatformSpecificId. |
 |  | Unicode_BMP_UCS2 | `1` | Unicode BMP (UCS2) MS PlatformSpecificId. |
 |  | ShiftJIS | `2` | ShiftJIS MS PlatformSpecificId. |
 |  | PRC | `3` | PRC MS PlatformSpecificId. |

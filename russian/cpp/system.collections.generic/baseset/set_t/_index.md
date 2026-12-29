@@ -4,7 +4,7 @@ linktitle: "set_t"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::BaseSet::set_t typedef. Базовый тип данных в C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /ru/cpp/system.collections.generic/baseset/set_t/
 ---
 ## set_t typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/baseset/set_t/
 Базовый тип данных.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::set_t =  SET_T
+using System::Collections::Generic::BaseSet< T, SET_T >::set_t = SET_T
 ```
 
 ## См. также

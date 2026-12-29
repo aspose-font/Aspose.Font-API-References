@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlTextReader::get_NodeType() override
 
 ### ReturnValue
 
-Einer der [XmlNodeType](../../xmlnodetype/)-Werte, der den Typ des aktuellen Knotens darstellt.
+Einer der [XmlNodeType](../../xmlnodetype/) Werte, die den Typ des aktuellen Knotens darstellen.
 
 ## Siehe auch
 

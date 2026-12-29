@@ -1,9 +1,9 @@
 ---
 title: "TtfHmtxTable"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die hmtx-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 101
+weight: 110
 url: /de/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -18,12 +18,12 @@ Stellt die "hmtx"-Tabelle der TTF-Schriftdatei dar.
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | In der hmtx-Tabelle kann es Fälle geben, in denen die Gesamtzahl der Glyphen nicht gleich hhea.numberOfHMetrics ist. |
+| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | In der hmtx-Tabelle können Fälle auftreten, in denen die Gesamtzahl der Glyphen nicht gleich hhea.numberOfHMetrics ist. |
 | [getClass()](#getClass--) |  |
-| [getHMetrics()](#getHMetrics--) | Liefert horizontale Metriken. |
-| [getLeftSidebearings()](#getLeftSidebearings--) | Liefert linke Seitenabstände. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getHMetrics()](#getHMetrics--) | Ermittelt horizontale Metriken. |
+| [getLeftSidebearings()](#getLeftSidebearings--) | Ermittelt linke Seitenabstände. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -53,7 +53,7 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-In der hmtx-Tabelle kann es Fälle geben, in denen die Gesamtzahl der Glyphen nicht gleich hhea.numberOfHMetrics ist. Für diese Fälle enthält die hmtx-Tabelle ein zusätzliches Array 'leftSideBearing', das der Eigenschaft LeftSidebearings entspricht. Aber Glyphen mit Indizes von hhea.numOfLongHorMetrics bis maxp.numGlyphs haben ebenfalls Breiten. Und diese Breiten haben gemäß der Spezifikation für die hmtx-Tabelle folgende Werte: "Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above".
+In der hmtx‑Tabelle können Fälle auftreten, in denen die Gesamtzahl der Glyphen nicht gleich hhea.numberOfHMetrics ist. Für diese Fälle enthält die hmtx‑Tabelle ein zusätzliches Array 'leftSideBearing', das der Eigenschaft LeftSidebearings entspricht. Aber Glyphen mit Indizes von hhea.numOfLongHorMetrics bis maxp.numGlyphs haben ebenfalls Breiten. Und diese Breiten haben gemäß der Spezifikation für die hmtx‑Tabelle folgende Werte: "Hier wird angenommen, dass die advanceWidth dieselbe ist wie die advanceWidth für den letzten Eintrag oben".
 
 **Returns:**
 int - Zusätzliche Vorwärtsbreite.
@@ -73,7 +73,7 @@ public TtfHmtxTable.MetricList getHMetrics()
 ```
 
 
-Liefert horizontale Metriken.
+Ermittelt horizontale Metriken.
 
 **Returns:**
 [MetricList](../../com.aspose.font/metriclist) - Horizontal metrics.
@@ -83,30 +83,30 @@ public short[] getLeftSidebearings()
 ```
 
 
-Liefert linke Seitenabstände.
+Ermittelt linke Seitenabstände.
 
 **Returns:**
-short[] - Linke Seitenabstände.
+short[] - Linksseitige Abstände.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

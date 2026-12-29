@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::get_DeclaredMember метод"
+title: "Метод System::TypeInfo::get_DeclaredMember"
 linktitle: "get_DeclaredMember"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::get_DeclaredMember метод. Получает список членов с указанным именем в C++."
+description: "Метод System::TypeInfo::get_DeclaredMember. Возвращает список членов с указанным именем в C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /ru/cpp/system/typeinfo/get_declaredmember/
 ---
 ## TypeInfo::get_DeclaredMember method
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::get_Declar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя получаемого члена. |
+| name | const String\& | Имя получаемого члена. |
 
 ### ReturnValue
 

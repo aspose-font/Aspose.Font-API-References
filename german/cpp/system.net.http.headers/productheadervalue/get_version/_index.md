@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/productheadervalue/get_version/
 ## ProductHeaderValue::get_Version method
 
 
-Gibt die Version des Produkttokens zurück.
+Gibt die Version des Produkt-Tokens zurück.
 
 ```cpp
 String System::Net::Http::Headers::ProductHeaderValue::get_Version()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ProductHeaderValue::get_Version()
 
 ### ReturnValue
 
-Die Version des Produkttokens
+Die Produkttoken-Version
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_LtshTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_LtshTable طريقة"
 linktitle: "get_LtshTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_LtshTable. يحصل على جدول LTSH في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_LtshTable طريقة. يحصل على جدول LTSH في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_ltshtable/

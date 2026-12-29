@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::set_B طريقة"
 linktitle: "set_B"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TransformationMatrix::set_B طريقة. يحدد قيمة مصفوفة التحويل B في C++."
+description: "Aspose::Font::TransformationMatrix::set_B طريقة. يضبط قيمة مصفوفة التحويل B في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font/transformationmatrix/set_b/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/set_b/
 ## TransformationMatrix::set_B method
 
 
-يضبط قيمة B في مصفوفة التحويل.
+يضبط قيمة مصفوفة التحويل B.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::set_B(double value)

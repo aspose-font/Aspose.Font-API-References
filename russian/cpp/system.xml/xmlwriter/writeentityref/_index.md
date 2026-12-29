@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writeentityref/
 ## XmlWriter::WriteEntityRef method
 
 
-При переопределении в производном классе, записывает ссылку на сущность как **&name**;.
+При переопределении в производном классе записывает ссылку на сущность как **&name**;.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEntityRef(const String &name)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteEntityRef(const String &name)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя ссылки на сущность. |
+| name | const String\& | Имя ссылки на сущность. |
 
 ## См. также
 

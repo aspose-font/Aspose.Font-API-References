@@ -23,7 +23,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Sha
 
 ### ReturnValue
 
-Le [XmlAttribute](../../xmlattribute/) supprimé ou **nullptr** si **oldAttr** n'est pas un nœud d'attribut du [XmlElement](../).
+L'[XmlAttribute](../../xmlattribute/) supprimé ou **nullptr** si **oldAttr** n'est pas un nœud d'attribut du [XmlElement](../).
 
 ## Voir aussi
 
@@ -35,7 +35,7 @@ Le [XmlAttribute](../../xmlattribute/) supprimé ou **nullptr** si **oldAttr** n
 ## XmlElement::RemoveAttributeNode(String, String) method
 
 
-Supprime le [XmlAttribute](../../xmlattribute/) spécifié par le nom local et l'URI d'espace de noms. (Si l'attribut supprimé possède une valeur par défaut, elle est immédiatement remplacée).
+Supprime l'[XmlAttribute](../../xmlattribute/) spécifié par le nom local et l'URI d'espace de noms. (Si l'attribut supprimé a une valeur par défaut, elle est immédiatement remplacée).
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(String localName, String namespaceURI)
@@ -44,12 +44,12 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
+| localName | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 
-L'[XmlAttribute](../../xmlattribute/) supprimé ou **nullptr** si le [XmlElement](../) n'a pas de nœud d'attribut correspondant.
+L'[XmlAttribute](../../xmlattribute/) supprimé ou **nullptr** si le [XmlElement](../) ne possède pas de nœud d'attribut correspondant.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::SynchronizationContext::SetSynchronizationContext"
+title: "System::Threading::SynchronizationContext::SetSynchronizationContext метод"
 linktitle: "SetSynchronizationContext"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::SynchronizationContext::SetSynchronizationContext. Устанавливает контекст синхронизации для текущего потока в C++."
+description: "System::Threading::SynchronizationContext::SetSynchronizationContext метод. Устанавливает контекст синхронизации для текущего потока в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/synchronizationcontext/setsynchronizationcontext/
@@ -29,7 +29,6 @@ static void System::Threading::SynchronizationContext::SetSynchronizationContext
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

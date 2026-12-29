@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaDocumentation::set_Source méthode"
-linktitle: "définir_Source"
+linktitle: "set_Source"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaDocumentation::set_Source méthode. Définit la source Uniform Resource Identifier (URI) des informations en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemadocumentation/set_source/
 ## XmlSchemaDocumentation::set_Source method
 
 
-Définit la source de l'Uniform Resource Identifier (URI) des informations.
+Définit la source de l'Uniform Resource Identifier (URI) de l'information.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaDocumentation::set_Source(const String &value)

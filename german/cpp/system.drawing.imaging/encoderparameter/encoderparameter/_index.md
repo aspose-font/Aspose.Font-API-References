@@ -34,7 +34,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | const ArrayPtr\<int16_t\>\& | Ein Array von 16‑Bit‑Ganzzahlwerten, das vom zu erstellenden Objekt dargestellt wird. |
+| Wert | const ArrayPtr\<int16_t\>\& | Ein Array von 16‑Bit‑Ganzzahlwerten, das vom zu erstellenden Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&) constructor
 
 
-Erstellt eine neue Instanz der [EncoderParameter](../) Klasse, die ein Array von Brüchen darstellt.
+Konstruiert eine neue Instanz der Klasse [EncoderParameter](../), die ein Array von Brüchen darstellt.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int32_t> &numerator, const ArrayPtr<int32_t> &denominator)
@@ -57,8 +57,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| numerator | const ArrayPtr\<int32_t\>\& | Ein Array von Zählern der Brüche, das vom zu erstellenden Objekt dargestellt wird. |
-| denominator | const ArrayPtr\<int32_t\>\& | Ein Array von Nennern der Brüche, das vom zu erstellenden Objekt dargestellt wird. |
+| Zähler | const ArrayPtr\<int32_t\>\& | Ein Array von Zählern der Brüche, das vom zu erstellenden Objekt dargestellt wird |
+| Nenner | const ArrayPtr\<int32_t\>\& | Ein Array von Nennern der Brüche, das vom zu erstellenden Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&) constructor
 
 
-Erstellt eine neue Instanz der [EncoderParameter](../) Klasse, die ein Array von Bruchbereichen darstellt.
+Konstruiert eine neue Instanz der Klasse [EncoderParameter](../), die ein Array von Bruchbereichen darstellt.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int32_t> &numerator1, const ArrayPtr<int32_t> &denominator1, const ArrayPtr<int32_t> &numerator2, const ArrayPtr<int32_t> &denominator2)
@@ -81,10 +81,10 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| numerator1 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Zähler der kleinsten Brüche jedes Bereichs enthält. |
-| numerator2 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Zähler der Brüche jedes Bereichs enthält |
-| denominator1 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Nenner der kleinsten Brüche jedes Bereichs enthält |
-| denominator2 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Nenner der größten Brüche jedes Bereichs enthält |
+| Zähler1 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Zähler der kleinsten Brüche jedes Bereichs enthält |
+| Zähler2 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Zähler der Brüche jedes Bereichs enthält |
+| Nenner1 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Nenner der kleinsten Brüche jedes Bereichs enthält |
+| Nenner2 | const ArrayPtr\<int32_t\>\& | Ein Array, das die Nenner der größten Brüche jedes Bereichs enthält |
 
 ## Siehe auch
 
@@ -97,7 +97,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int64_t\>\&, const ArrayPtr\<int64_t\>\&) constructor
 
 
-Konstruiert eine neue Instanz der [EncoderParameter](../)-Klasse, die ein Array von Ganzzahlbereichen darstellt.
+Konstruiert eine neue Instanz der Klasse [EncoderParameter](../), die ein Array von Ganzzahlbereichen darstellt.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int64_t> &rangebegin, const ArrayPtr<int64_t> &rangeend)
@@ -107,8 +107,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| rangebegin | const ArrayPtr\<int64_t\>\& | Ein Array, das die kleinsten Werte jedes Bereichs enthält |
-| rangeend | const ArrayPtr\<int64_t\>\& | Ein Array, das die größten Werte jedes Bereichs enthält |
+| BereichStart | const ArrayPtr\<int64_t\>\& | Ein Array, das die kleinsten Werte jedes Bereichs enthält |
+| BereichEnde | const ArrayPtr\<int64_t\>\& | Ein Array, das die größten Werte jedes Bereichs enthält |
 
 ## Siehe auch
 
@@ -154,8 +154,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | const ArrayPtr\<uint8_t\>\& | Ein Array von unsignierten 8‑Bit‑Ganzzahlwerten, das vom zu erstellenden Objekt dargestellt wird |
-| undefined | bool | Wahr, wenn die Werte im **value**‑Array als vom undefinierten Typ behandelt werden sollen, andernfalls – falsch |
+| Wert | const ArrayPtr\<uint8_t\>\& | Ein Array von unsignierten 8‑Bit‑Ganzzahlwerten, das vom erstellten Objekt dargestellt wird |
+| undefiniert | bool | True, wenn die Werte im **value**‑Array als vom undefinierten Typ behandelt werden sollen, sonst - false |
 
 ## Siehe auch
 
@@ -178,7 +178,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | const String\& | Eine Zeichenkette, die vom zu erstellenden Objekt dargestellt wird |
+| Wert | const String\& | Eine Zeichenkette, die vom erstellten Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -191,7 +191,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int, EncoderParameterValueType, void *) constructor
 
 
-Konstruiert eine neue Instanz der [EncoderParameter](../)-Klasse, die die angegebene Anzahl von Werten des angegebenen Typs darstellt, die aus dem angegebenen Puffer gelesen werden.
+Konstruiert eine neue Instanz der Klasse [EncoderParameter](../), die die angegebene Anzahl von Werten des angegebenen Typs darstellt, die aus dem angegebenen Puffer gelesen werden.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int numberValues, EncoderParameterValueType type, void *value)
@@ -226,7 +226,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | int16_t | Ein 16‑Bit‑Ganzzahlwert, der vom zu erstellenden Objekt dargestellt wird |
+| Wert | int16_t | Ein 16‑Bit‑Ganzzahlwert, der vom erstellten Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -238,7 +238,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int32_t, int32_t) constructor
 
 
-Konstruiert eine neue Instanz der [EncoderParameter](../)-Klasse, die einen Bruch darstellt.
+Konstruiert eine neue Instanz der Klasse [EncoderParameter](../), die einen Bruch darstellt.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int32_t numerator, int32_t denominator)
@@ -248,8 +248,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| numerator | int32_t | Ein Zähler des Bruchs, der vom zu erstellenden Objekt dargestellt wird |
-| denominator | int32_t | Ein Nenner des Bruchs, der vom zu erstellenden Objekt dargestellt wird |
+| Zähler | int32_t | Ein Zähler des Bruchs, der vom erstellten Objekt dargestellt wird |
+| Nenner | int32_t | Ein Nenner des Bruchs, der vom erstellten Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -271,10 +271,10 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| numerator1 | int32_t | Ein Zähler des kleinsten Bruchs im Bereich. |
-| numerator2 | int32_t | Ein Zähler des größten Bruchs im Bereich. |
-| demoninator1 | int32_t | Ein Nenner des kleinsten Bruchs im Bereich. |
-| demoninator2 | int32_t | Ein Nenner des größten Bruchs im Bereich. |
+| Zähler1 | int32_t | Ein Zähler des kleinsten Bruchs im Bereich |
+| Zähler2 | int32_t | Ein Zähler des größten Bruchs im Bereich |
+| demoninator1 | int32_t | Ein Nenner des kleinsten Bruchs im Bereich |
+| demoninator2 | int32_t | Ein Nenner des größten Bruchs im Bereich |
 
 ## Siehe auch
 
@@ -296,7 +296,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | int32_t | Ein 32‑Bit‑Integer‑Wert, der vom zu erstellenden Objekt repräsentiert wird. |
+| Wert | int32_t | Ein 32‑Bit‑Ganzzahlwert, der vom erstellten Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -318,8 +318,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| rangebegin | int64_t | Der kleinste Wert im Bereich. |
-| rangeend | int64_t | Der größte Wert im Bereich. |
+| BereichStart | int64_t | Der kleinste Wert im Bereich |
+| BereichEnde | int64_t | Der größte Wert im Bereich |
 
 ## Siehe auch
 
@@ -341,7 +341,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | int64_t | Ein 64‑Bit‑Integer‑Wert, der vom zu erstellenden Objekt repräsentiert wird. |
+| Wert | int64_t | Ein 64‑Bit‑Ganzzahlwert, der vom erstellten Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -363,8 +363,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Encoder | const SharedPtr\<Encoder\>\& | Gibt die Parameterkategorie an |
-| Wert | uint8_t | Ein unsignierter 8‑Bit‑Integer‑Wert, der vom zu erstellenden Objekt repräsentiert wird. |
-| undefined | bool | Wahr, wenn **value** als vom undefinierten Typ behandelt werden soll, andernfalls - falsch |
+| Wert | uint8_t | Ein unsignierter 8‑Bit‑Ganzzahlwert, der vom zu erstellenden Objekt dargestellt wird |
+| undefiniert | bool | Wahr, wenn **value** als von undefiniertem Typ behandelt werden soll, andernfalls - falsch |
 
 ## Siehe auch
 

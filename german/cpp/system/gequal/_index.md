@@ -2,15 +2,15 @@
 title: "System::GEqual Methode"
 linktitle: "GEqual"
 second_title: "Aspose.Font für C++"
-description: "System::GEqual Methode. Implementiert die ''>='' relative Musterübersetzung in C++."
+description: "System::GEqual Methode. Implementiert ''>='' relative Musterübersetzung in C++."
 type: docs
-weight: 20700
+weight: 22200
 url: /de/cpp/system/gequal/
 ---
 ## System::GEqual method
 
 
-Implementiert die '>=' relative Musterübersetzung.
+Implementiert '>=' relative Musterübersetzung.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::GEqual(const ExpressionT &left, const ConstantT &constant)
@@ -20,7 +20,7 @@ template<class ExpressionT,class ConstantT> bool System::GEqual(const Expression
 | Parameter | Beschreibung |
 | --- | --- |
 | ExpressionT | Typ des linken Ausdrucks. |
-| ConstantT | Typ des Konstantenausdrucks. |
+| ConstantT | Typ des konstanten Ausdrucks. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<class ExpressionT,class ConstantT> bool System::GEqual(const Expression
 
 ### ReturnValue
 
-true, wenn die Typprüfung erfolgreich ist, sonst false.
+wahr, wenn die Typprüfung erfolgreich ist, sonst falsch.
 
 ## Siehe auch
 

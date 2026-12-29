@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::FileInfo-Konstruktor"
+title: "System::IO::FileInfo::FileInfo Konstruktor"
 linktitle: "FileInfo"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileInfo::FileInfo-Konstruktor. Erstellt eine neue Instanz der FileInfo-Klasse, die die angegebene Datei in C++ repräsentiert."
+description: "System::IO::FileInfo::FileInfo Konstruktor. Erstellt eine neue Instanz der FileInfo-Klasse, die die angegebene Datei in C++ repräsentiert."
 type: docs
 weight: 100
 url: /de/cpp/system.io/fileinfo/fileinfo/

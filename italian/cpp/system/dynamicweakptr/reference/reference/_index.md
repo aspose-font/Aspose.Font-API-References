@@ -10,7 +10,7 @@ url: /it/cpp/system/dynamicweakptr/reference/reference/
 ## Reference::Reference(DynamicWeakPtr_\&) constructor
 
 
-Crea un riferimento a puntatore intelligente.
+Crea un riferimento al puntatore intelligente.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWeakPtr_ &ptr)
@@ -44,7 +44,6 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 
 ## Vedi anche
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)

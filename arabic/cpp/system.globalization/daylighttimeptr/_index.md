@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DaylightTimePtr تعريف typedef"
+title: "System::Globalization::DaylightTimePtr typedef"
 linktitle: "DaylightTimePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DaylightTimePtr تعريف typedef. نوع مؤشر DaylightTime في C++."
+description: "System::Globalization::DaylightTimePtr تعريف نوع. نوع مؤشر DaylightTime في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.globalization/daylighttimeptr/
@@ -19,7 +19,7 @@ typedef SharedPtr< DaylightTime > System::Globalization::DaylightTimePtr
 ## ملاحظات
 
 
-مؤشر مشترك إلى نسخة من الفئة [TimeZone](../../system/timezone/)
+مؤشر مشترك إلى نسخة من الفئة [TimeZone](../../system/timezone/).
 ## انظر أيضًا
 
 * Namespace [System::Globalization](../)

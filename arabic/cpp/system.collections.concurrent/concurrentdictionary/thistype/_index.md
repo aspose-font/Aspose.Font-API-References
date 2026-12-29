@@ -1,5 +1,5 @@
 ---
-title: "تعريف النوع System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef"
+title: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef. هذا النوع في C++."
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.concurrent/concurrentdictionary/thistype/
 هذا النوع.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType =  ConcurrentDictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType = ConcurrentDictionary<TKey, TValue>
 ```
 
 ## انظر أيضًا

@@ -3,7 +3,7 @@ title: "FontAgrumentException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar Font-argumentundantag."
 type: docs
-weight: 33
+weight: 34
 url: /sv/java/com.aspose.font/fontagrumentexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontAgrumentException extends FontException
 ```
 
-Representerar Font‑argument‑undantag. Undantaget kan kastas vid felaktig argumentanvändning.
+Representerar Font-argumentundantag. Undantaget kan kastas vid felaktig användning av argument.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FontAgrumentException()](#FontAgrumentException--) | Initierar ett nytt  FontAgrumentException ‑objekt. |
-| [FontAgrumentException(String message)](#FontAgrumentException-java.lang.String-) | Initierar ett nytt  FontAgrumentException ‑objekt. |
-| [FontAgrumentException(String message, RuntimeException innerException)](#FontAgrumentException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  FontAgrumentException ‑objekt. |
+| [FontAgrumentException()](#FontAgrumentException--) | Initierar ett nytt FontAgrumentException-objekt. |
+| [FontAgrumentException(String message)](#FontAgrumentException-java.lang.String-) | Initierar ett nytt FontAgrumentException-objekt. |
+| [FontAgrumentException(String message, RuntimeException innerException)](#FontAgrumentException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontAgrumentException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public FontAgrumentException()
 ```
 
 
-Initierar ett nytt  FontAgrumentException ‑objekt.
+Initierar ett nytt FontAgrumentException-objekt.
 
 ### FontAgrumentException(String message) {#FontAgrumentException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontAgrumentException(String message)
 ```
 
 
-Initierar ett nytt  FontAgrumentException ‑objekt.
+Initierar ett nytt FontAgrumentException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public FontAgrumentException(String message, RuntimeException innerException)
 ```
 
 
-Initierar ett nytt  FontAgrumentException ‑objekt.
+Initierar ett nytt FontAgrumentException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsLowSurrogate Methode"
+title: "System::Char::IsLowSurrogate-Methode"
 linktitle: "IsLowSurrogate"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsLowSurrogate Methode. Bestimmt, ob das angegebene Zeichen ein Low Surrogate ist in C++."
+description: "System::Char::IsLowSurrogate-Methode. Bestimmt, ob das angegebene Zeichen ein Low-Surrogate ist in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system/char/islowsurrogate/
@@ -23,7 +23,7 @@ static bool System::Char::IsLowSurrogate(char_t c)
 
 ### ReturnValue
 
-True, wenn das angegebene Zeichen ein Low Surrogate ist, andernfalls - false
+Wahr, wenn das angegebene Zeichen ein Low-Surrogate ist, andernfalls - falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ static bool System::Char::IsLowSurrogate(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein Low Surrogate ist, andernfalls - false
+Wahr, wenn das Zeichen am angegebenen Index ein Low-Surrogate ist, andernfalls - falsch.
 
 ## Siehe auch
 

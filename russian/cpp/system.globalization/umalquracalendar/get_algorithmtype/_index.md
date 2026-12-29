@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::UmAlQuraCalendar::get_AlgorithmType"
+title: "System::Globalization::UmAlQuraCalendar::get_AlgorithmType метод"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::UmAlQuraCalendar::get_AlgorithmType. Получает тип алгоритма в C++."
+description: "System::Globalization::UmAlQuraCalendar::get_AlgorithmType метод. Получает тип алгоритма в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/umalquracalendar/get_algorithmtype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/umalquracalendar/get_algorithmtype/
 ## UmAlQuraCalendar::get_AlgorithmType method
 
 
-Получает тип алгоритма.
+Возвращает тип алгоритма.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::UmAlQuraCalendar::get_AlgorithmType() const override

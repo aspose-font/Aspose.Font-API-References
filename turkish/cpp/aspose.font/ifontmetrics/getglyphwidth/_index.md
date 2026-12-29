@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::GetGlyphWidth yöntemi"
+title: "Aspose::Font::IFontMetrics::GetGlyphWidth metodu"
 linktitle: "GetGlyphWidth"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontMetrics::GetGlyphWidth yöntemi. C++'de glif genişliğini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontMetrics::GetGlyphWidth metodu. C++'da glif genişliğini döndürür."
 type: docs
 weight: 1400
 url: /tr/cpp/aspose.font/ifontmetrics/getglyphwidth/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font/ifontmetrics/getglyphwidth/
 ## IFontMetrics::GetGlyphWidth method
 
 
-Glyph genişliğini döndürür.
+Döndürür glif genişliğini.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glif tanımlayıcısı. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glif tanımlayıcısı. |
 
 ### ReturnValue
 

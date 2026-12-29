@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider constructor"
+title: "منشئ Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider"
 linktitle: "RijndaelCryptoProvider"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مُنشئ RijndaelCryptoProvider من فئة Aspose::Font::Rijndael::RijndaelCryptoProvider في C++."
+description: "كيفية استخدام منشئ RijndaelCryptoProvider لفئة Aspose::Font::Rijndael::RijndaelCryptoProvider في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/rijndaelcryptoprovider/

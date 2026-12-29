@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::crbegin-Methode"
+title: "System::Collections::Generic::List::crbegin Methode"
 linktitle: "crbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::crbegin-Methode. Gibt einen Reverse-Iterator auf das letzte const‑qualifizierte Element der Sammlung (erstes im Reverse) in C++ zurück."
+description: "System::Collections::Generic::List::crbegin Methode. Gibt einen Reverse-Iterator auf das letzte const-qualifizierte Element der Sammlung (erstes im Reverse) in C++ zurück."
 type: docs
 weight: 1500
 url: /de/cpp/system.collections.generic/list/crbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/crbegin/
 ## List::crbegin method
 
 
-Gibt einen Reverse‑Iterator auf das letzte const‑qualifizierte Element der Sammlung zurück (erstes im Reverse).
+Ruft einen Reverse-Iterator zum letzten const-qualifizierten Element der Sammlung ab (erstes im Reverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const no
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das letzte const-qualifizierte Element in der Liste zeigt (erstes im Reverse).
+Ein Reverse-Iterator, der auf das letzte const-qualifizierte Element in der Liste (erstes im Reverse) zeigt.
 
 ## Siehe auch
 

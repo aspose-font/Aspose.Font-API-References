@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_Url method"
+title: "System::Web::Services::Protocols::SoapMessage::get_Url metodo"
 linktitle: "get_Url"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_Url method. Restituisce l'URL del servizio Web XML in C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Url metodo. Restituisce l'URL del servizio Web XML in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.web.services.protocols/soapmessage/get_url/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapmessage/get_url/
 ## SoapMessage::get_Url method
 
 
-Restituisce l'URL del servizio [Web](../../../system.web/) XML.
+Restituisce l'URL del servizio XML [Web](../../../system.web/).
 
 ```cpp
 virtual String System::Web::Services::Protocols::SoapMessage::get_Url()=0
@@ -19,7 +19,7 @@ virtual String System::Web::Services::Protocols::SoapMessage::get_Url()=0
 
 ### ReturnValue
 
-L'URL del servizio [Web](../../../system.web/) XML.
+L'URL del servizio XML [Web](../../../system.web/).
 
 ## Vedi anche
 

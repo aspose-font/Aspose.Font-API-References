@@ -1,8 +1,8 @@
 ---
-title: "System::String::CompareTo метод"
+title: "Метод System::String::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
-description: "System::String::CompareTo метод. Сравнивает две строки в стиле ''меньше‑равно‑больше''. Использует текущую культуру в C++."
+description: "Метод System::String::CompareTo. Сравнивает две строки в стиле ''меньше-равно-больше''. Использует текущую культуру в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/string/compareto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/compareto/
 ## String::CompareTo method
 
 
-Сравнивает две строки в стиле 'less-equals-more'. Использует текущую культуру.
+Сравнивает две строки в стиле «less-equals-more». Использует текущую культуру.
 
 ```cpp
 int System::String::CompareTo(const String &str) const
@@ -27,7 +27,6 @@ int System::String::CompareTo(const String &str) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

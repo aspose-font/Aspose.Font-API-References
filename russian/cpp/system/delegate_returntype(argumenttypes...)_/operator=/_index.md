@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator= "
+title: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator="
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator= класса System::Delegate< ReturnType(ArgumentTypes...)> в C++."
@@ -24,7 +24,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(const Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::operator=(Delegate\&&) method
 
 
-Перемещающий оператор присваивания. Перенимает владение сущностью, на которую указывает указанный делегат.
+Оператор перемещения присваивания. Принимает владение сущностью, на которую указывает указанный делегат.
 
 ```cpp
 Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&o) noexcept

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix20 méthode"
-linktitle: "définir_Matrix20"
+linktitle: "set_Matrix20"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Imaging::ColorMatrix::set_Matrix20 méthode. Définit une valeur dans la 2ᵉ ligne et la 0ᵉ colonne en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/set_matrix20/
 ## ColorMatrix::set_Matrix20 method
 
 
-Définit une valeur dans la 2ème ligne et la 0ème colonne.
+Définit une valeur dans la 2ᵉ ligne et la 0ᵉ colonne.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix20(float value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc метод"
 linktitle: "get_InternalCacheSyncDateUtc"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method. Возвращает время в формате UTC, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены. Только для внутреннего использования в C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc метод. Возвращает время в формате UTC, когда ресурсы, хранящиеся в кэше, должны быть переоценены. Только для внутреннего использования в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_internalcachesyncdateutc/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_internalcachesyncdateut
 ## HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method
 
 
-Получает время в формате UTC, когда ресурсы, хранящиеся в кэше, должны быть переоценены. Только для внутреннего использования.
+Возвращает время в формате UTC, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены. Только для внутреннего использования.
 
 ```cpp
 DateTime System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc() const
@@ -19,7 +19,7 @@ DateTime System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUt
 
 ### ReturnValue
 
-Время в формате UTC, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены.
+Время в формате UTC, когда ресурсы, хранящиеся в кэше, должны быть переоценены.
 
 ## См. также
 

@@ -23,7 +23,7 @@ Neu erstellter Iterator.
 ## Hinweise
 
 
-Gibt den Enumerator zurück, um durch Abhängigkeitsdatensätze zu iterieren.
+Ermittelt einen Enumerator, um durch Abhängigkeitsdatensätze zu iterieren.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

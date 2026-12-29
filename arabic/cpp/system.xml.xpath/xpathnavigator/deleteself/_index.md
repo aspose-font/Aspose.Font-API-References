@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::DeleteSelf"
+title: "System::Xml::XPath::XPathNavigator::DeleteSelf method"
 linktitle: "DeleteSelf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::DeleteSelf. تحذف العقدة الحالية وعقدها الفرعية في C++."
+description: "System::Xml::XPath::XPathNavigator::DeleteSelf method. يحذف العقدة الحالية وعقدها الفرعية في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.xpath/xpathnavigator/deleteself/

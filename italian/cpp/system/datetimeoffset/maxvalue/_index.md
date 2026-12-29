@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MaxValue campo"
+title: "Campo System::DateTimeOffset::MaxValue"
 linktitle: "MaxValue"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::MaxValue campo. Restituisce il valore più grande di DateTimeOffset in C++."
+description: "Campo System::DateTimeOffset::MaxValue. Ottiene il valore più grande di DateTimeOffset in C++."
 type: docs
 weight: 6100
 url: /it/cpp/system/datetimeoffset/maxvalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/maxvalue/
 ## MaxValue field
 
 
-Restituisce il valore più grande di [DateTimeOffset](../).
+Ottiene il valore più grande di [DateTimeOffset](../).
 
 ```cpp
 static const DateTimeOffset System::DateTimeOffset::MaxValue

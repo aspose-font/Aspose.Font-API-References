@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme méthode"
+title: "Méthode get_Scheme de System::Net::Http::Headers::AuthenticationHeaderValue"
 linktitle: "get_Scheme"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme méthode. Informations RTTI en C++."
+description: "Méthode get_Scheme de System::Net::Http::Headers::AuthenticationHeaderValue. Informations RTTI en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.http.headers/authenticationheadervalue/get_scheme/
@@ -23,7 +23,7 @@ Le schéma qui peut être utilisé pour l’autorisation.
 ## Remarques
 
 
-Obtient le schéma qui peut être utilisé pour l'autorisation.
+Obtient le schéma pouvant être utilisé pour l'autorisation.
 ## Voir aussi
 
 * Class [String](../../../system/string/)

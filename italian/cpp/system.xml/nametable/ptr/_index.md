@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NameTable::Ptr typedef"
+title: "typedef System::Xml::NameTable::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::NameTable::Ptr typedef. Un alias per puntatore condiviso a un'istanza di questa classe in C++."
+description: "typedef System::Xml::NameTable::Ptr. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/nametable/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/nametable/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::NameTable::Ptr =  SharedPtr<NameTable>
+using System::Xml::NameTable::Ptr = SharedPtr<NameTable>
 ```
 
 ## Vedi anche

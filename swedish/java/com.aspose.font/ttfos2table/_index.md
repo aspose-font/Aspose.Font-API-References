@@ -3,7 +3,7 @@ title: "TtfOs2Table"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar OS/2‑tabellen i TTF‑teckensnittsfilen."
 type: docs
-weight: 106
+weight: 115
 url: /sv/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfOs2Table extends TtfTableBase
 ```
 
-Representerar "OS/2"-tabellen i TTF-typsnittsfilen.
+Representerar "OS/2"-tabellen i TTF-typsnittsfilen
 ## Metoder
 
 | Metod | Beskrivning |
@@ -20,20 +20,20 @@ Representerar "OS/2"-tabellen i TTF-typsnittsfilen.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAchVendId()](#getAchVendId--) | Hämtar AchVendId‑värdet. |
 | [getClass()](#getClass--) |  |
-| [getFSSelection()](#getFSSelection--) | Innehåller information om teckensnittsmönstrens natur. |
+| [getFSSelection()](#getFSSelection--) | Innehåller information om naturen av teckensnittsmönstren. |
 | [getFSType()](#getFSType--) | Hämtar FSType‑värdet. |
-| [getLicenseFlags()](#getLicenseFlags--) | Hämtar en inbäddad flagga (fsType) i objektrepresentation. |
+| [getLicenseFlags()](#getLicenseFlags--) | Hämtar inbäddade flaggor (fsType) i objektrepresentationen. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getPanose()](#getPanose--) | Denna serie av 10 byte med siffror används för att beskriva de visuella egenskaperna hos ett givet teckensnitt. |
+| [getPanose()](#getPanose--) | Denna serie av 10 byte med siffror används för att beskriva de visuella egenskaperna hos ett givet typsnitt. |
 | [getSCapHeight()](#getSCapHeight--) | Hämtar SCapHeight‑värdet. |
 | [getSFamilyClass()](#getSFamilyClass--) | Denna parameter är en klassificering av teckensnittsfamiljens design. |
 | [getSTypoAscender()](#getSTypoAscender--) | Hämtar STypoAscender‑värdet. |
 | [getSTypoDescender()](#getSTypoDescender--) | Hämtar STypoDescender‑värdet. |
 | [getSTypoLineGap()](#getSTypoLineGap--) | Hämtar STypoLineGap‑värdet. |
 | [getSXHeight()](#getSXHeight--) | Hämtar SXHeight‑värdet. |
-| [getSupportedTableVersions()](#getSupportedTableVersions--) | Hämtar de stödjade versionerna av OS/2‑tabellen. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getSupportedTableVersions()](#getSupportedTableVersions--) | Hämtar stödjade versioner av OS/2‑tabellen. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [getULCodePageRange()](#getULCodePageRange--) | Hämtar ULCodePageRange‑värdet. |
 | [getULUnicodeRange()](#getULUnicodeRange--) | Hämtar ULUnicodeRange‑värdet. |
 | [getUSBreakChar()](#getUSBreakChar--) | Hämtar USBreakChar‑värdet. |
@@ -43,22 +43,22 @@ Representerar "OS/2"-tabellen i TTF-typsnittsfilen.
 | [getUSLowerOpticalPointSize()](#getUSLowerOpticalPointSize--) | Hämtar USLowerOpticalPointSize‑värdet. |
 | [getUSMaxContext()](#getUSMaxContext--) | Hämtar USMaxContext‑värdet. |
 | [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Hämtar USUpperOpticalPointSize‑värdet. |
-| [getUSWeightClass()](#getUSWeightClass--) | Anger den visuella vikten (grad av mörkhet eller tjocklek på strecken) för tecknen i teckensnittet. |
-| [getUSWidthClass()](#getUSWidthClass--) | Anger en relativ förändring från det normala bildförhållandet (bredd‑till‑höjd‑förhållande) som specificerats av en teckensnittsdesigner för glyferna i ett teckensnitt. |
+| [getUSWeightClass()](#getUSWeightClass--) | Indikerar den visuella vikten (grad av svarthet eller tjocklek på strecken) för tecknen i teckensnittet. |
+| [getUSWidthClass()](#getUSWidthClass--) | Indikerar en relativ förändring från det normala bildförhållandet (bredd‑till‑höjd‑förhållande) enligt vad en teckensnittdesigner specificerat för glyferna i ett teckensnitt. |
 | [getUSWinAscent()](#getUSWinAscent--) | Hämtar USWinAscent‑värdet. |
 | [getUSWinDescent()](#getUSWinDescent--) | Hämtar USWinDescent‑värdet. |
-| [getVersion()](#getVersion--) | Hämtar Version-värde. |
+| [getVersion()](#getVersion--) | Hämtar Version‑värdet. |
 | [getXAvgCharWidth()](#getXAvgCharWidth--) | Hämtar parametern för genomsnittlig teckenbredd. |
-| [getYStrikeoutPosition()](#getYStrikeoutPosition--) | Hämtar YStrikeoutPosition-värde. |
-| [getYStrikeoutSize()](#getYStrikeoutSize--) | Hämtar YStrikeoutSize-värde. |
-| [getYSubscriptXOffset()](#getYSubscriptXOffset--) | Hämtar YSubscriptXOffset-värde. |
-| [getYSubscriptXSize()](#getYSubscriptXSize--) | Hämtar YSubscriptXSize-värde. |
-| [getYSubscriptYOffset()](#getYSubscriptYOffset--) | Hämtar YSubscriptYOffset-värde. |
-| [getYSubscriptYSize()](#getYSubscriptYSize--) | Hämtar YSubscriptYSize-värde. |
-| [getYSuperscriptXOffset()](#getYSuperscriptXOffset--) | Hämtar YSuperscriptXOffset-värde. |
-| [getYSuperscriptXSize()](#getYSuperscriptXSize--) | Hämtar YSuperscriptXSize-värde. |
-| [getYSuperscriptYOffset()](#getYSuperscriptYOffset--) | Hämtar YSuperscriptYOffset-värde. |
-| [getYSuperscriptYSize()](#getYSuperscriptYSize--) | Hämtar YSuperscriptYSize-värde. |
+| [getYStrikeoutPosition()](#getYStrikeoutPosition--) | Hämtar YStrikeoutPosition‑värdet. |
+| [getYStrikeoutSize()](#getYStrikeoutSize--) | Hämtar YStrikeoutSize‑värdet. |
+| [getYSubscriptXOffset()](#getYSubscriptXOffset--) | Hämtar YSubscriptXOffset‑värdet. |
+| [getYSubscriptXSize()](#getYSubscriptXSize--) | Hämtar YSubscriptXSize‑värdet. |
+| [getYSubscriptYOffset()](#getYSubscriptYOffset--) | Hämtar YSubscriptYOffset‑värdet. |
+| [getYSubscriptYSize()](#getYSubscriptYSize--) | Hämtar YSubscriptYSize‑värdet. |
+| [getYSuperscriptXOffset()](#getYSuperscriptXOffset--) | Hämtar YSuperscriptXOffset‑värdet. |
+| [getYSuperscriptXSize()](#getYSuperscriptXSize--) | Hämtar YSuperscriptXSize‑värdet. |
+| [getYSuperscriptYOffset()](#getYSuperscriptYOffset--) | Hämtar YSuperscriptYOffset‑värdet. |
+| [getYSuperscriptYSize()](#getYSuperscriptYSize--) | Hämtar YSuperscriptYSize‑värdet. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -90,7 +90,7 @@ public byte[] getAchVendId()
 Hämtar AchVendId‑värdet.
 
 **Returns:**
-byte[] - AchVendId-värde.
+byte[] - AchVendId‑värdet.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -107,7 +107,7 @@ public int getFSSelection()
 ```
 
 
-Innehåller information om teckensnittsmönstrens natur.
+Innehåller information om naturen av teckensnittsmönstren.
 
 > ```
 > 0	bit 1	ITALIC	Font contains Italic characters, otherwise they are upright.
@@ -120,7 +120,7 @@ Innehåller information om teckensnittsmönstrens natur.
 > ```
 
 **Returns:**
-int - Informationen.
+int - informationen.
 ### getFSType() {#getFSType--}
 ```
 public int getFSType()
@@ -131,17 +131,17 @@ Hämtar FSType‑värdet.
 
 --------------------
 
-Anger licensrättigheter för inbäddning av teckensnittet.
+Indikerar licensrättigheter för inbäddning av teckensnittet.
 
 **Returns:**
-int - FSType-värde.
+int - FSType‑värdet.
 ### getLicenseFlags() {#getLicenseFlags--}
 ```
 public LicenseFlags getLicenseFlags()
 ```
 
 
-Hämtar en inbäddad flagga (fsType) i objektrepresentation.
+Hämtar inbäddade flaggor (fsType) i objektrepresentationen.
 
 **Returns:**
 [LicenseFlags](../../com.aspose.font/licenseflags) - Embedded flags.
@@ -161,10 +161,10 @@ public byte[] getPanose()
 ```
 
 
-Denna serie på 10 byte med siffror används för att beskriva de visuella egenskaperna hos ett givet typsnitt. Dessa egenskaper används sedan för att associera teckensnittet med andra teckensnitt med liknande utseende men olika namn.
+Denna serie på 10 byte med tal används för att beskriva de visuella egenskaperna hos ett givet typsnitt. Dessa egenskaper används sedan för att associera typsnittet med andra typsnitt med liknande utseende men med olika namn.
 
 **Returns:**
-byte[] - De visuella egenskaperna för ett givet typsnitt.
+byte[] - De visuella egenskaperna hos ett givet typsnitt.
 ### getSCapHeight() {#getSCapHeight--}
 ```
 public short getSCapHeight()
@@ -174,14 +174,14 @@ public short getSCapHeight()
 Hämtar SCapHeight‑värdet.
 
 **Returns:**
-short - SCapHeight-värde.
+short - SCapHeight‑värde.
 ### getSFamilyClass() {#getSFamilyClass--}
 ```
 public short getSFamilyClass()
 ```
 
 
-Denna parameter är en klassificering av teckensnittsfamiljens design. Teckensnittsklassen och teckensnittsubklassen är registrerade värden som tilldelats av IBM till varje teckensnittsfamilj. Denna parameter är avsedd att användas för att välja ett alternativt teckensnitt när det begärda teckensnittet inte är tillgängligt.
+Denna parameter är en klassificering av teckensnittsfamiljens design. Teckensnittsklassen och teckensnittsubklassen är registrerade värden som tilldelas av IBM till varje teckensnittsfamilj. Parametern är avsedd för att användas vid val av ett alternativt teckensnitt när det begärda teckensnittet inte är tillgängligt.
 
 **Returns:**
 short - Klassificering av teckensnittsfamiljens design.
@@ -194,7 +194,7 @@ public short getSTypoAscender()
 Hämtar STypoAscender‑värdet.
 
 **Returns:**
-short - STypoAscender-värde.
+short - STypoAscender‑värde.
 ### getSTypoDescender() {#getSTypoDescender--}
 ```
 public short getSTypoDescender()
@@ -204,7 +204,7 @@ public short getSTypoDescender()
 Hämtar STypoDescender‑värdet.
 
 **Returns:**
-short - STypoDescender-värde.
+short - STypoDescender‑värde.
 ### getSTypoLineGap() {#getSTypoLineGap--}
 ```
 public short getSTypoLineGap()
@@ -214,7 +214,7 @@ public short getSTypoLineGap()
 Hämtar STypoLineGap‑värdet.
 
 **Returns:**
-short - STypoLineGap-värde.
+short - STypoLineGap‑värde.
 ### getSXHeight() {#getSXHeight--}
 ```
 public short getSXHeight()
@@ -224,34 +224,34 @@ public short getSXHeight()
 Hämtar SXHeight‑värdet.
 
 **Returns:**
-short - SXHeight-värde.
+short - SXHeight‑värde.
 ### getSupportedTableVersions() {#getSupportedTableVersions--}
 ```
 public int[] getSupportedTableVersions()
 ```
 
 
-Hämtar de stödjade versionerna av OS/2‑tabellen.
+Hämtar stödjade versioner av OS/2‑tabellen.
 
 **Returns:**
-int[] - Stödda versioner av OS/2-tabellen.
+int[] - Stödda versioner av OS/2‑tabellen.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -351,20 +351,20 @@ public int getUSWeightClass()
 ```
 
 
-Anger den visuella vikten (grad av mörkhet eller tjocklek på strecken) för tecknen i teckensnittet.
+Indikerar den visuella vikten (grad av svarthet eller tjocklek på strecken) för tecknen i teckensnittet.
 
 **Returns:**
-int - Den visuella vikten (grad av svarthet eller tjocklek på strecken) för tecknen i teckensnittet.
+int - Den visuella vikten (grad av mörkhet eller tjocklek på strecken) för tecknen i typsnittet.
 ### getUSWidthClass() {#getUSWidthClass--}
 ```
 public int getUSWidthClass()
 ```
 
 
-Anger en relativ förändring från det normala bildförhållandet (bredd‑till‑höjd‑förhållande) som specificerats av en teckensnittsdesigner för glyferna i ett teckensnitt.
+Indikerar en relativ förändring från det normala bildförhållandet (bredd‑till‑höjd‑förhållande) enligt vad en teckensnittdesigner specificerat för glyferna i ett teckensnitt.
 
 **Returns:**
-int - En relativ förändring från det normala bildförhållandet (bredd‑till‑höjd‑förhållande) enligt vad en teckensnittsdesigner specificerat för glyferna i ett teckensnitt.
+int - En relativ förändring från det normala bildförhållandet (bredd‑till‑höjd‑förhållande) som specificerats av en teckensnittsdesigner för glyferna i ett typsnitt.
 ### getUSWinAscent() {#getUSWinAscent--}
 ```
 public int getUSWinAscent()
@@ -391,10 +391,10 @@ public int getVersion()
 ```
 
 
-Hämtar Version-värde.
+Hämtar Version‑värdet.
 
 **Returns:**
-int - Version‑värde.
+int - Versionsvärde.
 ### getXAvgCharWidth() {#getXAvgCharWidth--}
 ```
 public short getXAvgCharWidth()
@@ -404,104 +404,104 @@ public short getXAvgCharWidth()
 Hämtar parametern för genomsnittlig teckenbredd.
 
 **Returns:**
-short - Genomsnittlig teckenbredd‑parameter.
+short - Parameter för genomsnittlig teckenbredd.
 ### getYStrikeoutPosition() {#getYStrikeoutPosition--}
 ```
 public short getYStrikeoutPosition()
 ```
 
 
-Hämtar YStrikeoutPosition-värde.
+Hämtar YStrikeoutPosition‑värdet.
 
 **Returns:**
-short - YStrikeoutPosition‑värde.
+kort - YStrikeoutPosition värde.
 ### getYStrikeoutSize() {#getYStrikeoutSize--}
 ```
 public short getYStrikeoutSize()
 ```
 
 
-Hämtar YStrikeoutSize-värde.
+Hämtar YStrikeoutSize‑värdet.
 
 **Returns:**
-short - YStrikeoutSize‑värde.
+kort - YStrikeoutSize värde.
 ### getYSubscriptXOffset() {#getYSubscriptXOffset--}
 ```
 public short getYSubscriptXOffset()
 ```
 
 
-Hämtar YSubscriptXOffset-värde.
+Hämtar YSubscriptXOffset‑värdet.
 
 **Returns:**
-short - YSubscriptXOffset‑värde.
+kort - YSubscriptXOffset värde.
 ### getYSubscriptXSize() {#getYSubscriptXSize--}
 ```
 public short getYSubscriptXSize()
 ```
 
 
-Hämtar YSubscriptXSize-värde.
+Hämtar YSubscriptXSize‑värdet.
 
 **Returns:**
-short - YSubscriptXSize‑värde.
+kort - YSubscriptXSize värde.
 ### getYSubscriptYOffset() {#getYSubscriptYOffset--}
 ```
 public short getYSubscriptYOffset()
 ```
 
 
-Hämtar YSubscriptYOffset-värde.
+Hämtar YSubscriptYOffset‑värdet.
 
 **Returns:**
-short - YSubscriptYOffset‑värde.
+kort - YSubscriptYOffset värde.
 ### getYSubscriptYSize() {#getYSubscriptYSize--}
 ```
 public short getYSubscriptYSize()
 ```
 
 
-Hämtar YSubscriptYSize-värde.
+Hämtar YSubscriptYSize‑värdet.
 
 **Returns:**
-short - YSubscriptYSize‑värde.
+kort - YSubscriptYSize värde.
 ### getYSuperscriptXOffset() {#getYSuperscriptXOffset--}
 ```
 public short getYSuperscriptXOffset()
 ```
 
 
-Hämtar YSuperscriptXOffset-värde.
+Hämtar YSuperscriptXOffset‑värdet.
 
 **Returns:**
-short - YSuperscriptXOffset‑värde.
+kort - YSuperscriptXOffset värde.
 ### getYSuperscriptXSize() {#getYSuperscriptXSize--}
 ```
 public short getYSuperscriptXSize()
 ```
 
 
-Hämtar YSuperscriptXSize-värde.
+Hämtar YSuperscriptXSize‑värdet.
 
 **Returns:**
-short - YSuperscriptXSize‑värde.
+kort - YSuperscriptXSize värde.
 ### getYSuperscriptYOffset() {#getYSuperscriptYOffset--}
 ```
 public short getYSuperscriptYOffset()
 ```
 
 
-Hämtar YSuperscriptYOffset-värde.
+Hämtar YSuperscriptYOffset‑värdet.
 
 **Returns:**
-short - YSuperscriptYOffset‑värde.
+kort - YSuperscriptYOffset värde.
 ### getYSuperscriptYSize() {#getYSuperscriptYSize--}
 ```
 public short getYSuperscriptYSize()
 ```
 
 
-Hämtar YSuperscriptYSize-värde.
+Hämtar YSuperscriptYSize‑värdet.
 
 **Returns:**
 kort - YSuperscriptYSize värde.

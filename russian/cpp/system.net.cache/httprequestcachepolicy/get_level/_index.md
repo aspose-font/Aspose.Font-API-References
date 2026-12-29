@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::get_Level method"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_Level метод"
 linktitle: "get_Level"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::get_Level method. Информация RTTI в C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_Level метод. Информация RTTI в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_level/

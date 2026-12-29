@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_FontSaver طريقة"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::get_FontSaver طريقة. يحصل على وظيفة حفظ الخط في C++."
+description: "Aspose::Font::Font::get_FontSaver طريقة. يحصل على وظيفة حفظ Font في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font/font/get_fontsaver/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/font/get_fontsaver/
 ## Font::get_FontSaver method
 
 
-يحصل على وظيفة حفظ الـ [Font](../).
+يحصل على وظيفة حفظ [Font](../).
 
 ```cpp
 System::SharedPtr<IFontSaver> Aspose::Font::Font::get_FontSaver() override

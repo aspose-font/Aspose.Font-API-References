@@ -1,10 +1,10 @@
 ---
-title: "Namespace System::Xml::Xsl"
+title: "Spazio dei nomi System::Xml::Xsl"
 linktitle: "System::Xml::Xsl"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il namespace System::Xml::Xsl in C++."
+description: "Come utilizzare lo spazio dei nomi System::Xml::Xsl in C++."
 type: docs
-weight: 8300
+weight: 9500
 url: /it/cpp/system.xml.xsl/
 ---
 
@@ -14,17 +14,17 @@ url: /it/cpp/system.xml.xsl/
 
 | Classe | Descrizione |
 | --- | --- |
-| [IXsltContextFunction](./ixsltcontextfunction/) | Fornisce un'interfaccia a una funzione specifica definita nel foglio di stile Extensible Stylesheet Language for Transformations (XSLT) durante l'esecuzione. |
-| [IXsltContextVariable](./ixsltcontextvariable/) | Fornisce un'interfaccia a una variabile specifica definita nel foglio di stile durante l'esecuzione. |
+| [IXsltContextFunction](./ixsltcontextfunction/) | Fornisce un'interfaccia a una determinata funzione definita nel foglio di stile Extensible Stylesheet Language for Transformations (XSLT) durante l'esecuzione a runtime. |
+| [IXsltContextVariable](./ixsltcontextvariable/) | Fornisce un'interfaccia a una determinata variabile definita nel foglio di stile durante l'esecuzione a runtime. |
 | [XslCompiledTransform](./xslcompiledtransform/) | Trasforma i dati XML utilizzando un foglio di stile XSLT. |
 | [XsltArgumentList](./xsltargumentlist/) | Contiene un numero variabile di argomenti che sono parametri XSLT o oggetti di estensione. |
-| [XsltContext](./xsltcontext/) | Incapsula il contesto di esecuzione corrente del processore Extensible Stylesheet Language for Transformations (XSLT) consentendo al linguaggio XML Path Language ([XPath](../system.xml.xpath/)) di risolvere funzioni, parametri e namespace all'interno delle espressioni [XPath](../system.xml.xpath/). |
-| [XsltMessageEncounteredEventArgs](./xsltmessageencounteredeventargs/) | Fornisce dati per l'evento **XsltArgumentList::XsltMessageEncountered**. |
+| [XsltContext](./xsltcontext/) | Incapsula il contesto di esecuzione corrente del processore Extensible Stylesheet Language for Transformations (XSLT) consentendo al linguaggio XML Path Language ([XPath](../system.xml.xpath/)) di risolvere funzioni, parametri e spazi dei nomi all'interno delle espressioni [XPath](../system.xml.xpath/). |
+| [XsltMessageEncounteredEventArgs](./xsltmessageencounteredeventargs/) | Fornisce dati per l'evento [XsltArgumentList::XsltMessageEncountered](./xsltargumentlist/xsltmessageencountered/). |
 | [XslTransform](./xsltransform/) | Trasforma i dati XML utilizzando un foglio di stile Extensible Stylesheet Language for Transformations (XSLT). |
 | [XsltSettings](./xsltsettings/) | Specifica le funzionalità XSLT da supportare durante l'esecuzione del foglio di stile XSLT. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [XsltException](./xsltexception/) |  |
-| [XsltMessageEncounteredEventHandler](./xsltmessageencounteredeventhandler/) | Rappresenta il metodo che gestirà l'evento **XsltArgumentList::XsltMessageEncountered**. |
+| [XsltMessageEncounteredEventHandler](./xsltmessageencounteredeventhandler/) | Rappresenta il metodo che gestirà l'evento [XsltArgumentList::XsltMessageEncountered](./xsltargumentlist/xsltmessageencountered/). |

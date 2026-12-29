@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::EndConnect Methode"
 linktitle: "EndConnect"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpClient::EndConnect Methode. Wartet, bis der angegebene asynchrone Verbindungsaufbau in C++ abgeschlossen ist."
+description: "System::Net::Sockets::TcpClient::EndConnect Methode. Wartet, bis die angegebene asynchrone Verbindungsoperation in C++ abgeschlossen ist."
 type: docs
 weight: 600
 url: /de/cpp/system.net.sockets/tcpclient/endconnect/
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::EndConnect(System::SharedPtr<IAsyncResult>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das eine asynchrone Verbindungsoperation darstellt. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das eine asynchrone Verbindungsoperation darstellt. |
 
 ## Siehe auch
 

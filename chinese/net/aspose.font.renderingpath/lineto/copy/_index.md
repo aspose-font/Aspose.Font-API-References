@@ -1,7 +1,7 @@
 ---
 title: "LineTo.Copy"
 second_title: "Aspose.Font for .NET API 参考"
-description: "LineTo 方法。创建段对象的副本"
+description: "LineTo method. 创建段对象的副本"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.renderingpath/lineto/copy/
@@ -18,7 +18,7 @@ public IPathSegment Copy()
 
 段对象的副本。
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../../ipathsegment/)
 * class [LineTo](../)

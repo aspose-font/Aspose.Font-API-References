@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaElement::get_Final"
 linktitle: "get_Final"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_Final. تُرجع قيمة Final للإشارة إلى عدم السماح بمزيد من الاشتقاقات في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::get_Final. تُرجع قيمة **Final** للدلالة على عدم السماح بمزيد من الاشتقاقات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_final/
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_Final()
 
 ### ReturnValue
 
-القيمة **Final**. القيمة الافتراضية هي [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). اختياري.
+قيمة **Final**. القيمة الافتراضية هي [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). اختياري.
 
 ## انظر أيضًا
 

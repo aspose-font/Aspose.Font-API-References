@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::Convert"
-linktitle: "Convert"
+title: "Aspose::Font::IFont::Convert طريقة"
+linktitle: "تحويل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::Convert. يحول الخط إلى تنسيق آخر في C++."
+description: "Aspose::Font::IFont::Convert طريقة. يحول الخط إلى تنسيق آخر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/ifont/convert/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifont/convert/
 ## IFont::Convert method
 
 
-يحول [Font](../../font/) إلى تنسيق آخر.
+يحوّل الـ[Font](../../font/) إلى تنسيق آخر.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::IFont::Convert(Aspose::Font::FontType fontType)=0
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Font> Aspose::Font::IFont::Convert(Aspose::Font::FontT
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | نوع للتحويل إلى الخط |
+| fontType | Aspose::Font::FontType | النوع للتحويل إلى الخط |
 
 ### ReturnValue
 
-الخط محوّل إلى التنسيق المحدد
+تم تحويل الخط إلى التنسيق المحدد
 
 ## انظر أيضًا
 

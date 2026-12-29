@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsnEncodedData::get_RawData"
+title: "System::Security::Cryptography::AsnEncodedData::get_RawData méthode"
 linktitle: "get_RawData"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::AsnEncodedData::get_RawData method. Obtient les données encodées brutes en C++."
+description: "System::Security::Cryptography::AsnEncodedData::get_RawData méthode. Obtient les données brutes encodées en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography/asnencodeddata/get_rawdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::AsnEncodedData::get_RawData() const
 
 ### ReturnValue
 
-Tableau de données encodées au format d'octets.
+Tableau de données encodées au format d'octet.
 
 ## Voir aussi
 

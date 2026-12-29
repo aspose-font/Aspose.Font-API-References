@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/webclientprotocol/get_url/
 ## WebClientProtocol::get_Url method
 
 
-Obtient l'URL du service XML [Web](../../../system.web/).
+Obtient l'URL du service [Web](../../../system.web/) XML.
 
 ```cpp
 String System::Web::Services::Protocols::WebClientProtocol::get_Url()
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::WebClientProtocol::get_Url()
 
 ### ReturnValue
 
-L'URL du service XML [Web](../../../system.web/).
+L'URL du service [Web](../../../system.web/) XML.
 
 ## Voir aussi
 

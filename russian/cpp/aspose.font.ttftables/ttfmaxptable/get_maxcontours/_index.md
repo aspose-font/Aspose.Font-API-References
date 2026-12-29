@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcontours/
 ## TtfMaxpTable::get_MaxContours method
 
 
-Получает uint16 maxContours — контуры в несоставном глифе.
+Получает uint16 maxContours контуров в несоставном глифе.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours() const

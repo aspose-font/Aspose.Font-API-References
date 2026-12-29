@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute classe"
+title: "classe System::Web::Services::WebServiceAttribute"
 linktitle: "WebServiceAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceAttribute classe. Aggiunge informazioni aggiuntive al servizio Web XML. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::Web::Services::WebServiceAttribute. Aggiunge informazioni aggiuntive al servizio XML Web. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services/webserviceattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/webserviceattribute/
 ## WebServiceAttribute class
 
 
-Aggiunge informazioni aggiuntive al servizio XML [Web](../../system.web/). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Aggiunge informazioni aggiuntive al servizio XML [Web](../../system.web/). Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class WebServiceAttribute : public System::Attribute

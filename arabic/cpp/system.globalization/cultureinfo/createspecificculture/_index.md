@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/cultureinfo/createspecificculture/
 ## CultureInfo::CreateSpecificCulture method
 
 
-ينشئ ثقافة بناءً على الاسم.
+ينشئ ثقافة بالاسم.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::CreateSpecificCulture(const String &name)
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::CreateSpecificCulture(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | اسم ثقافة معرف مسبقًا أو اسم كائن ثقافة موجود. |
+| name | const String\& | اسم ثقافة محدد مسبقًا أو اسم كائن الثقافة الموجود. |
 
 ### ReturnValue
 

@@ -23,18 +23,18 @@ class XmlCharacterData : public System::Xml::XmlLinkedNode
 | virtual [AppendData](./appenddata/)(String) | Добавляет указанную строку в конец символьных данных узла. |
 | virtual [DeleteData](./deletedata/)(int32_t, int32_t) | Удаляет диапазон символов из узла. |
 | virtual [get_Data](./get_data/)() | Возвращает данные узла. |
-| [get_InnerText](./get_innertext/)() override | Возвращает объединённые значения узла и всех его дочерних узлов. |
+| [get_InnerText](./get_innertext/)() override | Возвращает конкатенированные значения узла и всех его дочерних элементов. |
 | virtual [get_Length](./get_length/)() | Возвращает длину данных в символах. |
 | [get_Value](./get_value/)() override | Возвращает значение узла. |
-| virtual [InsertData](./insertdata/)(int32_t, String) | Вставляет указанную строку в указанную позицию символов. |
+| virtual [InsertData](./insertdata/)(int32_t, String) | Вставляет указанную строку в указанное смещение символов. |
 | virtual [ReplaceData](./replacedata/)(int32_t, int32_t, String) | Заменяет указанное количество символов, начиная с указанного смещения, указанной строкой. |
 | virtual [set_Data](./set_data/)(String) | Устанавливает данные узла. |
-| [set_InnerText](./set_innertext/)(String) override | Устанавливает объединённые значения узла и всех его дочерних узлов. |
+| [set_InnerText](./set_innertext/)(String) override | Устанавливает конкатенированные значения узла и всех его дочерних элементов. |
 | [set_Value](./set_value/)(String) override | Устанавливает значение узла. |
 | virtual [Substring](./substring/)(int32_t, int32_t) | Получает подстроку полной строки из указанного диапазона. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

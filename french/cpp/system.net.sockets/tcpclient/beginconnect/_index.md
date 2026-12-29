@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::TcpClient::BeginConnect méthode"
-linktitle: "DémarrerConnexion"
+linktitle: "BeginConnect"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::TcpClient::BeginConnect méthode. Initialise une opération de connexion asynchrone en C++."
 type: docs
@@ -19,10 +19,10 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Un nom d'hôte distant. |
+| hôte | Chaîne | Un nom d'hôte distant. |
 | port | int32_t | Un port de l'hôte distant. |
-| rappelRequête | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| requestCallback | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -34,7 +34,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,8 +51,8 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(Sy
 | --- | --- | --- |
 | adresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Les adresses IP d'un hôte distant. |
 | port | int32_t | Un port de l'hôte distant. |
-| rappelRequête | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| requestCallback | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -66,7 +65,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -82,10 +80,10 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpClient::BeginConnect(Sy
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::SharedPtr\<IPAddress\> | L'adresse IP d'un hôte distant. |
+| address | System::SharedPtr\<IPAddress\> | L'adresse IP d'un hôte distant. |
 | port | int32_t | Un port de l'hôte distant. |
-| rappelRequête | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| requestCallback | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -97,7 +95,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

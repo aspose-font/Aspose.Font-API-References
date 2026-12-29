@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_ShortDatePattern méthode"
-linktitle: "définir_ModèleDateCourte"
+linktitle: "set_ShortDatePattern"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::set_ShortDatePattern méthode. Définit le modèle de date courte en C++."
 type: docs

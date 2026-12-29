@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes method"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes. تُرجع مجموعة السمات للنوع المركب. تحتوي على عناصر XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes method. يُرجع مجموعة السمات للنوع المعقّد. يحتوي على عناصر XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_attributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_attributes
 ## XmlSchemaComplexContentRestriction::get_Attributes method
 
 
-تُرجع مجموعة السمات للنوع المركب. تحتوي على عناصر [XmlSchemaAttribute](../../xmlschemaattribute/) و [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/).
+يُرجع مجموعة السمات للنوع المعقّد. يحتوي على عناصر [XmlSchemaAttribute](../../xmlschemaattribute/) و [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/).
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexConten
 
 ### ReturnValue
 
-مجموعة السمات للنوع المركب.
+مجموعة السمات للنوع المعقّد.
 
 ## انظر أيضًا
 

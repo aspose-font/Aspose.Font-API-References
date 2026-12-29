@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UidBase méthode"
-linktitle: "obtenir_UidBase"
+linktitle: "get_UidBase"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UidBase méthode. Obtient/definit UIDBase en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UidBase méthode. Obtient/Définit UIDBase en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_uidbase/

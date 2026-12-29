@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::get_FullName метод"
 linktitle: "get_FullName"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileSystemInfo::get_FullName метод. Возвращает полное имя (включая путь) сущности, представляемой текущим объектом, в C++."
+description: "System::IO::FileSystemInfo::get_FullName метод. Возвращает полное имя (включая путь) сущности, представленной текущим объектом, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.io/filesysteminfo/get_fullname/

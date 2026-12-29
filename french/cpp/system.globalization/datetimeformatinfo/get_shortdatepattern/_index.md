@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_ShortDatePattern méthode"
 linktitle: "get_ShortDatePattern"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::get_ShortDatePattern méthode. Obtient le modèle de date court en C++."
+description: "System::Globalization::DateTimeFormatInfo::get_ShortDatePattern méthode. Obtient le modèle de date courte en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.globalization/datetimeformatinfo/get_shortdatepattern/

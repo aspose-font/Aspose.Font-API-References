@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttfcmapformats/ttfcmapformatbasetable/platformspecifici
 public ushort PlatformSpecificId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapFormatBaseTable](../)
 * namespace [Aspose.Font.TtfCMapFormats](../../../aspose.font.ttfcmapformats/)

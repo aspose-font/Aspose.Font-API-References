@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Xml::XmlReader::Read"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::Read. Lorsqu'elle est remplacée dans une classe dérivée, elle lit le nœud suivant du flux en C++."
+description: "Méthode System::Xml::XmlReader::Read. Lorsqu'elle est remplacée dans une classe dérivée, lit le nœud suivant du flux en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.xml/xmlreader/read/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/read/
 ## XmlReader::Read method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, lit le nœud suivant du flux.
+Lorsqu'il est remplacé dans une classe dérivée, lit le nœud suivant du flux.
 
 ```cpp
 virtual bool System::Xml::XmlReader::Read()=0

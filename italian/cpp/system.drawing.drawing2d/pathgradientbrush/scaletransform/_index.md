@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::ScaleTransform metodo"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::ScaleTransform metodo. Scala la trasformazione geometrica locale dei fattori specificati nell'ordine specificato in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::ScaleTransform metodo. Scala la trasformazione geometrica locale per i fattori specificati nell'ordine specificato in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/scaletransform/

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pointf/get_y/
 ## PointF::get_Y method
 
 
-Gibt den vom aktuellen Objekt dargestellten Y‑Koordinatenwert zurück.
+Gibt den Wert der Y‑Koordinate zurück, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 float System::Drawing::PointF::get_Y() const

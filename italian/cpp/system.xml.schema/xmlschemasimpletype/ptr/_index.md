@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleType::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSimpleType::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleType::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemasimpletype/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemasimpletype/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleType::Ptr =  SharedPtr<XmlSchemaSimpleType>
+using System::Xml::Schema::XmlSchemaSimpleType::Ptr = SharedPtr<XmlSchemaSimpleType>
 ```
 
 ## Vedi anche

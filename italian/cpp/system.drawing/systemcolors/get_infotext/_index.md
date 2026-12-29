@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_InfoText metodo"
+title: "Metodo System::Drawing::SystemColors::get_InfoText"
 linktitle: "get_InfoText"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_InfoText metodo. Restituisce un oggetto Color che rappresenta il colore del testo di un ToolTip in C++."
+description: "Metodo System::Drawing::SystemColors::get_InfoText. Restituisce un oggetto Color che rappresenta il colore del testo di un ToolTip in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.drawing/systemcolors/get_infotext/

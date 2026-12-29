@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont méthode"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method"
 linktitle: "get_SecondaryFont"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont méthode. Obtient la police secondaire en C++."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method. Obtient la police secondaire en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfont/

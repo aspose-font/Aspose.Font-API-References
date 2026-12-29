@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::حقل فارغ"
+title: "System::Drawing::Point::Empty field"
 linktitle: "فارغ"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Point::حقل فارغ. نسخة فارغة من فئة Point تكون قيم إحداثيات X و Y فيها 0 في C++."
+description: "System::Drawing::Point::Empty field. نسخة فارغة من فئة Point تكون قيم إحداثيات X و Y فيها 0 في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing/point/empty/

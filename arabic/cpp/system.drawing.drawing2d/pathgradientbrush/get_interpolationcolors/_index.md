@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors"
 linktitle: "get_InterpolationColors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors طريقة. يعيد قيمة تُعرّف تدرجًا خطيًا متعدد الألوان في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors. تُرجع قيمة تُعرّف تدرجًا خطيًا متعدد الألوان في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/get_interpolationcolors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/get_interpolationcolors/
 ## PathGradientBrush::get_InterpolationColors method
 
 
-يعيد قيمة تُعرّف تدرّجًا خطيًا متعدد الألوان.
+يرجع قيمة تُعرّف تدرجًا خطيًا متعدد الألوان.
 
 ```cpp
 SharedPtr<ColorBlend> System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors() const

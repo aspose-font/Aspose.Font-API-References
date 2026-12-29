@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::DrawPolygon"
+title: "System::Drawing::Graphics::DrawPolygon method"
 linktitle: "DrawPolygon"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::DrawPolygon. يرسم مضلعًا باستخدام القلم المحدد في C++."
+description: "System::Drawing::Graphics::DrawPolygon method. يرسم مضلعًا باستخدام القلم المحدد في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.drawing/graphics/drawpolygon/

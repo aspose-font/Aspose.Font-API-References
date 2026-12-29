@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::get_DashOffset"
+title: "System::Drawing::Pen::get_DashOffset метод"
 linktitle: "get_DashOffset"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::get_DashOffset method. Возвращает расстояние от начала линии до начала шаблона штриха в C++."
+description: "System::Drawing::Pen::get_DashOffset метод. Возвращает расстояние от начала линии до начала шаблона штриха в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/pen/get_dashoffset/

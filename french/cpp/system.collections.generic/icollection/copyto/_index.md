@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::ICollection<T>::CopyTo(System::ArrayP
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | System::ArrayPtr\<T\> | Tableau de destination. |
-| arrayIndex | int | Indice de départ du tableau de destination. |
+| array | System::ArrayPtr\<T\> | Tableau de destination. |
+| arrayIndex | int | Indice de début du tableau de destination. |
 
 ## Voir aussi
 

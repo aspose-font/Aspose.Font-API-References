@@ -21,7 +21,7 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<IO::Stream
 | --- | --- | --- |
 | xmlFragment | const SharedPtr\<IO::Stream\>\& | Lo stream contenente il frammento XML da analizzare. |
 | fragType | XmlNodeType | Il [XmlNodeType](../../xmlnodetype/) del frammento XML. Questo determina cosa può contenere il frammento (vedi tabella sotto). |
-| context | const SharedPtr\<XmlParserContext\>\& | Il [XmlParserContext](../../xmlparsercontext/) in cui il frammento XML deve essere analizzato. Include la [XmlNameTable](../../xmlnametable/) da utilizzare, la codifica, l'ambito del namespace, l'attuale **xml:lang** e l'ambito **xml:space**. |
+| context | const SharedPtr\<XmlParserContext\>\& | Il [XmlParserContext](../../xmlparsercontext/) in cui il frammento XML deve essere analizzato. Include la [XmlNameTable](../../xmlnametable/) da utilizzare, la codifica, l'ambito dei namespace, l'**xml:lang** corrente e l'ambito **xml:space**. |
 ## Osservazioni
 
 
@@ -29,9 +29,9 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<IO::Stream
 La tabella seguente elenca i valori validi per **fragType** e come il lettore analizza ciascuno dei diversi tipi di nodo. |||
 |-|-|
 | XmlNodeType | Il frammento può contenere |
-| Element | Qualsiasi contenuto di elemento valido (ad esempio, qualsiasi combinazione di elementi, commenti, istruzioni di elaborazione, cdata, testo e riferimenti a entità). |
-| Attribute | Il valore di un attributo (la parte all'interno delle virgolette). |
-| Document | Il contenuto di un intero documento XML; questo impone le regole a livello di documento. |
+| Elemento | Qualsiasi contenuto di elemento valido (ad esempio, qualsiasi combinazione di elementi, commenti, istruzioni di elaborazione, cdata, testo e riferimenti a entità). |
+| Attributo | Il valore di un attributo (la parte all'interno delle virgolette). |
+| Document | Il contenuto di un intero documento XML; questo applica le regole a livello di documento. |
 
 ## Vedi anche
 
@@ -75,7 +75,7 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const String &xmlFragment,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xmlFragment | const String\& | La stringa contenente il frammento XML da analizzare. |
+| xmlFragment | const String\\& | La stringa contenente il frammento XML da analizzare. |
 | fragType | XmlNodeType | Il [XmlNodeType](../../xmlnodetype/) del frammento XML. Questo determina anche cosa può contenere la stringa del frammento (vedi tabella sotto). |
 | context | const SharedPtr\<XmlParserContext\>\& | Il [XmlParserContext](../../xmlparsercontext/) in cui il frammento XML deve essere analizzato. Include la [NameTable](../../nametable/) da utilizzare, la codifica, l'ambito dei namespace, l'**xml:lang** corrente e l'ambito **xml:space**. |
 ## Osservazioni
@@ -85,9 +85,9 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const String &xmlFragment,
 La tabella seguente elenca i valori validi per **fragType** e come il lettore analizza ciascuno dei diversi tipi di nodo. |||
 |-|-|
 | XmlNodeType | Il frammento può contenere |
-| Element | Qualsiasi contenuto di elemento valido (ad esempio, qualsiasi combinazione di elementi, commenti, istruzioni di elaborazione, cdata, testo e riferimenti a entità). |
-| Attribute | Il valore di un attributo (la parte all'interno delle virgolette). |
-| Document | Il contenuto di un intero documento XML; questo impone le regole a livello di documento. |
+| Elemento | Qualsiasi contenuto di elemento valido (ad esempio, qualsiasi combinazione di elementi, commenti, istruzioni di elaborazione, cdata, testo e riferimenti a entità). |
+| Attributo | Il valore di un attributo (la parte all'interno delle virgolette). |
+| Document | Il contenuto di un intero documento XML; questo applica le regole a livello di documento. |
 
 ## Vedi anche
 

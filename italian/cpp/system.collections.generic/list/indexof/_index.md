@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento specificato o -1 se non trovato.
+[Index](../../../system/index/) of first occurance of specified item or -1 if not found.
 
 ## Vedi anche
 
@@ -43,11 +43,11 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) con
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | elemento | const T\& | Elemento da cercare. |
-| indice | int | Indice da cui iniziare la ricerca. |
+| index | int | [Index](../../../system/index/) per avviare la ricerca a. |
 
 ### ReturnValue
 
-Indice della prima istanza dell'elemento specificato o -1 se non trovato.
+[Index](../../../system/index/) of first instance of specified item or -1 if not found.
 
 ## Vedi anche
 

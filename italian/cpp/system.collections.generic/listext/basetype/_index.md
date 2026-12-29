@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListExt::BaseType typedef"
+title: "typedef System::Collections::Generic::ListExt::BaseType"
 linktitle: "BaseType"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare System::Collections::Generic::ListExt::BaseType typedef della classe System::Collections::Generic::ListExt in C++."
+description: "Come utilizzare il typedef System::Collections::Generic::ListExt::BaseType della classe System::Collections::Generic::ListExt in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/listext/basetype/

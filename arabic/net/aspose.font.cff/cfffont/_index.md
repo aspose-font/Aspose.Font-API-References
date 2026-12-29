@@ -1,7 +1,7 @@
 ---
 title: "الفئة CffFont"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Cff.CffFont. تمثّل تنسيق الخط المدمج CFF"
+description: "الفئة Aspose.Font.Cff.CffFont. تمثّل Compact Font Format CFF"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.cff/cfffont/
@@ -18,40 +18,41 @@ public class CffFont : Font
 
 | الاسم | الوصف |
 | --- | --- |
-| [CommonFontsSettings](../../aspose.font.cff/cfffont/commonfontssettings/) { get; set; } | الحصول/التعيين الإعدادات المشتركة لخطوط CFF. تُستخدم هذه الإعدادات في سيناريوهات مختلفة ويمكن تغييرها لكل خط على حدة. |
+| [CommonFontsSettings](../../aspose.font.cff/cfffont/commonfontssettings/) { get; set; } | يحصل/يضبط الإعدادات المشتركة لخطوط CFF. تُستخدم هذه الإعدادات في سيناريوهات مختلفة ويمكن تعديلها لكل خط على حدة. |
 | override [Encoding](../../aspose.font.cff/cfffont/encoding/) { get; } | يحصل على ترميز الخط. |
 | override [FontDefinition](../../aspose.font.cff/cfffont/fontdefinition/) { get; } | يحصل على تعريف الخط. |
-| override [FontFamily](../../aspose.font.cff/cfffont/fontfamily/) { get; set; } | الحصول على عائلة الخط. لم يتم تنفيذ مُعيّن عائلة الخط بعد. |
-| override [FontName](../../aspose.font.cff/cfffont/fontname/) { get; set; } | الحصول أو التعيين لاسم واجهة الخط. |
-| override [FontNames](../../aspose.font.cff/cfffont/fontnames/) { get; } | الحصول على أسماء الخط. |
+| override [FontFamily](../../aspose.font.cff/cfffont/fontfamily/) { get; set; } | يحصل على عائلة الخط. لم يتم تنفيذ مُعيّن عائلة الخط بعد. |
+| override [FontName](../../aspose.font.cff/cfffont/fontname/) { get; set; } | يحصل أو يضبط اسم واجهة الخط. |
+| override [FontNames](../../aspose.font.cff/cfffont/fontnames/) { get; } | احصل على أسماء الخط. |
 | [FontSaver](../../aspose.font/font/fontsaver/) { get; } | يحصل على وظيفة حفظ الخط. |
-| override [FontStyle](../../aspose.font.cff/cfffont/fontstyle/) { get; } | يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام. |
-| override [FontType](../../aspose.font.cff/cfffont/fonttype/) { get; } | الحصول على نوع الخط. إرجاع قيمة FontType.CFF. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | مستخرج رموز الخط. يسترجع الرموز ومعرفات الرموز. |
-| override [GlyphIdType](../../aspose.font.cff/cfffont/glyphidtype/) { get; } | يحصل على مواصفات نوع معرف الرمز. |
-| [IsCidKeyedFont](../../aspose.font.cff/cfffont/iscidkeyedfont/) { get; } | الحصول على القيمة التي تشير إلى أن الخط يستخدم cid-keyed. |
+| override [FontStyle](../../aspose.font.cff/cfffont/fontstyle/) { get; } | يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام. |
+| override [FontType](../../aspose.font.cff/cfffont/fonttype/) { get; } | يحصل على نوع الخط. يُعيد القيمة FontType.CFF. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | الوصول إلى رموز الخط. يسترجع الرموز ومعرفات الرموز. |
+| override [GlyphIdType](../../aspose.font.cff/cfffont/glyphidtype/) { get; } | يحصل على مواصفة نوع معرف الرمز. |
+| [IsCidKeyedFont](../../aspose.font.cff/cfffont/iscidkeyedfont/) { get; } | يحصل على القيمة التي تشير إلى أن الخط يستخدم cid-keyed. |
 | override [Metrics](../../aspose.font.cff/cfffont/metrics/) { get; } | يحصل على مقاييس الخط. |
 | override [NumGlyphs](../../aspose.font.cff/cfffont/numglyphs/) { get; } | يحصل على عدد الرموز في الخط. |
-| override [PostscriptNames](../../aspose.font.cff/cfffont/postscriptnames/) { get; } | الحصول على أسماء الخط Postscript. |
-| override [Style](../../aspose.font.cff/cfffont/style/) { get; set; } | الحصول أو التعيين لنمط الخط. هذه قيمة نصية خام مقدمة من ملف الخط. |
-| [TopDictDataProvider](../../aspose.font.cff/cfffont/topdictdataprovider/) { get; } | الحصول على accessor لأول DICT من المستوى الأعلى في بنية Top DICT INDEX. |
+| override [PostscriptNames](../../aspose.font.cff/cfffont/postscriptnames/) { get; } | يحصل على أسماء الخط postscript. |
+| override [Style](../../aspose.font.cff/cfffont/style/) { get; set; } | يحصل أو يضبط نمط الخط. هذه قيمة سلسلة خام تُوفرها ملف الخط. |
+| [TopDictDataProvider](../../aspose.font.cff/cfffont/topdictdataprovider/) { get; } | يحصل على الواصل لأول DICT من المستوى الأعلى في بنية Top DICT INDEX. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
-| override [Convert](../../aspose.font.cff/cfffont/convert/)(FontType) | يحوّل الخط إلى تنسيق آخر. |
-| override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids/)() | إرجاع مصفوفة من جميع معرفات glyph المتاحة في الخط. معرف glyph هو رقم فريد للglyph، يعتمد على نوع الخط. يمكن أن يكون معرف glyph لخط CFF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). |
-| override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid)(GlyphId) | إرجاع glyph حسب معرف glyph. معرف glyph هو رقم فريد للglyph، يعتمد على نوع الخط. يمكن أن يكون معرف glyph لخط CFF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). |
-| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_1)(string) | إرجاع glyph حسب اسم glyph. |
-| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_2)(uint) | يرجع الرمز حسب معرفه. |
-| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | الحصول على تمثيل glyphs للنص. |
-| [GetIndexDataProvider](../../aspose.font.cff/cfffont/getindexdataprovider/)(CffIndexProviderType) | الحصول على الموفر للنوع المحدد من بنية CFF INDEX. |
+| override [Convert](../../aspose.font.cff/cfffont/convert/#convert_1)(FontType) | يحوّل الخط إلى تنسيق آخر. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | يحوّل الخط إلى تنسيق آخر باستخدام خيارات التحويل المحددة. |
+| override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids/)() | يعيد مصفوفة من جميع معرفات القوالب المتاحة في الخط. معرف القالب هو رقم فريد للقالب، يعتمد على نوع الخط. يمكن أن يكون معرف القالب في خط CFF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
+| override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid)(GlyphId) | يعيد القالب بناءً على معرف القالب. معرف القالب هو رقم فريد للقالب، يعتمد على نوع الخط. يمكن أن يكون معرف القالب في خط CFF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
+| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_1)(string) | يعيد القالب بناءً على اسم القالب. |
+| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_2)(uint) | يعيد glyph حسب معرّف glyph. |
+| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | يحصل على تمثيل القوالب للنص. |
+| [GetIndexDataProvider](../../aspose.font.cff/cfffont/getindexdataprovider/)(CffIndexProviderType) | يحصل على الموفر للنوع المحدد من بنية CFF INDEX. |
 | virtual [Save](../../aspose.font/font/save/)(Stream) | يحفظ الخط بالتنسيق الأصلي. |
 | virtual [Save](../../aspose.font/font/save/)(string) | يحفظ الخط بالتنسيق الأصلي. |
 | [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | يحفظ الخط بالتنسيق المحدد. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../aspose.font/font/)
 * namespace [Aspose.Font.Cff](../../aspose.font.cff/)

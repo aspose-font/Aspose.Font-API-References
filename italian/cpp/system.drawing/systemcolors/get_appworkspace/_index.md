@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_AppWorkspace metodo"
+title: "Metodo System::Drawing::SystemColors::get_AppWorkspace"
 linktitle: "get_AppWorkspace"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_AppWorkspace metodo. Restituisce un oggetto Color che rappresenta il colore dell'area di lavoro dell'applicazione in C++."
+description: "Metodo System::Drawing::SystemColors::get_AppWorkspace. Restituisce un oggetto Color che rappresenta il colore dell'area di lavoro dell'applicazione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/systemcolors/get_appworkspace/

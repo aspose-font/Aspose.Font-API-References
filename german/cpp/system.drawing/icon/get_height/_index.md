@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Icon::get_Height-Methode"
+title: "System::Drawing::Icon::get_Height Methode"
 linktitle: "get_Height"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Icon::get_Height-Methode. Gibt die Höhe des Icons in C++ zurück."
+description: "System::Drawing::Icon::get_Height Methode. Gibt die Höhe des Icons in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/icon/get_height/

@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName"
 linktitle: "get_ThreeLetterISOLanguageName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName. تحصل على رمز اللغة ISO 639-2 المكوّن من ثلاثة أحرف في C++."
+description: "طريقة System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName. يحصل على رمز اللغة المكوّن من ثلاثة أحرف وفق معيار ISO 639-2 في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.globalization/cultureinfo/get_threeletterisolanguagename/

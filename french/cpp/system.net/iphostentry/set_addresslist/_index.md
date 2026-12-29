@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::set_AddressList méthode"
+title: "méthode System::Net::IPHostEntry::set_AddressList"
 linktitle: "set_AddressList"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPHostEntry::set_AddressList méthode. Définit une collection d'adresses IP de l'hôte en C++."
+description: "méthode System::Net::IPHostEntry::set_AddressList. Définit une collection d'adresses IP de l'hôte en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/iphostentry/set_addresslist/

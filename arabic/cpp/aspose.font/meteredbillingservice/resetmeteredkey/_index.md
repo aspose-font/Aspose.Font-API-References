@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredBillingService::ResetMeteredKey طريقة"
 linktitle: "ResetMeteredKey"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة ResetMeteredKey في فئة Aspose::Font::MeteredBillingService بلغة C++."
+description: "كيفية استخدام طريقة ResetMeteredKey من فئة Aspose::Font::MeteredBillingService في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/meteredbillingservice/resetmeteredkey/

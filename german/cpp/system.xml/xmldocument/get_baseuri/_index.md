@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_BaseURI Methode"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::get_BaseURI Methode. Gibt die Basis‑URI des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XmlDocument::get_BaseURI Methode. Gibt die Basis-URI des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml/xmldocument/get_baseuri/
@@ -19,7 +19,7 @@ String System::Xml::XmlDocument::get_BaseURI() override
 
 ### ReturnValue
 
-Der Ort, von dem der Knoten geladen wurde.
+Der Speicherort, von dem der Knoten geladen wurde.
 
 ## Siehe auch
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::IEnumeratorPtr typedef"
+title: "typedef System::Collections::Generic::BaseSet::IEnumeratorPtr"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::IEnumeratorPtr typedef. Puntatore enumeratore in C++."
+description: "typedef System::Collections::Generic::BaseSet::IEnumeratorPtr. Puntatore enumeratore in C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /it/cpp/system.collections.generic/baseset/ienumeratorptr/
 ---
 ## IEnumeratorPtr typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/baseset/ienumeratorptr/
 [Enumerator](../enumerator/) pointer.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr =  SharedPtr<IEnumerator<T>>
+using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr = SharedPtr<IEnumerator<T>>
 ```
 
 ## Vedi anche

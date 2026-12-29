@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_OSSupportsIPv4 метод"
 linktitle: "get_OSSupportsIPv4"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_OSSupportsIPv4 метод. Возвращает значение, указывающее, поддерживают ли операционная система и сетевые адаптеры IPv4 в C++."
+description: "System::Net::Sockets::Socket::get_OSSupportsIPv4 метод. Возвращает значение, указывающее, поддерживает ли операционная система и сетевые адаптеры IPv4 в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.sockets/socket/get_ossupportsipv4/
@@ -19,7 +19,7 @@ static bool System::Net::Sockets::Socket::get_OSSupportsIPv4()
 
 ### ReturnValue
 
-Значение, указывающее, поддерживают ли операционная система и сетевые адаптеры IPv4.
+Значение, указывающее, поддерживает ли операционная система и сетевые адаптеры IPv4.
 
 ## См. также
 

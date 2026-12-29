@@ -1,9 +1,9 @@
 ---
 title: "TtfHmtxTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول hmtx لملف خط TTF."
 type: docs
-weight: 101
+weight: 110
 url: /ar/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -18,10 +18,10 @@ public class TtfHmtxTable extends TtfTableBase
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | في جدول hmtx قد تكون هناك حالات يكون فيها العدد الإجمالي للرموز غير مساوي لـ hhea.numberOfHMetrics. |
+| [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | في جدول hmtx قد تكون هناك حالات عندما لا يكون إجمالي عدد الرموز مساويًا لـ hhea.numberOfHMetrics. |
 | [getClass()](#getClass--) |  |
 | [getHMetrics()](#getHMetrics--) | يحصل على المقاييس الأفقية. |
-| [getLeftSidebearings()](#getLeftSidebearings--) | يحصل على التحملات الجانبية اليسرى. |
+| [getLeftSidebearings()](#getLeftSidebearings--) | يحصل على المسافات الجانبية اليسرى. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
@@ -53,7 +53,7 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-في جدول hmtx قد تكون هناك حالات يكون فيها العدد الإجمالي للرموز غير مساوي لـ hhea.numberOfHMetrics. لهذه الحالات يحتوي جدول hmtx على مصفوفة إضافية 'leftSideBearing' التي تتطابق مع الخاصية LeftSidebearings. لكن الرموز ذات الفهارس من hhea.numOfLongHorMetrics إلى maxp.numGlyphs لها أيضًا عرض. وهذه العروض وفقًا للمواصفات الخاصة بجدول hmtx لها القيم التالية: "هنا يُفترض أن يكون advanceWidth هو نفسه advanceWidth للمدخل الأخير أعلاه".
+في جدول hmtx قد تكون الحالات عندما لا يساوي إجمالي عدد الرموز hhea.numberOfHMetrics. لهذه الحالات يحتوي جدول hmtx على مصفوفة إضافية 'leftSideBearing' التي تتطابق مع الخاصية LeftSidebearings. لكن الرموز ذات الفهارس من hhea.numOfLongHorMetrics إلى maxp.numGlyphs لديها أيضًا عرض. وهذه العروض وفقًا للمواصفات لجدول hmtx لها القيم التالية: "هنا يُفترض أن يكون advanceWidth هو نفسه advanceWidth للمدخل الأخير أعلاه".
 
 **Returns:**
 int - عرض إضافي متقدم.
@@ -83,10 +83,10 @@ public short[] getLeftSidebearings()
 ```
 
 
-يحصل على التحملات الجانبية اليسرى.
+يحصل على المسافات الجانبية اليسرى.
 
 **Returns:**
-short[] - التحملات الجانبية اليسرى.
+short[] - المحاذاة الجانبية اليسرى.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -96,7 +96,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

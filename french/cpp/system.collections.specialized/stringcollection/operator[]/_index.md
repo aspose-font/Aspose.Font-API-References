@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Specialized::StringCollection::operator[]"
+title: "System::Collections::Specialized::StringCollection::operator[] méthode"
 linktitle: "operator[]"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Specialized::StringCollection::operator[]. Fonction d'accès en C++."
+description: "System::Collections::Specialized::StringCollection::operator[] méthode. Fonction d'accès en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.collections.specialized/stringcollection/operator[]/
@@ -19,7 +19,7 @@ System::String & System::Collections::Specialized::StringCollection::operator[](
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice pour obtenir l'élément. |
+| index | int | [Index](../../../system/index/) pour obtenir l'élément à. |
 
 ### ReturnValue
 

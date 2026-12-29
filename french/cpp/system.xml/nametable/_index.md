@@ -2,7 +2,7 @@
 title: "Classe System::Xml::NameTable"
 linktitle: "NameTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::NameTable. Implémente un XmlNameTable monothread en C++."
+description: "Classe System::Xml::NameTable. Implémente un XmlNameTable mono‑thread en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/nametable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/nametable/
 ## NameTable class
 
 
-Implémente un [XmlNameTable](../xmlnametable/) monothread.
+Implémente un [XmlNameTable](../xmlnametable/) mono‑thread.
 
 ```cpp
 class NameTable : public System::Xml::XmlNameTable
@@ -22,8 +22,8 @@ class NameTable : public System::Xml::XmlNameTable
 | --- | --- |
 | [Add](./add/)(const String\&) override | Atomise la chaîne spécifiée et l'ajoute au [NameTable](./). |
 | [Add](./add/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) override | Atomise la chaîne spécifiée et l'ajoute au [NameTable](./). |
-| [Get](./get/)(const String\&) override | Retourne la chaîne atomisée avec la valeur spécifiée. |
-| [Get](./get/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) override | Retourne la chaîne atomisée contenant les mêmes caractères que la plage spécifiée de caractères dans le tableau fourni. |
+| [Get](./get/)(const String\&) override | Renvoie la chaîne atomisée avec la valeur spécifiée. |
+| [Get](./get/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) override | Renvoie la chaîne atomisée contenant les mêmes caractères que la plage de caractères spécifiée dans le tableau donné. |
 | [NameTable](./nametable/)() | Initialise une nouvelle instance de la classe [NameTable](./). |
 ## Typedefs
 
@@ -34,7 +34,7 @@ class NameTable : public System::Xml::XmlNameTable
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Location Feld"
 linktitle: "Location"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Location Feld. Der ''Location'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::Location Feld. Der ''Location''-Headername in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.net/httpknownheadernames/location/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/location/
 ## Location field
 
 
-Der 'Location'-Header-Name.
+Der 'Location'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Location

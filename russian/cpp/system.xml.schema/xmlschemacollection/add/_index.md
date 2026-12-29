@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaCollection::Add"
-linktitle: "Add"
+title: "System::Xml::Schema::XmlSchemaCollection::Add method"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaCollection::Add. Добавляет XmlSchema в коллекцию в C++."
+description: "System::Xml::Schema::XmlSchemaCollection::Add method. Добавляет XmlSchema в коллекцию в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemacollection/add/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Экземпляр [XmlSchema](../../xmlschema/) для добавления в коллекцию. |
+| schema | const SharedPtr\<XmlSchema\>\& | [XmlSchema](../../xmlschema/) для добавления в коллекцию. |
 
 ### ReturnValue
 
@@ -44,12 +44,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Экземпляр [XmlSchema](../../xmlschema/) для добавления в коллекцию. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения пространств имён, указанных в элементах **include** и **import**. Если это **nullptr**, внешние ссылки не разрешаются. |
+| schema | const SharedPtr\<XmlSchema\>\& | [XmlSchema](../../xmlschema/) для добавления в коллекцию. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Используемый [XmlResolver](../../../system.xml/xmlresolver/) для разрешения пространств имён, указанных в элементах **include** и **import**. Если это **nullptr**, внешние ссылки не разрешаются. |
 
 ### ReturnValue
 
-[XmlSchema](../../xmlschema/) добавлен в коллекцию схем.
+Добавленный [XmlSchema](../../xmlschema/) в коллекцию схем.
 
 ## См. также
 
@@ -62,7 +62,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 ## XmlSchemaCollection::Add(const SharedPtr\<XmlSchemaCollection\>\&) method
 
 
-Добавляет все пространства имён, определённые в заданной коллекции (включая связанные схемы), в эту коллекцию.
+Добавляет все пространства имён, определённые в заданной коллекции (включая их связанные схемы), в эту коллекцию.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaCollection> &schema)
@@ -71,12 +71,11 @@ void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaColl
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchemaCollection\>\& | [XmlSchemaCollection](../), который вы хотите добавить в эту коллекцию. |
+| schema | const SharedPtr\<XmlSchemaCollection\>\& | Коллекция [XmlSchemaCollection](../), которую вы хотите добавить в эту коллекцию. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaCollection](../)
 * Class [XmlSchemaCollection](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -97,7 +96,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 ### ReturnValue
 
-[XmlSchema](../../xmlschema/) добавлен в коллекцию схем; **nullptr**, если добавляемая схема является XDR‑схемой или в схеме есть ошибки компиляции.
+Добавленный [XmlSchema](../../xmlschema/) в коллекцию схем; **nullptr**, если добавляемая схема является XDR‑схемой или в схеме есть ошибки компиляции.
 
 ## См. также
 
@@ -122,11 +121,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 | --- | --- | --- |
 | ns | const String\& | URI пространства имён, связанный со схемой. Для XML‑схем обычно используется **targetNamespace**. |
 | reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/), содержащий схему для добавления. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения пространств имён, указанных в элементах **include** и **import** или атрибуте **x-schema** (XDR‑схемы). Если это **nullptr**, внешние ссылки не разрешаются. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Используемый [XmlResolver](../../../system.xml/xmlresolver/) для разрешения пространств имён, указанных в элементах **include** и **import** или атрибуте **x-schema** (XDR‑схемы). Если это **nullptr**, внешние ссылки не разрешаются. |
 
 ### ReturnValue
 
-[XmlSchema](../../xmlschema/) добавлен в коллекцию схем; **nullptr**, если добавляемая схема является XDR‑схемой или в схеме есть ошибки компиляции.
+Добавленный [XmlSchema](../../xmlschema/) в коллекцию схем; **nullptr**, если добавляемая схема является XDR‑схемой или в схеме есть ошибки компиляции.
 
 ## См. также
 
@@ -141,7 +140,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 ## XmlSchemaCollection::Add(const String\&, const String\&) method
 
 
-Добавляет схему, расположенную по указанному URL, в коллекцию схем.
+Добавляет схему, расположенную по заданному URL, в коллекцию схем.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const String &uri)
@@ -155,7 +154,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 ### ReturnValue
 
-[XmlSchema](../../xmlschema/) добавлен в коллекцию схем; **nullptr**, если добавляемая схема является XDR‑схемой или в схеме есть ошибки компиляции.
+Добавленный [XmlSchema](../../xmlschema/) в коллекцию схем; **nullptr**, если добавляемая схема является XDR‑схемой или в схеме есть ошибки компиляции.
 
 ## См. также
 

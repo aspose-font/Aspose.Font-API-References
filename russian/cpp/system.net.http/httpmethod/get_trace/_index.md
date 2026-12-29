@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpmethod/get_trace/
 ## HttpMethod::get_Trace method
 
 
-Возвращает HTTP-метод 'TRACE'.
+Возвращает HTTP‑метод 'TRACE'.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Trace()
@@ -19,12 +19,11 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Trace()
 
 ### ReturnValue
 
-HTTP‑метод 'TRACE'.
+Метод HTTP 'TRACE'.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/get_nametable/
 ## XmlValidatingReader::get_NameTable method
 
 
-Restituisce il [XmlNameTable](../../xmlnametable/) associato a questa implementazione.
+Restituisce lo [XmlNameTable](../../xmlnametable/) associato a questa implementazione.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlValidatingReader::get_NameTable() override

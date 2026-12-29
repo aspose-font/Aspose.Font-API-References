@@ -19,7 +19,6 @@ bool System::TimeZoneInfo::TransitionTime::operator!=(const TransitionTime &othe
 ## انظر أيضًا
 
 * Class [TransitionTime](../)
-* Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)
 * Namespace [System](../../../)
 * Library [Aspose.Font for C++](../../../../)

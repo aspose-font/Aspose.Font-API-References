@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::UmAlQuraCalendar::IsLeapDay"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapDay метод"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::UmAlQuraCalendar::IsLeapDay. Проверяет, является ли день високосным в C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapDay метод. Проверяет, является ли день високосным в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.globalization/umalquracalendar/isleapday/
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 
@@ -51,7 +51,7 @@ bool System::Globalization::UmAlQuraCalendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 

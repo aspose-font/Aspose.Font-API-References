@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::EncoderFallback::get_MaxCharCount"
+title: "System::Text::EncoderFallback::get_MaxCharCount метод"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::EncoderFallback::get_MaxCharCount. Получает максимальное количество символов, которые может вернуть откат, в C++."
+description: "System::Text::EncoderFallback::get_MaxCharCount метод. Получает максимальное количество символов, которое может быть возвращено fallback в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/encoderfallback/get_maxcharcount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderfallback/get_maxcharcount/
 ## EncoderFallback::get_MaxCharCount method
 
 
-Получает максимальное количество символов, которые может вернуть резервный механизм.
+Получает максимальное количество символов, которое может быть возвращено откатом.
 
 ```cpp
 virtual int System::Text::EncoderFallback::get_MaxCharCount() const =0

@@ -1,14 +1,14 @@
 ---
 title: "TtfEncoding.UnicodeToGid"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfEncoding 方法。将 unicode 解码并返回 glyph id。"
+description: "TtfEncoding 方法。解码一个 unicode 并返回字形 ID。"
 type: docs
 weight: 50
 url: /zh/net/aspose.font.ttf/ttfencoding/unicodetogid/
 ---
 ## TtfEncoding.UnicodeToGid method
 
-解码 unicode 并返回字形 id。
+将 Unicode 解码并返回字形 ID。
 
 ```csharp
 public GlyphId UnicodeToGid(uint unicode)
@@ -16,13 +16,13 @@ public GlyphId UnicodeToGid(uint unicode)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| unicode | UInt32 | 用于获取 glyph 标识符的 Unicode。 |
+| unicode | UInt32 | 用于获取字形标识符的 Unicode。 |
 
 ### 返回值
 
-传入的 Unicode 对应的 glyph 标识符。
+与传入的 Unicode 相关的字形标识符。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfEncoding](../)

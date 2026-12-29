@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RC2Managed Klasse"
 linktitle: "RC2Managed"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RC2Managed Klasse. Verwalteter RC2-Algorithmus. Nur die Cipher-Modi ECB, CFB und CBC werden unterstützt. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::RC2Managed Klasse. Verwalteter RC2-Algorithmus. Nur die Cipher‑Modi ECB, CFB und CBC werden unterstützt. Objekte dieser Klasse sollten nur über die System::MakeObject() Funktion zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 2800
 url: /de/cpp/system.security.cryptography/rc2managed/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rc2managed/
 ## RC2Managed class
 
 
-Verwalteter [RC2](../rc2/)-Algorithmus. Nur die Cipher‑Modi ECB, CFB und CBC werden unterstützt. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Verwalteter [RC2](../rc2/) Algorithmus. Nur die Cipher‑Modi ECB, CFB und CBC werden unterstützt. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/) Funktion zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class RC2Managed : public System::Security::Cryptography::RC2
@@ -20,10 +20,10 @@ class RC2Managed : public System::Security::Cryptography::RC2
 
 | Methode | Beschreibung |
 | --- | --- |
-| [CreateDecryptor](./createdecryptor/)(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) override | Erstellt ein Entschlüsseler-Objekt mit expliziten Parametern. |
-| virtual [CreateDecryptor](./createdecryptor/)() | Erstellt ein Entschlüsseler-Objekt mit Parametern, die vom Algorithmus-Objekt definiert werden. |
-| [CreateEncryptor](./createencryptor/)(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) override | Erstellt ein Verschlüsselungs-Objekt mit expliziten Parametern. |
-| virtual [CreateEncryptor](./createencryptor/)() | Erstellt ein Verschlüsselungs-Objekt mit Parametern, die vom Algorithmus-Objekt definiert werden. |
+| [CreateDecryptor](./createdecryptor/)(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) override | Erstellt ein Decryptor-Objekt mit expliziten Parametern. |
+| virtual [CreateDecryptor](./createdecryptor/)() | Erstellt ein Decryptor-Objekt mit Parametern, die vom Algorithmusobjekt definiert werden. |
+| [CreateEncryptor](./createencryptor/)(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) override | Erstellt ein Encryptor-Objekt mit expliziten Parametern. |
+| virtual [CreateEncryptor](./createencryptor/)() | Erstellt ein Encryptor-Objekt mit Parametern, die vom Algorithmusobjekt definiert werden. |
 | [GenerateIV](./generateiv/)() override | Erstellt einen zufälligen Initialwert und speichert ihn in den internen Daten des Algorithmus. |
 | [GenerateKey](./generatekey/)() override | Erstellt einen zufälligen Schlüssel und speichert ihn in den internen Daten des Algorithmus. |
 ## Siehe auch

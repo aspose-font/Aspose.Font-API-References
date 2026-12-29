@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_SaddleBrown"
+title: "System::Drawing::Pens::get_SaddleBrown طريقة"
 linktitle: "get_SaddleBrown"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_SaddleBrown. يرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF8B4513 في C++."
+description: "طريقة System::Drawing::Pens::get_SaddleBrown. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به بصيغة سداسية عشرية له القيمة #FF8B4513 في C++."
 type: docs
 weight: 11700
 url: /ar/cpp/system.drawing/pens/get_saddlebrown/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_saddlebrown/
 ## Pens::get_SaddleBrown method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF8B4513.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به بصيغة سداسية عشرية له القيمة #FF8B4513.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_SaddleBrown()

@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/yield/
 ## Thread::Yield method
 
 
-Erzeugt Thread.
+Gibt den Thread frei.
 
 ```cpp
 static bool System::Threading::Thread::Yield()

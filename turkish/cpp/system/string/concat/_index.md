@@ -1,10 +1,10 @@
 ---
 title: "System::String::Concat yöntemi"
 linktitle: "Concat"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::String::Concat yöntemi. C++'ta dizeleri birleştirir."
 type: docs
-weight: 6400
+weight: 6500
 url: /tr/cpp/system/string/concat/
 ---
 ## String::Concat(const ArrayPtr\<String\>\&) method
@@ -27,7 +27,6 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -54,7 +53,6 @@ static String System::String::Concat(const String &str0, const String &str1)
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Concat(const String\&, const String\&, const String\&) method
@@ -79,7 +77,6 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -106,7 +103,6 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

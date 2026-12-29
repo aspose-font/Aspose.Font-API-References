@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash Methode"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash method"
 linktitle: "SignHash"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash Methode. Berechnet die Signatur für den angegebenen Hashwert in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash method. Berechnet die Signatur für den angegebenen Hash-Wert in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/signhash/
@@ -19,9 +19,9 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Hashwert. |
+| Hash | ByteArrayPtr | Hashwert. |
 | hash_algorithm | HashAlgorithmName | Hash-Algorithmus. |
-| padding | SharedPtr\<RSASignaturePadding\> | Auffüllmodus. Gibt die [RSA](../../rsa/) Signatur für den angegebenen Hash zurück. |
+| padding | SharedPtr\<RSASignaturePadding\> | Padding mode. Gibt die [RSA](../../rsa/) Signatur für den angegebenen Hash zurück. |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Hashwert der zu signierenden Daten. |
-| str | const String\& | Hash-Algorithmus-Identifikator, der zum Erstellen des Hashs verwendet wird. |
+| str | const String\& | Hash-Algorithmus-Identifikator, der zum Erstellen des Hashes verwendet wird. |
 
 ### ReturnValue
 

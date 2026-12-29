@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSASignatureFormatter class"
 linktitle: "DSASignatureFormatter"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSASignatureFormatter class. Используется для создания подписи DSA. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::DSASignatureFormatter class. Используется для создания подписи DSA. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.security.cryptography/dsasignatureformatter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/dsasignatureformatter/
 ## DSASignatureFormatter class
 
 
-Используется для создания подписи [DSA](../dsa/). Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Используется для создания подписи [DSA](../dsa/). Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricSignatureFormatter
@@ -20,9 +20,11 @@ class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricS
 
 | Метод | Описание |
 | --- | --- |
-| [CreateSignature](./createsignature/)(ArrayPtr\<uint8_t\>) override | НЕ РЕАЛИЗОВАНО. |
-| [SetHashAlgorithm](./sethashalgorithm/)(String) override | НЕ РЕАЛИЗОВАНО. |
-| [SetKey](./setkey/)(SharedPtr\<AsymmetricAlgorithm\>) override | НЕ РЕАЛИЗОВАНО. |
+| [CreateSignature](./createsignature/)(ArrayPtr\<uint8_t\>) override | Создаёт подпись [DSA](../dsa/) для указанного хеша. |
+| [DSASignatureFormatter](./dsasignatureformatter/)() | Конструктор. |
+| [DSASignatureFormatter](./dsasignatureformatter/)(const SharedPtr\<AsymmetricAlgorithm\>\&) | Конструктор. |
+| [SetHashAlgorithm](./sethashalgorithm/)(String) override | Устанавливает используемый алгоритм хеширования. |
+| [SetKey](./setkey/)(SharedPtr\<AsymmetricAlgorithm\>) override | Устанавливает ключ, используемый для подписи. |
 ## См. также
 
 * Class [AsymmetricSignatureFormatter](../asymmetricsignatureformatter/)

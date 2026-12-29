@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfhmtxtable/leftsidebearings/
 ---
 ## TtfHmtxTable.LeftSidebearings property
 
-获取左侧字距。
+获取左侧边距。
 
 ```csharp
 public short[] LeftSidebearings { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHmtxTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

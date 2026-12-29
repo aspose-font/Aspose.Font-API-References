@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta"
-linktitle: "obtenir_Delta"
+linktitle: "get_Delta"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta. Retourne la valeur delta en C++."
 type: docs

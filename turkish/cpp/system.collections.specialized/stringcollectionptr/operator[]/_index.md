@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollectionPtr::operator[] metodu"
+title: "System::Collections::Specialized::StringCollectionPtr::operator[] method"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollectionPtr::operator[] metodu. C++'da erişim işlevi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollectionPtr::operator[] method. C++'da erişim işlevi."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.specialized/stringcollectionptr/operator[]/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.specialized/stringcollectionptr/operator[]/
 ## StringCollectionPtr::operator[] method
 
 
-Erişimci işlev.
+Erişimci fonksiyon.
 
 ```cpp
 System::String & System::Collections::Specialized::StringCollectionPtr::operator[](int idx) const
@@ -19,11 +19,11 @@ System::String & System::Collections::Specialized::StringCollectionPtr::operator
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| idx | int | Elemanı almak için indeks. |
+| idx | int | [Index](../../../system/index/) elemanı almak için. |
 
 ### ReturnValue
 
-Belirtilen konumdaki string'e referans, mevcut ya da yeni oluşturulmuş.
+Belirtilen konumdaki dizeye referans, mevcut ya da yeni oluşturulmuş.
 
 ## Ayrıca Bakınız
 

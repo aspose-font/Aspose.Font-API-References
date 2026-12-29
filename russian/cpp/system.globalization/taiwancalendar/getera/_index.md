@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetEra метод"
+title: "System::Globalization::TaiwanCalendar::GetEra method"
 linktitle: "GetEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanCalendar::GetEra метод. Получает эпоху для указанного момента времени в C++."
+description: "System::Globalization::TaiwanCalendar::GetEra method. Получает эпоху для указанного момента времени в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/taiwancalendar/getera/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/getera/
 ## TaiwanCalendar::GetEra method
 
 
-Получает эпоху для указанной точки во времени.
+Возвращает эпоху для указанного момента времени.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetEra(DateTime time) const override

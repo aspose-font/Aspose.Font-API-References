@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PageSettings::get_HardMarginX‑Methode"
+title: "System::Drawing::Printing::PageSettings::get_HardMarginX Methode"
 linktitle: "get_HardMarginX"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PageSettings::get_HardMarginX‑Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Printing::PageSettings::get_HardMarginX Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.printing/pagesettings/get_hardmarginx/

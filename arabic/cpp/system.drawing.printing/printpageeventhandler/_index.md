@@ -13,7 +13,7 @@ url: /ar/cpp/system.drawing.printing/printpageeventhandler/
 نوع دالة يتعامل مع حدث PrintPage.
 
 ```cpp
-using System::Drawing::Printing::PrintPageEventHandler =  System::EventHandler<System::SharedPtr<PrintPageEventArgs>>
+using System::Drawing::Printing::PrintPageEventHandler = System::EventHandler<System::SharedPtr<PrintPageEventArgs>>
 ```
 
 ## انظر أيضًا

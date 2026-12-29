@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICspAsymmetricAlgorithm classe"
+title: "Classe System::Security::Cryptography::ICspAsymmetricAlgorithm"
 linktitle: "ICspAsymmetricAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ICspAsymmetricAlgorithm classe. Classe base per gli algoritmi asimmetrici. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Security::Cryptography::ICspAsymmetricAlgorithm. Classe base per gli algoritmi asimmetrici. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.security.cryptography/icspasymmetricalgorithm/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/icspasymmetricalgorithm/
 ## ICspAsymmetricAlgorithm class
 
 
-Classe base per gli algoritmi asimmetrici. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Classe base per gli algoritmi asimmetrici. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class ICspAsymmetricAlgorithm : public virtual System::Object

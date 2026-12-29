@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Xml::XmlDocument::ImportNode"
+title: "System::Xml::XmlDocument::ImportNode Methode"
 linktitle: "ImportNode"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Xml::XmlDocument::ImportNode. Importiert einen Knoten aus einem anderen Dokument in das aktuelle Dokument in C++."
+description: "System::Xml::XmlDocument::ImportNode Methode. Importiert einen Knoten aus einem anderen Dokument in das aktuelle Dokument in C++."
 type: docs
 weight: 3300
 url: /de/cpp/system.xml/xmldocument/importnode/
@@ -20,7 +20,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ImportNode(SharedPtr<XmlNod
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Knoten | SharedPtr\<XmlNode\> | Der zu importierende Knoten. |
-| deep | bool | **true**, um einen tiefen Klon durchzuführen; andernfalls **false**. |
+| tief | bool | **true** um einen tiefen Klon durchzuführen; andernfalls **false**. |
 
 ### ReturnValue
 

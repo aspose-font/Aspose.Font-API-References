@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readcontentas/
 ## XmlReader::ReadContentAs method
 
 
-يقرأ المحتوى ككائن من النوع المحدد.
+تقرا المحتوى ككائن من النوع المحدد.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> namespaceResolver)
@@ -24,12 +24,11 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAs(const TypeInfo &
 
 ### ReturnValue
 
-النص المتصل أو قيمة السمة المحوَّلة إلى النوع المطلوب.
+محتوى النص المتسلسل أو قيمة السمة المحوَّلة إلى النوع المطلوب.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)

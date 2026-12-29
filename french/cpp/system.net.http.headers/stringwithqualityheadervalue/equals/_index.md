@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::StringWithQualityHeaderValue::Equals"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::StringWithQualityHeaderValue::Equals. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Equals méthode. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.http.headers/stringwithqualityheadervalue/equals/
@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::StringWithQualityHeaderValue::Equals(System::Sh
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) à comparer avec l'actuel. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) pour comparer à l'actuel. |
 
 ### ReturnValue
 
-Vrai si les objets sont considérés égaux et faux sinon.
+Vrai si les objets sont considérés comme égaux et faux sinon.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Ftp::ListDirectory حقل"
+title: "حقل ListDirectory في System::Net::WebRequestMethods::Ftp"
 linktitle: "ListDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::ListDirectory حقل. تمثيل النص لسلسلة الطريقة ''NLST'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::ListDirectory حقل. التمثيل النصي للطريقة ''NLST'' لبروتوكول FTP في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/webrequestmethods/ftp/listdirectory/

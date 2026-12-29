@@ -3,7 +3,7 @@ title: FontException
 second_title: Aspose.Font for Java API Reference
 description: Represents common Font processing related exception.
 type: docs
-weight: 40
+weight: 42
 url: /java/com.aspose.font/fontexception/
 ---
 **Inheritance:**

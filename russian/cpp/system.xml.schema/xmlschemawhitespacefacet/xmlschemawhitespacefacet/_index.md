@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::XmlSchemaWhiteSpaceFacet конструктор"
+title: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::XmlSchemaWhiteSpaceFacet constructor"
 linktitle: "XmlSchemaWhiteSpaceFacet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::XmlSchemaWhiteSpaceFacet конструктор. Инициализирует новый экземпляр класса XmlSchemaWhiteSpaceFacet на C++."
+description: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::XmlSchemaWhiteSpaceFacet constructor. Инициализирует новый экземпляр класса XmlSchemaWhiteSpaceFacet в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemawhitespacefacet/xmlschemawhitespacefacet/

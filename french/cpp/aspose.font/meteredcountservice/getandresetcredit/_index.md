@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredCountService::GetAndResetCredit méthode"
+title: "Méthode Aspose::Font::MeteredCountService::GetAndResetCredit"
 linktitle: "GetAndResetCredit"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::MeteredCountService::GetAndResetCredit méthode. Obtient et réinitialise le crédit de consommation du client en C++."
+description: "Méthode Aspose::Font::MeteredCountService::GetAndResetCredit. Obtenir et réinitialiser le crédit de consommation du client en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font/meteredcountservice/getandresetcredit/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/meteredcountservice/getandresetcredit/
 ## MeteredCountService::GetAndResetCredit method
 
 
-Obtient et réinitialise le crédit de consommation du client.
+Obtenir et réinitialiser le crédit de consommation du client.
 
 ```cpp
 int64_t Aspose::Font::MeteredCountService::GetAndResetCredit()

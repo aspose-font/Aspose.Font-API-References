@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebResponse::get_CharacterSet méthode"
+title: "Méthode System::Net::HttpWebResponse::get_CharacterSet"
 linktitle: "get_CharacterSet"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebResponse::get_CharacterSet méthode. Non implémenté en C++."
+description: "Méthode System::Net::HttpWebResponse::get_CharacterSet. Non implémentée en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/httpwebresponse/get_characterset/

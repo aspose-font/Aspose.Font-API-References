@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::Clear Methode"
-linktitle: "Clear"
+title: "System::Collections::Generic::Stack::Clear-Methode"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::Clear Methode. Löscht alle Elemente aus dem Stapel in C++."
+description: "System::Collections::Generic::Stack::Clear-Methode. Löscht alle Elemente aus dem Stapel in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/stack/clear/

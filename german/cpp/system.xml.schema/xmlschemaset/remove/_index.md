@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Remove-Methode"
+title: "System::Xml::Schema::XmlSchemaSet::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::Remove-Methode. Entfernt das angegebene XML Schema Definition Language (XSD)-Schema aus dem XmlSchemaSet in C++."
+description: "System::Xml::Schema::XmlSchemaSet::Remove Methode. Entfernt das angegebene XML Schema-Definitionssprache (XSD)-Schema aus dem XmlSchemaSet in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml.schema/xmlschemaset/remove/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaset/remove/
 ## XmlSchemaSet::Remove method
 
 
-Entfernt das angegebene XML [Schema](../../) Definition Language (XSD)-Schema aus dem [XmlSchemaSet](../).
+Entfernt das angegebene XML [Schema](../../)-Definitionssprache (XSD)-Schema aus dem [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Remove(const SharedPtr<XmlSchema> &schema)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Remove(const SharedPtr<X
 
 ### ReturnValue
 
-Das [XmlSchema](../../xmlschema/)-Objekt, das aus dem [XmlSchemaSet](../) entfernt wurde, oder **nullptr**, falls das Schema im [XmlSchemaSet](../) nicht gefunden wurde.
+Das [XmlSchema](../../xmlschema/) Objekt, das aus dem [XmlSchemaSet](../) entfernt wurde, oder **nullptr**, falls das Schema im [XmlSchemaSet](../) nicht gefunden wurde.
 
 ## Siehe auch
 

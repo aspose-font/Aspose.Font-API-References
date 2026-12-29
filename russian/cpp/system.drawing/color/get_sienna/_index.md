@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_sienna/
 ## Color::get_Sienna method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFA0522D.
+Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFA0522D.
 
 ```cpp
 static Color System::Drawing::Color::get_Sienna()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Sienna()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

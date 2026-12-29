@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::Socket::GetSocketOption"
+title: "System::Net::Sockets::Socket::GetSocketOption метод"
 linktitle: "GetSocketOption"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::Socket::GetSocketOption. Возвращает значение, соответствующее указанному имени параметра в C++."
+description: "Метод System::Net::Sockets::Socket::GetSocketOption. Возвращает значение, соответствующее указанному имени параметра, в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.net.sockets/socket/getsocketoption/
@@ -29,7 +29,6 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Class [Socket](../)
@@ -77,7 +76,7 @@ void System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel
 | --- | --- | --- |
 | optionLevel | SocketOptionLevel | Уровень параметра сокета. |
 | optionName | SocketOptionName | Имя параметра. |
-| optionValue | System::ArrayPtr\<uint8_t\> | Выходной параметр, в который будет присвоено соответствующее значение. |
+| optionValue | System::ArrayPtr\<uint8_t\> | Выходной параметр, в который будет назначено соответствующее значение. |
 
 ## См. также
 

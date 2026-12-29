@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Text::UnicodeEncoding::UNICODE_CODE_PAGE"
+title: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE champ"
 linktitle: "UNICODE_CODE_PAGE"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Text::UnicodeEncoding::UNICODE_CODE_PAGE. Numéro de page de code little endian en C++."
+description: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE champ. Numéro de page de code little endian en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.text/unicodeencoding/unicode_code_page/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/unicodeencoding/unicode_code_page/
 ## UNICODE_CODE_PAGE field
 
 
-Numéro de page de codes little endian.
+Numéro de page de code little endian.
 
 ```cpp
 static int System::Text::UnicodeEncoding::UNICODE_CODE_PAGE

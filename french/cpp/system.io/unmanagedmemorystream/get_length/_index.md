@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::UnmanagedMemoryStream::get_Length"
+title: "System::IO::UnmanagedMemoryStream::get_Length method"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::UnmanagedMemoryStream::get_Length. Retourne la longueur du flux en octets en C++."
+description: "System::IO::UnmanagedMemoryStream::get_Length method. Renvoie la longueur du flux en octets en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.io/unmanagedmemorystream/get_length/

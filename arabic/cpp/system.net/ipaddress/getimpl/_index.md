@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::GetImpl طريقة"
+title: "طريقة System::Net::IPAddress::GetImpl"
 linktitle: "GetImpl"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::GetImpl طريقة. يرجع مؤشرًا إلى التنفيذ في C++."
+description: "طريقة System::Net::IPAddress::GetImpl. تُرجع مؤشرًا إلى التنفيذ في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/ipaddress/getimpl/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipaddress/getimpl/
 ## IPAddress::GetImpl method
 
 
-يرجع مؤشرًا إلى التنفيذ.
+يعيد مؤشرًا إلى التنفيذ.
 
 ```cpp
 ImplPtr System::Net::IPAddress::GetImpl() const

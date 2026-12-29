@@ -1,5 +1,5 @@
 ---
-title: "System::Data::Common::DbConnection::get_ConnectionString method"
+title: "طريقة System::Data::Common::DbConnection::get_ConnectionString"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Data::Common::DbConnection::get_ConnectionString. معلومات RTTI في C++."
@@ -23,7 +23,7 @@ virtual String System::Data::Common::DbConnection::get_ConnectionString() const 
 ## ملاحظات
 
 
-يحصل على معلومات الاتصال (مثل الخادم والمنفذ).
+يحصل على معلومات الاتصال (مثال: الخادم والمنفذ).
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

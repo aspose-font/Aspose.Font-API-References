@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::Intersect Methode"
 linktitle: "Intersect"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::Intersect Methode. Ersetzt das durch das aktuelle Objekt dargestellte Rechteck durch das Rechteck, das aus seiner Schnittmenge mit dem durch das angegebene Objekt dargestellten Rechteck in C++ entsteht."
+description: "System::Drawing::RectangleF::Intersect Methode. Ersetzt das durch das aktuelle Objekt dargestellte Rechteck durch das Rechteck, das aus seiner Schnittmenge mit dem durch das angegebene Objekt dargestellten Rechteck in C++ resultiert."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing/rectanglef/intersect/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectanglef/intersect/
 ## RectangleF::Intersect(const RectangleF\&) method
 
 
-Ersetzt das durch das aktuelle Objekt dargestellte Rechteck durch das Rechteck, das aus seiner Schnittmenge mit dem durch das angegebene Objekt dargestellten Rechteck entsteht.
+Ersetzt das vom aktuellen Objekt dargestellte Rechteck durch das Rechteck, das sich aus seiner Schnittmenge mit dem vom angegebenen Objekt dargestellten Rechteck ergibt.
 
 ```cpp
 void System::Drawing::RectangleF::Intersect(const RectangleF &rect)
@@ -19,11 +19,10 @@ void System::Drawing::RectangleF::Intersect(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Das [RectangleF](../) Objekt, das das Rechteck darstellt, mit dem das durch das aktuelle Objekt dargestellte Rechteck geschnitten werden soll. |
+| rect | const RectangleF\& | Das [RectangleF](../)-Objekt, das das Rechteck darstellt, das mit dem durch das aktuelle Objekt dargestellten Rechteck zu schneiden ist |
 
 ## Siehe auch
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Das Ergebnis der Schnittmenge von **a** mit **b**
 
 ## Siehe auch
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,11 +19,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::idx_get(int32_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | int32_t | Der nullbasierte Index in die Knoteliste. |
+| i | int32_t | Der nullbasierte Index in die Liste der Knoten. |
 
 ### ReturnValue
 
-Der [XmlNode](../../xmlnode/) mit dem angegebenen Index in der Sammlung. Ist der Index größer oder gleich der Anzahl der Knoten in der Liste, gibt dies **nullptr** zurück.
+Der [XmlNode](../../xmlnode/) mit dem angegebenen Index in der Sammlung. Wenn der Index größer oder gleich der Anzahl der Knoten in der Liste ist, gibt dies **nullptr** zurück.
 
 ## Siehe auch
 

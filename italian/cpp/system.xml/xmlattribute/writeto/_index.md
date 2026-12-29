@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::WriteTo metodo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute::WriteTo metodo. Salva il nodo nello XmlWriter specificato in C++."
+description: "Metodo System::Xml::XmlAttribute::WriteTo. Salva il nodo nello XmlWriter specificato in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml/xmlattribute/writeto/
@@ -19,7 +19,7 @@ void System::Xml::XmlAttribute::WriteTo(const SharedPtr<XmlWriter> &w) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

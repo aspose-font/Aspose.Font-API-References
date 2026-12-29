@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::EnumerateFiles Methode"
+title: "System::IO::Directory::EnumerateFiles method"
 linktitle: "EnumerateFiles"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::EnumerateFiles Methode. Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist, in C++."
+description: "System::IO::Directory::EnumerateFiles method. Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt, in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.io/directory/enumeratefiles/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/enumeratefiles/
 ## Directory::EnumerateFiles method
 
 
-Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt.
+Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist.
 
 ```cpp
 static StringEnumerablePtr System::IO::Directory::EnumerateFiles(const String &path, const String &searchPattern=u"*", SearchOption searchOption=SearchOption::TopDirectoryOnly)
@@ -19,9 +19,9 @@ static StringEnumerablePtr System::IO::Directory::EnumerateFiles(const String &p
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Vollständiger oder relativer Pfad zum Verzeichnis, in dem gesucht werden soll |
+| Pfad | const String\& | Vollständiger oder relativer Pfad zu dem Verzeichnis, in dem gesucht werden soll |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Dateien |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt, durchgeführt werden soll |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::get_Week метод"
+title: "System::TimeZoneInfo::TransitionTime::get_Week method"
 linktitle: "get_Week"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeZoneInfo::TransitionTime::get_Week. Возвращает порядковый номер недели месяца, в который происходит изменение времени в C++."
+description: "System::TimeZoneInfo::TransitionTime::get_Week method. Возвращает порядковый номер недели месяца, в который происходит изменение времени в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/timezoneinfo/transitiontime/get_week/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/transitiontime/get_week/
 ## TransitionTime::get_Week method
 
 
-Возвращает порядковый номер недели месяца, в которую происходит изменение времени.
+Возвращает порядковый номер недели месяца, в который происходит изменение времени.
 
 ```cpp
 int System::TimeZoneInfo::TransitionTime::get_Week() const

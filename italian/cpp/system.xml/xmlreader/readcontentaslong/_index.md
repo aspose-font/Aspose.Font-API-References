@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::ReadContentAsLong"
+title: "System::Xml::XmlReader::ReadContentAsLong method"
 linktitle: "ReadContentAsLong"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadContentAsLong. Legge il contenuto testuale nella posizione corrente come intero con segno a 64 bit in C++."
+description: "System::Xml::XmlReader::ReadContentAsLong method. Legge il contenuto testuale nella posizione corrente come intero con segno a 64 bit in C++."
 type: docs
 weight: 4900
 url: /it/cpp/system.xml/xmlreader/readcontentaslong/

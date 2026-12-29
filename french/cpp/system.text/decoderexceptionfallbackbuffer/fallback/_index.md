@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::DecoderExceptionFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::DecoderExceptionFallbackBuffer::Fallback méthode"
+linktitle: "Repli"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::DecoderExceptionFallbackBuffer::Fallback. Gère l’échec du décodage en C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::Fallback méthode. Gère l'échec du décodage en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/decoderexceptionfallbackbuffer/fallback/
@@ -19,12 +19,12 @@ virtual bool System::Text::DecoderExceptionFallbackBuffer::Fallback(ArrayPtr<uin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) d'octets inconnus ; ignoré. |
+| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) de octets inconnus ; ignoré. |
 | indice | int | Décalage d'octets inconnus ; ignoré. |
 
 ### ReturnValue
 
-Ne retourne jamais réellement, lève une exception à la place.
+Ne renvoie jamais réellement, lève une exception à la place.
 
 ## Voir aussi
 

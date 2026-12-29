@@ -2,7 +2,7 @@
 title: "System::ComponentModel::CancelEventArgs::CancelEventArgs Konstruktor"
 linktitle: "CancelEventArgs"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::CancelEventArgs::CancelEventArgs Konstruktor. Konstruktor; setzt die Cancel‑Eigenschaft auf false in C++."
+description: "System::ComponentModel::CancelEventArgs::CancelEventArgs Konstruktor. Konstruktor; setzt die Cancel-Eigenschaft auf false in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.componentmodel/canceleventargs/canceleventargs/
@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/canceleventargs/canceleventargs/
 ## CancelEventArgs::CancelEventArgs() constructor
 
 
-Konstruktor; setzt die Eigenschaft Cancel auf false.
+Konstruktor; setzt die Cancel‑Eigenschaft auf false.
 
 ```cpp
 System::ComponentModel::CancelEventArgs::CancelEventArgs()
@@ -33,7 +33,7 @@ System::ComponentModel::CancelEventArgs::CancelEventArgs(bool cancel)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| abbrechen | bool | Cancel‑Eigenschaftswert. |
+| cancel | bool | Wert der Cancel-Eigenschaft. |
 ## Hinweise
 
 

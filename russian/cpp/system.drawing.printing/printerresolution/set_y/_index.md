@@ -19,7 +19,7 @@ void System::Drawing::Printing::PrinterResolution::set_Y(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для установки |
+| value | int | Значение для установки |
 
 ## См. также
 

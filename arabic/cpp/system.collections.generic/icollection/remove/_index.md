@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::ICollection::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::ICollection::Remove. تحذف العنصر من المجموعة في C++."
+description: "طريقة System::Collections::Generic::ICollection::Remove. يحذف العنصر من المجموعة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections.generic/icollection/remove/

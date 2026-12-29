@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/origin/
 ## Origin field
 
 
-اسم الرأس 'Origin'.
+اسم رأس 'Origin'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Origin

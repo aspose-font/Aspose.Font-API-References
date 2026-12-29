@@ -4,7 +4,7 @@ linktitle: "LINQ_SelectMany"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode LINQ_SelectMany de la classe System::Collections::Generic::IEnumerable en C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /fr/cpp/system.collections.generic/ienumerable/linq_selectmany/
 ---
 ## IEnumerable::LINQ_SelectMany(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) method
@@ -44,7 +44,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Un [IEnumerable](../) qui contient le résultat de l'appel d'une fonction de projection un-à-plusieurs sur chaque élément de la séquence d'entrée.
+Un [IEnumerable](../) qui contient le résultat de l'invocation d'une fonction de projection un-à-plusieurs sur chaque élément de la séquence d'entrée.
 
 ## Voir aussi
 

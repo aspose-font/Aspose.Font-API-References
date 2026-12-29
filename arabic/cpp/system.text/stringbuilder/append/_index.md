@@ -1,8 +1,8 @@
 ---
-title: "System::Text::StringBuilder::Append طريقة"
+title: "طريقة System::Text::StringBuilder::Append"
 linktitle: "إلحاق"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::StringBuilder::Append طريقة. يضيف حرفًا إلى المُنشئ في C++."
+description: "طريقة System::Text::StringBuilder::Append. تُضيف حرفًا إلى المُنشئ في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/stringbuilder/append/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/stringbuilder/append/
 ## StringBuilder::Append(char_t) method
 
 
-يضيف حرفًا إلى المُنشئ.
+يضيف حرفًا إلى builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(char_t c)
@@ -23,18 +23,17 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c)
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(char_t, int) method
 
 
-يضيف أحرفًا إلى المُنشئ.
+يضيف أحرفًا إلى builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
@@ -44,22 +43,21 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | c | char_t | قيمة الحرف. |
-| count | int | كم مرة لتكرار حرف الإدراج. |
+| عدد | int | كم مرة لتكرار الحرف المُدرج. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&) method
 
 
-يضيف مصفوفة أحرف إلى المُنشئ.
+يضيف مصفوفة الأحرف إلى المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
@@ -68,15 +66,14 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<char_t\>\& | حروف للإضافة. |
+| arr | const ArrayPtr\<char_t\>\& | الأحرف لإضافتها. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -84,7 +81,7 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-يضيف شريحة من مصفوفة الأحرف إلى المُنشئ.
+يضيف شريحة مصفوفة الأحرف إلى المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr, int startIndex, int charCount)
@@ -93,17 +90,16 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<char_t\>\& | حروف للإضافة. |
+| arr | const ArrayPtr\<char_t\>\& | الأحرف لإضافتها. |
 | startIndex | int | فهرس بداية الجزء. |
-| charCount | int | طول القطعة. |
+| charCount | int | طول الشريحة. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -124,11 +120,10 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -145,19 +140,18 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 
 | معامل | الوصف |
 | --- | --- |
-| T | [Object](../../../system/object/) نوع. |
+| T | نوع [Object](../../../system/object/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<T\>\& | [Object](../../../system/object/) لتسلسل وإضافة. |
+| obj | const SharedPtr\<T\>\& | [Object](../../../system/object/) لتسلسله وإضافته. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -165,7 +159,7 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 ## StringBuilder::Append(const String\&) method
 
 
-يضيف سلسلة إلى المُنشئ.
+يضيف السلسلة إلى المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str)
@@ -178,11 +172,10 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -190,7 +183,7 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 ## StringBuilder::Append(const String\&, int, int) method
 
 
-يضيف شريحة من السلسلة إلى المُنشئ.
+يضيف شريحة السلسلة إلى المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str, int startIndex, int charCount)
@@ -201,15 +194,14 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 | --- | --- | --- |
 | str | const String\& | [String](../../../system/string/) لإضافتها. |
 | startIndex | int | فهرس بداية الجزء. |
-| charCount | int | طول القطعة. |
+| charCount | int | طول الشريحة. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -230,18 +222,17 @@ StringBuilder * System::Text::StringBuilder::Append(double df)
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(E) method
 
 
-يضيف تمثيل سلسلة لقيمة تعداد إلى المُنشئ.
+يضيف تمثيل السلسلة لقيمة التعداد إلى المُنشئ.
 
 ```cpp
 template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type System::Text::StringBuilder::Append(E e)
@@ -254,15 +245,14 @@ template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| e | E | القيمة لتسلسلها وإضافتها. |
+| e | ه | القيمة لتسلسلها وإضافتها. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -282,18 +272,17 @@ StringBuilder * System::Text::StringBuilder::Append(float f)
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(int) method
 
 
-يضيف قيمة عددية صحيحة إلى المُنشئ.
+يضيف قيمة عدد صحيح إلى المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(int i)
@@ -306,11 +295,10 @@ StringBuilder * System::Text::StringBuilder::Append(int i)
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -330,15 +318,14 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | T | القيمة لتسلسلها وإضافتها. |
+| القيمة | T | القيمة لتسلسلها وإضافتها. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

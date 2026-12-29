@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/bitvector32/bitvector32/
 ## BitVector32::BitVector32() constructor
 
 
-Initialisiert eine neue leere Instanz von [BitVector32](../).
+Initialisiert eine neue leere Instanz des [BitVector32](../).
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32()
@@ -24,7 +24,7 @@ System::Collections::Specialized::BitVector32::BitVector32()
 ## BitVector32::BitVector32(const BitVector32\&) constructor
 
 
-Initialisiert eine neue Instanz der Struktur [BitVector32](../) mit den Informationen im angegebenen Wert.
+Initialisiert eine neue Instanz der [BitVector32](../)-Struktur mit den Informationen im angegebenen Wert.
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &value)
@@ -33,18 +33,17 @@ System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &va
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const BitVector32\& | anderes [BitVector32](../) Objekt |
+| value | const BitVector32\& | anderes [BitVector32](../)-Objekt |
 
 ## Siehe auch
 
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BitVector32::BitVector32(int32_t) constructor
 
 
-Initialisiert eine neue Instanz der Struktur [BitVector32](../) mit den angegebenen internen Daten.
+Initialisiert eine neue Instanz der [BitVector32](../)-Struktur mit den angegebenen internen Daten.
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32(int32_t data)

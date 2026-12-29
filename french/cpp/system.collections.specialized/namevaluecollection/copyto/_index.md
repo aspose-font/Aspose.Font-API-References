@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::CopyTo méthode"
+title: "Méthode System::Collections::Specialized::NameValueCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::CopyTo méthode. Copie les éléments de la collection dans les éléments de tableau existants en C++."
+description: "Méthode System::Collections::Specialized::NameValueCollection::CopyTo. Copie les éléments de la collection dans les éléments de tableau existants en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.specialized/namevaluecollection/copyto/
@@ -19,8 +19,8 @@ void System::Collections::Specialized::NameValueCollection::CopyTo(System::Array
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | System::ArrayPtr\<String\> | Tableau de destination. |
-| arrayIndex | int32_t | Indice de départ du tableau de destination. |
+| array | System::ArrayPtr\<String\> | Tableau de destination. |
+| arrayIndex | int32_t | Indice de début du tableau de destination. |
 
 ## Voir aussi
 

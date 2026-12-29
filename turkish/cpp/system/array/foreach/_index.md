@@ -1,10 +1,10 @@
 ---
-title: "System::Array::ForEach method"
+title: "System::Array::ForEach metodu"
 linktitle: "ForEach"
-second_title: "Aspose.Font için C++"
-description: "System::Array::ForEach yöntemi. C++'da belirtilen dizinin her öğesi üzerinde belirtilen eylemi gerçekleştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::ForEach method. Belirtilen C++ dizisinin her öğesi üzerinde belirtilen eylemi gerçekleştirir."
 type: docs
-weight: 5400
+weight: 5600
 url: /tr/cpp/system/array/foreach/
 ---
 ## Array::ForEach method
@@ -20,7 +20,7 @@ static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | arr | const ArrayPtr\<T\>\& | Hedef dizi |
-| action | System::Action\<T\> | Dizinin her öğesi üzerinde gerçekleştirilecek eylem |
+| eylem | System::Action\<T\> | Dizinin her öğesi üzerinde gerçekleştirilecek eylem |
 
 ## Ayrıca Bakınız
 

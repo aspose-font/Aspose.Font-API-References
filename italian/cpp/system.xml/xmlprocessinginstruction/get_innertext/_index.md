@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_InnerText method"
+title: "System::Xml::XmlProcessingInstruction::get_InnerText metodo"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlProcessingInstruction::get_InnerText method. Restituisce i valori concatenati del nodo e di tutti i suoi figli in C++."
+description: "System::Xml::XmlProcessingInstruction::get_InnerText metodo. Restituisce i valori concatenati del nodo e di tutti i suoi figli in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlprocessinginstruction/get_innertext/

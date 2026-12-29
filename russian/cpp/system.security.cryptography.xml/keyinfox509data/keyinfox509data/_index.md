@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::KeyInfoX509Data конструктор"
+title: "Конструктор System::Security::Cryptography::Xml::KeyInfoX509Data::KeyInfoX509Data"
 linktitle: "KeyInfoX509Data"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор KeyInfoX509Data класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::Schema::XmlSchemaObjectCollection::Insert"
-linktitle: "Вставить"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Insert метод"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaObjectCollection::Insert. Вставляет объект XmlSchemaObject в XmlSchemaObjectCollection в C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Insert метод. Вставляет XmlSchemaObject в XmlSchemaObjectCollection в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml.schema/xmlschemaobjectcollection/insert/
@@ -20,7 +20,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::Insert(int32_t index, const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | индекс | int32_t | Нулевой индекс, по которому элемент должен быть вставлен. |
-| item | const SharedPtr\<XmlSchemaObject\>\& | Элемент [XmlSchemaObject](../../xmlschemaobject/) для вставки. |
+| item | const SharedPtr\<XmlSchemaObject\>\& | Объект [XmlSchemaObject](../../xmlschemaobject/), который нужно вставить. |
 
 ## См. также
 

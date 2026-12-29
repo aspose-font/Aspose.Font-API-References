@@ -1,8 +1,8 @@
 ---
 title: "System::DynamicWeakPtr::Pointee_ typedef"
 linktitle: "Pointee_"
-second_title: "Aspose.Font için C++"
-description: "System::DynamicWeakPtr::Pointee_ typedef. C++'ta işaret edilen tip."
+second_title: "Aspose.Font C++ için"
+description: "System::DynamicWeakPtr::Pointee_ typedef. C++'de Pointee tip takma adı."
 type: docs
 weight: 500
 url: /tr/cpp/system/dynamicweakptr/pointee_/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/dynamicweakptr/pointee_/
 ## Pointee_ typedef
 
 
-İşaret edilen tip.
+İşaret edilen tip takma adı.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

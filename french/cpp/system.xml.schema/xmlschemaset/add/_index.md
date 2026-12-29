@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSet::Add"
-linktitle: "Add"
+title: "System::Xml::Schema::XmlSchemaSet::Add méthode"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSet::Add. Ajoute le XmlSchema fourni au XmlSchemaSet en C++."
+description: "System::Xml::Schema::XmlSchemaSet::Add méthode. Ajoute le XmlSchema fourni au XmlSchemaSet en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemaset/add/
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlS
 
 ### ReturnValue
 
-Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n'est pas valide et qu'un [ValidationEventHandler](../../validationeventhandler/) est spécifié, alors **nullptr** est renvoyé et l'événement de validation approprié est déclenché. Sinon, une [XmlSchemaException](../../xmlschemaexception/) est levée.
+Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n'est pas valide et qu'un [ValidationEventHandler](../../validationeventhandler/) est spécifié, alors **nullptr** est retourné et l'événement de validation approprié est déclenché. Sinon, une [XmlSchemaException](../../xmlschemaexception/) est levée.
 
 ## Voir aussi
 
@@ -35,7 +35,7 @@ Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n
 ## XmlSchemaSet::Add(const SharedPtr\<XmlSchemaSet\>\&) method
 
 
-Ajoute tous les schémas du langage de définition XML [Schema](../../) (XSD) du [XmlSchemaSet](../) fourni au [XmlSchemaSet](../).
+Ajoute tous les [Schema](../../) du langage de définition XML (XSD) du [XmlSchemaSet](../) fourni au [XmlSchemaSet](../).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schemas)
@@ -50,13 +50,12 @@ void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schem
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSet](../)
-* Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
 ## XmlSchemaSet::Add(String, const SharedPtr\<XmlReader\>\&) method
 
 
-Ajoute le schéma du langage de définition XML [Schema](../../) (XSD) contenu dans le [XmlReader](../../../system.xml/xmlreader/) au [XmlSchemaSet](../).
+Ajoute le [Schema](../../) du langage de définition XML (XSD) contenu dans le [XmlReader](../../../system.xml/xmlreader/) au [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespace, const SharedPtr<XmlReader> &schemaDocument)
@@ -65,12 +64,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetNamespace | String | La valeur du **targetNamespace** du schéma, ou **nullptr** pour utiliser le **targetNamespace** spécifié dans le schéma. |
+| targetNamespace | Chaîne | La valeur **targetNamespace** du schéma, ou **nullptr** pour utiliser le **targetNamespace** spécifié dans le schéma. |
 | schemaDocument | const SharedPtr\<XmlReader\>\& | L'objet [XmlReader](../../../system.xml/xmlreader/). |
 
 ### ReturnValue
 
-Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n'est pas valide et qu'un [ValidationEventHandler](../../validationeventhandler/) est spécifié, alors **nullptr** est renvoyé et l'événement de validation approprié est déclenché. Sinon, une [XmlSchemaException](../../xmlschemaexception/) est levée.
+Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n'est pas valide et qu'un [ValidationEventHandler](../../validationeventhandler/) est spécifié, alors **nullptr** est retourné et l'événement de validation approprié est déclenché. Sinon, une [XmlSchemaException](../../xmlschemaexception/) est levée.
 
 ## Voir aussi
 
@@ -93,12 +92,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetNamespace | String | La valeur du **targetNamespace** du schéma, ou **nullptr** pour utiliser le **targetNamespace** spécifié dans le schéma. |
+| targetNamespace | Chaîne | La valeur **targetNamespace** du schéma, ou **nullptr** pour utiliser le **targetNamespace** spécifié dans le schéma. |
 | schemaUri | const String\& | L'URL qui spécifie le schéma à charger. |
 
 ### ReturnValue
 
-Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n'est pas valide et qu'un [ValidationEventHandler](../../validationeventhandler/) est spécifié, alors **nullptr** est renvoyé et l'événement de validation approprié est déclenché. Sinon, une [XmlSchemaException](../../xmlschemaexception/) est levée.
+Un objet [XmlSchema](../../xmlschema/) si le schéma est valide. Si le schéma n'est pas valide et qu'un [ValidationEventHandler](../../validationeventhandler/) est spécifié, alors **nullptr** est retourné et l'événement de validation approprié est déclenché. Sinon, une [XmlSchemaException](../../xmlschemaexception/) est levée.
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/getleapmonth/
 ## GregorianCalendar::GetLeapMonth(int) const method
 
 
-Restituisce il mese intercalare per l'anno specificato.
+Ottiene il mese bisestile per l'anno specificato.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -19,11 +19,11 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per cui ottenere il mese bisestile. |
+| anno | int | Anno per cui ottenere il mese intercalare. |
 
 ### ReturnValue
 
-Mese bisestile dell'anno specificato o zero se l'anno non ha un mese bisestile.
+Mese intercalare dell'anno specificato o zero se l'anno non ha un mese intercalare.
 
 ## Vedi anche
 
@@ -33,7 +33,7 @@ Mese bisestile dell'anno specificato o zero se l'anno non ha un mese bisestile.
 ## GregorianCalendar::GetLeapMonth(int, int) const method
 
 
-Restituisce il mese intercalare per l'anno specificato.
+Ottiene il mese bisestile per l'anno specificato.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetLeapMonth(int year, int era) const override
@@ -42,12 +42,12 @@ int System::Globalization::GregorianCalendar::GetLeapMonth(int year, int era) co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per cui ottenere il mese bisestile. |
+| anno | int | Anno per cui ottenere il mese intercalare. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Mese bisestile dell'anno specificato dell'era specificata o zero se l'anno non ha un mese bisestile.
+Mese intercalare dell'anno specificato dell'era specificata o zero se l'anno non ha un mese intercalare.
 
 ## Vedi anche
 

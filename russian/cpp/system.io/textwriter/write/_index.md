@@ -19,7 +19,7 @@ virtual void System::IO::TextWriter::Write(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для записи |
+| value | bool | Значение для записи |
 
 ## См. также
 
@@ -38,7 +38,7 @@ virtual void System::IO::TextWriter::Write(char_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для записи |
+| value | char_t | Значение для записи |
 
 ## См. также
 
@@ -57,7 +57,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
 
 ## См. также
 
@@ -77,9 +77,9 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
-| индекс | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
-| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается в конце массива **buffer** |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| индекс | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается там, где заканчивается массив **buffer** |
 
 ## См. также
 
@@ -99,7 +99,7 @@ virtual void System::IO::TextWriter::Write(const char_t *value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для записи |
+| value | const char_t * | C-строка для записи |
 
 ## См. также
 
@@ -118,12 +118,11 @@ virtual void System::IO::TextWriter::Write(const SharedPtr<Object> &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Object\>\& | Объект для записи |
+| value | const SharedPtr\<Object\>\& | Объект для записи |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -164,7 +163,7 @@ virtual void System::IO::TextWriter::Write(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для записи |
+| value | const String\& | Строка для записи |
 
 ## См. также
 
@@ -184,7 +183,7 @@ virtual void System::IO::TextWriter::Write(const TypeInfo &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const TypeInfo\& | Объект для записи |
+| value | const TypeInfo\& | Объект для записи |
 
 ## См. также
 
@@ -204,7 +203,7 @@ virtual void System::IO::TextWriter::Write(Decimal value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Decimal | Объект для записи |
+| value | Decimal | Объект для записи |
 
 ## См. также
 
@@ -224,7 +223,7 @@ virtual void System::IO::TextWriter::Write(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для записи |
+| value | double | Значение для записи |
 
 ## См. также
 
@@ -243,7 +242,7 @@ virtual void System::IO::TextWriter::Write(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для записи |
+| value | float | Значение для записи |
 
 ## См. также
 
@@ -253,7 +252,7 @@ virtual void System::IO::TextWriter::Write(float value)
 ## TextWriter::Write(int) method
 
 
-Записывает строковое представление указанного 32‑битного целочисленного значения в поток.
+Записывает строковое представление указанного 32‑разрядного целого значения в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(int value)
@@ -262,7 +261,7 @@ virtual void System::IO::TextWriter::Write(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для записи |
+| value | int | Значение для записи |
 
 ## См. также
 
@@ -272,7 +271,7 @@ virtual void System::IO::TextWriter::Write(int value)
 ## TextWriter::Write(int64_t) method
 
 
-Записывает строковое представление указанного 64‑битного целочисленного значения в поток.
+Записывает строковое представление указанного 64‑разрядного целого значения в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(int64_t value)
@@ -281,7 +280,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для записи |
+| value | int64_t | Значение для записи |
 
 ## См. также
 
@@ -291,7 +290,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 ## TextWriter::Write(uint32_t) method
 
 
-Записывает строковое представление указанного беззнакового 32‑битного целочисленного значения в поток.
+Записывает строковое представление указанного беззнакового 32‑разрядного целого значения в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint32_t value)
@@ -300,7 +299,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для записи |
+| value | uint32_t | Значение для записи |
 
 ## См. также
 
@@ -310,7 +309,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 ## TextWriter::Write(uint64_t) method
 
 
-Записывает строковое представление указанного беззнакового 64‑битного целочисленного значения в поток.
+Записывает строковое представление указанного беззнакового 64‑разрядного целого значения в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint64_t value)
@@ -319,7 +318,7 @@ virtual void System::IO::TextWriter::Write(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для записи |
+| value | uint64_t | Значение для записи |
 
 ## См. также
 

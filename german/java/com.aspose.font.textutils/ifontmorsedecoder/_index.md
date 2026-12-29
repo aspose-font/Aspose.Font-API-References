@@ -1,6 +1,6 @@
 ---
 title: "IFontMorseDecoder"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Deklariert Funktionalität zum Dekodieren von Morsecode in Glyphen der angegebenen Schriftart."
 type: docs
 weight: 11

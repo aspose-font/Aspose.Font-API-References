@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::get_MemberType metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaInfo::get_MemberType"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_MemberType metodo. Restituisce il tipo di schema dinamico per questo nodo XML convalidato in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaInfo::get_MemberType. Restituisce il tipo di schema dinamico per questo nodo XML convalidato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemainfo/get_membertype/

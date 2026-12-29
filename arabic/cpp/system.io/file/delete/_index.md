@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::IO::File::Delete"
+title: "System::IO::File::Delete طريقة"
 linktitle: "حذف"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::File::Delete. تحذف الملف أو الدليل المحدد في C++."

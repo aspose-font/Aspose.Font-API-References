@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Reset method"
-linktitle: "إعادة تعيين"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Reset طريقة"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Reset method. يعيد تعيين حالة الشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Reset method. تعيد ضبط حالة الشهادة في C++."
 type: docs
-weight: 2500
+weight: 1900
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/reset/
 ---
 ## X509Certificate2::Reset method
 
 
-يعيد تعيين حالة الشهادة.
+يعيد ضبط حالة الشهادة.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::Reset() override

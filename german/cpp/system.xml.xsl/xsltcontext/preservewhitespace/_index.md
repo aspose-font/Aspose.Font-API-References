@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::PreserveWhitespace Methode"
+title: "System::Xml::Xsl::XsltContext::PreserveWhitespace-Methode"
 linktitle: "PreserveWhitespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltContext::PreserveWhitespace Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewertet sie, ob Whitespace‑Knoten für den gegebenen Kontext in C++ erhalten oder entfernt werden sollen."
+description: "System::Xml::Xsl::XsltContext::PreserveWhitespace-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewertet sie, ob Leerzeichenknoten für den gegebenen Kontext in C++ erhalten oder entfernt werden sollen."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.xsl/xsltcontext/preservewhitespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xsltcontext/preservewhitespace/
 ## XsltContext::PreserveWhitespace method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, bewertet sie, ob Leerzeichenknoten für den gegebenen Kontext erhalten oder entfernt werden sollen.
+Wenn in einer abgeleiteten Klasse überschrieben, bewertet, ob Whitespace‑Knoten für den gegebenen Kontext beibehalten oder entfernt werden sollen.
 
 ```cpp
 virtual bool System::Xml::Xsl::XsltContext::PreserveWhitespace(SharedPtr<System::Xml::XPath::XPathNavigator> node)=0

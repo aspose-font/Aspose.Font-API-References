@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::SaveFlag campo"
+title: "Campo System::Drawing::Imaging::Encoder::SaveFlag"
 linktitle: "SaveFlag"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::Encoder::SaveFlag campo. Un'istanza della classe Encoder che rappresenta la categoria del parametro SaveFlag in C++."
+description: "Campo System::Drawing::Imaging::Encoder::SaveFlag. Un'istanza della classe Encoder che rappresenta la categoria del parametro flag di salvataggio in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing.imaging/encoder/saveflag/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/encoder/saveflag/
 ## SaveFlag field
 
 
-Un'istanza della classe [Encoder](../) che rappresenta la categoria del parametro SaveFlag.
+Un'istanza della classe [Encoder](../) che rappresenta la categoria del parametro flag di salvataggio.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::SaveFlag

@@ -1,10 +1,10 @@
 ---
-title: "Метод System::operator<<"
+title: "System::operator<< метод"
 linktitle: "operator<<"
 second_title: "Aspose.Font для C++"
-description: "Метод System::operator<<. Выводит строку в поток вывода, используя кодировку UTF-8 в C++."
+description: "System::operator<< метод. Выводит строку в поток вывода, используя кодировку UTF-8 в C++."
 type: docs
-weight: 29200
+weight: 31200
 url: /ru/cpp/system/operator__/
 ---
 ## System::operator<<(std::ostream\&, const String\&) method
@@ -19,12 +19,12 @@ std::ostream & System::operator<<(std::ostream &os, const String &str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| os | std::ostream\& | Объект потока вывода (инстанцирование **basic_ostream** с **char**). |
-| str | const String\& | Строка, которую нужно отправить в поток вывода. |
+| os | std::ostream\& | Объект выходного потока (создание экземпляра **basic_ostream** с **char**). |
+| str | const String\& | Строка, которая будет отправлена в выходной поток. |
 
 ### ReturnValue
 
-Поток вывода, в который была добавлена строка.
+Выходной поток, в который была добавлена строка.
 
 ## См. также
 
@@ -346,7 +346,7 @@ std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
 ## System::operator<<(std::wostream\&, const String\&) method
 
 
-Выводит строку в поток вывода.
+Выводит строку в выходной поток.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &os, const String &str)
@@ -355,12 +355,12 @@ std::wostream & System::operator<<(std::wostream &os, const String &str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| os | std::wostream\& | Объект потока вывода (инстанцирование **basic_ostream** с **wchar_t**). |
-| str | const String\& | Строка, которую нужно отправить в поток вывода. |
+| os | std::wostream\& | Объект выходного потока (инстанцирование **basic_ostream** с **wchar_t**). |
+| str | const String\& | Строка, которая будет отправлена в выходной поток. |
 
 ### ReturnValue
 
-Поток вывода, в который была добавлена строка.
+Выходной поток, в который была добавлена строка.
 
 ## См. также
 
@@ -680,12 +680,12 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: Метод System::operator>>
+title: метод System::operator>>
 linktitle: operator>>
 второй_заголовок: Aspose.Font для C++
 description: 'Метод System::operator>>. Получает строку из входного потока, используя кодировку UTF-8 в C++.'
-тип: docs
-weight: 35200
+тип: документы
+weight: 37200
 url: /cpp/system/operator__/
 ---
 ## System::operator>>(std::istream\&, String\&) method
@@ -700,7 +700,7 @@ std::istream & System::operator>>(std::istream &in, String &str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| в | std::istream\& | Объект входного потока (инстанцирование **basic_ostream** с **char**). |
+| in | std::istream\& | Объект входного потока (инстанцирование **basic_ostream** с **char**). |
 | str | String\& | Строка для чтения из входного потока. |
 
 ### ReturnValue
@@ -724,7 +724,7 @@ std::wistream & System::operator>>(std::wistream &in, String &str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| в | std::wistream\& | Объект входного потока (инстанцирование **basic_ostream** с **wchar_t**). |
+| in | std::wistream\& | Объект входного потока (инстанцирование **basic_ostream** с **wchar_t**). |
 | str | String\& | Строка для чтения из входного потока. |
 
 ### ReturnValue

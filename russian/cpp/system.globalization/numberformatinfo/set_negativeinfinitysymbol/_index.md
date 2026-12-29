@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol"
+title: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol метод"
 linktitle: "set_NegativeInfinitySymbol"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol. Устанавливает символ отрицательной бесконечности в C++."
+description: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol метод. Устанавливает символ отрицательной бесконечности в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.globalization/numberformatinfo/set_negativeinfinitysymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Символ отрицательной бесконечности. |
+| value | const String\& | Символ отрицательной бесконечности. |
 
 ## См. также
 

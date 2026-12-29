@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::Ceiling метод"
+title: "Метод System::Drawing::Rectangle::Ceiling"
 linktitle: "Ceiling"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::Ceiling метод. Создаёт объект Rectangle из указанного объекта RectangleF, округляя значения положения и размеров объекта RectangleF до следующего большего целого значения в C++."
+description: "Метод System::Drawing::Rectangle::Ceiling. Создаёт объект Rectangle из указанного объекта RectangleF, округляя значения положения и размеров объекта RectangleF до следующего большего целого значения в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.drawing/rectangle/ceiling/
@@ -23,12 +23,10 @@ static Rectangle System::Drawing::Rectangle::Ceiling(const RectangleF &rect)
 
 ### ReturnValue
 
-Объект [Rectangle](../) построенный из **rect**
+Объект [Rectangle](../), построенный из **rect**
 
 ## См. также
 
-* Class [Rectangle](../)
-* Class [RectangleF](../../rectanglef/)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

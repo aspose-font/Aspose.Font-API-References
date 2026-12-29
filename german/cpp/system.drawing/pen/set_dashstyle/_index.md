@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_DashStyle Methode"
+title: "System::Drawing::Pen::set_DashStyle-Methode"
 linktitle: "set_DashStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_DashStyle Methode. Legt einen Wert fest, der den Strichstil des aktuellen Pen-Objekts in C++ bestimmt."
+description: "System::Drawing::Pen::set_DashStyle-Methode. Legt einen Wert fest, der den Strichstil des aktuellen Pen-Objekts in C++ bestimmt."
 type: docs
 weight: 3200
 url: /de/cpp/system.drawing/pen/set_dashstyle/

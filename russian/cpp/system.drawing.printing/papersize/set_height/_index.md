@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::set_Height метод"
 linktitle: "set_Height"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Printing::PaperSize::set_Height метод. Устанавливает высоту бумаги в сотых дюйма в C++."
+description: "System::Drawing::Printing::PaperSize::set_Height метод. Устанавливает высоту бумаги в сотых долях дюйма в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing.printing/papersize/set_height/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.printing/papersize/set_height/
 ## PaperSize::set_Height method
 
 
-Устанавливает высоту бумаги в сотых долях дюйма.
+Устанавливает высоту бумаги в сотых дюйма.
 
 ```cpp
 void System::Drawing::Printing::PaperSize::set_Height(int32_t value)

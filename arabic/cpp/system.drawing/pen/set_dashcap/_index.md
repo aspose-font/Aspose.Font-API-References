@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_DashCap طريقة"
+title: "طريقة System::Drawing::Pen::set_DashCap"
 linktitle: "set_DashCap"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pen::set_DashCap طريقة. تُعيّن قيمة تحدد الغطاء المستخدم في كلا طرفي الخط المتقطع في C++."
+description: "طريقة System::Drawing::Pen::set_DashCap. يحدد قيمة تحدد الغطاء المستخدم في كلا طرفي الخط المتقطع في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.drawing/pen/set_dashcap/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/set_dashcap/
 ## Pen::set_DashCap method
 
 
-يضبط قيمة تحدد الغطاء المستخدم في كلا طرفي الخط المتقطع.
+يضبط قيمة تحدد الغطاء المستخدم على كلا طرفي الخط المتقطع.
 
 ```cpp
 void System::Drawing::Pen::set_DashCap(Drawing2D::DashCap value)
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_DashCap(Drawing2D::DashCap value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Drawing2D::DashCap | القيمة المراد تعيينها |
+| القيمة | Drawing2D::DashCap | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

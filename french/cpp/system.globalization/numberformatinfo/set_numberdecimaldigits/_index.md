@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_numberdecimaldigits/
 ## NumberFormatInfo::set_NumberDecimalDigits method
 
 
-Définit le nombre de décimales.
+Définit le nombre de chiffres décimaux.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NumberDecimalDigits(int value)

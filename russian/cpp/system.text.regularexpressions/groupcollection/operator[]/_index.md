@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::RegularExpressions::GroupCollection::operator[] method"
+title: "Метод System::Text::RegularExpressions::GroupCollection::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::RegularExpressions::GroupCollection::operator[] method. Доступ к группе в C++."
+description: "Метод System::Text::RegularExpressions::GroupCollection::operator[]. Доступ к группе в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.text.regularexpressions/groupcollection/operator[]/
@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::operator[](const Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const String\& | [Group](../../group/) имя. |
+| name | const String\& | Имя [Group](../../group/). |
 
 ### ReturnValue
 

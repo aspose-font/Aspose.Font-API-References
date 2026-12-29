@@ -1,9 +1,9 @@
 ---
 title: "TtfFpgmTable"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die fpgm-Tabelle der TTF-Schriftdatei dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die fpgm-Tabelle der TTF Font-Datei dar."
 type: docs
-weight: 96
+weight: 105
 url: /de/java/com.aspose.font/ttffpgmtable/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfFpgmTable extends TtfTableBase
 ```
 
-Stellt die "fpgm" Tabelle der TTF Schriftdatei dar.
+Stellt die "fpgm"-Tabelle der TTF-Schriftdatei dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
 | [getProgram()](#getProgram--) | Liefert das fpgm-Programm. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -61,10 +61,10 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getProgram() {#getProgram--}
 ```
 public byte[] getProgram()
@@ -81,10 +81,10 @@ public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

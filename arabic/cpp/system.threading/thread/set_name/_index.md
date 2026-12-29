@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::set_Name method"
+title: "طريقة System::Threading::Thread::set_Name"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::set_Name method. يحدد اسم الخيط في C++."
+description: "طريقة System::Threading::Thread::set_Name. تعيين اسم الخيط في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.threading/thread/set_name/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::WriteLine Methode"
+title: "System::IO::StreamWriter::WriteLine method"
 linktitle: "WriteLine"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StreamWriter::WriteLine Methode. Schreibt Zeilenabschlusszeichen in den Stream in C++."
+description: "System::IO::StreamWriter::WriteLine method. Schreibt Zeilenabschlusszeichen in den Stream in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/streamwriter/writeline/
@@ -33,7 +33,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Schreibt den angegebenen Teilbereich von UTF-16-Zeichen aus dem angegebenen Zeichenarray, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt den angegebenen Teilbereich von UTF‑16‑Zeichen aus dem angegebenen Zeichenarray, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -53,9 +53,9 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
-| Index | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**-Array endet |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Index | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**‑Array endet |
 
 ## Siehe auch
 
@@ -75,7 +75,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const char_t * | Der zu schreibende C‑String |
+| Puffer | const char_t * | Der zu schreibende C‑String |
 
 ## Siehe auch
 
@@ -99,7 +99,6 @@ void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

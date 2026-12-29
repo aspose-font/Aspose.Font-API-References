@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift metodo"
 linktitle: "get_BlueShift"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift metodo. Ottiene/imposta BlueShift in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift metodo. Ottiene/Imposta BlueShift in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_blueshift/

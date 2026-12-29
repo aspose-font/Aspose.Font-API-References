@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/calendar/getmonth/
 ## Calendar::GetMonth method
 
 
-Restituisce il mese per il punto temporale specificato.
+Ottiene il mese per il punto temporale specificato.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonth(DateTime time) const

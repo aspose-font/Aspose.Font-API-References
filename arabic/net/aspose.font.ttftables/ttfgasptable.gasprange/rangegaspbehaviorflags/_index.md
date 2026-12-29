@@ -1,20 +1,20 @@
 ---
 title: "TtfGaspTable.GaspRange.RangeGaspBehaviorFlags"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية GaspRange. علامات تصف سلوك المرسِّم المطلوب"
+description: "خاصية GaspRange. العلامات التي تصف سلوك المرسِّم المطلوب"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttftables/ttfgasptable.gasprange/rangegaspbehaviorflags/
 ---
 ## TtfGaspTable.GaspRange.RangeGaspBehaviorFlags property
 
-العلامات التي تصف سلوك المُسطّر المطلوب.
+العلامات التي تصف سلوك rasterizer المطلوب.
 
 ```csharp
 public RangeGaspBehaviorFlags RangeGaspBehaviorFlags { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [RangeGaspBehaviorFlags](../../ttfgasptable.rangegaspbehaviorflags/)
 * struct [GaspRange](../)

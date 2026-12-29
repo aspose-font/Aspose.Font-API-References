@@ -19,7 +19,7 @@ bool System::BoxedEnum<E, UT>::IsBoxedEnum() override
 
 ### ReturnValue
 
-Всегда true
+Всегда истинно
 
 ## См. также
 

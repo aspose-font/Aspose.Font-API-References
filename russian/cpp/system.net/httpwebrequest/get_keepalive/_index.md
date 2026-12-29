@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_keepalive/
 ## HttpWebRequest::get_KeepAlive method
 
 
-Получает значение, указывающее, должен ли текущий запрос содержать заголовок 'Keep-Alive'.
+Возвращает значение, указывающее, должен ли текущий запрос содержать заголовок 'Keep-Alive'.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_KeepAlive()

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit метод"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit method"
 linktitle: "set_Unit"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit метод. Устанавливает единицы измерения, используемые в диапазоне, в C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit method. Устанавливает единицы измерения, используемые в диапазоне, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http.headers/contentrangeheadervalue/set_unit/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

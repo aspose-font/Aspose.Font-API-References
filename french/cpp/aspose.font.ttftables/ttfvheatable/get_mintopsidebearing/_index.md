@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_MinTopSideBearing méthode"
 linktitle: "get_MinTopSideBearing"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_MinTopSideBearing méthode. Obtient MinTopSideBearing. La mesure minimale du débordement supérieur trouvée dans la police, en FUnits en C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_MinTopSideBearing méthode. Obtient MinTopSideBearing. La mesure minimale du sidebearing supérieur trouvée dans la police, en FUnits en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/aspose.font.ttftables/ttfvheatable/get_mintopsidebearing/

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::TimerQueue::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::TimerQueue::Add. تسجل المؤقت في الطابور في C++."
+description: "طريقة System::Threading::TimerQueue::Add. تُسجِّل المؤقت في الطابور في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading/timerqueue/add/
@@ -19,11 +19,11 @@ bool System::Threading::TimerQueue::Add(Timer *timer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| timer | Timer * | [مؤقت](../../timer/) للتسجيل. |
+| timer | Timer * | [Timer](../../timer/) للتسجيل. |
 
 ### ReturnValue
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ## انظر أيضًا
 

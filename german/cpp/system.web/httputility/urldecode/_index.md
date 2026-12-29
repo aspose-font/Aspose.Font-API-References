@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlDecode Methode"
 linktitle: "UrlDecode"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpUtility::UrlDecode Methode. Dekodiert URI-Fragment aus Byte-Array in C++."
+description: "System::Web::HttpUtility::UrlDecode Methode. Dekodiert URI‑Fragment aus einem Byte‑Array in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.web/httputility/urldecode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web/httputility/urldecode/
 ## HttpUtility::UrlDecode(const System::ArrayPtr\<uint8_t\>\&, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Dekodiert URI-Fragment aus einem Byte-Array.
+Dekodiert URI‑Fragment aus Byte‑Array.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t> &bytes, const System::SharedPtr<Text::Encoding> &e)
@@ -20,11 +20,11 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | const System::ArrayPtr\<uint8_t\>\& | Kodiertes URI-Fragment. |
-| e | const System::SharedPtr\<Text::Encoding\>\& | Kodierung zu verwenden. |
+| e | const System::SharedPtr\\<Text::Encoding\\>\\& | Zu verwendende Kodierung. |
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 
@@ -38,7 +38,7 @@ Dekodiertes URI-Fragment.
 ## HttpUtility::UrlDecode(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Dekodiert URI-Fragment aus einem Byte-Array.
+Dekodiert URI‑Fragment aus Byte‑Array.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count, const System::SharedPtr<Text::Encoding> &e)
@@ -48,13 +48,13 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | const System::ArrayPtr\<uint8_t\>\& | Kodiertes URI-Fragment. |
-| Offset | int32_t | Versatz im angegebenen Byte-Array. |
-| count | int32_t | Anzahl der zu lesenden Bytes. |
-| e | const System::SharedPtr\<Text::Encoding\>\& | Kodierung zu verwenden. |
+| Versatz | int32_t | Versatz im angegebenen Byte-Array. |
+| Anzahl | int32_t | Anzahl der Bytes, die gelesen werden sollen. |
+| e | const System::SharedPtr\\<Text::Encoding\\>\\& | Zu verwendende Kodierung. |
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 
@@ -68,7 +68,7 @@ Dekodiertes URI-Fragment.
 ## HttpUtility::UrlDecode(String) method
 
 
-Dekodiert URI‑Fragment aus einem String.
+Dekodiert URI‑Fragment aus Zeichenkette.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(String str)
@@ -81,7 +81,7 @@ static String System::Web::HttpUtility::UrlDecode(String str)
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ Dekodiertes URI-Fragment.
 ## HttpUtility::UrlDecode(String, System::SharedPtr\<Text::Encoding\>) method
 
 
-Dekodiert URI‑Fragment aus einem String.
+Dekodiert URI‑Fragment aus Zeichenkette.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<Text::Encoding> e)
@@ -102,11 +102,11 @@ static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | String | Kodiertes URI-Fragment. |
-| e | System::SharedPtr\<Text::Encoding\> | Kodierung zu verwenden. |
+| e | System::SharedPtr\<Text::Encoding\> | Zu verwendende Kodierung. |
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 

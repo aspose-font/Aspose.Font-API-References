@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Dispose metodo"
+title: "Metodo System::IO::StreamWriter::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamWriter::Dispose metodo. Rilascia tutte le risorse utilizzate dall'oggetto corrente e chiude lo stream sottostante in C++."
+description: "Metodo System::IO::StreamWriter::Dispose. Rilascia tutte le risorse utilizzate dall'oggetto corrente e chiude lo stream sottostante in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/streamwriter/dispose/

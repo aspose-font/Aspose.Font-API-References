@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::ResolveEntity метод"
+title: "System::Xml::XmlValidatingReader::ResolveEntity method"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::ResolveEntity метод. Разрешает ссылку на сущность для узлов EntityReference в C++."
+description: "System::Xml::XmlValidatingReader::ResolveEntity method. Разрешает ссылку на сущность для узлов EntityReference в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system.xml/xmlvalidatingreader/resolveentity/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/resolveentity/
 ## XmlValidatingReader::ResolveEntity method
 
 
-Разрешает ссылку на сущность для узлов **EntityReference**.
+Разрешает ссылку сущности для узлов **EntityReference**.
 
 ```cpp
 void System::Xml::XmlValidatingReader::ResolveEntity() override

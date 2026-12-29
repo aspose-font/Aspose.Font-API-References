@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Add yöntemi"
 linktitle: "Add"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::Add yöntemi. C++'da iki belirtilen Decimal değerini ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::Add yöntemi. C++'ta iki belirtilen Decimal değerini ekler."
 type: docs
 weight: 3200
 url: /tr/cpp/system/decimal/add/
@@ -28,7 +28,6 @@ static Decimal System::Decimal::Add(const Decimal &d1, const Decimal &d2)
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

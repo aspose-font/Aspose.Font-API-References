@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::WebRequestMethods::File::DownloadFile"
+title: "حقل DownloadFile في System::Net::WebRequestMethods::File"
 linktitle: "DownloadFile"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::WebRequestMethods::File::DownloadFile. التمثيل النصي للطريقة ''GET'' في FILE في C++."
+description: "حقل DownloadFile في System::Net::WebRequestMethods::File. تمثيل السلسلة للطريقة ''GET'' الخاصة بـ FILE في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webrequestmethods/file/downloadfile/

@@ -4,7 +4,7 @@ linktitle: "MemberTypes"
 second_title: "Aspose.Font для C++"
 description: "Перечисление System::Reflection::MemberTypes. Обозначает каждый тип члена в C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /ru/cpp/system.reflection/membertypes/
 ---
 ## MemberTypes enum
@@ -27,7 +27,7 @@ enum class MemberTypes
 | Свойство | 16 | Указывает, что член является свойством. |
 | TypeInfo | 32 | Указывает, что член является типом. |
 | Custom | 64 | Указывает, что член является пользовательским типом члена. |
-| NestedType | 128 | Указывает, что член является вложенным типом. |
+| ВложенныйТип | 128 | Указывает, что член является вложенным типом. |
 | Все | 191 | Указывает все типы членов. |
 
 ## См. также

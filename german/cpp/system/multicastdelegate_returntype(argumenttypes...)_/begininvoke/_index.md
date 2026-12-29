@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke-Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke Methode"
 linktitle: "BeginInvoke"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke-Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/begininvoke/

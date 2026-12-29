@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::Reset Methode"
-linktitle: "Zurücksetzen"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::Reset-Methode"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Reset‑Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
+description: "Wie man die Reset-Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainpolicy/reset/

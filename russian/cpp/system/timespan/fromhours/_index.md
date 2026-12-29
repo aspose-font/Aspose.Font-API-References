@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::FromHours метод"
+title: "Метод System::TimeSpan::FromHours"
 linktitle: "FromHours"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::FromHours метод. Возвращает новый объект TimeSpan, который представляет указанный интервал в C++."
+description: "Метод System::TimeSpan::FromHours. Возвращает новый объект TimeSpan, представляющий указанный интервал в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system/timespan/fromhours/
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromHours(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Временной интервал, выраженный в количестве часов. |
+| value | double | Интервал времени, выраженный в количестве часов. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static TimeSpan System::TimeSpan::FromHours(double value)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

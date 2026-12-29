@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_LightPink méthode"
-linktitle: "obtenir_RoseClair"
+linktitle: "get_LightPink"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_LightPink méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFB6C1 en C++."
 type: docs

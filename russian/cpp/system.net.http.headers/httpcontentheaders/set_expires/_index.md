@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_Expires(Nullable<DateTi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<DateTimeOffset\> | Значение, которое будет установлено. |
+| value | Nullable\<DateTimeOffset\> | Значение, которое будет установлено. |
 
 ## См. также
 

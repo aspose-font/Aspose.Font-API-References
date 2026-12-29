@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::SetTemplParamType метод"
+title: "System::TypeInfo::SetTemplParamType method"
 linktitle: "SetTemplParamType"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::SetTemplParamType метод. Устанавливает дескриптор типа параметра шаблона в C++."
+description: "System::TypeInfo::SetTemplParamType method. Устанавливает дескриптор типа параметра шаблона в C++."
 type: docs
-weight: 5200
+weight: 5600
 url: /ru/cpp/system/typeinfo/settemplparamtype/
 ---
 ## TypeInfo::SetTemplParamType method
@@ -19,11 +19,10 @@ void System::TypeInfo::SetTemplParamType(const TypeInfo &templParam)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| templParam | const TypeInfo\& | Указатель на дескриптор типа параметра шаблона, который нужно установить. |
+| templParam | const TypeInfo\& | Указатель на дескриптор типа параметра шаблона, который необходимо установить. |
 
 ## См. также
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

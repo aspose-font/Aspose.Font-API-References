@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextFunction::get_ArgTypes Methode"
+title: "System::Xml::Xsl::IXsltContextFunction::get_ArgTypes method"
 linktitle: "get_ArgTypes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::IXsltContextFunction::get_ArgTypes Methode. Gibt die bereitgestellten XML Path Language (XPath)-Typen für die Argumentliste der Funktion zurück. Diese Informationen können verwendet werden, um die Signatur der Funktion zu ermitteln, was es ermöglicht, zwischen überladenen Funktionen in C++ zu unterscheiden."
+description: "System::Xml::Xsl::IXsltContextFunction::get_ArgTypes method. Gibt die bereitgestellten XML Path Language (XPath)-Typen für die Argumentliste der Funktion zurück. Diese Informationen können verwendet werden, um die Signatur der Funktion zu ermitteln, was es ermöglicht, zwischen überladenen Funktionen in C++ zu unterscheiden."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.xsl/ixsltcontextfunction/get_argtypes/

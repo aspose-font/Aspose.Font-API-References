@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponent.Glyph"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CompositeGlyphComponent 属性。获取组件字形"
+description: "CompositeGlyphComponent 属性。获取组件 glyph"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.glyphs/compositeglyphcomponent/glyph/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/compositeglyphcomponent/glyph/
 public Glyph Glyph { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../glyph/)
 * class [CompositeGlyphComponent](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions metodo"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions method"
 linktitle: "get_Extensions"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions metodo. Restituisce la raccolta dei token di estensione della cache in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions method. Restituisce la collezione dei token di estensione della cache in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_extensions/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 ### ReturnValue
 
-La raccolta dei token di estensione della cache.
+La collezione dei token di estensione della cache.
 
 ## Vedi anche
 

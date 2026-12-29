@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions-Methode"
 linktitle: "get_Extensions"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions Methode. Ermittelt die Sammlung von Erweiterungsobjekten, die dem Zertifikat zugeordnet sind, in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions-Methode. Gibt die Sammlung von Erweiterungsobjekten zurück, die dem Zertifikat in C++ zugeordnet sind."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_extensions/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_Extensions method
 
 
-Gibt die Sammlung von Erweiterungsobjekten zurück, die dem Zertifikat zugeordnet sind.
+Gibt die Sammlung von Erweiterungsobjekten zurück, die mit dem Zertifikat verknüpft sind.
 
 ```cpp
 X509ExtensionCollectionPtr System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions() const

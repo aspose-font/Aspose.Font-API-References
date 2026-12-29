@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/warningheadervalue/warningheadervalue/
 ## WarningHeaderValue::WarningHeaderValue(int32_t, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code, String agent, String text)
@@ -21,7 +21,7 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | --- | --- | --- |
 | Code | int32_t | Der Warncode. |
 | Agent | String | Die Host-Information. |
-| Text | String | Der Warnungstext. |
+| Text | String | Der Hinweistext. |
 
 ## Siehe auch
 
@@ -32,7 +32,7 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 ## WarningHeaderValue::WarningHeaderValue(int32_t, String, String, DateTimeOffset) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code, String agent, String text, DateTimeOffset date)
@@ -43,7 +43,7 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | --- | --- | --- |
 | Code | int32_t | Der Warncode. |
 | Agent | String | Die Host-Information. |
-| Text | String | Der Warnungstext. |
+| Text | String | Der Hinweistext. |
 | Datum | DateTimeOffset | Das Datum und die Uhrzeit des Hinweises. |
 
 ## Siehe auch

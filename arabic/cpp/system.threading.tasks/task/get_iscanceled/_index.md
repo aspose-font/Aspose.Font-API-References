@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::get_IsCanceled"
+title: "System::Threading::Tasks::Task::get_IsCanceled طريقة"
 linktitle: "get_IsCanceled"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Task::get_IsCanceled. يحصل على ما إذا كانت المهمة قد اكتملت بسبب الإلغاء في C++."
+description: "System::Threading::Tasks::Task::get_IsCanceled طريقة. يحصل على ما إذا كانت المهمة قد اكتملت بسبب الإلغاء في C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /ar/cpp/system.threading.tasks/task/get_iscanceled/
 ---
 ## Task::get_IsCanceled method

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNode::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::XmlNode::Clone طريقة. ينشئ نسخة مكررة من هذه العقدة في C++."
 type: docs

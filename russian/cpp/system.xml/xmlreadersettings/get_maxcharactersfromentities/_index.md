@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities метод"
+title: "Метод System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities"
 linktitle: "get_MaxCharactersFromEntities"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities метод. Возвращает значение, указывающее максимальное допустимое количество символов в документе, получаемое в результате раскрытия сущностей в C++."
+description: "Метод System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities. Возвращает значение, указывающее максимальное допустимое количество символов в документе, получаемое в результате раскрытия сущностей, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmlreadersettings/get_maxcharactersfromentities/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/get_maxcharactersfromentities/
 ## XmlReaderSettings::get_MaxCharactersFromEntities method
 
 
-Возвращает значение, указывающее максимальное допустимое количество символов в документе, получаемое при раскрытии сущностей.
+Возвращает значение, указывающее максимальное допустимое количество символов в документе, получаемое в результате раскрытия сущностей.
 
 ```cpp
 int64_t System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities()
@@ -19,7 +19,7 @@ int64_t System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities()
 
 ### ReturnValue
 
-Максимальное допустимое количество символов из развернутых сущностей. По умолчанию 0.
+Максимальное допустимое количество символов из раскрытых сущностей. По умолчанию 0.
 
 ## См. также
 

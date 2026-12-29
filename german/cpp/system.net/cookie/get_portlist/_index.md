@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_PortList Methode"
 linktitle: "get_PortList"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::get_PortList Methode. Gibt die Sammlung der Werte des ''Port''-Attributs in C++ zurück."
+description: "System::Net::Cookie::get_PortList Methode. Gibt die Sammlung der ''Port''-Attributwerte in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system.net/cookie/get_portlist/
@@ -19,7 +19,7 @@ System::ArrayPtr<int32_t> System::Net::Cookie::get_PortList() const
 
 ### ReturnValue
 
-Die Sammlung der Werte des 'Port'-Attributs.
+Die Sammlung der 'Port'-Attributwerte.
 
 ## Siehe auch
 

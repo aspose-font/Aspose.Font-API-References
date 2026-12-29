@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::WriteAllText méthode"
+title: "Méthode System::IO::File::WriteAllText"
 linktitle: "WriteAllText"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::WriteAllText. Crée un nouveau fichier texte ou écrase celui existant et écrit le contenu de la chaîne spécifiée en utilisant l’encodage spécifié en C++."
+description: "System::IO::File::WriteAllText method. Crée un nouveau fichier texte ou écrase celui existant et écrit le contenu de la chaîne spécifiée dans celui‑ci en utilisant l’encodage spécifié en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.io/file/writealltext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/writealltext/
 ## File::WriteAllText method
 
 
-Crée un nouveau fichier texte ou écrase l'existant et écrit le contenu de la chaîne spécifiée dans celui‑ci en utilisant l'encodage spécifié.
+Crée un nouveau fichier texte ou écrase celui existant et écrit le contenu de la chaîne spécifiée dans le fichier en utilisant le codage spécifié.
 
 ```cpp
 static void System::IO::File::WriteAllText(const String &path, const String &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -19,9 +19,9 @@ static void System::IO::File::WriteAllText(const String &path, const String &con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | Le fichier à créer ou à écraser |
+| chemin | const String\& | Le fichier à créer ou écraser |
 | contenu | const String\& | Un tableau de chaînes |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::Flatten metodo"
-linktitle: "Flatten"
+title: "System::Drawing::Drawing2D::GraphicsPath::Flatten method"
+linktitle: "Appiattisci"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Flatten metodo. Appiattisce ogni curva nel percorso convertendola in una serie di linee collegate. Il valore di flatness di 0,25 è utilizzato in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Flatten method. Appiattisce ogni curva nel percorso convertendola in una serie di linee collegate. Il valore di flatness di 0,25 è usato in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing.drawing2d/graphicspath/flatten/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/graphicspath/flatten/
 ## GraphicsPath::Flatten() method
 
 
-Appiattisce ogni curva nel percorso convertendola in una serie di linee collegate. Viene utilizzato il valore di appiattimento di 0,25.
+Appiattisce ogni curva nel percorso convertendola in una serie di linee connesse. Viene usato il valore di appiattimento di 0,25.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Flatten()
@@ -24,7 +24,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten()
 ## GraphicsPath::Flatten(const MatrixPtr\&) method
 
 
-Appiattisce ogni curva nel percorso convertendola in una serie di linee collegate. Viene utilizzato il valore di appiattimento di 0,25.
+Appiattisce ogni curva nel percorso convertendola in una serie di linee connesse. Viene usato il valore di appiattimento di 0,25.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix)
@@ -44,7 +44,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix)
 ## GraphicsPath::Flatten(const MatrixPtr\&, float) method
 
 
-Appiattisce ogni curva nel percorso convertendola in una serie di linee collegate.
+Appiattisce ogni curva nel percorso convertendola in una serie di linee connesse.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix, float flatness)

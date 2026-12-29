@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_SaddleBrown"
-linktitle: "obtenir_SaddleBrown"
+title: "System::Drawing::Brushes::get_SaddleBrown méthode"
+linktitle: "get_SaddleBrown"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_SaddleBrown. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF8B4513 en C++."
+description: "System::Drawing::Brushes::get_SaddleBrown méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF8B4513 en C++."
 type: docs
 weight: 11700
 url: /fr/cpp/system.drawing/brushes/get_saddlebrown/

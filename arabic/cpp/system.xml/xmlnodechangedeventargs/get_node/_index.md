@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_Node method"
+title: "System::Xml::XmlNodeChangedEventArgs::get_Node طريقة"
 linktitle: "get_Node"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_Node method. يعيد XmlNode الذي يتم إضافته أو إزالته أو تغييره في C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_Node طريقة. تُعيد XmlNode التي يتم إضافتها أو إزالتها أو تعديلها في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlnodechangedeventargs/get_node/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodechangedeventargs/get_node/
 ## XmlNodeChangedEventArgs::get_Node method
 
 
-يعيد [XmlNode](../../xmlnode/) الذي يتم إضافته أو إزالته أو تغييره.
+تُعيد [XmlNode](../../xmlnode/) التي يتم إضافتها أو إزالتها أو تعديلها.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_Node()
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_Node()
 
 ### ReturnValue
 
-[XmlNode](../../xmlnode/) الذي يتم إضافته أو إزالته أو تغييره؛ لا تُعيد هذه الطريقة **nullptr** أبداً.
+الـ [XmlNode](../../xmlnode/) التي يتم إضافتها أو إزالتها أو تعديلها؛ هذه الطريقة لا تُعيد أبداً **nullptr**.
 
 ## انظر أيضًا
 

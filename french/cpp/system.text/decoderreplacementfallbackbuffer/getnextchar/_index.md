@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallbackBuffer::GetNextChar méthode"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::DecoderReplacementFallbackBuffer::GetNextChar. Obtient le caractère suivant disponible en C++."
+description: "System::Text::DecoderReplacementFallbackBuffer::GetNextChar méthode. Obtient le caractère suivant disponible en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/decoderreplacementfallbackbuffer/getnextchar/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/decoderreplacementfallbackbuffer/getnextchar/
 ## DecoderReplacementFallbackBuffer::GetNextChar method
 
 
-Obtient le caractère disponible suivant.
+Obtient le caractère suivant disponible.
 
 ```cpp
 virtual char_t System::Text::DecoderReplacementFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::DecoderReplacementFallbackBuffer::GetNextChar() ove
 
 ### ReturnValue
 
-Caractère suivant dans la chaîne de remplacement ou 0x00 s'il est lu jusqu'à la fin.
+Caractère suivant dans la chaîne de remplacement ou 0x00 s'il a été lu jusqu'à la fin.
 
 ## Voir aussi
 

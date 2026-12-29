@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute طريقة"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute method. يضبط XmlSchemaAnyAttribute لاستخدامه في قيمة السمة في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute طريقة. يحدد XmlSchemaAnyAttribute لاستخدامه في قيمة السمة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontentextension/set_anyattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontentextension/set_anyattribute/
 ## XmlSchemaSimpleContentExtension::set_AnyAttribute method
 
 
-يضبط [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) لاستخدامه في قيمة السمة.
+يحدد [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) لاستخدامه في قيمة السمة.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute(cons
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

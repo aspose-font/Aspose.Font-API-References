@@ -19,7 +19,7 @@ SharedPtr<IList<TValue>> System::Collections::Generic::SortedListHelper<TKey, TV
 
 ### ReturnValue
 
-Zeiger auf das Interface, das Zugriff auf gespeicherte Werte über die [ICollection](../../icollection/)-Schnittstelle bereitstellt.
+Zeiger auf die Schnittstelle, die Zugriff auf gespeicherte Werte über die [ICollection](../../icollection/)-Schnittstelle bereitstellt.
 
 ## Siehe auch
 

@@ -4,13 +4,13 @@ linktitle: "ForEach"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Array::ForEach. Effectue l'action spécifiée sur chaque élément du tableau spécifié en C++."
 type: docs
-weight: 5400
+weight: 5600
 url: /fr/cpp/system/array/foreach/
 ---
 ## Array::ForEach method
 
 
-Exécute l'action spécifiée sur chaque élément du tableau spécifié.
+Effectue l'action spécifiée sur chaque élément du tableau spécifié.
 
 ```cpp
 static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> action)

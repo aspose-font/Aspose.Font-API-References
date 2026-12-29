@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_ElementSchemaType метод"
+title: "System::Xml::Schema::XmlSchemaElement::get_ElementSchemaType method"
 linktitle: "get_ElementSchemaType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_ElementSchemaType метод. Возвращает объект XmlSchemaType, представляющий тип элемента на основе значений XmlSchemaElement::get_SchemaType или XmlSchemaElement::get_SchemaTypeName элемента в C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_ElementSchemaType method. Возвращает объект XmlSchemaType, представляющий тип элемента на основе значений XmlSchemaElement::get_SchemaType или XmlSchemaElement::get_SchemaTypeName элемента в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemaelement/get_elementschematype/

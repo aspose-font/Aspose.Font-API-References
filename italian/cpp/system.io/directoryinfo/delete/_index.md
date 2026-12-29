@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::DirectoryInfo::Delete"
+title: "System::IO::DirectoryInfo::Delete metodo"
 linktitle: "Elimina"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::DirectoryInfo::Delete. Rimuove la directory a cui si riferisce il percorso rappresentato dall'oggetto corrente se la directory è vuota in C++."
+description: "System::IO::DirectoryInfo::Delete metodo. Rimuove la directory a cui si riferisce il percorso rappresentato dall'oggetto corrente se la directory è vuota in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/directoryinfo/delete/
@@ -33,7 +33,7 @@ void System::IO::DirectoryInfo::Delete(bool recursive)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ricorsivo | bool | Specifica se il contenuto della directory deve essere rimosso ricorsivamente se non è vuoto |
+| recursive | bool | Specifica se il contenuto della directory deve essere rimosso ricorsivamente se non è vuoto |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::set_EntityHandling метод"
+title: "System::Xml::XmlValidatingReader::set_EntityHandling method"
 linktitle: "set_EntityHandling"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::set_EntityHandling метод. Устанавливает значение, определяющее, как читатель обрабатывает сущности в C++."
+description: "System::Xml::XmlValidatingReader::set_EntityHandling method. Устанавливает значение, определяющее, как читатель обрабатывает сущности в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system.xml/xmlvalidatingreader/set_entityhandling/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/set_entityhandling/
 ## XmlValidatingReader::set_EntityHandling method
 
 
-Устанавливает значение, определяющее, как считыватель обрабатывает сущности.
+Устанавливает значение, определяющее, как читатель обрабатывает сущности.
 
 ```cpp
 void System::Xml::XmlValidatingReader::set_EntityHandling(System::Xml::EntityHandling value)
@@ -19,7 +19,7 @@ void System::Xml::XmlValidatingReader::set_EntityHandling(System::Xml::EntityHan
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::EntityHandling | Значение для установки. |
+| value | System::Xml::EntityHandling | Значение для установки. |
 
 ## См. также
 

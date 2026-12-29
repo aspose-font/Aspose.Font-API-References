@@ -1,19 +1,19 @@
 ---
-title: "System::AsyncCallback-Typedef"
+title: "System::AsyncCallback typedef"
 linktitle: "AsyncCallback"
 second_title: "Aspose.Font für C++"
-description: "System::AsyncCallback-Typedef. Ein Delegattyp, der eine Methode repräsentiert, die aufgerufen wird, wenn ein asynchroner Vorgang in C++ abgeschlossen ist."
+description: "System::AsyncCallback typedef. Ein Delegattyp, der eine Methode repräsentiert, die aufgerufen wird, wenn ein asynchroner Vorgang in C++ abgeschlossen ist."
 type: docs
-weight: 9700
+weight: 10900
 url: /de/cpp/system/asynccallback/
 ---
 ## AsyncCallback typedef
 
 
-Ein Delegattyp, der eine Methode repräsentiert, die aufgerufen wird, wenn eine asynchrone Operation abgeschlossen ist.
+Ein Delegattyp, der eine Methode repräsentiert, die aufgerufen wird, wenn ein asynchroner Vorgang abgeschlossen ist.
 
 ```cpp
-typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback =  System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
+typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback = System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
 ```
 
 ## Siehe auch

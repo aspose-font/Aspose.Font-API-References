@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::ServicePoint::get_ClientCertificate"
+title: "System::Net::ServicePoint::get_ClientCertificate method"
 linktitle: "get_ClientCertificate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePoint::get_ClientCertificate metodo. Restituisce l'ultimo certificato client in C++."
+description: "System::Net::ServicePoint::get_ClientCertificate method. Restituisce l'ultimo certificato client in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/servicepoint/get_clientcertificate/

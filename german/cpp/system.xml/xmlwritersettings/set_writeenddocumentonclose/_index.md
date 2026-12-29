@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_WriteEndDocumentOnClose Methode"
 linktitle: "set_WriteEndDocumentOnClose"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_WriteEndDocumentOnClose Methode. Legt einen Wert fest, der angibt, ob der XmlWriter beim Aufruf der XmlWriter::Close method in C++ Schließ-Tags zu allen nicht geschlossenen Element-Tags hinzufügt."
+description: "System::Xml::XmlWriterSettings::set_WriteEndDocumentOnClose Methode. Legt einen Wert fest, der angibt, ob der XmlWriter beim Aufruf der XmlWriter::Close‑Methode in C++ Schließ‑Tags zu allen nicht geschlossenen Element‑Tags hinzufügt."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml/xmlwritersettings/set_writeenddocumentonclose/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwritersettings/set_writeenddocumentonclose/
 ## XmlWriterSettings::set_WriteEndDocumentOnClose method
 
 
-Legt einen Wert fest, der angibt, ob der [XmlWriter](../../xmlwriter/) beim Aufruf der [XmlWriter::Close](../../xmlwriter/close/) method Schließ-Tags zu allen nicht geschlossenen Element-Tags hinzufügt.
+Legt einen Wert fest, der angibt, ob der [XmlWriter](../../xmlwriter/) beim Aufruf der [XmlWriter::Close](../../xmlwriter/close/)‑Methode Schließ‑Tags zu allen nicht geschlossenen Element‑Tags hinzufügt.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_WriteEndDocumentOnClose(bool value)

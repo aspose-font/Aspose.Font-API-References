@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::get_AlgorithmType طريقة"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanCalendar::get_AlgorithmType طريقة. يسترجع نوع الخوارزمية في C++."
+description: "System::Globalization::TaiwanCalendar::get_AlgorithmType طريقة. يحصل على نوع الخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/taiwancalendar/get_algorithmtype/

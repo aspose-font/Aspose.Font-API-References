@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_DashCap-Methode"
 linktitle: "get_DashCap"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::get_DashCap-Methode. Gibt einen Wert zurück, der die an beiden Enden einer gestrichelten Linie verwendete Kappe angibt, in C++."
+description: "System::Drawing::Pen::get_DashCap-Methode. Gibt einen Wert zurück, der die an beiden Enden einer gestrichelten Linie verwendete Kappe angibt in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/pen/get_dashcap/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/get_dashcap/
 ## Pen::get_DashCap method
 
 
-Gibt einen Wert zurück, der die an beiden Enden einer gestrichelten Linie verwendete Kappe angibt.
+Gibt einen Wert zurück, der die Endkappe an beiden Enden einer gestrichelten Linie angibt.
 
 ```cpp
 Drawing2D::DashCap System::Drawing::Pen::get_DashCap() const

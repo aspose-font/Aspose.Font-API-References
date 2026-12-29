@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::~StreamReader metodo"
+title: "System::IO::StreamReader::~StreamReader method"
 linktitle: "~StreamReader"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamReader::~StreamReader metodo. Distruttore in C++."
+description: "System::IO::StreamReader::~StreamReader method. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/streamreader/~streamreader/

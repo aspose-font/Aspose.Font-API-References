@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource constructeur"
+title: "Constructeur Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource"
 linktitle: "ByteContentStreamSource"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource constructeur. Initialise un nouvel objet ByteContentStreamSource en C++."
+description: "Constructeur Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource. Initialise un nouvel objet ByteContentStreamSource en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.sources/bytecontentstreamsource/bytecontentstreamsource/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.sources/bytecontentstreamsource/bytecontentstreamsource
 Initialise un nouvel objet [ByteContentStreamSource](../).
 
 ```cpp
-Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource(System::ArrayPtr<uint8_t> fileContent)
+Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource(const System::ArrayPtr<uint8_t> &fileContent)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fileContent | System::ArrayPtr\<uint8_t\> | Octets du fichier. |
+| fileContent | const System::ArrayPtr\<uint8_t\>\& | Octets du fichier. |
 
 ## Voir aussi
 

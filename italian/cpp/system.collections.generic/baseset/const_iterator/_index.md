@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::const_iterator typedef"
+title: "typedef System::Collections::Generic::BaseSet::const_iterator"
 linktitle: "const_iterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::const_iterator typedef. Tipo di iteratore const in C++."
+description: "typedef System::Collections::Generic::BaseSet::const_iterator. Tipo di iteratore const in C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /it/cpp/system.collections.generic/baseset/const_iterator/
 ---
 ## const_iterator typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/baseset/const_iterator/
 Tipo di iteratore const.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::const_iterator =  typename set_t::const_iterator
+using System::Collections::Generic::BaseSet< T, SET_T >::const_iterator = typename set_t::const_iterator
 ```
 
 ## Vedi anche

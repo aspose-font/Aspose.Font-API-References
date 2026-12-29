@@ -19,12 +19,12 @@ System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs(const SharedPtr<Xm
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| node | const SharedPtr\<XmlNode\>\& | [XmlNode](../../xmlnode/), который сгенерировал событие. |
+| node | const SharedPtr\<XmlNode\>\& | [XmlNode](../../xmlnode/) который сгенерировал событие. |
 | oldParent | const SharedPtr\<XmlNode\>\& | Старый родительский [XmlNode](../../xmlnode/) узла [XmlNode](../../xmlnode/), который сгенерировал событие. |
 | newParent | const SharedPtr\<XmlNode\>\& | Новый родительский [XmlNode](../../xmlnode/) узла [XmlNode](../../xmlnode/), который сгенерировал событие. |
 | oldValue | const String\& | Старое значение [XmlNode](../../xmlnode/), который сгенерировал событие. |
 | newValue | const String\& | Новое значение [XmlNode](../../xmlnode/), который сгенерировал событие. |
-| action | XmlNodeChangedAction | Тип [XmlNodeChangedAction](../../xmlnodechangedaction/). |
+| action | XmlNodeChangedAction | Элемент [XmlNodeChangedAction](../../xmlnodechangedaction/). |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_ForestGreen"
+title: "System::Drawing::Pens::get_ForestGreen méthode"
 linktitle: "get_ForestGreen"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_ForestGreen. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF228B22 en C++."
+description: "System::Drawing::Pens::get_ForestGreen méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF228B22 en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.drawing/pens/get_forestgreen/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_forestgreen/
 ## Pens::get_ForestGreen method
 
 
-Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF228B22.
+Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF228B22.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_ForestGreen()

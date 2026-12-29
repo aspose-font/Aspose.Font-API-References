@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::Reset طريقة"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة Reset في فئة System::Security::Cryptography::Rfc2898DeriveBytes في C++."
 type: docs

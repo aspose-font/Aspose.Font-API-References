@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::set_Points-Methode"
+title: "System::Drawing::Drawing2D::PathData::set_Points Methode"
 linktitle: "set_Points"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PathData::set_Points-Methode. Legt ein Array fest, das die Punkte enthält, aus denen ein Pfad in C++ besteht."
+description: "System::Drawing::Drawing2D::PathData::set_Points Methode. Legt ein Array fest, das die Punkte enthält, aus denen ein Pfad in C++ besteht."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing.drawing2d/pathdata/set_points/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathData::set_Points(const ArrayPtr<PointF> &va
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const ArrayPtr\<PointF\>\& | Das zu setzende Array. |
+| Wert | const ArrayPtr\<PointF\>\& | Das zu setzende Array |
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/get_supportsdaylightsavingtime/
 ## TimeZoneInfo::get_SupportsDaylightSavingTime method
 
 
-Obtient le drapeau indiquant si le fuseau horaire possède des règles d'heure d'été.
+Obtient l'indicateur indiquant si le fuseau horaire possède des règles d'heure d'été.
 
 ```cpp
 bool System::TimeZoneInfo::get_SupportsDaylightSavingTime() const

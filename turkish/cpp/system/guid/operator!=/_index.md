@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::operator!= metodu"
+title: "System::Guid::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::Guid::operator!= metodu. C++'de geçerli ve belirtilen nesneler tarafından temsil edilen GUID'lerin eşit olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Guid::operator!= yöntemi. C++'ta mevcut ve belirtilen nesneler tarafından temsil edilen GUID'lerin eşit olmadığını belirler."
 type: docs
 weight: 600
 url: /tr/cpp/system/guid/operator!=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/guid/operator!=/
 ## Guid::operator!= method
 
 
-Geçerli ve belirtilen nesneler tarafından temsil edilen GUID'lerin eşit olmama durumunu belirler.
+Geçerli ve belirtilen nesneler tarafından temsil edilen GUID'lerin eşit olmadığını belirler.
 
 ```cpp
 bool System::Guid::operator!=(const Guid &b) const
@@ -23,11 +23,10 @@ bool System::Guid::operator!=(const Guid &b) const
 
 ### ReturnValue
 
-Geçerli ve belirtilen nesneler tarafından temsil edilen GUID'ler eşit değilse doğru, aksi takdirde - yanlış
+Mevcut ve belirtilen nesneler tarafından temsil edilen GUID'ler eşit değilse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

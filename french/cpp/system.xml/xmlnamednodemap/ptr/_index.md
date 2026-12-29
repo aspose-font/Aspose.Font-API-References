@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlnamednodemap/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::Ptr =  SharedPtr<XmlNamedNodeMap>
+using System::Xml::XmlNamedNodeMap::Ptr = SharedPtr<XmlNamedNodeMap>
 ```
 
 ## Voir aussi

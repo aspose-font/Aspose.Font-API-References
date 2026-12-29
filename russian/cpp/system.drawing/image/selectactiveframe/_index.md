@@ -4,7 +4,7 @@ linktitle: "SelectActiveFrame"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::SelectActiveFrame метод. Выбирает указанный кадр в C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /ru/cpp/system.drawing/image/selectactiveframe/
 ---
 ## Image::SelectActiveFrame method
@@ -19,8 +19,8 @@ int System::Drawing::Image::SelectActiveFrame(const Imaging::FrameDimensionPtr &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| размерность | const Imaging::FrameDimensionPtr\& | Размерность кадра для выбора |
-| frameIndex | int | Индекс кадра для выбора, всегда возвращает 0 |
+| размерность | const Imaging::FrameDimensionPtr\& | Размерность кадра, который нужно выбрать |
+| frameIndex | int | Индекс кадра, который нужно выбрать, всегда возвращает 0 |
 
 ## См. также
 

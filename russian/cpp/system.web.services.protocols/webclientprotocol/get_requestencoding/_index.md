@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_requestencoding
 ## WebClientProtocol::get_RequestEncoding method
 
 
-Получает кодировку, используемую для выполнения клиентских запросов.
+Возвращает кодировку, используемую для выполнения клиентских запросов.
 
 ```cpp
 System::SharedPtr<Text::Encoding> System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding()

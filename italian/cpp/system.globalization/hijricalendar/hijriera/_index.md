@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::HijriCalendar::HijriEra campo"
+title: "Campo System::Globalization::HijriCalendar::HijriEra"
 linktitle: "HijriEra"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::HijriCalendar::HijriEra campo. Era hijri corrente in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/hijricalendar/hijriera/
 ## HijriEra field
 
 
-Era Hijri corrente.
+Era hijri corrente.
 
 ```cpp
 static int System::Globalization::HijriCalendar::HijriEra

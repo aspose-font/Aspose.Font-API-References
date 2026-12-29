@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_Height(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

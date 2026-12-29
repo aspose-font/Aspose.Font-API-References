@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::get_Capacity-Methode"
+title: "System::IO::UnmanagedMemoryStream::get_Capacity method"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font für C++"
-description: "System::IO::UnmanagedMemoryStream::get_Capacity-Methode. Gibt die aktuelle Kapazität des zugrunde liegenden Speicherpuffers in C++ zurück."
+description: "System::IO::UnmanagedMemoryStream::get_Capacity method. Gibt die aktuelle Kapazität des zugrunde liegenden Speicherpuffers in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.io/unmanagedmemorystream/get_capacity/

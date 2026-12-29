@@ -1,86 +1,86 @@
 ---
-title: GetGlyphComponentsById
-second_title: Aspose.Font for .NET API Referansı
-description: Geçilen glif tanımlayıcısına göre bir glif alır ve geçen glif tanımlayıcıları listesini bu glifin bileşenleriyle doldurur. Glif kimliği yazı tipi türüne bağlı olan bir glif için benzersiz bir sayıdır. TTF Yazı tipi glif kimliği GlyphStringIdaspose.font.glyphs/glyphstringid sınıf veya GlyphUInt32Idaspose.font.glyphs/glyphuint32id  class. Ad dize glif adresleme Post tablosu eşleme yoluyla TTF Fontları için desteklenir. CFF Font içinde olması durumunda glifleri ada göre adreslemek için CFF yapıları kullanılır.
+title: "TtfFont.GetGlyphComponentsById"
+second_title: "Aspose.Font for .NET API Referansı"
+description: "TtfFont yöntemi. Verilen glif tanımlayıcısına göre bir glif alır ve bu glifin bileşenleriyle verilen glif tanımlayıcıları listesini doldurur. Glif kimliği, yazı tipi türüne bağlı olarak bir glif için benzersiz bir sayıdır. TTF Yazı tipi glif kimliği, GlyphStringId sınıfı ya da GlyphUInt32Id sınıfının bir örneği olabilir. İsim dizesi glif adreslemesi, Post tablosu eşlemesi aracılığıyla TTF Yazı tipleri için desteklenir. CFF Yazı tipi içinde, glifleri isimle adreslemek için CFF yapıları kullanılır."
 type: docs
 weight: 190
 url: /tr/net/aspose.font.ttf/ttffont/getglyphcomponentsbyid/
 ---
 ## GetGlyphComponentsById(GlyphId, GlyphIdList) {#getglyphcomponentsbyid}
 
-Geçilen glif tanımlayıcısına göre bir glif alır ve geçen glif tanımlayıcıları listesini bu glifin bileşenleriyle doldurur. Glif kimliği, yazı tipi türüne bağlı olan bir glif için benzersiz bir sayıdır. TTF Yazı tipi glif kimliği ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) sınıf veya ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) ) class. Ad (dize) glif adresleme, Post tablosu eşleme yoluyla TTF Fontları için desteklenir. CFF Font içinde olması durumunda, glifleri ada göre adreslemek için CFF yapıları kullanılır.
+Verilen glif tanımlayıcısına göre bir glif alır ve bu glifin bileşenleriyle verilen glif tanımlayıcıları listesini doldurur. Glif kimliği, yazı tipi türüne bağlı olarak bir glif için benzersiz bir sayıdır. TTF Yazı tipi glif kimliği, ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) sınıfının ya da ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)) sınıfının bir örneği olabilir. İsim (dize) glif adreslemesi, Post tablosu eşlemesi aracılığıyla TTF Yazı tipleri için desteklenir. CFF Yazı tipi içinde, glifleri isimle adreslemek için CFF yapıları kullanılır.
 
 ```csharp
 public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| id | GlyphId | Glif kimliği. |
-| componentsToPopulate | GlyphIdList | Doldurulacak glif tanımlayıcılarının listesi. |
+| id | GlyphId | Glyph kimliği. |
+| componentsToPopulate | GlyphIdList | Doldurulacak glif tanımlayıcıları listesi. |
 
-### Notlar
+## Açıklamalar
 
-Glif bileşenleri kimlik listesi içerecek boş toplama bileşenleriToPopulate geçirilmelidir.
+Boş bir componentsToPopulate koleksiyonu, glif bileşenleri kimlik listesini içerecek şekilde geçirilmelidir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* ad alanı [Aspose.Font.Ttf](../../ttffont)
-* toplantı [Aspose.Font](../../../)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(string, GlyphIdList) {#getglyphcomponentsbyid_1}
 
-Geçirilen glif adına göre bir glif alır ve geçen glif tanımlayıcıları listesini bu glifin bileşenleriyle doldurur.
+Verilen glif adıyla bir glif alır ve bu glifin bileşenleriyle glif tanımlayıcıları listesini doldurur.
 
 ```csharp
 public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPopulate)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphName | String | Glif adı. |
-| componentsToPopulate | GlyphIdList | Doldurulacak glif tanımlayıcılarının listesi. |
+| glyphName | Dize | Glif adı. |
+| componentsToPopulate | GlyphIdList | Doldurulacak glif tanımlayıcıları listesi. |
 
-### Notlar
+## Açıklamalar
 
-Glif bileşenleri kimlik listesi içerecek boş toplama bileşenleriToPopulate geçirilmelidir.
+Boş bir componentsToPopulate koleksiyonu, glif bileşenleri kimlik listesini içerecek şekilde geçirilmelidir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* ad alanı [Aspose.Font.Ttf](../../ttffont)
-* toplantı [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(uint, GlyphIdList) {#getglyphcomponentsbyid_2}
 
-Geçirilen glif indeksine göre bir glif alır ve geçen glif tanımlayıcıları listesini bu glifin bileşenleriyle doldurur.
+Verilen glif indeksiyle bir glif alır ve bu glifin bileşenleriyle glif tanımlayıcıları listesini doldurur.
 
 ```csharp
 public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| id | UInt32 | Glif dizini. |
-| componentsToPopulate | GlyphIdList | Doldurulacak glif tanımlayıcılarının listesi. |
+| id | UInt32 | Glif indeksi. |
+| componentsToPopulate | GlyphIdList | Doldurulacak glif tanımlayıcıları listesi. |
 
-### Notlar
+## Açıklamalar
 
-Glif bileşenleri kimlik listesi içerecek boş toplama bileşenleriToPopulate geçirilmelidir.
+Boş bir componentsToPopulate koleksiyonu, glif bileşenleri kimlik listesini içerecek şekilde geçirilmelidir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* ad alanı [Aspose.Font.Ttf](../../ttffont)
-* toplantı [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

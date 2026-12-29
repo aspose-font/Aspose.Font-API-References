@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::get_OwnerDocument"
+title: "System::Xml::XmlAttribute::get_OwnerDocument طريقة"
 linktitle: "get_OwnerDocument"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_OwnerDocument. تُرجع XmlDocument التي ينتمي إليها هذا العقد في C++."
+description: "System::Xml::XmlAttribute::get_OwnerDocument طريقة. تُرجِع XmlDocument التي تنتمي إليها هذه العقدة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlattribute/get_ownerdocument/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/get_ownerdocument/
 ## XmlAttribute::get_OwnerDocument method
 
 
-تُرجع [XmlDocument](../../xmldocument/) الذي ينتمي إليه هذا العقدة.
+تُرجِع [XmlDocument](../../xmldocument/) التي تنتمي إليها هذه العقدة.
 
 ```cpp
 SharedPtr<XmlDocument> System::Xml::XmlAttribute::get_OwnerDocument() override
@@ -19,7 +19,7 @@ SharedPtr<XmlDocument> System::Xml::XmlAttribute::get_OwnerDocument() override
 
 ### ReturnValue
 
-مستند XML الذي ينتمي إليه هذا العقد.
+مستند XML تنتمي إليه هذه العقدة.
 
 ## انظر أيضًا
 

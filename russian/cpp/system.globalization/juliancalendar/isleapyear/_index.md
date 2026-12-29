@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::IsLeapYear метод"
+title: "System::Globalization::JulianCalendar::IsLeapYear method"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::IsLeapYear метод. Проверяет, является ли год високосным в C++."
+description: "Метод System::Globalization::JulianCalendar::IsLeapYear. Проверяет, является ли год високосным в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.globalization/juliancalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 
@@ -47,7 +47,7 @@ bool System::Globalization::JulianCalendar::IsLeapYear(int year, int era) const 
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 

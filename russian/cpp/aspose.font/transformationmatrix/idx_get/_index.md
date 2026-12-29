@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TransformationMatrix::idx_get метод"
+title: "Метод Aspose::Font::TransformationMatrix::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TransformationMatrix::idx_get метод. Обеспечивает доступ к базовому массиву в C++."
+description: "Метод Aspose::Font::TransformationMatrix::idx_get. Предоставляет доступ к базовому массиву в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font/transformationmatrix/idx_get/

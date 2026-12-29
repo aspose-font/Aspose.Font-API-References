@@ -1,5 +1,5 @@
 ---
-title: "منشئ System::Text::RegularExpressions::Group::Group"
+title: "System::Text::RegularExpressions::Group::Group منشئ"
 linktitle: "Group"
 second_title: "Aspose.Font لـ C++"
 description: "منشئ System::Text::RegularExpressions::Group::Group. منشئ مجموعة فارغة في C++."
@@ -24,7 +24,7 @@ System::Text::RegularExpressions::Group::Group()
 ## Group::Group(const UStringPtr\&, int, int) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::Group::Group(const UStringPtr &source, int index, int length)
@@ -34,7 +34,7 @@ System::Text::RegularExpressions::Group::Group(const UStringPtr &source, int ind
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const UStringPtr\& | سلسلة المصدر. |
-| الفهرس | int | فهرس البداية للمطابقة. |
+| المؤشر | int | فهرس البداية المطابق. |
 | length | int | طول [Match](../../match/). |
 
 ## انظر أيضًا

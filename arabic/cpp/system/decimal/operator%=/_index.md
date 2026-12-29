@@ -2,7 +2,7 @@
 title: "System::Decimal::operator%= طريقة"
 linktitle: "operator%="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::operator%=. يعيّن للكائن الحالي قيمة جديدة هي نتيجة عملية باقي القسمة مع القيم التي يمثلها الكائن الحالي والكائن المحدد في C++."
+description: "System::Decimal::operator%= طريقة. يعيّن للكائن الحالي قيمة جديدة هي نتيجة عملية باقي القسمة بين القيم الممثلة بالكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system/decimal/operator%=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator%=/
 ## Decimal::operator%= method
 
 
-يعيّن للكائن الحالي قيمة جديدة تكون نتيجة عملية باقي القسمة بين القيم التي يمثلها الكائن الحالي والكائن المحدد.
+يُعيّن للكائن الحالي قيمة جديدة تكون نتيجة عملية باقي القسمة بين القيم التي يمثلها الكائن الحالي والكائن المحدد.
 
 ```cpp
 Decimal & System::Decimal::operator%=(const Decimal &d)
@@ -27,7 +27,6 @@ Decimal & System::Decimal::operator%=(const Decimal &d)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

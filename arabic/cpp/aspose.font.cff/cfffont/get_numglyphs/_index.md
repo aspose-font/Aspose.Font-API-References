@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_NumGlyphs طريقة"
+title: "طريقة Aspose::Font::Cff::CffFont::get_NumGlyphs"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_NumGlyphs طريقة. يسترجع عدد الرموز في الخط في C++."
+description: "طريقة Aspose::Font::Cff::CffFont::get_NumGlyphs. تحصل على عدد الرموز في الخط في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.cff/cfffont/get_numglyphs/

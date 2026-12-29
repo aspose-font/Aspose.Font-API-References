@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom"
+title: "System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom метод"
 linktitle: "IsDerivedFrom"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom. Этот метод всегда возвращает **false** в C++."
+description: "System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom метод. Этот метод всегда возвращает false в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemadatatype/isderivedfrom/
@@ -19,7 +19,7 @@ virtual bool System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom(SharedPtr<Xml
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| datatype | SharedPtr\<XmlSchemaDatatype\> | Класс [XmlSchemaDatatype](../). |
+| datatype | SharedPtr\<XmlSchemaDatatype\> | Элемент [XmlSchemaDatatype](../). |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Decimal::Equals"
+title: "System::Decimal::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Decimal::Equals. Определяет, равны ли значения, представленные текущим объектом и указанным объектом, в C++."
@@ -23,11 +23,10 @@ bool System::Decimal::Equals(const Decimal &d) const
 
 ### ReturnValue
 
-True, если значения, представленные текущим и указанным объектами, равны, иначе — false
+Истина, если значения, представленные текущим и указанным объектами, равны, иначе — ложь
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-True, если значения, представленные текущим и указанным объектами, равны, иначе — false
+Истина, если значения, представленные текущим и указанным объектами, равны, иначе — ложь
 
 ## См. также
 
@@ -68,16 +67,15 @@ static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| d1 | const Decimal\& | Первый операнд |
-| d2 | const Decimal\& | Второй операнд |
+| d1 | const Decimal\& | Первый сравниваемый операнд |
+| d2 | const Decimal\& | Второй сравниваемый операнд |
 
 ### ReturnValue
 
-True если значения, представленные **d1** и **d2**, равны, иначе — false
+Истина, если значения, представленные **d1** и **d2**, равны, иначе — ложь
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

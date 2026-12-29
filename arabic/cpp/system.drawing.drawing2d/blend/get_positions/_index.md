@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::get_Positions method"
+title: "طريقة System::Drawing::Drawing2D::Blend::get_Positions"
 linktitle: "get_Positions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Blend::get_Positions method. يعيد مصفوفة مواضع المزج للمتدرج في C++."
+description: "طريقة System::Drawing::Drawing2D::Blend::get_Positions. تُرجع مصفوفة مواضع المزج للتدرج في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.drawing2d/blend/get_positions/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/blend/get_positions/
 ## Blend::get_Positions method
 
 
-يرجع المصفوفة التي تحتوي على مواضع الدمج للمتدرج.
+يعيد المصفوفة الخاصة بمواقع الدمج للمتدرج.
 
 ```cpp
 ArrayPtr<float> System::Drawing::Drawing2D::Blend::get_Positions() const

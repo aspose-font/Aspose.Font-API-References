@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Peru метод"
 linktitle: "get_Peru"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Peru метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFCD853F в C++."
+description: "System::Drawing::Brushes::get_Peru метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFCD853F в C++."
 type: docs
 weight: 10900
 url: /ru/cpp/system.drawing/brushes/get_peru/

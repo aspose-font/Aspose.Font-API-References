@@ -2,15 +2,15 @@
 title: "Класс System::WeakReference"
 linktitle: "WeakReference"
 second_title: "Aspose.Font для C++"
-description: "Класс System::WeakReference. Представляет слабую ссылку, которая ссылается на объект, позволяя при этом удалять объект в C++."
+description: "Класс System::WeakReference. Представляет слабую ссылку, которая ссылается на объект, позволяя при этом удалять этот объект в C++."
 type: docs
-weight: 7600
+weight: 8500
 url: /ru/cpp/system/weakreference/
 ---
 ## WeakReference class
 
 
-Представляет слабую ссылку, которая ссылается на объект, позволяя при этом объекту быть удалённым.
+Представляет слабую ссылку, которая ссылается на объект, позволяя при этом удалять этот объект.
 
 ```cpp
 template<typename...>class WeakReference

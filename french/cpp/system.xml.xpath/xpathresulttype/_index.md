@@ -24,8 +24,8 @@ enum class XPathResultType
 | String | 1 | Une valeur [String](../../system/string/). |
 | Boolean | 2 | Une valeur [Boolean](../../system/boolean/)**true** ou **false**. |
 | NodeSet | 3 | Une collection de nœuds. |
-| Navigator | n/a | Un fragment d'arbre. |
-| Any | 5 | N'importe quel type de nœud [XPath](../). |
+| Navigateur | n/a | Un fragment d'arbre. |
+| Any | 5 | N'importe lequel des types de nœud [XPath](../). |
 | Error | 6 | L'expression ne s'évalue pas au type [XPath](../) correct. |
 
 ## Voir aussi

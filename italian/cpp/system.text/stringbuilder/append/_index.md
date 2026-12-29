@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::StringBuilder::Append"
-linktitle: "Aggiungi"
+title: "System::Text::StringBuilder::Append metodo"
+linktitle: "Append"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::StringBuilder::Append. Aggiunge un carattere al builder in C++."
+description: "System::Text::StringBuilder::Append metodo. Aggiunge un carattere al builder in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/stringbuilder/append/
@@ -23,11 +23,10 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,15 +43,14 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | c | char_t | Valore del carattere. |
-| count | int | Quante volte ripetere il carattere da inserire. |
+| count | int | Quante volte ripetere il carattere inseritore. |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,11 +70,10 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -94,16 +91,15 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | arr | const ArrayPtr\<char_t\>\& | Caratteri da aggiungere. |
-| startIndex | int | Indice iniziale della porzione. |
-| charCount | int | Lunghezza della fetta. |
+| startIndex | int | Indice iniziale della slice. |
+| charCount | int | Lunghezza della sezione. |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -124,11 +120,10 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -153,11 +148,10 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -165,7 +159,7 @@ Questo puntatore.
 ## StringBuilder::Append(const String\&) method
 
 
-Aggiunge una stringa al builder.
+Aggiunge la stringa al builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str)
@@ -178,11 +172,10 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -200,16 +193,15 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | str | const String\& | [String](../../../system/string/) da aggiungere. |
-| startIndex | int | Indice iniziale della porzione. |
-| charCount | int | Lunghezza della fetta. |
+| startIndex | int | Indice iniziale della slice. |
+| charCount | int | Lunghezza della sezione. |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -230,11 +222,10 @@ StringBuilder * System::Text::StringBuilder::Append(double df)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -258,11 +249,10 @@ template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type 
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -282,11 +272,10 @@ StringBuilder * System::Text::StringBuilder::Append(float f)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -306,18 +295,17 @@ StringBuilder * System::Text::StringBuilder::Append(int i)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(T) method
 
 
-Aggiunge valore aritmetico al builder.
+Aggiunge un valore aritmetico al builder.
 
 ```cpp
 template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder *>::type System::Text::StringBuilder::Append(T value)
@@ -334,11 +322,10 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

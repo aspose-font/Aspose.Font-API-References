@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::InvalidatableTracker::InvalidatableTracker конструктор"
+title: "Конструктор System::Collections::InvalidatableTracker::InvalidatableTracker"
 linktitle: "InvalidatableTracker"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::InvalidatableTracker::InvalidatableTracker конструктор. Создаёт объект трекера в C++."
+description: "Конструктор System::Collections::InvalidatableTracker::InvalidatableTracker. Создаёт объект трекера в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/invalidatabletracker/invalidatabletracker/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/invalidatabletracker/invalidatabletracker/
 ## InvalidatableTracker::InvalidatableTracker constructor
 
 
-Создаёт объект трекера.
+Создает объект трекера.
 
 ```cpp
 System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *invalidator)
@@ -19,7 +19,7 @@ System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| invalidator | Invalidatable * | Объект [Invalidatable](../../invalidatable/) нужен для отслеживания |
+| invalidator | Invalidatable * | Объект [Invalidatable](../../invalidatable/), который необходимо отслеживать |
 
 ## См. также
 

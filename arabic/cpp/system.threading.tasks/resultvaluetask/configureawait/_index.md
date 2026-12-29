@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultValueTask::ConfigureAwait"
+title: "System::Threading::Tasks::ResultValueTask::ConfigureAwait طريقة"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultValueTask::ConfigureAwait. تُهيئ مُنتظرًا لهذه المهمة في C++."
+description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait طريقة. يضبط مُنتظرًا لهذه المهمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading.tasks/resultvaluetask/configureawait/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resultvaluetask/configureawait/
 ## ResultValueTask::ConfigureAwait method
 
 
-يضبط مُنتظر لهذه المهمة.
+يضبط مُنتظر (awaiter) لهذه المهمة.
 
 ```cpp
 Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T> System::Threading::Tasks::ResultValueTask<T>::ConfigureAwait(bool continueOnCapturedContext) const
@@ -19,11 +19,11 @@ Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T> System::Threadi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | true لمحاولة نقل الاستمرار مرة أخرى إلى السياق الأصلي المُلتقط؛ وإلا، false. |
+| continueOnCapturedContext | bool | صحيح لمحاولة نقل الاستمرار إلى السياق الأصلي المُلتقط؛ وإلا، خاطئ. |
 
 ### ReturnValue
 
-ConfiguredResultValueTaskAwaitable<T> كائن يحدد كيفية تصرف المُنتظرين لهذه المهمة.
+ConfiguredResultValueTaskAwaitable<T> كائن يضبط كيفية تصرف المُنتظرين لهذه المهمة.
 
 ## انظر أيضًا
 

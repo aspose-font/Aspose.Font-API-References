@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Complement metodo"
-linktitle: "Complemento"
+title: "Metodo System::Drawing::Region::Complement"
+linktitle: "Complement"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Complement metodo. Sostituisce la regione rappresentata dall'oggetto corrente con la porzione della regione definita dal rettangolo specificato che non interseca questa regione in C++."
+description: "Metodo System::Drawing::Region::Complement. Sostituisce la regione rappresentata dall'oggetto corrente con la porzione della regione definita dal rettangolo specificato che non interseca questa regione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/region/complement/
@@ -85,7 +85,6 @@ void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

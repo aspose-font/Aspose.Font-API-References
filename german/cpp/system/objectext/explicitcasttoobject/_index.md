@@ -1,10 +1,10 @@
 ---
-title: "System::ObjectExt::ExplicitCastToObject-Methode"
+title: "System::ObjectExt::ExplicitCastToObject Methode"
 linktitle: "ExplicitCastToObject"
 second_title: "Aspose.Font für C++"
 description: "Wie man die ExplicitCastToObject-Methode der System::ObjectExt-Klasse in C++ verwendet."
 type: docs
-weight: 900
+weight: 1000
 url: /de/cpp/system/objectext/explicitcasttoobject/
 ---
 ## ObjectExt::ExplicitCastToObject(const T\&) method
@@ -13,7 +13,7 @@ url: /de/cpp/system/objectext/explicitcasttoobject/
 
 
 ```cpp
-template<typename T> static std::enable_if<System::IsBoxable<T>::value, System::SharedPtr<System::Object>>::type System::ObjectExt::ExplicitCastToObject(const T &value)
+template<typename T> static std::enable_if<System::IsSmartPtr<T>::value, System::SharedPtr<System::Object>>::type System::ObjectExt::ExplicitCastToObject(const T &value)
 ```
 
 ## Siehe auch
@@ -29,7 +29,7 @@ template<typename T> static std::enable_if<System::IsBoxable<T>::value, System::
 
 
 ```cpp
-template<typename T> static std::enable_if<System::IsSmartPtr<T>::value, System::SharedPtr<System::Object>>::type System::ObjectExt::ExplicitCastToObject(const T &value)
+template<typename T> static std::enable_if<System::IsBoxable<T>::value, System::SharedPtr<System::Object>>::type System::ObjectExt::ExplicitCastToObject(const T &value)
 ```
 
 ## Siehe auch

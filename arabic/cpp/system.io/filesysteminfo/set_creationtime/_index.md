@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::set_CreationTime method"
+title: "System::IO::FileSystemInfo::set_CreationTime طريقة"
 linktitle: "set_CreationTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::set_CreationTime method. يحدد وقت الإنشاء للكيان الممثل بواسطة الكائن الحالي كوقت محلي في C++."
+description: "System::IO::FileSystemInfo::set_CreationTime طريقة. تُعيّن وقت الإنشاء للكيان المُمَثَّل بواسطة الكائن الحالي كوقت محلي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.io/filesysteminfo/set_creationtime/

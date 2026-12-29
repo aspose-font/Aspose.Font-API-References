@@ -19,7 +19,7 @@ System::String System::Collections::Specialized::StringCollection::idx_get(int i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere la stringa. |
+| index | int | [Index](../../../system/index/) per ottenere la stringa da. |
 
 ### ReturnValue
 

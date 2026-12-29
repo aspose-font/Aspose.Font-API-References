@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/get_second/
 ## DateTimeOffset::get_Second method
 
 
-Obtient la composante seconde de l'objet actuel.
+Obtient la composante de seconde de l'objet actuel.
 
 ```cpp
 int System::DateTimeOffset::get_Second() const

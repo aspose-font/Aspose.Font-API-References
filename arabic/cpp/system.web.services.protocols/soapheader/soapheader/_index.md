@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Web::Services::Protocols::SoapHeader::SoapHeader"
+title: "System::Web::Services::Protocols::SoapHeader::SoapHeader constructor"
 linktitle: "SoapHeader"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Web::Services::Protocols::SoapHeader::SoapHeader. ينشئ كائنًا جديدًا في C++."
+description: "System::Web::Services::Protocols::SoapHeader::SoapHeader constructor. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services.protocols/soapheader/soapheader/
@@ -19,7 +19,7 @@ System::Web::Services::Protocols::SoapHeader::SoapHeader(System::SharedPtr<Xml::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| elem | System::SharedPtr\<Xml::XmlElement\> | عنصر XML يُستخدم لتهيئة كائن جديد. |
+| elem | System::SharedPtr\<Xml::XmlElement\> | عنصر XML يُستخدم لتهيئة نسخة جديدة. |
 
 ## انظر أيضًا
 

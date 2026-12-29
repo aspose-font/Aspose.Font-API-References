@@ -1,9 +1,9 @@
 ---
 title: "TtfEncoding"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет кодировку шрифта TTF."
 type: docs
-weight: 92
+weight: 100
 url: /ru/java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -21,7 +21,7 @@ public class TtfEncoding implements IFontEncoding
 | Метод | Описание |
 | --- | --- |
 | [decodeToGid(long unicode)](#decodeToGid-long-) | Реализация DecodeToGlyphId шрифта TTF ищет таблицу Unicode и возвращает идентификатор глифа для символа Unicode. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Параметризованная версия позволяет использовать конкретную таблицу CMap (не Unicode). |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Параметризованный \_version позволяет использовать конкретную таблицу CMap (не Unicode). |
 | [encode(long gid, long charCode)](#encode-long-long-) | Кодирует глиф. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
@@ -30,7 +30,7 @@ public class TtfEncoding implements IFontEncoding
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Декодирует Unicode и возвращает идентификатор глифа. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Декодирует символ Unicode и возвращает идентификатор глифа. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -40,12 +40,12 @@ public GlyphId decodeToGid(long unicode)
 ```
 
 
-Реализация DecodeToGlyphId шрифта TTF ищет таблицу Unicode и возвращает идентификатор глифа для символа Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 — это имя глифа, экземпляр класса ( GlyphStringId ). Идентификатор TTF — это целочисленный индекс, экземпляр класса ( GlyphUInt32Id ).
+Реализация DecodeToGlyphId шрифта TTF ищет таблицу Unicode и возвращает идентификатор глифа для символа Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 представляет собой имя глифа, экземпляр класса ( GlyphStringId ) class. Идентификатор TTF — целочисленный индекс, экземпляр класса ( GlyphUInt32Id ) class.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | long | Код символа, для которого нужно получить идентификатор глифа. |
+| unicode | long | Код символа, для получения идентификатора глифа. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -55,7 +55,7 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Параметризованная версия позволяет использовать конкретную таблицу CMap (не Unicode).
+Параметризованный \_version позволяет использовать конкретную таблицу CMap (не Unicode).
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -110,7 +110,7 @@ public long gidToUnicode(GlyphId glyphId)
 ```
 
 
-Декодирует идентификатор глифа в Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 — это имя глифа, экземпляр класса ( GlyphStringId ). Идентификатор TTF — это целочисленный индекс, экземпляр класса ( GlyphUInt32Id ).
+Декодирует идентификатор глифа в Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 представляет собой имя глифа, экземпляр класса ( GlyphStringId ) class. Идентификатор TTF — целочисленный индекс, экземпляр класса ( GlyphUInt32Id ) class.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -118,7 +118,7 @@ public long gidToUnicode(GlyphId glyphId)
 | glyphId | [GlyphId](../../com.aspose.font/glyphid) | Идентификатор глифа символа для декодирования. |
 
 **Returns:**
-long — значение Unicode, связанное с переданным идентификатором глифа.
+long - значение Unicode, связанное с переданным идентификатором глифа.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -161,12 +161,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Декодирует Unicode и возвращает идентификатор глифа.
+Декодирует символ Unicode и возвращает идентификатор глифа.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | long | Unicode, для которого нужно получить идентификатор глифа. |
+| unicode | long | Unicode, для получения идентификатора глифа. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

@@ -1,16 +1,16 @@
 ---
 title: "FontGetFontMetrics"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Lese Informationen (Metadaten) aus einer Schriftdatei."
+description: "Rufe Informationen (Metadaten) aus einer Schriftdatei ab."
 type: docs
 url: /de/javascript-cpp/glyph/asposefontgetmetrics/
 ---
-## FontGetFontMetrics function
+## AsposeFontGetMetrics function
 
-_Anzahl der Glyphen der Schrift abrufen._
+_Abrufen der Glyphanzahl der Schriftart._
 
 ```js
-function FontGetFontMetrics(
+function AsposeFontGetMetrics(
     fileBlob,
     fileName
 )
@@ -27,14 +27,14 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
 |  | Metriken | JSON-Objekt |
-| * ascent |
-| * descent |
-| * lineGap |
-| * advanceWidthMax |
-| * minLeftSideBearing |
-| * minRightSideBearing |
+| * Aufstieg |
+| * Abstieg |
+| * Zeilenabstand |
+| * maximale Vorschubbreite |
+| * minimaler linker Seitenrand |
+| * minimaler rechter Seitenrand |
 | * xMaxExtent |
 
 ### Beispiele
@@ -68,7 +68,7 @@ JSON-Objekt
   var ffileFontGetGlyphCount = function (e) {
     const file_reader = new FileReader();
     file_reader.onload = (event) => {
-      const json = FontGetFontMetrics(event.target.result, e.target.files[0].name);
+      const json = AsposeFontGetMetrics(event.target.result, e.target.files[0].name);
       if (json.errorCode == 0) {
         document.getElementById('output').textContent = "Glyph count: " + json.glyphCount;
       }

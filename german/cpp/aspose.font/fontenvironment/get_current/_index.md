@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontenvironment/get_current/
 ## FontEnvironment::get_Current method
 
 
-Ermittelt die aktuelle Umgebung.
+Liefert die aktuelle Umgebung.
 
 ```cpp
 static System::SharedPtr<FontEnvironment> Aspose::Font::FontEnvironment::get_Current()
@@ -19,7 +19,6 @@ static System::SharedPtr<FontEnvironment> Aspose::Font::FontEnvironment::get_Cur
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontEnvironment](../)
 * Class [FontEnvironment](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

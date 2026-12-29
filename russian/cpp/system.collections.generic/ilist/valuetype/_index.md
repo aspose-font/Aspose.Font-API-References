@@ -4,7 +4,7 @@ linktitle: "ValueType"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IList::ValueType typedef. Тип значения в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system.collections.generic/ilist/valuetype/
 ---
 ## ValueType typedef

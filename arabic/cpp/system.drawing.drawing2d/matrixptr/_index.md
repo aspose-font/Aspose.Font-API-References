@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrixptr/
 ## MatrixPtr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من فئة [Matrix](../matrix/).
+اسم مستعار لمؤشر مشترك إلى نسخة من فئة [Matrix](../matrix/) .
 
 ```cpp
 typedef SharedPtr<Matrix> System::Drawing::Drawing2D::MatrixPtr

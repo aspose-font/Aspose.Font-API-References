@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::Xml::X509IssuerSerial::X509IssuerSerial"
 linktitle: "X509IssuerSerial"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ X509IssuerSerial الخاص بفئة System::Security::Cryptography::Xml::X509IssuerSerial في C++."
+description: "كيفية استخدام منشئ X509IssuerSerial في فئة System::Security::Cryptography::Xml::X509IssuerSerial بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/x509issuerserial/x509issuerserial/

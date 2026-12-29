@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Monitor::Enter méthode"
-linktitle: "Enter"
+linktitle: "Entrée"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Monitor::Enter. Acquiert un verrou exclusif sur un objet spécifié en C++."
+description: "System::Threading::Monitor::Enter méthode. Acquiert un verrou exclusif sur un objet spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/monitor/enter/
@@ -24,7 +24,6 @@ static void System::Threading::Monitor::Enter(const SharedPtr<Object> &obj)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,6 @@ static void System::Threading::Monitor::Enter(const System::SharedPtr<Object> &o
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

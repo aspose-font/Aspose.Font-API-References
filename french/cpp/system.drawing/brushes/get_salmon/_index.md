@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_Salmon"
-linktitle: "obtenir_Salmon"
+title: "System::Drawing::Brushes::get_Salmon méthode"
+linktitle: "get_Salmon"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_Salmon. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFA8072 en C++."
+description: "System::Drawing::Brushes::get_Salmon méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFA8072 en C++."
 type: docs
 weight: 11800
 url: /fr/cpp/system.drawing/brushes/get_salmon/

@@ -31,7 +31,6 @@ SharedPtr<Object> System::Drawing::ImageFormatConverter::ConvertTo(const SharedP
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITypeDescriptorContext](../../../system.componentmodel/itypedescriptorcontext/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [TypeInfo](../../../system/typeinfo/)

@@ -1,10 +1,10 @@
 ---
-title: "System::Func class"
+title: "Класс System::Func"
 linktitle: "Func"
 second_title: "Aspose.Font для C++"
-description: "System::Func class. Делегат функции. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
+description: "Класс System::Func. Делегат функции. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /ru/cpp/system/func/
 ---
 ## Func class
@@ -25,7 +25,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 | Метод | Описание |
 | --- | --- |
 | [Func](./func/)() | Конструктор по умолчанию, создающий null‑Func. |
-| [Func](./func/)(T\&&) | Конструктор, который создает объект [Func](./) и присваивает ему значение (либо реальный обратный вызов, либо nullptr). |
+| [Func](./func/)(T\&&) | Конструктор, создающий объект [Func](./) и присваивающий ему значение (либо реальный обратный вызов, либо nullptr). |
 | [Func](./func/)(const Func\&) | Конструктор копирования. |
 | [Func](./func/)(Func\&&) | Конструктор перемещения. |
 | [operator=](./operator=/)(const Func\&) | Копирующее присваивание. |
@@ -39,7 +39,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 #include "system/func.h"
 #include <iostream>
 
-// Эта функция принимает в качестве параметра экземпляр делегата System::Func.
+// Эта функция принимает экземпляр делегата System::Func в качестве параметра.
 void Print(int x, const System::Func<int, int> &func)
 {
   std::cout << func(x) << std::endl;

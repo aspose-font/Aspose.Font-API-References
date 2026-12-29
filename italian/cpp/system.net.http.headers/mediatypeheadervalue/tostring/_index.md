@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::ToString metodo"
+title: "Metodo System::Net::Http::Headers::MediaTypeHeaderValue::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::ToString metodo. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
+description: "Metodo System::Net::Http::Headers::MediaTypeHeaderValue::ToString. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/mediatypeheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/mediatypeheadervalue/tostring/
 ## MediaTypeHeaderValue::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::Http::Headers::MediaTypeHeaderValue::ToString() const override

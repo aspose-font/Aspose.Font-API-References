@@ -2,7 +2,7 @@
 title: "System::Nullable::Nullable constructeur"
 linktitle: "Nullable"
 second_title: "Aspose.Font pour C++"
-description: "System::Nullable::Nullable constructeur. Construit une instance qui représente une valeur null en C++."
+description: "System::Nullable::Nullable constructeur. Construit une instance qui représente une valeur nulle en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/nullable/nullable/
@@ -37,7 +37,6 @@ template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

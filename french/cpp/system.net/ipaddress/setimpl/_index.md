@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::SetImpl méthode"
 linktitle: "SetImpl"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPAddress::SetImpl method. Définit un pointeur vers l'implémentation en C++."
+description: "System::Net::IPAddress::SetImpl méthode. Définit un pointeur vers l'implémentation en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.net/ipaddress/setimpl/

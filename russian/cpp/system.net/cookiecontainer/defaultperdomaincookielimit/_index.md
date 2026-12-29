@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookiecontainer/defaultperdomaincookielimit/
 ## DefaultPerDomainCookieLimit field
 
 
-Максимальное количество элементов коллекции на домен.
+Максимальное количество элементов коллекции для каждого домена.
 
 ```cpp
 static const int32_t System::Net::CookieContainer::DefaultPerDomainCookieLimit

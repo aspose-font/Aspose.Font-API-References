@@ -2,7 +2,7 @@
 title: "طريقة System::TimeSpan::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeSpan::CompareTo. تُقارن الكائن الحالي بالكائن المحدد في C++."
+description: "طريقة System::TimeSpan::CompareTo. تقارن الكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/timespan/compareto/
@@ -52,7 +52,6 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

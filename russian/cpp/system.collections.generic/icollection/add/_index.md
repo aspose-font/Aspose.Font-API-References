@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::ICollection::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::ICollection::Add метод. Добавляет элемент в коллекцию в C++."
 type: docs
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::ICollection<T>::Add(const T &item)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | для добавления. |
+| item | const T\& | для добавления. |
 
 ## См. также
 

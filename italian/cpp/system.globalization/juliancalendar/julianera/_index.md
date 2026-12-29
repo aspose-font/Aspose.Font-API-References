@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Globalization::JulianCalendar::JulianEra"
+title: "System::Globalization::JulianCalendar::JulianEra campo"
 linktitle: "JulianEra"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Globalization::JulianCalendar::JulianEra. Era giuliana corrente in C++."
+description: "System::Globalization::JulianCalendar::JulianEra campo. Era giuliana corrente in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.globalization/juliancalendar/julianera/

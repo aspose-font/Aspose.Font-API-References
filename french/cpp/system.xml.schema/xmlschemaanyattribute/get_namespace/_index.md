@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace"
-linktitle: "obtenir_Namespace"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace method"
+linktitle: "get_Namespace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace. Renvoie les espaces de noms contenant les attributs qui peuvent être utilisés en C++."
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace method. Renvoie les espaces de noms contenant les attributs qui peuvent être utilisés en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemaanyattribute/get_namespace/
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace()
 
 ### ReturnValue
 
-Espaces de noms pour les attributs disponibles à l'utilisation. La valeur par défaut est **##any**. Optionnel.
+Espaces de noms pour les attributs disponibles à l'utilisation. La valeur par défaut est **##any**. Facultatif.
 
 ## Voir aussi
 

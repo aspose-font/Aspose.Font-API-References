@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::MultiLanguageString конструктор"
+title: "Конструктор Aspose::Font::MultiLanguageString::MultiLanguageString"
 linktitle: "MultiLanguageString"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MultiLanguageString::MultiLanguageString конструктор. Создает пустую многоязычную строку в C++."
+description: "Конструктор Aspose::Font::MultiLanguageString::MultiLanguageString. Создает пустую многоязычную строку в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/multilanguagestring/multilanguagestring/

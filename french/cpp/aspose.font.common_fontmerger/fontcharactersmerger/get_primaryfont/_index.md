@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont méthode"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method"
 linktitle: "get_PrimaryFont"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont. Obtient la police principale en C++."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method. Obtient la police principale en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_primaryfont/

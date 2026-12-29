@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::SegmentPath::Clone"
-linktitle: "استنساخ"
+title: "Aspose::Font::RenderingPath::SegmentPath::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::SegmentPath::Clone. تستنسخ المسار في C++."
+description: "Aspose::Font::RenderingPath::SegmentPath::Clone طريقة. يستنسخ المسار في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/segmentpath/clone/

@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf7encoding/getencoder/
 ## UTF7Encoding::GetEncoder method
 
 
-Ermittelt einen Encoder, der Anfragen an dieses Objekt weiterleitet.
+Gibt einen Encoder zurück, der Anfragen an dieses Objekt weiterleitet.
 
 ```cpp
 EncoderPtr System::Text::UTF7Encoding::GetEncoder() override

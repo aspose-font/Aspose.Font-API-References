@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::IsSurrogatePair"
+title: "System::Char::IsSurrogatePair méthode"
 linktitle: "IsSurrogatePair"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::IsSurrogatePair. Détermine si les deux caractères spécifiés forment une paire de substituts UTF‑16 en C++."
+description: "System::Char::IsSurrogatePair méthode. Détermine si les deux caractères spécifiés forment une paire de substituants UTF-16 en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system/char/issurrogatepair/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/char/issurrogatepair/
 ## Char::IsSurrogatePair(char_t, char_t) method
 
 
-Détermine si les deux caractères spécifiés forment une paire de surrogats UTF-16.
+Détermine si les deux caractères spécifiés forment une paire de substituants UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrogate)
@@ -19,12 +19,12 @@ static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrog
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| highSurrogate | char_t | Un caractère testé pour être un substitut haut |
-| lowSurrogate | char_t | Un caractère testé pour être un substitut bas |
+| highSurrogate | char_t | Un caractère qui est testé pour être un substituant haut |
+| lowSurrogate | char_t | Un caractère qui est testé pour être un substituant bas |
 
 ### ReturnValue
 
-Vrai si les caractères spécifiés forment une paire de substituts, sinon - faux
+Vrai si les caractères spécifiés forment une paire de substituants, sinon - faux
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ Vrai si les caractères spécifiés forment une paire de substituts, sinon - fau
 ## Char::IsSurrogatePair(const String\&, int) method
 
 
-Détermine si deux caractères consécutifs dans le tampon de caractères spécifié forment une paire de surrogats.
+Détermine si deux caractères consécutifs dans le tampon de caractères spécifié forment une paire de substituants.
 
 ```cpp
 static bool System::Char::IsSurrogatePair(const String &str, int index)
@@ -44,11 +44,11 @@ static bool System::Char::IsSurrogatePair(const String &str, int index)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | Une chaîne |
-| indice | int | Un indice basé sur zéro dans le tampon spécifié où commence la séquence de caractères à tester |
+| indice | int | Un indice basé sur zéro dans le tampon spécifié à partir duquel la séquence de caractères à tester commence |
 
 ### ReturnValue
 
-Vrai si les caractères spécifiés sont une paire de substituts, sinon - faux
+Vrai si les caractères spécifiés forment une paire de substituants, sinon - faux
 
 ## Voir aussi
 

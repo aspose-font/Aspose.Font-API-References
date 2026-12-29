@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaObjectEnumerator::Reset"
-linktitle: "إعادة تعيين"
+title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset طريقة"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaObjectEnumerator::Reset. تعيد ضبط المُعدِّد إلى بداية المجموعة في C++."
+description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset طريقة. يعيد عداد التكرار إلى بداية المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemaobjectenumerator/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobjectenumerator/reset/
 ## XmlSchemaObjectEnumerator::Reset method
 
 
-يعيد ضبط المُعدِّد إلى بداية المجموعة.
+يعيد تعيين المُعدِّد إلى بداية المجموعة.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObjectEnumerator::Reset() override

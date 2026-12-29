@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::GetRegionScans metodo"
+title: "Metodo System::Drawing::Region::GetRegionScans"
 linktitle: "GetRegionScans"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::GetRegionScans metodo. Restituisce un array di strutture RectangleF che approssimano questa Region dopo che è stata applicata la trasformazione matriciale specificata in C++."
+description: "Metodo System::Drawing::Region::GetRegionScans. Restituisce un array di strutture RectangleF che approssimano questa Region dopo l'applicazione della trasformazione matriciale specificata in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/region/getregionscans/

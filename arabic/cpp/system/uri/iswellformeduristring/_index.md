@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsWellFormedUriString طريقة"
+title: "طريقة System::Uri::IsWellFormedUriString"
 linktitle: "IsWellFormedUriString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Uri::IsWellFormedUriString طريقة. تحدد ما إذا كانت السلسلة المحددة URI صالحة الصياغة في C++."
+description: "طريقة System::Uri::IsWellFormedUriString. تحدد ما إذا كانت السلسلة المحددة تمثل URI مُشكلًا بشكل صحيح في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system/uri/iswellformeduristring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/iswellformeduristring/
 ## Uri::IsWellFormedUriString method
 
 
-يحدد ما إذا كانت السلسلة المحددة URI مُشكَّلة بشكل صحيح.
+يحدد ما إذا كانت السلسلة المحددة URI صالحة.
 
 ```cpp
 static bool System::Uri::IsWellFormedUriString(const String &uriString, UriKind uriKind)
@@ -19,12 +19,12 @@ static bool System::Uri::IsWellFormedUriString(const String &uriString, UriKind 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uriString | const String\& | URI المراد اختباره |
+| uriString | const String\& | معرف URI للاختبار |
 | uriKind | UriKind | نوع URI المحدد |
 
 ### ReturnValue
 
-صحيح إذا كان URI المحدد صالح الصياغة، وإلا - خطأ
+صحيح إذا كان URI المحدد مُشكلًا بشكل صحيح، وإلا - خطأ
 
 ## انظر أيضًا
 

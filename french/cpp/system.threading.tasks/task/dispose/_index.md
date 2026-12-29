@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::Dispose méthode"
+title: "Méthode Dispose de System::Threading::Tasks::Task"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Task::Dispose méthode. Libère les ressources associées à la tâche en C++."
+description: "Méthode Dispose de System::Threading::Tasks::Task. Libère les ressources associées à la tâche en C++."
 type: docs
-weight: 900
+weight: 1000
 url: /fr/cpp/system.threading.tasks/task/dispose/
 ---
 ## Task::Dispose method

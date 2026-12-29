@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocument::CreateNode"
+title: "System::Xml::XmlDocument::CreateNode طريقة"
 linktitle: "CreateNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::CreateNode. تنشئ XmlNode بنوع العقدة المحدد، XmlDocument::get_Name، وXmlNode::get_NamespaceURI في C++."
+description: "System::Xml::XmlDocument::CreateNode طريقة. ينشئ XmlNode بالنوع المحدد للعقدة، XmlDocument::get_Name، وXmlNode::get_NamespaceURI في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmldocument/createnode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/createnode/
 ## XmlDocument::CreateNode(const String\&, const String\&, const String\&) method
 
 
-ينشئ [XmlNode](../../xmlnode/) بنوع العقدة المحدد، [XmlDocument::get_Name](../get_name/)، و[XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+ينشئ [XmlNode](../../xmlnode/) بالنوع المحدد للعقدة، [XmlDocument::get_Name](../get_name/)، و[XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &nodeTypeString, const String &name, const String &namespaceURI)
@@ -25,7 +25,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &no
 
 ### ReturnValue
 
-الـ [XmlNode](../../xmlnode/) الجديد.
+الـ[XmlNode](../../xmlnode/) الجديد.
 ## ملاحظات
 
 
@@ -33,18 +33,18 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &no
 المعلمة **nodeTypeString** حساسة لحالة الأحرف ويجب أن تكون واحدة من القيم في الجدول التالي: |||
 |-|-|
 | nodeTypeString | XmlNodeType |
-| خاصية | Attribute |
-| قسمCDATA | CDATA |
-| تعليق | تعليق |
-| مستند | مستند |
-| جزء المستند | جزء المستند |
-| نوع المستند | نوع المستند |
-| عنصر | Element |
-| مرجع الكيان | مرجع كيان |
-| تعليمات المعالجة | تعليمات المعالجة |
-| مسافات بيضاء ذات دلالة | مسافة بيضاء هامة |
+| attribute | Attribute |
+| cdatasection | CDATA |
+| comment | Comment |
+| document | مستند |
+| documentfragment | DocumentFragment |
+| documenttype | DocumentType |
+| element | Element |
+| entityreference | EntityReference |
+| processinginstruction | ProcessingInstruction |
+| significantwhitespace | SignificantWhitespace |
 | نص | Text |
-| مسافات بيضاء | مسافة بيضاء |
+| whitespace | Whitespace |
 
 ## انظر أيضًا
 
@@ -57,7 +57,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &no
 ## XmlDocument::CreateNode(XmlNodeType, const String\&, const String\&) method
 
 
-ينشئ [XmlNode](../../xmlnode/) بالنوع المحدد [XmlNodeType](../../xmlnodetype/)، و[XmlDocument::get_Name](../get_name/)، و[XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+ينشئ [XmlNode](../../xmlnode/) مع [XmlNodeType](../../xmlnodetype/) المحدد، [XmlDocument::get_Name](../get_name/) و [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type, const String &name, const String &namespaceURI)
@@ -67,12 +67,12 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | type | XmlNodeType | نوع [XmlNodeType](../../xmlnodetype/) للعقدة الجديدة. |
-| name | const String\& | الاسم المؤهل للعقدة الجديدة. إذا كان الاسم يحتوي على نقطتين (:) فسيتم تحليله إلى مكوّنات [XmlNode::get_Prefix](../../xmlnode/get_prefix/) و[XmlDocument::get_LocalName](../get_localname/). |
+| name | const String\& | الاسم المؤهل للعقدة الجديدة. إذا كان الاسم يحتوي على نقطتين، فسيتم تحليله إلى مكوّنات [XmlNode::get_Prefix](../../xmlnode/get_prefix/) و[XmlDocument::get_LocalName](../get_localname/). |
 | namespaceURI | const String\& | معرف مساحة الاسم للعقدة الجديدة. |
 
 ### ReturnValue
 
-الـ [XmlNode](../../xmlnode/) الجديد.
+الـ[XmlNode](../../xmlnode/) الجديد.
 
 ## انظر أيضًا
 
@@ -86,7 +86,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 ## XmlDocument::CreateNode(XmlNodeType, const String\&, const String\&, const String\&) method
 
 
-ينشئ [XmlNode](../../xmlnode/) بالنوع المحدد [XmlNodeType](../../xmlnodetype/)، و[XmlNode::get_Prefix](../../xmlnode/get_prefix/)، و[XmlDocument::get_Name](../get_name/)، و[XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+ينشئ [XmlNode](../../xmlnode/) مع [XmlNodeType](../../xmlnodetype/) المحدد، [XmlNode::get_Prefix](../../xmlnode/get_prefix/)، [XmlDocument::get_Name](../get_name/) و[XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type, const String &prefix, const String &name, const String &namespaceURI)
@@ -102,7 +102,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 
 ### ReturnValue
 
-الـ [XmlNode](../../xmlnode/) الجديد.
+الـ[XmlNode](../../xmlnode/) الجديد.
 
 ## انظر أيضًا
 

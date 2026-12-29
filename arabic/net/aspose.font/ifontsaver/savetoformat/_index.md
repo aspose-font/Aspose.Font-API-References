@@ -1,7 +1,7 @@
 ---
 title: "IFontSaver.SaveToFormat"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFontSaver. تحفظ الخط بالتنسيق المحدد"
+description: "طريقة IFontSaver. تحفظ الخط بالصيغة المحددة"
 type: docs
 weight: 20
 url: /ar/net/aspose.font/ifontsaver/savetoformat/
@@ -16,10 +16,10 @@ public void SaveToFormat(Stream stream, FontSavingFormats outFormat)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | دفق | دفق لحفظ الخط |
-| outFormat | FontSavingFormats | التنسيق المطلوب |
+| stream | Stream | دفق لحفظ الخط |
+| outFormat | FontSavingFormats | الصيغة المطلوبة |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontSavingFormats](../../fontsavingformats/)
 * interface [IFontSaver](../)

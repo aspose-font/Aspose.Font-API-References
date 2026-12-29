@@ -1,9 +1,9 @@
 ---
 title: "التعداد FontStyle"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "تعداد Aspose.Font.FontStyle. يحدد نمط الخط"
+description: "تعداد Aspose.Font.FontStyle. يحدد نمط الخط."
 type: docs
-weight: 340
+weight: 380
 url: /ar/net/aspose.font/fontstyle/
 ---
 ## FontStyle enumeration
@@ -20,10 +20,10 @@ public enum FontStyle
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | Regular | `1` | يحدد نمط الخط العادي. |
-| Bold | `2` | يحدد نمط الخط العريض. |
+| Bold | `2` | يحدد نمط الخط الغامق. |
 | Italic | `4` | يحدد نمط الخط المائل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

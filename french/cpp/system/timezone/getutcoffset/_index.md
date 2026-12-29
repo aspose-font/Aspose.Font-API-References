@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZone::GetUtcOffset"
+title: "System::TimeZone::GetUtcOffset méthode"
 linktitle: "GetUtcOffset"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZone::GetUtcOffset. Retourne le décalage UTC pour l'heure locale spécifiée en C++."
+description: "System::TimeZone::GetUtcOffset méthode. Retourne le décalage UTC pour l'heure locale spécifiée en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/timezone/getutcoffset/
@@ -19,7 +19,7 @@ virtual TimeSpan System::TimeZone::GetUtcOffset(DateTime time)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| temps | DateTime | L'heure pour laquelle calculer le décalage UTC |
+| temps | DateTime | L'heure pour calculer le décalage UTC |
 
 ### ReturnValue
 

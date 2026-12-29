@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::get_Address metodo"
+title: "Metodo System::Net::WebProxy::get_Address"
 linktitle: "get_Address"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::get_Address metodo. Ottiene l'indirizzo del server proxy corrente in C++."
+description: "Metodo System::Net::WebProxy::get_Address. Ottiene l'indirizzo del server proxy corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/webproxy/get_address/

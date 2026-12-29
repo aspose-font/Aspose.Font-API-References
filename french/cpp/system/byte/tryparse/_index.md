@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Byte::TryParse"
+title: "System::Byte::TryParse méthode"
 linktitle: "TryParse"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser la méthode TryParse de la classe System::Byte en C++?"
+description: "Comment utiliser la méthode TryParse de la classe System::Byte en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/byte/tryparse/
@@ -46,7 +46,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 ## Byte::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique.
 
 ```cpp
 static bool System::Byte::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, uint8_t &result)
@@ -56,7 +56,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | La chaîne à convertir. |
-| styles | Globalization::NumberStyles | Une combinaison bit à bit des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Un pointeur vers un objet qui contient les informations de format de chaîne. |
 | résultat | uint8_t\& | La référence à une variable entier non signé de 8 bits où le résultat de la conversion est placé. |
 
@@ -92,7 +92,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 ## Byte::TryParse(const String\&, uint8_t\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits.
 
 ```cpp
 static bool System::Byte::TryParse(const String &value, uint8_t &result)

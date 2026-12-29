@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::CopyTo metodo"
+title: "Metodo System::Collections::Generic::List::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::List::CopyTo metodo. Copia tutti gli elementi negli elementi di un array esistente in C++."
+description: "Metodo System::Collections::Generic::List::CopyTo. Copia tutti gli elementi negli elementi di un array esistente in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.collections.generic/list/copyto/
@@ -39,7 +39,7 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Un indice a base zero dell'elemento nella lista rappresentata dall'oggetto corrente da cui iniziare la copia |
+| indice | int | Un indice basato su zero dell'elemento nella lista rappresentata dall'oggetto corrente da cui iniziare a copiare. |
 | array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) in cui copiare gli elementi. |
 | arrayIndex | int | Posizione iniziale nell'array di destinazione. |
 | count | int | Numero di elementi da copiare. |

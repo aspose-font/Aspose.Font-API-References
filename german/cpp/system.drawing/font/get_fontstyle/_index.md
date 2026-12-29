@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/font/get_fontstyle/
 ## Font::get_FontStyle method
 
 
-Gibt den Schriftstil der vom aktuellen Objekt dargestellten Schrift zurück.
+Gibt den Schriftstil der vom aktuellen Objekt dargestellten Schriftart zurück.
 
 ```cpp
 FontStyle System::Drawing::Font::get_FontStyle()

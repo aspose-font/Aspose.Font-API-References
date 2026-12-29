@@ -1,8 +1,8 @@
 ---
-title: "عدد System::Xml::TriState"
+title: "System::Xml::TriState enum"
 linktitle: "TriState"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام عدد System::Xml::TriState في C++."
+description: "كيفية استخدام System::Xml::TriState enum في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system.xml/tristate/

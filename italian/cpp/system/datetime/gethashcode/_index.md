@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::DateTime::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::GetHashCode metodo. Restituisce un codice hash per l'oggetto corrente in C++."
+description: "Metodo System::DateTime::GetHashCode. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system/datetime/gethashcode/

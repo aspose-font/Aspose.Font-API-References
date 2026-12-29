@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::ProductInfoHeaderValue::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue::Equals yöntemi. C++'de C# Object.Equals semantiğini kullanarak nesneleri karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::Equals yöntemi. Nesneleri C++'ta C# Object.Equals semantiği kullanarak karşılaştırır."
 type: docs
 weight: 200
 url: /tr/cpp/system.net.http.headers/productinfoheadervalue/equals/
@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::ProductInfoHeaderValue::Equals(System::SharedPt
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) geçerli nesneyi karşılaştırmak için. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) mevcut olanı karşılaştırmak için. |
 
 ### ReturnValue
 
-Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
+Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlıştır.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ProductInfoHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

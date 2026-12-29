@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::get_Data metodo"
+title: "System::Xml::XmlCharacterData::get_Data method"
 linktitle: "get_Data"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlCharacterData::get_Data metodo. Restituisce i dati del nodo in C++."
+description: "System::Xml::XmlCharacterData::get_Data method. Restituisce i dati del nodo in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlcharacterdata/get_data/

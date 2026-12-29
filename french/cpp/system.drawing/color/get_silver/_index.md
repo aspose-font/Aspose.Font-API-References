@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_Silver méthode"
-linktitle: "obtenir_Silver"
+linktitle: "get_Silver"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Color::get_Silver méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFC0C0C0 en C++."
+description: "System::Drawing::Color::get_Silver méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFC0C0C0 en C++."
 type: docs
 weight: 14400
 url: /fr/cpp/system.drawing/color/get_silver/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Silver()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

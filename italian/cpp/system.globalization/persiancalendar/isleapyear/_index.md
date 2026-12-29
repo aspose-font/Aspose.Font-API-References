@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendar::IsLeapYear metodo"
+title: "Metodo System::Globalization::PersianCalendar::IsLeapYear"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::PersianCalendar::IsLeapYear metodo. Verifica se l'anno è bisestile in C++."
+description: "Metodo System::Globalization::PersianCalendar::IsLeapYear. Verifica se l'anno è bisestile in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.globalization/persiancalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ bool System::Globalization::PersianCalendar::IsLeapYear(int year, int era) const
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 

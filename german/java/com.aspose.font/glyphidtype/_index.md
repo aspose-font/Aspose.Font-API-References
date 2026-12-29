@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Gibt die Typen von Glyphen‑ID an."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Gibt die Typen der Glyphen-ID an."
 type: docs
-weight: 137
+weight: 148
 url: /de/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum GlyphIdType extends Enum<GlyphIdType>
 ```
 
-Gibt die Typen von Glyphen‑ID an.
+Gibt die Typen der Glyphen-ID an.
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| [ASCIIStringName](#ASCIIStringName) | ASCII-Zeichenkette Glyphenname. |
-| [Int32Index](#Int32Index) | Ganzzahliger Glyphenindex. |
+| [ASCIIStringName](#ASCIIStringName) | ASCII‑Zeichenkette Glyph‑Name. |
+| [Int32Index](#Int32Index) | Integer Glyph‑Index. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -46,7 +46,7 @@ public static final GlyphIdType ASCIIStringName
 ```
 
 
-ASCII-Zeichenkette Glyphenname.
+ASCII‑Zeichenkette Glyph‑Name.
 
 ### Int32Index {#Int32Index}
 ```
@@ -54,7 +54,7 @@ public static final GlyphIdType Int32Index
 ```
 
 
-Ganzzahliger Glyphenindex.
+Integer Glyph‑Index.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

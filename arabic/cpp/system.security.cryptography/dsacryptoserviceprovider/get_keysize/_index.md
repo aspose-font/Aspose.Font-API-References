@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::DSACryptoServiceProvider::get_KeySize() 
 
 ### ReturnValue
 
-حجم المفتاح للاستخدام.
+حجم المفتاح المراد استخدامه.
 
 ## انظر أيضًا
 

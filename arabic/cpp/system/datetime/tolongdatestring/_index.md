@@ -2,7 +2,7 @@
 title: "طريقة System::DateTime::ToLongDateString"
 linktitle: "ToLongDateString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::ToLongDateString. تُرجع سلسلة تحتوي على تمثيل تاريخ طويل للكيان الحالي في C++."
+description: "طريقة System::DateTime::ToLongDateString. تُرجع سلسلة تحتوي على تمثيل تاريخ طويل للكائن الحالي في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system/datetime/tolongdatestring/

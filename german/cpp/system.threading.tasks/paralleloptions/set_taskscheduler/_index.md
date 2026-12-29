@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::set_TaskScheduler Methode"
 linktitle: "set_TaskScheduler"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ParallelOptions::set_TaskScheduler Methode. Legt den mit dieser ParallelOptions-Instanz in C++ verknüpften TaskScheduler fest."
+description: "System::Threading::Tasks::ParallelOptions::set_TaskScheduler Methode. Legt den TaskScheduler fest, der mit dieser ParallelOptions-Instanz in C++ verknüpft ist."
 type: docs
 weight: 700
 url: /de/cpp/system.threading.tasks/paralleloptions/set_taskscheduler/
@@ -19,7 +19,7 @@ void System::Threading::Tasks::ParallelOptions::set_TaskScheduler(const SharedPt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const SharedPtr\<TaskScheduler\>\& | Der [TaskScheduler](../../taskscheduler/) zur Verwendung für die Planung von Aufgaben. |
+| value | const SharedPtr\<TaskScheduler\>\& | Der [TaskScheduler](../../taskscheduler/), der zum Planen von Aufgaben verwendet wird. |
 
 ## Siehe auch
 

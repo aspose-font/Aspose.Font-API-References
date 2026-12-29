@@ -1,9 +1,9 @@
 ---
 title: "الفئة FontFileDefinition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.Sources.FontFileDefinition. تمثل تعريف ملف الخط"
+description: "الفئة Aspose.Font.Sources.FontFileDefinition. تمثل تعريف ملف الخط"
 type: docs
-weight: 740
+weight: 780
 url: /ar/net/aspose.font.sources/fontfiledefinition/
 ---
 ## FontFileDefinition class
@@ -18,7 +18,7 @@ public class FontFileDefinition
 
 | الاسم | الوصف |
 | --- | --- |
-| [FontFileDefinition](fontfiledefinition/#constructor_1)(FileInfo) | ينشئ تعريف ملف باستخدام ملف الخط (الممثل بواسطة FileInfo) ومحتوى الملف. |
+| [FontFileDefinition](fontfiledefinition/#constructor_1)(FileInfo) | ينشئ تعريف ملف باستخدام ملف الخط (مُمثل بواسطة FileInfo) ومحتوى الملف. |
 | [FontFileDefinition](fontfiledefinition/#constructor)(StreamSource) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
 | [FontFileDefinition](fontfiledefinition/#constructor_2)(string, StreamSource) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
 | [FontFileDefinition](fontfiledefinition/#constructor_3)(string, StreamSource, long) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
@@ -32,7 +32,7 @@ public class FontFileDefinition
 | [Offset](../../aspose.font.sources/fontfiledefinition/offset/) { get; } | يحصل على الإزاحة داخل الدفق. |
 | [StreamSource](../../aspose.font.sources/fontfiledefinition/streamsource/) { get; } | يحصل على مصدر الدفق. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)
 * assembly [Aspose.Font](../../)

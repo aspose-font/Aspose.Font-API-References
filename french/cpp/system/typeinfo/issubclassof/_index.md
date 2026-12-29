@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::TypeInfo::IsSubclassOf"
+title: "System::TypeInfo::IsSubclassOf méthode"
 linktitle: "IsSubclassOf"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TypeInfo::IsSubclassOf. Détermine si le type représenté par l'objet actuel est une sous‑classe de la classe spécifiée en C++."
+description: "System::TypeInfo::IsSubclassOf méthode. Détermine si le type représenté par l'objet actuel est une sous‑classe de la classe spécifiée en C++."
 type: docs
-weight: 4600
+weight: 4900
 url: /fr/cpp/system/typeinfo/issubclassof/
 ---
 ## TypeInfo::IsSubclassOf method
@@ -23,7 +23,6 @@ bool System::TypeInfo::IsSubclassOf(const TypeInfo &type) const
 
 ## Voir aussi
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::MoveToNextAttribute"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToNextAttribute. عند تجاوزها في فئة مشتقة، تنقل XPathNavigator إلى السمة التالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToNextAttribute. عندما يتم تجاوزها في فئة مشتقة، تنقل XPathNavigator إلى السمة التالية في C++."
 type: docs
 weight: 6100
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetonextattribute/

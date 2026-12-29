@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize metodo"
+title: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize method"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize metodo. Dimensione del blocco di input in C++."
+description: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize method. Dimensione del blocco di input in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/frombase64transform/get_inputblocksize/

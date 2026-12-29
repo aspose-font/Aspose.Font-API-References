@@ -19,7 +19,7 @@ bool System::String::IsAsciiString() const
 
 ### ReturnValue
 
-True si une chaîne est une chaîne ASCII.
+Vrai si une chaîne est une chaîne ASCII.
 
 ## Voir aussi
 

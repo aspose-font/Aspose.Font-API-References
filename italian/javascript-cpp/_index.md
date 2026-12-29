@@ -29,8 +29,9 @@ is_root: true
 
 | Funzione | Descrizione |
 | -------- | ----------- |
-| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Ottieni informazioni (metadati) da un file Font. |
-| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Imposta informazioni (metadati) in un file Font. |
+| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Ottieni informazioni (metadata) da un file di font. |
+| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Imposta informazioni (metadata) in un file di font. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Restituisce le proprietà di base del font: nome della famiglia, stile e tipo di font. |
 
 
 ## Glyph Font functions
@@ -39,21 +40,22 @@ is_root: true
 | -------- | ----------- |
 | [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Ottieni il conteggio dei glifi del font. |
 | [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Ottieni le metriche del font. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Ottieni i nomi dei glifi del font. |
 
 
 ## Core Functions
 
 | Funzione | Descrizione |
 | -------- | ----------- |
-| [AsposeFontPrepare](./core/asposefontprepare/) | Salva il BLOB nel Memory FS per l'elaborazione. |
-| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Salva il BLOB di rappresentazione stringa nel Memory FS per l'elaborazione. |
+| [AsposeFontPrepare](./core/asposefontprepare/) | Salva il BLOB nella Memory FS per l'elaborazione. |
+| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Salva il BLOB di rappresentazione stringa nella Memory FS per l'elaborazione. |
 
 
 ## Miscellaneous
 
 | Nome | Descrizione |
 | -------------- | -------------- |
-| [AsposeFontAbout](./misc/asposefontabout/) | Ottieni informazioni sul Prodotto. |
+| [AsposeFontAbout](./misc/asposefontabout/) | Ottieni informazioni su Product. |
 | [DownloadFile](./misc/downloadfile/) | Crea un collegamento in HTML per scaricare il file. |
 | [DownloadFileAuto](./misc/downloadfileauto) | Crea un collegamento in HTML per scaricare il file e avvia il download dopo 2 secondi. |
 
@@ -62,12 +64,12 @@ is_root: true
 
 | Enumerazione | Descrizione |
 | ----------- | ----------- |
-| [FontSavingFormats](./enumerations/fontsavingformats/) | Specifica il tipo di Font. |
-| [FontStyle](./enumerations/fontstyle/) | Specifica lo stile del Font. |
+| [FontSavingFormats](./enumerations/fontsavingformats/) | Specifica il tipo di font. |
+| [FontStyle](./enumerations/fontstyle/) | Specifica lo stile del font. |
 | [TtfNameTableNameId](./enumerations/ttfnametablenameid/) | Specifica NameId. |
 | [TtfNameTablePlatformId](./enumerations/ttfnametableplatformid/) | Rappresenta l'enumerazione PlatformId. |
-| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Rappresenta l'enumerazione dell'ID specifico della piattaforma Macintosh. |
-| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Rappresenta l'enumerazione dell'ID specifico della piattaforma Microsoft. |
-| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Rappresenta l'enumerazione dell'ID specifico della piattaforma Unicode. |
+| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Rappresenta l'enumerazione specifica per la piattaforma Macintosh. |
+| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Rappresenta l'enumerazione specifica per la piattaforma Microsoft. |
+| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Rappresenta l'enumerazione specifica per la piattaforma Unicode. |
 | [TtfNameTableMacLanguageId](./enumerations/ttfnametablemaclanguageid/) | Enumerazione MacLanguageId. |
 | [TtfNameTableMSLanguageId](./enumerations/ttfnametablemslanguageid/) | Enumerazione MSLanguageId. |

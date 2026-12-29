@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::LinkedList::end méthode"
-linktitle: "fin"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::LinkedList::end méthode. Obtient un itérateur pour un élément inexistant situé derrière la fin de la collection const‑qualifiée en C++."
+description: "System::Collections::Generic::LinkedList::end méthode. Obtient un itérateur pour un élément inexistant derrière la fin de la collection const‑qualifiée en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.collections.generic/linkedlist/end/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/end/
 ## LinkedList::end() const method
 
 
-Obtient un itérateur pour un élément inexistant situé après la fin de la collection const-qualifiée.
+Obtient un itérateur pour un élément inexistant const‑qualifié situé après la fin de la collection.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::end() const noexcept

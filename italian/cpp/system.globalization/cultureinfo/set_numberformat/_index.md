@@ -1,8 +1,8 @@
 ---
-title: "Metodo set_NumberFormat di System::Globalization::CultureInfo"
+title: "System::Globalization::CultureInfo::set_NumberFormat metodo"
 linktitle: "set_NumberFormat"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CultureInfo::set_NumberFormat. Ottiene le informazioni sul formato numerico in C++."
+description: "System::Globalization::CultureInfo::set_NumberFormat metodo. Ottiene le informazioni sul formato numerico in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.globalization/cultureinfo/set_numberformat/

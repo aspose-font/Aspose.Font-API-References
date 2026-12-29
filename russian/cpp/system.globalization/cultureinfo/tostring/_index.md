@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::ToString"
+title: "System::Globalization::CultureInfo::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::ToString. Преобразует культуру в строку в C++."
+description: "System::Globalization::CultureInfo::ToString метод. Преобразует культуру в строку в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.globalization/cultureinfo/tostring/

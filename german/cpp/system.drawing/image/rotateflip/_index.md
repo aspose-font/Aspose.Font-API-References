@@ -1,16 +1,16 @@
 ---
-title: "System::Drawing::Image::RotateFlip Methode"
+title: "System::Drawing::Image::RotateFlip-Methode"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::RotateFlip Methode. Bild um ein Vielfaches von 90 Grad drehen und in C++ spiegeln."
+description: "System::Drawing::Image::RotateFlip-Methode. Dreht das Bild um ein Vielfaches von 90 Grad und spiegelt es in C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /de/cpp/system.drawing/image/rotateflip/
 ---
 ## Image::RotateFlip method
 
 
-Dreht das Bild um ein Vielfaches von 90 Grad und spiegelt es.
+Bild um ein Vielfaches von 90 Grad drehen und spiegeln.
 
 ```cpp
 virtual void System::Drawing::Image::RotateFlip(RotateFlipType rotate_flip_type)

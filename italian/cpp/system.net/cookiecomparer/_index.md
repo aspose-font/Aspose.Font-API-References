@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Net::CookieComparer"
+title: "System::Net::CookieComparer classe"
 linktitle: "CookieComparer"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::CookieComparer. Utilizzata per confrontare le istanze della classe Cookie. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Net::CookieComparer classe. Utilizzata per confrontare le istanze della classe Cookie. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
 type: docs
-weight: 300
+weight: 400
 url: /it/cpp/system.net/cookiecomparer/
 ---
 ## CookieComparer class
 
 
-Utilizzata per confrontare le istanze della classe [Cookie](../cookie/). Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Utilizzato per confrontare le istanze della classe [Cookie](../cookie/) . Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
 
 ```cpp
 class CookieComparer : public System::Collections::Generic::IComparer<System::SharedPtr<System::Net::Cookie>>

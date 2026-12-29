@@ -23,7 +23,7 @@ static CalendarPtr System::Globalization::Calendar::ReadOnly(const CalendarPtr &
 
 ### ReturnValue
 
-Gleicher Kalender, wenn er schreibgeschützt ist, oder eine Kopie davon mit gesetztem schreibgeschützten Flag.
+Gleicher Kalender, wenn er schreibgeschützt ist, oder eine Kopie davon mit gesetztem Schreibschutz-Flag.
 
 ## Siehe auch
 

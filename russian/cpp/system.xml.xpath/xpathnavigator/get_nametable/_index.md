@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::get_NameTable"
+title: "System::Xml::XPath::XPathNavigator::get_NameTable метод"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::get_NameTable. При переопределении в производном классе получает XmlNameTable объекта XPathNavigator в C++."
+description: "System::Xml::XPath::XPathNavigator::get_NameTable метод. При переопределении в производном классе получает XmlNameTable XPathNavigator в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_nametable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/get_nametable/
 ## XPathNavigator::get_NameTable method
 
 
-При переопределении в производном классе получает [XmlNameTable](../../../system.xml/xmlnametable/) объекта [XPathNavigator](../).
+При переопределении в производном классе получает [XmlNameTable](../../../system.xml/xmlnametable/) у [XPathNavigator](../).
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XPath::XPathNavigator::get_NameTable()=0

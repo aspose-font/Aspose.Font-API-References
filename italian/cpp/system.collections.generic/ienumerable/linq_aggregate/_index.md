@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Aggregate metodo"
 linktitle: "LINQ_Aggregate"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Aggregate metodo. Applica una funzione accumulatore su una sequenza in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Aggregate metodo. Applica una funzione di accumulazione su una sequenza in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/ienumerable/linq_aggregate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/ienumerable/linq_aggregate/
 ## IEnumerable::LINQ_Aggregate method
 
 
-Applica una funzione di accumulatore su una sequenza.
+Applica una funzione di accumulazione su una sequenza.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_Aggregate(const Func<T, T, T> &func)
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_Aggregate(const Func<T, T, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| func | const Func\<T, T, T\>\& | Una funzione accumulatore da invocare su ogni elemento. |
+| func | const Func\<T, T, T\>\& | Una funzione di accumulazione da invocare su ogni elemento. |
 
 ### ReturnValue
 

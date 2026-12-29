@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::set_Style method"
+title: "Aspose::Font::Font::set_Style metodo"
 linktitle: "set_Style"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Font::set_Style method. Ottiene o imposta lo stile del Font. Questo è un valore stringa grezzo fornito dal file Font in C++."
+description: "Aspose::Font::Font::set_Style metodo. Ottiene o imposta lo stile del Font. Questo è un valore stringa grezzo fornito dal file Font in C++."
 type: docs
 weight: 2300
 url: /it/cpp/aspose.font/font/set_style/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/font/set_style/
 ## Font::set_Style method
 
 
-Ottiene o imposta lo stile del [Font](../). Questo è un valore stringa grezzo fornito dal file [Font](../).
+Ottiene o imposta lo stile di [Font](../). Questo è un valore stringa grezzo fornito dal file [Font](../).
 
 ```cpp
 void Aspose::Font::Font::set_Style(System::String value) override=0

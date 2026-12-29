@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::StackFrame::~StackFrame"
+title: "System::Diagnostics::StackFrame::~StackFrame metodo"
 linktitle: "~StackFrame"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::StackFrame::~StackFrame. Distruttore in C++."
+description: "System::Diagnostics::StackFrame::~StackFrame metodo. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.diagnostics/stackframe/~stackframe/

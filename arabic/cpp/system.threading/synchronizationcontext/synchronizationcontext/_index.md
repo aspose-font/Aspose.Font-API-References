@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Threading::SynchronizationContext::SynchronizationContext"
+title: "System::Threading::SynchronizationContext::SynchronizationContext constructor"
 linktitle: "SynchronizationContext"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::SynchronizationContext::SynchronizationContext. معلومات RTTI في C++."
+description: "System::Threading::SynchronizationContext::SynchronizationContext constructor. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/synchronizationcontext/synchronizationcontext/
@@ -20,7 +20,7 @@ System::Threading::SynchronizationContext::SynchronizationContext()
 
 
 ينشئ نسخة جديدة من [SynchronizationContext](../).
-ينشئ سياق مزامنة افتراضي. السلوك المحدد يعتمد على تنفيذ المنصة.
+ينشئ synchronization context افتراضي. السلوك المحدد يعتمد على تنفيذ المنصة.
 
 ## انظر أيضًا
 

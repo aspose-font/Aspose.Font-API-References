@@ -1,9 +1,9 @@
 ---
 title: "CffUpdateStringIndexStrategy"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Указывает, как добавлять строки в хранилище CFF String INDEX."
 type: docs
-weight: 134
+weight: 145
 url: /ru/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-Указывает, как добавлять строки в хранилище CFF String INDEX. Когда мы пытаемся добавить какую‑то строку в CFF String INDEX, может возникнуть ситуация, когда эта строка уже присутствует в String INDEX. Используя параметр SearchForDuplicates, мы можем принудительно выполнить поиск по String INDEX, чтобы определить, присутствует ли эта строка уже или нет. Этот подход экономит место в структуре String INDEX, но требует больше времени для добавления строки.
+Указывает, как добавлять строки в хранилище CFF String INDEX. При попытке добавить строку в CFF String INDEX может возникнуть ситуация, когда эта строка уже присутствует в String INDEX. Используя параметр SearchForDuplicates, можно принудительно выполнить поиск по String INDEX, чтобы определить, присутствует ли строка уже. Этот подход экономит место в структуре String INDEX, но требует больше времени для добавления строки.
 ## Поля
 
 | Поле | Описание |
 | --- | --- |
-| [AddStringAsIs](#AddStringAsIs) | Указывает, что при добавлении строки не следует выполнять проверку на дублирование. |
-| [SearchForDuplicates](#SearchForDuplicates) | Указывает, что поиск строки для добавления должен выполняться в структуре String INDEX, чтобы избежать добавления дубликатов. |
+| [AddStringAsIs](#AddStringAsIs) | Указывает, что при добавлении строки не следует выполнять проверку на дубликаты. |
+| [SearchForDuplicates](#SearchForDuplicates) | Указывает, что поиск строки, которую нужно добавить, должен выполняться в структуре String INDEX, чтобы избежать добавления дубликатов. |
 ## Методы
 
 | Метод | Описание |
@@ -46,7 +46,7 @@ public static final CffUpdateStringIndexStrategy AddStringAsIs
 ```
 
 
-Указывает, что при добавлении строки не следует выполнять проверку на дублирование. Этот подход работает быстрее, но может привести к неэффективному использованию памяти для String INDEX.
+Указывает, что при добавлении строки не следует выполнять проверку на дубликаты. Этот подход работает быстрее, но может привести к неэффективному использованию памяти в String INDEX.
 
 ### SearchForDuplicates {#SearchForDuplicates}
 ```
@@ -54,7 +54,7 @@ public static final CffUpdateStringIndexStrategy SearchForDuplicates
 ```
 
 
-Указывает, что поиск строки для добавления должен выполняться в структуре String INDEX, чтобы избежать добавления дубликатов.
+Указывает, что поиск строки, которую нужно добавить, должен выполняться в структуре String INDEX, чтобы избежать добавления дубликатов.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```
@@ -199,7 +199,7 @@ public static CffUpdateStringIndexStrategy valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [CffUpdateStringIndexStrategy](../../com.aspose.font/cffupdatestringindexstrategy)

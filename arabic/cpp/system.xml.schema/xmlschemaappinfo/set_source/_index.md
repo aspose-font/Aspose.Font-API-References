@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAppInfo::set_Source طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaAppInfo::set_Source"
 linktitle: "set_Source"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::set_Source طريقة. يضبط مصدر معلومات التطبيق في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAppInfo::set_Source. تحدد مصدر معلومات التطبيق في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaappinfo/set_source/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAppInfo::set_Source(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

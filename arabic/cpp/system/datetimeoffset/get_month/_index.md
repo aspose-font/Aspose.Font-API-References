@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Month طريقة"
+title: "طريقة System::DateTimeOffset::get_Month"
 linktitle: "get_Month"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_Month طريقة. يحصل على مكوّن الشهر للكائن الحالي في C++."
+description: "طريقة System::DateTimeOffset::get_Month. يحصل على مكوّن الشهر للكائن الحالي في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system/datetimeoffset/get_month/

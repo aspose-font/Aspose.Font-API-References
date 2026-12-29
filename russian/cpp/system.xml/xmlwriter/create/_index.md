@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/create/
 ## XmlWriter::Create(const SharedPtr\<IO::Stream\>\&) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя указанный поток.
+Создаёт новый экземпляр [XmlWriter](../) с использованием указанного потока.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::Stream> &output)
@@ -46,7 +46,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | output | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите записывать. [XmlWriter](../) записывает синтаксис текста XML 1.0 и добавляет его к указанному потоку. |
-| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с корректными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет правильные параметры вывода. |
+| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform::Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с правильными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет корректные настройки вывода. |
 
 ### ReturnValue
 
@@ -100,7 +100,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | output | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите записывать. [XmlWriter](../) записывает синтаксис текста XML 1.0 и добавляет его к указанному TextWriter. |
-| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с корректными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет правильные параметры вывода. |
+| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform::Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с правильными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет корректные настройки вывода. |
 
 ### ReturnValue
 
@@ -118,7 +118,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 ## XmlWriter::Create(const SharedPtr\<Text::StringBuilder\>\&) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя указанный [Text::StringBuilder](../../../system.text/stringbuilder/).
+Создает новый экземпляр [XmlWriter](../) используя указанный [Text::StringBuilder](../../../system.text/stringbuilder/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text::StringBuilder> &output)
@@ -127,7 +127,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| output | const SharedPtr\<Text::StringBuilder\>\& | [Text::StringBuilder](../../../system.text/stringbuilder/), в который следует записывать. Содержимое, записанное [XmlWriter](../), добавляется к [Text::StringBuilder](../../../system.text/stringbuilder/). |
+| output | const SharedPtr\<Text::StringBuilder\>\& | Объект [Text::StringBuilder](../../../system.text/stringbuilder/), в который производится запись. Содержимое, записанное [XmlWriter](../), добавляется к [Text::StringBuilder](../../../system.text/stringbuilder/). |
 
 ### ReturnValue
 
@@ -144,7 +144,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 ## XmlWriter::Create(const SharedPtr\<Text::StringBuilder\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя [Text::StringBuilder](../../../system.text/stringbuilder/) и объекты [XmlWriterSettings](../../xmlwritersettings/).
+Создает новый экземпляр [XmlWriter](../) используя объекты [Text::StringBuilder](../../../system.text/stringbuilder/) и [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text::StringBuilder> &output, SharedPtr<XmlWriterSettings> settings)
@@ -153,8 +153,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| output | const SharedPtr\<Text::StringBuilder\>\& | [Text::StringBuilder](../../../system.text/stringbuilder/), в который следует записывать. Содержимое, записанное [XmlWriter](../), добавляется к [Text::StringBuilder](../../../system.text/stringbuilder/). |
-| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с корректными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет правильные параметры вывода. |
+| output | const SharedPtr\<Text::StringBuilder\>\& | Объект [Text::StringBuilder](../../../system.text/stringbuilder/), в который производится запись. Содержимое, записанное [XmlWriter](../), добавляется к [Text::StringBuilder](../../../system.text/stringbuilder/). |
+| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform::Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с правильными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет корректные настройки вывода. |
 
 ### ReturnValue
 
@@ -172,7 +172,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 ## XmlWriter::Create(const SharedPtr\<XmlWriter\>\&) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя указанный объект [XmlWriter](../).
+Создает новый экземпляр [XmlWriter](../) используя указанный объект [XmlWriter](../).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWriter> &output)
@@ -181,11 +181,11 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| output | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../), который вы хотите использовать в качестве базового записывающего объекта. |
+| output | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../), который вы хотите использовать в качестве базового записывающего устройства. |
 
 ### ReturnValue
 
-Объект [XmlWriter](../), который оборачивается вокруг указанного объекта [XmlWriter](../).
+Объект [XmlWriter](../), обернутый вокруг указанного объекта [XmlWriter](../).
 
 ## См. также
 
@@ -197,7 +197,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 ## XmlWriter::Create(const SharedPtr\<XmlWriter\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя указанные объекты [XmlWriter](../) и [XmlWriterSettings](../../xmlwritersettings/).
+Создает новый экземпляр [XmlWriter](../) используя указанные объекты [XmlWriter](../) и [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWriter> &output, SharedPtr<XmlWriterSettings> settings)
@@ -206,12 +206,12 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| output | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../), который вы хотите использовать в качестве базового записывающего объекта. |
-| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с корректными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет правильные параметры вывода. |
+| output | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../), который вы хотите использовать в качестве базового записывающего устройства. |
+| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform::Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с правильными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет корректные настройки вывода. |
 
 ### ReturnValue
 
-Объект [XmlWriter](../), который оборачивается вокруг указанного объекта [XmlWriter](../).
+Объект [XmlWriter](../), обернутый вокруг указанного объекта [XmlWriter](../).
 
 ## См. также
 
@@ -224,7 +224,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 ## XmlWriter::Create(const String\&) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя указанное имя файла.
+Создает новый экземпляр [XmlWriter](../) используя указанный файл.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputFileName)
@@ -233,7 +233,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| outputFileName | const String\& | Файл, в который вы хотите записывать. [XmlWriter](../) создаёт файл по указанному пути и записывает в него синтаксис текста XML 1.0. **outputFileName** должен быть путём в файловой системе. |
+| outputFileName | const String\& | Файл, в который вы хотите записать. [XmlWriter](../) создает файл по указанному пути и записывает в него в синтаксисе текста XML 1.0. **outputFileName** должен быть путем в файловой системе. |
 
 ### ReturnValue
 
@@ -250,7 +250,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 ## XmlWriter::Create(const String\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-Создаёт новый экземпляр [XmlWriter](../), используя имя файла и объект [XmlWriterSettings](../../xmlwritersettings/).
+Создает новый экземпляр [XmlWriter](../) используя имя файла и объект [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputFileName, SharedPtr<XmlWriterSettings> settings)
@@ -259,8 +259,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| outputFileName | const String\& | Файл, в который вы хотите записывать. [XmlWriter](../) создаёт файл по указанному пути и записывает в него синтаксис текста XML 1.0. **outputFileName** должен быть путём в файловой системе. |
-| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с корректными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет правильные параметры вывода. |
+| outputFileName | const String\& | Файл, в который вы хотите записать. [XmlWriter](../) создает файл по указанному пути и записывает в него в синтаксисе текста XML 1.0. **outputFileName** должен быть путем в файловой системе. |
+| settings | SharedPtr\<XmlWriterSettings\> | Объект [XmlWriterSettings](../../xmlwritersettings/), используемый для настройки нового экземпляра [XmlWriter](../). Если он равен **nullptr**, используется [XmlWriterSettings](../../xmlwritersettings/) с настройками по умолчанию. Если [XmlWriter](../) используется с методом XslCompiledTransform::Transform(String,SharedPtr<XmlWriter>), следует использовать значение XslCompiledTransform::get_OutputSettings для получения объекта [XmlWriterSettings](../../xmlwritersettings/) с правильными настройками. Это гарантирует, что созданный объект [XmlWriter](../) имеет корректные настройки вывода. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor"
-linktitle: "المُعدِّد"
+title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator منشئ"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor. ينشئ المُعدِّ في C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator منشئ. ينشئ عدادًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ مُعدِّد.
+ينشئ المُعدِّد.
 
 ```cpp
 System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const SharedPtr<LinkedList<T>> &list)
@@ -24,7 +24,6 @@ System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const Shared
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [LinkedList](../../)
 * Class [Enumerator](../)
 * Class [LinkedList](../../)
 * Namespace [System::Collections::Generic](../../../)

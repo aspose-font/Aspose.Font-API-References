@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::set_Prefix"
 linktitle: "set_Prefix"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::set_Prefix. تُعيّن بادئة مساحة الاسم لهذه العقدة في C++."
+description: "طريقة System::Xml::XmlAttribute::set_Prefix. تعيين بادئة مساحة الاسم لهذه العقدة في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlattribute/set_prefix/
@@ -19,7 +19,7 @@ void System::Xml::XmlAttribute::set_Prefix(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontsSettings فئة"
+title: "فئة Aspose::Font::Cff::CffFontsSettings"
 linktitle: "CffFontsSettings"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFontsSettings class. يوفر إعدادات مشتركة لخطوط CFF في C++."
+description: "فئة Aspose::Font::Cff::CffFontsSettings. توفر إعدادات مشتركة للخطوط CFF في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.cff/cfffontssettings/
@@ -20,7 +20,7 @@ class CffFontsSettings : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [CffFontsSettings](./cfffontssettings/)() | المُنشئ. |
+| [CffFontsSettings](./cfffontssettings/)() | منشئ. |
 | [get_UpdateStringsStrategy](./get_updatestringsstrategy/)() const | استراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام خيار AddStringAsIs بشكل افتراضي. |
 | [set_UpdateStringsStrategy](./set_updatestringsstrategy/)(CffDataProviders::CffUpdateStringIndexStrategy) | استراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام خيار AddStringAsIs بشكل افتراضي. |
 ## انظر أيضًا

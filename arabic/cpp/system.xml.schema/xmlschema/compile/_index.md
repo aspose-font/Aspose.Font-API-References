@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchema::Compile"
 linktitle: "Compile"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::Compile. تُجمع نموذج XML SchemaObject (SOM) إلى معلومات المخطط للتحقق. تُستخدم للتحقق من البنية النحوية والدلالية للنموذج المُنشأ برمجياً. يتم إجراء فحص التحقق الدلالي أثناء التجميع في C++."
+description: "طريقة System::Xml::Schema::XmlSchema::Compile. تُجمع نموذج XML SchemaObject (SOM) إلى معلومات المخطط للتحقق. يُستخدم للتحقق من البنية النحوية والدلالية لـ SOM المُنشأ برمجيًا. يتم إجراء فحص التحقق الدلالي أثناء التجميع في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschema/compile/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/compile/
 ## XmlSchema::Compile(ValidationEventHandler) method
 
 
-تُجمع XML [Schema](../../)[Object](../../../system/object/) Model (SOM) إلى معلومات المخطط للتحقق. تُستخدم للتحقق من البنية النحوية والدلالية للنموذج المُنشأ برمجياً. يتم إجراء فحص التحقق الدلالي أثناء التجميع.
+تُجمع نموذج XML [Schema](../../)[Object](../../../system/object/) (SOM) إلى معلومات المخطط للتحقق. يُستخدم للتحقق من البنية النحوية والدلالية لـ SOM المُنشأ برمجيًا. يتم إجراء فحص التحقق الدلالي أثناء التجميع.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Compile(ValidationEventHandler validationEventHandler)
@@ -30,7 +30,7 @@ void System::Xml::Schema::XmlSchema::Compile(ValidationEventHandler validationEv
 ## XmlSchema::Compile(ValidationEventHandler, const SharedPtr\<XmlResolver\>\&) method
 
 
-تُجمع XML [Schema](../../)[Object](../../../system/object/) Model (SOM) إلى معلومات المخطط للتحقق. تُستخدم للتحقق من البنية النحوية والدلالية للنموذج المُنشأ برمجياً. يتم إجراء فحص التحقق الدلالي أثناء التجميع.
+تُجمع نموذج XML [Schema](../../)[Object](../../../system/object/) (SOM) إلى معلومات المخطط للتحقق. يُستخدم للتحقق من البنية النحوية والدلالية لـ SOM المُنشأ برمجيًا. يتم إجراء فحص التحقق الدلالي أثناء التجميع.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Compile(ValidationEventHandler validationEventHandler, const SharedPtr<XmlResolver> &resolver)
@@ -40,7 +40,7 @@ void System::Xml::Schema::XmlSchema::Compile(ValidationEventHandler validationEv
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | validationEventHandler | ValidationEventHandler | معالج حدث التحقق الذي يتلقى معلومات حول أخطاء التحقق في XML [Schema](../../). |
-| resolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل مساحات الأسماء المشار إليها في العناصر **include** و **import**. |
+| resolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل مساحات الأسماء المشار إليها في عناصر **include** و **import**. |
 
 ## انظر أيضًا
 

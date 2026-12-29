@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt16 metodu"
+title: "System::Runtime::InteropServices::Marshal::WriteInt16 yöntemi"
 linktitle: "WriteInt16"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt16 metodu. C++'da short değerini belleğe yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::WriteInt16 yöntemi. short'ı C++'ta belleğe yazar."
 type: docs
-weight: 1800
+weight: 2000
 url: /tr/cpp/system.runtime.interopservices/marshal/writeint16/
 ---
 ## Marshal::WriteInt16 method
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt16(IntPtr ptr, in
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
-| değer | int16_t | yazmak için. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
+| value | int16_t | yazmak için. |
 
 ## Ayrıca Bakınız
 

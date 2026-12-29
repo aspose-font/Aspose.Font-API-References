@@ -2,7 +2,7 @@
 title: "طريقة System::Decimal::operator/"
 linktitle: "operator/"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::operator/. تُعيد نسخة جديدة من فئة Decimal تمثل قيمة ناتجة عن قسمة القيمة التي يمثلها الكائن الحالي على القيمة التي يمثلها الكائن المحدد في C++."
+description: "طريقة System::Decimal::operator/. تُرجع نسخة جديدة من فئة Decimal تمثل قيمة ناتجة عن قسمة القيمة التي يمثلها الكائن الحالي على القيمة التي يمثلها الكائن المحدد في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system/decimal/operator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator/
 ## Decimal::operator/ method
 
 
-تُعيد نسخة جديدة من فئة [Decimal](../) تمثل قيمة ناتجة عن قسمة القيمة التي يمثلها الكائن الحالي على القيمة التي يمثلها الكائن المحدد.
+تُرجع نسخة جديدة من فئة [Decimal](../) تمثل قيمة ناتجة عن قسمة القيمة التي يمثلها الكائن الحالي على القيمة التي يمثلها الكائن المحدد.
 
 ```cpp
 Decimal System::Decimal::operator/(const Decimal &d) const
@@ -27,7 +27,6 @@ Decimal System::Decimal::operator/(const Decimal &d) const
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

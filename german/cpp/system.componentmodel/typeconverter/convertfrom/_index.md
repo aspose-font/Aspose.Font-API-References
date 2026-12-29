@@ -39,7 +39,7 @@ konvertiertes Objekt.
 ## TypeConverter::ConvertFrom(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::String\&) method
 
 
-Konvertiert Zeichenkette in Objekt.
+Konvertiert Zeichenfolge in ein Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::String &value)

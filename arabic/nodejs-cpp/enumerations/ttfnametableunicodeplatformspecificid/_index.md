@@ -1,7 +1,7 @@
 ---
 title: "تعداد TtfNameTableUnicodePlatformSpecificId"
-second_title: "مرجع Aspose.Font لـ .NET API"
-description: "تعداد Aspose.Font.TtfNameTableUnicodePlatformSpecificId. يحدد UnicodePlatformSpecificId."
+second_title: "مرجع API لـ Aspose.Font لـ .NET"
+description: "Aspose.Font.TtfNameTableUnicodePlatformSpecificId تعداد. يحدد UnicodePlatformSpecificId"
 type: docs
 weight: 133
 url: /ar/nodejs-cpp/enumerations/ttfnametableunicodeplatformspecificid/
@@ -20,6 +20,6 @@ url: /ar/nodejs-cpp/enumerations/ttfnametableunicodeplatformspecificid/
 | --- | --- | --- |
 |  | Default | `0` | الدلالات الافتراضية (Unicode 1.0). |
 |  | Unicode1_1 | `1` | دلالات Unicode 1.1. |
-|  | ISO10646_1993 | `2` | دلالات ISO 10646 1993 (مهملة). |
-|  | Unicode2_0 | `3` | دلالات Unicode 2.0 أو أحدث. Unicode BMP فقط. |
+|  | ISO10646_1993 | `2` | دلالات ISO 10646 1993 (مهمل). |
+|  | Unicode2_0 | `3` | دلالات Unicode 2.0 أو لاحقًا. Unicode BMP فقط. |
 |  | Unicode2_0_Full | `4Unicode 2.0 and onwards semantics (non-BMP characters allowed)` | مجموعة Unicode الكاملة. |

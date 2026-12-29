@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Contains method"
+title: "System::Collections::Generic::IEnumerable::LINQ_Contains méthode"
 linktitle: "LINQ_Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Contains method. Détermine si une séquence contient une valeur spécifiée en C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Contains méthode. Détermine si une séquence contient une valeur spécifiée en C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /fr/cpp/system.collections.generic/ienumerable/linq_contains/
 ---
 ## IEnumerable::LINQ_Contains method

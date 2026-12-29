@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::VerifyNCName метод"
+title: "Метод System::Xml::XmlConvert::VerifyNCName"
 linktitle: "VerifyNCName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::VerifyNCName метод. Проверяет, что имя является допустимым NCName согласно рекомендациям W3C Extended Markup Language. NCName — это имя, которое не может содержать двоеточие в C++."
+description: "Метод System::Xml::XmlConvert::VerifyNCName. Проверяет, что имя является допустимым NCName согласно рекомендациям W3C по расширенному языку разметки. NCName — это имя, которое не может содержать двоеточие в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.xml/xmlconvert/verifyncname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlconvert/verifyncname/
 ## XmlConvert::VerifyNCName method
 
 
-Проверяет, что имя является допустимым **NCName** согласно рекомендации W3C Extended Markup Language. **NCName** — это имя, которое не может содержать двоеточие.
+Проверяет, что имя является допустимым **NCName** согласно рекомендациям W3C по расширенному языку разметки. **NCName** — это имя, которое не может содержать двоеточие.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyNCName(const String &name)
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::VerifyNCName(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя для проверки. |
+| name | const String\& | Имя для проверки. |
 
 ### ReturnValue
 

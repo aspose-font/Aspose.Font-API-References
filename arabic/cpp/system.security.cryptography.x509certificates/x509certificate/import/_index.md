@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::Import"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Import طريقة"
 linktitle: "Import"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::Import. يستورد المعلومات من بيانات الشهادة المحددة. غير مطبق في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Import طريقة. يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفَّذ في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/import/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/impor
 ## X509Certificate::Import(const ByteArrayPtr\&) method
 
 
-يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفذ.
+يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفَّذ.
 
 ```cpp
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Import(const ByteArrayPtr &data)
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
+| بيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 ## X509Certificate::Import(const ByteArrayPtr\&, const SecureStringPtr\&, X509KeyStorageFlags) method
 
 
-يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفذ.
+يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفَّذ.
 
 ```cpp
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Import(const ByteArrayPtr &data, const SecureStringPtr &password, X509KeyStorageFlags key_storage_flags)
@@ -39,8 +39,8 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات شهادة X.509. |
-| password | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| بيانات | const ByteArrayPtr\& | بيانات شهادة X.509. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا
@@ -54,7 +54,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 ## X509Certificate::Import(const ByteArrayPtr\&, const String\&, X509KeyStorageFlags) method
 
 
-يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفذ.
+يستورد المعلومات من بيانات الشهادة المحددة. غير مُنفَّذ.
 
 ```cpp
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Import(const ByteArrayPtr &data, const String &password, X509KeyStorageFlags key_storage_flags)
@@ -63,8 +63,8 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
-| password | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| بيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا
@@ -78,7 +78,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 ## X509Certificate::Import(const String\&) method
 
 
-يستورد المعلومات من ملف الشهادة المحدد. غير مُنفذ.
+يستورد المعلومات من ملف الشهادة المحدد. غير مُنفَّذ.
 
 ```cpp
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Import(const String &filename)
@@ -98,7 +98,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 ## X509Certificate::Import(const String\&, const SecureStringPtr\&, X509KeyStorageFlags) method
 
 
-يستورد المعلومات من ملف الشهادة المحدد. غير مُنفذ.
+يستورد المعلومات من ملف الشهادة المحدد. غير مُنفَّذ.
 
 ```cpp
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Import(const String &filename, const SecureStringPtr &password, X509KeyStorageFlags key_storage_flags)
@@ -108,7 +108,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم ملف الشهادة. |
-| password | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا
@@ -122,7 +122,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 ## X509Certificate::Import(const String\&, const String\&, X509KeyStorageFlags) method
 
 
-يستورد المعلومات من ملف الشهادة المحدد. غير مُنفذ.
+يستورد المعلومات من ملف الشهادة المحدد. غير مُنفَّذ.
 
 ```cpp
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Import(const String &filename, const String &password, X509KeyStorageFlags key_storage_flags)
@@ -132,7 +132,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم ملف الشهادة. |
-| password | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا

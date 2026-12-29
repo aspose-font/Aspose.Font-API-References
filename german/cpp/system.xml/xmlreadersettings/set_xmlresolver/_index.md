@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_XmlResolver-Methode"
+title: "System::Xml::XmlReaderSettings::set_XmlResolver Methode"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::set_XmlResolver-Methode. Legt den XmlResolver fest, der zum Zugriff auf externe Dokumente in C++ verwendet wird."
+description: "System::Xml::XmlReaderSettings::set_XmlResolver Methode. Legt den XmlResolver fest, der zum Zugriff auf externe Dokumente in C++ verwendet wird."
 type: docs
 weight: 3700
 url: /de/cpp/system.xml/xmlreadersettings/set_xmlresolver/

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::Enumerator класс"
-linktitle: "Перечислитель"
+title: "System::Collections::Generic::BaseSet::Enumerator class"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::Enumerator класс. Класс перечислителя. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Collections::Generic::BaseSet::Enumerator class. Класс перечислителя. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /ru/cpp/system.collections.generic/baseset/enumerator/
 ---
 ## Enumerator class
@@ -20,7 +20,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<set_t>
 
 | Метод | Описание |
 | --- | --- |
-| [Enumerator](./enumerator/)(const ThisPtr\&) | Создаёт перечислитель, перебирающий объект **set**. |
+| [Enumerator](./enumerator/)(const ThisPtr\&) | Создаёт перечислитель, проходящий через объект **set**. |
 ## См. также
 
 * Class [SimpleEnumerator](../../simpleenumerator/)

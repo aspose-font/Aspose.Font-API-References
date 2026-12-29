@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaParticle::get_MinOccurs"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs طريقة"
 linktitle: "get_MinOccurs"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaParticle::get_MinOccurs. تُرجع الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs طريقة. يعيد الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaparticle/get_minoccurs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaparticle/get_minoccurs/
 ## XmlSchemaParticle::get_MinOccurs method
 
 
-يعيد الحد الأدنى لعدد مرات حدوث الجسيم.
+يعيد الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم.
 
 ```cpp
 Decimal System::Xml::Schema::XmlSchemaParticle::get_MinOccurs()

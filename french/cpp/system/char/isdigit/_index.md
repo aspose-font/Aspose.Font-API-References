@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::IsDigit"
+title: "System::Char::IsDigit méthode"
 linktitle: "IsDigit"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::IsDigit. Détermine si le caractère spécifié est classé comme un chiffre décimal en C++."
+description: "System::Char::IsDigit méthode. Détermine si le caractère spécifié est classé comme un chiffre décimal en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/char/isdigit/
@@ -23,7 +23,7 @@ static bool System::Char::IsDigit(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est un chiffre décimal, sinon - faux
+Vrai si le caractère spécifié est un chiffre décimal, sinon - false
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsDigit(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un chiffre décimal, sinon - faux
+Vrai si le caractère à l'index spécifié est un chiffre décimal, sinon - false
 
 ## Voir aussi
 
@@ -71,7 +71,7 @@ static bool System::Char::IsDigit(const String &str, const int32_t idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un chiffre décimal, sinon - faux
+Vrai si le caractère à l'index spécifié est un chiffre décimal, sinon - false
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapprotocolversion/
 ## SoapProtocolVersion enum
 
 
-Enumeriert die SOAP‑Versionen.
+Enumeriert die Versionen von SOAP.
 
 ```cpp
 enum class SoapProtocolVersion
@@ -20,7 +20,7 @@ enum class SoapProtocolVersion
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Standard | 0 | Der Standardwert. |
+| Default | 0 | Der Standardwert. |
 | Soap11 | 1 | SOAP-Version 1.1. |
 | Soap12 | 2 | SOAP-Version 1.2. |
 

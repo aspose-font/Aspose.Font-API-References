@@ -2,7 +2,7 @@
 title: "Metodo System::Reflection::MemberInfo::get_MemberType"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Reflection::MemberInfo::get_MemberType. Ottiene un valore System::Reflection::MemberTypes che indica il tipo del membro - metodo, costruttore, evento, ecc. in C++."
+description: "Metodo System::Reflection::MemberInfo::get_MemberType. Restituisce un valore System::Reflection::MemberTypes che indica il tipo del membro - metodo, costruttore, evento, ecc. in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.reflection/memberinfo/get_membertype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.reflection/memberinfo/get_membertype/
 ## MemberInfo::get_MemberType method
 
 
-Ottiene un valore [System::Reflection::MemberTypes](../../membertypes/) che indica il tipo del membro - metodo, costruttore, evento, ecc.
+Restituisce un valore [System::Reflection::MemberTypes](../../membertypes/) che indica il tipo del membro - metodo, costruttore, evento, ecc.
 
 ```cpp
 virtual MemberTypes System::Reflection::MemberInfo::get_MemberType() const =0

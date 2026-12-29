@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::IComparer::Compare méthode"
+title: "Méthode System::Collections::Generic::IComparer::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IComparer::Compare méthode. Fonction de comparaison en C++."

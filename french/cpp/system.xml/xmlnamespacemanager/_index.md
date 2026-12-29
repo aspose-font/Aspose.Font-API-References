@@ -2,7 +2,7 @@
 title: "Classe System::Xml::XmlNamespaceManager"
 linktitle: "XmlNamespaceManager"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::XmlNamespaceManager. Résout, ajoute et supprime des espaces de noms dans une collection et fournit une gestion de portée pour ces espaces de noms en C++."
+description: "Classe System::Xml::XmlNamespaceManager. Résout, ajoute et supprime des espaces de noms dans une collection et fournit la gestion de portée pour ces espaces de noms en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.xml/xmlnamespacemanager/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnamespacemanager/
 ## XmlNamespaceManager class
 
 
-Résout, ajoute et supprime des espaces de noms dans une collection et assure la gestion de la portée pour ces espaces de noms.
+Résout, ajoute et supprime des espaces de noms dans une collection et fournit la gestion de portée pour ces espaces de noms.
 
 ```cpp
 class XmlNamespaceManager : public System::Xml::IXmlNamespaceResolver,
@@ -31,8 +31,8 @@ class XmlNamespaceManager : public System::Xml::IXmlNamespaceResolver,
 | [LookupPrefix](./lookupprefix/)(const String\&) override | Trouve le préfixe déclaré pour l'URI d'espace de noms donné. |
 | virtual [PopScope](./popscope/)() | Retire une portée d'espace de noms de la pile. |
 | virtual [PushScope](./pushscope/)() | Empile une portée d'espace de noms sur la pile. |
-| virtual [RemoveNamespace](./removenamespace/)(String, String) | Supprime l'espace de noms donné pour le préfixe indiqué. |
-| [XmlNamespaceManager](./xmlnamespacemanager/)(const SharedPtr\<XmlNameTable\>\&) | Initialise une nouvelle instance de la classe [XmlNamespaceManager](./) avec la [XmlNameTable](../xmlnametable/) spécifiée. |
+| virtual [RemoveNamespace](./removenamespace/)(String, String) | Supprime l'espace de noms donné pour le préfixe donné. |
+| [XmlNamespaceManager](./xmlnamespacemanager/)(const SharedPtr\<XmlNameTable\>\&) | Initialise une nouvelle instance de la classe [XmlNamespaceManager](./) avec le [XmlNameTable](../xmlnametable/) spécifié. |
 ## Typedefs
 
 | Typedef | Description |
@@ -42,7 +42,7 @@ class XmlNamespaceManager : public System::Xml::IXmlNamespaceResolver,
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

@@ -2,15 +2,15 @@
 title: "فئة System::ArraySegment"
 linktitle: "ArraySegment"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::ArraySegment. تمثل جزءًا من المصفوفة أحادية البعد. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبداً فئة System::SmartPtr لإدارة كائنات هذا النوع في C++."
+description: "فئة System::ArraySegment. تمثل جزءًا من المصفوفة أحادية البعد. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبدًا فئة System::SmartPtr لإدارة كائنات هذا النوع في C++."
 type: docs
-weight: 300
+weight: 500
 url: /ar/cpp/system/arraysegment/
 ---
 ## ArraySegment class
 
 
-تمثل جزءًا من المصفوفة أحادية البعد. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبداً فئة [System::SmartPtr](../smartptr/) لإدارة كائنات هذا النوع.
+تمثل جزءًا من المصفوفة أحادية البعد. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبدًا فئة [System::SmartPtr](../smartptr/) لإدارة كائنات هذا النوع.
 
 ```cpp
 template<typename T>class ArraySegment : public System::Object
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
 | [GetHashCode](./gethashcode/)() const override | نظير طريقة C# [Object.GetHashCode()](../object/gethashcode/). يتيح تجزئة الكائنات المخصصة. |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## ملاحظات
 
 
@@ -54,7 +57,7 @@ void Print(const SmartPtr<ArraySegment<String>> &segment)
 
 int main()
 {
-  // إنشاء وملء المصفوفة.
+  // إنشاء وتعبئة المصفوفة.
   auto array = System::MakeObject<Array<String>>(3);
   array[0] = u"First";
   array[1] = u"Second";
@@ -63,13 +66,13 @@ int main()
   // إنشاء جزء المصفوفة الذي يحتوي على المصفوفة بالكامل.
   auto fullArray = MakeObject<ArraySegment<String>>(array);
 
-  // طباعة عناصر جزء المصفوفة.
+  // اطبع عناصر جزء المصفوفة.
   Print(fullArray);
 
   // إنشاء جزء المصفوفة.
   auto segment = MakeObject<ArraySegment<String>>(array, 1, 2);
 
-  // طباعة عناصر جزء المصفوفة.
+  // اطبع عناصر جزء المصفوفة.
   Print(segment);
 
   return 0;

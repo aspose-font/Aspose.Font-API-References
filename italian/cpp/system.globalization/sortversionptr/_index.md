@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Globalization::SortVersionPtr"
+title: "System::Globalization::SortVersionPtr typedef"
 linktitle: "SortVersionPtr"
 second_title: "Aspose.Font per C++"
-description: "typedef System::Globalization::SortVersionPtr. Tipo puntatore SortVersion in C++."
+description: "System::Globalization::SortVersionPtr typedef. Tipo puntatore SortVersion in C++."
 type: docs
 weight: 6100
 url: /it/cpp/system.globalization/sortversionptr/

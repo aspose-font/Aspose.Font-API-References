@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Net::Sockets::UdpClient::Receive"
-linktitle: "Recevoir"
+linktitle: "Receive"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::UdpClient::Receive method. Retourne un datagramme envoyé par un serveur en C++."
+description: "Méthode System::Net::Sockets::UdpClient::Receive. Retourne un datagramme envoyé par un serveur en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.sockets/udpclient/receive/
@@ -19,11 +19,11 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::UdpClient::Receive(System::Share
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| remoteEP | System::SharedPtr\<IPEndPoint\>\& | Un [IPEndPoint](../../../system.net/ipendpoint/) qui représente l'hôte distant depuis lequel les données ont été envoyées. |
+| remoteEP | System::SharedPtr\<IPEndPoint\>\& | Un [IPEndPoint](../../../system.net/ipendpoint/) qui représente l’hôte distant depuis lequel les données ont été envoyées. |
 
 ### ReturnValue
 
-Un tableau d'octets où les données reçues seront assignées.
+Un tableau d’octets où les données reçues seront affectées.
 
 ## Voir aussi
 

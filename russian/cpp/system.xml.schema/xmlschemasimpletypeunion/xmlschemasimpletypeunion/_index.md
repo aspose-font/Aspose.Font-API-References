@@ -1,8 +1,8 @@
 ---
-title: "конструктор System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion конструктор"
 linktitle: "XmlSchemaSimpleTypeUnion"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion. Инициализирует новый экземпляр класса XmlSchemaSimpleTypeUnion в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion конструктор. Инициализирует новый экземпляр класса XmlSchemaSimpleTypeUnion в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemasimpletypeunion/xmlschemasimpletypeunion/

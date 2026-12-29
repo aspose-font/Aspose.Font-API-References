@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteProcessingInstruction Methode"
+title: "System::Xml::XmlWriter::WriteProcessingInstruction-Methode"
 linktitle: "WriteProcessingInstruction"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteProcessingInstruction Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie eine Verarbeitungsanweisung mit einem Leerzeichen zwischen Name und Text wie folgt: <?name text?> in C++."
+description: "System::Xml::XmlWriter::WriteProcessingInstruction-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie eine Verarbeitungsanweisung mit einem Leerzeichen zwischen Name und Text wie folgt: <?name text?> in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.xml/xmlwriter/writeprocessinginstruction/

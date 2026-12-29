@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_Length طريقة"
+title: "طريقة System::Net::Sockets::NetworkStream::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::NetworkStream::get_Length طريقة. يرجع طول التدفق بالبايتات في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::get_Length. تُرجع طول التدفق بالبايت في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.sockets/networkstream/get_length/
@@ -19,7 +19,7 @@ int64_t System::Net::Sockets::NetworkStream::get_Length() const override
 
 ### ReturnValue
 
-طول التدفق بالبايتات.
+طول التدفق بالبايت.
 
 ## انظر أيضًا
 

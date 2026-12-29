@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Queue::Peek"
+title: "System::Collections::Generic::Queue::Peek metodo"
 linktitle: "Peek"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Queue::Peek. Ottiene l'elemento dall'inizio della coda, ma non lo rimuove dalla coda in C++."
+description: "System::Collections::Generic::Queue::Peek metodo. Ottiene l'elemento dall'inizio della coda, ma non lo rimuove dalla coda in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/queue/peek/

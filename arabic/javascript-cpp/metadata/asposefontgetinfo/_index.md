@@ -1,13 +1,13 @@
 ---
-title: "AsposeFontGetInfo"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "الحصول على معلومات (metadata) من ملف Font-file."
+title: "_جلب المعلومات (البيانات الوصفية) من ملف خط._"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "الحصول على معلومات (بيانات تعريفية) من ملف الخط."
 type: docs
 url: /ar/javascript-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_احصل على المعلومات (البيانات الوصفية) من ملف الخط._
+السجلات
 
 ```js
 function AsposeFontGetInfo(
@@ -28,12 +28,12 @@ function AsposeFontGetInfo(
 | ----- | ----------- |
 |  | errorCode | رمز الخطأ (0 لا خطأ) |
 |  | errorText | نص الخطأ ("" لا خطأ) |
-|  | السجلات | مصفوفة من كائنات JSON : |
-|  | * NameId | معرف الاسم |
-|  | * PlatformId | معرف النظام الأساسي |
-|  | * PlatformSpecificId | معرف النظام الأساسي المحدد |
-|  | * LanguageId | معرف اللغة |
-|  | * Info | محتوى سجل الاسم |
+|  | مصفوفة من كائنات JSON : | * NameId |
+|  | معرف الاسم | * PlatformId |
+|  | معرف المنصة | * PlatformSpecificId |
+|  | معرف خاص بالمنصة | * LanguageId |
+|  | معرف اللغة | * Info |
+|  | * معلومات | محتوى سجل الاسم |
 
 ### أمثلة
 

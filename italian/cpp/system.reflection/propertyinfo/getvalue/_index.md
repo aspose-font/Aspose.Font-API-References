@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::PropertyInfo::GetValue method"
+title: "System::Reflection::PropertyInfo::GetValue metodo"
 linktitle: "GetValue"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::PropertyInfo::GetValue method. Ottiene il valore della proprietà da un oggetto specifico in C++."
+description: "System::Reflection::PropertyInfo::GetValue metodo. Ottiene il valore della proprietà da un oggetto specifico in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.reflection/propertyinfo/getvalue/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) da cui leggere la proprietà. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) per leggere la proprietà da. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) da cui leggere la proprietà. |
-| indicizzatore | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Questi sono valori di indice opzionali per le proprietà indicizzate. Per le proprietà non indicizzate, questo valore dovrebbe essere nullo. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) per leggere la proprietà da. |
+| indicizzatore | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Questi sono valori di indice opzionali per le proprietà indicizzate. Per le proprietà non indicizzate, questo valore dovrebbe essere null. |
 
 ### ReturnValue
 

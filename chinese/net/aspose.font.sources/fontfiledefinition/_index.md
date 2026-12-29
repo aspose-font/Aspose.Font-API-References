@@ -3,12 +3,12 @@ title: "类 FontFileDefinition"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Sources.FontFileDefinition 类。表示字体文件定义"
 type: docs
-weight: 740
+weight: 780
 url: /zh/net/aspose.font.sources/fontfiledefinition/
 ---
 ## FontFileDefinition class
 
-表示 Font 文件定义。
+表示字体文件定义。
 
 ```csharp
 public class FontFileDefinition
@@ -30,9 +30,9 @@ public class FontFileDefinition
 | [FileExtension](../../aspose.font.sources/fontfiledefinition/fileextension/) { get; } | 获取字体文件扩展名。 |
 | [FileName](../../aspose.font.sources/fontfiledefinition/filename/) { get; } | 获取字体文件名。 |
 | [Offset](../../aspose.font.sources/fontfiledefinition/offset/) { get; } | 获取流中的偏移量。 |
-| [StreamSource](../../aspose.font.sources/fontfiledefinition/streamsource/) { get; } | 获取流源。 |
+| [StreamSource](../../aspose.font.sources/fontfiledefinition/streamsource/) { get; } | 获取流来源。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)
 * assembly [Aspose.Font](../../)

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlsignificantwhitespace/get_nodetype/
 ## XmlSignificantWhitespace::get_NodeType method
 
 
-يعيد نوع العقدة الحالية.
+يرجع نوع العقدة الحالية.
 
 ```cpp
 XmlNodeType System::Xml::XmlSignificantWhitespace::get_NodeType() override
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlSignificantWhitespace::get_NodeType() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlSignificantWhitespace](../)، تُعيد هذه الطريقة [XmlNodeType::SignificantWhitespace](../../xmlnodetype/).
+بالنسبة لعقد [XmlSignificantWhitespace](../)، تُرجع هذه الطريقة [XmlNodeType::SignificantWhitespace](../../xmlnodetype/).
 
 ## انظر أيضًا
 

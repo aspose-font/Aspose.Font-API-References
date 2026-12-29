@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::CreateDefault méthode"
-linktitle: "CreateDefault"
+title: "Crée un descendant [WebRequest](../) pour le schéma d'URI spécifié."
+linktitle: "L'URI utilisé pour créer une nouvelle instance de la classe [WebRequest](../)."
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest::CreateDefault méthode. Crée un descendant WebRequest pour le schéma URI spécifié en C++."
+description: "System::Net::WebRequest::set_Method méthode"
 type: docs
 weight: 200
 url: /fr/cpp/system.net/webrequest/createdefault/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequest/createdefault/
 ## WebRequest::CreateDefault method
 
 
-Crée un descendant [WebRequest](../) pour le schéma URI spécifié.
+System::Net::WebRequest::set_Method méthode. Définit la méthode HTTP en C++.
 
 ```cpp
 static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(System::SharedPtr<Uri> requestUri)
@@ -19,16 +19,15 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(Syst
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | L'URI utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | L'URI qui est utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

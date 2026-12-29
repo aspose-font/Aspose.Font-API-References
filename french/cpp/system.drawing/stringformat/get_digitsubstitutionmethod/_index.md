@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::StringFormat::get_DigitSubstitutionMethod"
+title: "méthode System::Drawing::StringFormat::get_DigitSubstitutionMethod"
 linktitle: "get_DigitSubstitutionMethod"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::StringFormat::get_DigitSubstitutionMethod. Retourne la méthode de substitution des chiffres en C++."
+description: "méthode System::Drawing::StringFormat::get_DigitSubstitutionMethod. Retourne la méthode de substitution des chiffres en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/stringformat/get_digitsubstitutionmethod/

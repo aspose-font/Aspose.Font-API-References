@@ -23,7 +23,7 @@ static String System::Uri::EscapeDataString(const String &stringToEscape)
 
 ### ReturnValue
 
-Ein neuer String, der die maskierte Darstellung von **stringToEscape** enthält
+Ein neuer String, der die maskierte Darstellung von **stringToEscape** enthält.
 
 ## Siehe auch
 

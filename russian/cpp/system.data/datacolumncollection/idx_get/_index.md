@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataColumnCollection::idx_get"
+title: "System::Data::DataColumnCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataColumnCollection::idx_get. Получает столбец по индексу в C++."
+description: "System::Data::DataColumnCollection::idx_get метод. Получает столбец по индексу в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data/datacolumncollection/idx_get/
@@ -19,11 +19,11 @@ System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | const int32_t | Индекс столбца для получения. |
+| index | const int32_t | [Index](../../../system/index/) столбца для получения. |
 
 ### ReturnValue
 
-Столбец с указанным индексом.
+Столбец указанного индекса.
 
 ## См. также
 

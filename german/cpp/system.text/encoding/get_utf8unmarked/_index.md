@@ -19,7 +19,7 @@ static EncodingPtr System::Text::Encoding::get_UTF8Unmarked()
 
 ### ReturnValue
 
-Optimierte UTF-8‑Kodierung.
+Optimierte UTF-8-Kodierung.
 
 ## Siehe auch
 

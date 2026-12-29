@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::get_Blocking metodo"
+title: "Metodo System::Net::Sockets::Socket::get_Blocking"
 linktitle: "get_Blocking"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::Socket::get_Blocking metodo. Ottiene un valore che indica se il socket è in modalità bloccante in C++."

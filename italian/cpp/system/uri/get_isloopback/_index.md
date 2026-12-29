@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_IsLoopback metodo"
+title: "Metodo System::Uri::get_IsLoopback"
 linktitle: "get_IsLoopback"
 second_title: "Aspose.Font per C++"
-description: "System::Uri::get_IsLoopback metodo. Determina se l'URI rappresentato dall'oggetto corrente fa riferimento a un host locale in C++."
+description: "Metodo System::Uri::get_IsLoopback. Determina se l'URI rappresentato dall'oggetto corrente fa riferimento a un host locale in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system/uri/get_isloopback/

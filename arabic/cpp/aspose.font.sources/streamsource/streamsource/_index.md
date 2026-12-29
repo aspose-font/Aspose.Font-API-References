@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::StreamSource constructor"
+title: "منشئ Aspose::Font::Sources::StreamSource::StreamSource"
 linktitle: "StreamSource"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::StreamSource::StreamSource constructor. يقوم بتهيئة مثيل مصدر الدفق في C++."
+description: "منشئ Aspose::Font::Sources::StreamSource::StreamSource. يهيئ مثيل مصدر الدفق في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.sources/streamsource/streamsource/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.sources/streamsource/streamsource/
 ## StreamSource::StreamSource constructor
 
 
-يهيئ مثال مصدر التدفق.
+يُهيئ مثيل مصدر التدفق.
 
 ```cpp
 Aspose::Font::Sources::StreamSource::StreamSource()

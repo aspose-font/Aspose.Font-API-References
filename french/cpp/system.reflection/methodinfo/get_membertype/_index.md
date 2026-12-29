@@ -1,16 +1,16 @@
 ---
 title: "System::Reflection::MethodInfo::get_MemberType méthode"
-linktitle: "obtenir_MemberType"
+linktitle: "get_MemberType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::MethodInfo::get_MemberType. Obtient une valeur MemberTypes indiquant que cet élément est une méthode en C++."
+description: "System::Reflection::MethodInfo::get_MemberType méthode. Obtient une valeur MemberTypes indiquant que ce membre est une méthode en C++."
 type: docs
-weight: 200
+weight: 300
 url: /fr/cpp/system.reflection/methodinfo/get_membertype/
 ---
 ## MethodInfo::get_MemberType method
 
 
-Obtient une valeur [MemberTypes](../../membertypes/) indiquant que cet élément est une méthode.
+Obtient une valeur [MemberTypes](../../membertypes/) indiquant que ce membre est une méthode.
 
 ```cpp
 virtual MemberTypes System::Reflection::MethodInfo::get_MemberType() const override

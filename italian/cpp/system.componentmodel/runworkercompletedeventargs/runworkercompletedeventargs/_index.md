@@ -25,7 +25,7 @@ System::ComponentModel::RunWorkerCompletedEventArgs::RunWorkerCompletedEventArgs
 ## Osservazioni
 
 
-Costruttore
+Constructor
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

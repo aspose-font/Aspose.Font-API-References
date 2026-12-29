@@ -1,10 +1,10 @@
 ---
-title: "System::String::ToWCS metodu"
+title: "System::String::ToWCS yöntemi"
 linktitle: "ToWCS"
-second_title: "Aspose.Font için C++"
-description: "System::String::ToWCS metodu. Dizeyi C++'ta std::wstring'e dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::ToWCS yöntemi. Dizeyi C++'ta std::wstring'e dönüştürür."
 type: docs
-weight: 5700
+weight: 5800
 url: /tr/cpp/system/string/towcs/
 ---
 ## String::ToWCS method

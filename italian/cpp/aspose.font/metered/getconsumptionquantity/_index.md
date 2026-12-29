@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Metered::GetConsumptionQuantity"
+title: "Aspose::Font::Metered::GetConsumptionQuantity metodo"
 linktitle: "GetConsumptionQuantity"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Metered::GetConsumptionQuantity. Ottiene la dimensione del file di consumo in C++."
+description: "Aspose::Font::Metered::GetConsumptionQuantity metodo. Ottiene la dimensione del file di consumo in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font/metered/getconsumptionquantity/

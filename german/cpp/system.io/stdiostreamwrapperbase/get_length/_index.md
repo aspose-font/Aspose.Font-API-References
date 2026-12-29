@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_Length Methode"
+title: "System::IO::STDIOStreamWrapperBase::get_Length method"
 linktitle: "get_Length"
 second_title: "Aspose.Font für C++"
 description: "System::IO::STDIOStreamWrapperBase::get_Length Methode. Gibt die Länge des Streams in C++ zurück."

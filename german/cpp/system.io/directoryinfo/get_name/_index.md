@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::get_Name-Methode"
+title: "System::IO::DirectoryInfo::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::get_Name-Methode. Gibt den Namen der Entität zurück, auf die der durch das aktuelle Objekt dargestellte Pfad in C++ verweist."
+description: "System::IO::DirectoryInfo::get_Name Methode. Gibt den Namen der Entität zurück, auf die der vom aktuellen Objekt repräsentierte Pfad verweist, in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.io/directoryinfo/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/get_name/
 ## DirectoryInfo::get_Name method
 
 
-Gibt den Namen der Entität zurück, auf die der vom aktuellen Objekt dargestellte Pfad verweist.
+Gibt den Namen der Entität zurück, auf die der vom aktuellen Objekt repräsentierte Pfad verweist.
 
 ```cpp
 virtual String System::IO::DirectoryInfo::get_Name() override

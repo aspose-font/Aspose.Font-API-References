@@ -1,10 +1,10 @@
 ---
 title: "System::is_parametrized_test yöntemi"
 linktitle: "parametreli_test_mi"
-second_title: "Aspose.Font için C++"
-description: "C++'ta sınıfın is_parametrized_test yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta  sınıfının is_parametrized_test yöntemi nasıl kullanılır."
 type: docs
-weight: 22300
+weight: 24000
 url: /tr/cpp/system/is_parametrized_test/
 ---
 ## System::is_parametrized_test method

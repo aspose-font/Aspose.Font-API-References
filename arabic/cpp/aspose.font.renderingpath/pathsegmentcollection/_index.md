@@ -2,7 +2,7 @@
 title: "فئة Aspose::Font::RenderingPath::PathSegmentCollection"
 linktitle: "PathSegmentCollection"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::RenderingPath::PathSegmentCollection. تمثل مجموعة مقاطع المسار في C++."
+description: "فئة Aspose::Font::RenderingPath::PathSegmentCollection. تمثّل مجموعة مقاطع المسار في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.renderingpath/pathsegmentcollection/
@@ -20,7 +20,7 @@ class PathSegmentCollection : public System::Collections::Generic::List<System::
 
 | طريقة | الوصف |
 | --- | --- |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
 ## انظر أيضًا
 
 * Class [List](../../system.collections.generic/list/)

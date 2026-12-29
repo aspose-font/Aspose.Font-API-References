@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfullnamesid/
 ## TopDictDataProvider::SetFullNameSid method
 
 
-Обновляет значение SID (идентификатор строки) для поля FullName в данных CFF Top DICT.
+Обновляет значение SID(string identifier) для поля FullName в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullNameSid(int32_t sid)

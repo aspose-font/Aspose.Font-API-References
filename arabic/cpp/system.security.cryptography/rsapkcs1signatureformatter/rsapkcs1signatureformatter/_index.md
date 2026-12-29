@@ -19,7 +19,7 @@ System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFor
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [RSAPKCS1SignatureFormatter](../)
@@ -28,7 +28,7 @@ System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFor
 ## RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFormatter(const System::SharedPtr\<AsymmetricAlgorithm\>\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFormatter(const System::SharedPtr<AsymmetricAlgorithm> &key)
@@ -37,7 +37,7 @@ System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFor
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const System::SharedPtr\<AsymmetricAlgorithm\>\& | الخوارزمية لاستخراج المفتاح منها. |
+| key | const System::SharedPtr\<AsymmetricAlgorithm\>\& | الخوارزمية لاستخراج المفتاح منها. |
 
 ## انظر أيضًا
 

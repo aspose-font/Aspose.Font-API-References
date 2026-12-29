@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::Common::DbConnectionStringBuilder::set_ConnectionString"
+title: "System::Data::Common::DbConnectionStringBuilder::set_ConnectionString метод"
 linktitle: "set_ConnectionString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::Common::DbConnectionStringBuilder::set_ConnectionString. Устанавливает полную строку подключения в C++."
+description: "System::Data::Common::DbConnectionStringBuilder::set_ConnectionString метод. Устанавливает полную строку подключения в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.data.common/dbconnectionstringbuilder/set_connectionstring/
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbConnectionStringBuilder::set_ConnectionStri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | строка подключения. |
+| value | Строка | строка подключения. |
 
 ## См. также
 

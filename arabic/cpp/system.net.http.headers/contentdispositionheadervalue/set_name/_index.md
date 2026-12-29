@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name method"
+title: "طريقة System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name. تعيين اسم لجزء من جسم المحتوى في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_name/
 ## ContentDispositionHeaderValue::set_Name method
 
 
-يضبط اسمًا لجزء من محتوى الجسم.
+يضبط اسمًا لجزء من جسم المحتوى.
 
 ```cpp
 void System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name(String value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name(String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

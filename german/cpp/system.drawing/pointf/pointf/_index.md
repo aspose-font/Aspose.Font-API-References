@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pointf/pointf/
 ## PointF::PointF() constructor
 
 
-Konstruiert ein neues [PointF](../)-Objekt und initialisiert seine X- und Y-Koordinatenwerte mit 0.
+Erstellt ein neues [PointF](../)-Objekt und initialisiert seine X- und Y-Koordinatenwerte mit 0.
 
 ```cpp
 System::Drawing::PointF::PointF()
@@ -24,7 +24,7 @@ System::Drawing::PointF::PointF()
 ## PointF::PointF(const SizeF\&) constructor
 
 
-Konstruiert ein neues [PointF](../)-Objekt und initialisiert seine X- und Y-Koordinatenwerte mit den Breiten- und Höhenwerten des angegebenen [SizeF](../../sizef/)-Objekts entsprechend.
+Erstellt ein neues [PointF](../)-Objekt und initialisiert seine X- und Y-Koordinatenwerte mit den Breiten- und Höhenwerten des angegebenen [SizeF](../../sizef/)-Objekts entsprechend.
 
 ```cpp
 System::Drawing::PointF::PointF(const SizeF &size)
@@ -44,7 +44,7 @@ System::Drawing::PointF::PointF(const SizeF &size)
 ## PointF::PointF(float, float) constructor
 
 
-Konstruiert ein neues [PointF](../)-Objekt und initialisiert es mit den angegebenen Werten.
+Erstellt ein neues [PointF](../)-Objekt und initialisiert es mit den angegebenen Werten.
 
 ```cpp
 System::Drawing::PointF::PointF(float x, float y)

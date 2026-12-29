@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const String\& | Разделитель [Decimal](../../../system/decimal/). |
+| value | const String\& | [Decimal](../../../system/decimal/) разделитель. |
 
 ## См. также
 

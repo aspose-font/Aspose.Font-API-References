@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform Methode"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform method. Multipliziert die Transformationsmatrix des aktuellen Objekts mit der angegebenen Matrix in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform Methode. Multipliziert die Transformationsmatrix des aktuellen Objekts mit der angegebenen Matrix in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/multiplytransform/

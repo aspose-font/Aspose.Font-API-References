@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::CancellationTokenSource::get_IsCancellationRequested"
+title: "System::Threading::CancellationTokenSource::get_IsCancellationRequested metodo"
 linktitle: "get_IsCancellationRequested"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::CancellationTokenSource::get_IsCancellationRequested. Ottiene se è stata richiesta la cancellazione in C++."
+description: "System::Threading::CancellationTokenSource::get_IsCancellationRequested metodo. Ottiene se è stata richiesta la cancellazione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading/cancellationtokensource/get_iscancellationrequested/

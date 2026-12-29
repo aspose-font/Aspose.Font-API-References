@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath méthode"
+title: "Méthode System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath"
 linktitle: "~GraphicsPath"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath méthode. Destructeur en C++."
+description: "Méthode System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/~graphicspath/

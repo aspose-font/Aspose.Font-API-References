@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_BlockDefault метод"
+title: "System::Xml::Schema::XmlSchema::get_BlockDefault method"
 linktitle: "get_BlockDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::get_BlockDefault метод. Возвращает атрибут blockDefault, который задаёт значение по умолчанию атрибута block для элементов и сложных типов в целевом пространстве имён схемы в C++."
+description: "System::Xml::Schema::XmlSchema::get_BlockDefault method. Возвращает атрибут blockDefault, который задаёт значение по умолчанию атрибута block для элементов и сложных типов в целевом пространстве имён схемы в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschema/get_blockdefault/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschema/get_blockdefault/
 ## XmlSchema::get_BlockDefault method
 
 
-Возвращает атрибут **blockDefault**, который задаёт значение по умолчанию атрибута **block** для элементов и сложных типов в **targetNamespace** схемы.
+Возвращает атрибут **blockDefault**, который задаёт значение по умолчанию атрибута **block** у элементов и сложных типов в **targetNamespace** схемы.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchema::get_BlockDefault()

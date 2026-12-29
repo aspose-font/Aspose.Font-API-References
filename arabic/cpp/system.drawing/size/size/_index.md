@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Size::Size"
-linktitle: "الحجم"
+title: "System::Drawing::Size::Size مُنشئ"
+linktitle: "Size"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Size::Size. يُنشئ كائن Size جديد ويُهيئ قيم العرض والارتفاع إلى 0 في C++."
+description: "System::Drawing::Size::Size مُنشئ. ينشئ كائن Size جديد ويُهيئ قيم العرض والارتفاع إلى 0 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/size/size/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/size/size/
 ## Size::Size() constructor
 
 
-يُنشئ كائن [Size](../) جديد ويُهيئ قيم العرض والارتفاع إلى 0.
+ينشئ كائن [Size](../) جديد ويُهيئ قيم العرض والارتفاع إلى 0.
 
 ```cpp
 System::Drawing::Size::Size()
@@ -24,7 +24,7 @@ System::Drawing::Size::Size()
 ## Size::Size(const Point\&) constructor
 
 
-يُنشئ كائن [Size](../) جديد ويُهيئ قيم العرض والارتفاع بقيم إحداثيات X و Y للنقطة المحددة على التوالي.
+ينشئ كائن [Size](../) جديد ويُهيئه بالقيمة المحددة.
 
 ```cpp
 System::Drawing::Size::Size(const Point &point)
@@ -33,7 +33,7 @@ System::Drawing::Size::Size(const Point &point)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | const Point\& | كائن [Point](../../point/) الذي تُستخدم إحداثيات X و Y الخاصة به لتهيئة قيم العرض والارتفاع لكائن [Size](../) الجاري إنشاؤه |
+| point | const Point\& | القيمة للعرض |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ System::Drawing::Size::Size(const Point &point)
 ## Size::Size(int, int) constructor
 
 
-يُنشئ كائن [Size](../) جديد ويُهيئه بالقيمة المحددة.
+القيمة للارتفاع
 
 ```cpp
 System::Drawing::Size::Size(int width, int height)
@@ -53,7 +53,7 @@ System::Drawing::Size::Size(int width, int height)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العرض | int | القيمة للعرض |
+| العرض | int | القيمة إلى العرض |
 | الارتفاع | int | القيمة للارتفاع |
 
 ## انظر أيضًا

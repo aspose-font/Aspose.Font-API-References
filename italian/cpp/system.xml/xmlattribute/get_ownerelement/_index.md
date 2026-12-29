@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattribute/get_ownerelement/
 ## XmlAttribute::get_OwnerElement method
 
 
-Restituisce il [XmlElement](../../xmlelement/) a cui appartiene l'attributo.
+Restituisce l'[XmlElement](../../xmlelement/) a cui appartiene l'attributo.
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlAttribute::get_OwnerElement()

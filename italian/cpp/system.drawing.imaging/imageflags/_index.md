@@ -20,9 +20,9 @@ enum class ImageFlags
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 |  |
+| Nessuno | 0 |  |
 | Scalabile | 1 | Scalabile. |
-| HasAlpha | 2 | Contiene informazioni alfa. |
+| HasAlpha | 2 | Contiene informazioni alpha. |
 | HasTranslucent | 4 | Ci sono valori alfa maggiori di 0 e minori di 255. |
 | PartiallyScalable | 8 |  |
 | ColorSpaceRgb | 16 | I dati dei pixel sono rappresentati nello spazio colore RGB. |

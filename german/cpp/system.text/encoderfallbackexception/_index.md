@@ -2,9 +2,9 @@
 title: "System::Text::EncoderFallbackException Typedef"
 linktitle: "EncoderFallbackException"
 second_title: "Aspose.Font für C++"
-description: "Wie man das System::Text::EncoderFallbackException Typedef in C++ verwendet."
+description: "So verwenden Sie das System::Text::EncoderFallbackException Typedef in C++."
 type: docs
-weight: 3100
+weight: 3400
 url: /de/cpp/system.text/encoderfallbackexception/
 ---
 ## EncoderFallbackException typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.text/encoderfallbackexception/
 
 
 ```cpp
-using System::Text::EncoderFallbackException =  System::ExceptionWrapper<Details_EncoderFallbackException>
+using System::Text::EncoderFallbackException = System::ExceptionWrapper<Details_EncoderFallbackException>
 ```
 
 ## Siehe auch

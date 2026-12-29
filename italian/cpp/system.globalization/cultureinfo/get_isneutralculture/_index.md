@@ -19,7 +19,7 @@ virtual bool System::Globalization::CultureInfo::get_IsNeutralCulture() const
 
 ### ReturnValue
 
-Falso se la cultura è associata a una lingua ma non a un paese o regione, altrimenti falso.
+Falso se la cultura è associata a una lingua ma non a un paese o regione, falso altrimenti.
 
 ## Vedi anche
 

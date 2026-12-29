@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::ServicePoint::set_UseNagleAlgorithm"
-linktitle: "définir_UseNagleAlgorithm"
+linktitle: "set_UseNagleAlgorithm"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::ServicePoint::set_UseNagleAlgorithm. Définit une valeur indiquant si l'algorithme Nagle est utilisé par les connexions gérées par l'instance actuelle en C++."
 type: docs

@@ -19,9 +19,9 @@ static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| type | const TypeInfo\& | Das [TypeInfo](../../typeinfo/)-Objekt, das den Typ des zurückzugebenden Aufzählungswerts darstellt |
-| str | const String\& | Der Name der Aufzählungskonstanten |
-| ignoreCase | bool | Gibt an, ob die Groß-/Kleinschreibung beim Interpretieren des Namens der Aufzählungskonstanten ignoriert werden soll. |
+| type | const TypeInfo\& | Das [TypeInfo](../../typeinfo/)‑Objekt, das den Typ des zurückzugebenden Aufzählungswerts darstellt |
+| str | const String\& | Der Name der Enum-Konstanten |
+| ignoreCase | bool | Gibt an, ob die Groß-/Kleinschreibung beim Interpretieren des Namens der Enum-Konstanten ignoriert werden soll. |
 
 ### ReturnValue
 

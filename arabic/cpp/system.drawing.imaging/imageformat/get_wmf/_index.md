@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Wmf طريقة"
+title: "طريقة System::Drawing::Imaging::ImageFormat::get_Wmf"
 linktitle: "get_Wmf"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Wmf طريقة. تُرجع مؤشرًا مشتركًا إلى كائن ImageFormat يمثل تنسيق صورة ملف التعريف الويندوز (WMF) في C++."
+description: "طريقة System::Drawing::Imaging::ImageFormat::get_Wmf. تُرجع مؤشرًا مشتركًا إلى كائن ImageFormat يمثل ملف ميتافايل Windows (WMF) في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.drawing.imaging/imageformat/get_wmf/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imageformat/get_wmf/
 ## ImageFormat::get_Wmf method
 
 
-تُرجع مؤشرًا مشتركًا إلى كائن [ImageFormat](../) يمثل ملف التعريف [Windows](../../../system.windows/) (WMF) لتنسيق الصورة.
+تُرجع مؤشرًا مشتركًا إلى كائن [ImageFormat](../) يمثل ملف ميتافايل [Windows](../../../system.windows/) (WMF).
 
 ```cpp
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Wmf()

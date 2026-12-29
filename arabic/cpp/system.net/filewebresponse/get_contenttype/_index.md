@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::get_ContentType طريقة"
+title: "طريقة System::Net::FileWebResponse::get_ContentType"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::FileWebResponse::get_ContentType طريقة. يرجع نوع MIME للمورد في C++."
+description: "طريقة System::Net::FileWebResponse::get_ContentType. تُرجع نوع MIME للمورد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/filewebresponse/get_contenttype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/filewebresponse/get_contenttype/
 ## FileWebResponse::get_ContentType method
 
 
-يعيد نوع MIME للمورد.
+إرجاع نوع MIME للمورد.
 
 ```cpp
 String System::Net::FileWebResponse::get_ContentType() override
@@ -19,7 +19,7 @@ String System::Net::FileWebResponse::get_ContentType() override
 
 ### ReturnValue
 
-نوع MIME للمورد.
+نوع MIME للموارد.
 
 ## انظر أيضًا
 

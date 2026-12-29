@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::Create method"
+title: "Метод System::Security::Cryptography::RandomNumberGenerator::Create"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::Create method. Создаёт экземпляр реализации по умолчанию криптографического генератора случайных чисел, который может использоваться для генерации случайных данных. Не реализовано в C++."
+description: "Метод System::Security::Cryptography::RandomNumberGenerator::Create. Создает экземпляр реализации генератора криптографических случайных чисел по умолчанию, который может использоваться для генерации случайных данных. Не реализовано в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/randomnumbergenerator/create/
@@ -24,7 +24,6 @@ static System::SharedPtr<RandomNumberGenerator> System::Security::Cryptography::
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RandomNumberGenerator](../)
 * Class [RandomNumberGenerator](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

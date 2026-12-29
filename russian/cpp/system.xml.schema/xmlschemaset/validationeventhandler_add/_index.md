@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add метод"
 linktitle: "ValidationEventHandler_add"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add метод. Добавляет обработчик событий для получения информации об ошибках проверки схемы XML Schema (XSD) в C++."
+description: "System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add метод. Добавляет обработчик событий для получения информации об ошибках проверки схемы XML Schema definition language (XSD) в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml.schema/xmlschemaset/validationeventhandler_add/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaset/validationeventhandler_add/
 ## XmlSchemaSet::ValidationEventHandler_add method
 
 
-Добавляет обработчик событий для получения информации об ошибках проверки схемы XML [Schema](../../) (XSD).
+Добавляет обработчик событий для получения информации об ошибках проверки схемы XML [Schema](../../) definition language (XSD).
 
 ```cpp
 template<class...> void System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add(Args... value)

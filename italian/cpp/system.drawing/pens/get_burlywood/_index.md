@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Drawing::Pens::get_BurlyWood"
+title: "Metodo System::Drawing::Pens::get_BurlyWood"
 linktitle: "get_BurlyWood"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Drawing::Pens::get_BurlyWood. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFDEB887 in C++."
+description: "Metodo System::Drawing::Pens::get_BurlyWood. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFDEB887 in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/pens/get_burlywood/

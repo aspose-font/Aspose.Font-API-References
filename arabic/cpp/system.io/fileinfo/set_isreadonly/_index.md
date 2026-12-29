@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::set_IsReadOnly طريقة"
+title: "طريقة System::IO::FileInfo::set_IsReadOnly"
 linktitle: "set_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileInfo::set_IsReadOnly طريقة. تُعيّن أو تُزيل خاصية ReadOnly على الملف في C++."
+description: "طريقة System::IO::FileInfo::set_IsReadOnly. تُعيّن أو تُزيل خاصية ReadOnly على الملف في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.io/fileinfo/set_isreadonly/
@@ -19,7 +19,7 @@ void System::IO::FileInfo::set_IsReadOnly(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | True إذا كان يجب تعيين خاصية ReadOnly، false إذا كان يجب إلغاء تعيين خاصية ReadOnly |
+| القيمة | bool | True إذا كان يجب تعيين خاصية ReadOnly، false إذا كان يجب إلغاء تعيين خاصية ReadOnly |
 
 ## انظر أيضًا
 

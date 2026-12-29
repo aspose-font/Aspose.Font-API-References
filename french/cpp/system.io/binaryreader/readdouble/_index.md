@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadDouble méthode"
+title: "Méthode System::IO::BinaryReader::ReadDouble"
 linktitle: "ReadDouble"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadDouble méthode. Lit 8 octets depuis le flux d'entrée et les renvoie comme une valeur à virgule flottante double précision en C++."
+description: "Méthode System::IO::BinaryReader::ReadDouble. Lit 8 octets depuis le flux d'entrée et les renvoie sous forme de valeur à virgule flottante double précision en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.io/binaryreader/readdouble/

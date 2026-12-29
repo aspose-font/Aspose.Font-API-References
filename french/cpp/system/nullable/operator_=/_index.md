@@ -19,11 +19,11 @@ template<typename T1> bool System::Nullable<T>::operator<=(const Nullable<T1> &o
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer. |
+| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer. |
+| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Vrai si la valeur représentée par l'objet actuel est inférieure ou égale à 
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,11 +46,11 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type de la valeur à comparer. |
+| T1 | Le type de la valeur à comparer avec |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | const T1\& | Une référence constante à la valeur à comparer |
+| autre | const T1\& | Une référence constante à la valeur à comparer avec |
 
 ### ReturnValue
 
@@ -65,7 +64,7 @@ Vrai si la valeur représentée par l'objet actuel est inférieure ou égale à 
 ## Nullable::operator<=(std::nullptr_t) const method
 
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ```cpp
 bool System::Nullable<T>::operator<=(std::nullptr_t) const
@@ -77,12 +76,12 @@ bool System::Nullable<T>::operator<=(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titre: System::Nullable::operator>= méthode
+title: System::Nullable::operator>= méthode
 titreLien: operator>=
 deuxième_titre: Aspose.Font pour C++
 description: 'System::Nullable::operator>= méthode. Détermine si la valeur représentée par l'objet actuel est supérieure ou égale à la valeur représentée par l'objet Nullable spécifié en appliquant operator>=() à ces valeurs en C++.'
-type: documentation
-poids: 2100
+type: docs
+weight: 2100
 url: /cpp/system/nullable/operator_=/
 ---
 ## Nullable::operator>=(const Nullable\<T1\>\&) const method
@@ -97,11 +96,11 @@ template<typename T1> bool System::Nullable<T>::operator>=(const Nullable<T1> &o
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer. |
+| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer. |
+| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer |
 
 ### ReturnValue
 
@@ -109,7 +108,6 @@ Vrai si la valeur représentée par l'objet actuel est supérieure ou égale à 
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -125,7 +123,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type sous-jacent de la valeur à comparer à la valeur représentée par l'objet actuel |
+| T1 | Le type sous-jacent de la valeur à comparer avec la valeur représentée par l'objet actuel |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -143,7 +141,7 @@ Vrai si la valeur représentée par l'objet actuel est supérieure ou égale à 
 ## Nullable::operator>=(std::nullptr_t) const method
 
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ```cpp
 bool System::Nullable<T>::operator>=(std::nullptr_t) const
@@ -152,7 +150,7 @@ bool System::Nullable<T>::operator>=(std::nullptr_t) const
 
 ### ReturnValue
 
-Toujours - false
+Toujours - faux
 
 ## Voir aussi
 
@@ -160,18 +158,18 @@ Toujours - false
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::Nullable::operator|= méthode
-linktitle: operator|=
+titre : System::Nullable::operator|= méthode
+titre du lien : operator|=
 deuxième_titre: Aspose.Font pour C++
-description: 'System::Nullable::operator|= method. Applique operator|=() à la valeur représentée par l'objet actuel en utilisant la valeur spécifiée comme argument du côté droit en C++.'
-type: documentation
-weight: 2200
+description : 'System::Nullable::operator|= méthode. Applique operator|=() à la valeur représentée par l'objet actuel en utilisant la valeur spécifiée comme argument côté droit en C++.'
+type: docs
+poids : 2200
 url: /cpp/system/nullable/operator_=/
 ---
 ## Nullable::operator|= method
 
 
-Applique [operator|=()](./) à la valeur représentée par l'objet actuel en utilisant la valeur spécifiée comme argument du côté droit.
+Applique [operator|=()](./) à la valeur représentée par l'objet actuel en utilisant la valeur spécifiée comme argument côté droit.
 
 ```cpp
 template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>::type System::Nullable<T>::operator|=(bool other)
@@ -184,7 +182,7 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | bool | Une valeur booléenne qui est utilisée comme valeur du côté droit de [operator | =()](./) appliquée à la valeur représentée par l'objet actuel. |
+| autre | bool | Une valeur booléenne qui est utilisée comme valeur côté droit de l'[operator | =()](./) appliquée à la valeur représentée par l'objet actuel. |
 
 ### ReturnValue
 
@@ -192,7 +190,6 @@ Une référence à l'objet lui-même.
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

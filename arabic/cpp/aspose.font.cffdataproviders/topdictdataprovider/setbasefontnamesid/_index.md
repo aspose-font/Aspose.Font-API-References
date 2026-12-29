@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontnamesid
 ## TopDictDataProvider::SetBaseFontNameSid method
 
 
-يحدّث قيمة SID(معرف السلسلة) لحقل BaseFontName في بيانات CFF Top DICT.
+يحدّث قيمة SID (معرف السلسلة) لحقل BaseFontName في بيانات CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontNameSid(int32_t sid)
@@ -19,7 +19,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontNameSid(int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | int32_t | قيمة SID الجديدة لحقل BaseFontName (المعامل) |
+| sid | int32_t | قيمة SID جديدة لحقل BaseFontName (المعامل) |
 
 ## انظر أيضًا
 

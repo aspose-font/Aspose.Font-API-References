@@ -1,5 +1,5 @@
 ---
-title: "System::Timers::Timer::Dispose-Methode"
+title: "System::Timers::Timer::Dispose Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
 description: "System::Timers::Timer::Dispose-Methode. Stoppt den Timer, gibt zugewiesene Ressourcen in C++ frei."

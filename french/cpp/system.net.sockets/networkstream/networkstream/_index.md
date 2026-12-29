@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::NetworkStream constructeur"
+title: "constructeur System::Net::Sockets::NetworkStream::NetworkStream"
 linktitle: "NetworkStream"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::NetworkStream constructor. Construit une nouvelle instance en C++."
+description: "Constructeur System::Net::Sockets::NetworkStream::NetworkStream. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.sockets/networkstream/networkstream/
@@ -19,7 +19,7 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Le socket qui est utilisé pour envoyer et recevoir des données. |
+| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Le socket utilisé pour envoyer et recevoir des données. |
 
 ## Voir aussi
 
@@ -40,8 +40,8 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Le socket qui est utilisé pour envoyer et recevoir des données. |
-| possèdeSocket | bool | Une valeur qui indique si l'instance actuelle prend possession du socket spécifié lorsque la valeur est vraie. |
+| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Le socket utilisé pour envoyer et recevoir des données. |
+| ownsSocket | bool | Une valeur qui indique si l'instance actuelle prend la possession du socket spécifié lorsque la valeur est vraie. |
 
 ## Voir aussi
 
@@ -62,9 +62,9 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Le socket qui est utilisé pour envoyer et recevoir des données. |
+| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Le socket utilisé pour envoyer et recevoir des données. |
 | accès | System::IO::FileAccess | Spécifie le type d'accès accordé à l'instance sur le socket spécifié. |
-| possèdeSocket | bool | Une valeur qui indique si l'instance actuelle prend possession du socket spécifié lorsque la valeur est vraie. |
+| ownsSocket | bool | Une valeur qui indique si l'instance actuelle prend la possession du socket spécifié lorsque la valeur est vraie. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateText"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateText طريقة"
 linktitle: "ValidateText"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateText. تتحقق مما إذا كانت سلسلة النص المحددة مسموحًا بها في سياق العنصر الحالي، وتجمع النص للتحقق إذا كان للعنصر محتوى بسيط في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateText method. تتحقق مما إذا كانت سلسلة النص المحددة مسموحًا بها في سياق العنصر الحالي، وتجمع النص للتحقق إذا كان للعنصر الحالي محتوى بسيط في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/validatetext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemavalidator/validatetext/
 ## XmlSchemaValidator::ValidateText(const String\&) method
 
 
-يتحقق مما إذا كانت **string** النصية المحددة مسموحًا بها في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط.
+يتحقق مما إذا كان النص **string** المحدد مسموحًا به في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &elementValue)
@@ -30,7 +30,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &element
 ## XmlSchemaValidator::ValidateText(XmlValueGetter) method
 
 
-يتحقق مما إذا كان النص الذي تُعيده كائن [XmlValueGetter](../../xmlvaluegetter/) المحدد مسموحًا به في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان للعنصر محتوى بسيط.
+يتحقق مما إذا كان النص الذي تُعيده الكائن [XmlValueGetter](../../xmlvaluegetter/) المحدد مسموحًا به في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان للعنصر الحالي محتوى بسيط.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateText(XmlValueGetter elementValue)
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(XmlValueGetter elemen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | استدعاء [XmlValueGetter](../../xmlvaluegetter/) يُستخدم لتمرير قيمة النص كنوع متوافق مع نوع لغة تعريف مخطط XML [Schema](../../) (XSD) للخاصية. |
+| elementValue | XmlValueGetter | دالة رد نداء [XmlValueGetter](../../xmlvaluegetter/) تُستخدم لتمرير قيمة النص كنوع متوافق مع نوع لغة تعريف XML [Schema](../../) (XSD) للخاصية. |
 
 ## انظر أيضًا
 

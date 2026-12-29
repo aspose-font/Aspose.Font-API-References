@@ -1,8 +1,8 @@
 ---
 title: "System::Array::Enumerator::Enumerator constructeur"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Enumerator::Enumerator constructeur. Construit un nouvel objet Enumerator qui représente le tableau spécifié en C++."
+description: "System::Array::Enumerator::Enumerator constructeur. Crée un nouvel objet Enumerator qui représente le tableau spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/array/enumerator/enumerator/
@@ -24,7 +24,6 @@ System::Array<T>::Enumerator::Enumerator(const SharedPtr<Array<T>> &arr)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../sharedptr/)
-* Class [Array](../../)
 * Class [Enumerator](../)
 * Class [Array](../../)
 * Namespace [System](../../../)

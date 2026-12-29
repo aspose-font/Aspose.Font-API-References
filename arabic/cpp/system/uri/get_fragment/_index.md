@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_Fragment طريقة"
+title: "طريقة System::Uri::get_Fragment"
 linktitle: "get_Fragment"
 second_title: "Aspose.Font لـ C++"
-description: "System::Uri::get_Fragment طريقة. تُرجع جزء URI المُهَرَّب في C++."
+description: "طريقة System::Uri::get_Fragment. تُرجع جزء الـ URI المُهَرَّب في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/uri/get_fragment/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_fragment/
 ## Uri::get_Fragment method
 
 
-يعيد الجزء المُهَرَّج من URI.
+يرجع الجزء المُهَرَّب من الـ URI.
 
 ```cpp
 String System::Uri::get_Fragment() const

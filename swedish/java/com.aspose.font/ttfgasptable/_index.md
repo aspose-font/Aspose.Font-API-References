@@ -3,7 +3,7 @@ title: "TtfGaspTable"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar gasp‑tabellen i TTF‑fontfilen."
 type: docs
-weight: 97
+weight: 106
 url: /sv/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -12,19 +12,19 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfGaspTable extends TtfTableBase
 ```
 
-Representerar "gasp"-tabell i TTF-typsnittsfilen.
+Representerar "gasp"-tabellen i TTF-typsnittsfilen.
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGaspRanges()](#getGaspRanges--) | Hämtar listan med GaspRange-poster som ger rekommenderade beteenden för olika ppem-storlekar. |
-| [getNumRanges()](#getNumRanges--) | Hämtar GaspRange-poster. |
+| [getGaspRanges()](#getGaspRanges--) | Hämtar listan med GaspRange‑poster som ger rekommenderade beteenden för olika ppem‑storlekar. |
+| [getNumRanges()](#getNumRanges--) | Hämtar GaspRange‑poster. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabelltaggen. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getVersion()](#getVersion--) | Hämtar tabellversionen. |
+| [getTag()](#getTag--) | Hämtar tabellens tagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getVersion()](#getVersion--) | Hämtar tabellens \_version. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,20 +63,20 @@ public List<GaspRange> getGaspRanges()
 ```
 
 
-Hämtar listan med GaspRange-poster som ger rekommenderade beteenden för olika ppem-storlekar.
+Hämtar listan med GaspRange‑poster som ger rekommenderade beteenden för olika ppem‑storlekar.
 
 **Returns:**
-java.util.List<com.aspose.font.GaspRange> - Listan med GaspRange.
+java.util.List<com.aspose.font.GaspRange> – Listan med GaspRange.
 ### getNumRanges() {#getNumRanges--}
 ```
 public int getNumRanges()
 ```
 
 
-Hämtar GaspRange-poster.
+Hämtar GaspRange‑poster.
 
 **Returns:**
-int - GaspRange-poster.
+int – GaspRange‑poster.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -93,7 +93,7 @@ public static String getTag()
 ```
 
 
-Hämtar tabelltaggen.
+Hämtar tabellens tagg.
 
 **Returns:**
 java.lang.String - Tabellens tagg.
@@ -103,7 +103,7 @@ public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-Hämtar tabellversionen.
+Hämtar tabellens \_version.
 
 **Returns:**
-int - Tabellens version.
+int - Tabellens \_version.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

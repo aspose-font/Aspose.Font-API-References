@@ -2,15 +2,15 @@
 title: "System::Text::UTF8Encoding Klasse"
 linktitle: "UTF8Encoding"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF8Encoding Klasse. UTF-8-Kodierung. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::UTF8Encoding Klasse. UTF-8‑Kodierung. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 2800
+weight: 3000
 url: /de/cpp/system.text/utf8encoding/
 ---
 ## UTF8Encoding class
 
 
-UTF-8-Kodierung. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in den [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+UTF-8‑Kodierung. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class UTF8Encoding : public System::Text::ICUEncoding
@@ -21,7 +21,7 @@ class UTF8Encoding : public System::Text::ICUEncoding
 | Methode | Beschreibung |
 | --- | --- |
 | [Clone](./clone/)() override | Klont das Kodierungsobjekt. |
-| [Equals](./equals/)(SharedPtr\<Object\>) override | Vergleicht mit einem Objekt. |
+| [Equals](./equals/)(SharedPtr\<Object\>) override | Vergleicht mit Objekt. |
 | [GetHashCode](./gethashcode/)() const override | Liefert den Hashcode der Kodierung. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | Ermittelt die maximale Anzahl von Bytes, die zum Kodieren einer angegebenen Anzahl von Zeichen benötigt werden. |
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Ermittelt die maximale Anzahl von Zeichen, die zum Dekodieren einer angegebenen Anzahl von Bytes benötigt werden. |

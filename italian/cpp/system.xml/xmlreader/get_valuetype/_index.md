@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_ValueType metodo"
+title: "Metodo System::Xml::XmlReader::get_ValueType"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::get_ValueType metodo. Restituisce il tipo per il nodo corrente in C++."
+description: "Metodo System::Xml::XmlReader::get_ValueType. Restituisce il tipo per il nodo corrente in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.xml/xmlreader/get_valuetype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/get_valuetype/
 ## XmlReader::get_ValueType method
 
 
-Restituisce il tipo per il nodo corrente.
+Restituisce il tipo del nodo corrente.
 
 ```cpp
 virtual TypeInfo System::Xml::XmlReader::get_ValueType()

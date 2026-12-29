@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::OpenText"
+title: "System::IO::File::OpenText طريقة"
 linktitle: "OpenText"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::OpenText. تفتح الملف الموجود المحدد لقراءة النص باستخدام ترميز UTF-8 دون مشاركة في C++."
+description: "System::IO::File::OpenText طريقة. يفتح الملف الموجود المحدد لقراءة النص باستخدام ترميز UTF-8 دون مشاركة في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.io/file/opentext/
@@ -19,12 +19,12 @@ static StreamReaderPtr System::IO::File::OpenText(const String &path, const Enco
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم فتحه |
-| encoding | const EncodingPtr\& | ترميز الأحرف الذي سيُستخدم |
+| مسار | const String\& | مسار الملف لفتحه |
+| encoding | const EncodingPtr\& | ترميز الأحرف المستخدم |
 
 ### ReturnValue
 
-مؤشر مشترك إلى كائن [StreamWriter](../../streamwriter/) مرتبط بالملف المفتوح
+مؤشر مشترك إلى كائن [StreamWriter](../../streamwriter/) المرتبط بالملف المفتوح
 
 ## انظر أيضًا
 

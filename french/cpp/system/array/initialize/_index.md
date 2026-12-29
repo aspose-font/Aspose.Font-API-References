@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Initialize méthode"
+title: "Méthode System::Array::Initialize"
 linktitle: "Initialiser"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Initialize méthode. Remplit le tableau avec les objets construits par défaut de type T en C++."
+description: "Méthode System::Array::Initialize. Remplit le tableau avec les objets construits par défaut de type T en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system/array/initialize/

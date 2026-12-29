@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::ExportParameters"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::ExportParameters. تصدّر معلمات CSP في C++."
+description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::ExportParameters. يصدر معلمات CSP في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/exportparameters/

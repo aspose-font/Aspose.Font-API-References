@@ -2,7 +2,7 @@
 title: "Metodo System::Drawing::Region::~Region"
 linktitle: "~Region"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::~Region metodo. Distruttore in C++."
+description: "Metodo System::Drawing::Region::~Region. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing/region/~region/

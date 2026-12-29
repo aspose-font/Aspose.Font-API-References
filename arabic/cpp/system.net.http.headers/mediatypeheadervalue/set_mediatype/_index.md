@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType طريقة"
+title: "طريقة System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType"
 linktitle: "set_MediaType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType طريقة. يضبط قيمة رأس نوع الوسائط في C++."
+description: "طريقة System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType. تعيين قيمة رأس نوع الوسائط في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http.headers/mediatypeheadervalue/set_mediatype/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType(String valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,15 +2,15 @@
 title: "تعداد System::UriKind"
 linktitle: "UriKind"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::UriKind. يمثل أنواع عناوين URI في C++."
+description: "System::UriKind enum. يمثل أنواع عناوين URI في C++."
 type: docs
-weight: 9200
+weight: 10200
 url: /ar/cpp/system/urikind/
 ---
 ## UriKind enum
 
 
-يمثل أنواع URIs.
+يمثل أنواع الـ URIs.
 
 ```cpp
 enum class UriKind
@@ -21,8 +21,8 @@ enum class UriKind
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | RelativeOrAbsolute | 0 | نوع غير محدد. |
-| Absolute | 1 | URI مطلق. |
-| Relative | 2 | URI نسبي. |
+| مطلق | 1 | عنوان URI مطلق. |
+| نسبي | 2 | عنوان URI نسبي. |
 
 ## انظر أيضًا
 

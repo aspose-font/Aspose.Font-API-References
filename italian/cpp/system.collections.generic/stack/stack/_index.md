@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Collections::Generic::Stack::Stack"
+title: "System::Collections::Generic::Stack::Stack costruttore"
 linktitle: "Stack"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Collections::Generic::Stack::Stack. Costruisce uno stack vuoto in C++."
+description: "System::Collections::Generic::Stack::Stack costruttore. Costruisce uno stack vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/stack/stack/

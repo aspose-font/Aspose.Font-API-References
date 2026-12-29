@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::get_Data metodo"
+title: "System::Collections::Specialized::BitVector32::get_Data method"
 linktitle: "get_Data"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::get_Data metodo. restituisce i dati grezzi memorizzati in questo bit vector in C++."
+description: "System::Collections::Specialized::BitVector32::get_Data method. restituisce i dati grezzi memorizzati in questo bit vector in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.specialized/bitvector32/get_data/

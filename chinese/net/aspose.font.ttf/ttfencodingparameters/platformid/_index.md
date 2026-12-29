@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttfencodingparameters/platformid/
 public ushort PlatformId { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfEncodingParameters](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

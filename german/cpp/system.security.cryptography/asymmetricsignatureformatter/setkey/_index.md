@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetKey Methode"
 linktitle: "SetKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetKey Methode. Legt den asymmetrischen Algorithmus fest, der bei der Berechnung der Signatur in C++ verwendet wird."
+description: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetKey Methode. Legt den zu verwendenden asymmetrischen Algorithmus beim Berechnen der Signatur in C++ fest."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/asymmetricsignatureformatter/setkey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricsignatureformatter/setkey/
 ## AsymmetricSignatureFormatter::SetKey method
 
 
-Legt den beim Berechnen der Signatur zu verwendenden asymmetrischen Algorithmus fest.
+Legt den zu verwendenden asymmetrischen Algorithmus für die Berechnung der Signatur fest.
 
 ```cpp
 virtual void System::Security::Cryptography::AsymmetricSignatureFormatter::SetKey(System::SharedPtr<AsymmetricAlgorithm> key)=0

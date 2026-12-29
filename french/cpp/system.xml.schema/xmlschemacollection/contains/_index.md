@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::Contains méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaCollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaCollection::Contains méthode. Retourne une valeur indiquant si le targetNamespace du XmlSchema spécifié se trouve dans la collection en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaCollection::Contains. Retourne une valeur indiquant si le targetNamespace du XmlSchema spécifié se trouve dans la collection en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemacollection/contains/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacollection/contains/
 ## XmlSchemaCollection::Contains(const SharedPtr\<XmlSchema\>\&) method
 
 
-Retourne une valeur indiquant si le **targetNamespace** du [XmlSchema](../../xmlschema/) spécifié est présent dans la collection.
+Retourne une valeur indiquant si le **targetNamespace** du [XmlSchema](../../xmlschema/) spécifié se trouve dans la collection.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchema> &schema)
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ns | const String\& | L'URI d'espace de noms associé au schéma. Pour les schémas XML, il s'agit généralement de l'espace de noms cible. |
+| ns | const String\& | L'URI d'espace de noms associé au schéma. Pour les schémas XML, ce sera généralement l'espace de noms cible. |
 
 ### ReturnValue
 

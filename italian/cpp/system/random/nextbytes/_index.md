@@ -1,8 +1,8 @@
 ---
-title: "System::Random::NextBytes metodo"
+title: "Metodo System::Random::NextBytes"
 linktitle: "NextBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Random::NextBytes metodo. Riempie gli elementi dell'array di byte specificato con numeri casuali in C++."
+description: "Metodo System::Random::NextBytes. Riempie gli elementi dell'array di byte specificato con numeri casuali in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/random/nextbytes/

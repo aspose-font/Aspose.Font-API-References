@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::Envelope Feld"
 linktitle: "Envelope"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Element::Envelope Feld. Die String-Darstellung des ''Envelope''-Elementnamens in C++."
+description: "System::Web::Services::Soap::Element::Envelope Feld. Die Zeichenkettenrepräsentation des ''Envelope''-Elementnamens in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services/soap/element/envelope/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/element/envelope/
 ## Envelope field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'Envelope'.
+Die String-Darstellung des Elementnamens 'Envelope'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::Envelope

@@ -2,7 +2,7 @@
 title: "Méthode System::Collections::Concurrent::ConcurrentDictionary::TryAdd"
 linktitle: "TryAdd"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Concurrent::ConcurrentDictionary::TryAdd. Tente d’ajouter une paire clé/valeur dans le dictionnaire en C++."
+description: "Méthode System::Collections::Concurrent::ConcurrentDictionary::TryAdd. Tente d'ajouter une paire clé/valeur dans le dictionnaire en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.concurrent/concurrentdictionary/tryadd/
@@ -19,7 +19,7 @@ bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::TryAdd
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé à ajouter. |
+| key | const TKey\& | Clé à ajouter. |
 | valeur | const TValue\& | Valeur à ajouter. |
 
 ### ReturnValue

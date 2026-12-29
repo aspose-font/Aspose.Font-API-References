@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::GetHashCode méthode"
+title: "Méthode System::Collections::Specialized::BitVector32::Section::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::BitVector32::Section::GetHashCode méthode. Retourne un code de hachage pour l'objet actuel en C++."
+description: "Méthode System::Collections::Specialized::BitVector32::Section::GetHashCode. Retourne un code de hachage pour l'objet actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.specialized/bitvector32/section/gethashcode/

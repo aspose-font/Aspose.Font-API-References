@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_BaseURI()
 
 ### ReturnValue
 
-Der Speicherort, von dem der Knoten geladen wurde, oder [String::Empty](../../../system/string/empty/), wenn der Knoten keine Basis-URI hat.
+Der Ort, von dem der Knoten geladen wurde, oder [String::Empty](../../../system/string/empty/), falls der Knoten keine Basis-URI hat.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_ContentLength metodo"
+title: "Metodo System::Net::WebRequest::set_ContentLength"
 linktitle: "set_ContentLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::set_ContentLength metodo. Imposta il numero di byte dei dati della richiesta da inviare in C++."
+description: "Metodo System::Net::WebRequest::set_ContentLength. Imposta il numero di byte dei dati della richiesta da inviare in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.net/webrequest/set_contentlength/

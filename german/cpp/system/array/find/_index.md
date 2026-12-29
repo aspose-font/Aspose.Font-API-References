@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Find-Methode"
+title: "[Array](../) zum Suchen eines Elements in"
 linktitle: "Find"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Find-Methode. Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats in C++ erfüllt."
+description: "Übereinstimmung"
 type: docs
-weight: 5100
+weight: 5300
 url: /de/cpp/system/array/find/
 ---
 ## Array::Find method
 
 
-Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats erfüllt.
+Sucht das erste Element im angegebenen Array, das die Bedingungen des angegebenen Prädikats erfüllt.
 
 ```cpp
 static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> match)
@@ -19,12 +19,12 @@ static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> ma
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) um ein Element darin zu suchen |
-| Übereinstimmung | System::Predicate\<T\> | Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen. |
+| arr | System::ArrayPtr\<T\> | System::Predicate\<T\> |
+| Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen | Kopie des ersten Elements im Array, das die durch das Prädikat definierten Bedingungen erfüllt, andernfalls der Standardwert des Typs T | Methode System::Array::GetUpperBound |
 
 ### ReturnValue
 
-Kopie des ersten Elements im Array, das die durch das Prädikat definierten Bedingungen erfüllt, andernfalls der Standardwert des Typs T.
+GetUpperBound
 
 ## Siehe auch
 

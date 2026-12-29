@@ -1,9 +1,9 @@
 ---
 title: "MSPlatformSpecificId"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar Microsoft-plattformens PlatformSpecificId-enumeration."
+description: "Representerar Microsoft-plattformens PlatformSpecificId-uppräkning."
 type: docs
-weight: 139
+weight: 150
 url: /sv/java/com.aspose.font/msplatformspecificid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum MSPlatformSpecificId extends Enum<MSPlatformSpecificId>
 ```
 
-Representerar Microsoft-plattformens PlatformSpecificId-enumeration.
+Representerar Microsoft-plattformens PlatformSpecificId-uppräkning.
 ## Fält
 
 | Fält | Beskrivning |

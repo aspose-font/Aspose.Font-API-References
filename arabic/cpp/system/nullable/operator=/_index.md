@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Nullable::operator="
+title: "System::Nullable::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::operator=. تستبدل القيمة الممثلة حاليًا للكائن بالقيمة المحددة في C++."
+description: "System::Nullable::operator= method. يستبدل القيمة الحالية الممثلة للعنصر بالقيمة المحددة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/nullable/operator=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/nullable/operator=/
 ## Nullable::operator=(const Nullable\<T1\>\&) method
 
 
-يستبدل القيمة الممثلة حالياً للكائن بالقيمة المحددة.
+يستبدل القيمة التي يمثلها الكائن حالياً بالقيمة المحددة.
 
 ```cpp
 template<typename T1> Nullable<T> & System::Nullable<T>::operator=(const Nullable<T1> &x)
@@ -19,11 +19,11 @@ template<typename T1> Nullable<T> & System::Nullable<T>::operator=(const Nullabl
 
 | معامل | الوصف |
 | --- | --- |
-| ال | نوع القيمة الجديدة التي ستمثلها الكائن الحالي |
+| ال | نوع القيمة الجديدة التي سيتم تمثيلها بواسطة الكائن الحالي |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | const Nullable\<T1\>\& | القيمة الجديدة التي ستمثلها الكائن الحالي |
+| x | const Nullable\<T1\>\& | القيمة الجديدة التي سيتم تمثيلها بواسطة الكائن الحالي |
 
 ### ReturnValue
 
@@ -32,13 +32,12 @@ template<typename T1> Nullable<T> & System::Nullable<T>::operator=(const Nullabl
 ## انظر أيضًا
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator=(const T1\&) method
 
 
-يستبدل القيمة الممثلة حالياً للكائن بالقيمة المحددة.
+يستبدل القيمة التي يمثلها الكائن حالياً بالقيمة المحددة.
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value &&!std::is_null_pointer<T1>::value, Nullable<T> &>::type System::Nullable<T>::operator=(const T1 &x)
@@ -47,11 +46,11 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value &&!std::is_null_poin
 
 | معامل | الوصف |
 | --- | --- |
-| ال | نوع القيمة الجديدة التي ستمثلها الكائن الحالي |
+| ال | نوع القيمة الجديدة التي سيتم تمثيلها بواسطة الكائن الحالي |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | const T1\& | القيمة الجديدة التي ستمثلها الكائن الحالي |
+| x | const T1\& | القيمة الجديدة التي سيتم تمثيلها بواسطة الكائن الحالي |
 
 ### ReturnValue
 
@@ -59,7 +58,6 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value &&!std::is_null_poin
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,11 +73,10 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::n
 
 ### ReturnValue
 
-كائن [Nullable](../) يمثل قيمة null.
+كائن [Nullable](../) يمثل قيمة فارغة.
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_Groups méthode"
-linktitle: "obtenir_Groupes"
+title: "méthode System::Xml::Schema::XmlSchema::get_Groups"
+linktitle: "get_Groups"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchema::get_Groups méthode. Retourne la valeur après compilation du schéma de tous les groupes du schéma en C++."
+description: "méthode System::Xml::Schema::XmlSchema::get_Groups. Retourne la valeur post‑compilation du schéma de tous les groupes dans le schéma en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml.schema/xmlschema/get_groups/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschema/get_groups/
 ## XmlSchema::get_Groups method
 
 
-Renvoie la valeur post‑schema‑compilation de tous les groupes du schéma.
+Renvoie la valeur après compilation du schéma de tous les groupes.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_Groups()

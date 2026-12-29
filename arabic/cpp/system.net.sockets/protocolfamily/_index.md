@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::ProtocolFamily enum"
+title: "System::Net::Sockets::ProtocolFamily تعداد"
 linktitle: "ProtocolFamily"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::ProtocolFamily تعداد. يسرد عائلات البروتوكول في C++."
+description: "System::Net::Sockets::ProtocolFamily enum. يعدد عائلات البروتوكول في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.sockets/protocolfamily/
@@ -20,37 +20,37 @@ enum class ProtocolFamily
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| غير معروف | غير متوفر | بروتوكول غير معروف. |
-| غير محدد | غير متوفر | بروتوكول غير محدد. |
-| يونكس | غير متوفر | بروتوكول يونكس المحلي إلى المضيف. |
-| InterNetwork | غير متوفر | IPv4. |
-| ImpLink | غير متوفر | بروتوكول ARPANET IMP. |
-| Pup | غير متوفر | بروتوكول PUP. |
-| Chaos | غير متوفر | بروتوكول MIT CHAOS. |
-| NS | غير متوفر | بروتوكول Xerox NS. |
-| Ipx | غير متوفر | بروتوكول IPX أو SPX. |
-| Iso | غير متوفر | بروتوكول ISO. |
-| Osi | غير متوفر | بروتوكول OSI. |
-| Ecma | غير متوفر | بروتوكول الجمعية الأوروبية لمصنعي الحواسيب (ECMA). |
-| DataKit | غير متوفر | بروتوكول DataKit. |
-| Ccitt | غير متوفر | بروتوكول CCITT، مثل X.25. |
-| Sna | غير متوفر | بروتوكول IBM SNA. |
-| DecNet | غير متوفر | بروتوكول DECNet. |
-| DataLink | غير متوفر | بروتوكول ربط البيانات المباشر. |
-| Lat | غير متوفر | بروتوكول LAT. |
-| HyperChannel | غير متوفر | بروتوكول NSC HyperChannel. |
-| AppleTalk | غير متوفر | بروتوكول AppleTalk. |
-| NetBios | غير متوفر | بروتوكول NetBIOS. |
-| VoiceView | غير متوفر | بروتوكول VoiceView. |
-| FireFox | غير متوفر | بروتوكول FireFox. |
-| Banyan | غير متوفر | بروتوكول Banyan. |
-| Atm | غير متوفر | بروتوكول خدمات ATM الأصلي. |
-| InterNetworkV6 | غير متوفر | IPv6. |
-| Cluster | غير متوفر | بروتوكول منتجات Microsoft Cluster. |
-| Ieee12844 | غير متوفر | بروتوكول مجموعة العمل IEEE 1284.4. |
-| Irda | غير متوفر | بروتوكول IrDA. |
-| NetworkDesigners | غير متوفر | بروتوكول تمكين بوابة OSI لمصممي الشبكات. |
-| Max | غير متوفر | بروتوكول MAX. |
+| غير معروف | n/a | بروتوكول غير معروف. |
+| غير محدد | n/a | بروتوكول غير محدد. |
+| Unix | n/a | بروتوكول Unix المحلي للمضيف. |
+| InterNetwork | n/a | IPv4. |
+| ImpLink | n/a | بروتوكول ARPANET IMP. |
+| Pup | n/a | بروتوكول PUP. |
+| Chaos | n/a | بروتوكول MIT CHAOS. |
+| NS | n/a | بروتوكول Xerox NS. |
+| Ipx | n/a | بروتوكول IPX أو SPX. |
+| Iso | n/a | بروتوكول ISO. |
+| Osi | n/a | بروتوكول OSI. |
+| Ecma | n/a | بروتوكول الجمعية الأوروبية لمصنعي الحواسيب (ECMA). |
+| DataKit | n/a | بروتوكول DataKit. |
+| Ccitt | n/a | بروتوكول CCITT، مثل X.25. |
+| Sna | n/a | بروتوكول IBM SNA. |
+| DecNet | n/a | بروتوكول DECNet. |
+| DataLink | n/a | بروتوكول ربط البيانات المباشر. |
+| Lat | n/a | بروتوكول LAT. |
+| HyperChannel | n/a | بروتوكول NSC HyperChannel. |
+| AppleTalk | n/a | بروتوكول AppleTalk. |
+| NetBios | n/a | بروتوكول NetBIOS. |
+| VoiceView | n/a | بروتوكول VoiceView. |
+| FireFox | n/a | بروتوكول FireFox. |
+| Banyan | n/a | بروتوكول Banyan. |
+| Atm | n/a | بروتوكول خدمات ATM الأصلي. |
+| InterNetworkV6 | n/a | IPv6. |
+| مجموعة | n/a | بروتوكول منتجات Microsoft Cluster. |
+| Ieee12844 | n/a | بروتوكول مجموعة العمل IEEE 1284.4. |
+| Irda | n/a | بروتوكول IrDA. |
+| NetworkDesigners | n/a | بروتوكول بوابة OSI الممكّن من قبل Network Designers. |
+| MAX | n/a | بروتوكول MAX. |
 
 ## انظر أيضًا
 

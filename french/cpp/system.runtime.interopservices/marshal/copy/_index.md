@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::Copy méthode"
-linktitle: "Copy"
+title: "méthode System::Runtime::InteropServices::Marshal::Copy"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::Copy. Implémente public static void Copy(char[] source, int startIndex, IntPtr destination, int length) en C++."
+description: "méthode System::Runtime::InteropServices::Marshal::Copy. Implémente public static void Copy(char[] source, int startIndex, IntPtr destination, int length) en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.runtime.interopservices/marshal/copy/
@@ -19,12 +19,12 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Paramètre | Description |
 | --- | --- |
-| conteneur | Type de conteneur source. |
+| container | Type de conteneur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | source | const container\& | Pointeur de données source. |
-| startIndex | int | Indice de départ source. |
+| startIndex | int | Index de départ source. |
 | destination | IntPtr | Pointeur de données de destination. |
 | longueur | int | Nombre d'éléments à copier. |
 
@@ -45,12 +45,12 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Paramètre | Description |
 | --- | --- |
-| conteneur | Type de conteneur source. |
+| container | Type de conteneur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | source | const container\& | Pointeur de données source. |
-| startIndex | int | Indice de départ source. |
+| startIndex | int | Index de départ source. |
 | destination | void * | Pointeur de données de destination. |
 | longueur | int | Nombre d'éléments à copier. |
 
@@ -71,13 +71,13 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Paramètre | Description |
 | --- | --- |
-| conteneur | Type de conteneur de destination. |
+| container | Type de conteneur de destination. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | source | const IntPtr | Pointeur de données source. |
 | destination | container\&& | Conteneur dans lequel copier les données. |
-| startIndex | int | Indice de départ source. |
+| startIndex | int | Index de départ source. |
 | longueur | int | Nombre d'éléments à copier. |
 
 ## Voir aussi
@@ -97,13 +97,13 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Paramètre | Description |
 | --- | --- |
-| conteneur | Type de conteneur de destination. |
+| container | Type de conteneur de destination. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | source | const void * | Pointeur de données source. |
 | destination | container\&& | Conteneur dans lequel copier les données. |
-| startIndex | int | Indice de départ source. |
+| startIndex | int | Index de départ source. |
 | longueur | int | Nombre d'éléments à copier. |
 
 ## Voir aussi

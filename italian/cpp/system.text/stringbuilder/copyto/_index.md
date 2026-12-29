@@ -19,9 +19,9 @@ void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourceIndex | int | Indice nel builder da cui iniziare la copia. |
+| sourceIndex | int | [Index](../../../system/index/) nel builder da cui iniziare la copia. |
 | destination | System::ArrayPtr\<char_t\> const\& | Array di destinazione. |
-| destinationIndex | int | Indice nell'array di destinazione dove iniziare l'inserimento. |
+| destinationIndex | int | [Index](../../../system/index/) nell'array di destinazione per avviare l'inserimento a. |
 | count | int | Numero di caratteri da copiare. |
 
 ## Vedi anche

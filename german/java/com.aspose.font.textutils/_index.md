@@ -1,6 +1,6 @@
 ---
 title: "com.aspose.font.textutils"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Das com.aspose.font.text.utils-Paket stellt Klassen und Schnittstellen für die Textverarbeitung bereit."
 type: docs
 weight: 11
@@ -14,7 +14,7 @@ Das **com.aspose.font.text.utils**‑Paket stellt Klassen und Schnittstellen fü
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [TextUtilsFactory](../com.aspose.font.textutils/textutilsfactory) | Bietet Funktionalität zum Abrufen von Erstellern von Textdienstobjekten |
+| [TextUtilsFactory](../com.aspose.font.textutils/textutilsfactory) | Bietet Funktionalität zum Abrufen von Erstellern von Textdienstobjekten. |
 
 ## Schnittstellen
 
@@ -29,4 +29,4 @@ Das **com.aspose.font.text.utils**‑Paket stellt Klassen und Schnittstellen fü
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [MorseAlphabets](../com.aspose.font.textutils/morsealphabets) | Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden |
+| [MorseAlphabets](../com.aspose.font.textutils/morsealphabets) | Stellt eine Menge von Alphabeten dar, die für Morsecode unterstützt werden. |

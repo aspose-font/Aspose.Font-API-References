@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BufferedStream::set_Position метод"
+title: "Метод System::IO::BufferedStream::set_Position"
 linktitle: "set_Position"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BufferedStream::set_Position метод. Сбрасывает буфер в базовый поток, а затем устанавливает позицию потока'' в C++."
+description: "Метод System::IO::BufferedStream::set_Position. Сбрасывает буфер в базовый поток, а затем устанавливает позицию потока в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/bufferedstream/set_position/
@@ -19,7 +19,7 @@ virtual void System::IO::BufferedStream::set_Position(int64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Байтовое смещение, в которое следует установить позицию потока |
+| value | int64_t | Байтовое смещение, на которое нужно установить позицию потока |
 
 ## См. также
 

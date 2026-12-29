@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::SecurityElement::get_Text"
+title: "System::Security::SecurityElement::get_Text méthode"
 linktitle: "get_Text"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::SecurityElement::get_Text. Obtient le texte interne de la balise en C++."
+description: "System::Security::SecurityElement::get_Text méthode. Obtient le texte interne de la balise en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.security/securityelement/get_text/

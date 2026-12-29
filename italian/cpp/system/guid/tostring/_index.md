@@ -25,7 +25,7 @@ String System::Guid::ToString() const
 ## Guid::ToString(const String\&) const method
 
 
-Converte il GUID rappresentato dall'oggetto corrente nella sua rappresentazione stringa usando il formato stringa specificato.
+Converte il GUID rappresentato dall'oggetto corrente nella sua rappresentazione stringa utilizzando il formato stringa specificato.
 
 ```cpp
 String System::Guid::ToString(const String &format) const
@@ -34,7 +34,7 @@ String System::Guid::ToString(const String &format) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Il formato da utilizzare |
+| formato | const String\\& | Il formato da utilizzare |
 
 ### ReturnValue
 
@@ -49,7 +49,7 @@ La rappresentazione stringa del valore GUID rappresentato dall'oggetto corrente
 ## Guid::ToString(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const method
 
 
-Converte il GUID rappresentato dall'oggetto corrente nella sua rappresentazione stringa usando il formato stringa e la cultura specificati.
+Converte il GUID rappresentato dall'oggetto corrente nella sua rappresentazione stringa utilizzando il formato stringa e la cultura specificati.
 
 ```cpp
 String System::Guid::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
@@ -58,8 +58,8 @@ String System::Guid::ToString(const String &format, const SharedPtr<Globalizatio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Il formato da utilizzare |
-| cultura | const SharedPtr\<Globalization::CultureInfo\>\& | Culture da utilizzare |
+| formato | const String\\& | Il formato da utilizzare |
+| cultura | const SharedPtr\<Globalization::CultureInfo\>\& | Cultura da utilizzare |
 
 ### ReturnValue
 

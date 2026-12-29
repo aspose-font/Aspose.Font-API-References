@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsa::ExportExplicitParameters Methode"
+title: "System::Security::Cryptography::ECDsa::ExportExplicitParameters-Methode"
 linktitle: "ExportExplicitParameters"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ECDsa::ExportExplicitParameters Methode. Exportiert explizite Parameter in C++."
+description: "System::Security::Cryptography::ECDsa::ExportExplicitParameters-Methode. Exportiert explizite Parameter in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/ecdsa/exportexplicitparameters/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::InsertAfter-Methode"
+title: "System::Xml::XmlNode::InsertAfter Methode"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::InsertAfter-Methode. Fügt den angegebenen Knoten unmittelbar nach dem angegebenen Referenzknoten in C++ ein."
+description: "System::Xml::XmlNode::InsertAfter Methode. Fügt den angegebenen Knoten unmittelbar nach dem angegebenen Referenzknoten in C++ ein."
 type: docs
 weight: 3100
 url: /de/cpp/system.xml/xmlnode/insertafter/
@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertAfter(SharedPtr<XmlNode> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Der einzufügende Knoten. |
+| newChild | SharedPtr\<XmlNode\> | Der Knoten zum Einfügen. |
 | refChild | SharedPtr\<XmlNode\> | Der Referenzknoten. **newChild** wird nach **refChild** platziert. |
 
 ### ReturnValue
 
-Der Knoten, der eingefügt wird.
+Der einzufügende Knoten.
 
 ## Siehe auch
 

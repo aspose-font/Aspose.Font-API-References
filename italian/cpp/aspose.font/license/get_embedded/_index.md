@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::License::get_Embedded metodo"
+title: "Aspose::Font::License::get_Embedded method"
 linktitle: "get_Embedded"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::License::get_Embedded metodo. Il numero di licenza è stato aggiunto come risorsa incorporata in C++."
+description: "Aspose::Font::License::get_Embedded method. Il numero di licenza è stato aggiunto come risorsa incorporata in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font/license/get_embedded/

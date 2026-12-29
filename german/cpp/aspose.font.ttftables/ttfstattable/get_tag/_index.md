@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/get_tag/
 ## TtfStatTable::get_Tag method
 
 
-Liefert das Tabellentag.
+Ermittelt das Tabellentag.
 
 ```cpp
 static System::String Aspose::Font::TtfTables::TtfStatTable::get_Tag()

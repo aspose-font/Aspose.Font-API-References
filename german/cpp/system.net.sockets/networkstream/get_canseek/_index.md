@@ -19,7 +19,7 @@ bool System::Net::Sockets::NetworkStream::get_CanSeek() const override
 
 ### ReturnValue
 
-True, wenn der Stream das Suchen unterstützt; andernfalls - false
+Wahr, wenn der Stream das Suchen unterstützt; andernfalls - falsch
 
 ## Siehe auch
 

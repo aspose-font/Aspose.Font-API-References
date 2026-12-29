@@ -4,7 +4,7 @@ linktitle: "SecureStringToGlobalAllocUnicode"
 second_title: "Aspose.Font для C++"
 description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode метод. Копирует содержимое указанной защищённой строки в неуправляемую память в C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /ru/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocunicode/
 ---
 ## Marshal::SecureStringToGlobalAllocUnicode method

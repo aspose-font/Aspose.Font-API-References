@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::data metodo"
+title: "System::Collections::Generic::Queue::data method"
 linktitle: "dati"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Queue::data metodo. Accessore della struttura dati sottostante in C++."
+description: "System::Collections::Generic::Queue::data method. Accessor della struttura dati sottostante in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.generic/queue/data/

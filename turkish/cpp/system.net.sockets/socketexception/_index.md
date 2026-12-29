@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::SocketException typedef"
 linktitle: "SocketException"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Net::Sockets::SocketException typedef nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Sockets::SocketException typedef'ı C++'ta nasıl kullanılır."
 type: docs
 weight: 1900
 url: /tr/cpp/system.net.sockets/socketexception/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.net.sockets/socketexception/
 
 
 ```cpp
-using System::Net::Sockets::SocketException =  System::ExceptionWrapper<Details_SocketException>
+using System::Net::Sockets::SocketException = System::ExceptionWrapper<Details_SocketException>
 ```
 
 ## Ayrıca Bakınız

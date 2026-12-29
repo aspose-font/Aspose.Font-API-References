@@ -1,8 +1,8 @@
 ---
-title: "classe System::Web::Services::Protocols::SoapDocumentServiceAttribute"
+title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute class"
 linktitle: "SoapDocumentServiceAttribute"
 second_title: "Aspose.Font per C++"
-description: "classe System::Web::Services::Protocols::SoapDocumentServiceAttribute. Imposta il formato predefinito per le richieste e le risposte SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute class. Imposta il formato predefinito per le richieste e le risposte SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.web.services.protocols/soapdocumentserviceattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapdocumentserviceattribute/
 ## SoapDocumentServiceAttribute class
 
 
-Imposta il formato predefinito per le richieste e le risposte SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Imposta il formato predefinito per le richieste e le risposte SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class SoapDocumentServiceAttribute : public System::Attribute

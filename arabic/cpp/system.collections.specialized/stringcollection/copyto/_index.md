@@ -19,8 +19,8 @@ void System::Collections::Specialized::StringCollection::CopyTo(const ArrayPtr<S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<System::String\>\& | [Array](../../../system/array/) لنسخ البيانات إليه. |
-| الفهرس | const int32_t | الفهرس في مصفوفة الوجهة لبدء نسخ البيانات عنده. |
+| arr | const ArrayPtr\<System::String\>\& | [Array](../../../system/array/) لنسخ البيانات إلى. |
+| index | const int32_t | [Index](../../../system/index/) في مصفوفة الوجهة لبدء نسخ البيانات عند. |
 
 ## انظر أيضًا
 

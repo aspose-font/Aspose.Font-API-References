@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash метод"
+title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::SignHash"
 linktitle: "SignHash"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash метод. Вычисляет подпись для указанного значения хеша в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::SignHash. Вычисляет подпись для указанного значения хэша в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/signhash/
@@ -19,9 +19,9 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Хеш‑значение. |
+| хеш | ByteArrayPtr | Значение хэша. |
 | hash_algorithm | HashAlgorithmName | Алгоритм хеширования. |
-| padding | SharedPtr\<RSASignaturePadding\> | Режим заполнения. возвращает подпись [RSA](../../rsa/) для указанного хеша. |
+| padding | SharedPtr\<RSASignaturePadding\> | Режим заполнения. возвращает подпись [RSA](../../rsa/) для указанного хэша. |
 
 ## См. также
 
@@ -43,7 +43,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rgb_hash | const ByteArrayPtr\& | Хеш-значение данных, которые необходимо подписать. |
+| rgb_hash | const ByteArrayPtr\& | Хеш-значение данных для подписи. |
 | str | const String\& | Идентификатор алгоритма хеширования, используемый для создания хеша. |
 
 ### ReturnValue

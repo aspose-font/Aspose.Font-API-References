@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::Collection::Insert metodo"
-linktitle: "Insert"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::ObjectModel::Collection::Insert metodo. Inserisce l'elemento nella posizione specificata in C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::ObjectModel::Collection<T>::Insert(int index, const T 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice in cui inserire l'elemento. |
+| index | int | [Index](../../../system/index/) in cui inserire l'elemento. |
 | elemento | const T\& | Elemento da inserire nella posizione specificata. |
 
 ## Vedi anche

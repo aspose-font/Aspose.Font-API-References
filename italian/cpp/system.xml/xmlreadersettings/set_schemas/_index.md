@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_Schemas method"
+title: "Metodo System::Xml::XmlReaderSettings::set_Schemas"
 linktitle: "set_Schemas"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::set_Schemas method. Imposta l'XmlSchemaSet da utilizzare durante la convalida dello schema in C++."
+description: "Metodo System::Xml::XmlReaderSettings::set_Schemas. Imposta l'XmlSchemaSet da utilizzare durante la convalida dello schema in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.xml/xmlreadersettings/set_schemas/

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Net::Sockets::NetworkStream::Read"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::NetworkStream::Read. تقرأ عدد البايتات المحدد من التدفق وتكتبها إلى المصفوفة البايتية المحددة في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::Read. تقرأ عدد البايتات المحدد من الدفق وتكتبها إلى مصفوفة البايتات المحددة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.net.sockets/networkstream/read/
@@ -19,9 +19,9 @@ int32_t System::Net::Sockets::NetworkStream::Read(const ArrayPtr<uint8_t> &buffe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مصفوفة البايت التي ستُكتب فيها البايتات المقروءة. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم قراءتها. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مصفوفة البايت حيث سيتم كتابة البايتات المقروءة. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم قراءتها. |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ int32_t System::Net::Sockets::NetworkStream::Read(const System::Details::ArrayVi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | عرض المصفوفة البايتية لكتابة البايتات المقروءة إليه |
-| إزاحة | int32_t | موضع يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| size | int32_t | عدد البايتات للقراءة |
+| الذاكرة المؤقتة | const System::Details::ArrayView\<uint8_t\>\& | عرض مصفوفة البايتات لكتابة البايتات المقروءة إليه |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة |
+| الحجم | int32_t | عدد البايتات للقراءة |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "Costruttore IEnumerator di System::Collections::Generic::IEnumerator"
+title: "Costruttore System::Collections::Generic::IEnumerator::IEnumerator"
 linktitle: "IEnumerator"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore IEnumerator della classe System::Collections::Generic::IEnumerator in C++."

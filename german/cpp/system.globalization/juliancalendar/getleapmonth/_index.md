@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/juliancalendar/getleapmonth/
 ## JulianCalendar::GetLeapMonth(int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ Schaltmonat des angegebenen Jahres oder Null, wenn das Jahr keinen Schaltmonat h
 ## JulianCalendar::GetLeapMonth(int, int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetLeapMonth(int year, int era) const override

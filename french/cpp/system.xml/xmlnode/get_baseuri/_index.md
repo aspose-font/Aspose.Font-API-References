@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_BaseURI méthode"
+title: "méthode System::Xml::XmlNode::get_BaseURI"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::get_BaseURI méthode. Retourne l’URI de base du nœud actuel en C++."
+description: "System::Xml::XmlNode::get_BaseURI méthode. Retourne l'URI de base du nœud actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmlnode/get_baseuri/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_BaseURI()
 
 ### ReturnValue
 
-L’emplacement à partir duquel le nœud a été chargé ou [String::Empty](../../../system/string/empty/) si le nœud n’a pas d’URI de base.
+L'emplacement depuis lequel le nœud a été chargé ou **String::Empty**(../../../system/string/empty/) si le nœud n'a pas d'URI de base.
 
 ## Voir aussi
 

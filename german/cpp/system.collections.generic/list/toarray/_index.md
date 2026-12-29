@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ToArray-Methode"
+title: "System::Collections::Generic::List::ToArray Methode"
 linktitle: "ToArray"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::ToArray-Methode. Konvertiert die Liste in ein Array in C++."
+description: "System::Collections::Generic::List::ToArray Methode. Konvertiert die Liste in ein Array in C++."
 type: docs
 weight: 4500
 url: /de/cpp/system.collections.generic/list/toarray/

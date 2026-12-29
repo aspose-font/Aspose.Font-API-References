@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::Bitmap конструктор"
+title: "Конструктор System::Drawing::Bitmap::Bitmap"
 linktitle: "Bitmap"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::Bitmap конструктор. Создает новый объект Bitmap из указанного существующего изображения в C++."
+description: "Конструктор System::Drawing::Bitmap::Bitmap. Создаёт новый объект Bitmap из указанного существующего изображения в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/bitmap/bitmap/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/bitmap/bitmap/
 ## Bitmap::Bitmap(const SharedPtr\<Image\>\&) constructor
 
 
-Создает новый объект [Bitmap](../) из указанного существующего изображения.
+Создаёт новый объект [Bitmap](../) из указанного существующего изображения.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
@@ -19,7 +19,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| оригинал | const SharedPtr\<Image\>\& | Существующее изображение, из которого создается растровое изображение |
+| original | const SharedPtr\<Image\>\& | Существующее изображение, из которого создаётся растровое изображение |
 
 ## См. также
 
@@ -31,7 +31,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
 ## Bitmap::Bitmap(const SharedPtr\<Image\>\&, const Size\&) constructor
 
 
-Создает новый объект [Bitmap](../) из указанного существующего изображения, масштабированного до указанного размера.
+Создаёт новый объект [Bitmap](../) из указанного существующего изображения, масштабированного до указанного размера.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &size)
@@ -40,7 +40,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| оригинал | const SharedPtr\<Image\>\& | Существующее изображение, из которого создается растровое изображение |
+| original | const SharedPtr\<Image\>\& | Существующее изображение, из которого создаётся растровое изображение |
 | size | const Size\& | Размер нового изображения |
 
 ## См. также
@@ -54,7 +54,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 ## Bitmap::Bitmap(const SharedPtr\<Image\>\&, int, int) constructor
 
 
-Создает новый объект [Bitmap](../) из указанного существующего изображения с шириной и высотой, масштабированными до указанных значений.
+Создаёт новый объект [Bitmap](../) из указанного существующего изображения с шириной и высотой, масштабированными до указанных значений.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int height)
@@ -63,9 +63,9 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| оригинал | const SharedPtr\<Image\>\& | Существующее изображение, из которого создается растровое изображение |
-| width | int | Ширина нового изображения |
-| height | int | Высота нового изображения |
+| original | const SharedPtr\<Image\>\& | Существующее изображение, из которого создаётся растровое изображение |
+| ширина | int | Ширина нового изображения |
+| высота | int | Высота нового изображения |
 
 ## См. также
 
@@ -77,7 +77,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int
 ## Bitmap::Bitmap(const SharedPtr\<System::IO::Stream\>\&, bool) constructor
 
 
-Создает новый объект [Bitmap](../) из указанного потока.
+Создаёт новый объект [Bitmap](../) из указанного потока.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, bool useIcm=false)
@@ -99,7 +99,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, boo
 ## Bitmap::Bitmap(const String\&) constructor
 
 
-Создает новый объект [Bitmap](../) из указанного файла.
+Создаёт новый объект [Bitmap](../) из указанного файла.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const String &filename)
@@ -119,7 +119,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename)
 ## Bitmap::Bitmap(const String\&, bool) constructor
 
 
-Создает новый объект [Bitmap](../) из указанного файла.
+Создаёт новый объект [Bitmap](../) из указанного файла.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
@@ -140,7 +140,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
 ## Bitmap::Bitmap(int, int, Imaging::PixelFormat) constructor
 
 
-Создает новый объект [Bitmap](../), который представляет растровое изображение с указанными шириной, высотой, форматом пикселей и данными пикселей.
+Создаёт новый объект [Bitmap](../), представляющий растровое изображение с указанными шириной, высотой, форматом пикселей и данными пикселей.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat format=Imaging::PixelFormat::Format32bppArgb)
@@ -149,9 +149,9 @@ System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat form
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| width | int | Ширина изображения |
-| height | int | Высота изображения |
-| формат | Imaging::PixelFormat | Формат пикселей изображения |
+| ширина | int | Ширина изображения |
+| высота | int | Высота изображения |
+| формат | Imaging::PixelFormat | Пиксельный формат изображения |
 
 ## См. также
 

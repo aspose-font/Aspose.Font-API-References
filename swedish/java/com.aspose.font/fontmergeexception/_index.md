@@ -3,7 +3,7 @@ title: "FontMergeException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar Font-sammanfogningsundantag."
 type: docs
-weight: 43
+weight: 45
 url: /sv/java/com.aspose.font/fontmergeexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontMergeException extends FontException
 ```
 
-Representerar ett Font‑merge‑undantag. Undantaget kan kastas vid fel under sammanslagning av teckensnitt.
+Representerar ett FontMergeException. Undantaget kan kastas vid fel under sammanslagning av teckensnitt.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FontMergeException()](#FontMergeException--) | Initierar ett nytt  FontMergeException  object. |
-| [FontMergeException(String message)](#FontMergeException-java.lang.String-) | Initierar ett nytt  FontMergeException  object. |
-| [FontMergeException(String message, RuntimeException innerException)](#FontMergeException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  FontMergeException  object. |
+| [FontMergeException()](#FontMergeException--) | Initierar ett nytt FontMergeException-objekt. |
+| [FontMergeException(String message)](#FontMergeException-java.lang.String-) | Initierar ett nytt FontMergeException-objekt. |
+| [FontMergeException(String message, RuntimeException innerException)](#FontMergeException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontMergeException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public FontMergeException()
 ```
 
 
-Initierar ett nytt  FontMergeException  object.
+Initierar ett nytt FontMergeException-objekt.
 
 ### FontMergeException(String message) {#FontMergeException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontMergeException(String message)
 ```
 
 
-Initierar ett nytt  FontMergeException  object.
+Initierar ett nytt FontMergeException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public FontMergeException(String message, RuntimeException innerException)
 ```
 
 
-Initierar ett nytt  FontMergeException  object.
+Initierar ett nytt FontMergeException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

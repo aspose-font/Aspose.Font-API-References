@@ -1,7 +1,7 @@
 ---
-title: "System::Drawing::StringFormat::get_GenericTypographic metodu"
+title: "System::Drawing::StringFormat::get_GenericTypographic method"
 linktitle: "get_GenericTypographic"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Drawing::StringFormat::get_GenericTypographic yöntemi. C++'ta genel tipografik bir biçimi temsil eden bir StringFormat nesnesi döndürür."
 type: docs
 weight: 2100
@@ -19,7 +19,6 @@ static SharedPtr<StringFormat> System::Drawing::StringFormat::get_GenericTypogra
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringFormat](../)
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

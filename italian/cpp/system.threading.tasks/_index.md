@@ -4,7 +4,7 @@ linktitle: "System::Threading::Tasks"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il namespace System::Threading::Tasks in C++."
 type: docs
-weight: 7000
+weight: 8200
 url: /it/cpp/system.threading.tasks/
 ---
 
@@ -14,7 +14,7 @@ url: /it/cpp/system.threading.tasks/
 
 | Classe | Descrizione |
 | --- | --- |
-| [Parallel](./parallel/) | Fornisce supporto per cicli e regioni paralleli. |
+| [Parallel](./parallel/) | Fornisce supporto per cicli e regioni parallele. |
 | [ParallelLoopResult](./parallelloopresult/) | Fornisce lo stato di completamento di un ciclo [Parallel](./parallel/). |
 | [ParallelOptions](./paralleloptions/) | Memorizza le opzioni che configurano il funzionamento dei metodi della classe [Parallel](./parallel/). |
 | [ResultTask](./resulttask/) | Una specializzazione di [Task](./task/) che restituisce un valore di risultato al completamento. |
@@ -24,15 +24,15 @@ url: /it/cpp/system.threading.tasks/
 | [ValueTask](./valuetask/) | Fornisce un risultato attendibile di un'operazione asincrona. |
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
 | [TaskStatus](./taskstatus/) |  |
 ## Functions
 
 | Funzione | Descrizione |
 | --- | --- |
-| Ritardo | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |
-| Ritardo | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |
+| Delay | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |
+| Delay | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |
 | FromCanceled | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |
 | FromException | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |
 | FromException | System.Collections.Generic.List`1[Doxygen2HugoConverter.Markup.SimpleMarkupEntry] |

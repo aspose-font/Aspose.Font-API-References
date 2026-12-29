@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::operator== طريقة"
+title: "طريقة Aspose::Font::TtfTables::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator== للصف في C++."
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.ttftables/operator==/
 
 
 ```cpp
-DECLARE_USING_GLOBAL_OPERATORS bool Aspose::Font::TtfTables::operator==(const TtfGaspTable::GaspRange &o1, const TtfGaspTable::GaspRange &o2)
+bool Aspose::Font::TtfTables::operator==(TtfGaspTable::GaspRange o1, TtfGaspTable::GaspRange o2)
 ```
 
 ## انظر أيضًا

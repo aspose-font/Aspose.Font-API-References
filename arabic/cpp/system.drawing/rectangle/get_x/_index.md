@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_X method"
+title: "طريقة System::Drawing::Rectangle::get_X"
 linktitle: "get_X"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Rectangle::get_X method. يُرجع إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Rectangle::get_X. تُرجع إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing/rectangle/get_x/

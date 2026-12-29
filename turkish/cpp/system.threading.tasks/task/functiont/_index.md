@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::FunctionT typedef"
 linktitle: "FunctionT"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::FunctionT typedef. Dahili uygulama. C++'da kullanıcı kodu için değildir."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::FunctionT typedef. Dahili uygulama. C++'ta kullanıcı kodu için değildir."
 type: docs
-weight: 2800
+weight: 2900
 url: /tr/cpp/system.threading.tasks/task/functiont/
 ---
 ## FunctionT typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system.threading.tasks/task/functiont/
 Dahili uygulama. Kullanıcı kodu için değildir.
 
 ```cpp
-using System::Threading::Tasks::Task::FunctionT =  std::function<void()>
+using System::Threading::Tasks::Task::FunctionT = std::function<void()>
 ```
 
 ## Açıklamalar

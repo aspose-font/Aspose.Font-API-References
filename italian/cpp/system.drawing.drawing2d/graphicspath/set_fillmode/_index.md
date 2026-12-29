@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::set_FillMode method"
+title: "Metodo System::Drawing::Drawing2D::GraphicsPath::set_FillMode"
 linktitle: "set_FillMode"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::set_FillMode method. Imposta la modalità di riempimento dell'oggetto corrente in C++."
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::set_FillMode(FillMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | FillMode | Il valore da impostare |
+| modalità | FillMode | Il valore da impostare |
 
 ## Vedi anche
 

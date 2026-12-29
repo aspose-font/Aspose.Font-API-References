@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration конструктор"
+title: "Конструктор System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration"
 linktitle: "AssemblyTypeRegistration"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration конструктор. Создаёт синглтон, тем самым регистрируя тип в исполняющей сборке в C++."
+description: "Конструктор System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration. Создаёт синглтон, тем самым регистрируя тип в исполняемой сборке в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.reflection/assemblytyperegistration/assemblytyperegistration/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.reflection/assemblytyperegistration/assemblytyperegistration
 ## AssemblyTypeRegistration::AssemblyTypeRegistration() constructor
 
 
-Создаёт синглтон, тем самым регистрируя тип в исполняемой сборке.
+Создаёт синглтон, тем самым регистрируя тип в выполняемой сборке.
 
 ```cpp
 System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration()

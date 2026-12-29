@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/comparer/thistype/
 Tipo corrente.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::ThisType =  Comparer<T>
+using System::Collections::Generic::Comparer< T >::ThisType = Comparer<T>
 ```
 
 ## Vedi anche

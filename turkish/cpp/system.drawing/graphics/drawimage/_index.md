@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Graphics::DrawImage yöntemi"
 linktitle: "DrawImage"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Graphics::DrawImage yöntemi. C++'da YAPILMADI."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Graphics::DrawImage yöntemi. C++'de UYGULANMAMIŞ."
 type: docs
 weight: 1800
 url: /tr/cpp/system.drawing/graphics/drawimage/
@@ -31,7 +31,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, const ArrayPtr\<Point\>\&, Rectangle, GraphicsUnit, const SharedPtr\<Imaging::ImageAttributes\>\&) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const ArrayPtr<Point> &destPoints, Rectangle srcRect, GraphicsUnit srcUnit, const SharedPtr<Imaging::ImageAttributes> &imageAttr)
@@ -40,11 +40,16 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | destPoints | const ArrayPtr\<Point\>\& | Görüntünün çizileceği çizim yüzeyinde bir paralelkenar tanımlayan üç nokta içeren bir dizi |
-| srcRect | Dikdörtgen | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcRect | Rectangle | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 | imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | Görüntü için renkleme ve gama bilgilerini belirtir |
+## Açıklamalar
+
+
+
+Şu anda yalnızca Default ve [Bitmap](../../bitmap/) renk anahtarı ayarları uygulanmaktadır.
 
 ## Ayrıca Bakınız
 
@@ -101,7 +106,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, const Rectangle\&) method
 
 
-Belirtilen konumda belirtilen görüntüyü çizer.
+Belirtilen görüntüyü belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const Rectangle &rect)
@@ -110,7 +115,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const R
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | rect | const Rectangle\& | Görüntünün çizileceği bir dikdörtgen |
 
 ## Ayrıca Bakınız
@@ -124,7 +129,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const R
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, const RectangleF\&) method
 
 
-Belirtilen konumda belirtilen görüntüyü çizer.
+Belirtilen görüntüyü belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const RectangleF &rect)
@@ -133,7 +138,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const R
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | rect | const RectangleF\& | Görüntünün çizileceği bir dikdörtgen |
 
 ## Ayrıca Bakınız
@@ -156,8 +161,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | IGNORED |
-| destPoints | const System::ArrayPtr\<Point\>\& | IGNORED |
+| görüntü | const SharedPtr\<Image\>\& | YOK SAYILDI |
+| destPoints | const System::ArrayPtr\<Point\>\& | YOK SAYILDI |
 
 ## Ayrıca Bakınız
 
@@ -171,7 +176,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, const System::ArrayPtr\<PointF\>\&, const RectangleF\&, GraphicsUnit, const Imaging::ImageAttributesPtr\&) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const System::ArrayPtr<PointF> &destPoints, const RectangleF &srcRect, GraphicsUnit srcUnit, const Imaging::ImageAttributesPtr &imgAttributes)
@@ -180,11 +185,16 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | destPoints | const System::ArrayPtr\<PointF\>\& | Görüntünün çizileceği çizim yüzeyinde bir paralelkenar tanımlayan üç nokta içeren bir dizi |
 | srcRect | const RectangleF\& | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Görüntü için renkleme ve gama bilgilerini belirtir |
+## Açıklamalar
+
+
+
+Şu anda yalnızca Default ve [Bitmap](../../bitmap/) renk anahtarı ayarları uygulanmaktadır.
 
 ## Ayrıca Bakınız
 
@@ -201,7 +211,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, const System::Details::ArrayView\<PointF\>\&, const RectangleF\&, GraphicsUnit, const Imaging::ImageAttributesPtr\&) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const System::Details::ArrayView<PointF> &destPoints, const RectangleF &srcRect, GraphicsUnit srcUnit, const Imaging::ImageAttributesPtr &imgAttributes)
@@ -210,11 +220,16 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destPoints | const System::Details::ArrayView\<PointF\>\& | Görüntünün çizileceği çizim yüzeyinde bir paralelkenar tanımlayan üç nokta içeren bir dizi görünümü |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destPoints | const System::Details::ArrayView\<PointF\>\& | Üç nokta içeren bir dizi görünümü, görüntünün çizileceği çizim yüzeyinde bir paralelkenar tanımlar |
 | srcRect | const RectangleF\& | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Görüntü için renkleme ve gama bilgilerini belirtir |
+## Açıklamalar
+
+
+
+Şu anda yalnızca Default ve [Bitmap](../../bitmap/) renk anahtarı ayarları uygulanmaktadır.
 
 ## Ayrıca Bakınız
 
@@ -230,7 +245,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, const System::Details::StackArray\<PointF, N\>\&, const RectangleF\&, GraphicsUnit, const Imaging::ImageAttributesPtr\&) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const System::Details::StackArray<PointF, N> &destPoints, const RectangleF &srcRect, GraphicsUnit srcUnit, const Imaging::ImageAttributesPtr &imgAttributes)
@@ -239,11 +254,16 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destPoints | const System::Details::StackArray\<PointF, N\>\& | Görüntünün çizileceği çizim yüzeyinde bir paralelkenar tanımlayan üç nokta içeren bir yığın dizisi |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destPoints | const System::Details::StackArray\<PointF, N\>\& | Üç nokta içeren bir yığın dizisi, görüntünün çizileceği çizim yüzeyinde bir paralelkenar tanımlar |
 | srcRect | const RectangleF\& | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Görüntü için renkleme ve gama bilgilerini belirtir |
+## Açıklamalar
+
+
+
+Şu anda yalnızca Default ve [Bitmap](../../bitmap/) renk anahtarı ayarları uygulanmaktadır.
 
 ## Ayrıca Bakınız
 
@@ -259,7 +279,7 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, float, float) method
 
 
-Belirtilen konumda belirtilen görüntüyü çizer.
+Belirtilen görüntüyü belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x, float y)
@@ -268,9 +288,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| x | float | Çizilen resmin sol üst köşesinin X koordinatı |
-| y | float | Çizilen resmin sol üst köşesinin Y koordinatı |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| x | float | Çizilen görüntünün sol üst köşesinin X koordinatı |
+| y | float | Çizilen görüntünün sol üst köşesinin Y koordinatı |
 
 ## Ayrıca Bakınız
 
@@ -291,11 +311,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | x | float | Görüntünün çizileceği dikdörtgenin sol üst köşesinin X koordinatı |
 | y | float | Görüntünün çizileceği dikdörtgenin sol üst köşesinin Y koordinatı |
-| width | float | Görüntünün çizileceği dikdörtgenin sol üst köşesinin genişliği |
-| height | float | Görüntünün çizileceği dikdörtgenin sol üst köşesinin yüksekliği |
+| width | float | Görüntünün çizileceği dikdörtgenin genişliği |
+| height | float | Görüntünün çizileceği dikdörtgenin yüksekliği |
 
 ## Ayrıca Bakınız
 
@@ -307,7 +327,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, float, float, RectangleF, GraphicsUnit) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x, float y, RectangleF srcRect, GraphicsUnit srcUnit)
@@ -316,11 +336,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | x | float | Görüntünün çizileceği dikdörtgenin sol üst köşesinin X koordinatı |
 | y | float | Görüntünün çizileceği dikdörtgenin sol üst köşesinin Y koordinatı |
 | srcRect | RectangleF | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 
 ## Ayrıca Bakınız
 
@@ -334,7 +354,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, int, int) method
 
 
-Belirtilen konumda belirtilen görüntüyü çizer.
+Belirtilen görüntüyü belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, int y)
@@ -343,9 +363,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| x | int | Çizilen resmin sol üst köşesinin X koordinatı |
-| y | int | Çizilen resmin sol üst köşesinin Y koordinatı |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| x | int | Çizilen görüntünün sol üst köşesinin X koordinatı |
+| y | int | Çizilen görüntünün sol üst köşesinin Y koordinatı |
 
 ## Ayrıca Bakınız
 
@@ -366,11 +386,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | x | int | Görüntünün çizileceği dikdörtgenin sol üst köşesinin X koordinatı |
 | y | int | Görüntünün çizileceği dikdörtgenin sol üst köşesinin Y koordinatı |
-| width | int | Görüntünün çizileceği dikdörtgenin sol üst köşesinin genişliği |
-| height | int | Görüntünün çizileceği dikdörtgenin sol üst köşesinin yüksekliği |
+| width | int | Görüntünün çizileceği dikdörtgenin genişliği |
+| height | int | Görüntünün çizileceği dikdörtgenin yüksekliği |
 
 ## Ayrıca Bakınız
 
@@ -382,7 +402,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, int, int, Rectangle, GraphicsUnit) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, int y, Rectangle srcRect, GraphicsUnit srcUnit)
@@ -391,11 +411,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | x | int | Görüntünün çizileceği dikdörtgenin sol üst köşesinin X koordinatı |
 | y | int | Görüntünün çizileceği dikdörtgenin sol üst köşesinin Y koordinatı |
-| srcRect | Dikdörtgen | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcRect | Rectangle | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 
 ## Ayrıca Bakınız
 
@@ -409,7 +429,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, Point) method
 
 
-Belirtilen konumda belirtilen görüntüyü çizer.
+Belirtilen görüntüyü belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Point pt)
@@ -418,7 +438,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Point p
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | pt | Point | Çizilen görüntünün sol üst köşesinin konumu |
 
 ## Ayrıca Bakınız
@@ -432,7 +452,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Point p
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, PointF) method
 
 
-Belirtilen konumda belirtilen görüntüyü çizer.
+Belirtilen görüntüyü belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, PointF pt)
@@ -441,7 +461,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, PointF 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | pt | PointF | Çizilen görüntünün sol üst köşesinin konumu |
 
 ## Ayrıca Bakınız
@@ -464,13 +484,13 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destRect | Dikdörtgen | Görüntünün çizileceği bir dikdörtgen |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destRect | Rectangle | Görüntünün çizileceği bir dikdörtgen |
 | srcX | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin X koordinatı |
 | srcY | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin Y koordinatı |
-| srcWidth | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin genişliği |
-| srcHeight | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
-| srcUnit | GraphicsUnit | Parametreler **srcX**, **srcY**, **srcWidth** ve **srcHeight** için belirtilen ölçü birimleri |
+| srcWidth | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin genişliği |
+| srcHeight | float | Resmin çizilecek bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
+| srcUnit | GraphicsUnit | Parametrelerin **srcX**, **srcY**, **srcWidth** ve **srcHeight** belirtildiği ölçü birimleri |
 
 ## Ayrıca Bakınız
 
@@ -493,14 +513,19 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destRect | Dikdörtgen | Görüntünün çizileceği bir dikdörtgen |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destRect | Rectangle | Görüntünün çizileceği bir dikdörtgen |
 | srcX | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin X koordinatı |
 | srcY | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin Y koordinatı |
-| srcWidth | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin genişliği |
-| srcHeight | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
-| srcUnit | GraphicsUnit | Parametreler **srcX**, **srcY**, **srcWidth** ve **srcHeight** için belirtilen ölçü birimleri |
+| srcWidth | float | Çizilecek görüntünün bölümünü belirten dikdörtgenin genişliği |
+| srcHeight | float | Resmin çizilecek bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
+| srcUnit | GraphicsUnit | Parametrelerin **srcX**, **srcY**, **srcWidth** ve **srcHeight** belirtildiği ölçü birimleri |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Görüntü için renkleme ve gama bilgilerini belirtir |
+## Açıklamalar
+
+
+
+Şu anda yalnızca Default ve [Bitmap](../../bitmap/) renk anahtarı ayarları uygulanmaktadır.
 
 ## Ayrıca Bakınız
 
@@ -566,13 +591,13 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destRect | Dikdörtgen | Görüntünün çizileceği bir dikdörtgen |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destRect | Rectangle | Görüntünün çizileceği bir dikdörtgen |
 | srcX | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin X koordinatı |
 | srcY | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin Y koordinatı |
-| srcWidth | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin genişliği |
-| srcHeight | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
-| srcUnit | GraphicsUnit | Parametreler **srcX**, **srcY**, **srcWidth** ve **srcHeight** için belirtilen ölçü birimleri |
+| srcWidth | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin genişliği |
+| srcHeight | int | Resmin çizilecek bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
+| srcUnit | GraphicsUnit | Parametrelerin **srcX**, **srcY**, **srcWidth** ve **srcHeight** belirtildiği ölçü birimleri |
 
 ## Ayrıca Bakınız
 
@@ -595,14 +620,19 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destRect | Dikdörtgen | Görüntünün çizileceği bir dikdörtgen |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destRect | Rectangle | Görüntünün çizileceği bir dikdörtgen |
 | srcX | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin X koordinatı |
 | srcY | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin Y koordinatı |
-| srcWidth | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin genişliği |
-| srcHeight | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
-| srcUnit | GraphicsUnit | Parametreler **srcX**, **srcY**, **srcWidth** ve **srcHeight** için belirtilen ölçü birimleri |
+| srcWidth | int | Çizilecek görüntünün bölümünü belirten dikdörtgenin genişliği |
+| srcHeight | int | Resmin çizilecek bölümünü belirten dikdörtgenin sol üst köşesinin yüksekliği |
+| srcUnit | GraphicsUnit | Parametrelerin **srcX**, **srcY**, **srcWidth** ve **srcHeight** belirtildiği ölçü birimleri |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Görüntü için renkleme ve gama bilgilerini belirtir |
+## Açıklamalar
+
+
+
+Şu anda yalnızca Default ve [Bitmap](../../bitmap/) renk anahtarı ayarları uygulanmaktadır.
 
 ## Ayrıca Bakınız
 
@@ -659,7 +689,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, Rectangle, Rectangle, GraphicsUnit) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectangle destRect, Rectangle srcRect, GraphicsUnit srcUnit)
@@ -668,10 +698,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
-| destRect | Dikdörtgen | Görüntünün çizileceği bir dikdörtgen |
-| srcRect | Dikdörtgen | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
+| destRect | Rectangle | Görüntünün çizileceği bir dikdörtgen |
+| srcRect | Rectangle | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 
 ## Ayrıca Bakınız
 
@@ -685,7 +715,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, RectangleF, RectangleF, GraphicsUnit) method
 
 
-Belirtilen konumda belirtilen görüntünün belirtilen bölgesini çizer.
+Belirtilen görüntünün belirtilen bölgesini belirtilen konuma çizer.
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, RectangleF destRect, RectangleF srcRect, GraphicsUnit srcUnit)
@@ -694,10 +724,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| görüntü | const SharedPtr\<Image\>\& | Çizilecek resim |
+| görüntü | const SharedPtr\<Image\>\& | Çizilecek görüntü |
 | destRect | RectangleF | Görüntünün çizileceği bir dikdörtgen |
 | srcRect | RectangleF | Belirtilen görüntünün çizileceği bölgeyi tanımlayan bir dikdörtgen |
-| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçü birimleri |
+| srcUnit | GraphicsUnit | **srcRect** parametresi tarafından kullanılan ölçüm birimleri |
 
 ## Ayrıca Bakınız
 

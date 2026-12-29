@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::operator!= method"
+title: "Aspose::Font::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::operator!= method. Реализация оператора неравенства в C++."
+description: "Aspose::Font::operator!= метод. Реализация оператора неравенства в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/aspose.font/operator!=/

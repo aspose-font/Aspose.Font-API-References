@@ -2,7 +2,7 @@
 title: "System::Char::GetNumericValue metodo"
 linktitle: "GetNumericValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::GetNumericValue. Converte il carattere UTF-16 specificato in un valore numerico a virgola mobile a doppia precisione in C++."
+description: "System::Char::GetNumericValue metodo. Converte il carattere UTF-16 specificato in un valore numerico a virgola mobile a doppia precisione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/char/getnumericvalue/

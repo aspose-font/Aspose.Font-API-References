@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfglyftable/getglyph/
 ## TtfGlyfTable::GetGlyph method
 
 
-Renvoie un glyphe par glyph index.
+Renvoie un glyphe par son indice de glyphe.
 
 ```cpp
 virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph(uint32_t glyphIndex)
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::TtfTables::TtfGlyfTable::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| glyphIndex | uint32_t | Index du glyphe. |
+| glyphIndex | uint32_t | Indice du glyphe. |
 
 ### ReturnValue
 

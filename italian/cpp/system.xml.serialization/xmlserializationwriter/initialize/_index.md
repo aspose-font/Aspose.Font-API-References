@@ -19,8 +19,8 @@ void System::Xml::Serialization::XmlSerializationWriter::Initialize(System::Shar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| scrittore | System::SharedPtr\<XmlWriter\> | Writer da utilizzare. |
-| nss | System::SharedPtr\<XmlSerializerNamespaces\> | Memorizzazione dello spazio dei nomi. |
+| writer | System::SharedPtr\<XmlWriter\> | Writer da utilizzare. |
+| nss | System::SharedPtr\<XmlSerializerNamespaces\> | Memorizzazione dei namespace. |
 
 ## Vedi anche
 

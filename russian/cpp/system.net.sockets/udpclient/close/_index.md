@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::UdpClient::Close метод"
 linktitle: "Close"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::UdpClient::Close метод. Закрывает UDP‑соединение в C++."
+description: "System::Net::Sockets::UdpClient::Close method. Закрывает UDP‑соединение в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.sockets/udpclient/close/

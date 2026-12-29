@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Web::Services::Soap12::Code"
+title: "System::Web::Services::Soap12::Code فئة"
 linktitle: "Code"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Web::Services::Soap12::Code. تحتوي على أسماء أكواد نسخة SOAP 1.2 في C++."
+description: "System::Web::Services::Soap12::Code فئة. يحتوي على أسماء الرموز لإصدار SOAP 1.2 في C++"
 type: docs
 weight: 700
 url: /ar/cpp/system.web.services/soap12/code/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/code/
 ## Code class
 
 
-تحتوي على أسماء أكواد نسخة SOAP 1.2.
+يحتوي على أسماء الرموز لإصدار SOAP 1.2
 
 ```cpp
 class Code
@@ -20,20 +20,20 @@ class Code
 
 | طريقة | الوصف |
 | --- | --- |
-| [Code](./code/)() | المنشئ الافتراضي محذوف. |
+| [Code](./code/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| static [DataEncodingUnknown](./dataencodingunknown/) | التمثيل النصي للرمز 'DataEncodingUnknown' في نسخة SOAP 1.2. |
-| static [EncodingMissingIDFaultSubcode](./encodingmissingidfaultsubcode/) | التمثيل النصي للرمز 'MissingID' في نسخة SOAP 1.2. |
-| static [EncodingUntypedValueFaultSubcode](./encodinguntypedvaluefaultsubcode/) | التمثيل النصي للرمز 'UntypedValue' في نسخة SOAP 1.2. |
-| static [MustUnderstand](./mustunderstand/) | التمثيل النصي للرمز 'MustUnderstand' في SOAP الإصدار 1.2. |
-| static [Receiver](./receiver/) | التمثيل النصي للرمز 'Receiver' في SOAP الإصدار 1.2. |
-| static [RpcBadArgumentsSubcode](./rpcbadargumentssubcode/) | التمثيل النصي للرمز 'BadArguments' في SOAP الإصدار 1.2. |
-| static [RpcProcedureNotPresentSubcode](./rpcprocedurenotpresentsubcode/) | التمثيل النصي للرمز 'ProcedureNotPresent' في SOAP الإصدار 1.2. |
-| static [Sender](./sender/) | التمثيل النصي للرمز 'Sender' في SOAP الإصدار 1.2. |
-| static [VersionMismatch](./versionmismatch/) | التمثيل النصي للرمز 'VersionMismatch' في SOAP الإصدار 1.2. |
+| static [DataEncodingUnknown](./dataencodingunknown/) | التمثيل النصي لرمز SOAP الإصدار 1.2 'DataEncodingUnknown' |
+| static [EncodingMissingIDFaultSubcode](./encodingmissingidfaultsubcode/) | التمثيل النصي لرمز SOAP الإصدار 1.2 'MissingID' |
+| static [EncodingUntypedValueFaultSubcode](./encodinguntypedvaluefaultsubcode/) | التمثيل النصي لرمز SOAP الإصدار 1.2 'UntypedValue' |
+| static [MustUnderstand](./mustunderstand/) | التمثيل النصي لرمز SOAP الإصدار 1.2 'MustUnderstand' |
+| static [Receiver](./receiver/) | التمثيل النصي لرمز SOAP الإصدار 1.2 'Receiver' |
+| static [RpcBadArgumentsSubcode](./rpcbadargumentssubcode/) | التمثيل النصي لـ 'BadArguments' رمز SOAP الإصدار 1.2. |
+| static [RpcProcedureNotPresentSubcode](./rpcprocedurenotpresentsubcode/) | التمثيل النصي لـ 'ProcedureNotPresent' رمز SOAP الإصدار 1.2. |
+| static [Sender](./sender/) | التمثيل النصي لـ 'Sender' رمز SOAP الإصدار 1.2. |
+| static [VersionMismatch](./versionmismatch/) | التمثيل النصي لـ 'VersionMismatch' رمز SOAP الإصدار 1.2. |
 ## انظر أيضًا
 
 * Class [Soap12](../)

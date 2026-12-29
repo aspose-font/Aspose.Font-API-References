@@ -2,7 +2,7 @@
 title: "طريقة System::Console::get_Error"
 linktitle: "get_Error"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Console::get_Error. تُعيد مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الخطأ القياسي في C++."
+description: "طريقة System::Console::get_Error. تُرجع مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الخطأ القياسي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/console/get_error/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/console/get_error/
 ## Console::get_Error method
 
 
-يرجع مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الأخطاء القياسي.
+يعيد مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الخطأ القياسي.
 
 ```cpp
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Error()

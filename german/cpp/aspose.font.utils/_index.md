@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::Utils namespace"
+title: "Namespace Aspose::Font::Utils"
 linktitle: "Aspose::Font::Utils"
 second_title: "Aspose.Font für C++"
-description: "Wie man den Aspose::Font::Utils Namespace in C++ verwendet."
+description: "Wie man den Namespace Aspose::Font::Utils in C++ verwendet."
 type: docs
-weight: 2300
+weight: 2500
 url: /de/cpp/aspose.font.utils/
 ---
 
@@ -14,4 +14,4 @@ url: /de/cpp/aspose.font.utils/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [CompressionUtils](./compressionutils/) | Bietet Hilfsmethoden für Kompression und Dekompression. |
+| [CompressionUtils](./compressionutils/) | Stellt Dienstprogrammmethoden für Kompression und Dekompression bereit. |

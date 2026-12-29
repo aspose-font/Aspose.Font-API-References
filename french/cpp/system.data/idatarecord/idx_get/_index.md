@@ -19,11 +19,11 @@ virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | const int32_t | Index pour obtenir la valeur du champ. |
+| index | const int32_t | [Index](../../../system/index/) pour obtenir la valeur du champ à. |
 
 ### ReturnValue
 
-Valeur de champ encapsulée.
+Valeur du champ encapsulée.
 
 ## Voir aussi
 

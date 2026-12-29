@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PercentPositivePattern méthode"
 linktitle: "get_PercentPositivePattern"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentPositivePattern méthode. Obtient le modèle de pourcentage positif en C++."
+description: "System::Globalization::NumberFormatInfo::get_PercentPositivePattern méthode. Obtient le modèle positif du pourcentage en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.globalization/numberformatinfo/get_percentpositivepattern/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_PercentPositivePattern() const
 
 ### ReturnValue
 
-Indice du modèle dans le tableau {"n %", "n%", "%n", "% n"}, où "n" est le nombre et "%" est le signe de pourcentage.
+[Index](../../../system/index/) of the pattern in array {"n %", "n%", "%n", "% n"}, where "n" is number and "%" is percent sign.
 
 ## Voir aussi
 

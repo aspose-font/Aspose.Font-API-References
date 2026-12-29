@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::TryParse metodu"
+title: "System::Net::Http::Headers::MediaTypeHeaderValue::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::TryParse metodu. Verilen bir dizeyi C++'da MediaTypeHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::TryParse yöntemi. Geçirilen bir dizeyi C++'ta MediaTypeHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
 type: docs
 weight: 1200
 url: /tr/cpp/system.net.http.headers/mediatypeheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/mediatypeheadervalue/tryparse/
 ## MediaTypeHeaderValue::TryParse method
 
 
-Geçilen bir dizeyi [MediaTypeHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
+Geçirilen bir dizeyi [MediaTypeHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
 
 ```cpp
 static bool System::Net::Http::Headers::MediaTypeHeaderValue::TryParse(String input, System::SharedPtr<MediaTypeHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::MediaTypeHeaderValue::TryParse(String in
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeHeaderValue](../)
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

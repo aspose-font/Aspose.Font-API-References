@@ -73,7 +73,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&, XmlSpace) constructor
 
 
-Initialise une nouvelle instance de la classe [XPathDocument](../) à partir des données XML contenues dans l'objet [XmlReader](../../../system.xml/xmlreader/) spécifié avec la gestion des espaces blancs spécifiée.
+Initialise une nouvelle instance de la classe [XPathDocument](../) à partir des données XML contenues dans l'objet [XmlReader](../../../system.xml/xmlreader/) spécifié avec la gestion des espaces blancs indiquée.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader, XmlSpace space)
@@ -116,7 +116,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
 ## XPathDocument::XPathDocument(const String\&, XmlSpace) constructor
 
 
-Initialise une nouvelle instance de la classe [XPathDocument](../) à partir des données XML dans le fichier spécifié avec la gestion des espaces blancs spécifiée.
+Initialise une nouvelle instance de la classe [XPathDocument](../) à partir des données XML dans le fichier spécifié avec la gestion des espaces blancs indiquée.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const String &uri, XmlSpace space)

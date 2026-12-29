@@ -1,6 +1,6 @@
 ---
-title: "Méthode set_DigestValue de System::Security::Cryptography::Xml::Reference"
-linktitle: "définir_DigestValue"
+title: "System::Security::Cryptography::Xml::Reference::set_DigestValue méthode"
+linktitle: "set_DigestValue"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_DigestValue de la classe System::Security::Cryptography::Xml::Reference en C++."
 type: docs

@@ -26,7 +26,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos()
 ## DirectoryInfo::GetFileSystemInfos(const String\&) method
 
 
-يبحث عن الملفات والأدلة التي تلبي معايير البحث المحددة في الدليل الذي يمثله الكائن الحالي.
+يبحث عن الملفات والأدلة التي تلبي معايير البحث المحددة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const String &searchPattern)
@@ -35,7 +35,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| searchPattern | const String\& | نمط الاسم للملفات والأدلة المراد البحث عنها |
+| searchPattern | const String\& | نمط اسم الملفات والأدلة للبحث عنها |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 ## DirectoryInfo::GetFileSystemInfos(const String\&, SearchOption) method
 
 
-يبحث عن الملفات والأدلة التي تلبي معايير البحث المحددة إما في الدليل الذي يمثله الكائن الحالي أو في شجرة الأدلة الكاملة المتجذرة في الدليل الذي يمثله الكائن الحالي.
+يبحث عن الملفات والأدلة التي تلبي معايير البحث المحددة إما في الدليل الممثل بواسطة الكائن الحالي أو في شجرة الأدلة الكاملة المتجذرة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const String &searchPattern, SearchOption searchOption)
@@ -61,8 +61,8 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| searchPattern | const String\& | نمط الاسم للملفات والأدلة المراد البحث عنها |
-| searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في المجلد الممثل بالكائن الحالي فقط أو في شجرة المجلدات الكاملة المتجذرة في المجلد الممثل بالكائن الحالي |
+| searchPattern | const String\& | نمط اسم الملفات والأدلة للبحث عنها |
+| searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في الدليل الذي يمثله الكائن الحالي فقط أم في شجرة الأدلة بالكامل المتجذرة في الدليل الذي يمثله الكائن الحالي |
 
 ### ReturnValue
 

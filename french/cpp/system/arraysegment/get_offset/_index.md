@@ -1,6 +1,6 @@
 ---
-title: "méthode System::ArraySegment::get_Offset"
-linktitle: "obtenir_Décalage"
+title: "Méthode System::ArraySegment::get_Offset"
+linktitle: "get_Offset"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_Offset de la classe System::ArraySegment en C++."
 type: docs
@@ -13,7 +13,7 @@ url: /fr/cpp/system/arraysegment/get_offset/
 
 
 ```cpp
-int32_t System::ArraySegment<T>::get_Offset()
+int32_t System::ArraySegment<T>::get_Offset() const
 ```
 
 ## Voir aussi

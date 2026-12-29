@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::GetBounds metodo"
 linktitle: "GetBounds"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::GetBounds metodo. Restituisce un oggetto RectangleF che rappresenta un rettangolo che delimita il percorso rappresentato dall'oggetto corrente quando viene trasformato con la matrice specificata in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::GetBounds method. Restituisce un oggetto RectangleF che rappresenta un rettangolo che delimita il percorso rappresentato dall'oggetto corrente quando viene trasformato con la matrice specificata in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.drawing.drawing2d/graphicspath/getbounds/
@@ -20,7 +20,7 @@ RectangleF System::Drawing::Drawing2D::GraphicsPath::GetBounds(const MatrixPtr &
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | matrice | const MatrixPtr\& | La matrice di trasformazione |
-| pen | const SharedPtr\<Pen\>\& | Una [Pen](../../../system.drawing/pen/) per calcolare il rettangolo di delimitazione. |
+| pen | const SharedPtr\<Pen\>\& | Un [Pen](../../../system.drawing/pen/) per calcolare il rettangolo di delimitazione. |
 
 ## Vedi anche
 

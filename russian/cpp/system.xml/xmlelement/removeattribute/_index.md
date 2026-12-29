@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAttribute метод"
+title: "System::Xml::XmlElement::RemoveAttribute method"
 linktitle: "RemoveAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::RemoveAttribute метод. Удаляет атрибут с указанным локальным именем и URI пространства имён. (Если удалённый атрибут имеет значение по умолчанию, оно сразу заменяется) в C++."
+description: "System::Xml::XmlElement::RemoveAttribute method. Удаляет атрибут с указанным локальным именем и URI пространства имён. (Если удалённый атрибут имеет значение по умолчанию, оно сразу заменяется) в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml/xmlelement/removeattribute/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String n
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя удаляемого атрибута. |
-| namespaceURI | String | URI пространства имён удаляемого атрибута. |
+| localName | Строка | Локальное имя удаляемого атрибута. |
+| namespaceURI | Строка | URI пространства имён удаляемого атрибута. |
 
 ## См. также
 
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя удаляемого атрибута. Это квалифицированное имя. Оно сравнивается со значением **get_Name** соответствующего узла. |
+| name | Строка | Имя удаляемого атрибута. Это квалифицированное имя. Оно сравнивается со значением **get_Name** соответствующего узла. |
 
 ## См. также
 

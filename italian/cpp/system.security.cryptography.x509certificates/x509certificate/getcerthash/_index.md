@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate/getce
 ## X509Certificate::GetCertHash() const method
 
 
-Ottiene l'hash dell'oggetto corrente come array di byte.
+Ottiene l'hash per l'oggetto corrente come array di byte.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash() const
@@ -30,7 +30,7 @@ Il valore hash.
 ## X509Certificate::GetCertHash(const HashAlgorithmName\&) const method
 
 
-Ottiene l'hash dell'oggetto corrente come array di byte.
+Ottiene l'hash per l'oggetto corrente come array di byte.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash(const HashAlgorithmName &hash_algorithm) const

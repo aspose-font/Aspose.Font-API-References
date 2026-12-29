@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::get_Has
 
 ### ReturnValue
 
-Vrai si la clé privée existe, faux sinon.
+Vrai si la clé privée existe, sinon faux.
 
 ## Voir aussi
 

@@ -19,7 +19,7 @@ bool System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertifi
 
 ### ReturnValue
 
-Vrai si le certificat du serveur de confiance est fourni, sinon faux.
+Vrai si le certificat de serveur de confiance est fourni, faux sinon.
 
 ## Voir aussi
 

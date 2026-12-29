@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeFile поле"
+title: "Поле System::Uri::UriSchemeFile"
 linktitle: "UriSchemeFile"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::UriSchemeFile поле. Указывает, что Uri является указателем на файл в C++."
+description: "Поле System::Uri::UriSchemeFile. Указывает, что Uri является указателем на файл в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system/uri/urischemefile/

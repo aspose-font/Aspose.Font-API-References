@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::EditionType Enum"
+title: "Aspose::Font::EditionType‑Enum"
 linktitle: "EditionType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::EditionType Enum. Gibt den Editionstyp der Lizenz in C++ an."
+description: "Aspose::Font::EditionType‑Enum. Gibt den Editionstyp der Lizenz in C++ an."
 type: docs
 weight: 3100
 url: /de/cpp/aspose.font/editiontype/

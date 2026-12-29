@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::set_Tag"
+title: "System::Security::SecurityElement::set_Tag metodo"
 linktitle: "set_Tag"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::set_Tag. Imposta il nome del tag in C++."
+description: "System::Security::SecurityElement::set_Tag metodo. Imposta il nome del tag in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.security/securityelement/set_tag/
@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Tag(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Nome del tag. |
+| valore | const String\\& | Nome del tag. |
 
 ## Vedi anche
 

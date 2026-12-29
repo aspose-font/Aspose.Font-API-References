@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::JapaneseLunisolarCalendarPtr typedef"
+title: "typedef System::Globalization::JapaneseLunisolarCalendarPtr"
 linktitle: "JapaneseLunisolarCalendarPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::JapaneseLunisolarCalendarPtr typedef. Type de pointeur JapaneseLunisolarCalendar en C++."

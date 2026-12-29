@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/fontsaver/
 public IFontSaver FontSaver { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontSaver](../../ifontsaver/)
 * class [Font](../)

@@ -1,83 +1,83 @@
 ---
-title: GetGlyphById
-second_title: Référence de l'API Aspose.Font pour .NET
-description: Renvoie le glyphe par identifiant de glyphe. Lidentifiant de glyphe est un numéro unique pour un glyphe qui dépend du type de police. Lidentifiant de glyphe de police TTF peut être une instance de GlyphStringIdaspose.font.glyphs/glyphstringid classe ou GlyphUInt32Idaspose.font.glyphs/glyphuint32id  class. Ladressage de glyphe de nom chaîne est pris en charge pour les polices TTF via le mappage de table Post. Dans le cas où la police CFF est à lintérieur les structures CFF sont utilisées pour adresser les glyphes par leur nom.
+title: "TtfFont.GetGlyphById"
+second_title: "Référence de l'API Aspose.Font pour .NET"
+description: "Méthode TtfFont. Renvoie le glyphe par son identifiant de glyphe. L'identifiant de glyphe est un nombre unique pour un glyphe qui dépend du type de police. L'identifiant de glyphe d'une police TTF peut être une instance de la classe GlyphStringId ou de la classe GlyphUInt32Id. L'adressage des glyphes par nom de chaîne est pris en charge pour les polices TTF via le mappage de la table Post. Dans le cas d'une police CFF, les structures CFF sont utilisées pour adresser les glyphes par nom."
 type: docs
 weight: 180
 url: /fr/net/aspose.font.ttf/ttffont/getglyphbyid/
 ---
 ## GetGlyphById(GlyphId) {#getglyphbyid}
 
-Renvoie le glyphe par identifiant de glyphe. L'identifiant de glyphe est un numéro unique pour un glyphe, qui dépend du type de police. L'identifiant de glyphe de police TTF peut être une instance de ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) classe ou ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) ) class. L'adressage de glyphe de nom (chaîne) est pris en charge pour les polices TTF via le mappage de table Post. Dans le cas où la police CFF est à l'intérieur, les structures CFF sont utilisées pour adresser les glyphes par leur nom.
+Renvoie le glyphe par son identifiant de glyphe. L'identifiant de glyphe est un nombre unique pour un glyphe, qui dépend du type de police. L'identifiant de glyphe d'une police TTF peut être une instance de la classe ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) ou de la classe ([`GlyphUInt32Id`](../../../aspose.font/glyphs/glyphuint32id/)). L'adressage des glyphes par nom de chaîne (string) est pris en charge pour les polices TTF via le mappage de la table Post. Dans le cas d'une police CFF, les structures CFF sont utilisées pour adresser les glyphes par nom.
 
 ```csharp
 public override Glyph GetGlyphById(GlyphId id)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| id | GlyphId | ID de glyphe. |
+| id | GlyphId | Identifiant du glyphe. |
 
-### Return_Value
+### Valeur de retour
 
 Glyphe.
 
-### Voir également
+### Voir aussi
 
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [TtfFont](../../ttffont)
-* espace de noms [Aspose.Font.Ttf](../../ttffont)
-* Assemblée [Aspose.Font](../../../)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphById(string) {#getglyphbyid_1}
 
-Renvoie le glyphe par nom de glyphe. L'adressage de glyphe par nom (chaîne) est pris en charge pour les polices TTF via le mappage de table Post. Dans le cas où la police CFF est à l'intérieur, les structures CFF sont utilisées pour adresser les glyphes par leur nom.
+Renvoie le glyphe par son nom. L'adressage des glyphes par nom (chaîne) est pris en charge pour les fonts TTF via le mappage de la table Post. Dans le cas d'une Font CFF, les structures CFF sont utilisées pour adresser les glyphes par nom.
 
 ```csharp
 public Glyph GetGlyphById(string glyphName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| glyphName | String | Identificateur de chaîne de glyphe. |
+| glyphName | Chaîne | Identifiant de chaîne de glyphe. |
 
-### Return_Value
+### Valeur de retour
 
 Glyphe.
 
-### Voir également
+### Voir aussi
 
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [TtfFont](../../ttffont)
-* espace de noms [Aspose.Font.Ttf](../../ttffont)
-* Assemblée [Aspose.Font](../../../)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphById(uint) {#getglyphbyid_2}
 
-Renvoie glyphe par identifiant de glyphe.
+Renvoie le glyphe par son identifiant.
 
 ```csharp
 public Glyph GetGlyphById(uint id)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| id | UInt32 | Index des glyphes. |
+| id | UInt32 | Index du glyphe. |
 
-### Return_Value
+### Valeur de retour
 
 Glyphe.
 
-### Voir également
+### Voir aussi
 
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [TtfFont](../../ttffont)
-* espace de noms [Aspose.Font.Ttf](../../ttffont)
-* Assemblée [Aspose.Font](../../../)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

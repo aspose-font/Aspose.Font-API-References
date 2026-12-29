@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm metodo"
+title: "Metodo System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm"
 linktitle: "get_OaepHashAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm metodo. Ottiene l'algoritmo di hash utilizzato con OAEP in C++."
+description: "Metodo System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm. Ottiene l'algoritmo di hash utilizzato con OAEP in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.security.cryptography/rsaencryptionpadding/get_oaephashalgorithm/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsaencryptionpadding/get_oaephashalgor
 ## RSAEncryptionPadding::get_OaepHashAlgorithm method
 
 
-Restituisce l'algoritmo hash utilizzato con OAEP.
+Restituisce l'algoritmo di hash usato con OAEP.
 
 ```cpp
 const HashAlgorithmName & System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm() const

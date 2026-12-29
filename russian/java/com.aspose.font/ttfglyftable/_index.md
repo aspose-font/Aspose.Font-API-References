@@ -1,9 +1,9 @@
 ---
 title: "TtfGlyfTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу glyf файла шрифта TTF."
 type: docs
-weight: 98
+weight: 107
 url: /ru/java/com.aspose.font/ttfglyftable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfGlyfTable extends TtfTableBase
 ```
 
-Представляет "glyf" таблицу файла шрифта TTF.
+Представляет таблицу "glyf" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -23,7 +23,7 @@ public class TtfGlyfTable extends TtfTableBase
 | [getGlyph(long glyphIndex)](#getGlyph-long-) | Возвращает глиф по индексу глифа. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -95,7 +95,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -105,14 +105,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/rectangle/empty/
 ## Empty field
 
 
-Un rectangle vide, c’est‑à‑dire un rectangle dont les valeurs de position et de taille sont nulles.
+Un rectangle vide, c’est-à-dire un rectangle dont les valeurs de position et de taille sont nulles.
 
 ```cpp
 static const Rectangle System::Drawing::Rectangle::Empty

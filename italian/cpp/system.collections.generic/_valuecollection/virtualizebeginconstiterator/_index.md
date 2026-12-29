@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::virtualizeBeginConstIterator metodo"
+title: "Metodo virtualizeBeginConstIterator di System::Collections::Generic::_ValueCollection"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_ValueCollection::virtualizeBeginConstIterator metodo. Ottiene l'implementazione dell'iteratore const di inizio per il contenitore corrente in C++."
+description: "Metodo virtualizeBeginConstIterator di System::Collections::Generic::_ValueCollection. Ottiene l'implementazione dell'iteratore const begin per il contenitore corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.generic/_valuecollection/virtualizebeginconstiterator/

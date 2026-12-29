@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/get_isinvertible/
 ## Matrix::get_IsInvertible method
 
 
-Détermine si la matrice représentée par l’objet actuel est inversible.
+Détermine si la matrice représentée par l'objet actuel est inversible.
 
 ```cpp
 bool System::Drawing::Drawing2D::Matrix::get_IsInvertible() const

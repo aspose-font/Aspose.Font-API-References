@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::get_MemberType طريقة"
+title: "System::Reflection::MemberInfo::get_MemberType method"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MemberInfo::get_MemberType طريقة. يحصل على قيمة System::Reflection::MemberTypes تشير إلى نوع العضو - طريقة، منشئ، حدث، وما إلى ذلك في C++."
+description: "System::Reflection::MemberInfo::get_MemberType method. يحصل على قيمة System::Reflection::MemberTypes التي تشير إلى نوع العضو - طريقة، منشئ، حدث، وما إلى ذلك في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.reflection/memberinfo/get_membertype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/memberinfo/get_membertype/
 ## MemberInfo::get_MemberType method
 
 
-يحصل على قيمة [System::Reflection::MemberTypes](../../membertypes/) تشير إلى نوع العضو - طريقة، منشئ، حدث، وما إلى ذلك.
+يحصل على قيمة [System::Reflection::MemberTypes](../../membertypes/) التي تشير إلى نوع العضو - طريقة، منشئ، حدث، وما إلى ذلك.
 
 ```cpp
 virtual MemberTypes System::Reflection::MemberInfo::get_MemberType() const =0

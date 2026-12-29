@@ -20,7 +20,7 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphId> &obj1, co
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | obj1 | const System::SharedPtr\<GlyphId\>\& | Premier identifiant de glyphe à comparer. |
-| obj2 | const System::SharedPtr\<System::Object\>\& | Second identifiant de glyphe à comparer. |
+| obj2 | const System::SharedPtr\<System::Object\>\& | Deuxième identifiant de glyphe à comparer. |
 
 ### ReturnValue
 

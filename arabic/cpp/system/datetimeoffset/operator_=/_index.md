@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTimeOffset::operator<="
+title: "System::DateTimeOffset::operator<= طريقة"
 linktitle: "operator<="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::operator<=. تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي أسبق أو مساوية للقيمة التي يمثلها الكائن DateTimeOffset المحدد في C++."
+description: "System::DateTimeOffset::operator<= طريقة. يحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي أسبق أو مساوية للقيمة التي يمثلها الكائن DateTimeOffset المحدد في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system/datetimeoffset/operator_=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/operator_=/
 ## DateTimeOffset::operator<=(const DateTimeOffset\&) const method
 
 
-تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي أسبق أو مساوية للقيمة التي يمثلها الكائن [DateTimeOffset](../) المحدد.
+يحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي أسبق أو مساوية للقيمة التي يمثلها الكائن [DateTimeOffset](../) المحدد.
 
 ```cpp
 bool System::DateTimeOffset::operator<=(const DateTimeOffset &other) const
@@ -19,7 +19,7 @@ bool System::DateTimeOffset::operator<=(const DateTimeOffset &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | الكائن [DateTimeOffset](../) للمقارنة مع الكائن الحالي |
+| other | const DateTimeOffset\& | كائن [DateTimeOffset](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::DateTimeOffset::operator<=(const DateTimeOffset &other) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,10 +45,10 @@ bool System::DateTimeOffset::operator<=(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-العنوان: System::DateTimeOffset::operator>= method
-عنوان_الرابط: operator>=
-العنوان_الثاني: Aspose.Font for C++
-الوصف: 'طريقة System::DateTimeOffset::operator>=. تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي لاحقة أو مساوية للقيمة التي يمثلها الكائن DateTimeOffset المحدد في C++.'
+العنوان: System::DateTimeOffset::operator>= طريقة
+عنوان الرابط: operator>=
+العنوان الثانوي: Aspose.Font for C++
+description: 'System::DateTimeOffset::operator>= طريقة. يحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي لاحقة أو مساوية للقيمة التي يمثلها الكائن DateTimeOffset المحدد في C++.'
 النوع: docs
 الوزن: 4000
 الرابط: /cpp/system/datetimeoffset/operator_=/
@@ -57,7 +56,7 @@ bool System::DateTimeOffset::operator<=(std::nullptr_t) const
 ## DateTimeOffset::operator>=(const DateTimeOffset\&) const method
 
 
-تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي لاحقة أو مساوية للقيمة التي يمثلها الكائن [DateTimeOffset](../) المحدد.
+يحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي لاحقة أو مساوية للقيمة التي يمثلها الكائن [DateTimeOffset](../) المحدد.
 
 ```cpp
 bool System::DateTimeOffset::operator>=(const DateTimeOffset &other) const
@@ -66,7 +65,7 @@ bool System::DateTimeOffset::operator>=(const DateTimeOffset &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | الكائن [DateTimeOffset](../) للمقارنة مع الكائن الحالي |
+| other | const DateTimeOffset\& | كائن [DateTimeOffset](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -74,7 +73,6 @@ bool System::DateTimeOffset::operator>=(const DateTimeOffset &other) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

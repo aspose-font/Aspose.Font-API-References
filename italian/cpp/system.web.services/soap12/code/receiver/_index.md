@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::Receiver campo"
 linktitle: "Receiver"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap12::Code::Receiver campo. La rappresentazione stringa del codice ''Receiver'' SOAP versione 1.2 in C++."
+description: "System::Web::Services::Soap12::Code::Receiver campo. La rappresentazione stringa del codice SOAP versione 1.2 ''Receiver'' in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.web.services/soap12/code/receiver/

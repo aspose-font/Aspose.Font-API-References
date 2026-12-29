@@ -1,8 +1,8 @@
 ---
-title: "Classe System::IO::Path"
+title: "classe System::IO::Path"
 linktitle: "Percorso"
 second_title: "Aspose.Font per C++"
-description: "Classe System::IO::Path. Fornisce metodi per manipolare i percorsi. È un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di essa in alcun modo in C++."
+description: "classe System::IO::Path. Fornisce metodi per manipolare i percorsi. Questo è un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso in alcun modo in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.io/path/
@@ -20,7 +20,7 @@ class Path
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [ChangeExtension](./changeextension/)(const String\&, const String\&) | Modifica l'estensione nel percorso file specificato. |
+| static [ChangeExtension](./changeextension/)(const String\&, const String\&) | Cambia l'estensione nel percorso file specificato. |
 | static [CheckPath](./checkpath/)(const String\&, const String\&, bool) | Determina se il percorso specificato è valido controllando se contiene caratteri non validi. Viene sollevata un'eccezione se il percorso contiene caratteri non validi. |
 | static [Combine](./combine/)(const ArrayPtr\<String\>\&) | Combina i segmenti di percorso specificati in un unico percorso inserendo i caratteri separatori di directory tra i segmenti, se necessario. |
 | static [Combine](./combine/)(const String\&, const String\&) | Combina due segmenti di percorso specificati in un unico percorso inserendo il carattere separatore di directory tra i segmenti, se necessario. |

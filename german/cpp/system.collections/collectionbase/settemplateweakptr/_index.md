@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::SetTemplateWeakPtr Methode"
+title: "System::Collections::CollectionBase::SetTemplateWeakPtr method"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::SetTemplateWeakPtr Methode. Setzt das n''th Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak-Modus in C++."
+description: "System::Collections::CollectionBase::SetTemplateWeakPtr Methode. Setzt das n‑te Template‑Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak‑Modus in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.collections/collectionbase/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/collectionbase/settemplateweakptr/
 ## CollectionBase::SetTemplateWeakPtr method
 
 
-Setzt das n‑te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak‑Modus.
+Setzt das n'te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den schwachen Modus.
 
 ```cpp
 void System::Collections::CollectionBase<T>::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Collections::CollectionBase<T>::SetTemplateWeakPtr(uint32_t argumen
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Argument | uint32_t | Index des Template‑Arguments, das als schwacher Zeiger behandelt werden soll. |
+| argument | uint32_t | [Index](../../../system/index/) des Template‑Arguments, das als schwacher Zeiger behandelt werden soll. |
 
 ## Siehe auch
 

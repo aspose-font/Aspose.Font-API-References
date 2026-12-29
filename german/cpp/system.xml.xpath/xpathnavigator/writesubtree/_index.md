@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::WriteSubtree Methode"
 linktitle: "WriteSubtree"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::WriteSubtree Methode. Überträgt den aktuellen Knoten und seine untergeordneten Knoten an das in C++ angegebene XmlWriter-Objekt."
+description: "System::Xml::XPath::XPathNavigator::WriteSubtree Methode. Überträgt den aktuellen Knoten und seine Kindknoten an das in C++ angegebene XmlWriter-Objekt."
 type: docs
 weight: 8200
 url: /de/cpp/system.xml.xpath/xpathnavigator/writesubtree/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/writesubtree/
 ## XPathNavigator::WriteSubtree method
 
 
-Überträgt den aktuellen Knoten und seine untergeordneten Knoten an das angegebene [XmlWriter](../../../system.xml/xmlwriter/) Objekt.
+Überträgt den aktuellen Knoten und seine Kindknoten an das angegebene [XmlWriter](../../../system.xml/xmlwriter/) Objekt.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::WriteSubtree(SharedPtr<XmlWriter> writer)
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::WriteSubtree(SharedPtr<XmlWrite
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| writer | SharedPtr\<XmlWriter\> | Das [XmlWriter](../../../system.xml/xmlwriter/) Objekt, zu dem übertragen wird. |
+| writer | SharedPtr\<XmlWriter\> | Das [XmlWriter](../../../system.xml/xmlwriter/) Objekt, zu dem gestreamt werden soll. |
 
 ## Siehe auch
 

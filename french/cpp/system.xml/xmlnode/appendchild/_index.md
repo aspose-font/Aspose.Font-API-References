@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNode::AppendChild méthode"
-linktitle: "AjouterEnfant"
+linktitle: "AppendChild"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::AppendChild méthode. Ajoute le nœud spécifié à la fin de la liste des nœuds enfants de ce nœud en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::AppendChild(SharedPtr<XmlNode> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nouvelEnfant | SharedPtr\\<XmlNode\\> | Le nœud à ajouter. Tout le contenu du nœud à ajouter est déplacé vers l'emplacement spécifié. |
+| newChild | SharedPtr\<XmlNode\> | Le nœud à ajouter. Tout le contenu du nœud à ajouter est déplacé vers l'emplacement spécifié. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2colle
 ## X509Certificate2CollectionPtr::X509Certificate2CollectionPtr() constructor
 
 
-منشئ مؤشر فارغ.
+منشئ المؤشر الفارغ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr::X509Certificate2CollectionPtr()
@@ -24,7 +24,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr:
 ## X509Certificate2CollectionPtr::X509Certificate2CollectionPtr(const SharedPtr\<X509Certificate2Collection\>\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr::X509Certificate2CollectionPtr(const SharedPtr<X509Certificate2Collection> &obj)
@@ -33,7 +33,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<X509Certificate2Collection\>\& | مجموعة الشهادات التي يجب الإشارة إليها. |
+| obj | const SharedPtr\<X509Certificate2Collection\>\& | مجموعة الشهادات التي سيتم الإشارة إليها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Crimson metodo"
+title: "Metodo System::Drawing::Pens::get_Crimson"
 linktitle: "get_Crimson"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Crimson metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFDC143C in C++."
+description: "Metodo System::Drawing::Pens::get_Crimson. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFDC143C in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.drawing/pens/get_crimson/

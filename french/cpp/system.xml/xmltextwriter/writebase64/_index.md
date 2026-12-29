@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteBase64(ArrayPtr<uint8_t> buffer, int32_t i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) tableau à encoder. |
+| buffer | ArrayPtr\<uint8_t\> | Tableau de [Byte](../../../system/byte/) à encoder. |
 | indice | int32_t | La position dans le tampon indiquant le début des octets à écrire. |
 | count | int32_t | Le nombre d'octets à écrire. |
 

@@ -10,7 +10,7 @@ url: /it/cpp/system/string/string/
 ## String::String() constructor
 
 
-Costruttore predefinito. Crea un oggetto stringa considerato nullo.
+Costruttore predefinito. Crea un oggetto stringa considerato null.
 
 ```cpp
 System::String::String()
@@ -63,7 +63,7 @@ System::String::String(const ArrayPtr<char16_t> &arr)
 ## String::String(const ArrayPtr\<char16_t\>\&, int, int) constructor
 
 
-Converte un sottointervallo di un array di caratteri in una stringa. Se i parametri sono fuori dai limiti dell'array, viene costruita una stringa vuota.
+Converte una sottointervallo di un array di caratteri in una stringa. Se i parametri sono fuori dai limiti dell'array, viene costruita una stringa vuota.
 
 ```cpp
 System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
@@ -85,7 +85,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 ## String::String(const char *, int) constructor
 
 
-Costruisce una stringa da un puntatore a stringa di caratteri e una lunghezza esplicita.
+Costruisce la stringa da un puntatore a stringa di caratteri e una lunghezza esplicita.
 
 ```cpp
 System::String::String(const char *str, int length)
@@ -94,7 +94,7 @@ System::String::String(const char *str, int length)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const char * | Puntatore [String](../) ai dati UTF8, può essere letterale o array. |
+| str | const char * | [String](../) puntatore ai dati UTF8, può essere letterale o array. |
 | lunghezza | int | Lunghezza esplicita della stringa |
 
 ## Vedi anche
@@ -105,7 +105,7 @@ System::String::String(const char *str, int length)
 ## String::String(const char16_t *, int) constructor
 
 
-Costruisce una stringa da un puntatore a stringa di caratteri e una lunghezza esplicita.
+Costruisce la stringa da un puntatore a stringa di caratteri e una lunghezza esplicita.
 
 ```cpp
 System::String::String(const char16_t *str, int length)
@@ -114,7 +114,7 @@ System::String::String(const char16_t *str, int length)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const char16_t * | Puntatore [String](../), può essere letterale o array. |
+| str | const char16_t * | [String](../) puntatore, può essere letterale o array. |
 | lunghezza | int | Lunghezza esplicita della stringa |
 
 ## Vedi anche
@@ -125,7 +125,7 @@ System::String::String(const char16_t *str, int length)
 ## String::String(const char16_t *, int, int) constructor
 
 
-Costruisce una stringa da un puntatore a stringa di caratteri a partire da una posizione iniziale usando la lunghezza.
+Costruisce la stringa da un puntatore a stringa di caratteri a partire dalla posizione iniziale usando la lunghezza.
 
 ```cpp
 System::String::String(const char16_t *str, int start, int length)
@@ -134,9 +134,9 @@ System::String::String(const char16_t *str, int start, int length)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const char16_t * | Puntatore [String](../), può essere letterale o array. |
+| str | const char16_t * | [String](../) puntatore, può essere letterale o array. |
 | start | int | Posizione iniziale. |
-| length | int | Lunghezza [String](../). |
+| length | int | Lunghezza di [String](../). |
 
 ## Vedi anche
 
@@ -179,6 +179,26 @@ System::String::String(const codeporting_icu::UnicodeString &str)
 
 ## Vedi anche
 
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::String(const ReadOnlySpan\<char16_t\>\&) constructor
+
+
+Inizializza una nuova istanza della classe [System.String](../) con i caratteri Unicode indicati nello span di sola lettura specificato.
+
+```cpp
+System::String::String(const ReadOnlySpan<char16_t> &value)
+```
+
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| valore | const ReadOnlySpan\<char16_t\>\& | Uno span di sola lettura di caratteri Unicode. |
+
+## Vedi anche
+
+* Class [ReadOnlySpan](../../readonlyspan/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -275,13 +295,12 @@ System::String::String(const String &str)
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) constructor
 
 
-Costruisce una stringa basata su un puntatore a stringa di caratteri. Tratta la stringa puntata come terminata da null in UTF‑8, calcola la lunghezza della stringa di destinazione in base al carattere null.
+Costruisce la stringa basandosi su un puntatore a stringa di caratteri. Tratta la stringa puntata come terminata da null in UTF8, calcola la lunghezza della stringa di destinazione in base al carattere null.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char>::value>::type *=nullptr)
@@ -300,7 +319,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) constructor
 
 
-Costruisce una stringa basata su un puntatore a stringa di caratteri. Tratta la stringa puntata come terminata da null, calcola la lunghezza della stringa di destinazione in base al carattere null.
+Costruisce la stringa basandosi su un puntatore a stringa di caratteri. Tratta la stringa puntata come terminata da null, calcola la lunghezza della stringa di destinazione in base al carattere null.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char16_t>::value>::type *=nullptr)
@@ -319,7 +338,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) constructor
 
 
-Costruisce una stringa basata su un puntatore a stringa widecharacter. Tratta la stringa puntata come terminata da null, calcola la lunghezza della stringa di destinazione in base al carattere null. La conversione da wchar_t richiede molto tempo su alcune piattaforme, quindi non sono consentite conversioni implicite.
+Costruisce la stringa basandosi su un puntatore a stringa widecharacter. Tratta la stringa puntata come terminata da null, calcola la lunghezza della stringa di destinazione in base al carattere null. La conversione da wchar_t richiede molto tempo su alcune piattaforme, quindi non sono consentite conversioni implicite.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, wchar_t>::value>::type *=nullptr)
@@ -338,7 +357,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<std::is_same\<T, std::nullptr_t\>::value\>::type *) constructor
 
 
-Costruttore nullptr. Dichiarato come modello per risolvere le priorità con altri costruttori modello.
+Costruttore nullptr. Dichiarato come template per risolvere le priorità con altri costruttori template.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<std::is_same<T, std::nullptr_t>::value>::type *=nullptr)
@@ -361,7 +380,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const wchar_t *, int) constructor
 
 
-Costruisce una stringa da un puntatore a stringa widecharacter e una lunghezza esplicita. La conversione da wchar_t richiede molto tempo su alcune piattaforme, quindi non sono consentite conversioni implicite.
+Costruisce la stringa da un puntatore a stringa widecharacter e una lunghezza esplicita. La conversione da wchar_t richiede molto tempo su alcune piattaforme, quindi non sono consentite conversioni implicite.
 
 ```cpp
 System::String::String(const wchar_t *str, int length)
@@ -370,7 +389,7 @@ System::String::String(const wchar_t *str, int length)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const wchar_t * | Puntatore [String](../), può essere letterale o array. |
+| str | const wchar_t * | [String](../) puntatore, può essere letterale o array. |
 | lunghezza | int | Lunghezza esplicita della stringa |
 
 ## Vedi anche
@@ -415,13 +434,12 @@ System::String::String(String &&str) noexcept
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) constructor
 
 
-Costruisce una stringa basata su un letterale di stringa. Considera il letterale una stringa terminata da null in UTF‑8, calcola la lunghezza della stringa di destinazione in base alla dimensione del letterale.
+Costruisce la stringa basandosi su un literal di stringa. Considera il literal una stringa terminata da null in UTF8, calcola la lunghezza della stringa di destinazione in base alla dimensione del literal.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char>::value>::type *=nullptr)
@@ -430,7 +448,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | T\& | Puntatore letterale [String](../). |
+| value | T\& | [String](../) puntatore letterale. |
 
 ## Vedi anche
 
@@ -440,7 +458,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char16_t\>::value\>::type *) constructor
 
 
-Costruisce una stringa basata su un letterale di stringa. Considera il letterale una stringa terminata da null, calcola la lunghezza della stringa di destinazione in base alla dimensione del letterale.
+Costruisce la stringa basandosi su un literal di stringa. Considera il literal una stringa terminata da null, calcola la lunghezza della stringa di destinazione in base alla dimensione del literal.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char16_t>::value>::type *=nullptr)
@@ -449,7 +467,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | T\& | Puntatore letterale [String](../). |
+| value | T\& | [String](../) puntatore letterale. |
 
 ## Vedi anche
 
@@ -459,7 +477,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, wchar_t\>::value\>::type *) constructor
 
 
-Costruisce una stringa basata su un letterale widestring. Considera il letterale una stringa terminata da null, calcola la lunghezza della stringa di destinazione in base alla dimensione del letterale. La conversione da wchar_t richiede molto tempo su alcune piattaforme, quindi non sono consentite conversioni implicite.
+Costruisce la stringa basandosi su un literal widestring. Considera il literal una stringa terminata da null, calcola la lunghezza della stringa di destinazione in base alla dimensione del literal. La conversione da wchar_t richiede molto tempo su alcune piattaforme, quindi non sono consentite conversioni implicite.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, wchar_t>::value>::type *=nullptr)
@@ -468,7 +486,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | T\& | Puntatore letterale [String](../). |
+| value | T\& | [String](../) puntatore letterale. |
 
 ## Vedi anche
 

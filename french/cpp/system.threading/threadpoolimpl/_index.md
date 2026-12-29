@@ -1,10 +1,10 @@
 ---
-title: "classe System::Threading::ThreadPoolImpl"
+title: "Classe System::Threading::ThreadPoolImpl"
 linktitle: "ThreadPoolImpl"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::ThreadPoolImpl. Données internes du pool de threads. Il s'agit d'un type singleton dont la gestion de la mémoire est effectuée par les fonctions d'accès. Vous ne devez jamais créer d'instances directement en C++."
+description: "Classe System::Threading::ThreadPoolImpl. Données internes du pool de threads. Il s'agit d'un type singleton dont la gestion de la mémoire est effectuée par les fonctions d'accès. Vous ne devez jamais créer d'instances de celui-ci directement en C++."
 type: docs
-weight: 1400
+weight: 1700
 url: /fr/cpp/system.threading/threadpoolimpl/
 ---
 ## ThreadPoolImpl class

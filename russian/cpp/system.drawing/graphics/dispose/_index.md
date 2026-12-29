@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Dispose метод"
+title: "Метод System::Drawing::Graphics::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::Dispose метод. Освобождает все ресурсы операционной системы, полученные текущим объектом в C++."
+description: "Метод System::Drawing::Graphics::Dispose. Освобождает все ресурсы операционной системы, полученные текущим объектом, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/graphics/dispose/

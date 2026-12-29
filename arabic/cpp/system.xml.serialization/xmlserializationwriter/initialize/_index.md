@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializationWriter::Initialize طريقة"
-linktitle: "Initialize"
+title: "طريقة System::Xml::Serialization::XmlSerializationWriter::Initialize"
+linktitle: "تهيئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializationWriter::Initialize طريقة. يهيئ فئة XmlSerializationReader في C++."
+description: "طريقة System::Xml::Serialization::XmlSerializationWriter::Initialize. يهيئ فئة XmlSerializationReader في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/xmlserializationwriter/initialize/
@@ -19,8 +19,8 @@ void System::Xml::Serialization::XmlSerializationWriter::Initialize(System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كاتب | System::SharedPtr\<XmlWriter\> | الكاتب للاستخدام. |
-| nss | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين النطاق. |
+| writer | System::SharedPtr\<XmlWriter\> | الكاتب للاستخدام. |
+| nss | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين مساحة الأسماء. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::DateTime::Equals yöntemi. Belirtilen DateTime sınıfı örneğinin, mevcut nesneyle aynı tarih ve saat değerini temsil edip etmediğini C++'da belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTime::Equals yöntemi. C++'da belirtilen DateTime sınıfı örneğinin mevcut nesneyle aynı tarih ve saat değerini temsil edip etmediğini belirler."
 type: docs
 weight: 1200
 url: /tr/cpp/system/datetime/equals/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetime/equals/
 ## DateTime::Equals(DateTime) const method
 
 
-Belirtilen [DateTime](../) sınıfı örneğinin, mevcut nesneyle aynı tarih ve saat değerini temsil edip etmediğini belirler.
+Belirtilen [DateTime](../) sınıfı örneğinin mevcut nesneyle aynı tarih ve saat değerini temsil edip etmediğini belirler.
 
 ```cpp
 bool System::DateTime::Equals(DateTime other) const
@@ -23,11 +23,10 @@ bool System::DateTime::Equals(DateTime other) const
 
 ### ReturnValue
 
-Her iki **other** ve mevcut nesne aynı değeri temsil ediyorsa doğru, aksi takdirde - yanlış
+**other** ve mevcut nesne aynı değeri temsil ediyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,11 +47,10 @@ static constexpr bool System::DateTime::Equals(DateTime t1, DateTime t2)
 
 ### ReturnValue
 
-Her iki **t1** ve **t2** aynı değeri temsil ediyorsa doğru, aksi takdirde - yanlış
+**t1** ve **t2** aynı değeri temsil ediyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

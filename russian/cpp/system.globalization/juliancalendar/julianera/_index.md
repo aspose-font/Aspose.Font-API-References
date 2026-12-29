@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::JulianEra поле"
+title: "System::Globalization::JulianCalendar::JulianEra field"
 linktitle: "JulianEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::JulianEra поле. Текущая юлианская эпоха в C++."
+description: "Поле System::Globalization::JulianCalendar::JulianEra. Текущая юлианская эпоха в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/juliancalendar/julianera/

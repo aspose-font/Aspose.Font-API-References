@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.LongHorMetric"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل سجل القياسات."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل سجل المقاييس."
 type: docs
 weight: 10
 url: /ar/java/com.aspose.font/ttfhmtxtable.longhormetric/
@@ -12,10 +12,10 @@ java.lang.Object
 public static class TtfHmtxTable.LongHorMetric
 ```
 
-يمثل سجل القياسات.
-## المنشئات
+يمثل سجل المقاييس.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [LongHorMetric()](#LongHorMetric--) |  |
 ## الطرق
@@ -27,7 +27,7 @@ public static class TtfHmtxTable.LongHorMetric
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
 | [getAdvanceWidth()](#getAdvanceWidth--) | يحصل على قيمة عرض التقدم. |
 | [getClass()](#getClass--) |  |
-| [getLeftSideBearing()](#getLeftSideBearing--) | يحصل على قيمة التحمل الجانبي الأيسر. |
+| [getLeftSideBearing()](#getLeftSideBearing--) | يحصل على قيمة التحميل الجانبي الأيسر. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -78,7 +78,7 @@ public boolean equals(Object obj)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كائن | java.lang.Object |  |
+| obj | java.lang.Object |  |
 
 **Returns:**
 boolean
@@ -108,10 +108,10 @@ public short getLeftSideBearing()
 ```
 
 
-يحصل على قيمة التحمل الجانبي الأيسر.
+يحصل على قيمة التحميل الجانبي الأيسر.
 
 **Returns:**
-short - قيمة التحمل على الجانب الأيسر.
+short - قيمة التحميل الجانبي الأيسر.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

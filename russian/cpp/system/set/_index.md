@@ -4,7 +4,7 @@ linktitle: "Set"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Set. Реализует перевод шаблона ''var'' в C++."
 type: docs
-weight: 37100
+weight: 39100
 url: /ru/cpp/system/set/
 ---
 ## System::Set method
@@ -24,11 +24,11 @@ template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | var | ExpressionT\& | Ссылка на переменную, которую необходимо инициализировать. |
-| значение | const ExpressionT\& | Значение, которое будет присвоено переменной. |
+| value | const ExpressionT\& | Значение, которое будет присвоено переменной. |
 
 ### ReturnValue
 
-всегда истинно (этот шаблон всегда срабатывает).
+Всегда истинно (этот шаблон всегда срабатывает).
 
 ## См. также
 

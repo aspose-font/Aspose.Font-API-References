@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_OneWay-Methode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_OneWay method"
 linktitle: "set_OneWay"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_OneWay-Methode. Legt einen Wert fest, der angibt, ob der Client nicht wartet, bis der Server die Verarbeitung einer Methode abgeschlossen hat, in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_OneWay method. Legt einen Wert fest, der angibt, ob der Client nicht darauf wartet, dass der Server die Verarbeitung einer Methode in C++ beendet."
 type: docs
 weight: 1300
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_oneway/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_onewa
 ## SoapDocumentMethodAttribute::set_OneWay method
 
 
-Legt einen Wert fest, der angibt, ob der Client nicht darauf wartet, dass der Server die Verarbeitung einer Methode beendet.
+Setzt einen Wert, der angibt, ob der Client nicht darauf wartet, dass der Server die Verarbeitung einer Methode abschließt.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_OneWay(bool value)

@@ -1,9 +1,9 @@
 ---
 title: "MacPlatformSpecificId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет перечисление PlatformSpecificId платформы Macintosh."
 type: docs
-weight: 140
+weight: 151
 url: /ru/java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**
@@ -17,32 +17,32 @@ public enum MacPlatformSpecificId extends Enum<MacPlatformSpecificId>
 
 | Поле | Описание |
 | --- | --- |
-| [Arabic](#Arabic) | Значение, специфичное для платформы арабского. |
-| [Armenian](#Armenian) | Значение, специфичное для платформы армянского. |
-| [Bengali](#Bengali) | Значение, специфичное для платформы бенгальского. |
-| [Burmese](#Burmese) | Значение, специфичное для платформы бирманского. |
-| [Devanagari](#Devanagari) | Значение, специфичное для платформы деванагари. |
-| [Geez](#Geez) | Значение, специфичное для платформы гээз. |
-| [Georgian](#Georgian) | Значение, специфичное для платформы грузинского. |
-| [Greek](#Greek) | Значение, специфичное для платформы греческого. |
-| [Gujarati](#Gujarati) | Значение, специфичное для платформы гуджарати. |
-| [Gurmukhi](#Gurmukhi) | Значение, специфичное для платформы гурмукхи. |
-| [Hebrew](#Hebrew) | Значение, специфичное для платформы иврита. |
-| [Japanese](#Japanese) | Значение, специфичное для платформы японского. |
-| [Kannada](#Kannada) | Значение, специфичное для платформы каннада. |
-| [Khmer](#Khmer) | Значение, специфичное для платформы кхмерского. |
-| [Korean](#Korean) | Значение, специфичное для платформы корейского. |
-| [Laotian](#Laotian) | Значение, специфичное для платформы лаосского. |
-| [Malayalam](#Malayalam) | Значение, специфичное для платформы малаялам. |
-| [Mongolian](#Mongolian) | Значение, специфичное для платформы монгольского. |
-| [Oriya](#Oriya) | Значение, специфичное для платформы ория. |
-| [RSymbol](#RSymbol) | Значение, специфичное для платформы RSymbol. |
-| [Roman](#Roman) | Значение, специфичное для платформы римского. |
-| [Russian](#Russian) | Значение, специфичное для платформы русского. |
-| [Simplified_Chinese](#Simplified-Chinese) | Значение, специфичное для платформы упрощённого китайского. |
-| [Sindhi](#Sindhi) | Значение, специфичное для платформы Sindhi. |
-| [Sinhalese](#Sinhalese) | Значение, специфичное для платформы Sinhalese. |
-| [Slavic](#Slavic) | Значение, специфичное для платформы Slavic. |
+| [Arabic](#Arabic) | значение, специфичное для платформы Arabic. |
+| [Armenian](#Armenian) | Армянское специфическое значение платформы. |
+| [Bengali](#Bengali) | Бенгальское специфическое значение платформы. |
+| [Burmese](#Burmese) | Бирманское специфическое значение платформы. |
+| [Devanagari](#Devanagari) | Деванагари специфическое значение платформы. |
+| [Geez](#Geez) | Геэз специфическое значение платформы. |
+| [Georgian](#Georgian) | Грузинское специфическое значение платформы. |
+| [Greek](#Greek) | Греческое специфическое значение платформы. |
+| [Gujarati](#Gujarati) | Гуджарати специфическое значение платформы. |
+| [Gurmukhi](#Gurmukhi) | Гурмукхи специфическое значение платформы. |
+| [Hebrew](#Hebrew) | Иврит специфическое значение платформы. |
+| [Japanese](#Japanese) | Японское специфическое значение платформы. |
+| [Kannada](#Kannada) | Каннада специфическое значение платформы. |
+| [Khmer](#Khmer) | Кхмерское специфическое значение платформы. |
+| [Korean](#Korean) | Корейское специфическое значение платформы. |
+| [Laotian](#Laotian) | Лаосское специфическое значение платформы. |
+| [Malayalam](#Malayalam) | Малаялам специфическое значение платформы. |
+| [Mongolian](#Mongolian) | Монгольское специфическое значение платформы. |
+| [Oriya](#Oriya) | Ория специфическое значение платформы. |
+| [RSymbol](#RSymbol) | RSymbol специфическое значение платформы. |
+| [Roman](#Roman) | Римское специфическое значение платформы. |
+| [Russian](#Russian) | Русское специфическое значение платформы. |
+| [Simplified_Chinese](#Simplified-Chinese) | Упрощённое китайское специфическое значение платформы. |
+| [Sindhi](#Sindhi) | Синдхи специфическое значение платформы. |
+| [Sinhalese](#Sinhalese) | Сингальский специфическое значение платформы. |
+| [Slavic](#Slavic) | Славянское специфическое значение платформы. |
 | [Tamil](#Tamil) | Значение, специфичное для платформы Tamil. |
 | [Telugu](#Telugu) | Значение, специфичное для платформы Telugu. |
 | [Thai](#Thai) | Значение, специфичное для платформы Thai. |
@@ -77,7 +77,7 @@ public static final MacPlatformSpecificId Arabic
 ```
 
 
-Значение, специфичное для платформы арабского.
+значение, специфичное для платформы Arabic.
 
 ### Armenian {#Armenian}
 ```
@@ -85,7 +85,7 @@ public static final MacPlatformSpecificId Armenian
 ```
 
 
-Значение, специфичное для платформы армянского.
+Армянское специфическое значение платформы.
 
 ### Bengali {#Bengali}
 ```
@@ -93,7 +93,7 @@ public static final MacPlatformSpecificId Bengali
 ```
 
 
-Значение, специфичное для платформы бенгальского.
+Бенгальское специфическое значение платформы.
 
 ### Burmese {#Burmese}
 ```
@@ -101,7 +101,7 @@ public static final MacPlatformSpecificId Burmese
 ```
 
 
-Значение, специфичное для платформы бирманского.
+Бирманское специфическое значение платформы.
 
 ### Devanagari {#Devanagari}
 ```
@@ -109,7 +109,7 @@ public static final MacPlatformSpecificId Devanagari
 ```
 
 
-Значение, специфичное для платформы деванагари.
+Деванагари специфическое значение платформы.
 
 ### Geez {#Geez}
 ```
@@ -117,7 +117,7 @@ public static final MacPlatformSpecificId Geez
 ```
 
 
-Значение, специфичное для платформы гээз.
+Геэз специфическое значение платформы.
 
 ### Georgian {#Georgian}
 ```
@@ -125,7 +125,7 @@ public static final MacPlatformSpecificId Georgian
 ```
 
 
-Значение, специфичное для платформы грузинского.
+Грузинское специфическое значение платформы.
 
 ### Greek {#Greek}
 ```
@@ -133,7 +133,7 @@ public static final MacPlatformSpecificId Greek
 ```
 
 
-Значение, специфичное для платформы греческого.
+Греческое специфическое значение платформы.
 
 ### Gujarati {#Gujarati}
 ```
@@ -141,7 +141,7 @@ public static final MacPlatformSpecificId Gujarati
 ```
 
 
-Значение, специфичное для платформы гуджарати.
+Гуджарати специфическое значение платформы.
 
 ### Gurmukhi {#Gurmukhi}
 ```
@@ -149,7 +149,7 @@ public static final MacPlatformSpecificId Gurmukhi
 ```
 
 
-Значение, специфичное для платформы гурмукхи.
+Гурмукхи специфическое значение платформы.
 
 ### Hebrew {#Hebrew}
 ```
@@ -157,7 +157,7 @@ public static final MacPlatformSpecificId Hebrew
 ```
 
 
-Значение, специфичное для платформы иврита.
+Иврит специфическое значение платформы.
 
 ### Japanese {#Japanese}
 ```
@@ -165,7 +165,7 @@ public static final MacPlatformSpecificId Japanese
 ```
 
 
-Значение, специфичное для платформы японского.
+Японское специфическое значение платформы.
 
 ### Kannada {#Kannada}
 ```
@@ -173,7 +173,7 @@ public static final MacPlatformSpecificId Kannada
 ```
 
 
-Значение, специфичное для платформы каннада.
+Каннада специфическое значение платформы.
 
 ### Khmer {#Khmer}
 ```
@@ -181,7 +181,7 @@ public static final MacPlatformSpecificId Khmer
 ```
 
 
-Значение, специфичное для платформы кхмерского.
+Кхмерское специфическое значение платформы.
 
 ### Korean {#Korean}
 ```
@@ -189,7 +189,7 @@ public static final MacPlatformSpecificId Korean
 ```
 
 
-Значение, специфичное для платформы корейского.
+Корейское специфическое значение платформы.
 
 ### Laotian {#Laotian}
 ```
@@ -197,7 +197,7 @@ public static final MacPlatformSpecificId Laotian
 ```
 
 
-Значение, специфичное для платформы лаосского.
+Лаосское специфическое значение платформы.
 
 ### Malayalam {#Malayalam}
 ```
@@ -205,7 +205,7 @@ public static final MacPlatformSpecificId Malayalam
 ```
 
 
-Значение, специфичное для платформы малаялам.
+Малаялам специфическое значение платформы.
 
 ### Mongolian {#Mongolian}
 ```
@@ -213,7 +213,7 @@ public static final MacPlatformSpecificId Mongolian
 ```
 
 
-Значение, специфичное для платформы монгольского.
+Монгольское специфическое значение платформы.
 
 ### Oriya {#Oriya}
 ```
@@ -221,7 +221,7 @@ public static final MacPlatformSpecificId Oriya
 ```
 
 
-Значение, специфичное для платформы ория.
+Ория специфическое значение платформы.
 
 ### RSymbol {#RSymbol}
 ```
@@ -229,7 +229,7 @@ public static final MacPlatformSpecificId RSymbol
 ```
 
 
-Значение, специфичное для платформы RSymbol.
+RSymbol специфическое значение платформы.
 
 ### Roman {#Roman}
 ```
@@ -237,7 +237,7 @@ public static final MacPlatformSpecificId Roman
 ```
 
 
-Значение, специфичное для платформы римского.
+Римское специфическое значение платформы.
 
 ### Russian {#Russian}
 ```
@@ -245,7 +245,7 @@ public static final MacPlatformSpecificId Russian
 ```
 
 
-Значение, специфичное для платформы русского.
+Русское специфическое значение платформы.
 
 ### Simplified_Chinese {#Simplified-Chinese}
 ```
@@ -253,7 +253,7 @@ public static final MacPlatformSpecificId Simplified_Chinese
 ```
 
 
-Значение, специфичное для платформы упрощённого китайского.
+Упрощённое китайское специфическое значение платформы.
 
 ### Sindhi {#Sindhi}
 ```
@@ -261,7 +261,7 @@ public static final MacPlatformSpecificId Sindhi
 ```
 
 
-Значение, специфичное для платформы Sindhi.
+Синдхи специфическое значение платформы.
 
 ### Sinhalese {#Sinhalese}
 ```
@@ -269,7 +269,7 @@ public static final MacPlatformSpecificId Sinhalese
 ```
 
 
-Значение, специфичное для платформы Sinhalese.
+Сингальский специфическое значение платформы.
 
 ### Slavic {#Slavic}
 ```
@@ -277,7 +277,7 @@ public static final MacPlatformSpecificId Slavic
 ```
 
 
-Значение, специфичное для платформы Slavic.
+Славянское специфическое значение платформы.
 
 ### Tamil {#Tamil}
 ```
@@ -478,7 +478,7 @@ public static MacPlatformSpecificId valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [MacPlatformSpecificId](../../com.aspose.font/macplatformspecificid)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToSingle метод"
+title: "Метод System::Xml::XmlConvert::ToSingle"
 linktitle: "ToSingle"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::ToSingle метод. Преобразует String в эквивалент Single в C++."
+description: "Метод System::Xml::XmlConvert::ToSingle. Преобразует String в эквивалент Single в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.xml/xmlconvert/tosingle/
@@ -19,11 +19,11 @@ static float System::Xml::XmlConvert::ToSingle(String s)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Строка для преобразования. |
+| s | Строка | Строка для преобразования. |
 
 ### ReturnValue
 
-Эквивалент [Single](../../../system/single/) строки.
+Эквивалент строки в виде [Single](../../../system/single/).
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::Create method"
+title: "System::Security::Cryptography::HashAlgorithm::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::Create method. Создаёт хеш‑алгоритм по имени в C++."
+description: "System::Security::Cryptography::HashAlgorithm::Create метод. Создает алгоритм хеширования на основе имени в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.security.cryptography/hashalgorithm/create/
@@ -24,7 +24,6 @@ static SharedPtr<HashAlgorithm> System::Security::Cryptography::HashAlgorithm::C
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HashAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [HashAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

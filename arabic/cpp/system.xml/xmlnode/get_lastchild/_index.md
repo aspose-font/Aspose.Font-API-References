@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_LastChild method"
+title: "طريقة System::Xml::XmlNode::get_LastChild"
 linktitle: "get_LastChild"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_LastChild method. يُرجِع العقدة الفرعية الأخيرة للعقدة في C++."
+description: "طريقة System::Xml::XmlNode::get_LastChild. تُرجع العقدة الفرعية الأخيرة للعقدة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlnode/get_lastchild/

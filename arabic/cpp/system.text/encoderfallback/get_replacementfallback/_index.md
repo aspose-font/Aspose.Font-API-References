@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::EncoderFallback::get_ReplacementFallback"
+title: "System::Text::EncoderFallback::get_ReplacementFallback طريقة"
 linktitle: "get_ReplacementFallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::EncoderFallback::get_ReplacementFallback. يحصل على تنفيذ الاحتياطي الافتراضي للاستبدال في C++."
+description: "System::Text::EncoderFallback::get_ReplacementFallback طريقة. يحصل على تنفيذ افتراضي لاستبدال العودة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/encoderfallback/get_replacementfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderfallback/get_replacementfallback/
 ## EncoderFallback::get_ReplacementFallback method
 
 
-يحصل على تنفيذ الاحتياطي الافتراضي للاستبدال.
+يحصل على تنفيذ الاسترجاع الافتراضي للاستبدال.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_ReplacementFallback()
@@ -19,7 +19,7 @@ static const EncoderFallbackPtr System::Text::EncoderFallback::get_ReplacementFa
 
 ### ReturnValue
 
-كائن الاحتياطي.
+كائن العودة.
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "فئة Aspose::Font::CffDataProviders::CffTopDictDataProvider"
+title: "Aspose::Font::CffDataProviders::CffTopDictDataProvider class"
 linktitle: "CffTopDictDataProvider"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام فئة Aspose::Font::CffDataProviders::CffTopDictDataProvider في C++."
@@ -20,7 +20,7 @@ class CffTopDictDataProvider : public Aspose::Font::CffDataProviders::TopDictDat
 
 | طريقة | الوصف |
 | --- | --- |
-| [CffTopDictDataProvider](./cfftopdictdataprovider/)(System::SharedPtr\<Cff::Internals::CffCidChildFont\>) |  |
+| [CffTopDictDataProvider](./cfftopdictdataprovider/)(const System::SharedPtr\<Cff::Internals::CffCidChildFont\>\&) |  |
 ## انظر أيضًا
 
 * Class [TopDictDataProvider](../topdictdataprovider/)

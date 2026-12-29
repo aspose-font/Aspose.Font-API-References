@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo طريقة"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo method. ينسخ جميع عناصر المجموعة إلى عناصر المصفوفة الموجودة في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo طريقة. ينسخ جميع عناصر المجموعة إلى عناصر المصفوفة الموجودة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/copyto/
@@ -19,8 +19,8 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::CopyTo(System::Ar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::ArrayPtr\<T\> | مصفوفة الوجهة. |
-| arrayIndex | int32_t | فهرس بدء مصفوفة الوجهة. |
+| مصفوفة | System::ArrayPtr\<T\> | المصفوفة الوجهة. |
+| arrayIndex | int32_t | فهرس بدء المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

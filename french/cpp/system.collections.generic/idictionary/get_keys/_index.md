@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/idictionary/get_keys/
 ## IDictionary::get_Keys method
 
 
-Accède à la collection de clés.
+Accède à la collection des clés.
 
 ```cpp
 virtual SharedPtr<ICollection<TKey>> System::Collections::Generic::IDictionary<TKey, TValue>::get_Keys() const
@@ -24,7 +24,6 @@ Pointeur vers l'interface fournissant l'accès aux clés stockées via l'interfa
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

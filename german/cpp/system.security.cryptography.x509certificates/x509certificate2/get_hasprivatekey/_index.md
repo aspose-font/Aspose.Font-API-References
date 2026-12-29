@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey Methode"
 linktitle: "get_HasPrivateKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey Methode. Prüft, ob das Zertifikat einen privaten Schlüssel hat in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey Methode. Prüft, ob das Zertifikat einen privaten Schlüssel in C++ hat."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_hasprivatekey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_HasPrivateKey method
 
 
-Überprüft, ob das Zertifikat einen privaten Schlüssel hat.
+Prüft, ob das Zertifikat einen privaten Schlüssel besitzt.
 
 ```cpp
 bool System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey() const
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::get_Has
 
 ### ReturnValue
 
-True, wenn ein privater Schlüssel existiert, sonst false.
+Wahr, wenn ein privater Schlüssel existiert, sonst falsch.
 
 ## Siehe auch
 

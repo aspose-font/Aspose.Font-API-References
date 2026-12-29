@@ -23,7 +23,7 @@ static DateTime System::TimeZoneInfo::ConvertTimeToUtcNoThrow(DateTime date_time
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 

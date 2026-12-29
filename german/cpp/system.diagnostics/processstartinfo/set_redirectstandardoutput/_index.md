@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/set_redirectstandardoutput/
 ## ProcessStartInfo::set_RedirectStandardOutput method
 
 
-Setzt die RedirectStandardOutput-Eigenschaft.
+Setzt RedirectStandardOutput-Eigenschaft.
 
 ```cpp
 void System::Diagnostics::ProcessStartInfo::set_RedirectStandardOutput(bool value)
@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_RedirectStandardOutput(bool valu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | bool | Wenn true, wird die Standardausgabe umgeleitet, andernfalls false. |
+| Wert | bool | Wenn true, wird die Standardausgabe umgeleitet, sonst false. |
 
 ## Siehe auch
 

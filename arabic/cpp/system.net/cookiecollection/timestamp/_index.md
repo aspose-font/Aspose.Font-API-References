@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Net::CookieCollection::TimeStamp"
-linktitle: "الطابع الزمني"
+linktitle: "TimeStamp"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieCollection::TimeStamp. تقوم بتحديث الطابع الزمني وفقًا للسيناريو المحدد وتعيد قيمة جديدة في C++."
+description: "طريقة System::Net::CookieCollection::TimeStamp. يحدث الطابع الزمني وفقًا للسيناريو المحدد ويعيد قيمة جديدة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/cookiecollection/timestamp/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookiecollection/timestamp/
 ## CookieCollection::TimeStamp method
 
 
-يحدّث الطابع الزمني وفقًا للسيناريو المحدد ويعيد قيمة جديدة.
+يقوم بتحديث الطابع الزمني وفقًا للسيناريو المحدد ويعيد قيمة جديدة.
 
 ```cpp
 DateTime System::Net::CookieCollection::TimeStamp(CookieCollection::Stamp how)

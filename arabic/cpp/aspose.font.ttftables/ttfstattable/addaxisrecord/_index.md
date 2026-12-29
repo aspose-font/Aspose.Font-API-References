@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord"
 linktitle: "AddAxisRecord"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord طريقة. يضيف بنية Axis Record إلى الجدول في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord. تُضيف بنية Axis Record إلى الجدول في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/addaxisrecord/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/addaxisrecord/
 يضيف بنية سجل المحور إلى الجدول.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord(System::SharedPtr<TtfStatTable::AxisRecord> axisRecord)
+void Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord(const System::SharedPtr<TtfStatTable::AxisRecord> &axisRecord)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| axisRecord | System::SharedPtr\<TtfStatTable::AxisRecord\> | [AxisRecord](../axisrecord/) بنية |
+| axisRecord | const System::SharedPtr\<TtfStatTable::AxisRecord\>\& | [AxisRecord](../axisrecord/) بنية |
 
 ## انظر أيضًا
 

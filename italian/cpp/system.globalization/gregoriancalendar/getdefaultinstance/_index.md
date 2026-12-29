@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/getdefaultinstance/
 ## GregorianCalendar::GetDefaultInstance method
 
 
-Restituisce l'istanza predefinita del calendario gregoriano.
+Ottiene l'istanza predefinita del calendario gregoriano.
 
 ```cpp
 static CalendarPtr System::Globalization::GregorianCalendar::GetDefaultInstance()

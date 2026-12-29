@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference::set_Uri metodo"
+title: "Metodo set_Uri della classe System::Security::Cryptography::Xml::Reference"
 linktitle: "set_Uri"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo set_Uri della classe System::Security::Cryptography::Xml::Reference in C++."

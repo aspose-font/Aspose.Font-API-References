@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_Bold метод"
 linktitle: "get_Bold"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Font::get_Bold метод. Определяет, применён ли к шрифту, представленному текущим объектом, стиль полужирного начертания в C++."
+description: "System::Drawing::Font::get_Bold метод. Определяет, применён ли к шрифту, представленному текущим объектом, стиль полужирный в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/font/get_bold/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/font/get_bold/
 ## Font::get_Bold method
 
 
-Определяет, применён ли к шрифту, представленному текущим объектом, стиль полужирного начертания.
+Определяет, имеет ли шрифт, представленный текущим объектом, применённый стиль полужирного.
 
 ```cpp
 bool System::Drawing::Font::get_Bold()

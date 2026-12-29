@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::get_NodeType"
+title: "System::Xml::XmlReader::get_NodeType metodo"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::get_NodeType. Quando sovrascritto in una classe derivata, ottiene il tipo del nodo corrente in C++."
+description: "System::Xml::XmlReader::get_NodeType metodo. Quando sovrascritto in una classe derivata, ottiene il tipo del nodo corrente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml/xmlreader/get_nodetype/

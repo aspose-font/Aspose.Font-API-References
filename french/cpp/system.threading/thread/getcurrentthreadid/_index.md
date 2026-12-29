@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::GetCurrentThreadId méthode"
+title: "Méthode System::Threading::Thread::GetCurrentThreadId"
 linktitle: "GetCurrentThreadId"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Thread::GetCurrentThreadId méthode. Obtient l'identifiant du thread actuel en C++."
+description: "Méthode System::Threading::Thread::GetCurrentThreadId. Obtient l'identifiant du thread actuel en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.threading/thread/getcurrentthreadid/

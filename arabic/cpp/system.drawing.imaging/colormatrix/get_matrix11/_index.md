@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix11"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 طريقة"
 linktitle: "get_Matrix11"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix11. تُرجع قيمة في الصف الأول والعمود الأول في C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 طريقة. يعيد قيمة في الصف الأول والعمود الأول في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix11/

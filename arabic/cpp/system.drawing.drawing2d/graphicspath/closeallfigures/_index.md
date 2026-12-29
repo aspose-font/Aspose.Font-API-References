@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures"
+title: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures طريقة"
 linktitle: "CloseAllFigures"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures. تغلق جميع الأشكال المفتوحة وتبدأ شكلًا جديدًا في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures طريقة. يغلق جميع الأشكال المفتوحة ويبدأ شكلًا جديدًا في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/closeallfigures/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/closeallfigures/
 ## GraphicsPath::CloseAllFigures method
 
 
-يغلق جميع الأشكال المفتوحة ويبدأ شكلًا جديدًا.
+يغلق جميع الأشكال المفتوحة ويبدأ واحدة جديدة.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures()

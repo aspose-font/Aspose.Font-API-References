@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Reflection::FieldInfo::SetValue"
+title: "Méthode SetValue de System::Reflection::FieldInfo"
 linktitle: "SetValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::FieldInfo::SetValue. Définit la valeur de la propriété pour un objet spécifique en C++."
+description: "Méthode SetValue de System::Reflection::FieldInfo. Définit la valeur de la propriété pour un objet spécifique en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.reflection/fieldinfo/setvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.reflection/fieldinfo/setvalue/
 ## FieldInfo::SetValue method
 
 
-Définit la valeur de la propriété pour un objet spécifique.
+Définit la valeur de la propriété d'un objet spécifique.
 
 ```cpp
 void System::Reflection::FieldInfo::SetValue(const System::SharedPtr<System::Object> &obj, const System::SharedPtr<System::Object> &value)
@@ -19,7 +19,7 @@ void System::Reflection::FieldInfo::SetValue(const System::SharedPtr<System::Obj
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) sur lequel écrire la propriété. |
+| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) pour écrire la propriété. |
 | valeur | const System::SharedPtr\<System::Object\>\& | Valeur de la propriété à définir. |
 
 ## Voir aussi

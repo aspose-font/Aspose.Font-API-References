@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::TransformPoints metodo"
+title: "System::Drawing::Graphics::TransformPoints method"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::TransformPoints. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Graphics::TransformPoints method. NON IMPLEMENTATO in C++."
 type: docs
 weight: 8700
 url: /it/cpp/system.drawing/graphics/transformpoints/

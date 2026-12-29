@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Sockets::TcpListener::TcpListener"
+title: "System::Net::Sockets::TcpListener::TcpListener منشئ"
 linktitle: "TcpListener"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Sockets::TcpListener::TcpListener. يُنشئ نسخة جديدة في C++."
+description: "System::Net::Sockets::TcpListener::TcpListener منشئ. ينشئ مثلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.sockets/tcplistener/tcplistener/
@@ -19,7 +19,7 @@ System::Net::Sockets::TcpListener::TcpListener(int32_t port)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| منفذ | int32_t | رقم المنفذ للاستماع. |
+| المنفذ | int32_t | رقم المنفذ للاستماع. |
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPAddress> loca
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | localaddr | System::SharedPtr\<IPAddress\> | عنوان IP المحلي. |
-| منفذ | int32_t | رقم المنفذ للاستماع. |
+| المنفذ | int32_t | رقم المنفذ للاستماع. |
 
 ## انظر أيضًا
 

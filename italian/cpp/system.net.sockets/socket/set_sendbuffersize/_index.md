@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_SendBufferSize method"
+title: "System::Net::Sockets::Socket::set_SendBufferSize metodo"
 linktitle: "set_SendBufferSize"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::set_SendBufferSize method. Imposta la dimensione del buffer di invio in C++."
+description: "System::Net::Sockets::Socket::set_SendBufferSize metodo. Imposta la dimensione del buffer di invio in C++."
 type: docs
 weight: 5900
 url: /it/cpp/system.net.sockets/socket/set_sendbuffersize/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::get_LocalCertificate method"
+title: "System::Net::Security::SslStream::get_LocalCertificate метод"
 linktitle: "get_LocalCertificate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_LocalCertificate method. Возвращает сертификат, используемый для аутентификации локального конечного узла в C++."
+description: "System::Net::Security::SslStream::get_LocalCertificate метод. Возвращает сертификат, используемый для аутентификации локального конечного узла в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.net.security/sslstream/get_localcertificate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslstream/get_localcertificate/
 ## SslStream::get_LocalCertificate method
 
 
-Возвращает сертификат, используемый для аутентификации локальной конечной точки.
+Возвращает сертификат, используемый для аутентификации локального конечного узла.
 
 ```cpp
 virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate> System::Net::Security::SslStream::get_LocalCertificate()

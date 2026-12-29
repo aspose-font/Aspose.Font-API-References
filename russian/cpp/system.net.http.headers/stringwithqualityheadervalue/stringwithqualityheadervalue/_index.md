@@ -19,7 +19,7 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение. |
+| value | Строка | Значение. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение. |
+| value | Строка | Значение. |
 | качество | double | Качество. |
 
 ## См. также

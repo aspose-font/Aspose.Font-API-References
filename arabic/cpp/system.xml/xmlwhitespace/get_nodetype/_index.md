@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWhitespace::get_NodeType"
+title: "System::Xml::XmlWhitespace::get_NodeType طريقة"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWhitespace::get_NodeType. تُرجِع نوع العقدة في C++."
+description: "طريقة System::Xml::XmlWhitespace::get_NodeType. تُرجع نوع العقدة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlwhitespace/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlWhitespace::get_NodeType() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlWhitespace](../)، تكون القيمة هي [XmlNodeType::Whitespace](../../xmlnodetype/).
+بالنسبة لعقد [XmlWhitespace](../)، القيمة هي [XmlNodeType::Whitespace](../../xmlnodetype/).
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_powderblue/
 ## Brushes::get_PowderBlue method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFB0E0E6.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFB0E0E6.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_PowderBlue()

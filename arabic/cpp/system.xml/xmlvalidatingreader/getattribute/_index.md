@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::GetAttribute"
+title: "System::Xml::XmlValidatingReader::GetAttribute method"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::GetAttribute. تُرجع قيمة السمة ذات الفهرس المحدد في C++."
+description: "System::Xml::XmlValidatingReader::GetAttribute method. يعيد قيمة السمة ذات الفهرس المحدد في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmlvalidatingreader/getattribute/
@@ -34,7 +34,7 @@ String System::Xml::XmlValidatingReader::GetAttribute(int32_t i) override
 ## XmlValidatingReader::GetAttribute(String, String) method
 
 
-يعيد قيمة السمة ذات الاسم المحلي المحدد ومعرف المورد الموحد (URI) للمساحة الاسمية.
+يعيد قيمة السمة ذات الاسم المحلي المحدد ومساحة الاسم معرف المورد الموحد (URI).
 
 ```cpp
 String System::Xml::XmlValidatingReader::GetAttribute(String localName, String namespaceURI) override
@@ -43,12 +43,12 @@ String System::Xml::XmlValidatingReader::GetAttribute(String localName, String n
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم يتم العثور على السمة، يتم إرجاع **nullptr**. لا تقوم هذه الطريقة بتحريك القارئ.
+قيمة السمة المحددة. إذا لم تُعثر على السمة، يتم إرجاع **nullptr**. هذه الطريقة لا تحرك القارئ.
 
 ## انظر أيضًا
 
@@ -68,11 +68,11 @@ String System::Xml::XmlValidatingReader::GetAttribute(String name) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم تُعثر على السمة، يتم إرجاع **nullptr**.
+قيمة السمة المحددة. إذا لم تُعثر على السمة، تُرجَع **nullptr**.
 
 ## انظر أيضًا
 

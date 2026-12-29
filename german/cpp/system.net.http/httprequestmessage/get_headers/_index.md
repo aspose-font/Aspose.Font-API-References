@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::get_Headers Methode"
+title: "System::Net::Http::HttpRequestMessage::get_Headers method"
 linktitle: "get_Headers"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpRequestMessage::get_Headers Methode. Gibt die HTTP‑Inhalts‑Header in C++ zurück."
+description: "System::Net::Http::HttpRequestMessage::get_Headers method. Gibt die HTTP‑Inhalts‑Header in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http/httprequestmessage/get_headers/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httprequestmessage/get_headers/
 ## HttpRequestMessage::get_Headers method
 
 
-Gibt die HTTP‑Inhaltsheader zurück.
+Gibt die HTTP‑Content‑Header zurück.
 
 ```cpp
 System::SharedPtr<System::Net::Http::Headers::HttpRequestHeaders> System::Net::Http::HttpRequestMessage::get_Headers()

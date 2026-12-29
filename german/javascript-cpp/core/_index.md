@@ -10,8 +10,8 @@ url: /de/javascript-cpp/core/
 
 | Name | Beschreibung |
 | -------------- | -------------- |
-| [AsposeFontPrepare](./asposefontprepare/) | Speichere das BLOB im Memory-FS zur Verarbeitung. |
-| [AsposeFontPrepareBase64](./asposefontpreparebase64/) | Speichere das BLOB der String-Darstellung im Memory-FS zur Verarbeitung. |
+| [AsposeFontPrepare](./asposefontprepare/) | Speichere das BLOB im Memory FS zur Verarbeitung. |
+| [AsposeFontPrepareBase64](./asposefontpreparebase64/) | Speichere das BLOB der Zeichenkettenrepräsentation im Memory FS zur Verarbeitung. |
 
 ## Detailed Description
 

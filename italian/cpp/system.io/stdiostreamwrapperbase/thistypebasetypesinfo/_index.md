@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::ThisTypeBaseTypesInfo typedef"
+title: "Typedef ThisTypeBaseTypesInfo di System::IO::STDIOStreamWrapperBase"
 linktitle: "ThisTypeBaseTypesInfo"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il typedef System::IO::STDIOStreamWrapperBase::ThisTypeBaseTypesInfo della classe System::IO::STDIOStreamWrapperBase in C++."
+description: "Come utilizzare il typedef ThisTypeBaseTypesInfo di System::IO::STDIOStreamWrapperBase nella classe System::IO::STDIOStreamWrapperBase in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.io/stdiostreamwrapperbase/thistypebasetypesinfo/
@@ -13,7 +13,7 @@ url: /it/cpp/system.io/stdiostreamwrapperbase/thistypebasetypesinfo/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::ThisTypeBaseTypesInfo =  BaseTypesInfo<BaseType>
+using System::IO::STDIOStreamWrapperBase< T, typename >::ThisTypeBaseTypesInfo = BaseTypesInfo<BaseType>
 ```
 
 ## Vedi anche

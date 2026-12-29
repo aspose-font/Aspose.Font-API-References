@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::Parse طريقة"
+title: "طريقة System::Net::Http::Headers::WarningHeaderValue::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::Parse طريقة. يقوم بتحويل سلسلة ممررة إلى كائن من فئة WarningHeaderValue في C++."
+description: "طريقة System::Net::Http::Headers::WarningHeaderValue::Parse. يحول سلسلة مُمرَّرة إلى نسخة من فئة WarningHeaderValue في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/warningheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/warningheadervalue/parse/
 ## WarningHeaderValue::Parse method
 
 
-يقوم بتحويل سلسلة ممررة إلى كائن من فئة [WarningHeaderValue](../).
+يحول سلسلة مُمرَّرة إلى نسخة من الفئة [WarningHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::WarningHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::Warning
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-كائن من فئة [WarningHeaderValue](../).
+نسخة من الفئة [WarningHeaderValue](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

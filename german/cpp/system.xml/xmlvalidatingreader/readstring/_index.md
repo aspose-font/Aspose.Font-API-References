@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::ReadString‑Methode"
+title: "System::Xml::XmlValidatingReader::ReadString Methode"
 linktitle: "ReadString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::ReadString‑Methode. Liest den Inhalt eines Elements oder Textknotens als Zeichenkette in C++."
+description: "System::Xml::XmlValidatingReader::ReadString Methode. Liest den Inhalt eines Elements oder Textknotens als Zeichenkette in C++."
 type: docs
 weight: 4500
 url: /de/cpp/system.xml/xmlvalidatingreader/readstring/
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::ReadString() override
 
 ### ReturnValue
 
-Der Inhalt des Elements oder Textknotens. Dies kann eine leere Zeichenkette sein, wenn der Reader auf etwas anderes als ein Element oder Textknoten positioniert ist oder wenn im aktuellen Kontext kein weiterer Textinhalt zurückzugeben ist.
+Der Inhalt des Elements oder Textknotens. Dies kann eine leere Zeichenkette sein, wenn der Reader auf etwas anderes als ein Element oder Textknoten positioniert ist oder wenn kein weiterer Textinhalt im aktuellen Kontext zurückgegeben werden kann.
 
 ## Siehe auch
 

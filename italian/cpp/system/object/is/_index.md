@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Is method"
+title: "Metodo System::Object::Is"
 linktitle: "È"
 second_title: "Aspose.Font per C++"
-description: "System::Object::Is method. Verifica se l'oggetto rappresenta un'istanza del tipo descritto da targetType. Analogo dell'operatore C# ''is'' in C++."
+description: "Metodo System::Object::Is. Verifica se l'oggetto rappresenta un'istanza del tipo descritto da targetType. Analogo dell'operatore C# ''is'' in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/object/is/

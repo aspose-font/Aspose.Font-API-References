@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/datetimeoffset/
 ## DateTimeOffset::DateTimeOffset() constructor
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset()=default
@@ -24,7 +24,7 @@ System::DateTimeOffset::DateTimeOffset()=default
 ## DateTimeOffset::DateTimeOffset(DateTime) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset(DateTime date_time)
@@ -44,7 +44,7 @@ System::DateTimeOffset::DateTimeOffset(DateTime date_time)
 ## DateTimeOffset::DateTimeOffset(DateTime, TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset(DateTime date_time, TimeSpan offset)
@@ -54,7 +54,7 @@ System::DateTimeOffset::DateTimeOffset(DateTime date_time, TimeSpan offset)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت. |
-| إزاحة | TimeSpan | إزاحة الوقت عن UTC. |
+| الإزاحة | TimeSpan | إزاحة الوقت عن توقيت UTC. |
 
 ## انظر أيضًا
 
@@ -66,7 +66,7 @@ System::DateTimeOffset::DateTimeOffset(DateTime date_time, TimeSpan offset)
 ## DateTimeOffset::DateTimeOffset(int, int, int, int, int, int, int, const SharedPtr\<Globalization::Calendar\>\&, TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, int minute, int second, int millisecond, const SharedPtr<Globalization::Calendar> &calendar, TimeSpan offset)
@@ -78,12 +78,12 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | السنة | int | السنة. |
 | الشهر | int | الشهر (من 1 إلى 12). |
 | اليوم | int | اليوم (من 1 إلى عدد الأيام في الشهر). |
-| ساعة | int | الساعة (من 0 إلى 23). |
-| دقيقة | int | الدقيقة (من 0 إلى 59). |
-| ثانية | int | الثانية (من 0 إلى 59). |
-| مللي ثانية | int | الميلي ثانية (من 0 إلى 999). |
+| الساعة | int | الساعة (من 0 إلى 23). |
+| الدقيقة | int | الدقيقة (من 0 إلى 59). |
+| الثانية | int | الثانية (من 0 إلى 59). |
+| الميلي ثانية | int | الميلي ثانية (من 0 إلى 999). |
 | التقويم | const SharedPtr\<Globalization::Calendar\>\& | التقويم المستخدم لتفسير السنة والشهر واليوم. |
-| إزاحة | TimeSpan | إزاحة الوقت عن UTC. |
+| الإزاحة | TimeSpan | إزاحة الوقت عن توقيت UTC. |
 
 ## انظر أيضًا
 
@@ -96,7 +96,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 ## DateTimeOffset::DateTimeOffset(int, int, int, int, int, int, int, TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, int minute, int second, int millisecond, TimeSpan offset)
@@ -108,11 +108,11 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | السنة | int | السنة (من 1 إلى 9999). |
 | الشهر | int | الشهر (من 1 إلى 12). |
 | اليوم | int | اليوم (من 1 إلى عدد الأيام في الشهر). |
-| ساعة | int | الساعة (من 0 إلى 23). |
-| دقيقة | int | الدقيقة (من 0 إلى 59). |
-| ثانية | int | الثانية (من 0 إلى 59). |
-| مللي ثانية | int | الميلي ثانية (من 0 إلى 999). |
-| إزاحة | TimeSpan | إزاحة الوقت عن UTC. |
+| الساعة | int | الساعة (من 0 إلى 23). |
+| الدقيقة | int | الدقيقة (من 0 إلى 59). |
+| الثانية | int | الثانية (من 0 إلى 59). |
+| الميلي ثانية | int | الميلي ثانية (من 0 إلى 999). |
+| الإزاحة | TimeSpan | إزاحة الوقت عن توقيت UTC. |
 
 ## انظر أيضًا
 
@@ -123,7 +123,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 ## DateTimeOffset::DateTimeOffset(int, int, int, int, int, int, TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, int minute, int second, TimeSpan offset)
@@ -135,10 +135,10 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | السنة | int | السنة (من 1 إلى 9999). |
 | الشهر | int | الشهر (من 1 إلى 12). |
 | اليوم | int | اليوم (من 1 إلى عدد الأيام في الشهر). |
-| ساعة | int | الساعة (من 0 إلى 23). |
-| دقيقة | int | الدقيقة (من 0 إلى 59). |
-| ثانية | int | الثانية (من 0 إلى 59). |
-| إزاحة | TimeSpan | إزاحة الوقت عن UTC. |
+| الساعة | int | الساعة (من 0 إلى 23). |
+| الدقيقة | int | الدقيقة (من 0 إلى 59). |
+| الثانية | int | الثانية (من 0 إلى 59). |
+| الإزاحة | TimeSpan | إزاحة الوقت عن توقيت UTC. |
 
 ## انظر أيضًا
 
@@ -149,7 +149,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 ## DateTimeOffset::DateTimeOffset(int64_t, TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::DateTimeOffset::DateTimeOffset(int64_t ticks, TimeSpan offset)
@@ -158,8 +158,8 @@ System::DateTimeOffset::DateTimeOffset(int64_t ticks, TimeSpan offset)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقرات | int64_t | عدد النقرات. |
-| إزاحة | TimeSpan | إزاحة الوقت عن UTC. |
+| ticks | int64_t | عدد الـ ticks. |
+| الإزاحة | TimeSpan | إزاحة الوقت عن توقيت UTC. |
 
 ## انظر أيضًا
 

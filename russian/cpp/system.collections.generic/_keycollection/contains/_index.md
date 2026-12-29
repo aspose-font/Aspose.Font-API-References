@@ -19,11 +19,11 @@ bool System::Collections::Generic::_KeyCollection<Dict>::Contains(const TKey &it
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const TKey\& | Элемент для поиска. |
+| item | const TKey\& | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

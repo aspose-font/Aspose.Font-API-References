@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::get_IsReadOnly méthode"
+title: "System::Text::RegularExpressions::CaptureCollection::get_IsReadOnly method"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::CaptureCollection::get_IsReadOnly méthode. Marque la collection comme en lecture seule en C++."
+description: "System::Text::RegularExpressions::CaptureCollection::get_IsReadOnly method. Marque la collection comme lecture seule en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text.regularexpressions/capturecollection/get_isreadonly/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/capturecollection/get_isreadonly/
 ## CaptureCollection::get_IsReadOnly method
 
 
-Marque la collection comme en lecture seule.
+Marque la collection comme lecture seule.
 
 ```cpp
 bool System::Text::RegularExpressions::CaptureCollection::get_IsReadOnly() const override
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::CaptureCollection::get_IsReadOnly() const
 
 ### ReturnValue
 
-Retourne toujours vrai.
+Renvoie toujours vrai.
 
 ## Voir aussi
 

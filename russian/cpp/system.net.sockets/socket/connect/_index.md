@@ -19,8 +19,8 @@ void System::Net::Sockets::Socket::Connect(String host, int32_t port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Удалённое имя хоста. |
-| port | int32_t | Номер порта удалённого хоста. |
+| хост | Строка | Имя удалённого хоста. |
+| порт | int32_t | Номер порта удалённого хоста. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ void System::Net::Sockets::Socket::Connect(System::ArrayPtr<System::SharedPtr<IP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| addresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | IP‑адреса удалённого хоста. |
-| port | int32_t | Номер порта удалённого хоста. |
+| адреса | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | IP-адреса удалённого хоста. |
+| порт | int32_t | Номер порта удалённого хоста. |
 
 ## См. также
 
@@ -84,8 +84,8 @@ void System::Net::Sockets::Socket::Connect(System::SharedPtr<IPAddress> address,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | IP‑адрес удалённого хоста. |
-| port | int32_t | Номер порта удалённого хоста. |
+| address | System::SharedPtr\<IPAddress\> | IP-адрес удалённого хоста. |
+| порт | int32_t | Номер порта удалённого хоста. |
 
 ## См. также
 

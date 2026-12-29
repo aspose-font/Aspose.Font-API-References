@@ -1,8 +1,8 @@
 ---
-title: "System::UriBuilder::get_Uri Methode"
+title: "System::UriBuilder::get_Uri-Methode"
 linktitle: "get_Uri"
 second_title: "Aspose.Font für C++"
-description: "System::UriBuilder::get_Uri Methode. Gibt das Uri-Objekt zurück, das vom aktuellen Objekt in C++ erstellt wurde."
+description: "System::UriBuilder::get_Uri-Methode. Gibt das Uri-Objekt zurück, das vom aktuellen Objekt in C++ erstellt wurde."
 type: docs
 weight: 300
 url: /de/cpp/system/uribuilder/get_uri/

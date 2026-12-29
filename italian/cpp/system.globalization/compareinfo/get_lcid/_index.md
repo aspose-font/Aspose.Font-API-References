@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::get_LCID metodo"
 linktitle: "get_LCID"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CompareInfo::get_LCID metodo. Restituisce il LCID della cultura associata al comparatore in C++."
+description: "System::Globalization::CompareInfo::get_LCID metodo. Ottiene il LCID della cultura associata al comparatore in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/compareinfo/get_lcid/

@@ -19,7 +19,7 @@ void System::Net::FileWebRequest::set_ContentType(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | MIME‑тип для установки. |
+| value | Строка | MIME‑тип, который нужно установить. |
 
 ## См. также
 

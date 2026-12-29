@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly"
 linktitle: "get_PublicOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly طريقة. يتحقق مما إذا كان المفتاح العام فقط موجودًا في كائن CSP في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly. تتحقق مما إذا كان المفتاح العام فقط موجودًا في كائن CSP في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/get_publiconly/

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapServiceRoutingStyle enum"
 linktitle: "SoapServiceRoutingStyle"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapServiceRoutingStyle enum. Énumère les options de la façon dont un message SOAP est acheminé vers le service Web XML en C++."
+description: "System::Web::Services::Protocols::SoapServiceRoutingStyle enum. Enumère les options de la façon dont un message SOAP est acheminé vers le service XML Web en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.web.services.protocols/soapserviceroutingstyle/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapserviceroutingstyle/
 ## SoapServiceRoutingStyle enum
 
 
-Énumère les options de la façon dont un message SOAP est acheminé vers le service [Web](../../system.web/) XML.
+Énumère les options de la façon dont un message SOAP est acheminé vers le service XML [Web](../../system.web/).
 
 ```cpp
 enum class SoapServiceRoutingStyle

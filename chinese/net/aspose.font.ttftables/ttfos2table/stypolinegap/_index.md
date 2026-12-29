@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfos2table/stypolinegap/
 public short STypoLineGap { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

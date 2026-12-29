@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors méthode"
+title: "Méthode System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors"
 linktitle: "set_InterpolationColors"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors méthode. Définit un objet ColorBlend qui définit un dégradé linéaire multicolore en C++."
+description: "Méthode System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors. Définit un objet ColorBlend qui crée un dégradé linéaire multicolore en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.drawing2d/lineargradientbrush/set_interpolationcolors/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::RotateFlip metodo"
+title: "Metodo System::Drawing::Bitmap::RotateFlip"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::RotateFlip metodo. Ruota l'immagine di un multiplo di 90 gradi e la capovolge in C++."
+description: "Metodo System::Drawing::Bitmap::RotateFlip. Ruota l'immagine di multipli di 90 gradi e la capovolge in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/bitmap/rotateflip/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/bitmap/rotateflip/
 ## Bitmap::RotateFlip method
 
 
-Ruota l'immagine a multipli di 90 gradi e la capovolge.
+Ruota l'immagine di un multiplo di 90 gradi e la capovolge.
 
 ```cpp
 virtual void System::Drawing::Bitmap::RotateFlip(RotateFlipType rotate_flip_type) override

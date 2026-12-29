@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::GetEnumerator-Methode"
+title: "System::Xml::XmlNamedNodeMap::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamedNodeMap::GetEnumerator-Methode. Bietet Unterstützung für die Iteration über die Knotensammlung im XmlNamedNodeMap in C++."
+description: "System::Xml::XmlNamedNodeMap::GetEnumerator Methode. Bietet Unterstützung für die Iteration über die Sammlung von Knoten im XmlNamedNodeMap in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlnamednodemap/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamednodemap/getenumerator/
 ## XmlNamedNodeMap::GetEnumerator method
 
 
-Bietet Unterstützung für die Iteration über die Knotensammlung im [XmlNamedNodeMap](../).
+Bietet Unterstützung für die Iteration über die Sammlung von Knoten im [XmlNamedNodeMap](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::XmlNamedNodeMap::GetEnumerator() override

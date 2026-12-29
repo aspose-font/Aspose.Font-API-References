@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/mediatypewithqualityheadervalue/mediatypewi
 ## MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 ## MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue(String mediaType)
@@ -44,7 +44,7 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 ## MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue(String, double) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue(String mediaType, double quality)

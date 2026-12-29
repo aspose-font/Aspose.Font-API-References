@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkInformation::HostInformation::get_DomainName méthode"
+title: "System::Net::NetworkInformation::HostInformation::get_DomainName method"
 linktitle: "get_DomainName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::NetworkInformation::HostInformation::get_DomainName méthode. Retourne le domaine dans lequel l'ordinateur local est enregistré en C++."
+description: "System::Net::NetworkInformation::HostInformation::get_DomainName method. Renvoie le domaine dans lequel l'ordinateur local est enregistré en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.networkinformation/hostinformation/get_domainname/

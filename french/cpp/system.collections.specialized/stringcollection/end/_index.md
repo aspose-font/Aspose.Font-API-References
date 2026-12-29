@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Specialized::StringCollection::end"
-linktitle: "fin"
+title: "System::Collections::Specialized::StringCollection::end méthode"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Specialized::StringCollection::end. Renvoie un itérateur vers l'élément suivant le dernier élément du conteneur const‑qualifié. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini en C++."
+description: "System::Collections::Specialized::StringCollection::end méthode. Retourne un itérateur vers l'élément suivant le dernier élément du conteneur const‑qualifié. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.collections.specialized/stringcollection/end/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/stringcollection/end/
 ## StringCollection::end() const method
 
 
-Renvoie un itérateur vers l'élément suivant le dernier élément du conteneur const-qualifié. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur vers l'élément suivant le dernier élément du conteneur qualifié const. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::end() const noexcept

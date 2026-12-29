@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/dns/endresolve/
 ## Dns::EndResolve method
 
 
-Attend jusqu'à ce que l'opération asynchrone spécifiée pour créer une nouvelle instance IPHostEntry-class se termine.
+Attend que l'opération asynchrone spécifiée pour créer une nouvelle instance de la classe IPHostEntry-class se termine.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::EndResolve(System::SharedPtr<IAsyncResult> asyncResult)
@@ -23,7 +23,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::EndResolve(System::Share
 
 ### ReturnValue
 
-Une instance IPHostEntry-class nouvellement créée.
+Une instance de classe IPHostEntry nouvellement créée.
 
 ## Voir aussi
 

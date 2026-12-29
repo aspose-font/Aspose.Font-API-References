@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType Methode"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType-Methode"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType Methode. Gibt den statischen XML Schema Definition Language (XSD) Schematyp dieses validierten XML-Knotens in C++ zurück."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType-Methode. Gibt den statischen XML Schema Definition Language (XSD) Schematyp dieses validierten XML-Knotens in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/ixmlschemainfo/get_schematype/

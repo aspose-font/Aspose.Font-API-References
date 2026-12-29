@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes méthode"
+title: "Méthode System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes"
 linktitle: "get_CurrencyGroupSizes"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes méthode. Obtient le nombre de chiffres décimaux de la devise par groupe en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes. Obtient le nombre de chiffres décimaux monétaires par groupe en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.globalization/numberformatinfo/get_currencygroupsizes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/get_currencygroupsizes/
 ## NumberFormatInfo::get_CurrencyGroupSizes method
 
 
-Obtient le nombre de décimales monétaires par groupe.
+Obtient le nombre de décimales de la monnaie par groupe.
 
 ```cpp
 ArrayPtr<int> System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes() const
@@ -19,7 +19,7 @@ ArrayPtr<int> System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes() 
 
 ### ReturnValue
 
-Nombre de décimales de la monnaie par groupe.
+Nombre de chiffres décimaux monétaires par groupe.
 
 ## Voir aussi
 

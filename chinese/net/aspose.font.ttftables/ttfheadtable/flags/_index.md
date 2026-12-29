@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfheadtable/flags/
 ---
 ## TtfHeadTable.Flags property
 
-获取 uint16 flags。
+获取 uint16 标志。
 
 ```csharp
 public ushort Flags { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerable::LINQ_GroupBy"
+title: "System::Collections::Generic::IEnumerable::LINQ_GroupBy طريقة"
 linktitle: "LINQ_GroupBy"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة LINQ_GroupBy من فئة System::Collections::Generic::IEnumerable في C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /ar/cpp/system.collections.generic/ienumerable/linq_groupby/
 ---
 ## IEnumerable::LINQ_GroupBy(System::Func\<Source, Key\>) method
@@ -46,7 +46,7 @@ template<typename Key,typename Element> SharedPtr<IEnumerable<SharedPtr<System::
 ## IEnumerable::LINQ_GroupBy(System::Func\<T, Key\>) method
 
 
-يجمع عناصر التسلسل في مجموعات.
+يجمع عناصر تسلسل.
 
 ```cpp
 template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::Linq::IGrouping<Key, T>>>> System::Collections::Generic::IEnumerable<T>::LINQ_GroupBy(System::Func<T, Key> keyPredicate)
@@ -55,7 +55,7 @@ template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::L
 
 | معامل | الوصف |
 | --- | --- |
-| المفتاح | نوع المفتاح الذي تُعيده الدالة keyPredicate |
+| Key | نوع المفتاح الذي تُعيده الدالة keyPredicate |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::L
 
 ### ReturnValue
 
-[IEnumerable](../) يحتوي على تسلسل من الكائنات ومفتاح
+[IEnumerable](../) يحتوي على تسلسل من الكائنات ومفتاح.
 
 ## انظر أيضًا
 
@@ -77,7 +77,7 @@ template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::L
 ## IEnumerable::LINQ_GroupBy(System::Func\<T, Key\>, System::Func\<T, Element\>) method
 
 
-يجمع عناصر التسلسل في مجموعات.
+يجمع عناصر تسلسل.
 
 ```cpp
 template<typename Key,typename Element> System::SharedPtr<IEnumerable<System::SharedPtr<System::Linq::IGrouping<Key, Element>>>> System::Collections::Generic::IEnumerable<T>::LINQ_GroupBy(System::Func<T, Key> keyPredicate, System::Func<T, Element> elementSelector)
@@ -86,7 +86,7 @@ template<typename Key,typename Element> System::SharedPtr<IEnumerable<System::Sh
 
 | معامل | الوصف |
 | --- | --- |
-| المفتاح | نوع المفتاح الذي تُعيده الدالة keyPredicate |
+| Key | نوع المفتاح الذي تُعيده الدالة keyPredicate |
 | Element | نوع العنصر الذي تُعيده الدالة elementSelector |
 
 | معامل | نوع | الوصف |
@@ -96,7 +96,7 @@ template<typename Key,typename Element> System::SharedPtr<IEnumerable<System::Sh
 
 ### ReturnValue
 
-[IEnumerable](../) يحتوي على تسلسل من الكائنات ومفتاح
+[IEnumerable](../) يحتوي على تسلسل من الكائنات ومفتاح.
 
 ## انظر أيضًا
 

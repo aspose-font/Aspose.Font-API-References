@@ -1,6 +1,6 @@
 ---
-title: "Metodo System::Decimal::Add"
-linktitle: "Add"
+title: "System::Decimal::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Decimal::Add. Aggiunge due valori Decimal specificati in C++."
 type: docs
@@ -28,7 +28,6 @@ La somma di **d1** e **d2**.
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

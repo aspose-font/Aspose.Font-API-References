@@ -21,9 +21,9 @@ class ParallelLoopResult : public System::Object,
 
 | Metodo | Descrizione |
 | --- | --- |
-| [get_IsCompleted](./get_iscompleted/)() | Ottiene se il ciclo è stato eseguito fino al completamento. |
-| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | Ottiene l'indice di iterazione più basso al quale si è verificata una interruzione. |
-| [ParallelLoopResult](./parallelloopresult/)() | Crea un [ParallelLoopResult](./). |
+| [get_IsCompleted](./get_iscompleted/)() | Restituisce se il ciclo è terminato correttamente. |
+| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | Restituisce l'indice di iterazione più basso al quale si è verificata una interruzione. |
+| [ParallelLoopResult](./parallelloopresult/)() | Crea un oggetto [ParallelLoopResult](./). |
 ## Osservazioni
 
 

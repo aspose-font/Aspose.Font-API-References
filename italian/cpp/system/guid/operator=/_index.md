@@ -28,6 +28,5 @@ Un riferimento a se stesso
 ## Vedi anche
 
 * Class [Guid](../)
-* Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

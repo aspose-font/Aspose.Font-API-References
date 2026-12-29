@@ -1,6 +1,6 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::ContentDisposition"
-linktitle: "DispositionContenu"
+title: "System::Net::HttpKnownHeaderNames::ContentDisposition champ"
+linktitle: "ContentDisposition"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ContentDisposition champ. Le nom d'en-tête ''Content-Disposition'' en C++."
 type: docs

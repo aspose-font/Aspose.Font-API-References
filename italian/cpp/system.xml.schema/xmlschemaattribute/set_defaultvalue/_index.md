@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue metodo"
+title: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue method"
 linktitle: "set_DefaultValue"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue method. Imposta il valore predefinito per l'attributo in C++."
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue(const String &val
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

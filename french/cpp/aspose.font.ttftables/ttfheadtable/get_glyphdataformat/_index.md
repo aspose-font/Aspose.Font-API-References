@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat méthode"
+title: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat"
 linktitle: "get_GlyphDataFormat"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat méthode. Obtient le int16 glyphDataFormat 0 pour le format actuel en C++."
+description: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat. Obtient int16 glyphDataFormat 0 pour le format actuel en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_glyphdataformat/

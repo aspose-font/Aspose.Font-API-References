@@ -27,7 +27,6 @@ static SecurityElement System::Security::SecurityElement::FromString(const Strin
 
 ## Voir aussi
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

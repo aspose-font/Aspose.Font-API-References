@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::number_type-Typedef"
+title: "System::Decimal::number_type typedef"
 linktitle: "number_type"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::number_type-Typedef. Ein Alias für Detail::decimal_number_type in C++."
+description: "System::Decimal::number_type typedef. Ein Alias für Detail::decimal_number_type in C++."
 type: docs
 weight: 6500
 url: /de/cpp/system/decimal/number_type/

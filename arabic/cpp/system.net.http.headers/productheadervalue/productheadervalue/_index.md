@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue constructor"
+title: "منشئ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue"
 linktitle: "ProductHeaderValue"
 second_title: "Aspose.Font لـ C++"
 description: "منشئ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue. ينشئ نسخة جديدة في C++."
@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم رمز المنتج. |
+| name | سلسلة | اسم رمز المنتج. |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم رمز المنتج. |
-| إصدار | String | إصدار رمز المنتج. |
+| name | سلسلة | اسم رمز المنتج. |
+| إصدار | سلسلة | إصدار رمز المنتج. |
 
 ## انظر أيضًا
 

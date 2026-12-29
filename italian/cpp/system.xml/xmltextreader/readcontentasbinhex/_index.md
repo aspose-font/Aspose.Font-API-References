@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::ReadContentAsBinHex metodo"
 linktitle: "ReadContentAsBinHex"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextReader::ReadContentAsBinHex metodo. Legge il contenuto e restituisce i byte binari decodificati BinHex in C++."
+description: "System::Xml::XmlTextReader::ReadContentAsBinHex metodo. Legge il contenuto e restituisce i byte binari decodificati da BinHex in C++."
 type: docs
 weight: 4800
 url: /it/cpp/system.xml/xmltextreader/readcontentasbinhex/
@@ -21,7 +21,7 @@ int32_t System::Xml::XmlTextReader::ReadContentAsBinHex(ArrayPtr<uint8_t> buffer
 | --- | --- | --- |
 | buffer | ArrayPtr\<uint8_t\> | Il buffer in cui copiare il testo risultante. Questo valore non può essere **nullptr**. |
 | indice | int32_t | L'offset nel buffer da cui iniziare a copiare il risultato. |
-| count | int32_t | Il numero massimo di byte da copiare nel buffer. Il numero effettivo di byte copiati viene restituito da questo metodo. |
+| count | int32_t | Il numero massimo di byte da copiare nel buffer. Il numero effettivo di byte copiati è restituito da questo metodo. |
 
 ### ReturnValue
 

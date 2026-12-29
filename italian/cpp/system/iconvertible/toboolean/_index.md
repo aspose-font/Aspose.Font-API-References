@@ -19,7 +19,7 @@ virtual bool System::IConvertible::ToBoolean(System::SharedPtr<System::IFormatPr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

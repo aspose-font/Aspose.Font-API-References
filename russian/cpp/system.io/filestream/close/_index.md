@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::FileStream::Close"
+title: "System::IO::FileStream::Close метод"
 linktitle: "Close"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::FileStream::Close. Закрывает текущий объект FileStream в C++."
+description: "System::IO::FileStream::Close метод. Закрывает текущий объект FileStream в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/filestream/close/

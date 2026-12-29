@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFiles method"
+title: "System::IO::DirectoryInfo::GetFiles metodo"
 linktitle: "GetFiles"
 second_title: "Aspose.Font per C++"
-description: "System::IO::DirectoryInfo::GetFiles method. Restituisce un array contenente puntatori condivisi a oggetti FileInfo che rappresentano tutte le directory situate nella directory rappresentata dall'oggetto corrente in C++."
+description: "System::IO::DirectoryInfo::GetFiles metodo. Restituisce un array contenente puntatori condivisi a oggetti FileInfo che rappresentano tutte le directory situate nella directory rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.io/directoryinfo/getfiles/
@@ -35,7 +35,7 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file da cercare |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ Un array di puntatori condivisi a oggetti [FileInfo](../../fileinfo/) che rappre
 ## DirectoryInfo::GetFiles(const String\&, SearchOption) method
 
 
-Cerca i file che soddisfano i criteri di ricerca specificati sia nella directory rappresentata dall'oggetto corrente sia nell'intero albero delle directory radicato nella directory rappresentata dall'oggetto corrente.
+Cerca i file che soddisfano i criteri di ricerca specificati sia nella directory rappresentata dall'oggetto corrente sia nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente.
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPattern, SearchOption searchOption)
@@ -61,7 +61,7 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory rappresentata dall'oggetto corrente o nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente |
 
 ### ReturnValue

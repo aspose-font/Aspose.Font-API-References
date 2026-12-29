@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Directory::SetCurrentDirectory"
 linktitle: "SetCurrentDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::SetCurrentDirectory. تُعيّن الدليل الحالي في C++."
+description: "طريقة System::IO::Directory::SetCurrentDirectory. تُحدد الدليل الحالي في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.io/directory/setcurrentdirectory/

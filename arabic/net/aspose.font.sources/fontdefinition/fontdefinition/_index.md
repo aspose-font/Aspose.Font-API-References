@@ -17,10 +17,10 @@ public FontDefinition(FontType fontType, string fileExtension, StreamSource stre
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontType | FontType | نوع الخط. |
-| fileExtension | String | امتداد ملف الخط. |
+| fileExtension | سلسلة | امتداد ملف الخط. |
 | streamSource | StreamSource | مصدر تدفق الخط. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [StreamSource](../../streamsource/)
@@ -43,7 +43,7 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 | fontType | FontType | نوع الخط. |
 | streamSource | StreamSource | مصدر تدفق الخط. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [StreamSource](../../streamsource/)
@@ -64,12 +64,12 @@ public FontDefinition(string fontName, FontType fontType, string fileExtension,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontName | String | اسم الخط. |
+| fontName | سلسلة | اسم الخط. |
 | fontType | FontType | نوع الخط. |
-| fileExtension | String | امتداد ملف الخط. |
+| fileExtension | سلسلة | امتداد ملف الخط. |
 | streamSource | StreamSource | مصدر تدفق الخط. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [StreamSource](../../streamsource/)
@@ -92,7 +92,7 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 | fontType | FontType | نوع الخط. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -112,11 +112,11 @@ public FontDefinition(string fontName, FontType fontType, FontFileDefinition fil
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontName | String | اسم الخط. |
+| fontName | سلسلة | اسم الخط. |
 | fontType | FontType | نوع الخط. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -137,12 +137,12 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontName | String | اسم الخط. |
-| postscriptName | String | اسم الخط Postscript. |
+| fontName | سلسلة | اسم الخط. |
+| postscriptName | سلسلة | اسم خط Postscript. |
 | fontType | FontType | نوع الخط. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -165,7 +165,7 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 | fontType | FontType | نوع الخط. |
 | fileDefinitions | FontFileDefinition[] | مصفوفة من كائنات FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -186,12 +186,12 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontName | String | اسم الخط. |
-| postscriptName | String | اسم الخط Postscript. |
+| fontName | سلسلة | اسم الخط. |
+| postscriptName | سلسلة | اسم خط Postscript. |
 | fontType | FontType | نوع الخط. |
 | fileDefinitions | FontFileDefinition[] | مصفوفة من كائنات FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -213,11 +213,11 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontNames | MultiLanguageString | أسماء الخطوط. |
-| postscriptNames | MultiLanguageString | أسماء الخطوط Postscript. |
+| postscriptNames | MultiLanguageString | أسماء خطوط Postscript. |
 | fontType | FontType | نوع الخط. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [FontType](../../../aspose.font/fonttype/)
@@ -240,11 +240,11 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontNames | MultiLanguageString | أسماء الخطوط. |
-| postscriptNames | MultiLanguageString | أسماء الخطوط Postscript. |
+| postscriptNames | MultiLanguageString | أسماء خطوط Postscript. |
 | fontType | FontType | نوع الخط. |
 | fileDefinitions | FontFileDefinition[] | مصفوفة من كائنات FontFileDefinition. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [FontType](../../../aspose.font/fonttype/)

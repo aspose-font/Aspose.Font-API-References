@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::get_IsEmpty metodo"
+title: "Metodo System::Drawing::SizeF::get_IsEmpty"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::get_IsEmpty metodo. Determina se i valori di larghezza e altezza sono entrambi uguali a 0 in C++."
+description: "Metodo System::Drawing::SizeF::get_IsEmpty. Determina se i valori di larghezza e altezza sono entrambi uguali a 0 in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/sizef/get_isempty/
@@ -19,7 +19,7 @@ bool System::Drawing::SizeF::get_IsEmpty() const
 
 ### ReturnValue
 
-Vero se sia la larghezza sia l'altezza rappresentate dall'oggetto corrente sono 0; altrimenti - falso
+True se sia la larghezza sia l'altezza rappresentate dall'oggetto corrente sono 0; altrimenti - false
 
 ## Vedi anche
 

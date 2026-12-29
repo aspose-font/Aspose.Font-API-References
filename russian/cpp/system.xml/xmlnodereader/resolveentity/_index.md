@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::ResolveEntity метод"
+title: "Метод System::Xml::XmlNodeReader::ResolveEntity"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeReader::ResolveEntity метод. Разрешает ссылку на сущность для узлов EntityReference в C++."
+description: "Метод System::Xml::XmlNodeReader::ResolveEntity. Разрешает ссылку на сущность для узлов EntityReference в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.xml/xmlnodereader/resolveentity/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnodereader/resolveentity/
 ## XmlNodeReader::ResolveEntity method
 
 
-Разрешает ссылку на сущность для узлов **EntityReference**.
+Разрешает ссылку сущности для узлов **EntityReference**.
 
 ```cpp
 void System::Xml::XmlNodeReader::ResolveEntity() override

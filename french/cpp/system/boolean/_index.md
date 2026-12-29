@@ -1,10 +1,10 @@
 ---
-title: "classe System::Boolean"
-linktitle: "Boolean"
+title: "System::Boolean class"
+linktitle: "Booléen"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Boolean. Classe qui conserve les membres statiques du type .Net System.Boolean en C++."
+description: "System::Boolean class. Classe qui conserve les membres statiques du type System.Boolean .Net en C++."
 type: docs
-weight: 600
+weight: 800
 url: /fr/cpp/system/boolean/
 ---
 ## Boolean class
@@ -39,10 +39,10 @@ using namespace System;
 
 int main()
 {
-  // Crée la variable booléenne.
+  // Créez la variable booléenne.
   bool isWeekend = false;
 
-  // Analyse la chaîne d'entrée et affiche le résultat.
+  // Analysez la chaîne d'entrée et affichez le résultat.
   if (Boolean::TryParse(u"True", isWeekend))
   {
     std::cout << "Is weekend: " << (isWeekend ? "Yes" : "No");

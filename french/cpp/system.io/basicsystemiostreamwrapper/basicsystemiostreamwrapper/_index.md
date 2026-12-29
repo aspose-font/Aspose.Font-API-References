@@ -24,7 +24,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 ## Voir aussi
 
 * Class [BasicSystemIOStreamWrapper](../)
-* Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper(const BasicSystemIOStreamWrapper\&) constructor
@@ -38,7 +37,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 
 ## Voir aussi
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,7 +53,7 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | Le pointeur vers le flux |
-| mode | SystemIOStreamWrappingMode | Mode d'enveloppement |
+| mode | SystemIOStreamWrappingMode | Mode d'enveloppe |
 
 ## Voir aussi
 

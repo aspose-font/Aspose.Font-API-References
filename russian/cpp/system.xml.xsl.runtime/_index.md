@@ -4,7 +4,7 @@ linktitle: "System::Xml::Xsl::Runtime"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::Xml::Xsl::Runtime в C++."
 type: docs
-weight: 8400
+weight: 9600
 url: /ru/cpp/system.xml.xsl.runtime/
 ---
 

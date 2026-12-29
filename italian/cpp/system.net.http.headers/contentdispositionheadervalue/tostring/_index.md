@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/tostring/
 ## ContentDispositionHeaderValue::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::ToString() const override

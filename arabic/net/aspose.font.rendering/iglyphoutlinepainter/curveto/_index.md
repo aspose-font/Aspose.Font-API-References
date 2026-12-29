@@ -18,7 +18,7 @@ public void CurveTo(CurveTo curveTo)
 | --- | --- | --- |
 | curveTo | CurveTo | مرجع CurveTo |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CurveTo](../../../aspose.font.renderingpath/curveto/)
 * interface [IGlyphOutlinePainter](../)

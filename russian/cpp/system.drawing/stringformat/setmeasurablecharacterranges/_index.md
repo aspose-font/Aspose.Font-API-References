@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::SetMeasurableCharacterRanges метод"
 linktitle: "SetMeasurableCharacterRanges"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::StringFormat::SetMeasurableCharacterRanges метод. Устанавливает массив объектов CharacterRange, которые представляют диапазоны символов, измеренные вызовом метода MeasureCharacterRanges() в C++."
+description: "System::Drawing::StringFormat::SetMeasurableCharacterRanges метод. Устанавливает массив объектов CharacterRange, которые представляют диапазоны символов, измеряемые вызовом метода MeasureCharacterRanges() в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
 ## StringFormat::SetMeasurableCharacterRanges method
 
 
-Устанавливает массив объектов [CharacterRange](../../characterrange/), которые представляют диапазоны символов, измеренные вызовом метода MeasureCharacterRanges().
+Устанавливает массив объектов [CharacterRange](../../characterrange/), которые представляют диапазоны символов, измеряемые вызовом метода MeasureCharacterRanges().
 
 ```cpp
 void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<CharacterRange> &ranges)

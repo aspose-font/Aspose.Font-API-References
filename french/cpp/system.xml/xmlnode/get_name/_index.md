@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNode::get_Name"
+title: "System::Xml::XmlNode::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNode::get_Name. Retourne le nom qualifié du nœud, lorsqu'il est remplacé dans une classe dérivée en C++."
+description: "System::Xml::XmlNode::get_Name méthode. Retourne le nom qualifié du nœud, lorsqu'il est redéfini dans une classe dérivée en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml/xmlnode/get_name/
@@ -27,21 +27,21 @@ Le nom qualifié du nœud.
 Le nom retourné dépend du [XmlNode::get_NodeType](../get_nodetype/) du nœud : |||
 |-|-|
 | Type | Nom |
-| Attribut | Le nom qualifié de l'attribut. |
-| CDATA | #section-cdata |
-| Commentaire | #commentaire |
+| Attribute | Le nom qualifié de l'attribut. |
+| CDATA | #cdata-section |
+| Comment | #comment |
 | Document | #document |
-| Fragment de document | #fragment-document |
-| Type de document | Le nom du type de document. |
-| Élément | Le nom qualifié de l'élément. |
-| Entité | Le nom de l'entité. |
-| Référence d'entité | Le nom de l'entité référencée. |
+| DocumentFragment | #document-fragment |
+| DocumentType | Le nom du type de document. |
+| Element | Le nom qualifié de l'élément. |
+| Entity | Le nom de l'entité. |
+| EntityReference | Le nom de l'entité référencée. |
 | Notation | Le nom de la notation. |
-| Instruction de traitement | La cible de l'instruction de traitement. |
-| Texte | #texte |
-| Espacement | #espace-blanc |
-| Espacement significatif | #espace-blanc-significatif |
-| XmlDeclaration | #déclaration-xml |
+| ProcessingInstruction | La cible de l'instruction de traitement. |
+| Text | #text |
+| Whitespace | #whitespace |
+| SignificantWhitespace | #significant-whitespace |
+| XmlDeclaration | #xml-declaration |
 
 ## Voir aussi
 

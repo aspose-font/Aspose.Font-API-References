@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::set_Types méthode"
+title: "Méthode System::Drawing::Drawing2D::PathData::set_Types"
 linktitle: "set_Types"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathData::set_Types méthode. Définit un tableau contenant les valeurs qui spécifient les types des points correspondants dans le tableau Points en C++."
+description: "Méthode System::Drawing::Drawing2D::PathData::set_Types. Définit un tableau contenant les valeurs qui spécifient les types des points correspondants dans le tableau Points en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing.drawing2d/pathdata/set_types/

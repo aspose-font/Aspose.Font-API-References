@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainfo/get_isnil/
 ## XmlSchemaInfo::get_IsNil method
 
 
-Gibt einen Wert zurück, der angibt, ob der Wert dieses validierten XML‑Knotens **nil** ist.
+Gibt einen Wert zurück, der angibt, ob der Wert für diesen validierten XML‑Knoten **nil** ist.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaInfo::get_IsNil() override
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaInfo::get_IsNil() override
 
 ### ReturnValue
 
-Ein **bool**-Wert.
+Ein **bool** Wert.
 
 ## Siehe auch
 

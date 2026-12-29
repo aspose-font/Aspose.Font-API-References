@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::FromStream Methode"
 linktitle: "FromStream"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::FromStream Methode. Erstellt ein Image-Objekt aus dem angegebenen Stream in C++."
+description: "System::Drawing::Image::FromStream Methode. Erstellt ein Image‑Objekt aus dem angegebenen Stream in C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /de/cpp/system.drawing/image/fromstream/
 ---
 ## Image::FromStream method
@@ -25,7 +25,7 @@ static SharedPtr<Image> System::Drawing::Image::FromStream(const SharedPtr<Syste
 
 ### ReturnValue
 
-Ein Shared-Pointer auf das erstellte [Image](../)-Objekt.
+Ein Shared‑Pointer auf das erstellte [Image](../)-Objekt.
 
 ## Siehe auch
 

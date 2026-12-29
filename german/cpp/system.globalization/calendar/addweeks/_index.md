@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/addweeks/
 ## Calendar::AddWeeks method
 
 
-Fügt dem Zeitpunkt Wochen hinzu.
+Fügt Wochen zum Zeitpunkt hinzu.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddWeeks(DateTime time, int weeks) const

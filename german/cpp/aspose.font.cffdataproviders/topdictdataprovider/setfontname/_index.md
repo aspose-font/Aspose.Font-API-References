@@ -10,20 +10,20 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontname/
 ## TopDictDataProvider::SetFontName method
 
 
-Setzt den Zeichenkettenwert für das Feld FontName und gibt die mit dem neu gesetzten Zeichenkettenwert verbundene SID zurück.
+Setzt den Zeichenkettenwert für das FontName-Feld und gibt die mit dem neu gesetzten Zeichenkettenwert verbundene SID zurück.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(const System::String &value)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::String | Wert für das Feld FontName |
+| Wert | const System::String\& | Wert für das Feld FontName |
 
 ### ReturnValue
 
-FontName SID(string identifier)
+FontName SID(Zeichenkettenbezeichner)
 
 ## Siehe auch
 

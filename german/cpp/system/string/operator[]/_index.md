@@ -1,10 +1,10 @@
 ---
-title: "System::String::operator[] Methode"
+title: "System::String::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::String::operator[] Methode. Gibt das Zeichen an der angegebenen Position zurück in C++."
+description: "System::String::operator[]-Methode. Gibt das Zeichen an der angegebenen Position in C++ zurück."
 type: docs
-weight: 3400
+weight: 3500
 url: /de/cpp/system/string/operator[]/
 ---
 ## String::operator[] method
@@ -19,7 +19,7 @@ char_t System::String::operator[](int index) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem das Zeichen abgerufen wird. |
+| index | int | [Index](../../index/) zum Abrufen des Zeichens von. |
 
 ### ReturnValue
 

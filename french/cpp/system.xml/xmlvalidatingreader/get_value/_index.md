@@ -24,17 +24,17 @@ La valeur retournée dépend du XmlValidatingReader::NodeType du nœud.
 
 
 
-Le tableau suivant répertorie les types de nœuds qui ont une valeur à renvoyer. Tous les autres types de nœuds renvoient [String::Empty](../../../system/string/empty/). |||
+Le tableau suivant répertorie les types de nœuds qui ont une valeur à retourner. Tous les autres types de nœuds retournent [String::Empty](../../../system/string/empty/). |||
 |-|-|
 | Type de nœud | Valeur |
-| Attribut | La valeur de l'attribut. |
+| Attribute | La valeur de l'attribut. |
 | CDATA | Le contenu de la section CDATA. |
-| Commentaire | Le contenu du commentaire. |
-| Type de document | Le sous-ensemble interne. |
-| Instruction de traitement | L'intégralité du contenu, à l'exception de la cible. |
-| Espacement significatif | Les espaces blancs entre les balises dans un modèle de contenu mixte. |
-| Texte | Le contenu du nœud texte. |
-| Espacement | Les espaces blancs entre les balises. |
+| Comment | Le contenu du commentaire. |
+| DocumentType | Le sous-ensemble interne. |
+| ProcessingInstruction | L'intégralité du contenu, à l'exclusion de la cible. |
+| SignificantWhitespace | L'espace blanc entre les balises dans un modèle de contenu mixte. |
+| Text | Le contenu du nœud texte. |
+| Whitespace | L'espace blanc entre les balises. |
 | XmlDeclaration | Le contenu de la déclaration. |
 
 ## Voir aussi

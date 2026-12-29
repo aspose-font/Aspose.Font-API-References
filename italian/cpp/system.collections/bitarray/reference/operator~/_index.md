@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/bitarray/reference/operator~/
 ## Reference::operator~ method
 
 
-Inverte il valore di riferimento.
+Inverte il valore referenziato.
 
 ```cpp
 bool System::Collections::BitArray::Reference::operator~() const

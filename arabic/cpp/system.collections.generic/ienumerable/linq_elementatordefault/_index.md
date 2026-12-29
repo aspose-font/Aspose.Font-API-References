@@ -4,13 +4,13 @@ linktitle: "LINQ_ElementAtOrDefault"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault. تُرجع العنصر عند فهرس محدد في تسلسل في C++."
 type: docs
-weight: 1400
+weight: 1600
 url: /ar/cpp/system.collections.generic/ienumerable/linq_elementatordefault/
 ---
 ## IEnumerable::LINQ_ElementAtOrDefault method
 
 
-يعيد العنصر عند الفهرس المحدد في التسلسل.
+يعيد العنصر الموجود عند فهرس محدد في تسلسل.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int index)
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int inde
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على العنصر. |
+| index | int | [الفهرس](../../../system/index/) للحصول على العنصر عند. |
 
 ### ReturnValue
 

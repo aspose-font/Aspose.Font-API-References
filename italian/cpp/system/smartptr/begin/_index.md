@@ -2,7 +2,7 @@
 title: "Metodo System::SmartPtr::begin"
 linktitle: "begin"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::SmartPtr::begin. Accessor per il metodo begin() di una collezione sottostante. Compila solo se SmartPtr_ è un tipo specializzato con il metodo begin() in C++."
+description: "Metodo System::SmartPtr::begin. Accessorio per il metodo begin() di una collezione sottostante. Compila solo se SmartPtr_ è un tipo specializzato con il metodo begin() in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/smartptr/begin/

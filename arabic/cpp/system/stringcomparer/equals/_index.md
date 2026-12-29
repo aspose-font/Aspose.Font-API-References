@@ -2,7 +2,7 @@
 title: "طريقة System::StringComparer::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::Equals. تتحقق مما إذا كانت سلسلتان متساويتان باستخدام الإعدادات الحالية في C++."
+description: "طريقة System::StringComparer::Equals. تتحقق مما إذا كان النصان متساويين باستخدام الإعدادات الحالية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/stringcomparer/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/stringcomparer/equals/
 ## StringComparer::Equals method
 
 
-يفحص ما إذا كانت سلسلتان متساويتان باستخدام الإعدادات الحالية.
+يتحقق مما إذا كانت سلسلتان متساويتان باستخدام الإعدادات الحالية.
 
 ```cpp
 virtual bool System::StringComparer::Equals(String x, String y) const override
@@ -19,12 +19,12 @@ virtual bool System::StringComparer::Equals(String x, String y) const override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | String | قيمة السلسلة اليسرى (LHS). |
-| y | String | قيمة السلسلة اليمنى (RHS). |
+| x | سلسلة | قيمة السلسلة اليسرى. |
+| y | سلسلة | قيمة السلسلة اليمنى. |
 
 ### ReturnValue
 
-صحيح إذا كانت السلاسل متساوية، خطأ خلاف ذلك.
+صحيح إذا كان النصان متساويين، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

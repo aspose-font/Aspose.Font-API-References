@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlDocument::CloneNode(bool deep) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| profond | bool | **true** pour cloner récursivement le sous-arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑même. |
+| deep | bool | **true** pour cloner récursivement le sous‑arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑même. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedListHelper::get_Keys Methode"
 linktitle: "get_Keys"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_Keys Methode der Klasse System::Collections::Generic::SortedListHelper in C++ verwendet."
+description: "Wie man die Methode get_Keys der Klasse System::Collections::Generic::SortedListHelper in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/sortedlisthelper/get_keys/

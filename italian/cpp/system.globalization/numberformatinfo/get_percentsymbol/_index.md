@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentSymbol metodo"
+title: "Metodo get_PercentSymbol di System::Globalization::NumberFormatInfo"
 linktitle: "get_PercentSymbol"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentSymbol metodo. Ottiene il simbolo percentuale in C++."
+description: "Metodo get_PercentSymbol di System::Globalization::NumberFormatInfo. Ottiene il simbolo percentuale in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.globalization/numberformatinfo/get_percentsymbol/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_percentsymbol/
 ## NumberFormatInfo::get_PercentSymbol method
 
 
-Ottiene il simbolo della percentuale.
+Ottiene il simbolo percentuale.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PercentSymbol() const

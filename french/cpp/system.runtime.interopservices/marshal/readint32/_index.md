@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::ReadInt32"
+title: "System::Runtime::InteropServices::Marshal::ReadInt32 méthode"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::ReadInt32. Lit un int depuis la mémoire en C++."
+description: "System::Runtime::InteropServices::Marshal::ReadInt32 méthode. Lit un int depuis la mémoire en C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /fr/cpp/system.runtime.interopservices/marshal/readint32/
 ---
 ## Marshal::ReadInt32 method
 
 
-Lit un int depuis la mémoire.
+Lit un entier depuis la mémoire.
 
 ```cpp
 static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, int offset=0)
@@ -19,7 +19,7 @@ static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | IntPtr | Tampon mémoire. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tampon. |
 | décalage | int | Décalage vers le tampon mémoire. |
 
 ### ReturnValue

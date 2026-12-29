@@ -1,8 +1,8 @@
 ---
-title: "метод System::Threading::Tasks::Task::Complete"
+title: "System::Threading::Tasks::Task::Complete метод"
 linktitle: "Complete"
 second_title: "Aspose.Font для C++"
-description: "метод System::Threading::Tasks::Task::Complete. Помечает задачу как завершённую и завершает её в C++."
+description: "System::Threading::Tasks::Task::Complete метод. Помечает задачу как завершённую и заканчивает её в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading.tasks/task/complete/

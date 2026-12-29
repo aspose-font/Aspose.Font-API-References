@@ -1,10 +1,10 @@
 ---
-title: "مساحة الأسماء System::Net::Security"
+title: "مساحة الاسم System::Net::Security"
 linktitle: "System::Net::Security"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الأسماء System::Net::Security في C++."
+description: "كيفية استخدام مساحة الاسم System::Net::Security في C++."
 type: docs
-weight: 5100
+weight: 5500
 url: /ar/cpp/system.net.security/
 ---
 
@@ -14,8 +14,8 @@ url: /ar/cpp/system.net.security/
 
 | الفئة | الوصف |
 | --- | --- |
-| [AuthenticatedStream](./authenticatedstream/) | يحتوي على الأساليب لتمرير بيانات الاعتماد عبر الدفق. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء تشغيلية و/أو أعطال تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل. |
-| [SslStream](./sslstream/) | دفق يستخدم بروتوكول SSL لمصادقة الخادم واختياريًا العميل. |
+| [AuthenticatedStream](./authenticatedstream/) | يحتوي على الأساليب لتمرير بيانات الاعتماد عبر تدفق. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../system/makeobject/). لا تقم أبداً بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل. |
+| [SslStream](./sslstream/) | تدفق يستخدم بروتوكول SSL لمصادقة الخادم واختياريًا العميل. |
 ## Enums
 
 | تعداد | الوصف |

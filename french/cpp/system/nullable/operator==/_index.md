@@ -19,11 +19,11 @@ template<typename T1> bool System::Nullable<T>::operator==(const Nullable<T1> &o
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer. |
+| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer. |
+| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Vrai si la valeur représentée par l'objet actuel est égale à la valeur repr�
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,11 +46,11 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type de la valeur à comparer. |
+| T1 | Le type de la valeur à comparer avec |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | const T1\& | Une référence constante à la valeur à comparer |
+| autre | const T1\& | Une référence constante à la valeur à comparer avec |
 
 ### ReturnValue
 
@@ -65,7 +64,7 @@ Vrai si la valeur représentée par l'objet actuel est égale à la valeur spéc
 ## Nullable::operator==(std::nullptr_t) const method
 
 
-Détermine si la valeur représentée par l'objet actuel est nulle.
+Détermine si la valeur représentée par l'objet actuel est null.
 
 ```cpp
 bool System::Nullable<T>::operator==(std::nullptr_t) const
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Vrai si la valeur représentée par l'objet actuel est null, sinon - faux
+Vrai si la valeur représentée par l'objet actuel est nulle, sinon - faux
 
 ## Voir aussi
 

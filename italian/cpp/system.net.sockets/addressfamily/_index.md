@@ -22,7 +22,7 @@ enum class AddressFamily
 | --- | --- | --- |
 | Sconosciuto | -1 | La famiglia di indirizzi sconosciuta. |
 | Non specificato | 0 | La famiglia di indirizzi non specificata. |
-| Unix | 1 | La famiglia di indirizzi locale Unix. |
+| Unix | 1 | Il locale Unix per ospitare la famiglia di indirizzi. |
 | InterNetwork | 2 | L'indirizzo per IPv4. |
 | ImpLink | 3 | L'indirizzo ARPANET IMP. |
 | Pup | 4 | L'indirizzo per i protocolli PUP. |
@@ -36,7 +36,7 @@ enum class AddressFamily
 | Ccitt | 10 | Indirizzi per i protocolli CCITT, ad es. X.25. |
 | Sna | 11 | L'indirizzo IBM SNA. |
 | DecNet | 12 | L'indirizzo DECnet. |
-| DataLink | 13 | L'indirizzo dell'interfaccia di collegamento dati diretto. |
+| DataLink | 13 | L'indirizzo dell'interfaccia data-link diretta. |
 | Lat | 14 | L'indirizzo LAT. |
 | HyperChannel | 15 | L'indirizzo NSC Hyperchannel. |
 | AppleTalk | 16 | L'indirizzo AppleTalk. |
@@ -49,7 +49,7 @@ enum class AddressFamily
 | Cluster | 24 | L'indirizzo per i prodotti cluster Microsoft. |
 | Ieee12844 | 25 | L'indirizzo del gruppo di lavoro IEEE 1284.4. |
 | Irda | 26 | L'indirizzo IrDA. |
-| NetworkDesigners | 28 | L'indirizzo per i protocolli OSI abilitati al gateway di Network Designers. |
+| NetworkDesigners | 28 | L'indirizzo per i protocolli abilitati al gateway OSI di Network Designers. |
 | Max | 29 | L'indirizzo MAX. |
 
 ## Vedi anche

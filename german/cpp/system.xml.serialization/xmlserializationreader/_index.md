@@ -20,7 +20,7 @@ class XmlSerializationReader : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Initialize](./initialize/)(System::SharedPtr\<XmlReader\>, System::SharedPtr\<XmlSerializer\>) | Initialisiert die Klasse [XmlSerializationReader](./). |
+| [Initialize](./initialize/)(System::SharedPtr\<XmlReader\>, System::SharedPtr\<XmlSerializer\>) | Initialisiert die [XmlSerializationReader](./)-Klasse. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

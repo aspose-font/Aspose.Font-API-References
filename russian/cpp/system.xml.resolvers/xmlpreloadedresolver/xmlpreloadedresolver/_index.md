@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver конструктор"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver constructor"
 linktitle: "XmlPreloadedResolver"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver конструктор. Инициализирует новый экземпляр класса XmlPreloadedResolver в C++."
+description: "Конструктор System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver. Инициализирует новый экземпляр класса XmlPreloadedResolver на C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/xmlpreloadedresolver/
@@ -33,7 +33,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Объект [XmlResolver](../../../system.xml/xmlresolver/) или ваш собственный разрешитель. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Элемент [XmlResolver](../../../system.xml/xmlresolver/) или ваш собственный разрешитель. |
 
 ## См. также
 
@@ -54,8 +54,8 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Объект [XmlResolver](../../../system.xml/xmlresolver/) или ваш собственный разрешитель. |
-| preloadedDtds | XmlKnownDtds | Известные DTD, которые должны быть предварительно заполнены в кэш. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Элемент [XmlResolver](../../../system.xml/xmlresolver/) или ваш собственный разрешитель. |
+| preloadedDtds | XmlKnownDtds | Известные DTD, которые следует предварительно заполнить в кэш. |
 
 ## См. также
 
@@ -77,8 +77,8 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Объект [XmlResolver](../../../system.xml/xmlresolver/) или ваш собственный разрешитель. |
-| preloadedDtds | XmlKnownDtds | Известные DTD, которые должны быть предварительно заполнены в кэш. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Элемент [XmlResolver](../../../system.xml/xmlresolver/) или ваш собственный разрешитель. |
+| preloadedDtds | XmlKnownDtds | Известные DTD, которые следует предварительно заполнить в кэш. |
 | uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | Реализация интерфейса IEqualityComparer, используемая при сравнении URI. |
 
 ## См. также
@@ -103,7 +103,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| preloadedDtds | XmlKnownDtds | Известные DTD, которые должны быть предварительно заполнены в кэш. |
+| preloadedDtds | XmlKnownDtds | Известные DTD, которые следует предварительно заполнить в кэш. |
 
 ## См. также
 

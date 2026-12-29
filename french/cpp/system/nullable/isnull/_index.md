@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::IsNull méthode"
-linktitle: "EstNul"
+title: "Méthode System::Nullable::IsNull"
+linktitle: "IsNull"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Nullable::IsNull. Détermine si l'objet actuel représente une valeur nulle en C++."
+description: "System::Nullable::IsNull méthode. Détermine si l'objet actuel représente une valeur nulle en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/nullable/isnull/

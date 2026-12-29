@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BasicSystemIOStreamBuf::operator="
+title: "System::IO::BasicSystemIOStreamBuf::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSystemIOStreamBuf::operator=. مشغل الإسناد بالنقل في C++."
+description: "System::IO::BasicSystemIOStreamBuf::operator= طريقة. عامل الإسناد بالنقل في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/basicsystemiostreambuf/operator=/
@@ -19,7 +19,7 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) ليتم نقلها |
+| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) لتنقُل |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -42,7 +41,6 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

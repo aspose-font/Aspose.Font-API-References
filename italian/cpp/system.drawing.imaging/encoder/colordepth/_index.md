@@ -1,8 +1,8 @@
 ---
-title: "campo ColorDepth di System::Drawing::Imaging::Encoder"
-linktitle: "ColorDepth"
+title: "System::Drawing::Imaging::Encoder::ColorDepth campo"
+linktitle: "ProfonditàColore"
 second_title: "Aspose.Font per C++"
-description: "campo ColorDepth di System::Drawing::Imaging::Encoder. Un'istanza della classe Encoder che rappresenta la categoria del parametro di profondità colore in C++."
+description: "System::Drawing::Imaging::Encoder::ColorDepth campo. Un'istanza della classe Encoder che rappresenta la categoria del parametro di profondità colore in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.imaging/encoder/colordepth/

@@ -1,25 +1,25 @@
 ---
-title: "تعريف النوع System::Threading::Tasks::Task::FunctionT typedef"
+title: "System::Threading::Tasks::Task::FunctionT typedef"
 linktitle: "FunctionT"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::FunctionT typedef. تنفيذ داخلي. غير مخصص لكود المستخدم في C++."
+description: "تعريف System::Threading::Tasks::Task::FunctionT. تنفيذ داخلي. غير مخصص لشفرة المستخدم في C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /ar/cpp/system.threading.tasks/task/functiont/
 ---
 ## FunctionT typedef
 
 
-تنفيذ داخلي. ليس للاستخدام من قبل المستخدم.
+تنفيذ داخلي. ليس للاستخدام في كود المستخدم.
 
 ```cpp
-using System::Threading::Tasks::Task::FunctionT =  std::function<void()>
+using System::Threading::Tasks::Task::FunctionT = std::function<void()>
 ```
 
 ## ملاحظات
 
 
-نوع الدالة لتنفيذ المهمة داخليًا.
+نوع الدالة لتنفيذ المهمة الداخلية.
 ## انظر أيضًا
 
 * Class [Task](../)

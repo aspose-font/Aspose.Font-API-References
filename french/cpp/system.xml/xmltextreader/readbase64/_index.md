@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::ReadBase64 méthode"
+title: "méthode System::Xml::XmlTextReader::ReadBase64"
 linktitle: "ReadBase64"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::ReadBase64 méthode. Décode le Base64 et renvoie les octets binaires décodés en C++."
+description: "méthode System::Xml::XmlTextReader::ReadBase64. Décode le Base64 et renvoie les octets binaires décodés en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system.xml/xmltextreader/readbase64/
@@ -19,8 +19,8 @@ int32_t System::Xml::XmlTextReader::ReadBase64(const ArrayPtr<uint8_t> &array, i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const ArrayPtr\<uint8_t\>\& | Le tableau de caractères qui sert de tampon dans lequel le contenu texte est écrit. |
-| décalage | int32_t | L'index basé sur zéro dans le tableau indiquant où la méthode peut commencer à écrire dans le tampon. |
+| array | const ArrayPtr\<uint8_t\>\& | Le tableau de caractères qui sert de tampon dans lequel le contenu texte est écrit. |
+| décalage | int32_t | L'index zéro‑basé dans le tableau indiquant où la méthode peut commencer à écrire dans le tampon. |
 | len | int32_t | Le nombre d'octets à écrire dans le tampon. |
 
 ### ReturnValue

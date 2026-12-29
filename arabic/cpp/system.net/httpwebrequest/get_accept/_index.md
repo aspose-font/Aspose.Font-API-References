@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::get_Accept"
+title: "System::Net::HttpWebRequest::get_Accept طريقة"
 linktitle: "get_Accept"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::get_Accept method. يحصل على قيمة رأس HTTP ''Accept'' في C++."
+description: "System::Net::HttpWebRequest::get_Accept طريقة. يحصل على قيمة رأس HTTP ''Accept'' في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/httpwebrequest/get_accept/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUEncoding::GetChars"
+title: "System::Text::ICUEncoding::GetChars méthode"
 linktitle: "GetChars"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUEncoding::GetChars. Obtient les caractères résultant du décodage d'un tampon d'octets en C++."
+description: "System::Text::ICUEncoding::GetChars méthode. Obtient les caractères résultant du décodage d'un tampon d'octets en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/icuencoding/getchars/
@@ -19,7 +19,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) à lire les octets depuis. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les octets. |
 
 ### ReturnValue
 
@@ -43,8 +43,8 @@ virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) à lire les octets depuis. |
-| byte_index | int | Décalage du tampon d'entrée. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les octets. |
+| byte_index | int | Offset du tampon d'entrée. |
 | byte_count | int | Taille du tampon d'entrée. |
 | chars | ArrayPtr\<char_t\> | [Buffer](../../../system/buffer/) pour placer les caractères. |
 | char_index | int | Décalage du tampon de sortie. |
@@ -71,8 +71,8 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) à lire les octets depuis. |
-| indice | int | Décalage du tampon d'entrée. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les octets. |
+| indice | int | Offset du tampon d'entrée. |
 | count | int | Taille du tampon d'entrée. |
 
 ### ReturnValue
@@ -97,7 +97,7 @@ int System::Text::ICUEncoding::GetChars(const uint8_t *bytes, int byte_count, ch
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | const uint8_t * | [Buffer](../../../system/buffer/) à lire les octets depuis. |
+| bytes | const uint8_t * | [Buffer](../../../system/buffer/) pour lire les octets. |
 | byte_count | int | Taille du tampon d'entrée. |
 | chars | char_t * | [Buffer](../../../system/buffer/) pour placer les caractères. |
 | char_count | int | Taille du tampon de sortie. |

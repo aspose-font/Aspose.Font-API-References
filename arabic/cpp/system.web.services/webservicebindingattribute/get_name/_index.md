@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_Name method"
+title: "System::Web::Services::WebServiceBindingAttribute::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Name method. يحصل على اسم الارتباط في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_Name طريقة. يحصل على اسم الربط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services/webservicebindingattribute/get_name/
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceBindingAttribute::get_Name()
 
 ### ReturnValue
 
-اسم الارتباط.
+اسم الربط.
 
 ## انظر أيضًا
 

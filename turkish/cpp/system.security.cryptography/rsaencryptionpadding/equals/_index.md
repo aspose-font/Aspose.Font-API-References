@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPadding::Equals yöntemi"
+title: "System::Security::Cryptography::RSAEncryptionPadding::Equals metodu"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Security::Cryptography::RSAEncryptionPadding sınıfının Equals yöntemi nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Security::Cryptography::RSAEncryptionPadding sınıfının Equals metodunu nasıl kullanılır?"
 type: docs
 weight: 700
 url: /tr/cpp/system.security.cryptography/rsaencryptionpadding/equals/
@@ -19,7 +19,6 @@ bool System::Security::Cryptography::RSAEncryptionPadding::Equals(SharedPtr<Obje
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,7 +34,6 @@ bool System::Security::Cryptography::RSAEncryptionPadding::Equals(SharedPtr<RSAE
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

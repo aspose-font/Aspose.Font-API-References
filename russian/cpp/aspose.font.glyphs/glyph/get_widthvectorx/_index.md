@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::Glyph::get_WidthVectorX метод"
+title: "Метод Aspose::Font::Glyphs::Glyph::get_WidthVectorX"
 linktitle: "get_WidthVectorX"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::Glyph::get_WidthVectorX метод. Получает вектор ширины глифа. Координата x в C++."
+description: "Метод Aspose::Font::Glyphs::Glyph::get_WidthVectorX. Получает вектор ширины глифа. Координата x в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font.glyphs/glyph/get_widthvectorx/

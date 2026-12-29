@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::ArrayType typedef"
+title: "typedef System::SmartPtr::ArrayType"
 linktitle: "ArrayType"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::ArrayType typedef. То же, что Pointee_, если это специализация System::Array, и void в противном случае в C++."
+description: "typedef System::SmartPtr::ArrayType. То же, что Pointee_, если это специализация System::Array, и void в противном случае в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system/smartptr/arraytype/

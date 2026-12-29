@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SHA384 Klasse"
 linktitle: "SHA384"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SHA384 Klasse. Berechnet den SHA384-Hash für Eingabedaten. In C++ ist SHA384 keine abstrakte Klasse. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::SHA384 Klasse. Berechnet den SHA384-Hash für Eingabedaten. In C++ ist SHA384 keine abstrakte Klasse. Objekte dieser Klasse sollten nur über die System::MakeObject() Funktion zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 4500
 url: /de/cpp/system.security.cryptography/sha384/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/sha384/
 ## SHA384 class
 
 
-Berechnet den [SHA384](./)-Hash für Eingabedaten. In C++ ist [SHA384](./) keine abstrakte Klasse. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Berechnet den [SHA384](./)-Hash für Eingabedaten. In C++ ist [SHA384](./) keine abstrakte Klasse. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/) Funktion zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class SHA384 : public System::Security::Cryptography::HashAlgorithm

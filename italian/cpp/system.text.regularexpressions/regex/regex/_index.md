@@ -33,7 +33,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pattern | const String\& | Pattern con sintassi C#. |
+| modello | const String\\& | Modello con sintassi C#. |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pattern | const String\& | Pattern con sintassi C#. |
+| modello | const String\\& | Modello con sintassi C#. |
 | options | RegexOptions | [Regex](../) opzioni di corrispondenza. |
 
 ## Vedi anche
@@ -75,7 +75,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pattern | const String\& | Pattern con sintassi C#. |
+| modello | const String\\& | Modello con sintassi C#. |
 | options | RegexOptions | [Regex](../) opzioni di corrispondenza. |
 | matchTimeout | TimeSpan | Timeout per interrompere la corrispondenza. |
 

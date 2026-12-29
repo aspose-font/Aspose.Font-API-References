@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_MinTopSideBearing метод"
 linktitle: "get_MinTopSideBearing"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_MinTopSideBearing метод. Получает MinTopSideBearing. Минимальное измерение верхнего бокового отступа, найденное в шрифте, в FUnits в C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_MinTopSideBearing метод. Возвращает MinTopSideBearing. Минимальное измерение верхнего бокового отступа, найденное в шрифте, в FUnits в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font.ttftables/ttfvheatable/get_mintopsidebearing/

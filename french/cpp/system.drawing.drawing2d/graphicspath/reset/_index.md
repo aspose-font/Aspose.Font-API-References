@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/graphicspath/reset/
 ## GraphicsPath::Reset method
 
 
-Vide le chemin en supprimant tous les points qu'il contient.
+Vide le tracé en supprimant tous les points qu'il contient.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Reset()

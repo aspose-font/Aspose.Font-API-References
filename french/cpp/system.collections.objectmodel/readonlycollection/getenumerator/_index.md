@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator méthode. Obtient l’énumérateur de la collection en C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator méthode. Obtient l'énumérateur de la collection en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.objectmodel/readonlycollection/getenumerator/

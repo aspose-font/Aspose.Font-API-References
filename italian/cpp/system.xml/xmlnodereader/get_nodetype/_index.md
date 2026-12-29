@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlNodeReader::get_NodeType() override
 
 ### ReturnValue
 
-Uno dei valori [XmlNodeType](../../xmlnodetype/) che rappresentano il tipo del nodo corrente.
+Uno dei valori di [XmlNodeType](../../xmlnodetype/) che rappresentano il tipo del nodo corrente.
 
 ## Vedi anche
 

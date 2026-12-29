@@ -3,7 +3,7 @@ title: "FontEnvironment"
 second_title: "Aspose.Font för Java API-referens"
 description: "Tillhandahåller information om den aktuella miljön och plattformen."
 type: docs
-weight: 39
+weight: 41
 url: /sv/java/com.aspose.font/fontenvironment/
 ---
 **Inheritance:**

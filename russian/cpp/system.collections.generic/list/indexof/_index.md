@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::IndexOf метод"
 linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::IndexOf метод. Получает первый индекс конкретного элемента в C++."
+description: "System::Collections::Generic::List::IndexOf метод. Возвращает первый индекс указанного элемента в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.collections.generic/list/indexof/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/indexof/
 ## List::IndexOf(const T\&) const method
 
 
-Получает первый индекс конкретного элемента.
+Получает первый индекс указанного элемента.
 
 ```cpp
 int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
@@ -19,11 +19,11 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента или -1, если не найден.
+[Index](../../../system/index/) of first occurance of specified item or -1 if not found.
 
 ## См. также
 
@@ -33,7 +33,7 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
 ## List::IndexOf(const T\&, int) const method
 
 
-Ищет конкретный элемент в списке.
+Ищет указанный элемент в списке.
 
 ```cpp
 int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) const
@@ -42,12 +42,12 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
-| индекс | int | Индекс, с которого начинать поиск. |
+| item | const T\& | Элемент для поиска. |
+| index | int | [Index](../../../system/index/) для начала поиска. |
 
 ### ReturnValue
 
-Индекс первого экземпляра указанного элемента или -1, если не найден.
+[Index](../../../system/index/) of first instance of specified item or -1 if not found.
 
 ## См. также
 

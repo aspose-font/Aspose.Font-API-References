@@ -1,14 +1,14 @@
 ---
 title: "Enum TtfNameTableMacPlatformSpecificId"
-second_title: "Riferimento API di Aspose.Font per .NET"
-description: "Enum Aspose.Font.TtfNameTableMacPlatformSpecificId. Specifica MacPlatformSpecificId"
+second_title: "Riferimento API Aspose.Font per .NET"
+description: "Aspose.Font.TtfNameTableMacPlatformSpecificId enum. Specifica MacPlatformSpecificId"
 type: docs
 weight: 131
 url: /it/nodejs-cpp/enumerations/ttfnametablemacplatformspecificid/
 ---
 ## TtfNameTableMacPlatformSpecificId enumeration
 
-Specifică MacPlatformSpecificId.
+Specifica MacPlatformSpecificId.
 
 ```csharp
  enum TtfNameTableMacPlatformSpecificId
@@ -19,10 +19,10 @@ Specifică MacPlatformSpecificId.
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 |  | Roman | `0` | Valore specifico della piattaforma Roman. |
-|  | Japanese | `1` | Valore specifico della piattaforma giapponese. |
-|  | Traditional_Chinese | `2` | Valore specifico della piattaforma cinese tradizionale. |
-|  | Korean | `3` | Valore specifico della piattaforma coreana. |
-|  | Arabic | `4` | Valore specifico della piattaforma araba. |
+|  | Japanese | `1` | Valore specifico della piattaforma Japanese. |
+|  | Traditional_Chinese | `2` | Valore specifico della piattaforma Traditional Chinese. |
+|  | Korean | `3` | Valore specifico della piattaforma Korean. |
+|  | Arabic | `4` | Valore specifico della piattaforma Arabic. |
 |  | Hebrew | `5` | Valore specifico della piattaforma ebraica. |
 |  | Greek | `6` | Valore specifico della piattaforma greca. |
 |  | Russian | `7` | Valore specifico della piattaforma russa. |
@@ -33,21 +33,21 @@ Specifică MacPlatformSpecificId.
 |  | Oriya | `12` | Valore specifico della piattaforma Oriya. |
 |  | Bengali | `13` | Valore specifico della piattaforma bengalese. |
 |  | Tamil | `14` | Valore specifico della piattaforma tamil. |
-|  | Telugu | `15` | Valore specifico della piattaforma Telugu. |
-|  | Kannada | `16` | Valore specifico della piattaforma Kannada. |
-|  | Malayalam | `17` | Valore specifico della piattaforma Malayalam. |
-|  | Sinhalese | `18` | Valore specifico della piattaforma Sinhalese. |
-|  | Burmese | `19` | Valore specifico della piattaforma Burmese. |
-|  | Khmer | `20` | Valore specifico della piattaforma Khmer. |
-|  | Thai | `21` | Valore specifico della piattaforma Thai. |
-|  | Laotian | `22` | Valore specifico della piattaforma Laotian. |
-|  | Georgian | `23` | Valore specifico della piattaforma Georgian. |
-|  | Armenian | `24` | Valore specifico della piattaforma Armenian. |
-|  | Simplified_Chinese | `25` | Valore specifico della piattaforma cinese semplificato. |
+|  | Telugu | `15` | Valore specifico della piattaforma telugu. |
+|  | Kannada | `16` | Valore specifico della piattaforma kannada. |
+|  | Malayalam | `17` | Valore specifico della piattaforma malayalam. |
+|  | Sinhalese | `18` | Valore specifico della piattaforma singalese. |
+|  | Burmese | `19` | Valore specifico della piattaforma birmana. |
+|  | Khmer | `20` | Valore specifico della piattaforma khmer. |
+|  | Thai | `21` | Valore specifico della piattaforma tailandese. |
+|  | Laotian | `22` | Valore specifico della piattaforma laotiana. |
+|  | Georgian | `23` | Valore specifico della piattaforma georgiana. |
+|  | Armenian | `24` | Valore specifico della piattaforma armena. |
+|  | Simplified_Chinese | `25` | Valore specifico della piattaforma cinese semplificata. |
 |  | Tibetan | `26` | Valore specifico della piattaforma tibetana. |
 |  | Mongolian | `27` | Valore specifico della piattaforma mongola. |
 |  | Geez | `28` | Valore specifico della piattaforma Geez. |
-|  | Slavic | `29` | Valore specifico della piattaforma Slavic. |
+|  | Slavic | `29` | Valore specifico della piattaforma slava. |
 |  | Vietnamese | `30` | Valore specifico della piattaforma vietnamita. |
-|  | Sindhi | `31` | Valore specifico della piattaforma Sindhi. |
-|  | Uninterpreted | `32` | Valore specifico della piattaforma Uninterpreted. |
+|  | Sindhi | `31` | Valore specifico della piattaforma sindhi. |
+|  | Uninterpreted | `32` | Valore specifico della piattaforma non interpretato. |

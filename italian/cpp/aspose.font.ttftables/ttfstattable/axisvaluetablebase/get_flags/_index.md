@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags metodo"
 linktitle: "get_Flags"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags method. Ottiene il campo dei flag della tabella dei valori dell'asse in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags metodo. Ottiene il campo dei flag della tabella dei valori dell'asse in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_flags/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_flags/
 ## AxisValueTableBase::get_Flags method
 
 
-Ottiene il campo dei flag della tabella dei valori dell'asse.
+Restituisce il campo dei flag della tabella dei valori dell'asse.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags() const

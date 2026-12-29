@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode method"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode method. Ottiene il codice hash del certificato in C++."
 type: docs

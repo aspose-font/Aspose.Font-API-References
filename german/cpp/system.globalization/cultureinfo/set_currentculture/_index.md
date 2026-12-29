@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::set_CurrentCulture-Methode"
+title: "System::Globalization::CultureInfo::set_CurrentCulture Methode"
 linktitle: "set_CurrentCulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::set_CurrentCulture-Methode. Legt die Kultur für den aktuellen Thread in C++ fest."
+description: "System::Globalization::CultureInfo::set_CurrentCulture Methode. Legt die Kultur für den aktuellen Thread in C++ fest."
 type: docs
 weight: 4600
 url: /de/cpp/system.globalization/cultureinfo/set_currentculture/

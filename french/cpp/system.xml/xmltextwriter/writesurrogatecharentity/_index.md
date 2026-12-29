@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteSurrogateCharEntity méthode"
+title: "Méthode System::Xml::XmlTextWriter::WriteSurrogateCharEntity"
 linktitle: "WriteSurrogateCharEntity"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextWriter::WriteSurrogateCharEntity méthode. Génère et écrit l'entité de caractère de substitution pour la paire de caractères de substitution en C++."
+description: "Méthode System::Xml::XmlTextWriter::WriteSurrogateCharEntity. Génère et écrit l'entité de caractère de substitution pour la paire de caractères de substitution en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.xml/xmltextwriter/writesurrogatecharentity/
@@ -19,8 +19,8 @@ void System::Xml::XmlTextWriter::WriteSurrogateCharEntity(char16_t lowChar, char
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| lowChar | char16_t | Le surrogat bas. Cela doit être une valeur comprise entre **0xDC00** et **0xDFFF**. |
-| highChar | char16_t | Le surrogat haut. Cela doit être une valeur comprise entre **0xD800** et **0xDBFF**. |
+| lowChar | char16_t | Le caractère de substitution bas. Il doit être une valeur comprise entre **0xDC00** et **0xDFFF**. |
+| highChar | char16_t | Le caractère de substitution haut. Il doit être une valeur comprise entre **0xD800** et **0xDBFF**. |
 
 ## Voir aussi
 

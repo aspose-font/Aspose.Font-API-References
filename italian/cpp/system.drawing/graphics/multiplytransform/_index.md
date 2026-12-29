@@ -19,7 +19,7 @@ void System::Drawing::Graphics::MultiplyTransform(const SharedPtr<Drawing2D::Mat
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | La matrice per moltiplicare la matrice di trasformazione del mondo dell'oggetto [Graphics](../) corrente |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | La matrice con cui moltiplicare la matrice di trasformazione del mondo dell'oggetto [Graphics](../) corrente |
 | ordine | Drawing2D::MatrixOrder | L'ordine di moltiplicazione |
 
 ## Vedi anche

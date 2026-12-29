@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::Remove(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé à supprimer. |
+| key | const TKey\& | Clé à supprimer. |
 
 ### ReturnValue
 
-True si la clé a été trouvée et supprimée, false sinon.
+Vrai si la clé a été trouvée et supprimée, faux sinon.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RangeConditionHeaderValue::Equals metodu"
+title: "System::Net::Http::Headers::RangeConditionHeaderValue::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::RangeConditionHeaderValue::Equals metodu. C++'ta C# Object.Equals mantığını kullanarak nesneleri karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::Equals yöntemi. Nesneleri C++ içinde C# Object.Equals semantiği kullanarak karşılaştırır."
 type: docs
 weight: 200
 url: /tr/cpp/system.net.http.headers/rangeconditionheadervalue/equals/
@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::RangeConditionHeaderValue::Equals(System::Share
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) geçerli nesneyi karşılaştırmak için. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) mevcut olanı karşılaştırmak için. |
 
 ### ReturnValue
 
-Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
+Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlıştır.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RangeConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltArgumentList::GetExtensionObject"
+title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject طريقة"
 linktitle: "GetExtensionObject"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltArgumentList::GetExtensionObject. تُرجع الكائن المرتبط بمساحة الاسم المعطاة في C++."
+description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject طريقة. يُرجِع الكائن المرتبط بمساحة الاسم المعطاة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
 ## XsltArgumentList::GetExtensionObject method
 
 
-يعيد الكائن المرتبط بالمساحة الاسمية المعطاة.
+يعيد الكائن المرتبط بمساحة الاسم المعطاة.
 
 ```cpp
 SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetExtensionObject(const String &namespaceUri)
@@ -19,16 +19,15 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetExtensionObject(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaceUri | const String\& | معرف مساحة الاسم URI للكائن. |
+| namespaceUri | const String\& | عنوان مساحة الاسم للكائن. |
 
 ### ReturnValue
 
-كائن معرف مساحة الاسم URI أو **nullptr** إذا لم يتم العثور عليه.
+كائن عنوان مساحة الاسم أو **nullptr** إذا لم يتم العثور عليه.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

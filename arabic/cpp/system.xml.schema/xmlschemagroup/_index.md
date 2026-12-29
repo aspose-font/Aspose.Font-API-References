@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Xml::Schema::XmlSchemaGroup"
+title: "System::Xml::Schema::XmlSchemaGroup فئة"
 linktitle: "XmlSchemaGroup"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Xml::Schema::XmlSchemaGroup. تمثّل عنصر group من مخطط XML كما هو محدد من قبل اتحاد الويب العالمي (W3C). تُعرّف هذه الفئة مجموعات على مستوى schema يتم الإشارة إليها من الأنواع المعقّدة. تُجمّع مجموعة من إعلانات العناصر بحيث يمكن دمجها كمجموعة في تعريفات الأنواع المعقّدة في C++."
+description: "System::Xml::Schema::XmlSchemaGroup فئة. تمثّل عنصر group من مخطط XML كما حُدِّد من قبل اتحاد الويب العالمي (W3C). هذه الفئة تُعرّف المجموعات على مستوى schema التي يتم الإشارة إليها من الأنواع المركبة. إنها تُجَمِّع مجموعة من إعلانات العناصر بحيث يمكن دمجها كمجموعة في تعريفات الأنواع المركبة في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.xml.schema/xmlschemagroup/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemagroup/
 ## XmlSchemaGroup class
 
 
-يمثّل عنصر **group** من XML [Schema](../) كما هو محدد من قبل اتحاد [Web](../../system.web/) العالمي (W3C). تُعرّف هذه الفئة مجموعات على مستوى **schema** يتم الإشارة إليها من الأنواع المعقّدة. تُجمّع مجموعة من إعلانات العناصر بحيث يمكن دمجها كمجموعة في تعريفات الأنواع المعقّدة.
+تمثّل عنصر **group** من XML [Schema](../) كما حُدِّد من قبل اتحاد ال[Web](../../system.web/) العالمي (W3C). هذه الفئة تُعرّف المجموعات على مستوى **schema** الذي يتم الإشارة إليه من الأنواع المركبة. إنها تُجَمِّع مجموعة من إعلانات العناصر بحيث يمكن دمجها كمجموعة في تعريفات الأنواع المركبة.
 
 ```cpp
 class XmlSchemaGroup : public System::Xml::Schema::XmlSchemaAnnotated
@@ -20,22 +20,22 @@ class XmlSchemaGroup : public System::Xml::Schema::XmlSchemaAnnotated
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Name](./get_name/)() | إرجاع اسم مجموعة المخطط. |
-| [get_Particle](./get_particle/)() | إرجاع أحد الفئات [XmlSchemaChoice](../xmlschemachoice/)، [XmlSchemaAll](../xmlschemaall/)، أو [XmlSchemaSequence](../xmlschemasequence/). |
-| [get_QualifiedName](./get_qualifiedname/)() | إرجاع الاسم المؤهل لمجموعة المخطط. |
+| [get_Name](./get_name/)() | تُرجِع اسم مجموعة المخطط. |
+| [get_Particle](./get_particle/)() | تُرجِع أحد أصناف [XmlSchemaChoice](../xmlschemachoice/)، [XmlSchemaAll](../xmlschemaall/) أو [XmlSchemaSequence](../xmlschemasequence/). |
+| [get_QualifiedName](./get_qualifiedname/)() | تُرجِع الاسم المؤهل لمجموعة المخطط. |
 | [set_Name](./set_name/)(const String\&) | يضبط اسم مجموعة المخطط. |
-| [set_Particle](./set_particle/)(const SharedPtr\<XmlSchemaGroupBase\>\&) | يضبط أحد الفئات [XmlSchemaChoice](../xmlschemachoice/)، [XmlSchemaAll](../xmlschemaall/)، أو [XmlSchemaSequence](../xmlschemasequence/). |
-| [XmlSchemaGroup](./xmlschemagroup/)() | ينشئ مثيلًا جديدًا للفئة [XmlSchemaGroup](./). |
+| [set_Particle](./set_particle/)(const SharedPtr\<XmlSchemaGroupBase\>\&) | يضبط أحد أصناف [XmlSchemaChoice](../xmlschemachoice/)، [XmlSchemaAll](../xmlschemaall/) أو [XmlSchemaSequence](../xmlschemasequence/). |
+| [XmlSchemaGroup](./xmlschemagroup/)() | يُنشئ مثيلًا جديدًا للفئة [XmlSchemaGroup](./). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

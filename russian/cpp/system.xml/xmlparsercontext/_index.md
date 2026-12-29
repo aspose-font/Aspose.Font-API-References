@@ -23,13 +23,13 @@ class XmlParserContext : public System::Object
 | [get_BaseURI](./get_baseuri/)() | Возвращает базовый URI. |
 | [get_DocTypeName](./get_doctypename/)() | Возвращает имя объявления типа документа. |
 | [get_Encoding](./get_encoding/)() | Возвращает тип кодировки. |
-| [get_InternalSubset](./get_internalsubset/)() | Возвращает внутренний набор DTD. |
+| [get_InternalSubset](./get_internalsubset/)() | Возвращает внутреннее подмножество DTD. |
 | [get_NamespaceManager](./get_namespacemanager/)() | Возвращает [XmlNamespaceManager](../xmlnamespacemanager/). |
-| [get_NameTable](./get_nametable/)() | Возвращает [XmlNameTable](../xmlnametable/), используемую для атомизации строк. Для получения дополнительной информации об атомизированных строках см. [XmlNameTable](../xmlnametable/). |
+| [get_NameTable](./get_nametable/)() | Возвращает [XmlNameTable](../xmlnametable/), используемый для атомизации строк. Для получения дополнительной информации об атомизированных строках см. [XmlNameTable](../xmlnametable/). |
 | [get_PublicId](./get_publicid/)() | Возвращает публичный идентификатор. |
 | [get_SystemId](./get_systemid/)() | Возвращает системный идентификатор. |
 | [get_XmlLang](./get_xmllang/)() | Возвращает текущую область **xml:lang**. |
-| [get_XmlSpace](./get_xmlspace/)() | Возвращает текущую область действия **xml:space**. |
+| [get_XmlSpace](./get_xmlspace/)() | Возвращает текущий диапазон **xml:space**. |
 | [set_BaseURI](./set_baseuri/)(const String\&) | Устанавливает базовый URI. |
 | [set_DocTypeName](./set_doctypename/)(const String\&) | Устанавливает имя объявления типа документа. |
 | [set_Encoding](./set_encoding/)(const SharedPtr\<System::Text::Encoding\>\&) | Устанавливает тип кодировки. |
@@ -42,18 +42,18 @@ class XmlParserContext : public System::Object
 | [set_XmlSpace](./set_xmlspace/)(System::Xml::XmlSpace) | Устанавливает текущую область **xml:space**. |
 | [XmlParserContext](./xmlparsercontext/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, System::Xml::XmlSpace) | Инициализирует новый экземпляр класса [XmlParserContext](./) с указанными [XmlNameTable](../xmlnametable/), [XmlNamespaceManager](../xmlnamespacemanager/), значениями **xml:lang** и **xml:space**. |
 | [XmlParserContext](./xmlparsercontext/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, System::Xml::XmlSpace, const SharedPtr\<System::Text::Encoding\>\&) | Инициализирует новый экземпляр класса [XmlParserContext](./) с указанными [XmlNameTable](../xmlnametable/), [XmlNamespaceManager](../xmlnamespacemanager/), **xml:lang**, **xml:space** и кодировкой. |
-| [XmlParserContext](./xmlparsercontext/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, const String\&, const String\&, const String\&, const String\&, const String\&, System::Xml::XmlSpace) | Инициализирует новый экземпляр класса [XmlParserContext](./) с указанными [XmlNameTable](../xmlnametable/), [XmlNamespaceManager](../xmlnamespacemanager/), базовым URI, значениями **xml:lang**, **xml:space** и типом документа. |
-| [XmlParserContext](./xmlparsercontext/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, const String\&, const String\&, const String\&, const String\&, const String\&, System::Xml::XmlSpace, const SharedPtr\<System::Text::Encoding\>\&) | Инициализирует новый экземпляр класса [XmlParserContext](./) с указанными [XmlNameTable](../xmlnametable/), [XmlNamespaceManager](../xmlnamespacemanager/), базовым URI, **xml:lang**, **xml:space**, кодировкой и типом документа. |
+| [XmlParserContext](./xmlparsercontext/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, const String\&, const String\&, const String\&, const String\&, const String\&, System::Xml::XmlSpace) | Инициализирует новый экземпляр класса [XmlParserContext](./) с указанными [XmlNameTable](../xmlnametable/), [XmlNamespaceManager](../xmlnamespacemanager/), базовым URI, **xml:lang**, **xml:space** и значениями типа документа. |
+| [XmlParserContext](./xmlparsercontext/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, const String\&, const String\&, const String\&, const String\&, const String\&, System::Xml::XmlSpace, const SharedPtr\<System::Text::Encoding\>\&) | Инициализирует новый экземпляр класса [XmlParserContext](./) с указанными [XmlNameTable](../xmlnametable/), [XmlNamespaceManager](../xmlnamespacemanager/), базовым URI, **xml:lang**, **xml:space**, кодировкой и значениями типа документа. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

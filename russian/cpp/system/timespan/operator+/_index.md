@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::operator+ метод"
+title: "Метод System::TimeSpan::operator+"
 linktitle: "operator+"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::operator+ метод. Возвращает себя в C++."
+description: "Метод System::TimeSpan::operator+. Возвращает себя в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system/timespan/operator+/
@@ -18,7 +18,6 @@ TimeSpan System::TimeSpan::operator+() const
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -42,7 +41,6 @@ TimeSpan System::TimeSpan::operator+(TimeSpan value) const
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

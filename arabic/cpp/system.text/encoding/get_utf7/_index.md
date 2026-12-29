@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_UTF7"
+title: "System::Text::Encoding::get_UTF7 طريقة"
 linktitle: "get_UTF7"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_UTF7. يحصل على كائن الترميز UTF-7 القياسي في C++."
+description: "System::Text::Encoding::get_UTF7 طريقة. يحصل على كائن ترميز UTF-7 القياسي في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.text/encoding/get_utf7/

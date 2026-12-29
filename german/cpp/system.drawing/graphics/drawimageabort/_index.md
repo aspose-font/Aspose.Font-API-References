@@ -10,10 +10,10 @@ url: /de/cpp/system.drawing/graphics/drawimageabort/
 ## DrawImageAbort typedef
 
 
-Der Typ eines Callback-Funktionsobjekts, das als Argument für die DrawImage-Methode verwendet wird.
+Der Typ eines Callback‑Funktionsobjekts, das als Argument für die DrawImage‑Methode verwendet wird.
 
 ```cpp
-using System::Drawing::Graphics::DrawImageAbort =  std::function<bool(IntPtr ptr)>
+using System::Drawing::Graphics::DrawImageAbort = std::function<bool(IntPtr ptr)>
 ```
 
 ## Siehe auch

@@ -3,7 +3,7 @@ title: "PathSegmentCollection"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar en samling av sökvägssegment."
 type: docs
-weight: 71
+weight: 78
 url: /sv/java/com.aspose.font/pathsegmentcollection/
 ---
 **Inheritance:**

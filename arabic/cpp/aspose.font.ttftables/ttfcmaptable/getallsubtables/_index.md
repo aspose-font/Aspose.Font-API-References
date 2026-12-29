@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/getallsubtables/
 ## TtfCMapTable::GetAllSubtables method
 
 
-يعيد جميع الجداول الفرعية من جدول CMap.
+يرجع جميع الجداول الفرعية من جدول CMap.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfCMapTable::TtfCMapSubtableDescription>> Aspose::Font::TtfTables::TtfCMapTable::GetAllSubtables()

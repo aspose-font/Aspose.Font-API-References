@@ -2,7 +2,7 @@
 title: "System::ComponentModel::Component::get_DesignMode Methode"
 linktitle: "get_DesignMode"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::Component::get_DesignMode Methode. Prüft, ob die Komponente im Entwurfsmodus in C++ ist."
+description: "System::ComponentModel::Component::get_DesignMode Methode. Prüft, ob die Komponente im Entwurfsmodus ist in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.componentmodel/component/get_designmode/

@@ -19,7 +19,7 @@ void System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism(int32
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int32_t | Il numero massimo di attività concorrenti (deve essere positivo). |
+| valore | int32_t | Il numero massimo di task concorrenti (deve essere positivo). |
 
 ## Vedi anche
 

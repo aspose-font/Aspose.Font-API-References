@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::XmlNodeChangedEventArgs"
+title: "System::Xml::XmlNodeChangedEventArgs class"
 linktitle: "XmlNodeChangedEventArgs"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::XmlNodeChangedEventArgs. Предоставляет данные для событий XmlDocument::NodeChanged, XmlDocument::NodeChanging, XmlDocument::NodeInserted, XmlDocument::NodeInserting, XmlDocument::NodeRemoved и XmlDocument::NodeRemoving в C++."
+description: "System::Xml::XmlNodeChangedEventArgs class. Предоставляет данные для событий XmlDocument::NodeChanged, XmlDocument::NodeChanging, XmlDocument::NodeInserted, XmlDocument::NodeInserting, XmlDocument::NodeRemoved и XmlDocument::NodeRemoving в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml/xmlnodechangedeventargs/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnodechangedeventargs/
 ## XmlNodeChangedEventArgs class
 
 
-Предоставляет данные для событий **XmlDocument::NodeChanged**, **XmlDocument::NodeChanging**, **XmlDocument::NodeInserted**, **XmlDocument::NodeInserting**, **XmlDocument::NodeRemoved** и **XmlDocument::NodeRemoving**.
+Предоставляет данные для событий [XmlDocument::NodeChanged](../xmldocument/nodechanged/), [XmlDocument::NodeChanging](../xmldocument/nodechanging/), [XmlDocument::NodeInserted](../xmldocument/nodeinserted/), [XmlDocument::NodeInserting](../xmldocument/nodeinserting/), [XmlDocument::NodeRemoved](../xmldocument/noderemoved/) и [XmlDocument::NodeRemoving](../xmldocument/nodemoving/).
 
 ```cpp
 class XmlNodeChangedEventArgs : public System::EventArgs
@@ -31,17 +31,17 @@ class XmlNodeChangedEventArgs : public System::EventArgs
 
 | Поле | Описание |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий «пустой» [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий "пустой" [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

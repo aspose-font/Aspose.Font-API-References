@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Font::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Font::Equals metodo. Determina se l'oggetto corrente e quello specificato sono identici in C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Drawing::Font::Equals(System::SharedPtr<System::Object> obj) overri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | Un oggetto per confrontare l'oggetto corrente con |
+| obj | System::SharedPtr\<System::Object\> | Un oggetto con cui confrontare l'oggetto corrente. |
 
 ### ReturnValue
 

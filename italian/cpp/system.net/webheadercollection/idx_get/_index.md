@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebHeaderCollection::idx_get"
+title: "System::Net::WebHeaderCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebHeaderCollection::idx_get. Ottiene il valore dell'intestazione utilizzando l'intestazione della richiesta specificata in C++."
+description: "System::Net::WebHeaderCollection::idx_get metodo. Ottiene il valore dell'intestazione usando l'intestazione della richiesta specificata in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net/webheadercollection/idx_get/
@@ -35,7 +35,7 @@ Il valore dell'intestazione usando l'intestazione specificata.
 ## WebHeaderCollection::idx_get(HttpResponseHeader) method
 
 
-Ottiene il valore dell'intestazione usando l'intestazione della risposta specificata.
+Ottiene il valore dell'intestazione utilizzando l'intestazione della risposta specificata.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(HttpResponseHeader header)
@@ -60,7 +60,7 @@ Il valore dell'intestazione usando l'intestazione specificata.
 ## WebHeaderCollection::idx_get(String) method
 
 
-Ottiene il valore dell'intestazione usando il nome dell'intestazione specificato.
+Ottiene il valore dell'intestazione utilizzando il nome dell'intestazione specificato.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(String name)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UTF32Encoding::operator=="
+title: "System::Text::UTF32Encoding::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF32Encoding::operator==. تقارن معلمات الترميزات في C++."
+description: "System::Text::UTF32Encoding::operator== طريقة. يقارن معلمات الترميزات في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/utf32encoding/operator==/
@@ -19,7 +19,7 @@ bool System::Text::UTF32Encoding::operator==(const UTF32Encoding &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const UTF32Encoding\& | [Encoding](../../encoding/) للمقارنة معه. |
+| other | const UTF32Encoding\& | [الترميز](../../encoding/) للمقارنة معه. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::Text::UTF32Encoding::operator==(const UTF32Encoding &other) const
 
 ## انظر أيضًا
 
-* Class [UTF32Encoding](../)
 * Class [UTF32Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::Remove метод"
-linktitle: "Удалить"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::Remove method"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::Remove метод. Удаляет данные, соответствующие URI, из XmlPreloadedResolver в C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::Remove method. Удаляет данные, соответствующие URI, из XmlPreloadedResolver в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/remove/

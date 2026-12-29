@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString طريقة. يعيد معلومات الشهادة بتنسيق نصي في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString method. يرجع معلومات الشهادة بصيغة نصية في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/tostr
 ## X509Certificate::ToString() const method
 
 
-يرجع معلومات الشهادة بتنسيق نصي.
+يعيد معلومات الشهادة بصيغة نصية.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::ToString() const override
@@ -30,7 +30,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate::ToStri
 ## X509Certificate::ToString(bool) const method
 
 
-يرجع معلومات الشهادة بتنسيق نصي.
+يعيد معلومات الشهادة بصيغة نصية.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::ToString(bool verbose) const
@@ -39,7 +39,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مفصل | bool | true لعرض معلومات إضافية عن الشهادة. |
+| verbose | bool | true لعرض معلومات إضافية عن الشهادة. |
 
 ### ReturnValue
 

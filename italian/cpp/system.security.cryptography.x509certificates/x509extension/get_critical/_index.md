@@ -2,7 +2,7 @@
 title: "Metodo System::Security::Cryptography::X509Certificates::X509Extension::get_Critical"
 linktitle: "get_Critical"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical metodo. Verifica se l'estensione è critica in C++."
+description: "Metodo System::Security::Cryptography::X509Certificates::X509Extension::get_Critical. Verifica se l'estensione è critica in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography.x509certificates/x509extension/get_critical/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Extension::get_Critic
 
 ### ReturnValue
 
-True se l'estensione è critica, false altrimenti.
+Vero se l'estensione è critica, falso altrimenti.
 
 ## Vedi anche
 

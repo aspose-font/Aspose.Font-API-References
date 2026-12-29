@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.GaspTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 gasp 表"
+description: "TtfTableRepository 属性。获取 gasp 表"
 type: docs
 weight: 50
 url: /zh/net/aspose.font.ttftables/ttftablerepository/gasptable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/gasptable/
 public TtfGaspTable GaspTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfGaspTable](../../ttfgasptable/)
 * class [TtfTableRepository](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NativeDigits طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::get_NativeDigits"
 linktitle: "get_NativeDigits"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_NativeDigits طريقة. يحصل على رموز الأرقام (0 إلى 9) في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::get_NativeDigits. تحصل على رموز الأرقام (0 إلى 9) في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/numberformatinfo/get_nativedigits/

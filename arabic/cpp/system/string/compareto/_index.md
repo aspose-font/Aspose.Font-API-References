@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/compareto/
 ## String::CompareTo method
 
 
-يقارن سلسلتين بنمط 'less-equals-more'. يستخدم الثقافة الحالية.
+يقارن سلسلتين بنمط 'أقل-يساوي-أكثر'. يستخدم الثقافة الحالية.
 
 ```cpp
 int System::String::CompareTo(const String &str) const
@@ -19,15 +19,14 @@ int System::String::CompareTo(const String &str) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | [String](../) للمقارنة معه. |
+| str | const String\& | [String](../) للمقارنة به. |
 
 ### ReturnValue
 
-قيمة سلبية إذا كان هذا يعتبر أقل من str، صفر إذا كانا متطابقين، قيمة إيجابية إذا كان هذا أكبر من str.
+قيمة سلبية إذا كان هذا يُعتبر أقل من str، صفر إذا كانا متطابقين، قيمة إيجابية إذا كان هذا أكبر من str.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

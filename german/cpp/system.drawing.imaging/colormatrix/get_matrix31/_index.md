@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix31/
 ## ColorMatrix::get_Matrix31 method
 
 
-Gibt einen Wert in Zeile 3 und Spalte 1 zurück.
+Gibt einen Wert in der 3. Zeile und der 1. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix31() const

@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::UnlockBits طريقة"
 linktitle: "UnlockBits"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::UnlockBits طريقة. يفتح الـ bitmap المحدد من ذاكرة النظام في C++."
+description: "System::Drawing::Bitmap::UnlockBits طريقة. يفك القفل عن bitmap المحدد من ذاكرة النظام في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.drawing/bitmap/unlockbits/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/bitmap/unlockbits/
 ## Bitmap::UnlockBits method
 
 
-يفك قفل صورة bitmap المحددة من ذاكرة النظام.
+يفك القفل عن البت ماب المحدد من ذاكرة النظام.
 
 ```cpp
 void System::Drawing::Bitmap::UnlockBits(const Imaging::BitmapDataPtr &bitmap_data)

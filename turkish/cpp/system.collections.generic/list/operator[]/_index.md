@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::List::operator[] yöntemi"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::operator[] yöntemi. C++'ta erişim işlevi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::operator[] yöntemi. C++'de erişim işlevi."
 type: docs
 weight: 3500
 url: /tr/cpp/system.collections.generic/list/operator[]/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/list/operator[]/
 ## List::operator[](int) method
 
 
-Erişimci işlev.
+Erişimci fonksiyon.
 
 ```cpp
 vector_t::reference System::Collections::Generic::List<T>::operator[](int index)
@@ -19,7 +19,7 @@ vector_t::reference System::Collections::Generic::List<T>::operator[](int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi almak için. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Belirtilen konumdaki öğeye referans.
 ## List::operator[](int) const method
 
 
-Erişimci işlev.
+Erişimci fonksiyon.
 
 ```cpp
 vector_t::const_reference System::Collections::Generic::List<T>::operator[](int index) const
@@ -42,7 +42,7 @@ vector_t::const_reference System::Collections::Generic::List<T>::operator[](int 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi almak için. |
 
 ### ReturnValue
 

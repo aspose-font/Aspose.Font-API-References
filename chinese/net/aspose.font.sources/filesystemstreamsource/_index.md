@@ -3,7 +3,7 @@ title: "类 FileSystemStreamSource"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Sources.FileSystemStreamSource 类。表示基于文件系统的流源"
 type: docs
-weight: 720
+weight: 760
 url: /zh/net/aspose.font.sources/filesystemstreamsource/
 ---
 ## FileSystemStreamSource class
@@ -35,7 +35,7 @@ public class FileSystemStreamSource : StreamSource
 | override [GetFontStream](../../aspose.font.sources/filesystemstreamsource/getfontstream/)() | 返回字体文件流。使用后请记得关闭流。 |
 | virtual [MustCloseAfterUse](../../aspose.font.sources/streamsource/mustcloseafteruse/)() | 子类可能会阻止流关闭。如果流源希望在使用后关闭流，则返回 true；否则返回 false。 |
 
-### 另见
+### 另请参阅
 
 * class [StreamSource](../streamsource/)
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)

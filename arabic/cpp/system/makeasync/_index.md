@@ -1,10 +1,10 @@
 ---
 title: "System::MakeAsync طريقة"
-linktitle: "MakeAsync"
+linktitle: "إنشاء غير متزامن"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة MakeAsync للفئة في C++."
 type: docs
-weight: 24400
+weight: 26200
 url: /ar/cpp/system/makeasync/
 ---
 ## System::MakeAsync(const Details::AsyncFunction\&) method

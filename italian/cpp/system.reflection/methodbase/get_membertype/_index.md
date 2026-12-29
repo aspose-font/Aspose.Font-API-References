@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Reflection::MethodBase::get_MemberType"
+title: "System::Reflection::MethodBase::get_MemberType metodo"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::MethodBase::get_MemberType method. Indica il tipo del membro - metodo, costruttore, evento, ecc. in C++."
+description: "System::Reflection::MethodBase::get_MemberType metodo. Indica il tipo del membro - metodo, costruttore, evento, e così via in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.reflection/methodbase/get_membertype/

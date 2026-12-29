@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform класс"
+title: "Класс System::Xml::Xsl::XslTransform"
 linktitle: "XslTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslTransform класс. Преобразует XML-данные, используя таблицу стилей Extensible Stylesheet Language for Transformations (XSLT) в C++."
+description: "Класс System::Xml::Xsl::XslTransform. Преобразует XML-данные с использованием таблицы стилей Extensible Stylesheet Language for Transformations (XSLT) в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.xsl/xsltransform/
@@ -33,16 +33,16 @@ class XslTransform : public System::Object
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в [XmlReader](../../system.xml/xmlreader/). |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные args, и выводит результат в [XmlWriter](../../system.xml/xmlwriter/). |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные args, и выводит результат в [XmlWriter](../../system.xml/xmlwriter/). |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в поток Stream. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в поток Stream. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в Stream. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в Stream. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в TextWriter. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&) | Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в TextWriter. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в [XmlReader](../../system.xml/xmlreader/). |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в [XmlReader](../../system.xml/xmlreader/). |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в TextWriter. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в TextWriter. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в поток Stream. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в поток Stream. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в Stream. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в Stream. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в [XmlWriter](../../system.xml/xmlwriter/). |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&) | Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в [XmlWriter](../../system.xml/xmlwriter/). |
 | [Transform](./transform/)(const String\&, const String\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Преобразует XML-данные во входном файле и выводит результат в выходной файл. |
@@ -50,14 +50,14 @@ class XslTransform : public System::Object
 | [XslTransform](./xsltransform/)() | Инициализирует новый экземпляр класса [XslTransform](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

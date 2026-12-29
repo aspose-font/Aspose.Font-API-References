@@ -1,7 +1,7 @@
 ---
 title: "TtcFontSource.GetFontDefinitions"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtcFontSource. تُعيد مصفوفة تعريف الخط من مصدر الخط TTC"
+description: "طريقة TtcFontSource. تُرجع مصفوفة تعريفات الخط من مصدر خط TTC"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttf/ttcfontsource/getfontdefinitions/
@@ -16,9 +16,9 @@ public FontDefinition[] GetFontDefinitions()
 
 ### قيمة الإرجاع
 
-جميع تعريفات الخط من مصدر الخط TTC.
+جميع تعريفات الخط من مصدر خط TTC.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [TtcFontSource](../)

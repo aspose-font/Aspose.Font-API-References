@@ -1,7 +1,7 @@
 ---
-title: "دوال Metadata Font"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "دوال للعمل مع ملفات Metadata Font"
+title: "دوال خطوط البيانات الوصفية"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "دوال للعمل مع ملفات خطوط البيانات الوصفية"
 type: docs
 url: /ar/javascript-cpp/metadata/
 ---
@@ -10,12 +10,13 @@ url: /ar/javascript-cpp/metadata/
 
 | الاسم | الوصف |
 | -------------- | -------------- |
-| [AsposeFontGetInfo](./asposefontgetinfo/) | الحصول على معلومات (metadata) من ملف Font-file. |
-| [AsposeFontSetInfo](./asposefontsetinfo/) | تعيين المعلومات (metadata) إلى ملف Font-file. |
+| [AsposeFontGetInfo](./asposefontgetinfo/) | الحصول على معلومات (بيانات تعريفية) من ملف الخط. |
+| [AsposeFontSetInfo](./asposefontsetinfo/) | تعيين معلومات (بيانات وصفية) في ملف الخط. |
+| [AsposeFontGetBasicProperties](./asposefontgetbasicproperties/) | إرجاع خصائص الخط الأساسية: اسم العائلة، النمط، ونوع الخط. |
 
 ## Detailed Description
 
-دوال للعمل مع ملفات Metadata Font.
+دوال للعمل مع ملفات خطوط البيانات الوصفية.
 
 ```js
 /* Web Worker*/

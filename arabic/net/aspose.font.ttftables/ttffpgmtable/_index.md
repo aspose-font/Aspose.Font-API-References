@@ -1,9 +1,9 @@
 ---
-title: "فئة TtfFpgmTable"
+title: "الفئة TtfFpgmTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.TtfTables.TtfFpgmTable. تمثّل جدول fpgm لملف خط TTF"
+description: "الفئة Aspose.Font.TtfTables.TtfFpgmTable. تمثّل جدول fpgm لملف الخط TTF."
 type: docs
-weight: 1040
+weight: 1080
 url: /ar/net/aspose.font.ttftables/ttffpgmtable/
 ---
 ## TtfFpgmTable class
@@ -23,7 +23,7 @@ public class TtfFpgmTable : TtfTableBase
 | [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | إشارة إلى مستودع جدول TTF. |
 | static [Tag](../../aspose.font.ttftables/ttffpgmtable/tag/) { get; } | يحصل على علامة الجدول. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

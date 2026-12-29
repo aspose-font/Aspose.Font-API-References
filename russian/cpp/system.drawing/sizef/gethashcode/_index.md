@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::GetHashCode метод"
+title: "Метод System::Drawing::SizeF::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SizeF::GetHashCode метод. Возвращает хеш‑код для текущего объекта в C++."
+description: "Метод System::Drawing::SizeF::GetHashCode. Возвращает хеш-код для текущего объекта в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing/sizef/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/sizef/gethashcode/
 ## SizeF::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int32_t System::Drawing::SizeF::GetHashCode() const

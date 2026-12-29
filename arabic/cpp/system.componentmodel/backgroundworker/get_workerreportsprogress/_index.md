@@ -19,7 +19,7 @@ bool System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress() const
 
 ### ReturnValue
 
-صحيح إذا كان [System::ComponentModel::BackgroundWorker](../) يدعم تحديثات التقدم وإلا خاطئ. القيمة الافتراضية هي خاطئ.
+true إذا كان [System::ComponentModel::BackgroundWorker](../) يدعم تحديثات التقدم وإلا false. القيمة الافتراضية هي false.
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "Campo System::Uri::UriSchemeNetTcp"
+title: "System::Uri::UriSchemeNetTcp campo"
 linktitle: "UriSchemeNetTcp"
 second_title: "Aspose.Font per C++"
 description: "System::Uri::UriSchemeNetTcp campo. Specifica che l'Uri è accessibile tramite lo schema NetTcp utilizzato da Windows Communication Foundation in C++."

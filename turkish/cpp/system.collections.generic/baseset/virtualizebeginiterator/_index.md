@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::BaseSet::virtualizeBeginIterator yöntemi"
 linktitle: "virtualizeBeginIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::virtualizeBeginIterator yöntemi. Geçerli kapsayıcı için başlangıç yineleyicisinin uygulamasını C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::virtualizeBeginIterator yöntemi. Mevcut kapsayıcı için başlangıç iterator'ünün uygulamasını C++'de alır."
 type: docs
-weight: 1600
+weight: 1700
 url: /tr/cpp/system.collections.generic/baseset/virtualizebeginiterator/
 ---
 ## BaseSet::virtualizeBeginIterator method

@@ -20,11 +20,11 @@ static DateTime System::TimeZoneInfo::ConvertTimeFromUtc(DateTime date_time, con
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت للتحويل. |
-| destination_time_zone | const TimeZoneInfoPtr\& | منطقة الوجهة الزمنية. |
+| destination_time_zone | const TimeZoneInfoPtr\& | منطقة زمنية الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 

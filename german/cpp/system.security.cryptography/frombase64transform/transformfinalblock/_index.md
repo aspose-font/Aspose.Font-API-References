@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::TransformFinalBlock Methode"
+title: "System::Security::Cryptography::FromBase64Transform::TransformFinalBlock-Methode"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font für C++"
-description: "Wie man die TransformFinalBlock Methode der Klasse System::Security::Cryptography::FromBase64Transform in C++ verwendet."
+description: "Wie man die TransformFinalBlock-Methode der Klasse System::Security::Cryptography::FromBase64Transform in C++ verwendet."
 type: docs
 weight: 1000
 url: /de/cpp/system.security.cryptography/frombase64transform/transformfinalblock/

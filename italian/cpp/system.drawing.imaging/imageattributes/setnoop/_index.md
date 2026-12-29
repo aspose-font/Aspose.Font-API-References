@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::SetNoOp metodo"
 linktitle: "SetNoOp"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetNoOp metodo. NON IMPLEMENTATO in C++."
+description: "Metodo System::Drawing::Imaging::ImageAttributes::SetNoOp. NON IMPLEMENTATO in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing.imaging/imageattributes/setnoop/

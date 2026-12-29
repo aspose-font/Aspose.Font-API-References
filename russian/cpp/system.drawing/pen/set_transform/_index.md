@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Transform метод"
 linktitle: "set_Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::set_Transform method. Устанавливает объект Matrix, который задает геометрические преобразования для ручки, представленной текущим объектом, в C++."
+description: "System::Drawing::Pen::set_Transform метод. Устанавливает объект Matrix, который задает геометрические преобразования для ручки, представленной текущим объектом, в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.drawing/pen/set_transform/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_Transform(const SharedPtr<Drawing2D::Matrix> &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Drawing2D::Matrix\>\& | Значение для установки |
+| value | const SharedPtr\<Drawing2D::Matrix\>\& | Значение для установки |
 
 ## См. также
 

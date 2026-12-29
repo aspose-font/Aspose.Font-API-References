@@ -2,15 +2,15 @@
 title: "System::Net::HttpRequestHeader enum"
 linktitle: "HttpRequestHeader"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpRequestHeader enum. Перечисляет заголовки запросов в C++."
+description: "System::Net::HttpRequestHeader enum. Перечисляет заголовки запроса в C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /ru/cpp/system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum
 
 
-Перечисляет заголовки запроса.
+Перечисляет заголовки запросов.
 
 ```cpp
 enum class HttpRequestHeader
@@ -57,7 +57,7 @@ enum class HttpRequestHeader
 | MaxForwards | 34 | Заголовок 'Max-Forwards'. |
 | ProxyAuthorization | 35 | Заголовок 'Proxy-Authorization'. |
 | Referer | 36 | Заголовок 'Referer'. |
-| Range | 37 | Заголовок 'Range'. |
+| Range | 37 | Заголовок '[Range](../../system/range/)' |
 | Te | 38 | Заголовок 'TE'. |
 | Translate | 39 | Заголовок 'Translate'. |
 | UserAgent | 40 | Заголовок 'User-Agent'. |

@@ -20,11 +20,11 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | année | int | Année. |
-| mois | int | Mois pour obtenir le nombre de jours. |
+| mois | int | Mois pour lequel obtenir le nombre de jours. |
 
 ### ReturnValue
 
-Nombre de jours dans le mois spécifié de l'année spécifiée.
+Nombre de jours dans le mois spécifié d'une année spécifiée.
 
 ## Voir aussi
 
@@ -44,12 +44,12 @@ int System::Globalization::ChineseLunisolarCalendar::GetDaysInMonth(int year, in
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | année | int | Année. |
-| mois | int | Mois pour obtenir le nombre de jours. |
+| mois | int | Mois pour lequel obtenir le nombre de jours. |
 | ère | int | Ère. |
 
 ### ReturnValue
 
-Nombre de jours dans le mois spécifié de l'année spécifiée de l'ère spécifiée.
+Nombre de jours dans le mois spécifié d'une année spécifiée d'une ère spécifiée.
 
 ## Voir aussi
 

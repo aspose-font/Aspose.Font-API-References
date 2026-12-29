@@ -19,7 +19,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Array
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
-| formats | const ArrayPtr\<String\>\& | Un array contenente le strutture di formato da applicare al [DateTime](../../../system/datetime/) convertito. I formati validi includono "yyyy-MM-ddTHH:mm:sszzzzzz" e i suoi sottoinsiemi. |
+| s | const String\\& | La stringa da convertire. |
+| formats | const ArrayPtr\<String\>\& | Un array contenente le strutture di formato da applicare al [DateTime](../../../system/datetime/) convertito. I formati validi includono "yyyy-MM-ddTHH:mm:sszzzzzz" e le relative sotto‑sequenze. |
 
 ### ReturnValue
 
@@ -71,8 +71,8 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
-| format | const String\& | La struttura di formato da applicare al [DateTime](../../../system/datetime/) convertito. I formati validi includono "yyyy-MM-ddTHH:mm:sszzzzzz" e i suoi sottoinsiemi. La stringa è convalidata rispetto a questo formato. |
+| s | const String\\& | La stringa da convertire. |
+| format | const String\& | La struttura di formato da applicare al [DateTime](../../../system/datetime/) convertito. I formati validi includono "yyyy-MM-ddTHH:mm:sszzzzzz" e le relative sotto‑sequenze. La stringa è convalidata rispetto a questo formato. |
 
 ### ReturnValue
 

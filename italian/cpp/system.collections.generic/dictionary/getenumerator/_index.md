@@ -19,7 +19,7 @@ virtual IEnumeratorPtr System::Collections::Generic::Dictionary<TKey, TValue>::G
 
 ### ReturnValue
 
-Oggetto enumeratore appena creato.
+Nuovo oggetto enumeratore creato.
 
 ## Vedi anche
 

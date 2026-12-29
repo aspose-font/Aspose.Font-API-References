@@ -19,7 +19,7 @@ System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| repli | const EncoderReplacementFallbackPtr\& | Repli pour obtenir des informations de. |
+| repli | const EncoderReplacementFallbackPtr\& | Repli pour obtenir des informations depuis. |
 
 ## Voir aussi
 

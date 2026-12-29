@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DefaultComparer::Compare method"
+title: "System::Collections::Generic::DefaultComparer::Compare metodo"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::DefaultComparer::Compare method. Informazioni RTTI in C++."
+description: "System::Collections::Generic::DefaultComparer::Compare metodo. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/defaultcomparer/compare/
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/defaultcomparer/compare/
 Informazioni RTTI.
 
 ```cpp
-virtual int System::Collections::Generic::DefaultComparer<T>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
+virtual int System::Collections::Generic::DefaultComparer<T, typename>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
 ```
 
 

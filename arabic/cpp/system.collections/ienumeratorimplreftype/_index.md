@@ -1,16 +1,16 @@
 ---
-title: "الفئة System::Collections::IEnumeratorImplRefType"
+title: "فئة System::Collections::IEnumeratorImplRefType"
 linktitle: "IEnumeratorImplRefType"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Collections::IEnumeratorImplRefType. غلاف ينشئ تنفيذ IEnumerator غير عام فوق Iterator العام IEnumeratorImplRefType - غلاف لأنواع المراجع في C++."
+description: "فئة System::Collections::IEnumeratorImplRefType. غلاف (Wrapper) يُنشئ تنفيذ IEnumerator غير العام فوق المكرّر العام IEnumeratorImplRefType - غلاف لأنواع المراجع في C++."
 type: docs
-weight: 700
+weight: 800
 url: /ar/cpp/system.collections/ienumeratorimplreftype/
 ---
 ## IEnumeratorImplRefType class
 
 
-المغلف الذي ينشئ تنفيذًا غير عام لـ [IEnumerator](../ienumerator/) فوق المكرّر العام [IEnumeratorImplRefType](./) - مغلف لأنواع المرجع.
+غلاف يُنشئ تنفيذ [IEnumerator](../ienumerator/) غير عام فوق المكرّر العام [IEnumeratorImplRefType](./) - غلاف لأنواع المراجع.
 
 ```cpp
 template<typename T>class IEnumeratorImplRefType : public System::Collections::IEnumerator
@@ -25,8 +25,8 @@ template<typename T>class IEnumeratorImplRefType : public System::Collections::I
 | طريقة | الوصف |
 | --- | --- |
 | [get_Current](./get_current/)() const override | يحصل على العنصر الحالي. |
-| [IEnumeratorImplRefType](./ienumeratorimplreftype/)(System::SharedPtr\<System::Collections::Generic::IEnumerator\<System::SharedPtr\<T\>\>\>) | منشئ الغلاف |
-| [MoveNext](./movenext/)() override | ينقل المُعدِّد إلى العنصر التالي. إذا لم يتم الإشارة إلى أي عنصر من قبل، يضبط الإشارة إلى أول عنصر متاح. إذا تم الوصول إلى نهاية الحاوية، لا يفعل شيئًا. |
+| [IEnumeratorImplRefType](./ienumeratorimplreftype/)(System::SharedPtr\<System::Collections::Generic::IEnumerator\<System::SharedPtr\<T\>\>\>) | منشئ المغلف |
+| [MoveNext](./movenext/)() override | ينقل المكرر إلى العنصر التالي. إذا لم يتم الإشارة إلى أي عنصر من قبل، يضبط الإشارة إلى أول عنصر متاح. إذا وصل إلى نهاية الحاوية، لا يفعل شيئًا. |
 
 ## انظر أيضًا
 

@@ -20,11 +20,11 @@ enum class SmoothingMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Invalide | n/a | Valeur invalide. |
-| Default | n/a | Mode par défaut, pas d'anticrénelage. |
-| HighSpeed | n/a | Pas d'anticrénelage, haute vitesse. |
-| HighQuality | n/a | Rendu antialiasé, faible vitesse. |
-| Aucun | n/a | Pas d'anticrénelage. |
+| Invalid | n/a | Valeur invalide. |
+| Default | n/a | Mode par défaut, pas d'antialiasing. |
+| HauteVitesse | n/a | Pas d'antialiasing, haute vitesse. |
+| HauteQualité | n/a | Rendu antialiasé, basse vitesse. |
+| None | n/a | Pas d'anticrénelage. |
 | AntiAlias | n/a | Rendu antialiasé. |
 
 ## Voir aussi

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect Methode"
 linktitle: "get_AllowAutoRedirect"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect Methode. Gibt einen Wert zurück, der angibt, ob der Client Server-Weiterleitungen in C++ folgt."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect Methode. Ermittelt einen Wert, der angibt, ob der Client Server-Weiterleitungen in C++ folgt."
 type: docs
 weight: 200
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_allowautoredirect/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_allowautore
 ## HttpWebClientProtocol::get_AllowAutoRedirect method
 
 
-Ermittelt einen Wert, der angibt, ob der Client Server-Umleitungen folgt.
+Gibt einen Wert zurück, der angibt, ob der Client Server-Weiterleitungen folgt.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect()

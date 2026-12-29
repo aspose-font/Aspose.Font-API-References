@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString Methode"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString Methode. Analogie zur C# Object.ToString() Methode. Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString method. Analog zur C#-Methode Object.ToString(). Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.net.http.headers/string_/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/string_/tostring/
 ## String >::ToString method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 virtual String System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::ToString() const override

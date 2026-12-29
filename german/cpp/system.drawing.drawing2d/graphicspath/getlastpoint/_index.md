@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::GetLastPoint Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::GetLastPoint-Methode"
 linktitle: "GetLastPoint"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::GetLastPoint Methode. Gibt ein PointF-Objekt zurück, das den letzten Punkt im Pfad in C++ darstellt."
+description: "System::Drawing::Drawing2D::GraphicsPath::GetLastPoint-Methode. Gibt ein PointF-Objekt zurück, das den letzten Punkt im Pfad in C++ darstellt."
 type: docs
 weight: 2900
 url: /de/cpp/system.drawing.drawing2d/graphicspath/getlastpoint/

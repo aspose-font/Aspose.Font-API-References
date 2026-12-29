@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor Methode"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor Methode. Erstellt einen Entschlüsseler mit Parametern, die dem Algorithmusobjekt zugeordnet sind, in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor Methode. Erstellt einen Entschlüsseler mit den mit dem Algorithmusobjekt verbundenen Parametern in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/symmetricalgorithm/createdecryptor/
@@ -40,8 +40,8 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rgbKey | System::ArrayPtr\<uint8_t\> | Schlüssel zum Verwenden. |
-| rgbIV | System::ArrayPtr\<uint8_t\> | Initialwert zum Verwenden. |
+| rgbKey | System::ArrayPtr\<uint8_t\> | Zu verwendender Schlüssel. |
+| rgbIV | System::ArrayPtr\<uint8_t\> | Zu verwendender Initialwert. |
 
 ### ReturnValue
 

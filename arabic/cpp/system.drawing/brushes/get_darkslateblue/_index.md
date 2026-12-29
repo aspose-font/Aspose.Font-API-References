@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_DarkSlateBlue طريقة"
+title: "طريقة System::Drawing::Brushes::get_DarkSlateBlue"
 linktitle: "get_DarkSlateBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_DarkSlateBlue طريقة. تُعيد اللون الصلب للتعبئة الذي قيمته الست عشرية هي #FF483D8B في C++."
+description: "طريقة System::Drawing::Brushes::get_DarkSlateBlue. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF483D8B في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.drawing/brushes/get_darkslateblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_darkslateblue/
 ## Brushes::get_DarkSlateBlue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF483D8B.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF483D8B.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkSlateBlue()

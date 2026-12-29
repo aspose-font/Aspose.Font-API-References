@@ -27,7 +27,7 @@ class ProgressChangedEventArgs : public System::EventArgs
 
 | Поле | Описание |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий «пустой» [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий "пустой" [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
 ## См. также
 
 * Class [EventArgs](../../system/eventargs/)

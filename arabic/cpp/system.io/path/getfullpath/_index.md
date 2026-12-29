@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetFullPath method"
+title: "System::IO::Path::GetFullPath طريقة"
 linktitle: "GetFullPath"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Path::GetFullPath method. يحول المسار المحدد إلى مسار مطلق في C++."
+description: "System::IO::Path::GetFullPath طريقة. يحول المسار المحدد إلى مسار مطلق في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/path/getfullpath/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentGroupSizes метод"
+title: "Метод System::Globalization::NumberFormatInfo::set_PercentGroupSizes"
 linktitle: "set_PercentGroupSizes"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentGroupSizes метод. Устанавливает количество цифр в группе процентного значения в C++."
+description: "Метод System::Globalization::NumberFormatInfo::set_PercentGroupSizes. Устанавливает количество цифр в группе значений процентов в C++."
 type: docs
 weight: 5300
 url: /ru/cpp/system.globalization/numberformatinfo/set_percentgroupsizes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/set_percentgroupsizes/
 ## NumberFormatInfo::set_PercentGroupSizes method
 
 
-Устанавливает количество цифр в группе значений процентов.
+Устанавливает количество цифр в группе процентных значений.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentGroupSizes(const ArrayPtr<int> &value)

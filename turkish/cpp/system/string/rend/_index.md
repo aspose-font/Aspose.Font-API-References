@@ -1,16 +1,16 @@
 ---
 title: "System::String::rend yöntemi"
 linktitle: "rend"
-second_title: "Aspose.Font için C++"
-description: "System::String::rend yöntemi. C++'de gerçek dize tamponunun ilk karakterinden (varsa) önceki konuma ters yineleyici döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::rend yöntemi. Gerçek dize tamponunun (varsa) ilk karakterinden önceki ters yineleyiciyi C++'da döndürür."
 type: docs
-weight: 3900
+weight: 4000
 url: /tr/cpp/system/string/rend/
 ---
 ## String::rend method
 
 
-Gerçek dize tamponunun ilk karakterinden önceki (varsa) ters yineleyiciyi döndürür.
+Gerçek dize tamponunun ilk karakterinden önceki konuma (varsa) ters yineleyiciyi döndürür.
 
 ```cpp
 reverse_iterator System::String::rend() const
@@ -19,7 +19,7 @@ reverse_iterator System::String::rend() const
 
 ### ReturnValue
 
-Gerçek dize tamponunun ilk karakterinden (varsa) önceki öğeye veya tahsis edilmiş tamponun hemen önündeki öğeye ters yineleyici.
+Gerçek dize tamponunun (varsa) ilk karakterinden önceki öğeye veya tahsis edilmiş tamponun hemen önündeki öğeye ters yineleyici.
 
 ## Ayrıca Bakınız
 

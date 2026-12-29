@@ -2,7 +2,7 @@
 title: "System::IO::StreamReader::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StreamReader::Close طريقة. يغلق التيارات الحالية والداخلية في C++."
+description: "System::IO::StreamReader::Close طريقة. يغلق التيارات الحالية والأساسية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/streamreader/close/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/streamreader/close/
 ## StreamReader::Close method
 
 
-يغلق التيارات الحالية والضمنية.
+يغلق التيارات الحالية والداخلية.
 
 ```cpp
 virtual void System::IO::StreamReader::Close() override

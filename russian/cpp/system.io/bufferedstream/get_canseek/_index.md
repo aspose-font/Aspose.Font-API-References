@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::get_CanSeek метод"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BufferedStream::get_CanSeek метод. Определяет, поддерживает ли поток перемещение в C++."
+description: "System::IO::BufferedStream::get_CanSeek метод. Определяет, поддерживает ли поток перемещение (seek) в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/bufferedstream/get_canseek/

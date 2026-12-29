@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::CookieCollection مُنشئ"
+title: "منشئ System::Net::CookieCollection::CookieCollection"
 linktitle: "CookieCollection"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::CookieCollection::CookieCollection. ينشئ مثالا جديدا في C++."
+description: "منشئ System::Net::CookieCollection::CookieCollection. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/cookiecollection/cookiecollection/

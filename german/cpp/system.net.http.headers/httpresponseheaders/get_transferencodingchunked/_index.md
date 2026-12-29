@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncodingChunked Methode"
 linktitle: "get_TransferEncodingChunked"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncodingChunked Methode. Holt einen Wert, der angibt, ob der ''Transfer-Encoding''-Headerwert ''Chunked'' enthält, in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncodingChunked Methode. Ermittelt einen Wert, der angibt, ob der ''Transfer-Encoding''-Headerwert ''Chunked'' enthält, in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_transferencodingchunked/

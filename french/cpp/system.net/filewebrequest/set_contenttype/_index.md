@@ -1,6 +1,6 @@
 ---
 title: "System::Net::FileWebRequest::set_ContentType méthode"
-linktitle: "définir_ContentType"
+linktitle: "set_ContentType"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::FileWebRequest::set_ContentType méthode. Définit le type MIME de la requête en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::FileWebRequest::set_ContentType(String value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | Le type MIME à définir. |
+| valeur | Chaîne | Le type MIME à définir. |
 
 ## Voir aussi
 

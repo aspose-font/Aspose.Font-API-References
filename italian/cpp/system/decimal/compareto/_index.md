@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Decimal::CompareTo"
+title: "System::Decimal::CompareTo metodo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Decimal::CompareTo. Determina se il valore rappresentato dall'oggetto corrente è minore, uguale o maggiore del valore rappresentato dall'oggetto specificato in C++."
@@ -27,7 +27,6 @@ int System::Decimal::CompareTo(const Decimal &d) const
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::TimeSpan::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::TimeSpan::GetHashCode méthode. Renvoie un code de hachage pour l’objet actuel en C++."
+description: "Méthode System::TimeSpan::GetHashCode. Retourne un code de hachage pour l'objet actuel en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system/timespan/gethashcode/

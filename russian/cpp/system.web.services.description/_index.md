@@ -4,7 +4,7 @@ linktitle: "System::Web::Services::Description"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::Web::Services::Description в C++."
 type: docs
-weight: 7400
+weight: 8600
 url: /ru/cpp/system.web.services.description/
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::Uri-Konstruktor"
+title: "System::Uri::Uri Konstruktor"
 linktitle: "Uri"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::Uri-Konstruktor. Erstellt ein Uri-Objekt aus den angegebenen Basis- und relativen URIs in C++."
+description: "System::Uri::Uri Konstruktor. Konstruiert ein Uri-Objekt aus den angegebenen Basis- und relativen URIs in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/uri/uri/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/uri/
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) constructor
 
 
-Erstellt ein [Uri](../)-Objekt aus der angegebenen Basis- und relativen URIs.
+Erstellt ein [Uri](../)-Objekt aus der angegebenen Basis-URI und den relativen URIs.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUri)
@@ -26,13 +26,12 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUr
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../)
-* Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&) constructor
 
 
-Erstellt ein [Uri](../)-Objekt aus der angegebenen Basis- und relativen URIs.
+Erstellt ein [Uri](../)-Objekt aus der angegebenen Basis-URI und den relativen URIs.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
@@ -47,7 +46,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Siehe auch
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -55,7 +53,7 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&, bool) constructor
 
 
-Konstruiert ein [Uri](../)-Objekt aus dem angegebenen [Uri](../)-Objekt, das die Basis-URI darstellt, und der String-Darstellung der relativen URI; ein Argument gibt an, ob die URI escaped werden soll.
+Konstruiert ein [Uri](../)-Objekt aus dem angegebenen [Uri](../)-Objekt, das die Basis-URI darstellt, und der Zeichenkettenrepräsentation der relativen URI; ein Argument gibt an, ob die URI escaped werden soll.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool dontEscape)
@@ -66,12 +64,11 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool 
 | --- | --- | --- |
 | baseUri | const SharedPtr\<Uri\>\& | Die Basis-URI |
 | relativeUri | const String\& | Die relative URI, die zur Basis-URI hinzugefügt wird |
-| dontEscape | bool | Gibt an, ob die URI nicht escaped werden soll |
+| dontEscape | bool | Gibt an, ob die URI nicht escaped werden soll. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -109,7 +106,7 @@ System::Uri::Uri(const String &uriString, bool dontEscape)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | uriString | const String\& | Die Zeichenketten-URI, die von dem zu erstellenden Objekt dargestellt werden soll |
-| dontEscape | bool | Gibt an, ob die URI nicht escaped werden soll |
+| dontEscape | bool | Gibt an, ob die URI nicht escaped werden soll. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::RSAKeyValue::set_Key"
 linktitle: "set_Key"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_Key في فئة System::Security::Cryptography::Xml::RSAKeyValue بلغة C++."
+description: "كيفية استخدام طريقة set_Key من الفئة System::Security::Cryptography::Xml::RSAKeyValue في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.xml/rsakeyvalue/set_key/

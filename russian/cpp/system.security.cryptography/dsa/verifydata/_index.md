@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::DSA::VerifyData method"
+title: "Метод System::Security::Cryptography::DSA::VerifyData"
 linktitle: "VerifyData"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Security::Cryptography::DSA::VerifyData. Проверяет, что подпись указанных данных действительна в C++."
@@ -20,8 +20,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -44,8 +44,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | данные | const ByteArrayPtr\& | Подписанные данные. |
 | смещение | int32_t | Смещение в **data**. |
 | count | int32_t | Количество байтов для хеширования. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -66,8 +66,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | поток | const StreamPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Imaging::BitmapData::set_Width"
 linktitle: "set_Width"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::BitmapData::set_Width. تُعيّن عرض الصورة بالبكسل في C++."
+description: "طريقة System::Drawing::Imaging::BitmapData::set_Width. تُحدد عرض الصورة بالبكسل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing.imaging/bitmapdata/set_width/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::BitmapData::set_Width(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform metodo"
 linktitle: "set_NoTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform method. Imposta il valore che determina se una cache o un proxy non devono modificare alcuna parte del corpo dell'entità in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform metodo. Imposta il valore che determina se una cache o un proxy non devono modificare alcuna parte del corpo dell'entità in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/set_notransform/

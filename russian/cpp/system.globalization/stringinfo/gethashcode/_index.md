@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::StringInfo::GetHashCode"
+title: "System::Globalization::StringInfo::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::StringInfo::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
+description: "System::Globalization::StringInfo::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/stringinfo/gethashcode/

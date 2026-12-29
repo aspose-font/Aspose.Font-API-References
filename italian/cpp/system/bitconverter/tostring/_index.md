@@ -1,5 +1,5 @@
 ---
-title: "System::BitConverter::ToString metodo"
+title: "Metodo System::BitConverter::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::BitConverter::ToString. Converte tutti i valori dell'array di byte specificato nella loro rappresentazione stringa esadecimale. Il caso delle lettere da utilizzare nella notazione esadecimale e il separatore inserito tra ogni coppia di byte adiacenti sono specificati tramite gli argomenti corrispondenti in C++."
@@ -19,9 +19,9 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, boo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
+| value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
 | maiuscolo | bool | Specifica il caso delle lettere da utilizzare nella rappresentazione esadecimale risultante |
-| separatore | const String\& | Una stringa usata come separatore inserita tra ogni coppia di byte adiacenti nella stringa risultante |
+| separator | const String\\& | Una stringa usata come separatore inserita tra ogni coppia di byte adiacenti nella stringa risultante |
 
 ### ReturnValue
 
@@ -46,8 +46,8 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
-| startIndex | int | Indice nell'array specificato a partire dal quale iniziare la conversione |
+| value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array specificato in cui iniziare la conversione |
 
 ### ReturnValue
 
@@ -72,8 +72,8 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
-| startIndex | int | Indice nell'array specificato in cui inizia l'intervallo degli elementi dell'array di byte da convertire |
+| value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array specificato in cui inizia l'intervallo degli elementi dell'array di byte da convertire |
 | lunghezza | int | La lunghezza dell'intervallo degli elementi dell'array di byte da convertire |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebRequest::CreateDefault"
+title: "System::Net::WebRequest::CreateDefault طريقة"
 linktitle: "CreateDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::CreateDefault. ينشئ نسخة مشتقة من WebRequest للمخطط URI المحدد في C++."
+description: "طريقة System::Net::WebRequest::CreateDefault. ينشئ فئة مشتقة من WebRequest لمخطط URI المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webrequest/createdefault/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequest/createdefault/
 ## WebRequest::CreateDefault method
 
 
-ينشئ نسخة مشتقة من [WebRequest](../) للمخطط URI المحدد.
+ينشئ فئة مشتقة من [WebRequest](../) لمخطط URI المحدد.
 
 ```cpp
 static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(System::SharedPtr<Uri> requestUri)
@@ -23,12 +23,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(Syst
 
 ### ReturnValue
 
-مثال جديد من فئة WebRequest.
+مثال جديد من فئة WebRequest-class.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

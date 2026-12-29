@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_Public méthode"
 linktitle: "set_Public"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_Public méthode. Définit la valeur qui détermine si une réponse HTTP peut être mise en cache par n'importe quel cache en C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_Public méthode. Définit la valeur qui détermine si une réponse HTTP peut être mise en cache par n’importe quel cache en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/set_public/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/set_public/
 ## CacheControlHeaderValue::set_Public method
 
 
-Définit la valeur qui détermine si une réponse HTTP peut être mise en cache par n'importe quel cache.
+Définit la valeur qui détermine si une réponse HTTP peut être mise en cache par n’importe quel cache.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_Public(bool value)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCvtTable Klasse"
 linktitle: "TtfCvtTable"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfCvtTable Klasse. Stellt die Control Value Table (CVT) der TTF‑Font‑Datei in C++ dar."
+description: "Aspose::Font::TtfTables::TtfCvtTable Klasse. Stellt die Control Value Table (CVT) der TTF‑Fontdatei in C++ dar."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttfcvttable/
@@ -20,8 +20,8 @@ class TtfCvtTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_ControlValues](./get_controlvalues/)() | Ruft die Liste von Werten ab, die von Anweisungen referenziert werden können. |
-| static [get_Tag](./get_tag/)() | Liefert das Tabellentag. |
+| [get_ControlValues](./get_controlvalues/)() | Gibt die Liste von Werten zurück, die von Anweisungen referenziert werden können. |
+| static [get_Tag](./get_tag/)() | Ermittelt das Tabellentag. |
 ## Siehe auch
 
 * Class [TtfTableBase](../ttftablebase/)

@@ -23,7 +23,7 @@ virtual System::SharedPtr<Utils::Morse::MorseTranslationDictionary> Aspose::Font
 
 ### ReturnValue
 
-Dizionario del codice Morse
+dizionario del codice Morse
 
 ## Vedi anche
 

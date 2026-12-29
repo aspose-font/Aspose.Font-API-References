@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlreadersettings/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlReaderSettings::Ptr =  SharedPtr<XmlReaderSettings>
+using System::Xml::XmlReaderSettings::Ptr = SharedPtr<XmlReaderSettings>
 ```
 
 ## Vedi anche

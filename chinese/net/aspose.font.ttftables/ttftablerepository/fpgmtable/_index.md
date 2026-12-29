@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.FpgmTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 fpgm 表"
+description: "TtfTableRepository 属性。获取 fpgm 表"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.ttftables/ttftablerepository/fpgmtable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/fpgmtable/
 public TtfFpgmTable FpgmTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFpgmTable](../../ttffpgmtable/)
 * class [TtfTableRepository](../)

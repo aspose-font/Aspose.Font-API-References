@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Globalization::CultureInfo::operator=."
+title: "System::Globalization::CultureInfo::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator= класса System::Globalization::CultureInfo в C++."
@@ -18,7 +18,6 @@ CultureInfo & System::Globalization::CultureInfo::operator=(const CultureInfo &)
 
 ## См. также
 
-* Class [CultureInfo](../)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

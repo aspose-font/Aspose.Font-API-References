@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::SegmentPath::get_Segments"
+title: "Aspose::Font::RenderingPath::SegmentPath::get_Segments метод"
 linktitle: "get_Segments"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::SegmentPath::get_Segments. Получает сегменты пути в C++."
+description: "Aspose::Font::RenderingPath::SegmentPath::get_Segments метод. Получает сегменты пути в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.renderingpath/segmentpath/get_segments/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection class"
+title: "Класс System::Xml::Schema::XmlSchemaObjectCollection"
 linktitle: "XmlSchemaObjectCollection"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::Schema::XmlSchemaObjectCollection. Коллекция XmlSchemaObjects в C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection класс. Коллекция XmlSchemaObjects в C++."
 type: docs
 weight: 5100
 url: /ru/cpp/system.xml.schema/xmlschemaobjectcollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaobjectcollection/
 ## XmlSchemaObjectCollection class
 
 
-Коллекция XmlSchemaObjects.
+Коллекция объектов XmlSchemaObjects.
 
 ```cpp
 class XmlSchemaObjectCollection : public System::Collections::CollectionBase<SharedPtr<System::Xml::Schema::XmlSchemaObject>>
@@ -29,19 +29,19 @@ class XmlSchemaObjectCollection : public System::Collections::CollectionBase<Sha
 | [IndexOf](./indexof/)(const SharedPtr\<XmlSchemaObject\>\&) | Возвращает индекс коллекции, соответствующий указанному [XmlSchemaObject](../xmlschemaobject/). |
 | [Insert](./insert/)(int32_t, const SharedPtr\<XmlSchemaObject\>\&) | Вставляет [XmlSchemaObject](../xmlschemaobject/) в [XmlSchemaObjectCollection](./). |
 | [Remove](./remove/)(const SharedPtr\<XmlSchemaObject\>\&) | Удаляет [XmlSchemaObject](../xmlschemaobject/) из [XmlSchemaObjectCollection](./). |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й аргумент шаблона как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й шаблонный аргумент как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
 | [XmlSchemaObjectCollection](./xmlschemaobjectcollection/)() | Инициализирует новый экземпляр класса [XmlSchemaObjectCollection](./). |
 | [XmlSchemaObjectCollection](./xmlschemaobjectcollection/)(const SharedPtr\<XmlSchemaObject\>\&) | Инициализирует новый экземпляр класса [XmlSchemaObjectCollection](./), принимающий [XmlSchemaObject](../xmlschemaobject/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

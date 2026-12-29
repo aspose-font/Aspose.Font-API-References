@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAppInfo::set_Source(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

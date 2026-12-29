@@ -1,10 +1,10 @@
 ---
-title: "Перечисление System::UriPartial"
+title: "System::UriPartial enum"
 linktitle: "UriPartial"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::UriPartial. Представляет части URI для метода Uri.GetLeftPart в C++."
+description: "System::UriPartial enum. Представляет части URI для метода Uri.GetLeftPart в C++."
 type: docs
-weight: 9300
+weight: 10300
 url: /ru/cpp/system/uripartial/
 ---
 ## UriPartial enum
@@ -20,10 +20,10 @@ enum class UriPartial
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Схема | 0 | Компонент схемы URI. |
-| Авторитет | 1 | Компоненты схемы и авторитета URI. |
-| Путь | 2 | Компоненты схемы, авторитета и пути URI. |
-| Запрос | 3 | Компоненты схемы, авторитета, пути и запроса URI. |
+| Scheme | 0 | Компонент схемы URI. |
+| Authority | 1 | Компоненты схемы и authority URI. |
+| Path | 2 | Компоненты схемы, authority и path URI. |
+| Query | 3 | Компоненты схемы, authority, path и query URI. |
 
 ## См. также
 

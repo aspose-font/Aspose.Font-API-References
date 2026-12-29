@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::SortedListHelper::get_Values"
+title: "System::Collections::Generic::SortedListHelper::get_Values method"
 linktitle: "get_Values"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Values في فئة System::Collections::Generic::SortedListHelper في C++."
+description: "كيفية استخدام طريقة get_Values لفئة System::Collections::Generic::SortedListHelper في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/sortedlisthelper/get_values/

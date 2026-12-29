@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaims метод"
 linktitle: "set_EmitConformanceClaims"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaims метод. Устанавливает значение, указывающее, генерирует ли привязка заявления о соответствии, в C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaims метод. Устанавливает значение, указывающее, генерирует ли привязка требования соответствия в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.web.services/webservicebindingattribute/set_emitconformanceclaims/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/webservicebindingattribute/set_emitconformancec
 ## WebServiceBindingAttribute::set_EmitConformanceClaims method
 
 
-Устанавливает значение, указывающее, отправляет ли привязка заявления о соответствии.
+Устанавливает значение, указывающее, генерирует ли привязка заявления о соответствии.
 
 ```cpp
 void System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaims(bool value)
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaim
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

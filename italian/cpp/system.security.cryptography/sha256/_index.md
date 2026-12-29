@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA256 classe"
+title: "Classe System::Security::Cryptography::SHA256"
 linktitle: "SHA256"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SHA256 classe. Calcola l'hash SHA256 per i dati di input. In C++ SHA256 non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Security::Cryptography::SHA256. Calcola l'hash SHA256 per i dati di input. In C++ SHA256 non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 4300
 url: /it/cpp/system.security.cryptography/sha256/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/sha256/
 ## SHA256 class
 
 
-Calcola l'hash [SHA256](./) per i dati di input. In C++ [SHA256](./) non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Calcola l'hash [SHA256](./) per i dati di input. In C++ [SHA256](./) non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class SHA256 : public System::Security::Cryptography::HashAlgorithm

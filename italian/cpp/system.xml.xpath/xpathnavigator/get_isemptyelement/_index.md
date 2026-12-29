@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::get_IsEmptyElement"
+title: "System::Xml::XPath::XPathNavigator::get_IsEmptyElement metodo"
 linktitle: "get_IsEmptyElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::get_IsEmptyElement. Quando sovrascritto in una classe derivata, restituisce un valore che indica se il nodo corrente è un elemento vuoto senza un tag di chiusura in C++."
+description: "System::Xml::XPath::XPathNavigator::get_IsEmptyElement metodo. Quando viene sovrascritto in una classe derivata, restituisce un valore che indica se il nodo corrente è un elemento vuoto senza un tag di chiusura in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_isemptyelement/

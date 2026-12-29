@@ -3,7 +3,7 @@ title: "类 TtfHmtxTable.MetricList"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.TtfTables.TtfHmtxTableMetricList 类。表示度量列表"
 type: docs
-weight: 1130
+weight: 1170
 url: /zh/net/aspose.font.ttftables/ttfhmtxtable.metriclist/
 ---
 ## TtfHmtxTable.MetricList class
@@ -21,7 +21,7 @@ public class MetricList
 | [Count](../../aspose.font.ttftables/ttfhmtxtable.metriclist/count) { get; } | 获取度量计数。 |
 | [Item](../../aspose.font.ttftables/ttfhmtxtable.metriclist/item) { get; } | 按字形索引获取度量。 |
 
-### 另见
+### 另请参阅
 
 * class [TtfHmtxTable](../ttfhmtxtable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

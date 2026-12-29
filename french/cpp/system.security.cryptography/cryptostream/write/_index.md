@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::CryptoStream::Write méthode. Écrit des données dans le flux en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/cryptostream/write/
 ## CryptoStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Écrit les données dans le flux.
+Écrit des données dans le flux.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -32,7 +32,7 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 ## CryptoStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Écrit les données dans le flux.
+Écrit des données dans le flux.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override

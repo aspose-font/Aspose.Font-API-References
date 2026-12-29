@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_LongLength Methode"
+title: "System::Array::get_LongLength-Methode"
 linktitle: "get_LongLength"
 second_title: "Aspose.Font für C++"
-description: "System::Array::get_LongLength Methode. Gibt einen 64-Bit-Integer zurück, der die Gesamtzahl aller Elemente in allen Dimensionen des Arrays in C++ darstellt."
+description: "System::Array::get_LongLength-Methode. Gibt einen 64‑Bit‑Integer zurück, der die Gesamtzahl aller Elemente in allen Dimensionen des Arrays in C++ darstellt."
 type: docs
 weight: 1900
 url: /de/cpp/system/array/get_longlength/
@@ -19,7 +19,7 @@ int64_t System::Array<T>::get_LongLength() const
 
 ### ReturnValue
 
-Gesamtzahl aller Elemente in allen Dimensionen
+Methode System::Array::Find. Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats in C++ erfüllt.
 
 ## Siehe auch
 

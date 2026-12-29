@@ -1,6 +1,6 @@
 ---
 title: "AxisValue"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt den AxisValue‑Datensatz dar."
 type: docs
 weight: 11
@@ -23,9 +23,9 @@ Stellt den AxisValue‑Datensatz dar.
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | Ermittelt das Feld axisIndex. |
+| [getAxisIndex()](#getAxisIndex--) | Liest das Feld axisIndex. |
 | [getClass()](#getClass--) |  |
-| [getValue()](#getValue--) | Ermittelt einen numerischen Wert für diesen Attributwert. |
+| [getValue()](#getValue--) | Liefert einen numerischen Wert für diesen Attributwert. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -44,7 +44,7 @@ Konstruktor
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| axisIndex | int | Nullbasierter Index in das Achsenaufzeichnungs-Array, der die Achse identifiziert, für die dieser Wert gilt. Muss kleiner sein als designAxisCount. |
+| axisIndex | int | Nullbasierter Index in das Achsenaufzeichnungsarray, der die Achse identifiziert, auf die dieser Wert zutrifft. Muss kleiner sein als designAxisCount. |
 | Wert | float | Der numerische Wert für diesen Attributwert. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -68,7 +68,7 @@ public int getAxisIndex()
 ```
 
 
-Ermittelt das Feld axisIndex. Spez.: Nullbasierter Index in das Achsenaufzeichnungs-Array, der die Achse identifiziert, für die dieser Wert gilt. Muss kleiner sein als designAxisCount.
+Liefert das Feld axisIndex. Spezifikation: Nullbasierter Index in das Achsenaufzeichnungsarray, der die Achse identifiziert, auf die dieser Wert zutrifft. Muss kleiner sein als designAxisCount.
 
 **Returns:**
 int - Das Feld axisIndex.
@@ -88,7 +88,7 @@ public float getValue()
 ```
 
 
-Ermittelt einen numerischen Wert für diesen Attributwert.
+Liefert einen numerischen Wert für diesen Attributwert.
 
 **Returns:**
 float - Ein numerischer Wert für diesen Attributwert.

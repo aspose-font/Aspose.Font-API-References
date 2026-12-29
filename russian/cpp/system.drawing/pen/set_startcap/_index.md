@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::set_StartCap"
+title: "System::Drawing::Pen::set_StartCap метод"
 linktitle: "set_StartCap"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::set_StartCap. Устанавливает начальную форму линии текущего объекта Pen в C++."
+description: "System::Drawing::Pen::set_StartCap метод. Устанавливает начальную форму линии текущего объекта Pen в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.drawing/pen/set_startcap/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_StartCap(Drawing2D::LineCap value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Drawing2D::LineCap | Значение для установки |
+| value | Drawing2D::LineCap | Значение для установки |
 
 ## См. также
 

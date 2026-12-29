@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_Utc-Methode"
+title: "System::TimeZoneInfo::get_Utc Methode"
 linktitle: "get_Utc"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::get_Utc-Methode. Gibt eine Instanz von TimeZoneInfo zurück, die eine UTC-Zeitzone in C++ darstellt."
+description: "System::TimeZoneInfo::get_Utc Methode. Gibt eine Instanz von TimeZoneInfo zurück, die eine UTC‑Zeitzone in C++ darstellt."
 type: docs
 weight: 1000
 url: /de/cpp/system/timezoneinfo/get_utc/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/get_utc/
 ## TimeZoneInfo::get_Utc method
 
 
-Gibt eine Instanz von [TimeZoneInfo](../) zurück, die eine UTC-Zeitzone darstellt.
+Gibt eine Instanz von [TimeZoneInfo](../) zurück, die eine UTC‑Zeitzone darstellt.
 
 ```cpp
 static TimeZoneInfoPtr System::TimeZoneInfo::get_Utc()

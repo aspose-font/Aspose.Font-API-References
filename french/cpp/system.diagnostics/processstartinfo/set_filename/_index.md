@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::set_FileName méthode"
+title: "Méthode System::Diagnostics::ProcessStartInfo::set_FileName"
 linktitle: "set_FileName"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::ProcessStartInfo::set_FileName méthode. Définit le nom de fichier du processus en C++."
+description: "Méthode System::Diagnostics::ProcessStartInfo::set_FileName. Définit le nom de fichier du processus en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.diagnostics/processstartinfo/set_filename/

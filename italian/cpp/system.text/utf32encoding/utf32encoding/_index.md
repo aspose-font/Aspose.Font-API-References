@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Text::UTF32Encoding::UTF32Encoding"
+title: "System::Text::UTF32Encoding::UTF32Encoding costruttore"
 linktitle: "UTF32Encoding"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Text::UTF32Encoding::UTF32Encoding. Costruttore in C++."
+description: "System::Text::UTF32Encoding::UTF32Encoding costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/utf32encoding/utf32encoding/
@@ -33,7 +33,7 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| big_endian | bool | Indica se la pagina di codice è big endian rispetto a little endian. |
+| big_endian | bool | Indica se la pagina di codice è big endian in opposizione a little endian. |
 | byte_order_mark | bool | Indica se inserire il BOM. |
 
 ## Vedi anche
@@ -53,9 +53,9 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| big_endian | bool | Indica se la pagina di codice è big endian rispetto a little endian. |
+| big_endian | bool | Indica se la pagina di codice è big endian in opposizione a little endian. |
 | byte_order_mark | bool | Indica se inserire il BOM. |
-| throw_on_invalid_characters | bool | Indica se generare un'eccezione su byte non validi, anziché sostituirli. |
+| throw_on_invalid_characters | bool | Indica se generare un'eccezione per byte non validi, al contrario di sostituirli. |
 
 ## Vedi anche
 

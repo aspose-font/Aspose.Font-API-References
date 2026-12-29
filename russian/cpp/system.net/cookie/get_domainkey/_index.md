@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_DomainKey метод"
 linktitle: "get_DomainKey"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::get_DomainKey метод. Возвращает доменный ключ в C++."
+description: "System::Net::Cookie::get_DomainKey метод. Возвращает ключ домена в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net/cookie/get_domainkey/
@@ -19,7 +19,7 @@ String System::Net::Cookie::get_DomainKey() const
 
 ### ReturnValue
 
-Доменный ключ.
+Ключ домена.
 
 ## См. также
 

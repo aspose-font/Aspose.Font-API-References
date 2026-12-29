@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_HeaderName Methode"
 linktitle: "get_HeaderName"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_HeaderName Methode. Gibt den mit Mail-Agent-Header kompatiblen Codierungsnamen in C++ zurück."
+description: "System::Text::Encoding::get_HeaderName Methode. Gibt den mit Mail-Agent-Headern kompatiblen Kodierungsnamen in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.text/encoding/get_headername/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_headername/
 ## Encoding::get_HeaderName method
 
 
-Ruft mit Mail‑Agent‑Header kompatiblen Kodierungsnamen ab.
+Liefert den für den Mail‑Agent‑Header kompatiblen Kodierungsnamen.
 
 ```cpp
 virtual String System::Text::Encoding::get_HeaderName()

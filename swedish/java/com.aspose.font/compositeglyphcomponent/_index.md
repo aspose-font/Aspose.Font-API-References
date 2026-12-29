@@ -12,7 +12,7 @@ java.lang.Object
 public class CompositeGlyphComponent
 ```
 
-Representerar komponent för sammansatt glyf (glyf med placeringsmatris).
+Representerar komponent för sammansatt glyph (glyph med placeringsmatris).
 ## Metoder
 
 | Metod | Beskrivning |

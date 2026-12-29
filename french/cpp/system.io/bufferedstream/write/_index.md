@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BufferedStream::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BufferedStream::Write méthode. Écrit la sous-plage spécifiée d'octets du tableau d'octets spécifié dans le flux sous-jacent en C++."
+description: "System::IO::BufferedStream::Write méthode. Écrit la sous-plage spécifiée d’octets du tableau d’octets spécifié dans le flux sous-jacent en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.io/bufferedstream/write/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/bufferedstream/write/
 ## BufferedStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Écrit la sous-plage spécifiée d'octets du tableau d'octets spécifié dans le flux sous-jacent.
+Écrit la sous-plage d'octets spécifiée du tableau d'octets spécifié dans le flux sous-jacent.
 
 ```cpp
 virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -32,7 +32,7 @@ virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, 
 ## BufferedStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Écrit la sous-plage spécifiée d'octets du tableau d'octets spécifié dans le flux sous-jacent.
+Écrit la sous-plage d'octets spécifiée du tableau d'octets spécifié dans le flux sous-jacent.
 
 ```cpp
 virtual void System::IO::BufferedStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override

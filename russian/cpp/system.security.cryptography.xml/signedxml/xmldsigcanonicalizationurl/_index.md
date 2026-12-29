@@ -2,7 +2,7 @@
 title: "Поле System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationUrl"
 linktitle: "XmlDsigCanonicalizationUrl"
 second_title: "Aspose.Font для C++"
-description: "Как использовать поле XmlDsigCanonicalizationUrl класса System::Security::Cryptography::Xml::SignedXml на C++."
+description: "Как использовать поле XmlDsigCanonicalizationUrl класса System::Security::Cryptography::Xml::SignedXml в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.security.cryptography.xml/signedxml/xmldsigcanonicalizationurl/

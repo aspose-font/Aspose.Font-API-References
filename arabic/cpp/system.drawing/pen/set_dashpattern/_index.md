@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pen::set_DashPattern"
+title: "System::Drawing::Pen::set_DashPattern طريقة"
 linktitle: "set_DashPattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::set_DashPattern. تحدد مصفوفة تحدد نمط الشرط المخصص في خط متقطع. تتكون المصفوفة من أرقام تحدد أطوال الشرطات والمسافات المتناوبة في C++."
+description: "System::Drawing::Pen::set_DashPattern طريقة. يحدد مصفوفة تحدد نمط الشرط المخصص في خط متقطع. تتكون المصفوفة من أرقام تحدد أطوال الشرط والمسافات المتناوبة في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.drawing/pen/set_dashpattern/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/set_dashpattern/
 ## Pen::set_DashPattern method
 
 
-يضبط مصفوفة تحدد نمط شرط مخصص في خط متقطع. تتكون المصفوفة من أرقام تحدد أطوال الشرط والمسافات المتناوبة.
+يضبط مصفوفة تحدد نمط الشرط المخصص في خط متقطع. تتكون المصفوفة من أرقام تحدد أطوال الشرط والمسافات المتناوبة.
 
 ```cpp
 void System::Drawing::Pen::set_DashPattern(const System::ArrayPtr<float> &value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints طريقة"
+title: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints method"
 linktitle: "get_PathPoints"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints طريقة. تُرجع مصفوفة تحتوي على النقاط التي تُكوّن مسارًا يُمثَّل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints method. يُرجع مصفوفة تحتوي على نقاط تُكوّن مسارًا ممثلاً بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/get_pathpoints/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/get_pathpoints/
 ## GraphicsPath::get_PathPoints method
 
 
-يعيد مصفوفة تحتوي على النقاط التي تُكوّن مسارًا ممثلاً بواسطة الكائن الحالي.
+يعيد مصفوفة تحتوي على النقاط التي تشكل مسارًا ممثلاً بواسطة الكائن الحالي.
 
 ```cpp
 ArrayPtr<PointF> System::Drawing::Drawing2D::GraphicsPath::get_PathPoints() const

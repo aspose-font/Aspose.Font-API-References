@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::operator= yöntemi"
+title: "System::IO::BasicSTDOStreamWrapper::operator= metodu"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSTDOStreamWrapper::operator= yöntemi. Kopya atama operatörü. C++'ta silinmiş."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSTDOStreamWrapper::operator= metodu. Kopya atama operatörü. C++'ta silinmiş."
 type: docs
 weight: 300
 url: /tr/cpp/system.io/basicstdostreamwrapper/operator=/
@@ -18,7 +18,6 @@ BasicSTDOStreamWrapper & System::IO::BasicSTDOStreamWrapper<T, typename>::operat
 
 ## Ayrıca Bakınız
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::WriteRaw"
+title: "System::Xml::XmlTextWriter::WriteRaw method"
 linktitle: "WriteRaw"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteRaw. يكتب العلامات الخام يدوياً من مخزن الأحرف في C++."
+description: "System::Xml::XmlTextWriter::WriteRaw method. يكتب العلامات الخام يدويًا من مخزن مؤشرات الأحرف في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.xml/xmltextwriter/writeraw/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/writeraw/
 ## XmlTextWriter::WriteRaw(ArrayPtr\<char16_t\>, int32_t, int32_t) method
 
 
-يكتب العلامات الخام يدويًا من مخزن أحرف.
+يكتب العلامات الخام يدويًا من مخزن مؤقت من الأحرف.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t index, int32_t count) override
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t ind
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | مصفوفة أحرف تحتوي على النص المراد كتابته. |
-| الفهرس | int32_t | الموضع داخل المخزن الذي يشير إلى بداية النص المراد كتابته. |
-| count | int32_t | عدد الأحرف المراد كتابتها. |
+| الذاكرة المؤقتة | ArrayPtr\<char16_t\> | مصفوفة أحرف تحتوي على النص المراد كتابته. |
+| المؤشر | int32_t | الموضع داخل المخزن الذي يشير إلى بداية النص المراد كتابته. |
+| عدد | int32_t | عدد الأحرف المراد كتابتها. |
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::get_EnableBroadcast Methode"
+title: "System::Net::Sockets::Socket::get_EnableBroadcast method"
 linktitle: "get_EnableBroadcast"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Sockets::Socket::get_EnableBroadcast method. Gibt einen Wert zurück, der angibt, ob der Socket Broadcast-Pakete zulässt in C++."
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_EnableBroadcast()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob der Socket Broadcast-Pakete zulässt.
+Ein Wert, der angibt, ob der Socket Broadcast‑Pakete zulässt.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sortedlist/get_keys/
 ## SortedList::get_Keys method
 
 
-Accède à la collection de clés.
+Accède à la collection des clés.
 
 ```cpp
 SharedPtr<IList<TKey>> System::Collections::Generic::SortedListHelper<TKey, TValue>::get_Keys() const

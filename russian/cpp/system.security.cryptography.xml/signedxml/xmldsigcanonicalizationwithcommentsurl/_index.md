@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl поле"
+title: "поле System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl"
 linktitle: "XmlDsigCanonicalizationWithCommentsUrl"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле XmlDsigCanonicalizationWithCommentsUrl класса System::Security::Cryptography::Xml::SignedXml в C++."

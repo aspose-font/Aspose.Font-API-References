@@ -2,7 +2,7 @@
 title: "System::ComponentModel::BackgroundWorker::RunWorkerAsync Methode"
 linktitle: "RunWorkerAsync"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::BackgroundWorker::RunWorkerAsync Methode. Startet die Ausführung einer Hintergrundoperation in C++."
+description: "System::ComponentModel::BackgroundWorker::RunWorkerAsync Methode. Startet die Ausführung eines Hintergrundvorgangs in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.componentmodel/backgroundworker/runworkerasync/
@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/backgroundworker/runworkerasync/
 ## BackgroundWorker::RunWorkerAsync() method
 
 
-Startet die Ausführung eines Hintergrundvorgangs.
+Startet die Ausführung einer Hintergrundoperation.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::RunWorkerAsync()
@@ -24,7 +24,7 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync()
 ## BackgroundWorker::RunWorkerAsync(const System::SharedPtr\<System::Object\>\&) method
 
 
-Startet die Ausführung eines Hintergrundvorgangs.
+Startet die Ausführung einer Hintergrundoperation.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::SharedPtr<System::Object> &argument)
@@ -33,7 +33,7 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::Shar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Argument | const System::SharedPtr\<System::Object\>\& | Ein Parameter zur Verwendung durch die Hintergrundoperation, die im **System::ComponentModel::BackgroundWorker::DoWork** Ereignishandler ausgeführt wird. |
+| argument | const System::SharedPtr\<System::Object\>\& | Ein Parameter, der von dem Hintergrundvorgang verwendet wird, um im Ereignishandler [System::ComponentModel::BackgroundWorker::DoWork](../dowork/) ausgeführt zu werden. |
 
 ## Siehe auch
 

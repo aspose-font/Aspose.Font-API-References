@@ -1,6 +1,6 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Net::Http::Headers::NameValueHeaderValue::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Net::Http::Headers::NameValueHeaderValue::GetHashCode. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/namevalueheadervalue/gethashcode/
 ## NameValueHeaderValue::GetHashCode() const method
 
 
-Analogo del metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
+Analogo al metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
 
 ```cpp
 int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const override
@@ -29,7 +29,7 @@ Valore del codice hash calcolato dalla classe corrispondente.
 ## NameValueHeaderValue::GetHashCode(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>) method
 
 
-Restituisce un codice hash di tutti gli elementi della collezione.
+Restituisce un codice hash di tutti gli elementi della raccolta.
 
 ```cpp
 static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values)
@@ -48,7 +48,6 @@ Un codice hash di tutti gli elementi della collezione.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

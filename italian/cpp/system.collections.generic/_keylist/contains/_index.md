@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::_KeyList::Contains"
+title: "System::Collections::Generic::_KeyList::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::_KeyList::Contains. Verifica se la chiave specificata è presente nella collezione in C++."
+description: "System::Collections::Generic::_KeyList::Contains method. Verifica se la chiave specificata è presente nella collezione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/_keylist/contains/

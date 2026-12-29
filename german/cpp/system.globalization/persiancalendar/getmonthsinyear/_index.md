@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/persiancalendar/getmonthsinyear/
 ## PersianCalendar::GetMonthsInYear(int) const method
 
 
-Liefert die Anzahl der Monate im angegebenen Jahr.
+Ermittelt die Anzahl der Monate im angegebenen Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Jahr, um die Anzahl der Monate zu erhalten. |
+| Jahr | int | Jahr, für das die Anzahl der Monate ermittelt werden soll. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Anzahl der Monate im angegebenen Jahr.
 ## PersianCalendar::GetMonthsInYear(int, int) const method
 
 
-Liefert die Anzahl der Monate im angegebenen Jahr.
+Ermittelt die Anzahl der Monate im angegebenen Jahr.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) const override
@@ -42,7 +42,7 @@ int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Jahr, um die Anzahl der Monate zu erhalten. |
+| Jahr | int | Jahr, für das die Anzahl der Monate ermittelt werden soll. |
 | Ära | int | Ära. |
 
 ### ReturnValue

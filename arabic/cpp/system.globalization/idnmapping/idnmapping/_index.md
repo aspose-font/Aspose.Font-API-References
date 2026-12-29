@@ -19,7 +19,7 @@ System::Globalization::IdnMapping::IdnMapping()
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [IdnMapping](../)
@@ -36,7 +36,6 @@ System::Globalization::IdnMapping::IdnMapping(const IdnMapping &)=delete
 
 ## انظر أيضًا
 
-* Class [IdnMapping](../)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

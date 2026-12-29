@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteStartDocument"
+title: "System::Xml::XmlWriter::WriteStartDocument metodo"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteStartDocument. Quando viene sovrascritto in una classe derivata, scrive la dichiarazione XML con la versione \"1.0\" in C++."
+description: "System::Xml::XmlWriter::WriteStartDocument metodo. Quando sovrascritto in una classe derivata, scrive la dichiarazione XML con la versione \"1.0\" in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.xml/xmlwriter/writestartdocument/

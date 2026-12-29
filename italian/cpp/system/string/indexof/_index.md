@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::String::IndexOf"
+title: "System::String::IndexOf metodo"
 linktitle: "IndexOf"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::IndexOf. Ricerca in avanti di caratteri in una sottostringa in C++."
+description: "System::String::IndexOf metodo. Ricerca in avanti del carattere nella sottostringa in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/string/indexof/
@@ -10,7 +10,7 @@ url: /it/cpp/system/string/indexof/
 ## String::IndexOf(char_t, int, int) const method
 
 
-Ricerca in avanti del carattere nella sottostringa.
+Ricerca in avanti di carattere nella sottostringa.
 
 ```cpp
 int System::String::IndexOf(char_t c, int startIndex, int count) const
@@ -20,12 +20,12 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | c | char_t | Carattere da cercare. |
-| startIndex | int | Indice da cui iniziare la ricerca. |
+| startIndex | int | [Index](../../index/) da cui avviare la ricerca. |
 | count | int | Numero di caratteri da esaminare. |
 
 ### ReturnValue
 
-Indice della prima posizione del carattere a partire da startIndex o -1 se non trovato.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## Vedi anche
 
@@ -35,7 +35,7 @@ Indice della prima posizione del carattere a partire da startIndex o -1 se non t
 ## String::IndexOf(char_t, int) const method
 
 
-Ricerca in avanti del carattere.
+Ricerca in avanti di carattere.
 
 ```cpp
 int System::String::IndexOf(char_t c, int startIndex=0) const
@@ -45,11 +45,11 @@ int System::String::IndexOf(char_t c, int startIndex=0) const
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | c | char_t | Carattere da cercare. |
-| startIndex | int | Indice da cui iniziare la ricerca. |
+| startIndex | int | [Index](../../index/) da cui avviare la ricerca. |
 
 ### ReturnValue
 
-Indice della prima posizione del carattere a partire da startIndex o -1 se non trovato.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## Vedi anche
 
@@ -68,17 +68,16 @@ int System::String::IndexOf(const String &str, int startIndex, int count) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| str | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 | count | int | numero di caratteri da esaminare. |
 
 ### ReturnValue
 
-Indice della prima sottostringa trovata o -1 se non trovata. Per stringa di ricerca vuota, restituisce sempre startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -94,17 +93,16 @@ int System::String::IndexOf(const String &str, int startIndex, System::StringCom
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| str | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 | comparison_type | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
 
-Indice della prima sottostringa trovata o -1 se non trovata. Per stringa di ricerca vuota, restituisce sempre startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -121,16 +119,15 @@ int System::String::IndexOf(const String &str, int startIndex=0) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| str | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 
 ### ReturnValue
 
-Indice della prima sottostringa trovata o -1 se non trovata. Per stringa di ricerca vuota, restituisce sempre startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -146,16 +143,15 @@ int System::String::IndexOf(const String &str, System::StringComparison comparis
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Sottostringa da cercare. |
+| str | const String\\& | Sottostringa da cercare. |
 | comparison_type | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
 
-Indice della prima sottostringa trovata o -1 se non trovata. Per stringa di ricerca vuota, restituisce sempre 0.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns 0.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -172,18 +168,17 @@ int System::String::IndexOf(const String &value, int startIndex, int count, Syst
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Sottostringa da cercare. |
-| startIndex | int | Posizione nella stringa di origine da cui iniziare la ricerca. |
+| valore | const String\\& | Sottostringa da cercare. |
+| startIndex | int | Posizione nella stringa di origine da cui avviare la ricerca. |
 | count | int | numero di caratteri da esaminare. |
 | comparisonType | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
 
-Indice della prima sottostringa trovata o -1 se non trovata. Per stringa di ricerca vuota, restituisce sempre startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

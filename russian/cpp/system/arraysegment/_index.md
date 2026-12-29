@@ -2,15 +2,15 @@
 title: "Класс System::ArraySegment"
 linktitle: "ArraySegment"
 second_title: "Aspose.Font для C++"
-description: "Класс System::ArraySegment. Представляет сегмент одномерного массива. Этот тип должен выделяться в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
+description: "Класс System::ArraySegment. Представляет сегмент одномерного массива. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
-weight: 300
+weight: 500
 url: /ru/cpp/system/arraysegment/
 ---
 ## ArraySegment class
 
 
-Представляет сегмент одномерного массива. Этот тип должен выделяться в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс [System::SmartPtr](../smartptr/) для управления объектами этого типа.
+Представляет сегмент одномерного массива. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс [System::SmartPtr](../smartptr/) для управления объектами этого типа.
 
 ```cpp
 template<typename T>class ArraySegment : public System::Object
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
 | [GetHashCode](./gethashcode/)() const override | Аналог метода C# [Object.GetHashCode()](../object/gethashcode/). Позволяет хешировать пользовательские объекты. |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## Примечания
 
 

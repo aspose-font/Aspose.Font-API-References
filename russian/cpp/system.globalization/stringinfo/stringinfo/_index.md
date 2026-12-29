@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Globalization::StringInfo::StringInfo"
+title: "System::Globalization::StringInfo::StringInfo конструктор"
 linktitle: "StringInfo"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Globalization::StringInfo::StringInfo. Информация RTTI в C++."
+description: "System::Globalization::StringInfo::StringInfo конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/stringinfo/stringinfo/
@@ -56,7 +56,6 @@ System::Globalization::StringInfo::StringInfo(const StringInfo &)=delete
 
 ## См. также
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

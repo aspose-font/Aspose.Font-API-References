@@ -1,24 +1,23 @@
 ---
-title: "System::ValueTuple::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::ValueTuple::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo Equals della classe System::ValueTuple in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/valuetuple/equals/
 ---
-## ValueTuple::Equals(const ValueTuple\&) method
+## ValueTuple::Equals(const ValueTuple\&) const method
 
 
 
 
 ```cpp
-bool System::ValueTuple<Args>::Equals(const ValueTuple &other)
+bool System::ValueTuple<Args>::Equals(const ValueTuple &other) const
 ```
 
 ## Vedi anche
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -34,7 +33,7 @@ bool System::ValueTuple<Args>::Equals(SharedPtr<Object> obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | Un oggetto per confrontare l'oggetto corrente con |
+| obj | SharedPtr\<Object\> | Un oggetto con cui confrontare l'oggetto corrente. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод GetDayOfWeek класса System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::GetDayOfWeek метод"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font для C++"
-description: "Метод GetDayOfWeek класса System::Globalization::PersianCalendar. Получает день недели для указанного момента времени в C++."
+description: "System::Globalization::PersianCalendar::GetDayOfWeek метод. Получает день недели для указанного момента времени в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/persiancalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/persiancalendar/getdayofweek/
 ## PersianCalendar::GetDayOfWeek method
 
 
-Получает день недели для указанной точки во времени.
+Возвращает день недели для указанного момента времени.
 
 ```cpp
 DayOfWeek System::Globalization::PersianCalendar::GetDayOfWeek(DateTime time) const override

@@ -1,8 +1,8 @@
 ---
-title: "Méthode SetTemplateWeakPtr de System::Collections::ObjectModel::Collection"
+title: "System::Collections::ObjectModel::Collection::SetTemplateWeakPtr méthode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::ObjectModel::Collection::SetTemplateWeakPtr. Rend les pointeurs stockés faibles (le cas échéant) en C++."
+description: "System::Collections::ObjectModel::Collection::SetTemplateWeakPtr méthode. Rend les pointeurs stockés faibles (si applicable) en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.collections.objectmodel/collection/settemplateweakptr/

@@ -2,9 +2,9 @@
 title: "Метод System::ObjectExt::UnboxStringSafe"
 linktitle: "UnboxStringSafe"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::UnboxStringSafe. Распаковывает строку из упакованного значения в C++."
+description: "Метод System::ObjectExt::UnboxStringSafe. Извлекает строку из упакованного значения в C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /ru/cpp/system/objectext/unboxstringsafe/
 ---
 ## ObjectExt::UnboxStringSafe method

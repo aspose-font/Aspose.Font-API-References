@@ -1,6 +1,6 @@
 ---
 title: "Classe System::Collections::Generic::Stack::Enumerator"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Collections::Generic::Stack::Enumerator. Énumérateur pour parcourir la pile. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs

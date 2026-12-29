@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::RenderingPath::LineTo::get_Y"
 linktitle: "get_Y"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::LineTo::get_Y. تحصل على إحداثي y في C++."
+description: "طريقة Aspose::Font::RenderingPath::LineTo::get_Y. يحصل على الإحداثي y في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.renderingpath/lineto/get_y/

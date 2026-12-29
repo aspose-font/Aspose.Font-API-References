@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::FillEllipse"
+title: "System::Drawing::Graphics::FillEllipse metodo"
 linktitle: "FillEllipse"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::FillEllipse. Riempie l'interno dell'ellisse specificata dal rettangolo di delimitazione usando il pennello specificato in C++."
+description: "System::Drawing::Graphics::FillEllipse metodo. Riempie l'interno dell'ellisse specificata dal rettangolo di delimitazione usando il brush specificato in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.drawing/graphics/fillellipse/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, float
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
-| x | float | La coordinata X dell'angolo superiore sinistro del rettangolo di delimitazione |
-| y | float | La coordinata Y dell'angolo superiore sinistro del rettangolo di delimitazione |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
+| x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo di delimitazione |
+| y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo di delimitazione |
 | larghezza | float | La larghezza del rettangolo di delimitazione |
 | altezza | float | L'altezza del rettangolo di delimitazione |
 
@@ -44,9 +44,9 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, int x
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
-| x | int | La coordinata X dell'angolo superiore sinistro del rettangolo di delimitazione |
-| y | int | La coordinata Y dell'angolo superiore sinistro del rettangolo di delimitazione |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
+| x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo di delimitazione |
+| y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo di delimitazione |
 | larghezza | int | La larghezza del rettangolo di delimitazione |
 | altezza | int | L'altezza del rettangolo di delimitazione |
 
@@ -69,7 +69,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
 | rect | Rectangle | Il rettangolo di delimitazione che definisce l'ellisse da riempire |
 
 ## Vedi anche
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
 | rect | RectangleF | Il rettangolo di delimitazione che definisce l'ellisse da riempire |
 
 ## Vedi anche

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_LightCoral метод"
 linktitle: "get_LightCoral"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_LightCoral метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFF08080 в C++."
+description: "System::Drawing::Pens::get_LightCoral метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFF08080 в C++."
 type: docs
 weight: 6500
 url: /ru/cpp/system.drawing/pens/get_lightcoral/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_lightcoral/
 ## Pens::get_LightCoral method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFF08080.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFF08080.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightCoral()

@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerable::LINQ_Concat"
+title: "System::Collections::Generic::IEnumerable::LINQ_Concat طريقة"
 linktitle: "LINQ_Concat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Concat. تقوم بدمج سلسلتين في C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Concat طريقة. يجمع سلسلتين في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system.collections.generic/ienumerable/linq_concat/
 ---
 ## IEnumerable::LINQ_Concat method
 
 
-يجمع سلسلتين.
+يضمّ تسلسلين.
 
 ```cpp
 SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>::LINQ_Concat(SharedPtr<IEnumerable<T>> sequence)
@@ -19,11 +19,11 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| سلسلة | SharedPtr\<IEnumerable\<T\>\> | سيتم دمج السلسلة مع السلسلة الحالية. |
+| تسلسل | SharedPtr\<IEnumerable\<T\>\> | سيتم دمج السلسلة مع السلسلة الحالية. |
 
 ### ReturnValue
 
-مجموعة [IEnumerable](../) التي تحتوي على العناصر المدمجة من السلسلتين المدخلتين.
+[IEnumerable](../) التي تحتوي على العناصر المدمجة من السلسلتين المدخلتين.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::SoapContentType поле"
+title: "System::Web::Services::Soap::SoapContentType field"
 linktitle: "SoapContentType"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap::SoapContentType поле. Строковое представление типа содержимого SOAP в C++."
+description: "Поле System::Web::Services::Soap::SoapContentType. Строковое представление типа содержимого SOAP в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.web.services/soap/soapcontenttype/

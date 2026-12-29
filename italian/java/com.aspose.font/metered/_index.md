@@ -1,9 +1,9 @@
 ---
-title: "A consumo"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Fornisce metodi per impostare la chiave misurata."
+title: "Tariffato"
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Fornisce metodi per impostare la chiave a consumo."
 type: docs
-weight: 64
+weight: 67
 url: /it/java/com.aspose.font/metered/
 ---
 **Inheritance:**
@@ -12,11 +12,11 @@ java.lang.Object
 public final class Metered
 ```
 
-Fornisce metodi per impostare la chiave misurata.
+Fornisce metodi per impostare la chiave a consumo.
 
 --------------------
 
-In questo esempio, verrà effettuato un tentativo di impostare la chiave pubblica e privata a consumo
+In questo esempio, verrà tentato di impostare la chiave pubblica e privata a consumo
 
 ```
 The component jar file:

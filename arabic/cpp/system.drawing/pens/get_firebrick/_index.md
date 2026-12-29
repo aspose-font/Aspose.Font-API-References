@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Firebrick طريقة"
+title: "طريقة System::Drawing::Pens::get_Firebrick"
 linktitle: "get_Firebrick"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_Firebrick طريقة. تُرجِع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FFB22222 في C++."
+description: "طريقة System::Drawing::Pens::get_Firebrick. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية له قيمة #FFB22222 في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.drawing/pens/get_firebrick/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_firebrick/
 ## Pens::get_Firebrick method
 
 
-تُرجِع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FFB22222.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية له قيمة #FFB22222.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Firebrick()

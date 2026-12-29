@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::ToDateTime méthode"
+title: "Méthode System::Globalization::Calendar::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::ToDateTime méthode. Construit un objet DateTime à partir des composants en C++."
+description: "Méthode System::Globalization::Calendar::ToDateTime. Construit un objet DateTime à partir des composants en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.globalization/calendar/todatetime/

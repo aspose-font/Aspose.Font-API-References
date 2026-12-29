@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 
@@ -49,7 +49,7 @@ bool System::Globalization::GregorianCalendar::IsLeapMonth(int year, int month, 
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 

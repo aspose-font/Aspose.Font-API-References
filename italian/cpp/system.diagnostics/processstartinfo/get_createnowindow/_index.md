@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_CreateNoWindow() const
 
 ### ReturnValue
 
-Se vero, non viene creata alcuna finestra, falso altrimenti.
+Se vero, non viene creata alcuna finestra, altrimenti falso.
 
 ## Vedi anche
 

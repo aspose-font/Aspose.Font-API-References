@@ -1,9 +1,9 @@
 ---
 title: "SvgConversionException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل استثناء تحويل الخط لتنسيق SVG."
 type: docs
-weight: 76
+weight: 84
 url: /ar/java/com.aspose.font/svgconversionexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class SvgConversionException extends FontException
 ```
 
-يمثل استثناء تحويل الخط لتنسيق SVG. يمكن إلقاء الاستثناء في حالة حدوث أخطاء أثناء عملية تحويل الخط.
-## المنشئات
+يمثل استثناء تحويل الخطوط لتنسيق SVG. يمكن إلقاء الاستثناء في حالة حدوث أخطاء أثناء عملية تحويل الخط
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [SvgConversionException()](#SvgConversionException--) | يقوم بتهيئة كائن جديد من SvgConversionException. |
-| [SvgConversionException(String message)](#SvgConversionException-java.lang.String-) | يقوم بتهيئة كائن جديد من SvgConversionException. |
-| [SvgConversionException(String message, RuntimeException innerException)](#SvgConversionException-java.lang.String-java.lang.RuntimeException-) | يقوم بتهيئة كائن جديد من SvgConversionException. |
+| [SvgConversionException()](#SvgConversionException--) | يقوم بتهيئة كائن  SvgConversionException  جديد. |
+| [SvgConversionException(String message)](#SvgConversionException-java.lang.String-) | يقوم بتهيئة كائن  SvgConversionException  جديد. |
+| [SvgConversionException(String message, RuntimeException innerException)](#SvgConversionException-java.lang.String-java.lang.RuntimeException-) | يقوم بتهيئة كائن  SvgConversionException  جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public SvgConversionException()
 ```
 
 
-يقوم بتهيئة كائن جديد من SvgConversionException.
+يقوم بتهيئة كائن  SvgConversionException  جديد.
 
 ### SvgConversionException(String message) {#SvgConversionException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public SvgConversionException(String message)
 ```
 
 
-يقوم بتهيئة كائن جديد من SvgConversionException.
+يقوم بتهيئة كائن  SvgConversionException  جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### SvgConversionException(String message, RuntimeException innerException) {#SvgConversionException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public SvgConversionException(String message, RuntimeException innerException)
 ```
 
 
-يقوم بتهيئة كائن جديد من SvgConversionException.
+يقوم بتهيئة كائن  SvgConversionException  جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

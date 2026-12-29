@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_Position Methode"
+title: "System::IO::STDIOStreamWrapperBase::get_Position method"
 linktitle: "get_Position"
 second_title: "Aspose.Font für C++"
 description: "System::IO::STDIOStreamWrapperBase::get_Position Methode. Gibt die aktuelle Position des Streams in C++ zurück."

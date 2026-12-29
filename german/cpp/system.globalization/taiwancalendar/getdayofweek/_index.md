@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetDayOfWeek Methode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::GetDayOfWeek Methode. Gibt den Wochentag für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::GetDayOfWeek Methode. Ermittelt den Wochentag für den angegebenen Zeitpunkt in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/taiwancalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/taiwancalendar/getdayofweek/
 ## TaiwanCalendar::GetDayOfWeek method
 
 
-Liefert den Wochentag für den angegebenen Zeitpunkt.
+Ermittelt den Wochentag für den angegebenen Zeitpunkt.
 
 ```cpp
 DayOfWeek System::Globalization::TaiwanCalendar::GetDayOfWeek(DateTime time) const override
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::TaiwanCalendar::GetDayOfWeek(DateTime time) con
 
 ### ReturnValue
 
-Wochentag im übergebenen Zeitpunkt.
+Wochentag zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

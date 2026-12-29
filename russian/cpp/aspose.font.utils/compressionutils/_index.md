@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Utils::CompressionUtils класс"
+title: "Aspose::Font::Utils::CompressionUtils class"
 linktitle: "CompressionUtils"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Utils::CompressionUtils класс. Предоставляет вспомогательные методы для сжатия и распаковки в C++."
+description: "Aspose::Font::Utils::CompressionUtils class. Предоставляет вспомогательные методы для сжатия и распаковки в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.utils/compressionutils/
@@ -20,8 +20,8 @@ class CompressionUtils : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| static [DecodeByBrotli](./decodebybrotli/)(System::ArrayPtr\<uint8_t\>) | Разжимает заданный массив байтов, сжатый Brotli. |
-| static [EncodeByBrotli](./encodebybrotli/)(System::ArrayPtr\<uint8_t\>) | Сжимает заданный массив байтов, используя алгоритм **Brotli**. |
+| static [DecodeByBrotli](./decodebybrotli/)(const System::ArrayPtr\<uint8_t\>\&) | Разжимает заданный массив байтов, сжатый с помощью **Brotli**. |
+| static [EncodeByBrotli](./encodebybrotli/)(const System::ArrayPtr\<uint8_t\>\&) | Сжимает заданный массив байтов, используя алгоритм **Brotli**. |
 ## См. также
 
 * Class [Object](../../system/object/)

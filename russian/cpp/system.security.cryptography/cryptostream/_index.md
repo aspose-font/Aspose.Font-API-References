@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream класс"
 linktitle: "CryptoStream"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CryptoStream класс. Реализация потока, оборачивающая существующий поток в криптографическую функцию. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::CryptoStream класс. Реализация потока, оборачивающая существующий поток криптографической функцией. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/cryptostream/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/cryptostream/
 ## CryptoStream class
 
 
-Реализация потока, оборачивающая существующий поток в криптографическую функцию. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Реализация потока, оборачивающая существующий поток криптографической функцией. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class CryptoStream : public System::IO::Stream
@@ -23,9 +23,9 @@ class CryptoStream : public System::IO::Stream
 | [Close](./close/)() override | Закрывает соединение. |
 | [CryptoStream](./cryptostream/)(const SharedPtr\<System::IO::Stream\>\&, const SharedPtr\<ICryptoTransform\>\&, CryptoStreamMode) | Конструктор. |
 | [Flush](./flush/)() override | Опустошает буфер в обёрнутый поток. Не делает ничего, так как алгоритм преобразования может всё ещё ожидать дополнительные данные. |
-| [FlushFinalBlock](./flushfinalblock/)() | Записывает данные, которые всё ещё находятся в буфере, в поток. |
+| [FlushFinalBlock](./flushfinalblock/)() | Записывает данные, которые ещё находятся в буфере, в поток. |
 | [get_CanRead](./get_canread/)() const override | Проверяет, доступен ли поток для чтения. |
-| [get_CanSeek](./get_canseek/)() const override | Проверяет, поддерживает ли поток перемещение. |
+| [get_CanSeek](./get_canseek/)() const override | Проверяет, может ли поток перемещаться. |
 | [get_CanWrite](./get_canwrite/)() const override | Проверяет, доступен ли поток для записи. |
 | [get_Length](./get_length/)() const override | Получает длину потока. Не поддерживается. |
 | [get_Position](./get_position/)() const override | Получает текущую позицию в потоке. Не поддерживается. |
@@ -33,7 +33,7 @@ class CryptoStream : public System::IO::Stream
 | [Read](./read/)(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) override | Читает данные из потока. |
 | [Seek](./seek/)(int64_t, IO::SeekOrigin) override | Перемещает позицию в потоке. Не поддерживается. |
 | [set_Position](./set_position/)(int64_t) override | Перемещает позицию в потоке. Не поддерживается. |
-| [SetLength](./setlength/)(int64_t) override | Определяет размер потока. Не поддерживается. |
+| [SetLength](./setlength/)(int64_t) override | Перемещает размер потока. Не поддерживается. |
 | [Write](./write/)(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) override | Записывает данные в поток. |
 | [Write](./write/)(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) override | Записывает данные в поток. |
 ## Поля

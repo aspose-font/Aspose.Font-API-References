@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::MemoryStream constructor"
+title: "System::IO::MemoryStream::MemoryStream constructeur"
 linktitle: "MemoryStream"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::MemoryStream constructor. Crée une nouvelle instance de la classe MemoryStream avec une capacité initiale égale à 0 en C++."
+description: "System::IO::MemoryStream::MemoryStream constructeur. Construit une nouvelle instance de la classe MemoryStream avec une capacité initiale égale à 0 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/memorystream/memorystream/
@@ -33,7 +33,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool wr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| contenu | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets à utiliser comme tampon mémoire sur lequel le flux représenté par l'objet en cours de création sera basé |
+| content | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets à utiliser comme tampon mémoire sur lequel le flux représenté par l'objet en cours de création sera basé. |
 | accessible en écriture | bool | Spécifie si le flux doit être accessible en écriture |
 
 ## Voir aussi
@@ -45,7 +45,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool wr
 ## MemoryStream::MemoryStream(const ArrayPtr\<uint8_t\>\&, int, int, bool, bool) constructor
 
 
-Construit une nouvelle instance de la classe [MemoryStream](../) qui représente un flux mémoire connecté à un segment du tampon mémoire spécifié commençant à l'index spécifié et incluant le nombre d'éléments spécifié. Les paramètres indiquent si le flux est accessible en écriture et si la méthode GetBytes() peut être appelée.
+Construit une nouvelle instance de la classe [MemoryStream](../) qui représente un flux mémoire connecté à un segment du tampon mémoire spécifié, commençant à l'index spécifié et incluant le nombre d'éléments spécifié. Les paramètres indiquent si le flux est accessible en écriture et si la méthode GetBytes() peut être appelée.
 
 ```cpp
 System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, int index, int count, bool writable=true, bool publiclyVisible=false)
@@ -54,8 +54,8 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, int ind
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| contenu | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets dont un segment doit être utilisé comme tampon mémoire sur lequel le flux représenté par l'objet en cours de création sera basé |
-| indice | int | Un indice basé sur 0 de l'élément dans **content** où le segment commence |
+| content | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets dont un segment sera utilisé comme tampon mémoire sur lequel le flux représenté par l'objet en cours de création sera basé. |
+| indice | int | Un index basé à 0 de l'élément dans **content** où le segment commence |
 | count | int | Le nombre d'éléments de **content** inclus dans le segment |
 | accessible en écriture | bool | Spécifie si le flux doit être accessible en écriture |
 | publiclyVisible | bool | Spécifie si le tampon mémoire sous-jacent doit être mis à disposition de l'appelant de la méthode GetByte() |

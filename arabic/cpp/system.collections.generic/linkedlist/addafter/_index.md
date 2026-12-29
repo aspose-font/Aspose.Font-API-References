@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::LinkedList::AddAfter"
 linktitle: "AddAfter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedList::AddAfter. تُضيف newNode بعد عقدة القائمة في C++."
+description: "طريقة System::Collections::Generic::LinkedList::AddAfter. يضيف newNode بعد عقدة القائمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/linkedlist/addafter/
@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<Linke
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي سيُضاف بعدها |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي يتم الإدراج بعدّها |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة الجديدة للإضافة |
 
 ## انظر أيضًا
@@ -41,8 +41,8 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddAft
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي سيُضاف بعدها |
-| عنصر | const T\& | العنصر للإضافة |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي يتم الإدراج بعدّها |
+| element | const T\& | العنصر للإضافة |
 
 ### ReturnValue
 

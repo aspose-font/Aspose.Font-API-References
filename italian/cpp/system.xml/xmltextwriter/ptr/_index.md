@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmltextwriter/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlTextWriter::Ptr =  SharedPtr<XmlTextWriter>
+using System::Xml::XmlTextWriter::Ptr = SharedPtr<XmlTextWriter>
 ```
 
 ## Vedi anche

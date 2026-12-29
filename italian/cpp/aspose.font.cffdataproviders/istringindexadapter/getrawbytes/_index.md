@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::GetRawBytes metodo"
+title: "Metodo Aspose::Font::CffDataProviders::IStringIndexAdapter::GetRawBytes"
 linktitle: "GetRawBytes"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo GetRawBytes della classe Aspose::Font::CffDataProviders::IStringIndexAdapter in C++."

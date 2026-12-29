@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::HijriEra حقل"
+title: "حقل System::Globalization::HijriCalendar::HijriEra"
 linktitle: "HijriEra"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HijriCalendar::HijriEra حقل. العصر الهجري الحالي في C++."
+description: "حقل System::Globalization::HijriCalendar::HijriEra. العصر الهجري الحالي في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/hijricalendar/hijriera/

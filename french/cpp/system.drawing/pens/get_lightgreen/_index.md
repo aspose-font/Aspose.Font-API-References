@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_LightGreen méthode"
-linktitle: "get_VertClair"
+linktitle: "get_LightGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_LightGreen méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF90EE90 en C++."
 type: docs

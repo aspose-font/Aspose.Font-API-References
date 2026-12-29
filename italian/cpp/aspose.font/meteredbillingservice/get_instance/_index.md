@@ -20,6 +20,5 @@ static System::SharedPtr<MeteredBillingService> Aspose::Font::MeteredBillingServ
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MeteredBillingService](../)
-* Class [MeteredBillingService](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

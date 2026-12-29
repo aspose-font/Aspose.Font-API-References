@@ -1,8 +1,8 @@
 ---
-title: "classe System::Web::Services::Protocols::SoapDocumentMethodAttribute"
+title: "Classe System::Web::Services::Protocols::SoapDocumentMethodAttribute"
 linktitle: "SoapDocumentMethodAttribute"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Web::Services::Protocols::SoapDocumentMethodAttribute. Spécifie que tous les messages SOAP transmis ou renvoyés par la méthode utilisent le format Document. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Web::Services::Protocols::SoapDocumentMethodAttribute. Spécifie que tous les messages SOAP transmis ou retournés par la méthode utilisent le format Document. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services.protocols/soapdocumentmethodattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapdocumentmethodattribute/
 ## SoapDocumentMethodAttribute class
 
 
-Spécifie que tous les messages SOAP transmis ou renvoyés par la méthode utilisent le format Document. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
+Spécifie que tous les messages SOAP transmis ou retournés par la méthode utilisent le format Document. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la passer aux fonctions en tant qu'argument.
 
 ```cpp
 class SoapDocumentMethodAttribute : public System::Attribute

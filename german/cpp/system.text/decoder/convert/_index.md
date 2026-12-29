@@ -20,15 +20,15 @@ virtual void System::Text::Decoder::Convert(ArrayPtr<uint8_t> bytes, int byteInd
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| byteIndex | int | Versatz des Eingabepuffers. |
+| byteIndex | int | Offset des Eingabepuffers. |
 | byteCount | int | Größe des Eingabepuffers. |
-| chars | ArrayPtr\<char_t\> | Zielzeichenpuffer. |
+| chars | ArrayPtr\<char_t\> | Ziel‑Zeichenpuffer. |
 | charIndex | int | Versatz des Zielarrays. |
 | charCount | int | Größe des Zielarrays. |
-| flush | bool | Falls wahr, wird der interne Decoder-Zustand nach der Berechnung bereinigt. |
+| flush | bool | Falls wahr, wird der interne Decoder‑Zustand nach der Berechnung bereinigt. |
 | bytesUsed | int\& | Referenz auf die Variable, die die Anzahl gelesener Bytes speichert. |
-| charsUsed | int\& | Referenz auf die Variable, die die Anzahl geschriebener Zeichen speichert. |
-| completed | bool\& | Referenz auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
+| charsUsed | int\& | Referenz auf die Variable, die die Anzahl der geschriebenen Zeichen speichert. |
+| completed | bool\& | Verweis auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
 
 ## Siehe auch
 
@@ -50,12 +50,12 @@ virtual void System::Text::Decoder::Convert(const uint8_t *bytes, int byteCount,
 | --- | --- | --- |
 | Bytes | const uint8_t * | Bytes zum Dekodieren. |
 | byteCount | int | Größe des Eingabepuffers. |
-| chars | char_t * | Zielzeichenpuffer. |
+| chars | char_t * | Ziel‑Zeichenpuffer. |
 | charCount | int | Größe des Zielarrays. |
-| flush | bool | Falls wahr, wird der interne Decoder-Zustand nach der Berechnung bereinigt. |
+| flush | bool | Falls wahr, wird der interne Decoder‑Zustand nach der Berechnung bereinigt. |
 | bytesUsed | int\& | Referenz auf die Variable, die die Anzahl gelesener Bytes speichert. |
-| charsUsed | int\& | Referenz auf die Variable, die die Anzahl geschriebener Zeichen speichert. |
-| completed | bool\& | Referenz auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
+| charsUsed | int\& | Referenz auf die Variable, die die Anzahl der geschriebenen Zeichen speichert. |
+| completed | bool\& | Verweis auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
 
 ## Siehe auch
 

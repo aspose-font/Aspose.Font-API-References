@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::GetHashCode méthode"
+title: "Méthode System::TypeInfo::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::GetHashCode méthode. Retourne un code de hachage associé à cette instance en C++."
+description: "Méthode System::TypeInfo::GetHashCode. Retourne un code de hachage associé à cette instance en C++."
 type: docs
-weight: 3600
+weight: 3800
 url: /fr/cpp/system/typeinfo/gethashcode/
 ---
 ## TypeInfo::GetHashCode method

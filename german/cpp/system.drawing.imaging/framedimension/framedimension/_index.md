@@ -19,7 +19,7 @@ System::Drawing::Imaging::FrameDimension::FrameDimension(const System::Guid &gui
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| guid | const System::Guid\\& | Ein GUID, das dem zu erstellenden Objekt zugeordnet wird. |
+| GUID | const System::Guid\& | Eine GUID, die dem zu erstellenden Objekt zugeordnet wird. |
 
 ## Siehe auch
 

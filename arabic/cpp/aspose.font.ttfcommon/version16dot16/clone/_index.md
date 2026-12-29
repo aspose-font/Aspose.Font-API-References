@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::TtfCommon::Version16Dot16::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "Aspose::Font::TtfCommon::Version16Dot16::Clone طريقة. إنشاء نسخة من كائن Version16Dot16 في C++."
 type: docs

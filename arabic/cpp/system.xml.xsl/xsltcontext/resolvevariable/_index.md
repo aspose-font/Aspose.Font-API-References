@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::ResolveVariable method"
+title: "System::Xml::Xsl::XsltContext::ResolveVariable طريقة"
 linktitle: "ResolveVariable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::XsltContext::ResolveVariable method. عند تجاوزها في فئة مشتقة، تحل إشارة المتغير وتعيد كائن IXsltContextVariable يمثل المتغير في C++."
+description: "System::Xml::Xsl::XsltContext::ResolveVariable طريقة. عندما يتم تجاوزها في فئة مشتقة، تقوم بحل إشارة المتغير وتعيد IXsltContextVariable تمثل المتغير في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xsl/xsltcontext/resolvevariable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltcontext/resolvevariable/
 ## XsltContext::ResolveVariable method
 
 
-عند تجاوزها في فئة مشتقة، تحل إشارة المتغير وتعيد كائن [IXsltContextVariable](../../ixsltcontextvariable/) يمثل المتغير.
+عندما يتم تجاوزها في فئة مشتقة، تقوم بحل إشارة المتغير وتعيد [IXsltContextVariable](../../ixsltcontextvariable/) تمثل المتغير.
 
 ```cpp
 virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVariable(String prefix, String name)=0
@@ -20,11 +20,11 @@ virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVa
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | prefix | String | بادئة المتغير كما تظهر في تعبير [XPath](../../../system.xml.xpath/). |
-| name | String | اسم المتغيّر. |
+| name | سلسلة | اسم المتغير. |
 
 ### ReturnValue
 
-كائن [IXsltContextVariable](../../ixsltcontextvariable/) يمثل المتغيّر أثناء وقت التشغيل.
+[IXsltContextVariable](../../ixsltcontextvariable/) تمثل المتغير أثناء التشغيل.
 
 ## انظر أيضًا
 

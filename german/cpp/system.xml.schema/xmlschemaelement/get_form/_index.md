@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Form-Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_Form Methode"
 linktitle: "get_Form"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Form-Methode. Gibt die Form des Elements in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaElement::get_Form Methode. Gibt die Form für das Element in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_form/
@@ -19,7 +19,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchemaElement::get_Form()
 
 ### ReturnValue
 
-Die Form des Elements. Der Standardwert ist der [XmlSchema::get_ElementFormDefault](../../xmlschema/get_elementformdefault/)-Wert. Optional.
+Die Form für das Element. Der Standardwert ist der Wert von [XmlSchema::get_ElementFormDefault](../../xmlschema/get_elementformdefault/). Optional.
 
 ## Siehe auch
 

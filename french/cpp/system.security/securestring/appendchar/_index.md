@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::SecureString::AppendChar"
+title: "System::Security::SecureString::AppendChar méthode"
 linktitle: "AppendChar"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::SecureString::AppendChar. Ajoute un caractère à la fin de la chaîne en C++."
+description: "System::Security::SecureString::AppendChar méthode. Ajoute un caractère à la fin de la chaîne en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security/securestring/appendchar/

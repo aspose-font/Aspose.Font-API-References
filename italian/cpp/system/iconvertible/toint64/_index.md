@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IConvertible::ToInt64"
+title: "System::IConvertible::ToInt64 metodo"
 linktitle: "ToInt64"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IConvertible::ToInt64. Converte il valore di questa istanza in un intero con segno a 64 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "System::IConvertible::ToInt64 metodo. Converte il valore di questa istanza in un intero con segno a 64 bit equivalente utilizzando le informazioni di formattazione specifiche per la cultura specificate in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system/iconvertible/toint64/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/toint64/
 ## IConvertible::ToInt64 method
 
 
-Converte il valore di questa istanza in un intero con segno a 64 bit equivalente usando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un intero con segno a 64 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
 
 ```cpp
 virtual int64_t System::IConvertible::ToInt64(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual int64_t System::IConvertible::ToInt64(System::SharedPtr<System::IFormatP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

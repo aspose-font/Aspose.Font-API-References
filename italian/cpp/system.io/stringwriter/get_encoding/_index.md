@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringWriter::get_Encoding metodo"
+title: "System::IO::StringWriter::get_Encoding method"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringWriter::get_Encoding metodo. Restituisce la codifica attualmente utilizzata in C++."
+description: "System::IO::StringWriter::get_Encoding method. Restituisce la codifica attualmente utilizzata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/stringwriter/get_encoding/

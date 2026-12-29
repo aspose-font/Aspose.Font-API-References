@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspParameters Klasse"
 linktitle: "CspParameters"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::CspParameters Klasse. Parameter des Cryptographic Service Provider. Objekte dieser Klasse dürfen nur mit der System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::CspParameters Klasse. Parameter des Cryptographic Service Provider. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 700
 url: /de/cpp/system.security.cryptography/cspparameters/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspparameters/
 ## CspParameters class
 
 
-Parameter des Cryptographic Service Provider. Objekte dieser Klasse dürfen nur mit der [System::MakeObject()](../../system/makeobject/) Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Parameter des Cryptographic Service Provider. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class CspParameters : public System::Object
@@ -24,6 +24,14 @@ class CspParameters : public System::Object
 | [CspParameters](./cspparameters/)(int) | Konstruktor. |
 | [CspParameters](./cspparameters/)(int, const System::String\&) | Konstruktor. |
 | [CspParameters](./cspparameters/)(int, const System::String\&, const System::String\&) | Konstruktor. |
+## Felder
+
+| Feld | Beschreibung |
+| --- | --- |
+| [KeyContainerName](./keycontainername/) | RTTI-Informationen. |
+| [KeyNumber](./keynumber/) | Gibt an, ob der asymmetrische Schlüssel ein Signaturschlüssel oder ein Austauschschlüssel ist. |
+| [ProviderName](./providername/) | CSP-Name. |
+| [ProviderType](./providertype/) | CSP-Typ. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

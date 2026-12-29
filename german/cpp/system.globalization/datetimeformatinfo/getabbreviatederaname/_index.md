@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName Methode"
 linktitle: "GetAbbreviatedEraName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName Methode. Ermittelt den abgekürzten Äranamen in C++."
+description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName Methode. Gibt den abgekürzten Namen der Ära in C++ zurück."
 type: docs
 weight: 3000
 url: /de/cpp/system.globalization/datetimeformatinfo/getabbreviatederaname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getabbreviatederaname/
 ## DateTimeFormatInfo::GetAbbreviatedEraName method
 
 
-Liefert den abgekürzten Ära‑Namen.
+Ruft den abgekürzten Ära‑Namen ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName(int era) const
@@ -19,11 +19,11 @@ String System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName(int era)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ära | int | Ära, deren Name ermittelt werden soll. |
+| Ära | int | Ära, deren Name abgerufen werden soll. |
 
 ### ReturnValue
 
-Äraname.
+Ära-Name.
 
 ## Siehe auch
 

@@ -1,6 +1,6 @@
 ---
 title: "System::DateTimeOffset::Compare طريقة"
-linktitle: "Compare"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
 description: "System::DateTimeOffset::Compare طريقة. يقارن كائنين DateTimeOffset في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/compare/
 ## DateTimeOffset::Compare method
 
 
-تقارن كائنين من نوع [DateTimeOffset](../).
+يقارن كائنين [DateTimeOffset](../).
 
 ```cpp
 static int System::DateTimeOffset::Compare(const DateTimeOffset &first, const DateTimeOffset &second)
@@ -20,7 +20,7 @@ static int System::DateTimeOffset::Compare(const DateTimeOffset &first, const Da
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأول | const DateTimeOffset\& | الكائن الأول للمقارنة. |
-| ثانية | const DateTimeOffset\& | الكائن الثاني للمقارنة. |
+| الثانية | const DateTimeOffset\& | الكائن الثاني للمقارنة. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static int System::DateTimeOffset::Compare(const DateTimeOffset &first, const Da
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

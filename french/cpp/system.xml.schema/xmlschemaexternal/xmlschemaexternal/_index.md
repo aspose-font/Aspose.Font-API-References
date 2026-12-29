@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::Schema::XmlSchemaExternal::XmlSchemaExternal"
+title: "System::Xml::Schema::XmlSchemaExternal::XmlSchemaExternal constructeur"
 linktitle: "XmlSchemaExternal"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::Schema::XmlSchemaExternal::XmlSchemaExternal. Initialise une nouvelle instance de la classe XmlSchemaExternal en C++."
+description: "System::Xml::Schema::XmlSchemaExternal::XmlSchemaExternal constructeur. Initialise une nouvelle instance de la classe XmlSchemaExternal en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaexternal/xmlschemaexternal/

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToOffset méthode"
+title: "Méthode System::DateTimeOffset::ToOffset"
 linktitle: "ToOffset"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::ToOffset méthode. Remplace le décalage de l'objet actuel par le décalage spécifié en C++."
+description: "Méthode System::DateTimeOffset::ToOffset. Remplace le décalage de l'objet actuel par le décalage spécifié en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system/datetimeoffset/tooffset/
@@ -23,11 +23,10 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 ### ReturnValue
 
-Objet [DateTimeOffset](../) actuel converti à la date et l'heure avec le décalage spécifié.
+Objet [DateTimeOffset](../) actuel converti en date et heure avec le décalage spécifié.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

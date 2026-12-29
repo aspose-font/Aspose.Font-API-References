@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData метод"
 linktitle: "GetRawCertData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData метод. Получает необработанные данные из сертификата в виде массива байтов в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData метод. Получает необработанные данные сертификата в виде массива байтов в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getrawcertdata/

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/ifontmetrics/isfixedpitch/
 ---
 ## IFontMetrics.IsFixedPitch property
 
-صحيح إذا كان الخط أحادي العرض.
+صحيح إذا كان الخط ثابت العرض.
 
 ```csharp
 public bool IsFixedPitch { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

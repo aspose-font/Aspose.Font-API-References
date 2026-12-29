@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteNmToken method"
+title: "System::Xml::XmlTextWriter::WriteNmToken طريقة"
 linktitle: "WriteNmToken"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextWriter::WriteNmToken method. يكتب الاسم المحدد، مع التأكد من أنه NmToken صالح وفقًا للـ  في C++."
+description: "System::Xml::XmlTextWriter::WriteNmToken طريقة. يكتب الاسم المحدد، مع التأكد من أنه NmToken صالح وفقًا للمعايير في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmltextwriter/writenmtoken/

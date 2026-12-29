@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/multilanguagestring/getenglishstring/
 ---
 ## MultiLanguageString.GetEnglishString method
 
-يرجع السلسلة الإنجليزية إذا وُجدت. وإلا يرجع أول سلسلة غير إنجليزية.
+يرجع السلسلة الإنجليزية إذا وجدت. وإلا يرجع أول سلسلة غير إنجليزية.
 
 ```csharp
 public string GetEnglishString()
@@ -18,7 +18,7 @@ public string GetEnglishString()
 
 السلسلة الإنجليزية إذا وُجدت، وإلا أول سلسلة غير إنجليزية.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

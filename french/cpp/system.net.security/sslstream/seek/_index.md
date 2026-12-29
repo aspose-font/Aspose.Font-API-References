@@ -19,8 +19,8 @@ int64_t System::Net::Security::SslStream::Seek(int64_t offset, IO::SeekOrigin or
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| décalage | int64_t | Le décalage d'octet relatif à une position spécifiée par **origin** |
-| origine | IO::SeekOrigin | Spécifie la position à partir de laquelle et la direction vers laquelle le décalage est calculé |
+| décalage | int64_t | Le décalage en octets relatif à une position spécifiée par **origin** |
+| origin | IO::SeekOrigin | Spécifie la position de départ et la direction vers laquelle le décalage est calculé |
 
 ### ReturnValue
 

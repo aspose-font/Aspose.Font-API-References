@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::StringInfo::ParseCombiningCharacters"
+title: "System::Globalization::StringInfo::ParseCombiningCharacters метод"
 linktitle: "ParseCombiningCharacters"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::StringInfo::ParseCombiningCharacters. Получает индексы базовых символов, высоких суррогатов и управляющих символов в C++."
+description: "System::Globalization::StringInfo::ParseCombiningCharacters метод. Получает индексы базовых символов, высоких суррогатов и управляющих символов в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.globalization/stringinfo/parsecombiningcharacters/

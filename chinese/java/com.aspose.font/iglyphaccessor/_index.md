@@ -1,9 +1,9 @@
 ---
 title: "IGlyphAccessor"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "定义检索指定字形标识符和字形的功能。"
 type: docs
-weight: 127
+weight: 138
 url: /zh/java/com.aspose.font/iglyphaccessor/
 ---```
 public interface IGlyphAccessor

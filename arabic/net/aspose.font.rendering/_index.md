@@ -1,16 +1,16 @@
 ---
 title: "Aspose.Font.Rendering"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "المساحة الاسمية Aspose.Font.Rendering توفر فئات تصف كائنات العرض المستخدمة في Aspose.Font"
+description: "توفر مساحة الاسم Aspose.Font.Rendering فئات تصف كائنات العرض المستخدمة في Aspose.Font"
 type: docs
-weight: 100
+weight: 110
 url: /ar/net/aspose.font.rendering/
 ---
-توفر مساحة الاسم **Aspose.Font.Rendering** الفئات التي تصف كائنات العرض المستخدمة في Aspose.Font.
+توفر مساحة الاسم **Aspose.Font.Rendering** فئات تصف كائنات العرض المستخدمة في Aspose.Font.
 
 ## الواجهات
 
-| الواجهة | الوصف |
+| واجهة | الوصف |
 | --- | --- |
 | [IGlyphOutlinePainter](./iglyphoutlinepainter/) | يحدد طريقة مخططية لرسم الرموز. |
 | [IGlyphPainter](./iglyphpainter/) | يحدد طريقة لرسم الرموز. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::Enumerator конструктор"
-linktitle: "Перечислитель"
+title: "Конструктор System::Array::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Enumerator::Enumerator конструктор. Создаёт новый объект Enumerator, представляющий указанный массив в C++."
+description: "Конструктор System::Array::Enumerator::Enumerator. Создаёт новый объект Enumerator, представляющий указанный массив, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/array/enumerator/enumerator/
@@ -19,12 +19,11 @@ System::Array<T>::Enumerator::Enumerator(const SharedPtr<Array<T>> &arr)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | const SharedPtr\<Array\<T\>\>\& | Разделяемый указатель на объект [Array](../../) |
+| arr | const SharedPtr\<Array\<T\>\>\& | Указатель shared pointer на объект [Array](../../) |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../sharedptr/)
-* Class [Array](../../)
 * Class [Enumerator](../)
 * Class [Array](../../)
 * Namespace [System](../../../)

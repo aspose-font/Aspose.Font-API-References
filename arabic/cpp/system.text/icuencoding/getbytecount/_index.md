@@ -1,5 +1,5 @@
 ---
-title: "System::Text::ICUEncoding::GetByteCount طريقة"
+title: "طريقة System::Text::ICUEncoding::GetByteCount"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Text::ICUEncoding::GetByteCount. RTTI في C++."
@@ -40,7 +40,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 ## ICUEncoding::GetByteCount(const char_t *, int) method
 
 
-احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف.
+احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف.
 
 ```cpp
 int System::Text::ICUEncoding::GetByteCount(const char_t *chars, int count) override

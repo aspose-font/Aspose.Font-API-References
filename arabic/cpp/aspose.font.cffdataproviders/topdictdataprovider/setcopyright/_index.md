@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright طريقة"
 linktitle: "SetCopyright"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright. يحدد قيمة نصية لحقل Copyright ويعيد SID المرتبط بالقيمة النصية التي تم تحديدها حديثًا في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright طريقة. يحدد قيمة سلسلة لحقل Copyright ويعيد SID المرتبط بالقيمة الجديدة في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
@@ -13,17 +13,17 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
 يضبط قيمة السلسلة لحقل Copyright ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(const System::String &value)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | قيمة لحقل Copyright |
+| القيمة | const System::String\& | قيمة لحقل Copyright |
 
 ### ReturnValue
 
-Copyright SID (معرف سلسلة)
+Copyright SID (معرف السلسلة)
 
 ## انظر أيضًا
 

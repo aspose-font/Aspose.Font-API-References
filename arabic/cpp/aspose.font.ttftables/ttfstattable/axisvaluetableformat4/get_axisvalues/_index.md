@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues طريقة"
 linktitle: "get_AxisValues"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues method. مصفوفة من سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم بلغة C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues طريقة. مصفوفة من سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/get_axisvalues/

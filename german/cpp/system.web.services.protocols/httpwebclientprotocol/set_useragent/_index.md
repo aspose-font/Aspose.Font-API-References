@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent-Methode"
+title: "set_UnsafeAuthenticatedConnectionSharing"
 linktitle: "set_UserAgent"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent Methode. Legt einen Wert des ''User-Agent''-Headers in C++ fest."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing-Methode. Legt einen Wert fest, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung in C++ verwendet."
 type: docs
 weight: 1400
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_useragent/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_useragent/
 ## HttpWebClientProtocol::set_UserAgent method
 
 
-Legt einen Wert des 'User-Agent'-Headers fest.
+Legt einen Wert des Headers 'User-Agent' fest.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent(String value)

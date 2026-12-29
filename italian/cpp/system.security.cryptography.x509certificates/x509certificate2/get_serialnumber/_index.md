@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SerialNumber method"
+title: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate2::get_SerialNumber"
 linktitle: "get_SerialNumber"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SerialNumber method. Ottiene il numero di serie di un certificato in C++."
+description: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate2::get_SerialNumber. Ottiene il numero di serie di un certificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_serialnumber/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_SerialNumber method
 
 
-Ottiene il numero di serie di un certificato.
+Restituisce il numero di serie di un certificato.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::get_SerialNumber() const

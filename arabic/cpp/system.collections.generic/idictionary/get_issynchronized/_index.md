@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::IDictionary::get_IsSynchronized"
 linktitle: "get_IsSynchronized"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IDictionary::get_IsSynchronized. تتحقق مما إذا كانت الحاوية آمنة للخطوط المتعددة في C++."
+description: "طريقة System::Collections::Generic::IDictionary::get_IsSynchronized. تتحقق مما إذا كانت الحاوية آمنة للمتعدد الخيوط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/idictionary/get_issynchronized/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IDictionary<TKey, TValue>::get_IsSynchronized
 
 ### ReturnValue
 
-صحيح إذا كانت طرق الوصول إلى الحاوية آمنة للخطوط المتعددة، خطأ خلاف ذلك.
+صحيح إذا كانت طرق الوصول إلى الحاوية آمنة للمتعدد الخيوط، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

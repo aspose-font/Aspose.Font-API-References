@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::set_Value méthode"
+title: "Méthode System::Nullable::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Nullable::set_Value. Définit une nouvelle valeur à l'objet nullable en C++."
+description: "System::Nullable::set_Value méthode. Définit une nouvelle valeur à l'objet nullable en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system/nullable/set_value/

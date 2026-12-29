@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::ThreadPool::SetMaxThreads"
+title: "System::Threading::ThreadPool::SetMaxThreads metodo"
 linktitle: "SetMaxThreads"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::ThreadPool::SetMaxThreads. Imposta il numero di thread posseduti dal pool in C++."
+description: "System::Threading::ThreadPool::SetMaxThreads metodo. Imposta il numero di thread posseduti dal pool in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.threading/threadpool/setmaxthreads/
@@ -19,7 +19,7 @@ static bool System::Threading::ThreadPool::SetMaxThreads(int wt, int cpt)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wt | int | Numero massimo di thread di lavoro. |
+| wt | int | Numero massimo di thread worker. |
 | cpt | int | Numero massimo di thread [IO](../../../system.io/). |
 
 ### ReturnValue

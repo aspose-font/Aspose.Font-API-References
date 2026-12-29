@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::TryParse-Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der NameValueHeaderValue-Klasse in C++ zu konvertieren."
+description: "System::Net::Http::Headers::NameValueHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der Klasse NameValueHeaderValue in C++ zu konvertieren."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.http.headers/namevalueheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevalueheadervalue/tryparse/
 ## NameValueHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [NameValueHeaderValue](../)-Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der Klasse [NameValueHeaderValue](../) zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::NameValueHeaderValue::TryParse(String input, System::SharedPtr<NameValueHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::NameValueHeaderValue::TryParse(String in
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

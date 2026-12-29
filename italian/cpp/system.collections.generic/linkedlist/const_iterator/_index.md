@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::LinkedList::const_iterator"
+title: "System::Collections::Generic::LinkedList::const_iterator typedef"
 linktitle: "const_iterator"
 second_title: "Aspose.Font per C++"
-description: "typedef System::Collections::Generic::LinkedList::const_iterator. Tipo di iteratore const in C++."
+description: "System::Collections::Generic::LinkedList::const_iterator typedef. Tipo di iteratore const in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.collections.generic/linkedlist/const_iterator/

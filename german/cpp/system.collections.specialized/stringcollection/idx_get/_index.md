@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/idx_get/
 ## StringCollection::idx_get method
 
 
-Erhält den Wert an der angegebenen Position.
+Liefert den Wert an der angegebenen Position.
 
 ```cpp
 System::String System::Collections::Specialized::StringCollection::idx_get(int index) const
@@ -19,7 +19,7 @@ System::String System::Collections::Specialized::StringCollection::idx_get(int i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem die Zeichenkette abgerufen wird. |
+| index | int | [Index](../../../system/index/) zum Abrufen des Strings. |
 
 ### ReturnValue
 

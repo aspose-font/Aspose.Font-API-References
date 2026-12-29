@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::XPoweredBy champ"
-linktitle: "AlimentéParX"
+linktitle: "XPoweredBy"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::XPoweredBy champ. Le nom d'en-tête ''X-Powered-By'' en C++."
 type: docs

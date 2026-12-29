@@ -1,8 +1,8 @@
 ---
-title: "Costruttore HashSet di System::Collections::Generic::HashSet"
+title: "System::Collections::Generic::HashSet::HashSet costruttore"
 linktitle: "HashSet"
 second_title: "Aspose.Font per C++"
-description: "Costruttore HashSet di System::Collections::Generic::HashSet. Informazioni RTTI in C++."
+description: "System::Collections::Generic::HashSet::HashSet costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/hashset/hashset/
@@ -53,7 +53,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityCompa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | [Comparer](../../comparer/) oggetto da associare con hashset. |
+| comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | [Comparer](../../comparer/) oggetto da associare al hashset. |
 
 ## Vedi anche
 

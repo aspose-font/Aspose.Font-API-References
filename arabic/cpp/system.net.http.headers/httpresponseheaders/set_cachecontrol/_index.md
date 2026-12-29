@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::set_CacheControl طريقة"
 linktitle: "set_CacheControl"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_CacheControl طريقة. يضبط قيمة رأس ''Cache-Control'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::set_CacheControl. تعيين قيمة رأس ''Cache-Control'' في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/set_cachecontrol/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_CacheControl(System::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<CacheControlHeaderValue\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<CacheControlHeaderValue\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

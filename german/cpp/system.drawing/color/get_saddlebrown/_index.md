@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_SaddleBrown Methode"
+title: "System::Drawing::Color::get_SaddleBrown-Methode"
 linktitle: "get_SaddleBrown"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_SaddleBrown Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF8B4513 in C++ ist."
+description: "System::Drawing::Color::get_SaddleBrown-Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF8B4513 in C++ ist."
 type: docs
 weight: 13800
 url: /de/cpp/system.drawing/color/get_saddlebrown/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_saddlebrown/
 ## Color::get_SaddleBrown method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF8B4513 ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF8B4513 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_SaddleBrown()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SaddleBrown()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

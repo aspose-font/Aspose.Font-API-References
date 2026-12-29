@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::get_CurrencySymbol"
+title: "System::Globalization::NumberFormatInfo::get_CurrencySymbol metodo"
 linktitle: "get_CurrencySymbol"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::get_CurrencySymbol. Ottiene il simbolo della valuta in C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencySymbol metodo. Ottiene il simbolo della valuta in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/numberformatinfo/get_currencysymbol/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_currencysymbol/
 ## NumberFormatInfo::get_CurrencySymbol method
 
 
-Ottiene il simbolo della valuta.
+Restituisce il simbolo della valuta.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_CurrencySymbol() const
@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_CurrencySymbol() const
 
 ### ReturnValue
 
-Simbolo di valuta.
+Simbolo della valuta.
 
 ## Vedi anche
 

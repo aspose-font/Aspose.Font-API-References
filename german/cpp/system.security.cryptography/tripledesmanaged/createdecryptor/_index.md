@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::TripleDESManaged::CreateDecryptor-Methode"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::TripleDESManaged::CreateDecryptor-Methode. Erstellt ein Entschlüsselungsobjekt mit Parametern, die vom Algorithmusobjekt in C++ definiert werden."
+description: "System::Security::Cryptography::TripleDESManaged::CreateDecryptor-Methode. Erstellt ein Entschlüsselungsobjekt mit den vom Algorithmus-Objekt definierten Parametern in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/tripledesmanaged/createdecryptor/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/tripledesmanaged/createdecryptor/
 ## TripleDESManaged::CreateDecryptor() method
 
 
-Erstellt ein Entschlüsseler-Objekt mit Parametern, die vom Algorithmus-Objekt definiert werden.
+Erstellt ein Decryptor-Objekt mit Parametern, die vom Algorithmusobjekt definiert werden.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor()
@@ -26,7 +26,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## TripleDESManaged::CreateDecryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Erstellt ein Entschlüsseler-Objekt mit expliziten Parametern.
+Erstellt ein Decryptor-Objekt mit expliziten Parametern.
 
 ```cpp
 SharedPtr<ICryptoTransform> System::Security::Cryptography::TripleDESManaged::CreateDecryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV) override
@@ -36,7 +36,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::TripleDESManaged::Cr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rgbKey | System::ArrayPtr\<uint8_t\> | Verschlüsselungsschlüssel in Byte-Array-Form. |
-| rgbIV | System::ArrayPtr\<uint8_t\> | Initialwert in Byte-Array-Form. |
+| rgbIV | System::ArrayPtr\<uint8_t\> | Initialer Wert in Byte-Array-Form. |
 
 ### ReturnValue
 

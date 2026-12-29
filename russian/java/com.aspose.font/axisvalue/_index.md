@@ -1,6 +1,6 @@
 ---
 title: "AxisValue"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет запись AxisValue."
 type: docs
 weight: 11
@@ -44,8 +44,8 @@ public AxisValue(int axisIndex, float value)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| axisIndex | int | Нулевой базовый индекс в массиве записей осей, определяющий ось, к которой относится это значение. Должен быть меньше designAxisCount. |
-| значение | float | Числовое значение для этого значения атрибута. |
+| axisIndex | int | Нулевой базовый индекс в массив записей осей, идентифицирующий ось, к которой относится это значение. Должен быть меньше designAxisCount. |
+| значение | float | Числовое значение для этого атрибута. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -68,10 +68,10 @@ public int getAxisIndex()
 ```
 
 
-Получает поле axisIndex. Spec: Нулевой базовый индекс в массиве записей осей, определяющий ось, к которой относится это значение. Должен быть меньше designAxisCount.
+Получает поле axisIndex. Спецификация: Нулевой базовый индекс в массив записей осей, идентифицирующий ось, к которой относится это значение. Должен быть меньше designAxisCount.
 
 **Returns:**
-int - Поле axisIndex.
+int - поле axisIndex.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -91,7 +91,7 @@ public float getValue()
 Получает числовое значение для этого атрибута.
 
 **Returns:**
-float - Числовое значение для этого атрибута.
+float - числовое значение для этого атрибута.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

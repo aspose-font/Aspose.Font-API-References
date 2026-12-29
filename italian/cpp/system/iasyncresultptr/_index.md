@@ -1,10 +1,10 @@
 ---
-title: "typedef System::IAsyncResultPtr"
+title: "System::IAsyncResultPtr typedef"
 linktitle: "IAsyncResultPtr"
 second_title: "Aspose.Font per C++"
-description: "typedef System::IAsyncResultPtr. Puntatore condiviso a IAsyncResult in C++."
+description: "System::IAsyncResultPtr typedef. Puntatore condiviso a IAsyncResult in C++."
 type: docs
-weight: 12200
+weight: 13500
 url: /it/cpp/system/iasyncresultptr/
 ---
 ## IAsyncResultPtr typedef

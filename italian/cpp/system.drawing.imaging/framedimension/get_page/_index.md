@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::FrameDimension::get_Page method"
+title: "System::Drawing::Imaging::FrameDimension::get_Page metodo"
 linktitle: "get_Page"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::FrameDimension::get_Page method. Restituisce la dimensione della pagina in C++."
+description: "System::Drawing::Imaging::FrameDimension::get_Page metodo. Restituisce la dimensione della pagina in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.imaging/framedimension/get_page/

@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IEnumerable::iterator typedef"
-linktitle: "iterator"
+linktitle: "итератор"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IEnumerable::iterator typedef. Тип итератора в C++."
 type: docs
-weight: 3800
+weight: 4600
 url: /ru/cpp/system.collections.generic/ienumerable/iterator/
 ---
 ## iterator typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/ienumerable/iterator/
 Тип итератора.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::iterator =  System::Details::VirtualizedIterator<T>
+using System::Collections::Generic::IEnumerable< T >::iterator = System::Details::VirtualizedIterator<T>
 ```
 
 ## См. также

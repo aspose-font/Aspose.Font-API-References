@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes"
+title: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes method"
 linktitle: "GetBytes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes. Riempie gli elementi dell'array esistente con byte di chiave pseudo-casuali in C++."
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes method. Riempie gli elementi dell'array esistente con byte di chiave pseudo-casuali in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/rfc2898derivebytes/getbytes/

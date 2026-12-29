@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_DarkGreen méthode"
-linktitle: "obtenir_VertFoncé"
+linktitle: "get_DarkGreen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_DarkGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF006400 en C++."
+description: "System::Drawing::Brushes::get_DarkGreen méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF006400 en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.drawing/brushes/get_darkgreen/

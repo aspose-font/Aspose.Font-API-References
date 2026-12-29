@@ -10,7 +10,7 @@ url: /ru/cpp/system/exceptionwrapper/operatorsharedptr_object_/
 ## ExceptionWrapper::operator SharedPtr< Object > method
 
 
-Неявный оператор приведения к [SharedPtr<Object>](../../sharedptr/)
+Неявный оператор приведения к [SharedPtr<Object>](../../sharedptr/).
 
 ```cpp
 System::ExceptionWrapper<T>::operator SharedPtr<Object>()

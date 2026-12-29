@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IEqualityComparer::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::IEqualityComparer::Equals Methode. RTTI-Informationen in C++."
 type: docs
@@ -19,8 +19,8 @@ virtual bool System::Collections::IEqualityComparer::Equals(const SharedPtr<Obje
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SharedPtr\<Object\>\& | LHS-Objekt. |
-| y | const SharedPtr\<Object\>\& | RHS-Objekt. |
+| x | const SharedPtr\<Object\>\& | Linkes Objekt. |
+| y | const SharedPtr\<Object\>\& | Rechtes Objekt. |
 
 ### ReturnValue
 
@@ -28,11 +28,10 @@ Wahr, wenn Objekte als gleich betrachtet werden, sonst falsch.
 ## Hinweise
 
 
-Überprüft, ob zwei Objekte gleich sind.
+Prüft, ob zwei Objekte gleich sind.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

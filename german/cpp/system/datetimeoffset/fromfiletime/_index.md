@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::FromFileTime-Methode"
+title: "System::DateTimeOffset::FromFileTime Methode"
 linktitle: "FromFileTime"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::FromFileTime-Methode. Konvertiert Windows-Dateizeit in Datum und Uhrzeit mit lokalem Zeitversatz in C++."
+description: "System::DateTimeOffset::FromFileTime-Methode. ConvertWindows-Dateizeit in Datum und Uhrzeit mit lokalem Zeitversatz in C++ umwandeln."
 type: docs
 weight: 5000
 url: /de/cpp/system/datetimeoffset/fromfiletime/
@@ -27,7 +27,6 @@ Datum und Uhrzeit mit lokalem Zeitversatz.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

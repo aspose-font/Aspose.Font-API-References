@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::iterator typedef"
+title: "typedef System::Collections::Generic::LinkedList::iterator"
 linktitle: "iteratore"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedList::iterator typedef. Tipo di iteratore in C++."
+description: "typedef System::Collections::Generic::LinkedList::iterator. Tipo di iteratore in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.collections.generic/linkedlist/iterator/

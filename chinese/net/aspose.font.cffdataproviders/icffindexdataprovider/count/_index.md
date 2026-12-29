@@ -14,7 +14,7 @@ CFF INDEX 结构中的对象数量。
 public int Count { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [ICffIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KVPairIterator::reference typedef"
 linktitle: "reference"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser le typedef reference de la classe System::Collections::Generic::KVPairIterator en C++."
+description: "Comment utiliser le typedef System::Collections::Generic::KVPairIterator::reference de la classe System::Collections::Generic::KVPairIterator en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/kvpairiterator/reference/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.generic/kvpairiterator/reference/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::reference =  value_type &
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::reference = value_type &
 ```
 
 ## Voir aussi

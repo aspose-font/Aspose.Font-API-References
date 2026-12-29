@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::idx_get Methode"
+title: "System::Collections::Generic::IDictionary::idx_get-Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::idx_get Methode. Getter‑Funktion in C++."
+description: "System::Collections::Generic::IDictionary::idx_get-Methode. Getter‑Funktion in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections.generic/idictionary/idx_get/
@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::idx_get(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const TKey\& | Schlüssel zum Suchen. |
+| Schlüssel | const TKey\& | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 

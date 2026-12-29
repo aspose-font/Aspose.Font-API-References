@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::idx_set Methode"
+title: "System::Collections::Specialized::StringCollection::idx_set-Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::idx_set Methode. Setzt den Wert an der angegebenen Position in C++."
+description: "System::Collections::Specialized::StringCollection::idx_set-Methode. Setzt den Wert an der angegebenen Position in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections.specialized/stringcollection/idx_set/
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::idx_set(int index, cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, an dem die Zeichenkette gesetzt wird. |
+| index | int | [Index](../../../system/index/) zum Setzen des Strings an. |
 | value | const System::String\& | [String](../../../system/string/) Wert, der am angegebenen Index gesetzt werden soll. |
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadInnerXml-Methode"
+title: "System::Xml::XmlReader::ReadInnerXml Methode"
 linktitle: "ReadInnerXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadInnerXml-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liest sie den gesamten Inhalt, einschließlich Markup, als Zeichenkette in C++."
+description: "System::Xml::XmlReader::ReadInnerXml Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liest sie den gesamten Inhalt, einschließlich Markup, als Zeichenkette in C++."
 type: docs
 weight: 6600
 url: /de/cpp/system.xml/xmlreader/readinnerxml/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readinnerxml/
 ## XmlReader::ReadInnerXml method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, liest es den gesamten Inhalt, einschließlich Markup, als Zeichenkette.
+Wird in einer abgeleiteten Klasse überschrieben, liest es den gesamten Inhalt, einschließlich Markup, als Zeichenkette.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadInnerXml()

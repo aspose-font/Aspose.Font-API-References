@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetExecutingAssembly metodu"
+title: "System::Reflection::Assembly::GetExecutingAssembly yöntemi"
 linktitle: "GetExecutingAssembly"
-second_title: "Aspose.Font için C++"
-description: "System::Reflection::Assembly::GetExecutingAssembly metodu. C++'de çalışan derlemeyi alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Reflection::Assembly::GetExecutingAssembly yöntemi. C++'ta çalışan derlemeyi alır."
 type: docs
 weight: 1200
 url: /tr/cpp/system.reflection/assembly/getexecutingassembly/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.reflection/assembly/getexecutingassembly/
 ## Assembly::GetExecutingAssembly method
 
 
-Çalıştırılan derlemeyi alır.
+Çalışan derlemeyi alır.
 
 ```cpp
 static System::SharedPtr<Assembly> System::Reflection::Assembly::GetExecutingAssembly()
@@ -24,7 +24,6 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetExecutingAss
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

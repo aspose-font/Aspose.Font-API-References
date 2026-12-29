@@ -1,14 +1,14 @@
 ---
 title: "GlyphIdList.Item"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية GlyphIdList. تُرجع معرف الحرف حسب الفهرس"
+description: "خاصية GlyphIdList. تُرجع معرف الشكل حسب الفهرس"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.glyphs/glyphidlist/item/
 ---
 ## GlyphIdList indexer
 
-يرجع معرف glyph حسب الفهرس.
+يعيد معرف الحرف وفق الفهرس.
 
 ```csharp
 public GlyphId this[int index] { get; }
@@ -16,9 +16,9 @@ public GlyphId this[int index] { get; }
 
 | معامل | الوصف |
 | --- | --- |
-| فهرس | فهرس الحرف في القائمة |
+| فهرس | فهرس الشكل في القائمة |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../glyphid/)
 * class [GlyphIdList](../)

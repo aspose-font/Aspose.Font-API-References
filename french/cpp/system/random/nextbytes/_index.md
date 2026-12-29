@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Random::NextBytes"
+title: "System::Random::NextBytes méthode"
 linktitle: "NextBytes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Random::NextBytes. Remplit les éléments du tableau d'octets spécifié avec des nombres aléatoires en C++."
+description: "System::Random::NextBytes méthode. Remplit les éléments du tableau d'octets spécifié avec des nombres aléatoires en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/random/nextbytes/

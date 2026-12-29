@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Pen::get_MiterLimit Methode"
+title: "System::Drawing::Pen::get_MiterLimit-Methode"
 linktitle: "get_MiterLimit"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Pen::get_MiterLimit-Methode. Gibt die Grenze der Dicke der Verbindung an einer abgeschrägten Ecke in C++ zurück."

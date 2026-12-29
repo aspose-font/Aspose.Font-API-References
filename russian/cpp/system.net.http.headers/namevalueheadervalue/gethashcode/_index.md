@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode метод"
+title: "Метод System::Net::Http::Headers::NameValueHeaderValue::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::NameValueHeaderValue::GetHashCode. Аналог метода C# Object.GetHashCode(). Обеспечивает хеширование пользовательских объектов в C++."
+description: "Метод System::Net::Http::Headers::NameValueHeaderValue::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/gethashcode/
@@ -29,7 +29,7 @@ int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const ov
 ## NameValueHeaderValue::GetHashCode(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>) method
 
 
-Возвращает хеш‑код всех элементов коллекции.
+Возвращает хеш-код всех элементов коллекции.
 
 ```cpp
 static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values)
@@ -48,7 +48,6 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode(Sys
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

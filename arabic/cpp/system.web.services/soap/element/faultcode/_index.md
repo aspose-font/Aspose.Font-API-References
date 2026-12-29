@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::FaultCode حقل"
-linktitle: "FaultCode"
+linktitle: "رمز الخطأ"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::Element::FaultCode حقل. تمثيل السلسلة لاسم العنصر ''faultcode'' في C++."
 type: docs

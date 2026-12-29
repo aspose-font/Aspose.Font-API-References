@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_Action method"
+title: "System::Web::Services::Protocols::SoapMessage::get_Action metodo"
 linktitle: "get_Action"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_Action method. Restituisce un valore dell'attributo ''SOAPAction'' in C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Action metodo. Restituisce un valore dell'attributo ''SOAPAction'' in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.web.services.protocols/soapmessage/get_action/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapmessage/get_action/
 ## SoapMessage::get_Action method
 
 
-Restituisce un valore dell'attributo 'SOAPAction'.
+Restituisce il valore dell'attributo 'SOAPAction'.
 
 ```cpp
 virtual String System::Web::Services::Protocols::SoapMessage::get_Action()=0

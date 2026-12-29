@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection::Remove method"
-linktitle: "Remove"
+title: "طريقة System::Collections::ObjectModel::KeyedCollection::Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::KeyedCollection::Remove method. يزيل المفتاح من الحاوية في C++."
+description: "طريقة System::Collections::ObjectModel::KeyedCollection::Remove. يزيل المفتاح من الحاوية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/remove/
@@ -19,11 +19,11 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Remove(TKey
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | TKey | المفتاح للإزالة. |
+| key | TKey | المفتاح للإزالة. |
 
 ### ReturnValue
 
-صحيح إذا تم العثور على المفتاح وإزالته، خطأ خلاف ذلك.
+صحيح إذا تم العثور على المفتاح وإزالته، وإلا خطأ.
 
 ## انظر أيضًا
 

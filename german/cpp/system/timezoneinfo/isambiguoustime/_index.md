@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::IsAmbiguousTime Methode"
+title: "Methode System::TimeZoneInfo::IsAmbiguousTime"
 linktitle: "IsAmbiguousTime"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::IsAmbiguousTime Methode. Prüft, ob das angegebene Datum und die Uhrzeit mehrdeutig ist und auf viele UTC-Zeiten abgebildet werden kann in C++."
+description: "Methode System::TimeZoneInfo::IsAmbiguousTime. Prüft, ob das angegebene Datum und die Uhrzeit mehrdeutig sind und auf viele UTC-Zeiten abgebildet werden können in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system/timezoneinfo/isambiguoustime/

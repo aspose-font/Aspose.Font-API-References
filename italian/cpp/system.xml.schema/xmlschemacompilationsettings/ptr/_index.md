@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemacompilationsettings/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemacompilationsettings/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaCompilationSettings::Ptr =  SharedPtr<XmlSchemaCompilationSettings>
+using System::Xml::Schema::XmlSchemaCompilationSettings::Ptr = SharedPtr<XmlSchemaCompilationSettings>
 ```
 
 ## Vedi anche

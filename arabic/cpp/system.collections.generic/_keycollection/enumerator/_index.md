@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::Enumerator فئة"
-linktitle: "المُعدِّد"
+title: "فئة System::Collections::Generic::_KeyCollection::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator فئة. Enumerator للتنقل عبر المفاتيح في C++."
+description: "فئة System::Collections::Generic::_KeyCollection::Enumerator. عداد للتنقل عبر المفاتيح في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.generic/_keycollection/enumerator/

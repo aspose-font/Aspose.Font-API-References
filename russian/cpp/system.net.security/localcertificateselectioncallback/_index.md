@@ -14,11 +14,11 @@ url: /ru/cpp/system.net.security/localcertificateselectioncallback/
 
 ```cpp
 using System::Net::Security::LocalCertificateSelectionCallback = 
-    System::MulticastDelegate<System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate>(
-        System::SharedPtr<Object>, String,
-        System::SharedPtr<System::Security::Cryptography::X509Certificates::X509CertificateCollection>,
-        System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate>,
-        System::ArrayPtr<String>)>
+System::MulticastDelegate<System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate>(
+    System::SharedPtr<Object>, String,
+    System::SharedPtr<System::Security::Cryptography::X509Certificates::X509CertificateCollection>,
+    System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate>,
+    System::ArrayPtr<String>)>
 ```
 
 ## См. также

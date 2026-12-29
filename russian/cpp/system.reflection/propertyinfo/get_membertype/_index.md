@@ -10,7 +10,7 @@ url: /ru/cpp/system.reflection/propertyinfo/get_membertype/
 ## PropertyInfo::get_MemberType method
 
 
-Получает значение [MemberTypes](../../membertypes/) , указывающее, что этот член является свойством.
+Получает значение [MemberTypes](../../membertypes/), указывающее, что этот член является свойством.
 
 ```cpp
 virtual MemberTypes System::Reflection::PropertyInfo::get_MemberType() const override

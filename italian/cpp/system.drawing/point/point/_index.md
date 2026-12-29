@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::Point costruttore"
 linktitle: "Punto"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Point::Point costruttore. Costruisce un nuovo oggetto Point e inizializza i suoi valori delle coordinate X e Y a 0 in C++."
+description: "System::Drawing::Point::Point costruttore. Costruisce un nuovo oggetto Point e ne inizializza i valori delle coordinate X e Y a 0 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/point/point/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/point/point/
 ## Point::Point() constructor
 
 
-Costruisce un nuovo oggetto [Point](../) e inizializza i suoi valori delle coordinate X e Y a 0.
+Costruisce un nuovo oggetto [Point](../) e ne inizializza i valori delle coordinate X e Y a 0.
 
 ```cpp
 System::Drawing::Point::Point()
@@ -24,7 +24,7 @@ System::Drawing::Point::Point()
 ## Point::Point(const Size\&) constructor
 
 
-Costruisce un nuovo oggetto [Point](../) e inizializza i suoi valori delle coordinate X e Y con i valori di larghezza e altezza dell'oggetto [SizeF](../../sizef/) specificato, rispettivamente.
+Costruisce un nuovo oggetto [Point](../) e ne inizializza i valori delle coordinate X e Y con i valori di larghezza e altezza dell'oggetto [SizeF](../../sizef/) specificato, rispettivamente.
 
 ```cpp
 System::Drawing::Point::Point(const Size &size)
@@ -33,7 +33,7 @@ System::Drawing::Point::Point(const Size &size)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| size | const Size\& | Un oggetto [SizeF](../../sizef/) i cui valori di larghezza e altezza sono usati per inizializzare i valori delle coordinate X e Y dell'oggetto [Point](../) in fase di creazione |
+| size | const Size\& | Un oggetto [SizeF](../../sizef/) i cui valori di larghezza e altezza sono usati per inizializzare i valori delle coordinate X e Y dell'oggetto [Point](../) in fase di creazione. |
 
 ## Vedi anche
 
@@ -44,7 +44,7 @@ System::Drawing::Point::Point(const Size &size)
 ## Point::Point(int) constructor
 
 
-Costruisce un nuovo oggetto [Point](../) e inizializza il valore della coordinata X con un valore formato dai 16 bit più alti dell'intero a 32 bit specificato e il valore della coordinata Y con un valore formato dai 16 bit più bassi dell'intero a 32 bit specificato.
+Costruisce un nuovo oggetto [Point](../) e ne inizializza il valore della coordinata X con un valore formato dai 16 bit più alti dell'intero a 32 bit specificato e il valore della coordinata Y con un valore formato dai 16 bit più bassi dell'intero a 32 bit specificato.
 
 ```cpp
 System::Drawing::Point::Point(int dw)

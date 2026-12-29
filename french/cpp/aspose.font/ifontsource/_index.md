@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSource class"
+title: "classe Aspose::Font::IFontSource"
 linktitle: "IFontSource"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontSource class. représente une source de police, souvent une collection de polices, par exemple : fichiers ttc, dossiers, etc. en C++."
+description: "classe Aspose::Font::IFontSource. représente une source de police, souvent une collection de polices, par exemple : fichiers ttc, dossiers, etc. en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/aspose.font/ifontsource/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontsource/
 ## IFontSource class
 
 
-représente une source de police, souvent il s'agit d'une collection de polices, par exemple : fichiers ttc, dossiers, etc.
+représente une source de police, souvent une collection de polices, par exemple : fichiers ttc, dossiers, etc.
 
 ```cpp
 class IFontSource : public System::Object

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::SignedXml Konstruktor"
 linktitle: "SignedXml"
 second_title: "Aspose.Font für C++"
-description: "Wie man den SignedXml Konstruktor der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man den Konstruktor SignedXml der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/signedxml/signedxml/

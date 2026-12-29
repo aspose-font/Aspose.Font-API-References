@@ -24,7 +24,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver()
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&) constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlPreloadedResolver](../) مع محلل الرجوع المحدد.
+يُنشئ مثيلاً جديدًا من الفئة [XmlPreloadedResolver](../) مع محلل الرجوع المحدد.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver)
@@ -33,7 +33,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) أو محللك الخاص. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) أو محللك الخاص. |
 
 ## انظر أيضًا
 
@@ -45,7 +45,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds) constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlPreloadedResolver](../) مع محلل الرجوع المحدد و DTDs المعروفة المحملة مسبقًا.
+يُنشئ مثيلاً جديدًا من الفئة [XmlPreloadedResolver](../) مع محلل الرجوع المحدد و DTDs المعروفة المحملة مسبقًا.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver, XmlKnownDtds preloadedDtds)
@@ -54,8 +54,8 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) أو محللك الخاص. |
-| preloadedDtds | XmlKnownDtds | DTD المعروفة التي يجب تعبئتها مسبقًا في الذاكرة المؤقتة. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) أو محللك الخاص. |
+| preloadedDtds | XmlKnownDtds | الـ DTDs المعروفة التي يجب تعبئتها مسبقًا في الذاكرة المؤقتة. |
 
 ## انظر أيضًا
 
@@ -68,7 +68,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds, const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\&) constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlPreloadedResolver](../) مع محلل الرجوع المحدد، و DTDs المعروفة المحملة مسبقًا، ومقارن مساواة URI.
+يُنشئ مثيلاً جديدًا من الفئة [XmlPreloadedResolver](../) مع محلل الرجوع المحدد، و DTDs المعروفة المحملة مسبقًا، ومقارن مساواة الـ URI.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver, XmlKnownDtds preloadedDtds, const SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<Uri>>> &uriComparer)
@@ -77,9 +77,9 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) أو محللك الخاص. |
-| preloadedDtds | XmlKnownDtds | DTD المعروفة التي يجب تعبئتها مسبقًا في الذاكرة المؤقتة. |
-| uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | تنفيذ واجهة IEqualityComparer لاستخدامها عند مقارنة عناوين URI. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) أو محللك الخاص. |
+| preloadedDtds | XmlKnownDtds | الـ DTDs المعروفة التي يجب تعبئتها في الذاكرة المؤقتة. |
+| uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | تنفيذ واجهة IEqualityComparer لاستخدامها عند مقارنة عناوين الـ URI. |
 
 ## انظر أيضًا
 
@@ -94,7 +94,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds) constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlPreloadedResolver](../) مع DTDs المعروفة المحملة مسبقًا المحددة.
+يُنشئ مثيلاً جديدًا من الفئة [XmlPreloadedResolver](../) مع DTDs المعروفة المحملة مسبقًا المحددة.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds preloadedDtds)
@@ -103,7 +103,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| preloadedDtds | XmlKnownDtds | DTD المعروفة التي يجب تعبئتها مسبقًا في الذاكرة المؤقتة. |
+| preloadedDtds | XmlKnownDtds | الـ DTDs المعروفة التي يجب تعبئتها مسبقًا في الذاكرة المؤقتة. |
 
 ## انظر أيضًا
 

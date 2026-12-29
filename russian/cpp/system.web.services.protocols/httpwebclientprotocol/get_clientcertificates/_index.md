@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates метод"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates method"
 linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates метод. Возвращает коллекцию клиентских сертификатов в C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates method. Возвращает коллекцию клиентских сертификатов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/get_clientcertificates/

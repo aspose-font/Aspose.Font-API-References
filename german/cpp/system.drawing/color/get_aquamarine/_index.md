@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_aquamarine/
 ## Color::get_Aquamarine method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF7FFFD4 ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF7FFFD4 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Aquamarine()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Aquamarine()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

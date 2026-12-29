@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::IsSuffix Methode"
 linktitle: "IsSuffix"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CompareInfo::IsSuffix Methode. Prüft, ob die angegebene Zeichenkette mit dem angegebenen Suffix in C++ endet."
+description: "System::Globalization::CompareInfo::IsSuffix Methode. Prüft, ob die angegebene Zeichenkette mit dem angegebenen Suffix endet in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/compareinfo/issuffix/
@@ -19,8 +19,8 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
-| Suffix | const String\& | Suffixzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
+| Suffix | const String\& | Suffix-Zeichenkette. |
 
 ### ReturnValue
 
@@ -44,9 +44,9 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
-| Suffix | const String\& | Suffixzeichenkette. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| Quelle | const String\& | Quellzeichenfolge. |
+| Suffix | const String\& | Suffix-Zeichenkette. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 

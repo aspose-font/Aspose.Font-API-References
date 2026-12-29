@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource::Clone method"
-linktitle: "Clona"
+title: "Aspose::Font::Sources::ByteContentStreamSource::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource::Clone method. Clona l'oggetto ByteContentStreamSource in C++."
+description: "Aspose::Font::Sources::ByteContentStreamSource::Clone metodo. Clona l'oggetto ByteContentStreamSource in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.sources/bytecontentstreamsource/clone/

@@ -19,7 +19,7 @@ System::IO::FileInfo::FileInfo(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу |
+| path | const String\& | Путь к файлу |
 
 ## См. также
 

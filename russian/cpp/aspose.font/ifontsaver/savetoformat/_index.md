@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSaver::SaveToFormat метод"
+title: "Метод Aspose::Font::IFontSaver::SaveToFormat"
 linktitle: "SaveToFormat"
 second_title: "Aspose.Font для C++"
-description: "метод Aspose::Font::IFontSaver::SaveToFormat. Сохраняет шрифт в указанный формат в C++."
+description: "Метод Aspose::Font::IFontSaver::SaveToFormat. Сохраняет шрифт в указанный формат в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/ifontsaver/savetoformat/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font/ifontsaver/savetoformat/
 Сохраняет [Font](../../font/) в указанный формат.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::SaveToFormat(System::SharedPtr<System::IO::Stream> stream, FontSavingFormats outFormat)=0
+virtual void Aspose::Font::IFontSaver::SaveToFormat(const System::SharedPtr<System::IO::Stream> &stream, FontSavingFormats outFormat)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | System::SharedPtr\<System::IO::Stream\> | поток для сохранения шрифта |
+| поток | const System::SharedPtr\<System::IO::Stream\>\& | поток для сохранения шрифта |
 | outFormat | FontSavingFormats | желаемый формат |
 
 ## См. также

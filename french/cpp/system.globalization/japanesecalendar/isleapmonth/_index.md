@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::IsLeapMonth méthode"
+title: "Méthode System::Globalization::JapaneseCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::JapaneseCalendar::IsLeapMonth méthode. Vérifie si le mois est bissextile en C++."
+description: "Méthode System::Globalization::JapaneseCalendar::IsLeapMonth. Vérifie si le mois est bissextile en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.globalization/japanesecalendar/isleapmonth/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/japanesecalendar/isleapmonth/
 ## JapaneseCalendar::IsLeapMonth(int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -34,7 +34,7 @@ Vrai si le mois spécifié est bissextile, faux sinon.
 ## JapaneseCalendar::IsLeapMonth(int, int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 bool System::Globalization::JapaneseCalendar::IsLeapMonth(int year, int month, int era) const override

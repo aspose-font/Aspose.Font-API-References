@@ -10,7 +10,7 @@ url: /fr/cpp/system/string/gethashcode/
 ## String::GetHashCode method
 
 
-Hache la chaîne contenue. Implémenté dans ICU, ne correspond pas aux hachages en C#.
+Hash la chaîne contenue. Implémenté dans ICU, ne correspond pas aux hachages en C#.
 
 ```cpp
 int System::String::GetHashCode() const

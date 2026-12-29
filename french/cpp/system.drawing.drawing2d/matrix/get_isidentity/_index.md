@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/get_isidentity/
 ## Matrix::get_IsIdentity method
 
 
-Détermine si la matrice représentée par l’objet actuel est une matrice identité.
+Détermine si la matrice représentée par l'objet actuel est une matrice identité.
 
 ```cpp
 bool System::Drawing::Drawing2D::Matrix::get_IsIdentity() const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::get_Length"
+title: "System::Collections::BitArray::get_Length method"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::get_Length. يحصل على حجم الحاوية في C++."
+description: "System::Collections::BitArray::get_Length method. يحصل على حجم الحاوية في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections/bitarray/get_length/

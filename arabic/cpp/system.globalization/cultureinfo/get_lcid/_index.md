@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::get_LCID"
 linktitle: "get_LCID"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_LCID. تحصل على معرف الثقافة في C++."
+description: "طريقة System::Globalization::CultureInfo::get_LCID. يحصل على معرف الثقافة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.globalization/cultureinfo/get_lcid/

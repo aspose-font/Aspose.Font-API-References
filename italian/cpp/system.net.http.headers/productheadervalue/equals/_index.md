@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::Equals metodo"
-linktitle: "Uguali"
+title: "System::Net::Http::Headers::ProductHeaderValue::Equals method"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::Equals metodo. Confronta gli oggetti usando la semantica C# Object.Equals in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::Equals method. Confronta gli oggetti utilizzando la semantica C# Object.Equals in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http.headers/productheadervalue/equals/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::ProductHeaderValue::Equals(System::SharedPtr<Ob
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) a cui confrontare quello corrente. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ True se gli oggetti sono considerati uguali e false altrimenti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::WriteLine طريقة"
+title: "System::IO::StreamWriter::WriteLine method"
 linktitle: "WriteLine"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StreamWriter::WriteLine طريقة. يكتب أحرف إنهاء السطر إلى الدفق في C++."
+description: "System::IO::StreamWriter::WriteLine method. يكتب أحرف إنهاء السطر إلى الدفق في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/streamwriter/writeline/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/streamwriter/writeline/
 ## StreamWriter::WriteLine() method
 
 
-يكتب أحرف إنهاء السطر إلى الدفق.
+يكتب أحرف فاصل السطر إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine() override
@@ -24,7 +24,7 @@ void System::IO::StreamWriter::WriteLine() override
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-يكتب جميع الأحرف من المصفوفة المحددة متبوعًا بأحرف إنهاء السطر إلى الدفق.
+يكتب جميع الأحرف من المصفوفة المحددة، متبوعًا بأحرف إنهاء السطر إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) override
@@ -33,7 +33,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-يكتب النطاق الفرعي المحدد من أحرف UTF-16 من مصفوفة الأحرف المحددة متبوعًا بأحرف إنهاء السطر إلى الدفق.
+يكتب النطاق الفرعي المحدد من أحرف UTF-16 من مصفوفة الأحرف المحددة، متبوعًا بأحرف إنهاء السطر إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -53,9 +53,9 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
-| الفهرس | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة |
-| count | int32_t | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يحدد أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| المؤشر | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
+| عدد | int32_t | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يعني أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
 
 ## انظر أيضًا
 
@@ -66,7 +66,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 ## StreamWriter::WriteLine(const char_t *) method
 
 
-يكتب سلسلة c-string المحددة متبوعًا بأحرف إنهاء السطر إلى الدفق.
+يكتب السلسلة c-string المحددة، متبوعًا بأحرف إنهاء السطر إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
@@ -75,7 +75,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const char_t * | سلسلة c-string المراد كتابتها |
+| الذاكرة المؤقتة | const char_t * | سلسلة c-string للكتابة |
 
 ## انظر أيضًا
 
@@ -85,7 +85,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 ## StreamWriter::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-يكتب تمثيل السلسلة للكائن المحدد متبوعًا بأحرف إنهاء السطر إلى الدفق.
+يكتب تمثيل السلسلة للكائن المحدد متبوعًا بأحرف فاصل السطر إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
@@ -99,7 +99,6 @@ void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,7 +114,7 @@ void System::IO::StreamWriter::WriteLine(const String &value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة المراد كتابتها |
+| القيمة | const String\& | السلسلة للكتابة |
 
 ## انظر أيضًا
 
@@ -126,7 +125,7 @@ void System::IO::StreamWriter::WriteLine(const String &value) override
 ## StreamWriter::WriteLine(const System::SharedPtr\<T\>\&) method
 
 
-يكتب تمثيل السلسلة للكائن المحدد متبوعًا بأحرف إنهاء السطر إلى الدفق.
+يكتب تمثيل السلسلة للكائن المحدد متبوعًا بأحرف فاصل السطر إلى الدفق.
 
 ```cpp
 template<typename T> void System::IO::StreamWriter::WriteLine(const System::SharedPtr<T> &obj)

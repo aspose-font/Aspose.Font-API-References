@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding metodo"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding method"
 linktitle: "set_RequestEncoding"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding metodo. Imposta la codifica utilizzata per effettuare le richieste client in C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding method. Imposta la codifica utilizzata per effettuare le richieste client in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.web.services.protocols/webclientprotocol/set_requestencoding/

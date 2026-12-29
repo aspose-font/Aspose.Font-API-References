@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::ImplPtr typedef"
+title: "typedef System::Net::IPAddress::ImplPtr"
 linktitle: "ImplPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::ImplPtr typedef. Указатель на тип реализации в C++."
+description: "typedef System::Net::IPAddress::ImplPtr. Указатель на тип реализации в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.net/ipaddress/implptr/

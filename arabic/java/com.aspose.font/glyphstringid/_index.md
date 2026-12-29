@@ -1,40 +1,40 @@
 ---
 title: "GlyphStringId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل معرّف حرف السلسلة."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل معرف حرف السلسلة."
 type: docs
-weight: 54
+weight: 56
 url: /ar/java/com.aspose.font/glyphstringid/
 ---
 **Inheritance:**
-java.lang.Object, [com.aspose.font/GlyphId](../../com.aspose.font/glyphid)
+java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 ```
 public class GlyphStringId extends GlyphId
 ```
 
-يمثل معرّف حرف السلسلة.
-## المنشئات
+يمثل معرف حرف السلسلة.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [GlyphStringId(String value)](#GlyphStringId-java.lang.String-) | ينشئ كائن GlyphStringID جديد. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | يرجع صحيح إذا كانت معرفات السلسلة متساوية. |
+| [equals(Object obj)](#equals-java.lang.Object-) | يعيد صحيح إذا كانت معرّفات السلسلة متساوية. |
 | [getClass()](#getClass--) |  |
 | [getNotDefId()](#getNotDefId--) | يحصل على معرف glyph غير معرف. |
 | [getValue()](#getValue--) | يحصل على قيمة السلسلة. |
 | [hashCode()](#hashCode--) | تنفيذ GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | يرجع صحيح إذا كان معرفا glyph متساويين. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | يرجع صحيح إذا كان معرفا glyph غير متساويين. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | يرجع true إذا كان معرفا glyph اثنان متساويين. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | يرجع true إذا كان معرفا glyph اثنان غير متساويين. |
 | [setValue(String value)](#setValue-java.lang.String-) | يضبط قيمة السلسلة. |
 | [toGlyphStringId()](#toGlyphStringId--) | تحويل GlyphId إلى GlyphStringId |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | تحويل افتراضي إلى GlyphUInt32Id. |
-| [toString()](#toString--) | يعيد قيمة السلسلة للمعرف glyph id. |
+| [toString()](#toString--) | يرجع قيمة السلسلة لمعرف glyph. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ public GlyphStringId(String value)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | java.lang.String | معرف الرمز. |
+| القيمة | java.lang.String | معرف glyph. |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -57,12 +57,12 @@ public boolean equals(Object obj)
 ```
 
 
-يرجع صحيح إذا كانت معرفات السلسلة متساوية.
+يعيد صحيح إذا كانت معرّفات السلسلة متساوية.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كائن | java.lang.Object | معرف سلسلة Glyph للمقارنة معه. |
+| obj | java.lang.Object | معرف سلسلة glyph للمقارنة معه. |
 
 **Returns:**
 boolean - نتيجة المقارنة
@@ -105,7 +105,7 @@ public int hashCode()
 تنفيذ GetHashCode.
 
 **Returns:**
-int - قيمة التجزئة للكائن.
+int - رمز التجزئة للكائن.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -128,13 +128,13 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-يرجع صحيح إذا كان معرفا glyph متساويين.
+يرجع true إذا كان معرفا glyph اثنان متساويين.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | المعرف glyph الأول للمقارنة. |
-| obj2 | java.lang.Object | المعرف glyph الثاني للمقارنة. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph الأول للمقارنة. |
+| obj2 | java.lang.Object | معرف glyph الثاني للمقارنة. |
 
 **Returns:**
 boolean - نتيجة المقارنة.
@@ -144,13 +144,13 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-يرجع صحيح إذا كان معرفا glyph غير متساويين.
+يرجع true إذا كان معرفا glyph اثنان غير متساويين.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | المعرف glyph الأول للمقارنة. |
-| obj2 | java.lang.Object | المعرف glyph الثاني للمقارنة. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph الأول للمقارنة. |
+| obj2 | java.lang.Object | معرف glyph الثاني للمقارنة. |
 
 **Returns:**
 boolean - نتيجة المقارنة.
@@ -183,7 +183,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-تحويل افتراضي إلى GlyphUInt32Id. GlyphUInt32Id يتجاوز لإرجاع نسخة.
+تحويل افتراضي إلى GlyphUInt32Id. GlyphUInt32Id يتجاوز لإرجاع المثيل.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -193,10 +193,10 @@ public String toString()
 ```
 
 
-يعيد قيمة السلسلة للمعرف glyph id.
+يرجع قيمة السلسلة لمعرف glyph.
 
 **Returns:**
-java.lang.String - معرف Glyph.
+java.lang.String - معرف glyph.
 ### wait() {#wait--}
 ```
 public final void wait()

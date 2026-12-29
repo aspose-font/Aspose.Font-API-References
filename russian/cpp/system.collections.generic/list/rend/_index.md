@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::rend метод"
+title: "System::Collections::Generic::List::rend method"
 linktitle: "rend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::rend метод. Получает обратный итератор для несуществующего элемента перед началом константно‑квалифицированной коллекции в C++."
+description: "System::Collections::Generic::List::rend method. Получает обратный итератор для несуществующего элемента перед началом константно‑квалифицированной коллекции в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.collections.generic/list/rend/

@@ -4,7 +4,7 @@ linktitle: "operator()"
 second_title: "Aspose.Font для C++"
 description: "System::Comparison::operator() метод. Вызывает вызываемый объект, на который указывает текущий объект в C++."
 type: docs
-weight: 200
+weight: 100
 url: /ru/cpp/system/comparison/operator()/
 ---
 ## Comparison::operator() method
@@ -19,8 +19,8 @@ bool System::Comparison<T>::operator()(T a, T b)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | T | Первый операнд |
-| b | T | Второй операнд |
+| a | T | Первый сравниваемый операнд |
+| b | T | Второй сравниваемый операнд |
 
 ### ReturnValue
 

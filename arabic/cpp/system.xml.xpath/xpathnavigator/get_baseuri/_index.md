@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_BaseURI طريقة"
+title: "System::Xml::XPath::XPathNavigator::get_BaseURI method"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::get_BaseURI طريقة. عند تجاوزها في فئة مشتقة، تحصل على عنوان URI الأساسي للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::get_BaseURI method. عند تجاوزها في فئة مشتقة، يحصل على عنوان URI الأساسي للعقدة الحالية في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_baseuri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_baseuri/
 ## XPathNavigator::get_BaseURI method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على عنوان URI الأساسي للعقدة الحالية.
+عند تجاوزها في فئة مشتقة، يحصل على عنوان URI الأساسي للعقدة الحالية.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_BaseURI()=0

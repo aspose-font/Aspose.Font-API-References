@@ -1,6 +1,6 @@
 ---
-title: "System::IO::Directory Klasse"
-linktitle: "Verzeichnis"
+title: "System::IO::Directory class"
+linktitle: "Directory"
 second_title: "Aspose.Font für C++"
 description: "System::IO::Directory class. Enthält Methoden zur Manipulation von Verzeichnissen. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten niemals Instanzen davon auf irgendeine Weise in C++ erstellen."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/
 ## Directory class
 
 
-Enthält Methoden zur Manipulation von Verzeichnissen. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten niemals Instanzen davon auf irgendeine Weise erstellen.
+Enthält Methoden zur Manipulation von Verzeichnissen. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten unter keinen Umständen Instanzen davon erstellen.
 
 ```cpp
 class Directory
@@ -22,36 +22,36 @@ class Directory
 | --- | --- |
 | static [CreateDirectory_](./createdirectory_/)(const String\&) | Erstellt alle Verzeichnisse im angegebenen Pfad, falls diese nicht existieren. |
 | static [Delete](./delete/)(const String\&, bool) | Entfernt die angegebene Datei oder das Verzeichnis. Wirft keine Ausnahme. |
-| static [EnumerateDirectories](./enumeratedirectories/)(const String\&, const String\&, SearchOption) | Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt. |
-| static [EnumerateFiles](./enumeratefiles/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt. |
-| static [EnumerateFileSystemEntries](./enumeratefilesystementries/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt. |
-| static [Exists](./exists/)(const String\&) | Bestimmt, ob der angegebene Pfad auf ein vorhandenes Verzeichnis verweist. |
+| static [EnumerateDirectories](./enumeratedirectories/)(const String\&, const String\&, SearchOption) | Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist. |
+| static [EnumerateFiles](./enumeratefiles/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist. |
+| static [EnumerateFileSystemEntries](./enumeratefilesystementries/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist. |
+| static [Exists](./exists/)(const String\&) | Ermittelt, ob der angegebene Pfad auf ein vorhandenes Verzeichnis verweist. |
 | static [GetCreationTime](./getcreationtime/)(const String\&) | Gibt die Erstellungszeit der angegebenen Entität als lokale Zeit zurück. |
-| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | Gibt die Erstellungszeit der angegebenen Entität als UTC‑Zeit zurück. |
+| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | Gibt die Erstellungszeit der angegebenen Entität als UTC-Zeit zurück. |
 | static [GetCurrentDirectory](./getcurrentdirectory/)() | Gibt den vollständigen Namen (einschließlich Pfad) des aktuellen Verzeichnisses zurück. |
-| static [GetDirectories](./getdirectories/)(const String\&, const String\&, SearchOption) | Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt. |
+| static [GetDirectories](./getdirectories/)(const String\&, const String\&, SearchOption) | Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist. |
 | static [GetDirectoryRoot](./getdirectoryroot/)(const String\&) | Gibt das Stammverzeichnis des angegebenen Pfads zurück. |
-| static [GetFiles](./getfiles/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt. |
-| static [GetFileSystemEntries](./getfilesystementries/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt. |
+| static [GetFiles](./getfiles/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist. |
+| static [GetFileSystemEntries](./getfilesystementries/)(const String\&, const String\&, SearchOption) | Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist. |
 | static [GetLastAccessTime](./getlastaccesstime/)(const String\&) | Gibt die letzte Zugriffszeit der angegebenen Entität als lokale Zeit zurück. |
-| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Gibt die letzte Zugriffszeit der angegebenen Entität als UTC‑Zeit zurück. |
-| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Gibt die letzte Schreibzeit des angegebenen Elements als lokale Zeit zurück. |
-| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Gibt die letzte Schreibzeit des angegebenen Elements als UTC-Zeit zurück. |
+| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Gibt die letzte Zugriffszeit der angegebenen Entität als UTC-Zeit zurück. |
+| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Gibt die letzte Schreibzeit der angegebenen Entität als lokale Zeit zurück. |
+| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Gibt die letzte Schreibzeit der angegebenen Entität als UTC-Zeit zurück. |
 | static [GetLogicalDrives](./getlogicaldrives/)() | NICHT IMPLEMENTIERT. |
-| static [GetParent](./getparent/)(const String\&) | Gibt einen Shared-Pointer auf das [DirectoryInfo](../directoryinfo/)-Objekt zurück, das das übergeordnete Verzeichnis der angegebenen Entität darstellt. |
+| static [GetParent](./getparent/)(const String\&) | Gibt einen gemeinsamen Zeiger auf das [DirectoryInfo](../directoryinfo/)-Objekt zurück, das das übergeordnete Verzeichnis der angegebenen Entität darstellt. |
 | static [Move](./move/)(const String\&, const String\&) | Verschiebt die angegebene Entität an den neuen Ort. Wenn die zu verschiebende Entität ein Verzeichnis ist, wird es mit seinem gesamten Inhalt verschoben. |
 | static [SetCreationTime](./setcreationtime/)(const String\&, DateTime) | Setzt die Erstellungszeit der angegebenen Entität auf die lokale Zeit. |
-| static [SetCreationTimeUtc](./setcreationtimeutc/)(const String\&, DateTime) | Setzt die Erstellungszeit der angegebenen Entität auf UTC-Zeit. |
-| static [SetCurrentDirectory](./setcurrentdirectory/)(const String\&) | Legt das aktuelle Verzeichnis fest. |
-| static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | Legt die letzte Zugriffszeit des angegebenen Elements als lokale Zeit fest. |
-| static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | Legt die letzte Zugriffszeit des angegebenen Elements als UTC-Zeit fest. |
-| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Setzt die letzte Schreibzeit des angegebenen Elements als lokale Zeit. |
-| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Setzt die letzte Schreibzeit des angegebenen Elements als UTC-Zeit. |
+| static [SetCreationTimeUtc](./setcreationtimeutc/)(const String\&, DateTime) | Setzt die Erstellungszeit der angegebenen Entität auf die UTC-Zeit. |
+| static [SetCurrentDirectory](./setcurrentdirectory/)(const String\&) | Setzt das aktuelle Verzeichnis. |
+| static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | Setzt die letzte Zugriffszeit der angegebenen Entität auf die lokale Zeit. |
+| static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | Setzt die letzte Zugriffszeit der angegebenen Entität auf die UTC-Zeit. |
+| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Setzt die letzte Schreibzeit der angegebenen Entität als lokale Zeit. |
+| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Setzt die letzte Schreibzeit der angegebenen Entität als UTC-Zeit. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [StringEnumerablePtr](./stringenumerableptr/) | Ein Alias für einen Shared Pointer zu einem IEnumerable-Objekt, das über eine Menge von [String](../../system/string/) Objekten iteriert. |
+| [StringEnumerablePtr](./stringenumerableptr/) | Ein Alias für einen gemeinsamen Zeiger auf ein IEnumerable-Objekt, das über eine Menge von [String](../../system/string/)-Objekten iteriert. |
 ## Hinweise
 
 
@@ -69,17 +69,17 @@ void PrintMessage(const System::String &path)
 
 int main()
 {
-  // Erstelle Zeichenketten, die Pfade zu Verzeichnissen enthalten.
+  // Erstellt Zeichenketten, die Pfade zu Verzeichnissen enthalten.
   System::String discPath(u"C:\\");
   System::String directoryPath(u"C:\\Some directory");
   auto tempPath = System::IO::Path::GetTempPath();
 
-  // Überprüfe, ob Verzeichnisse existieren.
+  // Prüft, ob Verzeichnisse existieren.
   PrintMessage(discPath);
   PrintMessage(directoryPath);
   PrintMessage(tempPath);
 
-  // Gib die Informationen des temporären Verzeichnisses aus.
+  // Gibt die Informationen des temporären Verzeichnisses aus.
   std::cout <<
     "Creation Time: " << System::IO::Directory::GetCreationTime(tempPath) << std::endl <<
     "Last Access Time: " << System::IO::Directory::GetLastAccessTime(tempPath) << std::endl <<

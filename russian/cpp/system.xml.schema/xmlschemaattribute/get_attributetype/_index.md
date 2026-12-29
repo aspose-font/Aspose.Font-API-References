@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeType метод"
 linktitle: "get_AttributeType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeType метод. Возвращает объект на основе значения XmlSchemaAttribute::get_SchemaType или XmlSchemaAttribute::get_SchemaTypeName атрибута, который содержит посткомпиляционную интерпретацию значения AttributeType в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeType метод. Возвращает объект на основе значения XmlSchemaAttribute::get_SchemaType или XmlSchemaAttribute::get_SchemaTypeName атрибута, содержащего посткомпиляционную интерпретацию значения AttributeType в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/get_attributetype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaattribute/get_attributetype/
 ## XmlSchemaAttribute::get_AttributeType method
 
 
-Возвращает объект на основе значения [XmlSchemaAttribute::get_SchemaType](../get_schematype/) или [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) атрибута, который содержит посткомпиляционную интерпретацию значения **AttributeType**.
+Возвращает объект на основе значения [XmlSchemaAttribute::get_SchemaType](../get_schematype/) или [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) атрибута, содержащего посткомпиляционную интерпретацию значения **AttributeType**.
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaAttribute::get_AttributeType()
@@ -27,7 +27,6 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaAttribute::get_AttributeType()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaAttribute](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

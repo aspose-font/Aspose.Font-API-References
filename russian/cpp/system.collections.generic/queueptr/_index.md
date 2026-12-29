@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Collections::Generic::QueuePtr"
+title: "System::Collections::Generic::QueuePtr класс"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::Generic::QueuePtr. Указатель очереди. Этот тип представляет собой указатель для управления удалением других объектов. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "System::Collections::Generic::QueuePtr класс. Указатель очереди. Этот тип представляет собой указатель для управления удалением других object''s. Его следует размещать в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
 type: docs
-weight: 3700
+weight: 4200
 url: /ru/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class
@@ -20,7 +20,7 @@ template<typename T>class QueuePtr : public System::SmartPtr<T0>
 
 | Метод | Описание |
 | --- | --- |
-| [QueuePtr](./queueptr/)() | Создаёт нулевой указатель. |
+| [QueuePtr](./queueptr/)() | Создает нулевой указатель. |
 | [QueuePtr](./queueptr/)(const SharedPtr\<Queue\<T\>\>\&) | Создаёт указатель на конкретную очередь. |
 
 ## См. также

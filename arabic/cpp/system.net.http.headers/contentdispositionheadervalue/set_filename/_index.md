@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName طريقة"
 linktitle: "set_FileName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName method. يحدد قيمة تحدد كيفية إنشاء اسم ملف لتخزين حمولة الرسالة. يُستخدم عندما يتم فصل الكيان وتخزينه في ملف منفصل في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName طريقة. يحدد قيمة تحدد كيفية إنشاء اسم ملف لتخزين حمولة الرسالة. يُستخدم عندما يتم فصل الكيان وتخزينه في ملف منفصل في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_filename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_filename/
 ## ContentDispositionHeaderValue::set_FileName method
 
 
-يضبط قيمة تحدد كيفية إنشاء اسم ملف لتخزين حمولة الرسالة. يُستخدم عندما تكون الكيان منفصلًا ومخزنًا في ملف منفصل.
+يضبط قيمة تحدد كيفية إنشاء اسم ملف لتخزين حمولة الرسالة. يُستخدم عندما يتم فصل الكيان وتخزينه في ملف منفصل.
 
 ```cpp
 void System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName(String value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName(Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

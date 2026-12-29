@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::set_CurrentCulture"
+title: "System::Globalization::CultureInfo::set_CurrentCulture метод"
 linktitle: "set_CurrentCulture"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::set_CurrentCulture. Устанавливает культуру для текущего потока в C++."
+description: "System::Globalization::CultureInfo::set_CurrentCulture метод. Устанавливает культуру для текущего потока в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.globalization/cultureinfo/set_currentculture/
@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_CurrentCulture(const Culture
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const CultureInfoPtr\& | Культура для установки. |
+| value | const CultureInfoPtr\& | Культура для установки. |
 
 ## См. также
 

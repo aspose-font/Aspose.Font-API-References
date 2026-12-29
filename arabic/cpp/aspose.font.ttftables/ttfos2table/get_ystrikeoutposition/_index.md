@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_YStrikeoutPosition"
 linktitle: "get_YStrikeoutPosition"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_YStrikeoutPosition طريقة. يحصل على قيمة YStrikeoutPosition في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_YStrikeoutPosition. يحصل على قيمة YStrikeoutPosition في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_ystrikeoutposition/

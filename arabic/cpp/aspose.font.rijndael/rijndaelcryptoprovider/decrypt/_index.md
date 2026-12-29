@@ -1,8 +1,8 @@
 ---
 title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt"
-linktitle: "فك التشفير"
+linktitle: "Decrypt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt. يفك تشفير تدفق في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt. تقوم بفك تشفير تدفق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
 يفك تشفير تدفق.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | System::SharedPtr\<System::IO::Stream\> | دفق الإدخال لفك التشفير. |
+| الإدخال | const System::SharedPtr\<System::IO::Stream\>\& | تدفق الإدخال لفك التشفير. |
 
 ### ReturnValue
 

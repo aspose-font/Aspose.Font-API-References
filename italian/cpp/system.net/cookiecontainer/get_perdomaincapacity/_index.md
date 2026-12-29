@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::get_PerDomainCapacity metodo"
+title: "metodo System::Net::CookieContainer::get_PerDomainCapacity"
 linktitle: "get_PerDomainCapacity"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieContainer::get_PerDomainCapacity metodo. Ottiene la capacità della collezione per dominio in C++."
+description: "System::Net::CookieContainer::get_PerDomainCapacity metodo. Ottiene la capacità della raccolta per dominio in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/cookiecontainer/get_perdomaincapacity/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookiecontainer/get_perdomaincapacity/
 ## CookieContainer::get_PerDomainCapacity method
 
 
-Ottiene la capacità della raccolta per dominio.
+Ottiene la capacità della collezione per dominio.
 
 ```cpp
 int32_t System::Net::CookieContainer::get_PerDomainCapacity()
@@ -19,7 +19,7 @@ int32_t System::Net::CookieContainer::get_PerDomainCapacity()
 
 ### ReturnValue
 
-La capacità della collezione per dominio.
+La capacità della raccolta per dominio.
 
 ## Vedi anche
 

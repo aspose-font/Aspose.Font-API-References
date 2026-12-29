@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment طريقة"
+title: "طريقة System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment"
 linktitle: "get_Comment"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment طريقة. يرجع تعليقًا في C++."
+description: "طريقة System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment. تُرجع تعليقًا في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/productinfoheadervalue/get_comment/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/productinfoheadervalue/get_comment/
 ## ProductInfoHeaderValue::get_Comment method
 
 
-يرجع تعليقًا.
+يعيد تعليقًا.
 
 ```cpp
 String System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment()

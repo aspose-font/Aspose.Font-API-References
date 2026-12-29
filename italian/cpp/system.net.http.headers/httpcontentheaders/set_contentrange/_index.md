@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentRange method"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentRange metodo"
 linktitle: "set_ContentRange"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentRange method. Imposta un valore dell'intestazione ''Content-Range'' in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentRange metodo. Imposta un valore dell'intestazione ''Content-Range'' in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.net.http.headers/httpcontentheaders/set_contentrange/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentRange(System::Sh
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<ContentRangeHeaderValue\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<ContentRangeHeaderValue\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetEncoder Methode"
 linktitle: "GetEncoder"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::GetEncoder method. Gibt einen Encoder zurück, der Anfragen an dieses Objekt weiterleitet in C++."
+description: "System::Text::Encoding::GetEncoder Methode. Gibt einen Encoder zurück, der Anfragen an dieses Objekt in C++ weiterleitet."
 type: docs
 weight: 2200
 url: /de/cpp/system.text/encoding/getencoder/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/getencoder/
 ## Encoding::GetEncoder method
 
 
-Ermittelt einen Encoder, der Anfragen an dieses Objekt weiterleitet.
+Gibt einen Encoder zurück, der Anfragen an dieses Objekt weiterleitet.
 
 ```cpp
 virtual EncoderPtr System::Text::Encoding::GetEncoder()

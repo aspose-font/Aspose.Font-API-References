@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::HatchBrush::HatchBrush-Konstruktor"
+title: "System::Drawing::Drawing2D::HatchBrush::HatchBrush Konstruktor"
 linktitle: "HatchBrush"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::HatchBrush::HatchBrush-Konstruktor. RTTI-Informationen in C++."
+description: "System::Drawing::Drawing2D::HatchBrush::HatchBrush Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.drawing2d/hatchbrush/hatchbrush/
@@ -19,13 +19,13 @@ System::Drawing::Drawing2D::HatchBrush::HatchBrush(HatchStyle hatch_style, Color
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hatch_style | HatchStyle | Gibt den Schraffurstil für den Pinsel an |
+| hatch_style | HatchStyle | Gibt den Hatch-Stil für den Pinsel an. |
 | fore_color | Farbe | Vordergrundfarbe für den Pinsel |
 | back_color | Farbe | Hintergrundfarbe für den Pinsel |
 ## Hinweise
 
 
-Erstellt eine neue Instanz der Klasse [HatchBrush](../), die einen Pinsel mit dem angegebenen Schraffurstil, der Vordergrundfarbe und der Hintergrundfarbe darstellt.
+Konstruiert eine neue Instanz der Klasse [HatchBrush](../), die einen Pinsel mit dem angegebenen Hatch-Stil, der Vordergrundfarbe und der Hintergrundfarbe darstellt.
 ## Siehe auch
 
 * Enum [HatchStyle](../../hatchstyle/)

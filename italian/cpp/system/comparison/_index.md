@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Comparison"
-linktitle: "Comparison"
+title: "classe System::Comparison"
+linktitle: "Confronto"
 second_title: "Aspose.Font per C++"
 description: "Classe System::Comparison. Rappresenta un puntatore al metodo che confronta due oggetti dello stesso tipo. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /it/cpp/system/comparison/
 ---
 ## Comparison class
@@ -24,7 +24,6 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | Crea un'istanza del delegato [Comparison](./) che rappresenta il puntatore all'entità invocabile specificata. |
 | [operator()](./operator()/)(T, T) | Invoca l'oggetto invocabile a cui punta l'oggetto corrente. |
 ## Osservazioni
 
@@ -49,7 +48,7 @@ class MyArray
   std::vector<T> m_data;
 
 public:
-  // Crea una nuova istanza del nostro array dinamico.
+  // Costruisce una nuova istanza del nostro array dinamico.
   MyArray(const std::initializer_list<T>& source) : m_data(source) {};
 
   // Utilizzata per ordinare i dati dell'array. Questo metodo accetta un'istanza di
@@ -69,7 +68,7 @@ public:
     return m_data.size();
   }
 
-  // Utilizzato per ottenere un elemento all'indice specificato.
+  // Utilizzata per ottenere un elemento all'indice specificato.
   T& operator[](int index)
   {
     if (index < 0 || index >= m_data.size())
@@ -84,7 +83,7 @@ int main() {
   // Crea un'istanza della classe MyArray con gli elementi specificati.
   MyArray<String> arr = {u"a", u"e", u"c", u"b", u"d"};
 
-  // Ordina gli elementi in ordine crescente dell'array dinamico.
+  // Ordina per elementi crescenti dell'array dinamico.
   arr.Sort([](const String &a, const String &b) -> int
   {
     return String::Compare(a, b);

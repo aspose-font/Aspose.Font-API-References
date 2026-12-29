@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_PaleGoldenrod méthode"
-linktitle: "get_PâleVergeDor"
+linktitle: "get_PaleGoldenrod"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_PaleGoldenrod méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFEEE8AA en C++."
 type: docs

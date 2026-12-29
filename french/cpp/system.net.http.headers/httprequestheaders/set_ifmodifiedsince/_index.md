@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince méthode"
-linktitle: "définir_IfModifiedSince"
+linktitle: "set_IfModifiedSince"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince méthode. Définit une valeur de l'en-tête ''If-Modified-Since'' en C++."
 type: docs

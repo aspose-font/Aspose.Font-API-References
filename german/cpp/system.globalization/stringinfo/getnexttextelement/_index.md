@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::StringInfo::GetNextTextElement Methode"
+title: "System::Globalization::StringInfo::GetNextTextElement-Methode"
 linktitle: "GetNextTextElement"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::StringInfo::GetNextTextElement Methode. Gibt das erste Element in der angegebenen Zeichenkette in C++ zurück."
+description: "System::Globalization::StringInfo::GetNextTextElement-Methode. Gibt das erste Element in der angegebenen Zeichenkette in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.globalization/stringinfo/getnexttextelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/stringinfo/getnexttextelement/
 ## StringInfo::GetNextTextElement(const String\&) method
 
 
-Liefert das erste Element im angegebenen String.
+Ermittelt das erste Element in der angegebenen Zeichenkette.
 
 ```cpp
 static String System::Globalization::StringInfo::GetNextTextElement(const String &str)
@@ -34,7 +34,7 @@ Erstes Textelement.
 ## StringInfo::GetNextTextElement(const String\&, int) method
 
 
-Liefert das Element am angegebenen Index des angegebenen Strings.
+Ermittelt das Element am angegebenen Index der angegebenen Zeichenkette.
 
 ```cpp
 static String System::Globalization::StringInfo::GetNextTextElement(const String &str, int index)

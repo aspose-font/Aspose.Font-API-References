@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpParseResult énum"
+title: "System::Net::Http::HttpParseResult énumération"
 linktitle: "HttpParseResult"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpParseResult énum. Indique le résultat de l'analyse en C++."
+description: "System::Net::Http::HttpParseResult énumération. Indique le résultat de l'analyse en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.net.http/httpparseresult/
@@ -20,9 +20,9 @@ enum class HttpParseResult
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Analysé | 0 | L'analyse s'est terminée avec succès. |
-| NonAnalysé | 1 | La chaîne à analyser commence par un caractère invalide. |
-| FormatInvalide | 2 | La chaîne à analyser a un format invalide. |
+| Analysé | 0 | L'analyse s'est effectuée avec succès. |
+| NotParsed | 1 | La chaîne à analyser commence par un caractère invalide. |
+| InvalidFormat | 2 | La chaîne à analyser a un format invalide. |
 
 ## Voir aussi
 

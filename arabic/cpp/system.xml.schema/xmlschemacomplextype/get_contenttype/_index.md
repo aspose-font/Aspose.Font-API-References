@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentType طريقة"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentType طريقة. تُرجِع نموذج المحتوى للنوع المركب الذي يحمل قيمة ما بعد التجميع في C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentType طريقة. يرجع نموذج المحتوى للنوع المركب الذي يحمل قيمة ما بعد التجميع في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_contenttype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_contenttype/
 ## XmlSchemaComplexType::get_ContentType method
 
 
-يعيد نموذج المحتوى للنوع المركب الذي يحمل قيمة ما بعد التجميع.
+يرجع نموذج المحتوى للنوع المركب الذي يحتفظ بالقيمة بعد التجميع.
 
 ```cpp
 XmlSchemaContentType System::Xml::Schema::XmlSchemaComplexType::get_ContentType()

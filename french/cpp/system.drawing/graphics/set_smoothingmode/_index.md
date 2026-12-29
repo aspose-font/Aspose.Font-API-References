@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Graphics::set_SmoothingMode"
-linktitle: "définir_SmoothingMode"
+title: "System::Drawing::Graphics::set_SmoothingMode méthode"
+linktitle: "set_SmoothingMode"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Graphics::set_SmoothingMode. Définit une valeur qui spécifie un mode d'adoucissement utilisé lors du rendu sur la surface représentée par l'objet actuel en C++."
+description: "System::Drawing::Graphics::set_SmoothingMode méthode. Définit une valeur qui spécifie un mode d'adoucissement utilisé lors du rendu sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 8200
 url: /fr/cpp/system.drawing/graphics/set_smoothingmode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/set_smoothingmode/
 ## Graphics::set_SmoothingMode method
 
 
-Définit une valeur qui spécifie un mode apaisant utilisé lors du rendu sur la surface représentée par l'objet actuel.
+Définit une valeur qui spécifie un mode d'adoucissement utilisé lors du rendu sur la surface représentée par l'objet actuel.
 
 ```cpp
 void System::Drawing::Graphics::set_SmoothingMode(Drawing2D::SmoothingMode mode)

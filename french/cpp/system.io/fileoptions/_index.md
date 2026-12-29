@@ -20,13 +20,13 @@ enum class FileOptions
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucune option supplémentaire. |
+| None | 0 | Aucune option supplémentaire. |
 | Encrypted | 16384 | Le fichier est chiffré. NON IMPLEMENTÉ. |
 | DeleteOnClose | 67108864 | Le fichier doit être automatiquement supprimé lorsqu'il n'est plus utilisé. |
 | SequentialScan | 134217728 | Le fichier doit être accédé séquentiellement. |
-| RandomAccess | 268435456 | Le fichier est accédé de manière aléatoire. |
-| Asynchrone | 1073741824 | Le fichier peut être utilisé pour des opérations d'E/S asynchrones. |
-| WriteThrough | n/a | Toutes les écritures doivent être envoyées directement au disque en contournant tout cache intermédiaire. |
+| RandomAccess | 268435456 | Le fichier est accédé aléatoirement. |
+| Asynchronous | 1073741824 | Le fichier peut être utilisé pour des opérations d'E/S asynchrones. |
+| WriteThrough | n/a | Toutes les écritures doivent être directement envoyées au disque en contournant tout cache intermédiaire. |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm Methode"
 linktitle: "get_HashAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm Methode. Gibt den Hash-Algorithmus in C++ zurück."
+description: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm Methode. Ruft den Hash-Algorithmus in C++ ab."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography/ecdsabotan/get_hashalgorithm/
@@ -19,7 +19,7 @@ HashAlgorithmName System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm(
 
 ### ReturnValue
 
-Name des Hash‑Algorithmus.
+Name des Hash-Algorithmus.
 
 ## Siehe auch
 

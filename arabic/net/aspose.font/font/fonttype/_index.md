@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/font/fonttype/
 ---
 ## Font.FontType property
 
-يحصل على نوع الخط. Type1، TrueType، إلخ.
+يحصل على نوع Font. Type1، TrueType إلخ.
 
 ```csharp
 public abstract FontType FontType { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../fonttype/)
 * class [Font](../)

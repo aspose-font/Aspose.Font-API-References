@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IEnumerable::LINQ_Any"
+title: "System::Collections::Generic::IEnumerable::LINQ_Any метод"
 linktitle: "LINQ_Any"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IEnumerable::LINQ_Any. Определяет, содержит ли последовательность какие-либо элементы в C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Any метод. Определяет, содержит ли последовательность какие-либо элементы в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.generic/ienumerable/linq_any/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any()
 
 ### ReturnValue
 
-true, если исходная последовательность содержит какие-либо элементы; иначе false.
+true, если исходная последовательность содержит элементы; иначе false.
 
 ## См. также
 
@@ -38,11 +38,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| предикат | std::function\\<bool(T)> | Функция для проверки каждого элемента на соответствие условию. |
+| предикат | std::function\<bool(T)> | Функция для проверки каждого элемента на условие. |
 
 ### ReturnValue
 
-true, если исходная последовательность содержит какие-либо элементы; иначе false.
+true, если исходная последовательность содержит элементы; иначе false.
 
 ## См. также
 

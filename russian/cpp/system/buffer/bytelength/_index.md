@@ -1,5 +1,5 @@
 ---
-title: "System::Buffer::ByteLength метод"
+title: "Метод System::Buffer::ByteLength"
 linktitle: "ByteLength"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Buffer::ByteLength. Определяет количество байтов, занимаемых всеми элементами указанного массива в C++."
@@ -23,7 +23,7 @@ template<class T> static int System::Buffer::ByteLength(const SharedPtr<Array<T>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const SharedPtr\<Array\<T\>\>\& | Массив |
+| массив | const SharedPtr\<Array\<T\>\>\& | Массив |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ template<class T> static int System::Buffer::ByteLength(const System::Details::A
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const System::Details::ArrayView\<T\>\& | Представление массива |
+| массив | const System::Details::ArrayView\<T\>\& | Представление массива |
 
 ### ReturnValue
 
@@ -80,7 +80,7 @@ template<class T,std::size_t> static int System::Buffer::ByteLength(const System
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const System::Details::StackArray\<T, N\>\& | Стековый массив |
+| массив | const System::Details::StackArray\<T, N\>\& | Стековый массив |
 
 ### ReturnValue
 

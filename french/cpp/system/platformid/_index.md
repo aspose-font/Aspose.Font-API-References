@@ -1,16 +1,16 @@
 ---
-title: "enum System::PlatformID"
+title: "System::PlatformID enum"
 linktitle: "PlatformID"
 second_title: "Aspose.Font pour C++"
-description: "enum System::PlatformID. Représente une plateforme de système d'exploitation en C++."
+description: "System::PlatformID enum. Représente une plateforme de système d'exploitation en C++."
 type: docs
-weight: 8400
+weight: 9400
 url: /fr/cpp/system/platformid/
 ---
 ## PlatformID enum
 
 
-Représente une plateforme de système d'exploitation.
+Représente une plateforme de système d’exploitation.
 
 ```cpp
 enum class PlatformID
@@ -22,7 +22,7 @@ enum class PlatformID
 | --- | --- | --- |
 | Win32S | 0 | Couche Win32S. |
 | Win32Windows | 1 | [Windows](../../system.windows/) 95 ou [Windows](../../system.windows/) 98. |
-| Win32NT | 2 | [Windows](../../system.windows/) NT ou ultérieur. |
+| Win32NT | 2 | [Windows](../../system.windows/) NT ou version ultérieure. |
 | WinCE | 3 | [Windows](../../system.windows/) CE. |
 | Unix | 4 | Unix. |
 | Xbox | 5 | Xbox. |

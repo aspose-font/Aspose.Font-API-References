@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name метод"
+title: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name метод. Возвращает имя ограничения идентичности в C++."
+description: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name. Возвращает имя ограничения идентичности на C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaidentityconstraint/get_name/

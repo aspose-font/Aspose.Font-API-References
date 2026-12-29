@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_EndCap méthode"
+title: "Méthode System::Drawing::Pen::get_EndCap"
 linktitle: "get_EndCap"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::get_EndCap méthode. Renvoie une valeur qui indique l'extrémité de ligne de fin du Pen actuel en C++."
+description: "Méthode System::Drawing::Pen::get_EndCap. Renvoie une valeur qui indique le cap de ligne de fin de l'objet Pen actuel en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/pen/get_endcap/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/get_endcap/
 ## Pen::get_EndCap method
 
 
-Renvoie une valeur qui indique l'extrémité de ligne de fin du [Pen](../) actuel.
+Renvoie une valeur qui indique le cap de ligne de fin de l'objet [Pen](../) actuel.
 
 ```cpp
 Drawing2D::LineCap System::Drawing::Pen::get_EndCap() const

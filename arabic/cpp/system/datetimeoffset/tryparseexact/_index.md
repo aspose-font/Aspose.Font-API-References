@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::TryParseExact طريقة"
+title: "طريقة System::DateTimeOffset::TryParseExact"
 linktitle: "TryParseExact"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::TryParseExact طريقة. يحاول تحويل السلسلة المحددة إلى كائن DateTimeOffset باستخدام الصيغ المحددة، ومزود الصيغة، ونمط التنسيق في C++."
+description: "طريقة System::DateTimeOffset::TryParseExact. تحاول تحويل السلسلة المحددة إلى كائن DateTimeOffset باستخدام الصيغ المحددة، ومزود الصيغة، ونمط التنسيق في C++."
 type: docs
 weight: 5800
 url: /ar/cpp/system/datetimeoffset/tryparseexact/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/tryparseexact/
 ## DateTimeOffset::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTimeOffset\&) method
 
 
-يحاول تحويل السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغ المحددة، ومزود الصيغة، ونمط التنسيق.
+تحاول تحويل السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغ المحددة، ومزود الصيغة، ونمط التنسيق.
 
 ```cpp
 static bool System::DateTimeOffset::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTimeOffset &result)
@@ -20,14 +20,14 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
-| الصيغ | const ArrayPtr\<String\>\& | مصفوفات من سلاسل الصيغ. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
-| الأنماط | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
-| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يعادل **input**. |
+| الصيغ | const ArrayPtr\\<String\\>\\& | مصفوفات من سلاسل الصيغ. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
+| styles | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
+| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يساوي **input**. |
 
 ### ReturnValue
 
-صحيح إذا تم تحويل **input** بنجاح، وإلا - false.
+صحيح إذا تم تحويل **input** بنجاح، وإلا - خطأ.
 
 ## انظر أيضًا
 
@@ -37,13 +37,12 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTimeOffset\&) method
 
 
-يحاول تحويل السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغة المحددة، ومزود الصيغة، ونمط التنسيق.
+تحاول تحويل السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام الصيغة المحددة، ومزود الصيغة، ونمط التنسيق.
 
 ```cpp
 static bool System::DateTimeOffset::TryParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTimeOffset &result)
@@ -54,13 +53,13 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
 | صيغة | const String\& | سلسلة التنسيق. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
-| الأنماط | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
-| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يعادل **input**. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
+| styles | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
+| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يساوي **input**. |
 
 ### ReturnValue
 
-صحيح إذا تم تحويل **input** بنجاح، وإلا - false.
+صحيح إذا تم تحويل **input** بنجاح، وإلا - خطأ.
 
 ## انظر أيضًا
 
@@ -68,7 +67,6 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

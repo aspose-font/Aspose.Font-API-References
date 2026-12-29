@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::set_ConnectionGroupName"
+title: "System::Net::HttpWebRequest::set_ConnectionGroupName طريقة"
 linktitle: "set_ConnectionGroupName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::set_ConnectionGroupName. يحدد اسم مجموعة الاتصال في C++."
+description: "System::Net::HttpWebRequest::set_ConnectionGroupName طريقة. يحدد اسم مجموعة الاتصال في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.net/httpwebrequest/set_connectiongroupname/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_ConnectionGroupName(System::String value) 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | اسم مجموعة الاتصال لتحديده. |
+| القيمة | System::String | اسم مجموعة الاتصال لتحديده. |
 
 ## انظر أيضًا
 

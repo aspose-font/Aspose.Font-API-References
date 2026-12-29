@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::get_PaperName طريقة"
 linktitle: "get_PaperName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PaperSize::get_PaperName. تحصل على اسم نوع الورق في C++."
+description: "System::Drawing::Printing::PaperSize::get_PaperName طريقة. يحصل على اسم نوع الورق في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.printing/papersize/get_papername/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/get_papername/
 ## PaperSize::get_PaperName method
 
 
-يحصل على اسم نوع الورقة.
+يحصل على اسم نوع الورق.
 
 ```cpp
 System::String System::Drawing::Printing::PaperSize::get_PaperName() const

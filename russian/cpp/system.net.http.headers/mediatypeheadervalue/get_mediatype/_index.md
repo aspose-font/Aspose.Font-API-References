@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::get_MediaType метод"
+title: "Метод System::Net::Http::Headers::MediaTypeHeaderValue::get_MediaType"
 linktitle: "get_MediaType"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_MediaType метод. Получает значение заголовка media-type в C++."
+description: "Метод System::Net::Http::Headers::MediaTypeHeaderValue::get_MediaType. Получает значение заголовка media-type в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/mediatypeheadervalue/get_mediatype/

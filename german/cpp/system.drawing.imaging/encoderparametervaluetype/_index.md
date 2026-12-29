@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::EncoderParameterValueType enum"
 linktitle: "EncoderParameterValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::EncoderParameterValueType enum. Gibt den Typ eines von der EncoderParameter-Klasse in C++ dargestellten Werts an."
+description: "System::Drawing::Imaging::EncoderParameterValueType enum. Gibt den Typ eines von der Klasse EncoderParameter in C++ dargestellten Wertes an."
 type: docs
 weight: 2000
 url: /de/cpp/system.drawing.imaging/encoderparametervaluetype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoderparametervaluetype/
 ## EncoderParameterValueType enum
 
 
-Gibt den Typ eines von der [EncoderParameter](../encoderparameter/)-Klasse dargestellten Werts an.
+Gibt den Typ eines von der Klasse [EncoderParameter](../encoderparameter/) dargestellten Wertes an.
 
 ```cpp
 enum class EncoderParameterValueType
@@ -24,7 +24,7 @@ enum class EncoderParameterValueType
 | ValueTypeAscii | 2 | Ein 8‑Bit‑vorzeichenloser Integer, der ein 7‑Bit‑ASCII‑Zeichen enthält. |
 | ValueTypeShort | 3 | Ein 16‑Bit‑vorzeichenloser Integer. |
 | ValueTypeLong | 4 | Ein 32‑Bit‑vorzeichenloser Integer. |
-| ValueTypeRational | 5 | Ein Bruch, der durch zwei Long‑Werte angegeben wird – Zähler und Nenner. |
+| ValueTypeRational | 5 | Ein Bruch, angegeben durch zwei Long‑Werte – Zähler und Nenner. |
 | ValueTypeLongRange | 6 | Ein Bereich von Ganzzahlen. |
 | ValueTypeUndefined | 7 |  |
 | ValueTypeRationalRange | 8 | Ein Bereich von Brüchen. |

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName Methode"
 linktitle: "set_MemberName"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName Methode. Legt einen Namen einer Member-Variablen des XML SOAP-Dienstes fest, die zum Empfangen des SOAP-Header-Inhalts in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName Methode. Legt einen Membervariablennamen des XML SOAP-Services fest, der verwendet wird, um die SOAP-Header-Inhalte in C++ zu empfangen."
 type: docs
 weight: 600
 url: /de/cpp/system.web.services.protocols/soapheaderattribute/set_membername/

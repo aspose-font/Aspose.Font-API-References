@@ -19,11 +19,11 @@ System::SharedPtr<DataTableCollection> System::Data::DataSet::get_Tables()
 
 ### ReturnValue
 
-Объект коллекции Table.
+Объект коллекции таблиц.
 ## Примечания
 
 
-Возвращает таблицы, присутствующие в наборе данных.
+Получает таблицы, присутствующие в наборе данных.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

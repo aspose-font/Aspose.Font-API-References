@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::ProcessStartInfo::set_WorkingDirectory"
 linktitle: "set_WorkingDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::ProcessStartInfo::set_WorkingDirectory. تحدد دليل العمل للعملية في C++."
+description: "طريقة System::Diagnostics::ProcessStartInfo::set_WorkingDirectory. يحدد دليل العمل للعملية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.diagnostics/processstartinfo/set_workingdirectory/
@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_WorkingDirectory(const String &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const String\& | مسار دليل العمل لـ [Process](../../process/). |
+| value | const String\& | [Process](../../process/) مسار دليل العمل. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderfallback/get_standardsafefallback/
 ## EncoderFallback::get_StandardSafeFallback method
 
 
-Получает реализацию стандартного безопасного резервного механизма по умолчанию.
+Получает стандартную безопасную реализацию отката по умолчанию.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_StandardSafeFallback()

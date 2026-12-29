@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::RegularExpressions::Regex::Split"
+title: "System::Text::RegularExpressions::Regex::Split метод"
 linktitle: "Разделить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::RegularExpressions::Regex::Split. Делит строку по совпадениям регулярного выражения в C++."
+description: "System::Text::RegularExpressions::Regex::Split метод. Делит строку по совпадениям регулярного выражения в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.text.regularexpressions/regex/split/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text.regularexpressions/regex/split/
 ## Regex::Split(const String\&) method
 
 
-Разбивает строку по совпадениям регулярного выражения.
+Разбивает строку по совпадениям regex.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input)
@@ -19,7 +19,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | [String](../../../system/string/) для разделения строки. |
+| input | const String\& | [String](../../../system/string/) для разделения. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int) method
 
 
-Разбивает строку по совпадениям регулярного выражения.
+Разбивает строку по совпадениям regex.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count)
@@ -44,7 +44,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | [String](../../../system/string/) для разделения строки. |
+| input | const String\& | [String](../../../system/string/) для разделения. |
 | count | int | Ограничение количества подстрок. |
 
 ### ReturnValue
@@ -61,7 +61,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int, int) method
 
 
-Разбивает входную строку заданное максимальное количество раз на массив подстрок в позициях, определённых регулярным выражением, указанным в конструкторе [Regex](../). Поиск шаблона регулярного выражения начинается с указанной позиции символа во входной строке.
+Разделяет входную строку указанное максимальное количество раз на массив подстрок в позициях, определённых регулярным выражением, указанным в конструкторе [Regex](../). Поиск шаблона регулярного выражения начинается с указанной позиции символа во входной строке.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count, int startat)
@@ -70,7 +70,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Строка, которую нужно разбить. |
+| ввод | const String\& | Строка для разделения. |
 | count | int | Максимальное количество раз, которое может произойти разделение. |
 | startat | int | Позиция символа во входной строке, с которой начнётся поиск. |
 
@@ -97,10 +97,10 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| шаблон | const String\& | Шаблон регулярного выражения. |
-| count | int | Ограничение количества [Match](../../match/) |
-| опции | RegexOptions | Параметры сопоставления. |
+| ввод | const String\& | Входная строка. |
+| pattern | const String\& | Шаблон регулярного выражения. |
+| count | int | [Match](../../match/) ограничение количества. |
+| options | RegexOptions | Опции сопоставления. |
 | matchTimeout | TimeSpan | Тайм‑аут. |
 
 ### ReturnValue
@@ -128,9 +128,9 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| шаблон | const String\& | Шаблон регулярного выражения. |
-| опции | RegexOptions | Параметры сопоставления. |
+| ввод | const String\& | Входная строка. |
+| pattern | const String\& | Шаблон регулярного выражения. |
+| options | RegexOptions | Опции сопоставления. |
 | matchTimeout | TimeSpan | Тайм‑аут. |
 
 ### ReturnValue

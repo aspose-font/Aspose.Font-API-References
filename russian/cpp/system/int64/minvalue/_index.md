@@ -1,8 +1,8 @@
 ---
-title: "System::Int64::MinValue поле"
+title: "Поле System::Int64::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font для C++"
-description: "System::Int64::MinValue поле. Наименьшее возможное значение в C++."
+description: "Поле System::Int64::MinValue. Наименьшее возможное значение в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/int64/minvalue/

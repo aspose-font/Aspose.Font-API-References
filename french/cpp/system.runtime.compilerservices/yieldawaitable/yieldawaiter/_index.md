@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter classe"
 linktitle: "YieldAwaiter"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter classe. Le type awaiter pour YieldAwaitable en C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter classe. Le type d'attente pour YieldAwaitable en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/
 ## YieldAwaiter class
 
 
-Le type awaiter pour [YieldAwaitable](../).
+Le type d'attente pour [YieldAwaitable](../).
 
 ```cpp
 class YieldAwaiter
@@ -21,8 +21,8 @@ class YieldAwaiter
 | Méthode | Description |
 | --- | --- |
 | [get_IsCompleted](./get_iscompleted/)() const | Obtient si l'opération de yield est terminée. |
-| [GetResult](./getresult/)() const | Termine l'opération d'await. |
-| [OnCompleted](./oncompleted/)(const Action<>\&) | Planifie l'action de continuation pour lorsque l'opération de yield se termine. |
+| [GetResult](./getresult/)() const | Termine l'opération d'attente. |
+| [OnCompleted](./oncompleted/)(const Action<>\&) | Planifie l'action de continuation lorsque l'opération de yield se termine. |
 ## Champs
 
 | Champ | Description |

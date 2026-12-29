@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_name/
 ## XmlEntity::get_Name method
 
 
-يرجع اسم العقدة.
+يعيد اسم العقدة.
 
 ```cpp
 String System::Xml::XmlEntity::get_Name() override

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::WriteContentTo Methode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntity::WriteContentTo Methode. Speichert alle Kinder des Knotens im angegebenen XmlWriter. Für XmlEntity-Knoten hat diese Methode in C++ keine Wirkung."
+description: "System::Xml::XmlEntity::WriteContentTo Methode. Speichert alle Kinder des Knotens in den angegebenen XmlWriter. Für XmlEntity‑Knoten hat diese Methode in C++ keine Wirkung."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlentity/writecontentto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlentity/writecontentto/
 ## XmlEntity::WriteContentTo method
 
 
-Speichert alle Kinder des Knotens im angegebenen [XmlWriter](../../xmlwriter/). Für [XmlEntity](../)-Knoten hat diese Methode keine Wirkung.
+Speichert alle Kinder des Knotens in den angegebenen [XmlWriter](../../xmlwriter/). Für [XmlEntity](../)-Knoten hat diese Methode keine Wirkung.
 
 ```cpp
 void System::Xml::XmlEntity::WriteContentTo(const SharedPtr<XmlWriter> &w) override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaNotation::XmlSchemaNotation costruttore"
+title: "System::Xml::Schema::XmlSchemaNotation::XmlSchemaNotation constructor"
 linktitle: "XmlSchemaNotation"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaNotation::XmlSchemaNotation costruttore. Inizializza una nuova istanza della classe XmlSchemaNotation in C++."
+description: "System::Xml::Schema::XmlSchemaNotation::XmlSchemaNotation constructor. Inizializza una nuova istanza della classe XmlSchemaNotation in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/xmlschemanotation/xmlschemanotation/

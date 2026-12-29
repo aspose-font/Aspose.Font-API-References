@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Linen метод"
 linktitle: "get_Linen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Linen метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFAF0E6 в C++."
+description: "System::Drawing::Pens::get_Linen метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFAF0E6 в C++."
 type: docs
 weight: 7900
 url: /ru/cpp/system.drawing/pens/get_linen/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_linen/
 ## Pens::get_Linen method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFAF0E6.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFAF0E6.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Linen()

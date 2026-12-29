@@ -1,9 +1,9 @@
 ---
 title: "TtfCffTable"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет cff‑таблицу файла шрифта TTF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет таблицу cff файла шрифта TTF."
 type: docs
-weight: 90
+weight: 98
 url: /ru/java/com.aspose.font/ttfcfftable/
 ---
 **Inheritance:**
@@ -12,17 +12,17 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfCffTable extends TtfTableBase
 ```
 
-Представляет "cff" таблицу файла шрифта TTF.
+Представляет таблицу "cff" файла шрифта TTF.
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCffSource()](#getCffSource--) | Необработанные байты контуров в представлении Compact Font Format. |
+| [getCffSource()](#getCffSource--) | Сырые байты контуров в представлении Compact Font Format. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -52,7 +52,7 @@ public StreamSource getCffSource()
 ```
 
 
-Необработанные байты контуров в представлении Compact Font Format.
+Сырые байты контуров в представлении Compact Font Format.
 
 **Returns:**
 [StreamSource](../../com.aspose.font/streamsource) - Raw bytes for outlines in Compact Font Format representation.
@@ -75,7 +75,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -85,14 +85,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

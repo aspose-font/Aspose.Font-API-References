@@ -1,10 +1,10 @@
 ---
 title: "System::Net::HttpVersion sınıfı"
 linktitle: "HttpVersion"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::HttpVersion sınıfı. C++'ta HTTP sürümlerini içerir."
 type: docs
-weight: 1900
+weight: 2000
 url: /tr/cpp/system.net/httpversion/
 ---
 ## HttpVersion class

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaForm‑Enum"
+title: "System::Xml::Schema::XmlSchemaForm‑Aufzählung"
 linktitle: "XmlSchemaForm"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaForm‑Enum. Gibt an, ob Attribute oder Elemente in C++ mit einem Namespace‑Präfix qualifiziert werden müssen."
+description: "System::Xml::Schema::XmlSchemaForm‑Aufzählung. Gibt an, ob Attribute oder Elemente in C++ mit einem Namespace-Präfix qualifiziert werden müssen."
 type: docs
 weight: 7700
 url: /de/cpp/system.xml.schema/xmlschemaform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaform/
 ## XmlSchemaForm enum
 
 
-Gibt an, ob Attribute oder Elemente mit einem Namespace-Präfix qualifiziert werden müssen.
+Gibt an, ob Attribute oder Elemente mit einem Namensraumpräfix qualifiziert werden müssen.
 
 ```cpp
 enum class XmlSchemaForm
@@ -20,9 +20,9 @@ enum class XmlSchemaForm
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Element- und Attributform ist im Schema nicht angegeben. |
-| Qualifiziert | 1 | Elemente und Attribute müssen mit einem Namespace‑Präfix qualifiziert werden. |
-| Unqualifiziert | 2 | Elemente und Attribute müssen nicht mit einem Namespace‑Präfix qualifiziert werden. |
+| None | 0 | Element- und Attributform ist im Schema nicht angegeben. |
+| Qualifiziert | 1 | Elemente und Attribute müssen mit einem Namespace-Präfix qualifiziert werden. |
+| Unqualifiziert | 2 | Elemente und Attribute müssen nicht mit einem Namespace-Präfix qualifiziert werden. |
 
 ## Siehe auch
 

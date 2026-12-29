@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::RemoveAliasing-Methode"
+title: "System::SmartPtr::RemoveAliasing Methode"
 linktitle: "RemoveAliasing"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::RemoveAliasing-Methode. Entfernt Aliasing (erstellt durch einen Alias-Konstruktor) vom Zeiger und stellt sicher, dass er (bei shared) verwaltet oder (bei weak) verfolgt, dasselbe Objekt, auf das er zeigt, in C++."
+description: "System::SmartPtr::RemoveAliasing Methode. Entfernt Aliasing (erstellt durch einen Alias‑Konstruktor) vom Zeiger, stellt sicher, dass er (falls gemeinsam genutzt) verwaltet oder (falls schwach) verfolgt dasselbe Objekt, auf das er in C++ zeigt."
 type: docs
 weight: 3100
 url: /de/cpp/system/smartptr/removealiasing/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/removealiasing/
 ## SmartPtr::RemoveAliasing method
 
 
-Entfernt das Alias (erstellt durch einen Alias‑Konstruktor) vom Zeiger und stellt sicher, dass er (bei Shared) verwaltet oder (bei Weak) verfolgt dasselbe Objekt, auf das er zeigt.
+Entfernt Aliasing (erstellt durch einen Alias‑Konstruktor) vom Zeiger, stellt sicher, dass er (bei geteiltem Zeiger) verwaltet oder (bei schwachem Zeiger) verfolgt, dasselbe Objekt, auf das er zeigt.
 
 ```cpp
 SmartPtr_ System::SmartPtr<T>::RemoveAliasing() const

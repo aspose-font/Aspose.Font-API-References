@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::operator=="
+title: "System::Decimal::operator== метод"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::operator==. Определяет, равны ли значения, представленные текущим объектом и указанным объектом, в C++."
+description: "System::Decimal::operator== метод. Определяет, равны ли значения, представленные текущим объектом и указанным объектом, в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system/decimal/operator==/
@@ -23,18 +23,17 @@ bool System::Decimal::operator==(const Decimal &d) const
 
 ### ReturnValue
 
-True, если значения, представленные текущим и указанным объектами, равны, иначе — false
+Истина, если значения, представленные текущим и указанным объектами, равны, иначе — ложь
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::operator==(std::nullptr_t) const method
 
 
-Определяет, равно ли значение, представленное текущим объектом, нулю.
+Определяет, равно ли значение, представленное текущим объектом, 0.
 
 ```cpp
 bool System::Decimal::operator==(std::nullptr_t) const
@@ -43,7 +42,7 @@ bool System::Decimal::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, равно 0, иначе — false
+True, если значение, представленное текущим объектом, равно 0, иначе - false
 
 ## См. также
 

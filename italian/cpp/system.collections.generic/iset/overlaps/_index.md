@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::Overlaps method"
-linktitle: "Overlaps"
+title: "Metodo System::Collections::Generic::ISet::Overlaps"
+linktitle: "Sovrapposizioni"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ISet::Overlaps method. Verifica se l'insieme si sovrappone a un altro contenitore in C++."
+description: "Metodo System::Collections::Generic::ISet::Overlaps. Verifica se il set si sovrappone a un altro contenitore in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/iset/overlaps/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::ISet<T>::Overlaps(IEnumerablePtr othe
 
 ### ReturnValue
 
-Vero se l'insieme corrente e **other** hanno almeno un elemento in comune, falso altrimenti.
+Vero se il set corrente e **other** hanno almeno un elemento comune, falso altrimenti.
 
 ## Vedi anche
 

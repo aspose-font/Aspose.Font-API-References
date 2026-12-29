@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directoryinfo/createsubdirectory/
 ## DirectoryInfo::CreateSubdirectory method
 
 
-Crée des sous‑répertoires sur le chemin spécifié.
+Crée des sous‑répertoires au chemin spécifié.
 
 ```cpp
 DirectoryInfoPtr System::IO::DirectoryInfo::CreateSubdirectory(const String &path)

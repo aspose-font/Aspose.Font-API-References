@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_DocTypeName-Methode"
+title: "System::Xml::XmlParserContext::get_DocTypeName Methode"
 linktitle: "get_DocTypeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::get_DocTypeName-Methode. Gibt den Namen der Dokumenttyp-Deklaration in C++ zurück."
+description: "System::Xml::XmlParserContext::get_DocTypeName Methode. Gibt den Namen der Dokumenttypdeklaration in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlparsercontext/get_doctypename/
@@ -19,7 +19,7 @@ String System::Xml::XmlParserContext::get_DocTypeName()
 
 ### ReturnValue
 
-Der Name der Dokumenttyp‑Deklaration.
+Der Name der Dokumenttyp-Deklaration.
 
 ## Siehe auch
 

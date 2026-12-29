@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_LightSeaGreen"
+title: "System::Drawing::Pens::get_LightSeaGreen طريقة"
 linktitle: "get_LightSeaGreen"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_LightSeaGreen. تُرجع كائن Pen بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FF20B2AA في C++."
+description: "طريقة System::Drawing::Pens::get_LightSeaGreen. تُرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF20B2AA في C++."
 type: docs
 weight: 7200
 url: /ar/cpp/system.drawing/pens/get_lightseagreen/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_lightseagreen/
 ## Pens::get_LightSeaGreen method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FF20B2AA.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF20B2AA.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightSeaGreen()

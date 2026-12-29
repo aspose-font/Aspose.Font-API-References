@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfRange method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfRange metodo"
 linktitle: "get_IfRange"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfRange method. Ottiene un valore dell'intestazione ''If-Range'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfRange metodo. Ottiene un valore dell'intestazione ''If-Range'' in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_ifrange/

@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetDayOfWeek طريقة"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::KoreanCalendar::GetDayOfWeek طريقة. يحصل على اليوم من الأسبوع للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::KoreanCalendar::GetDayOfWeek طريقة. يسترجع اليوم من الأسبوع للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/koreancalendar/getdayofweek/
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::KoreanCalendar::GetDayOfWeek(DateTime time) con
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

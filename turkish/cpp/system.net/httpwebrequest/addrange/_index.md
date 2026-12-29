@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::AddRange yöntemi"
+title: "System::Net::HttpWebRequest::AddRange metodu"
 linktitle: "AddRange"
-second_title: "Aspose.Font için C++"
-description: "System::Net::HttpWebRequest::AddRange yöntemi. C++'ta geçerli isteğe ''Range'' başlığını ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::HttpWebRequest::AddRange yöntemi. ''Range'' başlığını mevcut isteğe C++'ta ekler."
 type: docs
 weight: 300
 url: /tr/cpp/system.net/httpwebrequest/addrange/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net/httpwebrequest/addrange/
 ## HttpWebRequest::AddRange(int32_t) method
 
 
-Mevcut isteğe 'Range' başlığını ekler.
+Mevcut isteğe '[Range](../../../system/range/)' başlığını ekler.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
@@ -29,7 +29,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 ## HttpWebRequest::AddRange(System::String, int32_t, int32_t) method
 
 
-Mevcut isteğe 'Range' başlığını ekler.
+Mevcut isteğe '[Range](../../../system/range/)' başlığını ekler.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier, int32_t from, int32_t to)
@@ -39,8 +39,8 @@ virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | rangeSpecifier | System::String | Aralıkların belirtildiği birim. |
-| başlangıç | int32_t | İstek aralığının başlangıcı. |
-| bitiş | int32_t | İstek aralığının sonu. |
+| kaynak | int32_t | İstek aralığının başlangıcı. |
+| ile | int32_t | İstek aralığının sonu. |
 
 ## Ayrıca Bakınız
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::get_InputTypes метод"
 linktitle: "get_InputTypes"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод get_InputTypes класса System::Security::Cryptography::Xml::XmlDsigC14NTransform в C++?"
+description: "Как использовать метод get_InputTypes класса System::Security::Cryptography::Xml::XmlDsigC14NTransform в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography.xml/xmldsigc14ntransform/get_inputtypes/

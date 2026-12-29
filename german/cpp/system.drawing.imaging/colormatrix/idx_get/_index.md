@@ -24,7 +24,7 @@ float System::Drawing::Imaging::ColorMatrix::idx_get(int row, int column)
 
 ### ReturnValue
 
-Ein Wert an der angegebenen Position in der Matrix.
+Ein Wert an der angegebenen Position in der Matrix
 
 ## Siehe auch
 

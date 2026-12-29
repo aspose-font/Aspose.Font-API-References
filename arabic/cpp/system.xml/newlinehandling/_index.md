@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/newlinehandling/
 ## NewLineHandling enum
 
 
-يحدد كيفية التعامل مع فواصل الأسطر.
+يحدد كيفية معالجة فواصل الأسطر.
 
 ```cpp
 enum class NewLineHandling
@@ -20,9 +20,9 @@ enum class NewLineHandling
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Replace | 0 | يتم استبدال أحرف السطر الجديد لتطابق الحرف المحدد في قيمة [XmlWriterSettings::set_NewLineChars](../xmlwritersettings/set_newlinechars/). |
-| Entitize | 1 | يتم تحويل أحرف السطر الجديد إلى كيانات. يحافظ هذا الإعداد على جميع الأحرف عندما يتم قراءة المخرجات بواسطة [XmlReader](../xmlreader/) الذي يقوم بالتطبيع. |
-| None | 2 | أحرف السطر الجديد تبقى دون تغيير. يكون الناتج هو نفسه الإدخال. |
+| Replace | 0 | يتم استبدال أحرف سطر جديد لتطابق الحرف المحدد في قيمة [XmlWriterSettings::set_NewLineChars](../xmlwritersettings/set_newlinechars/). |
+| Entitize | 1 | يتم تحويل أحرف سطر جديد إلى كيانات. هذا الإعداد يحافظ على جميع الأحرف عندما يتم قراءة الناتج بواسطة [XmlReader](../xmlreader/) المُعَدّل. |
+| بدون | 2 | أحرف سطر جديد تبقى دون تغيير. يكون الناتج هو نفسه الإدخال. |
 
 ## انظر أيضًا
 

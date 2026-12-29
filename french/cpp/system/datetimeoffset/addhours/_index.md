@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::AddHours"
-linktitle: "AjouterHeures"
+title: "System::DateTimeOffset::AddHours méthode"
+linktitle: "AddHours"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::AddHours. Ajoute un nombre spécifié d'heures à l'objet DateTimeOffset en C++."
+description: "System::DateTimeOffset::AddHours méthode. Ajoute un nombre spécifié d'heures à l'objet DateTimeOffset en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/datetimeoffset/addhours/
@@ -27,7 +27,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

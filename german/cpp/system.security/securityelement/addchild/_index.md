@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::AddChild Methode"
 linktitle: "AddChild"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::AddChild Methode. Fügt ein untergeordnetes Tag in C++ hinzu."
+description: "System::Security::SecurityElement::AddChild method. Fügt ein untergeordnetes Tag in C++ hinzu."
 type: docs
 weight: 300
 url: /de/cpp/system.security/securityelement/addchild/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securityelement/addchild/
 ## SecurityElement::AddChild method
 
 
-Fügt ein untergeordnetes Tag hinzu.
+Fügt ein Kind-Tag hinzu.
 
 ```cpp
 void System::Security::SecurityElement::AddChild(SecurityElement child)
@@ -23,7 +23,6 @@ void System::Security::SecurityElement::AddChild(SecurityElement child)
 
 ## Siehe auch
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

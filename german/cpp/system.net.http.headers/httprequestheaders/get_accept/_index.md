@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept Methode"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept method"
 linktitle: "get_Accept"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept Methode. RTTI-Informationen in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept method. RTTI-Informationen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http.headers/httprequestheaders/get_accept/

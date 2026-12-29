@@ -26,7 +26,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories()
 ## DirectoryInfo::GetDirectories(const String\&) method
 
 
-Recherche les répertoires qui satisfont les critères de recherche spécifiés dans le répertoire représenté par l'objet actuel.
+Recherche les répertoires qui répondent aux critères de recherche spécifiés dans le répertoire représenté par l'objet actuel.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern)
@@ -52,7 +52,7 @@ Un tableau de pointeurs partagés vers des objets [DirectoryInfo](../) représen
 ## DirectoryInfo::GetDirectories(const String\&, SearchOption) method
 
 
-Recherche les répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire représenté par l'objet actuel, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire représenté par l'objet actuel.
+Recherche les répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire représenté par l'objet actuel, soit dans l'ensemble de l'arborescence de répertoires dont la racine est le répertoire représenté par l'objet actuel.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern, SearchOption searchOption)

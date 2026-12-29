@@ -1,14 +1,14 @@
 ---
 title: "接口 ICffIndexDataProvider"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.CffDataProviders.ICffIndexDataProvider 接口。用于访问 CFF 字体的 INDEX 结构的基本接口"
+description: "Aspose.Font.CffDataProviders.ICffIndexDataProvider 接口。用于访问 CFF 字体的 INDEX 结构的基本接口。"
 type: docs
 weight: 80
 url: /zh/net/aspose.font.cffdataproviders/icffindexdataprovider/
 ---
 ## ICffIndexDataProvider interface
 
-用于访问 CFF 字体的 INDEX 结构的基本接口。
+用于访问 CFF 字体 INDEX 结构的基本接口。
 
 ```csharp
 public interface ICffIndexDataProvider
@@ -26,7 +26,7 @@ public interface ICffIndexDataProvider
 | --- | --- |
 | [GetRawBytes](../../aspose.font.cffdataproviders/icffindexdataprovider/getrawbytes/)() | 获取 CFF INDEX 结构的所有字节。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.CffDataProviders](../../aspose.font.cffdataproviders/)
 * assembly [Aspose.Font](../../)

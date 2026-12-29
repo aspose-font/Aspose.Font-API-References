@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality طريقة"
+title: "طريقة System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality"
 linktitle: "set_Quality"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality طريقة. يحدد قيمة الجودة في C++."
+description: "طريقة System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality. تعيين قيمة جودة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/mediatypewithqualityheadervalue/set_quality/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality(Nu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<double\> | القيمة التي يجب تعيينها. |
+| القيمة | Nullable\<double\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

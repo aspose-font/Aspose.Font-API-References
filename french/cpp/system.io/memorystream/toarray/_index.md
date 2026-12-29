@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::ToArray method"
+title: "System::IO::MemoryStream::ToArray méthode"
 linktitle: "ToArray"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::ToArray method. Retourne une copie du tampon mémoire sous-jacent sous forme de tableau d'octets en C++."
+description: "System::IO::MemoryStream::ToArray méthode. Retourne une copie du tampon mémoire sous-jacent sous forme de tableau d'octets en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.io/memorystream/toarray/

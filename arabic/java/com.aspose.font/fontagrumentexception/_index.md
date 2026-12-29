@@ -1,9 +1,9 @@
 ---
 title: "FontAgrumentException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء وسائط Font."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء معامل الخط."
 type: docs
-weight: 33
+weight: 34
 url: /ar/java/com.aspose.font/fontagrumentexception/
 ---
 **Inheritance:**
@@ -12,10 +12,10 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontAgrumentException extends FontException
 ```
 
-يمثل استثناء حجة الخط. يمكن إلقاء الاستثناء في حالة استخدام حجج غير صحيحة.
-## المنشئات
+يمثل استثناء Font argument. يمكن إلقاء الاستثناء في حالة استخدام غير صحيح للمعاملات.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [FontAgrumentException()](#FontAgrumentException--) | ينشئ كائن FontAgrumentException جديد. |
 | [FontAgrumentException(String message)](#FontAgrumentException-java.lang.String-) | ينشئ كائن FontAgrumentException جديد. |
@@ -64,7 +64,7 @@ public FontAgrumentException(String message)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### FontAgrumentException(String message, RuntimeException innerException) {#FontAgrumentException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -77,8 +77,8 @@ public FontAgrumentException(String message, RuntimeException innerException)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

@@ -3,7 +3,7 @@ title: "HelpersFactory"
 second_title: "Aspose.Font för Java API-referens"
 description: "Skapar objekt relaterade till TtfHelpers-namnområdet"
 type: docs
-weight: 56
+weight: 58
 url: /sv/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**
@@ -19,7 +19,7 @@ Skapar objekt relaterade till TtfHelpers-namnområdet
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontCharactersMerger(TtfFont font1, TtfFont font2)](#getFontCharactersMerger-com.aspose.font.TtfFont-com.aspose.font.TtfFont-) | Skapar en IFontCharactersMerger‑instans |
+| [getFontCharactersMerger(TtfFont font1, TtfFont font2)](#getFontCharactersMerger-com.aspose.font.TtfFont-com.aspose.font.TtfFont-) | Skapar en IFontCharactersMerger-instans |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -58,7 +58,7 @@ public static IFontCharactersMerger getFontCharactersMerger(TtfFont font1, TtfFo
 ```
 
 
-Skapar en IFontCharactersMerger‑instans
+Skapar en IFontCharactersMerger-instans
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

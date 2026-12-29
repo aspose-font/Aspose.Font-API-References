@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Collections::Generic::_KeyList::_KeyList"
+title: "System::Collections::Generic::_KeyList::_KeyList constructor"
 linktitle: "_KeyList"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Collections::Generic::_KeyList::_KeyList. Inizializza la collezione facendo riferimento al dizionario specificato in C++."
+description: "System::Collections::Generic::_KeyList::_KeyList constructor. Inizializza la collezione facendo riferimento al dizionario specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/_keylist/_keylist/

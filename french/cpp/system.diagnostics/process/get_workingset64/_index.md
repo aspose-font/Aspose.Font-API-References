@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Diagnostics::Process::get_WorkingSet64"
+title: "System::Diagnostics::Process::get_WorkingSet64 méthode"
 linktitle: "get_WorkingSet64"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Diagnostics::Process::get_WorkingSet64. Obtient la taille du jeu de travail mémoire du processus en C++."
+description: "System::Diagnostics::Process::get_WorkingSet64 méthode. Obtient la taille du jeu de travail mémoire du processus en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.diagnostics/process/get_workingset64/

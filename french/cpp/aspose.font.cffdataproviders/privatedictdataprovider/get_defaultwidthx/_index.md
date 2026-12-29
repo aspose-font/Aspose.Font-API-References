@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX méthode"
-linktitle: "obtenir_DefaultWidthX"
+linktitle: "get_DefaultWidthX"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX méthode. Obtient/definit defaultWidthX en C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX méthode. Obtient/définit defaultWidthX en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_defaultwidthx/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_defaultwid
 ## PrivateDictDataProvider::get_DefaultWidthX method
 
 
-Obtient/definit defaultWidthX.
+Obtient/Définit defaultWidthX.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX()

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::get_InputBlockSize méthode"
+title: "Méthode System::Security::Cryptography::HashAlgorithm::get_InputBlockSize"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_InputBlockSize méthode. Taille du bloc d'entrée en C++."
+description: "Méthode System::Security::Cryptography::HashAlgorithm::get_InputBlockSize. Taille du bloc d’entrée en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography/hashalgorithm/get_inputblocksize/
@@ -19,7 +19,7 @@ int System::Security::Cryptography::HashAlgorithm::get_InputBlockSize() override
 
 ### ReturnValue
 
-Nombre d'octets dans le bloc d'entrée.
+Nombre d’octets dans le bloc d’entrée.
 
 ## Voir aussi
 

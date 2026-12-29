@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::DaysInMonth metodo"
+title: "Metodo System::DateTime::DaysInMonth"
 linktitle: "DaysInMonth"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::DaysInMonth metodo. Restituisce il numero di giorni nel mese specificato dell'anno specificato in C++."
+description: "Metodo System::DateTime::DaysInMonth. Restituisce il numero di giorni nel mese specificato dell'anno specificato in C++."
 type: docs
 weight: 5600
 url: /it/cpp/system/datetime/daysinmonth/
@@ -24,7 +24,7 @@ static int System::DateTime::DaysInMonth(int year, int month)
 
 ### ReturnValue
 
-Il numero di giorni nel mese specificato dell'anno specificato
+Il numero di giorni è quello del mese specificato dell'anno specificato
 
 ## Vedi anche
 

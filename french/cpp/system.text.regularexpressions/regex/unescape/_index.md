@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Unescape méthode"
-linktitle: "Déséchapper"
+title: "Méthode System::Text::RegularExpressions::Regex::Unescape"
+linktitle: "Défaire l'échappement"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Regex::Unescape méthode. Déséchappe les caractères spéciaux dans la chaîne utilisée comme partie du modèle en C++."
+description: "Méthode System::Text::RegularExpressions::Regex::Unescape. Défait l'échappement des caractères spéciaux dans une chaîne utilisée comme partie du modèle en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.text.regularexpressions/regex/unescape/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/regex/unescape/
 ## Regex::Unescape method
 
 
-Décode les caractères spéciaux dans la chaîne utilisés comme partie du motif.
+Décode les caractères spéciaux dans la chaîne utilisée comme partie du motif.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Unescape(const String &str)
@@ -19,7 +19,7 @@ static String System::Text::RegularExpressions::Regex::Unescape(const String &st
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) dans laquelle déséchapper les caractères spéciaux. |
+| str | const String\& | [String](../../../system/string/) pour défaire l'échappement des caractères spéciaux. |
 
 ### ReturnValue
 

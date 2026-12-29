@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::WriteAttributeString"
+title: "System::Xml::XmlWriter::WriteAttributeString méthode"
 linktitle: "WriteAttributeString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::WriteAttributeString. Lorsqu'elle est remplacée dans une classe dérivée, elle écrit un attribut avec le nom local spécifié, l'URI d'espace de noms et la valeur en C++."
+description: "System::Xml::XmlWriter::WriteAttributeString méthode. Lorsqu'il est remplacé dans une classe dérivée, écrit un attribut avec le nom local, l'URI d'espace de noms et la valeur spécifiés en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml/xmlwriter/writeattributestring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/writeattributestring/
 ## XmlWriter::WriteAttributeString(const String\&, const String\&, const String\&) method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, écrit un attribut avec le nom local, l'URI de l'espace de noms et la valeur spécifiés.
+Lorsqu'elle est remplacée dans une classe dérivée, écrit un attribut avec le nom local, l'URI de l'espace de noms et la valeur spécifiés.
 
 ```cpp
 void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const String &ns, const String &value)
@@ -32,7 +32,7 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const
 ## XmlWriter::WriteAttributeString(const String\&, const String\&) method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, écrit l'attribut avec le nom local et la valeur spécifiés.
+Lorsqu'elle est remplacée dans une classe dérivée, écrit l'attribut avec le nom local et la valeur spécifiés.
 
 ```cpp
 void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const String &value)
@@ -53,7 +53,7 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const
 ## XmlWriter::WriteAttributeString(const String\&, const String\&, const String\&, const String\&) method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, écrit l'attribut avec le préfixe, le nom local, l'URI de l'espace de noms et la valeur spécifiés.
+Lorsqu'elle est remplacée dans une classe dérivée, écrit l'attribut avec le préfixe, le nom local, l'URI de l'espace de noms et la valeur spécifiés.
 
 ```cpp
 void System::Xml::XmlWriter::WriteAttributeString(const String &prefix, const String &localName, const String &ns, const String &value)
@@ -62,7 +62,7 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &prefix, const St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | const String\& | Le préfixe d'espace de noms de l'attribut. |
+| prefix | const String\& | Le préfixe d'espace de noms de l'attribut. |
 | localName | const String\& | Le nom local de l'attribut. |
 | ns | const String\& | L'URI d'espace de noms de l'attribut. |
 | valeur | const String\& | La valeur de l'attribut. |

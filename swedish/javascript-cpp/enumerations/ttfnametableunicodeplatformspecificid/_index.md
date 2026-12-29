@@ -19,7 +19,7 @@ Anger UnicodePlatformSpecificId.
 | Namn | Värde | Beskrivning |
 | --- | --- | --- |
 |  | Default | `0` | Standardsemantik (Unicode 1.0). |
-|  | Unicode1_1 | `1` | Unicode 1.1-semantik. |
-|  | ISO10646_1993 | `2` | ISO 10646 1993-semantik (föråldrad). |
+|  | Unicode1_1 | `1` | Unicode 1.1 semantik. |
+|  | ISO10646_1993 | `2` | ISO 10646 1993 semantik (föråldrad). |
 |  | Unicode2_0 | `3` | Unicode 2.0 eller senare semantik. Endast Unicode BMP. |
-|  | Unicode2_0_Full | `4Unicode 2.0 and onwards semantics (non-BMP characters allowed)` | Unicode fullständigt repertoar. |
+|  | Unicode2_0_Full | `4Unicode 2.0 and onwards semantics (non-BMP characters allowed)` | Unicode fullständiga repertoar. |

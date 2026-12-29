@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_HasChildren méthode"
+title: "Méthode System::Xml::XPath::XPathNavigator::get_HasChildren"
 linktitle: "get_HasChildren"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::get_HasChildren méthode. Retourne une valeur indiquant si le nœud actuel possède des nœuds enfants en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::get_HasChildren. Renvoie une valeur indiquant si le nœud actuel possède des nœuds enfants en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_haschildren/

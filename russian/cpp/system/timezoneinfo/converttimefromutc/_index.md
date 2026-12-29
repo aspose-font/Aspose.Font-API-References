@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::ConvertTimeFromUtc method"
+title: "System::TimeZoneInfo::ConvertTimeFromUtc метод"
 linktitle: "ConvertTimeFromUtc"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::ConvertTimeFromUtc method. Преобразует UTC-время во время в указанном часовом поясе в C++."
+description: "System::TimeZoneInfo::ConvertTimeFromUtc метод. Преобразует UTC-время во время в указанном часовом поясе в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/timezoneinfo/converttimefromutc/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr::operator[] metodu"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr::operator[] method"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr::operator[] metodu. C++'da erişimci."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr::operator[] method. C++'ta erişimci."
 type: docs
 weight: 200
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2collectionptr/operator[]/
@@ -19,7 +19,7 @@ SharedPtr<X509Certificate2> & System::Security::Cryptography::X509Certificates::
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| idx | size_t | Alınacak sertifikanın indeksi. |
+| idx | size_t | Alınacak sertifikanın [Index](../../../system/index/). |
 
 ### ReturnValue
 

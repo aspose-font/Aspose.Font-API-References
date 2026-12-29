@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Span"
+title: "System::Span class"
 linktitle: "Span"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Span. Représente une région contiguë de mémoire arbitraire similaire à std::span de C++20 en C++."
 type: docs
-weight: 5700
+weight: 6600
 url: /fr/cpp/system/span/
 ---
 ## Span class
@@ -19,7 +19,7 @@ template<typename T>class Span : public System::Details::SpanCore<T, Span<T>, Sp
 
 | Paramètre | Description |
 | --- | --- |
-| T | Le type des éléments dans le span. Cette classe fournit une manière sûre du point de vue du type de travailler avec des séquences contiguës d'objets. Elle peut être utilisée pour envelopper des tableaux, des tableaux sur la pile ou des pointeurs bruts tout en maintenant la vérification des limites. Le [Span](./) ne possède pas la mémoire à laquelle il pointe - il ne s'agit que d'une vue sur la mémoire existante. |
+| T | Le type des éléments dans le span. Cette classe fournit une manière sûre du point de vue du type de travailler avec des séquences contiguës d'objets. Elle peut être utilisée pour encapsuler des tableaux, des tableaux sur la pile ou des pointeurs bruts tout en maintenant la vérification des limites. Le [Span](./) ne possède pas la mémoire à laquelle il pointe – il ne s'agit que d'une vue sur la mémoire existante. |
 ## Méthodes
 
 | Méthode | Description |

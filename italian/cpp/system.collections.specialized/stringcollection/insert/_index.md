@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Insert metodo"
-linktitle: "Insert"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Specialized::StringCollection::Insert metodo. Inserisce un valore specifico nel contenitore in C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::Insert(int index, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice in cui inserire la stringa. |
+| index | int | [Index](../../../system/index/) in cui inserire la stringa. |
 | valore | const System::String\& | Valore da inserire nella posizione specificata. |
 
 ## Vedi anche

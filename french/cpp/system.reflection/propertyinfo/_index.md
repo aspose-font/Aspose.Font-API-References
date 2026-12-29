@@ -2,9 +2,9 @@
 title: "System::Reflection::PropertyInfo classe"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Reflection::PropertyInfo. Représente les informations de propriété en C++."
+description: "System::Reflection::PropertyInfo classe. Représente les informations de propriété en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system.reflection/propertyinfo/
 ---
 ## PropertyInfo class
@@ -22,8 +22,8 @@ class PropertyInfo : public System::Reflection::MemberInfo
 | --- | --- |
 | [get_MemberType](./get_membertype/)() const override | Obtient une valeur [MemberTypes](../membertypes/) indiquant que ce membre est une propriété. |
 | [get_PropertyType](./get_propertytype/)() | Obtient le type de la propriété. |
-| [GetValue](./getvalue/)(System::SharedPtr\<System::Object\>) | Obtient la valeur de la propriété à partir d'un objet spécifique. |
-| [GetValue](./getvalue/)(System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) | Obtient la valeur de la propriété à partir d'un objet spécifique. |
+| [GetValue](./getvalue/)(System::SharedPtr\<System::Object\>) | Obtient la valeur de la propriété d'un objet spécifique. |
+| [GetValue](./getvalue/)(System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) | Obtient la valeur de la propriété d'un objet spécifique. |
 | [PropertyInfo](./propertyinfo/)(String, System::SharedPtr\<PropertyType\>(ClassType::*)() const) | Constructeur. Propriété avec uniquement un getter const. |
 | [PropertyInfo](./propertyinfo/)(String, System::SharedPtr\<PropertyType\>(ClassType::*)()) | Constructeur. Propriété avec uniquement un getter non-const. |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)() const) | Constructeur. |
@@ -37,10 +37,10 @@ class PropertyInfo : public System::Reflection::MemberInfo
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)()) | Construit les informations de propriété booléenne. |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)() const) | Construit les informations de propriété booléenne à partir d'une classe avec getter const. |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) | Construit les informations de propriété int64_t. |
-| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) | Construit les informations de propriété int64_t à partir d'une classe avec getter const. |
+| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) | Construit les informations de propriété int64_t à partir de la classe avec un getter const. |
 | [set_PropertyType](./set_propertytype/)(const TypeInfo\&) | Définit le type de cette propriété. |
-| [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>) | Définit la valeur de la propriété pour un objet spécifique. |
-| [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) | Définit la valeur de la propriété pour un objet spécifique. |
+| [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>) | Définit la valeur de la propriété d'un objet spécifique. |
+| [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) | Définit la valeur de la propriété d'un objet spécifique. |
 ## Voir aussi
 
 * Class [MemberInfo](../memberinfo/)

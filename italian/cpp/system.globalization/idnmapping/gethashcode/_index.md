@@ -1,6 +1,6 @@
 ---
-title: "System::Globalization::IdnMapping::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Globalization::IdnMapping::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Globalization::IdnMapping::GetHashCode. Ottiene il codice hash per l'oggetto IdnMapping corrente in C++."
 type: docs

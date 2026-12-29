@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/maptoipv6/
 ## IPAddress::MapToIPv6 method
 
 
-Отображает адрес на IPv6‑адрес.
+Отображает адрес в IPv6-адрес.
 
 ```cpp
 System::SharedPtr<IPAddress> System::Net::IPAddress::MapToIPv6()
@@ -24,7 +24,6 @@ System::SharedPtr<IPAddress> System::Net::IPAddress::MapToIPv6()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

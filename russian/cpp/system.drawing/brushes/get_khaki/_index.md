@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_khaki/
 ## Brushes::get_Khaki method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF0E68C.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF0E68C.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Khaki()

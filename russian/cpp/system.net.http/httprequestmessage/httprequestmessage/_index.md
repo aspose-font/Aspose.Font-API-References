@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::HttpRequestMessage конструктор"
 linktitle: "HttpRequestMessage"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage конструктор. Создает новый экземпляр в C++."
+description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http/httprequestmessage/httprequestmessage/
@@ -33,8 +33,8 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| метод | System::SharedPtr\<HttpMethod\> | HTTP-метод. |
-| requestUri | String | URI запрашиваемого ресурса. |
+| метод | System::SharedPtr\<HttpMethod\> | Метод HTTP. |
+| requestUri | Строка | URI запрашиваемого ресурса. |
 
 ## См. также
 
@@ -56,7 +56,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| метод | System::SharedPtr\<HttpMethod\> | HTTP-метод. |
+| метод | System::SharedPtr\<HttpMethod\> | Метод HTTP. |
 | requestUri | System::SharedPtr\<Uri\> | URI запрашиваемого ресурса. |
 
 ## См. также

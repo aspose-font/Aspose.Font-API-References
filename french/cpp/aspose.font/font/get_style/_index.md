@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_Style méthode"
 linktitle: "get_Style"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Font::get_Style méthode. Obtient ou définit le style de la police. Il s'agit d'une valeur chaîne brute fournie par le fichier de police en C++."
+description: "Aspose::Font::Font::get_Style méthode. Obtient ou définit le style de la Font. Il s'agit d'une valeur chaîne brute fournie par le fichier Font en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/aspose.font/font/get_style/

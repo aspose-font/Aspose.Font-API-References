@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/warningheadervalue/get_agent/
 ## WarningHeaderValue::get_Agent method
 
 
-Gibt den dem Warning zugeordneten Host zurück.
+Gibt den dem Warning angehängten Host zurück.
 
 ```cpp
 String System::Net::Http::Headers::WarningHeaderValue::get_Agent()

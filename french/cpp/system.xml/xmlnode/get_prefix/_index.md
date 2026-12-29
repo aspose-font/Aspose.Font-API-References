@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_Prefix méthode"
+title: "Méthode System::Xml::XmlNode::get_Prefix"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::get_Prefix méthode. Retourne le préfixe d'espace de noms de ce nœud en C++."
+description: "Méthode System::Xml::XmlNode::get_Prefix. Retourne le préfixe d'espace de noms de ce nœud en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml/xmlnode/get_prefix/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_Prefix()
 
 ### ReturnValue
 
-Le préfixe d'espace de noms de ce nœud. Par exemple, **Prefix** vaut **bk** pour l'élément **<bk:book>**. S'il n'y a pas de préfixe, cette méthode retourne [String::Empty](../../../system/string/empty/).
+Le préfixe d'espace de noms de ce nœud. Par exemple, **Prefix** est **bk** pour l'élément **<bk:book>**. S'il n'y a pas de préfixe, cette méthode renvoie [String::Empty](../../../system/string/empty/).
 
 ## Voir aussi
 

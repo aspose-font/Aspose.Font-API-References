@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_currencygroupseparator/
 ## NumberFormatInfo::set_CurrencyGroupSeparator method
 
 
-Définit le séparateur de groupe de la monnaie.
+Définit le séparateur de groupe monétaire.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator(const String &value)

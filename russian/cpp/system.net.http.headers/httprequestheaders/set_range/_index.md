@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/httprequestheaders/set_range/
 ## HttpRequestHeaders::set_Range method
 
 
-Устанавливает значение заголовка 'Range'.
+Устанавливает значение заголовка '[Range](../../../system/range/)' .
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr<RangeHeaderValue> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<RangeHeaderValue\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<RangeHeaderValue\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

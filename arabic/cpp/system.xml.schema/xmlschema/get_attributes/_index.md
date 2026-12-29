@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::get_Attributes"
+title: "System::Xml::Schema::XmlSchema::get_Attributes طريقة"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::get_Attributes. تُرجع قيمة ما بعد تجميع المخطط لجميع السمات في المخطط في C++."
+description: "System::Xml::Schema::XmlSchema::get_Attributes طريقة. تُرجع قيمة ما بعد تجميع المخطط لجميع السمات في المخطط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschema/get_attributes/

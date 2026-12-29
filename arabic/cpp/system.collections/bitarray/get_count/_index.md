@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::BitArray::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::get_Count. يحصل على حجم الحاوية في C++."
+description: "طريقة System::Collections::BitArray::get_Count. تحصل على حجم الحاوية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections/bitarray/get_count/

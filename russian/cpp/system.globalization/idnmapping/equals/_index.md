@@ -19,7 +19,7 @@ bool System::Globalization::IdnMapping::Equals(SharedPtr<Object> value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<Object\> | Объект для сравнения с текущим объектом. |
+| value | SharedPtr\<Object\> | Объект, с которым сравнивается текущий объект. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ true, если два объекта равны, иначе — false.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

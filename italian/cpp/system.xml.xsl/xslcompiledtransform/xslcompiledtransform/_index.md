@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform constructor"
+title: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform costruttore"
 linktitle: "XslCompiledTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform constructor. Inizializza una nuova istanza della classe XslCompiledTransform in C++."
+description: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform costruttore. Inizializza una nuova istanza della classe XslCompiledTransform in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.xsl/xslcompiledtransform/xslcompiledtransform/

@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::NumberFormatInfo::set_NumberGroupSeparator"
 linktitle: "set_NumberGroupSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::set_NumberGroupSeparator. يضبط فاصل مجموعة الأرقام في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_NumberGroupSeparator. يحدد فاصل مجموعة الأرقام في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system.globalization/numberformatinfo/set_numbergroupseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberGroupSeparator(const Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | فاصل المجموعة. |
+| القيمة | const String\& | فاصل المجموعة. |
 
 ## انظر أيضًا
 

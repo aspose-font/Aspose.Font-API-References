@@ -2,7 +2,7 @@
 title: "System::Threading::Timer::Dispose méthode"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Timer::Dispose méthode. Désprogramme le minuteur en C++."
+description: "System::Threading::Timer::Dispose méthode. Désplanifie le timer en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.threading/timer/dispose/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/timer/dispose/
 ## Timer::Dispose method
 
 
-Annule la planification de la minuterie.
+Annule la planification du minuteur.
 
 ```cpp
 void System::Threading::Timer::Dispose()

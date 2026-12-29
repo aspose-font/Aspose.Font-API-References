@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::AddressFamily Aufzählung"
+title: "System::Net::Sockets::AddressFamily Enum"
 linktitle: "AddressFamily"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::AddressFamily Aufzählung. Enumeriert die Adressfamilien in C++."
+description: "System::Net::Sockets::AddressFamily Enum. Enumeriert die Adressfamilien in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net.sockets/addressfamily/
@@ -21,15 +21,15 @@ enum class AddressFamily
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Unbekannt | -1 | Die unbekannte Adressfamilie. |
-| Nicht angegeben | 0 | Die nicht spezifizierte Adressfamilie. |
-| Unix | 1 | Die Unix‑lokale zu Host‑Adressfamilie. |
+| Unspecified | 0 | Die nicht spezifizierte Adressfamilie. |
+| Unix | 1 | Die Unix‑lokale Host‑Adressfamilie. |
 | InterNetwork | 2 | Die Adresse für IPv4. |
 | ImpLink | 3 | Die ARPANET‑IMP‑Adresse. |
 | Pup | 4 | Die Adresse für die PUP‑Protokolle. |
 | Chaos | 5 | Die Adresse für die MIT‑CHAOS‑Protokolle. |
-| NS | 6 | Die Adresse für die Xerox NS-Protokolle. |
-| Ipx | n/a | Die IPX- oder SPX-Adresse. |
-| Iso | 7 | Die Adresse für die ISO-Protokolle. |
+| NS | 6 | Die Adresse für die Xerox‑NS‑Protokolle. |
+| Ipx | n/a | Die IPX‑ oder SPX‑Adresse. |
+| Iso | 7 | Die Adresse für die ISO‑Protokolle. |
 | Osi | n/a | Die Adresse für die OSI-Protokolle. |
 | Ecma | 8 | Die Adresse der European Computer Manufacturers Association (ECMA). |
 | DataKit | 9 | Die Adresse für die Datakit-Protokolle. |

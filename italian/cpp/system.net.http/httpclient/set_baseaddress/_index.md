@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httpclient/set_baseaddress/
 ## HttpClient::set_BaseAddress method
 
 
-Imposta l'indirizzo base della risorsa utilizzata per l'invio delle richieste.
+Imposta l'indirizzo di base della risorsa utilizzata per inviare le richieste.
 
 ```cpp
 void System::Net::Http::HttpClient::set_BaseAddress(System::SharedPtr<Uri> value)
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClient::set_BaseAddress(System::SharedPtr<Uri> value
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<Uri\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<Uri\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

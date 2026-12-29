@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Stack::AddRange"
+title: "System::Collections::Generic::Stack::AddRange метод"
 linktitle: "AddRange"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Stack::AddRange. Помещает элементы в стек в C++."
+description: "System::Collections::Generic::Stack::AddRange метод. Помещает элементы в стек в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/stack/addrange/

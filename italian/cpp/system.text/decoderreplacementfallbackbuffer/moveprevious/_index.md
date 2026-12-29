@@ -10,7 +10,7 @@ url: /it/cpp/system.text/decoderreplacementfallbackbuffer/moveprevious/
 ## DecoderReplacementFallbackBuffer::MovePrevious method
 
 
-Sposta al carattere precedente.
+Si sposta al carattere precedente.
 
 ```cpp
 virtual bool System::Text::DecoderReplacementFallbackBuffer::MovePrevious() override

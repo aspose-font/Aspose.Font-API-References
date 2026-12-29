@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/get_maroon/
 ## Color::get_Maroon method
 
 
-يرجع لونًا تكون قيمة ARGB الخاصة به في الصيغة السداسية عشرية هي #FF800000.
+يرجع لونًا تكون قيمة ARGB الخاصة به في الترميز السداسي العشري #FF800000.
 
 ```cpp
 static Color System::Drawing::Color::get_Maroon()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Maroon()
 
 ## انظر أيضًا
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClientHandler::Send"
-linktitle: "إرسال"
+title: "System::Net::Http::HttpClientHandler::Send طريقة"
+linktitle: "يعطل المقبس للإرسال."
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClientHandler::Send. معلومات RTTI في C++."
+description: "System::Net::Http::HttpClientHandler::Send طريقة. معلومات RTTI في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http/httpclienthandler/send/

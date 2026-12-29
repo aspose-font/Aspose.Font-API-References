@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_ProcessName méthode"
+title: "méthode System::Diagnostics::Process::get_ProcessName"
 linktitle: "get_ProcessName"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Process::get_ProcessName méthode. Obtient le nom du processus en C++."
+description: "méthode System::Diagnostics::Process::get_ProcessName. Obtient le nom du processus en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.diagnostics/process/get_processname/

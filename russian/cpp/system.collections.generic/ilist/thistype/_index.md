@@ -4,13 +4,13 @@ linktitle: "ThisType"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IList::ThisType typedef. Этот тип в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/system.collections.generic/ilist/thistype/
 ---
 ## ThisType typedef
 
 
-Этот тип.
+Текущий тип.
 
 ```cpp
 typedef IList<T> System::Collections::Generic::IList< T >::ThisType

@@ -25,7 +25,7 @@ System::Collections::Specialized::BitVector32::Section::Section()
 ## Section::Section(int16_t, int16_t) constructor
 
 
-Erstellt ein [Section](../)-Objekt mit der angegebenen Maske und dem Offset.
+Erstellt ein [Section](../)-Objekt mit angegebener Maske und Versatz.
 
 ```cpp
 System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, int16_t offset)
@@ -35,7 +35,7 @@ System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, in
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Maske | int16_t | angegebene Maske |
-| Offset | int16_t | angegebener Offset |
+| Versatz | int16_t | spezifizierter Offset |
 
 ## Siehe auch
 

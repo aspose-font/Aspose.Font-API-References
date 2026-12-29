@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::SHA1CryptoServiceProvider"
+title: "System::Security::Cryptography::SHA1CryptoServiceProvider فئة"
 linktitle: "SHA1CryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::SHA1CryptoServiceProvider. تنفيذ SHA1 CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::SHA1CryptoServiceProvider فئة. تنفيذ SHA1 CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.security.cryptography/sha1cryptoserviceprovider/
@@ -20,7 +20,7 @@ class SHA1CryptoServiceProvider : public System::Security::Cryptography::SHA1
 
 | طريقة | الوصف |
 | --- | --- |
-| [SHA1CryptoServiceProvider](./sha1cryptoserviceprovider/)() | المُنشئ. |
+| [SHA1CryptoServiceProvider](./sha1cryptoserviceprovider/)() | منشئ. |
 ## انظر أيضًا
 
 * Class [SHA1](../sha1/)

@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue конструктор"
 linktitle: "AuthenticationHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue. Конструктор в C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/authenticationheadervalue/authenticationheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| scheme | String | Схема, которая может использоваться для авторизации. |
+| схема | Строка | Схема, которую можно использовать для авторизации. |
 
 ## См. также
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| scheme | String | Схема, которая может использоваться для авторизации. |
-| parameter | String | Учетные данные, содержащие информацию об аутентификации. |
+| схема | Строка | Схема, которую можно использовать для авторизации. |
+| параметр | Строка | Учетные данные, содержащие информацию об аутентификации. |
 
 ## См. также
 

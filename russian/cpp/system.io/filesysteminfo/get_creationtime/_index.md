@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::get_CreationTime метод"
 linktitle: "get_CreationTime"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileSystemInfo::get_CreationTime метод. Возвращает время создания сущности, представленной текущим объектом, как локальное время, в C++."
+description: "System::IO::FileSystemInfo::get_CreationTime метод. Возвращает время создания сущности, представленной текущим объектом, в виде локального времени в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/filesysteminfo/get_creationtime/

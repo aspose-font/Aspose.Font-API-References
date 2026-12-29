@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_NameTable method"
+title: "Metodo System::Xml::XmlReaderSettings::set_NameTable"
 linktitle: "set_NameTable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::set_NameTable method. Imposta l'XmlNameTable utilizzato per i confronti di stringhe atomizzate in C++."
+description: "Metodo System::Xml::XmlReaderSettings::set_NameTable. Imposta l'XmlNameTable utilizzato per i confronti di stringhe atomizzate in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmlreadersettings/set_nametable/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::CopyTo metodo"
+title: "System::Collections::Specialized::NameValueCollection::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::CopyTo metodo. Copia gli elementi della collezione negli elementi di un array esistente in C++."
+description: "System::Collections::Specialized::NameValueCollection::CopyTo method. Copia gli elementi della collezione negli elementi di un array esistente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.specialized/namevaluecollection/copyto/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/namevaluecollection/copyto/
 ## NameValueCollection::CopyTo method
 
 
-Copia gli elementi della collezione negli elementi di array esistenti.
+Copia gli elementi della collezione negli elementi di un array esistente.
 
 ```cpp
 void System::Collections::Specialized::NameValueCollection::CopyTo(System::ArrayPtr<String> array, int32_t arrayIndex) override

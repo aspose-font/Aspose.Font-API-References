@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::set_NoDelay method"
+title: "Méthode System::Net::Sockets::TcpClient::set_NoDelay"
 linktitle: "set_NoDelay"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::set_NoDelay method. Définit une valeur qui indique si l'instance actuelle utilise l'algorithme de Nagle en C++."
+description: "Méthode System::Net::Sockets::TcpClient::set_NoDelay. Définit une valeur qui indique si l'instance actuelle utilise l'algorithme de Nagle en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.net.sockets/tcpclient/set_nodelay/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/tcpclient/set_nodelay/
 ## TcpClient::set_NoDelay method
 
 
-Définit une valeur qui indique si l'instance actuelle utilise l'algorithme de Nagle.
+Définit une valeur indiquant si l'instance actuelle utilise l'algorithme de Nagle.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_NoDelay(bool value)

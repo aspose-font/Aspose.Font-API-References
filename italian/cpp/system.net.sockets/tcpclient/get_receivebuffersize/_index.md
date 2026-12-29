@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/tcpclient/get_receivebuffersize/
 ## TcpClient::get_ReceiveBufferSize method
 
 
-Ottiene la dimensione del buffer utilizzato per la ricezione dei dati.
+Ottiene la dimensione del buffer utilizzato per ricevere i dati.
 
 ```cpp
 int32_t System::Net::Sockets::TcpClient::get_ReceiveBufferSize()

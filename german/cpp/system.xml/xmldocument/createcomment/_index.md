@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateComment Methode"
+title: "System::Xml::XmlDocument::CreateComment-Methode"
 linktitle: "CreateComment"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateComment Methode. Erstellt einen XmlComment, der die angegebenen Daten enthält, in C++."
+description: "System::Xml::XmlDocument::CreateComment-Methode. Erstellt einen XmlComment, der die angegebenen Daten enthält, in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmldocument/createcomment/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::WeakPtr::operator=."
+title: "Метод System::WeakPtr::operator="
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::WeakPtr::operator=. Присваивает значение слабому указателю. Вызывает конкретный оператор присваивания класса SmartPtr_ в C++."
+description: "Метод System::WeakPtr::operator= . Присваивает значение слабому указателю. Вызывает конкретный оператор присваивания класса SmartPtr_ в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/weakptr/operator=/
@@ -23,11 +23,10 @@ template<typename Q> WeakPtr & System::WeakPtr<T>::operator=(Q &&value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Q\&& | Указатель, из которого копировать значение указываемого объекта. |
+| value | Q\&& | Указатель, из которого копировать значение pointee. |
 
 ## См. также
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

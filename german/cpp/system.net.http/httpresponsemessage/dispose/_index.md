@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::Dispose Methode"
+title: "System::Net::Http::HttpResponseMessage::Dispose-Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpResponseMessage::Dispose Methode. Gibt die aktuelle Instanz frei. Diese Methode gibt auch den Inhalt der HTTP-Antwort in C++ frei."
+description: "System::Net::Http::HttpResponseMessage::Dispose-Methode. Gibt die aktuelle Instanz frei. Diese Methode gibt auch den Inhalt der HTTP-Antwort in C++ frei."
 type: docs
 weight: 200
 url: /de/cpp/system.net.http/httpresponsemessage/dispose/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpresponsemessage/dispose/
 ## HttpResponseMessage::Dispose method
 
 
-Entfernt die aktuelle Instanz. Diese Methode gibt auch den Inhalt der HTTP-Antwort frei.
+Gibt die aktuelle Instanz frei. Diese Methode gibt auch den Inhalt der HTTP-Antwort frei.
 
 ```cpp
 void System::Net::Http::HttpResponseMessage::Dispose() override

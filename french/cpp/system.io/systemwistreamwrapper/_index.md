@@ -1,5 +1,5 @@
 ---
-title: "typedef System::IO::SystemWIStreamWrapper"
+title: "System::IO::SystemWIStreamWrapper typedef"
 linktitle: "SystemWIStreamWrapper"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::SystemWIStreamWrapper typedef. Spécialisations de BasicSystemIStreamWrapper pour les types de caractères wchar_t en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/systemwistreamwrapper/
 Spécialisations de [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) pour les types de caractères wchar_t.
 
 ```cpp
-using System::IO::SystemWIStreamWrapper =  BasicSystemIStreamWrapper<wchar_t, std::char_traits<wchar_t>>
+using System::IO::SystemWIStreamWrapper = BasicSystemIStreamWrapper<wchar_t, std::char_traits<wchar_t>>
 ```
 
 ## Voir aussi

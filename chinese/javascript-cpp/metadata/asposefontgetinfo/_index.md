@@ -7,7 +7,7 @@ url: /zh/javascript-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_获取来自字体文件的元数据信息._
+_从字体文件获取信息（元数据）。_
 
 ```js
 function AsposeFontGetInfo(
@@ -26,8 +26,8 @@ function AsposeFontGetInfo(
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 错误代码（0 表示无错误） |
-|  | errorText | 错误文本（"" 表示无错误） |
+|  | errorCode | 错误代码 (0 表示无错误) |
+|  | errorText | 错误文本 (\"\" 表示无错误) |
 |  | 记录 | JSON 对象数组： |
 |  | * NameId | 名称标识符 |
 |  | * PlatformId | 平台标识符 |

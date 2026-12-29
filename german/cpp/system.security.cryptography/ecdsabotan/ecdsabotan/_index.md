@@ -33,7 +33,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Privat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const Botan::ECDSA_PrivateKey\& | Botan-Privatschlüssel. |
+| Schlüssel | const Botan::ECDSA_PrivateKey\& | Botan privater Schlüssel. |
 
 ## Siehe auch
 
@@ -52,7 +52,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Public
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const Botan::ECDSA_PublicKey\& | Botan-öffentlicher Schlüssel. |
+| Schlüssel | const Botan::ECDSA_PublicKey\& | Botan öffentlicher Schlüssel. |
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| curve | const ECCurve\& | Kurve, die zum Erstellen des öffentlichen/privaten Schlüsselpaares verwendet wird. |
+| Kurve | const ECCurve\& | Kurve, die zum Erstellen des öffentlichen/privaten Schlüsselpaares verwendet wird. |
 
 ## Siehe auch
 

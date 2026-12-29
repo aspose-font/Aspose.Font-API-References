@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase"
+title: "System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase منشئ"
 linktitle: "STDIOStreamWrapperBase"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase. منشئ النسخ. محذوف في C++."
+description: "System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase منشئ. منشئ النسخ. تم حذفها في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/stdiostreamwrapperbase/stdiostreamwrapperbase/
@@ -18,7 +18,6 @@ System::IO::STDIOStreamWrapperBase<T, typename>::STDIOStreamWrapperBase(const ST
 
 ## انظر أيضًا
 
-* Class [STDIOStreamWrapperBase](../)
 * Class [STDIOStreamWrapperBase](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

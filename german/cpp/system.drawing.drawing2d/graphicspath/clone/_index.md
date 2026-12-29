@@ -25,6 +25,5 @@ Ein [GraphicsPath](../)-Objekt, das eine exakte Kopie des aktuellen Objekts ist.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsPath](../)
-* Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

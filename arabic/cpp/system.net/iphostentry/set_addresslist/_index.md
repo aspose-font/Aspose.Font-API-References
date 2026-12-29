@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IPHostEntry::set_AddressList"
+title: "System::Net::IPHostEntry::set_AddressList طريقة"
 linktitle: "set_AddressList"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPHostEntry::set_AddressList. يحدد مجموعة من عناوين IP للمضيف في C++."
+description: "System::Net::IPHostEntry::set_AddressList طريقة. تُعيّن مجموعة من عناوين IP للمضيف في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/iphostentry/set_addresslist/
@@ -19,7 +19,7 @@ void System::Net::IPHostEntry::set_AddressList(System::ArrayPtr<System::SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | مجموعة عناوين IP التي يجب تحديدها. |
+| القيمة | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | مجموعة عناوين IP التي يجب تعيينها. |
 
 ## انظر أيضًا
 

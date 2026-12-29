@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::KeyValuePair::ToString"
+title: "System::Collections::Generic::KeyValuePair::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::KeyValuePair::ToString. تقوم بتحويل زوج المفتاح والقيمة إلى سلسلة في C++."
+description: "System::Collections::Generic::KeyValuePair::ToString طريقة. يحول زوج المفتاح والقيمة إلى سلسلة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/keyvaluepair/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/keyvaluepair/tostring/
 ## KeyValuePair::ToString method
 
 
-يحوّل زوج المفتاح والقيمة إلى سلسلة.
+يحوّل زوج المفتاح والقيمة إلى سلسلة نصية.
 
 ```cpp
 String System::Collections::Generic::KeyValuePair<TKey, TValue>::ToString() const

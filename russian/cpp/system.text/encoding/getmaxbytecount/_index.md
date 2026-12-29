@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getmaxbytecount/
 ## Encoding::GetMaxByteCount method
 
 
-Получить максимальное количество байтов, необходимое для кодирования указанного количества символов.
+Получить максимальное количество байтов, необходимое для кодирования заданного количества символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetMaxByteCount(int char_count)=0
@@ -23,7 +23,7 @@ virtual int System::Text::Encoding::GetMaxByteCount(int char_count)=0
 
 ### ReturnValue
 
-Количество байтов, достаточное для кодирования любой строки заданной длины в символах.
+Количество байтов, достаточное для кодирования любой строки заданной длины символов.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::RectangleF::Contains yöntemi"
 linktitle: "Contains"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::RectangleF::Contains yöntemi. Belirtilen noktanın, geçerli nesne tarafından temsil edilen dikdörtgen içinde olup olmadığını C++'da belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::RectangleF::Contains yöntemi. Belirtilen noktanın, mevcut nesne tarafından temsil edilen dikdörtgen içinde olup olmadığını belirler (C++)."
 type: docs
 weight: 200
 url: /tr/cpp/system.drawing/rectanglef/contains/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/rectanglef/contains/
 ## RectangleF::Contains(const PointF\&) method
 
 
-Belirtilen noktanın geçerli nesne tarafından temsil edilen dikdörtgenin içinde olup olmadığını belirler.
+Belirtilen noktanın, mevcut nesne tarafından temsil edilen dikdörtgen içinde olup olmadığını belirler.
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(const PointF &point)
@@ -23,7 +23,7 @@ bool System::Drawing::RectangleF::Contains(const PointF &point)
 
 ### ReturnValue
 
-Belirtilen nokta, geçerli nesne tarafından temsil edilen dikdörtgen içinde ise doğru, aksi takdirde - yanlış
+Belirtilen nokta, geçerli nesne tarafından temsil edilen dikdörtgenin içinde yer alıyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
@@ -34,7 +34,7 @@ Belirtilen nokta, geçerli nesne tarafından temsil edilen dikdörtgen içinde i
 ## RectangleF::Contains(const RectangleF\&) method
 
 
-Belirtilen dikdörtgenin, geçerli nesne tarafından temsil edilen dikdörtgenin içinde olup olmadığını belirler.
+Belirtilen dikdörtgenin, geçerli nesne tarafından temsil edilen dikdörtgenin içinde yer alıp almadığını belirler.
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
@@ -47,18 +47,17 @@ bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
 
 ### ReturnValue
 
-Belirtilen dikdörtgen, geçerli nesne tarafından temsil edilen dikdörtgen içinde ise doğru, aksi takdirde - yanlış
+Belirtilen dikdörtgen, geçerli nesne tarafından temsil edilen dikdörtgenin içinde yer alıyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RectangleF::Contains(float, float) method
 
 
-Belirtilen noktanın geçerli nesne tarafından temsil edilen dikdörtgenin içinde olup olmadığını belirler.
+Belirtilen noktanın, mevcut nesne tarafından temsil edilen dikdörtgen içinde olup olmadığını belirler.
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(float x, float y)
@@ -72,7 +71,7 @@ bool System::Drawing::RectangleF::Contains(float x, float y)
 
 ### ReturnValue
 
-Belirtilen nokta, geçerli nesne tarafından temsil edilen dikdörtgen içinde ise doğru, aksi takdirde - yanlış
+Belirtilen nokta, geçerli nesne tarafından temsil edilen dikdörtgenin içinde yer alıyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 

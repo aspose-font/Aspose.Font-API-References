@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::IEnumerablePtr typedef. Sammlung von gleichen Elementen in C++."
+description: "System::Collections::Generic::SortedDictionary::IEnumerablePtr typedef. Sammlung gleicher Elemente in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections.generic/sorteddictionary/ienumerableptr/

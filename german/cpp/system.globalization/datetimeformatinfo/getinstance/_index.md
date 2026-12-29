@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetInstance Methode"
 linktitle: "GetInstance"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::GetInstance Methode. Ermittelt den mit dem Formatprovider verknüpften Formatter in C++."
+description: "System::Globalization::DateTimeFormatInfo::GetInstance Methode. Gibt den mit dem Formatprovider verknüpften Formatter in C++ zurück."
 type: docs
 weight: 6600
 url: /de/cpp/system.globalization/datetimeformatinfo/getinstance/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getinstance/
 ## DateTimeFormatInfo::GetInstance method
 
 
-Gibt den mit dem Formatprovider verknüpften Formatter zurück.
+Ermittelt den mit dem Formatprovider verknüpften Formatierer.
 
 ```cpp
 static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInstance(const IFormatProviderPtr &provider)
@@ -19,11 +19,11 @@ static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInsta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Anbieter | const IFormatProviderPtr\& | Anbieter, für den das Format abgerufen wird. |
+| Provider | const IFormatProviderPtr\& | Provider, um das Format zu erhalten. |
 
 ### ReturnValue
 
-Formatierer, der dem Formatprovider zugeordnet ist, oder das Format des aktuellen Threads, falls nicht verfügbar.
+Formatter, der dem Formatprovider zugeordnet ist, oder das Format des aktuellen Threads, falls nicht verfügbar.
 
 ## Siehe auch
 

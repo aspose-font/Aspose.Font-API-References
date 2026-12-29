@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddWeeks طريقة"
 linktitle: "AddWeeks"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::AddWeeks طريقة. يضيف أسابيع إلى النقطة الزمنية في C++."
+description: "System::Globalization::Calendar::AddWeeks طريقة. يضيف أسابيع إلى نقطة زمنية في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/calendar/addweeks/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/addweeks/
 ## Calendar::AddWeeks method
 
 
-يضيف أسابيع إلى نقطة الزمن.
+يضيف أسابيع إلى نقطة الوقت.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddWeeks(DateTime time, int weeks) const
@@ -19,12 +19,12 @@ virtual DateTime System::Globalization::Calendar::AddWeeks(DateTime time, int we
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوقت | DateTime | قيمة النقطة الزمنية الأصلية. |
+| الوقت | DateTime | قيمة نقطة الوقت الأصلية. |
 | أسابيع | int | عدد الأسابيع للإضافة. |
 
 ### ReturnValue
 
-النقطة الزمنية بعد إتمام الحساب.
+نقطة الوقت بعد إتمام الحساب.
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "MultiLanguageString"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt einen mehrsprachigen String dar."
 type: docs
-weight: 66
+weight: 69
 url: /de/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -22,14 +22,14 @@ Stellt einen mehrsprachigen String dar.
 
 | Methode | Beschreibung |
 | --- | --- |
-| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Fügt eine Zeichenkette einer bestimmten Sprache hinzu. |
+| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Fügt eine Zeichenkette einer bestimmten Sprache hinzu |
 | [containsString(String str)](#containsString-java.lang.String-) | Gibt true zurück, wenn die Zeichenkette in allen Sprachzeichenketten enthalten ist. |
-| [equals(Object objToCompare)](#equals-java.lang.Object-) | Gibt true zurück, wenn die Objekte als gleich betrachtet werden. |
-| [getAllLanguageIds()](#getAllLanguageIds--) | Ermittelt Sprachkennungen für alle Zeichenketten oder ein leeres Array, wenn keine Zeichenketten vorhanden sind. |
+| [equals(Object objToCompare)](#equals-java.lang.Object-) | Gibt true zurück, wenn Objekte als gleich betrachtet werden. |
+| [getAllLanguageIds()](#getAllLanguageIds--) | Liefert Sprachkennungen für alle Zeichenketten oder ein leeres Array, wenn keine Zeichenketten vorhanden sind. |
 | [getAllStrings()](#getAllStrings--) | Gibt alle Zeichenketten aller Sprachen zurück. |
 | [getClass()](#getClass--) |  |
 | [getEnglishString()](#getEnglishString--) | Gibt die englische Zeichenkette zurück, falls gefunden. |
-| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | Gibt die zur übergebenen Sprachkennung gehörende Zeichenkette zurück, falls gefunden. |
+| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | Gibt die zu der übergebenen Sprachkennung gehörende Zeichenkette zurück, falls gefunden. |
 | [hashCode()](#hashCode--) | Implementierung von GetHashCode. |
 | [isEmpty()](#isEmpty--) | True, wenn MultiLanguageString keine Sprachzeichenketten enthält. |
 | [notify()](#notify--) |  |
@@ -56,7 +56,7 @@ public void addLanguageString(String str, int languageId)
 ```
 
 
-Fügt eine Zeichenkette einer bestimmten Sprache hinzu.
+Fügt eine Zeichenkette einer bestimmten Sprache hinzu
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -75,7 +75,7 @@ Gibt true zurück, wenn die Zeichenkette in allen Sprachzeichenketten enthalten 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | java.lang.String | Zeichenkette zum Prüfen. |
+| str | java.lang.String | Zu prüfende Zeichenkette. |
 
 **Returns:**
 boolean - True, wenn die Zeichenkette in allen Sprachzeichenketten enthalten ist.
@@ -85,7 +85,7 @@ public boolean equals(Object objToCompare)
 ```
 
 
-Gibt true zurück, wenn die Objekte als gleich betrachtet werden.
+Gibt true zurück, wenn Objekte als gleich betrachtet werden.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -100,7 +100,7 @@ public int[] getAllLanguageIds()
 ```
 
 
-Ermittelt Sprachkennungen für alle Zeichenketten oder ein leeres Array, wenn keine Zeichenketten vorhanden sind.
+Liefert Sprachkennungen für alle Zeichenketten oder ein leeres Array, wenn keine Zeichenketten vorhanden sind.
 
 **Returns:**
 int[] - Array mit Sprachkennungen oder leeres Array, wenn keine Zeichenketten vorhanden sind.
@@ -130,25 +130,25 @@ public String getEnglishString()
 ```
 
 
-Gibt die englische Zeichenkette zurück, wenn gefunden. Andernfalls wird die erste nicht-englische Zeichenkette zurückgegeben.
+Gibt die englische Zeichenkette zurück, falls gefunden. Andernfalls wird die erste nicht-englische Zeichenkette zurückgegeben.
 
 **Returns:**
-java.lang.String - Englische Zeichenkette, wenn gefunden, sonst die erste nicht-englische Zeichenkette.
+java.lang.String - Englischer String, falls gefunden, sonst erster nicht-englischer String.
 ### getStringForLanguageId(int languageId) {#getStringForLanguageId-int-}
 ```
 public String getStringForLanguageId(int languageId)
 ```
 
 
-Gibt die zu der übergebenen Sprachkennung gehörende Zeichenkette zurück, falls gefunden. Andernfalls leere Zeichenkette.
+Gibt den zum übergebenen Sprachbezeichner zugehörigen String zurück, falls gefunden. Andernfalls leerer String.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| languageId | int | Sprachkennung. |
+| languageId | int | Sprachbezeichner. |
 
 **Returns:**
-java.lang.String - Zeichenkette, die zur übergebenen Sprachkennung gehört, falls gefunden. Andernfalls leere Zeichenkette.
+java.lang.String - Zum übergebenen Sprachbezeichner zugehöriger String, falls gefunden. Andernfalls leerer String.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -168,7 +168,7 @@ public boolean isEmpty()
 True, wenn MultiLanguageString keine Sprachzeichenketten enthält.
 
 **Returns:**
-boolean - Wahr, wenn MultiLanguageString keine Zeichenketten von Sprachen hat.
+boolean - Wahr, wenn MultiLanguageString keine Strings von Sprachen hat.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -212,8 +212,8 @@ Implementierung des Gleichheitsoperators.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | java.lang.String | Zeichenkette zum Vergleichen |
-| obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | mehrsprachige Zeichenkette zum Vergleichen |
+| obj1 | java.lang.String | String zum Vergleichen |
+| obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | mehrsprachiger String zum Vergleichen |
 
 **Returns:**
 boolean - Vergleichsergebnis
@@ -228,8 +228,8 @@ Implementierung des Ungleichheitsoperators.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Zeichenkette zum Vergleichen |
-| obj2 | java.lang.String | mehrsprachige Zeichenkette zum Vergleichen |
+| obj1 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | String zum Vergleichen |
+| obj2 | java.lang.String | mehrsprachiger String zum Vergleichen |
 
 **Returns:**
 boolean - Vergleichsergebnis
@@ -244,8 +244,8 @@ Implementierung des Ungleichheitsoperators.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | java.lang.String | Zeichenkette zum Vergleichen |
-| obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | mehrsprachige Zeichenkette zum Vergleichen |
+| obj1 | java.lang.String | String zum Vergleichen |
+| obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | mehrsprachiger String zum Vergleichen |
 
 **Returns:**
 boolean - Vergleichsergebnis

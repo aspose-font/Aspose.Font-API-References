@@ -19,7 +19,7 @@ System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| date | DécalageDateHeure | La valeur de date. |
+| date | DateTimeOffset | La valeur de date. |
 
 ## Voir aussi
 

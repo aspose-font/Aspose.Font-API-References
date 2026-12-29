@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Text::EncoderFallbackBuffer::Reset"
+title: "System::Text::EncoderFallbackBuffer::Reset method"
 linktitle: "Reset"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Text::EncoderFallbackBuffer::Reset. Ripristina il buffer allo stato iniziale in C++."
+description: "System::Text::EncoderFallbackBuffer::Reset method. Reimposta il buffer allo stato iniziale in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.text/encoderfallbackbuffer/reset/

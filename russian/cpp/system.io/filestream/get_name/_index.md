@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileStream::get_Name метод. Возвращает имя файла, инкапсулированного текущим объектом FileStream, в C++."
+description: "System::IO::FileStream::get_Name метод. Возвращает имя файла, инкапсулированного текущим объектом FileStream в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.io/filestream/get_name/

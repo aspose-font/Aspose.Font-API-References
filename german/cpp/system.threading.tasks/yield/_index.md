@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Yield‑Methode"
+title: "System::Threading::Tasks::Yield Methode"
 linktitle: "Yield"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Yield‑Methode. Erstellt eine await‑fähige Aufgabe, die beim Awaiten in C++ asynchron zurück zum aktuellen Kontext wechselt."
+description: "System::Threading::Tasks::Yield Methode. Erstellt eine awaitbare Aufgabe, die beim Awaiten in C++ asynchron zum aktuellen Kontext zurückkehrt."
 type: docs
 weight: 3200
 url: /de/cpp/system.threading.tasks/yield/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/yield/
 ## System::Threading::Tasks::Yield method
 
 
-Erstellt eine await‑fähige Aufgabe, die beim Awaiten asynchron zurück zum aktuellen Kontext wechselt.
+Erstellt eine awaitbare Aufgabe, die beim Awaiten asynchron zum aktuellen Kontext zurückkehrt.
 
 ```cpp
 Runtime::CompilerServices::YieldAwaitable System::Threading::Tasks::Yield()
@@ -19,7 +19,7 @@ Runtime::CompilerServices::YieldAwaitable System::Threading::Tasks::Yield()
 
 ### ReturnValue
 
-Ein YieldAwaitable, das await‑bar ist, um die Kontrolle abzugeben.
+Ein YieldAwaitable, das awaitbar ist, um die Kontrolle abzugeben.
 ## Hinweise
 
 

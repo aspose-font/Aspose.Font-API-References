@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::GetValues"
+title: "System::Net::Http::Headers::HttpHeaders::GetValues method"
 linktitle: "GetValues"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::GetValues. تُرجع القيم المقابلة حسب الاسم المحدد في C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetValues method. يُرجع القيم المقابلة حسب الاسم المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http.headers/httpheaders/getvalues/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerable<String>> System::Net::Http::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
+| name | سلسلة | اسم الرأس. |
 
 ### ReturnValue
 

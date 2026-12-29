@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes метод"
 linktitle: "get_PathTypes"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes метод. Возвращает массив, содержащий значения, указывающие типы точек, составляющих путь, представленный текущим объектом в C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes метод. Возвращает массив, содержащий значения, указывающие типы точек, составляющих путь, представленный текущим объектом, в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/get_pathtypes/

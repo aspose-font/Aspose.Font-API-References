@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::SortVersion::GetHashCode"
+title: "System::Globalization::SortVersion::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::SortVersion::GetHashCode. Obtient le code de hachage pour l'objet actuel en C++."
+description: "System::Globalization::SortVersion::GetHashCode méthode. Obtient le code de hachage de l'objet actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.globalization/sortversion/gethashcode/

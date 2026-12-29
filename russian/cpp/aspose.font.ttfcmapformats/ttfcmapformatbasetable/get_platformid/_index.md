@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId метод"
+title: "Метод Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId метод. Получает PlatformId в C++."
+description: "Метод Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId. Получает PlatformId в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/get_platformid/

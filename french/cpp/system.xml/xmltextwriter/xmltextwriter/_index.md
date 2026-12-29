@@ -2,7 +2,7 @@
 title: "Constructeur System::Xml::XmlTextWriter::XmlTextWriter"
 linktitle: "XmlTextWriter"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::XmlTextWriter::XmlTextWriter. Crée une instance de la classe XmlTextWriter en utilisant le flux et l’encodage spécifiés en C++."
+description: "Constructeur System::Xml::XmlTextWriter::XmlTextWriter. Crée une instance de la classe XmlTextWriter en utilisant le flux et l'encodage spécifiés en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmltextwriter/xmltextwriter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextwriter/xmltextwriter/
 ## XmlTextWriter::XmlTextWriter(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-Crée une instance de la classe [XmlTextWriter](../) en utilisant le flux et l’encodage spécifiés.
+Crée une instance de la classe [XmlTextWriter](../) en utilisant le flux et l'encodage spécifiés.
 
 ```cpp
 System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::Stream> &w, const SharedPtr<Text::Encoding> &encoding)
@@ -20,7 +20,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::Stream> &w, const 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | w | const SharedPtr\<IO::Stream\>\& | Le flux vers lequel vous souhaitez écrire. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | L’encodage à générer. Si l’encodage est **nullptr**, il écrit le flux en UTF-8 et omet l’attribut d’encodage du **ProcessingInstruction**. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | L'encodage à générer. Si l'encodage est **nullptr**, il écrit le flux en UTF-8 et omet l'attribut d'encodage du **ProcessingInstruction**. |
 
 ## Voir aussi
 
@@ -64,7 +64,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const String &filename, const SharedPt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | filename | const String\& | Le nom de fichier dans lequel écrire. Si le fichier existe, il le tronque et le remplace par le nouveau contenu. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | L’encodage à générer. Si l’encodage est **nullptr**, il écrit le fichier en UTF-8 et omet l’attribut d’encodage du **ProcessingInstruction**. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | L'encodage à générer. Si l'encodage est **nullptr**, il écrit le fichier en UTF-8 et omet l'attribut d'encodage du **ProcessingInstruction**. |
 
 ## Voir aussi
 

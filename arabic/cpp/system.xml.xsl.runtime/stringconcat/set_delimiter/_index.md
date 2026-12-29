@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter method"
+title: "طريقة System::Xml::Xsl::Runtime::StringConcat::set_Delimiter"
 linktitle: "set_Delimiter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter method. يضبط السلسلة التي تحدد حدود السلاسل المُلصقة في C++."
+description: "طريقة System::Xml::Xsl::Runtime::StringConcat::set_Delimiter. تحدد السلسلة التي تفصل السلاسل المتسلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.xsl.runtime/stringconcat/set_delimiter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl.runtime/stringconcat/set_delimiter/
 ## StringConcat::set_Delimiter method
 
 
-يضبط السلسلة التي تحدد حدود السلاسل المُلصقة.
+يضبط السلسلة التي تحدد حدود السلاسل المدمجة.
 
 ```cpp
 void System::Xml::Xsl::Runtime::StringConcat::set_Delimiter(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Xsl::Runtime::StringConcat::set_Delimiter(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::ValueType typedef"
+title: "System::Nullable::ValueType تعريف نوع"
 linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Nullable::ValueType typedef. اسم مستعار لنوع القيمة التي يمثلها هذا الصنف في C++."
+description: "System::Nullable::ValueType تعريف نوع. اسم مستعار لنوع القيمة التي يمثلها هذا الصنف في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system/nullable/valuetype/

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlDocumentType::get_Notations"
 linktitle: "get_Notations"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocumentType::get_Notations. تُرجع مجموعة عقد XmlNotation الموجودة في تعريف نوع المستند في C++."
+description: "طريقة System::Xml::XmlDocumentType::get_Notations. تُرجع مجموعة عقد XmlNotation الموجودة في إعلان نوع المستند في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmldocumenttype/get_notations/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocumenttype/get_notations/
 ## XmlDocumentType::get_Notations method
 
 
-تُرجع مجموعة عقد [XmlNotation](../../xmlnotation/) الموجودة في تعريف نوع المستند.
+تُرجع مجموعة عقد [XmlNotation](../../xmlnotation/) الموجودة في إعلان نوع المستند.
 
 ```cpp
 SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Notations()
@@ -19,7 +19,7 @@ SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Notations()
 
 ### ReturnValue
 
-خريطة عقد مسماة [XmlNamedNodeMap](../../xmlnamednodemap/) تحتوي على عقد [XmlNotation](../../xmlnotation/). الـ [XmlNamedNodeMap](../../xmlnamednodemap/) المعاد للقراءة فقط.
+خريطة [XmlNamedNodeMap](../../xmlnamednodemap/) تحتوي على عقد [XmlNotation](../../xmlnotation/). الـ [XmlNamedNodeMap](../../xmlnamednodemap/) المُرجعة للقراءة فقط.
 
 ## انظر أيضًا
 

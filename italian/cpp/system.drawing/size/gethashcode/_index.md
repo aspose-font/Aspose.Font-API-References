@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Size::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Size::GetHashCode metodo. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs

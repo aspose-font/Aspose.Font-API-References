@@ -1,14 +1,14 @@
 ---
 title: "类 TtfCMapFormatBaseTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.TtfCMapFormats.TtfCMapFormatBaseTable 类。表示 CMap 子表基类。"
+description: "Aspose.Font.TtfCMapFormats.TtfCMapFormatBaseTable 类。表示 CMap 子表基类"
 type: docs
-weight: 960
+weight: 1000
 url: /zh/net/aspose.font.ttfcmapformats/ttfcmapformatbasetable/
 ---
 ## TtfCMapFormatBaseTable class
 
-表示 CMap 子表的基类。
+表示 CMap 子表基类。
 
 ```csharp
 public class TtfCMapFormatBaseTable
@@ -28,7 +28,7 @@ public class TtfCMapFormatBaseTable
 | virtual [GetAllCodes](../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/getallcodes/)() | 获取当前 CMap 子表中的所有代码。 |
 | virtual [GetGlyphIndex](../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/getglyphindex/)(uint) | 获取给定字符代码的字形索引 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.TtfCMapFormats](../../aspose.font.ttfcmapformats/)
 * assembly [Aspose.Font](../../)

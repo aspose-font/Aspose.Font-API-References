@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 méthode"
+title: "méthode System::Drawing::Imaging::ColorMatrix::get_Matrix11"
 linktitle: "get_Matrix11"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 méthode. Retourne une valeur dans la 1ᵉ ligne et la 1ᵉ colonne en C++."
+description: "méthode System::Drawing::Imaging::ColorMatrix::get_Matrix11. Retourne une valeur dans la première ligne et la première colonne en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix11/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix11/
 ## ColorMatrix::get_Matrix11 method
 
 
-Renvoie une valeur dans la ligne 1 et la colonne 1.
+Renvoie une valeur à la ligne 1 et à la colonne 1.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix11() const

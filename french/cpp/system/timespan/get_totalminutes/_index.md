@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::get_TotalMinutes méthode"
+title: "Méthode System::TimeSpan::get_TotalMinutes"
 linktitle: "get_TotalMinutes"
 second_title: "Aspose.Font pour C++"
-description: "System::TimeSpan::get_TotalMinutes méthode. Retourne la valeur de l'objet TimeSpan actuel exprimée en minutes entières et fractionnaires en C++."
+description: "Méthode System::TimeSpan::get_TotalMinutes. Retourne la valeur de l'objet TimeSpan actuel exprimée en minutes entières et fractionnaires en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/timespan/get_totalminutes/

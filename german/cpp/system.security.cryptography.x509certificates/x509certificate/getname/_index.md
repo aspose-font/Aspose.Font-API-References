@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName Methode"
 linktitle: "GetName"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName Methode. Gibt den Namen des Principals zurück, für das das aktuelle Zertifikat ausgestellt wurde in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName Methode. Gibt den Namen des Principals zurück, dem das aktuelle Zertifikat ausgestellt wurde, in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getname/

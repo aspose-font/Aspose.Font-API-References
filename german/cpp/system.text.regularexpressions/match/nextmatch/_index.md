@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::NextMatch Methode"
+title: "System::Text::RegularExpressions::Match::NextMatch-Methode"
 linktitle: "NextMatch"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Match::NextMatch Methode. Iteration über Treffer in C++."
+description: "System::Text::RegularExpressions::Match::NextMatch-Methode. Iteration über Matches in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.text.regularexpressions/match/nextmatch/
@@ -19,7 +19,7 @@ MatchPtr System::Text::RegularExpressions::Match::NextMatch()
 
 ### ReturnValue
 
-Nächster Treffer.
+Nächstes Match.
 
 ## Siehe auch
 

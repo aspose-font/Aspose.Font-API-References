@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::GetAllGlyphIds طريقة"
+title: "طريقة Aspose::Font::Cff::CffFont::GetAllGlyphIds"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::GetAllGlyphIds طريقة. يُرجع مصفوفة من جميع معرفات الرموز، المتوفرة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط CFF مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id) في C++."
+description: "طريقة Aspose::Font::Cff::CffFont::GetAllGlyphIds. تُرجع مصفوفة من جميع معرفات الرموز المتاحة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط CFF مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/aspose.font.cff/cfffont/getallglyphids/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/getallglyphids/
 ## CffFont::GetAllGlyphIds method
 
 
-يُرجع مصفوفة من جميع معرفات الرموز، المتوفرة في [Font](../../../aspose.font/font/). معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز CFF [Font](../../../aspose.font/font/) مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)).
+تُرجع مصفوفة من جميع معرفات الرموز المتاحة في [Font](../../../aspose.font/font/). معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز CFF [Font](../../../aspose.font/font/) مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Cff::CffFont::GetAllGlyphIds() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Cff::CffFont:
 
 ### ReturnValue
 
-جميع معرفات الرموز، المتوفرة في [Font](../../../aspose.font/font/).
+جميع معرفات الرموز المتاحة في [Font](../../../aspose.font/font/).
 
 ## انظر أيضًا
 

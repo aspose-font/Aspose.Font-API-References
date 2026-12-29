@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RC2Managed::GenerateKey Methode"
+title: "System::Security::Cryptography::RC2Managed::GenerateKey-Methode"
 linktitle: "GenerateKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RC2Managed::GenerateKey Methode. Erstellt einen zufälligen Schlüssel und speichert ihn in den internen Daten des Algorithmus in C++."
+description: "System::Security::Cryptography::RC2Managed::GenerateKey method. Erstellt einen zufälligen Schlüssel und speichert ihn in den internen Bereichen des Algorithmus in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography/rc2managed/generatekey/

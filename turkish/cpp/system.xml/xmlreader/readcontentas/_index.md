@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlReader::ReadContentAs metodu"
 linktitle: "ReadContentAs"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlReader::ReadContentAs metodu. İçeriği C++'ta belirtilen türde bir nesne olarak okur."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlReader::ReadContentAs metodu. İçeriği C++'da belirtilen türde bir nesne olarak okur."
 type: docs
 weight: 3900
 url: /tr/cpp/system.xml/xmlreader/readcontentas/
@@ -20,7 +20,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAs(const TypeInfo &
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Döndürülecek değerin türü. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Bir [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) nesnesi, tür dönüşümüyle ilgili ad alanı öneklerini çözmek için kullanılır. Örneğin, bu, bir [XmlQualifiedName](../../xmlqualifiedname/) nesnesini **xs:string**'e dönüştürürken kullanılabilir. Bu değer **nullptr** olabilir. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Bir [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) nesnesi, tür dönüşümüyle ilgili ad alanı öneklerini çözmek için kullanılır. Örneğin, bu bir [XmlQualifiedName](../../xmlqualifiedname/) nesnesini **xs:string**'e dönüştürürken kullanılabilir. Bu değer **nullptr** olabilir. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAs(const TypeInfo &
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)

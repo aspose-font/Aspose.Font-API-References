@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::setter_increment_wrap"
+title: "System::setter_increment_wrap metodo"
 linktitle: "setter_increment_wrap"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::setter_increment_wrap. Il traduttore traduce le espressioni di incremento di C#''s che hanno come target la proprietà di una classe con setter e getter definiti, in un'invocazione di questa funzione in C++."
+description: "System::setter_increment_wrap metodo. Il traduttore traduce le espressioni di incremento di C#''s rivolte alla proprietà della classe'' che ha setter e getter definiti, in un'invocazione di questa funzione in C++."
 type: docs
-weight: 37500
+weight: 39500
 url: /it/cpp/system/setter_increment_wrap/
 ---
 ## System::setter_increment_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
 
 
-Il traduttore traduce le espressioni di incremento di C#'s che hanno come target la proprietà di una classe con setter e getter definiti, in un'invocazione di questa funzione.
+Il traduttore traduce le espressioni di incremento di C#'s rivolte alla proprietà della classe' che ha setter e getter definiti, in un'invocazione di questa funzione.
 
 ```cpp
 template<typename T,typename Host,typename HostGet,typename HostSet> std::enable_if<std::is_base_of<HostGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_increment_wrap(Host *const host, T(HostGet::*pGetter)(), void(HostSet::*pSetter)(T))
@@ -36,13 +36,12 @@ Il valore incrementato della proprietà
 
 ## Vedi anche
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_increment_wrap(T(*)(), void(*)(T)) method
 
 
-Il traduttore traduce le espressioni di incremento di C#'s che hanno come target la proprietà di una classe con setter e getter definiti, in un'invocazione di questa funzione.
+Il traduttore traduce le espressioni di incremento di C#'s rivolte alla proprietà della classe' che ha setter e getter definiti, in un'invocazione di questa funzione.
 
 ```cpp
 template<typename T> T System::setter_increment_wrap(T(*pGetter)(), void(*pSetter)(T))

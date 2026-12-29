@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName Methode"
+title: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName-Methode"
 linktitle: "set_SchemaTypeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName Methode. Legt den Namen des einfachen Typs fest, der in diesem Schema (oder einem anderen durch den angegebenen Namespace angegebenen Schema) in C++ definiert ist."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName-Methode. Legt den Namen des einfachen Typs fest, der in diesem Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) in C++ definiert ist."
 type: docs
 weight: 1900
 url: /de/cpp/system.xml.schema/xmlschemaattribute/set_schematypename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaattribute/set_schematypename/
 ## XmlSchemaAttribute::set_SchemaTypeName method
 
 
-Setzt den Namen des im aktuellen Schema (oder einem anderen durch den angegebenen Namespace angegebenen Schema) definierten einfachen Typs.
+Setzt den Namen des in diesem Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) definierten einfachen Typs.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName(const SharedPtr<XmlQualifiedName> &value)

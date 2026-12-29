@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipaddress/get_isipv4mappedtoipv6/
 ## IPAddress::get_IsIPv4MappedToIPv6 method
 
 
-Renvoie une valeur indiquant si l’adresse est une adresse IPv4 et est mappée à une adresse IPv6.
+Renvoie une valeur indiquant si l'adresse est une adresse IPv4 et est mappée à une adresse IPv6.
 
 ```cpp
 bool System::Net::IPAddress::get_IsIPv4MappedToIPv6()

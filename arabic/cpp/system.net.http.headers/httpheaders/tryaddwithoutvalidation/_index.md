@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation"
+title: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation طريقة"
 linktitle: "TryAddWithoutValidation"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation. تحاول إضافة زوج اسم-قيمة جديد إلى المجموعة الحالية في C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation طريقة. يحاول إضافة زوج اسم-قيمة جديد إلى المجموعة الحالية في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net.http.headers/httpheaders/tryaddwithoutvalidation/
@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | قيمة الرأس. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| القيم | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | قيم الرأس. |
+| name | سلسلة | اسم الرأس. |
+| قِيَم | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | قيم الرأس. |
 
 ## انظر أيضًا
 

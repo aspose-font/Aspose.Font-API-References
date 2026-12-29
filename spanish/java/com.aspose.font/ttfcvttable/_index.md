@@ -1,9 +1,9 @@
 ---
 title: "TtfCvtTable"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la tabla de valores de control (CVT) del archivo de fuente TTF."
+description: "Representa la tabla de valores de control CVT del archivo de fuente TTF."
 type: docs
-weight: 91
+weight: 99
 url: /es/java/com.aspose.font/ttfcvttable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfCvtTable extends TtfTableBase
 ```
 
-Representa la tabla de valores de control (CVT) del archivo de fuente TTF.
+Representa la tabla de Valores de Control (CVT) del archivo de fuente TTF.
 ## Métodos
 
 | Método | Descripción |
@@ -20,8 +20,8 @@ Representa la tabla de valores de control (CVT) del archivo de fuente TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getControlValues()](#getControlValues--) | Obtiene la lista de valores referenciables por instrucciones. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -71,20 +71,20 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

@@ -1,7 +1,7 @@
 ---
-title: "Enum TtfNameTableUnicodePlatformSpecificId"
+title: "Enumeración TtfNameTableUnicodePlatformSpecificId"
 second_title: "Aspose.Font para JavaScript vía C++"
-description: "Aspose.Font.TtfNameTableUnicodePlatformSpecificId enum. Especifica UnicodePlatformSpecificId"
+description: "Enumeración Aspose.Font.TtfNameTableUnicodePlatformSpecificId. Especifica UnicodePlatformSpecificId"
 type: docs
 weight: 133
 url: /es/javascript-cpp/enumerations/ttfnametableunicodeplatformspecificid/

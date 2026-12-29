@@ -1,9 +1,9 @@
 ---
 title: "GlyphState"
 second_title: "Aspose.Font för Java API-referens"
-description: "Specificerar glyftillståndet."
+description: "Anger glyfens tillstånd."
 type: docs
-weight: 138
+weight: 149
 url: /sv/java/com.aspose.font/glyphstate/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum GlyphState extends Enum<GlyphState>
 ```
 
-Specificerar glyftillståndet.
+Anger glyfens tillstånd.
 ## Fält
 
 | Fält | Beskrivning |

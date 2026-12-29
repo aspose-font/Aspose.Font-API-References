@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_Date метод"
+title: "System::DateTime::get_Date method"
 linktitle: "get_Date"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::get_Date метод. Возвращает новый экземпляр класса DateTime, представляющий часть даты из даты и времени, представленных текущим объектом, при этом каждый компонент части времени установлен в 0 в C++."
+description: "System::DateTime::get_Date method. Возвращает новый экземпляр класса DateTime, который представляет часть даты из даты и времени, представленных текущим объектом, при этом каждый компонент части времени установлен в 0, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system/datetime/get_date/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/get_date/
 ## DateTime::get_Date method
 
 
-Возвращает новый экземпляр класса [DateTime](../), представляющий часть даты из даты и времени, представленных текущим объектом, при этом каждый компонент части времени установлен в 0.
+Возвращает новый экземпляр класса [DateTime](../), представляющий дату части даты и времени, представленных текущим объектом, при этом каждый компонент части времени установлен в 0.
 
 ```cpp
 DateTime System::DateTime::get_Date() const
@@ -18,7 +18,6 @@ DateTime System::DateTime::get_Date() const
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::stack_t تعريف نوع"
+title: "System::Collections::Generic::Stack::stack_t typedef"
 linktitle: "stack_t"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Stack::stack_t تعريف نوع. معلومات RTTI في C++."
+description: "System::Collections::Generic::Stack::stack_t typedef. معلومات RTTI في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.collections.generic/stack/stack_t/

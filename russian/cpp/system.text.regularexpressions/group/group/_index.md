@@ -33,7 +33,7 @@ System::Text::RegularExpressions::Group::Group(const UStringPtr &source, int ind
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const UStringPtr\& | Строка источника. |
+| source | const UStringPtr\& | Строка-источник. |
 | индекс | int | Индекс начала совпадения. |
 | length | int | [Match](../../match/) длина. |
 

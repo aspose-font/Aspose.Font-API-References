@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlImplementation::CreateDocument Methode"
+title: "System::Xml::XmlImplementation::CreateDocument method"
 linktitle: "CreateDocument"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlImplementation::CreateDocument Methode. Erstellt ein neues XmlDocument in C++."
+description: "System::Xml::XmlImplementation::CreateDocument-Methode. Erstellt ein neues XmlDocument in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/xmlimplementation/createdocument/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocument> System::Xml::XmlImplementation::CreateDocument()
 
 ### ReturnValue
 
-Das neue [XmlDocument](../../xmldocument/) Objekt.
+Das neue [XmlDocument](../../xmldocument/)-Objekt.
 
 ## Siehe auch
 

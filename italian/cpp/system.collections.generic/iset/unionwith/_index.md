@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::UnionWith method"
+title: "System::Collections::Generic::ISet::UnionWith metodo"
 linktitle: "UnionWith"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ISet::UnionWith method. Aggiunge gli elementi dalla collezione specificata che non sono ancora presenti nell'insieme corrente in C++."
+description: "System::Collections::Generic::ISet::UnionWith metodo. Aggiunge gli elementi dalla collezione specificata che non sono ancora presenti nell'insieme corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.collections.generic/iset/unionwith/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/iset/unionwith/
 ## ISet::UnionWith method
 
 
-Aggiunge gli elementi dalla collezione specificata che non sono ancora presenti nell'insieme corrente.
+Aggiunge gli elementi dalla raccolta specificata che non sono ancora presenti nell'insieme corrente.
 
 ```cpp
 virtual void System::Collections::Generic::ISet<T>::UnionWith(IEnumerablePtr other)=0

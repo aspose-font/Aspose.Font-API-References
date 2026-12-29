@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Collections::BitArray::Clear"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Collections::BitArray::Clear. Elimina tutti gli elementi in C++."
 type: docs

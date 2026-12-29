@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::StackPtr sınıfı"
+title: "System::Collections::Generic::StackPtr sınıf"
 linktitle: "StackPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::StackPtr sınıfı. Yığın işaretçisi. Bu tür, diğer nesnenin silinmesini yönetmek için bir işaretçidir. Yığına (stack) ayrılmalı ve C++'ta fonksiyonlara değer olarak ya da const referansla geçirilmelidir."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::StackPtr sınıf. Yığın işaretçisi. Bu tür, diğer nesnenin silinmesini yönetmek için bir işaretçidir. Yığın üzerinde tahsis edilmeli ve C++'ta fonksiyonlara değer olarak ya da const referansla geçirilmelidir."
 type: docs
-weight: 4700
+weight: 5200
 url: /tr/cpp/system.collections.generic/stackptr/
 ---
 ## StackPtr class
@@ -19,7 +19,7 @@ template<typename T>class StackPtr : public System::SmartPtr<T0>
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Eleman tipi. |
+| T | Öğe türü. |
 ## Yöntemler
 
 | Yöntem | Açıklama |

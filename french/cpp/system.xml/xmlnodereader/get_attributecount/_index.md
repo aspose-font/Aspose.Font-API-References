@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_AttributeCount méthode"
 linktitle: "get_AttributeCount"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::get_AttributeCount méthode. Retourne le nombre d'attributs sur le nœud actuel en C++."
+description: "System::Xml::XmlNodeReader::get_AttributeCount méthode. Renvoie le nombre d'attributs sur le nœud actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlnodereader/get_attributecount/

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::UdpClient::Send метод"
-linktitle: "Отправка"
+linktitle: "Send"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Sockets::UdpClient::Send метод. Отправляет UDP‑датаграмму удалённому хосту в C++."
 type: docs
@@ -24,7 +24,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 
 ### ReturnValue
 
-Количество байтов, которые отправляются.
+Количество отправленных байтов.
 
 ## См. также
 
@@ -46,12 +46,12 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 | --- | --- | --- |
 | dgram | System::ArrayPtr\<uint8_t\> | Массив типа [Byte](../../../system/byte/) для отправки |
 | байты | int32_t | Количество байтов в датаграмме. |
-| hostname | String | Имя удалённого хоста. |
-| port | int32_t | Номер удалённого порта. |
+| имя хоста | Строка | Имя удалённого хоста. |
+| порт | int32_t | Номер удалённого порта. |
 
 ### ReturnValue
 
-Количество байтов, которые отправляются.
+Количество отправленных байтов.
 
 ## См. также
 
@@ -78,7 +78,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 
 ### ReturnValue
 
-Количество байтов, которые отправляются.
+Количество отправленных байтов.
 
 ## См. также
 

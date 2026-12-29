@@ -18,7 +18,7 @@ public double this[int index] { get; }
 | --- | --- |
 | 索引 | 变换矩阵数组中的索引。 |
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

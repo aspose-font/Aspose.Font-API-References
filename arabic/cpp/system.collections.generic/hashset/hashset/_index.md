@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::HashSet::HashSet"
+title: "System::Collections::Generic::HashSet::HashSet منشئ"
 linktitle: "HashSet"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::HashSet::HashSet. معلومات RTTI في C++."
+description: "System::Collections::Generic::HashSet::HashSet منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/hashset/hashset/
@@ -44,7 +44,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEnumerable<T>
 ## HashSet::HashSet(const SharedPtr\<IEqualityComparer\<T\>\>\&) constructor
 
 
-ينشئ مجموعة فارغة تستخدم مُقارن المساواة المحدد.
+ينشئ مجموعة فارغة تستخدم المقارن المتساوي المحدد.
 
 ```cpp
 System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityComparer<T>> &comparer)
@@ -53,7 +53,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityCompa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | كائن [Comparer](../../comparer/) للربط مع hashset. |
+| comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | [Comparer](../../comparer/) كائن لربطه مع hashset. |
 
 ## انظر أيضًا
 

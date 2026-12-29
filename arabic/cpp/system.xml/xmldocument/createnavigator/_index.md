@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateNavigator طريقة"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::CreateNavigator طريقة. يُنشئ كائن XPathNavigator جديدًا للتنقل في هذا المستند في C++."
+description: "System::Xml::XmlDocument::CreateNavigator طريقة. يُنشئ كائن XPathNavigator جديد للتنقل في هذا المستند في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmldocument/createnavigator/

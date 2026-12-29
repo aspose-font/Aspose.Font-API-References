@@ -2,7 +2,7 @@
 title: "Aspose::Font::Utils::CompressionUtils::EncodeByBrotli метод"
 linktitle: "EncodeByBrotli"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Utils::CompressionUtils::EncodeByBrotli метод. Сжимает заданный массив байтов, используя алгоритм Brotli в C++."
+description: "Aspose::Font::Utils::CompressionUtils::EncodeByBrotli метод. Сжимает заданный массив байтов с использованием алгоритма Brotli в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.utils/compressionutils/encodebybrotli/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.utils/compressionutils/encodebybrotli/
 Сжимает заданный массив байтов, используя алгоритм **Brotli**.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(System::ArrayPtr<uint8_t> buff)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(const System::ArrayPtr<uint8_t> &buff)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buff | System::ArrayPtr\<uint8_t\> | Входной буфер для сжатия. |
+| buff | const System::ArrayPtr\<uint8_t\>\& | Входной буфер для сжатия. |
 
 ### ReturnValue
 

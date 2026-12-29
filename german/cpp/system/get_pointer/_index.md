@@ -4,13 +4,13 @@ linktitle: "get_pointer"
 second_title: "Aspose.Font für C++"
 description: "System::get_pointer Methode. Gibt das referenzierte Objekt eines Smart‑Pointers in C++ zurück."
 type: docs
-weight: 21200
+weight: 22900
 url: /de/cpp/system/get_pointer/
 ---
 ## System::get_pointer method
 
 
-Gibt das referenzierte Objekt eines Smart‑Pointers zurück.
+Erhält das referenzierte Objekt des Smart-Pointers.
 
 ```cpp
 template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
@@ -19,7 +19,7 @@ template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ des Zeigenden. |
+| T | Typ des Zeigers. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
 
 ### ReturnValue
 
-Rohzeiger auf das von dem übergebenen Smart‑Pointer referenzierte Objekt.
+Rohzeiger auf das von dem übergebenen Smart-Pointer referenzierte Objekt.
 
 ## Siehe auch
 

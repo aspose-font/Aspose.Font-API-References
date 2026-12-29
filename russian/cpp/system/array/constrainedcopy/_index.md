@@ -2,9 +2,9 @@
 title: "Метод System::Array::ConstrainedCopy"
 linktitle: "ConstrainedCopy"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Array::ConstrainedCopy. Копирует диапазон элементов из объекта System.Array, начиная с указанного источника, в C++."
+description: "Метод System::Array::ConstrainedCopy. Копирует диапазон элементов из System.Array, начиная с указанного источника, в C++."
 type: docs
-weight: 4700
+weight: 4900
 url: /ru/cpp/system/array/constrainedcopy/
 ---
 ## Array::ConstrainedCopy method
@@ -25,14 +25,14 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Constr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Исходный массив |
-| srcIndex | int64_t | Индекс в исходном массиве, указывающий начало диапазона копируемых элементов |
+| srcIndex | int64_t | [Index](../../index/) в исходном массиве, обозначающий начало диапазона элементов для копирования |
 | dstArray | const ArrayPtr\<DstType\>\& | Целевой массив |
-| dstIndex | int64_t | Индекс в целевом массиве, с которого начинается вставка скопированных элементов |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве, с которого начинать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 ## Примечания
 
 
-ВРЕМЕННАЯ НЕОБРАБОТАННАЯ РЕАЛИЗАЦИЯ БЕЗ КАКИХ-ЛИБО ДОПОЛНЕНИЙ!
+ВРЕМЕННАЯ НЕОБРАБАТАННАЯ РЕАЛИЗАЦИЯ БЕЗ КАКИХ-ЛИБО ДОПОЛНЕНИЙ!
 ## См. также
 
 * Typedef [ArrayPtr](../../arrayptr/)

@@ -4,7 +4,7 @@ linktitle: "System::Xml::Xsl::Runtime"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il namespace System::Xml::Xsl::Runtime in C++."
 type: docs
-weight: 8400
+weight: 9600
 url: /it/cpp/system.xml.xsl.runtime/
 ---
 

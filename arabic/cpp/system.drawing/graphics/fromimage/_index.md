@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FromImage method"
+title: "System::Drawing::Graphics::FromImage طريقة"
 linktitle: "FromImage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::FromImage method. ينشئ كائن Graphics جديد من الصورة المحددة في C++."
+description: "System::Drawing::Graphics::FromImage طريقة. ينشئ كائن Graphics جديد من الصورة المحددة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/graphics/fromimage/
@@ -19,7 +19,7 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromImage(const SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | كائن [Image](../../image/) يُستخرج منه كائن [Graphics](../) يجب إنشاؤه |
+| image | const SharedPtr\<Image\>\& | كائن [Image](../../image/) يُستَخدم لإنشاء كائن [Graphics](../) |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromImage(const SharedPtr<
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Image](../../image/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

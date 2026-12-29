@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaims méthode"
-linktitle: "définir_EmitConformanceClaims"
+linktitle: "set_EmitConformanceClaims"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::WebServiceBindingAttribute::set_EmitConformanceClaims méthode. Définit une valeur qui indique si la liaison émet des revendications de conformité en C++."
 type: docs

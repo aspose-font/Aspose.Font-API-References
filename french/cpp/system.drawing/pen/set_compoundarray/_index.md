@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pen::set_CompoundArray"
+title: "System::Drawing::Pen::set_CompoundArray méthode"
 linktitle: "set_CompoundArray"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pen::set_CompoundArray. Définit un tableau de valeurs qui spécifie un stylo composé en C++."
+description: "System::Drawing::Pen::set_CompoundArray méthode. Définit un tableau de valeurs qui spécifie un stylo composé en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.drawing/pen/set_compoundarray/

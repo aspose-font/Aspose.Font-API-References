@@ -1,6 +1,6 @@
 ---
 title: "classe System::Drawing::Color"
-linktitle: "Color"
+linktitle: "Colore"
 second_title: "Aspose.Font per C++"
 description: "classe System::Drawing::Color. Rappresenta un colore. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
@@ -21,7 +21,7 @@ class Color
 | Metodo | Descrizione |
 | --- | --- |
 | [Color](./color/)() | Costruisce un'istanza "vuota" della classe [Color](./) che non rappresenta alcun colore. |
-| [Equals](./equals/)(const Color\&) const | Determina se l'oggetto [Color](./) corrente e quello specificato rappresentano lo stesso colore. |
+| [Equals](./equals/)(const Color\&) const | Determina se gli oggetti [Color](./) corrente e specificato rappresentano lo stesso colore. |
 | static [FromArgb](./fromargb/)(int) | Costruisce un'istanza della classe [Color](./) che rappresenta il colore specificato. |
 | static [FromArgb](./fromargb/)(int, int, int, int) | Costruisce un'istanza della classe [Color](./) che rappresenta il colore specificato. |
 | static [FromArgb](./fromargb/)(int, int, int) | Costruisce un'istanza della classe [Color](./) che rappresenta il colore specificato con il componente alfa impostato a 0xFF. |
@@ -34,7 +34,7 @@ class Color
 | static [get_Aqua](./get_aqua/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF00FFFF. |
 | static [get_Aquamarine](./get_aquamarine/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF7FFFD4. |
 | static [get_Azure](./get_azure/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FFF0FFFF. |
-| [get_B](./get_b/)() const | Restituisce il valore della componente blu del colore rappresentato dall'oggetto corrente. |
+| [get_B](./get_b/)() const | Restituisce il valore del componente blu del colore rappresentato dall'oggetto corrente. |
 | static [get_Beige](./get_beige/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FFF5F5DC. |
 | static [get_Bisque](./get_bisque/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FFFFE4C4. |
 | static [get_Black](./get_black/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF000000. |
@@ -178,20 +178,20 @@ class Color
 | static [get_YellowGreen](./get_yellowgreen/)() | Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF9ACD32. |
 | [GetBrightness](./getbrightness/)() | Restituisce la componente di luminosità del colore rappresentato dall'oggetto corrente. |
 | [GetHashCode](./gethashcode/)() const | Restituisce il codice hash dell'oggetto corrente. |
-| [GetHue](./gethue/)() | Restituisce il valore della tonalità Hue-Saturation-Brightness (HSB), in gradi, per il colore rappresentato dall'oggetto corrente. |
+| [GetHue](./gethue/)() | Restituisce il valore di tonalità Hue-Saturation-Brightness (HSB), in gradi, per il colore rappresentato dall'oggetto corrente. |
 | [GetSaturation](./getsaturation/)() | Restituisce la saturazione Hue-Saturation-Brightness (HSB) per il colore rappresentato dall'oggetto corrente. |
 | [IsNull](./isnull/)() const | Restituisce sempre false. |
 | [operator!=](./operator!=/)(const std::nullptr_t\&) const | Restituisce sempre true. |
 | [operator!=](./operator!=/)(const Color\&) const | Determina se l'oggetto corrente e quello specificato [Color](./) rappresentano colori distinti. |
 | [operator==](./operator==/)(const std::nullptr_t\&) const | Restituisce sempre false. |
-| [operator==](./operator==/)(const Color\&) const | Determina se l'oggetto [Color](./) corrente e quello specificato rappresentano lo stesso colore. |
+| [operator==](./operator==/)(const Color\&) const | Determina se gli oggetti [Color](./) corrente e specificato rappresentano lo stesso colore. |
 | [ToArgb](./toargb/)() const | Restituisce un valore ARGB a 32 bit del colore rappresentato dall'oggetto corrente. |
 | [ToString](./tostring/)() const | Restituisce la rappresentazione stringa dell'oggetto corrente. |
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Empty](./empty/) | Una istanza "vuota" della classe [Color](./), cioè un'istanza che non rappresenta alcun colore. |
+| static [Empty](./empty/) | Un'istanza "vuota" della classe [Color](./), cioè un'istanza che non rappresenta alcun colore. |
 ## Vedi anche
 
 * Namespace [System::Drawing](../)

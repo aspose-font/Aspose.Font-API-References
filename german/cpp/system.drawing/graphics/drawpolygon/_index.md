@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawPolygon Methode"
+title: "System::Drawing::Graphics::DrawPolygon-Methode"
 linktitle: "DrawPolygon"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawPolygon Methode. Zeichnet ein Polygon mit dem angegebenen Stift in C++."
+description: "System::Drawing::Graphics::DrawPolygon-Methode. Zeichnet ein Polygon mit dem angegebenen Stift in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.drawing/graphics/drawpolygon/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const Arr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen des Polygons verwendet wird |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) von Scheitelpunkten, die das Polygon definieren |
+| points | const ArrayPtr\<Point\>\& | Ein [Array](../../../system/array/) von Scheitelpunkten, das das Polygon definiert |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const Arr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen des Polygons verwendet wird |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) von Scheitelpunkten, die das Polygon definieren |
+| points | const ArrayPtr\<PointF\>\& | Ein [Array](../../../system/array/) von Scheitelpunkten, das das Polygon definiert |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetSystemTimeZones طريقة"
+title: "طريقة System::TimeZoneInfo::GetSystemTimeZones"
 linktitle: "GetSystemTimeZones"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeZoneInfo::GetSystemTimeZones طريقة. يحصل على مجموعة مرتبة من جميع مناطق الوقت المتاحة على النظام المحلي في C++."
+description: "طريقة System::TimeZoneInfo::GetSystemTimeZones. يحصل على مجموعة مرتبة من جميع المناطق الزمنية المتاحة على النظام المحلي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/timezoneinfo/getsystemtimezones/

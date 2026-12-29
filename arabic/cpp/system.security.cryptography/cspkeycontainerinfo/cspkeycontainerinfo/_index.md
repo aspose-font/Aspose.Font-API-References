@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo منشئ"
+title: "منشئ System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo"
 linktitle: "CspKeyContainerInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo منشئ. معلومات RTTI في C++."
+description: "منشئ System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/cspkeycontainerinfo/

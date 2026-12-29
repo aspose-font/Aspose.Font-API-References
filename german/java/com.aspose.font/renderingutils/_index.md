@@ -1,9 +1,9 @@
 ---
 title: "RenderingUtils"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Dienstprogrammmethoden für das Rendering bereit."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Bietet Hilfsmethoden für das Rendern."
 type: docs
-weight: 72
+weight: 80
 url: /de/java/com.aspose.font/renderingutils/
 ---
 **Inheritance:**
@@ -12,15 +12,15 @@ java.lang.Object
 public class RenderingUtils
 ```
 
-Stellt Dienstprogrammmethoden für das Rendering bereit.
+Bietet Hilfsmethoden für das Rendern.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
-| [drawText(Font font, GlyphId[] glyphIds, double fontSize)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-) | Text in BitMap rendern. |
-| [drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Text in BitMap rendern. |
-| [drawText(Font font, String text, double fontSize)](#drawText-com.aspose.font.Font-java.lang.String-double-) | Text in BitMap rendern. |
-| [drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Text in BitMap rendern. |
+| [drawText(Font font, GlyphId[] glyphIds, double fontSize)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-) | Rendern von Text in BitMap. |
+| [drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Rendern von Text in BitMap. |
+| [drawText(Font font, String text, double fontSize)](#drawText-com.aspose.font.Font-java.lang.String-double-) | Rendern von Text in BitMap. |
+| [drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Rendern von Text in BitMap. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
@@ -36,74 +36,74 @@ public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSiz
 ```
 
 
-Text in BitMap rendern. Ergebnis im PNG-Format als Byte-Stream zurückgeben.
+Rendern von Text in BitMap. Gibt das Ergebnis im PNG-Format als Bytestrom zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | Schriftart |
+| font | [Font](../../com.aspose.font/font) | Schrift |
 | glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Text dargestellt als Array von Glyph-Bezeichnern |
 | fontSize | double | Schriftgröße |
 
 **Returns:**
-java.io.InputStream - Bild im PNG-Format als Byte-Stream
+java.io.InputStream - Bild im PNG-Format als Bytestrom
 ### drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
 ```
 
 
-Text in BitMap rendern. Ergebnis im PNG-Format als Byte-Stream zurückgeben.
+Rendern von Text in BitMap. Gibt das Ergebnis im PNG-Format als Bytestrom zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | Schriftart |
+| font | [Font](../../com.aspose.font/font) | Schrift |
 | glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Text dargestellt als Array von Glyph-Bezeichnern |
 | fontSize | double | Schriftgröße |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Art des Zeilenabstands. Anzahl von Pixeln oder Prozentsatz der Schriftgröße |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Typ des Zeilenabstands. Anzahl der Pixel oder Prozentsatz der Schriftgröße |
 | lineSpacingValue | int | Wert des Zeilenabstands |
 | maxWidth | int | Maximale Breite in Pixeln für das Bild |
 
 **Returns:**
-java.io.InputStream - Bild im PNG-Format als Byte-Stream
+java.io.InputStream - Bild im PNG-Format als Bytestrom
 ### drawText(Font font, String text, double fontSize) {#drawText-com.aspose.font.Font-java.lang.String-double-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize)
 ```
 
 
-Text in BitMap rendern.
+Rendern von Text in BitMap.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | Die Schriftart. |
-| text | java.lang.String | Der Text. |
+| font | [Font](../../com.aspose.font/font) | Die Schrift. |
+| Text | java.lang.String | Der Text. |
 | fontSize | double | Die Schriftgröße. |
 
 **Returns:**
-java.io.InputStream - Das PNG-Bild mit dem Text als Bytestrom.
+java.io.InputStream - Das PNG‑Bild mit dem Text als Bytestrom.
 ### drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
 ```
 
 
-Text in BitMap rendern.
+Rendern von Text in BitMap.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | Die Schriftart. |
-| text | java.lang.String | Der Text. |
+| font | [Font](../../com.aspose.font/font) | Die Schrift. |
+| Text | java.lang.String | Der Text. |
 | fontSize | double | Die Schriftgröße. |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Der Typ des Zeilenabstands. Anzahl der Pixel oder Prozentsatz der Schrifthöhe. |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Der Typ des Zeilenabstands. Anzahl der Pixel oder Prozentsatz der Schriftgröße. |
 | lineSpacingValue | int | Der Wert des Zeilenabstands. |
 | maxWidth | int | Die maximale Breite in Pixeln für das resultierende Bild. |
 
 **Returns:**
-java.io.InputStream - Das PNG-Bild mit dem Text als Bytestrom.
+java.io.InputStream - Das PNG‑Bild mit dem Text als Bytestrom.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

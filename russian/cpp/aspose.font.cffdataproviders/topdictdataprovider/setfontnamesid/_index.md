@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid метод"
 linktitle: "SetFontNameSid"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid. Обновляет значение SID (идентификатор строки) для поля FontName в данных CFF Top DICT в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid method. Обновляет значение SID(string identifier) для поля FontName в данных CFF Top DICT в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontnamesid/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontnamesid/
 ## TopDictDataProvider::SetFontNameSid method
 
 
-Обновляет значение SID (идентификатор строки) для поля FontName в данных CFF Top DICT.
+Обновляет значение SID(string identifier) для поля FontName в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontNameSid(int32_t sid)

@@ -1,9 +1,9 @@
 ---
 title: "IGlyphAccessor"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Define la funcionalidad para recuperar identificadores de glifos especificados y glifos."
+description: "Define funcionalidad para recuperar identificadores de glifos especificados y glifos."
 type: docs
-weight: 127
+weight: 138
 url: /es/java/com.aspose.font/iglyphaccessor/
 ---```
 public interface IGlyphAccessor

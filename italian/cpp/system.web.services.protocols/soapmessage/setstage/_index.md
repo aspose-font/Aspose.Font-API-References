@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SetStage method"
+title: "System::Web::Services::Protocols::SoapMessage::SetStage metodo"
 linktitle: "SetStage"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetStage method. Imposta lo stadio di elaborazione del messaggio SOAP in C++."
+description: "System::Web::Services::Protocols::SoapMessage::SetStage metodo. Imposta lo stadio di elaborazione del messaggio SOAP in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.web.services.protocols/soapmessage/setstage/

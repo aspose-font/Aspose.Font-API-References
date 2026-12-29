@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Screen::Rectangle_::get_Size Methode"
+title: "System::Windows::Forms::Screen::Rectangle_::get_Size-Methode"
 linktitle: "get_Size"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Screen::Rectangle_::get_Size Methode. Gibt die Rechteckgröße in C++ zurück."
+description: "System::Windows::Forms::Screen::Rectangle_::get_Size-Methode. Gibt die Rechteckgröße zurück in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.windows.forms/screen/rectangle_/get_size/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/screen/rectangle_/get_size/
 ## Rectangle_::get_Size method
 
 
-Gibt die Rechteckgröße zurück.
+Ermittelt die Rechteckgröße.
 
 ```cpp
 System::Drawing::Size System::Windows::Forms::Screen::Rectangle_::get_Size() const
@@ -19,7 +19,7 @@ System::Drawing::Size System::Windows::Forms::Screen::Rectangle_::get_Size() con
 
 ### ReturnValue
 
-Größenobjekt.
+Size-Objekt.
 
 ## Siehe auch
 

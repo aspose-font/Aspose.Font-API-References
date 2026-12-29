@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::TypeInternal::get_Name метод"
+title: "Метод System::Reflection::MemberInfo::TypeInternal::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MemberInfo::TypeInternal::get_Name метод. Получает короткое имя типа в C++."
+description: "Метод System::Reflection::MemberInfo::TypeInternal::get_Name. Получает короткое имя типа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.reflection/memberinfo/typeinternal/get_name/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_Implementation method"
+title: "System::Xml::XmlDocument::get_Implementation метод"
 linktitle: "get_Implementation"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::get_Implementation method. Возвращает объект XmlImplementation для текущего документа на C++."
+description: "System::Xml::XmlDocument::get_Implementation метод. Возвращает объект XmlImplementation для текущего документа в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml/xmldocument/get_implementation/

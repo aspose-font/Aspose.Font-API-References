@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Drawing::SizeF::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::SizeF::GetHashCode طريقة. تُرجع رمز تجزئة للكائن الحالي في C++."
+description: "طريقة System::Drawing::SizeF::GetHashCode. تعيد رمز تجزئة للكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/sizef/gethashcode/

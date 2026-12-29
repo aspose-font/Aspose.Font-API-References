@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::GetInstance طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::GetInstance"
 linktitle: "GetInstance"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::GetInstance طريقة. يحصل على المنسق المرتبط بمزود التنسيق في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::GetInstance. تحصل على المنسق المرتبط بمزود التنسيق في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.globalization/numberformatinfo/getinstance/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/getinstance/
 ## NumberFormatInfo::GetInstance method
 
 
-يحصل على المنسق المرتبط بمزود التنسيق.
+يحصل على المُنسق المرتبط بمزود الصيغة.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(const IFormatProviderPtr &provider)
@@ -19,7 +19,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المزود | const IFormatProviderPtr\& | المزود للحصول على التنسيق من أجله. |
+| المزود | const IFormatProviderPtr\& | المزود للحصول على التنسيق لـ. |
 
 ### ReturnValue
 

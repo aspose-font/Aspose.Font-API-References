@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight metodu"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight yöntemi"
 linktitle: "SetWeight"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight metodu. Weight alanı için dize değerini ayarlar ve yeni ayarlanan dize değeriyle ilişkili SID'yi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight yöntemi. Weight alanı için dize değerini ayarlar ve C++'ta yeni ayarlanan dize değeriyle ilişkili SID'yi döndürür."
 type: docs
 weight: 7000
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 ## TopDictDataProvider::SetWeight method
 
 
-Ağırlık alanı için dize değerini ayarlar ve yeni ayarlanan dize değeriyle ilişkili SID'yi döndürür.
+Weight alanı için dize değerini ayarlar ve yeni ayarlanan dize değeriyle ilişkili SID'yi döndürür.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(const System::String &value)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::String | Weight alanı için değer |
+| value | const System::String\& | Weight alanı için değer |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::get_KeyboardLayoutId"
+title: "System::Globalization::CultureInfo::get_KeyboardLayoutId méthode"
 linktitle: "get_KeyboardLayoutId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::get_KeyboardLayoutId. Obtient l'identifiant de la locale d'entrée active en C++."
+description: "System::Globalization::CultureInfo::get_KeyboardLayoutId méthode. Obtient l'identifiant de locale d'entrée actif en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/cultureinfo/get_keyboardlayoutid/
@@ -19,7 +19,7 @@ virtual int System::Globalization::CultureInfo::get_KeyboardLayoutId() const
 
 ### ReturnValue
 
-Identifiant de la locale d'entrée.
+Identifiant de locale d'entrée.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::set_DashOffset"
+title: "System::Drawing::Pen::set_DashOffset metodo"
 linktitle: "set_DashOffset"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::set_DashOffset. Imposta la distanza dall'inizio di una linea all'inizio di un modello di tratteggio in C++."
+description: "System::Drawing::Pen::set_DashOffset metodo. Imposta la distanza dall'inizio di una linea all'inizio di un modello di tratteggio in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.drawing/pen/set_dashoffset/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pen/set_dashoffset/
 ## Pen::set_DashOffset method
 
 
-Imposta la distanza dall'inizio di una linea all'inizio di un modello di tratteggio.
+Imposta la distanza dall'inizio di una linea all'inizio del modello di tratteggio.
 
 ```cpp
 void System::Drawing::Pen::set_DashOffset(float value)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::StackFrame::GetFileName"
+title: "System::Diagnostics::StackFrame::GetFileName طريقة"
 linktitle: "GetFileName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackFrame::GetFileName. يسترجع اسم الملف في C++."
+description: "System::Diagnostics::StackFrame::GetFileName طريقة. يحصل على اسم الملف في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.diagnostics/stackframe/getfilename/

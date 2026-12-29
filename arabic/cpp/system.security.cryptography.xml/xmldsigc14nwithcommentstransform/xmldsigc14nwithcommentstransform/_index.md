@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigC14NWithCommentsTransform::XmlDsigC14NWithCommentsTransform منشئ"
+title: "منشئ System::Security::Cryptography::Xml::XmlDsigC14NWithCommentsTransform::XmlDsigC14NWithCommentsTransform"
 linktitle: "XmlDsigC14NWithCommentsTransform"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام منشئ XmlDsigC14NWithCommentsTransform لفئة System::Security::Cryptography::Xml::XmlDsigC14NWithCommentsTransform في C++."

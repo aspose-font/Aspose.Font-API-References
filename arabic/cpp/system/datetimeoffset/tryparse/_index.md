@@ -20,13 +20,13 @@ static bool System::DateTimeOffset::TryParse(const String &input, const SharedPt
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
-| الأنماط | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
-| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يعادل **input**. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
+| styles | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
+| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يساوي **input**. |
 
 ### ReturnValue
 
-صحيح إذا تم تحويل **input** بنجاح، وإلا - false.
+صحيح إذا تم تحويل **input** بنجاح، وإلا - خطأ.
 
 ## انظر أيضًا
 
@@ -34,7 +34,6 @@ static bool System::DateTimeOffset::TryParse(const String &input, const SharedPt
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -51,16 +50,15 @@ static bool System::DateTimeOffset::TryParse(const String &input, DateTimeOffset
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
-| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يعادل **input**. |
+| result | DateTimeOffset\& | [DateTimeOffset](../) الذي يساوي **input**. |
 
 ### ReturnValue
 
-صحيح إذا تم تحويل **input** بنجاح، وإلا - false.
+صحيح إذا تم تحويل **input** بنجاح، وإلا - خطأ.
 
 ## انظر أيضًا
 
 * Class [String](../../string/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

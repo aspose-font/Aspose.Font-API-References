@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontGetInfo"
 second_title: "Aspose.Font для Node.js через C++"
-description: "Получить информацию (metadata) из файла шрифта."
+description: "Получить информацию (метаданные) из файла шрифта."
 type: docs
 url: /ru/nodejs-cpp/metadata/asposefontgetinfo/
 ---
@@ -21,17 +21,17 @@ function AsposeFontGetInfo(
 
 ### Возвращаемое значение
 
-JSON-объект
+Объект JSON
 | Поле | Описание |
 | ----- | ----------- |
-|  | errorCode | код ошибки (0 нет ошибки) |
-|  | errorText | текстовая ошибка (\"\" нет ошибки) |
+|  | errorCode | код ошибки (0 — нет ошибки) |
+|  | errorText | текст ошибки ("" — нет ошибки) |
 |  | записи | Массив JSON-объектов : |
 |  | * NameId | идентификатор имени |
 |  | * PlatformId | идентификатор платформы |
 |  | * PlatformSpecificId | идентификатор, специфичный для платформы |
 |  | * LanguageId | идентификатор языка |
-|  | * Информация | содержимое записи имени |
+|  | * Info | содержимое записи имени |
 
 ### Примеры
 

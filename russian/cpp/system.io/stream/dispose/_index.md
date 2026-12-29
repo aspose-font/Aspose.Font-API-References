@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::Dispose method"
+title: "Метод System::IO::Stream::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::Dispose method. Освобождает все ресурсы, используемые текущим объектом, и закрывает поток в C++."
+description: "Метод System::IO::Stream::Dispose. Освобождает все ресурсы, используемые текущим объектом, и закрывает поток в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/stream/dispose/

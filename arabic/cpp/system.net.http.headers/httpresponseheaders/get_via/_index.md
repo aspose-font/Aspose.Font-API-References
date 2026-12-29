@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Via"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Via طريقة"
 linktitle: "get_Via"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Via. تُرجع قيمة رأس ''Via'' في C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Via طريقة. يرجع قيمة رأس ''Via'' في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_via/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_via/
 ## HttpResponseHeaders::get_Via method
 
 
-يعيد قيمة رأس 'Via'.
+يرجع قيمة من رأس 'Via'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ViaHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_Via()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ViaHeaderValue>>> 
 
 ### ReturnValue
 
-قيمة رأس 'Via'.
+قيمة من رأس 'Via'.
 
 ## انظر أيضًا
 

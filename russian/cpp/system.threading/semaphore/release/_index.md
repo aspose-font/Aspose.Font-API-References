@@ -2,7 +2,7 @@
 title: "System::Threading::Semaphore::Release метод"
 linktitle: "Release"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Semaphore::Release метод. Снимает блокировку с семафора в C++."
+description: "System::Threading::Semaphore::Release метод. Снимает блокировку семафора в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading/semaphore/release/

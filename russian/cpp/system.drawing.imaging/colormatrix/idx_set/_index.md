@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::idx_set метод"
+title: "System::Drawing::Imaging::ColorMatrix::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::idx_set метод. Устанавливает указанное значение в заданном месте матрицы в C++."
+description: "System::Drawing::Imaging::ColorMatrix::idx_set method. Устанавливает указанное значение в заданном месте матрицы в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.drawing.imaging/colormatrix/idx_set/
@@ -19,9 +19,9 @@ float System::Drawing::Imaging::ColorMatrix::idx_set(int row, int column, float 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| строка | int | Нулевой индекс строки в матрице, в которой устанавливается значение |
-| столбец | int | Нулевой индекс столбца в матрице, в которой устанавливается значение |
-| значение | float | Значение для установки |
+| строка | int | Нулевой индекс строки в матрице, в которой нужно установить значение |
+| столбец | int | Нулевой индекс столбца в матрице, в которой нужно установить значение |
+| value | float | Значение для установки |
 
 ### ReturnValue
 

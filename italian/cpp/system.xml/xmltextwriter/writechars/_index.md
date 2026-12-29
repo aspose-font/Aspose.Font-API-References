@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteChars metodo"
+title: "Metodo System::Xml::XmlTextWriter::WriteChars"
 linktitle: "WriteChars"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::WriteChars metodo. Scrive il testo un buffer alla volta in C++."
+description: "Metodo System::Xml::XmlTextWriter::WriteChars. Scrive il testo un buffer alla volta in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.xml/xmltextwriter/writechars/

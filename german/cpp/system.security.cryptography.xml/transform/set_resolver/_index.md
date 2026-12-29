@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::Transform::set_Resolver Methode"
 linktitle: "set_Resolver"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode set_Resolver der Klasse System::Security::Cryptography::Xml::Transform in C++ verwendet."
+description: "Wie man die set_Resolver-Methode der System::Security::Cryptography::Xml::Transform-Klasse in C++ verwendet."
 type: docs
 weight: 1200
 url: /de/cpp/system.security.cryptography.xml/transform/set_resolver/

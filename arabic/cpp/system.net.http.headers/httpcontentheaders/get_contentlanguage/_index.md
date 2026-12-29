@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage طريقة"
 linktitle: "get_ContentLanguage"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage. تحصل على قيمة رأس ''Content-Language'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage طريقة. يحصل على قيمة رأس ''Content-Language'' في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_contentlanguage/

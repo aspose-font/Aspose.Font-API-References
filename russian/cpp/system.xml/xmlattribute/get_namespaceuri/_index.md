@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_NamespaceURI() override
 
 ### ReturnValue
 
-URI пространства имён этого узла. Если атрибуту явно не задано пространство имён, этот метод возвращает [String::Empty](../../../system/string/empty/).
+URI пространства имён этого узла. Если атрибут явно не имеет пространства имён, этот метод возвращает [String::Empty](../../../system/string/empty/).
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "metodo operator= della classe System::Globalization::DateTimeFormatInfo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::operator="
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator= della classe System::Globalization::DateTimeFormatInfo in C++."
@@ -18,7 +18,6 @@ DateTimeFormatInfo & System::Globalization::DateTimeFormatInfo::operator=(const 
 
 ## Vedi anche
 
-* Class [DateTimeFormatInfo](../)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

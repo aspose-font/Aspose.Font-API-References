@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/queue/contains/
 ## Queue::Contains method
 
 
-Проверяет, содержит ли очередь определённый элемент, используя оператор == для сравнения элементов.
+Проверяет, содержит ли очередь конкретный элемент, используя оператор == для сравнения элементов.
 
 ```cpp
 virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) const
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Истина, если элемент присутствует, иначе ложь.
+True, если элемент присутствует, false в противном случае.
 
 ## См. также
 

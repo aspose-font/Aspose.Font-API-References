@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_Desktop metodo"
 linktitle: "get_Desktop"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_Desktop metodo. Restituisce un oggetto [Color](../../color/) che rappresenta il colore del desktop in C++."
+description: "System::Drawing::SystemColors::get_Desktop metodo. Restituisce un oggetto Color che rappresenta il colore del desktop in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.drawing/systemcolors/get_desktop/

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType طريقة"
 linktitle: "GetBuiltInSimpleType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType. تُرجع XmlSchemaSimpleType تمثل النوع البسيط المدمج للنوع البسيط الذي يتم تحديده بالاسم المؤهل في C++."
+description: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType طريقة. يُرجع XmlSchemaSimpleType يمثل النوع البسيط المدمج للنوع البسيط المحدد بالاسم المؤهل في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml.schema/xmlschematype/getbuiltinsimpletype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/getbuiltinsimpletype/
 ## XmlSchemaType::GetBuiltInSimpleType(const SharedPtr\<XmlQualifiedName\>\&) method
 
 
-تُرجع [XmlSchemaSimpleType](../../xmlschemasimpletype/) تمثل النوع البسيط المدمج للنوع البسيط الذي يتم تحديده بالاسم المؤهل.
+يُرجع [XmlSchemaSimpleType](../../xmlschemasimpletype/) الذي يمثل النوع البسيط المدمج للنوع البسيط المحدد بالاسم المؤهل.
 
 ```cpp
 static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType(const SharedPtr<XmlQualifiedName> &qualifiedName)
@@ -23,7 +23,7 @@ static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBui
 
 ### ReturnValue
 
-الـ [XmlSchemaSimpleType](../../xmlschemasimpletype/) التي تمثل النوع البسيط المدمج.
+الـ [XmlSchemaSimpleType](../../xmlschemasimpletype/) الذي يمثل النوع البسيط المدمج.
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBui
 ## XmlSchemaType::GetBuiltInSimpleType(XmlTypeCode) method
 
 
-تُرجع [XmlSchemaSimpleType](../../xmlschemasimpletype/) تمثل النوع البسيط المدمج للنوع البسيط المحدد.
+يعيد [XmlSchemaSimpleType](../../xmlschemasimpletype/) الذي يمثل النوع البسيط المدمج للنوع البسيط المحدد.
 
 ```cpp
 static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType(XmlTypeCode typeCode)
@@ -45,11 +45,11 @@ static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBui
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| typeCode | XmlTypeCode | أحد قيم [XmlTypeCode](../../xmltypecode/) التي تمثل النوع البسيط. |
+| typeCode | XmlTypeCode | إحدى قيم [XmlTypeCode](../../xmltypecode/) التي تمثل النوع البسيط. |
 
 ### ReturnValue
 
-الـ [XmlSchemaSimpleType](../../xmlschemasimpletype/) التي تمثل النوع البسيط المدمج.
+الـ [XmlSchemaSimpleType](../../xmlschemasimpletype/) الذي يمثل النوع البسيط المدمج.
 
 ## انظر أيضًا
 

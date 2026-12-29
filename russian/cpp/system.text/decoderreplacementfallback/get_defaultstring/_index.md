@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallback::get_DefaultString метод"
+title: "System::Text::DecoderReplacementFallback::get_DefaultString method"
 linktitle: "get_DefaultString"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderReplacementFallback::get_DefaultString метод. Получает строку замены в C++."
+description: "System::Text::DecoderReplacementFallback::get_DefaultString method. Получает строку замены в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/decoderreplacementfallback/get_defaultstring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderreplacementfallback/get_defaultstring/
 ## DecoderReplacementFallback::get_DefaultString method
 
 
-Получает строку замены.
+Возвращает строку замены.
 
 ```cpp
 const String & System::Text::DecoderReplacementFallback::get_DefaultString() const

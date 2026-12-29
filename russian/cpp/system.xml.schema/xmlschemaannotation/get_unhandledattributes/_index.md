@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaAnnotation::get_UnhandledAttributes"
+title: "System::Xml::Schema::XmlSchemaAnnotation::get_UnhandledAttributes method"
 linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaAnnotation::get_UnhandledAttributes. Возвращает квалифицированные атрибуты, которые не принадлежат целевому пространству имён схемы в C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::get_UnhandledAttributes method. Возвращает квалифицированные атрибуты, которые не принадлежат целевому пространству имён схемы в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemaannotation/get_unhandledattributes/

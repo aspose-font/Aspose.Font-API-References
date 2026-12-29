@@ -19,6 +19,5 @@ System::Globalization::TextInfo::TextInfo(const TextInfo &)=delete
 ## Voir aussi
 
 * Class [TextInfo](../)
-* Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

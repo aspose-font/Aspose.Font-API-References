@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::BaseDictionary::KVPair"
+title: "System::Collections::Generic::BaseDictionary::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::Generic::BaseDictionary::KVPair. Тип пары ключ‑значение в C++."
+description: "System::Collections::Generic::BaseDictionary::KVPair typedef. Тип пары ключ‑значение в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.collections.generic/basedictionary/kvpair/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/basedictionary/kvpair/
 ## KVPair typedef
 
 
-Тип пары «ключ‑значение».
+Тип пары ключ‑значение.
 
 ```cpp
 typedef KeyValuePair<key_t, mapped_t> System::Collections::Generic::BaseDictionary< Map >::KVPair

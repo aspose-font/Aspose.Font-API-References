@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::ECDsa::Create"
+title: "System::Security::Cryptography::ECDsa::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::ECDsa::Create. Создаёт реализацию алгоритма ECDSA по умолчанию в C++."
+description: "System::Security::Cryptography::ECDsa::Create метод. Создаёт реализацию алгоритма ECDSA по умолчанию в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security.cryptography/ecdsa/create/
@@ -25,13 +25,12 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECCurve\&) method
 
 
-Создаёт реализацию алгоритма ECDSA по умолчанию с вновь созданным ключом для указанной кривой.
+Создаёт реализацию алгоритма ECDSA по умолчанию с вновь созданным ключом на указанной кривой.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCurve &curve)
@@ -40,7 +39,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| curve | const ECCurve\& | Кривая, используемая для создания ключа. |
+| кривая | const ECCurve\& | Кривая, используемая для создания ключа. |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +73,6 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECPa
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const String\&) method
@@ -90,7 +87,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| algorithm | const String\& | Имя алгоритма. |
+| алгоритм | const String\& | Имя алгоритма. |
 
 ### ReturnValue
 
@@ -99,7 +96,6 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

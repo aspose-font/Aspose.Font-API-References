@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse طريقة"
+title: "طريقة System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى كائن من فئة MediaTypeWithQualityHeaderValue في C++."
+description: "طريقة System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse. تحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة MediaTypeWithQualityHeaderValue في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/mediatypewithqualityheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/mediatypewithqualityheadervalue/tryparse/
 ## MediaTypeWithQualityHeaderValue::TryParse method
 
 
-يحاول تحويل سلسلة مُمرَّرة إلى كائن من فئة [MediaTypeWithQualityHeaderValue](../).
+تحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة [MediaTypeWithQualityHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse(String input, System::SharedPtr<MediaTypeWithQualityHeaderValue> &parsedValue)
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryPars
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
-| parsedValue | System::SharedPtr\<MediaTypeWithQualityHeaderValue\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<MediaTypeWithQualityHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryPars
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeWithQualityHeaderValue](../)
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

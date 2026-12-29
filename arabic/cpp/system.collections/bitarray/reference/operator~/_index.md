@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator~ طريقة"
+title: "طريقة System::Collections::BitArray::Reference::operator~."
 linktitle: "operator~"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::BitArray::Reference::operator~ طريقة. يعكس القيمة المرجعية في C++."
+description: "طريقة System::Collections::BitArray::Reference::operator~. تعكس القيمة المشار إليها في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections/bitarray/reference/operator~/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::Reference::operator~() const
 
 ### ReturnValue
 
-صحيح إذا كان البت صفرًا، خطأ بخلاف ذلك.
+صحيح إذا كان البت صفرًا، خطأ إذا كان غير ذلك.
 
 ## انظر أيضًا
 

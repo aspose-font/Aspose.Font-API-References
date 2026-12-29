@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect метод"
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect метод. Устанавливает значение, указывающее, следует ли клиент за перенаправлениями сервера в C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect метод. Устанавливает значение, которое указывает, следует ли клиент перенаправлениям сервера в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/set_allowautoredirect/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedir
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "طريقة System::IO::WrapSTDIOStream"
 linktitle: "WrapSTDIOStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::WrapSTDIOStream. دالة غلاف لتدفقات تشبه std::basic_iostream في C++."
+description: "طريقة System::IO::WrapSTDIOStream. دالة غلاف لتدفقات شبيهة std::basic_iostream في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system.io/wrapstdiostream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/wrapstdiostream/
 ## System::IO::WrapSTDIOStream(std::basic_iostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode, STDIOStreamPositionPreference) method
 
 
-دالة غلاف لتدفقات تشبه std::basic_iostream.
+دالة غلاف لتدفقات شبيهة std::basic_iostream.
 
 ```cpp
 template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::WrapSTDIOStream(std::basic_iostream<char_type, traits_type> &stream, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary, STDIOStreamPositionPreference pref_pos=STDIOStreamPositionPreference::Zero)
@@ -19,9 +19,9 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::basic_iostream\<char_type, traits_type\>\& | تدفق يشبه std::basic_iostream |
+| دفق | std::basic_iostream\<char_type, traits_type\>\& | تدفق شبيه std::basic_iostream |
 | mode | STDIOStreamWrappingMode | وضع التغليف |
-| pref_pos | STDIOStreamPositionPreference | الموضع الذي سيُفضَّل كموقع قراءة وكتابة إذا كانا مختلفين |
+| pref_pos | STDIOStreamPositionPreference | الموضع الذي يُفضَّل كموضع قراءة وكتابة إذا كانا مختلفين |
 
 ### ReturnValue
 
@@ -38,7 +38,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 ## System::IO::WrapSTDIOStream(std::basic_istream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) method
 
 
-دالة غلاف للتيارات الشبيهة بـ std::basic_istream.
+دالة غلاف لتدفقات شبيهة std::basic_istream.
 
 ```cpp
 template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::WrapSTDIOStream(std::basic_istream<char_type, traits_type> &stream, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary)
@@ -47,7 +47,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::basic_istream\<char_type, traits_type\>\& | تيار شبيه بـ std::basic_istream |
+| دفق | std::basic_istream\<char_type, traits_type\>\& | تدفق شبيه std::basic_istream |
 | mode | STDIOStreamWrappingMode | وضع التغليف |
 
 ### ReturnValue
@@ -64,7 +64,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 ## System::IO::WrapSTDIOStream(std::basic_ostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) method
 
 
-دالة غلاف للتيارات الشبيهة بـ std::basic_ostream.
+دالة غلاف لتدفقات شبيهة std::basic_ostream.
 
 ```cpp
 template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::WrapSTDIOStream(std::basic_ostream<char_type, traits_type> &stream, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary)
@@ -73,7 +73,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::basic_ostream\<char_type, traits_type\>\& | تيار شبيه بـ std::basic_ostream |
+| دفق | std::basic_ostream\<char_type, traits_type\>\& | تدفق شبيه std::basic_ostream |
 | mode | STDIOStreamWrappingMode | وضع التغليف |
 
 ### ReturnValue

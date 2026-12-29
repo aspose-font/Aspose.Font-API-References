@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table classe"
+title: "classe Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table"
 linktitle: "TtfCMapFormat2Table"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table classe. Représente la sous-table CMap Format2 du fichier de police TTF en C++."
+description: "classe Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table. Représente la sous-table CMap Format2 du fichier de police TTF en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttfcmapformats/ttfcmapformat2table/
@@ -21,7 +21,7 @@ class TtfCMapFormat2Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBa
 | Méthode | Description |
 | --- | --- |
 | [GetAllCodes](./getallcodes/)() override | Obtient tous les codes de la sous-table CMap actuelle. |
-| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Obtient un indice de glyphe pour un code de caractère donné. |
+| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Obtient l'index d'un glyphe pour un code de caractère donné. |
 ## Voir aussi
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)

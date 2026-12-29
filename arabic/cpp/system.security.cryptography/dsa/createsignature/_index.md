@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::CreateSignature"
+title: "System::Security::Cryptography::DSA::CreateSignature طريقة"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::CreateSignature. معلومات RTTI في C++."
+description: "System::Security::Cryptography::DSA::CreateSignature طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/dsa/createsignature/

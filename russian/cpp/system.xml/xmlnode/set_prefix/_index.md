@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNode::set_Prefix method"
+title: "System::Xml::XmlNode::set_Prefix метод"
 linktitle: "set_Prefix"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlNode::set_Prefix method. Устанавливает префикс пространства имён этого узла в C++."
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_Prefix(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

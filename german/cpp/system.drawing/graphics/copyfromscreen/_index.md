@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::CopyFromScreen method"
+title: "System::Drawing::Graphics::CopyFromScreen Methode"
 linktitle: "CopyFromScreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::CopyFromScreen method. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Graphics::CopyFromScreen Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/graphics/copyfromscreen/

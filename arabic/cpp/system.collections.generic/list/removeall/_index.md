@@ -19,7 +19,7 @@ int System::Collections::Generic::List<T>::RemoveAll(Predicate<T> match)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| match | Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| match | Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 

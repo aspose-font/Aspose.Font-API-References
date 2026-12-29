@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType méthode"
 linktitle: "GetBuiltInSimpleType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType method. Renvoie un XmlSchemaSimpleType qui représente le type simple intégré du type simple spécifié par le nom qualifié en C++."
+description: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType méthode. Retourne un XmlSchemaSimpleType qui représente le type simple intégré du type simple spécifié par le nom qualifié en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml.schema/xmlschematype/getbuiltinsimpletype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschematype/getbuiltinsimpletype/
 ## XmlSchemaType::GetBuiltInSimpleType(const SharedPtr\<XmlQualifiedName\>\&) method
 
 
-Renvoie un [XmlSchemaSimpleType](../../xmlschemasimpletype/) qui représente le type simple intégré du type simple spécifié par le nom qualifié.
+Retourne un [XmlSchemaSimpleType](../../xmlschemasimpletype/) qui représente le type simple intégré du type simple spécifié par le nom qualifié.
 
 ```cpp
 static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType(const SharedPtr<XmlQualifiedName> &qualifiedName)
@@ -45,7 +45,7 @@ static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBui
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| typeCode | XmlTypeCode | Une des valeurs [XmlTypeCode](../../xmltypecode/) représentant le type simple. |
+| typeCode | XmlTypeCode | L'une des valeurs [XmlTypeCode](../../xmltypecode/) représentant le type simple. |
 
 ### ReturnValue
 

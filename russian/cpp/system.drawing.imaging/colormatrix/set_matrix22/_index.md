@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/colormatrix/set_matrix22/
 ## ColorMatrix::set_Matrix22 method
 
 
-Устанавливает значение в 2‑й строке и 2‑м столбце.
+Устанавливает значение во 2‑й строке и 2‑м столбце.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix22(float value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix22(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

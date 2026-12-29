@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::get_IsFixedPitch"
+title: "Aspose::Font::FontMetrics::get_IsFixedPitch طريقة"
 linktitle: "get_IsFixedPitch"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::get_IsFixedPitch. يحصل على قيمة IsFixedPitch في C++."
+description: "Aspose::Font::FontMetrics::get_IsFixedPitch طريقة. يحصل على قيمة IsFixedPitch في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/fontmetrics/get_isfixedpitch/

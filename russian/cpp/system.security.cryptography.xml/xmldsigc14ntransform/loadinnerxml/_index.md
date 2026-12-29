@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInnerXml метод"
 linktitle: "LoadInnerXml"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод LoadInnerXml класса System::Security::Cryptography::Xml::XmlDsigC14NTransform в C++?"
+description: "Как использовать метод LoadInnerXml класса System::Security::Cryptography::Xml::XmlDsigC14NTransform в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography.xml/xmldsigc14ntransform/loadinnerxml/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::WriteDocType"
+title: "System::Xml::XmlWriter::WriteDocType méthode"
 linktitle: "WriteDocType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::WriteDocType. Lorsqu'elle est remplacée dans une classe dérivée, écrit la déclaration DOCTYPE avec le nom spécifié et les attributs optionnels en C++."
+description: "System::Xml::XmlWriter::WriteDocType méthode. Lorsqu'il est remplacé dans une classe dérivée, écrit la déclaration DOCTYPE avec le nom spécifié et les attributs optionnels en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml/xmlwriter/writedoctype/

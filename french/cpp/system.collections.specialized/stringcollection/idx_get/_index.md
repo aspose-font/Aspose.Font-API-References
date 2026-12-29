@@ -19,7 +19,7 @@ System::String System::Collections::Specialized::StringCollection::idx_get(int i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice pour obtenir la chaîne. |
+| index | int | [Index](../../../system/index/) pour obtenir la chaîne depuis. |
 
 ### ReturnValue
 

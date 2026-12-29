@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Write metodo"
-linktitle: "Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CryptoStream::Write metodo. Scrive i dati nel flusso in C++."
+description: "System::Security::Cryptography::CryptoStream::Write metodo. Scrive dati nello stream in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security.cryptography/cryptostream/write/

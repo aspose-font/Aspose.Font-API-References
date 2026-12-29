@@ -2,7 +2,7 @@
 title: "Metodo System::String::LastIndexOfAny"
 linktitle: "LastIndexOfAny"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::LastIndexOfAny. Cerca qualsiasi dei caratteri forniti in tutta la stringa in senso inverso. Confronta l'ultimo carattere della stringa con tutti i caratteri in anyOf, poi confronta quello precedente e così via. Restituisce l'indice della prima corrispondenza trovata in C++."
+description: "System::String::LastIndexOfAny method. Cerca qualsiasi dei caratteri passati nell'intera stringa in senso inverso. Confronta l'ultimo carattere della stringa con tutti i caratteri in anyOf, poi confronta quello precedente e così via. Restituisce l'indice della prima corrispondenza trovata in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system/string/lastindexofany/
@@ -19,11 +19,11 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non importa. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non è importante. |
 
 ### ReturnValue
 
-Indice dell'ultimo carattere corrispondente o -1 se non trovato.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## Vedi anche
 
@@ -43,12 +43,12 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t starti
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non importa. |
-| startindex | int32_t | Indice da cui iniziare la ricerca. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non è importante. |
+| startindex | int32_t | [Index](../../index/) da cui iniziare la ricerca. |
 
 ### ReturnValue
 
-Indice dell'ultimo carattere corrispondente o -1 se non trovato.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## Vedi anche
 
@@ -68,13 +68,13 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t starti
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non importa. |
-| startindex | int32_t | Indice da cui iniziare la ricerca. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non è importante. |
+| startindex | int32_t | [Index](../../index/) da cui iniziare la ricerca. |
 | count | int32_t | Numero di caratteri da esaminare. |
 
 ### ReturnValue
 
-Indice dell'ultimo carattere corrispondente o -1 se non trovato.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## Vedi anche
 

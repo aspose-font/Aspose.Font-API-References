@@ -1,10 +1,10 @@
 ---
-title: "System::Array::ForEach method"
+title: "System::Array::ForEach-Methode"
 linktitle: "ForEach"
 second_title: "Aspose.Font für C++"
 description: "System::Array::ForEach-Methode. Führt die angegebene Aktion für jedes Element des angegebenen Arrays in C++ aus."
 type: docs
-weight: 5400
+weight: 5600
 url: /de/cpp/system/array/foreach/
 ---
 ## Array::ForEach method

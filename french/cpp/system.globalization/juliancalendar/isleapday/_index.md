@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/juliancalendar/isleapday/
 ## JulianCalendar::IsLeapDay(int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -35,7 +35,7 @@ Vrai si la date spécifiée est bissextile, faux sinon.
 ## JulianCalendar::IsLeapDay(int, int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 bool System::Globalization::JulianCalendar::IsLeapDay(int year, int month, int day, int era) const override

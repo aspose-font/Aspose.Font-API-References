@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::GetUpperBound"
+title: "System::Array::GetUpperBound metodo"
 linktitle: "GetUpperBound"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::GetUpperBound. Restituisce il limite superiore della dimensione specificata in C++."
+description: "System::Array::GetUpperBound metodo. Restituisce il limite superiore della dimensione specificata in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system/array/getupperbound/

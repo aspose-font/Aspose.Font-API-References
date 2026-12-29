@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::Create yöntemi"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::Create yöntemi. C++'ta algoritma örneği oluşturur."
+title: "System::Security::Cryptography::SymmetricAlgorithm::Create method"
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::SymmetricAlgorithm::Create method. C++'da algoritma örneği oluşturur."
 type: docs
 weight: 2000
 url: /tr/cpp/system.security.cryptography/symmetricalgorithm/create/
@@ -28,7 +28,6 @@ Yeni oluşturulan algoritma.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

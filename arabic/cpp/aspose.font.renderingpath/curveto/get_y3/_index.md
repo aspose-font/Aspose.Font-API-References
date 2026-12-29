@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::CurveTo::get_Y3"
+title: "Aspose::Font::RenderingPath::CurveTo::get_Y3 طريقة"
 linktitle: "get_Y3"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::CurveTo::get_Y3. يحصل على الإحداثي y3 في C++."
+description: "Aspose::Font::RenderingPath::CurveTo::get_Y3 طريقة. يحصل على الإحداثي y3 في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font.renderingpath/curveto/get_y3/

@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::FontBBox"
+title: "Aspose::Font::FontBBox class"
 linktitle: "FontBBox"
 second_title: "Aspose.Font per C++"
-description: "Classe Aspose::Font::FontBBox. Rappresenta il riquadro di delimitazione del Font (BBox) in C++."
+description: "Aspose::Font::FontBBox class. Rappresenta il riquadro di delimitazione del Font (BBox) in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font/fontbbox/

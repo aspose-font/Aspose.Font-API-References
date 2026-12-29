@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadElementContentAs метод"
 linktitle: "ReadElementContentAs"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadElementContentAs метод. Считывает содержимое элемента как запрашиваемый тип в C++."
+description: "System::Xml::XmlReader::ReadElementContentAs метод. Считывает содержимое элемента как запрошенный тип в C++."
 type: docs
 weight: 5200
 url: /ru/cpp/system.xml/xmlreader/readelementcontentas/
@@ -20,7 +20,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Тип возвращаемого значения. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../ixmlnamespaceresolver/), который используется для разрешения любых префиксов пространств имён, связанных с преобразованием типов. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../ixmlnamespaceresolver/), используемый для разрешения любых префиксов пространств имён, связанных с преобразованием типов. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)
@@ -38,7 +37,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 ## XmlReader::ReadElementContentAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>, String, String) method
 
 
-Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает содержимое элемента как запрошенный тип.
+Проверяет, что указанное локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает содержимое элемента как запрошенный тип.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> namespaceResolver, String localName, String namespaceURI)
@@ -48,9 +47,9 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Тип возвращаемого значения. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../ixmlnamespaceresolver/), который используется для разрешения любых префиксов пространств имён, связанных с преобразованием типов. |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../ixmlnamespaceresolver/), используемый для разрешения любых префиксов пространств имён, связанных с преобразованием типов. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
@@ -59,7 +58,6 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [String](../../../system/string/)

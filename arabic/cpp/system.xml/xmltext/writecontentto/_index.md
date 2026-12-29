@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlText::WriteContentTo طريقة"
+title: "طريقة System::Xml::XmlText::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlText::WriteContentTo طريقة. يحفظ جميع أبناء العقدة إلى XmlWriter المحدد. عقد XmlText لا تحتوي على أبناء، لذا لا تأثير لهذه الطريقة في C++."
+description: "طريقة System::Xml::XmlText::WriteContentTo. تحفظ جميع أبناء العقدة إلى XmlWriter المحدد. عقد XmlText لا تحتوي على أبناء، لذا لا تأثير لهذه الطريقة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmltext/writecontentto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltext/writecontentto/
 ## XmlText::WriteContentTo method
 
 
-يحفظ جميع أبناء العقدة إلى [XmlWriter](../../xmlwriter/). عقد [XmlText](../) لا تحتوي على أبناء، لذا لا تأثير لهذه الطريقة.
+تحفظ جميع أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. عقد [XmlText](../) لا تحتوي على أبناء، لذا لا تأثير لهذه الطريقة.
 
 ```cpp
 void System::Xml::XmlText::WriteContentTo(const SharedPtr<XmlWriter> &w) override

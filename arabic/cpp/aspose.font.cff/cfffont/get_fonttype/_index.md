@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontType طريقة"
+title: "طريقة Aspose::Font::Cff::CffFont::get_FontType"
 linktitle: "get_FontType"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_FontType طريقة. يسترجع نوع الخط. يُرجع قيمة FontType.CFF في C++."
+description: "طريقة Aspose::Font::Cff::CffFont::get_FontType. تحصل على نوع الخط. تُرجع القيمة FontType.CFF في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.cff/cfffont/get_fonttype/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/get_fonttype/
 ## CffFont::get_FontType method
 
 
-يسترجع نوع [Font](../../../aspose.font/font/). يُرجع قيمة [FontType.CFF](../../../aspose.font/fonttype/).
+احصل على نوع [Font](../../../aspose.font/font/). تُرجع القيمة [FontType.CFF](../../../aspose.font/fonttype/).
 
 ```cpp
 Aspose::Font::FontType Aspose::Font::Cff::CffFont::get_FontType() override

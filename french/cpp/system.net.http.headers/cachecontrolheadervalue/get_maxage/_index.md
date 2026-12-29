@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge method"
+title: "Méthode System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge"
 linktitle: "get_MaxAge"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge method. Obtient la valeur d'âge maximal en secondes qui détermine une période pendant laquelle le client acceptera une réponse en C++."
+description: "Méthode System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge. Obtient la valeur d'âge maximal en secondes qui détermine la période pendant laquelle le client acceptera une réponse en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxage/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxage/
 ## CacheControlHeaderValue::get_MaxAge method
 
 
-Obtient la valeur d’âge maximale en secondes qui détermine une période pendant laquelle le client acceptera une réponse.
+Obtient la valeur de l'âge maximal en secondes qui détermine la durée pendant laquelle le client acceptera une réponse.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge()
@@ -19,7 +19,7 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxA
 
 ### ReturnValue
 
-La valeur d'âge maximal en secondes qui détermine une période pendant laquelle le client acceptera une réponse.
+La valeur d'âge maximal en secondes qui détermine la période pendant laquelle le client acceptera une réponse.
 
 ## Voir aussi
 

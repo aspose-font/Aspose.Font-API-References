@@ -1,10 +1,10 @@
 ---
-title: "System::IsNaN metodo"
-linktitle: "IsNaN"
+title: "metodo System::IsNaN"
+linktitle: "ÈNaN"
 second_title: "Aspose.Font per C++"
-description: "System::IsNaN metodo. Determina se il valore specificato è un valore Not-A-Number in C++."
+description: "Metodo System::IsNaN. Determina se il valore specificato è un valore Not-A-Number in C++."
 type: docs
-weight: 22800
+weight: 24500
 url: /it/cpp/system/isnan/
 ---
 ## System::IsNaN method
@@ -27,7 +27,7 @@ template<typename T> bool System::IsNaN(const T &value)
 
 ### ReturnValue
 
-Vero se **value** è un valore NaN, altrimenti - false
+Vero se **value** è un valore NaN, altrimenti - falso
 
 ## Vedi anche
 

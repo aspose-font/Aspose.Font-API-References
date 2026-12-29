@@ -2,7 +2,7 @@
 title: "System::Net::IPHostEntry::IPHostEntry costruttore"
 linktitle: "IPHostEntry"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPHostEntry::IPHostEntry costruttore. Costruisce una nuova istanza in C++."
+description: "Costruttore System::Net::IPHostEntry::IPHostEntry. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/iphostentry/iphostentry/

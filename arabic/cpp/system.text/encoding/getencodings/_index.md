@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::GetEncodings"
+title: "System::Text::Encoding::GetEncodings طريقة"
 linktitle: "GetEncodings"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::GetEncodings. يحصل على قائمة بالترميزات المعروفة في C++."
+description: "System::Text::Encoding::GetEncodings طريقة. يحصل على قائمة الترميزات المعروفة في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.text/encoding/getencodings/

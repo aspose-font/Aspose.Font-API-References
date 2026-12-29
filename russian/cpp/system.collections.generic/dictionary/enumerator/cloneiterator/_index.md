@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::Enumerator::CloneIterator метод"
+title: "Метод System::Collections::Generic::Dictionary::Enumerator::CloneIterator"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Dictionary::Enumerator::CloneIterator метод. Информация RTTI в C++."
+description: "Метод System::Collections::Generic::Dictionary::Enumerator::CloneIterator. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/dictionary/enumerator/cloneiterator/

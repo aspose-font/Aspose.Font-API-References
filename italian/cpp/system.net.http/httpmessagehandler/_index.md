@@ -1,8 +1,8 @@
 ---
-title: "classe System::Net::Http::HttpMessageHandler"
+title: "System::Net::Http::HttpMessageHandler classe"
 linktitle: "HttpMessageHandler"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpMessageHandler class. Rappresenta un tipo base per gli handler dei messaggi HTTP. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "System::Net::Http::HttpMessageHandler classe. Rappresenta un tipo base per i gestori di messaggi HTTP. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.http/httpmessagehandler/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httpmessagehandler/
 ## HttpMessageHandler class
 
 
-Rappresenta un tipo base per gli handler dei messaggi HTTP. Objects of this class should only be allocated using [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Rappresenta un tipo base per i gestori di messaggi HTTP. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class HttpMessageHandler : public System::IDisposable

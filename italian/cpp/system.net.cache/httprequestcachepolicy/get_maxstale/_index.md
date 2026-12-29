@@ -10,7 +10,7 @@ url: /it/cpp/system.net.cache/httprequestcachepolicy/get_maxstale/
 ## HttpRequestCachePolicy::get_MaxStale method
 
 
-Ottiene il valore massimo di obsolescenza consentito per una risorsa.
+Restituisce il valore massimo di obsolescenza consentito per una risorsa.
 
 ```cpp
 TimeSpan System::Net::Cache::HttpRequestCachePolicy::get_MaxStale() const

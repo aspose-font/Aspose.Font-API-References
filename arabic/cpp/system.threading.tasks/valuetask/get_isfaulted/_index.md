@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsFaulted() const
 
 ### ReturnValue
 
-`bool` True إذا كانت المهمة معطوبة؛ وإلا false.
+bool صحيح إذا كانت المهمة معطوبة؛ وإلا، خطأ.
 
 ## انظر أيضًا
 

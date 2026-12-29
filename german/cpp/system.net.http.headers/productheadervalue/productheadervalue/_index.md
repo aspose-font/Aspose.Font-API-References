@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/productheadervalue/productheadervalue/
 ## ProductHeaderValue::ProductHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name des Produkt-Tokens. |
+| Name | String | Der Name des Produkttokens. |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
 ## ProductHeaderValue::ProductHeaderValue(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name, String version)
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name des Produkt-Tokens. |
-| Version | String | Die Version des Produkt-Tokens. |
+| Name | String | Der Name des Produkttokens. |
+| Version | String | Die Version des Produkttokens. |
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/get_version/
 ## XmlSchema::get_Version method
 
 
-يعيد نسخة المخطط.
+يعيد إصدار المخطط.
 
 ```cpp
 String System::Xml::Schema::XmlSchema::get_Version()

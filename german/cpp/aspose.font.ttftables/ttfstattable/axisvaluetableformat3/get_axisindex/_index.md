@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_AxisIndex method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_AxisIndex Methode"
 linktitle: "get_AxisIndex"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_AxisIndex method. Ermittelt den nullbasierten Index in das Achsenaufzeichnungs‑Array, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle in C++ gilt."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_AxisIndex method. Gibt den nullbasierten Index im Achsenaufzeichnungsarray zurück, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle in C++ gilt."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_axisindex/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_axisin
 ## AxisValueTableFormat3::get_AxisIndex method
 
 
-Liefert den nullbasierten Index in das Achsenaufzeichnungs-Array, das die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt.
+Liefert den nullbasierten Index im Achsenaufzeichnungsarray, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_AxisIndex() const

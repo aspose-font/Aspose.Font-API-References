@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element::FaultCode campo"
+title: "Campo System::Web::Services::Soap::Element::FaultCode"
 linktitle: "FaultCode"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Element::FaultCode campo. La rappresentazione stringa del nome dell'elemento ''faultcode'' in C++."
+description: "Campo System::Web::Services::Soap::Element::FaultCode. La rappresentazione stringa del nome dell'elemento ''faultcode'' in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web.services/soap/element/faultcode/

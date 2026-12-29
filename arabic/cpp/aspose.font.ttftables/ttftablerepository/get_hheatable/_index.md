@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable طريقة"
 linktitle: "get_HheaTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable. يحصل على جدول hhea في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable طريقة. يحصل على جدول hhea في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_hheatable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfHheaTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfHheaTable](../../ttfhheatable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::get_CanWrite"
+title: "System::Net::Sockets::NetworkStream::get_CanWrite метод"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::get_CanWrite. Определяет, доступен ли поток для записи в C++."
+description: "System::Net::Sockets::NetworkStream::get_CanWrite метод. Определяет, доступен ли поток для записи в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net.sockets/networkstream/get_canwrite/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::NetworkStream::get_CanWrite() const override
 
 ### ReturnValue
 
-True, если поток доступен для записи; иначе — false
+True если поток доступен для записи; иначе - false
 
 ## См. также
 

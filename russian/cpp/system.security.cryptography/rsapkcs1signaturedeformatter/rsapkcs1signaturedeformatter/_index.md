@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureDeformatter конструктор"
+title: "Конструктор System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureDeformatter"
 linktitle: "RSAPKCS1SignatureDeformatter"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureDeformatter конструктор. Информация RTTI в C++."
+description: "Конструктор System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureDeformatter. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/rsapkcs1signaturedeformatter/
@@ -37,7 +37,7 @@ System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureD
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Алгоритм, из которого извлекается ключ. |
+| key | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Алгоритм, из которого извлекается ключ. |
 
 ## См. также
 

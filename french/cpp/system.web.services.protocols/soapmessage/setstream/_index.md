@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SetStream méthode"
+title: "System::Web::Services::Protocols::SoapMessage::SetStream method"
 linktitle: "SetStream"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetStream méthode. Définit le flux qui contient les données du message SOAP en C++."
+description: "System::Web::Services::Protocols::SoapMessage::SetStream method. Définit le flux qui contient les données du message SOAP en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.web.services.protocols/soapmessage/setstream/

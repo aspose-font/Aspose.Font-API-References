@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::FileStream::~FileStream"
+title: "System::IO::FileStream::~FileStream метод"
 linktitle: "~FileStream"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::FileStream::~FileStream. Деструктор в C++."
+description: "System::IO::FileStream::~FileStream метод. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/filestream/~filestream/

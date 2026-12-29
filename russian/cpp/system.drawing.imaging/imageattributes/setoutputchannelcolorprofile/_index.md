@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile"
 linktitle: "SetOutputChannelColorProfile"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.drawing.imaging/imageattributes/setoutputchannelcolorprofile/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator costruttore"
+title: "Costruttore System::Collections::Generic::SimpleEnumerator::SimpleEnumerator"
 linktitle: "SimpleEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator costruttore. Crea un iteratore semplice in C++."
+description: "Costruttore System::Collections::Generic::SimpleEnumerator::SimpleEnumerator. Crea un iteratore semplice in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/simpleenumerator/simpleenumerator/
@@ -19,8 +19,8 @@ System::Collections::Generic::SimpleEnumerator<Container, Element>::SimpleEnumer
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| proprietario | Object::ptr | Oggetto proprietario da mantenere finché l'iteratore è attivo. |
-| cont | Container\& | Riferimento al contenitore. |
+| proprietario | Object::ptr | Oggetto proprietario da mantenere finché l'iteratore è vivo. |
+| cont | Contenitore\& | Riferimento al contenitore. |
 
 ## Vedi anche
 

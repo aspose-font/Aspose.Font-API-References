@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet metodo"
 linktitle: "set_CharSet"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet metodo. Imposta un insieme di caratteri in C++."
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet metodo. Imposta un set di caratteri in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http.headers/mediatypeheadervalue/set_charset/

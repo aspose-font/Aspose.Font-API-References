@@ -2,7 +2,7 @@
 title: "System::Text::UTF8Encoding::GetPreamble Methode"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF8Encoding::GetPreamble Methode. Holt das Codepage-Präambel in C++."
+description: "System::Text::UTF8Encoding::GetPreamble Methode. Gibt das Codepage-Präambel in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.text/utf8encoding/getpreamble/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Text::UTF8Encoding::GetPreamble() override
 
 ### ReturnValue
 
-Wenn das Ausgeben des UTF-8-Identifikators aktiviert ist, wird ein Array mit BOM‑Zeichen zurückgegeben, andernfalls wird ein leeres Array zurückgegeben.
+Wenn das Ausgeben des UTF-8-Identifiers aktiviert ist, wird ein Array mit BOM‑Zeichen zurückgegeben, andernfalls ein leeres Array.
 
 ## Siehe auch
 

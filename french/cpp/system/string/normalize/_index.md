@@ -1,13 +1,32 @@
 ---
-title: "méthode System::String::Normalize"
-linktitle: "Normaliser"
+title: "Méthode System::String::Normalize"
+linktitle: "Normalize"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::String::Normalize. Normalise une chaîne Unicode en utilisant la forme de normalisation spécifiée en C++."
+description: "Méthode System::String::Normalize. Normalise la chaîne Unicode en utilisant la forme de normalisation Unicode C en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system/string/normalize/
 ---
-## String::Normalize method
+## String::Normalize() const method
+
+
+Normalise la chaîne Unicode en utilisant la forme de normalisation Unicode C.
+
+```cpp
+String System::String::Normalize() const
+```
+
+
+### ReturnValue
+
+Chaîne normalisée.
+
+## Voir aussi
+
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::Normalize(System::Text::NormalizationForm) const method
 
 
 Normalise la chaîne Unicode en utilisant la forme de normalisation spécifiée.
@@ -27,7 +46,6 @@ Chaîne normalisée.
 
 ## Voir aussi
 
-* Class [String](../)
 * Enum [NormalizationForm](../../../system.text/normalizationform/)
 * Class [String](../)
 * Namespace [System](../../)

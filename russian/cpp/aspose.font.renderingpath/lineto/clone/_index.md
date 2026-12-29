@@ -1,8 +1,8 @@
 ---
 title: "Метод Aspose::Font::RenderingPath::LineTo::Clone"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::LineTo::Clone. Создаёт новый объект, являющийся копией текущего экземпляра в C++."
+description: "Метод Aspose::Font::RenderingPath::LineTo::Clone. Создает новый объект, являющийся копией текущего экземпляра в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.renderingpath/lineto/clone/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::LineTo::Clone() o
 
 ### ReturnValue
 
-Новый объект, который является копией этого экземпляра.
+Новый объект, являющийся копией этого экземпляра.
 
 ## См. также
 

@@ -1,6 +1,6 @@
 ---
 title: "System::IO::TextReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::TextReader::Read méthode. Lit un seul caractère du flux en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/textreader/read/
 ## TextReader::Read() method
 
 
-Lit un caractère unique du flux.
+Lit un seul caractère du flux.
 
 ```cpp
 virtual int System::IO::TextReader::Read()
@@ -19,7 +19,7 @@ virtual int System::IO::TextReader::Read()
 
 ### ReturnValue
 
-Caractère lu encodé en UTF-16 ; si le caractère lu est représenté par deux points de code en UTF-16, alors seul le surragate haut est renvoyé.
+Lire le caractère encodé en UTF-16 ; si le caractère lu est représenté par deux points de code en UTF-16, seul le surrogat haut est renvoyé.
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Caractère lu encodé en UTF-16 ; si le caractère lu est représenté par deux 
 ## TextReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Lit le nombre spécifié de caractères du flux et les écrit dans le tableau de caractères spécifié à partir de la position spécifiée.
+Lit le nombre spécifié de caractères du flux et les écrit dans le tableau de caractères spécifié en commençant à la position spécifiée.
 
 ```cpp
 virtual int System::IO::TextReader::Read(ArrayPtr<char_t> buffer, int index, int count)

@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs constructor"
+title: "Constructeur System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs"
 linktitle: "DoWorkEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs constructor. Informations RTTI en C++."
+description: "Constructeur System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.componentmodel/doworkeventargs/doworkeventargs/
@@ -19,7 +19,7 @@ System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs(const SharedPtr<System:
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| argument | const SharedPtr\<System::Object\>\& | Initialiseur de propriété Argument. |
+| argument | const SharedPtr\<System::Object\>\& | Initialiseur de la propriété Argument. |
 ## Remarques
 
 

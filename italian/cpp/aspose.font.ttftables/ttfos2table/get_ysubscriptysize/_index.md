@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptysize/
 ## TtfOs2Table::get_YSubscriptYSize method
 
 
-Ottiene il valore di YSubscriptYSize.
+Ottiene il valore YSubscriptYSize.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptYSize() const

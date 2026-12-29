@@ -19,11 +19,11 @@ String System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName()
 
 ### ReturnValue
 
-اسم البروتوكول من قيمة رأس 'Via'.
+اسم البروتوكول من قيمة الرأس 'Via'.
 ## ملاحظات
 
 
-يُرجِع اسم البروتوكول من قيمة رأس 'Via'.
+يرجع اسم البروتوكول من قيمة الرأس 'Via'.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

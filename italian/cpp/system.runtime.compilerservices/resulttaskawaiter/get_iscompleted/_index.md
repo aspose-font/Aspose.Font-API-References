@@ -1,5 +1,5 @@
 ---
-title: "System::Runtime::CompilerServices::ResultTaskAwaiter::get_IsCompleted metodo"
+title: "Metodo System::Runtime::CompilerServices::ResultTaskAwaiter::get_IsCompleted"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_IsCompleted della classe System::Runtime::CompilerServices::ResultTaskAwaiter in C++."

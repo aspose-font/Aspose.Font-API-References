@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/object/
 ## Object::Object() constructor
 
 
-ينشئ كائنًا. يهيئ جميع بنى البيانات الداخلية.
+ينشئ كائنًا. يهيئ جميع هياكل البيانات الداخلية.
 
 ```cpp
 System::Object::Object()
@@ -37,7 +37,6 @@ System::Object::Object(Object const &x)
 
 ## انظر أيضًا
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

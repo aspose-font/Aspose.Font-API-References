@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaKeyref::set_Refer metodo"
 linktitle: "set_Refer"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer metodo. Imposta il nome della chiave a cui questo vincolo si riferisce in un altro tipo semplice o complesso in C++."
+description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer metodo. Imposta il nome della chiave a cui questo vincolo fa riferimento in un altro tipo semplice o complesso in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemakeyref/set_refer/

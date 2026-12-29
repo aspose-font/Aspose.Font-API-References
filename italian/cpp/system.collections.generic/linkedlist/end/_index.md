@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::end metodo"
+title: "Metodo System::Collections::Generic::LinkedList::end"
 linktitle: "end"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedList::end metodo. Ottiene un iteratore per un elemento non esistente dietro la fine della collezione qualificata come const in C++."
+description: "Metodo System::Collections::Generic::LinkedList::end. Ottiene un iteratore per un elemento inesistente dietro la fine della collezione qualificata const in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.collections.generic/linkedlist/end/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/linkedlist/end/
 ## LinkedList::end() const method
 
 
-Ottiene l'iteratore per un elemento inesistente oltre la fine della collezione qualificata come const.
+Ottiene l'iteratore per un elemento non esistente oltre la fine della collezione qualificata const.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::end() const noexcept
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale nell'istanza qualificata come const della lista collegata.
+Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale nell'istanza qualificata const della lista collegata.
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale n
 ## LinkedList::end() method
 
 
-Ottiene l'iteratore per un elemento inesistente oltre la fine della collezione.
+Ottiene l'iteratore per un elemento non esistente oltre la fine della collezione.
 
 ```cpp
 iterator System::Collections::Generic::LinkedList<T>::end() noexcept

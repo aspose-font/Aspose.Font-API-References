@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::set_Name Methode"
+title: "System::Xml::Schema::XmlSchemaGroup::set_Name method"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaGroup::set_Name Methode. Setzt den Namen der Schemagruppe in C++."
+description: "System::Xml::Schema::XmlSchemaGroup::set_Name method. Setzt den Namen der Schemagruppe in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemagroup/set_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemagroup/set_name/
 ## XmlSchemaGroup::set_Name method
 
 
-Setzt den Namen der Schema-Gruppe.
+Legt den Namen der Schema-Gruppe fest.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaGroup::set_Name(const String &value)

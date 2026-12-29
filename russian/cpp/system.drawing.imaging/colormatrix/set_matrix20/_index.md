@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::set_Matrix20 метод"
+title: "System::Drawing::Imaging::ColorMatrix::set_Matrix20 method"
 linktitle: "set_Matrix20"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix20 метод. Устанавливает значение во 2‑й строке и 0‑м столбце в C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix20 method. Устанавливает значение во 2‑й строке и 0‑м столбце в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing.imaging/colormatrix/set_matrix20/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/colormatrix/set_matrix20/
 ## ColorMatrix::set_Matrix20 method
 
 
-Устанавливает значение в 2‑й строке и 0‑м столбце.
+Устанавливает значение во 2‑й строке и 0‑м столбце.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix20(float value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix20(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

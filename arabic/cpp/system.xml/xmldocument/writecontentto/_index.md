@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::WriteContentTo method"
+title: "طريقة System::Xml::XmlDocument::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::WriteContentTo method. يحفظ جميع أبناء عقدة XmlDocument إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlDocument::WriteContentTo. تحفظ جميع أبناء عقدة XmlDocument إلى XmlWriter المحدد في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.xml/xmldocument/writecontentto/

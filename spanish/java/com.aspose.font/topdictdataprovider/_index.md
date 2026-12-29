@@ -3,7 +3,7 @@ title: "TopDictDataProvider"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Declara la funcionalidad para leer/actualizar la estructura CFF Top DICT."
 type: docs
-weight: 77
+weight: 85
 url: /es/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**
@@ -301,8 +301,8 @@ public void getRos(String[] registry, String[] ordering, int[] supplement)
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| registry | java.lang.String[] |  |
-| ordering | java.lang.String[] |  |
+| registro | java.lang.String[] |  |
+| orden | java.lang.String[] |  |
 | suplemento | int[] |  |
 
 ### getStrokeWidth() {#getStrokeWidth--}
@@ -755,8 +755,8 @@ public void setRos(int registry, int ordering, int supplement)
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| registry | int |  |
-| ordering | int |  |
+| registro | int |  |
+| orden | int |  |
 | suplemento | int |  |
 
 ### setRos(String registry, String ordering, int supplement) {#setRos-java.lang.String-java.lang.String-int-}
@@ -770,8 +770,8 @@ public void setRos(String registry, String ordering, int supplement)
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| registry | java.lang.String |  |
-| ordering | java.lang.String |  |
+| registro | java.lang.String |  |
+| orden | java.lang.String |  |
 | suplemento | int |  |
 
 ### setStrokeWidth(int value) {#setStrokeWidth-int-}

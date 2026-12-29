@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::get_SystemId"
+title: "System::Xml::XmlNotation::get_SystemId méthode"
 linktitle: "get_SystemId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::get_SystemId. Retourne la valeur de l'identifiant système dans la déclaration de notation en C++."
+description: "System::Xml::XmlNotation::get_SystemId méthode. Retourne la valeur de l'identifiant système dans la déclaration de notation en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmlnotation/get_systemid/

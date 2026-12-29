@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::set_Namespaces metodo"
+title: "System::Xml::Schema::XmlSchemaObject::set_Namespaces method"
 linktitle: "set_Namespaces"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObject::set_Namespaces metodo. Imposta gli XmlSerializerNamespaces da utilizzare con questo oggetto schema in C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_Namespaces method. Imposta l'XmlSerializerNamespaces da utilizzare con questo oggetto schema in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml.schema/xmlschemaobject/set_namespaces/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaobject/set_namespaces/
 ## XmlSchemaObject::set_Namespaces method
 
 
-Imposta gli XmlSerializerNamespaces da utilizzare con questo oggetto schema.
+Imposta gli XmlSerializerNamespaces da usare con questo oggetto schema.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObject::set_Namespaces(const SharedPtr<System::Xml::Serialization::XmlSerializerNamespaces> &value)

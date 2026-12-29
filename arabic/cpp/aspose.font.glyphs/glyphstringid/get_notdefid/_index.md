@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Glyphs::GlyphStringId::get_NotDefId"
 linktitle: "get_NotDefId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::get_NotDefId method. يحصل على قيمة غير افتراضية في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphStringId::get_NotDefId. يحصل على القيمة غير الافتراضية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.glyphs/glyphstringid/get_notdefid/
@@ -19,7 +19,6 @@ static System::SharedPtr<GlyphStringId> Aspose::Font::Glyphs::GlyphStringId::get
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphStringId](../)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::get_PreviousText метод"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCDataSection::get_PreviousText метод. Возвращает текстовый узел, который непосредственно предшествует этому узлу на C++."
+description: "System::Xml::XmlCDataSection::get_PreviousText метод. Возвращает текстовый узел, который непосредственно предшествует этому узлу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlcdatasection/get_previoustext/

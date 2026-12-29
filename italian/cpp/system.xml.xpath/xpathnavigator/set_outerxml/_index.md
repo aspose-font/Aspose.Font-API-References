@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::set_OuterXml metodo"
 linktitle: "set_OuterXml"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::set_OuterXml metodo. Imposta il markup che rappresenta i tag di apertura e chiusura del nodo corrente e dei suoi nodi figli in C++."
+description: "System::Xml::XPath::XPathNavigator::set_OuterXml metodo. Imposta il markup che rappresenta i tag di apertura e chiusura del nodo corrente e dei suoi nodi figlio in C++."
 type: docs
 weight: 7700
 url: /it/cpp/system.xml.xpath/xpathnavigator/set_outerxml/

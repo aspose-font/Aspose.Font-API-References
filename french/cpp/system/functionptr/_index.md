@@ -1,10 +1,10 @@
 ---
-title: "System::FunctionPtr typedef"
+title: "typedef System::FunctionPtr"
 linktitle: "FunctionPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::FunctionPtr typedef. Un alias pour le type fonction avec la convention d'appel par défaut en C++."
+description: "typedef System::FunctionPtr. Un alias pour le type de fonction avec la convention d'appel par défaut en C++."
 type: docs
-weight: 12100
+weight: 13300
 url: /fr/cpp/system/functionptr/
 ---
 ## FunctionPtr typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/functionptr/
 Un alias pour le type de fonction avec la convention d'appel par défaut.
 
 ```cpp
-using System::FunctionPtr =  ReturnT(*)(ArgsT...)
+using System::FunctionPtr = ReturnT(*)(ArgsT...)
 ```
 
 ## Voir aussi

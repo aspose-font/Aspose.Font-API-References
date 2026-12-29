@@ -2,9 +2,9 @@
 title: "طريقة System::Collections::Generic::IEnumerable::LINQ_SelectMany"
 linktitle: "LINQ_SelectMany"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة LINQ_SelectMany الخاصة بفئة System::Collections::Generic::IEnumerable في C++."
+description: "كيفية استخدام طريقة LINQ_SelectMany من فئة System::Collections::Generic::IEnumerable في C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /ar/cpp/system.collections.generic/ienumerable/linq_selectmany/
 ---
 ## IEnumerable::LINQ_SelectMany(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) method
@@ -44,7 +44,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-[IEnumerable](../) يحتوي على نتيجة استدعاء دالة إسقاط من واحد إلى متعدد على كل عنصر من التسلسل المدخل.
+‏[IEnumerable](../) يحتوي على نتيجة استدعاء دالة إسقاط من واحد إلى متعدد على كل عنصر من التسلسل الإدخالي.
 
 ## انظر أيضًا
 

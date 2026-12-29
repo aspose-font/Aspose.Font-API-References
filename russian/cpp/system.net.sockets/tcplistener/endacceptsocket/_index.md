@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::EndAcceptSocket метод"
 linktitle: "EndAcceptSocket"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpListener::EndAcceptSocket метод. Ожидает, пока указанная асинхронная операция принятия не завершится в C++."
+description: "System::Net::Sockets::TcpListener::EndAcceptSocket метод. Ожидает завершения указанной асинхронной операции принятия в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.sockets/tcplistener/endacceptsocket/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/tcplistener/endacceptsocket/
 ## TcpListener::EndAcceptSocket method
 
 
-Ожидает завершения указанной асинхронной операции принятия.
+Ожидает завершения указанной асинхронной операции accept.
 
 ```cpp
 System::SharedPtr<Socket> System::Net::Sockets::TcpListener::EndAcceptSocket(System::SharedPtr<IAsyncResult> asyncResult)
@@ -19,7 +19,7 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::EndAcceptSocket(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/) представляет асинхронную операцию принятия. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию принятия. |
 
 ## См. также
 

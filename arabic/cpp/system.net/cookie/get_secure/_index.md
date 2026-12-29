@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::get_Secure طريقة"
+title: "System::Net::Cookie::get_Secure method"
 linktitle: "get_Secure"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::get_Secure. يحصل على قيمة السمة ''Secure'' في C++."
+description: "System::Net::Cookie::get_Secure method. يحصل على قيمة السمة ''Secure'' في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net/cookie/get_secure/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/get_secure/
 ## Cookie::get_Secure method
 
 
-يحصل على قيمة سمة 'Secure'.
+يحصل على قيمة الخاصية 'Secure'.
 
 ```cpp
 bool System::Net::Cookie::get_Secure() const

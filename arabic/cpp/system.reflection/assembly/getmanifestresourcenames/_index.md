@@ -2,7 +2,7 @@
 title: "طريقة System::Reflection::Assembly::GetManifestResourceNames"
 linktitle: "GetManifestResourceNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::Assembly::GetManifestResourceNames. يحصل على أسماء موارد المانيفست في C++."
+description: "طريقة System::Reflection::Assembly::GetManifestResourceNames. يحصل على أسماء موارد البيان في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.reflection/assembly/getmanifestresourcenames/

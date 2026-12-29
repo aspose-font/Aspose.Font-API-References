@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::get_Count méthode"
+title: "méthode System::Collections::CollectionBase::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::CollectionBase::get_Count méthode. Retourne le nombre d'éléments contenus dans l'instance de la collection. Cette méthode ne peut pas être remplacée en C++."
+description: "méthode System::Collections::CollectionBase::get_Count. Renvoie le nombre d'éléments contenus dans l'instance de la collection. Cette méthode ne peut pas être surdéfinie en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections/collectionbase/get_count/

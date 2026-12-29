@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::set_X طريقة"
+title: "طريقة System::Drawing::PointF::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::PointF::set_X طريقة. تعيين قيمة إحداثي X الممثلة بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::PointF::set_X. تُعيّن قيمة إحداثي X التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/pointf/set_x/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/set_x/
 ## PointF::set_X method
 
 
-يضبط قيمة إحداثية X التي يمثلها الكائن الحالي.
+يضبط قيمة إحداثي X التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::PointF::set_X(float value)
@@ -19,7 +19,7 @@ void System::Drawing::PointF::set_X(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تعيينها |
+| القيمة | float | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

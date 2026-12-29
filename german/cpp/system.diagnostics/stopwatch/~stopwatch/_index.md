@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::~Stopwatch Methode"
+title: "System::Diagnostics::Stopwatch::~Stopwatch-Methode"
 linktitle: "~Stopwatch"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Stopwatch::~Stopwatch Methode. Destruktor in C++."
+description: "System::Diagnostics::Stopwatch::~Stopwatch-Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.diagnostics/stopwatch/~stopwatch/

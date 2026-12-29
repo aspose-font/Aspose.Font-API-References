@@ -1,7 +1,7 @@
 ---
 title: "IFont.Convert"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFont. تُحوّل الخط إلى تنسيق آخر"
+description: "IFont طريقة. يحوّل الخط إلى تنسيق آخر"
 type: docs
 weight: 140
 url: /ar/net/aspose.font/ifont/convert/
@@ -22,7 +22,7 @@ public Font Convert(FontType fontType)
 
 تم تحويل الخط إلى التنسيق المحدد
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)

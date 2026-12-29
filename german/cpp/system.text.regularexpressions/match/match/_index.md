@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::Match Konstruktor"
+title: "System::Text::RegularExpressions::Match::Match-Konstruktor"
 linktitle: "Match"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Match::Match Konstruktor. Konstruktor in C++."
+description: "System::Text::RegularExpressions::Match::Match-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.text.regularexpressions/match/match/
@@ -19,7 +19,7 @@ System::Text::RegularExpressions::Match::Match(const UStringPtr &source, int ind
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const UStringPtr\& | Quellzeichenfolge. |
+| Quelle | const UStringPtr\& | Quellzeichenkette. |
 | index | int | [Match](../) Startindex. |
 | length | int | [Match](../) Länge. |
 

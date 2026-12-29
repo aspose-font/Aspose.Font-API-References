@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues metodo"
 linktitle: "UpdateHeaderValues"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues method. Aggiorna la collezione interna delle intestazioni SOAP in C++."
+description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues metodo. Aggiorna la raccolta interna delle intestazioni SOAP in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.web.services.protocols/soapmessage/updateheadervalues/
@@ -20,12 +20,11 @@ void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | target | System::SharedPtr\<Object\> | L'oggetto da cui ottenere le intestazioni SOAP. |
-| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Una raccolta di intestazioni da cui verrà aggiornata la collezione interna. |
+| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Una raccolta di intestazioni da cui verrà aggiornata la raccolta interna. |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

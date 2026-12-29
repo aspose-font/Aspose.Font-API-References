@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.TypoAscender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية IFontMetrics. تحصل على قيمة ascender الطباعية للخط بوحدات الخط"
+description: "خاصية IFontMetrics. تحصل على قيمة الصاعد الطباعي للخط بوحدات الخط"
 type: docs
 weight: 70
 url: /ar/net/aspose.font/ifontmetrics/typoascender/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifontmetrics/typoascender/
 public double TypoAscender { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator method"
+title: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator метод"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator method. Получает реализацию конечного константного итератора для текущего контейнера в C++."
+description: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator метод. Получает реализацию end const iterator для текущего контейнера в C++."
 type: docs
-weight: 3400
+weight: 4200
 url: /ru/cpp/system.collections.generic/ienumerable/virtualizeendconstiterator/
 ---
 ## IEnumerable::virtualizeEndConstIterator method

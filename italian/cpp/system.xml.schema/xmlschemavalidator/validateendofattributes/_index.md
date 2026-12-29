@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes method"
 linktitle: "ValidateEndOfAttributes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes. Verifica se tutti gli attributi richiesti nel contesto dell'elemento sono presenti e prepara l'oggetto XmlSchemaValidator per convalidare il contenuto figlio dell'elemento in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes method. Verifica se tutti gli attributi richiesti nel contesto dell'elemento sono presenti e prepara l'oggetto XmlSchemaValidator per convalidare il contenuto figlio dell'elemento in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml.schema/xmlschemavalidator/validateendofattributes/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes(const Shar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al termine della verifica riuscita che tutti gli attributi richiesti nel contesto dell'elemento sono presenti. Questo parametro può essere **nullptr**. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate dopo una verifica riuscita della presenza di tutti gli attributi richiesti nel contesto dell'elemento. Questo parametro può essere **nullptr**. |
 
 ## Vedi anche
 

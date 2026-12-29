@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::Less"
-linktitle: "Less"
+linktitle: "أقل من"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Less. تنفّذ ترجمة النمط النسبي ''<'' في C++."
+description: "طريقة System::Less. تنفّذ ترجمة نمط ''<'' النسبي في C++."
 type: docs
-weight: 24000
+weight: 25800
 url: /ar/cpp/system/less/
 ---
 ## System::Less method
 
 
-تنفّذ ترجمة النمط النسبي '<'.
+تنفّذ ترجمة نمط '<' النسبي.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT &left, const ConstantT &constant)
@@ -24,8 +24,8 @@ template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
-| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته بالجانب الأيسر. |
+| اليسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
+| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته مع التعبير الأيسر. |
 
 ### ReturnValue
 

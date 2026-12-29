@@ -75,16 +75,16 @@ template<class T,std::size_t> static int System::Buffer::ByteLength(const System
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Il tipo di elementi dell'array stack |
+| T | Il tipo di elementi dell'array di stack |
 | N | La dimensione dell'array di stack |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| array | const System::Details::StackArray\<T, N\>\& | Un array stack |
+| array | const System::Details::StackArray\<T, N\>\& | Un array di stack |
 
 ### ReturnValue
 
-Il numero di byte occupati da tutti gli elementi dell'array stack specificato
+Il numero di byte occupati da tutti gli elementi dell'array di stack specificato
 
 ## Vedi anche
 

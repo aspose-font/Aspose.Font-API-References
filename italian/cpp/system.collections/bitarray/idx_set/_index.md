@@ -19,7 +19,7 @@ void System::Collections::BitArray::idx_set(int index, bool value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del bit da impostare. |
+| index | int | [Index](../../../system/index/) del bit da impostare. |
 | valore | bool | Nuovo valore del bit. |
 
 ## Vedi anche

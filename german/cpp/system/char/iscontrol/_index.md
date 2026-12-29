@@ -2,7 +2,7 @@
 title: "System::Char::IsControl Methode"
 linktitle: "IsControl"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsControl Methode. Bestimmt, ob das angegebene Zeichen als Unicode‑Steuerzeichen in C++ klassifiziert wird."
+description: "System::Char::IsControl Methode. Bestimmt, ob das angegebene Zeichen als Unicode-Steuerzeichen klassifiziert wird in C++."
 type: docs
 weight: 600
 url: /de/cpp/system/char/iscontrol/
@@ -10,7 +10,7 @@ url: /de/cpp/system/char/iscontrol/
 ## Char::IsControl(char_t) method
 
 
-Bestimmt, ob das angegebene Zeichen als Unicode‑Steuerzeichen klassifiziert wird.
+Bestimmt, ob das angegebene Zeichen als Unicode-Steuerzeichen klassifiziert ist.
 
 ```cpp
 static bool System::Char::IsControl(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsControl(char_t c)
 
 ### ReturnValue
 
-True, wenn das angegebene Zeichen ein Unicode‑Steuerzeichen ist, sonst - false
+True, wenn das angegebene Zeichen ein Unicode-Steuerzeichen ist, sonst - false
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ True, wenn das angegebene Zeichen ein Unicode‑Steuerzeichen ist, sonst - false
 ## Char::IsControl(const char_t *, int) method
 
 
-Bestimmt, ob das Zeichen am angegebenen Index im angegebenen Zeichenpuffer als Unicode‑Steuerzeichen klassifiziert wird.
+Bestimmt, ob das Zeichen am angegebenen Index im angegebenen Zeichenpuffer als Unicode-Steuerzeichen klassifiziert ist.
 
 ```cpp
 static bool System::Char::IsControl(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsControl(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein Unicode‑Steuerzeichen ist, sonst - false
+True, wenn das Zeichen am angegebenen Index ein Unicode-Steuerzeichen ist, sonst - false
 
 ## Siehe auch
 

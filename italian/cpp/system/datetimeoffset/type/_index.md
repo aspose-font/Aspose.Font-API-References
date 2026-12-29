@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Type metodo"
+title: "Metodo System::DateTimeOffset::Type"
 linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::Type metodo. Restituisce un oggetto TypeInfo che rappresenta la struttura TimeSpan in C++."
+description: "Metodo System::DateTimeOffset::Type. Restituisce un oggetto TypeInfo che rappresenta la struttura TimeSpan in C++."
 type: docs
 weight: 5900
 url: /it/cpp/system/datetimeoffset/type/

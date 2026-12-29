@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Schemas طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaSet::Schemas"
 linktitle: "المخططات"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::Schemas طريقة. تُرجِع مجموعة من جميع مخططات تعريف لغة XML Schema (XSD) الموجودة في XmlSchemaSet في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaSet::Schemas. تُرجِع مجموعة من جميع مخططات XML (XSD) في XmlSchemaSet في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml.schema/xmlschemaset/schemas/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/schemas/
 ## XmlSchemaSet::Schemas() method
 
 
-يُرجِع مجموعة من جميع مخططات XML [Schema](../../) تعريف اللغة (XSD) الموجودة في [XmlSchemaSet](../).
+تُرجِع مجموعة من جميع مخططات XML [Schema](../../) (XSD) في [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas()
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema
 
 ### ReturnValue
 
-كائن IList يحتوي على جميع المخططات التي تم إضافتها إلى [XmlSchemaSet](../). إذا لم يتم إضافة أي مخططات إلى [XmlSchemaSet](../)، يتم إرجاع مجموعة فارغة.
+كائن IList يحتوي على جميع المخططات التي تم إضافتها إلى [XmlSchemaSet](../). إذا لم يتم إضافة أي مخططات إلى [XmlSchemaSet](../)، تُرجَع مجموعة فارغة.
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema
 ## XmlSchemaSet::Schemas(String) method
 
 
-يُرجِع مجموعة من جميع مخططات XML [Schema](../../) تعريف اللغة (XSD) الموجودة في [XmlSchemaSet](../) والتي تنتمي إلى مساحة الأسماء المحددة.
+تُرجِع مجموعة من جميع مخططات XML [Schema](../../) (XSD) في [XmlSchemaSet](../) التي تنتمي إلى مساحة الاسم المحددة.
 
 ```cpp
 SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas(String targetNamespace)
@@ -41,11 +41,11 @@ SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| targetNamespace | String | خاصية المخطط **targetNamespace**. |
+| targetNamespace | سلسلة | خاصية **targetNamespace** للمخطط. |
 
 ### ReturnValue
 
-كائن IList يحتوي على جميع المخططات التي تم إضافتها إلى [XmlSchemaSet](../) والتي تنتمي إلى مساحة الأسماء المحددة. إذا لم يتم إضافة أي مخططات إلى [XmlSchemaSet](../)، يتم إرجاع مجموعة فارغة.
+كائن IList يحتوي على جميع المخططات التي تم إضافتها إلى [XmlSchemaSet](../) والتي تنتمي إلى مساحة الاسم المحددة. إذا لم يتم إضافة أي مخططات إلى [XmlSchemaSet](../)، تُرجَع مجموعة فارغة.
 
 ## انظر أيضًا
 

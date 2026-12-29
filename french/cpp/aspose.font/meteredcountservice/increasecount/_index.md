@@ -2,7 +2,7 @@
 title: "Méthode Aspose::Font::MeteredCountService::IncreaseCount"
 linktitle: "IncreaseCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::MeteredCountService::IncreaseCount. Augmente la taille des fichiers de consommation du client et tente de télécharger les données en C++."
+description: "Méthode Aspose::Font::MeteredCountService::IncreaseCount. Augmenter la taille du fichier de consommation du client, et essayer de télécharger les données en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font/meteredcountservice/increasecount/
@@ -19,7 +19,7 @@ void Aspose::Font::MeteredCountService::IncreaseCount(double count)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| count | double | quantités augmentées, en Mo |
+| count | double | quantités augmentées, en unité de MB |
 
 ## Voir aussi
 
@@ -38,8 +38,8 @@ void Aspose::Font::MeteredCountService::IncreaseCount(System::Decimal count, boo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| count | System::Decimal | quantités de fichiers augmentées, en Mo |
-| isSend | bool | si les données sont téléchargées |
+| count | System::Decimal | quantités de fichiers augmentées, en unité de MB |
+| isSend | bool | si téléchargement des données |
 
 ## Voir aussi
 

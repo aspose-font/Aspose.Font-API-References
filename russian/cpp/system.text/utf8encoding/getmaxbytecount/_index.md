@@ -2,7 +2,7 @@
 title: "Метод System::Text::UTF8Encoding::GetMaxByteCount"
 linktitle: "GetMaxByteCount"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF8Encoding::GetMaxByteCount. Получить максимальное количество байтов, необходимое для кодирования указанного числа символов в C++."
+description: "Метод System::Text::UTF8Encoding::GetMaxByteCount. Получает максимальное количество байтов, необходимое для кодирования указанного количества символов в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/utf8encoding/getmaxbytecount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/utf8encoding/getmaxbytecount/
 ## UTF8Encoding::GetMaxByteCount method
 
 
-Получить максимальное количество байтов, необходимое для кодирования указанного количества символов.
+Получить максимальное количество байтов, необходимое для кодирования заданного количества символов.
 
 ```cpp
 int System::Text::UTF8Encoding::GetMaxByteCount(int char_count) override
@@ -23,7 +23,7 @@ int System::Text::UTF8Encoding::GetMaxByteCount(int char_count) override
 
 ### ReturnValue
 
-Количество байтов, достаточное для кодирования любой строки заданной длины в символах.
+Количество байтов, достаточное для кодирования любой строки заданной длины символов.
 
 ## См. также
 

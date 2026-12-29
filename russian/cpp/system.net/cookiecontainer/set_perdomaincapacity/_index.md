@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookiecontainer/set_perdomaincapacity/
 ## CookieContainer::set_PerDomainCapacity method
 
 
-Устанавливает ёмкость коллекции на домен.
+Устанавливает ёмкость коллекции для каждого домена.
 
 ```cpp
 void System::Net::CookieContainer::set_PerDomainCapacity(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::set_PerDomainCapacity(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение, которое должно быть установлено. |
+| value | int32_t | Значение, которое должно быть установлено. |
 
 ## См. также
 

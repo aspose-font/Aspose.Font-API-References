@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SelectDescendants طريقة"
+title: "System::Xml::XPath::XPathNavigator::SelectDescendants method"
 linktitle: "SelectDescendants"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::SelectDescendants method. يحدد جميع العقد التابعة للعقدة الحالية بالاسم المحلي ومعرف مساحة الاسم المحدد في C++."
+description: "System::Xml::XPath::XPathNavigator::SelectDescendants method. يختار جميع العقد التابعة للعقدة الحالية بالاسم المحلي ومعرف URI للمساحة الاسمية المحددين في C++."
 type: docs
 weight: 7400
 url: /ar/cpp/system.xml.xpath/xpathnavigator/selectdescendants/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/selectdescendants/
 ## XPathNavigator::SelectDescendants(String, String, bool) method
 
 
-يختار جميع العقد السفلية للعقدة الحالية التي لها الاسم المحلي وURI للفضاء الاسمي المحددين.
+يحدد جميع العقد المتفرعة للعقدة الحالية التي لها الاسم المحلي وعنوان URI لمساحة الاسم المحددين.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectDescendants(String name, String namespaceURI, bool matchSelf)
@@ -19,13 +19,13 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي للعقد التابعة. |
-| namespaceURI | String | معرف مساحة الاسم للعقد التابعة. |
-| matchSelf | bool | **true** لتضمين عقدة السياق في الاختيار؛ وإلا، **false**. |
+| name | سلسلة | الاسم المحلي للعقد التابعة. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعقد التابعة. |
+| matchSelf | bool | **true** لتضمين عقدة السياق في الاختيار؛ وإلا **false**. |
 
 ### ReturnValue
 
-كائن [XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
+[XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 ## XPathNavigator::SelectDescendants(XPathNodeType, bool) method
 
 
-يحدد جميع العقد التابعة للعقدة الحالية التي لها [XPathNodeType](../../xpathnodetype/) مطابق.
+يختار جميع العقد التابعة للعقدة الحالية التي لها [XPathNodeType](../../xpathnodetype/) مطابقة.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectDescendants(XPathNodeType type, bool matchSelf)
@@ -47,12 +47,12 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | XPathNodeType | الـ [XPathNodeType](../../xpathnodetype/) للعقد التابعة. |
-| matchSelf | bool | **true** لتضمين عقدة السياق في الاختيار؛ وإلا، **false**. |
+| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) للعقد التابعة. |
+| matchSelf | bool | **true** لتضمين عقدة السياق في الاختيار؛ وإلا **false**. |
 
 ### ReturnValue
 
-كائن [XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
+[XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength method"
+title: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength"
 linktitle: "get_HasLength"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength method. يحصل على قيمة تُشير إلى ما إذا كان الطول مُحددًا للرأس الحالي في C++."
+description: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength. تحصّل على قيمة تُشير إلى ما إذا كان الطول محددًا للرأس الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/get_haslength/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/get_haslength/
 ## ContentRangeHeaderValue::get_HasLength method
 
 
-يحصل على قيمة تشير إلى ما إذا كان الطول محددًا للرأس الحالي.
+يحصل على قيمة تشير إلى ما إذا كان الطول محددًا للعنوان الحالي.
 
 ```cpp
 bool System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength() const
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength() const
 
 ### ReturnValue
 
-قيمة تُشير إلى ما إذا كان الطول مُحددًا للرأس الحالي.
+قيمة تُشير إلى ما إذا كان الطول محددًا للرأس الحالي.
 
 ## انظر أيضًا
 

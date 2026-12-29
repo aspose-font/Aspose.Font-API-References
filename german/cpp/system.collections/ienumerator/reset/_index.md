@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IEnumerator::Reset Methode"
-linktitle: "Zurücksetzen"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::IEnumerator::Reset Methode. Setzt den Enumerator auf die Position vor dem ersten Element in C++ zurück."
 type: docs

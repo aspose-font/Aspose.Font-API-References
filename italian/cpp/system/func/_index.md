@@ -1,10 +1,10 @@
 ---
-title: "System::Func class"
+title: "classe System::Func"
 linktitle: "Func"
 second_title: "Aspose.Font per C++"
-description: "System::Func class. Delegato di funzione. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
+description: "Classe System::Func. Delegato di funzione. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /it/cpp/system/func/
 ---
 ## Func class
@@ -19,13 +19,13 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 
 | Parametro | Descrizione |
 | --- | --- |
-| Argomenti | Argomenti della chiamata, poi tipo di ritorno obbligatorio. |
+| Argomenti | Argomenti di chiamata, quindi tipo di ritorno obbligatorio. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Func](./func/)() | Costruttore predefinito che crea null-Func. |
-| [Func](./func/)(T\&&) | Costruttore che crea l'oggetto [Func](./) e assegna un valore (sia il callback reale sia nullptr) ad esso. |
+| [Func](./func/)() | Costruttore predefinito che crea un Func nullo. |
+| [Func](./func/)(T\&&) | Costruttore che crea l'oggetto [Func](./) e gli assegna un valore (sia una callback reale sia nullptr). |
 | [Func](./func/)(const Func\&) | Costruttore di copia. |
 | [Func](./func/)(Func\&&) | Costruttore di spostamento. |
 | [operator=](./operator=/)(const Func\&) | Assegnazione di copia. |
@@ -53,7 +53,7 @@ int main()
     return x * x;
   });
 
-  // Passa l'istanza creata come argomento della funzione.
+  // Passa l'istanza creata come argomento di funzione.
   Print(1, func);
   Print(2, func);
   Print(3, func);

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writeentityref/
 ## XmlWriter::WriteEntityRef method
 
 
-Quando sovrascritto in una classe derivata, scrive un riferimento di entità come **&name**;.
+Quando sovrascritto in una classe derivata, scrive un riferimento a entità come **&name**;.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEntityRef(const String &name)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteEntityRef(const String &name)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome del riferimento all'entità. |
+| nome | const String\\& | Il nome del riferimento dell'entità. |
 
 ## Vedi anche
 

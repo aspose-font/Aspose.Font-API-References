@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::get_MemberType метод"
+title: "Метод System::Reflection::MemberInfo::get_MemberType"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MemberInfo::get_MemberType метод. Получает значение System::Reflection::MemberTypes, указывающее тип члена — метод, конструктор, событие и т.д. в C++."
+description: "Метод System::Reflection::MemberInfo::get_MemberType. Получает значение System::Reflection::MemberTypes, указывающее тип члена — метод, конструктор, событие и т.д. в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.reflection/memberinfo/get_membertype/

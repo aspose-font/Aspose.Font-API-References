@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::FindLast метод"
 linktitle: "FindLast"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::FindLast метод. Выполняет поиск элемента в обратном направлении в списке в C++."
+description: "System::Collections::Generic::LinkedList::FindLast метод. Выполняет поиск элемента в списке в обратном направлении в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.collections.generic/linkedlist/findlast/

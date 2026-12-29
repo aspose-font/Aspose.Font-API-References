@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::WaitHandle::get_Handle"
+title: "System::Threading::WaitHandle::get_Handle طريقة"
 linktitle: "get_Handle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::WaitHandle::get_Handle. يحصل على المقبض في C++."
+description: "System::Threading::WaitHandle::get_Handle طريقة. يحصل على المقبض في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading/waithandle/get_handle/
@@ -19,7 +19,7 @@ wait_handle_t System::Threading::WaitHandle::get_Handle()
 
 ### ReturnValue
 
-مقبض خام مملوك للكائن.
+المقبض الخام مملوك للكيان.
 
 ## انظر أيضًا
 

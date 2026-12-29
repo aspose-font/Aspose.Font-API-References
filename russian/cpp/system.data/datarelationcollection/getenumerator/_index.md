@@ -19,11 +19,11 @@ System::SharedPtr<System::Collections::Generic::IEnumerator<System::SharedPtr<Sy
 
 ### ReturnValue
 
-Созданный итератор.
+Новый созданный итератор.
 ## Примечания
 
 
-Возвращает перечислитель для перебора записей зависимостей.
+Получает перечислитель для перебора записей зависимостей.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

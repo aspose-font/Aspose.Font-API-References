@@ -2,7 +2,7 @@
 title: "System::Threading::Monitor::TryEnter méthode"
 linktitle: "TryEnter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Monitor::TryEnter. Tente d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté en C++."
+description: "System::Threading::Monitor::TryEnter méthode. Tente d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.threading/monitor/tryenter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/monitor/tryenter/
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&) method
 
 
-Tente d'acquérir un verrou exclusif sur l'objet spécifié Non implémenté.
+Tente d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj)
@@ -20,14 +20,13 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&, int32_t) method
 
 
-Tente, pendant le nombre de millisecondes spécifié, d'acquérir un verrou exclusif sur l'objet spécifié Non implémenté.
+Tente, pendant le nombre de millisecondes spécifié, d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, int32_t millisecondsTimeout)
@@ -37,14 +36,13 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, i
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&, TimeSpan) method
 
 
-Tente, pendant la durée spécifiée, d'acquérir un verrou exclusif sur l'objet spécifié Non implémenté.
+Tente, pendant la durée spécifiée, d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, TimeSpan timeout)
@@ -54,7 +52,6 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, T
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
@@ -71,7 +68,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -87,7 +83,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -103,7 +98,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)

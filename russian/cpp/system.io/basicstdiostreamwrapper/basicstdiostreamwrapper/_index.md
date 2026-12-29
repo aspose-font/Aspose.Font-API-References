@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper"
+title: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper конструктор"
 linktitle: "BasicSTDIOStreamWrapper"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper. Конструктор копирования. Удалён в C++."
+description: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper конструктор. Конструктор копирования. Удалён в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/basicstdiostreamwrapper/basicstdiostreamwrapper/
@@ -18,7 +18,6 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(const 
 
 ## См. также
 
-* Class [BasicSTDIOStreamWrapper](../)
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,7 +35,7 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::b
 | --- | --- | --- |
 | str | std::basic_iostream\<char_type, traits_type\>\& | Ссылка на поток |
 | режим | STDIOStreamWrappingMode | Режим обёртывания |
-| pref_pos | STDIOStreamPositionPreference | Позиция, которая будет предпочтительной в качестве позиции чтения и записи, если они различаются |
+| pref_pos | STDIOStreamPositionPreference | Позиция, которая будет предпочтительной для чтения и записи, если они различаются. |
 
 ## См. также
 

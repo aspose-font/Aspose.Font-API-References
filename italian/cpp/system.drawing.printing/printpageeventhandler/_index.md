@@ -13,7 +13,7 @@ url: /it/cpp/system.drawing.printing/printpageeventhandler/
 Un tipo di funzione che gestisce l'evento PrintPage.
 
 ```cpp
-using System::Drawing::Printing::PrintPageEventHandler =  System::EventHandler<System::SharedPtr<PrintPageEventArgs>>
+using System::Drawing::Printing::PrintPageEventHandler = System::EventHandler<System::SharedPtr<PrintPageEventArgs>>
 ```
 
 ## Vedi anche

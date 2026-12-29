@@ -1,8 +1,8 @@
 ---
-title: "Поле ColorDepth в System::Drawing::Imaging::Encoder"
-linktitle: "Глубина цвета"
+title: "System::Drawing::Imaging::Encoder::ColorDepth поле"
+linktitle: "ColorDepth"
 second_title: "Aspose.Font для C++"
-description: "Поле ColorDepth в System::Drawing::Imaging::Encoder. Экземпляр класса Encoder, представляющий категорию параметра глубины цвета в C++."
+description: "System::Drawing::Imaging::Encoder::ColorDepth поле. Экземпляр класса Encoder, представляющий категорию параметра глубины цвета в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.imaging/encoder/colordepth/

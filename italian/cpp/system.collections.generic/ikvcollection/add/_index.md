@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IKVCollection::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IKVCollection::Add metodo. Aggiunge l'elemento al contenitore in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/ikvcollection/add/
 ## IKVCollection::Add method
 
 
-Aggiunge un elemento al contenitore.
+Aggiunge l'elemento al contenitore.
 
 ```cpp
 virtual void System::Collections::Generic::IKVCollection<T>::Add(const T &item) override

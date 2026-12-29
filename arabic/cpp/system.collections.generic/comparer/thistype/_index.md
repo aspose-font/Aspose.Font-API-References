@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Collections::Generic::Comparer::ThisType"
+title: "تعريف النوع System::Collections::Generic::Comparer::ThisType"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Collections::Generic::Comparer::ThisType. النوع الحالي في C++."
+description: "System::Collections::Generic::Comparer::ThisType typedef. النوع الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/comparer/thistype/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/comparer/thistype/
 النوع الحالي.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::ThisType =  Comparer<T>
+using System::Collections::Generic::Comparer< T >::ThisType = Comparer<T>
 ```
 
 ## انظر أيضًا

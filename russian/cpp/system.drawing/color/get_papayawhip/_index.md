@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_papayawhip/
 ## Color::get_PapayaWhip method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFFFEFD5.
+Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFFFEFD5.
 
 ```cpp
 static Color System::Drawing::Color::get_PapayaWhip()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PapayaWhip()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

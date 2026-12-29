@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform metodo"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform. Trasla la matrice di trasformazione dell'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform metodo. Trasla la matrice di trasformazione dell'oggetto corrente in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/translatetransform/

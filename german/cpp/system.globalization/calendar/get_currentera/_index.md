@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::get_CurrentEra-Methode"
+title: "System::Globalization::Calendar::get_CurrentEra Methode"
 linktitle: "get_CurrentEra"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::get_CurrentEra-Methode. Gibt den Index der aktuellen Epoche zurück in C++."
+description: "System::Globalization::Calendar::get_CurrentEra Methode. Ermittelt den Index der aktuellen Epoche in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/calendar/get_currentera/

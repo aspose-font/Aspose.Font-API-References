@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextElementEnumeratorPtr تعريف typedef"
+title: "System::Globalization::TextElementEnumeratorPtr تعريف نوع"
 linktitle: "TextElementEnumeratorPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TextElementEnumeratorPtr تعريف typedef. نوع مؤشر TextElementEnumerator في C++."
+description: "System::Globalization::TextElementEnumeratorPtr تعريف نوع. نوع مؤشر TextElementEnumerator في C++."
 type: docs
 weight: 6500
 url: /ar/cpp/system.globalization/textelementenumeratorptr/

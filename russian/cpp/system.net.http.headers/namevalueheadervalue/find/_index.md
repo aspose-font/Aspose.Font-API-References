@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::Find метод"
 linktitle: "Find"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::NameValueHeaderValue::Find. Находит экземпляр класса NameValueHeaderValue в коллекции по указанному имени в C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::Find метод. Находит экземпляр класса NameValueHeaderValue в коллекции по указанному имени в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/find/
@@ -20,7 +20,7 @@ static System::SharedPtr<NameValueHeaderValue> System::Net::Http::Headers::NameV
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | значения | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Коллекция экземпляров класса NameValueHeaderValue. |
-| имя | String | Имя для поиска. |
+| name | Строка | Имя для поиска. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ static System::SharedPtr<NameValueHeaderValue> System::Net::Http::Headers::NameV
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [ObjectCollection](../../objectcollection/)
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)

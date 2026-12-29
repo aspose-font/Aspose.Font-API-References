@@ -1,10 +1,10 @@
 ---
-title: "Enum System::StringSplitOptions"
+title: "énumération System::StringSplitOptions"
 linktitle: "StringSplitOptions"
 second_title: "Aspose.Font pour C++"
-description: "Enum System::StringSplitOptions. Détermine le comportement de division de chaîne en C++."
+description: "énumération System::StringSplitOptions. Détermine le comportement de division de chaîne en C++."
 type: docs
-weight: 8700
+weight: 9700
 url: /fr/cpp/system/stringsplitoptions/
 ---
 ## StringSplitOptions enum
@@ -20,8 +20,8 @@ enum class StringSplitOptions
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Conserver les chaînes vides lors de la division de la chaîne. |
-| RemoveEmptyEntries | 1 | Supprimer les chaînes vides lors de la division de la chaîne. |
+| None | 0 | Conserver les chaînes vides lors du découpage de la chaîne. |
+| RemoveEmptyEntries | 1 | Supprimer les chaînes vides lors du découpage de la chaîne. |
 
 ## Voir aussi
 

@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplRefType<T>::RemoveAt(int index) overr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui eliminare l'elemento. |
+| index | int | [Index](../../../system/index/) per eliminare l'elemento a. |
 
 ## Vedi anche
 

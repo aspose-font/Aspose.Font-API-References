@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::operator== metodo"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "System::Text::UTF7Encoding::operator== metodo. Confronta i parametri di codifica in C++."
+description: "System::Text::UTF7Encoding::operator== metodo. Confronta i parametri delle codifiche in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.text/utf7encoding/operator==/
@@ -19,7 +19,7 @@ bool System::Text::UTF7Encoding::operator==(const UTF7Encoding &other) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | const UTF7Encoding\& | [Encoding](../../encoding/) per confrontare i parametri. |
+| other | const UTF7Encoding\& | [Encoding](../../encoding/) con cui confrontare i parametri. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vero se i parametri corrispondono, falso altrimenti.
 
 ## Vedi anche
 
-* Class [UTF7Encoding](../)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

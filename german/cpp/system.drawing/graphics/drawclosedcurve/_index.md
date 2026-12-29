@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawClosedCurve-Methode"
+title: "System::Drawing::Graphics::DrawClosedCurve method"
 linktitle: "DrawClosedCurve"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawClosedCurve-Methode. Zeichnet eine geschlossene Spline mit dem angegebenen Stift in C++."
+description: "System::Drawing::Graphics::DrawClosedCurve method. Zeichnet eine geschlossene Spline mit dem angegebenen Stift in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing/graphics/drawclosedcurve/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/drawclosedcurve/
 ## Graphics::DrawClosedCurve(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&, float, Drawing2D::FillMode) method
 
 
-Zeichnet eine geschlossene Kurve mit dem angegebenen Stift.
+Zeichnet einen geschlossenen Spline mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const ArrayPtr<Point> &points, float tension=0.5f, Drawing2D::FillMode fillmode=Drawing2D::FillMode::Alternate)
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird. |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) von Punkten, die die Spline bestimmen |
-| tension | float | Wert, der die Spannung der Spline angibt. |
+| Spannung | float | Wert, der die Spannung der Spline angibt |
 | fillmode | Drawing2D::FillMode | IGNORED |
 
 ## Siehe auch
@@ -37,7 +37,7 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 ## Graphics::DrawClosedCurve(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&, float, Drawing2D::FillMode) method
 
 
-Zeichnet eine geschlossene Kurve mit dem angegebenen Stift.
+Zeichnet einen geschlossenen Spline mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const ArrayPtr<PointF> &points, float tension=0.5f, Drawing2D::FillMode fillmode=Drawing2D::FillMode::Alternate)
@@ -46,9 +46,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird. |
+| Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen der Spline verwendet wird |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) von Punkten, die die Spline bestimmen |
-| tension | float | Wert, der die Spannung der Spline angibt. |
+| Spannung | float | Wert, der die Spannung der Spline angibt |
 | fillmode | Drawing2D::FillMode | IGNORED |
 
 ## Siehe auch

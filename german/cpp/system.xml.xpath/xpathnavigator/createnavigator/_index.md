@@ -19,7 +19,7 @@ SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::CreateNavigator() 
 
 ### ReturnValue
 
-Eine Kopie dieses [XPathNavigator](../) als [XPathNavigator](../).
+Eine Kopie des [XPathNavigator](../) dieses [XPathNavigator](../).
 
 ## Siehe auch
 

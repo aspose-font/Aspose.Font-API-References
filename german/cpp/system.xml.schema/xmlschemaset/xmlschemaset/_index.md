@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor"
+title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet Konstruktor"
 linktitle: "XmlSchemaSet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor. Initialisiert eine neue Instanz der XmlSchemaSet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaSet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaset/xmlschemaset/
@@ -33,7 +33,7 @@ System::Xml::Schema::XmlSchemaSet::XmlSchemaSet(const SharedPtr<XmlNameTable> &n
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nameTable | const SharedPtr\<XmlNameTable\>\& | Das zu verwendende [XmlNameTable](../../../system.xml/xmlnametable/)-Objekt. |
+| nameTable | const SharedPtr\<XmlNameTable\>\& | Das [XmlNameTable](../../../system.xml/xmlnametable/) Objekt, das verwendet werden soll. |
 
 ## Siehe auch
 

@@ -20,12 +20,11 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | prototype | const SharedPtr\<Font\>\& | La police existante à partir de laquelle créer la nouvelle |
-| new_style | StyleDePolice | Un style de police à appliquer à la nouvelle police |
+| new_style | FontStyle | Un style de police à appliquer à la nouvelle police |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -44,9 +43,9 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 | --- | --- | --- |
 | famille | const SharedPtr\<FontFamily\>\& | La famille de polices de la nouvelle police |
 | em_size | float | La taille em de la nouvelle police dans les unités spécifiées par le paramètre **unit** |
-| style | StyleDePolice | Le style de la nouvelle police |
-| unité | GraphicsUnit | Les unités de mesure de la nouvelle police |
-| gdi_charset | uint8_t | Un charset GDI à utiliser pour la nouvelle police |
+| style | FontStyle | Le style de la nouvelle police |
+| unit | GraphicsUnit | Les unités de mesure de la nouvelle police |
+| gdi_charset | uint8_t | Un jeu de caractères GDI à utiliser pour la nouvelle police |
 | gdi_vertical_font | bool | Vrai si la nouvelle police est dérivée d'une police verticale GDI |
 
 ## Voir aussi
@@ -72,7 +71,7 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 | --- | --- | --- |
 | famille | const SharedPtr\<FontFamily\>\& | La famille de polices de la nouvelle police |
 | em_size | float | La taille em de la nouvelle police dans les unités spécifiées par le paramètre **unit** |
-| unité | GraphicsUnit | Les unités de mesure de la nouvelle police |
+| unit | GraphicsUnit | Les unités de mesure de la nouvelle police |
 
 ## Voir aussi
 
@@ -96,9 +95,9 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 | --- | --- | --- |
 | family_name | const String\& | Le nom de la famille de polices de la nouvelle police |
 | em_size | float | La taille em de la nouvelle police dans les unités spécifiées par le paramètre **unit** |
-| style | StyleDePolice | Le style de la nouvelle police |
-| unité | GraphicsUnit | Les unités de mesure de la nouvelle police |
-| gdi_charset | uint8_t | Un charset GDI à utiliser pour la nouvelle police |
+| style | FontStyle | Le style de la nouvelle police |
+| unit | GraphicsUnit | Les unités de mesure de la nouvelle police |
+| gdi_charset | uint8_t | Un jeu de caractères GDI à utiliser pour la nouvelle police |
 | gdi_vertical_font | bool | Vrai si la nouvelle police est dérivée d'une police verticale GDI |
 
 ## Voir aussi
@@ -123,7 +122,7 @@ System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUn
 | --- | --- | --- |
 | family_name | const String\& | Le nom de la famille de polices de la nouvelle police |
 | em_size | float | La taille em de la nouvelle police dans les unités spécifiées par le paramètre **unit** |
-| unité | GraphicsUnit | Les unités de mesure de la nouvelle police |
+| unit | GraphicsUnit | Les unités de mesure de la nouvelle police |
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Uri::Compare"
+title: "метод System::Uri::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Uri::Compare. Сравнивает указанные объекты Uri, используя заданные правила сравнения, в C++."
@@ -19,10 +19,10 @@ static int32_t System::Uri::Compare(const SharedPtr<Uri> &uri1, const SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uri1 | const SharedPtr\<Uri\>\& | Первый операнд |
-| uri2 | const SharedPtr\<Uri\>\& | Второй операнд |
-| partsToCompare | UriComponents | Указывает части **uri1** и **uri2**, которые следует сравнить |
-| compareFormat | UriFormat | Указывает экранирование символов, используемое при сравнении компонентов URI |
+| uri1 | const SharedPtr\<Uri\>\& | Первый сравниваемый операнд |
+| uri2 | const SharedPtr\<Uri\>\& | Второй сравниваемый операнд |
+| partsToCompare | UriComponents | Указывает части **uri1** и **uri2**, которые нужно сравнить |
+| compareFormat | UriFormat | Указывает экранирование символов, используемое при сравнении компонентов URI. |
 | comparisonType | StringComparison | Одно из значений [StringComparison](../../stringcomparison/) |
 
 ### ReturnValue
@@ -32,7 +32,6 @@ static int32_t System::Uri::Compare(const SharedPtr<Uri> &uri1, const SharedPtr<
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Enum [UriComponents](../../uricomponents/)
 * Enum [UriFormat](../../uriformat/)
 * Enum [StringComparison](../../stringcomparison/)

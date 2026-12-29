@@ -1,14 +1,14 @@
 ---
 title: "الفئة StreamSource"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Sources.StreamSource. تُعرّف طريقة للحصول على تدفق ملف عند الحاجة"
+description: "فئة Aspose.Font.Sources.StreamSource. تحدد طريقة للحصول على تدفق ملف عند الحاجة."
 type: docs
-weight: 750
+weight: 790
 url: /ar/net/aspose.font.sources/streamsource/
 ---
 ## StreamSource class
 
-يحدد طريقة للحصول على تدفق الملف عند الحاجة.
+يحدد طريقة للحصول على تدفق ملف عند الحاجة.
 
 ```csharp
 public abstract class StreamSource
@@ -18,23 +18,23 @@ public abstract class StreamSource
 
 | الاسم | الوصف |
 | --- | --- |
-| [StreamSource](streamsource/)() | يُهيئ نسخة مصدر التدفق. |
+| [StreamSource](streamsource/)() | يُهيئ مثيل مصدر التدفق. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Offset](../../aspose.font.sources/streamsource/offset/) { get; set; } | يحصل أو يضبط الإزاحة داخل المصدر. |
+| [Offset](../../aspose.font.sources/streamsource/offset/) { get; set; } | يحصل أو يعيّن الإزاحة داخل المصدر. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
 | abstract [Clone](../../aspose.font.sources/streamsource/clone/)() | ينسخ كائن مصدر التدفق. |
-| abstract [GetFontStream](../../aspose.font.sources/streamsource/getfontstream/)() | يرجع تدفق الخط. |
-| virtual [MustCloseAfterUse](../../aspose.font.sources/streamsource/mustcloseafteruse/)() | قد يمنع الورثون إغلاق التدفق. يرجع true إذا كان مصدر التدفق يريد إغلاق التدفق بعد الاستخدام. وإلا يرجع false. |
+| abstract [GetFontStream](../../aspose.font.sources/streamsource/getfontstream/)() | يعيد تدفق الخط. |
+| virtual [MustCloseAfterUse](../../aspose.font.sources/streamsource/mustcloseafteruse/)() | قد يمنع الورثة إغلاق التدفق. يعيد true إذا كان مصدر التدفق يرغب في إغلاق التدفق بعد الاستخدام. وإلا يعيد false. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)
 * assembly [Aspose.Font](../../)

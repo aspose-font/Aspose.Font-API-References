@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::PropertyItem::get_Len طريقة"
+title: "طريقة System::Drawing::Imaging::PropertyItem::get_Len"
 linktitle: "get_Len"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Imaging::PropertyItem::get_Len. تُرجع طول الخاصية التي يمثلها الكائن الحالي بالبايت في C++."

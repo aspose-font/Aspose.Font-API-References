@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetMilliseconds méthode"
-linktitle: "ObtenirMillisecondes"
+title: "Méthode System::Globalization::Calendar::GetMilliseconds"
+linktitle: "GetMilliseconds"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::GetMilliseconds méthode. Obtient les millisecondes pour le point dans le temps spécifié en C++."
+description: "System::Globalization::Calendar::GetMilliseconds méthode. Obtient les millisecondes pour le point temporel spécifié en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.globalization/calendar/getmilliseconds/
@@ -23,7 +23,7 @@ virtual double System::Globalization::Calendar::GetMilliseconds(DateTime time) c
 
 ### ReturnValue
 
-Millisecondes dans le point dans le temps fourni.
+Millisecondes dans le point temporel fourni.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "طريقة System::StringComparer::get_InvariantCultureIgnoreCase"
 linktitle: "get_InvariantCultureIgnoreCase"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::get_InvariantCultureIgnoreCase. كائن مفرد لمقارن يتجاهل حالة الأحرف للثقافة الثابتة في C++."
+description: "طريقة System::StringComparer::get_InvariantCultureIgnoreCase. كائن مفرد لمقارن الثقافة المتطابقة المتجاهل لحالة الأحرف في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/stringcomparer/get_invariantcultureignorecase/
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_InvariantCultureIgnoreCase(
 
 ### ReturnValue
 
-مؤشر إلى مُقارن الثقافة الثابتة غير حساس لحالة الأحرف.
+مؤشر إلى مقارن الثقافة المتطابقة المتجاهل لحالة الأحرف.
 
 ## انظر أيضًا
 

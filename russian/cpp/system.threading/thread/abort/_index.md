@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Thread::Abort"
+title: "System::Threading::Thread::Abort метод"
 linktitle: "Abort"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Thread::Abort. Прерывает поток. Не реализовано в C++."
+description: "System::Threading::Thread::Abort метод. Прерывает поток. Не реализовано в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading/thread/abort/

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/virtualizebeginconstiterator/
 ## LinkedList::virtualizeBeginConstIterator method
 
 
-Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::LinkedList<T>::virtualizeBeginConstIterator() const override

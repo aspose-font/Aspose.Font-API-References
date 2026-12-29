@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::TranslateTransform Methode"
+title: "System::Drawing::Graphics::TranslateTransform-Methode"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::TranslateTransform Methode. Wendet den angegebenen Translationsvektor auf die Welttransformationsmatrix des aktuellen Graphics-Objekts in C++ an."
+description: "System::Drawing::Graphics::TranslateTransform-Methode. Wendet den angegebenen Translationsvektor auf die Welttransformationsmatrix des aktuellen Graphics-Objekts in C++ an."
 type: docs
 weight: 8900
 url: /de/cpp/system.drawing/graphics/translatetransform/
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::TranslateTransform(float dx, float dy, Drawing2D
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| dx | float | Der X-Wert, um den die Matrix verschoben wird |
-| dy | float | Der Y-Wert, um den die Matrix verschoben wird |
+| dx | float | Der X‑Wert, um den die Matrix verschoben wird |
+| dy | float | Der Y‑Wert, um den die Matrix verschoben wird |
 | Reihenfolge | Drawing2D::MatrixOrder | Die Reihenfolge, in der der Translationsvektor auf die Matrix angewendet wird |
 
 ## Siehe auch

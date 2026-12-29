@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::StackPtr Klasse"
 linktitle: "StackPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::StackPtr Klasse. Stack-Zeiger. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const Referenz in C++ übergeben werden."
+description: "System::Collections::Generic::StackPtr Klasse. Stack‑Zeiger. Dieser Typ ist ein Zeiger, um die Löschung anderer Objekte zu verwalten. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const‑Referenz in C++ übergeben werden."
 type: docs
-weight: 4700
+weight: 5200
 url: /de/cpp/system.collections.generic/stackptr/
 ---
 ## StackPtr class

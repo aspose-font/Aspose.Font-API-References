@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_NewLineHandling(System::Xml::NewLineHan
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::NewLineHandling | Значение для установки. |
+| value | System::Xml::NewLineHandling | Значение для установки. |
 
 ## См. также
 

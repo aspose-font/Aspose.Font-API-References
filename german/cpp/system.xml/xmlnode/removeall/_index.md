@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::RemoveAll Methode"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::RemoveAll method. Entfernt alle Kindknoten und/oder Attribute des aktuellen Knotens in C++."
+description: "System::Xml::XmlNode::RemoveAll Methode. Entfernt alle Kindknoten und/oder Attribute des aktuellen Knotens in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.xml/xmlnode/removeall/

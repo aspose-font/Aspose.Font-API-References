@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::ResetTransform метод"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::ResetTransform метод. Сбрасывает матрицу преобразования текущего объекта, делая её единичной матрицей, в C++."
+description: "System::Drawing::Pen::ResetTransform метод. Сбрасывает матрицу преобразования текущего object''s, делая её единичной матрицей в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing/pen/resettransform/

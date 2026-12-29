@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::CreateDirectory_ Methode"
+title: "System::IO::Directory::CreateDirectory_-Methode"
 linktitle: "CreateDirectory_"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::CreateDirectory_ Methode. Erstellt alle Verzeichnisse im angegebenen Pfad, falls diese in C++ nicht existieren."
+description: "System::IO::Directory::CreateDirectory_-Methode. Erstellt alle Verzeichnisse im angegebenen Pfad, falls diese nicht existieren in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.io/directory/createdirectory_/

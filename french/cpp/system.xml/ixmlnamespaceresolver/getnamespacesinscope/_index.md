@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::IXmlNamespaceResolver::GetNamespacesInScope"
+title: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope méthode"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::IXmlNamespaceResolver::GetNamespacesInScope. Retourne une collection des mappages préfixe-espace de noms définis qui sont actuellement en portée en C++."
+description: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope méthode. Retourne une collection de mappages préfixe‑espace de noms définis qui sont actuellement en portée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
 ## IXmlNamespaceResolver::GetNamespacesInScope method
 
 
-Renvoie une collection des mappages préfixe‑espace de noms définis qui sont actuellement en portée.
+Renvoie une collection de mappages préfixe‑espace de noms définis qui sont actuellement en portée.
 
 ```cpp
 virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::IXmlNamespaceResolver::GetNamespacesInScope(XmlNamespaceScope scope)=0
@@ -19,7 +19,7 @@ virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Une valeur [XmlNamespaceScope](../../xmlnamespacescope/) qui spécifie le type de nœuds d'espace de noms à retourner. |
+| scope | XmlNamespaceScope | Une valeur [XmlNamespaceScope](../../xmlnamespacescope/) qui spécifie le type de nœuds d'espace de noms à renvoyer. |
 
 ### ReturnValue
 

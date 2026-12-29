@@ -30,9 +30,14 @@ class Timer : public System::ComponentModel::Component
 | [set_Enabled](./set_enabled/)(bool) | Avvia o ferma il timer. L'avvio del timer non riavvia il conteggio del tempo se il timer è già in esecuzione. |
 | [set_Interval](./set_interval/)(double) | Imposta l'intervallo del timer. |
 | [Start](./start/)() | Avvia il timer. Non riavvia il conteggio del tempo se il timer è già in esecuzione. |
-| [Stop](./stop/)() | Ferma il timer. |
+| [Stop](./stop/)() | Arresta il timer. |
 | [Timer](./timer/)() | Informazioni RTTI. |
-| [Timer](./timer/)(double) | Costruisce un timer fermato con l'intervallo specificato. |
+| [Timer](./timer/)(double) | Crea un timer fermo con l'intervallo specificato. |
+## Campi
+
+| Campo | Descrizione |
+| --- | --- |
+| [Elapsed](./elapsed/) | Funzione di callback da chiamare dal timer. |
 ## Vedi anche
 
 * Class [Component](../../system.componentmodel/component/)

@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_keycontainerna
 ## CspKeyContainerInfo::get_KeyContainerName method
 
 
-Ruft den Namen des Schlüsselbehälters ab.
+Liefert den Namen des Schlüsselcontainers.
 
 ```cpp
 String System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName() const

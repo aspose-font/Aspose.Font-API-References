@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::EndSend method"
+title: "System::Net::Sockets::Socket::EndSend Methode"
 linktitle: "EndSend"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Sockets::Socket::EndSend-Methode. Wartet, bis die angegebene asynchrone Sendeoperation in C++ abgeschlossen ist."
@@ -23,7 +23,7 @@ int32_t System::Net::Sockets::Socket::EndSend(System::SharedPtr<IAsyncResult> as
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -45,11 +45,11 @@ int32_t System::Net::Sockets::Socket::EndSend(System::SharedPtr<IAsyncResult> as
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das eine asynchrone Sendeoperation darstellt. |
-| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabeparameter, in dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 

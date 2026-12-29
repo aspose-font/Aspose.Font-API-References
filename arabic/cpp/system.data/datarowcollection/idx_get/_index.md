@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Data::DataRowCollection::idx_get"
+title: "System::Data::DataRowCollection::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::DataRowCollection::idx_get. معلومات RTTI في C++."
+description: "System::Data::DataRowCollection::idx_get method. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data/datarowcollection/idx_get/
@@ -19,7 +19,7 @@ System::SharedPtr<DataRow> System::Data::DataRowCollection::idx_get(const int32_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | const int32_t | فهرس الصف في المجموعة. |
+| المؤشر | const int32_t | فهرس الصف في المجموعة. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ToXmlString метод"
+title: "Метод System::Security::Cryptography::ECDsaBotan::ToXmlString"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::ToXmlString метод. Экспортирует все параметры в формате XML. Не реализовано в C++."
+description: "Метод System::Security::Cryptography::ECDsaBotan::ToXmlString. Экспортирует все параметры в формате XML. Не реализовано в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.security.cryptography/ecdsabotan/toxmlstring/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(bool include_priv
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| include_private_parameters | bool | True, чтобы экспортировать как приватные, так и публичные параметры, false — чтобы экспортировать только публичные параметры. |
+| include_private_parameters | bool | True, чтобы экспортировать как закрытые, так и открытые параметры, false — экспортировать только открытые параметры. |
 
 ### ReturnValue
 

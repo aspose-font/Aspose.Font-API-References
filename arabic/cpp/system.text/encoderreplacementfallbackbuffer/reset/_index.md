@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Text::EncoderReplacementFallbackBuffer::Reset"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Text::EncoderReplacementFallbackBuffer::Reset. تعيد تعيين المخزن المؤقت إلى الحالة الأولية (قبل استدعاء Fallback()) في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/reset/
 ## EncoderReplacementFallbackBuffer::Reset method
 
 
-يعيد ضبط المخزن إلى الحالة الأولية (قبل استدعاء [Fallback()](../fallback/) ).
+يعيد تعيين المخزن المؤقت إلى الحالة الأولية (قبل استدعاء [Fallback()](../fallback/) ).
 
 ```cpp
 virtual void System::Text::EncoderReplacementFallbackBuffer::Reset() override

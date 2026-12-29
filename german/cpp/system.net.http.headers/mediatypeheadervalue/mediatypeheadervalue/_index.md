@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/mediatypeheadervalue/mediatypeheadervalue/
 ## MediaTypeHeaderValue::MediaTypeHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue()
 ## MediaTypeHeaderValue::MediaTypeHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue(String mediaType)

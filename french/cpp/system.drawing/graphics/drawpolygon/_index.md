@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawPolygon méthode"
-linktitle: "DessinerPolygone"
+title: "System::Drawing::Graphics::DrawPolygon method"
+linktitle: "DrawPolygon"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawPolygon méthode. Dessine un polygone en utilisant le stylo spécifié en C++."
+description: "System::Drawing::Graphics::DrawPolygon method. Dessine un polygone en utilisant le stylo spécifié en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.drawing/graphics/drawpolygon/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const Arr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du polygone |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) de sommets qui définit le polygone |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) de sommets qui définissent le polygone |
 
 ## Voir aussi
 
@@ -44,7 +44,7 @@ void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const Arr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du polygone |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) de sommets qui définit le polygone |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) de sommets qui définissent le polygone |
 
 ## Voir aussi
 

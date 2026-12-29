@@ -1,9 +1,9 @@
 ---
 title: "TtfFont"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет шрифт TrueType TTF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет TrueType шрифт TTF."
 type: docs
-weight: 94
+weight: 102
 url: /ru/java/com.aspose.font/ttffont/
 ---
 **Inheritance:**
@@ -12,16 +12,18 @@ java.lang.Object, [com.aspose.font.Font](../../com.aspose.font/font)
 public class TtfFont extends Font
 ```
 
-Представляет шрифт TrueType (TTF).
+Представляет TrueType шрифт (TTF).
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Преобразует шрифт в другой формат. |
-| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | Преобразует шрифт в другой формат с ограниченным набором символов  *Примечание: тип шрифта TTF теперь поддерживается только.* |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Преобразует шрифт в другой формат, используя указанные параметры преобразования. |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | Преобразует шрифт в другой формат с ограниченным набором символов |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-) | Преобразует шрифт в другой формат с ограниченным набором символов, используя указанные параметры преобразования. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIds()](#getAllGlyphIds--) | Возвращает массив всех идентификаторов глифов, доступных в шрифте. |
-| [getCffFont()](#getCffFont--) | Получает CFF-шрифт, если он присутствует. |
+| [getCffFont()](#getCffFont--) | Получает CFF шрифт, если он присутствует. |
 | [getClass()](#getClass--) |  |
 | [getEncoding()](#getEncoding--) | Получает кодировку шрифта. |
 | [getFontDefinition()](#getFontDefinition--) | Получает определение шрифта. |
@@ -69,7 +71,7 @@ public Font convert(FontType fontType)
 ```
 
 
-Преобразует шрифт в другой формат. Примечание: тип шрифта TTF сейчас поддерживается только.
+Преобразует шрифт в другой формат. Примечание: сейчас поддерживаются только типы шрифтов TTF и CFF.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -78,22 +80,59 @@ public Font convert(FontType fontType)
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Преобразует шрифт в другой формат, используя указанные параметры преобразования.
+
+Примечание: теперь поддерживаются только типы шрифтов TTF и CFF.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Тип формата шрифта для преобразования. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Параметры, управляющие процессом преобразования. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### convert(FontType fontType, Collection<Integer> limitingCharacterSet) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--}
 ```
 public Font convert(FontType fontType, Collection<Integer> limitingCharacterSet)
 ```
 
 
-Преобразует шрифт в другой формат с ограниченным набором символов  *Примечание: тип шрифта TTF теперь поддерживается только.*
+Преобразует шрифт в другой формат с ограниченным набором символов
+
+Примечание: теперь поддерживаются только типы шрифтов TTF и CFF.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип формата шрифта для преобразования. |
-| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Ограничивающий набор символов. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Коллекция кодов символов, определяющая, какие глифы включаются в результирующий шрифт. Передайте null, чтобы преобразовать шрифт без ограничения набора глифов. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)
+```
+
+
+Преобразует шрифт в другой формат с ограниченным набором символов, используя указанные параметры преобразования.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Тип формата шрифта для преобразования. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | Коллекция кодов символов, определяющая, какие глифы включаются в результирующий шрифт. Передайте null, чтобы преобразовать шрифт без ограничения набора глифов. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Параметры, управляющие процессом преобразования. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -115,7 +154,7 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-Возвращает массив всех идентификаторов глифов, доступных в шрифте. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ). Адресация глифов по имени (строка) поддерживается для шрифтов TTF через отображение таблицы Post. В случае шрифта CFF используются структуры CFF для адресации глифов по имени.
+Возвращает массив всех идентификаторов глифов, доступных в шрифте. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ). Адресация глифов по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. В случае CFF‑шрифта используются структуры CFF для адресации глифов по имени.
 
 **Returns:**
 com.aspose.font.GlyphId[] - Идентификаторы глифов.
@@ -125,7 +164,7 @@ public Font getCffFont()
 ```
 
 
-Получает CFF-шрифт, если он присутствует.
+Получает CFF шрифт, если он присутствует.
 
 **Returns:**
 [Font](../../com.aspose.font/font) - CFF Font.
@@ -178,7 +217,7 @@ public String getFontName()
 Получает имя гарнитуры шрифта.
 
 **Returns:**
-java.lang.String - Имя гарнитуры шрифта.
+java.lang.String - Название гарнитуры шрифта.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
@@ -208,7 +247,7 @@ public int getFontStyle()
 Получает стиль шрифта. Это значение вычисляется и представляется в обобщённом типе.
 
 **Returns:**
-int - Стиль шрифта. Обычно комбинация константных флагов класса FontStyle или 0.
+int - Стиль шрифта. Обычно комбинация значений константных флагов класса FontStyle или 0.
 ### getFontType() {#getFontType--}
 ```
 public FontType getFontType()
@@ -225,7 +264,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Доступ к глифам шрифта. Получает глифы и идентификаторы глифов.
+Доступ к глифам шрифта. Получает глифы и их идентификаторы.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -235,7 +274,7 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ). Адресация глифа по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. Если шрифт CFF, для адресации глифов по имени используются структуры CFF.
+Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ). Адресация глифов по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. В случае CFF‑шрифта используются структуры CFF для адресации глифов по имени.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -250,12 +289,12 @@ public Glyph getGlyphById(String glyphName)
 ```
 
 
-Возвращает глиф по имени глифа. Адресация глифа по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. Если шрифт CFF, для адресации глифов по имени используются структуры CFF.
+Возвращает глиф по имени глифа. Адресация глифов по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. В случае CFF‑шрифта используются структуры CFF для адресации глифов по имени.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphName | java.lang.String | Идентификатор строки глифа. |
+| glyphName | java.lang.String | Идентификатор строкового глифа. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -280,11 +319,11 @@ public void getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
 ```
 
 
-Получает глиф по переданному идентификатору глифа и заполняет переданный список идентификаторов глифов компонентами этого глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ). Адресация глифа по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. Если шрифт CFF, для адресации глифов по имени используются структуры CFF.
+Получает глиф по переданному идентификатору глифа и заполняет переданный список идентификаторов глифов компонентами этого глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ). Адресация глифов по имени (string) поддерживается для TTF‑шрифтов через сопоставление таблицы Post. В случае CFF‑шрифта используются структуры CFF для адресации глифов по имени.
 
 --------------------
 
-Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифа.
+Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифов.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -302,7 +341,7 @@ public void getGlyphComponentsById(String glyphName, GlyphIdList componentsToPop
 
 --------------------
 
-Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифа.
+Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифов.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -320,7 +359,7 @@ public void getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)
 
 --------------------
 
-Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифа.
+Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифов.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -349,10 +388,10 @@ public GlyphId[] getGlyphsForText(String text)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| text | java.lang.String | Входной текст. |
+| текст | java.lang.String | Вводимый текст. |
 
 **Returns:**
-com.aspose.font.GlyphId[] — массив GlyphId.
+com.aspose.font.GlyphId[] - массив GlyphId.
 ### getMetrics() {#getMetrics--}
 ```
 public IFontMetrics getMetrics()
@@ -372,7 +411,7 @@ public int getNumGlyphs()
 Получает количество глифов в шрифте.
 
 **Returns:**
-int — количество глифов в шрифте.
+int - количество глифов в шрифте.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
@@ -389,10 +428,10 @@ public String getStyle()
 ```
 
 
-Получает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта.
+Получает стиль шрифта. Это необработанное строковое значение, предоставленное файлом шрифта.
 
 **Returns:**
-java.lang.String — стиль шрифта.
+java.lang.String - стиль шрифта.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -422,7 +461,7 @@ public boolean isSymbolic()
 Возвращает true, если шрифт является символическим.
 
 **Returns:**
-boolean — true, если шрифт символический.
+boolean - true, если шрифт символический.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -482,7 +521,7 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Потоковый источник для шрифта. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Поток-источник для шрифта. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -573,7 +612,7 @@ public void setFontFamily(String value)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | java.lang.String | Новое семейство шрифтов. |
+| значение | java.lang.String | Новое семейство шрифта. |
 
 ### setFontName(String value) {#setFontName-java.lang.String-}
 ```

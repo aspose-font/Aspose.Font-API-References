@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::Sleep"
-linktitle: "Sleep"
+title: "System::Threading::Thread::Sleep metodo"
+linktitle: "Sospensione"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::Sleep. Arresta il thread corrente per il timeout specificato in C++."
+description: "System::Threading::Thread::Sleep metodo. Arresta il thread corrente per il timeout specificato in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.threading/thread/sleep/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/thread/sleep/
 ## Thread::Sleep(int) method
 
 
-Ferma il thread corrente per il timeout specificato.
+Interrompe il thread corrente per il timeout specificato.
 
 ```cpp
 static void System::Threading::Thread::Sleep(int millisecondsTimeout)
@@ -29,7 +29,7 @@ static void System::Threading::Thread::Sleep(int millisecondsTimeout)
 ## Thread::Sleep(TimeSpan) method
 
 
-Ferma il thread corrente per il timeout specificato.
+Interrompe il thread corrente per il timeout specificato.
 
 ```cpp
 static void System::Threading::Thread::Sleep(TimeSpan timeout)

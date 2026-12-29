@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::get_HijriAdjustment Methode"
 linktitle: "get_HijriAdjustment"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HijriCalendar::get_HijriAdjustment Methode. Gibt die Hijri-Anpassung in C++ zurück."
+description: "System::Globalization::HijriCalendar::get_HijriAdjustment Methode. Ruft die Hijri-Anpassung in C++ ab."
 type: docs
 weight: 500
 url: /de/cpp/system.globalization/hijricalendar/get_hijriadjustment/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/hijricalendar/get_hijriadjustment/
 ## HijriCalendar::get_HijriAdjustment method
 
 
-Liefert die Hijri-Anpassung.
+Ermittelt die Hijri-Anpassung.
 
 ```cpp
 int System::Globalization::HijriCalendar::get_HijriAdjustment() const

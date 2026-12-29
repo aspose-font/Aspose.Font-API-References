@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Type1::Type1Font::GetGlyphById метод"
+title: "Метод Aspose::Font::Type1::Type1Font::GetGlyphById"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1Font::GetGlyphById метод. Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа Type1Font может быть экземпляром класса (GlyphStringId) или класса (GlyphUInt32Id) в C++."
+description: "Метод Aspose::Font::Type1::Type1Font::GetGlyphById. Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа Type1Font может быть экземпляром класса (GlyphStringId) или класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/aspose.font.type1/type1font/getglyphbyid/
 ---
-## Type1Font::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1Font::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. [Type1](../../)[Font](../../../aspose.font/font/) идентификатор глифа может быть экземпляром класса ([GlyphStringId](../)) или класса ([GlyphUInt32Id](../)).
+Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа [Type1](../../)[Font](../../../aspose.font/font/) может быть экземпляром класса ([GlyphStringId](../)) или класса ([GlyphUInt32Id](../)).
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(Sy
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1Font::GetGlyphById(System::String) method
+## Type1Font::GetGlyphById(const System::String\&) method
 
 
 Возвращает глиф по идентификатору глифа.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(System::String id)
+virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const System::String &id)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | System::String | Идентификатор глифа. |
+| id | const System::String\& | Идентификатор глифа. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyp
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1Font::GetGlyphById(uint32_t) method
+## Type1Font::GetGlyphById(const uint32_t\&) method
 
 
 Возвращает глиф по идентификатору глифа.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | uint32_t | Идентификатор глифа. |
+| id | const uint32_t\& | Идентификатор глифа. |
 
 ### ReturnValue
 

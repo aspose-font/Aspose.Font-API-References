@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToString метод"
+title: "Метод System::Runtime::Serialization::IFormatterConverter::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToString метод. Преобразует значение в String в C++."
+description: "Метод System::Runtime::Serialization::IFormatterConverter::ToString. Преобразует значение в String в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.runtime.serialization/iformatterconverter/tostring/
@@ -19,7 +19,7 @@ virtual String System::Runtime::Serialization::IFormatterConverter::ToString(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ virtual String System::Runtime::Serialization::IFormatterConverter::ToString(Sys
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

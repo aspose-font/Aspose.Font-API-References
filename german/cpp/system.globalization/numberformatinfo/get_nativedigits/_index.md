@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_nativedigits/
 ## NumberFormatInfo::get_NativeDigits method
 
 
-Gibt die Ziffernsymbole (0 bis 9) zurück.
+Liefert die Ziffernsymbole (0 bis 9).
 
 ```cpp
 ArrayPtr<String> System::Globalization::NumberFormatInfo::get_NativeDigits() const

@@ -1,9 +1,9 @@
 ---
 title: "GlyphStringId"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine String-Glyph-ID dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine String‑Glyph‑ID dar."
 type: docs
-weight: 54
+weight: 56
 url: /de/java/com.aspose.font/glyphstringid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 public class GlyphStringId extends GlyphId
 ```
 
-Stellt eine String-Glyph-ID dar.
+Stellt eine String‑Glyph‑ID dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -22,19 +22,19 @@ Stellt eine String-Glyph-ID dar.
 
 | Methode | Beschreibung |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | Gibt true zurück, wenn die Zeichenketten-IDs gleich sind. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Gibt true zurück, wenn die String-IDs gleich sind. |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | Liefert nicht definierte Glyph-ID. |
-| [getValue()](#getValue--) | Liefert Zeichenkettenwert. |
+| [getNotDefId()](#getNotDefId--) | Gibt nicht definierten Glyph-ID zurück. |
+| [getValue()](#getValue--) | Liefert den String-Wert. |
 | [hashCode()](#hashCode--) | Implementierung von GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Gibt true zurück, wenn zwei Glyph-IDs gleich sind. |
 | [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Gibt true zurück, wenn zwei Glyph-IDs ungleich sind. |
-| [setValue(String value)](#setValue-java.lang.String-) | Setzt Zeichenkettenwert. |
-| [toGlyphStringId()](#toGlyphStringId--) | Konvertiere GlyphId zu GlyphStringId |
+| [setValue(String value)](#setValue-java.lang.String-) | Setzt den String-Wert. |
+| [toGlyphStringId()](#toGlyphStringId--) | Wandelt GlyphId in GlyphStringId um |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Virtuelle Umwandlung zu GlyphUInt32Id. |
-| [toString()](#toString--) | Gibt den Zeichenkettenwert der Glyph-ID zurück. |
+| [toString()](#toString--) | Gibt den String-Wert der Glyph-ID zurück. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ Initialisiert ein neues GlyphStringID-Objekt.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | java.lang.String | Glyph‑Bezeichner. |
+| Wert | java.lang.String | Glyph-Identifikator. |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -57,12 +57,12 @@ public boolean equals(Object obj)
 ```
 
 
-Gibt true zurück, wenn die Zeichenketten-IDs gleich sind.
+Gibt true zurück, wenn die String-IDs gleich sind.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | java.lang.Object | Glyph-Zeichenkettenbezeichner zum Vergleichen mit. |
+| obj | java.lang.Object | Glyph-Zeichenkettenbezeichner zum Vergleich. |
 
 **Returns:**
 boolean - Vergleichsergebnis
@@ -82,7 +82,7 @@ public static GlyphStringId getNotDefId()
 ```
 
 
-Liefert nicht definierte Glyph-ID.
+Gibt nicht definierten Glyph-ID zurück.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - Not defined glyph id.
@@ -92,7 +92,7 @@ public String getValue()
 ```
 
 
-Liefert Zeichenkettenwert.
+Liefert den String-Wert.
 
 **Returns:**
 java.lang.String - Zeichenkettenwert.
@@ -160,7 +160,7 @@ public void setValue(String value)
 ```
 
 
-Setzt Zeichenkettenwert.
+Setzt den String-Wert.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -173,7 +173,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Konvertiere GlyphId zu GlyphStringId
+Wandelt GlyphId in GlyphStringId um
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - this
@@ -183,7 +183,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Virtuelle Umwandlung zu GlyphUInt32Id. GlyphUInt32Id überschreibt, um die Instanz zurückzugeben.
+Virtueller Cast zu GlyphUInt32Id. GlyphUInt32Id überschreibt, um die Instanz zurückzugeben.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -193,7 +193,7 @@ public String toString()
 ```
 
 
-Gibt den Zeichenkettenwert der Glyph-ID zurück.
+Gibt den String-Wert der Glyph-ID zurück.
 
 **Returns:**
 java.lang.String - Glyph-Bezeichner.

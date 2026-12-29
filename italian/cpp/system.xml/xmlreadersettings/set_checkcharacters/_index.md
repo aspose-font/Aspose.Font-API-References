@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_CheckCharacters metodo"
+title: "System::Xml::XmlReaderSettings::set_CheckCharacters method"
 linktitle: "set_CheckCharacters"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::set_CheckCharacters metodo. Imposta un valore che indica se eseguire il controllo dei caratteri in C++."
+description: "System::Xml::XmlReaderSettings::set_CheckCharacters method. Imposta un valore che indica se eseguire il controllo dei caratteri in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.xml/xmlreadersettings/set_checkcharacters/

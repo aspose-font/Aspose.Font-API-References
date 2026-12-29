@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsCompleted() const
 
 ### ReturnValue
 
-bool Vrai si la tâche sous-jacente est terminée ; sinon, false.
+bool True si la tâche sous-jacente est terminée ; sinon, false.
 
 ## Voir aussi
 

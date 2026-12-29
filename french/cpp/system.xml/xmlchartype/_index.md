@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XmlCharType"
+title: "classe System::Xml::XmlCharType"
 linktitle: "XmlCharType"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::XmlCharType. À des fins internes. N'utilisez pas cette classe directement en C++."
+description: "classe System::Xml::XmlCharType. À des fins internes. N'utilisez pas cette classe directement en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml/xmlchartype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlchartype/
 ## XmlCharType class
 
 
-À des fins internes. N'utilisez pas cette classe directement.
+À des fins internes. N'utilisez pas directement cette classe.
 
 ```cpp
 class XmlCharType : public System::Object

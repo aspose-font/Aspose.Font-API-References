@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Code::Server поле"
 linktitle: "Server"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap::Code::Server поле. Строковое представление ''Server'' SOAP кода в C++."
+description: "System::Web::Services::Soap::Code::Server поле. Строковое представление SOAP‑кода ''Server'' в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.web.services/soap/code/server/

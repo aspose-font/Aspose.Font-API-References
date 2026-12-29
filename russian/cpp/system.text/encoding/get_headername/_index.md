@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::Encoding::get_HeaderName"
+title: "System::Text::Encoding::get_HeaderName method"
 linktitle: "get_HeaderName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::Encoding::get_HeaderName. Получает имя кодировки, совместимое с заголовком почтового агента, в C++."
+description: "System::Text::Encoding::get_HeaderName method. Получает имя кодировки, совместимое с заголовком почтового агента, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.text/encoding/get_headername/

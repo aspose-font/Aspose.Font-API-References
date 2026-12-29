@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/stringinfo/getnexttextelement/
 ## StringInfo::GetNextTextElement(const String\&) method
 
 
-Obtient le premier élément dans la chaîne spécifiée.
+Obtient le premier élément de la chaîne spécifiée.
 
 ```cpp
 static String System::Globalization::StringInfo::GetNextTextElement(const String &str)

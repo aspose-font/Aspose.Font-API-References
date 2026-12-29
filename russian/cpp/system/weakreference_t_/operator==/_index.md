@@ -1,8 +1,8 @@
 ---
-title: "Метод System::WeakReference< T >::operator=="
+title: "Метод operator== класса System::WeakReference< T >"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Метод System::WeakReference< T >::operator==. Сравнивает объект, на который ссылается, с другим экземпляром класса WeakReference в C++."
+description: "Метод operator== класса System::WeakReference< T >. Сравнивает объект, на который ссылается, с другим экземпляром класса WeakReference в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/weakreference_t_/operator==/
@@ -19,15 +19,14 @@ bool System::WeakReference<T>::operator==(const WeakReference<T> &other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const WeakReference\<T\>\& | [Object](../../object/) сравнивается с. |
+| other | const WeakReference\<T\>\& | Сравнение с [Object](../../object/). |
 
 ### ReturnValue
 
-Истина, если сравниваемые объекты ссылаются на один и тот же объект, иначе ложь.
+True, если сравниваемые объекты ссылаются на один и тот же объект, false в противном случае.
 
 ## См. также
 
-* Class [WeakReference](../../weakreference/)
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::WeakReference<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Истина, если объект, на который ссылаются, равен null, иначе ложь.
+True, если ссылка указывает на null, false в противном случае.
 
 ## См. также
 

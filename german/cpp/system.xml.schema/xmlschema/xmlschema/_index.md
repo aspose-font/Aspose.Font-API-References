@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::XmlSchema Konstruktor"
 linktitle: "XmlSchema"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::XmlSchema Konstruktor. Initialisiert eine neue Instanz der XmlSchema‑Klasse in C++."
+description: "System::Xml::Schema::XmlSchema::XmlSchema Konstruktor. Initialisiert eine neue Instanz der XmlSchema-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschema/xmlschema/

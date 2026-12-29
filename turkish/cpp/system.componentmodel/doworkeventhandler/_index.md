@@ -1,7 +1,7 @@
 ---
 title: "System::ComponentModel::DoWorkEventHandler typedef"
 linktitle: "DoWorkEventHandler"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::ComponentModel::DoWorkEventHandler typedef. C++'da DoWork olayını işlemek için kullanılan işleyici türü."
 type: docs
 weight: 1600
@@ -13,7 +13,7 @@ url: /tr/cpp/system.componentmodel/doworkeventhandler/
 DoWork olayını işlemek için işleyici türü.
 
 ```cpp
-using System::ComponentModel::DoWorkEventHandler =  System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
+using System::ComponentModel::DoWorkEventHandler = System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
 ```
 
 ## Ayrıca Bakınız

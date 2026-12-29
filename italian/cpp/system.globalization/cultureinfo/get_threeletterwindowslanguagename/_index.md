@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_threeletterwindowslanguagename
 ## CultureInfo::get_ThreeLetterWindowsLanguageName method
 
 
-Ottiene il codice a tre lettere per la lingua così come definito nell'API di [Windows](../../../system.windows/).
+Ottiene il codice a tre lettere per la lingua così come definito nell'API [Windows](../../../system.windows/).
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_ThreeLetterWindowsLanguageName() const

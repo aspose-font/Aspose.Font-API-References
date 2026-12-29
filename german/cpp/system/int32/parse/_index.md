@@ -1,8 +1,8 @@
 ---
-title: "System::Int32::Parse-Methode"
+title: "System::Int32::Parse‑Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Parse-Methode der System::Int32-Klasse in C++ verwendet."
+description: "Wie man die Parse‑Methode der System::Int32‑Klasse in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system/int32/parse/
@@ -58,7 +58,7 @@ static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, std::nul
 ## Int32::Parse(const String\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende vorzeichenbehaftete 32‑Bit‑Integer.
+Konvertiert die angegebene Zeichenkette, die die Zeichenfolgendarstellung einer Zahl enthält, in das entsprechende 32‑Bit‑vorzeichenbehaftete Integer.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value)
@@ -67,7 +67,7 @@ static int32_t System::Int32::Parse(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
@@ -116,7 +116,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globali
 ## Int32::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende vorzeichenbehaftete 32‑Bit‑Integer unter Verwendung der bereitgestellten Formatierungsinformationen.
+Konvertiert die angegebene Zeichenkette, die die Zeichenfolgendarstellung einer Zahl enthält, in das entsprechende 32‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -125,8 +125,8 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
 
 ### ReturnValue
 
@@ -179,7 +179,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 ## Int32::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende vorzeichenbehaftete 32‑Bit‑Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
+Konvertiert die angegebene Zeichenkette, die die Zeichenfolgendarstellung einer Zahl enthält, in das entsprechende 32‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -188,9 +188,9 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Stile | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettenrepräsentation einer Zahl festlegt. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| styles | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettendarstellung einer Zahl angibt. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
 
 ### ReturnValue
 

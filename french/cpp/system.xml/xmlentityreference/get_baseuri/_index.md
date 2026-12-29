@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_BaseURI méthode"
+title: "Méthode System::Xml::XmlEntityReference::get_BaseURI"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlEntityReference::get_BaseURI méthode. Retourne l'identifiant uniforme de ressource (URI) de base du nœud actuel en C++."
+description: "Méthode System::Xml::XmlEntityReference::get_BaseURI. Retourne l’identifiant uniforme de ressource (URI) de base du nœud actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlentityreference/get_baseuri/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlentityreference/get_baseuri/
 ## XmlEntityReference::get_BaseURI method
 
 
-Renvoie l'identifiant uniforme de ressource (URI) de base du nœud actuel.
+Renvoie l’identifiant uniforme de ressource (URI) de base du nœud actuel.
 
 ```cpp
 String System::Xml::XmlEntityReference::get_BaseURI() override
@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_BaseURI() override
 
 ### ReturnValue
 
-L'emplacement à partir duquel le nœud a été chargé.
+L’emplacement à partir duquel le nœud a été chargé.
 
 ## Voir aussi
 

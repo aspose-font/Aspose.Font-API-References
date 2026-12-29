@@ -19,7 +19,7 @@ System::SharedPtr<Object> System::Net::Http::Headers::HttpHeaders::GetParsedValu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ System::SharedPtr<Object> System::Net::Http::Headers::HttpHeaders::GetParsedValu
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

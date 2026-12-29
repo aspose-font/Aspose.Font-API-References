@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontBBox::get_YMin Methode"
 linktitle: "get_YMin"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontBBox::get_YMin Methode. Ruft den YMin‑Wert in C++ ab."
+description: "Aspose::Font::FontBBox::get_YMin Methode. Gibt den YMin-Wert in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/fontbbox/get_ymin/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontbbox/get_ymin/
 ## FontBBox::get_YMin method
 
 
-Liefert den YMin‑Wert.
+Liefert den YMin-Wert.
 
 ```cpp
 double Aspose::Font::FontBBox::get_YMin() const

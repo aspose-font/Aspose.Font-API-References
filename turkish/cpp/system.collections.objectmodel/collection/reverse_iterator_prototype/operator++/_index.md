@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator++ metodu"
 linktitle: "operator++"
-second_title: "Aspose.Font için C++"
-description: "C++'de System::Collections::ObjectModel::Collection::reverse_iterator_prototype sınıfının operator++ metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Collections::ObjectModel::Collection::reverse_iterator_prototype sınıfının operator++ metodunu nasıl kullanılır."
 type: docs
 weight: 400
 url: /tr/cpp/system.collections.objectmodel/collection/reverse_iterator_prototype/operator++/
@@ -18,7 +18,6 @@ reverse_iterator_prototype & System::Collections::ObjectModel::Collection<T>::re
 
 ## Ayrıca Bakınız
 
-* Class [reverse_iterator_prototype](../)
 * Class [reverse_iterator_prototype](../)
 * Class [Collection](../../)
 * Namespace [System::Collections::ObjectModel](../../../)

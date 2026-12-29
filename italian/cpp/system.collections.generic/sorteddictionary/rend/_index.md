@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::rend metodo"
+title: "metodo System::Collections::Generic::SortedDictionary::rend"
 linktitle: "rend"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::rend method. Ottiene un iteratore inverso per un elemento inesistente prima dell'inizio della collezione const-qualificata in C++."
+description: "metodo System::Collections::Generic::SortedDictionary::rend. Restituisce un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata const in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/sorteddictionary/rend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sorteddictionary/rend/
 ## SortedDictionary::rend() const method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta qualificata const.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata come const.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella mappa const-qualificata (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico precedente al primo elemento nella mappa qualificata const (ultimo in ordine inverso).
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore inverso che punta all'elemento teorico precedente il primo elemento
 ## SortedDictionary::rend() method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione.
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::r
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella mappa (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico precedente al primo elemento nella mappa (ultimo in ordine inverso).
 
 ## Vedi anche
 

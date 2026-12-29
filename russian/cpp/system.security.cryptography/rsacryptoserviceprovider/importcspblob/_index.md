@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob метод"
+title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob метод. Импортирует блоб с информацией о ключе. Не реализовано в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob. Импортирует блоб с информацией о ключе. Не реализовано в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/importcspblob/

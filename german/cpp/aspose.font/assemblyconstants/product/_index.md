@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::AssemblyConstants::Product Feld"
-linktitle: "Product"
+title: "Aspose::Font::AssemblyConstants::Product-Feld"
+linktitle: "Produkt"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::AssemblyConstants::Product Feld. Dies wird vom Aspose-Lizenzcode verwendet, um zu überprüfen, ob die Lizenz für das richtige Produkt in C++ ist."
+description: "Aspose::Font::AssemblyConstants::Product-Feld. Wird vom Lizenzcode von Aspose verwendet, um zu überprüfen, ob die Lizenz für das richtige Produkt in C++ ist."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/assemblyconstants/product/

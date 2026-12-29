@@ -4,7 +4,7 @@ linktitle: "LINQ_Count"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Count méthode. Retourne le nombre d'éléments dans la séquence (calculé par comptage direct) en C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /fr/cpp/system.collections.generic/ienumerable/linq_count/
 ---
 ## IEnumerable::LINQ_Count() method
@@ -38,7 +38,7 @@ int System::Collections::Generic::IEnumerable<T>::LINQ_Count(const Func<T, bool>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prédicat | const Func\<T, bool\>\& | Une fonction pour tester chaque élément selon une condition. |
+| predicate | const Func\<T, bool\>\& | Une fonction pour tester chaque élément selon une condition. |
 
 ### ReturnValue
 

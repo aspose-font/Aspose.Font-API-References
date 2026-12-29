@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::GetEnumerator méthode"
+title: "méthode System::Collections::CollectionBase::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::CollectionBase::GetEnumerator méthode. Retourne un énumérateur qui parcourt l'instance de la collection en C++."
+description: "méthode System::Collections::CollectionBase::GetEnumerator. Renvoie un énumérateur qui parcourt l'instance de la collection en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections/collectionbase/getenumerator/

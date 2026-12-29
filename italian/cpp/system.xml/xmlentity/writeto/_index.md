@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::WriteTo metodo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlEntity::WriteTo metodo. Salva il nodo nello XmlWriter specificato. Per i nodi XmlEntity, questo metodo non ha effetto in C++."
+description: "System::Xml::XmlEntity::WriteTo metodo. Salva il nodo nello XmlWriter specificato. Per i nodi XmlEntity, questo metodo non ha alcun effetto in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlentity/writeto/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlentity/writeto/
 ## XmlEntity::WriteTo method
 
 
-Salva il nodo nello [XmlWriter](../../xmlwriter/) specificato. Per i nodi [XmlEntity](../), questo metodo non ha effetto.
+Salva il nodo nello [XmlWriter](../../xmlwriter/) specificato. Per i nodi [XmlEntity](../), questo metodo non ha alcun effetto.
 
 ```cpp
 void System::Xml::XmlEntity::WriteTo(const SharedPtr<XmlWriter> &w) override
@@ -19,7 +19,7 @@ void System::Xml::XmlEntity::WriteTo(const SharedPtr<XmlWriter> &w) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

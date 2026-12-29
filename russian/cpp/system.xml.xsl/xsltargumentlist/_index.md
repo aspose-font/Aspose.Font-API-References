@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList класс"
+title: "Класс System::Xml::Xsl::XsltArgumentList"
 linktitle: "XsltArgumentList"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltArgumentList класс. Содержит переменное количество аргументов, которые являются либо параметрами XSLT, либо объектами расширения в C++."
+description: "Класс System::Xml::Xsl::XsltArgumentList. Содержит переменное количество аргументов, которые являются либо параметрами XSLT, либо объектами расширения в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.xsl/xsltargumentlist/
@@ -28,16 +28,21 @@ class XsltArgumentList : public System::Object
 | [RemoveExtensionObject](./removeextensionobject/)(const String\&) | Удаляет объект с URI пространства имён из [XsltArgumentList](./). |
 | [RemoveParam](./removeparam/)(const String\&, const String\&) | Удаляет параметр из [XsltArgumentList](./). |
 | [XsltArgumentList](./xsltargumentlist/)() | Создаёт новый экземпляр [XsltArgumentList](./). |
+## Поля
+
+| Поле | Описание |
+| --- | --- |
+| [XsltMessageEncountered](./xsltmessageencountered/) | Происходит, когда сообщение указано в таблице стилей элементом **xsl:message**. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::CookieContainer::CookieContainer"
+title: "System::Net::CookieContainer::CookieContainer المُنشئ"
 linktitle: "CookieContainer"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::CookieContainer::CookieContainer. ينشئ مثيلاً جديدًا في C++."
+description: "System::Net::CookieContainer::CookieContainer المُنشئ. يُنشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/cookiecontainer/cookiecontainer/

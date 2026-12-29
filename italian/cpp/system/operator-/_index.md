@@ -1,16 +1,16 @@
 ---
-title: "System::operator- method"
+title: "Metodo System::operator-"
 linktitle: "operator-"
 second_title: "Aspose.Font per C++"
-description: "System::operator- method. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato della sottrazione del valore rappresentato dall'oggetto Decimal specificato dal valore specificato in C++."
+description: "Metodo System::operator-. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato della sottrazione del valore rappresentato dall'oggetto Decimal specificato dal valore specificato in C++."
 type: docs
-weight: 28200
+weight: 30200
 url: /it/cpp/system/operator-/
 ---
 ## System::operator-(const T\&, const Decimal\&) method
 
 
-Restituisce una nuova istanza della classe [Decimal](../decimal/) che rappresenta un valore che è il risultato della sottrazione del valore rappresentato dall'oggetto [Decimal](../decimal/) specificato dal valore specificato.
+Restituisce una nuova istanza della classe [Decimal](../decimal/) che rappresenta un valore risultato della sottrazione del valore rappresentato dall'oggetto [Decimal](../decimal/) specificato dal valore specificato.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator-(const T &x, const Decimal &d)
@@ -24,7 +24,7 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 
 ### ReturnValue
 
-Una nuova istanza della classe [Decimal](../decimal/) che rappresenta un valore che è il risultato della sottrazione del valore rappresentato da **d** da **x**.
+Una nuova istanza della classe [Decimal](../decimal/) che rappresenta un valore risultato della sottrazione del valore rappresentato da **d** da **x**.
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some - othe
 
 ### ReturnValue
 
-Risultato della sottrazione.
+Risultato della sottostazione.
 
 ## Vedi anche
 
@@ -96,7 +96,7 @@ template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| lhv | MulticastDelegate\<T\> | Il delegato da cui verranno rimossi i callback. |
+| lhv | MulticastDelegate\<T\> | Il delegato dal quale verranno rimossi i callback. |
 | rhv | MulticastDelegate\<T\> | Il delegato i cui callback verranno rimossi. |
 
 ### ReturnValue

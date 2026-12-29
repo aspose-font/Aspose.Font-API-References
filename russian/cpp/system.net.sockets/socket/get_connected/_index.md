@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_Connected method"
+title: "System::Net::Sockets::Socket::get_Connected метод"
 linktitle: "get_Connected"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_Connected method. Возвращает значение, указывающее, подключён ли сокет к удалённому хосту в C++."
+description: "System::Net::Sockets::Socket::get_Connected метод. Возвращает значение, которое указывает, подключен ли сокет к удалённому хосту в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.net.sockets/socket/get_connected/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/get_connected/
 ## Socket::get_Connected method
 
 
-Возвращает значение, указывающее, подключён ли сокет к удалённому хосту.
+Возвращает значение, указывающее, подключён ли socket к удалённому хосту.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_Connected()
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_Connected()
 
 ### ReturnValue
 
-Значение, указывающее, подключён ли сокет к удалённому хосту.
+Значение, которое указывает, подключен ли сокет к удалённому хосту.
 
 ## См. также
 

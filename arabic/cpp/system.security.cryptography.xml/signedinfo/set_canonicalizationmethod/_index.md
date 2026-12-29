@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedInfo::set_CanonicalizationMethod طريقة"
 linktitle: "set_CanonicalizationMethod"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_CanonicalizationMethod في فئة System::Security::Cryptography::Xml::SignedInfo بلغة C++."
+description: "كيفية استخدام طريقة set_CanonicalizationMethod من فئة System::Security::Cryptography::Xml::SignedInfo في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.xml/signedinfo/set_canonicalizationmethod/

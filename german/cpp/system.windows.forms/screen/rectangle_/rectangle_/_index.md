@@ -21,8 +21,8 @@ System::Windows::Forms::Screen::Rectangle_::Rectangle_(int x, int y, int width, 
 | --- | --- | --- |
 | x | int | Linke Position. |
 | y | int | Obere Position. |
-| width | int | Horizontale Größe. |
-| height | int | Vertikale Größe. |
+| Breite | int | Horizontale Größe. |
+| Höhe | int | Vertikale Größe. |
 
 ## Siehe auch
 

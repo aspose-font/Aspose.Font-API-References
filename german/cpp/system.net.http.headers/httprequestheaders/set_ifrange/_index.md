@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange Methode"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange method"
 linktitle: "set_IfRange"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange Methode. Setzt einen Wert des ''If-Range''-Headers in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange method. Setzt einen Wert des ''If-Range''-Headers in C++."
 type: docs
 weight: 4200
 url: /de/cpp/system.net.http.headers/httprequestheaders/set_ifrange/

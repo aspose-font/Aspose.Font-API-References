@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA256 метод"
 linktitle: "get_OaepSHA256"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA256 метод. Получает режим OAEP с хеш‑алгоритмом SHA256 в C++."
+description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA256 метод. Получает режим OAEP с алгоритмом хеширования SHA256 в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/rsaencryptionpadding/get_oaepsha256/
@@ -19,7 +19,6 @@ static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryp
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

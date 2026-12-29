@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemavalidator/initialize/
 ## XmlSchemaValidator::Initialize() method
 
 
-Инициализирует состояние объекта [XmlSchemaValidator](../) .
+Инициализирует состояние объекта [XmlSchemaValidator](../).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::Initialize()
@@ -25,7 +25,7 @@ void System::Xml::Schema::XmlSchemaValidator::Initialize()
 ## XmlSchemaValidator::Initialize(const SharedPtr\<XmlSchemaObject\>\&) method
 
 
-Инициализирует состояние объекта [XmlSchemaValidator](../) с использованием указанного [XmlSchemaObject](../../xmlschemaobject/) для частичной проверки.
+Инициализирует состояние объекта [XmlSchemaValidator](../) с использованием [XmlSchemaObject](../../xmlschemaobject/), указанного для частичной проверки.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::Initialize(const SharedPtr<XmlSchemaObject> &partialValidationType)

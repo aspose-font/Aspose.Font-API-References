@@ -1,10 +1,10 @@
 ---
 title: "System::Web ad alanı"
 linktitle: "System::Web"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Web ad alanı nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Web ad alanını nasıl kullanılır."
 type: docs
-weight: 7200
+weight: 8400
 url: /tr/cpp/system.web/
 ---
 
@@ -14,6 +14,6 @@ url: /tr/cpp/system.web/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [HttpContext](./httpcontext/) | Çevirilen kodu [HttpContext](./httpcontext/) referanslarıyla bağlamayı mümkün kılan sahte sınıf, ancak çalıştırmaz. Doğru şekilde uygulanmış üye içermez. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) fonksiyonu kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığıt üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) göstericisine sarın ve bu göstericiyi fonksiyonlara argüman olarak geçirin. |
-| [HttpResponse](./httpresponse/) | Çevirilen kodu [HttpResponse](./httpresponse/) referanslarıyla bağlamayı mümkün kılan sahte sınıf, ancak çalıştırmaz. Doğru şekilde uygulanmış üye içermez. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) fonksiyonu kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığıt üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) göstericisine sarın ve bu göstericiyi fonksiyonlara argüman olarak geçirin. |
+| [HttpContext](./httpcontext/) | Çevrilen kodun [HttpContext](./httpcontext/) referanslarıyla bağlanmasını mümkün kılan sahte sınıf, ancak çalıştırmaz. Doğru uygulanmış üye içermez. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) fonksiyonu ile ayrılmalıdır. Bu tipin örneğini yığıt üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
+| [HttpResponse](./httpresponse/) | Çevrilen kodun [HttpResponse](./httpresponse/) referanslarıyla bağlanmasını mümkün kılan sahte sınıf, ancak çalıştırmaz. Doğru uygulanmış üye içermez. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) fonksiyonu ile ayrılmalıdır. Bu tipin örneğini yığıt üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
 | [HttpUtility](./httputility/) | URL bölümlerini hex kaçış parçalarına kodlayan ve çözen hizmet sınıfı. |

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/get_valueasdatetime/
 ## XPathNavigator::get_ValueAsDateTime method
 
 
-Restituisce il valore del nodo corrente come un [DateTime](../../../system/datetime/).
+Restituisce il valore del nodo corrente come [DateTime](../../../system/datetime/).
 
 ```cpp
 DateTime System::Xml::XPath::XPathNavigator::get_ValueAsDateTime() override
@@ -19,7 +19,7 @@ DateTime System::Xml::XPath::XPathNavigator::get_ValueAsDateTime() override
 
 ### ReturnValue
 
-Il valore del nodo corrente come un [DateTime](../../../system/datetime/).
+Il valore del nodo corrente come [DateTime](../../../system/datetime/).
 
 ## Vedi anche
 

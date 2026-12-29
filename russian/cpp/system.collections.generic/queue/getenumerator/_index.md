@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/queue/getenumerator/
 ## Queue::GetEnumerator method
 
 
-Получает перечислитель для обхода очереди.
+Получает перечислитель для перебора элементов очереди.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::Queue<T>::GetEnumerator() override

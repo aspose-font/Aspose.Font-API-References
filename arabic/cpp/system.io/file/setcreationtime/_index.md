@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::SetCreationTime"
+title: "System::IO::File::SetCreationTime طريقة"
 linktitle: "SetCreationTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::SetCreationTime. غير مُنفَّذة في C++."
+description: "System::IO::File::SetCreationTime طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.io/file/setcreationtime/

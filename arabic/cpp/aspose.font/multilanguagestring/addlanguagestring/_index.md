@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font/multilanguagestring/addlanguagestring/
 يضيف سلسلة بلغة محددة.
 
 ```cpp
-void Aspose::Font::MultiLanguageString::AddLanguageString(System::String str, int32_t languageId)
+void Aspose::Font::MultiLanguageString::AddLanguageString(const System::String &str, int32_t languageId)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | System::String | السلسلة المراد إضافتها |
+| str | const System::String\& | السلسلة للإضافة |
 | languageId | int32_t | معرف اللغة |
 
 ## انظر أيضًا

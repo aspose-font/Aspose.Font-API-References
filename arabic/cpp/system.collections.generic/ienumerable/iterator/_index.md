@@ -1,19 +1,19 @@
 ---
-title: "تعريف النوع System::Collections::Generic::IEnumerable::iterator"
-linktitle: "iterator"
+title: "typedef iterator في System::Collections::Generic::IEnumerable"
+linktitle: "مكرر"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::iterator typedef. نوع المؤشر في C++."
+description: "typedef iterator في System::Collections::Generic::IEnumerable. نوع المؤشر في C++."
 type: docs
-weight: 3800
+weight: 4600
 url: /ar/cpp/system.collections.generic/ienumerable/iterator/
 ---
 ## iterator typedef
 
 
-نوع المكرر.
+نوع المكرِّر.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::iterator =  System::Details::VirtualizedIterator<T>
+using System::Collections::Generic::IEnumerable< T >::iterator = System::Details::VirtualizedIterator<T>
 ```
 
 ## انظر أيضًا

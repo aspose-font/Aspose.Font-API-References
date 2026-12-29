@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap12/element/faultnode/
 ## FaultNode field
 
 
-La représentation sous forme de chaîne du nom d'élément 'Node'.
+La représentation sous forme de chaîne du nom de l'élément 'Node'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultNode

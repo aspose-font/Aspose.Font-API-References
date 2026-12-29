@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::CreateFromXmlString yöntemi"
+title: "System::Security::Cryptography::DSA::CreateFromXmlString metodu"
 linktitle: "CreateFromXmlString"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::DSA::CreateFromXmlString yöntemi. C++'ta belirtilen XML kodlu parametrelerle varsayılan DSA algoritma uygulamasını oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::DSA::CreateFromXmlString metodu. C++'ta belirtilen XML kodlu parametrelerle varsayılan DSA algoritması uygulamasını oluşturur."
 type: docs
 weight: 1000
 url: /tr/cpp/system.security.cryptography/dsa/createfromxmlstring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/dsa/createfromxmlstring/
 ## DSA::CreateFromXmlString method
 
 
-Varsayılan [DSA](../) algoritma uygulamasını belirtilen XML kodlu parametrelerle oluşturur.
+Belirtilen XML kodlu parametrelerle varsayılan [DSA](../) algoritması uygulamasını oluşturur.
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::CreateFromXmlString(const String &xml_string)
@@ -24,7 +24,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::CreateFromXmlString(c
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -2,7 +2,7 @@
 title: "منشئ System::EnumValues::EnumValues"
 linktitle: "EnumValues"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::EnumValues::EnumValues. يُنشئ مثيلاً في C++."
+description: "منشئ System::EnumValues::EnumValues. يُنشئ مثلاً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/enumvalues/enumvalues/

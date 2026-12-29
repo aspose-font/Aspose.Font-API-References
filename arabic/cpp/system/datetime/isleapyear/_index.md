@@ -2,7 +2,7 @@
 title: "System::DateTime::IsLeapYear طريقة"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::IsLeapYear. يحدد ما إذا كانت السنة المحددة سنة كبيسة في C++."
+description: "System::DateTime::IsLeapYear طريقة. تحدد ما إذا كانت السنة المحددة سنة كبيسة في C++."
 type: docs
 weight: 6500
 url: /ar/cpp/system/datetime/isleapyear/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/isleapyear/
 ## DateTime::IsLeapYear method
 
 
-يحدد ما إذا كانت السنة المحددة سنة كبيسة.
+يحدد ما إذا كان العام المحدد سنة كبيسة.
 
 ```cpp
 static bool System::DateTime::IsLeapYear(int year)

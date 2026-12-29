@@ -3,7 +3,7 @@ title: "TtfStatTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: 
 type: docs
-weight: 109
+weight: 118
 url: /es/java/com.aspose.font/ttfstattable/
 ---
 **Inheritance:**
@@ -15,20 +15,20 @@ public class TtfStatTable extends TtfTableBase
 
 | Método | Descripción |
 | --- | --- |
-| [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | Agrega una estructura de Registro de Eje a la tabla. |
-| [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | Agrega una estructura de Tabla de Valor de Eje a la tabla. |
+| [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | Agrega una estructura Axis Record a la tabla. |
+| [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | Agrega una estructura Axis Value Table a la tabla. |
 | [clearAxisRecords()](#clearAxisRecords--) | Elimina todos los registros de eje de la tabla. |
-| [clearAxisValueTables()](#clearAxisValueTables--) | Elimina todas las tablas de valor de eje de la tabla. |
+| [clearAxisValueTables()](#clearAxisValueTables--) | Elimina todas las tablas de valores de eje de la tabla. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAxisRecords()](#getAxisRecords--) | Devuelve la matriz de ejes de diseño. |
-| [getAxisValueCount()](#getAxisValueCount--) | Devuelve el número de tablas de valor de eje. |
-| [getAxisValueTables()](#getAxisValueTables--) | Devuelve una matriz de Tablas de Valor de Eje. |
+| [getAxisValueCount()](#getAxisValueCount--) | Devuelve el número de tablas de valores de eje. |
+| [getAxisValueTables()](#getAxisValueTables--) | Devuelve una matriz de Axis Value Tables. |
 | [getClass()](#getClass--) |  |
 | [getDesignAxisCount()](#getDesignAxisCount--) | Devuelve el número de registros de eje. |
-| [getElidedFallbackName()](#getElidedFallbackName--) | Especificación: Nombre utilizado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles. |
-| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Especificación: ID de nombre utilizado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getElidedFallbackName()](#getElidedFallbackName--) | Especificación: Nombre usado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles. |
+| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Especificación: ID de nombre usado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -43,7 +43,7 @@ public void addAxisRecord(AxisRecord axisRecord)
 ```
 
 
-Agrega una estructura de Registro de Eje a la tabla.
+Agrega una estructura Axis Record a la tabla.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -56,12 +56,12 @@ public void addAxisValueTable(AxisValueTableBase axisValueTable)
 ```
 
 
-Agrega una estructura de Tabla de Valor de Eje a la tabla.
+Agrega una estructura Axis Value Table a la tabla.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | Estructura de tabla de valor de eje |
+| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | Estructura de tabla de valores de eje |
 
 ### clearAxisRecords() {#clearAxisRecords--}
 ```
@@ -77,7 +77,7 @@ public void clearAxisValueTables()
 ```
 
 
-Elimina todas las tablas de valor de eje de la tabla.
+Elimina todas las tablas de valores de eje de la tabla.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -100,7 +100,7 @@ public AxisRecord[] getAxisRecords()
 ```
 
 
-Devuelve la matriz de ejes de diseño. La matriz de ejes es una matriz de estructuras del tipo Axis Record. Especificación: el registro de eje proporciona información sobre un único eje de diseño.
+Devuelve la matriz de ejes de diseño. La matriz de ejes es una matriz de estructuras del tipo Axis Record. Especificación: el registro de eje proporciona información sobre un solo eje de diseño.
 
 **Returns:**
 com.aspose.font.AxisRecord[] - La matriz de ejes de diseño.
@@ -110,20 +110,20 @@ public int getAxisValueCount()
 ```
 
 
-Devuelve el número de tablas de valor de eje.
+Devuelve el número de tablas de valores de eje.
 
 **Returns:**
-int - El número de tablas de valor de eje.
+int - El número de tablas de valores de eje.
 ### getAxisValueTables() {#getAxisValueTables--}
 ```
 public AxisValueTableBase[] getAxisValueTables()
 ```
 
 
-Devuelve una matriz de Tablas de Valor de Eje. Especificación: Las Tablas de Valor de Eje proporcionan detalles sobre un valor de atributo de estilo específico en algún eje específico de variación de diseño, o una combinación de valores de ejes de variación de diseño, y la relación de esos valores con las etiquetas usadas como elementos en los nombres de subfamilia.
+Devuelve una matriz de Axis Value Tables. Especificación: Las Axis Value Tables proporcionan detalles sobre un valor de atributo de estilo específico en algún eje específico de variación de diseño, o una combinación de valores de ejes de variación de diseño, y la relación de esos valores con las etiquetas usadas como elementos en nombres de subfamilia.
 
 **Returns:**
-com.aspose.font.AxisValueTableBase[] - La matriz de tablas de valores de eje.
+com.aspose.font.AxisValueTableBase[] - La matriz de Axis Value Tables.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -150,7 +150,7 @@ public String getElidedFallbackName()
 ```
 
 
-Especificación: Nombre utilizado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles.
+Especificación: Nombre usado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles.
 
 **Returns:**
 java.lang.String - El nombre usado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles.
@@ -160,7 +160,7 @@ public int getElidedFallbackNameId()
 ```
 
 
-Especificación: ID de nombre utilizado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles.
+Especificación: ID de nombre usado como alternativa cuando la proyección de nombres en un modelo de fuente particular produce un nombre de subfamilia que contiene solo elementos elidibles.
 
 **Returns:**
 int - El ID del nombre.
@@ -170,20 +170,20 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

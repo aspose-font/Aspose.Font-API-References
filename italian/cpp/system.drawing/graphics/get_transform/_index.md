@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_Transform metodo"
+title: "Metodo System::Drawing::Graphics::get_Transform"
 linktitle: "get_Transform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::get_Transform metodo. Restituisce la trasformazione geometrica del mondo per l'oggetto Graphics corrente in C++."
+description: "Metodo System::Drawing::Graphics::get_Transform. Restituisce la trasformazione geometrica del mondo per l'oggetto Graphics corrente in C++."
 type: docs
 weight: 5700
 url: /it/cpp/system.drawing/graphics/get_transform/

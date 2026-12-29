@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::WebRequest::set_PreAuthenticate"
-linktitle: "définir_PreAuthenticate"
+linktitle: "set_PreAuthenticate"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::WebRequest::set_PreAuthenticate. Définit une valeur indiquant si la requête doit être pré-authentifiée en C++."
 type: docs

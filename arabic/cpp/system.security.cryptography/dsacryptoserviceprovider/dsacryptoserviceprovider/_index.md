@@ -24,7 +24,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 ## DSACryptoServiceProvider::DSACryptoServiceProvider(const DSAParameters\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider(const DSAParameters &parameters)
@@ -64,7 +64,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 ## DSACryptoServiceProvider::DSACryptoServiceProvider(int32_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider(int32_t key_size)

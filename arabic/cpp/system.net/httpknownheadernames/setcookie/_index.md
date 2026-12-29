@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/setcookie/
 ## SetCookie field
 
 
-اسم الرأس 'Set-Cookie'.
+اسم رأس 'Set-Cookie'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SetCookie

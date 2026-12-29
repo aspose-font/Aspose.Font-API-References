@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Drawing::Imaging::Encoder::ChrominanceTable"
-linktitle: "جدول الصبغة"
+title: "System::Drawing::Imaging::Encoder::ChrominanceTable field"
+linktitle: "ChrominanceTable"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Drawing::Imaging::Encoder::ChrominanceTable. نسخة من فئة Encoder تمثل فئة معلمة جدول الصبغة في C++."
+description: "System::Drawing::Imaging::Encoder::ChrominanceTable field. مثال على فئة Encoder التي تمثل فئة معلمة جدول التشبع اللوني في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/encoder/chrominancetable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoder/chrominancetable/
 ## ChrominanceTable field
 
 
-نسخة من فئة [Encoder](../) التي تمثل فئة معلمة جدول الصبغة.
+مثال على فئة [Encoder](../) التي تمثل فئة معلمة جدول التشبع اللوني.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::ChrominanceTable

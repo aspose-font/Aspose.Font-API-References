@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeader::SoapHeader constructor"
+title: "System::Web::Services::Protocols::SoapHeader::SoapHeader costruttore"
 linktitle: "SoapHeader"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHeader::SoapHeader constructor. Costruisce una nuova istanza in C++."
+description: "System::Web::Services::Protocols::SoapHeader::SoapHeader costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services.protocols/soapheader/soapheader/

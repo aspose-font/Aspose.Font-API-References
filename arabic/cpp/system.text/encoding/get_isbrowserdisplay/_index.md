@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_IsBrowserDisplay"
+title: "System::Text::Encoding::get_IsBrowserDisplay طريقة"
 linktitle: "get_IsBrowserDisplay"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_IsBrowserDisplay. تتحقق مما إذا كان يمكن استخدام الترميز في المتصفح لعرض المحتوى في C++."
+description: "System::Text::Encoding::get_IsBrowserDisplay طريقة. يتحقق مما إذا كان يمكن استخدام الترميز في المتصفح لعرض المحتوى في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.text/encoding/get_isbrowserdisplay/

@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_notice/
 ## TopDictDataProvider::get_Notice method
 
 
-Obtient/Définit Notice.
+Obtient/definit Notice.
 
 ```cpp
 System::String Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice()

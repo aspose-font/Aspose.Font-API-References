@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/icollection/contains/
 ## ICollection::Contains method
 
 
-Vérifie si l’élément est présent dans la collection.
+Vérifie si l''élément est présent dans la collection.
 
 ```cpp
 virtual bool System::Collections::Generic::ICollection<T>::Contains(const T &item) const =0

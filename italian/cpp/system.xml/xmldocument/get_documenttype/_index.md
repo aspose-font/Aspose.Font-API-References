@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocumentType> System::Xml::XmlDocument::get_DocumentType()
 
 ### ReturnValue
 
-Il [XmlNode](../../xmlnode/) contenente il DocumentType (dichiarazione DOCTYPE).
+Il [XmlNode](../../xmlnode/) che contiene il DocumentType (dichiarazione DOCTYPE).
 
 ## Vedi anche
 

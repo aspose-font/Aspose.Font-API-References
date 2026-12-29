@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::Serialize метод"
+title: "Метод Serialize класса System::Xml::Serialization::XmlSerializer"
 linktitle: "Serialize"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializer::Serialize метод. Сериализует документ в XML в C++."
+description: "Метод System::Xml::Serialization::XmlSerializer::Serialize. Сериализует документ в XML в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.serialization/xmlserializer/serialize/
@@ -26,7 +26,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,7 +49,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -74,7 +72,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -98,7 +95,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -122,7 +118,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -146,7 +141,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -166,13 +160,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | xmlWriter | System::SharedPtr\<XmlWriter\> | Поток назначения. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сериализации. |
 | пространства имён | System::SharedPtr\<XmlSerializerNamespaces\> | Хранилище пространств имен. |
-| encodingStyle | String | Стиль, используемый при сериализации объекта. |
+| encodingStyle | Строка | Стиль, используемый при сериализации объекта. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)
@@ -193,14 +186,13 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | xmlWriter | System::SharedPtr\<XmlWriter\> | Поток назначения. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сериализации. |
 | пространства имён | System::SharedPtr\<XmlSerializerNamespaces\> | Хранилище пространств имен. |
-| encodingStyle | String | Стиль, используемый при сериализации объекта. |
-| id | String | [Object](../../../system/object/) идентификатор, используемый при сериализации. |
+| encodingStyle | Строка | Стиль, используемый при сериализации объекта. |
+| id | String | [Object](../../../system/object/) id, используемый при сериализации. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

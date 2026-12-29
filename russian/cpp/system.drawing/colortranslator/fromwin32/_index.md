@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ColorTranslator::FromWin32 метод"
+title: "Метод System::Drawing::ColorTranslator::FromWin32"
 linktitle: "FromWin32"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::ColorTranslator::FromWin32 метод. Преобразует указанный цвет Windows в эквивалентный объект Color в C++."
+description: "Метод System::Drawing::ColorTranslator::FromWin32. Преобразует указанный цвет Windows в эквивалентный объект Color в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/colortranslator/fromwin32/

@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetDayOfWeek metodo"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::GregorianCalendar::GetDayOfWeek metodo. Ottiene il giorno della settimana per il punto temporale specificato in C++."
+description: "System::Globalization::GregorianCalendar::GetDayOfWeek metodo. Restituisce il giorno della settimana per il punto temporale specificato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/gregoriancalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/getdayofweek/
 ## GregorianCalendar::GetDayOfWeek method
 
 
-Restituisce il giorno della settimana per il punto temporale specificato.
+Ottiene il giorno della settimana per il punto temporale specificato.
 
 ```cpp
 DayOfWeek System::Globalization::GregorianCalendar::GetDayOfWeek(DateTime time) const override

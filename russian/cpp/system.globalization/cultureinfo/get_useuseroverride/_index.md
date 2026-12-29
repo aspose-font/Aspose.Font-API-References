@@ -19,7 +19,7 @@ bool System::Globalization::CultureInfo::get_UseUserOverride() const
 
 ### ReturnValue
 
-True если [CultureInfo](../) использует пользовательские настройки культуры, false в противном случае
+True, если [CultureInfo](../) использует пользовательские настройки культуры, иначе false
 
 ## См. также
 

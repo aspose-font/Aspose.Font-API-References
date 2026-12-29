@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeBeginIterator method"
+title: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::virtualizeBeginIterator"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeBeginIterator method. يحصل على تنفيذ مكرّر البداية للحاوية الحالية في C++."
+description: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::virtualizeBeginIterator. يحصل على تنفيذ بداية المكرر للحاوية الحالية في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

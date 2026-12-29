@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClientHandler::set_CookieContainer Methode"
+title: "System::Net::Http::HttpClientHandler::set_CookieContainer method"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClientHandler::set_CookieContainer Methode. Legt den Cookie-Container fest, der in C++ zum Speichern von Server-Cookies verwendet wird."
+description: "System::Net::Http::HttpClientHandler::set_CookieContainer method. Legt den Cookie-Container fest, der in C++ zum Speichern von Server-Cookies verwendet wird."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http/httpclienthandler/set_cookiecontainer/

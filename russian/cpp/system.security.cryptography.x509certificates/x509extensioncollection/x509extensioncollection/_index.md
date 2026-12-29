@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection constructor"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection конструктор"
 linktitle: "X509ExtensionCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection constructor. Создаёт пустую коллекцию в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection конструктор. Создаёт пустую коллекцию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensioncollection/x509extensioncollection/

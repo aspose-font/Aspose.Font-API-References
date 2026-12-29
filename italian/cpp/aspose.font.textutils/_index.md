@@ -1,10 +1,10 @@
 ---
-title: "Spazio dei nomi Aspose::Font::TextUtils"
+title: "Namespace Aspose::Font::TextUtils"
 linktitle: "Aspose::Font::TextUtils"
 second_title: "Aspose.Font per C++"
-description: "Come usare lo spazio dei nomi Aspose::Font::TextUtils in C++."
+description: "Come utilizzare il namespace Aspose::Font::TextUtils in C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /it/cpp/aspose.font.textutils/
 ---
 
@@ -21,7 +21,7 @@ url: /it/cpp/aspose.font.textutils/
 | [IMorseEncoder](./imorseencoder/) | Dichiara la funzionalità per codificare il testo in codice Morse. |
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
 | [LetterPosition](./letterposition/) |  |
 | [MorseAlphabets](./morsealphabets/) | Rappresenta l'insieme di alfabeti supportati per il codice Morse. |

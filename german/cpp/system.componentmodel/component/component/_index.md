@@ -1,6 +1,6 @@
 ---
 title: "System::ComponentModel::Component::Component Konstruktor"
-linktitle: "Component"
+linktitle: "Komponente"
 second_title: "Aspose.Font für C++"
 description: "System::ComponentModel::Component::Component Konstruktor. RTTI-Informationen in C++."
 type: docs

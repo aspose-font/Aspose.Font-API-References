@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::NameValueCollection::Get Methode"
-linktitle: "Holen"
+linktitle: "Get"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Specialized::NameValueCollection::Get Methode. Ruft die mit dem angegebenen Schlüssel verknüpften Werte in C++ ab."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/namevaluecollection/get/
 ## NameValueCollection::Get method
 
 
-Gibt die mit dem angegebenen Schlüssel verknüpften Werte zurück.
+Ruft die mit dem angegebenen Schlüssel verknüpften Werte ab.
 
 ```cpp
 virtual String System::Collections::Specialized::NameValueCollection::Get(const String &name)

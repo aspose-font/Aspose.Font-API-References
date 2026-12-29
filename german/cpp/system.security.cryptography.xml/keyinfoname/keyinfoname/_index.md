@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoName::KeyInfoName Konstruktor"
 linktitle: "KeyInfoName"
 second_title: "Aspose.Font für C++"
-description: "Wie man den KeyInfoName-Konstruktor der System::Security::Cryptography::Xml::KeyInfoName-Klasse in C++ verwendet."
+description: "Wie man den KeyInfoName-Konstruktor der Klasse System::Security::Cryptography::Xml::KeyInfoName in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/keyinfoname/keyinfoname/

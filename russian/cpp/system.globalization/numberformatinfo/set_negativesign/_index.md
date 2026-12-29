@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NegativeSign метод"
 linktitle: "set_NegativeSign"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::set_NegativeSign метод. Устанавливает знак минуса в C++."
+description: "System::Globalization::NumberFormatInfo::set_NegativeSign метод. Устанавливает отрицательный знак в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system.globalization/numberformatinfo/set_negativesign/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/set_negativesign/
 ## NumberFormatInfo::set_NegativeSign method
 
 
-Устанавливает отрицательный знак.
+Устанавливает знак минуса.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NegativeSign(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NegativeSign(const String &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Знак минуса. |
+| value | const String\& | Отрицательный знак. |
 
 ## См. также
 

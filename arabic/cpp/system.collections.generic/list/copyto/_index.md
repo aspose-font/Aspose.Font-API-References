@@ -39,10 +39,10 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس صفري للعنصر في القائمة التي يمثلها الكائن الحالي للبدء بالنسخ منه |
+| المؤشر | int | فهرس صفري للعنصر في القائمة التي يمثلها الكائن الحالي للبدء بالنسخ منه |
 | array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) لنسخ العناصر إليه. |
 | arrayIndex | int | موضع البداية في مصفوفة الوجهة. |
-| count | int | عدد العناصر التي سيتم نسخها. |
+| عدد | int | عدد العناصر التي سيتم نسخها. |
 
 ## انظر أيضًا
 
@@ -62,8 +62,8 @@ void System::Collections::Generic::List<T>::CopyTo(System::ArrayPtr<T> array, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::ArrayPtr\<T\> | مصفوفة الوجهة. |
-| arrayIndex | int | فهرس بدء مصفوفة الوجهة. |
+| مصفوفة | System::ArrayPtr\<T\> | المصفوفة الوجهة. |
+| arrayIndex | int | فهرس البداية للمصفوفة الوجهة. |
 
 ## انظر أيضًا
 

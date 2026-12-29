@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteNode"
+title: "System::Xml::XmlWriter::WriteNode metodo"
 linktitle: "WriteNode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteNode. Quando viene sovrascritto in una classe derivata, copia tutto dal lettore allo scrittore e sposta il lettore all'inizio del fratello successivo in C++."
+description: "System::Xml::XmlWriter::WriteNode metodo. Quando sovrascritto in una classe derivata, copia tutto dal lettore allo scrittore e sposta il lettore all'inizio del fratello successivo in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.xml/xmlwriter/writenode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writenode/
 ## XmlWriter::WriteNode(SharedPtr\<XmlReader\>, bool) method
 
 
-Quando sovrascritto in una classe derivata, copia tutto dal lettore allo scrittore e sposta il lettore all'inizio del fratello successivo.
+Quando sovrascritto in una classe derivata, copia tutto dal reader al writer e sposta il reader all'inizio del fratello successivo.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool defattr)
@@ -32,7 +32,7 @@ virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool
 ## XmlWriter::WriteNode(SharedPtr\<XPath::XPathNavigator\>, bool) method
 
 
-Copia tutto dall'oggetto XPathNavigator allo scrittore. La posizione dell'XPathNavigator rimane invariata.
+Copia tutto dall'oggetto XPathNavigator al writer. La posizione dell'XPathNavigator rimane invariata.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XPath::XPathNavigator> navigator, bool defattr)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::IsBypassed method"
+title: "طريقة System::Net::WebProxy::IsBypassed"
 linktitle: "IsBypassed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::IsBypassed method. يتحقق مما إذا لم يتم استخدام خادم الوكيل للعنوان (URI) المحدد في C++."
+description: "طريقة System::Net::WebProxy::IsBypassed. يتحقق مما إذا لم يتم استخدام خادم الوكيل للعنوان المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/webproxy/isbypassed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webproxy/isbypassed/
 ## WebProxy::IsBypassed method
 
 
-يتحقق مما إذا كان خادم الوكيل غير مستخدم للعنوان URI المحدد.
+يتحقق مما إذا لم يُستخدم خادم الوكيل للعنوان URI المحدد.
 
 ```cpp
 bool System::Net::WebProxy::IsBypassed(System::SharedPtr<Uri> host)
@@ -23,7 +23,7 @@ bool System::Net::WebProxy::IsBypassed(System::SharedPtr<Uri> host)
 
 ### ReturnValue
 
-صحيح عندما لا يتم استخدام خادم الوكيل للعنوان (URI) المحدد، وإلا يكون خطأ.
+صحيح عندما لا يتم استخدام خادم الوكيل للعنوان المحدد، وإلا خطأ.
 
 ## انظر أيضًا
 

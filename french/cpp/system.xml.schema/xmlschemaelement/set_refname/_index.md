@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaelement/set_refname/
 ## XmlSchemaElement::set_RefName method
 
 
-Définit le nom de référence d'un élément déclaré dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié).
+Définit le nom de référence d'un élément déclaré dans ce schéma (ou dans un autre schéma indiqué par l'espace de noms spécifié).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_RefName(const SharedPtr<XmlQualifiedName> &value)

@@ -1,14 +1,14 @@
 ---
 title: "IFontMorseEncoder.Encode"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFontMorseEncoder. تقوم بترميز النص إلى شفرة مورس وتعيد النتيجة كمجموعة من معرفات الرموز"
+description: "طريقة IFontMorseEncoder. تشفر النص بشيفرة مورس وتعيد النتيجة كمجموعة من معرفات الرموز"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.textutils/ifontmorseencoder/encode/
 ---
 ## Encode(string, IFont, MorseAlphabets, char, char) {#encode}
 
-يقوم بترميز النص بشفرة مورس ويعيد النتيجة كمجموعة من الرموز (معرفات الرموز).
+يقوم بترميز النص باستخدام شفرة مورس ويعيد النتيجة كمجموعة من الرموز (معرفات الرموز).
 
 ```csharp
 public GlyphId[] Encode(string text, IFont font, MorseAlphabets alphabet, 
@@ -17,17 +17,17 @@ public GlyphId[] Encode(string text, IFont font, MorseAlphabets alphabet,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | String | النص المراد ترميزه إلى شفرة مورس |
-| الخط | IFont | الخط الذي تُؤخذ منه الرموز المتعلقة بالنقاط والشرطات |
-| alphabet | MorseAlphabets | أبجدية شفرة مورس |
-| inputSeparator | Char | الرمز المستخدم لفصل الكلمات في النص المدخل |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
+| text | سلسلة | نص لتشفيره بشيفرة مورس |
+| الخط | IFont | الخط لاستخراج الرموز المتعلقة برموز النقطة والشرطة |
+| أبجدية | MorseAlphabets | أبجدية شيفرة مورس |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في نص الإدخال |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
 
 ### قيمة الإرجاع
 
-الرموز(glyphId) المتعلقة بالنص المشفر، مثال "... --- ..." للنص المدخل "SOS"
+الرموز(معرف الرمز) المتعلقة بالنص المشفر، أي "... --- ..." للنص الإدخالي "SOS"
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFont](../../../aspose.font/ifont/)
@@ -49,16 +49,16 @@ public GlyphId[] Encode(string text, IFont font, char inputSeparator = ' ',
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | String | النص المراد ترميزه إلى شفرة مورس |
-| الخط | IFont | الخط الذي تُؤخذ منه الرموز المتعلقة بالنقاط والشرطات |
-| inputSeparator | Char | الرمز المستخدم لفصل الكلمات في النص المدخل |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
+| text | سلسلة | نص لتشفيره بشيفرة مورس |
+| الخط | IFont | الخط لاستخراج الرموز المتعلقة برموز النقطة والشرطة |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في نص الإدخال |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
 
 ### قيمة الإرجاع
 
-الرموز(glyphId) المتعلقة بالنص المشفر، مثال "... --- ..." للنص المدخل "SOS"
+الرموز(معرف الرمز) المتعلقة بالنص المشفر، أي "... --- ..." للنص الإدخالي "SOS"
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFont](../../../aspose.font/ifont/)
@@ -70,7 +70,7 @@ public GlyphId[] Encode(string text, IFont font, char inputSeparator = ' ',
 
 ## Encode(string, IFont, double, LineSpacingType, int, int, MorseAlphabets, char, char) {#encode_2}
 
-يقوم بترميز النص بشفرة مورس ويرسم النتيجة بصيغة PNG.
+يقوم بترميز النص باستخدام شفرة مورس ويرسم النتيجة بصيغة PNG.
 
 ```csharp
 public Stream Encode(string text, IFont font, double fontSize, LineSpacingType lineSpacingType, 
@@ -80,21 +80,21 @@ public Stream Encode(string text, IFont font, double fontSize, LineSpacingType l
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | String | النص المراد ترميزه إلى شفرة مورس |
-| الخط | IFont | الخط الذي تُؤخذ منه الرموز المتعلقة بالنقاط والشرطات |
+| text | سلسلة | نص لتشفيره بشيفرة مورس |
+| الخط | IFont | الخط لاستخراج الرموز المتعلقة برموز النقطة والشرطة |
 | fontSize | Double | حجم الخط |
-| lineSpacingType | LineSpacingType | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط |
-| lineSpacingValue | Int32 | قيمة تباعد الأسطر |
-| maxWidth | Int32 | العرض الأقصى بالبكسل للصورة |
-| alphabet | MorseAlphabets | أبجدية شفرة مورس |
-| inputSeparator | Char | الرمز المستخدم لفصل الكلمات في النص المدخل |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
+| lineSpacingType | LineSpacingType | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط |
+| lineSpacingValue | Int32 | قيمة تباعد السطر |
+| maxWidth | Int32 | العرض الأقصى بالبكسلات للصورة |
+| أبجدية | MorseAlphabets | أبجدية شيفرة مورس |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في نص الإدخال |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
 
 ### قيمة الإرجاع
 
-النص، المشفر إلى شفرة مورس، بصيغة PNG كتيار من البايتات
+نص، مشفر بشيفرة مورس، بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * enum [LineSpacingType](../../../aspose.font.renderers/renderingutils.linespacingtype/)
@@ -116,20 +116,20 @@ public Stream Encode(string text, IFont font, double fontSize, LineSpacingType l
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | String | النص المراد ترميزه إلى شفرة مورس |
-| الخط | IFont | الخط الذي تُؤخذ منه الرموز المتعلقة بالنقاط والشرطات |
+| text | سلسلة | نص لتشفيره بشيفرة مورس |
+| الخط | IFont | الخط لاستخراج الرموز المتعلقة برموز النقطة والشرطة |
 | fontSize | Double | حجم الخط |
-| lineSpacingType | LineSpacingType | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط |
-| lineSpacingValue | Int32 | قيمة تباعد الأسطر |
-| maxWidth | Int32 | العرض الأقصى بالبكسل للصورة |
-| inputSeparator | Char | الرمز المستخدم لفصل الكلمات في النص المدخل |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
+| lineSpacingType | LineSpacingType | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط |
+| lineSpacingValue | Int32 | قيمة تباعد السطر |
+| maxWidth | Int32 | العرض الأقصى بالبكسلات للصورة |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في نص الإدخال |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
 
 ### قيمة الإرجاع
 
-النص، المشفر إلى شفرة مورس، بصيغة PNG كتيار من البايتات
+نص، مشفر بشيفرة مورس، بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * enum [LineSpacingType](../../../aspose.font.renderers/renderingutils.linespacingtype/)

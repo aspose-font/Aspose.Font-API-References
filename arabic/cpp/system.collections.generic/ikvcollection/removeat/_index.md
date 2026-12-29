@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::RemoveAt(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لحذف العنصر منه. |
+| index | int | [الفهرس](../../../system/index/) لحذف العنصر من. |
 
 ## انظر أيضًا
 

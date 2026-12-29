@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::DataObject::DataObject Konstruktor"
+title: "System::Security::Cryptography::Xml::DataObject::DataObject-Konstruktor"
 linktitle: "DataObject"
 second_title: "Aspose.Font für C++"
-description: "Wie man den DataObject Konstruktor der Klasse System::Security::Cryptography::Xml::DataObject in C++ verwendet."
+description: "Wie man den DataObject-Konstruktor der Klasse System::Security::Cryptography::Xml::DataObject in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/dataobject/dataobject/

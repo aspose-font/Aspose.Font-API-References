@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_CurrentUICulture method"
+title: "Метод System::Threading::Thread::get_CurrentUICulture"
 linktitle: "get_CurrentUICulture"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Thread::get_CurrentUICulture method. Получает культуру пользовательского интерфейса, используемую потоком в C++."
+description: "Метод System::Threading::Thread::get_CurrentUICulture. Получает культуру пользовательского интерфейса, используемую потоком в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/thread/get_currentuiculture/
@@ -19,7 +19,7 @@ SharedPtr<Globalization::CultureInfo> System::Threading::Thread::get_CurrentUICu
 
 ### ReturnValue
 
-Культура, используемая пользовательским интерфейсом потока.
+Культура, используемая UI потока.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Monitor::IsEntered yöntemi"
+title: "System::Threading::Monitor::IsEntered metodu"
 linktitle: "IsEntered"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Monitor::IsEntered yöntemi. Mevcut iş parçacığının belirtilen nesnede kilidi tutup tutmadığını C++'ta belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Monitor::IsEntered metodu. Mevcut iş parçacığının belirtilen nesnede kilidi tutup tutmadığını C++'ta belirler."
 type: docs
 weight: 300
 url: /tr/cpp/system.threading/monitor/isentered/
@@ -19,7 +19,6 @@ static bool System::Threading::Monitor::IsEntered(const System::SharedPtr<Object
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

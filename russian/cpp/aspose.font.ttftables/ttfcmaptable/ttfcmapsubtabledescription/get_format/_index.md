@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format метод"
 linktitle: "get_Format"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format method. Получает формат подтаблицы в C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format метод. Получает формат субтаблицы в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_format/

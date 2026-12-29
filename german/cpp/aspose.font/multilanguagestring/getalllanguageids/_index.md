@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::GetAllLanguageIds Methode"
+title: "Aspose::Font::MultiLanguageString::GetAllLanguageIds-Methode"
 linktitle: "GetAllLanguageIds"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::MultiLanguageString::GetAllLanguageIds Methode. Liefert Sprachkennungen für alle Strings oder ein leeres Array, wenn keine Strings in C++ vorhanden sind."
+description: "Aspose::Font::MultiLanguageString::GetAllLanguageIds-Methode. Ermittelt Sprachkennungen für alle Zeichenketten oder ein leeres Array, falls keine Zeichenketten in C++ vorhanden sind."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font/multilanguagestring/getalllanguageids/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/multilanguagestring/getalllanguageids/
 ## MultiLanguageString::GetAllLanguageIds method
 
 
-Ermittelt Sprachkennungen für alle Zeichenketten oder ein leeres Array, wenn keine Zeichenketten vorhanden sind.
+Ermittelt Sprachkennungen für alle Strings oder ein leeres Array, wenn keine Strings vorhanden sind.
 
 ```cpp
 System::ArrayPtr<int32_t> Aspose::Font::MultiLanguageString::GetAllLanguageIds()
@@ -19,7 +19,7 @@ System::ArrayPtr<int32_t> Aspose::Font::MultiLanguageString::GetAllLanguageIds()
 
 ### ReturnValue
 
-Array mit Sprachkennungen oder leeres Array, wenn keine Strings vorhanden sind
+Array mit Sprachkennungen oder leeres Array, falls keine Zeichenketten vorhanden sind
 
 ## Siehe auch
 

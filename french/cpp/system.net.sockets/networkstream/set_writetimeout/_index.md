@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::set_WriteTimeout méthode"
-linktitle: "définir_WriteTimeout"
+title: "méthode System::Net::Sockets::NetworkStream::set_WriteTimeout"
+linktitle: "set_WriteTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::set_WriteTimeout méthode. Définit une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera de lire avant d'expirer en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::set_WriteTimeout. Définit une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera de lire avant d'expirer en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.net.sockets/networkstream/set_writetimeout/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_LineJoin méthode"
 linktitle: "set_LineJoin"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::set_LineJoin méthode. Définit une valeur qui spécifie comment les lignes dessinées par cet objet Pen sont jointes en C++."
+description: "System::Drawing::Pen::set_LineJoin méthode. Définit une valeur qui spécifie comment les lignes tracées par cet objet Pen sont jointes en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.drawing/pen/set_linejoin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/set_linejoin/
 ## Pen::set_LineJoin method
 
 
-Définit une valeur qui spécifie comment les lignes dessinées par cet objet [Pen](../) sont jointes.
+Définit une valeur qui spécifie comment les lignes tracées par cet objet [Pen](../) sont jointes.
 
 ```cpp
 void System::Drawing::Pen::set_LineJoin(Drawing2D::LineJoin value)

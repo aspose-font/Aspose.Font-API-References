@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_windowtext/
 ## SystemColors::get_WindowText method
 
 
-Возвращает объект [Color](../../color/) , который представляет цвет текста в клиентской области окна.
+Возвращает объект [Color](../../color/), который представляет цвет текста в клиентской области окна.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_WindowText()

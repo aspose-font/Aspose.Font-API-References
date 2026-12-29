@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaidentityconstraint/xmlschemaidentitycons
 ## XmlSchemaIdentityConstraint::XmlSchemaIdentityConstraint constructor
 
 
-Initialise une nouvelle instance de la classe [XmlSchemaIdentityConstraint](../) .
+Initialise une nouvelle instance de la classe [XmlSchemaIdentityConstraint](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaIdentityConstraint::XmlSchemaIdentityConstraint()

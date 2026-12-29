@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::CookieParser::CookieParser"
+title: "System::Net::CookieParser::CookieParser costruttore"
 linktitle: "CookieParser"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::CookieParser::CookieParser. Informazioni RTTI in C++."
+description: "System::Net::CookieParser::CookieParser costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/cookieparser/cookieparser/

@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.PrepTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول prep"
+description: "خاصية TtfTableRepository. يحصل على جدول prep"
 type: docs
 weight: 160
 url: /ar/net/aspose.font.ttftables/ttftablerepository/preptable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/preptable/
 public TtfPrepTable PrepTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfPrepTable](../../ttfpreptable/)
 * class [TtfTableRepository](../)

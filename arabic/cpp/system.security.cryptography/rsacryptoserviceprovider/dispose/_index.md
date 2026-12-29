@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::Dispose"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::Dispose. يحرّر البيانات المرتبطة بالكائن في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::Dispose طريقة. يفرغ البيانات المرتبطة بالكائن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/dispose/
 ## RSACryptoServiceProvider::Dispose method
 
 
-تحرير البيانات المرتبطة بالكائن.
+يفرغ البيانات المرتبطة بالكائن.
 
 ```cpp
 void System::Security::Cryptography::RSACryptoServiceProvider::Dispose() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::WsdlNamespace حقل"
+title: "حقل System::Xml::Serialization::XmlSerializer::WsdlNamespace"
 linktitle: "WsdlNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializer::WsdlNamespace حقل. RTTI في C++."
+description: "حقل System::Xml::Serialization::XmlSerializer::WsdlNamespace. RTTI في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.serialization/xmlserializer/wsdlnamespace/

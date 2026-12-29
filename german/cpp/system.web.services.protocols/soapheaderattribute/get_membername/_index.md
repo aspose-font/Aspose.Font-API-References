@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName Methode"
 linktitle: "get_MemberName"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName Methode. Gibt einen Namen einer Member-Variablen des XML SOAP-Dienstes zurück, die zum Empfangen des SOAP-Header-Inhalts in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName Methode. Gibt einen Membervariablennamen des XML SOAP-Services zurück, der verwendet wird, um die SOAP-Header-Inhalte in C++ zu empfangen."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services.protocols/soapheaderattribute/get_membername/
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName()
 
 ### ReturnValue
 
-Ein Name einer Member-Variablen des XML SOAP-Dienstes, die zum Empfangen des SOAP-Header-Inhalts verwendet wird.
+Ein Mitgliedsvariablenname des XML SOAP-Dienstes, der zum Empfangen des SOAP-Header-Inhalts verwendet wird.
 
 ## Siehe auch
 

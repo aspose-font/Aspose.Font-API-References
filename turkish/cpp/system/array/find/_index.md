@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Find yöntemi"
+title: "System::Array::Find metodu"
 linktitle: "Bul"
-second_title: "Aspose.Font için C++"
-description: "System::Array::Find yöntemi. C++'ta belirtilen dizide, belirtilen koşulu sağlayan ilk öğeyi arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::Find metodu. Belirtilen dizide, belirtilen koşul fonksiyonunu karşılayan ilk öğeyi C++'ta arar."
 type: docs
-weight: 5100
+weight: 5300
 url: /tr/cpp/system/array/find/
 ---
 ## Array::Find method
@@ -19,12 +19,12 @@ static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> ma
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) içinde bir öğe aramak için |
-| eşleşme | System::Predicate\<T\> | Dizi öğelerinin eşleşmesi için koşulları tanımlayan bir predicate |
+| arr | System::ArrayPtr\<T\> | [Array](../) bir öğeyi aramak için |
+| eşleşme | System::Predicate\<T\> | Dizi öğelerini eşleştirmek için koşulları tanımlayan bir koşul fonksiyonu |
 
 ### ReturnValue
 
-Predicate tarafından tanımlanan koşulları sağlayan dizideki ilk öğenin kopyası, aksi takdirde T tipinde varsayılan değer
+Koşul fonksiyonu tarafından tanımlanan koşulları karşılayan dizideki ilk öğenin kopyası, aksi takdirde T tipinin varsayılan değeri
 
 ## Ayrıca Bakınız
 

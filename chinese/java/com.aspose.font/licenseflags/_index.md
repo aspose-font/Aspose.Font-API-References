@@ -1,9 +1,9 @@
 ---
 title: "LicenseFlags"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示一个用于 OS/2 表字段 fsType 的嵌入标志的辅助包装器。"
+second_title: "Aspose.Font for Java API 参考"
+description: "表示用于 OS/2 表字段 fsType 的嵌入标志的辅助包装器。"
 type: docs
-weight: 59
+weight: 62
 url: /zh/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -12,23 +12,23 @@ java.lang.Object
 public class LicenseFlags
 ```
 
-表示 'OS/2' 表（字段 fsType）中嵌入标志的辅助包装器。
+表示来自 'OS/2' 表（字段 fsType）的嵌入标志的辅助包装器。
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFSType()](#getFSType--) | 从 OS/2 表获取原始 fsType 值，如果表中不存在此字段则返回 0。 |
+| [getFSType()](#getFSType--) | 从 OS/2 表获取原始 fsType 值，如果该字段在表中不存在则返回 0。 |
 | [hashCode()](#hashCode--) |  |
-| [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | 检测 fsType 是否允许仅位图嵌入。 |
-| [isEditableEmbedding()](#isEditableEmbedding--) | 检测 fsType 是否允许可编辑嵌入。 |
+| [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | 检测 fsType 是否允许 BitmapOnly 嵌入。 |
+| [isEditableEmbedding()](#isEditableEmbedding--) | 检测 fsType 是否允许 Editable 嵌入。 |
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | 如果 'OS/2' 表中不存在 fsType 标志，则返回 true。 |
-| [isInstallableEmbedding()](#isInstallableEmbedding--) | 检测 fsType 是否为可安装嵌入。 |
-| [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | 检测 fsType 是否允许不子集嵌入。 |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | 检测 fsType 是否允许预览和打印嵌入。 |
-| [isReservedType()](#isReservedType--) | 检测 fsType 的保留位（位 0）是否被设置。 |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | 检测 fsType 是否为受限许可证嵌入。 |
+| [isInstallableEmbedding()](#isInstallableEmbedding--) | 检测 fsType 是否为 Installable 嵌入。 |
+| [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | 检测 fsType 是否允许 NoSubsetting 嵌入。 |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | 检测 fsType 是否允许 Preview 和 Print 嵌入。 |
+| [isReservedType()](#isReservedType--) | 检测是否为 fsType 设置了保留位（位 0）。 |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | 检测 fsType 是否为 Restricted License 嵌入。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -66,10 +66,10 @@ public int getFSType()
 ```
 
 
-从 OS/2 表获取原始 fsType 值，如果表中不存在此字段则返回 0。
+从 OS/2 表获取原始 fsType 值，如果该字段在表中不存在则返回 0。
 
 **Returns:**
-int - 来自 OS/2 表的原始 fsType 值，如果表中不存在此字段则为 0。
+int - 来自 OS/2 表的原始 fsType 值，如果该字段在表中不存在则为 0。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -86,20 +86,20 @@ public boolean isBitmapOnlyEmbedding()
 ```
 
 
-检测 fsType 是否允许仅位图嵌入。
+检测 fsType 是否允许 BitmapOnly 嵌入。
 
 **Returns:**
-boolean - 检测 fsType 是否允许仅位图嵌入。
+boolean - 检测 fsType 是否允许 BitmapOnly 嵌入。
 ### isEditableEmbedding() {#isEditableEmbedding--}
 ```
 public boolean isEditableEmbedding()
 ```
 
 
-检测 fsType 是否允许可编辑嵌入。
+检测 fsType 是否允许 Editable 嵌入。
 
 **Returns:**
-boolean - 检测 fsType 是否允许可编辑嵌入。
+boolean - 检测 fsType 是否允许 Editable 嵌入。
 ### isFSTypeAbsent() {#isFSTypeAbsent--}
 ```
 public boolean isFSTypeAbsent()
@@ -109,57 +109,57 @@ public boolean isFSTypeAbsent()
 如果 'OS/2' 表中不存在 fsType 标志，则返回 true。
 
 **Returns:**
-boolean - 如果在 'OS/2' 表中不存在 fsType 标志，则为 True。
+boolean - 如果 'OS/2' 表中不存在 fsType 标志，则为 True。
 ### isInstallableEmbedding() {#isInstallableEmbedding--}
 ```
 public boolean isInstallableEmbedding()
 ```
 
 
-检测 fsType 是否为可安装嵌入。
+检测 fsType 是否为 Installable 嵌入。
 
 **Returns:**
-boolean - 检测 fsType 是否为可安装嵌入。
+boolean - 检测 fsType 是否为 Installable 嵌入。
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
 ```
 
 
-检测 fsType 是否允许不子集嵌入。
+检测 fsType 是否允许 NoSubsetting 嵌入。
 
 **Returns:**
-boolean - 检测 fsType 是否允许不子集嵌入。
+boolean - 检测 fsType 是否允许 NoSubsetting 嵌入。
 ### isPreviewAndPrintEmbedding() {#isPreviewAndPrintEmbedding--}
 ```
 public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-检测 fsType 是否允许预览和打印嵌入。
+检测 fsType 是否允许 Preview 和 Print 嵌入。
 
 **Returns:**
-boolean - 检测 fsType 是否允许预览和打印嵌入。
+boolean - 检测 fsType 是否允许 Preview 和 Print 嵌入。
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
 ```
 
 
-检测 fsType 的保留位（位 0）是否被设置。
+检测是否为 fsType 设置了保留位（位 0）。
 
 **Returns:**
-boolean - 检测 fsType 的保留位（位 0）是否被设置。
+boolean - 检测是否为 fsType 设置了保留位（位 0）。
 ### isRestrictedLicenseEmbedding() {#isRestrictedLicenseEmbedding--}
 ```
 public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-检测 fsType 是否为受限许可证嵌入。
+检测 fsType 是否为 Restricted License 嵌入。
 
 **Returns:**
-boolean - 检测 fsType 是否为受限许可嵌入。
+boolean - 检测 fsType 是否为 Restricted License 嵌入。
 ### notify() {#notify--}
 ```
 public final native void notify()

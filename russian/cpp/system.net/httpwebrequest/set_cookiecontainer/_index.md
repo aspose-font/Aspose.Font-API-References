@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::HttpWebRequest::set_CookieContainer"
+title: "System::Net::HttpWebRequest::set_CookieContainer метод"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::set_CookieContainer. Устанавливает контейнер cookie, связанный с текущим веб‑запросом, в C++."
+description: "System::Net::HttpWebRequest::set_CookieContainer метод. Устанавливает контейнер cookie, связанный с текущим веб-запросом, в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/system.net/httpwebrequest/set_cookiecontainer/
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_CookieContainer(System::SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<System::Net::CookieContainer\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<System::Net::CookieContainer\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

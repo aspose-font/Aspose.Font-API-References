@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::FromLTRB метод"
+title: "Метод System::Drawing::Rectangle::FromLTRB"
 linktitle: "FromLTRB"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::FromLTRB метод. Создаёт новый объект Rectangle, представляющий прямоугольник с указанными позициями краёв в C++."
+description: "Метод System::Drawing::Rectangle::FromLTRB. Создаёт новый объект Rectangle, представляющий прямоугольник с указанными позициями краёв, в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing/rectangle/fromltrb/
@@ -19,7 +19,7 @@ static Rectangle System::Drawing::Rectangle::FromLTRB(int left, int top, int rig
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | int | Координата X левой грани прямоугольника |
+| левый | int | Координата X левой грани прямоугольника |
 | верх | int | Координата Y верхней грани прямоугольника |
 | право | int | Координата X правой грани прямоугольника |
 | низ | int | Координата Y нижней грани прямоугольника |
@@ -30,7 +30,6 @@ static Rectangle System::Drawing::Rectangle::FromLTRB(int left, int top, int rig
 
 ## См. также
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

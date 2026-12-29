@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::operator<< Methode"
+title: "System::Drawing::operator<<‑Methode"
 linktitle: "operator<<"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::operator<< Methode. Daten in den Stream mit UTF-8-Kodierung in C++ einfügen."
+description: "System::Drawing::operator<<‑Methode. Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung in C++ verwendet wird."
 type: docs
 weight: 3900
 url: /de/cpp/system.drawing/operator__/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/operator__/
 ## System::Drawing::operator<<(std::ostream\&, Color) method
 
 
-Daten in den Stream mit UTF-8-Kodierung einfügen.
+Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung verwendet wird.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
@@ -19,8 +19,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::ostream\& | Ausgabestream zum Einfügen von Daten. |
-| color | Color | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::ostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| color | Color | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
 ## System::Drawing::operator<<(std::ostream\&, const Point\&) method
 
 
-Daten in den Stream mit UTF-8-Kodierung einfügen.
+Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung verwendet wird.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &point)
@@ -43,8 +43,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &po
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::ostream\& | Ausgabestream zum Einfügen von Daten. |
-| point | const Point\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::ostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| point | const Point\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &po
 ## System::Drawing::operator<<(std::ostream\&, const PointF\&) method
 
 
-Daten in den Stream mit UTF-8-Kodierung einfügen.
+Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung verwendet wird.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &point)
@@ -67,8 +67,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &p
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::ostream\& | Ausgabestream zum Einfügen von Daten. |
-| point | const PointF\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::ostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| point | const PointF\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -82,7 +82,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &p
 ## System::Drawing::operator<<(std::ostream\&, const Rectangle\&) method
 
 
-Daten in den Stream mit UTF-8-Kodierung einfügen.
+Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung verwendet wird.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle &rectangle)
@@ -91,8 +91,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::ostream\& | Ausgabestream zum Einfügen von Daten. |
-| rectangle | const Rectangle\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::ostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| rectangle | const Rectangle\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -106,7 +106,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 ## System::Drawing::operator<<(std::ostream\&, const RectangleF\&) method
 
 
-Daten in den Stream mit UTF-8-Kodierung einfügen.
+Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung verwendet wird.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const RectangleF &rectangle)
@@ -115,8 +115,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::ostream\& | Ausgabestream zum Einfügen von Daten. |
-| rectangle | const RectangleF\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::ostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| rectangle | const RectangleF\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -130,7 +130,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 ## System::Drawing::operator<<(std::wostream\&, Color) method
 
 
-Daten in den Stream einfügen.
+Fügt Daten in den Stream ein.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, Color color)
@@ -139,8 +139,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, Color color)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::wostream\& | Ausgabestream zum Einfügen von Daten. |
-| color | Color | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::wostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| color | Color | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -154,7 +154,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, Color color)
 ## System::Drawing::operator<<(std::wostream\&, const Point\&) method
 
 
-Daten in den Stream einfügen.
+Fügt Daten in den Stream ein.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const Point &point)
@@ -163,8 +163,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Point &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::wostream\& | Ausgabestream zum Einfügen von Daten. |
-| point | const Point\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::wostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| point | const Point\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -178,7 +178,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Point &
 ## System::Drawing::operator<<(std::wostream\&, const PointF\&) method
 
 
-Daten in den Stream einfügen.
+Fügt Daten in den Stream ein.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const PointF &point)
@@ -187,8 +187,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const PointF 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::wostream\& | Ausgabestream zum Einfügen von Daten. |
-| point | const PointF\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::wostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| point | const PointF\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -202,7 +202,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const PointF 
 ## System::Drawing::operator<<(std::wostream\&, const Rectangle\&) method
 
 
-Daten in den Stream einfügen.
+Fügt Daten in den Stream ein.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectangle &rectangle)
@@ -211,8 +211,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectang
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::wostream\& | Ausgabestream zum Einfügen von Daten. |
-| rectangle | const Rectangle\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::wostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| rectangle | const Rectangle\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -226,7 +226,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectang
 ## System::Drawing::operator<<(std::wostream\&, const RectangleF\&) method
 
 
-Daten in den Stream einfügen.
+Fügt Daten in den Stream ein.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const RectangleF &rectangle)
@@ -235,8 +235,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectang
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::wostream\& | Ausgabestream zum Einfügen von Daten. |
-| rectangle | const RectangleF\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::wostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| rectangle | const RectangleF\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 

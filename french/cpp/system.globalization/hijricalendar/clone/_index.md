@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::Clone méthode"
+title: "Méthode System::Globalization::HijriCalendar::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::HijriCalendar::Clone méthode. Informations RTTI en C++."
+description: "Méthode System::Globalization::HijriCalendar::Clone. Informations RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.globalization/hijricalendar/clone/
@@ -23,7 +23,6 @@ Crée une copie de l'objet actuel et renvoie un pointeur partagé vers celui-ci.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

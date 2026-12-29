@@ -1,8 +1,8 @@
 ---
-title: "System::Random::IsNull metodo"
-linktitle: "IsNull"
+title: "Metodo System::Random::IsNull"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
-description: "System::Random::IsNull metodo. Restituisce sempre false in C++."
+description: "Metodo System::Random::IsNull. Restituisce sempre false in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/random/isnull/

@@ -1,6 +1,6 @@
 ---
 title: "CffParsingException"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt eine Parse‑Ausnahme für Schriftarten im cff‑Format dar."
 type: docs
 weight: 23
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class CffParsingException extends CffFontException
 ```
 
-Stellt eine Parse‑Ausnahme für Schriftarten im cff-Format dar. Die Ausnahme kann im Falle von Fehlern während des Schriftarten‑Parsing‑Vorgangs ausgelöst werden.
+Stellt eine Parsing‑Ausnahme für Schriftarten im CFF‑Format dar. Die Ausnahme kann ausgelöst werden, wenn Fehler während des Schriftarten‑Parsing‑Vorgangs auftreten.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |

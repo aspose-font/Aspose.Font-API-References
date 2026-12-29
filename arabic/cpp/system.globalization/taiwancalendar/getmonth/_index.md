@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetMonth method"
+title: "طريقة System::Globalization::TaiwanCalendar::GetMonth"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanCalendar::GetMonth method. يحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::TaiwanCalendar::GetMonth. يحصل على الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/taiwancalendar/getmonth/
@@ -23,7 +23,7 @@ int System::Globalization::TaiwanCalendar::GetMonth(DateTime time) const overrid
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

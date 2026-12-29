@@ -10,7 +10,7 @@ url: /it/cpp/system/guid/operator==/
 ## Guid::operator== method
 
 
-Determina se i GUID rappresentati dall'oggetto corrente e da quello specificato sono uguali.
+Determina se i GUID rappresentati dagli oggetti corrente e specificato sono uguali.
 
 ```cpp
 bool System::Guid::operator==(const Guid &b) const
@@ -27,7 +27,6 @@ Vero se i GUID rappresentati dall'oggetto corrente e da quello specificato sono 
 
 ## Vedi anche
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes méthode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes méthode. Remplit les éléments existants du tableau avec des octets aléatoires en C++."
+description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes méthode. Remplit les éléments du tableau existant avec des octets aléatoires en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/rngcryptoserviceprovider/getbytes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rngcryptoserviceprovider/getbytes/
 ## RNGCryptoServiceProvider::GetBytes(ArrayPtr\<uint8_t\>) method
 
 
-Remplit les éléments existants du tableau avec des octets aléatoires.
+Remplit les éléments du tableau existant avec des octets aléatoires.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(ArrayPtr<uint8_t> bytes) override
@@ -30,7 +30,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(ArrayPtr
 ## RNGCryptoServiceProvider::GetBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-Remplit les éléments de la vue du tableau existante avec des octets aléatoires.
+Remplit les éléments de la vue du tableau existant avec des octets aléatoires.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(System::Details::ArrayView<uint8_t> bytes) override

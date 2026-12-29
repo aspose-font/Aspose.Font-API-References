@@ -20,7 +20,7 @@ enum class SoapProtocolVersion
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 | Il valore predefinito. |
+| Default | 0 | Il valore predefinito. |
 | Soap11 | 1 | Versione SOAP 1.1. |
 | Soap12 | 2 | Versione SOAP 1.2. |
 

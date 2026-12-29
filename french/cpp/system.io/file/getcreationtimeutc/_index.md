@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::GetCreationTimeUtc"
+title: "System::IO::File::GetCreationTimeUtc méthode"
 linktitle: "GetCreationTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::GetCreationTimeUtc. Retourne la date de création de l'entité spécifiée en temps UTC en C++."
+description: "System::IO::File::GetCreationTimeUtc method. Retourne la date de création de l'entité spécifiée en temps UTC en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.io/file/getcreationtimeutc/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/getcreationtimeutc/
 ## File::GetCreationTimeUtc method
 
 
-Renvoie la date de création de l'entité spécifiée en temps UTC.
+Renvoie la date de création de l'entité spécifiée en heure UTC.
 
 ```cpp
 static DateTime System::IO::File::GetCreationTimeUtc(const String &path)

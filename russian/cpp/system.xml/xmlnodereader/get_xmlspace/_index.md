@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnodereader/get_xmlspace/
 ## XmlNodeReader::get_XmlSpace method
 
 
-Возвращает текущую область действия **xml:space**.
+Возвращает текущий диапазон **xml:space**.
 
 ```cpp
 System::Xml::XmlSpace System::Xml::XmlNodeReader::get_XmlSpace() override

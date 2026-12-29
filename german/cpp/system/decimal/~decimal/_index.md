@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::~Decimal-Methode"
+title: "System::Decimal::~Decimal Methode"
 linktitle: "~Decimal"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::~Decimal-Methode. Destruktor in C++."
+description: "System::Decimal::~Decimal Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system/decimal/~decimal/

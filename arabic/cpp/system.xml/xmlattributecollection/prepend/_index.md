@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttributeCollection::Prepend"
-linktitle: "إدراج في البداية"
+title: "System::Xml::XmlAttributeCollection::Prepend طريقة"
+linktitle: "إضافة في البداية"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttributeCollection::Prepend. يدرج السمة المحددة كأول عقدة في المجموعة في C++."
+description: "System::Xml::XmlAttributeCollection::Prepend طريقة. يُدرج السمة المحددة كأول عقدة في المجموعة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlattributecollection/prepend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattributecollection/prepend/
 ## XmlAttributeCollection::Prepend method
 
 
-يدرج السمة المحددة كأول عقدة في المجموعة.
+يدرج السمة المحددة كالعقدة الأولى في المجموعة.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Prepend(const SharedPtr<XmlAttribute> &node)
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Prepend(const Share
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<XmlAttribute\>\& | الخاصية المراد إدراجها. |
+| node | const SharedPtr\<XmlAttribute\>\& | السمة المراد إدراجها. |
 
 ### ReturnValue
 

@@ -1,10 +1,10 @@
 ---
-title: "System::ValueTuple::operator== yöntemi"
+title: "System::ValueTuple::operator== metodu"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::ValueTuple sınıfının operator== yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple sınıfının operator== metodunu C++'ta nasıl kullanılır."
 type: docs
-weight: 700
+weight: 900
 url: /tr/cpp/system/valuetuple/operator==/
 ---
 ## ValueTuple::operator== method
@@ -13,12 +13,11 @@ url: /tr/cpp/system/valuetuple/operator==/
 
 
 ```cpp
-bool System::ValueTuple<Args>::operator==(const ValueTuple &other) const
+template<typename ...> bool System::ValueTuple<Args>::operator==(const ValueTuple<OtherArgs...> &other) const
 ```
 
 ## Ayrıca Bakınız
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

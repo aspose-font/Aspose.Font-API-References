@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RC2 فئة"
 linktitle: "RC2"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RC2 فئة. فئة قاعدة خوارزمية متماثلة RC2. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال التحقق. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::RC2 فئة. فئة قاعدة خوارزمية متماثلة RC2. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم أبدًا بإنشاء مثال لهذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.security.cryptography/rc2/

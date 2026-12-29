@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Rectangle::Union metodu"
-linktitle: "Union"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Rectangle::Union metodu. Belirtilen dikdörtgenlerin birleşimi sonucu oluşan bir dikdörtgeni C++'da döndürür."
+linktitle: "Birleştir"
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Rectangle::Union metodu. Belirtilen dikdörtgenlerin birleşiminin sonucu olan bir dikdörtgen döndürür C++'da."
 type: docs
 weight: 3400
 url: /tr/cpp/system.drawing/rectangle/union/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/rectangle/union/
 ## Rectangle::Union method
 
 
-Belirtilen dikdörtgenlerin birleşimi sonucu oluşan bir dikdörtgen döndürür.
+Belirtilen dikdörtgenlerin birleşiminin sonucu olan bir dikdörtgen döndürür.
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Union(const Rectangle &a, const Rectangle &b)
@@ -24,11 +24,10 @@ static Rectangle System::Drawing::Rectangle::Union(const Rectangle &a, const Rec
 
 ### ReturnValue
 
-**a** ile **b**'nin birleşim sonucu
+**a** ile **b**'nin birleşiminin sonucu
 
 ## Ayrıca Bakınız
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

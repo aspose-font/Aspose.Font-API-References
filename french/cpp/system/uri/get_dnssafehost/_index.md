@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_DnsSafeHost méthode"
+title: "Méthode System::Uri::get_DnsSafeHost"
 linktitle: "get_DnsSafeHost"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_DnsSafeHost méthode. Retourne un nom d'hôte déséchappé en C++."
+description: "Méthode System::Uri::get_DnsSafeHost. Retourne un nom d'hôte déséchappé en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system/uri/get_dnssafehost/

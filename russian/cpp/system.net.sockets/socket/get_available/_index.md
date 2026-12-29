@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_Available метод"
 linktitle: "get_Available"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_Available метод. Возвращает количество байтов, полученных из сети и доступных для чтения в C++."
+description: "System::Net::Sockets::Socket::get_Available метод. Получает количество байтов, полученных из сети и доступных для чтения в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.net.sockets/socket/get_available/

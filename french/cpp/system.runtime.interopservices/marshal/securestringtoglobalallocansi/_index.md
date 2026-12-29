@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi"
+title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi méthode"
 linktitle: "SecureStringToGlobalAllocAnsi"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi. Copie le contenu d’une chaîne sécurisée spécifiée dans la mémoire non gérée, en le convertissant au format ANSI en C++."
+description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi méthode. Copie le contenu de la chaîne sécurisée spécifiée dans la mémoire non gérée, en le convertissant au format ANSI en C++."
 type: docs
-weight: 1200
+weight: 1400
 url: /fr/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocansi/
 ---
 ## Marshal::SecureStringToGlobalAllocAnsi method
@@ -23,7 +23,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::SecureStringToGlobalAll
 
 ### ReturnValue
 
-L’adresse dans la mémoire non gérée.
+L'adresse dans la mémoire non gérée.
 
 ## Voir aussi
 

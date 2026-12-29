@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::DrawPie"
+title: "System::Drawing::Graphics::DrawPie method"
 linktitle: "DrawPie"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::DrawPie. Disegna la torta specificata usando la penna specificata sulla superficie rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Graphics::DrawPie method. Disegna la torta specificata usando la penna specificata sulla superficie rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.drawing/graphics/drawpie/
@@ -24,8 +24,8 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, float x, floa
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | float | La larghezza del rettangolo che definisce l'ellisse |
 | altezza | float | L'altezza del rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 
@@ -51,8 +51,8 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, int32_t x, in
 | y | int32_t | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | int32_t | La larghezza del rettangolo che definisce l'ellisse |
 | altezza | int32_t | L'altezza del rettangolo che definisce l'ellisse |
-| startAngle | int32_t | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | int32_t | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | int32_t | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | int32_t | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 
@@ -75,8 +75,8 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, Rectangle rec
 | --- | --- | --- |
 | penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegna la torta |
 | rect | Rectangle | Il rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 
@@ -100,8 +100,8 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, RectangleF re
 | --- | --- | --- |
 | penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegna la torta |
 | rect | RectangleF | Il rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 

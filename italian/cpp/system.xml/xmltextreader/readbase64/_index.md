@@ -20,7 +20,7 @@ int32_t System::Xml::XmlTextReader::ReadBase64(const ArrayPtr<uint8_t> &array, i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | array | const ArrayPtr\<uint8_t\>\& | L'array di caratteri che funge da buffer su cui vengono scritti i contenuti testuali. |
-| offset | int32_t | L'indice basato su zero nell'array che specifica dove il metodo può iniziare a scrivere nel buffer. |
+| offset | int32_t | L'indice a base zero nell'array che specifica dove il metodo può iniziare a scrivere nel buffer. |
 | len | int32_t | Il numero di byte da scrivere nel buffer. |
 
 ### ReturnValue

@@ -41,7 +41,7 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &input, co
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | input | const SharedPtr\<IO::Stream\>\& | Lo stream contenente i dati XML da leggere. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Il [XmlNameTable](../../xmlnametable/) da utilizzare. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) da utilizzare. |
 
 ## Vedi anche
 
@@ -64,8 +64,8 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &xmlFragme
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | xmlFragment | const SharedPtr\<IO::Stream\>\& | Lo stream contenente il frammento XML da analizzare. |
-| fragType | XmlNodeType | Il [XmlNodeType](../../xmlnodetype/) del frammento XML. Questo determina anche cosa può contenere il frammento. |
-| context | const SharedPtr\<XmlParserContext\>\& | Il [XmlParserContext](../../xmlparsercontext/) in cui il **xmlFragment** deve essere analizzato. Include il [XmlNameTable](../../xmlnametable/) da utilizzare, la codifica, l'ambito del namespace, l'attuale **xml:lang** e l'ambito **xml:space**. |
+| fragType | XmlNodeType | [XmlNodeType](../../xmlnodetype/) del frammento XML. Questo determina anche cosa può contenere il frammento. |
+| context | const SharedPtr\<XmlParserContext\>\& | [XmlParserContext](../../xmlparsercontext/) in cui il **xmlFragment** deve essere analizzato. Include il [XmlNameTable](../../xmlnametable/) da utilizzare, la codifica, l'ambito del namespace, l'attuale **xml:lang** e l'ambito **xml:space**. |
 
 ## Vedi anche
 
@@ -88,7 +88,7 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::TextReader> &input
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::TextReader\>\& | Il TextReader contenente i dati XML da leggere. |
+| input | const SharedPtr\\<IO::TextReader\\>\\& | Il TextReader contenente i dati XML da leggere. |
 
 ## Vedi anche
 
@@ -109,8 +109,8 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::TextReader> &input
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::TextReader\>\& | Il TextReader contenente i dati XML da leggere. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Il [XmlNameTable](../../xmlnametable/) da utilizzare. |
+| input | const SharedPtr\\<IO::TextReader\\>\\& | Il TextReader contenente i dati XML da leggere. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) da utilizzare. |
 
 ## Vedi anche
 
@@ -132,7 +132,7 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| url | const String\& | L'URL del file contenente i dati XML. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato a questo valore. |
+| url | const String\& | L'URL del file contenente i dati XML. Il valore di [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato a questo URL. |
 
 ## Vedi anche
 
@@ -152,7 +152,7 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| url | const String\& | L'URL da utilizzare per la risoluzione delle risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato a questo valore. |
+| url | const String\& | L'URL da utilizzare per risolvere le risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato su questo valore. |
 | input | const SharedPtr\<IO::Stream\>\& | Lo stream contenente i dati XML da leggere. |
 
 ## Vedi anche
@@ -175,9 +175,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| url | const String\& | L'URL da utilizzare per la risoluzione delle risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato a questo valore. Se **url** è **nullptr**, **BaseURI** è impostato a [String::Empty](../../../system/string/empty/). |
+| url | const String\& | L'URL da utilizzare per risolvere le risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato su questo valore. Se **url** è **nullptr**, **BaseURI** è impostato su [String::Empty](../../../system/string/empty/). |
 | input | const SharedPtr\<IO::Stream\>\& | Lo stream contenente i dati XML da leggere. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Il [XmlNameTable](../../xmlnametable/) da utilizzare. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) da utilizzare. |
 
 ## Vedi anche
 
@@ -200,8 +200,8 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| url | const String\& | L'URL da utilizzare per la risoluzione delle risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato a questo valore. |
-| input | const SharedPtr\<IO::TextReader\>\& | Il TextReader contenente i dati XML da leggere. |
+| url | const String\& | L'URL da utilizzare per risolvere le risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato su questo valore. |
+| input | const SharedPtr\\<IO::TextReader\\>\\& | Il TextReader contenente i dati XML da leggere. |
 
 ## Vedi anche
 
@@ -223,9 +223,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| url | const String\& | L'URL da utilizzare per la risoluzione delle risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato a questo valore. Se **url** è **nullptr**, **BaseURI** è impostato a [String::Empty](../../../system/string/empty/). |
-| input | const SharedPtr\<IO::TextReader\>\& | Il TextReader contenente i dati XML da leggere. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Il [XmlNameTable](../../xmlnametable/) da utilizzare. |
+| url | const String\& | L'URL da utilizzare per risolvere le risorse esterne. Il metodo [XmlTextReader::get_BaseURI](../get_baseuri/) è impostato su questo valore. Se **url** è **nullptr**, **BaseURI** è impostato su [String::Empty](../../../system/string/empty/). |
+| input | const SharedPtr\\<IO::TextReader\\>\\& | Il TextReader contenente i dati XML da leggere. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) da utilizzare. |
 
 ## Vedi anche
 
@@ -248,8 +248,8 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<Xml
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| url | const String\& | L'URL del file contenente i dati XML da leggere. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Il [XmlNameTable](../../xmlnametable/) da utilizzare. |
+| url | const String\\& | L'URL del file contenente i dati XML da leggere. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) da utilizzare. |
 
 ## Vedi anche
 
@@ -262,7 +262,7 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<Xml
 ## XmlTextReader::XmlTextReader(const String\&, XmlNodeType, const SharedPtr\<XmlParserContext\>\&) constructor
 
 
-Inizializza una nuova istanza della classe [XmlTextReader](../) con la stringa specificata, [XmlNodeType](../../xmlnodetype/) e [XmlParserContext](../../xmlparsercontext/).
+Inizializza una nuova istanza della classe [XmlTextReader](../) con la stringa, [XmlNodeType](../../xmlnodetype/) e [XmlParserContext](../../xmlparsercontext/) specificati.
 
 ```cpp
 System::Xml::XmlTextReader::XmlTextReader(const String &xmlFragment, XmlNodeType fragType, const SharedPtr<XmlParserContext> &context)
@@ -271,9 +271,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &xmlFragment, XmlNodeType
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xmlFragment | const String\& | La stringa contenente il frammento XML da analizzare. |
-| fragType | XmlNodeType | Il [XmlNodeType](../../xmlnodetype/) del frammento XML. Questo determina anche cosa può contenere la stringa del frammento. |
-| context | const SharedPtr\<XmlParserContext\>\& | Il [XmlParserContext](../../xmlparsercontext/) in cui il **xmlFragment** deve essere analizzato. Include il [XmlNameTable](../../xmlnametable/) da utilizzare, la codifica, l'ambito del namespace, l'attuale **xml:lang** e l'ambito **xml:space**. |
+| xmlFragment | const String\\& | La stringa contenente il frammento XML da analizzare. |
+| fragType | XmlNodeType | [XmlNodeType](../../xmlnodetype/) del frammento XML. Questo determina anche cosa può contenere la stringa del frammento. |
+| context | const SharedPtr\<XmlParserContext\>\& | [XmlParserContext](../../xmlparsercontext/) in cui il **xmlFragment** deve essere analizzato. Include il [XmlNameTable](../../xmlnametable/) da utilizzare, la codifica, l'ambito del namespace, l'attuale **xml:lang** e l'ambito **xml:space**. |
 
 ## Vedi anche
 

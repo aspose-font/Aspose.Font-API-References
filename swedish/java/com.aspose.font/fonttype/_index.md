@@ -1,9 +1,9 @@
 ---
 title: "FontType"
 second_title: "Aspose.Font för Java API-referens"
-description: "Specificerar teckensnittstyp."
+description: "Specificerar typsnittstyp."
 type: docs
-weight: 136
+weight: 147
 url: /sv/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**
@@ -12,15 +12,15 @@ java.lang.Object, java.lang.Enum
 public enum FontType extends Enum<FontType>
 ```
 
-Specificerar teckensnittstyp.
+Specificerar typsnittstyp.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
 | [CFF](#CFF) | CFF (Compact font format) teckensnittstyp. |
-| [OTF](#OTF) | OpenType‑teckensnitt. |
+| [OTF](#OTF) | OpenType-teckensnitt. |
 | [TTF](#TTF) | TTF (TrueType) teckensnittstyp och relaterat. |
-| [Type1](#Type1) | Type1‑teckensnittstyp. |
+| [Type1](#Type1) | Type1-teckensnittstyp. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -56,7 +56,7 @@ public static final FontType OTF
 ```
 
 
-OpenType‑teckensnitt. OpenType‑teckensnittformatet är en utökning av TrueType‑teckensnittformatet och lägger till stöd för PostScript‑teckensnittsdata.
+OpenType-teckensnitt. OpenType-teckensnittformatet är en utökning av TrueType-teckensnittformatet och lägger till stöd för PostScript-teckensnittsdata.
 
 ### TTF {#TTF}
 ```
@@ -72,7 +72,7 @@ public static final FontType Type1
 ```
 
 
-Type1‑teckensnittstyp.
+Type1-teckensnittstyp.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

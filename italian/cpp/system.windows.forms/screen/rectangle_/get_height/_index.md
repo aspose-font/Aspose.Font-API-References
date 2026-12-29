@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_::get_Height metodo"
 linktitle: "get_Height"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Screen::Rectangle_::get_Height metodo. Ottiene la dimensione verticale in C++."
+description: "System::Windows::Forms::Screen::Rectangle_::get_Height metodo. Restituisce la dimensione verticale in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.windows.forms/screen/rectangle_/get_height/

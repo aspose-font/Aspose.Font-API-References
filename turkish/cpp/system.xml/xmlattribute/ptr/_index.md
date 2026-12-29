@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlAttribute::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlAttribute::Ptr typedef. Bu sınıfın bir örneğine ortak gösterici için bir takma addır C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlAttribute::Ptr typedef. C++'da bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır."
 type: docs
 weight: 2500
 url: /tr/cpp/system.xml/xmlattribute/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml/xmlattribute/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::XmlAttribute::Ptr =  SharedPtr<XmlAttribute>
+using System::Xml::XmlAttribute::Ptr = SharedPtr<XmlAttribute>
 ```
 
 ## Ayrıca Bakınız

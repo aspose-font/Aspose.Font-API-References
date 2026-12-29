@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_providertype/
 ## CspKeyContainerInfo::get_ProviderType method
 
 
-Ruft den Typ des Anbieters ab.
+Liefert den Anbietertyp.
 
 ```cpp
 int32_t System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType() const

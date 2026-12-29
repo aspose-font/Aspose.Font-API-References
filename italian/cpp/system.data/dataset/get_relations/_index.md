@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataSet::get_Relations metodo"
+title: "Metodo System::Data::DataSet::get_Relations"
 linktitle: "get_Relations"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataSet::get_Relations metodo. Ottiene le relazioni tra le tabelle nel data set in C++."
+description: "Metodo System::Data::DataSet::get_Relations. Ottiene le relazioni tra le tabelle nel set di dati in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/dataset/get_relations/
@@ -19,7 +19,7 @@ System::SharedPtr<DataRelationCollection> System::Data::DataSet::get_Relations()
 
 ### ReturnValue
 
-Oggetto collezione relazioni Table.
+Oggetto della raccolta di relazioni di tabelle.
 
 ## Vedi anche
 

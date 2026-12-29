@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::Remove"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::Remove. Supprime un élément de la collection en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::Remove méthode. Supprime l’élément de la collection en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/remove/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/remove/
 ## HttpHeaderValueCollection::Remove method
 
 
-Supprime l’élément de la collection.
+Supprime l''élément de la collection.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::Remove(const T &item) override

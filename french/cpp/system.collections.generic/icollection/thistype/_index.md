@@ -1,8 +1,8 @@
 ---
-title: "typedef ThisType de System::Collections::Generic::ICollection"
+title: "Typedef System::Collections::Generic::ICollection::ThisType"
 linktitle: "ThisType"
 second_title: "Aspose.Font pour C++"
-description: "typedef ThisType de System::Collections::Generic::ICollection. Nom du type de collection en C++."
+description: "Typedef System::Collections::Generic::ICollection::ThisType. Nom du type de collection en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.collections.generic/icollection/thistype/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::SignHash-Methode"
+title: "System::Security::Cryptography::RSA::SignHash Methode"
 linktitle: "SignHash"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSA::SignHash-Methode. Berechnet die Signatur für den angegebenen Hashwert in C++."
+description: "System::Security::Cryptography::RSA::SignHash Methode. Berechnet die Signatur für den angegebenen Hashwert in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography/rsa/signhash/
@@ -19,9 +19,9 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::SignHash(ByteArrayPtr 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Hashwert. |
+| Hash | ByteArrayPtr | Hashwert. |
 | hash_algorithm | HashAlgorithmName | Hash-Algorithmus. |
-| padding | SharedPtr\<RSASignaturePadding\> | Auffüllungsmodus. Gibt die [RSA](../)-Signatur für den angegebenen Hash zurück. |
+| padding | SharedPtr\<RSASignaturePadding\> | Padding-Modus. Gibt die [RSA](../)-Signatur für den angegebenen Hash zurück. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "طريقة System::IConvertible::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IConvertible::ToDateTime. تقوم بتحويل قيمة هذا الكائن إلى System::DateTime مكافئ باستخدام معلومات تنسيق محددة حسب الثقافة في C++."
+description: "طريقة System::IConvertible::ToDateTime. يحول قيمة هذا الكائن إلى قيمة مكافئة من نوع System::DateTime باستخدام معلومات التنسيق المحددة للثقافة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/iconvertible/todatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iconvertible/todatetime/
 ## IConvertible::ToDateTime method
 
 
-يقوم بتحويل قيمة هذا الكائن إلى [System::DateTime](../../datetime/) مكافئ باستخدام معلومات تنسيق محددة حسب الثقافة.
+يقوم بتحويل قيمة هذا الكائن إلى قيمة مكافئة من نوع [System::DateTime](../../datetime/) باستخدام معلومات التنسيق المحددة للثقافة.
 
 ```cpp
 virtual System::DateTime System::IConvertible::ToDateTime(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,11 +19,11 @@ virtual System::DateTime System::IConvertible::ToDateTime(System::SharedPtr<Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ لواجهة [System::IFormatProvider](../../iformatprovider/) التي تزود بمعلومات التنسيق الخاصة بالثقافة. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ واجهة [System::IFormatProvider](../../iformatprovider/) الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 
 ### ReturnValue
 
-مثيل [System::DateTime](../../datetime/) مكافئ لقيمة هذا الكائن.
+كائن [System::DateTime](../../datetime/) مكافئ لقيمة هذا الكائن.
 
 ## انظر أيضًا
 

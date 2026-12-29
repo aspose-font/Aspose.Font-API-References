@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontConverter::ConvertFrom method"
+title: "System::Drawing::FontConverter::ConvertFrom Methode"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontConverter::ConvertFrom method. Konvertiert Objekte in C++."
+description: "System::Drawing::FontConverter::ConvertFrom Methode. Konvertiert Objekte in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/fontconverter/convertfrom/
@@ -67,7 +67,7 @@ konvertiertes Objekt.
 ## FontConverter::ConvertFrom(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::String\&) method
 
 
-Konvertiert Zeichenkette in Objekt.
+Konvertiert Zeichenfolge in ein Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::String &value)

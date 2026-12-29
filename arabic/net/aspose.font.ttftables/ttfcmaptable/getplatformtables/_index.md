@@ -1,14 +1,14 @@
 ---
 title: "TtfCMapTable.GetPlatformTables"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfCMapTable. تُرجع جداول فرعية CMap للمعرف planformId والمعرف platformSpecificId"
+description: "طريقة TtfCMapTable. تُرجع جداول فرعية CMap للمعرف planformId و platformSpecificId"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttfcmaptable/getplatformtables/
 ---
 ## TtfCMapTable.GetPlatformTables method
 
-يعيد جداول CMap الفرعية للمعرف planformId والمعرف platformSpecificId.
+يعيد جداول فرعية CMap للمعرف planformId و platformSpecificId.
 
 ```csharp
 public TtfCMapFormatBaseTable[] GetPlatformTables(ushort platformId, ushort platformSpecificId)
@@ -23,7 +23,7 @@ public TtfCMapFormatBaseTable[] GetPlatformTables(ushort platformId, ushort plat
 
 جداول فرعية CMap.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormatBaseTable](../../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/)
 * class [TtfCMapTable](../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::get_FontNames Methode"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtfFont::get_FontNames Methode. Ruft Font-Namen in C++ ab."
+description: "Aspose::Font::Ttf::TtfFont::get_FontNames method. Ruft die Font-Namen in C++ ab."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.ttf/ttffont/get_fontnames/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffont/get_fontnames/
 ## TtfFont::get_FontNames method
 
 
-Ruft [Font](../../../aspose.font/font/) Namen ab.
+Ruft die [Font](../../../aspose.font/font/) Namen ab.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Ttf::TtfFont::get_FontNames() override

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection class"
 linktitle: "XmlAttributeCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlAttributeCollection class. Представляет коллекцию атрибутов, к которым можно получить доступ по имени или индексу в C++."
+description: "System::Xml::XmlAttributeCollection class. Представляет коллекцию атрибутов, к которым можно обратиться по имени или индексу в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml/xmlattributecollection/
@@ -25,23 +25,23 @@ class XmlAttributeCollection : public System::Xml::XmlNamedNodeMap
 | [idx_get](./idx_get/)(int32_t) | Возвращает атрибут с указанным индексом. |
 | [idx_get](./idx_get/)(const String\&) | Возвращает атрибут с указанным именем. |
 | [idx_get](./idx_get/)(const String\&, const String\&) | Возвращает атрибут с указанным локальным именем и пространством имён Uniform Resource Identifier (URI). |
-| [InsertAfter](./insertafter/)(const SharedPtr\<XmlAttribute\>\&, const SharedPtr\<XmlAttribute\>\&) | Вставляет указанный атрибут сразу после указанного атрибута‑ссылки. |
-| [InsertBefore](./insertbefore/)(const SharedPtr\<XmlAttribute\>\&, const SharedPtr\<XmlAttribute\>\&) | Вставляет указанный атрибут сразу перед указанным атрибутом‑ссылкой. |
-| [Prepend](./prepend/)(const SharedPtr\<XmlAttribute\>\&) | Вставляет указанный атрибут как первый узел в коллекцию. |
+| [InsertAfter](./insertafter/)(const SharedPtr\<XmlAttribute\>\&, const SharedPtr\<XmlAttribute\>\&) | Вставляет указанный атрибут сразу после указанного атрибут‑ссылки. |
+| [InsertBefore](./insertbefore/)(const SharedPtr\<XmlAttribute\>\&, const SharedPtr\<XmlAttribute\>\&) | Вставляет указанный атрибут сразу перед указанным атрибут‑ссылкой. |
+| [Prepend](./prepend/)(const SharedPtr\<XmlAttribute\>\&) | Вставляет указанный атрибут в качестве первого узла в коллекции. |
 | [Remove](./remove/)(const SharedPtr\<XmlAttribute\>\&) | Удаляет указанный атрибут из коллекции. |
 | [RemoveAll](./removeall/)() | Удаляет все атрибуты из коллекции. |
 | [RemoveAt](./removeat/)(int32_t) | Удаляет атрибут, соответствующий указанному индексу, из коллекции. |
 | [SetNamedItem](./setnameditem/)(SharedPtr\<XmlNode\>) override | Добавляет [XmlNode](../xmlnode/) используя результат его [XmlNode::get_Name](../xmlnode/get_name/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

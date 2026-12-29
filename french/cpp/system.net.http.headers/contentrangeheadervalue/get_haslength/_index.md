@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength méthode"
-linktitle: "obtenir_HasLength"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength method"
+linktitle: "get_HasLength"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength méthode. Obtient une valeur qui indique si la longueur est spécifiée pour l'en-tête actuel en C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength method. Obtient une valeur qui indique si la longueur est spécifiée pour l'en-tête actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http.headers/contentrangeheadervalue/get_haslength/

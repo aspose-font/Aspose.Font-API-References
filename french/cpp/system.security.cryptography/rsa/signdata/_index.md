@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::SignData méthode"
 linktitle: "SignData"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RSA::SignData méthode. Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage et le remplissage spécifiés, et signe le résultat en C++."
+description: "System::Security::Cryptography::RSA::SignData méthode. Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage et le remplissage spécifiés, puis signe le résultat en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.security.cryptography/rsa/signdata/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rsa/signdata/
 ## RSA::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage et le remplissage spécifiés, et signe le résultat.
+Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage et le remplissage spécifiés, puis signe le résultat.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -34,7 +34,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 ## RSA::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage et le remplissage spécifiés, et signe le résultat.
+Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage et le remplissage spécifiés, puis signe le résultat.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)

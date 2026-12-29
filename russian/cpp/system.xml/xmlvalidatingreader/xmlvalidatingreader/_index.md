@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::XmlValidatingReader конструктор"
+title: "System::Xml::XmlValidatingReader::XmlValidatingReader constructor"
 linktitle: "XmlValidatingReader"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::XmlValidatingReader конструктор. Инициализирует новый экземпляр класса XmlValidatingReader с указанными значениями в C++."
+description: "System::Xml::XmlValidatingReader::XmlValidatingReader constructor. Инициализирует новый экземпляр класса XmlValidatingReader с указанными значениями в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlvalidatingreader/xmlvalidatingreader/
@@ -19,19 +19,19 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<IO::Stream
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xmlFragment | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML-фрагмент для разбора. |
+| xmlFragment | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML‑фрагмент для разбора. |
 | fragType | XmlNodeType | Тип [XmlNodeType](../../xmlnodetype/) XML‑фрагмента. Это определяет, что может содержать фрагмент (см. таблицу ниже). |
-| context | const SharedPtr\<XmlParserContext\>\& | Контекст [XmlParserContext](../../xmlparsercontext/), в котором будет разбираться XML‑фрагмент. Он включает используемую [XmlNameTable](../../xmlnametable/), кодировку, область пространства имён, текущий **xml:lang** и область **xml:space**. |
+| context | const SharedPtr\<XmlParserContext\>\& | Контекст [XmlParserContext](../../xmlparsercontext/), в котором будет разбираться XML‑фрагмент. Он включает используемую [XmlNameTable](../../xmlnametable/), кодировку, область пространств имён, текущий **xml:lang** и область **xml:space**. |
 ## Примечания
 
 
 
-В следующей таблице перечислены допустимые значения **fragType** и то, как считыватель обрабатывает каждый из различных типов узлов. |||
+В следующей таблице перечислены допустимые значения **fragType** и то, как читатель обрабатывает каждый из различных типов узлов. |||
 |-|-|
 | XmlNodeType | Фрагмент может содержать |
-| Element | Любое допустимое содержимое элемента (например, любая комбинация элементов, комментариев, инструкций обработки, CDATA, текста и ссылок на сущности). |
+| Element | Любое допустимое содержимое элемента (например, произвольная комбинация элементов, комментариев, инструкций обработки, CDATA, текста и ссылок на сущности). |
 | Attribute | Значение атрибута (часть внутри кавычек). |
-| Document | Содержимое всего XML‑документа; это обеспечивает соблюдение правил уровня документа. |
+| Document | Содержимое всего XML‑документа; это накладывает правила уровня документа. |
 
 ## См. также
 
@@ -54,7 +54,7 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<XmlReader>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| reader | const SharedPtr\<XmlReader\>\& | Экземпляр [XmlReader](../../xmlreader/) для чтения во время проверки. Текущая реализация поддерживает только [XmlTextReader](../../xmltextreader/). |
+| reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../xmlreader/) для чтения во время проверки. Текущая реализация поддерживает только [XmlTextReader](../../xmltextreader/). |
 
 ## См. также
 
@@ -75,19 +75,19 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const String &xmlFragment,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xmlFragment | const String\& | Строка, содержащая XML-фрагмент для разбора. |
+| xmlFragment | const String\& | Строка, содержащая XML‑фрагмент для разбора. |
 | fragType | XmlNodeType | Тип [XmlNodeType](../../xmlnodetype/) XML‑фрагмента. Это также определяет, что может содержать строка фрагмента (см. таблицу ниже). |
-| context | const SharedPtr\<XmlParserContext\>\& | Контекст [XmlParserContext](../../xmlparsercontext/), в котором будет разбирать XML‑фрагмент. Он включает используемую [NameTable](../../nametable/), кодировку, область пространства имён, текущие **xml:lang** и **xml:space**. |
+| context | const SharedPtr\<XmlParserContext\>\& | Контекст [XmlParserContext](../../xmlparsercontext/), в котором будет разбираться XML‑фрагмент. Он включает используемую [NameTable](../../nametable/), кодировку, область пространств имён, текущий **xml:lang** и область **xml:space**. |
 ## Примечания
 
 
 
-В следующей таблице перечислены допустимые значения **fragType** и то, как считыватель обрабатывает каждый из различных типов узлов. |||
+В следующей таблице перечислены допустимые значения **fragType** и то, как читатель обрабатывает каждый из различных типов узлов. |||
 |-|-|
 | XmlNodeType | Фрагмент может содержать |
-| Element | Любое допустимое содержимое элемента (например, любая комбинация элементов, комментариев, инструкций обработки, CDATA, текста и ссылок на сущности). |
+| Element | Любое допустимое содержимое элемента (например, произвольная комбинация элементов, комментариев, инструкций обработки, CDATA, текста и ссылок на сущности). |
 | Attribute | Значение атрибута (часть внутри кавычек). |
-| Document | Содержимое всего XML‑документа; это обеспечивает соблюдение правил уровня документа. |
+| Document | Содержимое всего XML‑документа; это накладывает правила уровня документа. |
 
 ## См. также
 

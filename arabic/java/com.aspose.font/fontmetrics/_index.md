@@ -1,9 +1,9 @@
 ---
 title: "FontMetrics"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل مقاييس الخط."
 type: docs
-weight: 44
+weight: 46
 url: /ar/java/com.aspose.font/fontmetrics/
 ---
 **Inheritance:**
@@ -21,23 +21,23 @@ public abstract class FontMetrics implements IFontMetrics
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAscender()](#getAscender--) | يحصل على قيمة Ascender. |
-| [getAscender(double fontSize)](#getAscender-double-) | يعيد قيمة الصاعد لحجم الخط المحدد. |
+| [getAscender()](#getAscender--) | يسترجع قيمة Ascender. |
+| [getAscender(double fontSize)](#getAscender-double-) | يعيد ascender لحجم Font size المحدد. |
 | [getClass()](#getClass--) |  |
 | [getDescender()](#getDescender--) | يحصل على قيمة Descender. |
-| [getDescender(double fontSize)](#getDescender-double-) | يعيد قيمة النازل لحجم الخط المحدد. |
+| [getDescender(double fontSize)](#getDescender-double-) | يعيد descender لحجم Font size المحدد. |
 | [getFontBBox()](#getFontBBox--) | يحصل على قيمة FontBBox. |
 | [getFontMatrix()](#getFontMatrix--) | يحصل على قيمة FontMatrix. |
-| [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | يعيد Bbox للرمز. |
-| [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | يعيد عرض الرمز. |
-| [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | يعيد قيمة التباعد للزوج من الرموز. |
+| [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | يعيد glyph Bbox. |
+| [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | يعيد عرض glyph. |
+| [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | يعيد قيمة kerning للزوج glyph. |
 | [getLineGap()](#getLineGap--) | يحصل على قيمة LineGap. |
 | [getTypoAscender()](#getTypoAscender--) | يحصل على قيمة TypoAscender. |
-| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | يعيد الصاعد الطباعي لحجم الخط المحدد. |
+| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | يعيد typographic ascender لحجم Font size المحدد. |
 | [getTypoDescender()](#getTypoDescender--) | يحصل على قيمة TypoDescender. |
-| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | يعيد النازل الطباعي لحجم الخط المحدد. |
+| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | يعيد typographic descender لحجم font size المحدد |
 | [getTypoLineGap()](#getTypoLineGap--) | يحصل على قيمة TypoLineGap. |
-| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | يعيد الفجوة الخطية لحجم الخط المحدد. |
+| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | يعيد line gap لحجم Font size المحدد. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | يحصل على قيمة UnitsPerEM. |
 | [hashCode()](#hashCode--) |  |
 | [isFixedPitch()](#isFixedPitch--) | يحصل على قيمة IsFixedPitch. |
@@ -46,7 +46,7 @@ public abstract class FontMetrics implements IFontMetrics
 | [notifyAll()](#notifyAll--) |  |
 | [setAscender(double value)](#setAscender-double-) | يضبط قيمة Ascender. |
 | [setDescender(double value)](#setDescender-double-) | يضبط قيمة Descender. |
-| [setGlyphWidth(GlyphId glyphId, double value)](#setGlyphWidth-com.aspose.font.GlyphId-double-) | يضبط عرض الرمز. |
+| [setGlyphWidth(GlyphId glyphId, double value)](#setGlyphWidth-com.aspose.font.GlyphId-double-) | يضبط عرض glyph. |
 | [setTypoAscender(double value)](#setTypoAscender-double-) | يضبط قيمة TypoAscender. |
 | [setTypoDescender(double value)](#setTypoDescender-double-) | يضبط قيمة TypoDescender. |
 | [setUnitsPerEM(long value)](#setUnitsPerEM-long-) | يضبط قيمة UnitsPerEM. |
@@ -75,7 +75,7 @@ public double getAscender()
 ```
 
 
-يحصل على قيمة Ascender.
+يسترجع قيمة Ascender.
 
 **Returns:**
 double - قيمة Ascender.
@@ -85,7 +85,7 @@ public double getAscender(double fontSize)
 ```
 
 
-يعيد قيمة الصاعد لحجم الخط المحدد.
+يعيد ascender لحجم Font size المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -120,7 +120,7 @@ public double getDescender(double fontSize)
 ```
 
 
-يعيد قيمة النازل لحجم الخط المحدد.
+يعيد descender لحجم Font size المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -155,12 +155,12 @@ public FontBBox getGlyphBBox(GlyphId glyphId)
 ```
 
 
-يعيد Bbox للرمز. يعيد FontBBox إذا لم يتم تعريف BBox للرمز. قد يتم تجاوزها بواسطة وراثي ترميز الخط المحدد.
+يعيد glyph Bbox. يعيد FontBBox إذا لم يتم تعريف BBox للرمز. قد يتم تجاوزها بواسطة وراثي ترميز الخط المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph. |
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - Glyph BBox.
@@ -170,22 +170,22 @@ public double getGlyphWidth(GlyphId glyphId)
 ```
 
 
-يرجع عرض glyph. قد يتم تجاوزها من قبل وراثي تشفير الخط المحدد.
+يعيد عرض glyph. قد يتم تجاوزها بواسطة وراثي ترميز الخط المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph. |
 
 **Returns:**
-double - عرض glyph.
+double - عرض Glyph.
 ### getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId) {#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-}
 ```
 public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 ```
 
 
-يعيد قيمة التباعد للزوج من الرموز.
+يعيد قيمة kerning للزوج glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -221,7 +221,7 @@ public double getTypoAscender(double fontSize)
 ```
 
 
-يعيد الصاعد الطباعي لحجم الخط المحدد.
+يعيد typographic ascender لحجم Font size المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -246,9 +246,9 @@ public double getTypoDescender(double fontSize)
 ```
 
 
-يعيد النازل الطباعي لحجم الخط المحدد.
+يعيد typographic descender لحجم font size المحدد
 
-param fontSize حجم الخط.
+معامل fontSize حجم الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -273,7 +273,7 @@ public double getTypoLineGap(double fontSize)
 ```
 
 
-يعيد الفجوة الخطية لحجم الخط المحدد.
+يعيد line gap لحجم Font size المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -327,7 +327,7 @@ public abstract double measureString(String unicode, double fontSize)
 | fontSize | double | حجم الخط. |
 
 **Returns:**
-double - عرض String.
+double - عرض السلسلة.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -376,12 +376,12 @@ public abstract void setGlyphWidth(GlyphId glyphId, double value)
 ```
 
 
-يضبط عرض الرمز.
+يضبط عرض glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph. |
 | القيمة | double | العرض الجديد. |
 
 ### setTypoAscender(double value) {#setTypoAscender-double-}

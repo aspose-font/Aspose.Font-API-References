@@ -19,8 +19,8 @@ bool System::Xml::operator!=(const SharedPtr<XmlQualifiedName> &a, const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| a | const SharedPtr\<XmlQualifiedName\>\& | كائن [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
-| b | const SharedPtr\<XmlQualifiedName\>\& | كائن [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
+| a | const SharedPtr\<XmlQualifiedName\>\& | عنصر [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
+| b | const SharedPtr\<XmlQualifiedName\>\& | عنصر [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
 
 ### ReturnValue
 

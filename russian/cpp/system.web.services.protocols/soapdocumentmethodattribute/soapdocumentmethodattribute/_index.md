@@ -33,7 +33,7 @@ System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMetho
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | String | Значение атрибута 'SOAPAction'. |
+| action | Строка | Значение атрибута 'SOAPAction'. |
 
 ## См. также
 

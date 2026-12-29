@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::IsLower"
+title: "System::Char::IsLower метод"
 linktitle: "IsLower"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::IsLower. Определяет, классифицируется ли указанный символ как строчная буква в C++."
+description: "System::Char::IsLower метод. Определяет, классифицируется ли указанный символ как строчная буква в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/char/islower/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/islower/
 ## Char::IsLower(char_t) method
 
 
-Определяет, классифицируется ли указанный символ как строчная буква.
+Определяет, является ли указанный символ классифицированным как строчная буква.
 
 ```cpp
 static bool System::Char::IsLower(char_t c)
@@ -33,7 +33,7 @@ True, если указанный символ является строчной
 ## Char::IsLower(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанном буфере символов как строчная буква.
+Определяет, является ли символ в указанном индексе в указанном буфере символов классифицированным как строчная буква.
 
 ```cpp
 static bool System::Char::IsLower(const char_t *str, int idx)
@@ -57,7 +57,7 @@ True, если символ по указанному индексу являе�
 ## Char::IsLower(const String\&, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанной строке как строчная буква.
+Определяет, является ли символ в указанном индексе в указанной строке классифицированным как строчная буква.
 
 ```cpp
 static bool System::Char::IsLower(const String &str, int idx)

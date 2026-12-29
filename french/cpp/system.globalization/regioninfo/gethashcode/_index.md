@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::RegionInfo::GetHashCode"
+title: "System::Globalization::RegionInfo::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::RegionInfo::GetHashCode. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
+description: "System::Globalization::RegionInfo::GetHashCode méthode. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.globalization/regioninfo/gethashcode/

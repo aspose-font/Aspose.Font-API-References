@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont Methode"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method"
 linktitle: "get_SecondaryFont"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont Methode. Gibt die sekundäre Schriftart in C++ zurück."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method. Ruft die Sekundärschriftart in C++ ab."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfont/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfon
 ## FontCharactersMerger::get_SecondaryFont method
 
 
-Gibt die sekundäre Schrift zurück.
+Erhält sekundäre Schriftart.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont()=0

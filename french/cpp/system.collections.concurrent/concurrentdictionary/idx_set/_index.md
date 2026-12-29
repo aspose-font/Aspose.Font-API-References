@@ -19,12 +19,12 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Position où placer l'élément. |
-| valeur | TValue | Valeur à placer à la position spécifiée. |
+| key | const TKey\& | Position où placer l'élément. |
+| valeur | TValue | Valeur à placer à une position spécifique. |
 ## Remarques
 
 
-Place l'élément à la position spécifiée.
+Définit l'élément à une position spécifique.
 ## Voir aussi
 
 * Class [ConcurrentDictionary](../)

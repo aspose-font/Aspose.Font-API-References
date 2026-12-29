@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.Encoding"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Type1Font 属性。获取 字体编码。"
+description: "Type1Font 属性。获取字体编码"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.type1/type1font/encoding/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1font/encoding/
 public override IFontEncoding Encoding { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontEncoding](../../../aspose.font/ifontencoding/)
 * class [Type1Font](../)

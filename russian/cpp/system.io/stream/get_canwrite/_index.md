@@ -2,7 +2,7 @@
 title: "Метод System::IO::Stream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::Stream::get_CanWrite. Определяет, доступна ли запись в поток в C++."
+description: "Метод System::IO::Stream::get_CanWrite. Определяет, доступна ли запись в поток на C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.io/stream/get_canwrite/
@@ -19,7 +19,7 @@ virtual bool System::IO::Stream::get_CanWrite() const =0
 
 ### ReturnValue
 
-True, если поток доступен для записи; иначе — false
+True если поток доступен для записи; иначе - false
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::String::IsNormalized Methode"
 linktitle: "IsNormalized"
 second_title: "Aspose.Font für C++"
-description: "System::String::IsNormalized Methode. Prüft, ob ein Unicode-String mit der in C++ angegebenen Normalisierungsform normalisiert ist."
+description: "System::String::IsNormalized Methode. Prüft, ob die Unicode-Zeichenkette mit der angegebenen Normalisierungsform in C++ normalisiert ist."
 type: docs
 weight: 2100
 url: /de/cpp/system/string/isnormalized/
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/isnormalized/
 ## String::IsNormalized method
 
 
-Überprüft, ob ein Unicode‑String mit der angegebenen Normalisierungsform normalisiert ist.
+Überprüft, ob die Unicode‑Zeichenkette mit der angegebenen Normalisierungsform normalisiert ist.
 
 ```cpp
 bool System::String::IsNormalized(System::Text::NormalizationForm form) const
@@ -23,7 +23,7 @@ bool System::String::IsNormalized(System::Text::NormalizationForm form) const
 
 ### ReturnValue
 
-true, wenn der String bereits normalisiert ist, sonst false.
+true, wenn die Zeichenkette bereits normalisiert ist, sonst false.
 
 ## Siehe auch
 

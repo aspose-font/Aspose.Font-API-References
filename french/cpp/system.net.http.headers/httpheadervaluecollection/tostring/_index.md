@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/tostring/
 ## HttpHeaderValueCollection::ToString method
 
 
-Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne de caractères.
 
 ```cpp
 String System::Net::Http::Headers::HttpHeaderValueCollection<T>::ToString() const override

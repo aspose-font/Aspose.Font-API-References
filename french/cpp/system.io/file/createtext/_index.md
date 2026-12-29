@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::CreateText"
+title: "System::IO::File::CreateText méthode"
 linktitle: "CreateText"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::CreateText. Crée un nouveau fichier ou ouvre un fichier existant pour écrire du texte encodé en UTF-8 en C++."
+description: "System::IO::File::CreateText méthode. Crée un nouveau fichier ou ouvre un fichier existant pour écrire du texte encodé en UTF-8 en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/file/createtext/

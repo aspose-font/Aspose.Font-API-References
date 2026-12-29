@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType méthode"
+title: "méthode System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType"
 linktitle: "set_ItemType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType méthode. Définit l'élément simpleType dérivé du type spécifié par la valeur de base en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType méthode. Définit l'élément simpleType qui est dérivé du type spécifié par la valeur de base en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtype/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::IXmlSchemaInfo::get_SchemaType"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType метод"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::IXmlSchemaInfo::get_SchemaType. Возвращает статический тип схемы XML Schema Definition Language (XSD) для этого проверенного XML‑узла в C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType метод. Возвращает статический тип схемы XML Schema Definition Language (XSD) для этого проверенного XML‑узла в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/ixmlschemainfo/get_schematype/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSchemaType> System::Xml::Schema::IXmlSchemaInfo::get_Schema
 
 ### ReturnValue
 
-Тип [XmlSchemaType](../../xmlschematype/) этого проверенного XML‑узла.
+Объект [XmlSchemaType](../../xmlschematype/) этого проверенного XML‑узла.
 
 ## См. также
 

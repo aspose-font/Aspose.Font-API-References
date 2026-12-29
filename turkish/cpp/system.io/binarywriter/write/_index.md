@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Write yöntemi"
+title: "System::IO::BinaryWriter::Write method"
 linktitle: "Write"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BinaryWriter::Write yöntemi. Değer ''true'' ise 0, ''false'' ise 1 değerinde tek bir bayt yazar ve bunu C++'ta çıktı akışına gönderir."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BinaryWriter::Write yöntemi. Değer ''true'' ise 0, ''false'' ise 1 değerinde tek bir baytı C++'ta çıktı akışına yazar."
 type: docs
 weight: 800
 url: /tr/cpp/system.io/binarywriter/write/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/binarywriter/write/
 ## BinaryWriter::Write(bool) method
 
 
-Çıktı akışına **value** 'true' ise 0, **value** 'false' ise 1 değerinde tek bayt yazar.
+Eğer **value** 'true' ise 0, **value** 'false' ise 1 değerinde tek bir bayt yazar ve bunu çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(bool value)
@@ -19,7 +19,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | bool | Çıktı akışına yazılacak bayt değerini belirten boolean değer |
+| value | bool | Çıktı akışına yazılacak bayt değerini belirten boolean değer |
 
 ## Ayrıca Bakınız
 
@@ -29,7 +29,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 ## BinaryWriter::Write(char16_t) method
 
 
-Belirtilen 16 bit genişliğindeki karakter değerini çıktı akışına yazar.
+Belirtilen 16-bit genişlikteki karakter değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(char16_t value)
@@ -38,7 +38,7 @@ virtual void System::IO::BinaryWriter::Write(char16_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | char16_t | Yazılacak değer |
+| value | char16_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -57,9 +57,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
-| indeks | int | Yazılacak alt aralığın başladığı **buffer** içindeki 0 tabanlı indeks |
-| count | int | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| indeks | int | Yazılacak alt aralığın başladığı **buffer** içindeki öğenin 0 tabanlı indeksi |
+| sayım | int | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin sonuna kadar sürdüğünü belirtir |
 
 ## Ayrıca Bakınız
 
@@ -79,9 +79,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Yazılacak baytları içeren dizi |
-| indeks | int | Yazılacak alt aralığın başladığı **buffer** içindeki 0 tabanlı indeks |
-| count | int | Yazılacak alt aralıktaki öğe sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir. |
+| tampon | const ArrayPtr\<uint8_t\>\& | Yazılacak baytları içeren dizi |
+| indeks | int | Yazılacak alt aralığın başladığı **buffer** içindeki öğenin 0 tabanlı indeksi |
+| sayım | int | Yazılacak alt aralıktaki öğe sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir. |
 
 ## Ayrıca Bakınız
 
@@ -101,7 +101,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const char_t * | Yazılacak c-string |
+| value | const char_t * | Yazılacak c-dizgisi |
 
 ## Ayrıca Bakınız
 
@@ -111,7 +111,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 ## BinaryWriter::Write(const Decimal\&) method
 
 
-Belirtilen [Decimal](../../../system/decimal/) değerinin bayt temsiliğini çıktı akışına yazar.
+Belirtilen [Decimal](../../../system/decimal/) değerinin bayt temsilini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const Decimal &value)
@@ -120,7 +120,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const Decimal\& | Yazılacak değer |
+| value | const Decimal\& | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -140,7 +140,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Yazılacak dize |
+| value | const String\& | Yazılacak dize |
 
 ## Ayrıca Bakınız
 
@@ -160,7 +160,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | double | Yazılacak değer |
+| value | double | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -179,7 +179,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | float | Yazılacak değer |
+| value | float | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -189,7 +189,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 ## BinaryWriter::Write(int) method
 
 
-Belirtilen 32 bit tamsayı değerini çıktı akışına yazar.
+Belirtilen 32-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int value)
@@ -198,7 +198,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Yazılacak değer |
+| value | int | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -208,7 +208,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 ## BinaryWriter::Write(int16_t) method
 
 
-Belirtilen 16 bit tamsayı değerini çıktı akışına yazar.
+Belirtilen 16-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int16_t value)
@@ -217,7 +217,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int16_t | Yazılacak değer |
+| value | int16_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -227,7 +227,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 ## BinaryWriter::Write(int64_t) method
 
 
-Belirtilen 64 bit tamsayı değerini çıktı akışına yazar.
+Belirtilen 64-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int64_t value)
@@ -236,7 +236,26 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int64_t | Yazılacak değer |
+| value | int64_t | Yazılacak değer |
+
+## Ayrıca Bakınız
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+Belirtilen işaretli 8-bit tam sayı değerini çıktı akışına yazar.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| value | int8_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -246,7 +265,7 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 ## BinaryWriter::Write(uint16_t) method
 
 
-Belirtilen işaretsiz 16 bit tamsayı değerini çıktı akışına yazar.
+Belirtilen işaretsiz 16-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint16_t value)
@@ -255,7 +274,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint16_t | Yazılacak değer |
+| value | uint16_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -265,7 +284,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 ## BinaryWriter::Write(uint32_t) method
 
 
-Belirtilen işaretsiz 32 bit tamsayı değerini çıktı akışına yazar.
+Belirtilen işaretsiz 32-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint32_t value)
@@ -274,7 +293,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint32_t | Yazılacak değer |
+| value | uint32_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -284,7 +303,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 ## BinaryWriter::Write(uint64_t) method
 
 
-Belirtilen işaretsiz 64 bit tamsayı değerini çıktı akışına yazar.
+Belirtilen işaretsiz 64-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint64_t value)
@@ -293,7 +312,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint64_t | Yazılacak değer |
+| value | uint64_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -303,7 +322,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 ## BinaryWriter::Write(uint8_t) method
 
 
-Belirtilen işaretsiz 8-bit tamsayı değerini çıktı akışına yazar.
+Belirtilen işaretsiz 8-bit tam sayı değerini çıktı akışına yazar.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint8_t value)
@@ -312,7 +331,7 @@ virtual void System::IO::BinaryWriter::Write(uint8_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint8_t | Yazılacak değer |
+| value | uint8_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 

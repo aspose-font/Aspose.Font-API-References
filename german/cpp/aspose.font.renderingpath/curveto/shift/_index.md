@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/curveto/shift/
 ## CurveTo::Shift method
 
 
-Führt eine Verschiebung um die x- und y-Koordinaten durch.
+Verschiebt um die x‑ und y‑Koordinaten.
 
 ```cpp
 void Aspose::Font::RenderingPath::CurveTo::Shift(double dx, double dy) override

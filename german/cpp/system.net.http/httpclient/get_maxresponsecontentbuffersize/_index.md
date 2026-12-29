@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::get_MaxResponseContentBufferSize Methode"
 linktitle: "get_MaxResponseContentBufferSize"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClient::get_MaxResponseContentBufferSize Methode. Gibt die maximale Anzahl von Bytes des Antwortinhalts in C++ zurück."
+description: "System::Net::Http::HttpClient::get_MaxResponseContentBufferSize method. Ermittelt die maximale Anzahl von Bytes des Antwortinhalts in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http/httpclient/get_maxresponsecontentbuffersize/

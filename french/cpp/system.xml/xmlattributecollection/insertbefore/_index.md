@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlAttributeCollection::InsertBefore méthode"
-linktitle: "InsérerAvant"
+linktitle: "InsertBefore"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlAttributeCollection::InsertBefore méthode. Insère l'attribut spécifié immédiatement avant l'attribut de référence spécifié en C++."
 type: docs

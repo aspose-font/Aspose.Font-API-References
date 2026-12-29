@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soaphttpclientprotocol/get_soapversio
 ## SoapHttpClientProtocol::get_SoapVersion method
 
 
-Liefert die SOAP-Version.
+Liefert die SOAP‑Version.
 
 ```cpp
 SoapProtocolVersion System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion()

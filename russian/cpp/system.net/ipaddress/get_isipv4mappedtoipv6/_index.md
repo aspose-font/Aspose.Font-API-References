@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::get_IsIPv4MappedToIPv6 метод"
 linktitle: "get_IsIPv4MappedToIPv6"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::get_IsIPv4MappedToIPv6 метод. Возвращает значение, указывающее, является ли адрес IPv4‑адресом, сопоставленным с IPv6‑адресом в C++."
+description: "System::Net::IPAddress::get_IsIPv4MappedToIPv6 метод. Возвращает значение, указывающее, является ли адрес IPv4‑адресом и отображён ли он в IPv6‑адрес в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/ipaddress/get_isipv4mappedtoipv6/
@@ -19,7 +19,7 @@ bool System::Net::IPAddress::get_IsIPv4MappedToIPv6()
 
 ### ReturnValue
 
-Значение, указывающее, является ли адрес IPv4‑адресом, сопоставленным с IPv6‑адресом.
+Значение, указывающее, является ли адрес IPv4‑адресом и отображён ли он в IPv6‑адрес.
 
 ## См. также
 

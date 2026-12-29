@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::get_XmlSpace"
+title: "System::Xml::XmlTextWriter::get_XmlSpace طريقة"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlTextWriter::get_XmlSpace. تُرجع XmlSpace تمثل نطاق xml:space الحالي في C++."
@@ -24,9 +24,9 @@ System::Xml::XmlSpace System::Xml::XmlTextWriter::get_XmlSpace() override
 |||
 |-|-|
 | القيمة | المعنى |
-| None | هذا هو الإعداد الافتراضي إذا لم يكن هناك نطاق xml:space. |
-| الافتراضي | النطاق الحالي هو xml:space=\"default\". |
-| حفظ | النطاق الحالي هو xml:space=\"preserve\". |
+| بدون | هذا هو الإعداد الافتراضي إذا لم يكن هناك نطاق xml:space. |
+| افتراضي | النطاق الحالي هو xml:space=\"default\". |
+| Preserve | النطاق الحالي هو xml:space=\"preserve\". |
 
 ## انظر أيضًا
 

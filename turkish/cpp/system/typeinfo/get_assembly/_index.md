@@ -1,16 +1,16 @@
 ---
 title: "System::TypeInfo::get_Assembly yöntemi"
 linktitle: "get_Assembly"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::get_Assembly yöntemi. HENÜZ UYGULANMADI. C++'da mevcut nesne tarafından temsil edilen tipin tanımlı olduğu derlemeye bir işaretçi döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::get_Assembly yöntemi. UYGULANMADI. Geçerli nesne tarafından temsil edilen tipin bildirildiği assembly'ye bir işaretçi döndürür C++'ta."
 type: docs
-weight: 900
+weight: 1000
 url: /tr/cpp/system/typeinfo/get_assembly/
 ---
 ## TypeInfo::get_Assembly method
 
 
-UYGULANMADI. Geçerli nesne tarafından temsil edilen türün bildirildiği derlemeye bir işaretçi döndürür.
+UYGULANMADI. Geçerli nesne tarafından temsil edilen türün bildirildiği derlemeye bir gösterici döndürür.
 
 ```cpp
 System::SharedPtr<System::Reflection::Assembly> System::TypeInfo::get_Assembly() const

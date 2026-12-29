@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Drawing::Size::Add"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Drawing::Size::Add. Restituisce un nuovo oggetto Size che è la somma dell'oggetto Size specificato, cioè il cui valore di larghezza è uguale alla somma dei valori di larghezza degli oggetti specificati e il valore di altezza è uguale alla somma dei valori di altezza degli oggetti specificati in C++."
 type: docs
@@ -28,7 +28,6 @@ L'oggetto [Size](../) che è la somma di **size1** e **size2**
 
 ## Vedi anche
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

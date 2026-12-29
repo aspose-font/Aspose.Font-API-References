@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseDictionary::_add_range"
+title: "System::Collections::Generic::BaseDictionary::_add_range طريقة"
 linktitle: "_add_range"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::_add_range. مخصص لـ C++ في C++."
+description: "System::Collections::Generic::BaseDictionary::_add_range طريقة. خاص بـ C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/basedictionary/_add_range/
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseDictionary<Map>::_add_range(std::initiali
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قائمة | std::initializer_list\<typename Map::value_type\> | النطاق لإدراجه في الحاوية. |
+| list | std::initializer_list\<typename Map::value_type\> | [Range](../../../system/range/) للإدراج في الحاوية. |
 
 ## انظر أيضًا
 

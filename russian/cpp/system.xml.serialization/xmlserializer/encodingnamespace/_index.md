@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::EncodingNamespace поле"
+title: "Поле EncodingNamespace в System::Xml::Serialization::XmlSerializer"
 linktitle: "EncodingNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializer::EncodingNamespace поле. Имя пространства имен кодировки на C++."
+description: "Поле EncodingNamespace в System::Xml::Serialization::XmlSerializer. Имя пространства имен кодировки в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.serialization/xmlserializer/encodingnamespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.serialization/xmlserializer/encodingnamespace/
 ## EncodingNamespace field
 
 
-Кодирует имя пространства имён.
+Имя пространства имён Encoding.
 
 ```cpp
 static const String System::Xml::Serialization::XmlSerializer::EncodingNamespace

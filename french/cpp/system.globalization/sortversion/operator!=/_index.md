@@ -19,7 +19,7 @@ bool System::Globalization::SortVersion::operator!=(const SortVersion &other)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | const SortVersion\\& | L'objet à comparer. |
+| autre | const SortVersion\& | L'objet à comparer. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ true si les objets représentent des versions différentes, sinon - false.
 
 ## Voir aussi
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

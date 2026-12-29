@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::GetOutput"
 linktitle: "GetOutput"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetOutput لفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform في C++."
+description: "كيفية استخدام طريقة GetOutput للفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform/getoutput/
@@ -19,7 +19,6 @@ SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigEnvelopedSignature
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,7 +34,6 @@ SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigEnvelopedSignature
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

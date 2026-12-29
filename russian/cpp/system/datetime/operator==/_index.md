@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::operator== метод"
+title: "System::DateTime::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::operator== метод. Определяет, представляют ли текущий объект и указанный объект DateTime одинаковое значение даты и времени в C++."
+description: "System::DateTime::operator== method. Определяет, представляют ли текущий объект и указанный объект DateTime одно и то же значение даты и времени в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system/datetime/operator==/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/operator==/
 ## DateTime::operator==(DateTime) const method
 
 
-Определяет, представляют ли текущий объект и указанный объект [DateTime](../) одинаковое значение даты и времени.
+Определяет, представляют ли текущий объект и указанный объект [DateTime](../) одно и то же значение даты и времени.
 
 ```cpp
 bool System::DateTime::operator==(DateTime other) const
@@ -19,7 +19,7 @@ bool System::DateTime::operator==(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Объект [DateTime](../) для сравнения с текущим объектом |
+| other | DateTime | [DateTime](../) объект для сравнения с текущим объектом |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::DateTime::operator==(DateTime other) const
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

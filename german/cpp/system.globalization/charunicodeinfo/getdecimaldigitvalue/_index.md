@@ -2,7 +2,7 @@
 title: "System::Globalization::CharUnicodeInfo::GetDecimalDigitValue Methode"
 linktitle: "GetDecimalDigitValue"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CharUnicodeInfo::GetDecimalDigitValue Methode. Gibt den Dezimalzifferwert des angegebenen Zeichens in C++ zurück."
+description: "System::Globalization::CharUnicodeInfo::GetDecimalDigitValue-Methode. Gibt den Dezimalzifferwert des angegebenen Zeichens in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/charunicodeinfo/getdecimaldigitvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/charunicodeinfo/getdecimaldigitvalue/
 ## CharUnicodeInfo::GetDecimalDigitValue(char16_t) method
 
 
-Gibt den dezimalen Ziffernwert des angegebenen Zeichens zurück.
+Gibt den Dezimalzifferwert des angegebenen Zeichens zurück.
 
 ```cpp
 static int System::Globalization::CharUnicodeInfo::GetDecimalDigitValue(char16_t ch)
@@ -33,7 +33,7 @@ Der Dezimalzifferwert oder -1, wenn das angegebene Zeichen keine Dezimalziffer i
 ## CharUnicodeInfo::GetDecimalDigitValue(const String\&, int) method
 
 
-Gibt den dezimalen Ziffernwert des Zeichens am angegebenen Index der Zeichenkette zurück.
+Gibt den Dezimalzifferwert des Zeichens am angegebenen Index der Zeichenkette zurück.
 
 ```cpp
 static int System::Globalization::CharUnicodeInfo::GetDecimalDigitValue(const String &str, int index)
@@ -42,8 +42,8 @@ static int System::Globalization::CharUnicodeInfo::GetDecimalDigitValue(const St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | Die Zeichenkette, die das Unicode-Zeichen enthält. |
-| Index | int | Der Index des Unicode-Zeichens. |
+| str | const String\& | Die Zeichenkette, die das Unicode‑Zeichen enthält. |
+| Index | int | Der Index des Unicode‑Zeichens. |
 
 ### ReturnValue
 

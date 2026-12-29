@@ -10,8 +10,9 @@ url: /de/javascript-cpp/glyph/
 
 | Name | Beschreibung |
 | -------------- | -------------- |
-| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Lese die Glyphenanzahl der Schriftart. |
-| [AsposeFontGetMetrics](./asposefontgetmetrics/) | Lese die Metriken der Schriftart. |
+| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Rufe die Glyphenanzahl der Schriftart ab. |
+| [AsposeFontGetMetrics](./asposefontgetmetrics/) | Rufe die Metriken der Schriftart ab. |
+| [AsposeFontGetGlyphNames](./asposefontgetglyphnames/) | Rufe die Glyphennamen der Schriftart ab. |
 
 
 ## Detailed Description

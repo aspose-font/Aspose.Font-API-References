@@ -18,7 +18,7 @@ public IPathSegment Copy()
 
 段对象的副本。
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../../ipathsegment/)
 * class [CurveTo](../)

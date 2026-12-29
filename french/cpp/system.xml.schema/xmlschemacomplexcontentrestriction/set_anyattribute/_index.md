@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute méthode"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute method"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute méthode. Définit le composant XmlSchemaAnyAttribute du modèle de contenu complexe en C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute method. Définit le composant XmlSchemaAnyAttribute du modèle de contenu complexe en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_anyattribute/

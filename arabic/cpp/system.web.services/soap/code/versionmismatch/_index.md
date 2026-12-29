@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Code::VersionMismatch حقل"
-linktitle: "VersionMismatch"
+linktitle: "عدم تطابق الإصدار"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::Code::VersionMismatch حقل. تمثيل السلسلة لرمز SOAP ''VersionMismatch'' في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/code/versionmismatch/
 ## VersionMismatch field
 
 
-تمثيل النص لرمز SOAP 'VersionMismatch'.
+تمثيل النص لسلسلة رمز SOAP 'VersionMismatch'.
 
 ```cpp
 static const String System::Web::Services::Soap::Code::VersionMismatch

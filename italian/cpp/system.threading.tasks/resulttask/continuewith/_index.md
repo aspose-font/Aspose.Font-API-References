@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::ResultTask::ContinueWith"
+title: "System::Threading::Tasks::ResultTask::ContinueWith metodo"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultTask::ContinueWith metodo. Crea una continuazione che viene eseguita quando il result task è completato in C++."
+description: "System::Threading::Tasks::ResultTask::ContinueWith metodo. Crea una continuazione che viene eseguita quando il task di risultato è completato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading.tasks/resulttask/continuewith/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/resulttask/continuewith/
 ## ResultTask::ContinueWith(const Action\<RTaskPtr\<T\>\>\&) method
 
 
-Crea una continuazione che viene eseguita quando il task di risultato completa.
+Crea una continuazione che viene eseguita quando il task di risultato si completa.
 
 ```cpp
 TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTaskPtr<T>> &continuationAction)
@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| continuationAction | const Action\<RTaskPtr\<T\>\>\& | [Action](../../../system/action/) da eseguire quando questo task è completato, ricevendo questo result task |
+| continuationAction | const Action\<RTaskPtr\<T\>\>\& | [Action](../../../system/action/) da eseguire quando questo task è completato, ricevendo questo task di risultato |
 
 ### ReturnValue
 
@@ -41,7 +41,7 @@ L'azione di continuazione riceve questo [ResultTask](../) per accedere al valore
 ## ResultTask::ContinueWith(const Action\<TaskPtr\>\&) method
 
 
-Crea una continuazione che viene eseguita quando il task completa.
+Crea una continuazione che viene eseguita quando il task si completa.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &continuationAction)
@@ -66,7 +66,7 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 ## ResultTask::ContinueWith(const Func\<RTaskPtr\<T\>, TNewResult\>\&) method
 
 
-Crea una continuazione che viene eseguita quando il task di risultato completa.
+Crea una continuazione che viene eseguita quando il task di risultato si completa.
 
 ```cpp
 template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::ResultTask<T>::ContinueWith(const Func<RTaskPtr<T>, TNewResult> &continuationFunction)
@@ -79,7 +79,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Funzione per ottenere il risultato della continuazione quando questo task è completato, ricevendo questo result task |
+| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Funzione per ottenere il risultato della continuazione quando questo task è completato, ricevendo questo task di risultato |
 
 ### ReturnValue
 
@@ -100,7 +100,7 @@ La funzione di continuazione riceve questo [ResultTask](../) per accedere al val
 ## ResultTask::ContinueWith(const Func\<TaskPtr, TResult\>\&) method
 
 
-Crea una continuazione che viene eseguita quando il task completa.
+Crea una continuazione che viene eseguita quando il task si completa.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::ContinueWith(const Func<TaskPtr, TResult> &continuationFunction)

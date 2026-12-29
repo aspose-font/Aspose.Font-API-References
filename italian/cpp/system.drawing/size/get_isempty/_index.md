@@ -19,7 +19,7 @@ bool System::Drawing::Size::get_IsEmpty() const
 
 ### ReturnValue
 
-Vero se sia la larghezza sia l'altezza rappresentate dall'oggetto corrente sono 0; altrimenti - falso
+True se sia la larghezza sia l'altezza rappresentate dall'oggetto corrente sono 0; altrimenti - false
 
 ## Vedi anche
 

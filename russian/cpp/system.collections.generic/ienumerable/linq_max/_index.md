@@ -2,11 +2,30 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Max метод"
 linktitle: "LINQ_Max"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод LINQ_Max класса System::Collections::Generic::IEnumerable в C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Max метод. Возвращает максимальный элемент последовательности в C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ru/cpp/system.collections.generic/ienumerable/linq_max/
 ---
+## IEnumerable::LINQ_Max() method
+
+
+Возвращает максимальный элемент последовательности.
+
+```cpp
+Source System::Collections::Generic::IEnumerable<Source>::LINQ_Max()
+```
+
+
+### ReturnValue
+
+Максимальное значение в последовательности.
+
+## См. также
+
+* Class [IEnumerable](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
 ## IEnumerable::LINQ_Max(const Func\<Source, ResultType\>\&) method
 
 

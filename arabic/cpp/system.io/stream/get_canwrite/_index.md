@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Stream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Stream::get_CanWrite. تحدد ما إذا كان التيار قابلًا للكتابة في C++."
+description: "طريقة System::IO::Stream::get_CanWrite. تحدد ما إذا كان الدفق قابلًا للكتابة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.io/stream/get_canwrite/

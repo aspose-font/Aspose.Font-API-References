@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::IndexOf Methode"
 linktitle: "IndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieCollection::IndexOf Methode. Gibt den Index des angegebenen Cookies in C++ zurück."
+description: "System::Net::CookieCollection::IndexOf Methode. Gibt einen Index des angegebenen Cookies in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.net/cookiecollection/indexof/

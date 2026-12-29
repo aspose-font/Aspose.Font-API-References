@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::ReadAsString метод"
 linktitle: "ReadAsString"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpContent::ReadAsString метод. Сериализует содержимое и возвращает строку в C++."
+description: "System::Net::Http::HttpContent::ReadAsString метод. Сериализует содержимое и возвращает строку на C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http/httpcontent/readasstring/

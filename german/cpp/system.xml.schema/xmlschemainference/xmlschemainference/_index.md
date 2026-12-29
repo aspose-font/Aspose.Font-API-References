@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference Konstruktor"
 linktitle: "XmlSchemaInference"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference Konstruktor. Initialisiert eine neue Instanz der XmlSchemaInference Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference Konstruktor. Initialisiert eine neue Instanz der XmlSchemaInference-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemainference/xmlschemainference/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainference/xmlschemainference/
 ## XmlSchemaInference::XmlSchemaInference constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaInference](../) Klasse.
+Initialisiert eine neue Instanz der Klasse [XmlSchemaInference](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaInference::XmlSchemaInference()

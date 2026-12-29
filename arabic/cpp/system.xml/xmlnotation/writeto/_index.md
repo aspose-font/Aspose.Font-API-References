@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNotation::WriteTo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNotation::WriteTo. تحفظ العقدة إلى XmlWriter المحدد. لا يُحدث هذا الأسلوب أي تأثير على عقد XmlNotation في C++."
+description: "طريقة System::Xml::XmlNotation::WriteTo. تحفظ العقدة إلى XmlWriter المحدد. لا يؤثر هذا الأسلوب على عقد XmlNotation في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlnotation/writeto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/writeto/
 ## XmlNotation::WriteTo method
 
 
-يحفظ العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. لا يُحدث هذا الأسلوب أي تأثير على عقد [XmlNotation](../).
+تحفظ العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. لا تؤثر هذه الطريقة على عقد [XmlNotation](../).
 
 ```cpp
 void System::Xml::XmlNotation::WriteTo(const SharedPtr<XmlWriter> &w) override

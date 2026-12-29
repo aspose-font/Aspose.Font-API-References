@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::KeySizes::get_MinSize method"
+title: "System::Security::Cryptography::KeySizes::get_MinSize метод"
 linktitle: "get_MinSize"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::KeySizes::get_MinSize method. Получает минимальный допустимый размер ключа в C++."
+description: "System::Security::Cryptography::KeySizes::get_MinSize метод. Возвращает минимальный допустимый размер ключа в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/keysizes/get_minsize/

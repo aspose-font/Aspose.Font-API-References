@@ -2,7 +2,7 @@
 title: "System::Net::CookieContainer::CookieContainer конструктор"
 linktitle: "CookieContainer"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieContainer::CookieContainer конструктор. Создает новый экземпляр в C++."
+description: "System::Net::CookieContainer::CookieContainer конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/cookiecontainer/cookiecontainer/

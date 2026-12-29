@@ -2,7 +2,7 @@
 title: "منشئ System::Tuple::Tuple"
 linktitle: "Tuple"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Tuple::Tuple. ينشئ كائن Tuple في C++."
+description: "منشئ System::Tuple::Tuple. يُنشئ كائن Tuple في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/tuple/tuple/
@@ -19,7 +19,7 @@ System::Tuple<Args>::Tuple(Args... args)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | Args... | المعاملات التي يتم تمريرها إلى مُنشئ كائن [Tuple](../) الجاري إنشاؤه |
+| args | Args... | المعلمات التي يتم تمريرها إلى منشئ الكائن [Tuple](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator"
+title: "System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator method"
 linktitle: "~EnumeratorWrapperIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator. المُدمّر في C++."
+description: "System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator method. المدمر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/enumeratorwrapperiterator/~enumeratorwrapperiterator/

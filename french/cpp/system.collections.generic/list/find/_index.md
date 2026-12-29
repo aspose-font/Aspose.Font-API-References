@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Collections::Generic::List::Find"
-linktitle: "Rechercher"
+title: "Méthode System::Collections::Generic::List::Find"
+linktitle: "Find"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Collections::Generic::List::Find. Recherche un élément répondant à un prédicat spécifique en C++."
+description: "Méthode System::Collections::Generic::List::Find. Recherche un élément répondant à un prédicat spécifique en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.collections.generic/list/find/

@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::RunSynchronously طريقة"
 linktitle: "RunSynchronously"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::RunSynchronously طريقة. يشغّل المهمة بشكل متزامن على الخيط الحالي في C++."
+description: "System::Threading::Tasks::Task::RunSynchronously طريقة. ينفذ المهمة بشكل متزامن على الخيط الحالي في C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /ar/cpp/system.threading.tasks/task/runsynchronously/
 ---
 ## Task::RunSynchronously() method
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskSchedu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | المجدول (scheduler) المراد استخدامه للتنفيذ. |
+| scheduler | const SharedPtr\<TaskScheduler\>\& | المجدول الذي يُستخدم للتنفيذ. |
 
 ## انظر أيضًا
 

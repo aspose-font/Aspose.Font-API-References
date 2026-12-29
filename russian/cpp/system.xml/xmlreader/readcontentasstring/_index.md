@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsString метод"
+title: "Метод System::Xml::XmlReader::ReadContentAsString"
 linktitle: "ReadContentAsString"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadContentAsString метод. Считывает текстовое содержимое в текущей позиции как объект String в C++."
+description: "Метод System::Xml::XmlReader::ReadContentAsString. Считывает текстовое содержимое в текущей позиции как объект String в C++."
 type: docs
 weight: 5100
 url: /ru/cpp/system.xml/xmlreader/readcontentasstring/

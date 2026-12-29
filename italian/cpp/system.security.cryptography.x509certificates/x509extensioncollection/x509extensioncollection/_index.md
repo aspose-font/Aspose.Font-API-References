@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509extensioncollecti
 ## X509ExtensionCollection::X509ExtensionCollection constructor
 
 
-Costruisce una collezione vuota.
+Costruisce una raccolta vuota.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection()=default

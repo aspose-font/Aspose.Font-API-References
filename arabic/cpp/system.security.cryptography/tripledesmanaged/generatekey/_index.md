@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::TripleDESManaged::GenerateKey طريقة"
+title: "طريقة System::Security::Cryptography::TripleDESManaged::GenerateKey"
 linktitle: "GenerateKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::TripleDESManaged::GenerateKey طريقة. ينشئ مفتاحًا عشوائيًا ويخزّنه في algorithm''s internals في C++."
+description: "System::Security::Cryptography::TripleDESManaged::GenerateKey method. تنشئ مفتاحًا عشوائيًا وتخزنه في البنية الداخلية للخوارزمية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/tripledesmanaged/generatekey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/tripledesmanaged/generatekey/
 ## TripleDESManaged::GenerateKey method
 
 
-ينشئ مفتاحًا عشوائيًا ويخزنها في داخل الخوارزمية.
+ينشئ مفتاحًا عشوائيًا ويخزنه في داخل الخوارزمية.
 
 ```cpp
 void System::Security::Cryptography::TripleDESManaged::GenerateKey() override

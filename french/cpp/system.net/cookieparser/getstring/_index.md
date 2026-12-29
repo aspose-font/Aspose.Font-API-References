@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieParser::GetString méthode"
+title: "Méthode System::Net::CookieParser::GetString"
 linktitle: "GetString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieParser::GetString méthode. Retourne la représentation sous forme de chaîne d'un en-tête de cookie en C++."
+description: "Méthode System::Net::CookieParser::GetString. Retourne la représentation sous forme de chaîne d'un en-tête de cookie en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/cookieparser/getstring/

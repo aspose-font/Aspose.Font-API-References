@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/
 ## TtfCMapFormatBaseTable class
 
 
-Représente la classe de base du sous-tableau CMap.
+Représente la classe de base de la sous-table CMap.
 
 ```cpp
 class TtfCMapFormatBaseTable : public System::Object
@@ -23,7 +23,7 @@ class TtfCMapFormatBaseTable : public System::Object
 | [get_PlatformId](./get_platformid/)() const | Obtient PlatformId. |
 | [get_PlatformSpecificId](./get_platformspecificid/)() const | Obtient PlatformSpecificId. |
 | virtual [GetAllCodes](./getallcodes/)() | Obtient tous les codes de la sous-table CMap actuelle. |
-| virtual [GetGlyphIndex](./getglyphindex/)(uint32_t) | Obtient un indice de glyphe pour un code de caractère donné. |
+| virtual [GetGlyphIndex](./getglyphindex/)(uint32_t) | Obtient l'index d'un glyphe pour un code de caractère donné. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

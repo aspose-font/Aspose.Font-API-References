@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar::HebrewEra поле"
+title: "System::Globalization::HebrewCalendar::HebrewEra field"
 linktitle: "HebrewEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::HebrewCalendar::HebrewEra поле. Текущая еврейская эпоха в C++."
+description: "System::Globalization::HebrewCalendar::HebrewEra field. Текущая еврейская эпоха в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.globalization/hebrewcalendar/hebrewera/

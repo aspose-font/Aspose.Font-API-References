@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::TextWriter::Write"
-linktitle: "Write"
+title: "System::IO::TextWriter::Write méthode"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::TextWriter::Write. Écrit la représentation sous forme de chaîne de la valeur booléenne spécifiée dans le flux en C++."
+description: "System::IO::TextWriter::Write méthode. Écrit la représentation sous forme de chaîne de la valeur booléenne spécifiée dans le flux en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.io/textwriter/write/
@@ -78,8 +78,8 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les caractères à écrire |
-| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
-| count | int32_t | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
+| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| count | int32_t | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
 
 ## Voir aussi
 
@@ -99,7 +99,7 @@ virtual void System::IO::TextWriter::Write(const char_t *value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const char_t * | La c-string à écrire |
+| valeur | const char_t * | La chaîne C à écrire |
 
 ## Voir aussi
 
@@ -123,7 +123,6 @@ virtual void System::IO::TextWriter::Write(const SharedPtr<Object> &value)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -204,7 +203,7 @@ virtual void System::IO::TextWriter::Write(Decimal value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | Décimal | L'objet à écrire |
+| valeur | Decimal | L'objet à écrire |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DeepSkyBlue метод"
 linktitle: "get_DeepSkyBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DeepSkyBlue метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF00BFFF в C++."
+description: "System::Drawing::Brushes::get_DeepSkyBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF00BFFF в C++."
 type: docs
 weight: 4000
 url: /ru/cpp/system.drawing/brushes/get_deepskyblue/

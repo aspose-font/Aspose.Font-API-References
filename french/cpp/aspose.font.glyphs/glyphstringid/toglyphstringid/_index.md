@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyphstringid/toglyphstringid/
 ## GlyphStringId::ToGlyphStringId method
 
 
-Convertir [GlyphId](../../glyphid/) en [GlyphStringId](../).
+Convertit [GlyphId](../../glyphid/) en [GlyphStringId](../).
 
 ```cpp
 System::SharedPtr<GlyphStringId> Aspose::Font::Glyphs::GlyphStringId::ToGlyphStringId() override
@@ -24,7 +24,6 @@ this
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphStringId](../)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

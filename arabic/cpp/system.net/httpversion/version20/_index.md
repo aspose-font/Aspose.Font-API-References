@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version20 حقل"
+title: "حقل System::Net::HttpVersion::Version20"
 linktitle: "Version20"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpVersion::Version20 حقل. يمثل إصدار HTTP 2.0 في C++."
+description: "حقل System::Net::HttpVersion::Version20. يمثل إصدار HTTP 2.0 في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/httpversion/version20/

@@ -19,7 +19,7 @@ System::Text::ICUEncoder::ICUEncoder(ICUEncoding *encoding)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encoding | ICUEncoding * | [Encoding](../../encoding/) à partir duquel copier les paramètres. |
+| encoding | ICUEncoding * | [Encoding](../../encoding/) pour copier les paramètres depuis. |
 
 ## Voir aussi
 

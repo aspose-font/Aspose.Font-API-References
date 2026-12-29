@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::ValueIterator Klasse"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ValueIterator Klasse. Dictionary-Iterator, der in C++ den Zugriff auf Werte bereitstellt."
+description: "System::Collections::Generic::ValueIterator Klasse. Dictionary-Iterator, der in C++ Zugriff auf Werte bereitstellt."
 type: docs
-weight: 4800
+weight: 5300
 url: /de/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class
@@ -31,7 +31,7 @@ template<typename Dict>class ValueIterator : public System::Details::NativeItera
 | [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | Bewegt den Iterator um die angegebene Anzahl von Schritten. |
 | [ValueIterator](./valueiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | Konstruktor. |
 | [ValueIterator](./valueiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | Konstruktor. |
-| [ValueIterator](./valueiterator/)(ValueIterator\&&) | Move-Konstruktor. |
+| [ValueIterator](./valueiterator/)(ValueIterator\&&) | Move‑Konstruktor. |
 | virtual [~ValueIterator](./~valueiterator/)() | Destruktor. |
 
 ## Siehe auch

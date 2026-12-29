@@ -1,10 +1,10 @@
 ---
-title: "пространство имен System::Linq"
+title: "Пространство имён System::Linq"
 linktitle: "System::Linq"
 second_title: "Aspose.Font для C++"
-description: "Как использовать пространство имен System::Linq в C++."
+description: "Как использовать пространство имён System::Linq в C++."
 type: docs
-weight: 4500
+weight: 4900
 url: /ru/cpp/system.linq/
 ---
 

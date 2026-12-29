@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_SoapVersion طريقة"
+title: "System::Web::Services::Protocols::SoapMessage::get_SoapVersion method"
 linktitle: "get_SoapVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_SoapVersion طريقة. يعيد نسخة SOAP المستخدمة في C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_SoapVersion method. يُرجِع إصدار SOAP المستخدم في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.web.services.protocols/soapmessage/get_soapversion/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapmessage/get_soapversion/
 ## SoapMessage::get_SoapVersion method
 
 
-يرجع إصدار SOAP المستخدم.
+يرجع نسخة SOAP المستخدمة.
 
 ```cpp
 virtual SoapProtocolVersion System::Web::Services::Protocols::SoapMessage::get_SoapVersion()
@@ -19,7 +19,7 @@ virtual SoapProtocolVersion System::Web::Services::Protocols::SoapMessage::get_S
 
 ### ReturnValue
 
-نسخة SOAP المستخدمة.
+إصدار SOAP المستخدم.
 
 ## انظر أيضًا
 

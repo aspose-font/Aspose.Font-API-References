@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNode::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlNode::Ptr typedef. Bu sınıfın bir örneğine ortak gösterici için bir takma addır C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlNode::Ptr typedef. C++'da bu sınıfın bir örneğine ortak gösterici için bir takma addır."
 type: docs
 weight: 4700
 url: /tr/cpp/system.xml/xmlnode/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml/xmlnode/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::XmlNode::Ptr =  SharedPtr<XmlNode>
+using System::Xml::XmlNode::Ptr = SharedPtr<XmlNode>
 ```
 
 ## Ayrıca Bakınız

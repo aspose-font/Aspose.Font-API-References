@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces Konstruktor"
 linktitle: "XmlSerializerNamespaces"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces Konstruktor. Initialisiert eine neue Instanz der Klasse Serialization::XmlSerializerNamespaces in C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces Konstruktor. Initialisiert eine neue Instanz der Serialization::XmlSerializerNamespaces-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernamespaces/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernames
 ## XmlSerializerNamespaces::XmlSerializerNamespaces() constructor
 
 
-Initialisiert eine neue Instanz der Klasse [Serialization::XmlSerializerNamespaces](../).
+Initialisiert eine neue Instanz der [Serialization::XmlSerializerNamespaces](../)-Klasse.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
@@ -24,7 +24,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\&) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [Serialization::XmlSerializerNamespaces](../).
+Initialisiert eine neue Instanz der [Serialization::XmlSerializerNamespaces](../)-Klasse.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const ArrayPtr<SharedPtr<XmlQualifiedName>> &namespaces)
@@ -33,7 +33,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Ein Array von [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) Objekten. |
+| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Ein Array von [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)-Objekten. |
 
 ## Siehe auch
 
@@ -46,7 +46,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr\<XmlSerializerNamespaces\>\&) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [Serialization::XmlSerializerNamespaces](../) und verwendet die angegebene Instanz von **[XmlSerializerNamespaces](../)**, die die Sammlung von Präfix‑ und Namespace‑Paaren enthält.
+Initialisiert eine neue Instanz der [Serialization::XmlSerializerNamespaces](../)-Klasse unter Verwendung der angegebenen Instanz von **[XmlSerializerNamespaces](../)**, die die Sammlung von Präfix‑ und Namespace‑Paaren enthält.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr<XmlSerializerNamespaces> &namespaces)
@@ -55,12 +55,11 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | Eine Instanz von [Serialization::XmlSerializerNamespaces](../), die die Namespace‑ und Präfix‑Paare enthält. |
+| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | Eine Instanz von [Serialization::XmlSerializerNamespaces](../), die die Namensraum- und Präfixpaare enthält. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::PointF::get_Y"
+title: "System::Drawing::PointF::get_Y طريقة"
 linktitle: "get_Y"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::get_Y. تُرجع قيمة إحداثي Y التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::PointF::get_Y طريقة. تُعيد قيمة إحداثي Y التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/pointf/get_y/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/get_y/
 ## PointF::get_Y method
 
 
-يرجع قيمة إحداثي Y التي يمثلها الكائن الحالي.
+يعيد قيمة إحداثي Y التي يمثلها الكائن الحالي.
 
 ```cpp
 float System::Drawing::PointF::get_Y() const

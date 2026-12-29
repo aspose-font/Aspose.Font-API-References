@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray metodo"
+title: "Metodo System::Xml::Serialization::XmlSerializerNamespaces::ToArray"
 linktitle: "ToArray"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray metodo. Restituisce l'array di coppie prefisso e namespace in un oggetto Serialization::XmlSerializerNamespaces in C++."
+description: "Metodo System::Xml::Serialization::XmlSerializerNamespaces::ToArray. Restituisce l'array di coppie prefisso e namespace in un oggetto Serialization::XmlSerializerNamespaces in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.serialization/xmlserializernamespaces/toarray/

@@ -1,16 +1,16 @@
 ---
-title: "System::Array::rend yöntemi"
+title: "System::Array::rend method"
 linktitle: "rend"
-second_title: "Aspose.Font için C++"
-description: "System::Array::rend yöntemi. Ters çevrilmiş kapsayıcının son elemanını takiben gelen elemana bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının ilk elemanından önceki elemana karşılık gelir. Bu eleman bir yer tutucu görevi görür; ona erişmeye çalışmak C++'ta tanımsız davranışa neden olur."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::rend method. Ters çevrilmiş kapsayıcının son öğesinden sonraki öğeye bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının ilk öğesinden önceki öğeye karşılık gelir. Bu öğe bir yer tutucu görevi görür; ona erişmeye çalışmak C++'da tanımsız davranışa yol açar."
 type: docs
-weight: 3900
+weight: 4000
 url: /tr/cpp/system/array/rend/
 ---
 ## Array::rend() const method
 
 
-Ters çevrilmiş konteynerin son elemanını takiben gelen elemana bir ters yineleyici döndürür. Bu, ters çevrilmemiş konteynerin ilk elemanından önceki elemana karşılık gelir. Bu eleman bir yer tutucu görevi görür; ona erişmeye çalışmak tanımsız davranışa yol açar.
+Ters çevrilmiş kapsayıcının son öğesini izleyen öğeye bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının ilk öğesinden önceki öğeye karşılık gelir. Bu öğe bir yer tutucu görevi görür, ona erişmeye çalışmak tanımsız davranışa yol açar.
 
 ```cpp
 const_reverse_iterator System::Array<T>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Array<T>::rend() const noexcept
 
 ### ReturnValue
 
-Sabit nitelikli (const) kapsayıcının ilk öğesinden önceki teorik öğeyi gösteren bir yineleyici.
+const nitelikli kapsayıcının ilk öğesinden önceki teorik öğeye işaret eden bir yineleyici.
 
 ## Ayrıca Bakınız
 
@@ -30,7 +30,7 @@ Sabit nitelikli (const) kapsayıcının ilk öğesinden önceki teorik öğeyi g
 ## Array::rend() method
 
 
-Ters çevrilmiş konteynerin son elemanını takiben gelen elemana bir ters yineleyici döndürür. Bu, ters çevrilmemiş konteynerin ilk elemanından önceki elemana karşılık gelir. Bu eleman bir yer tutucu görevi görür; ona erişmeye çalışmak tanımsız davranışa yol açar.
+Ters çevrilmiş kapsayıcının son öğesini izleyen öğeye bir ters yineleyici döndürür. Bu, ters çevrilmemiş kapsayıcının ilk öğesinden önceki öğeye karşılık gelir. Bu öğe bir yer tutucu görevi görür, ona erişmeye çalışmak tanımsız davranışa yol açar.
 
 ```cpp
 reverse_iterator System::Array<T>::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Array<T>::rend() noexcept
 
 ### ReturnValue
 
-Kapsayıcının ilk öğesinden önceki teorik öğeyi gösteren bir yineleyici.
+kapsayıcının ilk öğesinden önceki teorik öğeye işaret eden bir yineleyici.
 
 ## Ayrıca Bakınız
 

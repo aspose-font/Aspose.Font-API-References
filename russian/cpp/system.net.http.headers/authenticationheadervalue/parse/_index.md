@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::Parse"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::Parse. Преобразует переданную строку в экземпляр класса AuthenticationHeaderValue в C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса AuthenticationHeaderValue в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/authenticationheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<AuthenticationHeaderValue> System::Net::Http::Headers::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<AuthenticationHeaderValue> System::Net::Http::Headers::
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AuthenticationHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

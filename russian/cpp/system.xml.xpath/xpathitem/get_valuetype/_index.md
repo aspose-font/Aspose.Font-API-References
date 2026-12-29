@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueType метод"
+title: "System::Xml::XPath::XPathItem::get_ValueType method"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathItem::get_ValueType метод. Когда переопределяется в производном классе, получает тип элемента в C++."
+description: "System::Xml::XPath::XPathItem::get_ValueType method. При переопределении в производном классе возвращает тип элемента в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml.xpath/xpathitem/get_valuetype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathitem/get_valuetype/
 ## XPathItem::get_ValueType method
 
 
-При переопределении в производном классе возвращает тип элемента.
+При переопределении в производном классе получает тип элемента.
 
 ```cpp
 virtual TypeInfo System::Xml::XPath::XPathItem::get_ValueType()=0

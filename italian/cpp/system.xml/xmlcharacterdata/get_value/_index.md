@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::get_Value metodo"
+title: "System::Xml::XmlCharacterData::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlCharacterData::get_Value metodo. Restituisce il valore del nodo in C++."
+description: "System::Xml::XmlCharacterData::get_Value method. Restituisce il valore del nodo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlcharacterdata/get_value/

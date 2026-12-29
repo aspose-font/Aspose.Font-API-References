@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_XmlLang طريقة"
+title: "طريقة System::Xml::XmlParserContext::get_XmlLang"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::get_XmlLang طريقة. تُعيد نطاق xml:lang الحالي في C++."
+description: "طريقة System::Xml::XmlParserContext::get_XmlLang. تُعيد نطاق xml:lang الحالي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlparsercontext/get_xmllang/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/get_xmllang/
 ## XmlParserContext::get_XmlLang method
 
 
-يعيد نطاق **xml:lang** الحالي.
+يرجع نطاق **xml:lang** الحالي.
 
 ```cpp
 String System::Xml::XmlParserContext::get_XmlLang()
@@ -19,7 +19,7 @@ String System::Xml::XmlParserContext::get_XmlLang()
 
 ### ReturnValue
 
-النطاق الحالي لـ **xml:lang**. إذا لم يكن هناك **xml:lang** في النطاق، يتم إرجاع [String::Empty](../../../system/string/empty/).
+نطاق **xml:lang** الحالي. إذا لم يكن هناك **xml:lang** في النطاق، يتم إرجاع [String::Empty](../../../system/string/empty/).
 
 ## انظر أيضًا
 

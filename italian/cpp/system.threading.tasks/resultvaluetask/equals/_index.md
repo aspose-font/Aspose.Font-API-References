@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Threading::Tasks::ResultValueTask::Equals"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Threading::Tasks::ResultValueTask::Equals. Determina se questa istanza è uguale a un'altra istanza di ResultValueTask in C++."
 type: docs
@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other)
 
 ### ReturnValue
 
-bool True se le istanze sono uguali; altrimenti, false.
+bool true se le istanze sono uguali; altrimenti, false.
 
 ## Vedi anche
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

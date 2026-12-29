@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_LocalName метод"
+title: "System::Xml::XmlValidatingReader::get_LocalName method"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_LocalName метод. Возвращает локальное имя текущего узла в C++."
+description: "System::Xml::XmlValidatingReader::get_LocalName method. Возвращает локальное имя текущего узла в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_localname/

@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ActiveCaption metodo"
 linktitle: "get_ActiveCaption"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_ActiveCaption metodo. Restituisce un oggetto Color che rappresenta il colore di sfondo della barra del titolo della finestra attiva in C++."
+description: "System::Drawing::SystemColors::get_ActiveCaption metodo. Restituisce un oggetto Color che rappresenta il colore dello sfondo della barra del titolo della finestra attiva in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing/systemcolors/get_activecaption/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/systemcolors/get_activecaption/
 ## SystemColors::get_ActiveCaption method
 
 
-Restituisce un oggetto [Color](../../color/) che rappresenta il colore di sfondo della barra del titolo della finestra attiva.
+Restituisce un oggetto [Color](../../color/) che rappresenta il colore dello sfondo della barra del titolo della finestra attiva.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ActiveCaption()

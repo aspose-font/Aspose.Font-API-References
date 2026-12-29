@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextreader/getnamespacesinscope/
 ## XmlTextReader::GetNamespacesInScope method
 
 
-Возвращает коллекцию, содержащую все пространства имён, находящиеся в текущей области видимости.
+Возвращает коллекцию, содержащую все текущие области имён.
 
 ```cpp
 SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlTextReader::GetNamespacesInScope(XmlNamespaceScope scope) override

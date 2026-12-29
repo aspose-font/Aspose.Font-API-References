@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::RetryAfter حقل"
 linktitle: "RetryAfter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::RetryAfter حقل. اسم رأس ''Retry-After'' في C++."
+description: "System::Net::HttpKnownHeaderNames::RetryAfter حقل. اسم الرأس ''Retry-After'' في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system.net/httpknownheadernames/retryafter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/retryafter/
 ## RetryAfter field
 
 
-اسم الرأس 'Retry-After'.
+اسم رأس 'Retry-After'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::RetryAfter

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue constructeur"
 linktitle: "WarningHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue constructeur. Construit une nouvelle instance en C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/warningheadervalue/warningheadervalue/
@@ -20,8 +20,8 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | code | int32_t | Le code d'avertissement. |
-| agent | String | Les informations d'hôte. |
-| texte | String | Le texte d'avertissement. |
+| agent | Chaîne | Les informations d'hôte. |
+| text | Chaîne | Le texte d'avertissement. |
 
 ## Voir aussi
 
@@ -42,9 +42,9 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | code | int32_t | Le code d'avertissement. |
-| agent | String | Les informations d'hôte. |
-| texte | String | Le texte d'avertissement. |
-| date | DécalageDateHeure | La date et l'heure de l'avertissement. |
+| agent | Chaîne | Les informations d'hôte. |
+| text | Chaîne | Le texte d'avertissement. |
+| date | DateTimeOffset | La date et l'heure de l'avertissement. |
 
 ## Voir aussi
 

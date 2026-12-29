@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::SerializationInfo::AddValue метод"
+title: "Метод System::Runtime::Serialization::SerializationInfo::AddValue"
 linktitle: "AddValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::Serialization::SerializationInfo::AddValue. Устанавливает логическое значение. Не реализовано в C++."
+description: "System::Runtime::Serialization::SerializationInfo::AddValue метод. Устанавливает логическое значение. Не реализовано в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.runtime.serialization/serializationinfo/addvalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/serializationinfo/addvalue/
 ## SerializationInfo::AddValue(const System::String\&, bool) method
 
 
-Записывает значение boolean. Не реализовано.
+Записывает значение типа boolean. Не реализовано.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, bool value)
@@ -19,8 +19,8 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя значения. |
-| значение | bool | Значение для установки. |
+| name | const System::String\& | Имя значения. |
+| value | bool | Значение для установки. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя значения. |
-| значение | const System::SharedPtr\<System::Object\>\& | Значение для установки. |
+| name | const System::String\& | Имя значения. |
+| value | const System::SharedPtr\<System::Object\>\& | Значение для установки. |
 
 ## См. также
 
@@ -63,8 +63,8 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя значения. |
-| значение | const System::SharedPtr\<System::Object\>\& | Значение для установки. |
+| name | const System::String\& | Имя значения. |
+| value | const System::SharedPtr\<System::Object\>\& | Значение для установки. |
 | тип | const System::TypeInfo\& | Тип значения для установки. |
 
 ## См. также
@@ -79,7 +79,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, float) method
 
 
-Записывает значение float. Не реализовано.
+Записывает значение типа float. Не реализовано.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, float value)
@@ -88,8 +88,8 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя значения. |
-| значение | float | Значение для установки. |
+| name | const System::String\& | Имя значения. |
+| value | float | Значение для установки. |
 
 ## См. также
 
@@ -100,7 +100,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, short) method
 
 
-Записывает значение short. Не реализовано.
+Записывает значение типа short. Не реализовано.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, short value)
@@ -109,8 +109,8 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя значения. |
-| значение | short | Значение для установки. |
+| name | const System::String\& | Имя значения. |
+| value | short | Значение для установки. |
 
 ## См. также
 

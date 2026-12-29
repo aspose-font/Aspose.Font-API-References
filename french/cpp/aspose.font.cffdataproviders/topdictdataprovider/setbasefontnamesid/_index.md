@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontNameSid méthode"
 linktitle: "SetBaseFontNameSid"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontNameSid méthode. Met à jour la valeur SID (identifiant de chaîne) pour le champ BaseFontName dans les données CFF Top DICT en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontNameSid méthode. Met à jour la valeur SID(string identifier) pour le champ BaseFontName dans les données CFF Top DICT en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontnamesid/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontnamesid
 ## TopDictDataProvider::SetBaseFontNameSid method
 
 
-Met à jour la valeur SID (identifiant de chaîne) pour le champ BaseFontName dans les données CFF Top DICT.
+Met à jour la valeur SID(string identifier) pour le champ BaseFontName dans les données CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontNameSid(int32_t sid)

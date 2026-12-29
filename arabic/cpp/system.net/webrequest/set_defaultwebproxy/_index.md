@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebRequest::set_DefaultWebProxy"
 linktitle: "set_DefaultWebProxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::set_DefaultWebProxy. تعيين وكيل HTTP العالمي في C++."
+description: "طريقة System::Net::WebRequest::set_DefaultWebProxy. تعيين وكيل HTTP العام في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/webrequest/set_defaultwebproxy/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequest/set_defaultwebproxy/
 ## WebRequest::set_DefaultWebProxy method
 
 
-يضبط وكيل HTTP العالمي.
+يضبط الوكيل HTTP العالمي.
 
 ```cpp
 static void System::Net::WebRequest::set_DefaultWebProxy(System::SharedPtr<IWebProxy> value)
@@ -19,7 +19,7 @@ static void System::Net::WebRequest::set_DefaultWebProxy(System::SharedPtr<IWebP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<IWebProxy\> | الوكيل لتعيينه. |
+| القيمة | System::SharedPtr\<IWebProxy\> | الوكيل لتعيينه. |
 
 ## انظر أيضًا
 

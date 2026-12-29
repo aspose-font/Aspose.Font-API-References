@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/regex/infinitematchtimeout/
 ## InfiniteMatchTimeout field
 
 
-قيمة مهلة خاصة لتعطيل انقطاع التطابق بسبب المهلة.
+قيمة مهلة خاصة لتعطيل انقطاع المطابقة بسبب المهلة.
 
 ```cpp
 static TimeSpan System::Text::RegularExpressions::Regex::InfiniteMatchTimeout

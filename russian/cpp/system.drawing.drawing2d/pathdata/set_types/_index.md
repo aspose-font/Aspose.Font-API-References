@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathData::set_Types(const ArrayPtr<uint8_t> &va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<uint8_t\>\& | Массив для установки |
+| value | const ArrayPtr\<uint8_t\>\& | Массив для установки |
 
 ## См. также
 

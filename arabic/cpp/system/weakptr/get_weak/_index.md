@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::WeakPtr::get_weak"
+title: "System::WeakPtr::get_weak طريقة"
 linktitle: "get_weak"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::WeakPtr::get_weak. يحصل على الكائن المشار إليه. يتحقق من أن المؤشر في وضع الضعف في C++."
+description: "System::WeakPtr::get_weak طريقة. يحصل على الكائن المشار إليه. يتأكد من أن المؤشر في وضع الضعيف في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/weakptr/get_weak/

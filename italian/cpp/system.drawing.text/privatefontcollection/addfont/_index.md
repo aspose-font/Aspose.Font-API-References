@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::PrivateFontCollection::AddFont method"
+title: "System::Drawing::Text::PrivateFontCollection::AddFont metodo"
 linktitle: "AddFont"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Text::PrivateFontCollection::AddFont method. Aggiunge il font specificato alla collezione in C++."
+description: "System::Drawing::Text::PrivateFontCollection::AddFont metodo. Aggiunge il font specificato alla collezione in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.text/privatefontcollection/addfont/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.text/privatefontcollection/addfont/
 ## PrivateFontCollection::AddFont method
 
 
-Aggiunge il font specificato alla raccolta.
+Aggiunge il carattere specificato alla raccolta.
 
 ```cpp
 void System::Drawing::Text::PrivateFontCollection::AddFont(const System::ArrayPtr<uint8_t> &data, int len)

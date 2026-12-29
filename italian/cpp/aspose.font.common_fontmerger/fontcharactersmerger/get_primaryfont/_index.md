@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont metodo"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method"
 linktitle: "get_PrimaryFont"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont metodo. Ottiene il font primario in C++."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method. Ottiene il font primario in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_primaryfont/

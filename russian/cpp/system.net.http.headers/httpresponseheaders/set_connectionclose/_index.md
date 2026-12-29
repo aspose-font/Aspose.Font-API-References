@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::set_ConnectionClose метод"
 linktitle: "set_ConnectionClose"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_ConnectionClose метод. Устанавливает значение, указывающее, содержит ли заголовок ''Connection'' значение ''Close'' в C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_ConnectionClose метод. Устанавливает значение, указывающее, содержит ли значение заголовка ''Connection'' ''Close'' в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.net.http.headers/httpresponseheaders/set_connectionclose/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_ConnectionClose(Nullab
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<bool\> | Значение, которое должно быть установлено. |
+| value | Nullable\<bool\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

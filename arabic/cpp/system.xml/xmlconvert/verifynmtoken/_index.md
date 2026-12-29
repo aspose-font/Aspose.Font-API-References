@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::VerifyNMTOKEN"
+title: "System::Xml::XmlConvert::VerifyNMTOKEN method"
 linktitle: "VerifyNMTOKEN"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::VerifyNMTOKEN. تتحقق من أن السلسلة صالحة كـNMTOKEN وفقًا لتوصية W3C XML Schema Part2: Datatypes في C++."
+description: "System::Xml::XmlConvert::VerifyNMTOKEN method. يتحقق من أن السلسلة صالحة كـ NMTOKEN وفقًا لتوصية W3C XML Schema Part2: Datatypes في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.xml/xmlconvert/verifynmtoken/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/verifynmtoken/
 ## XmlConvert::VerifyNMTOKEN method
 
 
-يتحقق من أن السلسلة صالحة كـNMTOKEN وفقًا لتوصية W3C XML [Schema](../../../system.xml.schema/) Part2: Datatypes.
+يتحقق من أن السلسلة صالحة كـ NMTOKEN وفقًا لتوصية W3C XML [Schema](../../../system.xml.schema/) Part2: Datatypes.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyNMTOKEN(const String &name)

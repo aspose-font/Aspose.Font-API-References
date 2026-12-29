@@ -1,6 +1,6 @@
 ---
 title: "System::IO::StringReader::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::StringReader::Close méthode. Ferme le flux en C++."
 type: docs

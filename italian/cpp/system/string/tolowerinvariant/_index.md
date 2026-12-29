@@ -2,9 +2,9 @@
 title: "Metodo System::String::ToLowerInvariant"
 linktitle: "ToLowerInvariant"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::ToLowerInvariant. Converte tutti i caratteri della stringa in minuscolo usando la cultura invariata in C++."
+description: "Metodo System::String::ToLowerInvariant. Converte tutti i caratteri della stringa in minuscolo usando la cultura invariante in C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /it/cpp/system/string/tolowerinvariant/
 ---
 ## String::ToLowerInvariant method
@@ -23,7 +23,6 @@ Stringa convertita.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

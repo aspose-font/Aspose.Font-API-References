@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetRandomFileName method"
+title: "System::IO::Path::GetRandomFileName طريقة"
 linktitle: "GetRandomFileName"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Path::GetRandomFileName method. تُرجع اسم ملف تم إنشاؤه عشوائيًا في C++."
+description: "System::IO::Path::GetRandomFileName طريقة. تُرجع اسم ملف تم إنشاؤه عشوائيًا في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.io/path/getrandomfilename/

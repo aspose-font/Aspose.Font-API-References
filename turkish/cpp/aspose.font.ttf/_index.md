@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::Ttf ad alanı"
 linktitle: "Aspose::Font::Ttf"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::Ttf ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::Ttf ad alanı nasıl kullanılır."
 type: docs
-weight: 1700
+weight: 1900
 url: /tr/cpp/aspose.font.ttf/
 ---
 
@@ -14,7 +14,7 @@ url: /tr/cpp/aspose.font.ttf/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [LicenseFlags](./licenseflags/) | ‘OS/2’ tablosundaki gömme bayrakları (fsType alanı) için bir yardımcı sarmalayıcı temsil eder. |
+| [LicenseFlags](./licenseflags/) | ‘OS/2’ tablosundaki (fsType alanı) gömme bayrakları için yardımcı bir sarmalayıcı temsil eder. |
 | [TtcFontFileDefinition](./ttcfontfiledefinition/) | TTC [Font](../aspose.font/font/) dosya tanımını temsil eder. |
 | [TtcFontSource](./ttcfontsource/) | TTC [Font](../aspose.font/font/) kaynağını temsil eder. |
 | [TtfEncoding](./ttfencoding/) | TTF [Font](../aspose.font/font/) kodlamasını temsil eder. |

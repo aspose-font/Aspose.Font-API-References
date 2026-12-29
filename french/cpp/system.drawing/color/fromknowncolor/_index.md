@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::FromKnownColor méthode"
-linktitle: "DeCouleurConnue"
+linktitle: "FromKnownColor"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::FromKnownColor méthode. Construit une instance de la classe Color qui représente la couleur connue spécifiée en C++."
 type: docs
@@ -27,7 +27,6 @@ Une instance de la classe [Color](../) qui représente la couleur **kc**
 
 ## Voir aussi
 
-* Class [Color](../)
 * Enum [KnownColor](../../knowncolor/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::GetValues метод"
+title: "Метод System::Net::WebHeaderCollection::GetValues"
 linktitle: "GetValues"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::GetValues метод. Возвращает коллекцию значений заголовка в C++."
+description: "Метод System::Net::WebHeaderCollection::GetValues. Возвращает коллекцию значений заголовка в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/webheadercollection/getvalues/
@@ -19,7 +19,7 @@ System::ArrayPtr<System::String> System::Net::WebHeaderCollection::GetValues(Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| заголовок | String | Заголовок, для которого необходимо вернуть значения. |
+| заголовок | Строка | Заголовок, для которого необходимо вернуть значения. |
 
 ### ReturnValue
 

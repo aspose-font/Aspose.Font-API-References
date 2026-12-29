@@ -38,12 +38,11 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | encoded_key_usage | const SharedPtr\<AsnEncodedData\>\& | Données encodées des usages de clé. |
-| critique | bool | Signe de criticité. |
+| critical | bool | Indicateur de criticité. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509KeyUsageExtension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -60,7 +59,7 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | key_usages | X509KeyUsageFlags | Usages de clé. |
-| critique | bool | Signe de criticité. |
+| critical | bool | Indicateur de criticité. |
 
 ## Voir aussi
 

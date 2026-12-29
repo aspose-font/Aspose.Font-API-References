@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_bisque/
 ## Brushes::get_Bisque method
 
 
-Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFE4C4.
+Возвращает сплошной цвет заливки с шестнадцатеричным значением #FFFFE4C4.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Bisque()

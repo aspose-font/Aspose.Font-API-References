@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_percentgroupsizes/
 ## NumberFormatInfo::set_PercentGroupSizes method
 
 
-Définit le nombre de chiffres par groupe de valeur en pourcentage.
+Définit le nombre de chiffres par groupe de valeurs en pourcentage.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentGroupSizes(const ArrayPtr<int> &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentGroupSizes(const ArrayP
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) de chiffres par groupe, de gauche à droite ; chaque élément doit être compris entre 1 et 9, le dernier peut être 0 ce qui signifie "tout combiner" ; le dernier élément se répète. |
+| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) de chiffres par groupe, de gauche à droite; chaque élément doit être compris entre 1 et 9, le dernier peut être 0 ce qui signifie "tout combiner"; le dernier élément se répète. |
 
 ## Voir aussi
 

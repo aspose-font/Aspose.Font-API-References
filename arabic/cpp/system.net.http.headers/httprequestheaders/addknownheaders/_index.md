@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::AddKnownHeaders طريقة"
 linktitle: "AddKnownHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::AddKnownHeaders طريقة. يضيف رؤوسًا معروفة إلى المجموعة المحددة في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::AddKnownHeaders طريقة. يضيف الرؤوس المعروفة إلى المجموعة المحددة في C++."
 type: docs
 weight: 4900
 url: /ar/cpp/system.net.http.headers/httprequestheaders/addknownheaders/
@@ -19,7 +19,7 @@ static void System::Net::Http::Headers::HttpRequestHeaders::AddKnownHeaders(Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | مجموعة ستتم إضافة الرؤوس المعروفة إليها. |
+| headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | مجموعة سيتم إضافة الرؤوس المعروفة إليها. |
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "NameIndexDataProvider"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "提供 CFF 字体通用设置。"
 type: docs
-weight: 68
+weight: 71
 url: /zh/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -29,7 +29,7 @@ public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | 获取指定索引处的字体名称。 |
 | [getClass()](#getClass--) |  |
-| [getCount()](#getCount--) | 获取 CFF INDEX 结构中的对象数量。 |
+| [getCount()](#getCount--) | 获取 CFF INDEX 结构中对象的数量。 |
 | [getName(int index)](#getName-int-) | 获取指定索引处的字体名称。 |
 | [getRawBytes()](#getRawBytes--) | 获取 CFF INDEX 结构的所有字节。 |
 | [hashCode()](#hashCode--) |  |
@@ -37,7 +37,7 @@ public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 | [notifyAll()](#notifyAll--) |  |
 | [removeName(int index)](#removeName-int-) | 删除指定索引处的名称。 |
 | [set(int index, String name)](#set-int-java.lang.String-) | 在指定索引处指定字体名称。 |
-| [setName(String name, int index)](#setName-java.lang.String-int-) | 在指定索引处设置字体名称。 |
+| [setName(String name, int index)](#setName-java.lang.String-int-) | 设置指定索引处的字体名称。 |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -107,7 +107,7 @@ public abstract int getCount()
 ```
 
 
-获取 CFF INDEX 结构中的对象数量。
+获取 CFF INDEX 结构中对象的数量。
 
 **Returns:**
 int
@@ -195,7 +195,7 @@ public abstract void setName(String name, int index)
 ```
 
 
-在指定索引处设置字体名称。
+设置指定索引处的字体名称。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

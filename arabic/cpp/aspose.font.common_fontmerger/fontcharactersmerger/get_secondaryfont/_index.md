@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont طريقة"
 linktitle: "get_SecondaryFont"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont. يحصل على الخط الثانوي في C++."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont طريقة. يحصل على الخط الثانوي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfont/

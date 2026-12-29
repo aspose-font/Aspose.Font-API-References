@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pen::get_PenType"
 linktitle: "get_PenType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::get_PenType. غير مُنفَّذ في C++."
+description: "طريقة System::Drawing::Pen::get_PenType. غير مُنفَّذة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing/pen/get_pentype/

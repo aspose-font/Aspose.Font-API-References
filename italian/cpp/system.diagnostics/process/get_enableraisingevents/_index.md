@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::Process::get_EnableRaisingEvents"
+title: "System::Diagnostics::Process::get_EnableRaisingEvents metodo"
 linktitle: "get_EnableRaisingEvents"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::Process::get_EnableRaisingEvents. Restituisce se l'evento Exited deve essere sollevato quando il processo termina in C++."
+description: "System::Diagnostics::Process::get_EnableRaisingEvents metodo. Ottiene se l'evento Exited deve essere sollevato quando il processo termina in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.diagnostics/process/get_enableraisingevents/

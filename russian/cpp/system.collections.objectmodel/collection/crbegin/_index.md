@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::Collection::crbegin"
+title: "System::Collections::ObjectModel::Collection::crbegin метод"
 linktitle: "crbegin"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::crbegin. Получает обратный итератор к последнему элементу коллекции с const‑квалификатором (первый в обратном порядке) в C++."
+description: "System::Collections::ObjectModel::Collection::crbegin метод. Получает обратный итератор к последнему элементу коллекции с const‑квалификацией (первый в обратном порядке) в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.objectmodel/collection/crbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crbegin(
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент списка с const‑квалификатором (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент списка с const‑квалификацией (первый в обратном порядке).
 
 ## См. также
 

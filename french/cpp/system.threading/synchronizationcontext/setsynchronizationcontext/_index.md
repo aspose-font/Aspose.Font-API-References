@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::SynchronizationContext::SetSynchronizationContext"
+title: "System::Threading::SynchronizationContext::SetSynchronizationContext méthode"
 linktitle: "SetSynchronizationContext"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::SynchronizationContext::SetSynchronizationContext. Définit le contexte de synchronisation pour le thread actuel en C++."
+description: "System::Threading::SynchronizationContext::SetSynchronizationContext méthode. Définit le contexte de synchronisation pour le thread actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading/synchronizationcontext/setsynchronizationcontext/
@@ -29,7 +29,6 @@ Passer nullptr effacera le contexte de synchronisation pour le thread actuel.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

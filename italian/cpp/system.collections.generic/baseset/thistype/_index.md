@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::ThisType typedef. Tipo auto in C++."
+description: "System::Collections::Generic::BaseSet::ThisType typedef. Tipo self in C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /it/cpp/system.collections.generic/baseset/thistype/
 ---
 ## ThisType typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/baseset/thistype/
 Tipo self.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisType =  System::Collections::Generic::BaseSet<T, SET_T>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisType = System::Collections::Generic::BaseSet<T, SET_T>
 ```
 
 ## Vedi anche

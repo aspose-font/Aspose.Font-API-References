@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::SortVersion::SortVersion конструктор"
+title: "Конструктор System::Globalization::SortVersion::SortVersion"
 linktitle: "SortVersion"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор SortVersion класса System::Globalization::SortVersion в C++."
@@ -19,7 +19,6 @@ System::Globalization::SortVersion::SortVersion(const SortVersion &)=delete
 ## См. также
 
 * Class [SortVersion](../)
-* Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SortVersion::SortVersion(int, const Guid\&) constructor
@@ -34,7 +33,7 @@ System::Globalization::SortVersion::SortVersion(int full_version, const Guid &so
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| full_version | int | номер [Version](../../../system/version/). |
+| full_version | int | [Version](../../../system/version/) номер. |
 | sort_id | const Guid\& | Идентификатор сортировки. |
 ## Примечания
 

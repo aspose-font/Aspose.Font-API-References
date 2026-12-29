@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::GetNamespacesInScope-Methode"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamespaceManager::GetNamespacesInScope-Methode. Gibt eine Sammlung von Namensraum‑Namen zurück, die nach Präfix indiziert sind und verwendet werden können, um die derzeit im Geltungsbereich befindlichen Namensräume in C++ zu enumerieren."
+description: "System::Xml::XmlNamespaceManager::GetNamespacesInScope-Methode. Gibt eine Sammlung von Namespace‑Namen zurück, die nach Präfix indiziert sind und verwendet werden kann, um die derzeit im Geltungsbereich befindlichen Namespaces in C++ aufzuzählen."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlnamespacemanager/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamespacemanager/getnamespacesinscope/
 ## XmlNamespaceManager::GetNamespacesInScope method
 
 
-Gibt eine Sammlung von Namensräumen zurück, die nach Präfix indiziert sind und zum Aufzählen der derzeit im Geltungsbereich befindlichen Namensräume verwendet werden kann.
+Gibt eine Sammlung von Namensraumnamen zurück, die nach Präfix indiziert sind und zum Auflisten der derzeit im Gültigkeitsbereich befindlichen Namensräume verwendet werden können.
 
 ```cpp
 SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlNamespaceManager::GetNamespacesInScope(XmlNamespaceScope scope) override
@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlNam
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Geltungsbereich | XmlNamespaceScope | Ein Aufzählungswert, der den Typ der zurückzugebenden Namensraum‑Knoten angibt. |
+| Geltungsbereich | XmlNamespaceScope | Ein Aufzählungswert, der den Typ der zurückzugebenden Namespace‑Knoten angibt. |
 
 ### ReturnValue
 
-Eine Sammlung von Namensraum‑ und Präfix‑Paaren, die derzeit im Geltungsbereich sind.
+Eine Sammlung von Namespace‑ und Präfix‑Paaren, die derzeit im Geltungsbereich sind.
 
 ## Siehe auch
 

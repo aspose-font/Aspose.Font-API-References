@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setnoticesid/
 ## TopDictDataProvider::SetNoticeSid method
 
 
-Обновляет значение SID (идентификатор строки) для поля Notice(оператор) в данных CFF Top DICT.
+Обновляет значение SID(string identifier) для поля Notice (operator) в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetNoticeSid(int32_t sid)

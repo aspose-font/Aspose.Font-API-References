@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/removeallattributes/
 ## XmlElement::RemoveAllAttributes method
 
 
-Entfernt alle angegebenen Attribute vom Element. Standardattribute werden nicht entfernt.
+Entfernt alle angegebenen Attribute aus dem Element. Standardattribute werden nicht entfernt.
 
 ```cpp
 virtual void System::Xml::XmlElement::RemoveAllAttributes()

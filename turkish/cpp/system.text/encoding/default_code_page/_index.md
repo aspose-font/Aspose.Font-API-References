@@ -1,10 +1,10 @@
 ---
 title: "System::Text::Encoding::DEFAULT_CODE_PAGE alanı"
 linktitle: "DEFAULT_CODE_PAGE"
-second_title: "Aspose.Font için C++"
-description: "System::Text::Encoding::DEFAULT_CODE_PAGE alanı. C++'ta varsayılan kod sayfası değeri."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::Encoding::DEFAULT_CODE_PAGE alanı. C++'de varsayılan kod sayfası değeri."
 type: docs
-weight: 4300
+weight: 4400
 url: /tr/cpp/system.text/encoding/default_code_page/
 ---
 ## DEFAULT_CODE_PAGE field

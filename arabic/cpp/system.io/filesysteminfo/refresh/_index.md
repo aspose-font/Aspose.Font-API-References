@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::Refresh طريقة"
+title: "طريقة System::IO::FileSystemInfo::Refresh"
 linktitle: "تحديث"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::Refresh طريقة. يقوم بتحديث حالة الكائن الحالي في C++."
+description: "طريقة System::IO::FileSystemInfo::Refresh. تُحدّث حالة الكائن الحالي في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.io/filesysteminfo/refresh/

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Brushes::get_Chocolate"
-linktitle: "obtenir_Chocolat"
+linktitle: "get_Chocolate"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Brushes::get_Chocolate. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFD2691E en C++."
 type: docs

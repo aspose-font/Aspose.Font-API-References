@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_SkyBlue"
+title: "System::Drawing::Pens::get_SkyBlue طريقة"
 linktitle: "get_SkyBlue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_SkyBlue. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF87CEEB في C++."
+description: "System::Drawing::Pens::get_SkyBlue طريقة. يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FF87CEEB في C++."
 type: docs
 weight: 12400
 url: /ar/cpp/system.drawing/pens/get_skyblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_skyblue/
 ## Pens::get_SkyBlue method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF87CEEB.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FF87CEEB.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_SkyBlue()

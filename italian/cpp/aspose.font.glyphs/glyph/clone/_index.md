@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::Glyph::Clone metodo"
-linktitle: "Clona"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::Glyphs::Glyph::Clone metodo. Restituisce una copia del glifo in C++."
 type: docs

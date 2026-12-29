@@ -2,7 +2,7 @@
 title: "طريقة System::EnumValuesBase::ToObject"
 linktitle: "ToObject"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValuesBase::ToObject. تُحوِّل الكائن المحدد ذو القيمة الصحيحة إلى عضو من التعداد في C++."
+description: "طريقة System::EnumValuesBase::ToObject. تُحوّل الكائن المحدد ذو القيمة الصحيحة إلى عضو في تعداد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/enumvaluesbase/toobject/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/enumvaluesbase/toobject/
 ## EnumValuesBase::ToObject(const TypeInfo\&, const SharedPtr\<Object\>\&) method
 
 
-تحويل الكائن المحدد الذي يحمل قيمة عددية إلى عنصر تعداد.
+يحوّل الكائن المحدد ذو القيمة الصحيحة إلى عضو في التعداد.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, const SharedPtr<Object> &value)
@@ -19,8 +19,8 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نوع | const TypeInfo\& | نوع التعداد المراد إرجاعه. |
-| قيمة | const SharedPtr\<Object\>\& | القيمة التي تُحوَّل إلى عضو تعداد. |
+| نوع | const TypeInfo\& | نوع التعداد لإرجاعه. |
+| القيمة | const SharedPtr\<Object\>\& | القيمة التي تُحوَّل إلى عضو في تعداد. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 ## EnumValuesBase::ToObject(const TypeInfo\&, uint64_t) method
 
 
-تحويل القيمة المحددة من عدد صحيح غير موقع 64‑بت إلى عنصر تعداد.
+يحوّل القيمة المحددة للعدد الصحيح غير الموقّع 64-بت إلى عضو في التعداد.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, uint64_t value)
@@ -46,12 +46,12 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نوع | const TypeInfo\& | نوع التعداد المراد إرجاعه. |
-| قيمة | uint64_t | القيمة التي تُحوَّل إلى عضو تعداد. |
+| نوع | const TypeInfo\& | نوع التعداد لإرجاعه. |
+| القيمة | uint64_t | القيمة التي تُحوَّل إلى عضو في تعداد. |
 
 ### ReturnValue
 
-مثال من التعداد مُعيَّن إلى value.
+مثال من التعداد مُعيّن إلى value.
 
 ## انظر أيضًا
 

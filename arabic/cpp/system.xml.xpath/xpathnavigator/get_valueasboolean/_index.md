@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_ValueAsBoolean طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::get_ValueAsBoolean"
 linktitle: "get_ValueAsBoolean"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XPath::XPathNavigator::get_ValueAsBoolean. تُرجع قيمة العقدة الحالية كقيمة منطقية Boolean في C++."

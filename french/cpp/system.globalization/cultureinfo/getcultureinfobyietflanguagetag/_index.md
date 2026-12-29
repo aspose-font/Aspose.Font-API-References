@@ -2,7 +2,7 @@
 title: "Méthode System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag"
 linktitle: "GetCultureInfoByIetfLanguageTag"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag. Obsolète. Obtient un objet CultureInfo en lecture seule par le tag de langue RFC 4646 spécifié en C++."
+description: "Méthode System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag. Obsolète. Obtient un objet CultureInfo en lecture seule à partir du tag de langue RFC 4646 spécifié en C++."
 type: docs
 weight: 4300
 url: /fr/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
 ## CultureInfo::GetCultureInfoByIetfLanguageTag method
 
 
-Obsolète. Obtient un objet [CultureInfo](../) en lecture seule par le tag de langue RFC 4646 spécifié.
+Obsolète. Obtient un objet [CultureInfo](../) en lecture seule à partir du tag de langue RFC 4646 spécifié.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag(const String &name)

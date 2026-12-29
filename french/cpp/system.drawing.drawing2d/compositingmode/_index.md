@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::CompositingMode énumération"
+title: "System::Drawing::Drawing2D::CompositingMode énum"
 linktitle: "CompositingMode"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::CompositingMode enum. Spécifie comment les couleurs source et les couleurs d'arrière-plan sont combinées en C++."

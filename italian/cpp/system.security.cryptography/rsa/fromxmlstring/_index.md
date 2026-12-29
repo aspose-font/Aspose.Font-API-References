@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSA::FromXmlString"
+title: "System::Security::Cryptography::RSA::FromXmlString metodo"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSA::FromXmlString. Inizializza l'oggetto usando parametri codificati in XML in C++."
+description: "System::Security::Cryptography::RSA::FromXmlString metodo. Inizializza l'oggetto usando parametri codificati in XML in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security.cryptography/rsa/fromxmlstring/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::Clear"
-linktitle: "Clear"
+title: "System::Drawing::Graphics::Clear metodo"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::Clear. Cancella la superficie di disegno rappresentata dall'oggetto corrente e la riempie con il colore specificato in C++."
+description: "System::Drawing::Graphics::Clear metodo. Cancella la superficie di disegno rappresentata dall'oggetto corrente e la riempie con il colore specificato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/graphics/clear/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::Clear(Color color)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| color | Color | Il colore con cui riempire la superficie |
+| colore | Colore | Il colore con cui riempire la superficie |
 
 ## Vedi anche
 

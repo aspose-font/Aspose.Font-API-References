@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSequence::XmlSchemaSequence constructor"
+title: "System::Xml::Schema::XmlSchemaSequence::XmlSchemaSequence Konstruktor"
 linktitle: "XmlSchemaSequence"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSequence::XmlSchemaSequence constructor. Initialisiert eine neue Instanz der XmlSchemaSequence-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaSequence::XmlSchemaSequence Konstruktor. Initialisiert eine neue Instanz der XmlSchemaSequence-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemasequence/xmlschemasequence/

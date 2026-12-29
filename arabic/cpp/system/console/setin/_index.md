@@ -4,7 +4,7 @@ linktitle: "SetIn"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Console::SetIn. تُعيّن خاصية In إلى كائن TextReader المحدد في C++."
 type: docs
-weight: 800
+weight: 900
 url: /ar/cpp/system/console/setin/
 ---
 ## Console::SetIn method
@@ -19,7 +19,7 @@ static void System::Console::SetIn(const SharedPtr<System::IO::TextReader> &valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<System::IO::TextReader\>\& | كائن TextReader لتعيينه إلى خاصية In |
+| القيمة | const SharedPtr\<System::IO::TextReader\>\& | كائن TextReader لتعيينه إلى خاصية In |
 
 ## انظر أيضًا
 

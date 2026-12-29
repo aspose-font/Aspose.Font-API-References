@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::end طريقة"
 linktitle: "end"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseSet::end طريقة. يحصل على المؤشر لعنصر غير موجود خلف نهاية المجموعة المؤهلة كـ const في C++."
+description: "System::Collections::Generic::BaseSet::end طريقة. يحصل على مُكرِّر لعنصر غير موجود خلف نهاية المجموعة المؤهلة بـ const في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.generic/baseset/end/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/baseset/end/
 ## BaseSet::end method
 
 
-يحصل على مكرر لعنصر غير موجود خلف نهاية المجموعة المؤهلة بـ const.
+يحصل على مكرّر لعنصر غير موجود خلف نهاية المجموعة المؤهلة بـ const.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::end() const noex
 
 ### ReturnValue
 
-مؤشر يشير إلى العنصر النظري الموجود بعد عنصر النهاية في نسخة مجموعة التجزئة المؤهلة كـ const.
+مُكرِّر يشير إلى العنصر النظري الموجود بعد عنصر النهاية في نسخة المجموعة التجزئية المؤهلة بـ const.
 
 ## انظر أيضًا
 

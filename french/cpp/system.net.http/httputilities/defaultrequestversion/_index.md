@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpUtilities::DefaultRequestVersion champ"
 linktitle: "DefaultRequestVersion"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::Http::HttpUtilities::DefaultRequestVersion. Informations RTTI en C++."
+description: "System::Net::Http::HttpUtilities::DefaultRequestVersion champ. information RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.http/httputilities/defaultrequestversion/

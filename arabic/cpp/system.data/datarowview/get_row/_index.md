@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataRowView::get_Row طريقة"
+title: "طريقة System::Data::DataRowView::get_Row"
 linktitle: "get_Row"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataRowView::get_Row طريقة. معلومات RTTI في C++."
+description: "طريقة System::Data::DataRowView::get_Row. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/datarowview/get_row/

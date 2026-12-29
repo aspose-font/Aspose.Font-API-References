@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::Calendar::GetYear"
+title: "System::Globalization::Calendar::GetYear method"
 linktitle: "GetYear"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::Calendar::GetYear. Ottiene l'anno per il punto temporale specificato in C++."
+description: "System::Globalization::Calendar::GetYear method. Ottiene l'anno per il punto temporale specificato in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.globalization/calendar/getyear/

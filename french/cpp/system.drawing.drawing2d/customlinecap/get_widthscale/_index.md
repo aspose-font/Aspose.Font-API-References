@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale méthode"
+title: "Méthode System::Drawing::Drawing2D::CustomLineCap::get_WidthScale"
 linktitle: "get_WidthScale"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale méthode. Retourne l'échelle de cette extrémité personnalisée en C++."
+description: "Méthode System::Drawing::Drawing2D::CustomLineCap::get_WidthScale. Retourne l'échelle de ce capuchon personnalisé en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing.drawing2d/customlinecap/get_widthscale/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/get_widthscale/
 ## CustomLineCap::get_WidthScale method
 
 
-Renvoie l'échelle de ce cap personnalisé.
+Renvoie l'échelle de ce bouchon personnalisé.
 
 ```cpp
 float System::Drawing::Drawing2D::CustomLineCap::get_WidthScale() const

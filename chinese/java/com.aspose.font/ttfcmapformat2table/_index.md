@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormat2Table"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 Format2 CMap 子表。"
 type: docs
-weight: 84
+weight: 92
 url: /zh/java/com.aspose.font/ttfcmapformat2table/
 ---
 **Inheritance:**
@@ -89,7 +89,7 @@ public int getPlatformId()
 获取 PlatformId。
 
 **Returns:**
-int - 平台标识。
+int - PlatformId。
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -99,7 +99,7 @@ public int getPlatformSpecificId()
 获取 PlatformSpecificId。
 
 **Returns:**
-int - 平台特定标识。
+int - PlatformSpecificId。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

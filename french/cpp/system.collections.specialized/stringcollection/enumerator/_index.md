@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Enumerator classe"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Specialized::StringCollection::Enumerator classe. Informations RTTI en C++."
 type: docs

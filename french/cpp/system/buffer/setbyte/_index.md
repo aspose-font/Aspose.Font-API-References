@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Buffer::SetByte"
+title: "System::Buffer::SetByte méthode"
 linktitle: "SetByte"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Buffer::SetByte. Interprète le tableau typé spécifié comme un tableau d'octets brut et définit la valeur d'octet spécifiée à l'offset d'octet spécifié en C++."
+description: "System::Buffer::SetByte méthode. Interprète le tableau typé spécifié comme un tableau d'octets brut et définit la valeur d'octet spécifiée à l'offset d'octet indiqué en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/buffer/setbyte/
@@ -23,9 +23,9 @@ template<typename T> static void System::Buffer::SetByte(const SharedPtr<Array<T
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const SharedPtr\<Array\<T\>\>\& | Le tableau cible |
-| indice | int | Offset zéro‑base de l'octet à définir |
-| valeur | uint8_t | La valeur d'octet à définir |
+| array | const SharedPtr\<Array\<T\>\>\& | Le tableau cible |
+| indice | int | Décalage basé sur zéro de l'octet à définir |
+| valeur | uint8_t | Valeur d'octet à définir |
 
 ## Voir aussi
 
@@ -50,9 +50,9 @@ template<typename T> static void System::Buffer::SetByte(const System::Details::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const System::Details::ArrayView\<T\>\& | La vue du tableau cible |
-| indice | int | Offset zéro‑base de l'octet à définir |
-| valeur | uint8_t | La valeur d'octet à définir |
+| array | const System::Details::ArrayView\<T\>\& | La vue du tableau cible |
+| indice | int | Décalage basé sur zéro de l'octet à définir |
+| valeur | uint8_t | Valeur d'octet à définir |
 
 ## Voir aussi
 
@@ -76,9 +76,9 @@ template<typename T,std::size_t> static void System::Buffer::SetByte(const Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const System::Details::StackArray\<T, N\>\& | Le tableau de pile cible |
-| indice | int | Offset zéro‑base de l'octet à définir |
-| valeur | uint8_t | La valeur d'octet à définir |
+| array | const System::Details::StackArray\<T, N\>\& | Le tableau de pile cible |
+| indice | int | Décalage basé sur zéro de l'octet à définir |
+| valeur | uint8_t | Valeur d'octet à définir |
 
 ## Voir aussi
 

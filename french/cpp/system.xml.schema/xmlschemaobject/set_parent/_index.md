@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaObject::set_Parent"
-linktitle: "définir_Parent"
+title: "System::Xml::Schema::XmlSchemaObject::set_Parent method"
+linktitle: "set_Parent"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaObject::set_Parent. Définit le parent de cet XmlSchemaObject en C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_Parent method. Définit le parent de cet XmlSchemaObject en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml.schema/xmlschemaobject/set_parent/
@@ -24,7 +24,6 @@ void System::Xml::Schema::XmlSchemaObject::set_Parent(const SharedPtr<XmlSchemaO
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaObject](../)
 * Class [XmlSchemaObject](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

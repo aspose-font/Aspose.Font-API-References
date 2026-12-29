@@ -1,19 +1,19 @@
 ---
-title: "System::AsyncCallback تعريف نوع"
+title: "typedef System::AsyncCallback"
 linktitle: "AsyncCallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::AsyncCallback تعريف نوع. نوع تفويض يمثل طريقة تُستدعى عندما تكتمل العملية غير المتزامنة في C++."
+description: "typedef System::AsyncCallback. نوع تفويض يمثل طريقة تُستدعى عندما تكتمل العملية غير المتزامنة في C++."
 type: docs
-weight: 9700
+weight: 10900
 url: /ar/cpp/system/asynccallback/
 ---
 ## AsyncCallback typedef
 
 
-نوع تفويض يمثل طريقة تُستدعى عندما تكتمل العملية غير المتزامنة.
+نوع تفويض يمثل طريقة تُستدعى عند اكتمال العملية غير المتزامنة.
 
 ```cpp
-typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback =  System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
+typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback = System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
 ```
 
 ## انظر أيضًا

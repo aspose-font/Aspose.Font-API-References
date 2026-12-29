@@ -19,7 +19,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Недавно созданный объект шифратора.
+Новосозданный объект шифратора.
 
 ## См. также
 
@@ -45,7 +45,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Недавно созданный объект шифратора.
+Новосозданный объект шифратора.
 
 ## См. также
 

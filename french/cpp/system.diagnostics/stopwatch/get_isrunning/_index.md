@@ -1,5 +1,5 @@
 ---
-title: "System::Diagnostics::Stopwatch::get_IsRunning méthode"
+title: "Méthode System::Diagnostics::Stopwatch::get_IsRunning"
 linktitle: "get_IsRunning"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Diagnostics::Stopwatch::get_IsRunning. Vérifie si le chronomètre est en cours d'exécution en C++."

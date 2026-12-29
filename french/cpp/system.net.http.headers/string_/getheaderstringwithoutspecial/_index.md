@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::GetHeaderStringWithoutSpecial méthode"
-linktitle: "ObtenirChaîneEn-têteSansSpécial"
+linktitle: "GetHeaderStringWithoutSpecial"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetHeaderStringWithoutSpecial de la classe System::Net::Http::Headers::HttpHeaderValueCollection< System::String > en C++."
 type: docs

@@ -1,10 +1,10 @@
 ---
-title: "System::CheckedCast method"
+title: "System::CheckedCast méthode"
 linktitle: "CheckedCast"
 second_title: "Aspose.Font pour C++"
-description: "System::CheckedCast method. Détermine si la valeur spécifiée se situe dans l'intervalle des valeurs du type TTo et, le cas échéant, la convertit en type TTo en C++."
+description: "System::CheckedCast méthode. Détermine si la valeur spécifiée se situe dans l'intervalle des valeurs du type TTo et, le cas échéant, la convertit en type TTo en C++."
 type: docs
-weight: 15800
+weight: 17200
 url: /fr/cpp/system/checkedcast/
 ---
 ## System::CheckedCast method

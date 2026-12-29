@@ -1,7 +1,7 @@
 ---
 title: "FontBBox.YMin"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية FontBBox. يحصل على قيمة YMin"
+description: "خاصية FontBBox. تحصل على قيمة YMin"
 type: docs
 weight: 40
 url: /ar/net/aspose.font/fontbbox/ymin/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontbbox/ymin/
 public double YMin { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../)
 * namespace [Aspose.Font](../../../aspose.font/)

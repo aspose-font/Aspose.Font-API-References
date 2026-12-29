@@ -1,9 +1,9 @@
 ---
 title: "PathSegmentCollection"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt eine Sammlung von Pfadsegmenten dar."
 type: docs
-weight: 71
+weight: 78
 url: /de/java/com.aspose.font/pathsegmentcollection/
 ---
 **Inheritance:**

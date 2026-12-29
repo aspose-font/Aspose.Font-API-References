@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::set_Style Methode"
+title: "Aspose::Font::IFont::set_Style method"
 linktitle: "set_Style"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::set_Style Methode. Setzt den Font-Stil. Dies ist ein Rohzeichenfolgenwert, der von der Font-Datei in C++ bereitgestellt wird."
+description: "Aspose::Font::IFont::set_Style method. Setzt den Font-Stil. Dies ist ein roher Zeichenkettenwert, der von der Font-Datei in C++ bereitgestellt wird."
 type: docs
 weight: 1700
 url: /de/cpp/aspose.font/ifont/set_style/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/set_style/
 ## IFont::set_Style method
 
 
-Setzt den [Font](../../font/) Stil. Dies ist ein Rohzeichenfolgenwert, der von der [Font](../../font/) Datei bereitgestellt wird.
+Setzt den Stil von [Font](../../font/). Dies ist ein roher Zeichenkettenwert, der von der [Font](../../font/)-Datei bereitgestellt wird.
 
 ```cpp
 virtual void Aspose::Font::IFont::set_Style(System::String value)=0

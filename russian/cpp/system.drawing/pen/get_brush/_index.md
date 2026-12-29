@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_Brush метод"
+title: "Метод System::Drawing::Pen::get_Brush"
 linktitle: "get_Brush"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::get_Brush метод. Возвращает объект Brush этого пера в C++."
+description: "Метод System::Drawing::Pen::get_Brush. Возвращает объект Brush этого пера в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/pen/get_brush/

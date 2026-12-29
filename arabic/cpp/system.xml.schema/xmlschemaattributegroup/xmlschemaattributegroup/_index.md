@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup منشئ"
 linktitle: "XmlSchemaAttributeGroup"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup. يهيئ نسخة جديدة من فئة XmlSchemaAttributeGroup في C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup منشئ. ينشئ مثلاً جديداً لفئة XmlSchemaAttributeGroup في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/xmlschemaattributegroup/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/xmlschemaattributegroup/
 ## XmlSchemaAttributeGroup::XmlSchemaAttributeGroup constructor
 
 
-يهيئ نسخة جديدة من الفئة [XmlSchemaAttributeGroup](../).
+ينشئ مثلاً جديداً لفئة [XmlSchemaAttributeGroup](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup()

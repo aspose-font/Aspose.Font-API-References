@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.STypoLineGap"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfOs2Table خاصية. يحصل على قيمة STypoLineGap"
+description: "خاصية TtfOs2Table. يحصل على قيمة STypoLineGap"
 type: docs
 weight: 90
 url: /ar/net/aspose.font.ttftables/ttfos2table/stypolinegap/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/stypolinegap/
 public short STypoLineGap { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

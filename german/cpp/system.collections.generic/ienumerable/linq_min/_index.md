@@ -2,11 +2,30 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Min Methode"
 linktitle: "LINQ_Min"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LINQ_Min Methode der System::Collections::Generic::IEnumerable Klasse in C++ verwendet."
+description: "System::Collections::Generic::IEnumerable::LINQ_Min Methode. Gibt das minimale Element der Sequenz in C++ zurück."
 type: docs
-weight: 2100
+weight: 2300
 url: /de/cpp/system.collections.generic/ienumerable/linq_min/
 ---
+## IEnumerable::LINQ_Min() method
+
+
+Gibt das minimale Element der Sequenz zurück.
+
+```cpp
+Source System::Collections::Generic::IEnumerable<Source>::LINQ_Min()
+```
+
+
+### ReturnValue
+
+Der minimale Wert in der Sequenz.
+
+## Siehe auch
+
+* Class [IEnumerable](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
 ## IEnumerable::LINQ_Min(const Func\<Source, ResultType\>\&) method
 
 
@@ -25,7 +44,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 ## IEnumerable::LINQ_Min(const Func\<T, ResultType\>\&) method
 
 
-Ruft für jedes Element einer generischen Sequenz eine Transformationsfunktion auf und gibt den minimalen resultierenden Wert zurück.
+Ruft eine Transformationsfunktion für jedes Element einer generischen Sequenz auf und gibt den minimalen resultierenden Wert zurück.
 
 ```cpp
 template<typename ResultType> ResultType System::Collections::Generic::IEnumerable<T>::LINQ_Min(const Func<T, ResultType> &selector)
@@ -34,7 +53,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 
 | Parameter | Beschreibung |
 | --- | --- |
-| ResultType | Der Typ des von selector zurückgegebenen Werts. |
+| ResultType | Der Typ des von dem Selektor zurückgegebenen Werts. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -42,7 +61,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 
 ### ReturnValue
 
-Der Minimalwert in der Sequenz.
+Der kleinste Wert in der Sequenz.
 
 ## Siehe auch
 

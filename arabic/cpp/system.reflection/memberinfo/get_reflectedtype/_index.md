@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::get_ReflectedType طريقة"
+title: "System::Reflection::MemberInfo::get_ReflectedType method"
 linktitle: "get_ReflectedType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MemberInfo::get_ReflectedType طريقة. يحصل على النوع المنعكس في C++."
+description: "System::Reflection::MemberInfo::get_ReflectedType method. يحصل على نوع النوع المنعكس في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.reflection/memberinfo/get_reflectedtype/

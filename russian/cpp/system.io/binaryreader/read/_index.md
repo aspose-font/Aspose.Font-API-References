@@ -29,7 +29,7 @@ virtual int System::IO::BinaryReader::Read()
 ## BinaryReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Считывает указанное количество символов из входного потока, преобразует их в кодировку UTF-16 и записывает полученные UTF-16 символы в указанный массив символов, начиная с указанной позиции.
+Считывает указанное количество символов из входного потока, преобразует их в кодировку UTF-16 и записывает полученные символы UTF-16 в указанный массив символов, начиная с указанной позиции.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, int count)
@@ -38,7 +38,7 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | UTF-16 массив символов, в который записываются считанные из входного потока символы |
+| буфер | ArrayPtr\<char_t\> | Массив символов UTF-16, в который записываются символы, считанные из входного потока |
 | индекс | int | Нулевой индекс в **buffer**, с которого начинать запись |
 | count | int | Количество символов для чтения из потока |
 
@@ -64,7 +64,7 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<uint8_t> buffer, int index, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | The number of attributes on the current node. This number includes default attributes. | Массив байтов, в который записываются считанные байты |
+| буфер | ArrayPtr\<uint8_t\> | Массив байтов, в который записываются считанные байты |
 | индекс | int | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int | Количество байтов для чтения |
 

@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Mode(Cipher
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | CipherMode | Chiffremodus. |
+| Wert | CipherMode | Verschlüsselungsmodus. |
 
 ## Siehe auch
 

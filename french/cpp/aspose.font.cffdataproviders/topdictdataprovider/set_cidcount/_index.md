@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_cidcount/
 ## TopDictDataProvider::set_CidCount method
 
 
-Obtient/Définit CIDCount.
+Obtient/definit CIDCount.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidCount(int32_t value)

@@ -1,9 +1,9 @@
 ---
 title: "FontNotSupportedOperationException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение неподдерживаемой операции."
 type: docs
-weight: 45
+weight: 47
 url: /ru/java/com.aspose.font/fontnotsupportedoperationexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class FontNotSupportedOperationException extends FontException
 
 | Конструктор | Описание |
 | --- | --- |
-| [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | Инициализирует новый объект  FontNotSupportedOperationException . |
-| [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | Инициализирует новый объект  FontNotSupportedOperationException . |
-| [FontNotSupportedOperationException(String message, RuntimeException innerException)](#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый объект  FontNotSupportedOperationException . |
+| [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | Инициализирует новый  FontNotSupportedOperationException  объект. |
+| [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | Инициализирует новый  FontNotSupportedOperationException  объект. |
+| [FontNotSupportedOperationException(String message, RuntimeException innerException)](#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-) | Инициализирует новый  FontNotSupportedOperationException  объект. |
 ## Методы
 
 | Метод | Описание |
@@ -51,7 +51,7 @@ public FontNotSupportedOperationException()
 ```
 
 
-Инициализирует новый объект  FontNotSupportedOperationException .
+Инициализирует новый  FontNotSupportedOperationException  объект.
 
 ### FontNotSupportedOperationException(String message) {#FontNotSupportedOperationException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontNotSupportedOperationException(String message)
 ```
 
 
-Инициализирует новый объект  FontNotSupportedOperationException .
+Инициализирует новый  FontNotSupportedOperationException  объект.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -72,13 +72,13 @@ public FontNotSupportedOperationException(String message, RuntimeException inner
 ```
 
 
-Инициализирует новый объект  FontNotSupportedOperationException .
+Инициализирует новый  FontNotSupportedOperationException  объект.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

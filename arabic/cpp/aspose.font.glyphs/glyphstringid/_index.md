@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId class"
+title: "فئة Aspose::Font::Glyphs::GlyphStringId"
 linktitle: "GlyphStringId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphStringId class. يمثل معرف glyph السلسلة في C++."
+description: "فئة Aspose::Font::Glyphs::GlyphStringId. تمثّل معرف الحرف السلسلي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.glyphs/glyphstringid/
@@ -25,10 +25,10 @@ class GlyphStringId : public Aspose::Font::Glyphs::GlyphId
 | static [get_NotDefId](./get_notdefid/)() | يحصل على قيمة غير افتراضية. |
 | [get_Value](./get_value/)() const | يحصل على قيمة السلسلة. |
 | [GetHashCode](./gethashcode/)() const override | تنفيذ GetHashCode. |
-| [GlyphStringId](./glyphstringid/)(System::String) | يُهيئ كائنًا جديدًا من [GlyphStringId](./). |
-| [set_Value](./set_value/)(System::String) | يضبط قيمة السلسلة. |
+| [GlyphStringId](./glyphstringid/)(const System::String\&) | ينشئ كائنًا جديدًا من [GlyphStringId](./). |
+| [set_Value](./set_value/)(const System::String\&) | يضبط قيمة السلسلة. |
 | [ToGlyphStringId](./toglyphstringid/)() override | تحويل [GlyphId](../glyphid/) إلى [GlyphStringId](./). |
-| [ToString](./tostring/)() const override | يرجع قيمة السلسلة لمعرف glyph. |
+| [ToString](./tostring/)() const override | يرجع قيمة السلسلة لمعرف glyph id. |
 ## انظر أيضًا
 
 * Class [GlyphId](../glyphid/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::get_AlgorithmType Methode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HijriCalendar::get_AlgorithmType Methode. Gibt den Algorithmustyp in C++ zurück."
+description: "System::Globalization::HijriCalendar::get_AlgorithmType Methode. Ruft den Algorithmustyp in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/hijricalendar/get_algorithmtype/

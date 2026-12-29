@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequest/get_contentlength/
 ## WebRequest::get_ContentLength method
 
 
-Получает количество байтов данных запроса для отправки.
+Получает количество байтов данных запроса, которые нужно отправить.
 
 ```cpp
 virtual int64_t System::Net::WebRequest::get_ContentLength()

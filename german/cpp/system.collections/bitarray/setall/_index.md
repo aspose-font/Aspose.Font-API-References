@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::SetAll-Methode"
+title: "System::Collections::BitArray::SetAll Methode"
 linktitle: "SetAll"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::SetAll-Methode. Setzt alle Elemente auf einen bestimmten Wert in C++."
+description: "System::Collections::BitArray::SetAll Methode. Setzt alle Elemente auf einen bestimmten Wert in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.collections/bitarray/setall/

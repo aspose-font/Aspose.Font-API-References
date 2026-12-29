@@ -18,7 +18,7 @@ public GlyphStringId(string value)
 | --- | --- | --- |
 | 值 | String | 字形标识符。 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

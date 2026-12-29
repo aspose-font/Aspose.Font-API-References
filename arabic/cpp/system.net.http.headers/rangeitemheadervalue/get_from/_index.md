@@ -23,7 +23,7 @@ Nullable<int64_t> System::Net::Http::Headers::RangeItemHeaderValue::get_From()
 ## ملاحظات
 
 
-يرجع الموضع الذي يجب أن يبدأ منه إرسال البيانات.
+يرجع موضعًا يجب أن يبدأ منه إرسال البيانات.
 ## انظر أيضًا
 
 * Class [Nullable](../../../system/nullable/)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::get_Name méthode"
+title: "Méthode System::IO::DirectoryInfo::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::DirectoryInfo::get_Name méthode. Retourne le nom de l'entité référencée par le chemin représenté par l'objet actuel en C++."
+description: "Méthode System::IO::DirectoryInfo::get_Name. Retourne le nom de l'entité référencée par le chemin représenté par l'objet actuel en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.io/directoryinfo/get_name/

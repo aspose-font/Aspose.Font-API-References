@@ -19,7 +19,7 @@ void System::Collections::CollectionBase<T>::ListImpl::idx_set(int32_t index, T 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int32_t | L'index basé sur zéro de l'élément à obtenir ou à définir. |
+| indice | int32_t | L'index à base zéro de l'élément à obtenir ou à définir. |
 | valeur | T | L'élément à définir. |
 
 ## Voir aussi

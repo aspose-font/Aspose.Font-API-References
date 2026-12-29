@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings منشئ"
+title: "منشئ System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings"
 linktitle: "XmlSchemaCompilationSettings"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings منشئ. يهيئ نسخة جديدة من الفئة XmlSchemaCompilationSettings في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings. يهيئ مثيلاً جديداً من الفئة XmlSchemaCompilationSettings في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemacompilationsettings/xmlschemacompilationsettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacompilationsettings/xmlschemacompilation
 ## XmlSchemaCompilationSettings::XmlSchemaCompilationSettings constructor
 
 
-تهيئة نسخة جديدة من الفئة [XmlSchemaCompilationSettings](../).
+يهيئ مثيلاً جديداً من الفئة [XmlSchemaCompilationSettings](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings()

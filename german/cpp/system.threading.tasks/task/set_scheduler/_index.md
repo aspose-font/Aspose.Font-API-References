@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::set_Scheduler Methode"
+title: "System::Threading::Tasks::Task::set_Scheduler-Methode"
 linktitle: "set_Scheduler"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::set_Scheduler Methode. Legt den Scheduler fest, der mit dieser Aufgabe in C++ verknüpft ist."
+description: "System::Threading::Tasks::Task::set_Scheduler-Methode. Legt den Scheduler fest, der mit dieser Aufgabe in C++ verknüpft ist."
 type: docs
-weight: 2200
+weight: 2300
 url: /de/cpp/system.threading.tasks/task/set_scheduler/
 ---
 ## Task::set_Scheduler method
 
 
-Setzt den Scheduler, der mit dieser Aufgabe verknüpft ist.
+Legt den Scheduler fest, der mit dieser Aufgabe verknüpft ist.
 
 ```cpp
 void System::Threading::Tasks::Task::set_Scheduler(const SharedPtr<TaskScheduler> &scheduler)

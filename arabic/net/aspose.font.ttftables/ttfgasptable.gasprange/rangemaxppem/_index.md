@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfgasptable.gasprange/rangemaxppem/
 ---
 ## TtfGaspTable.GaspRange.RangeMaxPPEM property
 
-الحد الأعلى للنطاق، بوحدة PPEP
+الحد الأعلى للنطاق، بوحدة PPEM
 
 ```csharp
 public ushort RangeMaxPPEM { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * struct [GaspRange](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

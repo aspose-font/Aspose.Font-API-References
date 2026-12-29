@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor"
+title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute Konstruktor"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor. Erstellt eine neue Instanz in C++."
+description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services/webservicebindingattribute/webservicebindingattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webservicebindingattribute/webservicebindingatt
 ## WebServiceBindingAttribute::WebServiceBindingAttribute() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute()
@@ -24,7 +24,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute()
 ## WebServiceBindingAttribute::WebServiceBindingAttribute(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(String name)
@@ -33,7 +33,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name der Bindung. |
+| Name | String | Der Name des Bindings. |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 ## WebServiceBindingAttribute::WebServiceBindingAttribute(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(String name, String ns)
@@ -53,8 +53,8 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name der Bindung. |
-| ns | String | Der Namespace, der mit der Bindung verknüpft ist. |
+| Name | String | Der Name des Bindings. |
+| ns | String | Der Namespace, der mit dem Binding verknüpft ist. |
 
 ## Siehe auch
 
@@ -65,7 +65,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 ## WebServiceBindingAttribute::WebServiceBindingAttribute(String, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(String name, String ns, String location)
@@ -74,9 +74,9 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name der Bindung. |
-| ns | String | Der Namespace, der mit der Bindung verknüpft ist. |
-| location | String | Der Ort, an dem die Bindung definiert ist. |
+| Name | String | Der Name des Bindings. |
+| ns | String | Der Namespace, der mit dem Binding verknüpft ist. |
+| location | String | Der Ort, an dem das Binding definiert ist. |
 
 ## Siehe auch
 

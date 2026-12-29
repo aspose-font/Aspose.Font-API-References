@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName method"
 linktitle: "set_FriendlyName"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName метод. Устанавливает дружественное имя сертификата в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName method. Устанавливает дружественное имя сертификата в C++."
 type: docs
-weight: 2700
+weight: 2100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/set_friendlyname/
 ---
 ## X509Certificate2::set_FriendlyName method
 
 
-Устанавливает удобочитаемое имя сертификата.
+Устанавливает дружественное имя сертификата.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName(const String &value)
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Fri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Дружественное имя сертификата. |
+| value | const String\& | Дружественное имя сертификата. |
 
 ## См. также
 

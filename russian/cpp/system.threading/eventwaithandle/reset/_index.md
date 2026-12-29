@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::EventWaitHandle::Reset метод"
+title: "Метод System::Threading::EventWaitHandle::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::EventWaitHandle::Reset метод. Устанавливает событие в состояние без сигнала в C++."
+description: "Метод System::Threading::EventWaitHandle::Reset. Устанавливает событие в состояние без сигнала в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading/eventwaithandle/reset/

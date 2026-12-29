@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::Dispose metodo"
+title: "System::IO::BinaryReader::Dispose method"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BinaryReader::Dispose metodo. Rilascia tutte le risorse utilizzate dall'oggetto corrente e chiude il flusso sottostante in C++."
+description: "System::IO::BinaryReader::Dispose method. Rilascia tutte le risorse utilizzate dall'oggetto corrente e chiude lo stream sottostante in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/binaryreader/dispose/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::BitVector32::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Collections::Specialized::BitVector32::GetHashCode method"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::BitVector32::GetHashCode. تُرجع رمز تجزئة للكائن الحالي في C++."
+description: "System::Collections::Specialized::BitVector32::GetHashCode method. يُرجع رمز تجزئة للكائن الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.specialized/bitvector32/gethashcode/

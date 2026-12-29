@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Discard"
+title: "méthode System::Discard"
 linktitle: "Discard"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Discard. Retourne l'instance temporaire construite par défaut du type spécifié, qui peut être utilisée à la place du rejet de l'argument ''_'' en C++."
+description: "méthode System::Discard. Retourne l'instance temporaire construite par défaut du type spécifié, qui peut être placée à la place du rejet de l'argument ''_'' en C++."
 type: docs
-weight: 16500
+weight: 18000
 url: /fr/cpp/system/discard/
 ---
 ## System::Discard method

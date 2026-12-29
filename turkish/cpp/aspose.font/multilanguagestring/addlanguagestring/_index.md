@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::AddLanguageString yöntemi"
+title: "Aspose::Font::MultiLanguageString::AddLanguageString metodu"
 linktitle: "AddLanguageString"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::MultiLanguageString::AddLanguageString yöntemi. C++'ta belirli bir dilin dizgisini ekler."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::MultiLanguageString::AddLanguageString metodu. C++'da belirli bir dilin dizesini ekler."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font/multilanguagestring/addlanguagestring/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font/multilanguagestring/addlanguagestring/
 Belirli bir dilin dizesini ekler.
 
 ```cpp
-void Aspose::Font::MultiLanguageString::AddLanguageString(System::String str, int32_t languageId)
+void Aspose::Font::MultiLanguageString::AddLanguageString(const System::String &str, int32_t languageId)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | System::String | Eklenecek dize |
+| str | const System::String\& | Eklenecek dize |
 | languageId | int32_t | Dil tanımlayıcısı |
 
 ## Ayrıca Bakınız

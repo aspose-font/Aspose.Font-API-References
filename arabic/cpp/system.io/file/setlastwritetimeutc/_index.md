@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::SetLastWriteTimeUtc"
+title: "System::IO::File::SetLastWriteTimeUtc method"
 linktitle: "SetLastWriteTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::SetLastWriteTimeUtc. تحدد وقت الكتابة الأخير للكيان المحدد كوقت UTC في C++."
+description: "System::IO::File::SetLastWriteTimeUtc method. يحدد وقت الكتابة الأخير للكيان المحدد كوقت UTC في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.io/file/setlastwritetimeutc/

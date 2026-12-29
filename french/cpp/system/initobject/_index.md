@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::InitObject"
+title: "System::InitObject method"
 linktitle: "InitObject"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::InitObject. Démarre l'initialisation d'un objet avec une possession partagée en C++."
 type: docs
-weight: 21900
+weight: 23600
 url: /fr/cpp/system/initobject/
 ---
 ## System::InitObject method

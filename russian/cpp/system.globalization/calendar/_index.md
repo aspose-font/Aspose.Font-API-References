@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar класс"
 linktitle: "Calendar"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar класс. Календарь, определяющий способ обработки, вычисления, форматирования дат и т.д. Операции установки доступны только для объектов, не являющихся только для чтения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Globalization::Calendar класс. Календарь, определяющий, как обрабатываются, вычисляются, форматируются даты и т.д. Операции установки доступны только для объектов, не являющихся только для чтения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/calendar/
@@ -29,31 +29,31 @@ class Calendar : public System::ICloneable
 | virtual [AddWeeks](./addweeks/)(DateTime, int) const | Добавляет недели к моменту времени. |
 | virtual [AddYears](./addyears/)(DateTime, int) const | Добавляет годы к моменту времени. |
 | [Calendar](./calendar/)(const Calendar\&) | Информация RTTI. |
-| virtual [get_AlgorithmType](./get_algorithmtype/)() const | Получает тип алгоритма. |
+| virtual [get_AlgorithmType](./get_algorithmtype/)() const | Возвращает тип алгоритма. |
 | [get_CurrentEra](./get_currentera/)() const | Получает индекс текущей эры. |
 | [get_CurrentEraValue](./get_currenteravalue/)() const | Получает значение текущей эры. |
-| virtual [get_Eras](./get_eras/)() const | Получает список эпох, существующих в календаре. |
+| virtual [get_Eras](./get_eras/)() const | Возвращает список эпох, существующих в календаре. |
 | virtual [get_ID](./get_id/)() const | Получает идентификатор календаря. |
 | [get_IsReadOnly](./get_isreadonly/)() const | Проверяет, является ли календарь только для чтения. |
 | virtual [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const | Максимальная точка во времени, поддерживаемая календарём. |
 | virtual [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const | Минимальная точка во времени, поддерживаемая календарём. |
 | virtual [get_TwoDigitYearMax](./get_twodigityearmax/)() const | Получает последний год, который может быть представлен двухзначным. |
-| virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | Получает день месяца для указанной точки во времени. |
-| virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | Получает день недели для указанной точки во времени. |
-| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | Получает день года для указанной точки во времени. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Получает количество дней в указанном месяце. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | Получает количество дней в указанном месяце. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Получает количество дней в указанном году. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int, int) const | Получает количество дней в указанном году. |
-| virtual [GetEra](./getera/)(DateTime) const | Получает эпоху для указанной точки во времени. |
+| virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | Возвращает день месяца для указанного момента времени. |
+| virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | Возвращает день недели для указанного момента времени. |
+| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | Возвращает день года для указанного момента времени. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Возвращает количество дней в указанном месяце. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | Возвращает количество дней в указанном месяце. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Возвращает количество дней в указанном году. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int, int) const | Возвращает количество дней в указанном году. |
+| virtual [GetEra](./getera/)(DateTime) const | Возвращает эпоху для указанного момента времени. |
 | virtual [GetHour](./gethour/)(DateTime) const | Получает часы для указанного момента времени. |
-| virtual [GetLeapMonth](./getleapmonth/)(int) const | Получает високосный месяц для указанного года. |
-| virtual [GetLeapMonth](./getleapmonth/)(int, int) const | Получает високосный месяц для указанного года. |
+| virtual [GetLeapMonth](./getleapmonth/)(int) const | Возвращает високосный месяц для указанного года. |
+| virtual [GetLeapMonth](./getleapmonth/)(int, int) const | Возвращает високосный месяц для указанного года. |
 | virtual [GetMilliseconds](./getmilliseconds/)(DateTime) const | Получает миллисекунды для указанного момента времени. |
 | virtual [GetMinute](./getminute/)(DateTime) const | Получает минуты для указанного момента времени. |
-| virtual [GetMonth](./getmonth/)(DateTime) const | Получает месяц для указанной точки во времени. |
-| virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Получает количество месяцев в указанном году. |
-| virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | Получает количество месяцев в указанном году. |
+| virtual [GetMonth](./getmonth/)(DateTime) const | Возвращает месяц для указанного момента времени. |
+| virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Возвращает количество месяцев в указанном году. |
+| virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | Возвращает количество месяцев в указанном году. |
 | virtual [GetSecond](./getsecond/)(DateTime) const | Получает секунды для указанного момента времени. |
 | virtual [GetWeekOfYear](./getweekofyear/)(DateTime, CalendarWeekRule, DayOfWeek) const | Получает номер недели в году для указанного момента времени. |
 | virtual [GetYear](./getyear/)(DateTime) const | Получает год для указанного момента времени. |

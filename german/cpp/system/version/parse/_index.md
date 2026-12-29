@@ -1,8 +1,8 @@
 ---
-title: "System::Version::Parse Methode"
+title: "System::Version::Parse-Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Version::Parse-Methode. Konvertiert die Zeichenkettenrepräsentation einer Versionsnummer in eine äquivalente Instanz der Version‑Klasse in C++."
+description: "System::Version::Parse-Methode. Konvertiert die Zeichenkettenrepräsentation einer Versionsnummer in eine gleichwertige Instanz der Version-Klasse in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system/version/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system/version/parse/
 ## Version::Parse method
 
 
-Konvertiert die Zeichenkettenrepräsentation einer Versionsnummer in eine äquivalente Instanz der [Version](../)-Klasse.
+Konvertiert die Zeichenkettenrepräsentation einer Versionsnummer in eine gleichwertige Instanz der [Version](../)-Klasse.
 
 ```cpp
 static Version System::Version::Parse(const String &input)
@@ -23,11 +23,10 @@ static Version System::Version::Parse(const String &input)
 
 ### ReturnValue
 
-Eine Instanz der [Version](../)-Klasse, die die Versionsnummer darstellt, die der durch die **input** dargestellten entspricht
+Eine Instanz der [Version](../)-Klasse, die die Versionsnummer repräsentiert, die der durch die **input** dargestellten entspricht.
 
 ## Siehe auch
 
-* Class [Version](../)
 * Class [String](../../string/)
 * Class [Version](../)
 * Namespace [System](../../)

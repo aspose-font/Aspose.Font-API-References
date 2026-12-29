@@ -1,9 +1,9 @@
 ---
 title: "FontException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء شائع متعلق بمعالجة Font."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء شائع متعلق بمعالجة الخط."
 type: docs
-weight: 40
+weight: 42
 url: /ar/java/com.aspose.font/fontexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontException extends IllegalStateException
 ```
 
-يمثل استثناء شائع متعلق بمعالجة Font.
-## المنشئات
+يمثل استثناء شائع متعلق بمعالجة الخط.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [FontException()](#FontException--) | ينشئ كائن  FontException  جديد. |
-| [FontException(String message)](#FontException-java.lang.String-) | ينشئ كائن  FontException  جديد. |
-| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | ينشئ كائن  FontException  جديد. |
+| [FontException()](#FontException--) | يقوم بإنشاء كائن FontException جديد. |
+| [FontException(String message)](#FontException-java.lang.String-) | يقوم بإنشاء كائن FontException جديد. |
+| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | يقوم بإنشاء كائن FontException جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public FontException()
 ```
 
 
-ينشئ كائن  FontException  جديد.
+يقوم بإنشاء كائن FontException جديد.
 
 ### FontException(String message) {#FontException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public FontException(String message)
 ```
 
 
-ينشئ كائن  FontException  جديد.
+يقوم بإنشاء كائن FontException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### FontException(String message, RuntimeException innerException) {#FontException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public FontException(String message, RuntimeException innerException)
 ```
 
 
-ينشئ كائن  FontException  جديد.
+يقوم بإنشاء كائن FontException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

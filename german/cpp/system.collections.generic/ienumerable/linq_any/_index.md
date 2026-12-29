@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Any Methode"
 linktitle: "LINQ_Any"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Any Methode. Bestimmt, ob eine Sequenz in C++ irgendwelche Elemente enthält."
+description: "System::Collections::Generic::IEnumerable::LINQ_Any Methode. Bestimmt, ob eine Sequenz in C++ Elemente enthält."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/ienumerable/linq_any/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any()
 
 ### ReturnValue
 
-true, wenn die Quellsequenz irgendwelche Elemente enthält; andernfalls false.
+true, wenn die Quellsequenz Elemente enthält; andernfalls false.
 
 ## Siehe auch
 
@@ -38,11 +38,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Prädikat | std::function\<bool(T)> | Eine Funktion, um jedes Element auf eine Bedingung zu prüfen. |
+| Prädikat | std::function\<bool(T)> | Eine Funktion, um jedes Element auf eine Bedingung zu testen. |
 
 ### ReturnValue
 
-true, wenn die Quellsequenz irgendwelche Elemente enthält; andernfalls false.
+true, wenn die Quellsequenz Elemente enthält; andernfalls false.
 
 ## Siehe auch
 

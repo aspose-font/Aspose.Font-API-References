@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Random::Random"
+title: "System::Random::Random constructeur"
 linktitle: "Random"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Random::Random. Initialise une nouvelle instance, en utilisant une valeur de graine par défaut dépendante du temps en C++."
+description: "System::Random::Random constructeur. Initialise une nouvelle instance, en utilisant une valeur de graine par défaut dépendante du temps en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/random/random/
@@ -33,7 +33,7 @@ System::Random::Random(int32_t seed)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| graine | int32_t | La graine utilisée pour générer une séquence de nombres pseudo‑aléatoires |
+| graine | int32_t | La graine utilisée pour générer une séquence de nombres pseudo-aléatoires |
 
 ## Voir aussi
 

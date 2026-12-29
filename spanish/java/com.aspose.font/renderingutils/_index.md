@@ -1,9 +1,9 @@
 ---
 title: "RenderingUtils"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Proporciona métodos utilitarios para el renderizado."
+description: "Proporciona métodos utilitarios para la renderización."
 type: docs
-weight: 72
+weight: 80
 url: /es/java/com.aspose.font/renderingutils/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class RenderingUtils
 ```
 
-Proporciona métodos utilitarios para el renderizado.
+Proporciona métodos utilitarios para la renderización.
 ## Métodos
 
 | Método | Descripción |
@@ -79,7 +79,7 @@ Renderizando texto en BitMap.
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | La fuente. |
-| text | java.lang.String | El texto. |
+| texto | java.lang.String | El texto. |
 | fontSize | double | El tamaño de la fuente. |
 
 **Returns:**
@@ -96,7 +96,7 @@ Renderizando texto en BitMap.
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | La fuente. |
-| text | java.lang.String | El texto. |
+| texto | java.lang.String | El texto. |
 | fontSize | double | El tamaño de la fuente. |
 | lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | El tipo de interlineado. Número de píxeles o porcentaje de la altura de la fuente. |
 | lineSpacingValue | int | El valor del interlineado. |

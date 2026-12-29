@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Count method"
+title: "طريقة System::Array::Count"
 linktitle: "العدد"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Count method. يُرجع عددًا يمثل إجمالي عدد جميع العناصر في جميع أبعاد المصفوفة في C++."
+description: "طريقة System::Array::Count. تُرجع عددًا يمثل إجمالي عدد جميع العناصر في جميع أبعاد المصفوفة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/array/count/
@@ -19,7 +19,7 @@ int System::Array<T>::Count() const
 
 ### ReturnValue
 
-العدد الإجمالي لجميع العناصر في جميع الأبعاد
+طريقة System::Array::Find. تبحث عن أول عنصر في المصفوفة المحددة يحقق شروط الدالة الشرطية المحددة في C++.
 
 ## انظر أيضًا
 

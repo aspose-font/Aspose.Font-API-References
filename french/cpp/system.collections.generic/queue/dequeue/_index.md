@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/queue/dequeue/
 ## Queue::Dequeue method
 
 
-Obtient l'élément du début de la queue.
+Récupère l'élément du début de la file d'attente.
 
 ```cpp
 T System::Collections::Generic::Queue<T>::Dequeue()

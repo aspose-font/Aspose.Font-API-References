@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::QueuePtr classe"
+title: "classe System::Collections::Generic::QueuePtr"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::QueuePtr classe. Pointeur de file d'attente. Ce type est un pointeur pour gérer la suppression d'autres objets''. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "classe System::Collections::Generic::QueuePtr. Pointeur de file d'attente. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 3700
+weight: 4200
 url: /fr/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class

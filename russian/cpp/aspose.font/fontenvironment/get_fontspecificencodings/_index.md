@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::FontEnvironment::get_FontSpecificEncodings"
+title: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings метод"
 linktitle: "get_FontSpecificEncodings"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::FontEnvironment::get_FontSpecificEncodings. Сохраняет специфические кодировки для шрифтов, учитывающих потребителя. Например, PDF‑документы используют специфические кодировки Adobe Symbol и ZapfDingbats в C++."
+description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings метод. Сохраняет специфические кодировки для шрифтов, учитывающих потребителя. Например, PDF‑документы используют специфические кодировки Adobe Symbol и ZapfDingbats в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font/fontenvironment/get_fontspecificencodings/

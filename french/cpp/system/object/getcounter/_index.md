@@ -1,8 +1,8 @@
 ---
-title: "System::Object::GetCounter méthode"
+title: "Méthode System::Object::GetCounter"
 linktitle: "GetCounter"
 second_title: "Aspose.Font pour C++"
-description: "System::Object::GetCounter méthode. Obtient la structure de données du compteur de références associée à l'objet en C++."
+description: "Méthode System::Object::GetCounter. Obtient la structure de données du compteur de références associée à l'objet en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/object/getcounter/

@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToDouble Methode"
+title: "System::IConvertible::ToDouble-Methode"
 linktitle: "ToDouble"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToDouble Methode. Konvertiert den Wert dieser Instanz in eine äquivalente doppelt‑präzise Gleitkommazahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToDouble-Methode. Konvertiert den Wert dieser Instanz in eine entsprechende double‑Precision‑Gleitkommazahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 700
 url: /de/cpp/system/iconvertible/todouble/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/todouble/
 ## IConvertible::ToDouble method
 
 
-Konvertiert den Wert dieser Instanz in eine äquivalente double‑Präzisions‑Gleitkommazahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen..
+Konvertiert den Wert dieser Instanz in eine äquivalente double‑Precision‑Gleitkommazahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen..
 
 ```cpp
 virtual double System::IConvertible::ToDouble(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual double System::IConvertible::ToDouble(System::SharedPtr<System::IFormatP
 
 ### ReturnValue
 
-Eine doppelt‑präzise Gleitkommazahl, die dem Wert dieser Instanz entspricht.
+Eine double‑Precision‑Gleitkommazahl, die dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

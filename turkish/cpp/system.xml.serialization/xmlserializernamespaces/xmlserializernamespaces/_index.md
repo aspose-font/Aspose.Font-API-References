@@ -1,7 +1,7 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces constructor"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces yapıcı"
 linktitle: "XmlSerializerNamespaces"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces yapıcı. C++'ta Serialization::XmlSerializerNamespaces sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 100
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernames
 ## XmlSerializerNamespaces::XmlSerializerNamespaces() constructor
 
 
-[Serialization::XmlSerializerNamespaces](../) sınıfının yeni bir örneğini başlatır.
+Yeni bir [Serialization::XmlSerializerNamespaces](../) sınıf örneğini başlatır.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
@@ -24,7 +24,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\&) constructor
 
 
-[Serialization::XmlSerializerNamespaces](../) sınıfının yeni bir örneğini başlatır.
+Yeni bir [Serialization::XmlSerializerNamespaces](../) sınıf örneğini başlatır.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const ArrayPtr<SharedPtr<XmlQualifiedName>> &namespaces)
@@ -33,7 +33,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Bir dizi [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) nesnesi. |
+| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) nesnelerinden oluşan bir dizi. |
 
 ## Ayrıca Bakınız
 
@@ -46,7 +46,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr\<XmlSerializerNamespaces\>\&) constructor
 
 
-Belirtilen **[XmlSerializerNamespaces](../)** örneğini kullanarak, [Serialization::XmlSerializerNamespaces](../) sınıfının yeni bir örneğini başlatır ve önek ve ad alanı çiftlerinin koleksiyonunu içerir.
+Belirtilen **[XmlSerializerNamespaces](../)** örneğini kullanarak, önek ve ad alanı çiftlerinin koleksiyonunu içeren [Serialization::XmlSerializerNamespaces](../) sınıfının yeni bir örneğini başlatır.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr<XmlSerializerNamespaces> &namespaces)
@@ -55,12 +55,11 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | [Serialization::XmlSerializerNamespaces](../) sınıfının ad alanı ve önek çiftlerini içeren bir örneği. |
+| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | [Serialization::XmlSerializerNamespaces](../) sınıfının, ad alanı ve önek çiftlerini içeren bir örneği. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

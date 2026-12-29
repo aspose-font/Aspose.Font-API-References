@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::CloneNode метод"
 linktitle: "CloneNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::CloneNode метод. Создает дубликат узла, когда переопределяется в производном классе в C++."
+description: "System::Xml::XmlNode::CloneNode метод. Создаёт дубликат узла, когда переопределён в производном классе в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlnode/clonenode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/clonenode/
 ## XmlNode::CloneNode method
 
 
-Создаёт дубликат узла, когда переопределяется в производном классе.
+Создает дубликат узла, когда переопределяется в производном классе.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::CloneNode(bool deep)=0

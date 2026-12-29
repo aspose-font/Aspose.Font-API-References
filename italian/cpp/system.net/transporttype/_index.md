@@ -1,10 +1,10 @@
 ---
-title: "System::Net::TransportType enum"
+title: "Enum System::Net::TransportType"
 linktitle: "TransportType"
 second_title: "Aspose.Font per C++"
 description: "Enum System::Net::TransportType. Definisce il tipo di trasporto consentito per il socket in C++."
 type: docs
-weight: 4800
+weight: 4900
 url: /it/cpp/system.net/transporttype/
 ---
 ## TransportType enum
@@ -21,7 +21,7 @@ enum class TransportType
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Udp | 1 | Il tipo di trasporto UDP. |
-| Connectionless | n/a | Il tipo di trasporto è senza connessione. |
+| Senza connessione | n/a | Il tipo di trasporto è senza connessione. |
 | Tcp | 2 | Il tipo di trasporto TCP. |
 | ConnectionOriented | n/a | Il trasporto è orientato alla connessione. |
 | Tutti | 3 | Tutti i tipi di trasporto. |

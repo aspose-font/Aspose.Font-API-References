@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::operator<<. إدراج البيانات في الدفق باستخدام ترميز UTF-8 في C++."
+description: "طريقة System::Drawing::operator<<. أدخل البيانات إلى الدفق باستخدام ترميز UTF-8 في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.drawing/operator__/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/operator__/
 ## System::Drawing::operator<<(std::ostream\&, Color) method
 
 
-إدراج البيانات في الدفق باستخدام ترميز UTF-8.
+أدخل البيانات إلى الدفق باستخدام ترميز UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
@@ -19,8 +19,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::ostream\& | دفق إخراج لإدراج البيانات إليه. |
-| color | Color | [Data](../../system.data/) للإدراج. |
+| دفق | std::ostream\& | دفق إخراج لإدخال البيانات إليه. |
+| color | Color | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
 ## System::Drawing::operator<<(std::ostream\&, const Point\&) method
 
 
-إدراج البيانات في الدفق باستخدام ترميز UTF-8.
+أدخل البيانات إلى الدفق باستخدام ترميز UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &point)
@@ -43,8 +43,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &po
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::ostream\& | دفق إخراج لإدراج البيانات إليه. |
-| point | const Point\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::ostream\& | دفق إخراج لإدخال البيانات إليه. |
+| point | const Point\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &po
 ## System::Drawing::operator<<(std::ostream\&, const PointF\&) method
 
 
-إدراج البيانات في الدفق باستخدام ترميز UTF-8.
+أدخل البيانات إلى الدفق باستخدام ترميز UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &point)
@@ -67,8 +67,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &p
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::ostream\& | دفق إخراج لإدراج البيانات إليه. |
-| point | const PointF\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::ostream\& | دفق إخراج لإدخال البيانات إليه. |
+| point | const PointF\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -82,7 +82,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &p
 ## System::Drawing::operator<<(std::ostream\&, const Rectangle\&) method
 
 
-إدراج البيانات في الدفق باستخدام ترميز UTF-8.
+أدخل البيانات إلى الدفق باستخدام ترميز UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle &rectangle)
@@ -91,8 +91,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::ostream\& | دفق إخراج لإدراج البيانات إليه. |
-| rectangle | const Rectangle\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::ostream\& | دفق إخراج لإدخال البيانات إليه. |
+| rectangle | const Rectangle\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -106,7 +106,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 ## System::Drawing::operator<<(std::ostream\&, const RectangleF\&) method
 
 
-إدراج البيانات في الدفق باستخدام ترميز UTF-8.
+أدخل البيانات إلى الدفق باستخدام ترميز UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const RectangleF &rectangle)
@@ -115,8 +115,8 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::ostream\& | دفق إخراج لإدراج البيانات إليه. |
-| rectangle | const RectangleF\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::ostream\& | دفق إخراج لإدخال البيانات إليه. |
+| rectangle | const RectangleF\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -139,8 +139,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, Color color)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::wostream\& | دفق إخراج لإدراج البيانات إليه. |
-| color | Color | [Data](../../system.data/) للإدراج. |
+| دفق | std::wostream\& | دفق إخراج لإدخال البيانات إليه. |
+| color | Color | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -163,8 +163,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Point &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::wostream\& | دفق إخراج لإدراج البيانات إليه. |
-| point | const Point\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::wostream\& | دفق إخراج لإدخال البيانات إليه. |
+| point | const Point\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -187,8 +187,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const PointF 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::wostream\& | دفق إخراج لإدراج البيانات إليه. |
-| point | const PointF\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::wostream\& | دفق إخراج لإدخال البيانات إليه. |
+| point | const PointF\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -211,8 +211,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectang
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::wostream\& | دفق إخراج لإدراج البيانات إليه. |
-| rectangle | const Rectangle\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::wostream\& | دفق إخراج لإدخال البيانات إليه. |
+| rectangle | const Rectangle\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -235,8 +235,8 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectang
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::wostream\& | دفق إخراج لإدراج البيانات إليه. |
-| rectangle | const RectangleF\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::wostream\& | دفق إخراج لإدخال البيانات إليه. |
+| rectangle | const RectangleF\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 

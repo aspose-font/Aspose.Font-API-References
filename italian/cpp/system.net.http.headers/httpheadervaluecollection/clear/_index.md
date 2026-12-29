@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::Clear metodo"
-linktitle: "Clear"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::Clear method"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::Clear metodo. Elimina tutti gli elementi dalla collezione in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::Clear method. Elimina tutti gli elementi dalla collezione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http.headers/httpheadervaluecollection/clear/

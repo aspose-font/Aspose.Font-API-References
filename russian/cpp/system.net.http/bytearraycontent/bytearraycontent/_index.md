@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Net::Http::ByteArrayContent::ByteArrayContent"
+title: "System::Net::Http::ByteArrayContent::ByteArrayContent конструктор"
 linktitle: "ByteArrayContent"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Net::Http::ByteArrayContent::ByteArrayContent. Информация RTTI в C++."
+description: "System::Net::Http::ByteArrayContent::ByteArrayContent конструктор. RTTI информация на C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http/bytearraycontent/bytearraycontent/
@@ -19,7 +19,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контент | System::ArrayPtr\<uint8_t\> | Контент, используемый для инициализации нового экземпляра. |
+| content | System::ArrayPtr\<uint8_t\> | Содержимое, используемое для инициализации нового экземпляра. |
 ## Примечания
 
 
@@ -42,7 +42,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контент | System::ArrayPtr\<uint8_t\> | Контент, используемый для инициализации нового экземпляра. |
+| content | System::ArrayPtr\<uint8_t\> | Содержимое, используемое для инициализации нового экземпляра. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | count | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider metodo"
 linktitle: "get_PrivateDictProvider"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider metodo. Ottiene il provider per il Private DICT o NULL se non esiste un dizionario Private per il dizionario di livello superiore corrente in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider metodo. Ottiene il provider per il Private DICT o NULL se non esiste alcun Private dictionary per il dizionario di livello superiore corrente in C++."
 type: docs
 weight: 1700
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_privatedictprovider/

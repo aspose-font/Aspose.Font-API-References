@@ -1,5 +1,5 @@
 ---
-title: "méthode Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense"
+title: "Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense méthode"
 linktitle: "SetVentureLicense"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode SetVentureLicense de la classe Aspose::Font::Licensing::IVentureLicenseTarget en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.licensing/iventurelicensetarget/setventurelicense/
 
 
 ```cpp
-virtual void Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense(System::SharedPtr<VentureLicense> license)=0
+virtual void Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense(const System::SharedPtr<VentureLicense> &license)=0
 ```
 
 ## Voir aussi

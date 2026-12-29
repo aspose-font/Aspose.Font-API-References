@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::XsltSettings Konstruktor"
+title: "System::Xml::Xsl::XsltSettings::XsltSettings-Konstruktor"
 linktitle: "XsltSettings"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltSettings::XsltSettings Konstruktor. Initialisiert eine neue Instanz der XsltSettings‑Klasse mit Standardeinstellungen in C++."
+description: "System::Xml::Xsl::XsltSettings::XsltSettings-Konstruktor. Initialisiert eine neue Instanz der XsltSettings‑Klasse mit Standardeinstellungen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.xsl/xsltsettings/xsltsettings/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xsltsettings/xsltsettings/
 ## XsltSettings::XsltSettings() constructor
 
 
-Initialisiert eine neue Instanz der [XsltSettings](../)‑Klasse mit Standardeinstellungen.
+Initialisiert eine neue Instanz der [XsltSettings](../)-Klasse mit den Standardeinstellungen.
 
 ```cpp
 System::Xml::Xsl::XsltSettings::XsltSettings()
@@ -24,7 +24,7 @@ System::Xml::Xsl::XsltSettings::XsltSettings()
 ## XsltSettings::XsltSettings(bool, bool) constructor
 
 
-Initialisiert eine neue Instanz der [XsltSettings](../)‑Klasse mit den angegebenen Einstellungen.
+Initialisiert eine neue Instanz der [XsltSettings](../)-Klasse mit den angegebenen Einstellungen.
 
 ```cpp
 System::Xml::Xsl::XsltSettings::XsltSettings(bool enableDocumentFunction, bool enableScript)
@@ -33,8 +33,8 @@ System::Xml::Xsl::XsltSettings::XsltSettings(bool enableDocumentFunction, bool e
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| enableDocumentFunction | bool | **true** um die Unterstützung für die XSLT‑Funktion **document()** zu aktivieren; andernfalls **false**. |
-| enableScript | bool | **true** um die Unterstützung für eingebettete Skriptblöcke zu aktivieren; andernfalls **false**. |
+| enableDocumentFunction | bool | **true**, um die Unterstützung für die XSLT **document()**‑Funktion zu aktivieren; andernfalls **false**. |
+| enableScript | bool | **true**, um die Unterstützung für eingebettete Skriptblöcke zu aktivieren; andernfalls **false**. |
 
 ## Siehe auch
 

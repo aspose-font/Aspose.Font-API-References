@@ -1,9 +1,9 @@
 ---
 title: "StreamSource"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Definiert eine Möglichkeit, einen Dateistream zu erhalten, wenn er benötigt wird."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Definiert eine Möglichkeit, einen Dateistream bei Bedarf zu erhalten."
 type: docs
-weight: 74
+weight: 82
 url: /de/java/com.aspose.font/streamsource/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class StreamSource
 ```
 
-Definiert eine Möglichkeit, einen Dateistream zu erhalten, wenn er benötigt wird.
+Definiert eine Möglichkeit, einen Dateistream bei Bedarf zu erhalten.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -22,7 +22,7 @@ Definiert eine Möglichkeit, einen Dateistream zu erhalten, wenn er benötigt wi
 
 | Methode | Beschreibung |
 | --- | --- |
-| [deepClone()](#deepClone--) | Klont das StreamSource-Objekt. |
+| [deepClone()](#deepClone--) | Klonen des Stream-Quellobjekts. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFontStream()](#getFontStream--) | Gibt den Font-Stream zurück. |
@@ -50,10 +50,10 @@ public abstract Object deepClone()
 ```
 
 
-Klont das StreamSource-Objekt.
+Klonen des Stream-Quellobjekts.
 
 **Returns:**
-java.lang.Object - Kopie des StreamSource-Objekts.
+java.lang.Object – Kopie des Stream-Quellobjekts.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -88,7 +88,7 @@ public abstract InputStream getFontStream()
 Gibt den Font-Stream zurück.
 
 **Returns:**
-java.io.InputStream - Font-Stream.
+java.io.InputStream – Font-Stream.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -98,7 +98,7 @@ public long getOffset()
 Liefert den Offset innerhalb der Quelle.
 
 **Returns:**
-long - Offset innerhalb der Quelle.
+long – Offset innerhalb der Quelle.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -115,10 +115,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Die Erben können verhindern, dass der Stream geschlossen wird. Gibt true zurück, wenn die StreamSource den Stream nach der Verwendung schließen möchte. Andernfalls wird false zurückgegeben.
+Die Erben können verhindern, dass der Stream geschlossen wird. Gibt true zurück, wenn die Stream-Quelle möchte, dass der Stream nach der Verwendung geschlossen wird. Andernfalls wird false zurückgegeben.
 
 **Returns:**
-boolean - true, wenn die StreamSource den Stream nach der Verwendung schließen möchte, sonst false.
+boolean – True, wenn die Stream-Quelle möchte, dass der Stream nach der Verwendung geschlossen wird, sonst false.
 ### notify() {#notify--}
 ```
 public final native void notify()

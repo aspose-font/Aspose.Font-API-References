@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToNext-Methode"
 linktitle: "MoveToNext"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNext-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den XPathNavigator zum nächsten Geschwisterknoten des aktuellen Knotens in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNext-Methode. Wenn es in einer abgeleiteten Klasse überschrieben wird, bewegt es den XPathNavigator zum nächsten Geschwisterknoten des aktuellen Knotens in C++."
 type: docs
 weight: 6000
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetonext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetonext/
 ## XPathNavigator::MoveToNext() method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den [XPathNavigator](../) zum nächsten Geschwisterknoten des aktuellen Knotens.
+Wenn es in einer abgeleiteten Klasse überschrieben wird, bewegt es den [XPathNavigator](../) zum nächsten Geschwisterknoten des aktuellen Knotens.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
@@ -29,7 +29,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
 ## XPathNavigator::MoveToNext(String, String) method
 
 
-Bewegt den [XPathNavigator](../) zum nächsten Geschwisterknoten mit dem angegebenen lokalen Namen und dem Namespace-URI.
+Bewegt den [XPathNavigator](../) zum nächsten Geschwisterknoten mit dem angegebenen lokalen Namen und Namespace‑URI.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, String namespaceURI)
@@ -39,7 +39,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localName | String | Der lokale Name des nächsten Geschwisterknotens, zu dem bewegt werden soll. |
-| namespaceURI | String | Der Namespace-URI des nächsten Geschwisterknotens, zu dem bewegt werden soll. |
+| namespaceURI | String | Der Namespace‑URI des nächsten Geschwisterknotens, zu dem bewegt werden soll. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(XPathNodeType type)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| type | XPathNodeType | Der [XPathNodeType](../../xpathnodetype/) des Geschwisterknotens, zu dem bewegt werden soll. |
+| type | XPathNodeType | Der [XPathNodeType](../../xpathnodetype/) des Geschwisterknotens, zu dem verschoben werden soll. |
 
 ### ReturnValue
 

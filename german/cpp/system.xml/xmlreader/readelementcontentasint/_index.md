@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadElementContentAsInt Methode"
 linktitle: "ReadElementContentAsInt"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadElementContentAsInt Methode. Liest das aktuelle Element und gibt den Inhalt als 32‑Bit‑vorzeichenbehaftete Ganzzahl in C++ zurück."
+description: "System::Xml::XmlReader::ReadElementContentAsInt Methode. Liest das aktuelle Element und gibt den Inhalt als 32‑Bit vorzeichenbehaftete Ganzzahl in C++ zurück."
 type: docs
 weight: 6000
 url: /de/cpp/system.xml/xmlreader/readelementcontentasint/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readelementcontentasint/
 ## XmlReader::ReadElementContentAsInt() method
 
 
-Liest das aktuelle Element und gibt den Inhalt als eine 32-Bit vorzeichenbehaftete Ganzzahl zurück.
+Liest das aktuelle Element und gibt den Inhalt als einen 32‑Bit vorzeichenbehafteten Integer zurück.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
 
 ### ReturnValue
 
-Der Elementinhalt als 32‑Bit‑vorzeichenbehaftete Ganzzahl.
+Der Elementinhalt als 32‑Bit vorzeichenbehaftete Ganzzahl.
 
 ## Siehe auch
 
@@ -29,7 +29,7 @@ Der Elementinhalt als 32‑Bit‑vorzeichenbehaftete Ganzzahl.
 ## XmlReader::ReadElementContentAsInt(String, String) method
 
 
-Überprüft, ob der angegebene lokale Name und die Namespace-URI mit denen des aktuellen Elements übereinstimmen, und liest anschließend das aktuelle Element, um den Inhalt als eine 32-Bit vorzeichenbehaftete Ganzzahl zurückzugeben.
+Überprüft, ob der angegebene lokale Name und die Namespace‑URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als einen 32‑Bit vorzeichenbehafteten Integer zurück.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName, String namespaceURI)
@@ -43,7 +43,7 @@ virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName
 
 ### ReturnValue
 
-Der Elementinhalt als 32‑Bit‑vorzeichenbehaftete Ganzzahl.
+Der Elementinhalt als 32‑Bit vorzeichenbehaftete Ganzzahl.
 
 ## Siehe auch
 

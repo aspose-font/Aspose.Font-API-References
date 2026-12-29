@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_DarkSlateGray"
+title: "System::Drawing::Pens::get_DarkSlateGray metodo"
 linktitle: "get_DarkSlateGray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_DarkSlateGray. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF2F4F4F in C++."
+description: "System::Drawing::Pens::get_DarkSlateGray metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF2F4F4F in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.drawing/pens/get_darkslategray/

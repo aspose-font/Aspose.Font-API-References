@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_LocalName method"
+title: "طريقة System::Xml::XmlNode::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_LocalName method. يُرجِع الاسم المحلي للعقدة، عندما يتم تجاوزها في فئة مشتقة في C++."
+description: "طريقة System::Xml::XmlNode::get_LocalName. تُرجع الاسم المحلي للعقدة، عند تجاوزها في فئة مشتقة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlnode/get_localname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/get_localname/
 ## XmlNode::get_LocalName method
 
 
-يعيد الاسم المحلي للعقدة عند تجاوزها في فئة مشتقة.
+يعيد الاسم المحلي للعقدة، عند تجاوزها في فئة مشتقة.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_LocalName()=0
@@ -24,23 +24,23 @@ virtual String System::Xml::XmlNode::get_LocalName()=0
 
 
 
-الاسم المُرجع يعتمد على [XmlNode::get_NodeType](../get_nodetype/) للعقدة: |||
+الاسم المعاد يعتمد على [XmlNode::get_NodeType](../get_nodetype/) للعقدة: |||
 |-|-|
 | نوع | الاسم |
 | Attribute | الاسم المحلي للخاصية. |
 | CDATA | #cdata-section |
-| تعليق | #comment |
+| Comment | #comment |
 | مستند | #document |
-| جزء المستند | #document-fragment |
-| نوع المستند | اسم نوع المستند. |
+| DocumentFragment | #document-fragment |
+| DocumentType | اسم نوع المستند. |
 | Element | الاسم المحلي للعنصر. |
-| كيان | اسم الكيان. |
-| مرجع كيان | اسم الكيان المشار إليه. |
-| ترميز | اسم التدوين. |
-| تعليمات المعالجة | هدف تعليمات المعالجة. |
+| Entity | اسم الكيان. |
+| EntityReference | اسم الكيان المشار إليه. |
+| Notation | اسم الترميز. |
+| ProcessingInstruction | هدف تعليمات المعالجة. |
 | Text | #text |
-| مسافة بيضاء | #whitespace |
-| مسافة بيضاء هامة | #significant-whitespace |
+| Whitespace | #whitespace |
+| SignificantWhitespace | #significant-whitespace |
 | XmlDeclaration | #xml-declaration |
 
 ## انظر أيضًا

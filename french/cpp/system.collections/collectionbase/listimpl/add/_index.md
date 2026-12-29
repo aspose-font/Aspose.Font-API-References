@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::CollectionBase::ListImpl::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::CollectionBase::ListImpl::Add méthode. Ajoute un élément à la fin de la collection en C++."
 type: docs
@@ -23,7 +23,7 @@ int32_t System::Collections::CollectionBase<T>::ListImpl::Add(const T &value)
 
 ### ReturnValue
 
-L'index de la collection auquel **value** a été ajouté.
+L'index de la collection auquel la **value** a été ajoutée.
 
 ## Voir aussi
 

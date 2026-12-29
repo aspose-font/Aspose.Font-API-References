@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::RotateTransform Methode"
+title: "System::Drawing::Pen::RotateTransform-Methode"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::RotateTransform Methode. Dreht die lokale geometrische Transformation um den angegebenen Winkel in der angegebenen Reihenfolge in C++."
+description: "System::Drawing::Pen::RotateTransform-Methode. Dreht die lokale geometrische Transformation um den angegebenen Winkel in der angegebenen Reihenfolge in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.drawing/pen/rotatetransform/

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::SecurityElement::IsValidAttributeValue метод"
+title: "Метод System::Security::SecurityElement::IsValidAttributeValue"
 linktitle: "IsValidAttributeValue"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Security::SecurityElement::IsValidAttributeValue. Проверяет, является ли значение атрибута допустимым в C++."
@@ -19,11 +19,11 @@ static bool System::Security::SecurityElement::IsValidAttributeValue(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для проверки. |
+| value | const String\& | Значение для проверки. |
 
 ### ReturnValue
 
-True если значение допустимо, иначе false.
+True если значение допустимо, false в противном случае.
 
 ## См. также
 

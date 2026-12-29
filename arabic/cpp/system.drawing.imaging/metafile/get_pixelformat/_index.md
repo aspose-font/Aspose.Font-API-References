@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::Metafile::get_PixelFormat"
+title: "System::Drawing::Imaging::Metafile::get_PixelFormat طريقة"
 linktitle: "get_PixelFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::Metafile::get_PixelFormat. تُرجع قيمة تشير إلى تنسيق البكسل في C++."
+description: "طريقة System::Drawing::Imaging::Metafile::get_PixelFormat. تُرجع قيمة تُشير إلى تنسيق البكسل في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.imaging/metafile/get_pixelformat/

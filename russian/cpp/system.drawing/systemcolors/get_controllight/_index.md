@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ControlLight метод"
 linktitle: "get_ControlLight"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_ControlLight метод. Возвращает объект Color, который представляет цвет освещения трехмерного элемента в C++."
+description: "System::Drawing::SystemColors::get_ControlLight метод. Возвращает объект Color, представляющий цвет освещения трехмерного элемента в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.drawing/systemcolors/get_controllight/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_controllight/
 ## SystemColors::get_ControlLight method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет освещения трехмерного элемента.
+Возвращает объект [Color](../../color/) объект, представляющий цвет освещения трехмерного элемента.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ControlLight()

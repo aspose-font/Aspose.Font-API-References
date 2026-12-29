@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::Net::HttpWebResponse::HttpWebResponse"
+title: "System::Net::HttpWebResponse::HttpWebResponse конструктор"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font для C++"
 description: "System::Net::HttpWebResponse::HttpWebResponse конструктор. Создаёт новый экземпляр в C++."

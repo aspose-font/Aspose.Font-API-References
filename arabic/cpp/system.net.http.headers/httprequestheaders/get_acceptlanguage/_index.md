@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage طريقة"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage method"
 linktitle: "get_AcceptLanguage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage طريقة. إرجاع قيمة رأس ''Accept-Language'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage. تُرجع قيمة رأس ''Accept-Language'' في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_acceptlanguage/

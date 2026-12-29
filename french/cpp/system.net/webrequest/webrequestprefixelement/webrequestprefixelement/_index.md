@@ -1,8 +1,8 @@
 ---
-title: "constructeur System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement"
+title: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement constructeur"
 linktitle: "WebRequestPrefixElement"
 second_title: "Aspose.Font pour C++"
-description: "constructeur System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement. Construit une nouvelle instance en C++."
+description: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/webrequest/webrequestprefixelement/webrequestprefixelement/
@@ -19,7 +19,7 @@ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement(String
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| P | String | Le préfixe. |
+| P | Chaîne | Le préfixe. |
 | C | System::SharedPtr\<IWebRequestCreate\> | Crée de nouvelles instances de la classe [WebRequest](../../). |
 
 ## Voir aussi

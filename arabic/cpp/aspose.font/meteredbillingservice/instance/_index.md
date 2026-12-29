@@ -2,7 +2,7 @@
 title: "حقل Aspose::Font::MeteredBillingService::instance"
 linktitle: "instance"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل instance في فئة Aspose::Font::MeteredBillingService في C++."
+description: "كيفية استخدام حقل instance من الفئة Aspose::Font::MeteredBillingService في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font/meteredbillingservice/instance/

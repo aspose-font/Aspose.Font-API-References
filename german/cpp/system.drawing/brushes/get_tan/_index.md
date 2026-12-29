@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_tan/
 ## Brushes::get_Tan method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFD2B48C ist.
+Gibt die Vollfüllfarbe zurück, deren hexadezimaler Wert #FFD2B48C ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Tan()

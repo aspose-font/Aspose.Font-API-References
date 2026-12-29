@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Graphics::DrawBeziers"
+title: "System::Drawing::Graphics::DrawBeziers method"
 linktitle: "DrawBeziers"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Drawing::Graphics::DrawBeziers. Рисует серию сплайнов Безье с использованием указанного пера в C++."

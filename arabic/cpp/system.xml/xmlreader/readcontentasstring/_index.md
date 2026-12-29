@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readcontentasstring/
 ## XmlReader::ReadContentAsString method
 
 
-تقرأ محتوى النص في الموضع الحالي ككائن [String](../../../system/string/).
+تقرأ محتوى النص في الموضع الحالي ككائن [String](../../../system/string/)
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadContentAsString()
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::ReadContentAsString()
 
 ### ReturnValue
 
-محتوى النص ككائن [String](../../../system/string/).
+محتوى النص ككائن [String](../../../system/string/)
 
 ## انظر أيضًا
 

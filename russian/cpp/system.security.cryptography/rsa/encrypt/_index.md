@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::Encrypt метод"
-linktitle: "Encrypt"
+linktitle: "Шифровать"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSA::Encrypt метод. Шифрует входные данные, используя указанный режим заполнения в C++."
+description: "System::Security::Cryptography::RSA::Encrypt метод. Шифрует входные данные, используя указанный режим заполнения, на C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/rsa/encrypt/
@@ -20,7 +20,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Encrypt(ByteArrayPtr d
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) массив для шифрования. |
-| padding | SharedPtr\<RSAEncryptionPadding\> | Режим заполнения. |
+| заполнение | SharedPtr\<RSAEncryptionPadding\> | Режим заполнения. |
 
 ### ReturnValue
 

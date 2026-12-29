@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/get_xmllang/
 ## XmlTextWriter::get_XmlLang method
 
 
-Restituisce l'ambito **xml:lang** corrente.
+Restituisce l'ambito corrente **xml:lang**.
 
 ```cpp
 String System::Xml::XmlTextWriter::get_XmlLang() override

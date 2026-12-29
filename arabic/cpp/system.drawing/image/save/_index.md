@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::Drawing::Image::Save"
-linktitle: "Save"
+linktitle: "حفظ"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::Save. تحفظ الصورة التي يمثلها الكائن الحالي إلى الدفق المحدد باستخدام المشفر المحدد ومعلمات المشفر في C++."
+description: "طريقة System::Drawing::Image::Save. يحفظ الصورة التي يمثلها الكائن الحالي إلى الدفق المحدد باستخدام المشفر المحدد ومعلمات المشفر في C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /ar/cpp/system.drawing/image/save/
 ---
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
@@ -20,8 +20,8 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | دفق | const SharedPtr\<System::IO::Stream\>\& | دفق لحفظ الصورة إليه |
-| المشفر | const Imaging::ImageCodecInfoPtr\& | المشفر المراد استخدامه |
-| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفر المستخدمة |
+| المشفر | const Imaging::ImageCodecInfoPtr\& | المشفّر للاستخدام |
+| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفّر المستخدمة |
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageFormatPtr\&) method
 
 
-يحفظ الصورة التي يمثلها الكائن الحالي إلى الدفق المحدد بالصيغ المحددة.
+يحفظ الصورة التي يمثلها الكائن الحالي إلى الدفق المحدد بالتنسيق المحدد.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageFormatPtr &format)
@@ -45,7 +45,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | دفق | const SharedPtr\<System::IO::Stream\>\& | دفق لحفظ الصورة إليه |
-| صيغة | const Imaging::ImageFormatPtr\& | صيغة لحفظ الصورة |
+| صيغة | const Imaging::ImageFormatPtr\& | تنسيق لحفظ الصورة فيه |
 
 ## انظر أيضًا
 
@@ -88,8 +88,8 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم الملف لحفظ الصورة فيه |
-| المشفر | const Imaging::ImageCodecInfoPtr\& | المشفر المراد استخدامه |
-| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفر للاستخدام |
+| المشفر | const Imaging::ImageCodecInfoPtr\& | المشفّر للاستخدام |
+| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفّر للاستخدام |
 
 ## انظر أيضًا
 
@@ -102,7 +102,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 ## Image::Save(const String\&, const Imaging::ImageFormatPtr\&) method
 
 
-يحفظ الصورة التي يمثلها الكائن الحالي إلى الملف المحدد بالصيغ المحددة.
+يحفظ الصورة التي يمثلها الكائن الحالي إلى الملف المحدد بالتنسيق المحدد.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFormatPtr &format)
@@ -112,7 +112,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFo
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم الملف لحفظ الصورة فيه |
-| صيغة | const Imaging::ImageFormatPtr\& | صيغة لحفظ الصورة |
+| صيغة | const Imaging::ImageFormatPtr\& | تنسيق لحفظ الصورة فيه |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Oid::FromOidValue yöntemi"
+title: "System::Security::Cryptography::Oid::FromOidValue metodu"
 linktitle: "FromOidValue"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::Oid::FromOidValue yöntemi. Belirtilen OID değerinden OID nesnesi oluşturur C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::Oid::FromOidValue metodu. C++'da belirtilen OID değerinden OID nesnesi oluşturur."
 type: docs
 weight: 700
 url: /tr/cpp/system.security.cryptography/oid/fromoidvalue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/oid/fromoidvalue/
 ## Oid::FromOidValue method
 
 
-Belirtilen OID değerinden OID nesnesi oluştur.
+Belirtilen OID değerinden OID nesnesi oluşturur.
 
 ```cpp
 static SharedPtr<Oid> System::Security::Cryptography::Oid::FromOidValue(const String &oid_value, OidGroup group)
@@ -20,12 +20,11 @@ static SharedPtr<Oid> System::Security::Cryptography::Oid::FromOidValue(const St
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | oid_value | const String\& | OID değeri. |
-| grup | OidGroup | Aranacak OID grubu. |
+| group | OidGroup | Aranacak OID grubu. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [String](../../../system/string/)
 * Enum [OidGroup](../../oidgroup/)
 * Class [Oid](../)

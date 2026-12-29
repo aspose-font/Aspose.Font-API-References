@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_Chocolate"
+title: "System::Drawing::Pens::get_Chocolate метод"
 linktitle: "get_Chocolate"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_Chocolate. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFD2691E в C++."
+description: "System::Drawing::Pens::get_Chocolate метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFD2691E в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/pens/get_chocolate/

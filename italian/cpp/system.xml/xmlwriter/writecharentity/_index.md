@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteCharEntity"
+title: "System::Xml::XmlWriter::WriteCharEntity metodo"
 linktitle: "WriteCharEntity"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteCharEntity. Quando viene sovrascritto in una classe derivata, forza la generazione di un'entità di carattere per il valore Unicode del carattere specificato in C++."
+description: "System::Xml::XmlWriter::WriteCharEntity metodo. Quando sovrascritto in una classe derivata, forza la generazione di un'entità di carattere per il valore Unicode del carattere specificato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml/xmlwriter/writecharentity/

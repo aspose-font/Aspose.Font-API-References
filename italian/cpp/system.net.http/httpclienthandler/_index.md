@@ -1,8 +1,8 @@
 ---
-title: "classe System::Net::Http::HttpClientHandler"
+title: "System::Net::Http::HttpClientHandler classe"
 linktitle: "HttpClientHandler"
 second_title: "Aspose.Font per C++"
-description: "classe System::Net::Http::HttpClientHandler. Rappresenta il gestore di messaggi predefinito utilizzato dalla classe HttpClient. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::HttpClientHandler classe. Rappresenta il gestore di messaggi predefinito utilizzato dalla classe HttpClient. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http/httpclienthandler/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httpclienthandler/
 ## HttpClientHandler class
 
 
-Rappresenta il gestore di messaggi predefinito utilizzato dalla classe [HttpClient](../httpclient/). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta il gestore di messaggi predefinito utilizzato dalla classe [HttpClient](../httpclient/). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class HttpClientHandler : public System::Net::Http::HttpMessageHandler

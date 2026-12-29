@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_positiveinfinitysymbol/
 ## NumberFormatInfo::get_PositiveInfinitySymbol method
 
 
-Gibt das Symbol für positive Unendlichkeit zurück.
+Ermittelt das Symbol für positive Unendlichkeit.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol() const

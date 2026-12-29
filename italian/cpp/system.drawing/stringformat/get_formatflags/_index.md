@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::get_FormatFlags metodo"
+title: "Metodo System::Drawing::StringFormat::get_FormatFlags"
 linktitle: "get_FormatFlags"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::get_FormatFlags metodo. Restituisce una combinazione bitwise di StringFormatFlags che specifica il formato stringa rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::StringFormat::get_FormatFlags. Restituisce una combinazione bitwise di StringFormatFlags che specifica il formato stringa rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/stringformat/get_formatflags/

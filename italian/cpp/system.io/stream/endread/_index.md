@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::Stream::EndRead"
+title: "System::IO::Stream::EndRead method"
 linktitle: "EndRead"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::Stream::EndRead. Attende fino al completamento dell'operazione di lettura asincrona specificata in C++."
+description: "System::IO::Stream::EndRead method. Attende fino al completamento dell'operazione di lettura asincrona specificata in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/stream/endread/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/endread/
 ## Stream::EndRead method
 
 
-Attende finché l'operazione di lettura asincrona specificata non è completata.
+Attende fino al completamento dell'operazione di lettura asincrona specificata.
 
 ```cpp
 virtual int System::IO::Stream::EndRead(System::SharedPtr<System::IAsyncResult> asyncResult)

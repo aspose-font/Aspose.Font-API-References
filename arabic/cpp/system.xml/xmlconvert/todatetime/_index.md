@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToDateTime. يحوّل الـ String إلى ما يعادل DateTime في C++."
+description: "طريقة System::Xml::XmlConvert::ToDateTime. تقوم بتحويل String إلى ما يعادل DateTime في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlconvert/todatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/todatetime/
 ## XmlConvert::ToDateTime(const String\&) method
 
 
-يحوّل [String](../../../system/string/) إلى ما يعادل [DateTime](../../../system/datetime/).
+يقوم بتحويل [String](../../../system/string/) إلى ما يعادل [DateTime](../../../system/datetime/).
 
 ```cpp
 static DateTime System::Xml::XmlConvert::ToDateTime(const String &s)
@@ -23,7 +23,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s)
 
 ### ReturnValue
 
-ما يعادل [DateTime](../../../system/datetime/) للنص.
+ما يعادل السلسلة من نوع [DateTime](../../../system/datetime/).
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s)
 ## XmlConvert::ToDateTime(const String\&, const ArrayPtr\<String\>\&) method
 
 
-يحوّل [String](../../../system/string/) إلى ما يعادل [DateTime](../../../system/datetime/).
+يقوم بتحويل [String](../../../system/string/) إلى ما يعادل [DateTime](../../../system/datetime/).
 
 ```cpp
 static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const ArrayPtr<String> &formats)
@@ -45,11 +45,11 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Array
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | s | const String\& | السلسلة للتحويل. |
-| formats | const ArrayPtr\<String\>\& | مصفوفة تحتوي على هياكل التنسيق لتطبيقها على الـ [DateTime](../../../system/datetime/) المحوَّل. تشمل الصيغ الصالحة "yyyy-MM-ddTHH:mm:sszzzzzz" وتفرعاتها. |
+| formats | const ArrayPtr\<String\>\& | مصفوفة تحتوي على هياكل الصيغة التي سيتم تطبيقها على [DateTime](../../../system/datetime/) المحول. الصيغ الصالحة تشمل "yyyy-MM-ddTHH:mm:sszzzzzz" وتفرعاتها. |
 
 ### ReturnValue
 
-ما يعادل [DateTime](../../../system/datetime/) للنص.
+ما يعادل السلسلة من نوع [DateTime](../../../system/datetime/).
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Array
 ## XmlConvert::ToDateTime(const String\&, const String\&) method
 
 
-يحوّل [String](../../../system/string/) إلى ما يعادل [DateTime](../../../system/datetime/).
+يقوم بتحويل [String](../../../system/string/) إلى ما يعادل [DateTime](../../../system/datetime/).
 
 ```cpp
 static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const String &format)
@@ -72,11 +72,11 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Strin
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | s | const String\& | السلسلة للتحويل. |
-| format | const String\& | هيكل التنسيق لتطبيقه على الـ [DateTime](../../../system/datetime/) المحوَّل. تشمل الصيغ الصالحة "yyyy-MM-ddTHH:mm:sszzzzzz" وتفرعاتها. يتم التحقق من صحة السلسلة وفقًا لهذا التنسيق. |
+| format | const String\& | هيكل الصيغة الذي سيُطبق على [DateTime](../../../system/datetime/) المحول. الصيغ الصالحة تشمل "yyyy-MM-ddTHH:mm:sszzzzzz" وتفرعاتها. يتم التحقق من صحة السلسلة وفقًا لهذه الصيغة. |
 
 ### ReturnValue
 
-ما يعادل [DateTime](../../../system/datetime/) للنص.
+ما يعادل السلسلة من نوع [DateTime](../../../system/datetime/).
 
 ## انظر أيضًا
 
@@ -88,7 +88,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Strin
 ## XmlConvert::ToDateTime(const String\&, XmlDateTimeSerializationMode) method
 
 
-يحوّل [String](../../../system/string/) إلى [DateTime](../../../system/datetime/) باستخدام [XmlDateTimeSerializationMode](../../xmldatetimeserializationmode/) المحدد.
+يقوم بتحويل [String](../../../system/string/) إلى [DateTime](../../../system/datetime/) باستخدام [XmlDateTimeSerializationMode](../../xmldatetimeserializationmode/) المحدد.
 
 ```cpp
 static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTimeSerializationMode dateTimeOption)
@@ -98,11 +98,11 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTime
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | s | const String\& | قيمة [String](../../../system/string/) المراد تحويلها. |
-| dateTimeOption | XmlDateTimeSerializationMode | أحد قيم التعداد التي تحدد ما إذا كان يجب تحويل التاريخ إلى الوقت المحلي أو الحفاظ عليه كوقت عالمي منسق (UTC)، إذا كان التاريخ بتوقيت UTC. |
+| dateTimeOption | XmlDateTimeSerializationMode | إحدى قيم التعداد التي تحدد ما إذا كان يجب تحويل التاريخ إلى الوقت المحلي أو الحفاظ عليه كوقت عالمي منسق (UTC)، إذا كان التاريخ بتوقيت UTC. |
 
 ### ReturnValue
 
-ما يعادل [DateTime](../../../system/datetime/) للـ [String](../../../system/string/).
+[DateTime](../../../system/datetime/) ما يعادل [String](../../../system/string/).
 
 ## انظر أيضًا
 

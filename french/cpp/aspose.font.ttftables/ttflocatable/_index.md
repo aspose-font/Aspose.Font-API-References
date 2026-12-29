@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfLocaTable"
+title: "classe Aspose::Font::TtfTables::TtfLocaTable"
 linktitle: "TtfLocaTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfLocaTable. Représente la table \\\"loca\\\" du fichier de police TTF en C++."
+description: "classe Aspose::Font::TtfTables::TtfLocaTable. Représente la table \\\"loca\\\" du fichier de police TTF en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font.ttftables/ttflocatable/

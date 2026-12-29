@@ -3,7 +3,7 @@ title: "FontType"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Especifica el tipo de fuente."
 type: docs
-weight: 136
+weight: 147
 url: /es/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ Especifica el tipo de fuente.
 
 | Campo | Descripción |
 | --- | --- |
-| [CFF](#CFF) | CFF (Formato de fuente compacto) Tipo de fuente. |
+| [CFF](#CFF) | CFF (Compact font format) Tipo de fuente. |
 | [OTF](#OTF) | Fuente OpenType. |
 | [TTF](#TTF) | TTF (TrueType) Tipo de fuente y relacionado. |
 | [Type1](#Type1) | Tipo de fuente Type1. |
@@ -48,7 +48,7 @@ public static final FontType CFF
 ```
 
 
-CFF (Formato de fuente compacto) Tipo de fuente.
+CFF (Compact font format) Tipo de fuente.
 
 ### OTF {#OTF}
 ```
@@ -56,7 +56,7 @@ public static final FontType OTF
 ```
 
 
-Fuente OpenType. El formato de fuente OpenType es una extensión del formato de fuente TrueType, añadiendo soporte para datos de fuentes PostScript.
+Fuente OpenType. El formato de fuente OpenType es una extensión del formato de fuente TrueType, añadiendo soporte para datos de fuente PostScript.
 
 ### TTF {#TTF}
 ```

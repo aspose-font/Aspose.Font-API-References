@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol méthode"
+title: "Méthode System::Globalization::NumberFormatInfo::set_PerMilleSymbol"
 linktitle: "set_PerMilleSymbol"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol méthode. Définit le symbole du permille en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::set_PerMilleSymbol. Définit le symbole du permille en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.globalization/numberformatinfo/set_permillesymbol/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_permillesymbol/
 ## NumberFormatInfo::set_PerMilleSymbol method
 
 
-Définit le symbole du per mille.
+Définit le symbole du pour‑mille.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PerMilleSymbol(const String &value)

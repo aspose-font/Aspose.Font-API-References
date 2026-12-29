@@ -2,15 +2,15 @@
 title: "System::DateTimeOffset class"
 linktitle: "DateTimeOffset"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset class. Содержит дату и время суток относительно всемирного координированного времени (UTC). Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::DateTimeOffset class. Содержит дату и время относительно всемирного координированного времени. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /ru/cpp/system/datetimeoffset/
 ---
 ## DateTimeOffset class
 
 
-Содержит дату и время суток относительно всемирного координированного времени (UTC). Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Содержит дату и время относительно всемирного координированного времени. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class DateTimeOffset
@@ -20,7 +20,7 @@ class DateTimeOffset
 
 | Метод | Описание |
 | --- | --- |
-| [Add](./add/)(TimeSpan) const | Добавляет указанный интервал времени к объекту [DateTimeOffset](./). |
+| [Add](./add/)(TimeSpan) const | Добавляет указанный временной интервал к объекту [DateTimeOffset](./). |
 | [AddDays](./adddays/)(double) const | Добавляет указанное количество дней к объекту [DateTimeOffset](./). |
 | [AddHours](./addhours/)(double) const | Добавляет указанное количество часов к объекту [DateTimeOffset](./). |
 | [AddMilliseconds](./addmilliseconds/)(double) const | Добавляет указанное количество миллисекунд к объекту [DateTimeOffset](./). |
@@ -63,19 +63,19 @@ class DateTimeOffset
 | [get_Ticks](./get_ticks/)() const | Получает количество тиков текущего объекта. |
 | [get_TimeOfDay](./get_timeofday/)() const | Получает время суток текущего объекта. |
 | [get_UtcDateTime](./get_utcdatetime/)() const | Получает значение [DateTime](../datetime/), представляющее дату и время в UTC. |
-| static [get_UtcNow](./get_utcnow/)() | Получает [DateTimeOffset](./), у которого дата и время установлены в текущее время UTC, а смещение равно [TimeSpan::Zero](../timespan/zero/). |
+| static [get_UtcNow](./get_utcnow/)() | Получает [DateTimeOffset](./), у которого дата и время установлены на текущее время UTC, а смещение равно [TimeSpan::Zero](../timespan/zero/). |
 | [get_UtcTicks](./get_utcticks/)() const | Получает количество тиков текущего объекта во времени UTC. |
 | [get_Year](./get_year/)() const | Получает компонент года текущего объекта. |
-| [GetHashCode](./gethashcode/)() const | Получает хеш-код для текущего объекта [DateTimeOffset](./). |
+| [GetHashCode](./gethashcode/)() const | Получает хеш-код текущего объекта [DateTimeOffset](./). |
 | [IsNull](./isnull/)() const |  |
-| [operator!=](./operator!=/)(const DateTimeOffset\&) const | Определяет, представляет ли текущий объект и указанный объект [DateTimeOffset](./) разные значения даты и времени. |
+| [operator!=](./operator!=/)(const DateTimeOffset\&) const | Определяет, представляют ли текущий объект и указанный объект [DateTimeOffset](./) разные значения даты и времени. |
 | [operator!=](./operator!=/)(std::nullptr_t) const |  |
-| [operator+](./operator+/)(TimeSpan) const | Возвращает новый экземпляр класса [DateTimeOffset](./), который представляет значение даты и времени, являющееся суммой значения, представленного текущим объектом, и указанного временного интервала. |
+| [operator+](./operator+/)(TimeSpan) const | Возвращает новый экземпляр класса [DateTimeOffset](./), представляющий значение даты и времени, которое является суммой значения, представленного текущим объектом, и указанного временного интервала. |
 | [operator-](./operator-/)(TimeSpan) const | Возвращает новый экземпляр класса [DateTimeOffset](./), представляющий значение даты и времени, полученное в результате вычитания указанного временного интервала из значения, представленного текущим объектом. |
-| [operator-](./operator-/)(const DateTimeOffset\&) const | Возвращает экземпляр класса [TimeSpan](../timespan/), который представляет временной интервал между значениями даты и времени, представленными текущим и указанным объектами. |
-| [operator<](./operator_/)(const DateTimeOffset\&) const | Определяет, представляет ли текущий объект значение даты и времени, которое раньше значения, представленного указанным объектом [DateTimeOffset](./). |
+| [operator-](./operator-/)(const DateTimeOffset\&) const | Возвращает экземпляр класса [TimeSpan](../timespan/), представляющий временной интервал между значениями даты и времени, представленными текущим и указанным объектами. |
+| [operator<](./operator_/)(const DateTimeOffset\&) const | Определяет, представляет ли текущий объект значение даты и времени, которое ранее, чем значение, представленное указанным объектом [DateTimeOffset](./). |
 | [operator<](./operator_/)(std::nullptr_t) const |  |
-| [operator<=](./operator_=/)(const DateTimeOffset\&) const | Определяет, представляет ли текущий объект значение даты и времени, которое раньше или равно значению, представленному указанным объектом [DateTimeOffset](./). |
+| [operator<=](./operator_=/)(const DateTimeOffset\&) const | Определяет, представляет ли текущий объект значение даты и времени, которое ранее или равно значению, представленному указанным объектом [DateTimeOffset](./). |
 | [operator<=](./operator_=/)(std::nullptr_t) const |  |
 | [operator==](./operator==/)(const DateTimeOffset\&) const | Определяет, представляют ли текущий объект и указанный объект [DateTimeOffset](./) одинаковое значение даты и времени. |
 | [operator==](./operator==/)(std::nullptr_t) const |  |
@@ -87,7 +87,7 @@ class DateTimeOffset
 | static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) | Преобразует указанную строку в объект [DateTimeOffset](./), используя указанный поставщик формата и стиль форматирования. |
 | static [ParseExact](./parseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) | Преобразует указанную строку в объект [DateTimeOffset](./), используя указанный формат, поставщик формата и стиль форматирования. |
 | static [ParseExact](./parseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) | Преобразует указанную строку в объект [DateTimeOffset](./), используя указанные форматы, поставщик формата и стиль форматирования. |
-| [Subtract](./subtract/)(TimeSpan) const | Вычитает указанный временной интервал из текущего объекта. |
+| [Subtract](./subtract/)(TimeSpan) const | Вычитает указанный интервал времени из текущего объекта. |
 | [Subtract](./subtract/)(const DateTimeOffset\&) const | Вычитает указанное значение [DateTimeOffset](./) из текущего объекта. |
 | [ToFileTime](./tofiletime/)() const | Преобразует текущий объект во время файла [Windows](../../system.windows/). |
 | [ToLocalTime](./tolocaltime/)() const | Преобразует текущий объект в объект, представляющий локальное время,. |
@@ -97,8 +97,8 @@ class DateTimeOffset
 | [ToString](./tostring/)(const String\&) const | Преобразует текущий объект в строку, используя указанный формат. |
 | [ToString](./tostring/)() const | Преобразует текущий объект в строку. |
 | [ToUniversalTime](./touniversaltime/)() const | Преобразует текущий объект в объект, представляющий время UTC,. |
-| [ToUnixTimeMilliseconds](./tounixtimemilliseconds/)() const | Получает миллисекунды, прошедшие с начала эпохи Unix. |
-| [ToUnixTimeSeconds](./tounixtimeseconds/)() const | Получает секунды, прошедшие с начала эпохи Unix. |
+| [ToUnixTimeMilliseconds](./tounixtimemilliseconds/)() const | Получает количество миллисекунд, прошедших с начала эпохи Unix. |
+| [ToUnixTimeSeconds](./tounixtimeseconds/)() const | Получает количество секунд, прошедших с начала эпохи Unix. |
 | static [TryParse](./tryparse/)(const String\&, DateTimeOffset\&) | Пытается преобразовать указанную строку в объект [DateTimeOffset](./). |
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTimeOffset\&) | Пытается преобразовать указанную строку в объект [DateTimeOffset](./), используя указанный поставщик формата и стиль форматирования. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTimeOffset\&) | Пытается преобразовать указанную строку в объект [DateTimeOffset](./), используя указанные форматы, поставщик формата и стиль форматирования. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_Port méthode"
+title: "Méthode System::Uri::get_Port"
 linktitle: "get_Port"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_Port méthode. Retourne le numéro de port de l'URI représenté par l'objet actuel en C++."
+description: "Méthode System::Uri::get_Port. Retourne le numéro de port de l'URI représenté par l'objet actuel en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system/uri/get_port/

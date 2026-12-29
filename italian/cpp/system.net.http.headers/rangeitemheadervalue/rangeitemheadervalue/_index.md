@@ -19,8 +19,8 @@ System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue(Nullable<
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| from | Nullable\<int64_t\> | La posizione in cui l'invio dei dati deve iniziare. |
-| to | Nullable\<int64_t\> | La posizione in cui l'invio dei dati deve terminare. |
+| da | Nullable\<int64_t\> | La posizione in cui l'invio dei dati deve iniziare. |
+| a | Nullable\<int64_t\> | La posizione in cui l'invio dei dati deve terminare. |
 
 ## Vedi anche
 

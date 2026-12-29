@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::EnumerateDirectories metodo"
+title: "System::IO::Directory::EnumerateDirectories method"
 linktitle: "EnumerateDirectories"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Directory::EnumerateDirectories metodo. Cerca le directory che soddisfano i criteri di ricerca specificati, sia nella directory specificata sia nell'intero albero di directory radicato nella directory specificata, in C++."
+description: "System::IO::Directory::EnumerateDirectories method. Cerca le directory che soddisfano i criteri di ricerca specificati, sia nella directory specificata sia nell'intero albero di directory radicato nella directory specificata in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/directory/enumeratedirectories/
@@ -19,8 +19,8 @@ static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Percorso completo o relativo della directory in cui cercare |
-| searchPattern | const String\& | Il modello di nome delle directory da cercare |
+| percorso | const String\\& | Percorso completo o relativo della directory in cui cercare |
+| searchPattern | const String\\& | Il modello di nome delle directory da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory specificata o nell'intero albero di directory radicato nella directory specificata |
 
 ### ReturnValue

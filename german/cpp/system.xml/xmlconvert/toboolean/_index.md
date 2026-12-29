@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToBoolean-Methode"
+title: "System::Xml::XmlConvert::ToBoolean Methode"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToBoolean-Methode. Konvertiert die String in ein Boolean‑Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToBoolean Methode. Konvertiert den String in ein Boolean‑Äquivalent in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml/xmlconvert/toboolean/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/toboolean/
 ## XmlConvert::ToBoolean method
 
 
-Konvertiert die [String](../../../system/string/) in ein [Boolean](../../../system/boolean/) Äquivalent.
+Konvertiert den [String](../../../system/string/) in ein [Boolean](../../../system/boolean/) Äquivalent.
 
 ```cpp
 static bool System::Xml::XmlConvert::ToBoolean(String s)
@@ -19,11 +19,11 @@ static bool System::Xml::XmlConvert::ToBoolean(String s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | String | Die Zeichenkette zum Konvertieren. |
+| s | String | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
-Ein **[Boolean](../../../system/boolean/)**‑Wert, das heißt, **true** oder **false**.
+Ein **[Boolean](../../../system/boolean/)**‑Wert, also **true** oder **false**.
 
 ## Siehe auch
 

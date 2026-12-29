@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderName metodo"
 linktitle: "get_ProviderName"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderName metodo. Restituisce il nome del provider in C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderName metodo. Ottiene il nome del provider in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_providername/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_providername/
 ## CspKeyContainerInfo::get_ProviderName method
 
 
-Ottiene il nome del provider.
+Restituisce il nome del provider.
 
 ```cpp
 String System::Security::Cryptography::CspKeyContainerInfo::get_ProviderName() const

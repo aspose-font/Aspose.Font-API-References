@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::VerifyHash"
+title: "System::Security::Cryptography::ECDsa::VerifyHash طريقة"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::VerifyHash. يتحقق من توقيع البيانات في C++."
+description: "System::Security::Cryptography::ECDsa::VerifyHash طريقة. يتحقق من توقيع البيانات في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/ecdsa/verifyhash/
@@ -19,7 +19,7 @@ virtual bool System::Security::Cryptography::ECDsa::VerifyHash(ByteArrayPtr hash
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | ByteArrayPtr | الهاش المحسوب للبيانات المستلمة. |
+| تجزئة | ByteArrayPtr | تم حساب التجزئة للبيانات المستلمة. |
 | التوقيع | ByteArrayPtr | التوقيع كما تم استلامه. |
 
 ### ReturnValue

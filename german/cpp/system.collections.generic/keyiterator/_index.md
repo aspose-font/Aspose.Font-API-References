@@ -4,7 +4,7 @@ linktitle: "KeyIterator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::KeyIterator Klasse. Dictionary-Iterator, der Schlüsselzugriff in C++ bereitstellt."
 type: docs
-weight: 2800
+weight: 3200
 url: /de/cpp/system.collections.generic/keyiterator/
 ---
 ## KeyIterator class
@@ -30,7 +30,7 @@ template<typename Dict>class KeyIterator : public System::Details::NativeIterato
 | [IncrementIterator](./incrementiterator/)() override | Bewegt den Iterator einen Schritt vorwärts. |
 | [KeyIterator](./keyiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | Konstruktor. |
 | [KeyIterator](./keyiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | Konstruktor. |
-| [KeyIterator](./keyiterator/)(KeyIterator\&&) | Move-Konstruktor. |
+| [KeyIterator](./keyiterator/)(KeyIterator\&&) | Move‑Konstruktor. |
 | [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | Bewegt den Iterator um die angegebene Anzahl von Schritten. |
 | virtual [~KeyIterator](./~keyiterator/)() | Destruktor. |
 

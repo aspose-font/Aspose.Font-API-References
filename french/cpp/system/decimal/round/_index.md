@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Decimal::Round"
-linktitle: "Arrondi"
+title: "Méthode System::Decimal::Round"
+linktitle: "Round"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Decimal::Round. Arrondit la valeur spécifiée au nombre le plus proche avec le nombre spécifié de chiffres fractionnels. Un paramètre spécifie le comportement de la fonction si la valeur spécifiée est également proche de deux nombres les plus proches en C++."
+description: "Méthode System::Decimal::Round. Arrondit la valeur spécifiée au nombre le plus proche avec le nombre spécifié de chiffres fractionnaires. Un paramètre spécifie le comportement de la fonction si la valeur spécifiée est également proche de deux nombres les plus proches en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system/decimal/round/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/decimal/round/
 ## Decimal::Round(const Decimal\&, int, MidpointRounding) method
 
 
-Arrondit la valeur spécifiée à la valeur la plus proche avec le nombre spécifié de chiffres fractionnels. Un paramètre indique le comportement de la fonction si la valeur spécifiée est également proche de deux valeurs les plus proches.
+Arrondit la valeur spécifiée à la valeur la plus proche avec le nombre spécifié de chiffres fractionnaires. Un paramètre spécifie le comportement de la fonction si la valeur spécifiée est également proche des deux valeurs les plus proches.
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRounding mode=MidpointRounding::ToEven)
@@ -20,7 +20,7 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | d | const Decimal\& | La valeur à arrondir |
-| chiffres | int | Le nombre de chiffres fractionnels dans la valeur arrondie |
+| chiffres | int | Le nombre de chiffres fractionnaires dans la valeur arrondie |
 | mode | MidpointRounding | Spécifie comment effectuer l'arrondi si **value** est également proche de deux nombres les plus proches. |
 
 ### ReturnValue
@@ -29,7 +29,6 @@ Le nombre avec le nombre spécifié de chiffres le plus proche de **value**
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -37,7 +36,7 @@ Le nombre avec le nombre spécifié de chiffres le plus proche de **value**
 ## Decimal::Round(const Decimal\&, MidpointRounding) method
 
 
-Arrondit la valeur spécifiée au nombre entier le plus proche. Un paramètre indique le comportement de la fonction si la valeur spécifiée est également proche de deux nombres les plus proches.
+Arrondit la valeur spécifiée au nombre entier le plus proche. Un paramètre spécifie le comportement de la fonction si la valeur spécifiée est également proche des deux nombres les plus proches.
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=MidpointRounding::ToEven)
@@ -55,7 +54,6 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)

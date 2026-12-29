@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IComparer::args_type typedef"
+title: "Typedef System::Collections::Generic::IComparer::args_type"
 linktitle: "args_type"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::IComparer::args_type typedef. Informazioni RTTI in C++."
+description: "Typedef System::Collections::Generic::IComparer::args_type. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/icomparer/args_type/

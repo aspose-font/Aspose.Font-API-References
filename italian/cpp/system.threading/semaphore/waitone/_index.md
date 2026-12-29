@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Semaphore::WaitOne"
+title: "System::Threading::Semaphore::WaitOne metodo"
 linktitle: "WaitOne"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Semaphore::WaitOne. Blocca il semaforo. Esegue un'attesa illimitata se necessario in C++."
+description: "System::Threading::Semaphore::WaitOne metodo. Blocca il semaforo. Esegue attesa illimitata se necessario in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading/semaphore/waitone/
@@ -42,7 +42,7 @@ virtual bool System::Threading::Semaphore::WaitOne(int millisecondsTimeout) over
 
 ### ReturnValue
 
-Restituisce true se il semaforo è stato bloccato o false se il timeout è stato superato.
+Restituisce true se il semaforo era bloccato o false se il timeout è stato superato.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlReaderSettings::get_ValidationType"
 linktitle: "get_ValidationType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReaderSettings::get_ValidationType. Retourne une valeur indiquant si XmlReader effectuera la validation ou l'affectation de type lors de la lecture en C++."
+description: "Méthode System::Xml::XmlReaderSettings::get_ValidationType. Retourne une valeur indiquant si XmlReader effectuera une validation ou une assignation de type lors de la lecture en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml/xmlreadersettings/get_validationtype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreadersettings/get_validationtype/
 ## XmlReaderSettings::get_ValidationType method
 
 
-Retourne une valeur indiquant si le [XmlReader](../../xmlreader/) effectuera la validation ou l'affectation de type lors de la lecture.
+Retourne une valeur indiquant si le [XmlReader](../../xmlreader/) effectuera une validation ou une assignation de type lors de la lecture.
 
 ```cpp
 System::Xml::ValidationType System::Xml::XmlReaderSettings::get_ValidationType()
@@ -19,7 +19,7 @@ System::Xml::ValidationType System::Xml::XmlReaderSettings::get_ValidationType()
 
 ### ReturnValue
 
-L'une des valeurs de [ValidationType](../../validationtype/) qui indique si [XmlReader](../../xmlreader/) effectuera la validation ou l'affectation de type lors de la lecture. La valeur par défaut est [ValidationType::None](../../validationtype/).
+L’une des valeurs de [ValidationType](../../validationtype/) qui indique si le [XmlReader](../../xmlreader/) effectuera une validation ou une assignation de type lors de la lecture. La valeur par défaut est [ValidationType::None](../../validationtype/).
 
 ## Voir aussi
 

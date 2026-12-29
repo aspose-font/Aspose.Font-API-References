@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::CanConvertTo méthode"
 linktitle: "CanConvertTo"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::EnumConverter::CanConvertTo méthode. Vérifie si les types sont convertibles ; non implémenté en C++."
+description: "System::ComponentModel::EnumConverter::CanConvertTo méthode. Vérifie si les types sont convertibles ; non implémenté en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.componentmodel/enumconverter/canconvertto/

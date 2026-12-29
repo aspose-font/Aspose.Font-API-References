@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffont/set_fontname/
 ## TtfFont::set_FontName method
 
 
-Ruft den [Font](../../../aspose.font/font/) Face-Namen ab oder setzt ihn.
+Ruft den [Font](../../../aspose.font/font/) Face‑Namen ab oder setzt ihn.
 
 ```cpp
 void Aspose::Font::Ttf::TtfFont::set_FontName(System::String value) override

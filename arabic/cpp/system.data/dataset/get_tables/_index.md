@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataSet::get_Tables طريقة"
+title: "طريقة System::Data::DataSet::get_Tables"
 linktitle: "get_Tables"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataSet::get_Tables طريقة. معلومات RTTI في C++."
+description: "طريقة System::Data::DataSet::get_Tables. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data/dataset/get_tables/

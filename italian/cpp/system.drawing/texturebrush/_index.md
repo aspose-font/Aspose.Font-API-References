@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Drawing::TextureBrush"
+title: "classe System::Drawing::TextureBrush"
 linktitle: "TextureBrush"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Drawing::TextureBrush. Rappresenta un pennello che utilizza un'immagine per riempire l'interno di una forma. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::TextureBrush class. Rappresenta un pennello che utilizza un'immagine per riempire l'interno di una forma. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.drawing/texturebrush/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/texturebrush/
 ## TextureBrush class
 
 
-Rappresenta un pennello che utilizza un'immagine per riempire l'interno di una forma. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Rappresenta un pennello che utilizza un'immagine per riempire l'interno di una forma. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class TextureBrush : public System::Drawing::Brush

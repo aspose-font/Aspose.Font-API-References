@@ -1,10 +1,10 @@
 ---
-title: "System::IO::Compression::BrotliStream typedef"
+title: "Типовое определение System::IO::Compression::BrotliStream"
 linktitle: "BrotliStream"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Compression::BrotliStream typedef. Псевдоним для Aspose::Brotli::BrotliStream в C++."
+description: "Типовое определение System::IO::Compression::BrotliStream. Псевдоним для Aspose::Brotli::BrotliStream в C++."
 type: docs
-weight: 200
+weight: 100
 url: /ru/cpp/system.io.compression/brotlistream/
 ---
 ## BrotliStream typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io.compression/brotlistream/
 Псевдоним для **Aspose::Brotli::BrotliStream**.
 
 ```cpp
-using System::IO::Compression::BrotliStream =  Aspose::Brotli::BrotliStream
+using System::IO::Compression::BrotliStream = Aspose::Brotli::BrotliStream
 ```
 
 ## См. также

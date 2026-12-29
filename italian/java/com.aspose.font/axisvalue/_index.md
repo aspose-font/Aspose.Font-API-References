@@ -1,6 +1,6 @@
 ---
 title: "AxisValue"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta il record AxisValue."
 type: docs
 weight: 11

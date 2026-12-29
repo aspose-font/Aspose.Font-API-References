@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Icon::ToBitmap-Methode"
+title: "System::Drawing::Icon::ToBitmap Methode"
 linktitle: "ToBitmap"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Icon::ToBitmap-Methode. Konvertiert das aktuelle Objekt in ein Bitmap-Objekt in C++."
+description: "System::Drawing::Icon::ToBitmap Methode. Konvertiert das aktuelle Objekt in ein Bitmap-Objekt, in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing/icon/tobitmap/

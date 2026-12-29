@@ -2,7 +2,7 @@
 title: "System::Nullable::NullableBoolHelper Methode"
 linktitle: "NullableBoolHelper"
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::NullableBoolHelper Methode. Hilfsfunktion, um zu prüfen, ob **this** und **other** beide nicht null sind und in diesem Fall ein Lambda aufzurufen. Wird in Implementierungen in C++ verwendet."
+description: "System::Nullable::NullableBoolHelper Methode. Hilfsfunktion, um zu prüfen, ob sowohl dieses als auch das andere nicht null sind und in diesem Fall ein Lambda aufzurufen. Wird in Implementierungen in C++ verwendet."
 type: docs
 weight: 800
 url: /de/cpp/system/nullable/nullableboolhelper/
@@ -10,7 +10,7 @@ url: /de/cpp/system/nullable/nullableboolhelper/
 ## Nullable::NullableBoolHelper method
 
 
-Hilfsfunktion, um zu prüfen, ob dieses und **other** beide nicht null sind und ggf. ein Lambda aufzurufen. Wird in Implementierungen verwendet.
+Hilfsfunktion, um zu prüfen, ob sowohl dieses als auch **other** nicht null sind und in diesem Fall ein Lambda aufzurufen. Wird in implementation.s verwendet.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::NullableBoolHelper(const T1 &other, const std::function<bool()> &f, bool default_if_both_are_null=false) const
@@ -23,8 +23,8 @@ template<typename T1> bool System::Nullable<T>::NullableBoolHelper(const T1 &oth
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const T1\& | Anderer nullable Wert zum Vergleichen. |
-| f | const std::function\<bool()>\& | Lambda, das aufgerufen wird, wenn sowohl **this** als auch **other** nicht null sind. |
+| anderes | const T1\& | Anderer nullable Wert zum Vergleichen. |
+| f | const std::function\<bool()>\& | Lambda, die aufgerufen wird, wenn sowohl **this** als auch **other** nicht null sind. |
 | default_if_both_are_null | bool | Rückgabewert, wenn beide Werte null sind. |
 
 ### ReturnValue

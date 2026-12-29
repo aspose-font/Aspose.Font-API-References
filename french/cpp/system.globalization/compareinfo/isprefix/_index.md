@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::CompareInfo::IsPrefix méthode"
-linktitle: "EstPréfixe"
+linktitle: "IsPrefix"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CompareInfo::IsPrefix méthode. Vérifie si la chaîne spécifiée commence par le préfixe spécifié en C++."
+description: "System::Globalization::CompareInfo::IsPrefix method. Vérifie si la chaîne spécifiée commence par le préfixe spécifié en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.globalization/compareinfo/isprefix/
@@ -20,7 +20,7 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | source | const String\& | Chaîne source. |
-| préfixe | const String\& | Chaîne préfixe. |
+| prefix | const String\& | Chaîne de préfixe. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | source | const String\& | Chaîne source. |
-| préfixe | const String\& | Chaîne préfixe. |
+| prefix | const String\& | Chaîne de préfixe. |
 | options | CompareOptions | Options de comparaison. |
 
 ### ReturnValue

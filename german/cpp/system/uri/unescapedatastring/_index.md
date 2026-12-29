@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UnescapeDataString-Methode"
+title: "System::Uri::UnescapeDataString Methode"
 linktitle: "UnescapeDataString"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::UnescapeDataString-Methode. Entschlüsselt den angegebenen escaped String in C++."
+description: "System::Uri::UnescapeDataString Methode. Entschlüsselt die angegebene escapte Zeichenkette in C++."
 type: docs
 weight: 4500
 url: /de/cpp/system/uri/unescapedatastring/
@@ -19,11 +19,11 @@ static String System::Uri::UnescapeDataString(const String &stringToUnescape)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| stringToUnescape | const String\& | Der zu entschlüsselnde String |
+| stringToUnescape | const String\& | Die Zeichenkette zum Entschlüsseln |
 
 ### ReturnValue
 
-Ein neuer String, der die entschlüsselte Darstellung von **stringToUnescape** enthält
+Eine neue Zeichenkette, die die entschlüsselte Darstellung von **stringToUnescape** enthält
 
 ## Siehe auch
 

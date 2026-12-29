@@ -23,7 +23,7 @@ System::SharedPtr<System::Data::DataRow> System::Data::DataRowView::get_Row()
 ## Hinweise
 
 
-Gibt die über die Ansicht verfügbare Zeile zurück.
+Ermittelt die über die Ansicht verfügbare Zeile.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

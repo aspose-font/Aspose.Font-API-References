@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_BaseURI метод"
+title: "System::Xml::XmlValidatingReader::get_BaseURI method"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_BaseURI метод. Возвращает базовый URI текущего узла в C++."
+description: "System::Xml::XmlValidatingReader::get_BaseURI method. Возвращает базовый URI текущего узла в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_baseuri/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan مُنشئ"
+title: "منشئ System::Security::Cryptography::ECDsaBotan::ECDsaBotan"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::ECDsaBotan::ECDsaBotan. منشئ. يستخدم المعلمات الافتراضية في C++."
+description: "منشئ System::Security::Cryptography::ECDsaBotan::ECDsaBotan. المُنشئ. يستخدم المعلمات الافتراضية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/ecdsabotan/ecdsabotan/
@@ -24,7 +24,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan()
 ## ECDsaBotan::ECDsaBotan(const Botan::ECDSA_PrivateKey\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_PrivateKey &key)
@@ -33,7 +33,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Privat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const Botan::ECDSA_PrivateKey\& | مفتاح خاص Botan. |
+| key | const Botan::ECDSA_PrivateKey\& | المفتاح الخاص Botan. |
 
 ## انظر أيضًا
 
@@ -43,7 +43,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Privat
 ## ECDsaBotan::ECDsaBotan(const Botan::ECDSA_PublicKey\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_PublicKey &key)
@@ -52,7 +52,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Public
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const Botan::ECDSA_PublicKey\& | مفتاح عام Botan. |
+| key | const Botan::ECDSA_PublicKey\& | المفتاح العام Botan. |
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Public
 ## ECDsaBotan::ECDsaBotan(const ECCurve\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
@@ -71,7 +71,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| curve | const ECCurve\& | المنحنى المستخدم لإنشاء زوج المفاتيح العامة/الخاصة. |
+| منحنى | const ECCurve\& | المنحنى المستخدم لإنشاء زوج المفاتيح العام/الخاص. |
 
 ## انظر أيضًا
 
@@ -81,7 +81,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
 ## ECDsaBotan::ECDsaBotan(const ECParameters\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECParameters &parameters)
@@ -100,7 +100,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECParameters &param
 ## ECDsaBotan::ECDsaBotan(int32_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::ECDsaBotan::ECDsaBotan(int32_t key_size)

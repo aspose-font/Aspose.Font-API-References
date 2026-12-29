@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::ElapsedEventArgs класс"
+title: "Класс System::Timers::ElapsedEventArgs"
 linktitle: "ElapsedEventArgs"
 second_title: "Aspose.Font для C++"
-description: "System::Timers::ElapsedEventArgs класс. Аргументы события таймера в C++."
+description: "Класс System::Timers::ElapsedEventArgs. Аргументы события таймера в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.timers/elapsedeventargs/
@@ -26,7 +26,7 @@ class ElapsedEventArgs : public System::EventArgs
 
 | Поле | Описание |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий «пустой» [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий "пустой" [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
 ## См. также
 
 * Class [EventArgs](../../system/eventargs/)

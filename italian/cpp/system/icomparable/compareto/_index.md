@@ -23,7 +23,7 @@ virtual int System::IComparable<T>::CompareTo(T other)=0
 
 ### ReturnValue
 
-Un numero negativo se l'oggetto corrente precede l'oggetto specificato nell'ordinamento; 0 se gli oggetti confrontati sono uguali; un numero positivo se l'oggetto corrente segue l'oggetto specificato nell'ordinamento
+Un numero negativo se l'oggetto corrente precede l'oggetto specificato nell'ordine di ordinamento; 0 se gli oggetti confrontati sono uguali; un numero positivo se l'oggetto corrente segue l'oggetto specificato nell'ordine di ordinamento.
 
 ## Vedi anche
 

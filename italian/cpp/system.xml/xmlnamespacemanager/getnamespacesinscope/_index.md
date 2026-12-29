@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNamespaceManager::GetNamespacesInScope"
+title: "System::Xml::XmlNamespaceManager::GetNamespacesInScope metodo"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNamespaceManager::GetNamespacesInScope. Restituisce una collezione di nomi di namespace indicizzati per prefisso, che può essere usata per enumerare i namespace attualmente in ambito in C++."
+description: "System::Xml::XmlNamespaceManager::GetNamespacesInScope metodo. Restituisce una collezione di nomi di namespace indicizzati per prefisso che può essere usata per enumerare i namespace attualmente in scope in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlnamespacemanager/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnamespacemanager/getnamespacesinscope/
 ## XmlNamespaceManager::GetNamespacesInScope method
 
 
-Restituisce una collezione di nomi di spazi dei nomi indicizzati per prefisso che può essere usata per enumerare gli spazi dei nomi attualmente in ambito.
+Restituisce una collezione di nomi di spazi dei nomi indicizzati per prefisso, che può essere usata per enumerare gli spazi dei nomi attualmente in ambito.
 
 ```cpp
 SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlNamespaceManager::GetNamespacesInScope(XmlNamespaceScope scope) override
@@ -23,7 +23,7 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlNam
 
 ### ReturnValue
 
-Una collezione di coppie namespace e prefisso attualmente in ambito.
+Una collezione di coppie namespace e prefisso attualmente in scope.
 
 ## Vedi anche
 

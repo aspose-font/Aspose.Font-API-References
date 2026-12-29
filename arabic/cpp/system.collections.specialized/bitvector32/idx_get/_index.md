@@ -19,7 +19,7 @@ int32_t System::Collections::Specialized::BitVector32::idx_get(BitVector32::Sect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قسم | BitVector32::Section | القسم المحدد. |
+| القسم | BitVector32::Section | القسم المحدد. |
 
 ## انظر أيضًا
 

@@ -20,9 +20,9 @@ enum class ColorMatrixFlag
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Default | 0 | Les couleurs et les valeurs de niveau de gris sont toutes deux ajustées en couleur. |
-| SkipGrays | 1 | Les valeurs de niveau de gris ne sont pas ajustées en couleur. |
-| AltGrays | 2 | Seules les valeurs de niveau de gris sont ajustées en couleur. |
+| Default | 0 | Les couleurs et les valeurs de niveaux de gris sont ajustées en couleur. |
+| SkipGrays | 1 | Les valeurs de niveaux de gris ne sont pas ajustées en couleur. |
+| AltGrays | 2 | Seules les valeurs de niveaux de gris sont ajustées en couleur. |
 
 ## Voir aussi
 

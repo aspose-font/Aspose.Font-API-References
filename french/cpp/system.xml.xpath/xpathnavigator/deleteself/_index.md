@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::DeleteSelf méthode"
+title: "Méthode System::Xml::XPath::XPathNavigator::DeleteSelf"
 linktitle: "DeleteSelf"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::DeleteSelf méthode. Supprime le nœud actuel et ses nœuds enfants en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::DeleteSelf. Supprime le nœud actuel ainsi que ses nœuds enfants en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml.xpath/xpathnavigator/deleteself/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/deleteself/
 ## XPathNavigator::DeleteSelf method
 
 
-Supprime le nœud actuel ainsi que ses nœuds enfants.
+Supprime le nœud actuel et ses nœuds enfants.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::DeleteSelf()

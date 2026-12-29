@@ -28,6 +28,5 @@ DateTimeOffset System::DateTimeOffset::AddMonths(int months) const
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

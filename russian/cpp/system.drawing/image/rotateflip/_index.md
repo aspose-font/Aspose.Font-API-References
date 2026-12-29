@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::RotateFlip метод"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::RotateFlip метод. Повернуть изображение на кратное 90 градусов и отразить в C++."
+description: "System::Drawing::Image::RotateFlip метод. Поворачивает изображение на кратное 90‑градусам значение и отражает в C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /ru/cpp/system.drawing/image/rotateflip/
 ---
 ## Image::RotateFlip method

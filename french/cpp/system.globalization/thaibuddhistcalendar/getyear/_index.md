@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Globalization::ThaiBuddhistCalendar::GetYear"
+title: "Méthode System::Globalization::ThaiBuddhistCalendar::GetYear"
 linktitle: "GetYear"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Globalization::ThaiBuddhistCalendar::GetYear. Obtient l'année pour le point temporel spécifié en C++."
+description: "Méthode System::Globalization::ThaiBuddhistCalendar::GetYear. Obtient l'année pour le point temporel spécifié en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/getyear/
@@ -23,7 +23,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetYear(DateTime time) const ov
 
 ### ReturnValue
 
-Année dans le point temporel fourni.
+Année dans le point temporel passé.
 
 ## Voir aussi
 

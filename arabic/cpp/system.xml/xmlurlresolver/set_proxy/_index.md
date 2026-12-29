@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlUrlResolver::set_Proxy"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlUrlResolver::set_Proxy. تُعيّن وكيل الشبكة لكائن WebRequest الأساسي في C++."
+description: "طريقة System::Xml::XmlUrlResolver::set_Proxy. تُحدد وكيل الشبكة لكائن WebRequest الأساسي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlurlresolver/set_proxy/
@@ -19,7 +19,7 @@ void System::Xml::XmlUrlResolver::set_Proxy(const SharedPtr<Net::IWebProxy> &val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Net::IWebProxy\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<Net::IWebProxy\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

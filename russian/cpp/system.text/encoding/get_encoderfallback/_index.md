@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_EncoderFallback метод"
 linktitle: "get_EncoderFallback"
 second_title: "Aspose.Font для C++"
-description: "System::Text::Encoding::get_EncoderFallback метод. Получает запасной вариант кодировщика в C++."
+description: "System::Text::Encoding::get_EncoderFallback метод. Получает резервный обработчик кодировщика в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.text/encoding/get_encoderfallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_encoderfallback/
 ## Encoding::get_EncoderFallback method
 
 
-Получает резервный обработчик кодировщика.
+Получает резервный кодировщик.
 
 ```cpp
 const EncoderFallbackPtr System::Text::Encoding::get_EncoderFallback() const

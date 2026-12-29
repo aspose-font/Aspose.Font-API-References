@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::Insert Methode"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Insert-Methode"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Insert Methode. Fügt ein XmlSchemaObject zur XmlSchemaObjectCollection in C++ hinzu."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Insert-Methode. Fügt ein XmlSchemaObject zur XmlSchemaObjectCollection in C++ hinzu."
 type: docs
 weight: 900
 url: /de/cpp/system.xml.schema/xmlschemaobjectcollection/insert/

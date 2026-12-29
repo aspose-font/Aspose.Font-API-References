@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::GetTypoLineGap"
+title: "Aspose::Font::IFontMetrics::GetTypoLineGap метод"
 linktitle: "GetTypoLineGap"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::GetTypoLineGap. Возвращает межстрочный интервал для конкретного размера шрифта Font в C++."
+description: "Aspose::Font::IFontMetrics::GetTypoLineGap метод. Возвращает межстрочный интервал для конкретного размера шрифта в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/aspose.font/ifontmetrics/gettypolinegap/
@@ -19,7 +19,7 @@ virtual double Aspose::Font::IFontMetrics::GetTypoLineGap(double fontSize)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontSize | double | [Font](../../font/) размер. |
+| fontSize | double | Размер [Font](../../font/). |
 
 ### ReturnValue
 

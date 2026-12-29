@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::IO::BasicSystemIOStreamBuf::pos_type"
+title: "System::IO::BasicSystemIOStreamBuf::pos_type تعريف نوع"
 linktitle: "pos_type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع System::IO::BasicSystemIOStreamBuf::pos_type في فئة System::IO::BasicSystemIOStreamBuf بلغة C++."
+description: "كيفية استخدام تعريف نوع System::IO::BasicSystemIOStreamBuf::pos_type في فئة System::IO::BasicSystemIOStreamBuf في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.io/basicsystemiostreambuf/pos_type/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/basicsystemiostreambuf/pos_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::pos_type =  typename traits_type::pos_type
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::pos_type = typename traits_type::pos_type
 ```
 
 ## انظر أيضًا

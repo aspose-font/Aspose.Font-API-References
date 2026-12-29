@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::Read method"
-linktitle: "Read"
+title: "System::IO::MemoryStream::Read méthode"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::Read method. Lit le nombre spécifié d'octets du flux et les écrit dans le tableau d'octets spécifié en C++."
+description: "System::IO::MemoryStream::Read méthode. Lit le nombre spécifié d'octets du flux et les écrit dans le tableau d'octets spécifié en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.io/memorystream/read/
@@ -20,7 +20,7 @@ int32_t System::IO::MemoryStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau d'octets où écrire les octets lus |
-| décalage | int32_t | Une position basée sur 0 dans **buffer** où commencer l'écriture |
+| décalage | int32_t | Une position basée à 0 dans **buffer** où commencer l'écriture |
 | count | int32_t | Le nombre d'octets à lire |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ int32_t System::IO::MemoryStream::Read(const System::Details::ArrayView<uint8_t>
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue du tableau d'octets où écrire les octets lus |
-| décalage | int32_t | Une position basée sur 0 dans **buffer** où commencer l'écriture |
+| décalage | int32_t | Une position basée à 0 dans **buffer** où commencer l'écriture |
 | count | int32_t | Le nombre d'octets à lire |
 
 ### ReturnValue

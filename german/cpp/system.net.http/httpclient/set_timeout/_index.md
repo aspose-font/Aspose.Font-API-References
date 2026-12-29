@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpclient/set_timeout/
 ## HttpClient::set_Timeout method
 
 
-Setzt die Zeitspanne, die gewartet werden soll, bevor die Anfrage abläuft.
+Setzt den Zeitraum, der abgewartet wird, bevor die Anfrage abläuft.
 
 ```cpp
 void System::Net::Http::HttpClient::set_Timeout(TimeSpan value)

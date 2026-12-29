@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText metodo"
+title: "Metodo GetGlyphsForText di Aspose::Font::Glyphs::IGlyphAccessor"
 linktitle: "GetGlyphsForText"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText metodo. Ottiene la rappresentazione dei glifi per il testo in C++."
+description: "Metodo GetGlyphsForText di Aspose::Font::Glyphs::IGlyphAccessor. Ottiene la rappresentazione dei glifi per il testo in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
 Ottieni la rappresentazione dei glifi per il testo.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(System::String text)=0
+virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(const System::String &text)=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | System::String | Testo di input. |
+| testo | const System::String\& | Testo di input. |
 
 ### ReturnValue
 

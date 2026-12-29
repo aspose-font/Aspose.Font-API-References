@@ -1,10 +1,10 @@
 ---
-title: "Enum System::Net::HttpStatusCode"
+title: "enum System::Net::HttpStatusCode"
 linktitle: "HttpStatusCode"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare l'enumerazione System::Net::HttpStatusCode in C++."
+description: "Come utilizzare l'enum System::Net::HttpStatusCode in C++."
 type: docs
-weight: 4600
+weight: 4700
 url: /it/cpp/system.net/httpstatuscode/
 ---
 ## HttpStatusCode enum
@@ -36,15 +36,15 @@ enum class HttpStatusCode
 | Found | 302 | Il codice di stato 'Found' che corrisponde allo stato HTTP 302. |
 | Redirect | 302 | Il codice di stato 'Redirect' che corrisponde allo stato HTTP 302. |
 | SeeOther | 303 | Il codice di stato 'See Other' che corrisponde allo stato HTTP 303. |
-| RedirectMethod | 303 | Il codice di stato 'Redirect' che corrisponde allo stato HTTP 303. |
-| NotModified | 304 | Il codice di stato 'Not Modified' che corrisponde allo stato HTTP 304. |
-| UseProxy | 305 | Il codice di stato 'Use Proxy' che corrisponde allo stato HTTP 305. |
-| Unused | 306 | Il codice di stato 'Switch Proxy' che corrisponde allo stato HTTP 306. |
-| TemporaryRedirect | 307 | Il codice di stato 'Temporary Redirect' che corrisponde allo stato HTTP 307. |
-| RedirectKeepVerb | 307 | Il codice di stato 'Redirect Keep Verb' che corrisponde allo stato HTTP 307. |
-| PermanentRedirect | 308 | Il codice di stato 'Permanent Redirect' che corrisponde allo stato HTTP 308. |
-| BadRequest | 400 | Il codice di stato 'Bad Request' che corrisponde allo stato HTTP 400. |
-| Unauthorized | 401 | Il codice di stato 'Unauthorized' che corrisponde allo stato HTTP 401. |
+| RedirectMethod | 303 | Il codice di stato 'Redirect' che equivale allo stato HTTP 303. |
+| NotModified | 304 | Il codice di stato 'Not Modified' che equivale allo stato HTTP 304. |
+| UseProxy | 305 | Il codice di stato 'Use Proxy' che equivale allo stato HTTP 305. |
+| Unused | 306 | Il codice di stato 'Switch Proxy' che equivale allo stato HTTP 306. |
+| TemporaryRedirect | 307 | Il codice di stato 'Temporary Redirect' che equivale allo stato HTTP 307. |
+| RedirectKeepVerb | 307 | Il codice di stato 'Redirect Keep Verb' che equivale allo stato HTTP 307. |
+| PermanentRedirect | 308 | Il codice di stato 'Permanent Redirect' che equivale allo stato HTTP 308. |
+| BadRequest | 400 | Il codice di stato 'Bad Request' che equivale allo stato HTTP 400. |
+| Unauthorized | 401 | Il codice di stato 'Unauthorized' che equivale allo stato HTTP 401. |
 | PaymentRequired | 402 | Il codice di stato 'Payment Required' che corrisponde allo stato HTTP 402. |
 | Forbidden | 403 | Il codice di stato 'Forbidden' che corrisponde allo stato HTTP 403. |
 | NotFound | 404 | Il codice di stato 'Not Found' che corrisponde allo stato HTTP 404. |
@@ -59,15 +59,15 @@ enum class HttpStatusCode
 | RequestEntityTooLarge | 413 | Il codice di stato 'Request Entity Too Large' che corrisponde allo stato HTTP 413. |
 | RequestUriTooLong | 414 | Il codice di stato 'Request-URI Too Long' che corrisponde allo stato HTTP 414. |
 | UnsupportedMediaType | 415 | Il codice di stato 'Unsupported Media Type' che corrisponde allo stato HTTP 415. |
-| RequestedRangeNotSatisfiable | 416 | Il codice di stato 'Requested Range Not Satisfiable' che corrisponde allo stato HTTP 416. |
+| RequestedRangeNotSatisfiable | 416 | Il codice di stato 'Requested [Range](../../system/range/) Not Satisfiable' che corrisponde allo stato HTTP 416. |
 | ExpectationFailed | 417 | Il codice di stato 'Expectation Failed' che corrisponde allo stato HTTP 417. |
 | UpgradeRequired | 426 | Il codice di stato 'Upgrade Required' che corrisponde allo stato HTTP 426. |
-| InternalServerError | 500 | Il codice di stato 'Internal Server Error' che equivale allo stato HTTP 500. |
-| NotImplemented | 501 | Il codice di stato 'Not Implemented' che equivale allo stato HTTP 501. |
-| BadGateway | 502 | Il codice di stato 'Bad Gateway' che equivale allo stato HTTP 502. |
-| ServiceUnavailable | 503 | Il codice di stato 'Service Unavailable' che equivale allo stato HTTP 503. |
-| GatewayTimeout | 504 | Il codice di stato 'Gateway Timeout' che equivale allo stato HTTP 504. |
-| HttpVersionNotSupported | 505 | Il codice di stato 'HTTP [Version](../../system/version/) Not Supported' che equivale allo stato HTTP 505. |
+| InternalServerError | 500 | Il codice di stato 'Internal Server Error' che corrisponde allo stato HTTP 500. |
+| NotImplemented | 501 | Il codice di stato 'Not Implemented' che corrisponde allo stato HTTP 501. |
+| BadGateway | 502 | Il codice di stato 'Bad Gateway' che corrisponde allo stato HTTP 502. |
+| ServiceUnavailable | 503 | Il codice di stato 'Service Unavailable' che corrisponde allo stato HTTP 503. |
+| GatewayTimeout | 504 | Il codice di stato 'Gateway Timeout' che corrisponde allo stato HTTP 504. |
+| HttpVersionNotSupported | 505 | Il codice di stato 'HTTP [Version](../../system/version/) Not Supported' che corrisponde allo stato HTTP 505. |
 
 ## Vedi anche
 

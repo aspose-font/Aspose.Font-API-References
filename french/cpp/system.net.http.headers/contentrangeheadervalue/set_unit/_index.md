@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit méthode"
-linktitle: "définir_Unité"
+linktitle: "set_Unit"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit méthode. Définit les unités utilisées dans la plage en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

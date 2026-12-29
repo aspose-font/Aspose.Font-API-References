@@ -20,7 +20,7 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::CopyTo(Arr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | ArrayPtr\<KeyValuePair\<TKey, TValue\>\> | Tableau de destination. |
-| indice | int | Indice de départ du tableau de destination. |
+| indice | int | Indice de début du tableau de destination. |
 
 ## Voir aussi
 

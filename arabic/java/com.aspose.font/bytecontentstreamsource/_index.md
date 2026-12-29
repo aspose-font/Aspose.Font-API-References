@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل مصدر تدفق يعتمد على _content stream."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل مصدر تدفق يعتمد على تدفق _content."
 type: docs
 weight: 17
 url: /ar/java/com.aspose.font/bytecontentstreamsource/
@@ -13,11 +13,11 @@ public class ByteContentStreamSource extends StreamSource
 ```
 
 يمثل مصدر تدفق يعتمد على تدفق \_content.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | يقوم بتهيئة كائن  ByteContentStreamSource  جديد. |
+| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | ينشئ كائن ByteContentStreamSource جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -25,7 +25,7 @@ public class ByteContentStreamSource extends StreamSource
 | [deepClone()](#deepClone--) | ينسخ كائن ByteContentStreamSource. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontStream()](#getFontStream--) | يعيد تدفق ملف الخط. |
+| [getFontStream()](#getFontStream--) | يرجع تدفق ملف الخط. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة داخل المصدر. |
 | [hashCode()](#hashCode--) |  |
 | [mustCloseAfterUse()](#mustCloseAfterUse--) | قد يمنع الورثة إغلاق الدفق. |
@@ -42,7 +42,7 @@ public ByteContentStreamSource(byte[] fileContent)
 ```
 
 
-يقوم بتهيئة كائن  ByteContentStreamSource  جديد.
+ينشئ كائن ByteContentStreamSource جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -90,7 +90,7 @@ public InputStream getFontStream()
 ```
 
 
-يعيد تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام.
+يرجع تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام.
 
 **Returns:**
 java.io.InputStream - تدفق ملف الخط.
@@ -120,10 +120,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-قد يمنع الورثة إغلاق الدفق. يُعيد true إذا كان مصدر الدفق يرغب في إغلاق الدفق بعد الاستخدام. وإلا يُعيد false.
+قد يمنع الورثة إغلاق الدفق. يعيد true إذا كان مصدر الدفق يريد إغلاق الدفق بعد الاستخدام. وإلا يعيد false.
 
 **Returns:**
-boolean - True إذا كان مصدر الدفق يرغب في إغلاق الدفق بعد الاستخدام، وإلا false.
+boolean - True إذا كان مصدر الدفق يريد إغلاق الدفق بعد الاستخدام، وإلا false.
 ### notify() {#notify--}
 ```
 public final native void notify()

@@ -14,4 +14,4 @@ url: /fr/cpp/aspose.font.common_fontmerger/
 
 | Classe | Description |
 | --- | --- |
-| [FontCharactersMerger](./fontcharactersmerger/) | Déclare la fonctionnalité de fusionner des polices de différents types. Une paire de polices est nécessaire pour l'opération de fusion. Une police de cette paire est considérée comme principale. Cela signifie que de nombreuses caractéristiques, liées à la police fusionnée finale, telles que les métriques, la structure d'encodage et d'autres, seront prises de cette police principale. L'autre police de la paire (secondaire) ne fournit que les glyphes pour la police fusionnée finale. |
+| [FontCharactersMerger](./fontcharactersmerger/) | Déclare la fonctionnalité de fusion de polices de différents types. Une paire de polices est nécessaire pour l'opération de fusion. Une police de cette paire est considérée comme principale. Cela signifie que de nombreuses caractéristiques, liées à la police fusionnée finale, telles que les métriques, la structure d'encodage et d'autres, seront prises de cette police principale. L'autre police de la paire (secondaire) fournit uniquement les glyphes pour la police fusionnée finale. |

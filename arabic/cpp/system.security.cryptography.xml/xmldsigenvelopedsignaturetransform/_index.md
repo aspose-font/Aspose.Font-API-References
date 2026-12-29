@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform فئة"
+title: "الفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform"
 linktitle: "XmlDsigEnvelopedSignatureTransform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform فئة. يمثل تحويل التوقيع المغلف لتوقيع XML. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "الفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform. تمثل تحويل التوقيع المغلف لتوقيع XML. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform
 ## XmlDsigEnvelopedSignatureTransform class
 
 
-يمثل تحويل التوقيع المغلف لتوقيع XML. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تمثل تحويل التوقيع المغلف لتوقيع XML. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class XmlDsigEnvelopedSignatureTransform : public System::Security::Cryptography::Xml::Transform

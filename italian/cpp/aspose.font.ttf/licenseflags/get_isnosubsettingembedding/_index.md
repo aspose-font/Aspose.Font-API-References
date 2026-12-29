@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsNoSubsettingEmbedding metodo"
+title: "Aspose::Font::Ttf::LicenseFlags::get_IsNoSubsettingEmbedding method"
 linktitle: "get_IsNoSubsettingEmbedding"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_IsNoSubsettingEmbedding metodo. Rileva se fsType consente l'incorporamento NoSubsetting in C++."
+description: "Aspose::Font::Ttf::LicenseFlags::get_IsNoSubsettingEmbedding method. Rileva se fsType consente l'embedding NoSubsetting in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.ttf/licenseflags/get_isnosubsettingembedding/

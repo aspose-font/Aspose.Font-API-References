@@ -1,9 +1,9 @@
 ---
 title: "TtfVmtxTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 vmtx 表。"
 type: docs
-weight: 113
+weight: 124
 url: /zh/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfVmtxTable extends TtfTableBase
 ```
 
-表示 "vmtx" 表的 TTF 字体文件。
+表示 TTF 字体文件的 "vmtx" 表。
 ## 方法
 
 | 方法 | 描述 |
@@ -21,7 +21,7 @@ public class TtfVmtxTable extends TtfTableBase
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
 | [getTag()](#getTag--) | 获取表标签。 |
-| [getTopSideBearings()](#getTopSideBearings--) | 获取顶部侧边距。 |
+| [getTopSideBearings()](#getTopSideBearings--) | 获取 Top Side Bearings。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
 | [getVMetrics()](#getVMetrics--) | 获取垂直度量。 |
 | [hashCode()](#hashCode--) |  |
@@ -82,10 +82,10 @@ public short[] getTopSideBearings()
 ```
 
 
-获取顶部侧边距。字形的顶部侧边距数组。
+获取 Top Side Bearings。字形的顶部侧边距数组。
 
 **Returns:**
-short[] - 顶部侧轴承。
+short[] - 顶部侧向轴承。
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Web::Services::Soap::Attribute::Attribute"
+title: "System::Web::Services::Soap::Attribute::Attribute منشئ"
 linktitle: "Attribute"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Web::Services::Soap::Attribute::Attribute. المُنشئ الافتراضي محذوف في C++."
+description: "System::Web::Services::Soap::Attribute::Attribute منشئ. المُنشئ الافتراضي محذوف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services/soap/attribute/attribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/attribute/attribute/
 ## Attribute::Attribute constructor
 
 
-المنشئ الافتراضي محذوف.
+تم حذف المنشئ الافتراضي.
 
 ```cpp
 System::Web::Services::Soap::Attribute::Attribute()=delete

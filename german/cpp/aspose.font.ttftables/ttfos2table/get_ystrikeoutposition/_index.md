@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_ystrikeoutposition/
 ## TtfOs2Table::get_YStrikeoutPosition method
 
 
-Ruft den Wert von YStrikeoutPosition ab.
+Liest den Wert von YStrikeoutPosition.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YStrikeoutPosition() const

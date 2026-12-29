@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Drawing::Graphics::~Graphics"
+title: "System::Drawing::Graphics::~Graphics méthode"
 linktitle: "~Graphics"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode ~Graphics de la classe System::Drawing::Graphics en C++."

@@ -1,9 +1,9 @@
 ---
 title: "FontDefinition"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет определение набора файлов Font."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет определение набора файлов шрифта."
 type: docs
-weight: 38
+weight: 40
 url: /ru/java/com.aspose.font/fontdefinition/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontDefinition
 ```
 
-Представляет определение набора файлов шрифта. Этот класс содержит поля, которые не связаны с внутренними данными шрифта. Эти поля описывают размещение шрифта и другие данные, необходимые для загрузки шрифта из какого-либо источника шрифта (файл, память и т.д.).
+Представляет определение набора файлов шрифта. Этот класс содержит поля, которые не связаны с внутренними данными шрифта. Эти поля описывают размещение шрифта и другие данные, необходимые для загрузки шрифта из некоторого источника шрифта (файл, память и т.д.).
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -35,10 +35,10 @@ public class FontDefinition
 | [getClass()](#getClass--) |  |
 | [getFileDefinitions()](#getFileDefinitions--) | Получает коллекцию определений файлов. |
 | [getFontName()](#getFontName--) | Возвращает имя шрифта. |
-| [getFontNames()](#getFontNames--) | Получает имена шрифтов как MultiLanguageString. |
+| [getFontNames()](#getFontNames--) | Получает имена шрифтов как  MultiLanguageString . |
 | [getFontType()](#getFontType--) | Получает тип шрифта. |
-| [getPostscriptName()](#getPostscriptName--) | Получает имя Postscript шрифта. |
-| [getPostscriptNames()](#getPostscriptNames--) | Получает имена Postscript шрифтов как MultiLanguageString. |
+| [getPostscriptName()](#getPostscriptName--) | Получает имя PostScript шрифта. |
+| [getPostscriptNames()](#getPostscriptNames--) | Получает имена PostScript шрифтов как  MultiLanguageString . |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -134,7 +134,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontName | java.lang.String | Имя шрифта. |
-| postscriptName | java.lang.String | Имя Postscript шрифта. |
+| postscriptName | java.lang.String | Имя шрифта Postscript. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
@@ -164,7 +164,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontName | java.lang.String | Имя шрифта. |
-| postscriptName | java.lang.String | Имя Postscript шрифта. |
+| postscriptName | java.lang.String | Имя шрифта Postscript. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Массив объектов FontFileDefinition. |
 
@@ -180,7 +180,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Имена шрифтов. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Имена Postscript шрифтов. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Имена шрифтов Postscript. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
@@ -196,7 +196,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Имена шрифтов. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Имена Postscript шрифтов. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Имена шрифтов Postscript. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Массив объектов FontFileDefinition. |
 
@@ -251,7 +251,7 @@ public MultiLanguageString getFontNames()
 ```
 
 
-Получает имена шрифтов как MultiLanguageString.
+Получает имена шрифтов как  MultiLanguageString .
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names as a  MultiLanguageString .
@@ -271,17 +271,17 @@ public String getPostscriptName()
 ```
 
 
-Получает имя Postscript шрифта.
+Получает имя PostScript шрифта.
 
 **Returns:**
-java.lang.String - Имя Postscript шрифта.
+java.lang.String — имя шрифта Postscript.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Получает имена Postscript шрифтов как MultiLanguageString.
+Получает имена PostScript шрифтов как  MultiLanguageString .
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names as a  MultiLanguageString .

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::DecoderExceptionFallbackBuffer::GetNextChar"
+title: "System::Text::DecoderExceptionFallbackBuffer::GetNextChar méthode"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::DecoderExceptionFallbackBuffer::GetNextChar. Obtient le caractère suivant disponible en C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::GetNextChar méthode. Obtient le caractère disponible suivant en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/decoderexceptionfallbackbuffer/getnextchar/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/decoderexceptionfallbackbuffer/getnextchar/
 ## DecoderExceptionFallbackBuffer::GetNextChar method
 
 
-Obtient le caractère disponible suivant.
+Obtient le caractère suivant disponible.
 
 ```cpp
 virtual char_t System::Text::DecoderExceptionFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::DecoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-Retourne toujours une valeur de substitution car rien n'est réellement mis en mémoire tampon.
+Toujours renvoie une valeur de substitution car rien n'est réellement mis en mémoire tampon.
 
 ## Voir aussi
 

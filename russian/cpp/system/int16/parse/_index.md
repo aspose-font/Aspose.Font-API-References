@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Int16::Parse"
+title: "System::Int16::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Int16::Parse. Преобразует указанную строку, содержащую строковое представление числа, в эквивалентное 16‑битное знаковое целое в C++."
+description: "System::Int16::Parse метод. Преобразует указанную строку, содержащую строковое представление числа, в эквивалентное 16‑битное знаковое целое в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/int16/parse/
@@ -19,7 +19,7 @@ static int16_t System::Int16::Parse(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования. |
+| value | const String\& | Строка для преобразования. |
 
 ### ReturnValue
 
@@ -77,8 +77,8 @@ static int16_t System::Int16::Parse(const String &value, const SharedPtr<IFormat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки. |
+| value | const String\& | Строка для преобразования. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки. |
 
 ### ReturnValue
 
@@ -140,9 +140,9 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования. |
-| стили | Globalization::NumberStyles | Побитовая комбинация значений перечисления NumberStyles, определяющая разрешённый стиль строкового представления числа. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки. |
+| value | const String\& | Строка для преобразования. |
+| стили | Globalization::NumberStyles | Побитовое сочетание значений перечисления NumberStyles, которое определяет разрешённый стиль строкового представления числа. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::ReadLine Methode"
+title: "System::IO::StringReader::ReadLine-Methode"
 linktitle: "ReadLine"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StringReader::ReadLine Methode. Liest Zeichen aus dem Stream bis zum Ende der aktuellen Zeile in C++."
+description: "System::IO::StringReader::ReadLine-Methode. Liest Zeichen aus dem Stream bis zum Ende der aktuellen Zeile in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.io/stringreader/readline/
@@ -19,7 +19,7 @@ virtual String System::IO::StringReader::ReadLine() override
 
 ### ReturnValue
 
-Ein String, der die gelesenen Zeichen enthält
+Eine Zeichenkette, die die gelesenen Zeichen enthält
 
 ## Siehe auch
 

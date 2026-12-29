@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::get_Count метод"
+title: "Метод System::Collections::BitArray::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArray::get_Count метод. Получает размер контейнера в C++."
+description: "Метод System::Collections::BitArray::get_Count. Получает размер контейнера в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections/bitarray/get_count/

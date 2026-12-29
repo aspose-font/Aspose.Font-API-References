@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/set_usenaglealgorithm/
 ## ServicePointManager::set_UseNagleAlgorithm method
 
 
-Устанавливает значение, указывающее, используют ли экземпляры ServicePoint-class алгоритм Нейгла.
+Устанавливает значение, указывающее, используют ли экземпляры **ServicePoint-class** алгоритм Nagle.
 
 ```cpp
 static void System::Net::ServicePointManager::set_UseNagleAlgorithm(bool value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_UseNagleAlgorithm(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

@@ -19,11 +19,10 @@ static SharedPtr<RSASignaturePadding> System::Security::Cryptography::RSASignatu
 ## Osservazioni
 
 
-Ottiene la modalità PKCS # 1 v1.5.
+Ottiene la modalità PKCS #1 v1.5.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSASignaturePadding](../)
 * Class [RSASignaturePadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Region::GetRegionData"
 linktitle: "GetRegionData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Region::GetRegionData. تُعيد كائن RegionData يحتوي على البيانات التي تُعرّف المنطقة التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Region::GetRegionData. تُرجع كائن RegionData يحتوي على البيانات التي تُعرّف المنطقة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/region/getregiondata/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/region/getregiondata/
 ## Region::GetRegionData method
 
 
-يعيد كائن RegionData يحتوي على البيانات التي تُعرّف المنطقة التي يمثلها الكائن الحالي.
+يعيد كائن RegionData يحتوي على البيانات التي تعرف المنطقة التي يمثلها الكائن الحالي.
 
 ```cpp
 SharedPtr<Drawing2D::RegionData> System::Drawing::Region::GetRegionData() const

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::set_Position"
+title: "System::IO::UnmanagedMemoryStream::set_Position metodo"
 linktitle: "set_Position"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::set_Position. Imposta la posizione del flusso in C++."
+description: "System::IO::UnmanagedMemoryStream::set_Position metodo. Imposta la posizione dello stream in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.io/unmanagedmemorystream/set_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/unmanagedmemorystream/set_position/
 ## UnmanagedMemoryStream::set_Position method
 
 
-Imposta la posizione del flusso.
+Imposta la posizione dello stream.
 
 ```cpp
 virtual void System::IO::UnmanagedMemoryStream::set_Position(int64_t value) override
@@ -19,7 +19,7 @@ virtual void System::IO::UnmanagedMemoryStream::set_Position(int64_t value) over
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | L'offset in byte a cui impostare la posizione del flusso |
+| valore | int64_t | L'offset in byte a cui impostare la posizione dello stream |
 
 ## Vedi anche
 

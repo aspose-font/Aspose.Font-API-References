@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_VerificationTime Methode"
 linktitle: "set_VerificationTime"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode set_VerificationTime der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
+description: "Wie man die set_VerificationTime-Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
 type: docs
 weight: 1200
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainpolicy/set_verificationtime/

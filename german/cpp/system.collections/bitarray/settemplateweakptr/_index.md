@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::SetTemplateWeakPtr-Methode"
+title: "System::Collections::BitArray::SetTemplateWeakPtr Methode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::SetTemplateWeakPtr-Methode. Formale Implementierung des Mechanismus für schwache Template-Argumente; auf diese Klasse in C++ nicht anwendbar."
+description: "System::Collections::BitArray::SetTemplateWeakPtr Methode. Formale Implementierung des Mechanismus für schwache Template-Argumente; nicht anwendbar auf diese Klasse in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.collections/bitarray/settemplateweakptr/

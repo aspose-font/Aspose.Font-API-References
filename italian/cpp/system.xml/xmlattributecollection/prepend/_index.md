@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::Prepend metodo"
+title: "System::Xml::XmlAttributeCollection::Prepend method"
 linktitle: "Prepend"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttributeCollection::Prepend metodo. Inserisce l'attributo specificato come primo nodo nella collezione in C++."
+description: "System::Xml::XmlAttributeCollection::Prepend method. Inserisce l'attributo specificato come primo nodo nella collezione in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlattributecollection/prepend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattributecollection/prepend/
 ## XmlAttributeCollection::Prepend method
 
 
-Inserisce l'attributo specificato come primo nodo nella raccolta.
+Inserisce l'attributo specificato come primo nodo nella collezione.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Prepend(const SharedPtr<XmlAttribute> &node)
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Prepend(const Share
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodo | const SharedPtr\<XmlAttribute\>\& | L'attributo da inserire. |
+| node | const SharedPtr\<XmlAttribute\>\& | L'attributo da inserire. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::get_Port طريقة"
 linktitle: "get_Port"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPEndPoint::get_Port. يحصل على رقم المنفذ في C++."
+description: "System::Net::IPEndPoint::get_Port طريقة. يحصل على رقم المنفذ في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/ipendpoint/get_port/

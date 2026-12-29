@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::Listen metodo"
-linktitle: "Listen"
+linktitle: "Ascolta"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::Socket::Listen metodo. Cambia lo stato del socket in ''listen'' in C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Listen(int32_t backlog)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| backlog | int32_t | Il numero massimo di connessioni in sospeso. |
+| backlog | int32_t | Il numero massimo di connessioni in attesa. |
 
 ## Vedi anche
 

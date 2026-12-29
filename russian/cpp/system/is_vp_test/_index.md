@@ -1,10 +1,10 @@
 ---
-title: "Метод System::is_vp_test"
+title: "System::is_vp_test метод"
 linktitle: "is_vp_test"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод is_vp_test класса в C++."
 type: docs
-weight: 22400
+weight: 24100
 url: /ru/cpp/system/is_vp_test/
 ---
 ## System::is_vp_test method

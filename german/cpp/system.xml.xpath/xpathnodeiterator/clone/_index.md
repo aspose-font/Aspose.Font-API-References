@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnodeiterator/clone/
 ## XPathNodeIterator::Clone method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie eine Kopie dieses [XPathNodeIterator](../)-Objekts zurück.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie eine Kopie dieses [XPathNodeIterator](../) Objekts zurück.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNodeIterator::Clone()=0
@@ -24,7 +24,6 @@ Ein neues [XPathNodeIterator](../)-Objekt, das eine Kopie dieses [XPathNodeItera
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XPathNodeIterator](../)
 * Class [XPathNodeIterator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

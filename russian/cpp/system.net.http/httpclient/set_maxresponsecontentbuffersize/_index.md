@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpclient/set_maxresponsecontentbuffersize/
 ## HttpClient::set_MaxResponseContentBufferSize method
 
 
-Устанавливает максимальное количество байт содержимого ответа.
+Устанавливает максимальное количество байтов содержимого ответа.
 
 ```cpp
 void System::Net::Http::HttpClient::set_MaxResponseContentBufferSize(int64_t value)
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClient::set_MaxResponseContentBufferSize(int64_t val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение, которое будет установлено. |
+| value | int64_t | Значение, которое будет установлено. |
 
 ## См. также
 

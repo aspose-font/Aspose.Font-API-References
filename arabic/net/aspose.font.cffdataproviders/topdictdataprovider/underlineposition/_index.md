@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.UnderlinePosition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TopDictDataProvider خاصية. الحصول/التعيين UnderlinePosition"
+description: "خاصية TopDictDataProvider. يحصل/يضبط UnderlinePosition"
 type: docs
 weight: 210
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/underlineposition/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/underlineposition/
 public int UnderlinePosition { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

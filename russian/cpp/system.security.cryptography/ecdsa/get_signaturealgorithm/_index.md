@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsa::get_SignatureAlgorithm метод"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsa::get_SignatureAlgorithm метод. Получает алгоритм подписи, используемый в C++."
+description: "System::Security::Cryptography::ECDsa::get_SignatureAlgorithm метод. Получает алгоритм подписи для использования в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/ecdsa/get_signaturealgorithm/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/ecdsa/get_signaturealgorithm/
 ## ECDsa::get_SignatureAlgorithm method
 
 
-Получает алгоритм подписи для использования.
+Получает используемый алгоритм подписи.
 
 ```cpp
 String System::Security::Cryptography::ECDsa::get_SignatureAlgorithm() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached طريقة"
 linktitle: "set_OnlyIfCached"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached method. يحدد القيمة التي تحدد ما إذا كان يجب على العميل استخدام الإدخالات المخزنة فقط في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached طريقة. يضبط القيمة التي تحدد ما إذا كان يجب على العميل استخدام الإدخالات المخزنة فقط في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_onlyifcached/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_onlyifcached/
 ## CacheControlHeaderValue::set_OnlyIfCached method
 
 
-يضبط القيمة التي تحدد ما إذا كان يجب على العميل استخدام إدخالات مخزنة فقط.
+يضبط القيمة التي تحدد ما إذا كان يجب على العميل استخدام الإدخالات المخزنة فقط.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached(bool value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached(bool 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataTable::get_DataSet"
+title: "System::Data::DataTable::get_DataSet method"
 linktitle: "get_DataSet"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataTable::get_DataSet. Получает набор данных, к которому принадлежит таблица, в C++."
+description: "System::Data::DataTable::get_DataSet method. Получает набор данных, к которому принадлежит таблица, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data/datatable/get_dataset/

@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr =  SharedPtr<XmlSchemaComplexContentRestriction>
+using System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr = SharedPtr<XmlSchemaComplexContentRestriction>
 ```
 
 ## Siehe auch

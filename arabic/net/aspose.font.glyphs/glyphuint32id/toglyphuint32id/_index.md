@@ -18,7 +18,7 @@ public override GlyphUInt32Id ToGlyphUInt32Id()
 
 this
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

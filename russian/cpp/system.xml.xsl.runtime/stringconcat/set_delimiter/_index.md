@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter method"
+title: "Метод System::Xml::Xsl::Runtime::StringConcat::set_Delimiter"
 linktitle: "set_Delimiter"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter method. Устанавливает строку, которая разделяет конкатенированные строки в C++."
+description: "Метод System::Xml::Xsl::Runtime::StringConcat::set_Delimiter. Устанавливает строку, которая разделяет объединённые строки в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.xsl.runtime/stringconcat/set_delimiter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xsl.runtime/stringconcat/set_delimiter/
 ## StringConcat::set_Delimiter method
 
 
-Устанавливает строку, которая разделяет конкатенированные строки.
+Устанавливает строку, разделяющую конкатенированные строки.
 
 ```cpp
 void System::Xml::Xsl::Runtime::StringConcat::set_Delimiter(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Xsl::Runtime::StringConcat::set_Delimiter(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

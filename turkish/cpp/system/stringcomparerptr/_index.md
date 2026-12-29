@@ -1,16 +1,16 @@
 ---
 title: "System::StringComparerPtr typedef"
 linktitle: "StringComparerPtr"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::StringComparerPtr typedef. C++'ta StringComparer sınıfının bir örneğine ait paylaşımlı işaretçi için bir takma addır."
 type: docs
-weight: 13200
+weight: 14500
 url: /tr/cpp/system/stringcomparerptr/
 ---
 ## StringComparerPtr typedef
 
 
-Bir [StringComparer](../stringcomparer/) sınıfının örneğine ait paylaşımlı işaretçi için bir takma ad.
+Bir [StringComparer](../stringcomparer/) sınıfının örneğine ait paylaşımlı işaretçi için bir takma addır.
 
 ```cpp
 typedef SharedPtr<StringComparer> System::StringComparerPtr

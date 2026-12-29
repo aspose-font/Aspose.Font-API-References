@@ -1,10 +1,10 @@
 ---
-title: "System::Text::DecoderExceptionFallbackBuffer class"
+title: "فئة System::Text::DecoderExceptionFallbackBuffer"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderExceptionFallbackBuffer class. مخزن لاستراتيجية الإرجاع الاحتياطي للترميز التي تُطلق استثناءً. لا يخزن أي شيء فعليًا، لكنه يرمي استثناءً بدلاً من ذلك. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال التأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كوسيط في C++."
+description: "فئة System::Text::DecoderExceptionFallbackBuffer. مخزن لاستراتيجية الاحتياطي عند فك الترميز التي تُطلق استثناءً. لا يخزن أي شيء فعليًا، بل يطلق الاستثناء بدلاً من ذلك. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 400
+weight: 500
 url: /ar/cpp/system.text/decoderexceptionfallbackbuffer/
 ---
 ## DecoderExceptionFallbackBuffer class
@@ -20,7 +20,7 @@ class DecoderExceptionFallbackBuffer : public System::Text::DecoderFallbackBuffe
 
 | طريقة | الوصف |
 | --- | --- |
-| [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/)() | المُنشئ. |
+| [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/)() | منشئ. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | يتعامل مع فشل فك الترميز. |
 | [get_Remaining](./get_remaining/)() const override | يحصل على عدد الأحرف المتبقية. |
 | [GetNextChar](./getnextchar/)() override | يحصل على الحرف التالي المتاح. |

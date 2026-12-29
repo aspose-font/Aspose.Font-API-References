@@ -1,9 +1,9 @@
 ---
 title: "许可证"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "提供对组件授权的方法。"
+second_title: "Aspose.Font for Java API 参考"
+description: "提供对组件进行授权的方法。"
 type: docs
-weight: 58
+weight: 61
 url: /zh/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -12,9 +12,9 @@ java.lang.Object
 public class License
 ```
 
-提供对组件授权的方法。
+提供对组件进行授权的方法。
 
-在此示例中，将尝试在包含组件的文件夹、包含调用程序集的文件夹、入口程序集的文件夹以及调用程序集的嵌入资源中查找名为 MyLicense.lic 的许可证文件。
+在本示例中，将尝试在包含组件的文件夹、包含调用程序集的文件夹、入口程序集的文件夹以及调用程序集的嵌入资源中查找名为 MyLicense.lic 的许可证文件。
 
 License license = new License();
 license.setLicense("MyLicense.lic");
@@ -46,7 +46,7 @@ public License()
 
 初始化此类的新实例。
 
-在此示例中，将尝试在包含组件的文件夹、包含调用程序集的文件夹、入口程序集的文件夹以及调用程序集的嵌入资源中查找名为 MyLicense.lic 的许可证文件。
+在本示例中，将尝试在包含组件的文件夹、包含调用程序集的文件夹、入口程序集的文件夹以及调用程序集的嵌入资源中查找名为 MyLicense.lic 的许可证文件。
 
 License license = new License();
 license.setLicense("MyLicense.lic");
@@ -112,7 +112,7 @@ public void setLicense(InputStream stream)
 
 包含许可证的流。
 
-使用此方法从流加载许可证。
+使用此方法从流中加载许可证。
 
 License license = new License();
 license.setLicense(myStream);
@@ -120,7 +120,7 @@ license.setLicense(myStream);
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | java.io.InputStream | license 流 |
+| stream | java.io.InputStream | 许可证流 |
 
 ### setLicense(String licenseName) {#setLicense-java.lang.String-}
 ```
@@ -134,9 +134,9 @@ public void setLicense(String licenseName)
 
 1. 明确路径。
 
-2. 组件 jar 文件所在的文件夹。
+2. 组件 jar 文件的文件夹。
 
-在此示例中，将尝试在包含组件的文件夹、包含调用程序集的文件夹、入口程序集的文件夹以及调用程序集的嵌入资源中查找名为 MyLicense.lic 的许可证文件。
+在本示例中，将尝试在包含组件的文件夹、包含调用程序集的文件夹、入口程序集的文件夹以及调用程序集的嵌入资源中查找名为 MyLicense.lic 的许可证文件。
 
 License license = new License();
 license.setLicense("MyLicense.lic");
@@ -144,7 +144,7 @@ license.setLicense("MyLicense.lic");
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| licenseName | java.lang.String | 可以是完整或简短的文件名，或嵌入资源的名称。使用空字符串切换到评估模式。 |
+| licenseName | java.lang.String | 可以是完整或简短的文件名，或嵌入资源的名称。使用空字符串切换到评估模式 |
 
 ### toString() {#toString--}
 ```

@@ -2,7 +2,7 @@
 title: "Метод System::TimeZoneInfo::GetUtcOffset"
 linktitle: "GetUtcOffset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeZoneInfo::GetUtcOffset. Вычисляет разницу между временем в этом часовом поясе и временем UTC для указанной даты и времени в C++."
+description: "Метод System::TimeZoneInfo::GetUtcOffset. Вычисляет разницу между временем в данном часовом поясе и временем UTC для указанной даты и времени в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system/timezoneinfo/getutcoffset/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/getutcoffset/
 ## TimeZoneInfo::GetUtcOffset(const DateTimeOffset\&) const method
 
 
-Вычисляет разницу между временем в этом часовом поясе и временем UTC для указанной даты и времени.
+Вычисляет разницу между временем в этом часовом поясе и UTC для указанной даты и времени.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffset(const DateTimeOffset &date_time_offset) const
@@ -35,7 +35,7 @@ TimeSpan System::TimeZoneInfo::GetUtcOffset(const DateTimeOffset &date_time_offs
 ## TimeZoneInfo::GetUtcOffset(DateTime) const method
 
 
-Вычисляет разницу между временем в этом часовом поясе и временем UTC для указанной даты и времени.
+Вычисляет разницу между временем в этом часовом поясе и UTC для указанной даты и времени.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffset(DateTime date_time) const

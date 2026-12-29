@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::Multiply метод"
 linktitle: "Умножить"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TransformationMatrix::Multiply метод. Умножает на другую матрицу преобразования. Не изменяет исходную матрицу преобразования, возвращает новый объект TransformationMatrix в C++."
+description: "Метод Aspose::Font::TransformationMatrix::Multiply. Умножает на другую матрицу преобразования. Не изменяет исходную матрицу преобразования, возвращает новый объект TransformationMatrix в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font/transformationmatrix/multiply/
@@ -19,7 +19,7 @@ System::SharedPtr<TransformationMatrix> Aspose::Font::TransformationMatrix::Mult
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const System::SharedPtr\<TransformationMatrix\>\& | Матрица преобразования для умножения. |
+| матрица | const System::SharedPtr\<TransformationMatrix\>\& | Матрица преобразования для умножения. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ System::SharedPtr<TransformationMatrix> Aspose::Font::TransformationMatrix::Mult
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransformationMatrix](../)
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

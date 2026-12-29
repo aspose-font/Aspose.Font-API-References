@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_MulticastLoopback metodo"
+title: "System::Net::Sockets::Socket::set_MulticastLoopback method"
 linktitle: "set_MulticastLoopback"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::set_MulticastLoopback metodo. Imposta un valore che indica se il socket riceve pacchetti multicast in uscita in C++."
+description: "System::Net::Sockets::Socket::set_MulticastLoopback method. Imposta un valore che indica se il socket riceve pacchetti multicast in uscita in C++."
 type: docs
 weight: 5500
 url: /it/cpp/system.net.sockets/socket/set_multicastloopback/

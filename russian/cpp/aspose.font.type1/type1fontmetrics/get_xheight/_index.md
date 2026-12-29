@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_XHeight метод"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_XHeight method"
 linktitle: "get_XHeight"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_XHeight метод. Получает значение XHeight в C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_XHeight method. Получает значение XHeight в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/aspose.font.type1/type1fontmetrics/get_xheight/

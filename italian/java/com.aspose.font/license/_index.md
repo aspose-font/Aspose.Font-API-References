@@ -1,9 +1,9 @@
 ---
-title: "Licenza"
-second_title: "Riferimento API Aspose.Font per Java"
+title: "License"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Fornisce metodi per licenziare il componente."
 type: docs
-weight: 58
+weight: 61
 url: /it/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -14,7 +14,7 @@ public class License
 
 Fornisce metodi per licenziare il componente.
 
-In questo esempio, si cercherà di trovare un file di licenza denominato MyLicense.lic nella cartella che contiene il componente, nella cartella che contiene l'assembly chiamante, nella cartella dell'assembly di ingresso e poi nelle risorse incorporate dell'assembly chiamante.
+In questo esempio, verrà tentato di trovare un file di licenza chiamato MyLicense.lic nella cartella che contiene il componente, nella cartella che contiene l'assembly chiamante, nella cartella dell'assembly di ingresso e poi nelle risorse incorporate dell'assembly chiamante.
 
 License license = new License();
 license.setLicense("MyLicense.lic");
@@ -46,7 +46,7 @@ public License()
 
 Inizializza una nuova istanza di questa classe.
 
-In questo esempio, si cercherà di trovare un file di licenza denominato MyLicense.lic nella cartella che contiene il componente, nella cartella che contiene l'assembly chiamante, nella cartella dell'assembly di ingresso e poi nelle risorse incorporate dell'assembly chiamante.
+In questo esempio, verrà tentato di trovare un file di licenza chiamato MyLicense.lic nella cartella che contiene il componente, nella cartella che contiene l'assembly chiamante, nella cartella dell'assembly di ingresso e poi nelle risorse incorporate dell'assembly chiamante.
 
 License license = new License();
 license.setLicense("MyLicense.lic");
@@ -120,7 +120,7 @@ license.setLicense(myStream);
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | java.io.InputStream | Stream di licenza |
+| stream | java.io.InputStream | Stream della licenza |
 
 ### setLicense(String licenseName) {#setLicense-java.lang.String-}
 ```
@@ -136,7 +136,7 @@ Cerca di trovare la licenza nei seguenti percorsi:
 
 2. La cartella del file jar del componente.
 
-In questo esempio, si cercherà di trovare un file di licenza denominato MyLicense.lic nella cartella che contiene il componente, nella cartella che contiene l'assembly chiamante, nella cartella dell'assembly di ingresso e poi nelle risorse incorporate dell'assembly chiamante.
+In questo esempio, verrà tentato di trovare un file di licenza chiamato MyLicense.lic nella cartella che contiene il componente, nella cartella che contiene l'assembly chiamante, nella cartella dell'assembly di ingresso e poi nelle risorse incorporate dell'assembly chiamante.
 
 License license = new License();
 license.setLicense("MyLicense.lic");
@@ -144,7 +144,7 @@ license.setLicense("MyLicense.lic");
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| licenseName | java.lang.String | Può essere un nome file completo o abbreviato o il nome di una risorsa incorporata. Usa una stringa vuota per passare alla modalità di valutazione. |
+| licenseName | java.lang.String | Può essere un nome file completo o breve o il nome di una risorsa incorporata. Usa una stringa vuota per passare alla modalità di valutazione. |
 
 ### toString() {#toString--}
 ```

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::set_TwoDigitYearMax metodo"
+title: "Metodo System::Globalization::Calendar::set_TwoDigitYearMax"
 linktitle: "set_TwoDigitYearMax"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::set_TwoDigitYearMax metodo. Imposta l'ultimo anno che può essere rappresentato con due cifre in C++."
+description: "Metodo System::Globalization::Calendar::set_TwoDigitYearMax. Imposta l'ultimo anno che può essere rappresentato con due cifre in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.globalization/calendar/set_twodigityearmax/

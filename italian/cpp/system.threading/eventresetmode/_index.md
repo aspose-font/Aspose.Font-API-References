@@ -4,7 +4,7 @@ linktitle: "EventResetMode"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::EventResetMode enum. Indica come lo stato dell'evento viene ripristinato in C++."
 type: docs
-weight: 1900
+weight: 2200
 url: /it/cpp/system.threading/eventresetmode/
 ---
 ## EventResetMode enum

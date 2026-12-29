@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_currencydecimaldigits/
 ## NumberFormatInfo::set_CurrencyDecimalDigits method
 
 
-Legt die Anzahl der Dezimalstellen für die Währung fest.
+Legt die Anzahl der Dezimalstellen der Währung fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits(int value)

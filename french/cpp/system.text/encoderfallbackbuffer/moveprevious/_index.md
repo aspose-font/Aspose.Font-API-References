@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::EncoderFallbackBuffer::MovePrevious"
+title: "System::Text::EncoderFallbackBuffer::MovePrevious méthode"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::EncoderFallbackBuffer::MovePrevious. Déplace la position du tampon d'un pas en arrière si possible en C++."
+description: "System::Text::EncoderFallbackBuffer::MovePrevious méthode. Déplace la position du tampon d'un pas en arrière si possible en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/encoderfallbackbuffer/moveprevious/

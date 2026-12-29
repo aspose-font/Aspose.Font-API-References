@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_Expires طريقة"
 linktitle: "get_Expires"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_Expires. تحصل على قيمة رأس ''Expires'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_Expires طريقة. يحصل على قيمة رأس ''Expires'' في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_expires/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_expires/
 ## HttpContentHeaders::get_Expires method
 
 
-يسترجع قيمة من رأس 'Expires'.
+يحصل على قيمة رأس 'Expires'.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_Expires()

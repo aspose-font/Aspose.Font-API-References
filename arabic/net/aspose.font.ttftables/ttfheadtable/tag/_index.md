@@ -1,7 +1,7 @@
 ---
 title: "TtfHeadTable.Tag"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfHeadTable خاصية. يحصل على علامة الجدول"
+description: "خاصية TtfHeadTable. تحصل على علامة الجدول"
 type: docs
 weight: 180
 url: /ar/net/aspose.font.ttftables/ttfheadtable/tag/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/tag/
 public static string Tag { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

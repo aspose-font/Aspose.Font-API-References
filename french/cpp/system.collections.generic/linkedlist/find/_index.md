@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Collections::Generic::LinkedList::Find"
-linktitle: "Rechercher"
+linktitle: "Find"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::LinkedList::Find. Effectue une recherche en avant d'un élément dans la liste en C++."
+description: "System::Collections::Generic::LinkedList::Find méthode. Effectue une recherche en avant d'un élément dans la liste en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.collections.generic/linkedlist/find/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/find/
 ## LinkedList::Find method
 
 
-Effectue une recherche en avant d’un **element** dans la liste.
+Effectue une recherche en avant d'un **element** dans la liste.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::Find(const T &element) const
@@ -19,7 +19,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::Find(c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à rechercher. |
+| element | const T\& | Élément à trouver. |
 
 ### ReturnValue
 

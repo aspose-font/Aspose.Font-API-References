@@ -19,9 +19,9 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::AxisValueTableForm
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Flags | uint16_t | Flags |
+| flags | uint16_t | Kennzeichen |
 | valueNameId | uint16_t | Die Namens-ID für Einträge in der 'name'-Tabelle, die eine Anzeigestring für diesen Attributwert bereitstellen |
-| axisIndex | uint16_t | Spezifikation: Nullbasierter Index in das Achsenaufzeichnungs‑Array, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt. Muss kleiner sein als designAxisCount. |
+| axisIndex | uint16_t | Spec: Nullbasierter Index in das Achsenaufzeichnungsarray, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt. Muss kleiner sein als designAxisCount. |
 | Wert | float | Der numerische Wert für diesen Attributwert. |
 
 ## Siehe auch

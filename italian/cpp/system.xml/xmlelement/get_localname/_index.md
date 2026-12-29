@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::get_LocalName metodo"
+title: "Metodo System::Xml::XmlElement::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::get_LocalName metodo. Restituisce il nome locale del nodo corrente in C++."
+description: "Metodo System::Xml::XmlElement::get_LocalName. Restituisce il nome locale del nodo corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlelement/get_localname/

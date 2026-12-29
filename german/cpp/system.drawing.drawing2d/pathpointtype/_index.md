@@ -20,13 +20,13 @@ enum class PathPointType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Starten | 0 | Der Startpunkt. |
-| Line | 1 | Ein Liniensegment. |
+| Start | 0 | Der Startpunkt. |
+| Linie | 1 | Ein Liniensegment. |
 | Bezier | 3 | Bezier-Kurve. |
 | PathTypeMask | 7 | Ein Typmaskenpunkt. |
 | DashMode | 16 | Gibt an, dass ein Segment gestrichelt ist. |
 | PathMarker | 32 | Ein Pfadmarker. |
-| CloseSubpath | 128 | Der Endpunkt eines Unterpfads. |
+| CloseSubpath | 128 | Der Endpunkt eines Teilpfads. |
 | Bezier3 | 3 | Kubische Bézier-Kurve. |
 
 ## Siehe auch

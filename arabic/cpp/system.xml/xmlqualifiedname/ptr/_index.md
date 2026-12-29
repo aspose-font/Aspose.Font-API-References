@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlqualifiedname/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::XmlQualifiedName::Ptr =  SharedPtr<XmlQualifiedName>
+using System::Xml::XmlQualifiedName::Ptr = SharedPtr<XmlQualifiedName>
 ```
 
 ## انظر أيضًا

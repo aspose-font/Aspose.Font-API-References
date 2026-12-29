@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/readonly/
 ## CultureInfo::ReadOnly method
 
 
-Ermittelt eine schreibgeschützte Version der Kultur.
+Liefert eine schreibgeschützte Version der Kultur.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::ReadOnly(const CultureInfoPtr &culture_info)
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::ReadOnly(const Culture
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| culture_info | const CultureInfoPtr\& | Kultur, die schreibgeschützt verpackt werden soll. |
+| culture_info | const CultureInfoPtr\& | Kultur, die als schreibgeschützt verpackt werden soll. |
 
 ### ReturnValue
 

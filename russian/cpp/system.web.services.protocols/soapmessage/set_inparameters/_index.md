@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::set_InParameters(System::Arr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Значение, которое должно быть установлено. |
+| value | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Значение, которое должно быть установлено. |
 
 ## См. также
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

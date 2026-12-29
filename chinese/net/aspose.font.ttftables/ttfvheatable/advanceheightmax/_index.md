@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfvheatable/advanceheightmax/
 public short AdvanceHeightMax { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::Add method"
-linktitle: "Add"
+title: "System::Net::CookieCollection::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::Add method. Aggiunge un cookie alla raccolta in C++."
+description: "System::Net::CookieCollection::Add metodo. Aggiunge un cookie alla raccolta in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/cookiecollection/add/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookiecollection/add/
 ## CookieCollection::Add(const System::SharedPtr\<Cookie\>\&) method
 
 
-Aggiunge un cookie alla raccolta.
+Aggiunge un cookie alla collezione.
 
 ```cpp
 void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie) override
@@ -31,7 +31,7 @@ void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie)
 ## CookieCollection::Add(System::SharedPtr\<CookieCollection\>) method
 
 
-Aggiunge i cookie dalla collezione specificata a quella corrente.
+Aggiunge i cookie dalla raccolta specificata a quella corrente.
 
 ```cpp
 void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cookies)
@@ -40,12 +40,11 @@ void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cook
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cookie | System::SharedPtr\<CookieCollection\> | La raccolta da cui i cookie verranno copiati in quella corrente. |
+| cookie | System::SharedPtr\<CookieCollection\> | La raccolta da cui i cookie saranno copiati a quella corrente. |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieCollection](../)
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

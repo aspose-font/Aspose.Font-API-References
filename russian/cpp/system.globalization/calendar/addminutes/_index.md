@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMinutes метод"
+title: "Метод System::Globalization::Calendar::AddMinutes"
 linktitle: "AddMinutes"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::AddMinutes метод. Добавляет минуты к моменту времени в C++."
+description: "Метод System::Globalization::Calendar::AddMinutes. Добавляет минуты к моменту времени в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/calendar/addminutes/
@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddMinutes(DateTime time, int 
 
 ### ReturnValue
 
-Момент времени после выполнения вычисления.
+Момент времени после выполнения расчёта.
 
 ## См. также
 

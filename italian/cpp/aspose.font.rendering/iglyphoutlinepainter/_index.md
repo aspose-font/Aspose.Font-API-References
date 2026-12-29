@@ -21,9 +21,9 @@ class IGlyphOutlinePainter : public Aspose::Font::Rendering::IGlyphPainter
 | Metodo | Descrizione |
 | --- | --- |
 | virtual [ClosePath](./closepath/)() | Elabora l'operazione ClosePath. |
-| virtual [CurveTo](./curveto/)(System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\>) | Elabora l'operazione CurveTo. |
-| virtual [LineTo](./lineto/)(System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>) | Elabora l'operazione LineTo. |
-| virtual [MoveTo](./moveto/)(System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\>) | Elabora l'operazione MoveTo. |
+| virtual [CurveTo](./curveto/)(const System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\>\&) | Elabora l'operazione CurveTo. |
+| virtual [LineTo](./lineto/)(const System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>\&) | Elabora l'operazione LineTo. |
+| virtual [MoveTo](./moveto/)(const System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\>\&) | Elabora l'operazione MoveTo. |
 ## Vedi anche
 
 * Class [IGlyphPainter](../iglyphpainter/)

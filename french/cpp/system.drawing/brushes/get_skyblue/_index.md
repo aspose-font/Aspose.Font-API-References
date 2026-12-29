@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_SkyBlue méthode"
-linktitle: "get_BleuCiel"
+linktitle: "get_SkyBlue"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_SkyBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF87CEEB en C++."
+description: "System::Drawing::Brushes::get_SkyBlue méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF87CEEB en C++."
 type: docs
 weight: 12400
 url: /fr/cpp/system.drawing/brushes/get_skyblue/

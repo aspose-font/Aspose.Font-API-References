@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_MediumBlue yöntemi"
 linktitle: "get_MediumBlue"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_MediumBlue yöntemi. ARGB değeri onaltılık gösterimde #FF0000CD olan bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_MediumBlue yöntemi. #FF0000CD hexadecimal gösteriminde ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 10400
 url: /tr/cpp/system.drawing/color/get_mediumblue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_mediumblue/
 ## Color::get_MediumBlue method
 
 
-ARGB değeri onaltılık gösterimde #FF0000CD olan bir rengi döndürür.
+#FF0000CD hexadecimal gösteriminde ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_MediumBlue()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumBlue()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

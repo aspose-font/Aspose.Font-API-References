@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/deletefile/
 ## DeleteFile field
 
 
-Строковое представление метода 'DELE' для FTP.
+Строковое представление метода 'DELE' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::DeleteFile

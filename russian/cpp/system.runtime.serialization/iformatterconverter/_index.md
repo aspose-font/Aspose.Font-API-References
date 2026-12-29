@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter класс"
+title: "Класс System::Runtime::Serialization::IFormatterConverter"
 linktitle: "IFormatterConverter"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::Serialization::IFormatterConverter класс. Обеспечивает связь между экземпляром System::Runtime::Serialization::SerializationInfo и классом, предоставляемым форматтером, который лучше всего подходит для разбора данных внутри System::Runtime::Serialization::SerializationInfo в C++."
+description: "Класс System::Runtime::Serialization::IFormatterConverter. Обеспечивает связь между экземпляром System::Runtime::Serialization::SerializationInfo и классом, предоставляемым форматтером, который лучше всего подходит для разбора данных внутри System::Runtime::Serialization::SerializationInfo в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.runtime.serialization/iformatterconverter/
@@ -22,21 +22,21 @@ class IFormatterConverter : public System::Object
 | --- | --- |
 | virtual [Convert](./convert/)(System::SharedPtr\<Object\>, const TypeInfo\&) | Информация RTTI. |
 | virtual [Convert](./convert/)(System::SharedPtr\<Object\>, TypeCode) | Преобразует значение в указанный [System::TypeCode](../../system/typecode/). |
-| virtual [ToBoolean](./toboolean/)(System::SharedPtr\<Object\>) | Преобразует значение в bool. |
-| virtual [ToByte](./tobyte/)(System::SharedPtr\<Object\>) | Преобразует значение в uint8_t. |
-| virtual [ToChar](./tochar/)(System::SharedPtr\<Object\>) | Преобразует значение в char16_t. |
-| virtual [ToDateTime](./todatetime/)(System::SharedPtr\<Object\>) | Преобразует значение в [DateTime](../../system/datetime/). |
-| virtual [ToDecimal](./todecimal/)(System::SharedPtr\<Object\>) | Преобразует значение в [Decimal](../../system/decimal/). |
-| virtual [ToDouble](./todouble/)(System::SharedPtr\<Object\>) | Преобразует значение в double. |
-| virtual [ToInt16](./toint16/)(System::SharedPtr\<Object\>) | Преобразует значение в int16_t. |
-| virtual [ToInt32](./toint32/)(System::SharedPtr\<Object\>) | Преобразует значение в int32_t. |
-| virtual [ToInt64](./toint64/)(System::SharedPtr\<Object\>) | Преобразует значение в int64_t. |
-| virtual [ToSByte](./tosbyte/)(System::SharedPtr\<Object\>) | Преобразует значение в int8_t. |
-| virtual [ToSingle](./tosingle/)(System::SharedPtr\<Object\>) | Преобразует значение в float. |
-| virtual [ToString](./tostring/)(System::SharedPtr\<Object\>) | Преобразует значение в [String](../../system/string/). |
-| virtual [ToUInt16](./touint16/)(System::SharedPtr\<Object\>) | Преобразует значение в uint16_t. |
-| virtual [ToUInt32](./touint32/)(System::SharedPtr\<Object\>) | Преобразует значение в uint32_t. |
-| virtual [ToUInt64](./touint64/)(System::SharedPtr\<Object\>) | Преобразует значение в uint64_t. |
+| virtual [ToBoolean](./toboolean/)(System::SharedPtr\<Object\>) | Преобразует значение в тип bool. |
+| virtual [ToByte](./tobyte/)(System::SharedPtr\<Object\>) | Преобразует значение в тип uint8_t. |
+| virtual [ToChar](./tochar/)(System::SharedPtr\<Object\>) | Преобразует значение в тип char16_t. |
+| virtual [ToDateTime](./todatetime/)(System::SharedPtr\<Object\>) | Преобразует значение в тип [DateTime](../../system/datetime/). |
+| virtual [ToDecimal](./todecimal/)(System::SharedPtr\<Object\>) | Преобразует значение в тип [Decimal](../../system/decimal/). |
+| virtual [ToDouble](./todouble/)(System::SharedPtr\<Object\>) | Преобразует значение в тип double. |
+| virtual [ToInt16](./toint16/)(System::SharedPtr\<Object\>) | Преобразует значение в тип int16_t. |
+| virtual [ToInt32](./toint32/)(System::SharedPtr\<Object\>) | Преобразует значение в тип int32_t. |
+| virtual [ToInt64](./toint64/)(System::SharedPtr\<Object\>) | Преобразует значение в тип int64_t. |
+| virtual [ToSByte](./tosbyte/)(System::SharedPtr\<Object\>) | Преобразует значение в тип int8_t. |
+| virtual [ToSingle](./tosingle/)(System::SharedPtr\<Object\>) | Преобразует значение в тип float. |
+| virtual [ToString](./tostring/)(System::SharedPtr\<Object\>) | Преобразует значение в тип [String](../../system/string/). |
+| virtual [ToUInt16](./touint16/)(System::SharedPtr\<Object\>) | Преобразует значение в тип uint16_t. |
+| virtual [ToUInt32](./touint32/)(System::SharedPtr\<Object\>) | Преобразует значение в тип uint32_t. |
+| virtual [ToUInt64](./touint64/)(System::SharedPtr\<Object\>) | Преобразует значение в тип uint64_t. |
 ## См. также
 
 * Class [Object](../../system/object/)

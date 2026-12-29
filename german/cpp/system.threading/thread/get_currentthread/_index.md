@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/get_currentthread/
 ## Thread::get_CurrentThread method
 
 
-Liefert das Objekt, das den aktuellen Thread beschreibt.
+Ermittelt das Objekt, das den aktuellen Thread beschreibt.
 
 ```cpp
 static System::SharedPtr<Thread> System::Threading::Thread::get_CurrentThread()
@@ -24,7 +24,6 @@ static System::SharedPtr<Thread> System::Threading::Thread::get_CurrentThread()
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

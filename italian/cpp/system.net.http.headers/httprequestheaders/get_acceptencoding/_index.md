@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptEncoding method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptEncoding metodo"
 linktitle: "get_AcceptEncoding"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptEncoding method. Restituisce un valore dell'intestazione ''Accept-Encoding'' in C++."
+description: "Metodo System::Net::Http::Headers::HttpRequestHeaders::get_AcceptEncoding. Restituisce un valore dell'intestazione ''Accept-Encoding'' in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_acceptencoding/

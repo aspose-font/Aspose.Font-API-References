@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/dictionaryptr/dictionaryptr/
 ## DictionaryPtr::DictionaryPtr() constructor
 
 
-Initialise un pointeur nul.
+Initialise le pointeur nul.
 
 ```cpp
 System::Collections::Generic::DictionaryPtr<T, V>::DictionaryPtr()

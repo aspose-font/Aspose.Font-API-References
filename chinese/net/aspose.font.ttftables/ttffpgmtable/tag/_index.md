@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttffpgmtable/tag/
 public static string Tag { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFpgmTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

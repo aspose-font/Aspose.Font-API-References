@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::UnixEpoch поле"
+title: "Поле System::DateTimeOffset::UnixEpoch"
 linktitle: "UnixEpoch"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::UnixEpoch поле. Получает начало Unix‑эпохи в C++."
+description: "Поле System::DateTimeOffset::UnixEpoch. Получает начало Unix‑эпохи в C++."
 type: docs
 weight: 6400
 url: /ru/cpp/system/datetimeoffset/unixepoch/

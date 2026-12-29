@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::set_Type"
 linktitle: "set_Type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_Type من فئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة set_Type في فئة System::Security::Cryptography::Xml::Reference بلغة C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography.xml/reference/set_type/

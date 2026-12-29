@@ -2,7 +2,7 @@
 title: "System::Uri::GetLeftPart Methode"
 linktitle: "GetLeftPart"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::GetLeftPart-Methode. Gibt den angegebenen Teil der URI zurück, die vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Uri::GetLeftPart Methode. Gibt den angegebenen Teil der durch das aktuelle Objekt dargestellten URI zurück, in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system/uri/getleftpart/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/getleftpart/
 ## Uri::GetLeftPart method
 
 
-Gibt den angegebenen Teil der vom aktuellen Objekt dargestellten URI zurück.
+Gibt den angegebenen Teil der URI zurück, die vom aktuellen Objekt dargestellt wird.
 
 ```cpp
 String System::Uri::GetLeftPart(UriPartial part)
@@ -23,7 +23,7 @@ String System::Uri::GetLeftPart(UriPartial part)
 
 ### ReturnValue
 
-Der angegebene Teil der URI, die vom aktuellen Objekt dargestellt wird
+Der angegebene Teil der durch das aktuelle Objekt dargestellten URI
 
 ## Siehe auch
 

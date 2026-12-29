@@ -1,16 +1,16 @@
 ---
-title: "System::DynamicCast_noexcept طريقة"
-linktitle: "تحويل ديناميكي بدون استثناء"
+title: "طريقة System::DynamicCast_noexcept"
+linktitle: "تحويل_ديناميكي_بدون_استثناء"
 second_title: "Aspose.Font لـ C++"
-description: "System::DynamicCast_noexcept طريقة. عمليات تحويل قديمة ومهملة. سيتم إزالتها في إصدارات مستقبلية من C++."
+description: "طريقة System::DynamicCast_noexcept. تحويلات قديمة مهجورة. سيتم إزالتها في الإصدارات المستقبلية في C++."
 type: docs
-weight: 17700
+weight: 19200
 url: /ar/cpp/system/dynamiccast_noexcept/
 ---
 ## System::DynamicCast_noexcept(const TFrom\&) method
 
 
-عمليات التحويل القديمة والمهملة. سيتم إزالتها في الإصدارات المستقبلية.
+تحويلات قديمة مهجورة. سيتم إزالتها في الإصدارات المستقبلية.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::DynamicCast_noexcept(const TFrom &obj) noexcept
@@ -28,12 +28,12 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 ## ملاحظات
 
 
-يُجري تحويلًا ديناميكيًا على كائنات [Exception](../exception/). ## مهمل
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+يُجري تحويلًا ديناميكيًا على كائنات [Exception](../exception/). ## Deprecated
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -51,7 +51,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -60,10 +60,10 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## Deprecated
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -91,10 +91,10 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## Deprecated
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 

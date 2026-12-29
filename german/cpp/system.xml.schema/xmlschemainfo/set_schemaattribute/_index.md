@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaAttribute Methode"
+title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaAttribute method"
 linktitle: "set_SchemaAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaAttribute Methode. Setzt das kompilierte XmlSchemaAttribute-Objekt, das zu diesem validierten XML-Knoten in C++ gehört."
+description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaAttribute method. Setzt das kompilierte XmlSchemaAttribute-Objekt, das diesem validierten XML-Knoten in C++ entspricht."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml.schema/xmlschemainfo/set_schemaattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainfo/set_schemaattribute/
 ## XmlSchemaInfo::set_SchemaAttribute method
 
 
-Setzt das kompilierte [XmlSchemaAttribute](../../xmlschemaattribute/)-Objekt, das zu diesem validierten XML-Knoten gehört.
+Setzt das kompilierte [XmlSchemaAttribute](../../xmlschemaattribute/)-Objekt, das diesem validierten XML-Knoten entspricht.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_SchemaAttribute(const SharedPtr<XmlSchemaAttribute> &value)

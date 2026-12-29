@@ -19,6 +19,5 @@ static float System::Decimal::ToSingle(Decimal value)
 ## Voir aussi
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Image::get_PropertyIdList"
+title: "System::Drawing::Image::get_PropertyIdList méthode"
 linktitle: "get_PropertyIdList"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Image::get_PropertyIdList. Obtient les ID des éléments de propriété stockés dans cette image en C++."
+description: "System::Drawing::Image::get_PropertyIdList méthode. Obtient les ID des éléments de propriété stockés dans cette image en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/image/get_propertyidlist/

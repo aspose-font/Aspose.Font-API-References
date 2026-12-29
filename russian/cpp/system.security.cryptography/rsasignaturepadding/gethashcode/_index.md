@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSASignaturePadding::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSASignaturePadding::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет вычислять хеш пользовательских объектов в C++."
+description: "System::Security::Cryptography::RSASignaturePadding::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/rsasignaturepadding/gethashcode/

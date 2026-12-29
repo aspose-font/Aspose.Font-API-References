@@ -1,0 +1,28 @@
+---
+title: "System::Globalization::JulianCalendar::Clone metod"
+linktitle: "Clone"
+second_title: "Aspose.Font för C++"
+description: "System::Globalization::JulianCalendar::Clone metod. RTTI-information i C++."
+type: docs
+weight: 200
+url: /sv/cpp/system.globalization/juliancalendar/clone/
+---
+## JulianCalendar::Clone method
+
+
+RTTI-information.
+
+```cpp
+SharedPtr<Object> System::Globalization::JulianCalendar::Clone() override
+```
+
+## Anmärkningar
+
+
+Skapar en kopia av det aktuella objektet och returnerar en delad pekare till det.
+## Se även
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [JulianCalendar](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

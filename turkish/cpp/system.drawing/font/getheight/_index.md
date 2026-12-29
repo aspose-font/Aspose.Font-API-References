@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::GetHeight yöntemi"
+title: "System::Drawing::Font::GetHeight metodu"
 linktitle: "GetHeight"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Font::GetHeight yöntemi. Geçerli nesne tarafından temsil edilen yazı tipinin satır aralığını, belirtilen bir Graphics nesnesinin mevcut biriminde C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Font::GetHeight metodu. C++'da belirtilen bir Graphics nesnesinin mevcut biriminde, geçerli nesne tarafından temsil edilen yazı tipinin satır aralığını döndürür."
 type: docs
 weight: 1900
 url: /tr/cpp/system.drawing/font/getheight/
@@ -24,14 +24,13 @@ float System::Drawing::Font::GetHeight(const SharedPtr<Graphics> &graphics)
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Font::GetHeight(float) method
 
 
-Belirtilen dikey çözünürlüğe sahip bir görüntüleme cihazına çizildiğinde, geçerli nesne tarafından temsil edilen yazı tipinin yüksekliğini döndürür.
+Geçerli nesne tarafından temsil edilen yazı tipinin yüksekliğini, belirtilen dikey çözünürlüğe sahip bir görüntü aygıtına çizildiğinde döndürür.
 
 ```cpp
 float System::Drawing::Font::GetHeight(float dpi=DEFAULT_FONT_OPERATIONS_DPI)
@@ -40,7 +39,7 @@ float System::Drawing::Font::GetHeight(float dpi=DEFAULT_FONT_OPERATIONS_DPI)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dpi | float | Ekran cihazının dikey çözünürlüğü |
+| dpi | float | Görüntü aygıtının dikey çözünürlüğü |
 
 ### ReturnValue
 

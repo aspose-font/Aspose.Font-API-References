@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Net::WebRequestMethods::Ftp"
-linktitle: "FTP"
+title: "فئة System::Net::WebRequestMethods::Ftp"
+linktitle: "Ftp"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Net::WebRequestMethods::Ftp. تمثل الثوابت النصية لـ FTP في C++."
+description: "الفئة System::Net::WebRequestMethods::Ftp. تمثل الثوابت النصية لبروتوكول FTP في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webrequestmethods/ftp/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequestmethods/ftp/
 ## Ftp class
 
 
-تمثل الثوابت النصية لـ FTP.
+يمثل الثوابت النصية لبروتوكول FTP.
 
 ```cpp
 class Ftp
@@ -20,7 +20,7 @@ class Ftp
 
 | طريقة | الوصف |
 | --- | --- |
-| [Ftp](./ftp/)() | المنشئ الافتراضي المحذوف. |
+| [Ftp](./ftp/)() | البناء الافتراضي المحذوف. |
 ## الحقول
 
 | حقل | الوصف |

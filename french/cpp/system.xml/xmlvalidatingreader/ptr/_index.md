@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlvalidatingreader/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlValidatingReader::Ptr =  SharedPtr<XmlValidatingReader>
+using System::Xml::XmlValidatingReader::Ptr = SharedPtr<XmlValidatingReader>
 ```
 
 ## Voir aussi

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ObjectCollection::ObjectCollection конструктор"
+title: "Конструктор System::Net::Http::Headers::ObjectCollection::ObjectCollection"
 linktitle: "ObjectCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ObjectCollection::ObjectCollection конструктор. Информация RTTI в C++."
+description: "Конструктор System::Net::Http::Headers::ObjectCollection::ObjectCollection. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/objectcollection/objectcollection/
@@ -37,7 +37,7 @@ System::Net::Http::Headers::ObjectCollection<T>::ObjectCollection(Action<T> vali
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| валидатор | Action\<T\> | Делегат, который используется для проверки элемента перед его добавлением. |
+| валидатор | Action\<T\> | Делегат, используемый для проверки элемента перед его добавлением. |
 
 ## См. также
 

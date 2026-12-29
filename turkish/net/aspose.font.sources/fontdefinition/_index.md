@@ -1,55 +1,55 @@
 ---
-title: FontDefinition
-second_title: Aspose.Font for .NET API Referansı
-description: Yazı tipi dosyası kümesi tanımını temsil eder. Bu sınıf yazı tipi dahili verileriyle ilgili olmayan alanları içerir. Bu alanlar yazı tipi yerleşimini ve yazı tipini bazı yazı tipi kaynağından dosya bellek vb. yüklemek için gereken diğer verileri tanımlar.
+title: "Sınıf FontDefinition"
+second_title: "Aspose.Font for .NET API Referansı"
+description: "Aspose.Font.Sources.FontDefinition sınıfı. Font dosyası kümesi tanımını temsil eder. Bu sınıf, fontun iç verileriyle ilgili olmayan alanlar içerir. Bu alanlar font konumunu ve bazı font kaynak dosyası belleğinden font yüklemek için gereken diğer verileri tanımlar vb."
 type: docs
-weight: 540
+weight: 770
 url: /tr/net/aspose.font.sources/fontdefinition/
 ---
 ## FontDefinition class
 
-Yazı tipi dosyası kümesi tanımını temsil eder. Bu sınıf, yazı tipi dahili verileriyle ilgili olmayan alanları içerir. Bu alanlar, yazı tipi yerleşimini ve yazı tipini bazı yazı tipi kaynağından (dosya, bellek, vb.) yüklemek için gereken diğer verileri tanımlar.
+Font dosya seti tanımını temsil eder. Bu sınıf, fontun iç verileriyle ilgili olmayan alanları içerir. Bu alanlar, font yerleşimini ve bazı font kaynaklarından (dosya, bellek vb.) font yüklemek için gereken diğer verileri tanımlar.
 
 ```csharp
 public class FontDefinition
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FontDefinition](fontdefinition#constructor)(FontType, FontFileDefinition) | Tek dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_1)(FontType, FontFileDefinition[]) | Çok dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_2)(FontType, StreamSource) | Tek dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_3)(FontType, string, StreamSource) | Tek dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_6)(string, FontType, FontFileDefinition) | Tek dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_4)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) | Çok dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_5)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) | Çok dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_7)(string, FontType, string, StreamSource) | Tek dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_8)(string, string, FontType, FontFileDefinition) | Tek dosyalı Yazı Tipi tanımı oluşturur. |
-| [FontDefinition](fontdefinition#constructor_9)(string, string, FontType, FontFileDefinition[]) | Çok dosyalı Yazı Tipi tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor)(FontType, FontFileDefinition) | Tek dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_1)(FontType, FontFileDefinition[]) | Çok dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_2)(FontType, StreamSource) | Tek dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_3)(FontType, string, StreamSource) | Tek dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_6)(string, FontType, FontFileDefinition) | Tek dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_4)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) | Çok dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_5)(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) | Çok dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_7)(string, FontType, string, StreamSource) | Tek dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_8)(string, string, FontType, FontFileDefinition) | Tek dosyalı Font tanımı oluşturur. |
+| [FontDefinition](fontdefinition/#constructor_9)(string, string, FontType, FontFileDefinition[]) | Çok dosyalı Font tanımı oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FileDefinitions](../../aspose.font.sources/fontdefinition/filedefinitions) { get; } | Dosya tanımları koleksiyonunu alır. |
-| virtual [FontName](../../aspose.font.sources/fontdefinition/fontname) { get; } | Yazı Tipi adını döndürür. |
-| virtual [FontNames](../../aspose.font.sources/fontdefinition/fontnames) { get; } | Yazı tipi adlarını şu şekilde alır:[`MultiLanguageString`](../../aspose.font/multilanguagestring) . |
-| [FontType](../../aspose.font.sources/fontdefinition/fonttype) { get; } | Yazı Tipi türünü alır. |
-| virtual [PostscriptName](../../aspose.font.sources/fontdefinition/postscriptname) { get; } | Postscript Yazı Tipi adını alır. |
-| [PostscriptNames](../../aspose.font.sources/fontdefinition/postscriptnames) { get; } | Postscript Font adlarını şu şekilde alır:[`MultiLanguageString`](../../aspose.font/multilanguagestring) . |
+| [FileDefinitions](../../aspose.font.sources/fontdefinition/filedefinitions/) { get; } | Dosya tanımları koleksiyonunu alır. |
+| virtual [FontName](../../aspose.font.sources/fontdefinition/fontname/) { get; } | Font adını döndürür. |
+| virtual [FontNames](../../aspose.font.sources/fontdefinition/fontnames/) { get; } | Font adlarını bir [`MultiLanguageString`](../../aspose.font/multilanguagestring/) olarak alır. |
+| [FontType](../../aspose.font.sources/fontdefinition/fonttype/) { get; } | Font tipini alır. |
+| virtual [PostscriptName](../../aspose.font.sources/fontdefinition/postscriptname/) { get; } | Postscript Font adını alır. |
+| [PostscriptNames](../../aspose.font.sources/fontdefinition/postscriptnames/) { get; } | Postscript Font adlarını bir [`MultiLanguageString`](../../aspose.font/multilanguagestring/) olarak alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Open](../../aspose.font.sources/fontdefinition/open#open)(StreamSource, FontType) | Yazı tipi akışı kaynağı ve yazı tipi türü için FontDefinition'ı döndürür. |
-| static [Open](../../aspose.font.sources/fontdefinition/open#open_1)(string, FontType) | Yazı tipi dosyası ve yazı tipi türü için FontDefinition'ı döndürür. |
+| static [Open](../../aspose.font.sources/fontdefinition/open/#open)(StreamSource, FontType) | Font akışı kaynağı ve font tipi için FontDefinition döndürür. |
+| static [Open](../../aspose.font.sources/fontdefinition/open/#open_1)(string, FontType) | Font dosyası ve font tipi için FontDefinition döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Font.Sources](../../aspose.font.sources)
-* toplantı [Aspose.Font](../../)
+* namespace [Aspose.Font.Sources](../../aspose.font.sources/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

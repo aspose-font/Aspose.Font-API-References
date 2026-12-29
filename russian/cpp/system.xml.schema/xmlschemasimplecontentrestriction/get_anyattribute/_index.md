@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_AnyAttribute метод"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_AnyAttribute method. Возвращает XmlSchemaAnyAttribute, который будет использоваться для значения атрибута в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_AnyAttribute метод. Возвращает XmlSchemaAnyAttribute, который будет использоваться для значения атрибута в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_anyattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_anyattribut
 ## XmlSchemaSimpleContentRestriction::get_AnyAttribute method
 
 
-Возвращает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) для использования в качестве значения атрибута.
+Возвращает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) для использования в значении атрибута.
 
 ```cpp
 SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_AnyAttribute()

@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_utcticks/
 ## DateTimeOffset::get_UtcTicks method
 
 
-Restituisce il numero di tick dell'oggetto corrente in ora UTC.
+Restituisce il numero di tick dell'oggetto corrente in tempo UTC.
 
 ```cpp
 int64_t System::DateTimeOffset::get_UtcTicks() const

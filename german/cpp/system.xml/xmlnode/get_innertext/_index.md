@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_InnerText Methode"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_InnerText Methode. Gibt die zusammengefügten Werte des Knotens und aller seiner Kindknoten in C++ zurück."
+description: "System::Xml::XmlNode::get_InnerText Methode. Gibt die verketteten Werte des Knotens und aller seiner Kindknoten in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlnode/get_innertext/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_InnerText()
 
 ### ReturnValue
 
-Die zusammengefügten Werte des Knotens und aller seiner Kindknoten.
+Die verketteten Werte des Knotens und aller seiner Kindknoten.
 
 ## Siehe auch
 

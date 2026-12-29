@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate طريقة"
 linktitle: "set_TrustServerCertificate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate method. يحدد ما إذا كان الاتصال محميًا باستخدام شهادة الخادم الموثوقة في C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate طريقة. يحدد ما إذا كان الاتصال محمياً باستخدام شهادة الخادم الموثوقة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercertificate/
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertifi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | إذا كان صحيحًا، يفعّل استخدام شهادة الخادم الموثوقة، وإلا يعطّله. |
+| القيمة | bool | إذا كان صحيحًا، يفعّل استخدام شهادة الخادم الموثوقة، وإلا يعطّله. |
 
 ## انظر أيضًا
 

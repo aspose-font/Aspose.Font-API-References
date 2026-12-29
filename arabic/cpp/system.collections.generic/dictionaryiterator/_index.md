@@ -20,15 +20,15 @@ template<typename Dict>class DictionaryIterator : public System::Details::Native
 
 | معامل | الوصف |
 | --- | --- |
-| Dict | فئة [Dictionary](../dictionary/). |
+| Dict | [Dictionary](../dictionary/) فئة. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [CloneIterator](./cloneiterator/)() const override | ينسخ المكرِّر الحالي. |
+| [CloneIterator](./cloneiterator/)() const override | ينسخ المُكرِّر الحالي. |
 | [DecrementIterator](./decrementiterator/)() override | يحرك المكرّر خطوة إلى الخلف. |
-| [DictionaryIterator](./dictionaryiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | المُنشئ. |
-| [DictionaryIterator](./dictionaryiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | المُنشئ. |
+| [DictionaryIterator](./dictionaryiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | منشئ. |
+| [DictionaryIterator](./dictionaryiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | منشئ. |
 | [DictionaryIterator](./dictionaryiterator/)(DictionaryIterator\&&) | منشئ نقل. |
 | [IncrementIterator](./incrementiterator/)() override | يحرك المكرّر خطوة إلى الأمام. |
 | [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | يحرك المكرّر بعدد الخطوات المحدد. |

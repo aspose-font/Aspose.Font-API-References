@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Collections::Generic::Dictionary::IEnumerablePtr"
+title: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Collections::Generic::Dictionary::IEnumerablePtr. Pointeur vers l'interface énumérable en C++."
+description: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef. Pointeur vers l'interface énumérable en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/dictionary/ienumerableptr/

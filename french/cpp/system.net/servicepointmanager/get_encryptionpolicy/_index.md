@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/get_encryptionpolicy/
 ## ServicePointManager::get_EncryptionPolicy method
 
 
-Renvoie la politique de chiffrement utilisée par l’instance actuelle.
+Renvoie la politique de chiffrement utilisée par l'instance actuelle.
 
 ```cpp
 static System::Net::Security::EncryptionPolicy System::Net::ServicePointManager::get_EncryptionPolicy()

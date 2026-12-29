@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan конструктор"
+title: "Конструктор System::Security::Cryptography::ECDsaBotan::ECDsaBotan"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan конструктор. Конструктор. Использует параметры по умолчанию в C++."
+description: "Конструктор System::Security::Cryptography::ECDsaBotan::ECDsaBotan. Конструктор. Использует параметры по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/ecdsabotan/ecdsabotan/
@@ -33,7 +33,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Privat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const Botan::ECDSA_PrivateKey\& | Приватный ключ Botan. |
+| key | const Botan::ECDSA_PrivateKey\& | Приватный ключ Botan. |
 
 ## См. также
 
@@ -52,7 +52,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Public
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const Botan::ECDSA_PublicKey\& | Публичный ключ Botan. |
+| key | const Botan::ECDSA_PublicKey\& | Публичный ключ Botan. |
 
 ## См. также
 
@@ -71,7 +71,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| curve | const ECCurve\& | Кривая, используемая для создания пары публичного/приватного ключа. |
+| кривая | const ECCurve\& | Кривая, используемая для создания пары открытого/закрытого ключа. |
 
 ## См. также
 

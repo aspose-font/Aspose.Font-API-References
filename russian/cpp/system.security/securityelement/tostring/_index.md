@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::SecurityElement::ToString"
+title: "System::Security::SecurityElement::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::SecurityElement::ToString. Преобразует тег в строку в C++."
+description: "System::Security::SecurityElement::ToString метод. Преобразует тег в строку в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.security/securityelement/tostring/
@@ -19,7 +19,7 @@ String System::Security::SecurityElement::ToString() const override
 
 ### ReturnValue
 
-XML‑код.
+XML-код.
 
 ## См. также
 

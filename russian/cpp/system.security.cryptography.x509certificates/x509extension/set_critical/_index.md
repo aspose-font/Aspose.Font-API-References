@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical метод"
+title: "Метод System::Security::Cryptography::X509Certificates::X509Extension::set_Critical"
 linktitle: "set_Critical"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical метод. Определяет, является ли расширение критическим в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X509Extension::set_Critical. Определяет, является ли расширение критическим в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extension/set_critical/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Extension::set_Critic
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | True, чтобы сделать расширение критическим, иначе false. |
+| value | bool | True, чтобы сделать расширение критическим, иначе false. |
 
 ## См. также
 

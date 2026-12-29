@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore méthode"
-linktitle: "obtenir_UseMachineKeyStore"
+linktitle: "get_UseMachineKeyStore"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore méthode. Vérifie si la clé persiste dans le magasin de la machine au lieu du magasin de l'utilisateur en C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore méthode. Vérifie si la clé persiste dans le magasin machine au lieu du magasin utilisateur en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.security.cryptography/rsacryptoserviceprovider/get_usemachinekeystore/
@@ -19,7 +19,7 @@ static bool System::Security::Cryptography::RSACryptoServiceProvider::get_UseMac
 
 ### ReturnValue
 
-Vrai si la clé doit être persistée dans le magasin de la machine, faux si elle doit être persistée dans le magasin de l'utilisateur.
+Vrai si la clé doit être persistée dans le magasin de la machine, faux si elle doit être persistée dans le magasin de l’utilisateur.
 
 ## Voir aussi
 

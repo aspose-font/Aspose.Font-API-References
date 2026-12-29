@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Brushes::get_MediumSlateBlue"
-linktitle: "obtenir_BleuArdoiseMoyen"
+linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Brushes::get_MediumSlateBlue. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF7B68EE en C++."
 type: docs

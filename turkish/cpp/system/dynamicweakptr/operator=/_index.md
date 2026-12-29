@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::operator= yöntemi"
+title: "System::DynamicWeakPtr::operator= method"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::DynamicWeakPtr::operator= yöntemi. C++'ta akıllı göstericiyi kopya ataması yapar."
+second_title: "Aspose.Font C++ için"
+description: "System::DynamicWeakPtr::operator= yöntemi. C++'da akıllı işaretçiyi kopya ataması yapar."
 type: docs
 weight: 200
 url: /tr/cpp/system/dynamicweakptr/operator=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/dynamicweakptr/operator=/
 ## DynamicWeakPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-Akıllı göstericiyi kopya ataması yapar.
+Akıllı işaretçiyi kopya atar.
 
 ```cpp
 template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr<Q> &x)
@@ -19,27 +19,26 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 
 | Parametre | Açıklama |
 | --- | --- |
-| Q | Kaynak işaretlenen tür. |
+| Q | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Kopya atama değeri için gösterici. |
+| x | const SmartPtr\<Q\>\& | Kopya atama değeri alınacak işaretçi. |
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::operator=(const SmartPtr_\&) method
 
 
-Akıllı göstericiyi kopya ataması yapar.
+Akıllı işaretçiyi kopya atar.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr_ &x)
@@ -48,11 +47,11 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr_\\& | Kopya atama değeri için gösterici. |
+| x | const SmartPtr_\& | Kopya atama değeri alınacak işaretçi. |
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 
@@ -64,7 +63,7 @@ Kendine referans.
 ## DynamicWeakPtr::operator=(SmartPtr_\&&) method
 
 
-Akıllı göstericiyi taşıma ataması yapar.
+Akıllı göstericiyi taşıma atama ile atar.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(SmartPtr_ &&x)
@@ -73,11 +72,11 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Taşıma atama değeri için gösterici. |
+| x | SmartPtr_\&& | Taşıma atama değeri alınacak işaretçi. |
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 
@@ -89,7 +88,7 @@ Kendine referans.
 ## DynamicWeakPtr::operator=(std::nullptr_t) method
 
 
-Akıllı göstericiyi null olarak ayarlar.
+Akıllı işaretçiyi null'a ayarlar.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std::nullptr_t)
@@ -98,7 +97,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 
@@ -109,7 +108,7 @@ Kendine referans.
 ## DynamicWeakPtr::operator=(typename SmartPtr_::Pointee_ *) method
 
 
-Akıllı göstericiyi atar.
+Akıllı işaretçiyi atar.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typename SmartPtr_::Pointee_ *p)
@@ -122,7 +121,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typ
 
 ### ReturnValue
 
-Kendine referans.
+Kendi kendine referans.
 
 ## Ayrıca Bakınız
 

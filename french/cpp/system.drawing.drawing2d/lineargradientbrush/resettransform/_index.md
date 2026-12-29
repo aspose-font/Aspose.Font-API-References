@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform méthode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform method"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform method. Réinitialise la matrice de transformation de l'objet actuel en C++."

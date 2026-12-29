@@ -2,9 +2,9 @@
 title: "System::Threading::EventWaitHandle класс"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::EventWaitHandle класс. Событие, которое может быть отправлено ожидающему потоку. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Threading::EventWaitHandle класс. Событие, которое может быть отправлено ожидающему потоку. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 500
+weight: 700
 url: /ru/cpp/system.threading/eventwaithandle/
 ---
 ## EventWaitHandle class
@@ -22,13 +22,13 @@ class EventWaitHandle : public System::Threading::WaitHandle
 | --- | --- |
 | [EventWaitHandle](./eventwaithandle/)(bool, EventResetMode) | Информация RTTI. |
 | virtual [Reset](./reset/)() | Устанавливает событие в состояние без сигнала. |
-| virtual [Set](./set/)() | Устанавливает событие в состояние с сигналом. |
+| virtual [Set](./set/)() | Устанавливает событие в состояние сигнала. |
 | [~EventWaitHandle](./~eventwaithandle/)() | Деструктор. |
 ## Поля
 
 | Поле | Описание |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Особое значение, которое возвращается функцией, иначе возвращается индекс сигнального объекта в массиве, если тайм‑аут превышен и ничего не сигнализирует. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Особое значение, возвращаемое функцией, иначе возвращается индекс сигнального объекта в массиве, если тайм‑аут превышен и ничего не сигнализирует. |
 ## См. также
 
 * Class [WaitHandle](../waithandle/)

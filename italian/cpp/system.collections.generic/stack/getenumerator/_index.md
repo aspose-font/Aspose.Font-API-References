@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Stack::GetEnumerator"
+title: "System::Collections::Generic::Stack::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Stack::GetEnumerator. Ottiene l'enumeratore per iterare attraverso lo stack corrente in C++."
+description: "System::Collections::Generic::Stack::GetEnumerator metodo. Ottiene l'enumeratore per iterare attraverso lo stack corrente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.generic/stack/getenumerator/

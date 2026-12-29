@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::get_XmlType"
+title: "System::Xml::XPath::XPathNavigator::get_XmlType طريقة"
 linktitle: "get_XmlType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::get_XmlType. تُرجع معلومات XmlSchemaType للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::get_XmlType طريقة. تُرجع معلومات XmlSchemaType للعقدة الحالية في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_xmltype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_xmltype/
 ## XPathNavigator::get_XmlType method
 
 
-يعيد معلومات XmlSchemaType للعقدة الحالية.
+يرجع معلومات XmlSchemaType للعقدة الحالية.
 
 ```cpp
 SharedPtr<System::Xml::Schema::XmlSchemaType> System::Xml::XPath::XPathNavigator::get_XmlType() override
@@ -19,7 +19,7 @@ SharedPtr<System::Xml::Schema::XmlSchemaType> System::Xml::XPath::XPathNavigator
 
 ### ReturnValue
 
-كائن XmlSchemaType؛ القيمة الافتراضية هي **nullptr**.
+كائن XmlSchemaType؛ الافتراضي هو **nullptr**.
 
 ## انظر أيضًا
 

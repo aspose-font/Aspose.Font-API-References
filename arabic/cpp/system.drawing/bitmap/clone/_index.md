@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::Bitmap::Clone طريقة"
-linktitle: "استنساخ"
+title: "طريقة System::Drawing::Bitmap::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Bitmap::Clone. تنشئ نسخة من الكائن الحالي في C++."
 type: docs
@@ -31,7 +31,7 @@ virtual SharedPtr<Image> System::Drawing::Bitmap::Clone() override
 ## Bitmap::Clone(Rectangle, Imaging::PixelFormat) method
 
 
-ينشئ كائنًا من نوع [Bitmap](../) يمثل نسخة من منطقة من صورة البت ماب التي يمثلها الكائن الحالي.
+ينشئ كائن [Bitmap](../) يمثل نسخة من منطقة من صورة البت ماب التي يمثلها الكائن الحالي.
 
 ```cpp
 SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelFormat format)
@@ -50,7 +50,6 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelF
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [Rectangle](../../rectangle/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)
@@ -59,7 +58,7 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelF
 ## Bitmap::Clone(RectangleF, Imaging::PixelFormat) method
 
 
-ينشئ كائنًا من نوع [Bitmap](../) يمثل نسخة من منطقة من صورة البت ماب التي يمثلها الكائن الحالي.
+ينشئ كائن [Bitmap](../) يمثل نسخة من منطقة من صورة البت ماب التي يمثلها الكائن الحالي.
 
 ```cpp
 SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(RectangleF rect, Imaging::PixelFormat format)
@@ -78,7 +77,6 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(RectangleF rect, Imaging::Pixel
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [RectangleF](../../rectanglef/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_DarkSeaGreen yöntemi"
+title: "System::Drawing::Color::get_DarkSeaGreen method"
 linktitle: "get_DarkSeaGreen"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_DarkSeaGreen yöntemi. #FF8FBC8F onaltılık gösterimde ARGB değerine sahip bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_DarkSeaGreen method. ARGB değeri onaltılık gösterimde #FF8FBC8F olan bir rengi C++'da döndürür."
 type: docs
 weight: 5500
 url: /tr/cpp/system.drawing/color/get_darkseagreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSeaGreen()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

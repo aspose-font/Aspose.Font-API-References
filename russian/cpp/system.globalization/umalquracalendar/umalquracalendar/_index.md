@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar"
+title: "System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar конструктор"
 linktitle: "UmAlQuraCalendar"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar. Конструктор в C++."
+description: "System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/umalquracalendar/umalquracalendar/

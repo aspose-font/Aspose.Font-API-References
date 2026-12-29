@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_flags/
 ## TtfHeadTable::get_Flags method
 
 
-Restituisce uint16 flag.
+Ottiene uint16 flags.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHeadTable::get_Flags() const

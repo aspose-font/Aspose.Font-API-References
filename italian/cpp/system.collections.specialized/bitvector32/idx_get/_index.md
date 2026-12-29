@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::idx_get method"
+title: "System::Collections::Specialized::BitVector32::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::idx_get method. Ottiene il valore per la sezione specificata in C++."
+description: "System::Collections::Specialized::BitVector32::idx_get metodo. Ottiene il valore per la sezione specificata in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.specialized/bitvector32/idx_get/

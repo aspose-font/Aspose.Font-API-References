@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName méthode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName method"
 linktitle: "GetName"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName method. Obtient le nom du principal pour lequel le certificat actuel a été émis en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName method. Obtient le nom du principal auquel le certificat actuel a été délivré en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getna
 ## X509Certificate::GetName method
 
 
-Obtient le nom du principal auquel le certificat actuel a été émis.
+Obtient le nom du principal auquel le certificat actuel a été délivré.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetName() const

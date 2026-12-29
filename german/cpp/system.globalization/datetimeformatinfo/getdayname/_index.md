@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::GetDayName Methode"
+title: "System::Globalization::DateTimeFormatInfo::GetDayName-Methode"
 linktitle: "GetDayName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::GetDayName Methode. Gibt den Wochentagnamen in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::GetDayName-Methode. Gibt den Namen des Wochentags in C++ zurück."
 type: docs
 weight: 3300
 url: /de/cpp/system.globalization/datetimeformatinfo/getdayname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getdayname/
 ## DateTimeFormatInfo::GetDayName method
 
 
-Liefert den Wochentagsnamen.
+Ruft den Wochentagsnamen ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetDayName(DayOfWeek day_of_week) const

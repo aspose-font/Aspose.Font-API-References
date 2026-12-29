@@ -10,7 +10,7 @@ url: /it/cpp/system/string/contains/
 ## String::Contains(char16_t) const method
 
 
-Verifica se la stringa contiene il carattere fornito.
+Verifica se la stringa contiene il carattere specificato.
 
 ```cpp
 bool System::String::Contains(char16_t value) const
@@ -19,11 +19,11 @@ bool System::String::Contains(char16_t value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | char16_t | Cerca il carattere. |
+| valore | char16_t | Cerca carattere. |
 
 ### ReturnValue
 
-true se il carattere è presente, false altrimenti.
+vero se il carattere è presente, falso altrimenti.
 
 ## Vedi anche
 
@@ -42,15 +42,14 @@ bool System::String::Contains(const String &str) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Stringa di ricerca. |
+| str | const String\\& | Stringa di ricerca. |
 
 ### ReturnValue
 
-true se la sottostringa è presente, false altrimenti.
+vero se la sottostringa è presente, falso altrimenti.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

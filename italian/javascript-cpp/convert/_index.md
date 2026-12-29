@@ -1,7 +1,7 @@
 ---
-title: "Funzioni di conversione dei font"
+title: "Funzioni di conversione del font"
 second_title: "Aspose.Font per JavaScript via C++"
-description: "Funzioni per la conversione dei font in formati TrueType."
+description: "Funzioni per convertire i font in formati TrueType."
 type: docs
 url: /it/javascript-cpp/convert/
 ---
@@ -18,7 +18,7 @@ url: /it/javascript-cpp/convert/
 
 ## Detailed Description
 
-Funzioni per la conversione dei font in formati TrueType.
+Funzioni per convertire i font in formati TrueType.
 
 ```js
 /* Web Worker*/

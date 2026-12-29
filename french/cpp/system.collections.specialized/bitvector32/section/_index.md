@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section classe"
+title: "Classe System::Collections::Specialized::BitVector32::Section"
 linktitle: "Section"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::BitVector32::Section classe. Représente une section du vecteur qui peut contenir un nombre entier en C++."
+description: "Classe System::Collections::Specialized::BitVector32::Section. Représente une section du vecteur qui peut contenir un nombre entier en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.specialized/bitvector32/section/

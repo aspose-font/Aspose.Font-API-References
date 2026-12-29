@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
 Получает массив индексов глифов по имени глифа.
 
 ```cpp
-System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName(System::String glyphName)
+System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName(const System::String &glyphName)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphName | System::String | Имя глифа |
+| glyphName | const System::String\& | Имя глифа |
 
 ### ReturnValue
 

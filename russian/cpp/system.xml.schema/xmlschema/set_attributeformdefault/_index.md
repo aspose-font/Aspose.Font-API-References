@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_AttributeFormDefault метод"
+title: "Метод System::Xml::Schema::XmlSchema::set_AttributeFormDefault"
 linktitle: "set_AttributeFormDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::set_AttributeFormDefault метод. Устанавливает форму для атрибутов, объявленных в целевом пространстве имён схемы в C++."
+description: "Метод System::Xml::Schema::XmlSchema::set_AttributeFormDefault. Устанавливает форму для атрибутов, объявленных в целевом пространстве имён схемы, в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml.schema/xmlschema/set_attributeformdefault/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_AttributeFormDefault(XmlSchemaForm valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaForm | Значение для установки. |
+| value | XmlSchemaForm | Значение для установки. |
 
 ## См. также
 

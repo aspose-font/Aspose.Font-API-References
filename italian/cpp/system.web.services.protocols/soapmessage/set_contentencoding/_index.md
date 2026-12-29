@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::set_ContentEncoding method"
+title: "System::Web::Services::Protocols::SoapMessage::set_ContentEncoding metodo"
 linktitle: "set_ContentEncoding"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_ContentEncoding method. Imposta un valore dell'intestazione ''Content-Encoding'' in C++."
+description: "System::Web::Services::Protocols::SoapMessage::set_ContentEncoding metodo. Imposta un valore dell'intestazione ''Content-Encoding'' in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.web.services.protocols/soapmessage/set_contentencoding/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapmessage/set_contentencoding/
 ## SoapMessage::set_ContentEncoding method
 
 
-Imposta un valore dell'intestazione 'Content-Encoding'.
+Imposta un valore per l'intestazione 'Content-Encoding'.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::set_ContentEncoding(String value)

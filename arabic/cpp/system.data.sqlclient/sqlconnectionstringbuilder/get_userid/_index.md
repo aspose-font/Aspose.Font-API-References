@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID طريقة"
 linktitle: "get_UserID"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID method. يحصل على معرف المستخدم المستخدم للاتصال في C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID طريقة. يحصل على معرف المستخدم المستخدم للاتصال في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_userid/

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Parse Methode"
+title: "System::DateTimeOffset::Parse‑Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::Parse Methode. Konvertiert die angegebene Zeichenkette in das DateTimeOffset-Äquivalent in C++."
+description: "System::DateTimeOffset::Parse-Methode. Konvertiert die angegebene Zeichenkette in das DateTimeOffset-Äquivalent in C++."
 type: docs
 weight: 5500
 url: /de/cpp/system/datetimeoffset/parse/
@@ -27,7 +27,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -45,8 +44,8 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) zum Konvertieren. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
-| Stile | Globalization::DateTimeStyles | Datums- und Zeitformatierungsstile. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
+| styles | Globalization::DateTimeStyles | Datums- und Zeitformatierungsstile. |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

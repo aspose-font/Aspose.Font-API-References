@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_MediumAquamarine Methode"
 linktitle: "get_MediumAquamarine"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_MediumAquamarine Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF66CDAA in C++ ist."
+description: "System::Drawing::Brushes::get_MediumAquamarine Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF66CDAA ist, in C++."
 type: docs
 weight: 8200
 url: /de/cpp/system.drawing/brushes/get_mediumaquamarine/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_mediumaquamarine/
 ## Brushes::get_MediumAquamarine method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF66CDAA ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FF66CDAA ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumAquamarine()

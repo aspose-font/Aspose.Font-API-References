@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_timestamp/
 ## Cookie::get_TimeStamp method
 
 
-Gibt die Zeit zurück, zu der das Cookie erstellt wurde.
+Gibt den Zeitpunkt zurück, zu dem das Cookie erstellt wurde.
 
 ```cpp
 DateTime System::Net::Cookie::get_TimeStamp() const

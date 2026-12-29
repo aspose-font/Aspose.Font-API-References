@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClient classe"
+title: "System::Net::Http::HttpClient class"
 linktitle: "HttpClient"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpClient classe. Rappresenta una classe base di un client HTTP per l'invio di richieste e la ricezione di risposte. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::HttpClient class. Rappresenta una classe base di un client HTTP per l'invio di richieste e la ricezione di risposte. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http/httpclient/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httpclient/
 ## HttpClient class
 
 
-Rappresenta una classe base di un client HTTP per l'invio di richieste e la ricezione di risposte. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta una classe base di un client HTTP per l'invio di richieste e la ricezione di risposte. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpClient : public System::Net::Http::HttpMessageInvoker
@@ -29,7 +29,7 @@ class HttpClient : public System::Net::Http::HttpMessageInvoker
 | [HttpClient](./httpclient/)(System::SharedPtr\<HttpMessageHandler\>) | Crea una nuova istanza. |
 | [HttpClient](./httpclient/)(System::SharedPtr\<HttpMessageHandler\>, bool) | Crea una nuova istanza. |
 | [Send](./send/)(System::SharedPtr\<HttpRequestMessage\>, HttpCompletionOption) | Invia la richiesta HTTP specificata. |
-| [set_BaseAddress](./set_baseaddress/)(System::SharedPtr\<Uri\>) | Imposta l'indirizzo base della risorsa utilizzata per l'invio delle richieste. |
+| [set_BaseAddress](./set_baseaddress/)(System::SharedPtr\<Uri\>) | Imposta l'indirizzo di base della risorsa utilizzata per inviare le richieste. |
 | [set_MaxResponseContentBufferSize](./set_maxresponsecontentbuffersize/)(int64_t) | Imposta il numero massimo di byte del contenuto della risposta. |
 | [set_Timeout](./set_timeout/)(TimeSpan) | Imposta l'intervallo di tempo da attendere prima che la richiesta scada. |
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::get_HasAttributes metodo"
+title: "Metodo System::Xml::XmlElement::get_HasAttributes"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::get_HasAttributes metodo. Restituisce un valore booleano che indica se il nodo corrente ha degli attributi in C++."
+description: "Metodo System::Xml::XmlElement::get_HasAttributes. Restituisce un valore booleano che indica se il nodo corrente ha degli attributi in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmlelement/get_hasattributes/

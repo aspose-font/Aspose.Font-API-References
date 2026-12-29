@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::IsDescendant"
+title: "System::Xml::XPath::XPathNavigator::IsDescendant méthode"
 linktitle: "IsDescendant"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::IsDescendant. Détermine si le XPathNavigator spécifié est un descendant du XPathNavigator actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::IsDescendant méthode. Détermine si le XPathNavigator spécifié est un descendant du XPathNavigator actuel en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.xml.xpath/xpathnavigator/isdescendant/

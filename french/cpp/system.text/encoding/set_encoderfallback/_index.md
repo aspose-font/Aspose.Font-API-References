@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoding::set_EncoderFallback"
+title: "System::Text::Encoding::set_EncoderFallback méthode"
 linktitle: "set_EncoderFallback"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoding::set_EncoderFallback. Définit le repli de l'encodeur en C++."
+description: "System::Text::Encoding::set_EncoderFallback méthode. Définit la valeur de repli de l'encodeur en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.text/encoding/set_encoderfallback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/set_encoderfallback/
 ## Encoding::set_EncoderFallback method
 
 
-Définit le repli de l'encodage.
+Définit le repli de l'encodeur.
 
 ```cpp
 void System::Text::Encoding::set_EncoderFallback(const EncoderFallbackPtr &value)

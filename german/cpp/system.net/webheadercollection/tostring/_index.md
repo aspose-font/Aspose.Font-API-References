@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::ToString-Methode"
+title: "System::Net::WebHeaderCollection::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::ToString-Methode. Analog zur C# Object.ToString()-Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String in C++."
+description: "System::Net::WebHeaderCollection::ToString Methode. Analog zur C# Object.ToString() Methode. Ermöglicht die Konvertierung benutzerdefinierter Objekte in eine Zeichenkette in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.net/webheadercollection/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/tostring/
 ## WebHeaderCollection::ToString method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::Net::WebHeaderCollection::ToString() const override

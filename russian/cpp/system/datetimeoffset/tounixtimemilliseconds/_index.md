@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::ToUnixTimeMilliseconds метод"
 linktitle: "ToUnixTimeMilliseconds"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::ToUnixTimeMilliseconds метод. Получает количество миллисекунд, прошедших с начала эпохи Unix, в C++."
+description: "System::DateTimeOffset::ToUnixTimeMilliseconds метод. Возвращает миллисекунды, прошедшие с начала эпохи Unix, в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system/datetimeoffset/tounixtimemilliseconds/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetimeoffset/tounixtimemilliseconds/
 ## DateTimeOffset::ToUnixTimeMilliseconds method
 
 
-Получает миллисекунды, прошедшие с начала эпохи Unix.
+Получает количество миллисекунд, прошедших с начала эпохи Unix.
 
 ```cpp
 int64_t System::DateTimeOffset::ToUnixTimeMilliseconds() const
@@ -19,7 +19,7 @@ int64_t System::DateTimeOffset::ToUnixTimeMilliseconds() const
 
 ### ReturnValue
 
-Количество миллисекунд, прошедших с 1970-01-01.
+Количество миллисекунд, прошедших с 1970‑01‑01.
 
 ## См. также
 

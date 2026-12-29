@@ -1,6 +1,6 @@
 ---
 title: "Метод System::ComponentModel::IContainer::Add"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "Метод System::ComponentModel::IContainer::Add. Информация RTTI в C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::Glyph::Clone метод"
-linktitle: "Клонировать"
+title: "Метод Aspose::Font::Glyphs::Glyph::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::Glyph::Clone метод. Возвращает копию глифа в C++."
+description: "Метод Aspose::Font::Glyphs::Glyph::Clone. Возвращает копию глифа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.glyphs/glyph/clone/

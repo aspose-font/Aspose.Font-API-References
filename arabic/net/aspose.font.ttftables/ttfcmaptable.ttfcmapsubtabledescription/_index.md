@@ -3,7 +3,7 @@ title: "الفئة TtfCMapTable.TtfCMapSubtableDescription"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
 description: "الفئة Aspose.Font.TtfTables.TtfCMapTableTtfCMapSubtableDescription. توفر معلومات مختصرة عن جدول فرعي CMap"
 type: docs
-weight: 1010
+weight: 1050
 url: /ar/net/aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription/
 ---
 ## TtfCMapTable.TtfCMapSubtableDescription class
@@ -22,7 +22,7 @@ public abstract class TtfCMapSubtableDescription
 | [PlatformId](../../aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription/platformid) { get; } | يحصل على معرف المنصة. |
 | [PlatformSpecificId](../../aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription/platformspecificid) { get; } | يحصل على معرف الترميز الخاص بالمنصة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapTable](../ttfcmaptable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

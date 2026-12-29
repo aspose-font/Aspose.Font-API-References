@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::PerformanceCounter::Close méthode"
-linktitle: "Fermer"
+title: "Méthode System::Diagnostics::PerformanceCounter::Close"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::PerformanceCounter::Close méthode. Arrête toutes les opérations de comptage de performance en C++."
+description: "Méthode System::Diagnostics::PerformanceCounter::Close. Arrête toutes les opérations de comptage de performance en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.diagnostics/performancecounter/close/

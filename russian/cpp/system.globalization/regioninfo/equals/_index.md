@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::Equals метод"
+title: "метод System::Globalization::RegionInfo::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод Equals класса System::Globalization::RegionInfo в C++."
@@ -19,7 +19,6 @@ bool System::Globalization::RegionInfo::Equals(SharedPtr<Object> value) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Metered::GetConsumptionCredit"
+title: "Aspose::Font::Metered::GetConsumptionCredit طريقة"
 linktitle: "GetConsumptionCredit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Metered::GetConsumptionCredit. تحصل على رصيد الاستهلاك في C++."
+description: "Aspose::Font::Metered::GetConsumptionCredit طريقة. يحصل على رصيد الاستهلاك في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/metered/getconsumptioncredit/

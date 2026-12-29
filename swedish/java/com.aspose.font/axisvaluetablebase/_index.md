@@ -1,7 +1,7 @@
 ---
 title: "AxisValueTableBase"
 second_title: "Aspose.Font för Java API-referens"
-description: "Basisklass för Axis Value Table-strukturen."
+description: "Bas-klass för Axis Value Table-strukturen."
 type: docs
 weight: 12
 url: /sv/java/com.aspose.font/axisvaluetablebase/
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class AxisValueTableBase
 ```
 
-Basklass för Axis Value Table-strukturen. Spec: Axis Value Tables tillhandahåller detaljer om ett specifikt stilattributvärde på en viss designvariationsaxel, eller en kombination av designvariationsaxelvärden, samt förhållandet mellan dessa värden och etiketter som används som element i underfamiljenamn.
+Basklass för Axis Value Table-strukturen. Spec: Axis Value Tables tillhandahåller detaljer om ett specifikt stilattributvärde på någon specifik axel av designvariation, eller en kombination av designvariationsaxelvärden, samt förhållandet mellan dessa värden och etiketter som används som element i underfamiljenamn.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -20,7 +20,7 @@ Basklass för Axis Value Table-strukturen. Spec: Axis Value Tables tillhandahål
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Hämtar fältet för flaggor i axelvärdestabellen. |
-| [getFormat()](#getFormat--) | Hämtar formatidentifierare (versionsnummer). |
+| [getFormat()](#getFormat--) | Hämtar formatidentifierare (\_version-nummer). |
 | [getValueName()](#getValueName--) | Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [getValueNameId()](#getValueNameId--) | Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [hashCode()](#hashCode--) |  |
@@ -71,10 +71,10 @@ public int getFormat()
 ```
 
 
-Hämtar formatidentifierare (versionsnummer).
+Hämtar formatidentifierare (\_version-nummer).
 
 **Returns:**
-int - Formatidentifieraren (versionsnummer).
+int - Formatidentifieraren (\_version-nummer).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
@@ -84,7 +84,7 @@ public String getValueName()
 Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
@@ -94,7 +94,7 @@ public int getValueNameId()
 Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

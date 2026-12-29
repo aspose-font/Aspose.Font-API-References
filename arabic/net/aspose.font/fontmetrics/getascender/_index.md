@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/fontmetrics/getascender/
 ---
 ## FontMetrics.GetAscender method
 
-يعيد الصاعد لحجم الخط المحدد.
+يعيد ascender لحجم خط محدد.
 
 ```csharp
 public virtual double GetAscender(double fontSize)
@@ -22,7 +22,7 @@ public virtual double GetAscender(double fontSize)
 
 قيمة الصاعد.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

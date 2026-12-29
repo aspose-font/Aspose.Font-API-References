@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::FontFamily::get_Name طريقة. تُرجع اسم عائلة الخط التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::FontFamily::get_Name طريقة. تُرجع اسم عائلة الخطوط التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/fontfamily/get_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/fontfamily/get_name/
 ## FontFamily::get_Name method
 
 
-يرجع اسم عائلة الخطوط التي يمثلها الكائن الحالي.
+يعيد اسم عائلة الخط التي يمثلها الكائن الحالي.
 
 ```cpp
 String System::Drawing::FontFamily::get_Name() const

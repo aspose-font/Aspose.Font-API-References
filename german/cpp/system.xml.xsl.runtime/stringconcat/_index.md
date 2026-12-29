@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::Runtime::StringConcat Klasse"
 linktitle: "StringConcat"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::Runtime::StringConcat Klasse. Verkettet Zeichenketten, wenn die Anzahl der Zeichenketten vorher nicht bekannt ist, in C++."
+description: "System::Xml::Xsl::Runtime::StringConcat Klasse. Verkettet Zeichenketten, wenn die Anzahl der Zeichenketten im Voraus nicht bekannt ist, in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.xsl.runtime/stringconcat/
@@ -21,10 +21,10 @@ class StringConcat : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | [Clear](./clear/)() | Löscht die Ergebniszeichenkette. |
-| [Concat](./concat/)(const String\&) | Fügt einen neuen String zum Ergebnis hinzu. |
-| [get_Delimiter](./get_delimiter/)() | Gibt den String zurück, der zusammengefügte Strings abgrenzt. |
-| [GetResult](./getresult/)() | Gibt den Ergebnis-String zurück. |
-| [set_Delimiter](./set_delimiter/)(const String\&) | Setzt den String, der zusammengefügte Strings abgrenzt. |
+| [Concat](./concat/)(const String\&) | Verkettet eine neue Zeichenkette an das Ergebnis. |
+| [get_Delimiter](./get_delimiter/)() | Gibt die Zeichenkette zurück, die verkettete Zeichenketten begrenzt. |
+| [GetResult](./getresult/)() | Gibt die Ergebniszeichenkette zurück. |
+| [set_Delimiter](./set_delimiter/)(const String\&) | Setzt die Zeichenkette, die verkettete Zeichenketten begrenzt. |
 | [StringConcat](./stringconcat/)() | Standardkonstruktor. |
 ## Siehe auch
 

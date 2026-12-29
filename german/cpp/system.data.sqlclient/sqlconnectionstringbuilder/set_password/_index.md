@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Password Methode"
 linktitle: "set_Password"
 second_title: "Aspose.Font für C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Password Methode. Legt das Passwort fest, das zum Herstellen der Verbindung zur Datenbank in C++ verwendet wird."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Password Methode. Legt das Passwort fest, das in C++ zum Verbinden mit der Datenbank verwendet wird."
 type: docs
 weight: 1400
 url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_password/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_password/
 ## SqlConnectionStringBuilder::set_Password method
 
 
-Legt das Passwort fest, das zum Verbinden mit der Datenbank verwendet wird.
+Setzt das Passwort, das für die Verbindung zur Datenbank verwendet wird.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_Password(const String &value)
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_Password(const Str
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Passwortzeichenkette. |
+| Wert | const String\& | Passwortzeichenfolge. |
 
 ## Siehe auch
 

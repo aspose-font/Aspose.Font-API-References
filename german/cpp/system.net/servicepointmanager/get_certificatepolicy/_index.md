@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_CertificatePolicy Methode"
 linktitle: "get_CertificatePolicy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::get_CertificatePolicy Methode. Gibt eine Zertifikatsrichtlinie zurück in C++."
+description: "System::Net::ServicePointManager::get_CertificatePolicy Methode. Gibt eine Zertifikatspolicy in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.net/servicepointmanager/get_certificatepolicy/
@@ -19,7 +19,7 @@ static System::SharedPtr<ICertificatePolicy> System::Net::ServicePointManager::g
 
 ### ReturnValue
 
-Eine Zertifikatsrichtlinie.
+Eine Zertifikatspolicy.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Imaging::PropertyItem::set_Type"
-linktitle: "définir_Type"
+title: "System::Drawing::Imaging::PropertyItem::set_Type méthode"
+linktitle: "set_Type"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Imaging::PropertyItem::set_Type. Définit le type de la propriété représentée par l'objet actuel en octets en C++."
+description: "System::Drawing::Imaging::PropertyItem::set_Type méthode. Définit le type de la propriété représentée par l’objet actuel en octets en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing.imaging/propertyitem/set_type/

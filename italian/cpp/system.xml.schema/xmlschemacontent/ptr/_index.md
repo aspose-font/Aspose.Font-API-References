@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemacontent/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaContent::Ptr =  SharedPtr<XmlSchemaContent>
+using System::Xml::Schema::XmlSchemaContent::Ptr = SharedPtr<XmlSchemaContent>
 ```
 
 ## Vedi anche

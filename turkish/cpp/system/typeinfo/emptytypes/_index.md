@@ -1,16 +1,16 @@
 ---
 title: "System::TypeInfo::EmptyTypes alanı"
 linktitle: "EmptyTypes"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::EmptyTypes alanı. C++'ta TypeInfo boş listesini temsil eden sabit."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::EmptyTypes alanı. C++'da TypeInfo boş listesini temsil eden sabit."
 type: docs
-weight: 5500
+weight: 5900
 url: /tr/cpp/system/typeinfo/emptytypes/
 ---
 ## EmptyTypes field
 
 
-Boş [TypeInfo](../) listesi temsil eden sabit.
+Boş [TypeInfo](../) listesini temsil eden sabit.
 
 ```cpp
 static ArrayPtr<TypeInfo> System::TypeInfo::EmptyTypes

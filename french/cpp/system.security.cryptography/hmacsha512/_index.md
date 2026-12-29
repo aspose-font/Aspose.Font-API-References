@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA512 classe"
+title: "Classe System::Security::Cryptography::HMACSHA512"
 linktitle: "HMACSHA512"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::HMACSHA512 class. Code d'authentification de message basé sur le hachage qui utilise la fonction de hachage SHA512. Implémentation partielle. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Security::Cryptography::HMACSHA512. Code d'authentification de message basé sur le hachage qui utilise la fonction de hachage SHA512. Implémentation partielle. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.security.cryptography/hmacsha512/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/hmacsha512/
 ## HMACSHA512 class
 
 
-Code de message basé sur le hachage [Authentication](../../system.security.authentication/) qui utilise la fonction de hachage [SHA512](../sha512/). Implémentation partielle. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Code d'authentification de message basé sur le hachage [Authentication](../../system.security.authentication/) qui utilise la fonction de hachage [SHA512](../sha512/). Implémentation partielle. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class HMACSHA512 : public System::Security::Cryptography::HashAlgorithm

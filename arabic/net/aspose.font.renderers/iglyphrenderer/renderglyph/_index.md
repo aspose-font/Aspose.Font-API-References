@@ -1,14 +1,14 @@
 ---
 title: "IGlyphRenderer.RenderGlyph"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IGlyphRenderer. تقوم برسم الحرف"
+description: "طريقة IGlyphRenderer. تعرض الرمز"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.renderers/iglyphrenderer/renderglyph/
 ---
 ## RenderGlyph(IFont, uint) {#renderglyph_3}
 
-يقوم برسم الحرف.
+يعرض glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, uint glyphIndex)
@@ -16,10 +16,10 @@ public void RenderGlyph(IFont font, uint glyphIndex)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | IFont | الخط الذي يحتوي على الحرف. |
-| glyphIndex | UInt32 | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| الخط | IFont | الخط الذي يحتوي على الرمز. |
+| glyphIndex | UInt32 | فهرس الرمز الفعلي داخل الخط. لاحظ أن هذا ليس يونيكود. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * interface [IGlyphRenderer](../)
@@ -30,7 +30,7 @@ public void RenderGlyph(IFont font, uint glyphIndex)
 
 ## RenderGlyph(IFont, uint, TransformationMatrix) {#renderglyph_4}
 
-يقوم برسم الحرف.
+يعرض glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphPlacementMatrix)
@@ -38,11 +38,11 @@ public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | IFont | الخط الذي يحتوي على الحرف. |
-| glyphIndex | UInt32 | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| الخط | IFont | الخط الذي يحتوي على الرمز. |
+| glyphIndex | UInt32 | فهرس الرمز الفعلي داخل الخط. لاحظ أن هذا ليس يونيكود. |
 | glyphPlacementMatrix | TransformationMatrix | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
@@ -54,7 +54,7 @@ public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphP
 
 ## RenderGlyph(IFont, GlyphId) {#renderglyph}
 
-يقوم برسم الحرف.
+يعرض glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId)
@@ -62,10 +62,10 @@ public void RenderGlyph(IFont font, GlyphId glyphId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | IFont | الخط الذي يحتوي على الحرف. |
-| glyphId | GlyphId | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| الخط | IFont | الخط الذي يحتوي على الرمز. |
+| glyphId | GlyphId | فهرس الرمز الفعلي داخل الخط. لاحظ أن هذا ليس يونيكود. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
@@ -77,7 +77,7 @@ public void RenderGlyph(IFont font, GlyphId glyphId)
 
 ## RenderGlyph(IFont, GlyphId, TransformationMatrix) {#renderglyph_2}
 
-يقوم برسم الحرف.
+يعرض glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)
@@ -85,11 +85,11 @@ public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | IFont | الخط الذي يحتوي على الحرف. |
-| glyphId | GlyphId | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| الخط | IFont | الخط الذي يحتوي على الرمز. |
+| glyphId | GlyphId | فهرس الرمز الفعلي داخل الخط. لاحظ أن هذا ليس يونيكود. |
 | glyphPlacementMatrix | TransformationMatrix | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
@@ -102,7 +102,7 @@ public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphP
 
 ## RenderGlyph(IFont, GlyphId, Glyph, TransformationMatrix) {#renderglyph_1}
 
-يقوم برسم الحرف، وهو هدف هذا الإصدار المحمَّل - لاستخدامه مع ذاكرة التخزين المؤقتة للحروف.
+يعرض glyph، وهو هدف هذا الإصدار المحمل - لاستخدامه مع ذاكرة التخزين المؤقت للـ glyphs.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId, Glyph glyph, 
@@ -111,12 +111,12 @@ public void RenderGlyph(IFont font, GlyphId glyphId, Glyph glyph,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | IFont | الخط الذي يحتوي على الحرف. |
-| glyphId | GlyphId | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
-| الحرف | حرف | الحرف للتصوير. |
+| الخط | IFont | الخط الذي يحتوي على الرمز. |
+| glyphId | GlyphId | فهرس الرمز الفعلي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| رمز | شكل | الرمز للعرض. |
 | glyphPlacementMatrix | TransformationMatrix | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

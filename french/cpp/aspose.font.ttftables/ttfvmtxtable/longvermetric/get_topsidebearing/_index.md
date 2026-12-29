@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing méthode"
-linktitle: "obtenir_TopSideBearing"
+linktitle: "get_TopSideBearing"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing. Obtient la valeur du top side bearing en C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing méthode. Obtient la valeur du débordement du côté supérieur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_topsidebearing/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_topsidebearing
 ## LongVerMetric::get_TopSideBearing method
 
 
-Obtient la valeur du top side bearing.
+Obtient la valeur de la bordure latérale supérieure.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing() const

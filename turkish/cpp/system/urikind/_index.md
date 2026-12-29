@@ -1,10 +1,10 @@
 ---
 title: "System::UriKind enum"
 linktitle: "UriKind"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::UriKind enum. C++'da URI türlerini temsil eder."
 type: docs
-weight: 9200
+weight: 10200
 url: /tr/cpp/system/urikind/
 ---
 ## UriKind enum
@@ -16,9 +16,9 @@ URI türlerini temsil eder.
 enum class UriKind
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | RelativeOrAbsolute | 0 | Belirlenmemiş tür. |
 | Absolute | 1 | Mutlak URI. |

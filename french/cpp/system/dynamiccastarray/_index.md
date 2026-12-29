@@ -4,7 +4,7 @@ linktitle: "DynamicCastArray"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::DynamicCastArray. Effectue le cast des éléments du tableau spécifié vers un type différent en C++."
 type: docs
-weight: 18000
+weight: 19500
 url: /fr/cpp/system/dynamiccastarray/
 ---
 ## System::DynamicCastArray method
@@ -19,8 +19,8 @@ template<class To,class From> SharedPtr<Array<To>> System::DynamicCastArray(cons
 
 | Paramètre | Description |
 | --- | --- |
-| To | Le type vers lequel caster les éléments du tableau spécifié |
-| From | Le type des éléments du tableau dont les éléments doivent être castés |
+| Vers | Le type vers lequel caster les éléments du tableau spécifié |
+| From | Le type des éléments du tableau dont il faut caster les éléments |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ template<class To,class From> SharedPtr<Array<To>> System::DynamicCastArray(cons
 
 ### ReturnValue
 
-Un pointeur vers un nouveau tableau contenant des éléments de type **To** équivalents aux éléments de **from**
+Un pointeur vers un nouveau tableau contenant des éléments du type **To** équivalents aux éléments de **from**
 
 ## Deprecated
 Ajouté pour la compatibilité ascendante. Utilisez ExplicitCast à la place.

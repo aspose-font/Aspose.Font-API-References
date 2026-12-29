@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/validateendofattributes/
 ## XmlSchemaValidator::ValidateEndOfAttributes method
 
 
-Überprüft, ob alle erforderlichen Attribute im Elementkontext vorhanden sind, und bereitet das [XmlSchemaValidator](../)-Objekt vor, um den Kindinhalt des Elements zu validieren.
+Prüft, ob alle erforderlichen Attribute im Elementkontext vorhanden sind und bereitet das [XmlSchemaValidator](../) Objekt darauf vor, den Kindinhalt des Elements zu validieren.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes(const SharedPtr<XmlSchemaInfo> &schemaInfo)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes(const Shar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Ein [XmlSchemaInfo](../../xmlschemainfo/)-Objekt, dessen Eigenschaften nach erfolgreicher Überprüfung, dass alle erforderlichen Attribute im Elementkontext vorhanden sind, gesetzt werden. Dieser Parameter kann **nullptr** sein. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Ein [XmlSchemaInfo](../../xmlschemainfo/)-Objekt, dessen Eigenschaften bei erfolgreicher Überprüfung gesetzt werden, dass alle erforderlichen Attribute im Elementkontext vorhanden sind. Dieser Parameter kann **nullptr** sein. |
 
 ## Siehe auch
 

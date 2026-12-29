@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::CreateNavigator méthode"
+title: "Méthode System::Xml::XPath::XPathNavigator::CreateNavigator"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::CreateNavigator méthode. Retourne une copie du XPathNavigator en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::CreateNavigator. Renvoie une copie du XPathNavigator en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml.xpath/xpathnavigator/createnavigator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/createnavigator/
 ## XPathNavigator::CreateNavigator method
 
 
-Retourne une copie du [XPathNavigator](../).
+Renvoie une copie du [XPathNavigator](../).
 
 ```cpp
 SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::CreateNavigator() override

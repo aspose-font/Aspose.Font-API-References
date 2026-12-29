@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback конструктор"
+title: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback constructor"
 linktitle: "DecoderReplacementFallback"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback конструктор. Конструктор, который использует строку замены по умолчанию \"?\" в C++."
+description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback constructor. Конструктор, который использует строку замены по умолчанию \"?\" в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/

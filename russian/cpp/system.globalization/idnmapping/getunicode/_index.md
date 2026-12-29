@@ -23,7 +23,7 @@ String System::Globalization::IdnMapping::GetUnicode(const String &ascii) const
 
 ### ReturnValue
 
-Эквивалент Unicode строки ASCII.
+Эквивалент Unicode ASCII-строки.
 
 ## См. также
 
@@ -48,7 +48,7 @@ String System::Globalization::IdnMapping::GetUnicode(const String &ascii, int in
 
 ### ReturnValue
 
-Эквивалент Unicode строки ASCII.
+Эквивалент Unicode ASCII-строки.
 
 ## См. также
 
@@ -74,7 +74,7 @@ String System::Globalization::IdnMapping::GetUnicode(const String &ascii, int in
 
 ### ReturnValue
 
-Эквивалент Unicode строки ASCII.
+Эквивалент Unicode ASCII-строки.
 
 ## См. также
 

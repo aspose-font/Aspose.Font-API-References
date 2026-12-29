@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::AddRange method"
+title: "System::Collections::Specialized::StringCollection::AddRange метод"
 linktitle: "AddRange"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::AddRange method. Добавляет элементы в контейнер в C++."
+description: "System::Collections::Specialized::StringCollection::AddRange метод. Добавляет элементы в контейнер в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.specialized/stringcollection/addrange/
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::AddRange(const ArrayPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| range | const ArrayPtr\<System::String\>\& | Контейнер элементов для вставки. |
+| диапазон | const ArrayPtr\<System::String\>\& | Контейнер элементов для вставки. |
 
 ## См. также
 

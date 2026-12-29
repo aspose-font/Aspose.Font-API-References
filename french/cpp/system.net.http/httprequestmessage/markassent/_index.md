@@ -19,7 +19,7 @@ bool System::Net::Http::HttpRequestMessage::MarkAsSent()
 
 ### ReturnValue
 
-False lorsque la requête actuelle a déjà été marquée, sinon false.
+Faux lorsque la requête actuelle a déjà été marquée, sinon faux.
 
 ## Voir aussi
 

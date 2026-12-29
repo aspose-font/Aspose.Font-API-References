@@ -2,7 +2,7 @@
 title: "طريقة System::Nullable::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::operator!=. تحدد ما إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير مساوية للقيمة الممثلة بواسطة كائن Nullable المحدد في C++."
+description: "طريقة System::Nullable::operator!=. تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي غير مساوية للقيمة التي يمثلها كائن Nullable المحدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/nullable/operator!=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/nullable/operator!=/
 ## Nullable::operator!=(const Nullable\<T1\>\&) const method
 
 
-تحدد ما إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير مساوية للقيمة الممثلة بواسطة الكائن [Nullable](../) المحدد.
+تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي غير مساوية للقيمة التي يمثلها كائن [Nullable](../) المحدد.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &other) const
@@ -27,18 +27,17 @@ template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &o
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير مساوية للقيمة الممثلة بواسطة الكائن [Nullable](../) المحدد، وإلا - خطأ
+صحيح إذا كانت القيمة التي يمثلها الكائن الحالي غير مساوية لكائن [Nullable](../) المحدد، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator!=(const T1\&) const method
 
 
-يحدد ما إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير مساوية للقيمة المحددة.
+يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي غير مساوية للقيمة المحددة.
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator!=(const T1 &other) const
@@ -55,7 +54,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير مساوية للقيمة المحددة، وإلا - خطأ
+صحيح إذا كانت القيمة التي يمثلها الكائن الحالي غير مساوية للقيمة المحددة، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -65,7 +64,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 ## Nullable::operator!=(std::nullptr_t) const method
 
 
-يحدد ما إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير فارغة.
+يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي غير فارغة.
 
 ```cpp
 bool System::Nullable<T>::operator!=(std::nullptr_t) const
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة الممثلة بواسطة الكائن الحالي غير null، وإلا - خطأ
+صحيح إذا كانت القيمة التي يمثلها الكائن الحالي غير فارغة، وإلا - خطأ
 
 ## انظر أيضًا
 

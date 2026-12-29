@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DeepSkyBlue Methode"
 linktitle: "get_DeepSkyBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DeepSkyBlue Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF00BFFF in C++ ist."
+description: "System::Drawing::Brushes::get_DeepSkyBlue Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF00BFFF in C++ ist."
 type: docs
 weight: 4000
 url: /de/cpp/system.drawing/brushes/get_deepskyblue/

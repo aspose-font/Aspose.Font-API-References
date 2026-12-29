@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::set_Trimming طريقة"
 linktitle: "set_Trimming"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::set_Trimming طريقة. تُحدد قيمة تُحدد كيفية تقليم السلسلة في C++."
+description: "System::Drawing::StringFormat::set_Trimming طريقة. تُعيّن قيمة تحدد كيفية تقليم السلسلة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing/stringformat/set_trimming/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/set_trimming/
 ## StringFormat::set_Trimming method
 
 
-يضبط قيمة تحدد كيفية تقليم النص.
+يضبط قيمة تحدد كيفية تقليم السلسلة.
 
 ```cpp
 void System::Drawing::StringFormat::set_Trimming(StringTrimming value)
@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_Trimming(StringTrimming value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | StringTrimming | القيمة المراد تعيينها |
+| القيمة | StringTrimming | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

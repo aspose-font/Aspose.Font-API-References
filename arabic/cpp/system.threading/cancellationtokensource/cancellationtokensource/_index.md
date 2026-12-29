@@ -2,7 +2,7 @@
 title: "منشئ System::Threading::CancellationTokenSource::CancellationTokenSource"
 linktitle: "CancellationTokenSource"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::CancellationTokenSource::CancellationTokenSource. يُنشئ CancellationTokenSource جديد في C++."
+description: "منشئ System::Threading::CancellationTokenSource::CancellationTokenSource. يُنشئ CancellationTokenSource جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/cancellationtokensource/cancellationtokensource/

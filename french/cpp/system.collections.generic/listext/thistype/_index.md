@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Collections::Generic::ListExt::ThisType"
+title: "System::Collections::Generic::ListExt::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::Collections::Generic::ListExt::ThisType de la classe System::Collections::Generic::ListExt en C++."

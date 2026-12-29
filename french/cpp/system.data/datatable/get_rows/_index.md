@@ -1,6 +1,6 @@
 ---
 title: "System::Data::DataTable::get_Rows méthode"
-linktitle: "obtenir_Rows"
+linktitle: "get_Rows"
 second_title: "Aspose.Font pour C++"
 description: "System::Data::DataTable::get_Rows méthode. Informations RTTI en C++."
 type: docs

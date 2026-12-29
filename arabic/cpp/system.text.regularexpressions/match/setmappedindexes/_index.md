@@ -2,7 +2,7 @@
 title: "طريقة System::Text::RegularExpressions::Match::SetMappedIndexes"
 linktitle: "SetMappedIndexes"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة SetMappedIndexes من فئة System::Text::RegularExpressions::Match في C++."
+description: "كيفية استخدام طريقة SetMappedIndexes في فئة System::Text::RegularExpressions::Match في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text.regularexpressions/match/setmappedindexes/

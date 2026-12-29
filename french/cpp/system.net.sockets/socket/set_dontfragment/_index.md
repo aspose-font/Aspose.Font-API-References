@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::set_DontFragment méthode"
-linktitle: "définir_NePasFragmenter"
+linktitle: "set_DontFragment"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::set_DontFragment méthode. Définit une valeur qui indique si le socket autorise la fragmentation des datagrammes IP en C++."
 type: docs

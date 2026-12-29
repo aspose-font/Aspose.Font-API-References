@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::Matrix::Shear méthode"
-linktitle: "Cisaillement"
+linktitle: "Shear"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::Matrix::Shear méthode. Applique le vecteur de cisaillement spécifié à la matrice représentée par l'objet actuel en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/shear/
 ## Matrix::Shear(float, float) method
 
 
-Applique le vecteur de cisaillement spécifié à la matrice représentée par l’objet actuel.
+Applique le vecteur de cisaillement spécifié à la matrice représentée par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
 ## Matrix::Shear(float, float, MatrixOrder) method
 
 
-Applique le vecteur de cisaillement spécifié à la matrice représentée par l’objet actuel.
+Applique le vecteur de cisaillement spécifié à la matrice représentée par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY, MatrixOrder order)

@@ -1,16 +1,16 @@
 ---
-title: "System::GetType< System::DateTime > طريقة"
+title: "طريقة System::GetType< System::DateTime >"
 linktitle: "ObjectType::GetType< System::DateTime >"
 second_title: "Aspose.Font لـ C++"
-description: "System::GetType< System::DateTime > طريقة. يطبق ترجمة typeof(). تحميل زائد لـ DateTime في C++."
+description: "طريقة System::GetType< System::DateTime >. تنفّذ ترجمة typeof(). تحميل زائد لـ DateTime في C++."
 type: docs
-weight: 25700
+weight: 27700
 url: /ar/cpp/system/objecttype.gettype_system.datetime_/
 ---
 ## System::ObjectType::GetType< System::DateTime > method
 
 
-يطبق ترجمة typeof(). تحميل زائد لـ [DateTime](../datetime/).
+تنفّذ ترجمة typeof(). تحميل زائد لـ [DateTime](../datetime/).
 
 ```cpp
 const System::TypeInfo & System::ObjectType::GetType<System::DateTime>()

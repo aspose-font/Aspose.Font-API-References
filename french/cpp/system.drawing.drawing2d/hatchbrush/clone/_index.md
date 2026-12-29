@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/hatchbrush/clone/
 ## HatchBrush::Clone method
 
 
-Crée une copie exacte de l'objet actuel.
+Crée une copie exacte de l’objet actuel.
 
 ```cpp
 virtual SharedPtr<Object> System::Drawing::Drawing2D::HatchBrush::Clone() override
@@ -19,7 +19,6 @@ virtual SharedPtr<Object> System::Drawing::Drawing2D::HatchBrush::Clone() overri
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HatchBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

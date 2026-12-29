@@ -1,9 +1,9 @@
 ---
 title: "TtfEncoding"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体编码。"
 type: docs
-weight: 92
+weight: 100
 url: /zh/java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -20,17 +20,17 @@ public class TtfEncoding implements IFontEncoding
 
 | 方法 | 描述 |
 | --- | --- |
-| [decodeToGid(long unicode)](#decodeToGid-long-) | TTF Font 的 DecodeToGlyphId 实现会查找 unicode 表并返回 unicode 字符的字形 ID。 |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | 参数化版本允许使用特定的 CMap 表（非 unicode）。 |
+| [decodeToGid(long unicode)](#decodeToGid-long-) | TTF 字体的 DecodeToGlyphId 实现会查找 Unicode 表并返回 Unicode 字符的字形 ID。 |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | 参数化的 \_version 允许使用特定的 CMap 表（非 Unicode）。 |
 | [encode(long gid, long charCode)](#encode-long-long-) | 对字形进行编码。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | 将字形 ID 解码为 unicode。 |
+| [gidToUnicode(GlyphId glyphId)](#gidToUnicode-com.aspose.font.GlyphId-) | 将字形 ID 解码为 Unicode。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | 将 unicode 解码并返回字形 ID。 |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | 解码 Unicode 并返回字形 ID。 |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -40,7 +40,7 @@ public GlyphId decodeToGid(long unicode)
 ```
 
 
-TTF Font 的 DecodeToGlyphId 实现会查找 unicode 表并返回 unicode 字符的字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 ( GlyphStringId ) 类的实例。TTF 的 ID 是整数索引，属于 ( GlyphUInt32Id ) 类的实例。
+TTF 字体的 DecodeToGlyphId 实现会查找 Unicode 表并返回 Unicode 字符的字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 ( GlyphStringId ) 类的实例。TTF 的 ID 是整数索引，属于 ( GlyphUInt32Id ) 类的实例。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -55,7 +55,7 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-参数化版本允许使用特定的 CMap 表（非 unicode）。
+参数化的 \_version 允许使用特定的 CMap 表（非 Unicode）。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -71,12 +71,12 @@ public void encode(long gid, long charCode)
 ```
 
 
-对字形进行编码。对于 TTF 字体，字符代码是 unicode。
+对字形进行编码。对于 TTF 字体，字符代码是 Unicode。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| gid | long | 字形标识符。 |
+| gid | long | Glyph 标识符。 |
 | charCode | long | 字符代码。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -110,15 +110,15 @@ public long gidToUnicode(GlyphId glyphId)
 ```
 
 
-将字形 ID 解码为 unicode。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 ( GlyphStringId ) 类的实例。TTF 的 ID 是整数索引，属于 ( GlyphUInt32Id ) 类的实例。
+将字形 ID 解码为 Unicode。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 ( GlyphStringId ) 类的实例。TTF 的 ID 是整数索引，属于 ( GlyphUInt32Id ) 类的实例。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | 要解码的符号的 Glyph 标识符。 |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | 要解码的符号的字形标识符。 |
 
 **Returns:**
-long - 与传入的 glyph id 相关的 Unicode 值。
+long - 与传入的字形 id 相关的 Unicode 值。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -161,7 +161,7 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-将 unicode 解码并返回字形 ID。
+解码 Unicode 并返回字形 ID。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::Start method"
-linktitle: "Starten"
+title: "System::Net::Sockets::TcpListener::Start Methode"
+linktitle: "Start"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpListener::Start method. Beginnt mit dem Lauschen auf eingehende Verbindungen in C++."
+description: "System::Net::Sockets::TcpListener::Start Methode. Beginnt mit dem Abhören eingehender Verbindungen in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.net.sockets/tcplistener/start/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcplistener/start/
 ## TcpListener::Start() method
 
 
-Beginnt mit dem Lauschen auf eingehende Verbindungen.
+Beginnt mit dem Zuhören auf eingehende Verbindungen.
 
 ```cpp
 void System::Net::Sockets::TcpListener::Start()
@@ -24,7 +24,7 @@ void System::Net::Sockets::TcpListener::Start()
 ## TcpListener::Start(int32_t) method
 
 
-Beginnt mit dem Lauschen auf eingehende Verbindungen.
+Beginnt mit dem Zuhören auf eingehende Verbindungen.
 
 ```cpp
 void System::Net::Sockets::TcpListener::Start(int32_t backlog)
@@ -33,7 +33,7 @@ void System::Net::Sockets::TcpListener::Start(int32_t backlog)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| backlog | int32_t | Die Größe der Warteschlange für ausstehende Verbindungen. |
+| Backlog | int32_t | Die Größe der Warteschlange für ausstehende Verbindungen. |
 
 ## Siehe auch
 

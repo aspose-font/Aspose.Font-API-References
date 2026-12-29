@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::GetAwaiter طريقة"
+title: "طريقة System::Threading::Tasks::ResultTask::GetAwaiter"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::ResultTask::GetAwaiter طريقة. يحصل على Awaiter لهذا مهمة النتيجة للاستخدام مع Await في C++."
+description: "طريقة System::Threading::Tasks::ResultTask::GetAwaiter. يحصل على Awaiter لهذه المهمة النتيجة للاستخدام مع Await في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading.tasks/resulttask/getawaiter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resulttask/getawaiter/
 ## ResultTask::GetAwaiter method
 
 
-يحصل على مُنتظر لهذه مهمة النتيجة للاستخدام مع Await.
+يحصل على كائن انتظار لهذه مهمة النتيجة لاستخدامه مع Await.
 
 ```cpp
 Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::ResultTask<T>::GetAwaiter() const
@@ -24,7 +24,7 @@ Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::Result
 
 
 
-عند الانتظار، سيستأنف الـ coroutine مع توفر قيمة النتيجة.
+عند الانتظار، سيستأنف الروتين التتابعي مع توفر قيمة النتيجة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::Cookie"
+title: "System::Net::HttpKnownHeaderNames::Cookie поле"
 linktitle: "Cookie"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Net::HttpKnownHeaderNames::Cookie. Имя заголовка ''Cookie'' в C++."
+description: "System::Net::HttpKnownHeaderNames::Cookie поле. Имя заголовка ''Cookie'' в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.net/httpknownheadernames/cookie/

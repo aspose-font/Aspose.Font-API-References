@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/soap12/code/mustunderstand/
 ## MustUnderstand field
 
 
-Строковое представление кода 'MustUnderstand' версии SOAP 1.2.
+Строковое представление кода SOAP версии 1.2 'MustUnderstand'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::MustUnderstand

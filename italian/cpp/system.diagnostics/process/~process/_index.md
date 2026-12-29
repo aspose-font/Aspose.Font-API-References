@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Diagnostics::Process::~Process"
+title: "System::Diagnostics::Process::~Process metodo"
 linktitle: "~Process"
 second_title: "Aspose.Font per C++"
 description: "System::Diagnostics::Process::~Process metodo. Distruttore in C++."

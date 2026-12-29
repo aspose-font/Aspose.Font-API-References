@@ -1,9 +1,9 @@
 ---
 title: "类 CompositeGlyph"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Glyphs.CompositeGlyph 类。表示字体复合字形"
+description: "Aspose.Font.Glyphs.CompositeGlyph 类。表示字体复合字形。"
 type: docs
-weight: 360
+weight: 400
 url: /zh/net/aspose.font.glyphs/compositeglyph/
 ---
 ## CompositeGlyph class
@@ -19,8 +19,8 @@ public class CompositeGlyph : Glyph
 | 名称 | 描述 |
 | --- | --- |
 | [Components](../../aspose.font.glyphs/compositeglyph/components/) { get; } | 获取组件列表。 |
-| [GlyphBBox](../../aspose.font.glyphs/glyph/glyphbbox/) { get; } | 获取字形的 BBox。 |
-| [IsEmpty](../../aspose.font.glyphs/glyph/isempty/) { get; } | 如果字形不包含绘图指令，则为 true。 |
+| [GlyphBBox](../../aspose.font.glyphs/glyph/glyphbbox/) { get; } | 获取字形 BBox。 |
+| [IsEmpty](../../aspose.font.glyphs/glyph/isempty/) { get; } | 如果字形不包含绘制指令，则为 true。 |
 | [LeftSidebearingX](../../aspose.font.glyphs/glyph/leftsidebearingx/) { get; } | 获取字形侧边距的 x 坐标。 |
 | [LeftSidebearingY](../../aspose.font.glyphs/glyph/leftsidebearingy/) { get; } | 获取字形侧边距的 y 坐标。 |
 | virtual [Path](../../aspose.font.glyphs/glyph/path/) { get; } | 获取字形路径。 |
@@ -35,7 +35,7 @@ public class CompositeGlyph : Glyph
 | --- | --- |
 | override [Clone](../../aspose.font.glyphs/compositeglyph/clone/)() | 返回字形的副本。 |
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../glyph/)
 * namespace [Aspose.Font.Glyphs](../../aspose.font.glyphs/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Empty campo"
+title: "Campo System::Drawing::RectangleF::Empty"
 linktitle: "Vuoto"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::Empty campo. Un rettangolo vuoto, cioè un rettangolo i cui valori di posizione e dimensione sono zero in C++."
+description: "Campo System::Drawing::RectangleF::Empty. Un rettangolo vuoto, cioè un rettangolo i cui valori di posizione e dimensione sono zero in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.drawing/rectanglef/empty/

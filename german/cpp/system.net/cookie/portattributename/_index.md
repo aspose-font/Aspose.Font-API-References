@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::PortAttributeName-Feld"
+title: "System::Net::Cookie::PortAttributeName Feld"
 linktitle: "PortAttributeName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::PortAttributeName-Feld. Der Name des ''Port''-Attributs in C++."
+description: "System::Net::Cookie::PortAttributeName Feld. Der Name des ''Port''-Attributs in C++."
 type: docs
 weight: 5400
 url: /de/cpp/system.net/cookie/portattributename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/portattributename/
 ## PortAttributeName field
 
 
-Der Name des Attributs 'Port'.
+Der Name des 'Port'-Attributs.
 
 ```cpp
 static const String System::Net::Cookie::PortAttributeName

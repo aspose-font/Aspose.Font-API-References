@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::GetOutput yöntemi"
+title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::GetOutput metodu"
 linktitle: "GetOutput"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Security::Cryptography::Xml::XmlDsigExcC14NTransform sınıfının GetOutput yöntemini nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Security::Cryptography::Xml::XmlDsigExcC14NTransform sınıfının GetOutput yöntemini nasıl kullanılır."
 type: docs
 weight: 600
 url: /tr/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/getoutput/
@@ -19,7 +19,6 @@ SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigExcC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,7 +34,6 @@ SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlDsigExcC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

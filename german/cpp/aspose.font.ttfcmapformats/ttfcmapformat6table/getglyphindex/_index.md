@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttfcmapformats/ttfcmapformat6table/getglyphindex/
 ## TtfCMapFormat6Table::GetGlyphIndex method
 
 
-Ermittelt einen Glyphenindex für einen gegebenen Zeichencode.
+Liefert einen Glyphen‑Index für einen gegebenen Zeichencode.
 
 ```cpp
 uint32_t Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table::GetGlyphIndex(uint32_t charCode) override
@@ -23,7 +23,7 @@ uint32_t Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table::GetGlyphIndex(uint32
 
 ### ReturnValue
 
-Glyph-Index.
+Glyph‑Index.
 
 ## Siehe auch
 

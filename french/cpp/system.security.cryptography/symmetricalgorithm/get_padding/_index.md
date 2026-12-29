@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding méthode"
-linktitle: "obtenir_Remplissage"
+title: "Méthode System::Security::Cryptography::SymmetricAlgorithm::get_Padding"
+linktitle: "get_Padding"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding méthode. Obtient le remplissage de l'opération cryptographique en C++."
+description: "Méthode System::Security::Cryptography::SymmetricAlgorithm::get_Padding. Obtient le remplissage de l'opération cryptographique en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.security.cryptography/symmetricalgorithm/get_padding/

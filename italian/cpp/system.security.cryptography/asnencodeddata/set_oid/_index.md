@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::set_Oid metodo"
+title: "metodo System::Security::Cryptography::AsnEncodedData::set_Oid"
 linktitle: "set_Oid"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsnEncodedData::set_Oid metodo. Imposta l'identificatore dell'oggetto dei dati codificati in C++."
+description: "metodo System::Security::Cryptography::AsnEncodedData::set_Oid. Imposta l'identificatore dell'oggetto dei dati codificati in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security.cryptography/asnencodeddata/set_oid/

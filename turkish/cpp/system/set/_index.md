@@ -1,16 +1,16 @@
 ---
 title: "System::Set yöntemi"
 linktitle: "Set"
-second_title: "Aspose.Font için C++"
-description: "System::Set yöntemi. C++'da ''var'' desen çevirisini uygular."
+second_title: "Aspose.Font C++ için"
+description: "System::Set yöntemi. C++'da ''var'' deseni çevirisini uygular."
 type: docs
-weight: 37100
+weight: 39100
 url: /tr/cpp/system/set/
 ---
 ## System::Set method
 
 
-'var' desen çevirisini uygular.
+'var' deseni çevirisini uygular.
 
 ```cpp
 template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT &value)
@@ -19,12 +19,12 @@ template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT
 
 | Parametre | Açıklama |
 | --- | --- |
-| ExpressionT | değişken tipi. |
+| ExpressionT | değişken türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | var | ExpressionT\& | başlatılacak değişkene referans. |
-| değer | const ExpressionT\& | değişkene atanacak değer. |
+| value | const ExpressionT\& | değişkene atanacak değer. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::SetLastWriteTimeUtc méthode"
+title: "Méthode System::IO::Directory::SetLastWriteTimeUtc"
 linktitle: "SetLastWriteTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Directory::SetLastWriteTimeUtc méthode. Définit l'heure de dernière écriture de l'entité spécifiée en temps UTC en C++."
+description: "Méthode System::IO::Directory::SetLastWriteTimeUtc. Définit l'heure de dernière écriture de l'entité spécifiée en temps UTC en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.io/directory/setlastwritetimeutc/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directory/setlastwritetimeutc/
 ## Directory::SetLastWriteTimeUtc method
 
 
-Définit la date et l'heure de dernière écriture de l'entité spécifiée en temps UTC.
+Définit la date de dernière écriture de l'entité spécifiée en temps UTC.
 
 ```cpp
 static void System::IO::Directory::SetLastWriteTimeUtc(const String &path, DateTime date)
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetLastWriteTimeUtc(const String &path, DateT
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont la dernière heure d'écriture doit être définie |
+| chemin | const String\& | L'entité dont la date et l'heure de dernière écriture doivent être définies |
 | date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir en tant que temps UTC |
 
 ## Voir aussi

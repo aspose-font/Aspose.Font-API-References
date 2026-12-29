@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Size::set_Width méthode"
+title: "System::Drawing::Size::set_Width method"
 linktitle: "set_Width"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Size::set_Width méthode. Définit la valeur de la largeur représentée par l'objet actuel en C++."
+description: "System::Drawing::Size::set_Width method. Définit la valeur de la largeur représentée par l'objet actuel en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/size/set_width/

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sortedlist/crend/
 ## SortedList::crend method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes const‑qualifiziertes Element vor dem Beginn der Sammlung zurück.
+Ruft einen Reverse-Iterator für ein nicht vorhandenes const-qualifiziertes Element vor dem Beginn der Sammlung ab.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::crend() const noexcept

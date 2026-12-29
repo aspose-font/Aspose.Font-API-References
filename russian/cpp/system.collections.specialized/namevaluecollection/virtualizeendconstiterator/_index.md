@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator метод"
+title: "Метод System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator метод. Получает реализацию конечного константного итератора для текущего контейнера в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator. Получает реализацию константного итератора конца для текущего контейнера в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.collections.specialized/namevaluecollection/virtualizeendconstiterator/

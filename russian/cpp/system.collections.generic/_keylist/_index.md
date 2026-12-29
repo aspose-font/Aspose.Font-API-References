@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyList класс"
+title: "Класс System::Collections::Generic::_KeyList"
 linktitle: "_KeyList"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_KeyList класс. Реализует список ключей словаря. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Collections::Generic::_KeyList. Реализует список ключей словаря. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/_keylist/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/_keylist/
 ## _KeyList class
 
 
-Реализует список ключей словаря. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Реализует список ключей словаря. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<typename Dict>class _KeyList : public System::Collections::Generic::_KeyCollection<Dict>
@@ -19,7 +19,7 @@ template<typename Dict>class _KeyList : public System::Collections::Generic::_Ke
 
 | Параметр | Описание |
 | --- | --- |
-| Dict | Тип [Dictionary](../dictionary/). |
+| Dict | [Dictionary](../dictionary/) тип. |
 ## Методы
 
 | Метод | Описание |
@@ -29,7 +29,7 @@ template<typename Dict>class _KeyList : public System::Collections::Generic::_Ke
 | [idx_get](./idx_get/)(int) const override | Получает ключ в указанной позиции. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [TKey](./tkey/) | Тип ключа. |
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitOne-Methode"
+title: "System::Threading::WaitHandle::WaitOne Methode"
 linktitle: "WaitOne"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::WaitHandle::WaitOne-Methode. Wartet darauf, dass das Handle für unbegrenzte Zeit in C++ ausgelöst wird."
+description: "System::Threading::WaitHandle::WaitOne Methode. Wartet darauf, dass das Handle für unbegrenzte Zeit in C++ ausgelöst wird."
 type: docs
 weight: 600
 url: /de/cpp/system.threading/waithandle/waitone/

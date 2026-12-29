@@ -2,15 +2,15 @@
 title: "System::TaskPtr typedef"
 linktitle: "TaskPtr"
 second_title: "Aspose.Font für C++"
-description: "System::TaskPtr typedef. Ein Alias für einen Smart-Pointer, der auf eine Instanz der Klasse System::Threading::Tasks::Task in C++ zeigt."
+description: "System::TaskPtr typedef. Ein Alias für einen Smart‑Pointer, der auf eine Instanz der Klasse System::Threading::Tasks::Task in C++ zeigt."
 type: docs
-weight: 13300
+weight: 14600
 url: /de/cpp/system/taskptr/
 ---
 ## TaskPtr typedef
 
 
-Ein Alias für einen Smart-Pointer, der auf eine Instanz der Klasse [System::Threading::Tasks::Task](../../system.threading.tasks/task/) zeigt.
+Ein Alias für einen Smart‑Pointer, der auf eine Instanz der Klasse [System::Threading::Tasks::Task](../../system.threading.tasks/task/) zeigt.
 
 ```cpp
 typedef System::SmartPtr<System::Threading::Tasks::Task> System::TaskPtr

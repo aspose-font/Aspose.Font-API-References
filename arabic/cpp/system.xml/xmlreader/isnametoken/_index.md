@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::IsNameToken method"
+title: "طريقة System::Xml::XmlReader::IsNameToken"
 linktitle: "IsNameToken"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::IsNameToken method. تُرجع قيمة تُظهر ما إذا كان معامل السلسلة هو رمز اسم XML صالح في C++ أم لا."
+description: "طريقة System::Xml::XmlReader::IsNameToken. تُرجع قيمة تشير إلى ما إذا كان معامل السلسلة هو رمز اسم XML صالح في C++."
 type: docs
 weight: 7900
 url: /ar/cpp/system.xml/xmlreader/isnametoken/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/isnametoken/
 ## XmlReader::IsNameToken method
 
 
-يعيد قيمة تشير إلى ما إذا كان معامل السلسلة نصًا صالحًا كرمز اسم XML أو لا.
+يعيد قيمة تشير إلى ما إذا كان معامل السلسلة هو رمز اسم XML صالح أم لا.
 
 ```cpp
 static bool System::Xml::XmlReader::IsNameToken(const String &str)
@@ -19,7 +19,7 @@ static bool System::Xml::XmlReader::IsNameToken(const String &str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | رمز الاسم المراد التحقق منه. |
+| str | const String\& | رمز الاسم للتحقق منه. |
 
 ### ReturnValue
 

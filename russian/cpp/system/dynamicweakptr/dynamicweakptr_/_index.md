@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::DynamicWeakPtr_ typedef"
 linktitle: "DynamicWeakPtr_"
 second_title: "Aspose.Font для C++"
-description: "System::DynamicWeakPtr::DynamicWeakPtr_ typedef. Синоним собственного типа в C++."
+description: "System::DynamicWeakPtr::DynamicWeakPtr_ typedef. Псевдоним собственного типа в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/dynamicweakptr/dynamicweakptr_/

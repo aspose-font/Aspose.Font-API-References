@@ -19,7 +19,7 @@ System::Xml::ConformanceLevel System::Xml::XmlReaderSettings::get_ConformanceLev
 
 ### ReturnValue
 
-Одно из значений перечисления, которое задаёт уровень соответствия, который будет применять XML‑чтитель. По умолчанию — [ConformanceLevel::Document](../../conformancelevel/).
+Одно из значений перечисления, которое указывает уровень соответствия, который будет применяться XML‑чтению. По умолчанию — [ConformanceLevel::Document](../../conformancelevel/).
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Insert metodo"
-linktitle: "Insert"
+title: "System::Array::Insert method"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
-description: "System::Array::Insert metodo. Non supportato perché l'array rappresentato dall'oggetto corrente è di sola lettura in C++."
+description: "System::Array::Insert method. Non supportato perché l'array rappresentato dall'oggetto corrente è di sola lettura in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system/array/insert/

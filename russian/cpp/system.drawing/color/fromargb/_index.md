@@ -19,8 +19,8 @@ static Color System::Drawing::Color::FromArgb(int alpha, Color base_color)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| alpha | int | Значение альфа‑компоненты цвета. |
-| base_color | Color | Экземпляр объекта [Color](../), представляющий красный, зелёный и синий компоненты цвета, который будет представлен создаваемым объектом. |
+| alpha | int | Значение альфа‑компоненты цвета |
+| base_color | Color | Экземпляр объекта [Color](../), представляющий красный, зелёный и синий компоненты цвета, которые будет представлять создаваемый объект. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static Color System::Drawing::Color::FromArgb(int alpha, Color base_color)
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,9 +43,9 @@ static Color System::Drawing::Color::FromArgb(int alpha, int red, int green, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| alpha | int | Значение альфа‑компоненты цвета. |
-| красный | int | Значение красного компонента цвета |
-| зелёный | int | Значение зелёного компонента цвета |
+| alpha | int | Значение альфа‑компоненты цвета |
+| red | int | Значение красного компонента цвета. |
+| зеленый | int | Значение зеленого компонента цвета |
 | синий | int | Значение синего компонента цвета |
 
 ### ReturnValue
@@ -55,7 +54,6 @@ static Color System::Drawing::Color::FromArgb(int alpha, int red, int green, int
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,7 +69,7 @@ static Color System::Drawing::Color::FromArgb(int argb)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| argb | int | 32-битное значение ARGB цвета, которое будет представлено создаваемым объектом |
+| argb | int | 32‑битное значение ARGB цвета, которое будет представлять создаваемый объект |
 
 ### ReturnValue
 
@@ -80,13 +78,12 @@ static Color System::Drawing::Color::FromArgb(int argb)
 ## См. также
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Color::FromArgb(int, int, int) method
 
 
-Создаёт экземпляр класса [Color](../), представляющего указанный цвет с альфа-компонентом, установленным в 0xFF.
+Создает экземпляр класса [Color](../), представляющего указанный цвет с альфа‑компонентом, установленным в 0xFF.
 
 ```cpp
 static Color System::Drawing::Color::FromArgb(int red, int green, int blue)
@@ -95,8 +92,8 @@ static Color System::Drawing::Color::FromArgb(int red, int green, int blue)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| красный | int | Значение красного компонента цвета |
-| зелёный | int | Значение зелёного компонента цвета |
+| red | int | Значение красного компонента цвета. |
+| зеленый | int | Значение зеленого компонента цвета |
 | синий | int | Значение синего компонента цвета |
 
 ### ReturnValue
@@ -105,7 +102,6 @@ static Color System::Drawing::Color::FromArgb(int red, int green, int blue)
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "الفئة System::Net::WebRequestMethods::Http"
 linktitle: "Http"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Net::WebRequestMethods::Http. تمثل الثوابت النصية لـ HTTP في C++."
+description: "الفئة System::Net::WebRequestMethods::Http. تمثل الثوابت النصية لبروتوكول HTTP في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/webrequestmethods/http/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequestmethods/http/
 ## Http class
 
 
-تمثل الثوابت النصية لـ HTTP.
+يمثل الثوابت النصية لبروتوكول HTTP.
 
 ```cpp
 class Http
@@ -20,7 +20,7 @@ class Http
 
 | طريقة | الوصف |
 | --- | --- |
-| [Http](./http/)() | المنشئ الافتراضي المحذوف. |
+| [Http](./http/)() | البناء الافتراضي المحذوف. |
 ## الحقول
 
 | حقل | الوصف |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Final метод"
+title: "System::Xml::Schema::XmlSchemaElement::get_Final method"
 linktitle: "get_Final"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Final метод. Возвращает значение Final, указывающее, что дальнейшие производные типы не допускаются в C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_Final method. Возвращает значение Final, указывающее, что дальнейшие производные типы не допускаются в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemaelement/get_final/
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_Final()
 
 ### ReturnValue
 
-Значение **Final**. Значение по умолчанию — [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). Необязательно.
+Значение **Final**. Значением по умолчанию является [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). Необязательно.
 
 ## См. также
 

@@ -2,9 +2,9 @@
 title: "System::Action typedef"
 linktitle: "Action"
 second_title: "Aspose.Font для C++"
-description: "System::Action typedef. Тип делегата, ссылающийся на методы без возвращаемого значения в C++."
+description: "System::Action typedef. Тип делегата, который ссылается на методы без возвращаемого значения в C++."
 type: docs
-weight: 9400
+weight: 10400
 url: /ru/cpp/system/action/
 ---
 ## Action typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/action/
 Тип делегата, ссылающийся на методы без возвращаемого значения.
 
 ```cpp
-using System::Action =  MulticastDelegate<void(Args...)>
+using System::Action = MulticastDelegate<void(Args...)>
 ```
 
 ## Примечания
@@ -25,7 +25,7 @@ using System::Action =  MulticastDelegate<void(Args...)>
 
 using namespace System;
 
-// Функция, выводящая переданную строку.
+// Функция, которая выводит переданную строку.
 void PrintString(const String &string)
 {
   using namespace std;

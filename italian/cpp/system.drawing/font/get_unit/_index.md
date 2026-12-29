@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/font/get_unit/
 ## Font::get_Unit method
 
 
-Restituisce l'unità di misura per il carattere rappresentato dall'oggetto corrente.
+Restituisce l'unità di misura per il font rappresentato dall'oggetto corrente.
 
 ```cpp
 GraphicsUnit System::Drawing::Font::get_Unit()

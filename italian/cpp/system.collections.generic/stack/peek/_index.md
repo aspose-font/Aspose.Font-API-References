@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::Peek method"
+title: "System::Collections::Generic::Stack::Peek metodo"
 linktitle: "Peek"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Stack::Peek method. Ottiene l'elemento dalla cima dello stack, ma lo mantiene nello stack in C++."
+description: "System::Collections::Generic::Stack::Peek metodo. Ottiene l'elemento dalla cima dello stack, ma lo mantiene nello stack in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/stack/peek/
@@ -19,7 +19,7 @@ T System::Collections::Generic::Stack<T>::Peek()
 
 ### ReturnValue
 
-Elemento superiore dello stack.
+Elemento in cima allo stack.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Threading::ManualResetEvent::ManualResetEvent"
+title: "System::Threading::ManualResetEvent::ManualResetEvent منشئ"
 linktitle: "ManualResetEvent"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::ManualResetEvent::ManualResetEvent. معلومات RTTI في C++."
+description: "System::Threading::ManualResetEvent::ManualResetEvent منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/manualresetevent/manualresetevent/
@@ -23,7 +23,7 @@ System::Threading::ManualResetEvent::ManualResetEvent(bool initialState)
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [ManualResetEvent](../)

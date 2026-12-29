@@ -1,6 +1,6 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary::Clear Methode"
-linktitle: "Clear"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Clear-Methode"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Concurrent::ConcurrentDictionary::Clear-Methode. Löscht alle Elemente im Container in C++."
 type: docs

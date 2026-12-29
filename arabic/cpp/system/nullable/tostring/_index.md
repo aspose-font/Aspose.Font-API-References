@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::ToString method"
+title: "System::Nullable::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Nullable::ToString method. يحول القيمة التي يمثلها الكائن الحالي إلى سلسلة نصية في C++."
+description: "System::Nullable::ToString طريقة. يحول القيمة التي يمثلها الكائن الحالي إلى سلسلة في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system/nullable/tostring/

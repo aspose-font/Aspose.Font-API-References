@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::EndGetHostAddresses méthode"
+title: "Méthode System::Net::Dns::EndGetHostAddresses"
 linktitle: "EndGetHostAddresses"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Dns::EndGetHostAddresses méthode. Attend que l'opération asynchrone spécifiée pour créer une nouvelle instance IPHostEntry-class se termine en C++."
+description: "Méthode System::Net::Dns::EndGetHostAddresses. Attend que l'opération asynchrone spécifiée pour créer une nouvelle instance de classe IPHostEntry se termine en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/dns/endgethostaddresses/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/dns/endgethostaddresses/
 ## Dns::EndGetHostAddresses method
 
 
-Attend jusqu'à ce que l'opération asynchrone spécifiée pour créer une nouvelle instance IPHostEntry-class se termine.
+Attend que l'opération asynchrone spécifiée pour créer une nouvelle instance de la classe IPHostEntry-class se termine.
 
 ```cpp
 static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::EndGetHostAddresses(System::SharedPtr<IAsyncResult> asyncResult)
@@ -23,7 +23,7 @@ static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::EndGetHo
 
 ### ReturnValue
 
-Une instance IPHostEntry-class nouvellement créée.
+Une instance de classe IPHostEntry nouvellement créée.
 
 ## Voir aussi
 

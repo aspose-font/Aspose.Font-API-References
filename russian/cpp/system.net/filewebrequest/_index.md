@@ -2,9 +2,9 @@
 title: "Класс System::Net::FileWebRequest"
 linktitle: "FileWebRequest"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Net::FileWebRequest. Предоставляет реализацию абстрактного класса WebRequest для работы с файловой системой. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Net::FileWebRequest. Предоставляет реализацию абстрактного класса WebRequest для работы с файловой системой. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.net/filewebrequest/
 ---
 ## FileWebRequest class
@@ -28,7 +28,7 @@ class FileWebRequest : public System::Net::WebRequest
 | [FileWebRequest](./filewebrequest/)(System::SharedPtr\<Uri\>) | Создаёт новый экземпляр. |
 | [get_ContentType](./get_contenttype/)() override | Получает MIME‑тип запроса. |
 | [get_Headers](./get_headers/)() override | Получает коллекцию HTTP‑заголовков. |
-| [get_Method](./get_method/)() override | Получает HTTP‑метод. |
+| [get_Method](./get_method/)() override | Возвращает HTTP‑метод. |
 | [get_RequestUri](./get_requesturi/)() override | Возвращает URI запроса. |
 | [GetResponse](./getresponse/)() override | Возвращает веб‑ответ, связанный с текущим веб‑запросом. |
 | [set_ContentType](./set_contenttype/)(String) override | Устанавливает MIME‑тип запроса. |

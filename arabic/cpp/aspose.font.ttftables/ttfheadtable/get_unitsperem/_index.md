@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM"
 linktitle: "get_UnitsPerEM"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM طريقة. يحصل على نطاق uint16 unitsPerEm من 64 إلى 16384 في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM. يحصل على نطاق uint16 unitsPerEm من 64 إلى 16384 في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_unitsperem/

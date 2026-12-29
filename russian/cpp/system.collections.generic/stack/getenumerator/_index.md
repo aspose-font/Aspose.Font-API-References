@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Stack::GetEnumerator"
+title: "System::Collections::Generic::Stack::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Stack::GetEnumerator. Получает перечислитель для обхода текущего стека в C++."
+description: "System::Collections::Generic::Stack::GetEnumerator метод. Получает перечислитель для обхода текущего стека в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/stack/getenumerator/
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::Stack<T>::GetEnumerator() override
 
 ### ReturnValue
 
-Новосозданный перечислитель для обхода текущего стека.
+Недавно созданный перечислитель для обхода текущего стека.
 
 ## См. также
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightGoldenrodYellow méthode"
-linktitle: "obtenir_JauneDoréClair"
+linktitle: "get_LightGoldenrodYellow"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightGoldenrodYellow méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFAFAD2 en C++."
 type: docs

@@ -1,9 +1,9 @@
 ---
 title: "Aspose.Font.Factories"
 second_title: "Aspose.Font for .NET API 参考"
-description: "该 Aspose.Font.Factories 命名空间提供一组用于创建各种类型对象的类"
+description: "Aspose.Font.Factories 命名空间提供一系列用于创建各种类型对象的类。"
 type: docs
-weight: 70
+weight: 80
 url: /zh/net/aspose.font.factories/
 ---
 **Aspose.Font.Factories** 命名空间提供用于创建各种类型对象的一系列类。

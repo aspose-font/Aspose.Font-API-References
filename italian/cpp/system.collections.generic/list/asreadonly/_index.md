@@ -19,7 +19,7 @@ SharedPtr<System::Collections::ObjectModel::ReadOnlyCollection<T>> System::Colle
 
 ### ReturnValue
 
-Wrapper di sola lettura appena creato attorno alla lista corrente.
+Wrapper di sola lettura appena creato attorno all'elenco corrente.
 
 ## Vedi anche
 

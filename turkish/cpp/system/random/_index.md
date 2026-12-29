@@ -1,16 +1,16 @@
 ---
 title: "System::Random sınıfı"
 linktitle: "Random"
-second_title: "Aspose.Font için C++"
-description: "System::Random sınıfı. Sahte rastgele sayı üreteci temsil eder. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak allocate edilmelidir. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Random sınıfı. Sahte rastgele sayı üreteci temsil eder. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) veya operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 5200
+weight: 5800
 url: /tr/cpp/system/random/
 ---
 ## Random class
 
 
-Sahte rastgele sayı üreteci temsil eder. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak allocate edilmelidir. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Bir sahte rastgele sayı üreteci temsil eder. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) veya operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) işaretçisiyle sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 class Random : public System::Object
@@ -20,14 +20,14 @@ class Random : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [IsNull](./isnull/)() const | Her zaman false döndürür. |
+| [IsNull](./isnull/)() const | Her zaman yanlış döndürür. |
 | virtual [Next](./next/)() | int32 maksimum değerinden daha küçük, negatif olmayan bir rastgele sayı döndürür. |
 | virtual [Next](./next/)(int32_t) | Belirtilen maksimum değerden daha küçük, negatif olmayan bir rastgele sayı döndürür. |
 | virtual [Next](./next/)(int32_t, int32_t) | Belirtilen aralık içinde bir rastgele sayı döndürür. |
 | virtual [NextBytes](./nextbytes/)(const ArrayPtr\<uint8_t\>\&) | Belirtilen bayt dizisinin elemanlarını rastgele sayılarla doldurur. |
 | virtual [NextDouble](./nextdouble/)() | 0.0 ile 1.0 arasında bir rastgele sayı döndürür. |
 | [Random](./random/)() | Zaman bağımlı varsayılan tohum değeri kullanarak yeni bir örnek başlatır. |
-| [Random](./random/)(int32_t) | Belirtilen tohum değerini kullanarak [System.Random](./) sınıfının yeni bir örneğini başlatır. |
+| [Random](./random/)(int32_t) | [System.Random](./) sınıfının yeni bir örneğini, belirtilen tohum değeri kullanarak başlatır. |
 ## Açıklamalar
 
 

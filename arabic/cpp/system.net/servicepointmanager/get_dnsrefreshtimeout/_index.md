@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::get_DnsRefreshTimeout method"
+title: "طريقة System::Net::ServicePointManager::get_DnsRefreshTimeout"
 linktitle: "get_DnsRefreshTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::get_DnsRefreshTimeout method. يحصل على مهلة بالميليثانية يتم خلالها اعتبار حل DNS صالحًا في C++."
+description: "طريقة System::Net::ServicePointManager::get_DnsRefreshTimeout. يحصل على مهلة بالميليثانية يتم خلالها اعتبار حل DNS صالحًا في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/servicepointmanager/get_dnsrefreshtimeout/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/get_dnsrefreshtimeout/
 ## ServicePointManager::get_DnsRefreshTimeout method
 
 
-يحصل على مهلة بالمللي ثانية يُعتبر خلالها حل DNS صالحًا.
+يحصل على مهلة بالمللي ثانية يُعتبر خلالها حل DNS صالحاً.
 
 ```cpp
 static int32_t System::Net::ServicePointManager::get_DnsRefreshTimeout()

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::CookieCollection::RemoveAt"
+title: "System::Net::CookieCollection::RemoveAt method"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::CookieCollection::RemoveAt. Удаляет cookie по указанному индексу в C++."
+description: "System::Net::CookieCollection::RemoveAt method. Удаляет cookie по указанному индексу в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net/cookiecollection/removeat/

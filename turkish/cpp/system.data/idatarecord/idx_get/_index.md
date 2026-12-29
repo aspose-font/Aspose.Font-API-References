@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::idx_get metodu"
+title: "System::Data::IDataRecord::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Data::IDataRecord::idx_get metodu. C++'da belirtilen indeksteki değeri alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Data::IDataRecord::idx_get yöntemi. C++'da belirtilen indeksteki değeri alır."
 type: docs
 weight: 300
 url: /tr/cpp/system.data/idatarecord/idx_get/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.data/idatarecord/idx_get/
 ## IDataRecord::idx_get method
 
 
-Belirtilen dizindeki değeri alır.
+Belirtilen indeksteki değeri alır.
 
 ```cpp
 virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(const int32_t index)=0
@@ -19,11 +19,11 @@ virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | const int32_t | Alan değerini almak için indeks. |
+| index | const int32_t | [Index](../../../system/index/) alan değerini almak için. |
 
 ### ReturnValue
 
-Kutu içine alınmış alan değeri.
+Kutulanmış alan değeri.
 
 ## Ayrıca Bakınız
 

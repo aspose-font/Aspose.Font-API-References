@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoder/get_guid/
 ## Encoder::get_Guid method
 
 
-Gibt eine GUID zurück, die einen Satz von Bild-Encoder-Parametern angibt, die das aktuelle Objekt repräsentiert.
+Gibt eine GUID zurück, die die Menge von Bild-Encoder-Parametern angibt, die das aktuelle Objekt repräsentiert.
 
 ```cpp
 Guid System::Drawing::Imaging::Encoder::get_Guid() const

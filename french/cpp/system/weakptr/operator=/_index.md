@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::WeakPtr::operator="
+title: "System::WeakPtr::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::WeakPtr::operator=. Assigne une valeur au pointeur faible. Appelle l'opérateur d'affectation spécifique de SmartPtr_ en C++."
+description: "System::WeakPtr::operator= méthode. Assigne une valeur au pointeur faible. Appelle l'opérateur d'affectation spécifique de SmartPtr_ en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/weakptr/operator=/
@@ -23,11 +23,10 @@ template<typename Q> WeakPtr & System::WeakPtr<T>::operator=(Q &&value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | Q\&& | Pointeur à partir duquel copier la valeur pointée. |
+| valeur | Q\&& | Pointeur depuis lequel copier la valeur du pointee. |
 
 ## Voir aussi
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

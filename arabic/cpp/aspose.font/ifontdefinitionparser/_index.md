@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontDefinitionParser فئة"
+title: "فئة Aspose::Font::IFontDefinitionParser"
 linktitle: "IFontDefinitionParser"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontDefinitionParser فئة. واجهة شائعة لمحللات ملفات الخط في C++."
+description: "فئة Aspose::Font::IFontDefinitionParser. واجهة مشتركة لمحللي ملفات الخط في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font/ifontdefinitionparser/
@@ -20,7 +20,7 @@ class IFontDefinitionParser : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [Parse](./parse/)(System::SharedPtr\<Sources::StreamSource\>) | يقوم بتحليل ملف الخط. |
+| virtual [Parse](./parse/)(const System::SharedPtr\<Sources::StreamSource\>\&) | يقوم بتحليل ملف الخط. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

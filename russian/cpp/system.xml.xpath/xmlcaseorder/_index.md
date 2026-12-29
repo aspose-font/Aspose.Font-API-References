@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XmlCaseOrder enum"
+title: "System::Xml::XPath::XmlCaseOrder перечисление"
 linktitle: "XmlCaseOrder"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XmlCaseOrder enum. Указывает порядок сортировки заглавных и строчных букв в C++."
+description: "System::Xml::XPath::XmlCaseOrder перечисление. Указывает порядок сортировки заглавных и строчных букв в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.xpath/xmlcaseorder/
@@ -20,9 +20,9 @@ enum class XmlCaseOrder
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Игнорировать регистр. |
-| UpperFirst | 1 | Заглавные буквы сортируются перед строчными. |
-| LowerFirst | 2 | Строчные буквы сортируются перед заглавными. |
+| None | 0 | Игнорировать регистр. |
+| UpperFirst | 1 | Буквы в верхнем регистре сортируются перед буквами в нижнем регистре. |
+| LowerFirst | 2 | Буквы в нижнем регистре сортируются перед буквами в верхнем регистре. |
 
 ## См. также
 

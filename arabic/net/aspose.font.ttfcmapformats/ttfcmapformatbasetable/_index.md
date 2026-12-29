@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfCMapFormatBaseTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfCMapFormats.TtfCMapFormatBaseTable. تمثل الفئة الأساسية لجدول فرعي CMap"
+description: "Aspose.Font.TtfCMapFormats.TtfCMapFormatBaseTable فئة. يمثل الفئة الأساسية للجدول الفرعي CMap"
 type: docs
-weight: 960
+weight: 1000
 url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformatbasetable/
 ---
 ## TtfCMapFormatBaseTable class
@@ -28,7 +28,7 @@ public class TtfCMapFormatBaseTable
 | virtual [GetAllCodes](../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/getallcodes/)() | يحصل على جميع الرموز من جدول فرعي CMap الحالي. |
 | virtual [GetGlyphIndex](../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/getglyphindex/)(uint) | يحصل على فهرس الحرف لرمز حرف معين |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.TtfCMapFormats](../../aspose.font.ttfcmapformats/)
 * assembly [Aspose.Font](../../)

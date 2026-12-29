@@ -2,7 +2,7 @@
 title: "حقل System::Net::CookieContainer::DefaultPerDomainCookieLimit"
 linktitle: "DefaultPerDomainCookieLimit"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::CookieContainer::DefaultPerDomainCookieLimit. الحد الأقصى لعدد عناصر المجموعة لكل نطاق في C++."
+description: "System::Net::CookieContainer::DefaultPerDomainCookieLimit الحقل. الحد الأقصى لعدد عناصر المجموعة لكل نطاق في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net/cookiecontainer/defaultperdomaincookielimit/

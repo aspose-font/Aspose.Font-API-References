@@ -33,7 +33,7 @@ System::Text::EncoderReplacementFallback::EncoderReplacementFallback(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| replacement_ | const String\& | Stringa di sostituzione. |
+| replacement_ | const String\\& | Stringa di sostituzione. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange classe"
+title: "Classe Aspose::Font::TtfTables::TtfGaspTable::GaspRange"
 linktitle: "GaspRange"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange classe. L'array di record GaspRange fornisce comportamenti consigliati per varie dimensioni ppem in C++."
+description: "Classe Aspose::Font::TtfTables::TtfGaspTable::GaspRange. L'array di record GaspRange fornisce comportamenti consigliati per varie dimensioni ppem in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.ttftables/ttfgasptable/gasprange/

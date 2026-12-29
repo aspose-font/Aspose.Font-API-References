@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Element::FaultCodeValue Feld"
 linktitle: "FaultCodeValue"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Element::FaultCodeValue Feld. Die Zeichenkettenrepräsentation des ''Value''-Elementsnamens in C++."
+description: "System::Web::Services::Soap12::Element::FaultCodeValue Feld. Die Zeichenkettenrepräsentation des ''Value''-Elementnamens in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services/soap12/element/faultcodevalue/

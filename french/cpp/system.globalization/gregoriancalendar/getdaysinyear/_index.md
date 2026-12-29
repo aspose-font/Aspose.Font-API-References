@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/gregoriancalendar/getdaysinyear/
 ## GregorianCalendar::GetDaysInYear(int) const method
 
 
-Obtient le nombre de jours dans l'année spécifiée.
+Obtient le nombre de jours dans une année spécifique.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Nombre de jours dans l'année spécifiée.
 ## GregorianCalendar::GetDaysInYear(int, int) const method
 
 
-Obtient le nombre de jours dans l'année spécifiée.
+Obtient le nombre de jours dans une année spécifique.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetDaysInYear(int year, int era) const override

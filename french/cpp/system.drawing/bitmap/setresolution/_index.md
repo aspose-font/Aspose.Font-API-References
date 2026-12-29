@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Bitmap::SetResolution méthode"
-linktitle: "DéfinirRésolution"
+linktitle: "SetResolution"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Bitmap::SetResolution méthode. Définit la résolution de l'image en C++."
 type: docs

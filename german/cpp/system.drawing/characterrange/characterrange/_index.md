@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::CharacterRange::CharacterRange Konstruktor"
+title: "System::Drawing::CharacterRange::CharacterRange-Konstruktor"
 linktitle: "CharacterRange"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::CharacterRange::CharacterRange Konstruktor. Erstellt eine neue Instanz der Klasse CharacterRange, die einen leeren Bereich in C++ darstellt."
+description: "System::Drawing::CharacterRange::CharacterRange-Konstruktor. Erstellt eine neue Instanz der CharacterRange-Klasse, die einen leeren Bereich in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/characterrange/characterrange/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/characterrange/characterrange/
 ## CharacterRange::CharacterRange() constructor
 
 
-Erstellt eine neue Instanz der Klasse [CharacterRange](../), die einen leeren Bereich darstellt.
+Konstruiert eine neue Instanz der Klasse [CharacterRange](../), die einen leeren Bereich darstellt.
 
 ```cpp
 System::Drawing::CharacterRange::CharacterRange()
@@ -24,7 +24,7 @@ System::Drawing::CharacterRange::CharacterRange()
 ## CharacterRange::CharacterRange(int32_t, int32_t) constructor
 
 
-Erstellt eine neue Instanz der Klasse [CharacterRange](../), die den angegebenen Bereich darstellt.
+Konstruiert eine neue Instanz der Klasse [CharacterRange](../), die den angegebenen Bereich darstellt.
 
 ```cpp
 System::Drawing::CharacterRange::CharacterRange(int32_t first, int32_t length)

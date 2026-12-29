@@ -1,9 +1,9 @@
 ---
 title: "FontCreationException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Font-Erstellungs-Ausnahme dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Font‑Erstellungsausnahme dar."
 type: docs
-weight: 37
+weight: 39
 url: /de/java/com.aspose.font/fontcreationexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontCreationException extends FontException
 ```
 
-Stellt eine Font-Erstellungsausnahme dar. Die Ausnahme kann ausgelöst werden, falls Fehler während des Font-Erstellungsprozesses auftreten.
+Stellt eine Font-Erstellungs-Ausnahme dar. Die Ausnahme kann bei Fehlern während des Font-Erstellungsprozesses ausgelöst werden.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |

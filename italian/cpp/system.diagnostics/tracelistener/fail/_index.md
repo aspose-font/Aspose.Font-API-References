@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::TraceListener::Fail"
+title: "System::Diagnostics::TraceListener::Fail metodo"
 linktitle: "Fail"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::TraceListener::Fail. Scrive il messaggio di errore nel debugger in C++."
+description: "System::Diagnostics::TraceListener::Fail metodo. Scrive un messaggio di errore al debugger in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.diagnostics/tracelistener/fail/
@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| message | System::String | Messaggio da scrivere. |
+| messaggio | System::String | Messaggio da scrivere. |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message, Sy
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| message | System::String | Messaggio da scrivere. |
+| messaggio | System::String | Messaggio da scrivere. |
 | detailMessage | System::String | Messaggio dettagliato da scrivere. |
 
 ## Vedi anche

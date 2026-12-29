@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::FileVersionInfo::get_ProductVersion طريقة"
+title: "طريقة System::Diagnostics::FileVersionInfo::get_ProductVersion"
 linktitle: "get_ProductVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::FileVersionInfo::get_ProductVersion طريقة. يحصل على حقل إصدار المنتج في C++."
+description: "طريقة System::Diagnostics::FileVersionInfo::get_ProductVersion. يحصل على حقل إصدار المنتج في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.diagnostics/fileversioninfo/get_productversion/

@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentrangeheadervalue/get_hasrange/
 ## ContentRangeHeaderValue::get_HasRange method
 
 
-Restituisce un valore che indica se l'intervallo è specificato per l'intestazione corrente.
+Ottiene un valore che indica se l'intervallo è specificato per l'intestazione corrente.
 
 ```cpp
 bool System::Net::Http::Headers::ContentRangeHeaderValue::get_HasRange() const

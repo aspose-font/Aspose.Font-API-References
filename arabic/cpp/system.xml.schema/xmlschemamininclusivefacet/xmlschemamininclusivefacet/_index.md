@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet منشئ"
 linktitle: "XmlSchemaMinInclusiveFacet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet منشئ. يُنشئ نسخة جديدة من فئة XmlSchemaMinInclusiveFacet في C++."
+description: "System::Xml::Schema::XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet منشئ. يهيئ نسخة جديدة من الفئة XmlSchemaMinInclusiveFacet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemamininclusivefacet/xmlschemamininclusivefacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemamininclusivefacet/xmlschemamininclusivef
 ## XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet constructor
 
 
-يُنشئ نسخة جديدة من الفئة [XmlSchemaMinInclusiveFacet](../)
+يهيئ نسخة جديدة من الفئة [XmlSchemaMinInclusiveFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet()

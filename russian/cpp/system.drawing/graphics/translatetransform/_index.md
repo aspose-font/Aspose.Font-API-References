@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Graphics::TranslateTransform"
+title: "System::Drawing::Graphics::TranslateTransform метод"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Drawing::Graphics::TranslateTransform. Применяет указанный вектор трансляции к матрице мирового преобразования текущего объекта Graphics в C++."
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::TranslateTransform(float dx, float dy, Drawing2D
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dx | float | Значение X, на которое происходит трансляция матрицы |
-| dy | float | Значение Y, на которое происходит трансляция матрицы |
-| order | Drawing2D::MatrixOrder | Порядок, в котором вектор трансляции применяется к матрице |
+| dx | float | Значение X, на которое матрица переводится |
+| dy | float | Значение Y, на которое матрица переводится |
+| порядок | Drawing2D::MatrixOrder | Порядок, в котором вектор трансляции применяется к матрице |
 
 ## См. также
 

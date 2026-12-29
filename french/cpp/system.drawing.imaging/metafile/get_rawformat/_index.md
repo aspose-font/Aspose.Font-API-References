@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile::get_RawFormat méthode"
 linktitle: "get_RawFormat"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::Metafile::get_RawFormat méthode. Retourne une valeur qui indique le format de l'image en C++."
+description: "System::Drawing::Imaging::Metafile::get_RawFormat méthode. Renvoie une valeur qui indique le format de l'image en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.imaging/metafile/get_rawformat/

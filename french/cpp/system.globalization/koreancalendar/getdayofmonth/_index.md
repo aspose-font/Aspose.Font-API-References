@@ -23,7 +23,7 @@ int System::Globalization::KoreanCalendar::GetDayOfMonth(DateTime time) const ov
 
 ### ReturnValue
 
-Jour du mois au point temporel fourni.
+Jour du mois dans le point temporel fourni.
 
 ## Voir aussi
 

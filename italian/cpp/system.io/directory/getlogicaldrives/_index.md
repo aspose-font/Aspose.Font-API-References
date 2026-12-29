@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetLogicalDrives metodo"
 linktitle: "GetLogicalDrives"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Directory::GetLogicalDrives method. NON IMPLEMENTATO in C++."
+description: "System::IO::Directory::GetLogicalDrives metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.io/directory/getlogicaldrives/

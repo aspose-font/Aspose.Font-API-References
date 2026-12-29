@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_RosyBrown méthode"
-linktitle: "obtenir_RosyBrown"
+linktitle: "get_RosyBrown"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_RosyBrown méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFBC8F8F en C++."
+description: "System::Drawing::Brushes::get_RosyBrown méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFBC8F8F en C++."
 type: docs
 weight: 11500
 url: /fr/cpp/system.drawing/brushes/get_rosybrown/

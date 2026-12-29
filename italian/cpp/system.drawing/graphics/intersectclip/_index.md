@@ -19,12 +19,11 @@ void System::Drawing::Graphics::IntersectClip(const System::SharedPtr<Region> &r
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| regione | const System::SharedPtr\<Region\>\& | La regione con cui intersecare |
+| regione | const System::SharedPtr\<Region\>\& | La regione da intersecare |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,7 @@ void System::Drawing::Graphics::IntersectClip(System::Drawing::Rectangle rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | System::Drawing::Rectangle | Il rettangolo con cui intersecare |
+| rect | System::Drawing::Rectangle | Il rettangolo da intersecare |
 
 ## Vedi anche
 
@@ -60,7 +59,7 @@ void System::Drawing::Graphics::IntersectClip(System::Drawing::RectangleF rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | System::Drawing::RectangleF | Il rettangolo con cui intersecare |
+| rect | System::Drawing::RectangleF | Il rettangolo da intersecare |
 
 ## Vedi anche
 

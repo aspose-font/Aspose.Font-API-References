@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/namevaluecollection/remove/
 ## NameValueCollection::Remove method
 
 
-Supprime l'élément spécifié.
+Supprime l'élément spécifique.
 
 ```cpp
 virtual bool System::Collections::Specialized::NameValueCollection::Remove(const String &item) override

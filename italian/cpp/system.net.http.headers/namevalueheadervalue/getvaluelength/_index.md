@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength metodo"
+title: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength method"
 linktitle: "GetValueLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength metodo. Restituisce la lunghezza di un valore dall'indice specificato in C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength method. Restituisce la lunghezza di un valore dall'indice specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.http.headers/namevalueheadervalue/getvaluelength/

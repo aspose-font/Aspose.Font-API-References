@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/bitmapdata/get_height/
 ## BitmapData::get_Height method
 
 
-Renvoie la hauteur de l'image en pixels.
+Renvoie la hauteur de l’image en pixels.
 
 ```cpp
 int System::Drawing::Imaging::BitmapData::get_Height() const

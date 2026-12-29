@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/streamreader/close/
 ## StreamReader::Close method
 
 
-Закрывает текущие и базовые потоки.
+Закрывает текущий и базовый потоки.
 
 ```cpp
 virtual void System::IO::StreamReader::Close() override

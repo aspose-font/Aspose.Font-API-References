@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArrayPtr::BitArrayPtr конструктор"
+title: "System::Collections::BitArrayPtr::BitArrayPtr constructor"
 linktitle: "BitArrayPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArrayPtr::BitArrayPtr конструктор. Инициализирует нулевой указатель в C++."
+description: "System::Collections::BitArrayPtr::BitArrayPtr constructor. Инициализирует нулевой указатель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/bitarrayptr/bitarrayptr/

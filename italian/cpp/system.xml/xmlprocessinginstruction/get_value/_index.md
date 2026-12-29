@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Value method"
+title: "System::Xml::XmlProcessingInstruction::get_Value metodo"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlProcessingInstruction::get_Value method. Restituisce il valore del nodo in C++."
+description: "System::Xml::XmlProcessingInstruction::get_Value metodo. Restituisce il valore del nodo in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmlprocessinginstruction/get_value/
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Value() override
 
 ### ReturnValue
 
-L'intero contenuto dell'istruzione di elaborazione, escluso il target.
+L'intero contenuto dell'istruzione di elaborazione, esclusa la destinazione.
 
 ## Vedi anche
 

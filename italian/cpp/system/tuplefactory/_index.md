@@ -1,10 +1,10 @@
 ---
-title: "System::TupleFactory class"
+title: "classe System::TupleFactory"
 linktitle: "TupleFactory"
 second_title: "Aspose.Font per C++"
-description: "System::TupleFactory class. Fornisce metodi statici per creare oggetti tupla in C++."
+description: "classe System::TupleFactory. Fornisce metodi statici per creare oggetti tuple in C++."
 type: docs
-weight: 6500
+weight: 7400
 url: /it/cpp/system/tuplefactory/
 ---
 ## TupleFactory class
@@ -20,8 +20,8 @@ class TupleFactory
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [Create](./create/)(Args...) | Crea un nuovo oggetto tupla. |
-| static [Create](./create/)(T1, T2, T3, T4, T5, T6, T7, TRest) | Crea una nuova 8-tupla. L'ottavo elemento è memorizzato all'interno di [Tuple](../tuple/). |
+| static [Create](./create/)(Args...) | Crea un nuovo oggetto tuple. |
+| static [Create](./create/)(T1, T2, T3, T4, T5, T6, T7, TRest) | Crea una nuova 8-tuple. L'ottavo elemento è memorizzato all'interno di [Tuple](../tuple/). |
 ## Osservazioni
 
 

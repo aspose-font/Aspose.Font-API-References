@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile class"
 linktitle: "Metafile"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::Metafile class. تمثل ملف ميتا رسومي. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء تشغيلية و/أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Drawing::Imaging::Metafile class. تمثل ملف ميتا رسومي. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing.imaging/metafile/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/metafile/
 ## Metafile class
 
 
-تمثل ملف ميتا رسومي. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء تشغيلية و/أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تمثل ملف ميتا رسومي. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة داخل المؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class Metafile : public System::Drawing::Image
@@ -21,7 +21,7 @@ class Metafile : public System::Drawing::Image
 | طريقة | الوصف |
 | --- | --- |
 | [Clone](./clone/)() override | يعيد نسخة من الكائن الحالي. |
-| [get_Height](./get_height/)() const override | يعيد ارتفاعات الصورة بالبكسل. |
+| [get_Height](./get_height/)() const override | يعيد ارتفاعات الصورة بوحدات البكسل. |
 | [get_PixelFormat](./get_pixelformat/)() const override | يعيد قيمة تشير إلى تنسيق البكسل. |
 | [get_RawFormat](./get_rawformat/)() const override | يعيد قيمة تشير إلى تنسيق الصورة. |
 | [get_Width](./get_width/)() const override | يعيد عرض الصورة بالبكسل. |

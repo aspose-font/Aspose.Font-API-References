@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::CompareDocument метод"
+title: "Метод System::Xml::Xsl::XsltContext::CompareDocument"
 linktitle: "CompareDocument"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltContext::CompareDocument метод. При переопределении в производном классе сравнивает базовые Uniform Resource Identifiers (URI) двух документов в зависимости от порядка, в котором документы были загружены XSLT‑процессором (то есть классом XslTransform) в C++."
+description: "Метод System::Xml::Xsl::XsltContext::CompareDocument. При переопределении в производном классе сравнивает базовые Uniform Resource Identifiers (URI) двух документов в зависимости от порядка их загрузки процессором XSLT (то есть классом XslTransform) в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.xsl/xsltcontext/comparedocument/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xsl/xsltcontext/comparedocument/
 ## XsltContext::CompareDocument method
 
 
-При переопределении в производном классе сравнивает базовые Uniform Resource Identifiers (URI) двух документов в зависимости от порядка, в котором документы были загружены XSLT‑процессором (то есть класс [XslTransform](../../xsltransform/)).
+При переопределении в производном классе сравнивает базовые Uniform Resource Identifiers (URI) двух документов в зависимости от порядка их загрузки процессором XSLT (то есть классом [XslTransform](../../xsltransform/)).
 
 ```cpp
 virtual int32_t System::Xml::Xsl::XsltContext::CompareDocument(String baseUri, String nextbaseUri)=0
@@ -19,8 +19,8 @@ virtual int32_t System::Xml::Xsl::XsltContext::CompareDocument(String baseUri, S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| baseUri | String | Базовый URI первого документа для сравнения. |
-| nextbaseUri | String | Базовый URI второго документа для сравнения. |
+| baseUri | Строка | Базовый URI первого документа для сравнения. |
+| nextbaseUri | Строка | Базовый URI второго документа для сравнения. |
 
 ### ReturnValue
 

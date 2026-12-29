@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieCollection::Contains метод. Проверяет, содержит ли коллекция указанный cookie в C++."
+description: "System::Net::CookieCollection::Contains method. Проверяет, содержит ли коллекция указанный cookie в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/cookiecollection/contains/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookiecollection/contains/
 ## CookieCollection::Contains method
 
 
-Проверяет, содержит ли коллекция указанную cookie.
+Проверяет, содержит ли коллекция указанный cookie.
 
 ```cpp
 bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &cookie) const override
@@ -19,11 +19,11 @@ bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| куки | const System::SharedPtr\<Cookie\>\& | Cookie для проверки. |
+| cookie | const System::SharedPtr\<Cookie\>\& | Cookie для проверки. |
 
 ### ReturnValue
 
-Истина, когда коллекция содержит указанный cookie, иначе ложь.
+True, когда коллекция содержит указанный cookie, иначе false.
 
 ## См. также
 

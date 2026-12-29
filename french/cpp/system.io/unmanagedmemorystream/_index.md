@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream classe"
+title: "Classe System::IO::UnmanagedMemoryStream"
 linktitle: "UnmanagedMemoryStream"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::UnmanagedMemoryStream classe. Fournit un accès à la mémoire non gérée. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::IO::UnmanagedMemoryStream. Fournit un accès à la mémoire non gérée. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.io/unmanagedmemorystream/
@@ -22,7 +22,7 @@ class UnmanagedMemoryStream : public System::IO::Stream
 | --- | --- |
 | [Flush](./flush/)() override | Ne fait rien. |
 | [get_CanRead](./get_canread/)() const override | Détermine si le flux est lisible. |
-| [get_CanSeek](./get_canseek/)() const override | Détermine si le flux prend en charge le repositionnement. |
+| [get_CanSeek](./get_canseek/)() const override | Détermine si le flux prend en charge le positionnement. |
 | [get_CanWrite](./get_canwrite/)() const override | Détermine si le flux est accessible en écriture. |
 | virtual [get_Capacity](./get_capacity/)() const | Renvoie la capacité actuelle du tampon mémoire sous-jacent. |
 | [get_Length](./get_length/)() const override | Renvoie la longueur du flux en octets. |

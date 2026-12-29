@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::get_LongDatePattern"
+title: "System::Globalization::DateTimeFormatInfo::get_LongDatePattern طريقة"
 linktitle: "get_LongDatePattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_LongDatePattern. يحصل على نمط التاريخ الطويل في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_LongDatePattern طريقة. يحصل على نمط التاريخ الطويل في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_longdatepattern/

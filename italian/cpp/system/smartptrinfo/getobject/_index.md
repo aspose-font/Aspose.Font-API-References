@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getObject method"
+title: "System::SmartPtrInfo::getObject metodo"
 linktitle: "getObject"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtrInfo::getObject method. Ottiene l'oggetto a cui punta il puntatore referenziato in C++."
+description: "System::SmartPtrInfo::getObject metodo. Ottiene l'oggetto a cui punta il puntatore referenziato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/smartptrinfo/getobject/

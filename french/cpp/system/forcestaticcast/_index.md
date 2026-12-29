@@ -1,16 +1,16 @@
 ---
-title: "System::ForceStaticCast method"
+title: "System::ForceStaticCast méthode"
 linktitle: "ForceStaticCast"
 second_title: "Aspose.Font pour C++"
-description: "System::ForceStaticCast method. Effectue une conversion statique réelle sur les objets SmartPtr en C++."
+description: "System::ForceStaticCast méthode. Effectue un cast statique réel sur les objets SmartPtr en C++."
 type: docs
-weight: 20500
+weight: 22000
 url: /fr/cpp/system/forcestaticcast/
 ---
 ## System::ForceStaticCast method
 
 
-Effectue une conversion statique réelle sur les objets [SmartPtr](../smartptr/).
+Effectue un cast statique réel sur les objets [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticCast(SmartPtr<TFrom> const &obj)
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 ### ReturnValue
 
-Convertit le résultat si la conversion est autorisée, sinon le comportement est indéfini.
+Résultat du cast si le cast est autorisé, sinon le comportement est indéfini.
 
 ## Voir aussi
 

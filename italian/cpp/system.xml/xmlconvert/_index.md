@@ -1,8 +1,8 @@
 ---
-title: "classe System::Xml::XmlConvert"
+title: "System::Xml::XmlConvert classe"
 linktitle: "XmlConvert"
 second_title: "Aspose.Font per C++"
-description: "classe System::Xml::XmlConvert. Codifica e decodifica i nomi XML e fornisce metodi per la conversione tra tipi di runtime e tipi del linguaggio di definizione dello schema XML (XSD). Durante la conversione dei tipi di dati, i valori restituiti sono indipendenti dalla locale in C++."
+description: "System::Xml::XmlConvert classe. Codifica e decodifica i nomi XML e fornisce metodi per convertire tra tipi di runtime e tipi del linguaggio di definizione dello schema XML (XSD). Quando si convertono i tipi di dati, i valori restituiti sono indipendenti dalla locale in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.xml/xmlconvert/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlconvert/
 ## XmlConvert class
 
 
-Codifica e decodifica i nomi XML e fornisce metodi per la conversione tra tipi di runtime e tipi del linguaggio di definizione dello [Schema](../../system.xml.schema/) XML (XSD). Quando si convertono i tipi di dati, i valori restituiti sono indipendenti dalla locale.
+Codifica e decodifica i nomi XML e fornisce metodi per convertire tra tipi di runtime e tipi del linguaggio di definizione dello [Schema](../../system.xml.schema/) XML (XSD). Quando si convertono i tipi di dati, i valori restituiti sono indipendenti dalla locale.
 
 ```cpp
 class XmlConvert : public System::Object
@@ -24,19 +24,19 @@ class XmlConvert : public System::Object
 | static [EncodeLocalName](./encodelocalname/)(const String\&) | Converte il nome in un nome locale XML valido. |
 | static [EncodeName](./encodename/)(const String\&) | Converte il nome in un nome XML valido. |
 | static [EncodeNmToken](./encodenmtoken/)(const String\&) | Verifica che il nome sia valido secondo la specifica XML. |
-| static [IsNCNameChar](./isncnamechar/)(char16_t) | Verifica se il carattere fornito è un tipo di carattere non due punti valido. |
-| static [IsPublicIdChar](./ispublicidchar/)(char16_t) | Restituisce l'istanza del carattere fornito se il carattere nell'argomento è un carattere ID pubblico valido, altrimenti **nullptr**. |
-| static [IsStartNCNameChar](./isstartncnamechar/)(char16_t) | Verifica se il carattere fornito è un tipo di carattere di avvio nome valido. |
-| static [IsWhitespaceChar](./iswhitespacechar/)(char16_t) | Verifica se il carattere fornito è un carattere di spazio bianco XML valido. |
-| static [IsXmlChar](./isxmlchar/)(char16_t) | Verifica se il carattere fornito è un carattere XML valido. |
-| static [IsXmlSurrogatePair](./isxmlsurrogatepair/)(char16_t, char16_t) | Verifica se la coppia surrogata di caratteri fornita è un carattere XML valido. |
+| static [IsNCNameChar](./isncnamechar/)(char16_t) | Verifica se il carattere passato è di tipo carattere valido non due punti. |
+| static [IsPublicIdChar](./ispublicidchar/)(char16_t) | Restituisce l'istanza del carattere passato se il carattere nell'argomento è un carattere di ID pubblico valido, altrimenti **nullptr**. |
+| static [IsStartNCNameChar](./isstartncnamechar/)(char16_t) | Verifica se il carattere passato è di tipo Start Name Character valido. |
+| static [IsWhitespaceChar](./iswhitespacechar/)(char16_t) | Verifica se il carattere passato è un carattere di spazio bianco XML valido. |
+| static [IsXmlChar](./isxmlchar/)(char16_t) | Verifica se il carattere passato è un carattere XML valido. |
+| static [IsXmlSurrogatePair](./isxmlsurrogatepair/)(char16_t, char16_t) | Verifica se la coppia surrogata di caratteri passata è un carattere XML valido. |
 | static [ToBoolean](./toboolean/)(String) | Converte la [String](../../system/string/) in un equivalente [Boolean](../../system/boolean/). |
 | static [ToByte](./tobyte/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [Byte](../../system/byte/). |
 | static [ToChar](./tochar/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [Char](../../system/char/). |
 | static [ToDateTime](./todatetime/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [DateTime](../../system/datetime/). |
 | static [ToDateTime](./todatetime/)(const String\&, const String\&) | Converte la [String](../../system/string/) in un equivalente [DateTime](../../system/datetime/). |
 | static [ToDateTime](./todatetime/)(const String\&, const ArrayPtr\<String\>\&) | Converte la [String](../../system/string/) in un equivalente [DateTime](../../system/datetime/). |
-| static [ToDateTime](./todatetime/)(const String\&, XmlDateTimeSerializationMode) | Converte la [String](../../system/string/) in un [DateTime](../../system/datetime/) utilizzando il [XmlDateTimeSerializationMode](../xmldatetimeserializationmode/) specificato. |
+| static [ToDateTime](./todatetime/)(const String\&, XmlDateTimeSerializationMode) | Converte la [String](../../system/string/) in un [DateTime](../../system/datetime/) usando il [XmlDateTimeSerializationMode](../xmldatetimeserializationmode/) specificato. |
 | static [ToDateTimeOffset](./todatetimeoffset/)(const String\&) | Converte la [String](../../system/string/) fornita in un equivalente [DateTimeOffset](../../system/datetimeoffset/). |
 | static [ToDateTimeOffset](./todatetimeoffset/)(const String\&, const String\&) | Converte la [String](../../system/string/) fornita in un equivalente [DateTimeOffset](../../system/datetimeoffset/). |
 | static [ToDateTimeOffset](./todatetimeoffset/)(const String\&, const ArrayPtr\<String\>\&) | Converte la [String](../../system/string/) fornita in un equivalente [DateTimeOffset](../../system/datetimeoffset/). |
@@ -71,17 +71,17 @@ class XmlConvert : public System::Object
 | static [ToTimeSpan](./totimespan/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [TimeSpan](../../system/timespan/). |
 | static [ToUInt16](./touint16/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [UInt16](../../system/uint16/). |
 | static [ToUInt32](./touint32/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [UInt32](../../system/uint32/). |
-| static [ToUInt64](./touint64/)(const String\&) | Converte il [String](../../system/string/) in un equivalente [UInt64](../../system/uint64/). |
+| static [ToUInt64](./touint64/)(const String\&) | Converte la [String](../../system/string/) in un equivalente [UInt64](../../system/uint64/). |
 | static [VerifyName](./verifyname/)(const String\&) | Verifica che il nome sia un nome valido secondo la raccomandazione W3C Extended Markup Language. |
 | static [VerifyNCName](./verifyncname/)(const String\&) | Verifica che il nome sia un **NCName** valido secondo la raccomandazione W3C Extended Markup Language. Un **NCName** è un nome che non può contenere due punti. |
 | static [VerifyNMTOKEN](./verifynmtoken/)(const String\&) | Verifica che la stringa sia un NMTOKEN valido secondo la raccomandazione W3C XML [Schema](../../system.xml.schema/) Parte 2: Datatypes. |
 | static [VerifyPublicId](./verifypublicid/)(const String\&) | Restituisce l'istanza di stringa passata se tutti i caratteri nell'argomento stringa sono caratteri di ID pubblico validi. |
 | static [VerifyTOKEN](./verifytoken/)(const String\&) | Verifica che la stringa sia un token valido secondo la raccomandazione W3C XML [Schema](../../system.xml.schema/) Parte 2: Datatypes. |
 | static [VerifyWhitespace](./verifywhitespace/)(const String\&) | Restituisce l'istanza di stringa passata se tutti i caratteri nell'argomento stringa sono caratteri di spazio bianco validi. |
-| static [VerifyXmlChars](./verifyxmlchars/)(const String\&) | Restituisce la stringa passata se tutti i caratteri e i caratteri di coppia surrogata nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'eccezione [XmlException](../xmlexception/) con informazioni sul primo carattere non valido riscontrato. |
+| static [VerifyXmlChars](./verifyxmlchars/)(const String\&) | Restituisce la stringa passata se tutti i caratteri e i caratteri di coppia surrogata nell'argomento stringa sono caratteri XML validi; altrimenti viene generata un'[XmlException](../xmlexception/) con informazioni sul primo carattere non valido riscontrato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

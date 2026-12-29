@@ -2,7 +2,7 @@
 title: "منشئ System::Net::NetworkCredential::NetworkCredential"
 linktitle: "NetworkCredential"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::NetworkCredential::NetworkCredential. ينشئ مثيلاً جديداً في C++."
+description: "منشئ System::Net::NetworkCredential::NetworkCredential. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/networkcredential/networkcredential/
@@ -33,8 +33,8 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| userName | String | اسم المستخدم. |
-| password | String | كلمة المرور. |
+| userName | سلسلة | اسم المستخدم. |
+| كلمة المرور | سلسلة | كلمة المرور. |
 
 ## انظر أيضًا
 
@@ -54,9 +54,9 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| userName | String | اسم المستخدم. |
-| password | String | كلمة المرور. |
-| النطاق | String | النطاق الذي يتحقق من بيانات الاعتماد. |
+| userName | سلسلة | اسم المستخدم. |
+| كلمة المرور | سلسلة | كلمة المرور. |
+| domain | سلسلة | النطاق الذي يتحقق من بيانات الاعتماد. |
 
 ## انظر أيضًا
 

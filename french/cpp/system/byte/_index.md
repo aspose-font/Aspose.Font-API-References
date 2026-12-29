@@ -1,16 +1,16 @@
 ---
-title: "System::Byte classe"
+title: "classe System::Byte"
 linktitle: "Byte"
 second_title: "Aspose.Font pour C++"
-description: "System::Byte classe. Contient des méthodes pour travailler avec l'entier non signé de 8 bits en C++."
+description: "classe System::Byte. Contient des méthodes pour travailler avec l’entier non signé de 8 bits en C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /fr/cpp/system/byte/
 ---
 ## Byte class
 
 
-Contient des méthodes pour travailler avec l'entier non signé sur 8 bits.
+Contient des méthodes pour travailler avec l'entier non signé de 8 bits.
 
 ```cpp
 class Byte
@@ -20,17 +20,17 @@ class Byte
 
 | Méthode | Description |
 | --- | --- |
-| static [Parse](./parse/)(const String\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies. |
+| static [Parse](./parse/)(const String\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies. |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, std::nullptr_t) |  |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique. |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, std::nullptr_t) |  |
-| static [TryParse](./tryparse/)(const String\&, uint8_t\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique. |
+| static [TryParse](./tryparse/)(const String\&, uint8_t\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique. |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&, uint8_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&, uint8_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, std::nullptr_t, uint8_t\&) |  |
@@ -39,7 +39,7 @@ class Byte
 | Champ | Description |
 | --- | --- |
 | static constexpr [MaxValue](./maxvalue/) | Valeur maximale possible. |
-| static constexpr [MinValue](./minvalue/) | Valeur la plus petite possible. |
+| static constexpr [MinValue](./minvalue/) | Valeur minimale possible. |
 ## Remarques
 
 

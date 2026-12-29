@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieParser::CheckQuoted Methode"
+title: "System::Net::CookieParser::CheckQuoted-Methode"
 linktitle: "CheckQuoted"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieParser::CheckQuoted Methode. Prüft, ob die angegebene Zeichenkette in Anführungszeichen eingeschlossen ist, in C++."
+description: "System::Net::CookieParser::CheckQuoted Methode. Überprüft, ob die angegebene Zeichenkette in Anführungszeichen eingeschlossen ist in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.net/cookieparser/checkquoted/

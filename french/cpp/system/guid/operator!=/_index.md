@@ -1,5 +1,5 @@
 ---
-title: "System::Guid::operator!= méthode"
+title: "Méthode System::Guid::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Guid::operator!=. Détermine si les GUID représentés par les objets actuel et spécifié ne sont pas égaux en C++."
@@ -19,15 +19,14 @@ bool System::Guid::operator!=(const Guid &b) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| b | const Guid\\& | Le comparand |
+| b | const Guid\& | Le comparand |
 
 ### ReturnValue
 
-Vrai si les GUID représentés par les objets actuel et spécifié ne sont pas égaux, sinon - false
+Vrai si les GUID représentés par les objets actuel et spécifié ne sont pas égaux, sinon - faux
 
 ## Voir aussi
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

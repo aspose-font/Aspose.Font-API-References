@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::SetCreationTime"
+title: "System::IO::File::SetCreationTime метод"
 linktitle: "SetCreationTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::SetCreationTime. НЕ РЕАЛИЗОВАН в C++."
+description: "System::IO::File::SetCreationTime метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.io/file/setcreationtime/

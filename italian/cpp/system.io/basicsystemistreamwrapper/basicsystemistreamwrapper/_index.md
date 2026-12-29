@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper costruttore"
+title: "costruttore BasicSystemIStreamWrapper di System::IO::BasicSystemIStreamWrapper"
 linktitle: "BasicSystemIStreamWrapper"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper costruttore. Costruttore di spostamento in C++."
+description: "costruttore BasicSystemIStreamWrapper di System::IO::BasicSystemIStreamWrapper. Costruttore di spostamento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.io/basicsystemistreamwrapper/basicsystemistreamwrapper/
@@ -24,7 +24,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(B
 ## Vedi anche
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::BasicSystemIStreamWrapper(const BasicSystemIStreamWrapper\&) constructor
@@ -38,7 +37,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(c
 
 ## Vedi anche
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -54,8 +52,8 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | SharedPtr\<Stream\> | Il puntatore allo stream |
-| mode | SystemIOStreamWrappingMode | Modalità di wrapping |
+| str | SharedPtr\<Stream\> | Il puntatore al flusso |
+| modalità | SystemIOStreamWrappingMode | Modalità di wrapping |
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadElementContentAsDecimal метод"
 linktitle: "ReadElementContentAsDecimal"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadElementContentAsDecimal метод. Считывает текущий элемент и возвращает его содержимое как объект Decimal в C++."
+description: "System::Xml::XmlReader::ReadElementContentAsDecimal метод. Считывает текущий элемент и возвращает содержимое как объект Decimal в C++."
 type: docs
 weight: 5700
 url: /ru/cpp/system.xml/xmlreader/readelementcontentasdecimal/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readelementcontentasdecimal/
 ## XmlReader::ReadElementContentAsDecimal() method
 
 
-Считывает текущий элемент и возвращает его содержимое как объект [Decimal](../../../system/decimal/).
+Считывает текущий элемент и возвращает содержимое как объект [Decimal](../../../system/decimal/).
 
 ```cpp
 virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal()
@@ -19,7 +19,7 @@ virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal()
 
 ### ReturnValue
 
-Содержимое элемента как объект [Decimal](../../../system/decimal/).
+Содержимое элемента в виде объекта [Decimal](../../../system/decimal/).
 
 ## См. также
 
@@ -30,7 +30,7 @@ virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal()
 ## XmlReader::ReadElementContentAsDecimal(String, String) method
 
 
-Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает его содержимое как объект [Decimal](../../../system/decimal/).
+Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает содержимое как объект [Decimal](../../../system/decimal/).
 
 ```cpp
 virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal(String localName, String namespaceURI)
@@ -39,12 +39,12 @@ virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal(String local
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
-Содержимое элемента как объект [Decimal](../../../system/decimal/).
+Содержимое элемента в виде объекта [Decimal](../../../system/decimal/).
 
 ## См. также
 

@@ -20,9 +20,9 @@ enum class EmfType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| EmfOnly | n/a | [Windows](../../system.windows/) métafichier amélioré. Contient des commandes GDI. Les métafichiers de ce type sont appelés fichier EMF. |
-| EmfPlusOnly | n/a | [Windows](../../system.windows/) métafichier amélioré plus. Contient des commandes GDI+. Les métafichiers de ce type sont appelés fichier EMF+. |
-| EmfPlusDual | n/a | Métafichier amélioré double [Windows](../../system.windows/). Contient des commandes GDI et GDI+ équivalentes. Les métafichiers de ce type sont appelés fichier EMF+. |
+| EmfOnly | n/a | [Windows](../../system.windows/) métafile amélioré. Contient des commandes GDI. Les métafichiers de ce type sont appelés un fichier EMF. |
+| EmfPlusOnly | n/a | [Windows](../../system.windows/) métafile amélioré plus. Contient des commandes GDI+. Les métafichiers de ce type sont appelés un fichier EMF+. |
+| EmfPlusDual | n/a | Double [Windows](../../system.windows/) métafile amélioré. Contient des commandes GDI et GDI+ équivalentes. Les métafichiers de ce type sont appelés un fichier EMF+. |
 
 ## Voir aussi
 

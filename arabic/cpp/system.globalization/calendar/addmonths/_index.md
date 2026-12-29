@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMonths طريقة"
+title: "System::Globalization::Calendar::AddMonths method"
 linktitle: "AddMonths"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::AddMonths طريقة. يضيف الأشهر إلى نقطة الوقت في C++."
+description: "System::Globalization::Calendar::AddMonths method. يضيف أشهرًا إلى النقطة الزمنية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/calendar/addmonths/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/addmonths/
 ## Calendar::AddMonths method
 
 
-يضيف شهورًا إلى نقطة الزمن.
+يضيف أشهر إلى نقطة الوقت.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddMonths(DateTime time, int months) const
@@ -19,12 +19,12 @@ virtual DateTime System::Globalization::Calendar::AddMonths(DateTime time, int m
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوقت | DateTime | قيمة النقطة الزمنية الأصلية. |
-| الأشهر | int | عدد الأشهر المراد إضافتها. |
+| الوقت | DateTime | قيمة نقطة الوقت الأصلية. |
+| أشهر | int | عدد الأشهر التي سيتم إضافتها. |
 
 ### ReturnValue
 
-النقطة الزمنية بعد إتمام الحساب.
+نقطة الوقت بعد إتمام الحساب.
 
 ## انظر أيضًا
 

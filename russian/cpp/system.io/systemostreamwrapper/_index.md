@@ -1,5 +1,5 @@
 ---
-title: "System::IO::SystemOStreamWrapper typedef"
+title: "typedef System::IO::SystemOStreamWrapper"
 linktitle: "SystemOStreamWrapper"
 second_title: "Aspose.Font для C++"
 description: "System::IO::SystemOStreamWrapper typedef. Специализации BasicSystemOStreamWrapper для символьных типов char в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/systemostreamwrapper/
 Специализации [BasicSystemOStreamWrapper](../basicsystemostreamwrapper/) для символьных типов char.
 
 ```cpp
-using System::IO::SystemOStreamWrapper =  BasicSystemOStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemOStreamWrapper = BasicSystemOStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## См. также

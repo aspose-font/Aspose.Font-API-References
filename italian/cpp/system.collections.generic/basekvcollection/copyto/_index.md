@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::BaseKVCollection<Dict, KV>::CopyTo(Ar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | ArrayPtr\<KV\> | Array di destinazione con dimensioni sufficienti. |
-| indice | int | Indice di partenza nell'array di destinazione. |
+| arr | ArrayPtr\<KV\> | Array di destinazione con dimensione sufficiente. |
+| indice | int | Indice iniziale nell'array di destinazione. |
 
 ## Vedi anche
 

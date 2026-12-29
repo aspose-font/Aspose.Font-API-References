@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::IdnMapping costruttore"
+title: "Costruttore IdnMapping di System::Globalization::IdnMapping"
 linktitle: "IdnMapping"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::IdnMapping::IdnMapping costruttore. Informazioni RTTI in C++."
+description: "Costruttore IdnMapping di System::Globalization::IdnMapping. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.globalization/idnmapping/idnmapping/
@@ -36,7 +36,6 @@ System::Globalization::IdnMapping::IdnMapping(const IdnMapping &)=delete
 
 ## Vedi anche
 
-* Class [IdnMapping](../)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

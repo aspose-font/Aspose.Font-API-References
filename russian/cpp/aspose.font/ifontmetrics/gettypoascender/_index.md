@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::GetTypoAscender метод"
+title: "Метод Aspose::Font::IFontMetrics::GetTypoAscender"
 linktitle: "GetTypoAscender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontMetrics::GetTypoAscender метод. Возвращает типографический восходящий элемент для конкретного размера Font в C++."
+description: "Метод Aspose::Font::IFontMetrics::GetTypoAscender. Возвращает типографический восходящий показатель для конкретного размера шрифта в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/aspose.font/ifontmetrics/gettypoascender/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontmetrics/gettypoascender/
 ## IFontMetrics::GetTypoAscender method
 
 
-Возвращает типографический восходящий элемент для конкретного размера [Font](../../font/).
+Возвращает типографический восходящий показатель для конкретного размера [Font](../../font/).
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::GetTypoAscender(double fontSize)=0
@@ -19,11 +19,11 @@ virtual double Aspose::Font::IFontMetrics::GetTypoAscender(double fontSize)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontSize | double | [Font](../../font/) размер. |
+| fontSize | double | Размер [Font](../../font/). |
 
 ### ReturnValue
 
-Значение типографического восходящего элемента.
+Значение типографического восходящего показателя.
 
 ## См. также
 

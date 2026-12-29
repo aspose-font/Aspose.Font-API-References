@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex method"
+title: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex метод"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex method. Возвращает объект карты имени в код в C++."
+description: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex метод. Возвращает объект отображения имени в код в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/isupportsnameaddressing/getnametocharcodeindex/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/isupportsnameaddressing/getnametocharcodeindex/
 ## ISupportsNameAddressing::GetNameToCharCodeIndex method
 
 
-Возвращает объект отображения имени в код.
+Возвращает объект карты имени в код.
 
 ```cpp
 virtual System::SharedPtr<NameToCodeMap> Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex()=0
@@ -19,7 +19,7 @@ virtual System::SharedPtr<NameToCodeMap> Aspose::Font::ISupportsNameAddressing::
 
 ### ReturnValue
 
-объект карты имени в код
+объект отображения имени в код
 
 ## См. также
 

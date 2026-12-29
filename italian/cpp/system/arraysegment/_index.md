@@ -4,7 +4,7 @@ linktitle: "ArraySegment"
 second_title: "Aspose.Font per C++"
 description: "Classe System::ArraySegment. Rappresenta un segmento dell'array monodimensionale. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
-weight: 300
+weight: 500
 url: /it/cpp/system/arraysegment/
 ---
 ## ArraySegment class
@@ -19,7 +19,7 @@ template<typename T>class ArraySegment : public System::Object
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Il tipo degli elementi del segmento di array. |
+| T | Il tipo degli elementi del segmento dell'array. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## Osservazioni
 
 
@@ -60,16 +63,16 @@ int main()
   array[1] = u"Second";
   array[2] = u"Third";
 
-  // Crea il segmento di array che contiene l'intero array.
+  // Crea il segmento dell'array che contiene l'intero array.
   auto fullArray = MakeObject<ArraySegment<String>>(array);
 
-  // Stampa gli elementi del segmento di array.
+  // Stampa gli elementi del segmento dell'array.
   Print(fullArray);
 
-  // Crea il segmento di array.
+  // Crea il segmento dell'array.
   auto segment = MakeObject<ArraySegment<String>>(array, 1, 2);
 
-  // Stampa gli elementi del segmento di array.
+  // Stampa gli elementi del segmento dell'array.
   Print(segment);
 
   return 0;

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::ServicePointManager::set_CertificatePolicy method"
+title: "طريقة System::Net::ServicePointManager::set_CertificatePolicy"
 linktitle: "set_CertificatePolicy"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::ServicePointManager::set_CertificatePolicy. تحدد سياسة شهادة في C++."
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_CertificatePolicy(System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ICertificatePolicy\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<ICertificatePolicy\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

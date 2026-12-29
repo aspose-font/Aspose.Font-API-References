@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid method"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::Ttf::TtfEncoding::UnicodeToGid. Декодирует Unicode и возвращает идентификатор глифа в C++."
+description: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid method. Декодирует Unicode и возвращает идентификатор глифа в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttf/ttfencoding/unicodetogid/
@@ -19,7 +19,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::UnicodeToGid(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | uint32_t | Unicode, для получения идентификатора глифа. |
+| unicode | uint32_t | Unicode для получения идентификатора глифа. |
 
 ### ReturnValue
 

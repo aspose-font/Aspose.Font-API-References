@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::List Konstruktor"
-linktitle: "List"
+title: "System::Collections::Generic::List::List-Konstruktor"
+linktitle: "Liste"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::List Konstruktor. Erstellt eine leere Liste in C++."
+description: "System::Collections::Generic::List::List-Konstruktor. Erstellt eine leere Liste in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/list/list/
@@ -33,7 +33,7 @@ System::Collections::Generic::List<T>::List(IEnumerablePtr collection)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Sammlung | IEnumerablePtr | Sammlung, aus der Daten kopiert werden. |
+| Sammlung | IEnumerablePtr | Sammlung, aus der Daten kopiert werden sollen. |
 
 ## Siehe auch
 
@@ -53,7 +53,7 @@ System::Collections::Generic::List<T>::List(int capacity)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Kapazität | int | Anzahl der zu reservierenden Elemente. |
+| Kapazität | int | Anzahl der Elemente, die reserviert werden sollen. |
 
 ## Siehe auch
 

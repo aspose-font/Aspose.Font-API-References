@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::Any field"
+title: "System::Net::IPAddress::Any поле"
 linktitle: "Любой"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::Any field. Информация RTTI в C++."
+description: "System::Net::IPAddress::Any поле. Информация RTTI в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.net/ipaddress/any/

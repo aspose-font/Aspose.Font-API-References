@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddArc Methode"
 linktitle: "AddArc"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddArc-Methode. Fügt den angegebenen elliptischen Bogen zum Pfad hinzu, der vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddArc Methode. Fügt den angegebenen elliptischen Bogen zum Pfad hinzu, der vom aktuellen Objekt in C++ repräsentiert wird."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addarc/
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddArc(const Rectangle &rect, flo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Das Rechteck, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an. |
+| rect | const Rectangle\& | Das Rechteck, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddArc(const RectangleF &rect, fl
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Das Rechteck, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an. |
+| rect | const RectangleF\& | Das Rechteck, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an |
 
 ## Siehe auch
 
@@ -63,12 +63,12 @@ void System::Drawing::Drawing2D::GraphicsPath::AddArc(float x, float y, float wi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | float | Die X-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| y | float | Die Y-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| width | float | Die Breite des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| height | float | Die Höhe des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an. |
+| x | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| y | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| Breite | float | Die Breite der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| Höhe | float | Die Höhe der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an |
 
 ## Siehe auch
 
@@ -87,12 +87,12 @@ void System::Drawing::Drawing2D::GraphicsPath::AddArc(int x, int y, int width, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | int | Die X-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| y | int | Die Y-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| width | int | Die Breite des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| height | int | Die Höhe des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird. |
-| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an. |
+| x | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| y | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| Breite | int | Die Breite der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| Höhe | int | Die Höhe der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Bogen gezeichnet wird |
+| startAngle | float | Gibt den Startwinkel des Bogens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Bogens an |
 
 ## Siehe auch
 

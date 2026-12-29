@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Collections::ObjectModel::Collection::virtualizeEndIterator"
+title: "System::Collections::ObjectModel::Collection::virtualizeEndIterator metodo"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Collections::ObjectModel::Collection::virtualizeEndIterator. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."

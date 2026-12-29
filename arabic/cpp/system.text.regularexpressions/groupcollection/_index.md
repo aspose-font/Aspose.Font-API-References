@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Text::RegularExpressions::GroupCollection"
+title: "System::Text::RegularExpressions::GroupCollection فئة"
 linktitle: "GroupCollection"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Text::RegularExpressions::GroupCollection. قائمة مجموعات الالتقاط في مطابقة واحدة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام العامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Text::RegularExpressions::GroupCollection فئة. قائمة مجموعات الالتقاط في مطابقة واحدة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text.regularexpressions/groupcollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollection/
 ## GroupCollection class
 
 
-قائمة مجموعات الالتقاط في مطابقة واحدة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+قائمة مجموعات الالتقاط في مطابقة واحدة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class GroupCollection : public System::Collections::Generic::List<GroupPtr>
@@ -20,24 +20,24 @@ class GroupCollection : public System::Collections::Generic::List<GroupPtr>
 
 | طريقة | الوصف |
 | --- | --- |
-| [Add](./add/)(const GroupPtr\&) override | يعطل إضافة عنصر إلى التجميع. |
-| [AddGroup](./addgroup/)(const GroupPtr\&) | يضيف مجموعة إلى التجميع. |
-| [Clear](./clear/)() override | يعطل حذف العناصر من التجميع. |
-| [get_Item](./get_item/)(int) const | الوصول إلى [Group](../group/). |
-| [get_Item](./get_item/)(const String\&) const | الوصول إلى [Group](../group/). |
-| [GroupCollection](./groupcollection/)(const WeakPtr\<Match\>\&) | المُنشئ. |
-| virtual [idx_get](./idx_get/)(String) const | الوصول إلى [Group](../group/). |
-| [idx_get](./idx_get/)(int) const override | الوصول إلى [Group](../group/). |
-| [IsReadOnly](./isreadonly/)() const | يُعلِّم المجموعة كقراءة فقط. |
-| [operator[]](./operator[]/)(const String\&) const | الوصول إلى [Group](../group/). |
-| [operator[]](./operator[]/)(int) | الوصول إلى [Group](../group/). |
-| [operator[]](./operator[]/)(int) const | الوصول إلى [Group](../group/). |
-| [Remove](./remove/)(const GroupPtr\&) override | يعطل إزالة عنصر من التجميع. |
+| [Add](./add/)(const GroupPtr\&) override | يعطل إضافة عنصر إلى المجموعة. |
+| [AddGroup](./addgroup/)(const GroupPtr\&) | يضيف مجموعة إلى المجموعة. |
+| [Clear](./clear/)() override | يعطل حذف العناصر من المجموعة. |
+| [get_Item](./get_item/)(int) const | [Group](../group/) مستخرج. |
+| [get_Item](./get_item/)(const String\&) const | [Group](../group/) مستخرج. |
+| [GroupCollection](./groupcollection/)(const WeakPtr\<Match\>\&) | منشئ. |
+| virtual [idx_get](./idx_get/)(String) const | [Group](../group/) مستخرج. |
+| [idx_get](./idx_get/)(int) const override | [Group](../group/) مستخرج. |
+| [IsReadOnly](./isreadonly/)() const | يعلّم المجموعة كقراءة فقط. |
+| [operator[]](./operator[]/)(const String\&) const | [Group](../group/) مستخرج. |
+| [operator[]](./operator[]/)(int) | [Group](../group/) مستخرج. |
+| [operator[]](./operator[]/)(int) const | [Group](../group/) مستخرج. |
+| [Remove](./remove/)(const GroupPtr\&) override | يعطل إزالة عنصر من المجموعة. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Base](./base/) | فئة [Base](./base/). |
+| [Base](./base/) | [Base](./base/) فئة. |
 ## انظر أيضًا
 
 * Class [List](../../system.collections.generic/list/)

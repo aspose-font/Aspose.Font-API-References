@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::get_Encoding"
+title: "Aspose::Font::IFont::get_Encoding طريقة"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::get_Encoding. يحصل على ترميز الخط في C++."
+description: "Aspose::Font::IFont::get_Encoding طريقة. يحصل على ترميز الخط في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/ifont/get_encoding/

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::get_Namespace method"
+title: "System::Web::Services::WebServiceAttribute::get_Namespace metodo"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceAttribute::get_Namespace method. Ottiene lo spazio dei nomi predefinito da utilizzare per il servizio XML Web in C++."
+description: "System::Web::Services::WebServiceAttribute::get_Namespace metodo. Ottiene lo spazio dei nomi predefinito da utilizzare per il servizio XML Web in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.web.services/webserviceattribute/get_namespace/

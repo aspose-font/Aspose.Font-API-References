@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReaderSettings::CheckReadOnly"
 linktitle: "CheckReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CheckReadOnly في فئة System::Xml::XmlReaderSettings بلغة C++."
+description: "كيفية استخدام طريقة CheckReadOnly في فئة System::Xml::XmlReaderSettings في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlreadersettings/checkreadonly/

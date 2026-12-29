@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Region::Equals"
+title: "System::Drawing::Region::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Region::Equals. تحدد ما إذا كانت المنطقة المحددة مطابقة تمامًا للمنطقة التي يمثلها الكائن الحالي على سطح الرسم المحدد في C++."
+description: "System::Drawing::Region::Equals طريقة. يحدد ما إذا كانت المنطقة المحددة مطابقة للمنطقة التي يمثلها الكائن الحالي على سطح الرسم المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/region/equals/
@@ -19,18 +19,16 @@ bool System::Drawing::Region::Equals(const SharedPtr<Region> &r, const SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| r | const SharedPtr\<Region\>\& | المنطقة التي تُقارن بها هذه المنطقة |
+| r | const SharedPtr\<Region\>\& | المنطقة للمقارنة مع هذه المنطقة |
 | g | const SharedPtr\<Graphics\>\& | سطح رسم |
 
 ### ReturnValue
 
-صحيح إذا كان داخل المنطقة المحددة مطابقًا لداخل المنطقة التي يمثلها الكائن الحالي عند تطبيق التحويل المرتبط بالمعامل **g**؛ وإلا - خطأ
+صحيح إذا كان داخل المنطقة المحددة مطابقًا لداخل المنطقة التي يمثلها الكائن الحالي عندما يُطبق التحويل المرتبط بالمعامل **g**؛ وإلا - خطأ
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

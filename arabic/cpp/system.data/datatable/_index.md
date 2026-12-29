@@ -2,7 +2,7 @@
 title: "فئة System::Data::DataTable"
 linktitle: "DataTable"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Data::DataTable. البيانات مُنظمة في صفوف وأعمدة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المُعامل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Data::DataTable. بيانات منظمة في صفوف وأعمدة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.data/datatable/
@@ -21,7 +21,7 @@ class DataTable : public System::Object
 | طريقة | الوصف |
 | --- | --- |
 | [get_Columns](./get_columns/)() | يحصل على الأعمدة الموجودة في الجدول. |
-| [get_DataSet](./get_dataset/)() | يحصل على مجموعة البيانات التي ينتمي إليها الجدول. |
+| [get_DataSet](./get_dataset/)() | يحصل على جدول مجموعة البيانات التي ينتمي إليها. |
 | [get_Rows](./get_rows/)() | معلومات RTTI. |
 | [get_TableName](./get_tablename/)() | يحصل على اسم الجدول. |
 ## انظر أيضًا

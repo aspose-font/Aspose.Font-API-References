@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_Formatting méthode"
+title: "System::Xml::XmlTextWriter::get_Formatting method"
 linktitle: "get_Formatting"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextWriter::get_Formatting méthode. Indique comment la sortie est formatée en C++."
+description: "System::Xml::XmlTextWriter::get_Formatting method. Indique comment la sortie est formatée en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmltextwriter/get_formatting/

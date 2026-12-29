@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsFaulted() const
 
 ### ReturnValue
 
-bool true si la tâche est en échec ; sinon, false.
+bool True si la tâche est en échec ; sinon, false.
 ## Remarques
 
 

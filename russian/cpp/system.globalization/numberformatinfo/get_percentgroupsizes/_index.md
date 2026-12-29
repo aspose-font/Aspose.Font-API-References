@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentGroupSizes метод"
+title: "Метод System::Globalization::NumberFormatInfo::get_PercentGroupSizes"
 linktitle: "get_PercentGroupSizes"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentGroupSizes метод. Получает количество цифр в каждой группе значений процентов в C++."
+description: "Метод System::Globalization::NumberFormatInfo::get_PercentGroupSizes. Получает количество цифр в группе значений процентов в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.globalization/numberformatinfo/get_percentgroupsizes/

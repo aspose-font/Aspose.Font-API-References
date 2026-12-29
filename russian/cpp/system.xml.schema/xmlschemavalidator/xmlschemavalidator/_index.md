@@ -22,7 +22,7 @@ System::Xml::Schema::XmlSchemaValidator::XmlSchemaValidator(const SharedPtr<XmlN
 | nameTable | const SharedPtr\<XmlNameTable\>\& | Объект [XmlNameTable](../../../system.xml/xmlnametable/), содержащий имена элементов и атрибутов в виде атомизированных строк. |
 | schemas | const SharedPtr\<XmlSchemaSet\>\& | Объект [XmlSchemaSet](../../xmlschemaset/), содержащий схемы XML [Schema](../../) Definition Language (XSD), используемые для проверки. |
 | namespaceResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), используемый для разрешения пространств имён, встречающихся во время проверки. |
-| validationFlags | XmlSchemaValidationFlags | Значение [XmlSchemaValidationFlags](../../xmlschemavalidationflags/), указывающее параметры проверки схемы. |
+| validationFlags | XmlSchemaValidationFlags | Значение [XmlSchemaValidationFlags](../../xmlschemavalidationflags/) определяющее параметры проверки схемы. |
 
 ## См. также
 

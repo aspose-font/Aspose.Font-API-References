@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_Default méthode"
 linktitle: "get_Default"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::get_Default méthode. Obtient l'encodage par défaut en C++."
+description: "System::Text::Encoding::get_Default méthode. Obtient le codage par défaut en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.text/encoding/get_default/

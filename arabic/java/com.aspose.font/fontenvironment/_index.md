@@ -1,9 +1,9 @@
 ---
 title: "FontEnvironment"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يوفر معلومات حول البيئة الحالية والمنصة."
 type: docs
-weight: 39
+weight: 41
 url: /ar/java/com.aspose.font/fontenvironment/
 ---
 **Inheritance:**
@@ -18,16 +18,16 @@ public class FontEnvironment
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCffCommonFontsSettings()](#getCffCommonFontsSettings--) | الإعدادات المشتركة لخطوط CFF. |
+| [getCffCommonFontsSettings()](#getCffCommonFontsSettings--) | الإعدادات الشائعة لخطوط CFF. |
 | [getClass()](#getClass--) |  |
 | [getCurrent()](#getCurrent--) | يحصل على البيئة الحالية. |
 | [getCurrentPlatformId()](#getCurrentPlatformId--) | يحصل على معرف المنصة الحالي. |
 | [getFontSpecificEncodings()](#getFontSpecificEncodings--) | يخزن الترميزات المحددة للخطوط التي تدرك المستهلك. |
-| [getStrictness()](#getStrictness--) | قد تحتوي بعض الخطوط على بيانات غير متوقعة أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. |
+| [getStrictness()](#getStrictness--) | قد تحتوي بعض الخطوط على بيانات غير متوقعة، أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | قد تحتوي بعض الخطوط على بيانات غير متوقعة أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. |
+| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | قد تحتوي بعض الخطوط على بيانات غير متوقعة، أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -53,7 +53,7 @@ public static CffFontsSettings getCffCommonFontsSettings()
 ```
 
 
-الإعدادات المشتركة لخطوط CFF.
+الإعدادات الشائعة لخطوط CFF.
 
 **Returns:**
 [CffFontsSettings](../../com.aspose.font/cfffontssettings)
@@ -93,7 +93,7 @@ public FontSpecificEncodings getFontSpecificEncodings()
 ```
 
 
-يخزن الترميزات المحددة للخطوط التي تدرك المستهلك. على سبيل المثال، يستخدم PDF ترميزات محددة لـ Adobe Symbol وZapfDingbats.
+يخزن الترميزات المحددة للخطوط التي تدرك المستهلك. على سبيل المثال، يستخدم PDF ترميزات محددة لـ Adobe Symbol و ZapfDingbats.
 
 **Returns:**
 [FontSpecificEncodings](../../com.aspose.font/fontspecificencodings) - Specific encodings for consumer-aware Fonts.
@@ -103,7 +103,7 @@ public FontEnvironment.ParsingStrictness getStrictness()
 ```
 
 
-قد تحتوي بعض الخطوط على بيانات غير متوقعة أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. يُنصح باستخدام الإعداد المتسامح للمستهلكين الذين يرغبون في فتح أي خط بغض النظر عن احتمالية عدم كفاءة الخط. لا يُضمن أن تكون الهياكل الداخلية للخط متسقة. يُنصح باستخدام الإعداد الصارم للمستهلكين الذين يرغبون في فتح خطوط صالحة وصلبة في الغالب.
+قد تحتوي بعض الخطوط على بيانات غير متوقعة، أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. يُنصح باستخدام الإعداد المتسامح للمستهلكين الذين يرغبون في فتح أي خط بغض النظر عن احتمالية عدم كفاءة الخط. لا يُضمن أن تكون الهياكل الداخلية للخط متسقة. يُنصح باستخدام الإعداد الصارم للمستهلكين الذين يرغبون في فتح خطوط صالحة وصلبة في الغالب.
 
 **Returns:**
 [ParsingStrictness](../../com.aspose.font/parsingstrictness) - Strictness.
@@ -139,7 +139,7 @@ public void setStrictness(FontEnvironment.ParsingStrictness value)
 ```
 
 
-قد تحتوي بعض الخطوط على بيانات غير متوقعة أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. يُنصح باستخدام الإعداد المتسامح للمستهلكين الذين يرغبون في فتح أي خط بغض النظر عن احتمالية عدم كفاءة الخط. لا يُضمن أن تكون الهياكل الداخلية للخط متسقة. يُنصح باستخدام الإعداد الصارم للمستهلكين الذين يرغبون في فتح خطوط صالحة وصلبة في الغالب.
+قد تحتوي بعض الخطوط على بيانات غير متوقعة، أو ميزات غير محددة، أو قد تكون مقطوعة بشكل غير دقيق. يُنصح باستخدام الإعداد المتسامح للمستهلكين الذين يرغبون في فتح أي خط بغض النظر عن احتمالية عدم كفاءة الخط. لا يُضمن أن تكون الهياكل الداخلية للخط متسقة. يُنصح باستخدام الإعداد الصارم للمستهلكين الذين يرغبون في فتح خطوط صالحة وصلبة في الغالب.
 
 **Parameters:**
 | معامل | نوع | الوصف |

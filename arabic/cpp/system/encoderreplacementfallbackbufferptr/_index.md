@@ -2,15 +2,15 @@
 title: "System::EncoderReplacementFallbackBufferPtr typedef"
 linktitle: "EncoderReplacementFallbackBufferPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::EncoderReplacementFallbackBufferPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::Text::EncoderReplacementFallbackBuffer في C++."
+description: "System::EncoderReplacementFallbackBufferPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::EncoderReplacementFallbackBuffer في C++."
 type: docs
-weight: 10900
+weight: 12100
 url: /ar/cpp/system/encoderreplacementfallbackbufferptr/
 ---
 ## EncoderReplacementFallbackBufferPtr typedef
 
 
-اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة [System::Text::EncoderReplacementFallbackBuffer](../../system.text/encoderreplacementfallbackbuffer/).
+اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة [System::Text::EncoderReplacementFallbackBuffer](../../system.text/encoderreplacementfallbackbuffer/) .
 
 ```cpp
 typedef System::SmartPtr<System::Text::EncoderReplacementFallbackBuffer> System::EncoderReplacementFallbackBufferPtr

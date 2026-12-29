@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ControlDarkDark méthode"
 linktitle: "get_ControlDarkDark"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SystemColors::get_ControlDarkDark méthode. Retourne un objet Color qui représente la couleur de l'ombre foncée d'un élément tridimensionnel en C++."
+description: "System::Drawing::SystemColors::get_ControlDarkDark méthode. Retourne un objet Color qui représente la couleur de l'ombre sombre d'un élément tridimensionnel en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/systemcolors/get_controldarkdark/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_controldarkdark/
 ## SystemColors::get_ControlDarkDark method
 
 
-Retourne un objet [Color](../../color/) qui représente la couleur de l'ombre foncée d'un élément tridimensionnel.
+Retourne un objet [Color](../../color/) qui représente la couleur de l'ombre sombre d'un élément tridimensionnel.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ControlDarkDark()

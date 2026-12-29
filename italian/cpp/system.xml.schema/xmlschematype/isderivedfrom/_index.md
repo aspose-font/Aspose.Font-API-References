@@ -21,7 +21,7 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 | --- | --- | --- |
 | derivedType | SharedPtr\<XmlSchemaType\> | Il [XmlSchemaType](../) derivato da testare. |
 | baseType | const SharedPtr\<XmlSchemaType\>\& | Il [XmlSchemaType](../) base contro cui testare il [XmlSchemaType](../) derivato. |
-| except | XmlSchemaDerivationMethod | Uno dei valori [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) che rappresentano un metodo di derivazione del tipo da escludere dal test. |
+| except | XmlSchemaDerivationMethod | Uno dei valori di [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) che rappresentano un metodo di derivazione del tipo da escludere dal test. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)

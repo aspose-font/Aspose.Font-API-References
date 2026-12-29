@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_DashOffset-Methode"
 linktitle: "set_DashOffset"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_DashOffset-Methode. Legt den Abstand vom Anfang einer Linie bis zum Beginn eines Strichmusters in C++ fest."
+description: "System::Drawing::Pen::set_DashOffset-Methode. Legt den Abstand vom Beginn einer Linie bis zum Anfang eines Strichmusters in C++ fest."
 type: docs
 weight: 3000
 url: /de/cpp/system.drawing/pen/set_dashoffset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_dashoffset/
 ## Pen::set_DashOffset method
 
 
-Setzt den Abstand vom Anfang einer Linie bis zum Beginn eines Strichmusters.
+Legt den Abstand vom Anfang einer Linie bis zum Beginn des Strichmusters fest.
 
 ```cpp
 void System::Drawing::Pen::set_DashOffset(float value)

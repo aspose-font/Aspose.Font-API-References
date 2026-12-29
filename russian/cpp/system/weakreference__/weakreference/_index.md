@@ -2,7 +2,7 @@
 title: "System::WeakReference<>::WeakReference метод"
 linktitle: "WeakReference"
 second_title: "Aspose.Font для C++"
-description: "Метод System::WeakReference<>::WeakReference. Конструктор по умолчанию в C++."
+description: "System::WeakReference<>::WeakReference метод. Конструктор по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/weakreference__/weakreference/

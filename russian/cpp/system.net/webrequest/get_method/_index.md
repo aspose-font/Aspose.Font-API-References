@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequest/get_method/
 ## WebRequest::get_Method method
 
 
-Получает HTTP‑метод.
+Возвращает HTTP‑метод.
 
 ```cpp
 virtual String System::Net::WebRequest::get_Method()=0
@@ -19,7 +19,7 @@ virtual String System::Net::WebRequest::get_Method()=0
 
 ### ReturnValue
 
-HTTP-метод.
+Метод HTTP.
 
 ## См. также
 

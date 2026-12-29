@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::ConstructorInfo::ConstructorInfo constructor"
+title: "System::Reflection::ConstructorInfo::ConstructorInfo Konstruktor"
 linktitle: "ConstructorInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::ConstructorInfo::ConstructorInfo constructor. Initialisiert eine neue Instanz der ConstructorInfo-Klasse für einen Konstruktor ohne Parameter in C++."
+description: "System::Reflection::ConstructorInfo::ConstructorInfo Konstruktor. Initialisiert eine neue Instanz der Klasse ConstructorInfo für einen Konstruktor ohne Parameter in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.reflection/constructorinfo/constructorinfo/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime طريقة"
+title: "طريقة System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime طريقة. النقطة الزمنية الدنيا التي يدعمها التقويم في C++."
+description: "طريقة System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime. الحد الأدنى للنقطة الزمنية المدعومة من قبل التقويم في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/umalquracalendar/get_minsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/umalquracalendar/get_minsupporteddatetime/
 ## UmAlQuraCalendar::get_MinSupportedDateTime method
 
 
-النقطة الزمنية الدنيا التي يدعمها التقويم.
+أدنى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime() const override

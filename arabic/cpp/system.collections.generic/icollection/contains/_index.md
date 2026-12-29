@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ICollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::ICollection::Contains. تتحقق مما إذا كان العنصر موجودًا في المجموعة في C++."
+description: "طريقة System::Collections::Generic::ICollection::Contains. يتحقق مما إذا كان العنصر موجودًا في المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/icollection/contains/

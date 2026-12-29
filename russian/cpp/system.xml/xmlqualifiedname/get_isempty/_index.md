@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlQualifiedName::get_IsEmpty"
+title: "System::Xml::XmlQualifiedName::get_IsEmpty метод"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlQualifiedName::get_IsEmpty. Возвращает значение, указывающее, пустой ли XmlQualifiedName в C++."
+description: "System::Xml::XmlQualifiedName::get_IsEmpty метод. Возвращает значение, указывающее, пустой ли XmlQualifiedName в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlqualifiedname/get_isempty/

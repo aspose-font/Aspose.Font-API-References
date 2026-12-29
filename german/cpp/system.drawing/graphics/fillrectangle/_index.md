@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillRectangle Methode"
+title: "System::Drawing::Graphics::FillRectangle-Methode"
 linktitle: "FillRectangle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::FillRectangle Methode. Füllt das angegebene Rechteck mit dem angegebenen Pinsel in C++."
+description: "System::Drawing::Graphics::FillRectangle-Methode. Füllt das angegebene Rechteck mit dem angegebenen Pinsel in C++."
 type: docs
 weight: 3700
 url: /de/cpp/system.drawing/graphics/fillrectangle/
@@ -19,11 +19,11 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, flo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
-| x | float | Die X‑Koordinate der oberen linken Ecke des auszufüllenden Rechtecks |
-| y | float | Die Y‑Koordinate der oberen linken Ecke des auszufüllenden Rechtecks |
-| width | float | Die Breite des auszufüllenden Rechtecks |
-| height | float | Die Höhe des auszufüllenden Rechtecks |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
+| x | float | Die X‑Koordinate der oberen linken Ecke des zu füllenden Rechtecks |
+| y | float | Die Y‑Koordinate der oberen linken Ecke des zu füllenden Rechtecks |
+| Breite | float | Die Breite des auszufüllenden Rechtecks |
+| Höhe | float | Die Höhe des auszufüllenden Rechtecks |
 
 ## Siehe auch
 
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
-| x | int | Die X‑Koordinate der oberen linken Ecke des auszufüllenden Rechtecks |
-| y | int | Die Y‑Koordinate der oberen linken Ecke des auszufüllenden Rechtecks |
-| width | int | Die Breite des auszufüllenden Rechtecks |
-| height | int | Die Höhe des auszufüllenden Rechtecks |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
+| x | int | Die X‑Koordinate der oberen linken Ecke des zu füllenden Rechtecks |
+| y | int | Die Y‑Koordinate der oberen linken Ecke des zu füllenden Rechtecks |
+| Breite | int | Die Breite des auszufüllenden Rechtecks |
+| Höhe | int | Die Höhe des auszufüllenden Rechtecks |
 
 ## Siehe auch
 
@@ -69,7 +69,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
 | rect | Rectangle | Ein [Rectangle](../../rectangle/)-Objekt, das den Ort und die Größe des auszufüllenden Rechtecks angibt |
 
 ## Siehe auch
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
 | rect | RectangleF | Ein [RectangleF](../../rectanglef/)-Objekt, das den Ort und die Größe des auszufüllenden Rechtecks angibt |
 
 ## Siehe auch

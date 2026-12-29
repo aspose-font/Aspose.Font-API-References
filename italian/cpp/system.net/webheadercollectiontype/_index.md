@@ -1,16 +1,16 @@
 ---
-title: "enum System::Net::WebHeaderCollectionType"
+title: "System::Net::WebHeaderCollectionType enumerazione"
 linktitle: "WebHeaderCollectionType"
 second_title: "Aspose.Font per C++"
-description: "enum System::Net::WebHeaderCollectionType. Elenca i tipi della raccolta di intestazioni del protocollo in C++."
+description: "System::Net::WebHeaderCollectionType enumerazione. Elenca i tipi della raccolta di intestazioni del protocollo in C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /it/cpp/system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum
 
 
-Elenca i tipi della raccolta di intestazioni del protocollo.
+Enumera i tipi della collezione delle intestazioni del protocollo.
 
 ```cpp
 enum class WebHeaderCollectionType : uint8_t

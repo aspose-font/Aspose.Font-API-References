@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::SelectActiveFrame metodo"
 linktitle: "SelectActiveFrame"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Image::SelectActiveFrame. Seleziona il frame specificato in C++."
+description: "System::Drawing::Image::SelectActiveFrame method. Seleziona il fotogramma specificato in C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /it/cpp/system.drawing/image/selectactiveframe/
 ---
 ## Image::SelectActiveFrame method
@@ -19,8 +19,8 @@ int System::Drawing::Image::SelectActiveFrame(const Imaging::FrameDimensionPtr &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dimensione | const Imaging::FrameDimensionPtr\& | La dimensione del frame da selezionare |
-| frameIndex | int | L'indice del frame da selezionare restituisce sempre 0 |
+| dimensione | const Imaging::FrameDimensionPtr\& | La dimensione del fotogramma da selezionare |
+| frameIndex | int | L'indice del fotogramma da selezionare restituisce Sempre 0 |
 
 ## Vedi anche
 

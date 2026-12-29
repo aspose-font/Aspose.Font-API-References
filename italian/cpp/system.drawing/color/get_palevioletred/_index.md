@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Color::get_PaleVioletRed"
+title: "System::Drawing::Color::get_PaleVioletRed metodo"
 linktitle: "get_PaleVioletRed"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Color::get_PaleVioletRed. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FFDB7093 in C++."
+description: "System::Drawing::Color::get_PaleVioletRed metodo. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FFDB7093 in C++."
 type: docs
 weight: 12700
 url: /it/cpp/system.drawing/color/get_palevioletred/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PaleVioletRed()
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

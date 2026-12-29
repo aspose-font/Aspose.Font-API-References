@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitAny metodu"
+title: "System::Threading::WaitHandle::WaitAny yöntemi"
 linktitle: "WaitAny"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::WaitHandle::WaitAny metodu. C++'de tutamaklardan herhangi birinin tetiklenmesini bekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::WaitHandle::WaitAny yöntemi. C++'de tutamaçlardan herhangi birinin tetiklenmesini bekler."
 type: docs
 weight: 200
 url: /tr/cpp/system.threading/waithandle/waitany/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.threading/waithandle/waitany/
 ## WaitHandle::WaitAny(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&) method
 
 
-İşleyicilerden herhangi birinin tetiklenmesini bekler.
+İşaretçilerden herhangi birinin tetiklenmesini bekler.
 
 ```cpp
 static int System::Threading::WaitHandle::WaitAny(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles)
@@ -19,24 +19,23 @@ static int System::Threading::WaitHandle::WaitAny(const System::ArrayPtr<System:
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Beklenecek tutamaklar. |
+| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Beklenecek tutamaçlar. |
 
 ### ReturnValue
 
-waitHandles içindeki her öğe bir sinyal aldığında True; aksi takdirde metod asla döndürmez.
+Doğru, waitHandles içindeki her öğe bir sinyal aldığında; aksi takdirde yöntem asla dönmez.
 
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WaitHandle](../)
-* Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WaitHandle::WaitAny(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&, int) method
 
 
-İşleyicilerden herhangi birinin tetiklenmesini bekler.
+İşaretçilerden herhangi birinin tetiklenmesini bekler.
 
 ```cpp
 static int System::Threading::WaitHandle::WaitAny(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles, int millisecondsTimeout)
@@ -45,25 +44,24 @@ static int System::Threading::WaitHandle::WaitAny(const System::ArrayPtr<System:
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Beklenecek tutamaklar. |
-| millisecondsTimeout | int | [Timeout](../../timeout/) beklemek için, milisaniye cinsinden; -1 sonsuz beklemeyi, 0 kontrol edip dönmeyi, pozitif değerler ise zaman aşımını ifade eder. |
+| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Beklenecek tutamaçlar. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) bekleme süresi, milisaniye cinsinden; -1 sonsuz beklemeyi, 0 kontrol et ve dön anlamına gelir, pozitif değerler zaman aşımıdır. |
 
 ### ReturnValue
 
-Herhangi bir tutamak tetiklendiğinde True, zaman aşımı aşıldığında false.
+Herhangi bir tutamaç tetiklendiyse doğru, zaman aşımı aşıldıysa yanlış.
 
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WaitHandle](../)
-* Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WaitHandle::WaitAny(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&, TimeSpan) method
 
 
-İşleyicilerden herhangi birinin tetiklenmesini bekler.
+İşaretçilerden herhangi birinin tetiklenmesini bekler.
 
 ```cpp
 static int System::Threading::WaitHandle::WaitAny(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles, TimeSpan timeout)
@@ -72,18 +70,17 @@ static int System::Threading::WaitHandle::WaitAny(const System::ArrayPtr<System:
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Beklenecek tutamaklar. |
-| timeout | TimeSpan | Beklenecek milisaniye sayısını temsil eden bir [System::TimeSpan](../../../system/timespan/), ya da süresiz beklemeyi temsil eden -1 milisaniyeyi gösteren bir [System::TimeSpan](../../../system/timespan/). |
+| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Beklenecek tutamaçlar. |
+| timeout | TimeSpan | Beklenecek milisaniye sayısını temsil eden bir [System::TimeSpan](../../../system/timespan/), ya da süresiz beklemek için -1 milisaniyeyi temsil eden bir [System::TimeSpan](../../../system/timespan/). |
 
 ### ReturnValue
 
-Herhangi bir tutamak tetiklendiğinde True, zaman aşımı aşıldığında false.
+Herhangi bir tutamaç tetiklendiyse doğru, zaman aşımı aşıldıysa yanlış.
 
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

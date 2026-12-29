@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writeendelement/
 ## XmlWriter::WriteEndElement method
 
 
-Quando sovrascritto in una classe derivata, chiude un elemento e rimuove l'ambito dello spazio dei nomi corrispondente.
+Quando sovrascritto in una classe derivata, chiude un elemento e rimuove l'ambito di namespace corrispondente.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndElement()=0

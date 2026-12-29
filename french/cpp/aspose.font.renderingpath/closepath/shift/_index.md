@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::ClosePath::Shift méthode"
-linktitle: "Shift"
+title: "Méthode Shift de Aspose::Font::RenderingPath::ClosePath"
+linktitle: "Maj"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::ClosePath::Shift méthode. Effectue un décalage selon les coordonnées x et y en C++."
+description: "Méthode Shift de Aspose::Font::RenderingPath::ClosePath. Effectue un décalage selon les coordonnées x et y en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.renderingpath/closepath/shift/

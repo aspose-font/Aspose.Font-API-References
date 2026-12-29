@@ -1,10 +1,10 @@
 ---
-title: "تعداد System::PlatformID"
+title: "System::PlatformID enum"
 linktitle: "PlatformID"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::PlatformID. يمثل منصة نظام تشغيل في C++."
+description: "System::PlatformID enum. يمثل منصة نظام تشغيل في C++."
 type: docs
-weight: 8400
+weight: 9400
 url: /ar/cpp/system/platformid/
 ---
 ## PlatformID enum
@@ -24,9 +24,9 @@ enum class PlatformID
 | Win32Windows | 1 | [Windows](../../system.windows/) 95 أو [Windows](../../system.windows/) 98. |
 | Win32NT | 2 | [Windows](../../system.windows/) NT أو لاحقًا. |
 | WinCE | 3 | [Windows](../../system.windows/) CE. |
-| يونكس | 4 | Unix. |
-| Xbox | 5 | Xbox. |
-| MacOSX | 6 | Macintosh. |
+| Unix | 4 | Unix. |
+| إكس بوكس | 5 | إكس بوكس. |
+| ماك أو إس إكس | 6 | ماكينتوش. |
 
 ## انظر أيضًا
 

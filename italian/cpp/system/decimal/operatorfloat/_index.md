@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator float metodo"
+title: "Metodo System::Decimal::operator float"
 linktitle: "operator float"
 second_title: "Aspose.Font per C++"
-description: "System::Decimal::operator float metodo. Converte il valore rappresentato dall'oggetto corrente in un valore a virgola mobile a precisione singola in C++."
+description: "Metodo System::Decimal::operator float. Converte il valore rappresentato dall'oggetto corrente in un valore a virgola mobile a precisione singola in C++."
 type: docs
 weight: 900
 url: /it/cpp/system/decimal/operatorfloat/

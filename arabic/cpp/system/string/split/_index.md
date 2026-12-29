@@ -2,9 +2,9 @@
 title: "طريقة System::String::Split"
 linktitle: "تقسيم"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Split. تقسم السلسلة حسب حرف في C++."
+description: "طريقة System::String::Split. تقسم السلسلة حسب الحرف في C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /ar/cpp/system/string/split/
 ---
 ## String::Split(char_t, int32_t, StringSplitOptions) const method
@@ -19,9 +19,9 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فاصل | char_t | الحرف الذي تُقسم السلسلة بناءً عليه. |
-| count | int32_t | الحد الأقصى لعدد السلاسل الفرعية التي سيتم إرجاعها. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| فاصل | char_t | الحرف لتقسيم السلسلة. |
+| عدد | int32_t | الحد الأقصى لعدد السلاسل الفرعية التي سيتم إرجاعها. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -47,8 +46,8 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فاصل | char_t | الحرف الذي تُقسم السلسلة بناءً عليه. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| فاصل | char_t | الحرف لتقسيم السلسلة. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -57,7 +56,6 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -74,9 +72,9 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| separatorA | char_t | الحرف الأول الذي تُقسم السلسلة بناءً عليه. |
-| separatorB | char_t | الحرف الثاني الذي تُقسم السلسلة بناءً عليه. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| separatorA | char_t | الحرف الأول لتقسيم السلسلة به. |
+| separatorB | char_t | الحرف الثاني لتقسيم السلسلة به. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -85,7 +83,6 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -102,9 +99,9 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) من أحرف الفاصل. إذا كان فارغًا، يُعتبر أي حرف مسافة فارغة فاصلًا. |
-| count | int32_t | الحد الأقصى لعدد السلاسل الفرعية التي سيتم إرجاعها. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) من أحرف الفاصل. إذا كان فارغًا، يُعتبر أي حرف مسافة فاصلًا. |
+| عدد | int32_t | الحد الأقصى لعدد السلاسل الفرعية التي سيتم إرجاعها. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -113,7 +110,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -130,8 +126,8 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) من أحرف الفاصل. إذا كان فارغًا، يُعتبر أي حرف مسافة فارغة فاصلًا. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) من أحرف الفاصل. إذا كان فارغًا، يُعتبر أي حرف مسافة فاصلًا. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -140,7 +136,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -158,8 +153,8 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | separators | const ArrayPtr\<String\>\& | [Array](../../array/) من سلاسل الفاصل. إذا كان فارغًا، لا يتم أي تقسيم. |
-| count | int | الحد الأقصى لعدد العناصر في مصفوفة التقسيمات. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| عدد | int | الحد الأقصى لعدد العناصر في مصفوفة التقسيمات. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -168,7 +163,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -186,7 +180,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | separators | const ArrayPtr\<String\>\& | [Array](../../array/) من سلاسل الفاصل. إذا كان فارغًا، لا يتم أي تقسيم. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -195,7 +189,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -212,9 +205,9 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فاصل | const String\& | السلسلة الفرعية التي تعمل كفاصل. إذا كانت فارغة، يُعامل حرف المسافة كفاصل. |
-| count | int | الحد الأقصى لعدد العناصر في مصفوفة التقسيمات. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| فاصل | const String\& | السلسلة الفرعية التي تعمل كفاصل. إذا كان فارغًا، يعمل حرف المسافة كفاصل. |
+| عدد | int | الحد الأقصى لعدد العناصر في مصفوفة التقسيمات. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -223,7 +216,6 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -240,8 +232,8 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فاصل | const String\& | السلسلة الفرعية التي تعمل كفاصل. إذا كانت فارغة، يُعامل حرف المسافة كفاصل. |
-| اختياري | StringSplitOptions | خيارات التقسيم. |
+| فاصل | const String\& | السلسلة الفرعية التي تعمل كفاصل. إذا كان فارغًا، يعمل حرف المسافة كفاصل. |
+| opt | StringSplitOptions | خيارات التقسيم. |
 
 ### ReturnValue
 
@@ -250,7 +242,6 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)

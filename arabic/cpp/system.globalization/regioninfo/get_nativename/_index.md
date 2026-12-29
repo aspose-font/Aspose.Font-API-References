@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::get_NativeName طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_NativeName"
 linktitle: "get_NativeName"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Globalization::RegionInfo::get_NativeName. يحصل على الاسم الأصلي للمنطقة في C++."

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/host/
 ## Host field
 
 
-Заголовок 'Host'.
+Имя заголовка 'Host'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Host

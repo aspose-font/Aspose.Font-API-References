@@ -2,7 +2,7 @@
 title: "Метод System::Collections::BitArray::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::Contains. Проверяет, присутствует ли определённое значение в контейнере. Не реализовано в C++."
+description: "Метод System::Collections::BitArray::Contains. Проверяет, присутствует ли конкретное значение в контейнере. Не реализовано в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections/bitarray/contains/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::Contains(const bool &item) const override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const bool\& | Элемент для поиска. |
+| item | const bool\& | Элемент для поиска. |
 
 ### ReturnValue
 

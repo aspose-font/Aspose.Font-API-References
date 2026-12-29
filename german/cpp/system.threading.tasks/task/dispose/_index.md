@@ -4,13 +4,13 @@ linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
 description: "System::Threading::Tasks::Task::Dispose Methode. Gibt Ressourcen frei, die mit der Aufgabe in C++ verbunden sind."
 type: docs
-weight: 900
+weight: 1000
 url: /de/cpp/system.threading.tasks/task/dispose/
 ---
 ## Task::Dispose method
 
 
-Gibt Ressourcen frei, die mit der Aufgabe verbunden sind.
+Gibt die mit der Aufgabe verbundenen Ressourcen frei.
 
 ```cpp
 void System::Threading::Tasks::Task::Dispose() override

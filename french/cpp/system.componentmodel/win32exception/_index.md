@@ -1,5 +1,5 @@
 ---
-title: "System::ComponentModel::Win32Exception typedef"
+title: "typedef System::ComponentModel::Win32Exception"
 linktitle: "Win32Exception"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::ComponentModel::Win32Exception en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.componentmodel/win32exception/
 
 
 ```cpp
-using System::ComponentModel::Win32Exception =  System::ExceptionWrapper<Details_Win32Exception>
+using System::ComponentModel::Win32Exception = System::ExceptionWrapper<Details_Win32Exception>
 ```
 
 ## Voir aussi

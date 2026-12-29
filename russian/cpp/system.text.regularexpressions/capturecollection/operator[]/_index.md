@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::operator[] метод"
+title: "System::Text::RegularExpressions::CaptureCollection::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::CaptureCollection::operator[] метод. Доступ к захвату в C++."
+description: "System::Text::RegularExpressions::CaptureCollection::operator[] method. Доступ к захвату в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.text.regularexpressions/capturecollection/operator[]/

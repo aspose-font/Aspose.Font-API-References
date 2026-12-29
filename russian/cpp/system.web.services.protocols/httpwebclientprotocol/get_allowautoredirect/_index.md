@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect method"
 linktitle: "get_AllowAutoRedirect"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect. Получает значение, указывающее, следует ли клиент перенаправлениям сервера, в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/get_allowautore
 ## HttpWebClientProtocol::get_AllowAutoRedirect method
 
 
-Получает значение, указывающее, следует ли клиент перенаправлениям сервера.
+Возвращает значение, указывающее, следует ли клиент перенаправлениям сервера.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect()

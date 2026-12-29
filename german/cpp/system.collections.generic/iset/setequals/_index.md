@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::SetEquals Methode"
+title: "System::Collections::Generic::ISet::SetEquals-Methode"
 linktitle: "SetEquals"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet::SetEquals Methode. Prüft, ob Set und Container dieselben Elemente in C++ enthalten."
+description: "System::Collections::Generic::ISet::SetEquals-Methode. Prüft, ob Menge und Container dieselben Elemente in C++ enthalten."
 type: docs
 weight: 900
 url: /de/cpp/system.collections.generic/iset/setequals/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ISet<T>::SetEquals(IEnumerablePtr oth
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | IEnumerablePtr | Container, gegen den geprüft wird. |
+| anderes | IEnumerablePtr | Container, gegen den geprüft wird. |
 
 ### ReturnValue
 

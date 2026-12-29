@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::EndGetRequestStream metodo"
+title: "Metodo System::Net::WebRequest::EndGetRequestStream"
 linktitle: "EndGetRequestStream"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::EndGetRequestStream metodo. Attende fino al completamento dell'operazione asincrona specificata per ottenere un flusso in C++."
+description: "Metodo System::Net::WebRequest::EndGetRequestStream. Attende fino al completamento dell'operazione asincrona specificata per ottenere un flusso in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net/webrequest/endgetrequeststream/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webrequest/endgetrequeststream/
 ## WebRequest::EndGetRequestStream method
 
 
-Attende finché l'operazione asincrona specificata per ottenere un flusso non termina.
+Attende fino al completamento dell'operazione asincrona specificata per ottenere lo stream.
 
 ```cpp
 virtual System::SharedPtr<IO::Stream> System::Net::WebRequest::EndGetRequestStream(System::SharedPtr<IAsyncResult> asyncResult)=0
@@ -23,7 +23,7 @@ virtual System::SharedPtr<IO::Stream> System::Net::WebRequest::EndGetRequestStre
 
 ### ReturnValue
 
-Lo stream per scrivere dati nella risorsa.
+Lo stream per scrivere dati sulla risorsa.
 
 ## Vedi anche
 

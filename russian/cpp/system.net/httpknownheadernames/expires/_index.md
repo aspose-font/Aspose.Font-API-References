@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/expires/
 ## Expires field
 
 
-Заголовок 'Expires'.
+Имя заголовка 'Expires'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Expires

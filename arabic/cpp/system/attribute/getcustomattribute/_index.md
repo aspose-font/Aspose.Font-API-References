@@ -10,7 +10,7 @@ url: /ar/cpp/system/attribute/getcustomattribute/
 ## Attribute::GetCustomAttribute method
 
 
-يعيد سمة مخصصة من نوع محدد مطبقة على النوع المحدد.
+يعيد سمة مخصصة من النوع المحدد مطبقة على النوع المحدد.
 
 ```cpp
 static Object::ptr System::Attribute::GetCustomAttribute(const TypeInfo &type, const TypeInfo &attributeType)
@@ -24,7 +24,7 @@ static Object::ptr System::Attribute::GetCustomAttribute(const TypeInfo &type, c
 
 ### ReturnValue
 
-سمة مسترجعة أو null إذا كان النوع المحدد لا يحتوي على سمة من النوع المحدد.
+سمة مسترجعة أو null إذا لم يكن للنوع المحدد سمة من النوع المحدد.
 
 ## انظر أيضًا
 

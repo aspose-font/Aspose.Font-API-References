@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes méthode"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes method"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes méthode. Renvoie la collection d'attributs pour le type complexe. Contient les éléments XmlSchemaAttribute et XmlSchemaAttributeGroupRef en C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes method. Renvoie la collection d'attributs pour le type complexe. Contient les éléments XmlSchemaAttribute et XmlSchemaAttributeGroupRef en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_attributes/

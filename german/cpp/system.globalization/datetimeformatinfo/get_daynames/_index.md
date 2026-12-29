@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_DayNames Methode"
 linktitle: "get_DayNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_DayNames-Methode. Gibt Tagesnamen in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::get_DayNames Methode. Ruft die Tagesnamen in C++ ab."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/datetimeformatinfo/get_daynames/

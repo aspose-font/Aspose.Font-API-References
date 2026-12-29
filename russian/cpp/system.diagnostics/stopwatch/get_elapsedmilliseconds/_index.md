@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::Stopwatch::get_ElapsedMilliseconds"
+title: "System::Diagnostics::Stopwatch::get_ElapsedMilliseconds метод"
 linktitle: "get_ElapsedMilliseconds"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::Stopwatch::get_ElapsedMilliseconds. Получает общее прошедшее время, измеренное текущим экземпляром, в миллисекундах в C++."
+description: "System::Diagnostics::Stopwatch::get_ElapsedMilliseconds метод. Получает общее прошедшее время, измеренное текущим экземпляром, в миллисекундах в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.diagnostics/stopwatch/get_elapsedmilliseconds/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/stopwatch/get_elapsedmilliseconds/
 ## Stopwatch::get_ElapsedMilliseconds method
 
 
-Возвращает общее прошедшее время, измеренное текущим экземпляром, в миллисекундах.
+Получает общее прошедшее время, измеренное текущим экземпляром, в миллисекундах.
 
 ```cpp
 int64_t System::Diagnostics::Stopwatch::get_ElapsedMilliseconds() const

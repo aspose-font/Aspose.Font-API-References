@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Icon::get_Width-Methode"
+title: "System::Drawing::Icon::get_Width Methode"
 linktitle: "get_Width"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Icon::get_Width-Methode. Gibt die Breite des Icons in C++ zurück."
+description: "System::Drawing::Icon::get_Width Methode. Gibt die Breite des Icons in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing/icon/get_width/

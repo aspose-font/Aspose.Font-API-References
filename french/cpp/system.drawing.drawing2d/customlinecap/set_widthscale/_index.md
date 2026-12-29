@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/set_widthscale/
 ## CustomLineCap::set_WidthScale method
 
 
-Définit la valeur d'échelle de ce cap personnalisé.
+Définit la valeur d'échelle de ce bouchon personnalisé.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::set_WidthScale(float value)

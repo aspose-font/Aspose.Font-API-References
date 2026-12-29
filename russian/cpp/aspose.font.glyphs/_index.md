@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Glyphs"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::Glyphs в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/aspose.font.glyphs/
 ---
 
@@ -18,7 +18,7 @@ url: /ru/cpp/aspose.font.glyphs/
 | [CompositeGlyphComponent](./compositeglyphcomponent/) | Представляет компонент составного глифа (глиф с матрицей размещения). |
 | [CompositeGlyphComponentList](./compositeglyphcomponentlist/) | Представляет список компонентов составного глифа. |
 | [Glyph](./glyph/) | Представляет глиф [Font](../aspose.font/font/). |
-| [GlyphId](./glyphid/) | Представляет идентификаторы глифов, доступные в [Font](../aspose.font/font/). Идентификатор [Glyph](./glyph/) — это уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор [Type1](../aspose.font.type1/) — это имя глифа, экземпляр класса ([GlyphStringId](./glyphstringid/)). Идентификатор TTF — это целочисленный индекс, экземпляр класса ([GlyphUInt32Id](./glyphuint32id/)). |
+| [GlyphId](./glyphid/) | Представляет идентификаторы глифов, доступные в [Font](../aspose.font/font/). Идентификатор [Glyph](./glyph/) — уникальный номер глифа, зависящий от типа шрифта. Например, идентификатор [Type1](../aspose.font.type1/) — это имя глифа, экземпляр класса ([GlyphStringId](./glyphstringid/)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](./glyphuint32id/)). |
 | [GlyphIdEventArgs](./glyphideventargs/) |  |
 | [GlyphIdList](./glyphidlist/) | Представляет список идентификаторов глифов. |
 | [GlyphStringId](./glyphstringid/) | Представляет строковый идентификатор глифа. |
@@ -32,7 +32,7 @@ url: /ru/cpp/aspose.font.glyphs/
 | [GlyphState](./glyphstate/) | Указывает состояние глифа. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [GlyphIdEventHandler](./glyphideventhandler/) |  |
 ## Functions

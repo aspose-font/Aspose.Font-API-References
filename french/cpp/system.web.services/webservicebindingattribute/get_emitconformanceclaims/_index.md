@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims méthode"
-linktitle: "obtenir_EmitConformanceClaims"
+linktitle: "get_EmitConformanceClaims"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims méthode. Obtient une valeur indiquant si le binding émet des revendications de conformité en C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims méthode. Obtient une valeur qui indique si la liaison émet des revendications de conformité en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.web.services/webservicebindingattribute/get_emitconformanceclaims/
@@ -19,7 +19,7 @@ bool System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaim
 
 ### ReturnValue
 
-Une valeur indiquant si le binding émet des revendications de conformité.
+Une valeur qui indique si la liaison émet des revendications de conformité.
 
 ## Voir aussi
 

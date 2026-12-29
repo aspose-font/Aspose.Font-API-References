@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::Remove(const SharedPtr<LinkedL
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodo | const SharedPtr\<LinkedListNode\<T\>\>\& | Nodo da rimuovere. |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | Nodo da rimuovere. |
 
 ## Vedi anche
 
@@ -40,7 +40,7 @@ bool System::Collections::Generic::LinkedList<T>::Remove(const T &element) overr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const T\& | Elemento da rimuovere. |
+| element | const T\& | Elemento da rimuovere. |
 
 ### ReturnValue
 

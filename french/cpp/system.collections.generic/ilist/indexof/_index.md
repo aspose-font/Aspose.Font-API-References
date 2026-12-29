@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IList::IndexOf méthode"
-linktitle: "IndexDe"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IList::IndexOf méthode. Obtient l'index de la première apparition de l'élément dans le conteneur en C++."
 type: docs
-weight: 400
+weight: 500
 url: /fr/cpp/system.collections.generic/ilist/indexof/
 ---
 ## IList::IndexOf method
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IList<T>::IndexOf(const T &item) const
 
 ### ReturnValue
 
-Index de la première apparition de l'élément dans le conteneur ou -1 si non trouvé.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## Voir aussi
 

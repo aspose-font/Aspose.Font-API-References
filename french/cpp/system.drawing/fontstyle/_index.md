@@ -1,6 +1,6 @@
 ---
 title: "Énumération System::Drawing::FontStyle"
-linktitle: "StyleDePolice"
+linktitle: "FontStyle"
 second_title: "Aspose.Font pour C++"
 description: "Énumération System::Drawing::FontStyle. Représente un style de police en C++."
 type: docs

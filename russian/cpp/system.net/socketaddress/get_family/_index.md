@@ -1,8 +1,8 @@
 ---
-title: "System::Net::SocketAddress::get_Family метод"
+title: "System::Net::SocketAddress::get_Family method"
 linktitle: "get_Family"
 second_title: "Aspose.Font для C++"
-description: "System::Net::SocketAddress::get_Family метод. Информация RTTI в C++."
+description: "System::Net::SocketAddress::get_Family method. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/socketaddress/get_family/

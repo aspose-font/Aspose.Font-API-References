@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::GetDaysInYear metodo"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JulianCalendar::GetDaysInYear metodo. Restituisce il numero di giorni in un anno specifico in C++."
+description: "System::Globalization::JulianCalendar::GetDaysInYear metodo. Ottiene il numero di giorni in un anno specifico in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/juliancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/juliancalendar/getdaysinyear/
 ## JulianCalendar::GetDaysInYear(int) const method
 
 
-Restituisce il numero di giorni nell'anno specifico.
+Ottiene il numero di giorni in un anno specifico.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Numero di giorni nell'anno specificato.
 ## JulianCalendar::GetDaysInYear(int, int) const method
 
 
-Restituisce il numero di giorni nell'anno specifico.
+Ottiene il numero di giorni in un anno specifico.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetDaysInYear(int year, int era) const override
@@ -47,7 +47,7 @@ int System::Globalization::JulianCalendar::GetDaysInYear(int year, int era) cons
 
 ### ReturnValue
 
-Numero di giorni nell'anno specificato dell'era specificata.
+Numero di giorni nell'anno specificato di era specificata.
 
 ## Vedi anche
 

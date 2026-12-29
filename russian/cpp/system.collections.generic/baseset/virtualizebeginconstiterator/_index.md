@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::virtualizeBeginConstIterator метод"
+title: "Метод System::Collections::Generic::BaseSet::virtualizeBeginConstIterator"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::virtualizeBeginConstIterator метод. Возвращает реализацию константного begin‑итератора для текущего контейнера в C++."
+description: "Метод System::Collections::Generic::BaseSet::virtualizeBeginConstIterator. Получает реализацию константного итератора begin для текущего контейнера в C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ru/cpp/system.collections.generic/baseset/virtualizebeginconstiterator/
 ---
 ## BaseSet::virtualizeBeginConstIterator method

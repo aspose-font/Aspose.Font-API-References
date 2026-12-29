@@ -4,7 +4,7 @@ linktitle: "set_Scheduler"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::set_Scheduler метод. Устанавливает планировщик, связанный с этой задачей, в C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /ru/cpp/system.threading.tasks/task/set_scheduler/
 ---
 ## Task::set_Scheduler method

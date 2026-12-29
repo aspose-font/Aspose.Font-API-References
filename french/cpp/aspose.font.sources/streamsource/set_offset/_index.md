@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::set_Offset méthode"
+title: "Méthode Aspose::Font::Sources::StreamSource::set_Offset"
 linktitle: "set_Offset"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::StreamSource::set_Offset méthode. Définit le décalage à l'intérieur de la source en C++."
+description: "Méthode Aspose::Font::Sources::StreamSource::set_Offset. Définit le décalage à l'intérieur de la source en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.sources/streamsource/set_offset/

@@ -4,7 +4,7 @@ linktitle: "Null"
 second_title: "Aspose.Font per C++"
 description: "Campo System::String::Null. Stringa null in C++."
 type: docs
-weight: 7500
+weight: 7600
 url: /it/cpp/system/string/null/
 ---
 ## Null field

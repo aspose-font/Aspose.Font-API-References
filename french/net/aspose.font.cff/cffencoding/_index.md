@@ -1,7 +1,7 @@
 ---
-title: CffEncoding
-second_title: Référence de l'API Aspose.Font pour .NET
-description: Représente le codage de police CFF.
+title: "Classe CffEncoding"
+second_title: "Référence de l'API Aspose.Font pour .NET"
+description: "Classe Aspose.Font.Cff.CffEncoding. Représente l'encodage de la police CFF"
 type: docs
 weight: 20
 url: /fr/net/aspose.font.cff/cffencoding/
@@ -16,23 +16,23 @@ public class CffEncoding : IFontEncoding, ISupportsNameAddressing
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [DecodeToGid](../../aspose.font.cff/cffencoding/decodetogid)(uint) | Obtient Gid pour charCode passé. Cette méthode est conçue pour un CFF CIDFonts, où charCode doit être une valeur CID valide. Glyph id est un numéro unique pour un glyphe, qui dépend du type de police. CFF Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) classe ou ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) classe. |
-| [DecodeToGidParameterized](../../aspose.font.cff/cffencoding/decodetogidparameterized)(IEncodingParameters, uint) | Méthode de décodage paramétrée. Non pris en charge pour le type de police CFF. |
-| [Encode](../../aspose.font.cff/cffencoding/encode)(uint, uint) | Encode le glyphe. Non pris en charge pour les types de police CFF. |
-| [GetNameToCharCodeIndex](../../aspose.font.cff/cffencoding/getnametocharcodeindex)() | Renvoie le nom de la carte d'encodage du code de caractère. Remarque : le code de caractère n'est pas un unicode. Le code de caractère est un index de caractères dans Font encoding "table". |
-| [GetNameToGidIndex](../../aspose.font.cff/cffencoding/getnametogidindex)() | Renvoie le nom de la carte d'encodage du code de caractère. Remarque : Le code de caractère n'est pas un unicode. Le code de caractère est un index de caractères dans Font encoding "table". |
-| [GetNameToSidIndex](../../aspose.font.cff/cffencoding/getnametosidindex)() | Renvoie le nom de la carte d'encodage du code de caractère. Remarque : Le code de caractère n'est pas un unicode. Le code de caractère est un index de caractères dans Font encoding "table". |
-| [GetSidName](../../aspose.font.cff/cffencoding/getsidname)(int) | Obtient le nom du SID spécifié. |
-| [GidToUnicode](../../aspose.font.cff/cffencoding/gidtounicode)(GlyphId) | Décode Gid en unicode. Glyph id est un numéro unique pour un glyphe, qui dépend du type de police. CFF Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) classe ou ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) classe. |
-| [UnicodeToGid](../../aspose.font.cff/cffencoding/unicodetogid)(uint) | Décode un unicode et renvoie l'identifiant du glyphe. L'identifiant du glyphe est un numéro unique pour un glyphe, qui dépend du type de police. CFF L'identifiant du glyphe de la police peut être une instance de ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) classe ou ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) classe. |
+| [DecodeToGid](../../aspose.font.cff/cffencoding/decodetogid/)(uint) | Obtient le Gid pour le charCode fourni. Cette méthode est conçue pour les CFF CIDFonts, où le charCode doit être une valeur CID valide. L'identifiant du glyphe est un nombre unique pour un glyphe, dépendant du type de police. L'identifiant de glyphe CFF peut être une instance de la classe ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) ou de la classe ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). |
+| [DecodeToGidParameterized](../../aspose.font.cff/cffencoding/decodetogidparameterized/)(IEncodingParameters, uint) | Méthode de décodage paramétrée. Non prise en charge pour le type de police CFF. |
+| [Encode](../../aspose.font.cff/cffencoding/encode/)(uint, uint) | Encode le glyphe. Non pris en charge pour les types de police CFF. |
+| [GetNameToCharCodeIndex](../../aspose.font.cff/cffencoding/getnametocharcodeindex/)() | Renvoie la table de correspondance nom → code caractère. Remarque : le code caractère n'est pas un unicode. Le code caractère est un indice de caractère dans la "table" d'encodage de la police. |
+| [GetNameToGidIndex](../../aspose.font.cff/cffencoding/getnametogidindex/)() | Renvoie la table de correspondance nom → code caractère. Remarque : le code caractère n'est pas un unicode. Le code caractère est un indice de caractère dans la "table" d'encodage de la police. |
+| [GetNameToSidIndex](../../aspose.font.cff/cffencoding/getnametosidindex/)() | Renvoie la table de correspondance nom → code caractère. Remarque : le code caractère n'est pas un unicode. Le code caractère est un indice de caractère dans la "table" d'encodage de la police. |
+| [GetSidName](../../aspose.font.cff/cffencoding/getsidname/)(int) | Obtient le nom pour le SID spécifié. |
+| [GidToUnicode](../../aspose.font.cff/cffencoding/gidtounicode/)(GlyphId) | Décode le Gid en unicode. L'identifiant du glyphe est un nombre unique pour un glyphe, dépendant du type de police. L'identifiant de glyphe CFF peut être une instance de la classe ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) ou de la classe ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). |
+| [UnicodeToGid](../../aspose.font.cff/cffencoding/unicodetogid/)(uint) | Décode un unicode et renvoie l'identifiant du glyphe. L'identifiant du glyphe est un nombre unique pour un glyphe, dépendant du type de police. L'identifiant de glyphe CFF peut être une instance de la classe ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) ou de la classe ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). |
 
-### Voir également
+### Voir aussi
 
-* interface [IFontEncoding](../../aspose.font/ifontencoding)
-* interface [ISupportsNameAddressing](../../aspose.font/isupportsnameaddressing)
-* espace de noms [Aspose.Font.Cff](../../aspose.font.cff)
-* Assemblée [Aspose.Font](../../)
+* interface [IFontEncoding](../../aspose.font/ifontencoding/)
+* interface [ISupportsNameAddressing](../../aspose.font/isupportsnameaddressing/)
+* namespace [Aspose.Font.Cff](../../aspose.font.cff/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

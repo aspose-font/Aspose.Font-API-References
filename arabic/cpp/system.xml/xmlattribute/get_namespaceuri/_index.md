@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::get_NamespaceURI"
 linktitle: "get_NamespaceURI"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_NamespaceURI. تُرجع معرف مساحة الاسم لهذه العقدة في C++."
+description: "طريقة System::Xml::XmlAttribute::get_NamespaceURI. تُرجع URI مساحة الاسم لهذه العقدة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlattribute/get_namespaceuri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/get_namespaceuri/
 ## XmlAttribute::get_NamespaceURI method
 
 
-يعيد URI مساحة الاسم لهذه العقدة.
+يرجع URI مساحة الاسم لهذه العقدة.
 
 ```cpp
 String System::Xml::XmlAttribute::get_NamespaceURI() override
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_NamespaceURI() override
 
 ### ReturnValue
 
-معرف مساحة الاسم لهذه العقدة. إذا لم تُعطَ السمة مساحة اسم صريحة، تُعيد هذه الطريقة [String::Empty](../../../system/string/empty/).
+URI مساحة الاسم لهذه العقدة. إذا لم تُعطَ السمة مساحة اسم صريحة، تُعيد هذه الطريقة [String::Empty](../../../system/string/empty/).
 
 ## انظر أيضًا
 

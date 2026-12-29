@@ -1,10 +1,10 @@
 ---
 title: "System::Array::Resize metodu"
-linktitle: "Yeniden boyutlandır"
-second_title: "Aspose.Font için C++"
-description: "System::Array::Resize metodu. Belirtilen dizinin boyutunu belirtilen değere değiştirir veya C++'ta belirtilen boyutta yeni bir dizi oluşturur."
+linktitle: "Resize"
+second_title: "Aspose.Font C++ için"
+description: "System::Array::Resize yöntemi. Belirtilen dizinin boyutunu belirtilen değere değiştirir veya belirtilen boyutta yeni bir dizi oluşturur C++'ta."
 type: docs
-weight: 5600
+weight: 5800
 url: /tr/cpp/system/array/resize/
 ---
 ## Array::Resize method
@@ -19,8 +19,8 @@ template<typename Type> static void System::Array<T>::Resize(ArrayPtr<Type> &arr
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | ArrayPtr\<Type\>\& | [Array](../) yeniden boyutlandırmak için. **arr** null işaretçi ise, yeni dizi oluşturulacak. |
-| new_size | int | Dizinin yeni boyutu, ya da **arr** null ise yeni dizinin boyutu |
+| arr | ArrayPtr\<Type\>\& | [Array](../) yeniden boyutlandırmak için. **arr** null işaretçi ise, yeni dizi oluşturulacaktır |
+| new_size | int | Dizinin yeni boyutu, ya da **arr**'in yeni dizi boyutu null'dur |
 
 ## Ayrıca Bakınız
 

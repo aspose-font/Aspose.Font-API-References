@@ -25,7 +25,7 @@ class ContentDispositionHeaderValue : public System::ICloneable
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override | Сравнивает объекты, используя семантику C# [Object.Equals](../../system/object/equals/). |
 | [get_CreationDate](./get_creationdate/)() | Получает дату создания файла. |
 | [get_DispositionType](./get_dispositiontype/)() | Информация RTTI. |
-| [get_FileName](./get_filename/)() | Получает значение, определяющее, как сформировать имя файла для сохранения полезной нагрузки сообщения. Используется, когда сущность отсоединена и сохраняется в отдельном файле. |
+| [get_FileName](./get_filename/)() | Получает значение, определяющее, как сформировать имя файла для сохранения полезной нагрузки сообщения. Используется, когда сущность отсоединена и сохраняется в отдельный файл. |
 | [get_FileNameStar](./get_filenamestar/)() | Получает значение, определяющее, как формировать имена файлов для хранения полезной нагрузки сообщения. Используется, когда сущности отсоединены и сохраняются в отдельных файлах. |
 | [get_ModificationDate](./get_modificationdate/)() | Получает дату изменения файла. |
 | [get_Name](./get_name/)() | Получает имя части тела содержимого. |

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::ToGuid"
+title: "System::Xml::XmlConvert::ToGuid metodo"
 linktitle: "ToGuid"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::ToGuid. Converte la String in un equivalente Guid in C++."
+description: "System::Xml::XmlConvert::ToGuid metodo. Converte la String in un equivalente Guid in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml/xmlconvert/toguid/
@@ -19,7 +19,7 @@ static Guid System::Xml::XmlConvert::ToGuid(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 

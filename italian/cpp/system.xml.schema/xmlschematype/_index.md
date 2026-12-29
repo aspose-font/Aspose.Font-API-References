@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaType"
+title: "System::Xml::Schema::XmlSchemaType classe"
 linktitle: "XmlSchemaType"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaType. La classe base per tutti i tipi semplici e i tipi complessi in C++."
+description: "System::Xml::Schema::XmlSchemaType classe. La classe base per tutti i tipi semplici e i tipi complessi in C++."
 type: docs
 weight: 6800
 url: /it/cpp/system.xml.schema/xmlschematype/
@@ -31,8 +31,8 @@ class XmlSchemaType : public System::Xml::Schema::XmlSchemaAnnotated
 | [get_QualifiedName](./get_qualifiedname/)() | Restituisce il nome qualificato per il tipo costruito dall'attributo **Name** di questo tipo. Questo è un valore post-compilazione dello schema. |
 | [get_TypeCode](./get_typecode/)() | Restituisce il [XmlTypeCode](../xmltypecode/) del tipo. |
 | static [GetBuiltInComplexType](./getbuiltincomplextype/)(XmlTypeCode) | Restituisce un [XmlSchemaComplexType](../xmlschemacomplextype/) che rappresenta il tipo complesso incorporato del tipo complesso specificato. |
-| static [GetBuiltInComplexType](./getbuiltincomplextype/)(const SharedPtr\<XmlQualifiedName\>\&) | Restituisce un [XmlSchemaComplexType](../xmlschemacomplextype/) che rappresenta il tipo complesso incorporato del tipo complesso specificato per nome qualificato. |
-| static [GetBuiltInSimpleType](./getbuiltinsimpletype/)(const SharedPtr\<XmlQualifiedName\>\&) | Restituisce un [XmlSchemaSimpleType](../xmlschemasimpletype/) che rappresenta il tipo semplice incorporato del tipo semplice specificato per nome qualificato. |
+| static [GetBuiltInComplexType](./getbuiltincomplextype/)(const SharedPtr\<XmlQualifiedName\>\&) | Restituisce un [XmlSchemaComplexType](../xmlschemacomplextype/) che rappresenta il tipo complesso incorporato del tipo complesso specificato dal nome qualificato. |
+| static [GetBuiltInSimpleType](./getbuiltinsimpletype/)(const SharedPtr\<XmlQualifiedName\>\&) | Restituisce un [XmlSchemaSimpleType](../xmlschemasimpletype/) che rappresenta il tipo semplice incorporato del tipo semplice specificato dal nome qualificato. |
 | static [GetBuiltInSimpleType](./getbuiltinsimpletype/)(XmlTypeCode) | Restituisce un [XmlSchemaSimpleType](../xmlschemasimpletype/) che rappresenta il tipo semplice incorporato del tipo semplice specificato. |
 | static [IsDerivedFrom](./isderivedfrom/)(SharedPtr\<XmlSchemaType\>, const SharedPtr\<XmlSchemaType\>\&, XmlSchemaDerivationMethod) | Restituisce un valore che indica se il tipo di schema derivato specificato è derivato dal tipo di schema base specificato. |
 | [set_Final](./set_final/)(XmlSchemaDerivationMethod) | Imposta l'attributo final della derivazione del tipo che indica se sono consentite ulteriori derivazioni. |
@@ -41,14 +41,14 @@ class XmlSchemaType : public System::Xml::Schema::XmlSchemaAnnotated
 | [XmlSchemaType](./xmlschematype/)() | Inizializza una nuova istanza della classe [XmlSchemaType](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

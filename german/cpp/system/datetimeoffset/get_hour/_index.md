@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Hour-Methode"
+title: "System::DateTimeOffset::get_Hour‑Methode"
 linktitle: "get_Hour"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::get_Hour-Methode. Gibt die Stundenkomponente des aktuellen Objekts in C++ zurück."
+description: "System::DateTimeOffset::get_Hour‑Methode. Gibt die Stundenkomponente des aktuellen Objekts in C++ zurück."
 type: docs
 weight: 1900
 url: /de/cpp/system/datetimeoffset/get_hour/

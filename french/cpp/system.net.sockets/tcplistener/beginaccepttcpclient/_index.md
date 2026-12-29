@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::BeginAcceptTcpClient méthode"
+title: "Méthode System::Net::Sockets::TcpListener::BeginAcceptTcpClient"
 linktitle: "BeginAcceptTcpClient"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpListener::BeginAcceptTcpClient méthode. Initialise une opération d'acceptation asynchrone en C++."
+description: "Méthode System::Net::Sockets::TcpListener::BeginAcceptTcpClient. Initialise une opération d'acceptation asynchrone en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.sockets/tcplistener/beginaccepttcpclient/
@@ -19,8 +19,8 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpListener::BeginAcceptTc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rappel | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| rappel | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

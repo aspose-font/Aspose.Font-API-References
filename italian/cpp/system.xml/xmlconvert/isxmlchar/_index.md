@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlconvert/isxmlchar/
 ## XmlConvert::IsXmlChar method
 
 
-Verifica se il carattere fornito è un carattere XML valido.
+Verifica se il carattere passato è un carattere XML valido.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlChar(char16_t ch)

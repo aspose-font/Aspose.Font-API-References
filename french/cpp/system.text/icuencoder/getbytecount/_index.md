@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoder::GetByteCount méthode"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::ICUEncoder::GetByteCount méthode. Obtient le nombre d'octets nécessaires pour encoder un tampon en C++."
+description: "System::Text::ICUEncoder::GetByteCount méthode. Obtient le nombre d'octets nécessaires pour coder un tampon en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/icuencoder/getbytecount/
@@ -26,7 +26,7 @@ virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int i
 
 ### ReturnValue
 
-Nombre d’octets requis pour encoder le tampon.
+Nombre d'octets requis pour encoder le tampon.
 
 ## Voir aussi
 
@@ -52,7 +52,7 @@ virtual int System::Text::ICUEncoder::GetByteCount(const char_t *chars, int coun
 
 ### ReturnValue
 
-Nombre d’octets requis pour encoder le tampon.
+Nombre d'octets requis pour encoder le tampon.
 
 ## Voir aussi
 

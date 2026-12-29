@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::set_UseNagleAlgorithm metodo"
 linktitle: "set_UseNagleAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePoint::set_UseNagleAlgorithm metodo. Imposta un valore che indica se l'algoritmo Nagle è utilizzato dalle connessioni gestite dall'istanza corrente in C++."
+description: "System::Net::ServicePoint::set_UseNagleAlgorithm method. Imposta un valore che indica se l'algoritmo Nagle è utilizzato dalle connessioni gestite dall'istanza corrente in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.net/servicepoint/set_usenaglealgorithm/

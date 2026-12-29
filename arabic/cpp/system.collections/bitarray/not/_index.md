@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::Not"
+title: "System::Collections::BitArray::Not method"
 linktitle: "ليس"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::Not. تنفي مجموعة البتات في C++."
+description: "System::Collections::BitArray::Not method. يعكس BitSet في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.collections/bitarray/not/
@@ -19,7 +19,7 @@ BitArrayPtr System::Collections::BitArray::Not()
 
 ### ReturnValue
 
-مجموعة البتات المنفية.
+BitSet المعكوس.
 
 ## انظر أيضًا
 

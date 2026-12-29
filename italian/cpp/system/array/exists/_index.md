@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Array::Exists"
-linktitle: "Exists"
+title: "System::Array::Exists metodo"
+linktitle: "Esiste"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Array::Exists. Determina se l'oggetto Array specificato contiene un elemento che soddisfa i requisiti del predicato specificato in C++."
 type: docs
-weight: 5000
+weight: 5200
 url: /it/cpp/system/array/exists/
 ---
 ## Array::Exists method

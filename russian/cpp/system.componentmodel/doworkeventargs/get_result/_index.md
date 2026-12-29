@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::DoWorkEventArgs::get_Result method"
+title: "Метод System::ComponentModel::DoWorkEventArgs::get_Result"
 linktitle: "get_Result"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::DoWorkEventArgs::get_Result method. Возвращает свойство Result; не реализовано в C++."
+description: "Метод System::ComponentModel::DoWorkEventArgs::get_Result. Получает свойство Result; не реализовано в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.componentmodel/doworkeventargs/get_result/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.componentmodel/doworkeventargs/get_result/
 ## DoWorkEventArgs::get_Result method
 
 
-Возвращает свойство Result; не реализовано.
+Получает свойство Result; не реализовано.
 
 ```cpp
 SharedPtr<System::Object> System::ComponentModel::DoWorkEventArgs::get_Result()

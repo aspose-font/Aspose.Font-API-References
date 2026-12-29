@@ -2,9 +2,9 @@
 title: "System::Diagnostics::TraceEventType enum"
 linktitle: "TraceEventType"
 second_title: "Aspose.Font pour C++"
-description: "Enum System::Diagnostics::TraceEventType. Identifie le type d'événement qui a déclenché la trace en C++."
+description: "Enum System::Diagnostics::TraceEventType. Identifie le type d'événement qui a provoqué la trace en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum
@@ -21,12 +21,12 @@ enum class TraceEventType
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Critique | 1 | Erreur fatale ou plantage de l'application. |
-| Erreur | 2 | Erreur récupérable. |
-| Avertissement | 4 | Problème non critique. |
+| Error | 2 | Erreur récupérable. |
+| Warning | 4 | Problème non critique. |
 | Information | 8 | Message informatif. |
 | Verbeux | 16 | Trace de débogage. |
-| Démarrer | 256 | Début d'une opération logique. |
-| Arrêter | 512 | Fin d'une opération logique. |
+| Start | 256 | Début d'une opération logique. |
+| Arrêt | 512 | Arrêt d'une opération logique. |
 | Suspendre | 1024 | Suspension d'une opération logique. |
 | Reprendre | 2048 | Reprise d'une opération logique. |
 | Transfert | 4096 | Modification de l'identité de corrélation. |

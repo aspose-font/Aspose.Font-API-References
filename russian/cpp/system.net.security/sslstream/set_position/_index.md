@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::set_Position method"
+title: "System::Net::Security::SslStream::set_Position метод"
 linktitle: "set_Position"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::set_Position method. Устанавливает позицию потока в C++."
+description: "System::Net::Security::SslStream::set_Position метод. Устанавливает позицию потока в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.net.security/sslstream/set_position/
@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::set_Position(int64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Байтовое смещение, в которое следует установить позицию потока |
+| value | int64_t | Байтовое смещение, на которое нужно установить позицию потока |
 
 ## См. также
 

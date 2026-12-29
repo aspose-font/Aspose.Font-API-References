@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/get_dontfragment/
 ## Socket::get_DontFragment method
 
 
-Получает значение, указывающее, разрешает ли сокет фрагментацию IP‑датаграмм.
+Получает значение, указывающее, разрешает ли socket фрагментацию IP‑датаграмм.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_DontFragment()

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/icon/get_height/
 ## Icon::get_Height method
 
 
-Возвращает высоту иконки.
+Возвращает высоту значка.
 
 ```cpp
 int32_t System::Drawing::Icon::get_Height() const

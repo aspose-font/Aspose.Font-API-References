@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::AssemblyConstants::ReleaseDate Feld"
-linktitle: "ReleaseDate"
+title: "Aspose::Font::AssemblyConstants::ReleaseDate-Feld"
+linktitle: "Veröffentlichungsdatum"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::AssemblyConstants::ReleaseDate Feld. Dies wird vom Aspose-Lizenzcode verwendet, um das Ablaufdatum des Abonnements zu prüfen. Sie müssen dies auf das Datum setzen, an dem Sie ein Release oder einen Hotfix in C++ veröffentlichen."
+description: "Aspose::Font::AssemblyConstants::ReleaseDate-Feld. Wird vom Lizenzcode von Aspose verwendet, um das Ablaufdatum des Abonnements zu prüfen. Sie müssen diesen Wert auf das Datum setzen, an dem Sie ein Release oder einen Hotfix in C++ veröffentlichen."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font/assemblyconstants/releasedate/

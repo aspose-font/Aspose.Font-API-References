@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::TimerQueue::GetInstance"
+title: "System::Threading::TimerQueue::GetInstance méthode"
 linktitle: "GetInstance"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::TimerQueue::GetInstance. Implémentation singleton en C++."
+description: "System::Threading::TimerQueue::GetInstance méthode. Implémentation singleton en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/timerqueue/getinstance/
@@ -18,7 +18,6 @@ static TimerQueue & System::Threading::TimerQueue::GetInstance()
 
 ## Voir aussi
 
-* Class [TimerQueue](../)
 * Class [TimerQueue](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Write yöntemi"
+title: "System::IO::StreamWriter::Write metodu"
 linktitle: "Write"
-second_title: "Aspose.Font için C++"
-description: "System::IO::StreamWriter::Write yöntemi. Belirtilen karakteri C++'ta akışa yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::StreamWriter::Write metodu. C++'ta akışa belirtilen karakteri yazar."
 type: docs
 weight: 1000
 url: /tr/cpp/system.io/streamwriter/write/
@@ -19,7 +19,7 @@ void System::IO::StreamWriter::Write(char_t value) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | char_t | Yazılacak karakter |
+| value | char_t | Yazılacak karakter |
 
 ## Ayrıca Bakınız
 
@@ -38,7 +38,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
 
 ## Ayrıca Bakınız
 
@@ -58,9 +58,9 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
-| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki 0 tabanlı indeks |
-| count | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki öğenin 0 tabanlı indeksi |
+| sayım | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin sonuna kadar sürdüğünü belirtir |
 
 ## Ayrıca Bakınız
 
@@ -71,7 +71,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 ## StreamWriter::Write(const char_t *) method
 
 
-Belirtilen C-dizesini akışa yazar.
+Belirtilen c-dizisini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::Write(const char_t *buffer) override
@@ -80,7 +80,7 @@ void System::IO::StreamWriter::Write(const char_t *buffer) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const char_t * | Yazılacak c-string |
+| tampon | const char_t * | Yazılacak c-dizgisi |
 
 ## Ayrıca Bakınız
 
@@ -104,7 +104,6 @@ void System::IO::StreamWriter::Write(const SharedPtr<Object> &obj) override
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -120,7 +119,7 @@ void System::IO::StreamWriter::Write(const String &value) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Yazılacak dize |
+| value | const String\& | Yazılacak dize |
 
 ## Ayrıca Bakınız
 
@@ -140,7 +139,7 @@ template<typename T> void System::IO::StreamWriter::Write(const System::SharedPt
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Nesnenin türü |
+| T | Objenin türü |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |

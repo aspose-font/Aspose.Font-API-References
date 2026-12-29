@@ -1,5 +1,5 @@
 ---
-title: "Метод System::ValueTuple::Equals"
+title: "System::ValueTuple::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод Equals класса System::ValueTuple в C++."
@@ -7,18 +7,17 @@ type: docs
 weight: 200
 url: /ru/cpp/system/valuetuple/equals/
 ---
-## ValueTuple::Equals(const ValueTuple\&) method
+## ValueTuple::Equals(const ValueTuple\&) const method
 
 
 
 
 ```cpp
-bool System::ValueTuple<Args>::Equals(const ValueTuple &other)
+bool System::ValueTuple<Args>::Equals(const ValueTuple &other) const
 ```
 
 ## См. также
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,7 +37,7 @@ bool System::ValueTuple<Args>::Equals(SharedPtr<Object> obj)
 
 ### ReturnValue
 
-True если текущий и указанный объекты идентичны, иначе — false
+True, если текущий и указанный объекты идентичны, иначе — false
 
 ## См. также
 

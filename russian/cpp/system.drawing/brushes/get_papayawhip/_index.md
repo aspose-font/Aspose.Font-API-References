@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_PapayaWhip метод"
 linktitle: "get_PapayaWhip"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_PapayaWhip метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFEFD5 в C++."
+description: "System::Drawing::Brushes::get_PapayaWhip метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFEFD5 в C++."
 type: docs
 weight: 10700
 url: /ru/cpp/system.drawing/brushes/get_papayawhip/

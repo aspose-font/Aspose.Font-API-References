@@ -4,7 +4,7 @@ linktitle: "InvalidatableTracker"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::InvalidatableTracker Klasse. Klasse, die Tracker von Invalidatable-Objekten in C++ implementiert."
 type: docs
-weight: 1500
+weight: 1600
 url: /de/cpp/system.collections/invalidatabletracker/
 ---
 ## InvalidatableTracker class

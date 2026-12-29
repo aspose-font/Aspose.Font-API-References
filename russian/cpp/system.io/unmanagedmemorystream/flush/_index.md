@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::UnmanagedMemoryStream::Flush"
+title: "System::IO::UnmanagedMemoryStream::Flush метод"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::UnmanagedMemoryStream::Flush. Не делает ничего в C++."
+description: "System::IO::UnmanagedMemoryStream::Flush метод. Не делает ничего в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/unmanagedmemorystream/flush/

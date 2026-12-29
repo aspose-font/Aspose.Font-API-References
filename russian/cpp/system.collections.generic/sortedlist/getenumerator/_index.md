@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::SortedList::GetEnumerator"
+title: "System::Collections::Generic::SortedList::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::SortedList::GetEnumerator. Получает перечислитель, проходящий по текущему списку в C++."
+description: "System::Collections::Generic::SortedList::GetEnumerator метод. Получает перечислитель, перебирающий текущий список в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/sortedlist/getenumerator/
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumer
 
 ### ReturnValue
 
-Указатель на вновь созданный перечислитель, проходящий по текущему списку.
+Указатель на только что созданный перечислитель, перебирающий текущий список.
 
 ## См. также
 

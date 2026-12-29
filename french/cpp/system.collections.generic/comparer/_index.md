@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Collections::Generic::Comparer"
-linktitle: "Comparer"
+title: "System::Collections::Generic::Comparer class"
+linktitle: "Comparateur"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::Comparer. Fournit une classe de base pour les implémentations de l'interface générique System.Collections.Generic.IComparer en C++."
+description: "System::Collections::Generic::Comparer class. Fournit une classe de base pour les implémentations de l'interface générique System.Collections.Generic.IComparer en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.generic/comparer/

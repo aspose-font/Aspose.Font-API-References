@@ -1,9 +1,9 @@
 ---
 title: "Aspose.Font.Utils"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "عنصر نائب للوثائق لمجال الاسم Aspose.Font.Utils"
+description: "عنصر نائب للوثائق لمساحة الأسماء Aspose.Font.Utils"
 type: docs
-weight: 200
+weight: 210
 url: /ar/net/aspose.font.utils/
 ---
 عنصر نائب للوثائق لمساحة الاسم `Aspose.Font.Utils`.

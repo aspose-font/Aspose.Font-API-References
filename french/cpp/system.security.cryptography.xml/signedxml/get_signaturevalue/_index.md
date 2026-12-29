@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::get_SignatureValue méthode"
-linktitle: "obtenir_ValeurSignature"
+title: "méthode System::Security::Cryptography::Xml::SignedXml::get_SignatureValue"
+linktitle: "get_SignatureValue"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_SignatureValue de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

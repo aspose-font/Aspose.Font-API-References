@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/operator[]/
 ## StringCollection::operator[] method
 
 
-دالة وصول.
+دالة الوصول.
 
 ```cpp
 System::String & System::Collections::Specialized::StringCollection::operator[](int index)
@@ -19,11 +19,11 @@ System::String & System::Collections::Specialized::StringCollection::operator[](
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على العنصر. |
+| index | int | [الفهرس](../../../system/index/) للحصول على العنصر عند. |
 
 ### ReturnValue
 
-إشارة إلى سلسلة في الموضع المحدد، إما موجودة أو تم إنشاؤها حديثًا.
+إشارة إلى سلسلة في الموضع المحدد، سواء كانت موجودة أو تم إنشاؤها حديثًا.
 
 ## انظر أيضًا
 

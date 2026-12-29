@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteByte yöntemi."
+title: "System::Runtime::InteropServices::Marshal::WriteByte metodu"
 linktitle: "WriteByte"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::WriteByte yöntemi. C++'ta belleğe bayt yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::WriteByte yöntemi. C++'da baytı belleğe yazar."
 type: docs
-weight: 1700
+weight: 1900
 url: /tr/cpp/system.runtime.interopservices/marshal/writebyte/
 ---
 ## Marshal::WriteByte(IntPtr, int, uint8_t) method
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteByte(IntPtr ptr, int
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
-| değer | uint8_t | yazmak için. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
+| value | uint8_t | yazmak için. |
 
 ## Ayrıca Bakınız
 
@@ -40,8 +40,8 @@ static void System::Runtime::InteropServices::Marshal::WriteByte(IntPtr ptr, uin
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| değer | uint8_t | yazmak için. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| value | uint8_t | yazmak için. |
 
 ## Ayrıca Bakınız
 

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessageStage enum"
 linktitle: "SoapMessageStage"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessageStage enum. Elenca le fasi di elaborazione dei messaggi SOAP in C++."
+description: "System::Web::Services::Protocols::SoapMessageStage enum. Elenca gli stadi di elaborazione dei messaggi SOAP in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.web.services.protocols/soapmessagestage/
@@ -20,8 +20,8 @@ enum class SoapMessageStage
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| AfterDeserialize | 8 | La fase che segue la deserializzazione. |
-| AfterSerialize | 2 | La fase che segue la serializzazione. |
+| AfterDeserialize | 8 | Lo stadio che segue la deserializzazione. |
+| AfterSerialize | 2 | La fase che avviene dopo la serializzazione. |
 | BeforeDeserialize | 4 | La fase che precede la deserializzazione. |
 | BeforeSerialize | 1 | La fase che precede la serializzazione. |
 

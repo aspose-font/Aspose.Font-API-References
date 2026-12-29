@@ -2,7 +2,7 @@
 title: "طريقة System::DateTime::operator<"
 linktitle: "operator<"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::operator<. تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي تسبق القيمة التي يمثلها كائن DateTime المحدد في C++."
+description: "طريقة System::DateTime::operator<. تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي أسبق من القيمة التي يمثلها كائن DateTime المحدد في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system/datetime/operator_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/operator_/
 ## DateTime::operator<(DateTime) const method
 
 
-تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي تسبق القيمة التي يمثلها كائن [DateTime](../) المحدد.
+تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي أسبق من القيمة التي يمثلها كائن [DateTime](../) المحدد.
 
 ```cpp
 bool System::DateTime::operator<(DateTime other) const
@@ -19,15 +19,14 @@ bool System::DateTime::operator<(DateTime other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | DateTime | الكائن [DateTime](../) للمقارنة مع الكائن الحالي |
+| other | DateTime | كائن [DateTime](../) لمقارنة الكائن الحالي معه |
 
 ### ReturnValue
 
-صحيح إذا كانت قيمة التاريخ والوقت التي يمثلها الكائن الحالي سابقة للقيمة التي يمثلها **other**، وإلا - خطأ
+صحيح إذا كانت قيمة التاريخ والوقت التي يمثلها العنصر الحالي أسبق من القيمة التي يمثلها **other**, وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,18 +45,18 @@ bool System::DateTime::operator<(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-العنوان: System::DateTime::operator> طريقة
-عنوان_الرابط: operator>
-العنوان_الثاني: Aspose.Font for C++
-الوصف: 'System::DateTime::operator> طريقة. يحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي تكون لاحقة للقيمة التي يمثلها كائن DateTime المحدد في C++.'
+title: طريقة System::DateTime::operator>
+linktitle: operator>
+العنوان الثانوي: Aspose.Font for C++
+description: 'طريقة System::DateTime::operator> تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي لاحقًا للقيمة التي يمثلها كائن DateTime المحدد في C++.'
 النوع: docs
 الوزن: 4000
-الرابط: /cpp/system/datetime/operator_/
+url: /cpp/system/datetime/operator_/
 ---
 ## DateTime::operator>(DateTime) const method
 
 
-يحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي تكون لاحقة للقيمة التي يمثلها كائن [DateTime](../) المحدد.
+تحدد ما إذا كان الكائن الحالي يمثل قيمة التاريخ والوقت التي هي لاحقًا للقيمة التي يمثلها كائن [DateTime](../) المحدد.
 
 ```cpp
 bool System::DateTime::operator>(DateTime other) const
@@ -66,15 +65,14 @@ bool System::DateTime::operator>(DateTime other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | DateTime | الكائن [DateTime](../) للمقارنة مع الكائن الحالي |
+| other | DateTime | كائن [DateTime](../) لمقارنة الكائن الحالي معه |
 
 ### ReturnValue
 
-صحيح إذا كانت قيمة التاريخ والوقت التي يمثلها الكائن الحالي لاحقًا للقيمة التي يمثلها **other**، وإلا - خطأ
+صحيح إذا كانت قيمة التاريخ والوقت التي يمثلها العنصر الحالي لاحقة للقيمة التي يمثلها **other**, وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

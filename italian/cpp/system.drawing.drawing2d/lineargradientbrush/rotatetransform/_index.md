@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform metodo"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform. Ruota la matrice di trasformazione dell'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform metodo. Ruota la matrice di trasformazione dell'oggetto corrente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/rotatetransform/

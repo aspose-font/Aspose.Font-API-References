@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получать значение. |
+| index | int | [Index](../../../system/index/) для получения значения. |
 
 ### ReturnValue
 

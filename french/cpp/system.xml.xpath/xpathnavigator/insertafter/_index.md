@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XPath::XPathNavigator::InsertAfter"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::InsertAfter. Renvoie un objet XmlWriter utilisé pour créer un nouveau nœud frère après le nœud actuellement sélectionné en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::InsertAfter. Retourne un objet XmlWriter utilisé pour créer un nouveau nœud frère après le nœud actuellement sélectionné en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.xml.xpath/xpathnavigator/insertafter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/insertafter/
 ## XPathNavigator::InsertAfter() method
 
 
-Renvoie un objet [XmlWriter](../../../system.xml/xmlwriter/) utilisé pour créer un nouveau nœud frère après le nœud actuellement sélectionné.
+Retourne un objet [XmlWriter](../../../system.xml/xmlwriter/) utilisé pour créer un nouveau nœud frère après le nœud actuellement sélectionné.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertAfter()
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| newSibling | String | La chaîne de données XML pour le nouveau nœud frère. |
+| newSibling | Chaîne | La chaîne de données XML pour le nouveau nœud frère. |
 
 ## Voir aussi
 

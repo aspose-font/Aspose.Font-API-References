@@ -2,7 +2,7 @@
 title: "Méthode System::SmartPtr::GetPointer"
 linktitle: "GetPointer"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::GetPointer method. Obtient l'objet pointé (le cas échéant) ou nullptr. Identique à get() en C++."
+description: "Méthode System::SmartPtr::GetPointer. Obtient l'objet pointé (le cas échéant) ou nullptr. Identique à get() en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system/smartptr/getpointer/

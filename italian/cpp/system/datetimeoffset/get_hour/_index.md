@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Hour metodo"
+title: "Metodo System::DateTimeOffset::get_Hour"
 linktitle: "get_Hour"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::get_Hour metodo. Ottiene la componente ora dell'oggetto corrente in C++."
+description: "Metodo System::DateTimeOffset::get_Hour. Ottiene la componente ora dell'oggetto corrente in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system/datetimeoffset/get_hour/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_hour/
 ## DateTimeOffset::get_Hour method
 
 
-Ottiene la componente ora dell'oggetto corrente.
+Restituisce la componente ora dell'oggetto corrente.
 
 ```cpp
 int System::DateTimeOffset::get_Hour() const

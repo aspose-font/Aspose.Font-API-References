@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsSortable طريقة"
+title: "طريقة System::Globalization::CompareInfo::IsSortable"
 linktitle: "IsSortable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareInfo::IsSortable طريقة. يتحقق مما إذا كان الحرف المحدد قابلًا للفرز في C++."
+description: "طريقة System::Globalization::CompareInfo::IsSortable. تتحقق مما إذا كان الحرف المحدد قابلًا للفرز في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.globalization/compareinfo/issortable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/compareinfo/issortable/
 ## CompareInfo::IsSortable(char16_t) method
 
 
-يتحقق مما إذا كان الحرف المحدد قابلًا للترتيب.
+يتحقق مما إذا كان الحرف المحدد قابلًا للفرز.
 
 ```cpp
 static bool System::Globalization::CompareInfo::IsSortable(char16_t ch)
@@ -33,7 +33,7 @@ static bool System::Globalization::CompareInfo::IsSortable(char16_t ch)
 ## CompareInfo::IsSortable(const String\&) method
 
 
-يتحقق مما إذا كانت السلسلة المحددة قابلة للترتيب.
+يتحقق مما إذا كانت السلسلة المحددة قابلة للفرز.
 
 ```cpp
 static bool System::Globalization::CompareInfo::IsSortable(const String &text)
@@ -46,7 +46,7 @@ static bool System::Globalization::CompareInfo::IsSortable(const String &text)
 
 ### ReturnValue
 
-صحيح إذا كان **text** غير فارغ وجميع الأحرف في **text** قابلة للفرز؛ وإلا خطأ.
+صحيح إذا لم يكن **text** فارغًا وجميع الأحرف في **text** قابلة للفرز؛ وإلا خاطئ.
 
 ## انظر أيضًا
 

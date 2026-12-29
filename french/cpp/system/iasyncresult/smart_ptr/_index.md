@@ -1,5 +1,5 @@
 ---
-title: "typedef System::IAsyncResult::smart_ptr"
+title: "System::IAsyncResult::smart_ptr typedef"
 linktitle: "smart_ptr"
 second_title: "Aspose.Font pour C++"
 description: "System::IAsyncResult::smart_ptr typedef. Pointeur partagé vers IAsyncResult en C++."

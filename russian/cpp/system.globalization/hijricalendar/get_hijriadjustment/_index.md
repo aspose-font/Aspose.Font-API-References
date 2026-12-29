@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::get_HijriAdjustment метод"
 linktitle: "get_HijriAdjustment"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::HijriCalendar::get_HijriAdjustment. Получает корректировку хиджры в C++."
+description: "System::Globalization::HijriCalendar::get_HijriAdjustment метод. Получает хиджрийскую корректировку в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/hijricalendar/get_hijriadjustment/

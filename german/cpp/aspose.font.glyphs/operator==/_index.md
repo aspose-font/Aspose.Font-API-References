@@ -19,12 +19,12 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphId> &obj1, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | const System::SharedPtr\<GlyphId\>\& | Erster Glyph‑Bezeichner zum Vergleich. |
-| obj2 | const System::SharedPtr\<System::Object\>\& | Zweiter Glyph‑Bezeichner zum Vergleich. |
+| obj1 | const System::SharedPtr\<GlyphId\>\& | Erster Glyph-Identifikator zum Vergleichen. |
+| obj2 | const System::SharedPtr\<System::Object\>\& | Zweiter Glyph-Identifikator zum Vergleichen. |
 
 ### ReturnValue
 
-Vergleichsergebnis.
+Ergebnis des Vergleichs.
 
 ## Siehe auch
 
@@ -45,12 +45,12 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphUInt32Id> &ob
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | const System::SharedPtr\<GlyphUInt32Id\>\& | Erster Glyph-Identifikator zum Vergleichen |
-| obj2 | const System::SharedPtr\<System::Object\>\& | Zweiter Glyph-Identifikator zum Vergleichen |
+| obj1 | const System::SharedPtr\<GlyphUInt32Id\>\& | erster Glyph-Identifikator zum Vergleichen |
+| obj2 | const System::SharedPtr\<System::Object\>\& | zweiter Glyph-Identifikator zum Vergleichen |
 
 ### ReturnValue
 
-Vergleichsergebnis
+Ergebnis des Vergleichs
 
 ## Siehe auch
 

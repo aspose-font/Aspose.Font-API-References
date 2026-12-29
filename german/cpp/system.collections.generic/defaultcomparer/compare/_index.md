@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DefaultComparer::Compare method"
+title: "System::Collections::Generic::DefaultComparer::Compare Methode"
 linktitle: "Compare"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::DefaultComparer::Compare method. RTTI-Informationen in C++."
+description: "System::Collections::Generic::DefaultComparer::Compare Methode. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/defaultcomparer/compare/
@@ -13,18 +13,18 @@ url: /de/cpp/system.collections.generic/defaultcomparer/compare/
 RTTI-Informationen.
 
 ```cpp
-virtual int System::Collections::Generic::DefaultComparer<T>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
+virtual int System::Collections::Generic::DefaultComparer<T, typename>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | typename ThisType::args_type | LHS-Operand. |
-| y | typename ThisType::args_type | RHS-Operand. |
+| x | typename ThisType::args_type | LHS‑Operand. |
+| y | typename ThisType::args_type | RHS‑Operand. |
 
 ### ReturnValue
 
-Negativer Wert, wenn **x** kleiner als **y** ist, 0, wenn die Operanden gleich sind, und sonst ein positiver Wert.
+Negativer Wert, wenn **x** kleiner als **y** ist, 0 wenn die Operanden gleich sind und sonst ein positiver Wert.
 ## Hinweise
 
 

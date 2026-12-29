@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::RemoveAt-Methode"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::RemoveAt-Methode. Entfernt ein Element an der angegebenen Position in C++."
+description: "System::Collections::Specialized::StringCollection::RemoveAt-Methode. Entfernt das Element an der angegebenen Position in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.collections.specialized/stringcollection/removeat/
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::RemoveAt(int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, an dem das Element entfernt wird. |
+| index | int | [Index](../../../system/index/) zum Entfernen des Elements an. |
 
 ## Siehe auch
 

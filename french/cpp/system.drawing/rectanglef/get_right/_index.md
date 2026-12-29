@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::get_Right méthode"
 linktitle: "get_Right"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::RectangleF::get_Right method. Retourne la coordonnée X du bord droit du rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::RectangleF::get_Right méthode. Renvoie la coordonnée X du bord droit du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/rectanglef/get_right/

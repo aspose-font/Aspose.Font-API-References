@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/ecdsa/signdata/
 ## ECDsa::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und signiert das Ergebnis.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt die ECDSA-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
@@ -31,7 +31,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsa::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) method
 
 
-Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und signiert das Ergebnis.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
@@ -40,9 +40,9 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt die ECDSA-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
@@ -63,7 +63,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const Strea
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | const StreamPtr\& | Binärer Stream. |
+| Stream | const StreamPtr\& | Binärer Datenstrom. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt die ECDSA-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch

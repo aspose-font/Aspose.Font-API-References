@@ -1,10 +1,10 @@
 ---
-title: "تعريف نوع System::RTaskPtr"
+title: "تعريف System::RTaskPtr"
 linktitle: "RTaskPtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::RTaskPtr. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::Threading::Tasks::ResultTask في C++."
+description: "تعريف System::RTaskPtr. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::Threading::Tasks::ResultTask في C++."
 type: docs
-weight: 12700
+weight: 14000
 url: /ar/cpp/system/rtaskptr/
 ---
 ## RTaskPtr typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system/rtaskptr/
 اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة [System::Threading::Tasks::ResultTask](../../system.threading.tasks/resulttask/).
 
 ```cpp
-using System::RTaskPtr =  System::SmartPtr<System::Threading::Tasks::ResultTask<T>>
+using System::RTaskPtr = System::SmartPtr<System::Threading::Tasks::ResultTask<T>>
 ```
 
 ## انظر أيضًا

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Parameter метод"
 linktitle: "get_Parameter"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::get_Parameter. Получает учетные данные, содержащие информацию об аутентификации, в C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Parameter метод. Получает учетные данные, содержащие информацию об аутентификации в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/authenticationheadervalue/get_parameter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/authenticationheadervalue/get_parameter/
 ## AuthenticationHeaderValue::get_Parameter method
 
 
-Получает учётные данные, содержащие информацию об аутентификации.
+Получает учётные данные, содержащие информацию аутентификации.
 
 ```cpp
 String System::Net::Http::Headers::AuthenticationHeaderValue::get_Parameter()

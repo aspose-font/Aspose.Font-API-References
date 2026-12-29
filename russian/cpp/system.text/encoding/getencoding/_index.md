@@ -19,7 +19,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const String\& | [Encoding](../) имя. |
+| name | const String\& | Имя [Encoding](../). |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const String\& | [Encoding](../) имя. |
-| encoder_fallback | const EncoderFallbackPtr\\& | Запасной вариант для кодирования. |
+| name | const String\& | Имя [Encoding](../). |
+| encoder_fallback | const EncoderFallbackPtr\& | Запасной вариант для использования при кодировании. |
 | decoder_fallback | const DecoderFallbackPtr\& | Запасной вариант для декодирования. |
 
 ### ReturnValue
@@ -73,7 +73,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| codepage | int | Номер кодовой страницы. |
+| страница кодов | int | Номер кодовой страницы. |
 
 ### ReturnValue
 
@@ -97,8 +97,8 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const Encod
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| codepage | int | Номер кодовой страницы. |
-| encoder_fallback | const EncoderFallbackPtr\\& | Запасной вариант для кодирования. |
+| страница кодов | int | Номер кодовой страницы. |
+| encoder_fallback | const EncoderFallbackPtr\& | Запасной вариант для использования при кодировании. |
 | decoder_fallback | const DecoderFallbackPtr\& | Запасной вариант для декодирования. |
 
 ### ReturnValue

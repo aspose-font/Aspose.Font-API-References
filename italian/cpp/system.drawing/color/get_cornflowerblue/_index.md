@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Drawing::Color::get_CornflowerBlue"
+title: "System::Drawing::Color::get_CornflowerBlue metodo"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Color::get_CornflowerBlue metodo. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF6495ED in C++."
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_CornflowerBlue()
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

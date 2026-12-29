@@ -3,7 +3,7 @@ title: "TtfEncodingParameters"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa los parámetros de codificación TTF."
 type: docs
-weight: 93
+weight: 101
 url: /es/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public class TtfEncodingParameters implements IEncodingParameters
 ```
 
-Representa los parámetros de codificación TTF. Debe usarse para solicitar una codificación específica del tipo de letra TTF.
+Representa los parámetros de codificación TTF. Debe usarse para solicitar una codificación específica de la fuente TTF.
 ## Constructores
 
 | Constructor | Descripción |
@@ -44,7 +44,7 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-Inicializa una nueva instancia de la clase TtfEncodingParameters. Toma Platform Id y Platform-specific encoding id como parámetros. Estos parámetros se utilizan para solicitar una subtabla CMap especial de la tabla CMap principal de la fuente, ver la tabla 'CMap', 'name' en la especificación del archivo de fuente OpenType.
+Inicializa una nueva instancia de la clase TtfEncodingParameters. Toma Platform Id y Platform-specific encoding id como parámetros. Estos parámetros se utilizan para solicitar una subtabla CMap especial de la tabla CMap principal de la fuente, vea la tabla 'CMap', 'name' en la especificación del archivo de fuente OpenType.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

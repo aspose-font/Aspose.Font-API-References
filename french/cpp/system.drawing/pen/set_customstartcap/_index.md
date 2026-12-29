@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/set_customstartcap/
 ## Pen::set_CustomStartCap method
 
 
-Définit le cap de départ de ligne personnalisé.
+Définit le cap de ligne de départ personnalisé.
 
 ```cpp
 void System::Drawing::Pen::set_CustomStartCap(const SharedPtr<Drawing2D::CustomLineCap> &value)

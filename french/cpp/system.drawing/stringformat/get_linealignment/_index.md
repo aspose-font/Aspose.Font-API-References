@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::get_LineAlignment méthode"
 linktitle: "get_LineAlignment"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::StringFormat::get_LineAlignment méthode. Renvoie une valeur qui indique l'alignement vertical de la chaîne en C++."
+description: "System::Drawing::StringFormat::get_LineAlignment méthode. Retourne une valeur qui indique l'alignement vertical de la chaîne en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing/stringformat/get_linealignment/

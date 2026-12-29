@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Rectangle::get_Height"
+title: "System::Drawing::Rectangle::get_Height méthode"
 linktitle: "get_Height"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Rectangle::get_Height. Retourne la hauteur du rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::Rectangle::get_Height méthode. Retourne la hauteur du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/rectangle/get_height/

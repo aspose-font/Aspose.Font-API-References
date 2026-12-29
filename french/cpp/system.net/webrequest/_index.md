@@ -2,15 +2,15 @@
 title: "System::Net::WebRequest classe"
 linktitle: "WebRequest"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest classe. Représente une requête web. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Net::WebRequest. Représente une requête web. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 3800
+weight: 3900
 url: /fr/cpp/system.net/webrequest/
 ---
 ## WebRequest class
 
 
-Représente une requête web. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente une requête web. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class WebRequest : public virtual System::Object
@@ -24,7 +24,7 @@ class WebRequest : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [Abort](./abort/)() | Interrompt la requête en cours. |
+| virtual [Abort](./abort/)() | Annule la requête en cours. |
 | virtual [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) | Initie une opération asynchrone pour obtenir un flux afin d'écrire des données vers la ressource. |
 | virtual [BeginGetResponse](./begingetresponse/)(AsyncCallback, System::SharedPtr\<Object\>) | Initie une requête asynchrone pour la ressource. |
 | static [Create](./create/)(String) | Crée une nouvelle instance de la classe [WebRequest](./) en utilisant l'URI spécifié. |
@@ -50,7 +50,7 @@ class WebRequest : public virtual System::Object
 | virtual [get_UseDefaultCredentials](./get_usedefaultcredentials/)() | Obtient une valeur indiquant si la propriété 'Credential' est égale à la propriété 'DefaultCredentials'. |
 | virtual [GetRequestStream](./getrequeststream/)() | Renvoie le flux pour écrire des données vers la ressource. |
 | virtual [GetResponse](./getresponse/)() | Renvoie la réponse web associée à la requête web actuelle. |
-| static [RegisterPrefix](./registerprefix/)(String, System::SharedPtr\<IWebRequestCreate\>) | Enregistre le descendant [WebRequest](./) pour l'URI spécifié. |
+| static [RegisterPrefix](./registerprefix/)(String, System::SharedPtr\<IWebRequestCreate\>) | Enregistre le descendant [WebRequest](./) pour l'URI spécifiée. |
 | virtual [set_CachePolicy](./set_cachepolicy/)(System::SharedPtr\<System::Net::Cache::RequestCachePolicy\>) | Définit la politique de cache. |
 | virtual [set_ConnectionGroupName](./set_connectiongroupname/)(System::String) | Définit le nom du groupe de connexion. |
 | virtual [set_ContentLength](./set_contentlength/)(int64_t) | Définit le nombre d'octets des données de la requête à envoyer. |

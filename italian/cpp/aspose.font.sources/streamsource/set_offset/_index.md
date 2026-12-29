@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.sources/streamsource/set_offset/
 ## StreamSource::set_Offset method
 
 
-Imposta l'offset all'interno della source.
+Imposta l'offset all'interno della sorgente.
 
 ```cpp
 void Aspose::Font::Sources::StreamSource::set_Offset(int64_t value)

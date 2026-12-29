@@ -1,16 +1,16 @@
 ---
 title: "System::TaskPtr typedef"
 linktitle: "TaskPtr"
-second_title: "Aspose.Font için C++"
-description: "System::TaskPtr typedef. C++'da System::Threading::Tasks::Task sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::TaskPtr typedef. C++'ta System::Threading::Tasks::Task sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma addır."
 type: docs
-weight: 13300
+weight: 14600
 url: /tr/cpp/system/taskptr/
 ---
 ## TaskPtr typedef
 
 
-Bir akıllı göstericinin, [System::Threading::Tasks::Task](../../system.threading.tasks/task/) sınıfının bir örneğine işaret etmesi için bir takma ad.
+[System::Threading::Tasks::Task](../../system.threading.tasks/task/) sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma ad.
 
 ```cpp
 typedef System::SmartPtr<System::Threading::Tasks::Task> System::TaskPtr

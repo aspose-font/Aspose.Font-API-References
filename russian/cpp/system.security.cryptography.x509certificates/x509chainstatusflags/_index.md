@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatusFlags перечисление"
+title: "System::Security::Cryptography::X509Certificates::X509ChainStatusFlags enum"
 linktitle: "X509ChainStatusFlags"
 second_title: "Aspose.Font для C++"
 description: "Как использовать перечисление System::Security::Cryptography::X509Certificates::X509ChainStatusFlags в C++."
 type: docs
-weight: 1800
+weight: 2100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509chainstatusflags/
 ---
 ## X509ChainStatusFlags enum

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse طريقة"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse. تحول سلسلة مُمرَّرة إلى نسخة من فئة NameValueWithParametersHeaderValue في C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse طريقة. يحول سلسلة مُمرَّرة إلى نسخة من الفئة NameValueWithParametersHeaderValue في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/namevaluewithparametersheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/namevaluewithparametersheadervalue/parse/
 ## NameValueWithParametersHeaderValue::Parse method
 
 
-تحول سلسلة مُمرَّرة إلى نسخة من فئة [NameValueWithParametersHeaderValue](../).
+يقوم بتحويل سلسلة مُمرَّرة إلى نسخة من الفئة [NameValueWithParametersHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-نسخة من فئة [NameValueWithParametersHeaderValue](../).
+نسخة من الفئة [NameValueWithParametersHeaderValue](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueWithParametersHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

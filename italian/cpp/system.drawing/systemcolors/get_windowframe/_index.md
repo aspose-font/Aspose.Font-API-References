@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_WindowFrame metodo"
 linktitle: "get_WindowFrame"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_WindowFrame metodo. Restituisce un oggetto [Color](../../color/) che rappresenta il colore del bordo della finestra in C++."
+description: "System::Drawing::SystemColors::get_WindowFrame metodo. Restituisce un oggetto Color che rappresenta il colore di una cornice di finestra in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.drawing/systemcolors/get_windowframe/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/systemcolors/get_windowframe/
 ## SystemColors::get_WindowFrame method
 
 
-Restituisce un oggetto [Color](../../color/) che rappresenta il colore del bordo della finestra.
+Restituisce un oggetto [Color](../../color/) che rappresenta il colore di una cornice di finestra.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_WindowFrame()

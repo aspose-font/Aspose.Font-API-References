@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::CloneNode Methode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntity::CloneNode Methode. Erstellt ein Duplikat dieses Knotens. Entity-Knoten können nicht geklont werden. Der Aufruf dieser Methode auf einem XmlEntity-Objekt löst in C++ eine Ausnahme aus."
+description: "System::Xml::XmlEntity::CloneNode Methode. Erstellt eine Kopie dieses Knotens. Entity‑Knoten können nicht geklont werden. Der Aufruf dieser Methode auf einem XmlEntity‑Objekt wirft eine Ausnahme in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlentity/clonenode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlentity/clonenode/
 ## XmlEntity::CloneNode method
 
 
-Erstellt ein Duplikat dieses Knotens. Entity-Knoten können nicht geklont werden. Der Aufruf dieser Methode auf einem [XmlEntity](../)-Objekt löst eine Ausnahme aus.
+Erstellt eine Kopie dieses Knotens. Entity‑Knoten können nicht geklont werden. Der Aufruf dieser Methode auf einem [XmlEntity](../)‑Objekt wirft eine Ausnahme.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlEntity::CloneNode(bool deep) override
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlEntity::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
+| tief | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
 
 ### ReturnValue
 

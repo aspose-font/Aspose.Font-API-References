@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name"
+title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name méthode"
 linktitle: "set_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name. Définit le nom de la contrainte d’identité en C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name méthode. Définit le nom de la contrainte d'identité en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemaidentityconstraint/set_name/

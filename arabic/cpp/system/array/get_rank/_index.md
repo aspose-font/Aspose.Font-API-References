@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_Rank طريقة"
+title: "طريقة System::Array::get_Rank"
 linktitle: "get_Rank"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::get_Rank طريقة. غير مُنفَّذ في C++."
+description: "طريقة System::Array::get_Rank. غير مُنفَّذ في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system/array/get_rank/

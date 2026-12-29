@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::set_Capacity metodo"
+title: "System::Collections::CollectionBase::set_Capacity method"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::CollectionBase::set_Capacity metodo. Imposta il numero di elementi che la raccolta può contenere in C++."
+description: "System::Collections::CollectionBase::set_Capacity method. Imposta il numero di elementi che la raccolta può contenere in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections/collectionbase/set_capacity/

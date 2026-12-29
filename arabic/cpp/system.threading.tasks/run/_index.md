@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Tasks::Run"
 linktitle: "Run"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Run. تُضيف العمل المحدد إلى قائمة الانتظار للتنفيذ في مجموعة الخيوط وتعيد مقبض Task لهذا العمل في C++."
+description: "طريقة System::Threading::Tasks::Run. تُضيف العمل المحدد إلى طابور التنفيذ في مجموعة الخيوط وتعيد مقبض Task لهذا العمل في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.threading.tasks/run/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/run/
 ## System::Threading::Tasks::Run(const Action<>\&) method
 
 
-تضيف العمل المحدد إلى قائمة الانتظار للتنفيذ في مجموعة الخيوط وتعيد مقبض [Task](../task/) لهذا العمل.
+تضيف العمل المحدد إلى طابور التنفيذ في مجموعة الخيوط وتعيد مقبضًا من نوع [Task](../task/) لهذا العمل.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action)
@@ -23,7 +23,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 
 ### ReturnValue
 
-مهمة [Task](../task/) تمثل العمل المضاف إلى قائمة الانتظار للتنفيذ في مجموعة الخيوط.
+مهمة [Task](../task/) تمثل العمل المضاف إلى طابور التنفيذ في مجموعة الخيوط.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 ## System::Threading::Tasks::Run(const Action<>\&, const CancellationToken\&) method
 
 
-تضيف العمل المحدد إلى قائمة الانتظار للتنفيذ في مجموعة الخيوط وتعيد مقبض [Task](../task/) لهذا العمل.
+تضيف العمل المحدد إلى طابور التنفيذ في مجموعة الخيوط وتعيد مقبضًا من نوع [Task](../task/) لهذا العمل.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action, const CancellationToken &cancellationToken)
@@ -48,7 +48,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 
 ### ReturnValue
 
-مهمة [Task](../task/) تمثل العمل المضاف إلى قائمة الانتظار للتنفيذ في مجموعة الخيوط.
+مهمة [Task](../task/) تمثل العمل المضاف إلى طابور التنفيذ في مجموعة الخيوط.
 
 ## انظر أيضًا
 
@@ -60,7 +60,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 ## System::Threading::Tasks::Run(const Func\<TaskPtr\>\&) method
 
 
-تضيف العمل المحدد إلى قائمة الانتظار للتنفيذ في مجموعة الخيوط وتعيد وكيلًا لـ [Task](../task/) الذي تُعيده الدالة.
+تضيف العمل المحدد إلى طابور التنفيذ في مجموعة الخيوط وتعيد وكيلًا لـ[Task](../task/) الذي تُرجعه الدالة.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
@@ -73,7 +73,7 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 
 ### ReturnValue
 
-مهمة [Task](../task/) تمثل وكيلًا لـ [Task](../task/) الذي تُعيده الدالة.
+[Task](../task/) يمثل وكيلًا لـ[Task](../task/) الذي تُرجعه الدالة.
 
 ## انظر أيضًا
 
@@ -84,7 +84,7 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 ## System::Threading::Tasks::Run(const Func\<TResult\>\&) method
 
 
-يقوم بجدولة العمل المحدد للتنفيذ على مجموعة الخيوط ويعيد مقبض [Task<TResult>](../task/) لهذا العمل.
+تضيف العمل المحدد إلى طابور التنفيذ في مجموعة الخيوط وتعيد مقبضًا من نوع [Task<TResult>](../task/) لهذا العمل.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const Func<TResult> &function)
@@ -93,15 +93,15 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const
 
 | معامل | الوصف |
 | --- | --- |
-| TResult | نوع النتيجة التي تُرجعها المهمة. |
+| TResult | نوع النتيجة التي تُعيدها المهمة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دالة | const Func\<TResult\>\& | العمل الذي سيتم تنفيذه بشكل غير متزامن. |
+| function | const Func\<TResult\>\& | العمل الذي سيتم تنفيذه بشكل غير متزامن. |
 
 ### ReturnValue
 
-[Task<TResult>](../task/) الذي يمثل العمل المجدول للتنفيذ في مجموعة الخيوط.
+[Task<TResult>](../task/) يمثل العمل المضاف إلى طابور التنفيذ في مجموعة الخيوط.
 
 ## انظر أيضًا
 

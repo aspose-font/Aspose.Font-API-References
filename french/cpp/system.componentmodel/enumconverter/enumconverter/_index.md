@@ -19,7 +19,7 @@ System::ComponentModel::EnumConverter::EnumConverter(const System::TypeInfo &typ
 ## Remarques
 
 
-Initialise l'objet [EnumConverter](../) ; non implémenté.
+Initialise l'objet [EnumConverter](../) ; non implémenté.
 ## Voir aussi
 
 * Class [TypeInfo](../../../system/typeinfo/)

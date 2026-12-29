@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextReader::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::XmlTextReader::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.xml/xmltextreader/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmltextreader/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlTextReader::Ptr =  SharedPtr<XmlTextReader>
+using System::Xml::XmlTextReader::Ptr = SharedPtr<XmlTextReader>
 ```
 
 ## Vedi anche

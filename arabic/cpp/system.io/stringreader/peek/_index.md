@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Peek method"
+title: "System::IO::StringReader::Peek طريقة"
 linktitle: "Peek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::StringReader::Peek. تقرأ حرفًا واحدًا من الدفق دون تغيير موضع الدفق في C++."
+description: "System::IO::StringReader::Peek طريقة. يقرأ حرفًا واحدًا من الدفق دون تغيير موضع الدفق في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/stringreader/peek/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stringreader/peek/
 ## StringReader::Peek method
 
 
-يقرأ حرفًا واحدًا من الدفق دون تغيير موضع الدفق.
+يقرأ حرفًا واحدًا من التدفق دون تغيير موضع التدفق.
 
 ```cpp
 virtual int System::IO::StringReader::Peek() override

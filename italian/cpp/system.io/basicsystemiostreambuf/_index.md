@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf class"
+title: "System::IO::BasicSystemIOStreamBuf classe"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIOStreamBuf class. Rappresenta un buffer che avvolge flussi simili a System::IO::Stream e consente di usarli come buffer interno di flussi simili a std::iostream in C++."
+description: "System::IO::BasicSystemIOStreamBuf classe. Rappresenta un buffer che avvolge flussi simili a System::IO::Stream e consente di usarli come buffer interno di flussi simili a std::iostream in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/basicsystemiostreambuf/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/basicsystemiostreambuf/
 ## BasicSystemIOStreamBuf class
 
 
-Rappresenta un buffer che avvolge i flussi [System::IO::Stream](../stream/)-like e consente di usarli come buffer interno di flussi simili a std::iostream.
+Rappresenta un buffer che avvolge flussi [System::IO::Stream](../stream/)-simili e consente di usarli come buffer interno di flussi simili a std::iostream.
 
 ```cpp
 template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std::basic_streambuf<Elem, std::char_traits<Elem>>
@@ -20,7 +20,7 @@ template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AssignRV](./assignrv/)(BasicSystemIOStreamBuf\&&) | Usato nel costruttore di spostamento e nell'operatore di assegnazione di spostamento per reimpostare i puntatori e chiamare [swap()](./swap/). |
+| [AssignRV](./assignrv/)(BasicSystemIOStreamBuf\&&) | Utilizzato nel costruttore di spostamento e nell'operatore di assegnazione di spostamento per reimpostare i puntatori e chiamare [swap()](./swap/). |
 | explicit [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)() | Costruisce una nuova istanza di [BasicSystemIOStreamBuf](./). |
 | explicit [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(const SharedPtr\<Stream\>\&, SystemIOStreamWrappingMode, const std::locale\&) | Costruisce una nuova istanza di [BasicSystemIOStreamBuf](./). |
 | [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(const BasicSystemIOStreamBuf\&) | Costruttore di copia. Eliminato. |
@@ -31,7 +31,7 @@ template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std
 | [~BasicSystemIOStreamBuf](./~basicsystemiostreambuf/)() override | Distruttore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [char_type](./char_type/) |  |
 | [int_type](./int_type/) |  |

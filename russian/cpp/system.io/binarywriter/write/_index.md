@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binarywriter/write/
 ## BinaryWriter::Write(bool) method
 
 
-Записывает один байт со значением 0, если **value** равно 'true', и 1, если **value** равно 'false', в выходной поток.
+Записывает один байт со значением 0, если **value** равно 'true', и 1, если **value** равно 'false', в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(bool value)
@@ -19,7 +19,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Булево значение, указывающее байтовое значение для записи в выходной поток |
+| value | bool | Булево значение, указывающее байтовое значение для записи в выходной поток |
 
 ## См. также
 
@@ -29,7 +29,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 ## BinaryWriter::Write(char16_t) method
 
 
-Записывает указанное 16-битное значение широкого символа в выходной поток.
+Записывает указанное 16‑битное значение широкого символа в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(char16_t value)
@@ -38,7 +38,7 @@ virtual void System::IO::BinaryWriter::Write(char16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char16_t | Значение для записи |
+| value | char16_t | Значение для записи |
 
 ## См. также
 
@@ -48,7 +48,7 @@ virtual void System::IO::BinaryWriter::Write(char16_t value)
 ## BinaryWriter::Write(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-Записывает указанный поддиапазон символов UTF-16 из указанного массива символов в выходной поток.
+Записывает указанный поддиапазон символов UTF‑16 из указанного массива символов в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int index=0, int count=-1)
@@ -57,9 +57,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
-| индекс | int | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
-| count | int | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается в конце массива **buffer** |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| индекс | int | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| count | int | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается там, где заканчивается массив **buffer** |
 
 ## См. также
 
@@ -70,7 +70,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 ## BinaryWriter::Write(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-Записывает указанный поддиапазон байтов из указанного массива байтов в выходной поток.
+Записывает указанный поддиапазон байтов из указанного массива байтов в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, int index=0, int count=-1)
@@ -79,8 +79,8 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
-| индекс | int | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
+| индекс | int | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int | Количество элементов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается там, где заканчивается массив **buffer** |
 
 ## См. также
@@ -92,7 +92,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 ## BinaryWriter::Write(const char_t *) method
 
 
-Записывает строку с префиксом длины в текущей кодировке в выходной поток.
+Записывает строку с длиной в префиксе в текущей кодировке в выходной поток.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const char_t *value)
@@ -101,7 +101,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для записи |
+| value | const char_t * | C-строка для записи |
 
 ## См. также
 
@@ -120,7 +120,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const Decimal\& | Значение для записи |
+| value | const Decimal\& | Значение для записи |
 
 ## См. также
 
@@ -131,7 +131,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 ## BinaryWriter::Write(const String\&) method
 
 
-Записывает строку с префиксом длины в текущей кодировке в выходной поток.
+Записывает строку с длиной в префиксе в текущей кодировке в выходной поток.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const String &value)
@@ -140,7 +140,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для записи |
+| value | const String\& | Строка для записи |
 
 ## См. также
 
@@ -151,7 +151,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 ## BinaryWriter::Write(double) method
 
 
-Записывает указанное значение с двойной точностью плавающей запятой в выходной поток.
+Записывает указанное значение с двойной точностью в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(double value)
@@ -160,7 +160,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для записи |
+| value | double | Значение для записи |
 
 ## См. также
 
@@ -170,7 +170,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 ## BinaryWriter::Write(float) method
 
 
-Записывает указанное значение с одинарной точностью плавающей запятой в выходной поток.
+Записывает указанное значение с одинарной точностью в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(float value)
@@ -179,7 +179,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для записи |
+| value | float | Значение для записи |
 
 ## См. также
 
@@ -189,7 +189,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 ## BinaryWriter::Write(int) method
 
 
-Записывает указанное 32-битное целочисленное значение в выходной поток.
+Записывает указанное 32‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int value)
@@ -198,7 +198,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для записи |
+| value | int | Значение для записи |
 
 ## См. также
 
@@ -208,7 +208,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 ## BinaryWriter::Write(int16_t) method
 
 
-Записывает указанное 16-битное целочисленное значение в выходной поток.
+Записывает указанное 16‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int16_t value)
@@ -217,7 +217,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int16_t | Значение для записи |
+| value | int16_t | Значение для записи |
 
 ## См. также
 
@@ -227,7 +227,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 ## BinaryWriter::Write(int64_t) method
 
 
-Записывает указанное 64-битное целочисленное значение в выходной поток.
+Записывает указанное 64‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int64_t value)
@@ -236,7 +236,26 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для записи |
+| value | int64_t | Значение для записи |
+
+## См. также
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+Записывает указанное знаковое 8‑битное целое значение в поток вывода.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int8_t | Значение для записи |
 
 ## См. также
 
@@ -246,7 +265,7 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 ## BinaryWriter::Write(uint16_t) method
 
 
-Записывает указанное беззнаковое 16-битное целочисленное значение в выходной поток.
+Записывает указанное беззнаковое 16‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint16_t value)
@@ -255,7 +274,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint16_t | Значение для записи |
+| value | uint16_t | Значение для записи |
 
 ## См. также
 
@@ -265,7 +284,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 ## BinaryWriter::Write(uint32_t) method
 
 
-Записывает указанное беззнаковое 32-битное целочисленное значение в выходной поток.
+Записывает указанное беззнаковое 32‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint32_t value)
@@ -274,7 +293,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для записи |
+| value | uint32_t | Значение для записи |
 
 ## См. также
 
@@ -284,7 +303,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 ## BinaryWriter::Write(uint64_t) method
 
 
-Записывает указанное беззнаковое 64-битное целочисленное значение в выходной поток.
+Записывает указанное беззнаковое 64‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint64_t value)
@@ -293,7 +312,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для записи |
+| value | uint64_t | Значение для записи |
 
 ## См. также
 
@@ -303,7 +322,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 ## BinaryWriter::Write(uint8_t) method
 
 
-Записывает указанное беззнаковое 8-битное целое значение в выходной поток.
+Записывает указанное беззнаковое 8‑битное целое значение в поток вывода.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint8_t value)
@@ -312,7 +331,7 @@ virtual void System::IO::BinaryWriter::Write(uint8_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint8_t | Значение для записи |
+| value | uint8_t | Значение для записи |
 
 ## См. также
 

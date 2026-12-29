@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/credentialcache/getcredential/
 ## CredentialCache::GetCredential(String, int32_t, String) method
 
 
-يعيد بيانات الاعتماد لاسم المضيف المحدد، المنفذ، ونوع المصادقة.
+يرجع بيانات الاعتماد لاسم المضيف المحدد، المنفذ، ونوع المصادقة.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(String host, int32_t port, String authenticationType) override
@@ -19,9 +19,9 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | اسم المضيف المرتبط ببيانات الاعتماد. |
-| منفذ | int32_t | رقم المنفذ. |
-| authenticationType | String | نوع المصادقة. |
+| host | سلسلة | اسم المضيف المرتبط ببيانات الاعتماد. |
+| المنفذ | int32_t | رقم المنفذ. |
+| authenticationType | سلسلة | نوع المصادقة. |
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 ## CredentialCache::GetCredential(System::SharedPtr\<Uri\>, String) method
 
 
-يرجع الاعتمادات للبادئة URI المحددة ونوع المصادقة.
+يعيد بيانات الاعتماد للبادئة URI المحددة ونوع المصادقة.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(System::SharedPtr<Uri> uriPrefix, String authenticationType) override
@@ -44,7 +44,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | بادئة URI. |
-| authenticationType | String | نوع مصادقة. |
+| authenticationType | سلسلة | نوع المصادقة. |
 
 ## انظر أيضًا
 

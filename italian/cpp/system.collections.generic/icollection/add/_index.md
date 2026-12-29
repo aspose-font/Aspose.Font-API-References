@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::Add metodo"
-linktitle: "Add"
+title: "Metodo Add di System::Collections::Generic::ICollection"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ICollection::Add metodo. Aggiunge un elemento nella collezione in C++."
+description: "Metodo Add di System::Collections::Generic::ICollection. Aggiunge un elemento nella collezione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/icollection/add/

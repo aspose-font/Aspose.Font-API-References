@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::this_t typedef"
+title: "typedef System::Collections::Generic::SortedDictionary::this_t"
 linktitle: "this_t"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::this_t typedef. Tipo self in C++."
+description: "typedef System::Collections::Generic::SortedDictionary::this_t. Tipo self in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.collections.generic/sorteddictionary/this_t/

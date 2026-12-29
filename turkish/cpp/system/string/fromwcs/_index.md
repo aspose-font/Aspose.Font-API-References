@@ -1,16 +1,16 @@
 ---
 title: "System::String::FromWCS yöntemi"
 linktitle: "FromWCS"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::String::FromWCS yöntemi. C++'da widestring'den String oluşturur."
 type: docs
-weight: 7100
+weight: 7200
 url: /tr/cpp/system/string/fromwcs/
 ---
 ## String::FromWCS method
 
 
-[String](../) oluşturur, widestring'den.
+widestring'den [String](../) oluşturur.
 
 ```cpp
 static String System::String::FromWCS(const std::wstring &wcs)
@@ -19,7 +19,7 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wcs | const std::wstring\& | [String](../) içine dönüştürülecek widestring. |
+| wcs | const std::wstring\& | Widestring'i [String](../) içine dönüştürmek. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

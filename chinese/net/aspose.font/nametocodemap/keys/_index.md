@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/nametocodemap/keys/
 public KeyCollection<string, int> Keys { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [NameToCodeMap](../)
 * namespace [Aspose.Font](../../../aspose.font/)

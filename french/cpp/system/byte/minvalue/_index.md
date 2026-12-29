@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Byte::MinValue"
+title: "System::Byte::MinValue champ"
 linktitle: "MinValue"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Byte::MinValue. Plus petite valeur possible en C++."
+description: "System::Byte::MinValue champ. Plus petite valeur possible en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/byte/minvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/byte/minvalue/
 ## MinValue field
 
 
-Valeur la plus petite possible.
+Valeur minimale possible.
 
 ```cpp
 static uint8_t System::Byte::MinValue

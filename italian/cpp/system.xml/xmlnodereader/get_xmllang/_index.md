@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/get_xmllang/
 ## XmlNodeReader::get_XmlLang method
 
 
-Restituisce l'ambito **xml:lang** corrente.
+Restituisce l'ambito corrente **xml:lang**.
 
 ```cpp
 String System::Xml::XmlNodeReader::get_XmlLang() override
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::get_XmlLang() override
 
 ### ReturnValue
 
-L'ambito corrente **xml:lang**.
+L'ambito **xml:lang** corrente.
 
 ## Vedi anche
 

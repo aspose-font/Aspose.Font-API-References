@@ -2,7 +2,7 @@
 title: "System::ComponentModel::TypeConverter::ConvertToInvariantString Methode"
 linktitle: "ConvertToInvariantString"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::TypeConverter::ConvertToInvariantString Methode. Konvertiert ein Objekt in einen invarianten String in C++."
+description: "System::ComponentModel::TypeConverter::ConvertToInvariantString Methode. Konvertiert ein Objekt in einen invariant-String in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.componentmodel/typeconverter/converttoinvariantstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/typeconverter/converttoinvariantstring/
 ## TypeConverter::ConvertToInvariantString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-Konvertiert ein Objekt in einen invariant-String.
+Konvertiert ein Objekt in einen invariant‑String.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Object> &value)
@@ -38,7 +38,7 @@ Konvertiertes Objekt.
 ## TypeConverter::ConvertToInvariantString(const System::SharedPtr\<System::Object\>\&) method
 
 
-Konvertiert ein Objekt in einen invariant-String.
+Konvertiert ein Objekt in einen invariant‑String.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(const System::SharedPtr<System::Object> &value)

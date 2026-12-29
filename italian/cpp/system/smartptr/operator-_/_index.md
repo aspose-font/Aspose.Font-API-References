@@ -2,7 +2,7 @@
 title: "Metodo System::SmartPtr::operator->"
 linktitle: "operator->"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::SmartPtr::operator->. Consente di accedere ai membri dell'oggetto di riferimento in C++."
+description: "Metodo System::SmartPtr::operator->. Consente di accedere ai membri dell'oggetto referenziato in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system/smartptr/operator-_/

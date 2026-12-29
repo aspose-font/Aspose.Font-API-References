@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddDays Methode"
+title: "System::DateTimeOffset::AddDays-Methode"
 linktitle: "AddDays"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::AddDays Methode. Fügt dem DateTimeOffset-Objekt in C++ eine angegebene Anzahl von Tagen hinzu."
+description: "System::DateTimeOffset::AddDays-Methode. Fügt dem DateTimeOffset-Objekt in C++ eine angegebene Anzahl von Tagen hinzu."
 type: docs
 weight: 300
 url: /de/cpp/system/datetimeoffset/adddays/
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddDays(double days) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Tage | double | Positive oder negative Anzahl von Tagen. |
+| days | double | Positive oder negative Anzahl von Tagen. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Ergebnis der Operation.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

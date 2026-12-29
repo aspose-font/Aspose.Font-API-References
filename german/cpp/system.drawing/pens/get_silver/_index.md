@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Silver Methode"
+title: "System::Drawing::Pens::get_Silver-Methode"
 linktitle: "get_Silver"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_Silver Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFC0C0C0 in C++ hat."
+description: "System::Drawing::Pens::get_Silver-Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFC0C0C0 in C++ hat."
 type: docs
 weight: 12300
 url: /de/cpp/system.drawing/pens/get_silver/

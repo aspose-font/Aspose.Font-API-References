@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookiecontainer/get_perdomaincapacity/
 ## CookieContainer::get_PerDomainCapacity method
 
 
-Получает ёмкость коллекции на домен.
+Получает ёмкость коллекции для каждого домена.
 
 ```cpp
 int32_t System::Net::CookieContainer::get_PerDomainCapacity()

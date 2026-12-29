@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::set_X metodo"
+title: "Metodo System::Drawing::RectangleF::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::set_X metodo. Imposta la coordinata X dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::RectangleF::set_X. Imposta la coordinata X dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.drawing/rectanglef/set_x/

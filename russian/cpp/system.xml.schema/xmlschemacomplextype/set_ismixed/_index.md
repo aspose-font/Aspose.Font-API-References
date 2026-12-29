@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_IsMixed(bool value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

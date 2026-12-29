@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern(int va
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int | Indice del modello nell'array {"$n", "n$", "$ n", "n $"}, dove "n" è il numero e "$" è il simbolo della valuta. |
+| value | int | [Index](../../../system/index/) del modello nell'array {"$n", "n$", "$ n", "n $"}, dove "n" è il numero e "$" è il simbolo della valuta. |
 
 ## Vedi anche
 

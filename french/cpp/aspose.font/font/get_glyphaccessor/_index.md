@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_GlyphAccessor méthode"
+title: "Méthode Aspose::Font::Font::get_GlyphAccessor"
 linktitle: "get_GlyphAccessor"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Font::get_GlyphAccessor méthode. Accesseur de glyphes de police. Récupère les glyphes et les identifiants de glyphes en C++."
+description: "Méthode Aspose::Font::Font::get_GlyphAccessor. Accesseur de glyphes de police. Récupère les glyphes et les identifiants de glyphes en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font/font/get_glyphaccessor/

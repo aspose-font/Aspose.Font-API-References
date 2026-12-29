@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseNamespace metodo"
 linktitle: "set_ResponseNamespace"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseNamespace metodo. Imposta lo spazio dei nomi associato alla risposta SOAP in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseNamespace method. Imposta lo spazio dei nomi associato alla risposta SOAP in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_responsenamespace/

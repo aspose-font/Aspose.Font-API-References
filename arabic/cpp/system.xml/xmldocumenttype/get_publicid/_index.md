@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocumentType::get_PublicId"
+title: "System::Xml::XmlDocumentType::get_PublicId طريقة"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocumentType::get_PublicId. تُرجع قيمة المعرف العام في تعريف DOCTYPE في C++."
+description: "System::Xml::XmlDocumentType::get_PublicId طريقة. تُعيد قيمة المعرف العام في تعريف DOCTYPE في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmldocumenttype/get_publicid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocumenttype/get_publicid/
 ## XmlDocumentType::get_PublicId method
 
 
-يعيد قيمة المعرف العام في بيان DOCTYPE.
+يرجع قيمة المعرف العام في إعلان DOCTYPE.
 
 ```cpp
 String System::Xml::XmlDocumentType::get_PublicId()

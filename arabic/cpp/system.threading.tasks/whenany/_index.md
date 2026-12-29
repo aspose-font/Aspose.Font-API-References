@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAny method"
+title: "طريقة System::Threading::Tasks::WhenAny"
 linktitle: "WhenAny"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::WhenAny method. ينشئ مهمة ستكتمل عندما تنتهي أي من المهام المقدمة في C++."
+description: "طريقة System::Threading::Tasks::WhenAny. تنشئ مهمة ستكتمل عندما تكتمل أي من المهام المقدمة في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.threading.tasks/whenany/
@@ -27,7 +27,7 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 ### ReturnValue
 
-مهمة تُعيد أول مهمة مكتملة عندما تُكمل أي مهمة.
+مهمة تُعيد أول مهمة مكتملة عندما تنتهي أي مهمة.
 
 ## انظر أيضًا
 
@@ -80,7 +80,7 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 ### ReturnValue
 
-مهمة تُعيد أول مهمة مكتملة عندما تُكمل أي مهمة.
+مهمة تُعيد أول مهمة مكتملة عندما تنتهي أي مهمة.
 
 ## انظر أيضًا
 

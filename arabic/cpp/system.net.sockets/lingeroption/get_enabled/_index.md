@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::get_Enabled طريقة"
+title: "System::Net::Sockets::LingerOption::get_Enabled method"
 linktitle: "get_Enabled"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::LingerOption::get_Enabled طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::Sockets::LingerOption::get_Enabled. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.sockets/lingeroption/get_enabled/

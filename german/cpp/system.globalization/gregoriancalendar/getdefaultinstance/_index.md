@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/getdefaultinstance/
 ## GregorianCalendar::GetDefaultInstance method
 
 
-Liefert die Standardinstanz des Gregorianischen Kalenders.
+Gibt die Standardinstanz des Gregorianischen Kalenders zurück.
 
 ```cpp
 static CalendarPtr System::Globalization::GregorianCalendar::GetDefaultInstance()

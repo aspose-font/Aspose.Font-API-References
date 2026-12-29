@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsWellFormedOriginalString méthode"
+title: "System::Uri::IsWellFormedOriginalString method"
 linktitle: "IsWellFormedOriginalString"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::IsWellFormedOriginalString méthode. Indique si la chaîne utilisée pour construire ce Uri était bien formée et n'a pas besoin d'être davantage échappée en C++."
+description: "System::Uri::IsWellFormedOriginalString method. Indique si la chaîne utilisée pour construire ce Uri était bien formée et n'a pas besoin d'être davantage échappée en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system/uri/iswellformedoriginalstring/

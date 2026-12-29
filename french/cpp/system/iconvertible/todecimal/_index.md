@@ -2,7 +2,7 @@
 title: "Méthode System::IConvertible::ToDecimal"
 linktitle: "ToDecimal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IConvertible::ToDecimal. Convertit la valeur de cette instance en un nombre System::Decimal équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToDecimal. Convertit la valeur de cette instance en un nombre System::Decimal équivalent en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system/iconvertible/todecimal/

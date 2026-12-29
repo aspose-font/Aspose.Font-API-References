@@ -4,13 +4,13 @@ linktitle: "rend"
 second_title: "Aspose.Font für C++"
 description: "System::Array::rend Methode. Gibt einen Reverse-Iterator auf das Element zurück, das dem letzten Element des umgekehrten Containers folgt. Es entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Versuch, darauf zuzugreifen, führt zu undefiniertem Verhalten in C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /de/cpp/system/array/rend/
 ---
 ## Array::rend() const method
 
 
-Gibt einen Reverse‑Iterator auf das Element zurück, das dem letzten Element des umgekehrten Containers folgt. Er entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
+Gibt einen Reverse‑Iterator auf das Element nach dem letzten Element des umgekehrten Containers zurück. Er entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
 
 ```cpp
 const_reverse_iterator System::Array<T>::rend() const noexcept
@@ -30,7 +30,7 @@ Ein Iterator, der auf das theoretische Element zeigt, das dem ersten Element des
 ## Array::rend() method
 
 
-Gibt einen Reverse‑Iterator auf das Element zurück, das dem letzten Element des umgekehrten Containers folgt. Er entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
+Gibt einen Reverse‑Iterator auf das Element nach dem letzten Element des umgekehrten Containers zurück. Er entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
 
 ```cpp
 reverse_iterator System::Array<T>::rend() noexcept

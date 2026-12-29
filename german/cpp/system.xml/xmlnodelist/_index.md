@@ -27,7 +27,7 @@ class XmlNodeList : public System::Collections::Generic::IEnumerable<SharedPtr<S
 | virtual [Item](./item/)(int32_t) | Ruft einen Knoten am angegebenen Index ab. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Insert طريقة"
+title: "طريقة System::Collections::IListImplRefType::Insert"
 linktitle: "إدراج"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListImplRefType::Insert طريقة. يُدرج العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى في C++."
+description: "طريقة System::Collections::IListImplRefType::Insert. تُدرج العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections/ilistimplreftype/insert/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilistimplreftype/insert/
 ## IListImplRefType::Insert method
 
 
-يدرج العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى.
+يدخل العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى.
 
 ```cpp
 virtual void System::Collections::IListImplRefType<T>::Insert(int index, System::SharedPtr<System::Object> value) override
@@ -19,8 +19,8 @@ virtual void System::Collections::IListImplRefType<T>::Insert(int index, System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لإدراج العناصر عنده. |
-| قيمة | System::SharedPtr\<System::Object\> | العنصر لإدراجه عند الفهرس المحدد. |
+| index | int | [الفهرس](../../../system/index/) لإدراج العناصر عليه. |
+| القيمة | System::SharedPtr\<System::Object\> | العنصر لإدراجه في الفهرس المحدد. |
 
 ## انظر أيضًا
 

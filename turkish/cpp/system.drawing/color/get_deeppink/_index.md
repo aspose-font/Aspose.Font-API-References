@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_DeepPink metodu"
+title: "System::Drawing::Color::get_DeepPink method"
 linktitle: "get_DeepPink"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_DeepPink metodu. C++'da onaltılık gösterimde ARGB değeri #FFFF1493 olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_DeepPink yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FFFF1493 olan bir rengi döndürür."
 type: docs
 weight: 6000
 url: /tr/cpp/system.drawing/color/get_deeppink/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_deeppink/
 ## Color::get_DeepPink method
 
 
-ARGB değeri onaltılık gösterimde #FFFF1493 olan bir rengi döndürür.
+Hexadecimal gösterimde ARGB değeri #FFFF1493 olan bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_DeepPink()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DeepPink()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

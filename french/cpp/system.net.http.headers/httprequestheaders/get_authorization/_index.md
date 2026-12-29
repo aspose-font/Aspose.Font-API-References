@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization méthode"
-linktitle: "obtenir_Authorization"
+linktitle: "get_Authorization"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization méthode. Obtient une valeur de l'en-tête ''Authorization'' en C++."
 type: docs

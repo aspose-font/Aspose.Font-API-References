@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource::Clone method"
-linktitle: "استنساخ"
+title: "Aspose::Font::Sources::ByteContentStreamSource::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource::Clone method. ينسخ كائن ByteContentStreamSource في C++."
+description: "Aspose::Font::Sources::ByteContentStreamSource::Clone طريقة. يستنسخ كائن ByteContentStreamSource في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.sources/bytecontentstreamsource/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.sources/bytecontentstreamsource/clone/
 ## ByteContentStreamSource::Clone method
 
 
-ينسخ كائن [ByteContentStreamSource](../).
+يستنسخ كائن [ByteContentStreamSource](../).
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::Sources::ByteContentStreamSource::Clone() override

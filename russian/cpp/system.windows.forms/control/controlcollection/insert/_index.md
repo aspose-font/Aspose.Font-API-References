@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::Insert метод"
-linktitle: "Вставить"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
 description: "System::Windows::Forms::Control::ControlCollection::Insert метод. Вставляет элемент управления в коллекцию в C++."
 type: docs

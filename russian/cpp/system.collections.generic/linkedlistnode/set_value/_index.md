@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedListNode<T>::set_Value(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Значение для сохранения. |
+| value | const T\& | Значение для сохранения. |
 
 ## См. также
 

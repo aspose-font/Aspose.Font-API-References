@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::get_AddressFamily طريقة"
+title: "طريقة System::Net::IPAddress::get_AddressFamily"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::get_AddressFamily طريقة. يرجع عائلة العنوان في C++."
+description: "طريقة System::Net::IPAddress::get_AddressFamily. تُرجع عائلة العنوان في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/ipaddress/get_addressfamily/
@@ -19,7 +19,7 @@ System::Net::Sockets::AddressFamily System::Net::IPAddress::get_AddressFamily()
 
 ### ReturnValue
 
-عائلة العناوين.
+فئة العنوان.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::SortedList::SortedList"
+title: "System::Collections::Generic::SortedList::SortedList مُنشئ"
 linktitle: "SortedList"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::SortedList::SortedList. يُنشئ قائمة فارغة في C++."
+description: "System::Collections::Generic::SortedList::SortedList مُنشئ. يُنشئ قائمة فارغة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/sortedlist/sortedlist/
@@ -33,7 +33,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const map_t &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| خريطة | const map_t\& | Map لنسخ البيانات منها. |
+| map | const map_t\& | Map التي تُنسخ البيانات منها. |
 
 ## انظر أيضًا
 
@@ -95,7 +95,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(int capacity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السعة | int | عدد العناصر التي سيتم حجزها. |
+| السعة | int | عدد العناصر التي يجب حجزها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "منشئ System::ArraySegment::ArraySegment"
 linktitle: "ArraySegment"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ ArraySegment من فئة System::ArraySegment في C++."
+description: "كيفية استخدام منشئ ArraySegment لفئة System::ArraySegment في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/arraysegment/arraysegment/

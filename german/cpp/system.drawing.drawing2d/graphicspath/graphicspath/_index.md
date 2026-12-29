@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath-Konstruktor"
+title: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath Konstruktor"
 linktitle: "GraphicsPath"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath-Konstruktor. Erstellt eine neue Instanz des GraphicsPath-Objekts, das den angegebenen Pfad in C++ darstellt."
+description: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath Konstruktor. Erstellt eine neue Instanz des GraphicsPath‑Objekts, das den angegebenen Pfad in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.drawing2d/graphicspath/graphicspath/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/graphicspath/graphicspath/
 ## GraphicsPath::GraphicsPath(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) constructor
 
 
-Konstruiert eine neue Instanz des [GraphicsPath](../)-Objekts, das den angegebenen Pfad darstellt.
+Erstellt eine neue Instanz des [GraphicsPath](../)-Objekts, das den angegebenen Pfad darstellt.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pts, const ArrayPtr<uint8_t> &types, FillMode fillMode=FillMode::Alternate)
@@ -19,9 +19,9 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| pts | const ArrayPtr\<Point\>\& | Ein Array, das die Punkte enthält, die den Pfad angeben, der durch das zu erstellende Objekt dargestellt werden soll. |
-| Typen | const ArrayPtr\<uint8_t\>\& | Ein Array, das die Werte enthält, die die Typen der entsprechenden Punkte im **pts** array angeben. |
-| fillMode | FillMode | Gibt an, wie das Innere des vom zu erstellenden Objekt dargestellten geschlossenen Pfads gefüllt werden soll. |
+| pts | const ArrayPtr\<Point\>\& | Ein Array, das die Punkte enthält, die den Pfad angeben, der vom zu erstellenden Objekt dargestellt wird |
+| Typen | const ArrayPtr\<uint8_t\>\& | Ein Array, das die Werte enthält, die die Typen der entsprechenden Punkte im **pts**‑Array angeben |
+| fillMode | FillMode | Gibt an, wie das Innere des vom zu erstellenden Objekt dargestellten geschlossenen Pfads gefüllt werden soll |
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pt
 ## GraphicsPath::GraphicsPath(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) constructor
 
 
-Konstruiert eine neue Instanz des [GraphicsPath](../)-Objekts, das den angegebenen Pfad darstellt.
+Erstellt eine neue Instanz des [GraphicsPath](../)-Objekts, das den angegebenen Pfad darstellt.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &pts, const ArrayPtr<uint8_t> &types, FillMode fillMode=FillMode::Alternate)
@@ -43,9 +43,9 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &p
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| pts | const ArrayPtr\<PointF\>\& | Ein Array, das die Punkte enthält, die den Pfad angeben, der durch das zu erstellende Objekt dargestellt werden soll. |
-| Typen | const ArrayPtr\<uint8_t\>\& | Ein Array, das die Werte enthält, die die Typen der entsprechenden Punkte im **pts** array angeben. |
-| fillMode | FillMode | Gibt an, wie das Innere des vom zu erstellenden Objekt dargestellten geschlossenen Pfads gefüllt werden soll. |
+| pts | const ArrayPtr\<PointF\>\& | Ein Array, das die Punkte enthält, die den Pfad angeben, der vom zu erstellenden Objekt dargestellt wird |
+| Typen | const ArrayPtr\<uint8_t\>\& | Ein Array, das die Werte enthält, die die Typen der entsprechenden Punkte im **pts**‑Array angeben |
+| fillMode | FillMode | Gibt an, wie das Innere des vom zu erstellenden Objekt dargestellten geschlossenen Pfads gefüllt werden soll |
 
 ## Siehe auch
 
@@ -72,7 +72,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const SkPath &path)
 ## GraphicsPath::GraphicsPath(FillMode) constructor
 
 
-Konstruiert eine neue Instanz der [GraphicsPath](../)-Klasse mit dem angegebenen Füllmodus.
+Konstruiert eine neue Instanz der Klasse [GraphicsPath](../) mit dem angegebenen Füllmodus.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(FillMode fillMode=FillMode::Alternate)
@@ -81,7 +81,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(FillMode fillMode=FillMod
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fillMode | FillMode | Gibt an, wie das Innere des vom zu erstellenden Objekt dargestellten geschlossenen Pfads gefüllt werden soll. |
+| fillMode | FillMode | Gibt an, wie das Innere des vom zu erstellenden Objekt dargestellten geschlossenen Pfads gefüllt werden soll |
 
 ## Siehe auch
 

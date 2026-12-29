@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Pkcs::CmsSigner classe"
 linktitle: "CmsSigner"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner classe. Fornisce un'API per firmare oggetti usando CMS. Non firma gli oggetti da solo, usa la classe SignedCMS per farlo. Non implementato. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::Pkcs::CmsSigner classe. Fornisce un'API per firmare oggetti usando CMS. Non firma gli oggetti da solo, usa la classe SignedCMS per farlo. Non implementato. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography.pkcs/cmssigner/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.pkcs/cmssigner/
 ## CmsSigner class
 
 
-Fornisce un'API per firmare oggetti usando CMS. Non firma gli oggetti da solo, usa la classe SignedCMS per farlo. Non implementato. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Fornisce un'API per firmare oggetti usando CMS. Non firma gli oggetti da solo, usa la classe SignedCMS per farlo. Non implementato. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class CmsSigner : public System::Object

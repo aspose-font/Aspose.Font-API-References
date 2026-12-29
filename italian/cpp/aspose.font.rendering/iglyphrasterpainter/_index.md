@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphRasterPainter classe"
+title: "classe Aspose::Font::Rendering::IGlyphRasterPainter"
 linktitle: "IGlyphRasterPainter"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Rendering::IGlyphRasterPainter classe. Definisce un modo raster per disegnare i glifi in C++."
+description: "classe Aspose::Font::Rendering::IGlyphRasterPainter. Definisce un modo raster per disegnare i glifi in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.rendering/iglyphrasterpainter/

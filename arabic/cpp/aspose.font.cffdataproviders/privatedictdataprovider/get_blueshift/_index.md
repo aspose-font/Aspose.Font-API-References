@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift طريقة"
 linktitle: "get_BlueShift"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift. يحصل/يضبط BlueShift في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift طريقة. يحصل/يضبط BlueShift في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_blueshift/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_blueshift/
 ## PrivateDictDataProvider::get_BlueShift method
 
 
-الحصول على/تعيين BlueShift.
+الحصول/التعيين BlueShift.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift()

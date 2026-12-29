@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlimplementation/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlImplementation::Ptr =  SharedPtr<XmlImplementation>
+using System::Xml::XmlImplementation::Ptr = SharedPtr<XmlImplementation>
 ```
 
 ## См. также

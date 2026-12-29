@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Aggregate طريقة"
+title: "طريقة System::Collections::Generic::IEnumerable::LINQ_Aggregate"
 linktitle: "LINQ_Aggregate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Aggregate طريقة. يطبق دالة تراكم على تسلسل في C++."
+description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Aggregate. تطبق دالة تراكمية على تسلسل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/ienumerable/linq_aggregate/
@@ -19,11 +19,11 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_Aggregate(const Func<T, T, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دالة | const Func\<T, T, T\>\& | دالة تراكم تُستدعى على كل عنصر. |
+| func | const Func\<T, T, T\>\& | دالة تجميع تُستدعى على كل عنصر. |
 
 ### ReturnValue
 
-القيمة النهائية للتراكم.
+القيمة النهائية للمجمع.
 
 ## انظر أيضًا
 

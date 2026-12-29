@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::get_IsRunning метод"
+title: "Метод System::Diagnostics::Stopwatch::get_IsRunning"
 linktitle: "get_IsRunning"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Stopwatch::get_IsRunning метод. Проверяет, работает ли секундомер, в C++."
+description: "Метод System::Diagnostics::Stopwatch::get_IsRunning. Проверяет, запущен ли секундомер, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.diagnostics/stopwatch/get_isrunning/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/stopwatch/get_isrunning/
 ## Stopwatch::get_IsRunning method
 
 
-Проверяет, работает ли секундомер.
+Проверяет, запущен ли секундомер.
 
 ```cpp
 bool System::Diagnostics::Stopwatch::get_IsRunning() const

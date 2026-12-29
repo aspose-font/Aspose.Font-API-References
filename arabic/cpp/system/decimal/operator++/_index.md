@@ -24,6 +24,5 @@ Decimal & System::Decimal::operator++()
 ## انظر أيضًا
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

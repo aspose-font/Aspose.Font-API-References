@@ -25,6 +25,5 @@ Das erstellte [FontFamily](../)-Objekt
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontFamily](../)
-* Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

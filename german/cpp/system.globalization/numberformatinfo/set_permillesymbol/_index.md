@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol Methode"
+title: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol-Methode"
 linktitle: "set_PerMilleSymbol"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol Methode. Legt das Promillezeichen in C++ fest."
+description: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol-Methode. Legt das Promillezeichen in C++ fest."
 type: docs
 weight: 5700
 url: /de/cpp/system.globalization/numberformatinfo/set_permillesymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PerMilleSymbol(const String &v
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Promille-Symbol. |
+| Wert | const String\& | Promille‑Symbol. |
 
 ## Siehe auch
 

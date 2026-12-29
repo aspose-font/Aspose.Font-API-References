@@ -1,6 +1,6 @@
 ---
-title: "System::Array::Min method"
-linktitle: "Min"
+title: "طريقة System::Array::Min"
+linktitle: "الحد الأدنى"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Array::Min. تجد أصغر عنصر في المصفوفة باستخدام operator<() لمقارنة العناصر في C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawIcon Methode"
+title: "System::Drawing::Graphics::DrawIcon-Methode"
 linktitle: "DrawIcon"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawIcon Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Graphics::DrawIcon-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.drawing/graphics/drawicon/

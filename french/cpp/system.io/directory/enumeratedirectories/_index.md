@@ -2,7 +2,7 @@
 title: "System::IO::Directory::EnumerateDirectories method"
 linktitle: "EnumerateDirectories"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Directory::EnumerateDirectories method. Recherche les répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié en C++."
+description: "System::IO::Directory::EnumerateDirectories method. Recherche les répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié en C++"
 type: docs
 weight: 300
 url: /fr/cpp/system.io/directory/enumeratedirectories/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directory/enumeratedirectories/
 ## Directory::EnumerateDirectories method
 
 
-Recherche les répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié.
+Recherche les répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié.
 
 ```cpp
 static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const String &path, const String &searchPattern=u"*", SearchOption searchOption=SearchOption::TopDirectoryOnly)
@@ -19,9 +19,9 @@ static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | Chemin complet ou relatif du répertoire dans lequel rechercher |
+| chemin | const String\& | Chemin complet ou relatif du répertoire à parcourir |
 | searchPattern | const String\& | Le modèle de nom des répertoires à rechercher |
-| searchOption | SearchOption | Spécifie si la recherche doit être effectuée uniquement dans le répertoire spécifié ou dans l'arborescence complète dont la racine est le répertoire spécifié |
+| searchOption | SearchOption | Spécifie si la recherche doit être effectuée uniquement dans le répertoire indiqué ou dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire indiqué |
 
 ### ReturnValue
 

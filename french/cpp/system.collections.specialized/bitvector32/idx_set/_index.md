@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/bitvector32/idx_set/
 ## BitVector32::idx_set(BitVector32::Section, int32_t) method
 
 
-Définit la valeur pour la section spécifiée.
+Définit la valeur de la section spécifiée.
 
 ```cpp
 void System::Collections::Specialized::BitVector32::idx_set(BitVector32::Section section, int32_t value)

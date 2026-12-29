@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner منشئ"
+title: "منشئ System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner"
 linktitle: "CmsSigner"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner منشئ. يهيئ المُوقّع باستخدام شهادة X509 في C++."
+description: "منشئ System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner. يهيئ المُوقّع باستخدام شهادة X509 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.pkcs/cmssigner/cmssigner/

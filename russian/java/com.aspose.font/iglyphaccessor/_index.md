@@ -1,9 +1,9 @@
 ---
 title: "IGlyphAccessor"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Определяет функциональность для получения указанных идентификаторов глифов и глифов."
 type: docs
-weight: 127
+weight: 138
 url: /ru/java/com.aspose.font/iglyphaccessor/
 ---```
 public interface IGlyphAccessor

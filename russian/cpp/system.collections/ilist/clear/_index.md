@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IList::Clear"
-linktitle: "Clear"
+title: "System::Collections::IList::Clear метод"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IList::Clear. Удаляет все элементы из списка в C++."
+description: "System::Collections::IList::Clear метод. Удаляет все элементы из списка в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections/ilist/clear/

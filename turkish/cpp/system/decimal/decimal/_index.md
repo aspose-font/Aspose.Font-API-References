@@ -1,7 +1,7 @@
 ---
 title: "System::Decimal::Decimal yapıcı"
 linktitle: "Decimal"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Decimal::Decimal yapıcı. C++'de 0'ı temsil eden bir örnek oluşturur."
 type: docs
 weight: 100
@@ -24,7 +24,7 @@ System::Decimal::Decimal()
 ## Decimal::Decimal(const ArrayPtr\<int32_t\>\&) constructor
 
 
-İkili temsili içeren tamsayı dizisinden [Decimal](../) sınıfının bir örneğini oluşturur.
+[Decimal](../) sınıfının ikili temsili içeren tamsayı dizisinden bir örnek oluşturur.
 
 ```cpp
 System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
@@ -53,11 +53,10 @@ System::Decimal::Decimal(const Decimal &d)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | const Decimal\& | Değeri kopyalanacak [Decimal](../) nesnesi |
+| d | const Decimal\& | Değeri kopyalanacak bir [Decimal](../) nesnesi |
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -73,7 +72,7 @@ System::Decimal::Decimal(const number_type &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const number_type\& | Oluşturulan nesne tarafından temsil edilecek değere sabit bir referans |
+| value | const number_type\& | Oluşturulan nesne tarafından temsil edilecek değere sabit bir referans |
 
 ## Ayrıca Bakınız
 
@@ -84,7 +83,7 @@ System::Decimal::Decimal(const number_type &value)
 ## Decimal::Decimal(const std::string\&) constructor
 
 
-Değerinin dize temsili std::string sınıfının bir örneği olarak belirtilen bir değeri temsil eden bir örnek oluşturur.
+Değerin dize temsili std::string sınıfının bir örneği olarak belirtildiğinde, bu değeri temsil eden bir örnek oluşturur.
 
 ```cpp
 System::Decimal::Decimal(const std::string &str)
@@ -146,10 +145,10 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | lo | int32_t | Değerin düşük 32 biti |
-| orta | int32_t | Değerin orta 32 biti |
-| yüksek | int32_t | Değerin yüksek 32 biti |
+| mid | int32_t | Değerin orta 32 biti |
+| hi | int32_t | Değerin yüksek 32 biti |
 | isNegative | bool | Değerin negatif olup olmadığını belirtir |
-| ölçek | uint8_t | 0 ile 28 arasında değişen 10'un bir kuvveti |
+| scale | uint8_t | 0 ile 28 arasında bir 10'un kuvveti |
 
 ## Ayrıca Bakınız
 
@@ -168,7 +167,7 @@ System::Decimal::Decimal(std::int16_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::int16_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 16 bitlik tamsayı değeri |
+| i | std::int16_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 16 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -187,7 +186,7 @@ System::Decimal::Decimal(std::int32_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::int32_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 32 bitlik tamsayı değeri |
+| i | std::int32_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 32 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -206,7 +205,7 @@ System::Decimal::Decimal(std::int64_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::int64_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 64 bitlik tamsayı değeri |
+| i | std::int64_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 64 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -225,7 +224,7 @@ System::Decimal::Decimal(std::int8_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::int8_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 8 bitlik tamsayı değeri |
+| i | std::int8_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek 8 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -258,7 +257,7 @@ System::Decimal::Decimal(std::uint16_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::uint16_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 16 bitlik tamsayı değeri |
+| i | std::uint16_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 16 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -277,7 +276,7 @@ System::Decimal::Decimal(std::uint32_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::uint32_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 32 bitlik tamsayı değeri |
+| i | std::uint32_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 32 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -296,7 +295,7 @@ System::Decimal::Decimal(std::uint64_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::uint64_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 64 bitlik tamsayı değeri |
+| i | std::uint64_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 64 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 
@@ -315,7 +314,7 @@ System::Decimal::Decimal(std::uint8_t i)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | std::uint8_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 8 bitlik tamsayı değeri |
+| i | std::uint8_t | Oluşturulan [Decimal](../) nesnesi tarafından temsil edilecek işaretsiz 8 bitlik tam sayı değeri |
 
 ## Ayrıca Bakınız
 

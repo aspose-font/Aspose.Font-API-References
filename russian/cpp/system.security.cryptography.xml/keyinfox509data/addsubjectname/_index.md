@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectName метод"
+title: "Метод System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectName"
 linktitle: "AddSubjectName"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод AddSubjectName класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

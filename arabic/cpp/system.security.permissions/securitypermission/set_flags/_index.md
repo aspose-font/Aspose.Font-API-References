@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Permissions::SecurityPermission::set_Flags"
+title: "System::Security::Permissions::SecurityPermission::set_Flags method"
 linktitle: "set_Flags"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Permissions::SecurityPermission::set_Flags. يحدد العلامات المرتبطة بالإذن في C++."
+description: "System::Security::Permissions::SecurityPermission::set_Flags method. يحدد العلامات المرتبطة بالإذن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.permissions/securitypermission/set_flags/
@@ -19,7 +19,7 @@ void System::Security::Permissions::SecurityPermission::set_Flags(SecurityPermis
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SecurityPermissionFlag | علامات الإذن. |
+| القيمة | SecurityPermissionFlag | علامات الإذن. |
 
 ## انظر أيضًا
 

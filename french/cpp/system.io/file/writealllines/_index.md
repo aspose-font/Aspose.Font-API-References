@@ -2,7 +2,7 @@
 title: "Méthode System::IO::File::WriteAllLines"
 linktitle: "WriteAllLines"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::WriteAllLines. Crée un nouveau fichier texte ou écrase celui existant et écrit toutes les chaînes du tableau de chaînes spécifié dans celui‑ci, chaque chaîne sur une nouvelle ligne, en utilisant l’encodage spécifié en C++."
+description: "Méthode System::IO::File::WriteAllLines. Crée un nouveau fichier texte ou écrase celui existant et écrit toutes les chaînes de caractères du tableau de chaînes spécifié dans le fichier, chaque chaîne sur une nouvelle ligne, en utilisant l’encodage spécifié en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.io/file/writealllines/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/writealllines/
 ## File::WriteAllLines(const String\&, const ArrayPtr\<String\>\&, const EncodingPtr\&) method
 
 
-Crée un nouveau fichier texte ou écrase l'existant et écrit toutes les chaînes du tableau de chaînes spécifié dans celui‑ci, chaque chaîne sur une nouvelle ligne, en utilisant l'encodage spécifié.
+Crée un nouveau fichier texte ou écrase celui existant et écrit toutes les chaînes du tableau de chaînes spécifié dans le fichier, chaque chaîne sur une nouvelle ligne, en utilisant le codage spécifié.
 
 ```cpp
 static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<String> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -19,9 +19,9 @@ static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | Le fichier à créer ou à écraser |
+| chemin | const String\& | Le fichier à créer ou écraser |
 | contenu | const ArrayPtr\<String\>\& | Un tableau de chaînes |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<S
 ## File::WriteAllLines(const String\&, const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\&, const EncodingPtr\&) method
 
 
-Crée un nouveau fichier texte ou écrase l'existant et écrit toutes les chaînes de la collection énumérable de chaînes spécifiée dans celui‑ci, chaque chaîne sur une nouvelle ligne, en utilisant l'encodage spécifié.
+Crée un nouveau fichier texte ou écrase celui existant et écrit toutes les chaînes de la collection énumérable de chaînes spécifiée dans le fichier, chaque chaîne sur une nouvelle ligne, en utilisant le codage spécifié.
 
 ```cpp
 static void System::IO::File::WriteAllLines(const String &path, const SharedPtr<Collections::Generic::IEnumerable<String>> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -43,9 +43,9 @@ static void System::IO::File::WriteAllLines(const String &path, const SharedPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | Le fichier à créer ou à écraser |
+| chemin | const String\& | Le fichier à créer ou écraser |
 | contenu | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Une collection énumérable de chaînes |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "طريقة System::TimeSpan::Type"
 linktitle: "نوع"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeSpan::Type. تُرجع كائن TypeInfo يمثل بنية TimeSpan في C++."
+description: "طريقة System::TimeSpan::Type. تُعيد كائن TypeInfo يمثل بنية TimeSpan في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system/timespan/type/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/type/
 ## TimeSpan::Type method
 
 
-تُرجع كائن [TypeInfo](../../typeinfo/) يمثل بنية [TimeSpan](../).
+تُعيد كائن [TypeInfo](../../typeinfo/) يمثل بنية [TimeSpan](../).
 
 ```cpp
 static const TypeInfo & System::TimeSpan::Type()

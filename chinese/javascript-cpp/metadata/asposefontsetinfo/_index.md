@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontSetInfo"
 second_title: "Aspose.Font 用于 JavaScript，通过 C++"
-description: "将信息（元数据）设置到 Font-file 中。"
+description: "将信息（元数据）写入字体文件."
 type: docs
 url: /zh/javascript-cpp/metadata/asposefontsetinfo/
 ---
@@ -28,7 +28,7 @@ function AsposeFontSetInfo(
 | nameId | TtfNameTableNameId | 名称标识符，逻辑字符串类别，由[`NameId`](../../enumerations/ttfnametablenameid/)枚举指定 |
 |  | platformId | TtfNameTablePlatformId | 平台标识符 |
 | platformSpecificId | int | 平台特定编码标识符。请使用以下枚举之一的值 - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/)、[`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/)、[`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/)。使用哪个枚举由上下文（*platformId* 参数）决定 |
-| languageId | int | 语言标识符。请根据上下文使用[`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/)或[`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/)枚举的值，上下文由 *platformId* 参数定义。 |
+| languageId | int | 语言标识符。请根据上下文使用[`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/)或[`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/)枚举的值，由 *platformId* 参数定义。 |
 |  | 文本 | 字符串 | 实际字符串数据 |
 
 ### 返回值
@@ -36,8 +36,8 @@ function AsposeFontSetInfo(
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 错误代码（0 表示无错误） |
-|  | errorText | 错误文本（"" 表示无错误） |
+|  | errorCode | 错误代码 (0 表示无错误) |
+|  | errorText | 错误文本 (\"\" 表示无错误) |
 |  | fileNameResult | 结果文件名 |
 
 ### 示例
@@ -91,7 +91,7 @@ JSON 对象
   }
 ```
 
-### 另请参阅
+### 另见
 
 * enum [TtfNameTableNameId](../../enumerations/ttfnametablenameid/)
 * enum [TtfNameTablePlatformId](../../enumerations/ttfnametableplatformid/)

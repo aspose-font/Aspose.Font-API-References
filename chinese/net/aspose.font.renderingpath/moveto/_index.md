@@ -3,7 +3,7 @@ title: "类 MoveTo"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.RenderingPath.MoveTo 类。表示 MoveTo 操作"
 type: docs
-weight: 680
+weight: 720
 url: /zh/net/aspose.font.renderingpath/moveto/
 ---
 ## MoveTo class
@@ -30,7 +30,7 @@ public class MoveTo : IPathSegment
 | [Shift](../../aspose.font.renderingpath/moveto/shift/)(double, double) | 按 x 和 y 坐标执行平移。 |
 | [Transform](../../aspose.font.renderingpath/moveto/transform/)(TransformationMatrix) | 使用变换矩阵转换坐标。 |
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

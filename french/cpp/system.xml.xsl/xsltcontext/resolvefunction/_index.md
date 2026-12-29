@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltContext::ResolveFunction méthode"
 linktitle: "ResolveFunction"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltContext::ResolveFunction méthode. Lorsqu'elle est remplacée dans une classe dérivée, résout une référence de fonction et renvoie un IXsltContextFunction représentant la fonction. Le IXsltContextFunction est utilisé au moment de l'exécution pour obtenir la valeur de retour de la fonction en C++."
+description: "System::Xml::Xsl::XsltContext::ResolveFunction méthode. Lorsqu'elle est substituée dans une classe dérivée, résout une référence de fonction et renvoie un IXsltContextFunction représentant la fonction. Le IXsltContextFunction est utilisé au moment de l'exécution pour obtenir la valeur de retour de la fonction en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.xsl/xsltcontext/resolvefunction/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/xsltcontext/resolvefunction/
 ## XsltContext::ResolveFunction method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, résout une référence de fonction et renvoie un [IXsltContextFunction](../../ixsltcontextfunction/) représentant la fonction. Le [IXsltContextFunction](../../ixsltcontextfunction/) est utilisé au moment de l'exécution pour obtenir la valeur de retour de la fonction.
+Lorsqu'elle est substituée dans une classe dérivée, résout une référence de fonction et renvoie un [IXsltContextFunction](../../ixsltcontextfunction/) représentant la fonction. Le [IXsltContextFunction](../../ixsltcontextfunction/) est utilisé au moment de l'exécution pour obtenir la valeur de retour de la fonction.
 
 ```cpp
 virtual SharedPtr<IXsltContextFunction> System::Xml::Xsl::XsltContext::ResolveFunction(String prefix, String name, ArrayPtr<System::Xml::XPath::XPathResultType> ArgTypes)=0
@@ -20,7 +20,7 @@ virtual SharedPtr<IXsltContextFunction> System::Xml::Xsl::XsltContext::ResolveFu
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | prefix | String | Le préfixe de la fonction tel qu'il apparaît dans l'expression [XPath](../../../system.xml.xpath/). |
-| nom | String | Le nom de la fonction. |
+| nom | Chaîne | Le nom de la fonction. |
 | ArgTypes | ArrayPtr\<System::Xml::XPath::XPathResultType\> | Un tableau de types d'arguments pour la fonction en cours de résolution. Cela vous permet de choisir entre des méthodes portant le même nom (par exemple, des méthodes surchargées). |
 
 ### ReturnValue

@@ -2,7 +2,7 @@
 title: "طريقة System::Net::ServicePoint::set_ReceiveBufferSize"
 linktitle: "set_ReceiveBufferSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePoint::set_ReceiveBufferSize. تُعيّن حجم مخزن الاستقبال في C++."
+description: "طريقة System::Net::ServicePoint::set_ReceiveBufferSize. تحدد حجم مخزن الاستقبال في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.net/servicepoint/set_receivebuffersize/
@@ -19,7 +19,7 @@ void System::Net::ServicePoint::set_ReceiveBufferSize(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي سيتم تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ControlDarkDark метод"
 linktitle: "get_ControlDarkDark"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_ControlDarkDark метод. Возвращает объект Color, который представляет цвет темной тени трехмерного элемента в C++."
+description: "System::Drawing::SystemColors::get_ControlDarkDark метод. Возвращает объект Color, представляющий цвет тёмной тени трёхмерного элемента в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/systemcolors/get_controldarkdark/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_controldarkdark/
 ## SystemColors::get_ControlDarkDark method
 
 
-Возвращает объект [Color](../../color/) который представляет цвет темной тени трехмерного элемента.
+Возвращает объект [Color](../../color/), представляющий цвет тёмной тени трёхмерного элемента.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ControlDarkDark()

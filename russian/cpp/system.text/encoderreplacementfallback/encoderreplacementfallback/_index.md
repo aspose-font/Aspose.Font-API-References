@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Text::EncoderReplacementFallback::EncoderReplacementFallback"
+title: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback конструктор"
 linktitle: "EncoderReplacementFallback"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Text::EncoderReplacementFallback::EncoderReplacementFallback. Конструктор, использующий строку‑заменитель по умолчанию \"?\" в C++."
+description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback конструктор. Конструктор, который использует строку замены по умолчанию \"?\" в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/

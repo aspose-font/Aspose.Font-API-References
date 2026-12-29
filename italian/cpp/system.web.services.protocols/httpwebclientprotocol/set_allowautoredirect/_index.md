@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect metodo"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect method"
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect metodo. Imposta un valore che indica se il client segue i reindirizzamenti del server in C++."

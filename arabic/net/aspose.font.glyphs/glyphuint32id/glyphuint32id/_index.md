@@ -16,9 +16,9 @@ public GlyphUInt32Id(uint value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | UInt32 | معرف الحرف. |
+| قيمة | UInt32 | معرف glyph. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

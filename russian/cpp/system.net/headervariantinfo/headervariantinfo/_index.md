@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HeaderVariantInfo::HeaderVariantInfo конструктор"
+title: "Конструктор System::Net::HeaderVariantInfo::HeaderVariantInfo"
 linktitle: "HeaderVariantInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HeaderVariantInfo::HeaderVariantInfo конструктор. Создает новый экземпляр в C++."
+description: "Конструктор System::Net::HeaderVariantInfo::HeaderVariantInfo. Создает новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/headervariantinfo/headervariantinfo/
@@ -33,8 +33,8 @@ System::Net::HeaderVariantInfo::HeaderVariantInfo(String name, CookieVariant var
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя cookie. |
-| variant | CookieVariant | Спецификация cookie. |
+| name | Строка | Имя cookie. |
+| variant | CookieVariant | Спецификация куки. |
 
 ## См. также
 

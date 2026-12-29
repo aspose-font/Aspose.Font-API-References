@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::get_DigitSubstitutionLanguage метод"
 linktitle: "get_DigitSubstitutionLanguage"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::StringFormat::get_DigitSubstitutionLanguage метод. Возвращает значение, указывающее язык, который используется, когда локальные цифры заменяются западными цифрами в C++."
+description: "System::Drawing::StringFormat::get_DigitSubstitutionLanguage метод. Возвращает значение, указывающее язык, используемый при замене локальных цифр на западные цифры в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing/stringformat/get_digitsubstitutionlanguage/

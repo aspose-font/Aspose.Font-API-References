@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNodeIterator::GetEnumerator metodo"
+title: "System::Xml::XPath::XPathNodeIterator::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNodeIterator::GetEnumerator metodo. Restituisce un oggetto IEnumerator per iterare attraverso il set di nodi selezionato in C++."
+description: "System::Xml::XPath::XPathNodeIterator::GetEnumerator method. Restituisce un oggetto IEnumerator per iterare attraverso il set di nodi selezionato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.xpath/xpathnodeiterator/getenumerator/

@@ -33,7 +33,7 @@ System::Xml::XmlDocument::XmlDocument(const SharedPtr<XmlNameTable> &nt)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | Il [XmlNameTable](../../xmlnametable/) da utilizzare. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) da utilizzare. |
 
 ## Vedi anche
 

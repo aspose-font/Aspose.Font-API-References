@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::EndsWith"
+title: "System::String::EndsWith метод"
 linktitle: "EndsWith"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::EndsWith. Проверяет, заканчивается ли строка указанной подстрокой в C++."
+description: "System::String::EndsWith метод. Проверяет, заканчивается ли строка указанной подстрокой в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/string/endswith/
@@ -19,7 +19,7 @@ bool System::String::EndsWith(const String &value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка поиска. |
+| value | const String\& | Строка поиска. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ true, если строка заканчивается указанной под
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::String::EndsWith(const String &value, bool ignoreCase, const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка поиска. |
+| value | const String\& | Строка поиска. |
 | ignoreCase | bool | Указывает, является ли сравнение нечувствительным к регистру. |
 | культура | const SharedPtr\<System::Globalization::CultureInfo\>\& | Культура, используемая при выполнении сравнения строк. |
 
@@ -53,7 +52,6 @@ true, если строка заканчивается указанной под
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -71,8 +69,8 @@ bool System::String::EndsWith(const String &value, System::StringComparison comp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка поиска. |
-| comparisonType | System::StringComparison | [Сравнение](../../comparison/) режим, см. [System::StringComparison](../../stringcomparison/) для деталей. |
+| value | const String\& | Строка поиска. |
+| comparisonType | System::StringComparison | [Comparison](../../comparison/) режим, см. [System::StringComparison](../../stringcomparison/) для подробностей. |
 
 ### ReturnValue
 
@@ -80,7 +78,6 @@ true, если строка заканчивается указанной под
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

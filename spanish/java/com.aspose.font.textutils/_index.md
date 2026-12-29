@@ -14,7 +14,7 @@ El paquete **com.aspose.font.text.utils** proporciona clases e interfaces para e
 
 | Clase | Descripción |
 | --- | --- |
-| [TextUtilsFactory](../com.aspose.font.textutils/textutilsfactory) | Proporciona funcionalidad para recuperar los creadores de objetos de servicio de texto |
+| [TextUtilsFactory](../com.aspose.font.textutils/textutilsfactory) | Proporciona funcionalidad para obtener los creadores de objetos de servicio de texto. |
 
 ## Interfaces
 
@@ -29,4 +29,4 @@ El paquete **com.aspose.font.text.utils** proporciona clases e interfaces para e
 
 | Enumeración | Descripción |
 | --- | --- |
-| [MorseAlphabets](../com.aspose.font.textutils/morsealphabets) | Representa el conjunto de alfabetos compatibles con código Morse |
+| [MorseAlphabets](../com.aspose.font.textutils/morsealphabets) | Representa el conjunto de alfabetos compatibles con código Morse. |

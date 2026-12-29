@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle méthode"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle méthode. Retourne un rectangle englobant en C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle méthode. Renvoie un rectangle englobant en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/

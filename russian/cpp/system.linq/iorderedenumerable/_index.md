@@ -30,7 +30,7 @@ template<typename T>class IOrderedEnumerable : public System::Collections::Gener
 | [LINQ_ThenBy](./linq_thenby/)(const Func\<Source, Key\>\&) |  |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Comparator](./comparator/) | Информация RTTI. |
 

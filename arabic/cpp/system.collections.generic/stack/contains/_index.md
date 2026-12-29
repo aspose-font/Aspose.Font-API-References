@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::Stack<T>::Contains(const T &item) con
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "FontAgrumentException"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa una excepción de argumento de Font."
+description: "Representa una excepción de argumento Font."
 type: docs
-weight: 33
+weight: 34
 url: /es/java/com.aspose.font/fontagrumentexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontAgrumentException extends FontException
 ```
 
-Representa la excepción de argumento de fuente. La excepción puede lanzarse en caso de usos de argumentos incorrectos.
+Representa la excepción de argumento de fuente. La excepción puede lanzarse en caso de usos incorrectos de argumentos.
 ## Constructores
 
 | Constructor | Descripción |

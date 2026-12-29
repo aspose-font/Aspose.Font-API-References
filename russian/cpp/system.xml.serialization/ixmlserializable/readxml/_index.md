@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Serialization::IXmlSerializable::ReadXml"
+title: "System::Xml::Serialization::IXmlSerializable::ReadXml метод"
 linktitle: "ReadXml"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Serialization::IXmlSerializable::ReadXml. Десериализует объект из его XML-представления в C++."
+description: "System::Xml::Serialization::IXmlSerializable::ReadXml метод. Десериализует объект из его XML-представления в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.serialization/ixmlserializable/readxml/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.serialization/ixmlserializable/readxml/
 ## IXmlSerializable::ReadXml method
 
 
-Десериализует объект из его XML-представления.
+Десериализует объект из его XML‑представления.
 
 ```cpp
 virtual void System::Xml::Serialization::IXmlSerializable::ReadXml(System::SharedPtr<System::Xml::XmlReader> reader)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::Serialization::IXmlSerializable::ReadXml(System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| читалка | System::SharedPtr\<System::Xml::XmlReader\> | Поток, из которого читается XML-представление объекта. |
+| чтец | System::SharedPtr\<System::Xml::XmlReader\> | Поток, из которого читается XML-представление объекта. |
 
 ## См. также
 

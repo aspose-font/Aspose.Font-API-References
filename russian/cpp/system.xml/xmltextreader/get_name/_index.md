@@ -30,8 +30,8 @@ String System::Xml::XmlTextReader::get_Name() override
 | Attribute | Имя атрибута. |
 | DocumentType | Имя типа документа. |
 | Element | Имя тега. |
-| EntityReference | Имя ссылки на сущность. |
-| ProcessingInstruction | Цель инструкции обработки. |
+| EntityReference | Имя ссылочной сущности. |
+| ProcessingInstruction | Цель инструкций обработки. |
 | XmlDeclaration | Буквальная строка xml. |
 
 ## См. также

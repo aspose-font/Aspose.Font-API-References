@@ -1,0 +1,35 @@
+---
+title: "System::Security::Cryptography::X509Certificates::RSACertificateExtensions::GetRSAPrivateKey method"
+linktitle: "GetRSAPrivateKey"
+second_title: "Aspose.Font لـ C++"
+description: "System::Security::Cryptography::X509Certificates::RSACertificateExtensions::GetRSAPrivateKey method. يحصل على المفتاح الخاص RSA من الشهادة في C++."
+type: docs
+weight: 100
+url: /ar/cpp/system.security.cryptography.x509certificates/rsacertificateextensions/getrsaprivatekey/
+---
+## RSACertificateExtensions::GetRSAPrivateKey method
+
+
+يحصل على المفتاح الخاص [RSA](../../../system.security.cryptography/rsa/) من الشهادة.
+
+```cpp
+static SharedPtr<RSA> System::Security::Cryptography::X509Certificates::RSACertificateExtensions::GetRSAPrivateKey(const SharedPtr<X509Certificate2> &certificate)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| شهادة | const SharedPtr\<X509Certificate2\>\& | الشهادة. |
+
+### ReturnValue
+
+[RSA](../../../system.security.cryptography/rsa/) private key or nullptr if the certificate doesn't have [RSA](../../../system.security.cryptography/rsa/) private key.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [RSA](../../../system.security.cryptography/rsa/)
+* Class [X509Certificate2](../../x509certificate2/)
+* Class [RSACertificateExtensions](../)
+* Namespace [System::Security::Cryptography::X509Certificates](../../)
+* Library [Aspose.Font for C++](../../../)

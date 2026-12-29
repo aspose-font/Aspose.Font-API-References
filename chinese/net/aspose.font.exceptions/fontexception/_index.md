@@ -3,12 +3,12 @@ title: "类 FontException"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Exceptions.FontException 类。表示常见的 Font 处理相关异常。"
 type: docs
-weight: 200
+weight: 240
 url: /zh/net/aspose.font.exceptions/fontexception/
 ---
 ## FontException class
 
-表示通用的 Font 处理相关异常。
+表示通用的字体处理相关异常。
 
 ```csharp
 public class FontException : ApplicationException
@@ -23,7 +23,7 @@ public class FontException : ApplicationException
 | [FontException](fontexception/#constructor_1)(SerializationInfo, StreamingContext) | 初始化新的 `FontException` 对象。 |
 | [FontException](fontexception/#constructor_3)(string, Exception) | 初始化新的 `FontException` 对象。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.Exceptions](../../aspose.font.exceptions/)
 * assembly [Aspose.Font](../../)

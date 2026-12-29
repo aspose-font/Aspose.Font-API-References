@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::get_InvariantCulture"
 linktitle: "get_InvariantCulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_InvariantCulture. تحصل على الثقافة الثابتة في C++."
+description: "طريقة System::Globalization::CultureInfo::get_InvariantCulture. يحصل على الثقافة غير المتغيرة في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.globalization/cultureinfo/get_invariantculture/

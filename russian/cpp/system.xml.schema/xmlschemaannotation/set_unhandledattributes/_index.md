@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnnotation::set_UnhandledAttributes метод"
+title: "System::Xml::Schema::XmlSchemaAnnotation::set_UnhandledAttributes method"
 linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAnnotation::set_UnhandledAttributes метод. Устанавливает квалифицированные атрибуты, которые не принадлежат целевому пространству имён схемы'' в C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::set_UnhandledAttributes method. Устанавливает квалифицированные атрибуты, которые не принадлежат целевому пространству имён схемы в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemaannotation/set_unhandledattributes/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnnotation::set_UnhandledAttributes(const Arr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Значение для установки. |
+| value | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Значение для установки. |
 
 ## См. также
 

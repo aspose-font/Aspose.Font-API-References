@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::get_FontSaver"
+title: "Aspose::Font::IFont::get_FontSaver طريقة"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::get_FontSaver. يحصل على وظيفة حفظ الخط في C++."
+description: "Aspose::Font::IFont::get_FontSaver طريقة. يحصل على وظيفة حفظ الخط في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font/ifont/get_fontsaver/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifont/get_fontsaver/
 ## IFont::get_FontSaver method
 
 
-يحصل على وظيفة حفظ [Font](../../font/)
+يحصل على وظيفة حفظ [Font](../../font/).
 
 ```cpp
 virtual System::SharedPtr<IFontSaver> Aspose::Font::IFont::get_FontSaver()=0

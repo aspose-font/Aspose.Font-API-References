@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::WaitForExit метод"
 linktitle: "WaitForExit"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Process::WaitForExit метод. Ожидает завершения процесса, не возвращает управление, пока он не завершится в C++."
+description: "System::Diagnostics::Process::WaitForExit метод. Ожидает завершения процесса, не возвращается, пока он не закончится в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.diagnostics/process/waitforexit/
@@ -37,7 +37,7 @@ bool System::Diagnostics::Process::WaitForExit(int milliseconds)
 
 ### ReturnValue
 
-True, если процесс завершён, false, если время ожидания превышено.
+True если процесс завершён, false если превышено время ожидания.
 
 ## См. также
 

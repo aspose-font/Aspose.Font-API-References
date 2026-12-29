@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::Transform::get_InputTypes Methode"
 linktitle: "get_InputTypes"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_InputTypes der Klasse System::Security::Cryptography::Xml::Transform in C++ verwendet."
+description: "Wie man die get_InputTypes-Methode der System::Security::Cryptography::Xml::Transform-Klasse in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.xml/transform/get_inputtypes/

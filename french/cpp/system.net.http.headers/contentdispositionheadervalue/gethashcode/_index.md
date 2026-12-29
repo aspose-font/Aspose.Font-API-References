@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode méthode"
+title: "Méthode System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode method. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
+description: "Méthode System::Net::Http::Headers::ContentDispositionHeaderValue::GetHashCode. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/gethashcode/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlParserContext::set_NameTable"
+title: "System::Xml::XmlParserContext::set_NameTable метод"
 linktitle: "set_NameTable"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlParserContext::set_NameTable. Устанавливает XmlNameTable, используемый для атомизации строк. Для получения дополнительной информации об атомизированных строках см. XmlNameTable в C++."
+description: "System::Xml::XmlParserContext::set_NameTable метод. Устанавливает XmlNameTable, используемый для атомизации строк. Для получения дополнительной информации об атомизованных строках см. XmlNameTable в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlparsercontext/set_nametable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlparsercontext/set_nametable/
 ## XmlParserContext::set_NameTable method
 
 
-Устанавливает [XmlNameTable](../../xmlnametable/), используемый для атомизации строк. Для получения дополнительной информации об атомизированных строках см. [XmlNameTable](../../xmlnametable/).
+Устанавливает [XmlNameTable](../../xmlnametable/), используемый для атомизации строк. Для получения дополнительной информации об атомизованных строках см. [XmlNameTable](../../xmlnametable/).
 
 ```cpp
 void System::Xml::XmlParserContext::set_NameTable(const SharedPtr<XmlNameTable> &value)
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_NameTable(const SharedPtr<XmlNameTable> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlNameTable\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlNameTable\>\& | Значение для установки. |
 
 ## См. также
 

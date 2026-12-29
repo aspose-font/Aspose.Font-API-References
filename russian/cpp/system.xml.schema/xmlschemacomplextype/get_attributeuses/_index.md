@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method"
+title: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses метод"
 linktitle: "get_AttributeUses"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method. Возвращает коллекцию всех скомпилированных атрибутов этого сложного типа и его базовых типов в C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses метод. Возвращает коллекцию всех скомпилированных атрибутов этого сложного типа и его базовых типов в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemacomplextype/get_attributeuses/

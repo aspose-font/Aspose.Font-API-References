@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::get_UserName метод"
+title: "Метод System::Net::NetworkCredential::get_UserName"
 linktitle: "get_UserName"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::get_UserName метод. Информация RTTI в C++."
+description: "Метод System::Net::NetworkCredential::get_UserName. Информация RTTI в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/networkcredential/get_username/

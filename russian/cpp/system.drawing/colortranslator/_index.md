@@ -20,7 +20,7 @@ class ColorTranslator
 
 | Метод | Описание |
 | --- | --- |
-| static [FromHtml](./fromhtml/)(const System::String\&) | Преобразует указанное представление цвета в HTML в эквивалентный объект [Color](../color/). |
+| static [FromHtml](./fromhtml/)(const System::String\&) | Преобразует указанное представление цвета в формате HTML в эквивалентный объект [Color](../color/). |
 | static [FromWin32](./fromwin32/)(int) | Преобразует указанный цвет [Windows](../../system.windows/) в эквивалентный объект [Color](../color/). |
 | static [ToHtml](./tohtml/)(const Color\&) | Преобразует указанный объект [Color](../color/) в строковое представление эквивалентного цвета HTML. |
 ## См. также

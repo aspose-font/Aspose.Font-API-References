@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumeratorImplValueType::MoveNext metodo"
+title: "System::Collections::IEnumeratorImplValueType::MoveNext method"
 linktitle: "MoveNext"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IEnumeratorImplValueType::MoveNext metodo. Sposta l'enumeratore al prossimo elemento. Se non è stato referenziato alcun elemento prima, imposta il riferimento al primo elemento disponibile. Se è stato raggiunto la fine del contenitore, non fa nulla in C++."
+description: "System::Collections::IEnumeratorImplValueType::MoveNext method. Sposta l'enumeratore al prossimo elemento. Se non è stato referenziato alcun elemento prima, imposta il riferimento al primo elemento disponibile. Se è stato raggiunto la fine del contenitore, non fa nulla in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections/ienumeratorimplvaluetype/movenext/
@@ -19,7 +19,7 @@ virtual bool System::Collections::IEnumeratorImplValueType<T>::MoveNext() overri
 
 ### ReturnValue
 
-True se qualche elemento è disponibile dopo la chiamata, false altrimenti.
+True se è disponibile qualche elemento dopo la chiamata, false altrimenti.
 
 ## Vedi anche
 

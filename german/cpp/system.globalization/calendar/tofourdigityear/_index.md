@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/tofourdigityear/
 ## Calendar::ToFourDigitYear method
 
 
-Konvertiert das Jahr in ein vierstelliges Jahr mithilfe der Eigenschaft TwoDigitYearMax.
+Konvertiert das Jahr mithilfe der Eigenschaft TwoDigitYearMax in ein vierstelliges Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::ToFourDigitYear(int year) const

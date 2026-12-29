@@ -3,7 +3,7 @@ title: "CffUpdateStringIndexStrategy"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Especifica cómo agregar cadenas al almacenamiento CFF String INDEX."
 type: docs
-weight: 134
+weight: 145
 url: /es/java/com.aspose.font/cffupdatestringindexstrategy/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum CffUpdateStringIndexStrategy extends Enum<CffUpdateStringIndexStrategy>
 ```
 
-Especifica cómo agregar cadenas al almacenamiento CFF String INDEX. Cuando intentamos agregar una cadena al CFF String INDEX, puede haber una situación en la que esa cadena ya esté presente en String INDEX. Usando la opción SearchForDuplicates podemos forzar la búsqueda en String INDEX para detectar si la cadena ya está presente o no. Este enfoque ahorra espacio en la estructura String INDEX, pero requiere más tiempo para agregar la cadena.
+Especifica cómo agregar cadenas al almacenamiento CFF String INDEX. Cuando intentamos agregar alguna cadena al CFF String INDEX, puede haber una situación en la que esa cadena ya esté presente en String INDEX. Usando la opción SearchForDuplicates podemos forzar la búsqueda en String INDEX para detectar si la cadena ya está presente o no. Este enfoque ahorra espacio en la estructura String INDEX, pero requiere más tiempo para agregar la cadena.
 ## Campos
 
 | Campo | Descripción |

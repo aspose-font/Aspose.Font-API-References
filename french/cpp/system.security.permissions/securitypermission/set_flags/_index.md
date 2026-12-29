@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermission::set_Flags méthode"
+title: "Méthode System::Security::Permissions::SecurityPermission::set_Flags"
 linktitle: "set_Flags"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Permissions::SecurityPermission::set_Flags méthode. Définit les drapeaux associés à l'autorisation en C++."
+description: "Méthode System::Security::Permissions::SecurityPermission::set_Flags. Définit les drapeaux associés à l’autorisation en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.permissions/securitypermission/set_flags/
@@ -19,7 +19,7 @@ void System::Security::Permissions::SecurityPermission::set_Flags(SecurityPermis
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | SecurityPermissionFlag | Drapeaux d'autorisation. |
+| valeur | SecurityPermissionFlag | Drapeaux d’autorisation. |
 
 ## Voir aussi
 

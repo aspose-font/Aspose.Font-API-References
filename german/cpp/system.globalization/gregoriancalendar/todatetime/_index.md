@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::ToDateTime Methode"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::GregorianCalendar::ToDateTime Methode. Konstruiert ein DateTime-Objekt aus Komponenten in C++."
+description: "System::Globalization::GregorianCalendar::ToDateTime Methode. Erstellt ein DateTime-Objekt aus Komponenten in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.globalization/gregoriancalendar/todatetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/todatetime/
 ## GregorianCalendar::ToDateTime(int, int, int, int, int, int, int) const method
 
 
-Erstellt ein [DateTime](../../../system/datetime/)-Objekt aus Komponenten.
+Konstruiert ein [DateTime](../../../system/datetime/) Objekt aus Komponenten.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond) const
@@ -40,7 +40,7 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 ## GregorianCalendar::ToDateTime(int, int, int, int, int, int, int, int) const method
 
 
-Erstellt ein [DateTime](../../../system/datetime/)-Objekt aus Komponenten.
+Konstruiert ein [DateTime](../../../system/datetime/) Objekt aus Komponenten.
 
 ```cpp
 DateTime System::Globalization::GregorianCalendar::ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, int era) const override

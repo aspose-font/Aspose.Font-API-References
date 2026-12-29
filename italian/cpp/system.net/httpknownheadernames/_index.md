@@ -1,10 +1,10 @@
 ---
-title: "System::Net::HttpKnownHeaderNames classe"
+title: "classe System::Net::HttpKnownHeaderNames"
 linktitle: "HttpKnownHeaderNames"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpKnownHeaderNames classe. Contiene i valori stringa dei nomi di intestazione noti in C++."
+description: "classe System::Net::HttpKnownHeaderNames. Contiene i valori stringa dei nomi di intestazione noti in C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /it/cpp/system.net/httpknownheadernames/
 ---
 ## HttpKnownHeaderNames class
@@ -66,7 +66,7 @@ class HttpKnownHeaderNames
 | static [ProxyAuthenticate](./proxyauthenticate/) | Il nome dell'intestazione 'Proxy-Authenticate'. |
 | static [ProxyAuthorization](./proxyauthorization/) | Il nome dell'intestazione 'Proxy-Authorization'. |
 | static [ProxyConnection](./proxyconnection/) | Il nome dell'intestazione 'Proxy-Connection'. |
-| static [Range](./range/) | Il nome dell'intestazione 'Range'. |
+| static [Range](./range/) | Il nome dell'intestazione '[Range](../../system/range/)'. |
 | static [Referer](./referer/) | Il nome dell'intestazione 'Referer'. |
 | static [RetryAfter](./retryafter/) | Il nome dell'intestazione 'Retry-After'. |
 | static [SecWebSocketAccept](./secwebsocketaccept/) | Il nome dell'intestazione 'Sec-WebSocket-Accept'. |

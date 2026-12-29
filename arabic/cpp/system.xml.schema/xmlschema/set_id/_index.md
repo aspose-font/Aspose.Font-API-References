@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchema::set_Id"
 linktitle: "set_Id"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::set_Id. تُحدد معرّف السلسلة في C++."
+description: "طريقة System::Xml::Schema::XmlSchema::set_Id. تُحدد معرف السلسلة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml.schema/xmlschema/set_id/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_Id(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

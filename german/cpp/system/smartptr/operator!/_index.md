@@ -2,7 +2,7 @@
 title: "System::SmartPtr::operator! Methode"
 linktitle: "operator!"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::operator! Methode. Prüft, ob der Zeiger null ist in C++."
+description: "System::SmartPtr::operator! Methode. Prüft, ob der Zeiger in C++ null ist."
 type: docs
 weight: 2400
 url: /de/cpp/system/smartptr/operator!/

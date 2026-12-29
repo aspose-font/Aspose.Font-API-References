@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_EBCDICCodePage-Methode"
+title: "System::Globalization::TextInfo::get_EBCDICCodePage Methode"
 linktitle: "get_EBCDICCodePage"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::get_EBCDICCodePage-Methode. Gibt die EBCDIC-Codepage in C++ zurück."
+description: "System::Globalization::TextInfo::get_EBCDICCodePage Methode. Gibt die EBCDIC-Codepage in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.globalization/textinfo/get_ebcdiccodepage/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/get_ebcdiccodepage/
 ## TextInfo::get_EBCDICCodePage method
 
 
-Ermittelt die EBCDIC-Codepage.
+Liefert die EBCDIC-Codepage.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_EBCDICCodePage() const

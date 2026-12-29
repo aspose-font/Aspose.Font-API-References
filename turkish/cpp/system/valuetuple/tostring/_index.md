@@ -1,10 +1,10 @@
 ---
-title: "System::ValueTuple::ToString yöntemi"
+title: "System::ValueTuple::ToString metodu"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::ValueTuple sınıfının ToString yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple sınıfının ToString metodunu C++'ta nasıl kullanılır."
 type: docs
-weight: 800
+weight: 1200
 url: /tr/cpp/system/valuetuple/tostring/
 ---
 ## ValueTuple::ToString method

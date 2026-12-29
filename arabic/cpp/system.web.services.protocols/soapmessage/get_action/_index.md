@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_Action طريقة"
+title: "System::Web::Services::Protocols::SoapMessage::get_Action method"
 linktitle: "get_Action"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_Action طريقة. يعيد قيمة السمة ''SOAPAction'' في C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Action method. يُرجِع قيمة السمة ''SOAPAction'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services.protocols/soapmessage/get_action/

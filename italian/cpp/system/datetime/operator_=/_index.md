@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DateTime::operator<="
+title: "System::DateTime::operator<= metodo"
 linktitle: "operator<="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::operator<=. Determina se l'oggetto corrente rappresenta il valore di data e ora che è precedente o uguale al valore rappresentato dall'oggetto DateTime specificato in C++."
+description: "System::DateTime::operator<= metodo. Determina se l’oggetto corrente rappresenta il valore di data e ora che è precedente o uguale al valore rappresentato dall’oggetto specificato DateTime in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system/datetime/operator_=/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/operator_=/
 ## DateTime::operator<=(DateTime) const method
 
 
-Determina se l'oggetto corrente rappresenta il valore di data e ora che è precedente o uguale al valore rappresentato dall'oggetto [DateTime](../) specificato.
+Determina se l’oggetto corrente rappresenta il valore di data e ora che è precedente o uguale al valore rappresentato dall’oggetto specificato [DateTime](../).
 
 ```cpp
 bool System::DateTime::operator<=(DateTime other) const
@@ -23,11 +23,10 @@ bool System::DateTime::operator<=(DateTime other) const
 
 ### ReturnValue
 
-Vero se il valore di data e ora rappresentato dall'oggetto corrente è precedente o uguale al valore rappresentato da **other**, altrimenti - falso
+True se il valore di data e ora rappresentato dall'oggetto corrente è precedente o uguale al valore rappresentato da **other**, altrimenti - false
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,18 +45,18 @@ bool System::DateTime::operator<=(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titolo: System::DateTime::operator>= metodo
-linktitle: operator>=
-second_title: Aspose.Font for C++
-descrizione: 'System::DateTime::operator>= metodo. Determina se l'oggetto corrente rappresenta il valore di data e ora che è successivo o uguale al valore rappresentato dall'oggetto DateTime specificato in C++.'
-type: docs
+title: System::DateTime::operator>= metodo
+titolo collegamento: operator>=
+secondo_titolo: Aspose.Font per C++
+description: 'System::DateTime::operator>= metodo. Determina se l’oggetto corrente rappresenta il valore di data e ora che è successivo o uguale al valore rappresentato dall’oggetto specificato DateTime in C++.'
+tipo: docs
 peso: 4100
 url: /cpp/system/datetime/operator_=/
 ---
 ## DateTime::operator>=(DateTime) const method
 
 
-Determina se l'oggetto corrente rappresenta il valore di data e ora che è successivo o uguale al valore rappresentato dall'oggetto [DateTime](../) specificato.
+Determina se l’oggetto corrente rappresenta il valore di data e ora che è successivo o uguale al valore rappresentato dall’oggetto specificato [DateTime](../).
 
 ```cpp
 bool System::DateTime::operator>=(DateTime other) const
@@ -70,11 +69,10 @@ bool System::DateTime::operator>=(DateTime other) const
 
 ### ReturnValue
 
-Vero se il valore di data e ora rappresentato dall'oggetto corrente è successivo o uguale al valore rappresentato da **other**, altrimenti - falso
+True se il valore di data e ora rappresentato dall'oggetto corrente è successivo o uguale al valore rappresentato da **other**, altrimenti - false
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

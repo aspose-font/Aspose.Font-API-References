@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::BitArray::CopyTo méthode"
+title: "Méthode System::Collections::BitArray::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::BitArray::CopyTo méthode. Copie les données vers les éléments existants du tableau en C++."
@@ -19,8 +19,8 @@ void System::Collections::BitArray::CopyTo(System::ArrayPtr<bool> array, int arr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | System::ArrayPtr\<bool\> | Tableau de destination. |
-| arrayIndex | int | Indice de début du tableau de destination. |
+| array | System::ArrayPtr\<bool\> | Tableau de destination. |
+| arrayIndex | int | Indice de départ du tableau de destination. |
 
 ## Voir aussi
 

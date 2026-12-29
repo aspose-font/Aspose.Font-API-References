@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Xml::Schema::XmlSchemaDerivationMethod"
+title: "System::Xml::Schema::XmlSchemaDerivationMethod enum"
 linktitle: "XmlSchemaDerivationMethod"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Xml::Schema::XmlSchemaDerivationMethod. Fornisce diversi metodi per prevenire la derivazione in C++."
+description: "System::Xml::Schema::XmlSchemaDerivationMethod enum. Fornisce diversi metodi per prevenire la derivazione in C++."
 type: docs
 weight: 7600
 url: /it/cpp/system.xml.schema/xmlschemaderivationmethod/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaderivationmethod/
 ## XmlSchemaDerivationMethod enum
 
 
-Fornisce diversi metodi per impedire la derivazione.
+Fornisce diversi metodi per prevenire la derivazione.
 
 ```cpp
 enum class XmlSchemaDerivationMethod
@@ -21,13 +21,13 @@ enum class XmlSchemaDerivationMethod
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Vuoto | 0 | Sovrascrivi il metodo di derivazione predefinito per consentire qualsiasi derivazione. |
-| Sostituzione | 1 | Si riferisce alle derivazioni tramite **Substitution**. |
+| Sostituzione | 1 | Si riferisce a derivazioni tramite **Substitution**. |
 | Estensione | 2 | Si riferisce a derivazioni tramite **Extension**. |
 | Restrizione | 4 | Si riferisce a derivazioni tramite **Restriction**. |
 | List | 8 | Si riferisce a derivazioni tramite **List**. |
-| Unione | 16 | Si riferisce a derivazioni tramite **Union**. |
+| Union | 16 | Si riferisce a derivazioni tramite **Union**. |
 | Tutti | 255 | **#all**. Si riferisce a tutti i metodi di derivazione. |
-| None | 256 | Accetta il metodo di derivazione predefinito. |
+| Nessuno | 256 | Accetta il metodo di derivazione predefinito. |
 
 ## Vedi anche
 

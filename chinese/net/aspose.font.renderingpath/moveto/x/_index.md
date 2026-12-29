@@ -1,7 +1,7 @@
 ---
 title: "MoveTo.X"
 second_title: "Aspose.Font for .NET API 参考"
-description: "MoveTo 属性。获取坐标 x"
+description: "MoveTo 属性. 获取坐标 x"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.renderingpath/moveto/x/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/moveto/x/
 public double X { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MoveTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

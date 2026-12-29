@@ -2,7 +2,7 @@
 title: "System::IO::Directory::CreateDirectory_ метод"
 linktitle: "CreateDirectory_"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::CreateDirectory_ метод. Создаёт все каталоги в указанном пути, если они не существуют в C++."
+description: "System::IO::Directory::CreateDirectory_ метод. Создает все каталоги в указанном пути, если они не существуют в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/directory/createdirectory_/
@@ -19,7 +19,7 @@ static void System::IO::Directory::CreateDirectory_(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь, содержащий каталоги для создания |
+| path | const String\& | Путь, содержащий каталоги для создания |
 
 ## См. также
 

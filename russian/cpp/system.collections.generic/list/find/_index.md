@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::Find method"
+title: "Метод System::Collections::Generic::List::Find"
 linktitle: "Find"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::Generic::List::Find. Ищет элемент, соответствующий заданному предикату, в C++."

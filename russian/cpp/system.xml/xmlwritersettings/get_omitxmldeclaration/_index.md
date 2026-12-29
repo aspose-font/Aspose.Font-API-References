@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::get_OmitXmlDeclaration"
+title: "метод System::Xml::XmlWriterSettings::get_OmitXmlDeclaration"
 linktitle: "get_OmitXmlDeclaration"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Xml::XmlWriterSettings::get_OmitXmlDeclaration. Возвращает значение, указывающее, следует ли опускать объявление XML в C++."

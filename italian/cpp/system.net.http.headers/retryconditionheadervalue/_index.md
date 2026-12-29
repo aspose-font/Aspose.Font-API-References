@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RetryConditionHeaderValue class"
+title: "System::Net::Http::Headers::RetryConditionHeaderValue classe"
 linktitle: "RetryConditionHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue class. Rappresenta un valore dell'intestazione ''Retry-After''. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::Headers::RetryConditionHeaderValue classe. Rappresenta un valore dell'intestazione ''Retry-After''. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.net.http.headers/retryconditionheadervalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/retryconditionheadervalue/
 ## RetryConditionHeaderValue class
 
 
-Rappresenta un valore dell'intestazione 'Retry-After'. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un valore dell'intestazione 'Retry-After'. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class RetryConditionHeaderValue : public System::ICloneable
@@ -28,7 +28,7 @@ class RetryConditionHeaderValue : public System::ICloneable
 | static [Parse](./parse/)(String) | Converte una stringa passata in un'istanza della classe [RetryConditionHeaderValue](./). |
 | [RetryConditionHeaderValue](./retryconditionheadervalue/)(DateTimeOffset) | Crea una nuova istanza. |
 | [RetryConditionHeaderValue](./retryconditionheadervalue/)(TimeSpan) | Crea una nuova istanza. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
 | static [TryParse](./tryparse/)(String, System::SharedPtr\<RetryConditionHeaderValue\>\&) | Tenta di convertire una stringa passata in un'istanza della classe [RetryConditionHeaderValue](./). |
 ## Vedi anche
 

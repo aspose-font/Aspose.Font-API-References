@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_Value طريقة"
+title: "طريقة System::Xml::XmlNode::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_Value طريقة. يعيد قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlNode::get_Value. تُرجع قيمة العقدة في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml/xmlnode/get_value/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_Value()
 
 ### ReturnValue
 
-القيمة المعادة تعتمد على [XmlNode::get_NodeType](../get_nodetype/) للعقدة:
+القيمة المُرجعة تعتمد على [XmlNode::get_NodeType](../get_nodetype/) للعقدة:
 
 ## انظر أيضًا
 

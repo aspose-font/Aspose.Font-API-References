@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::ReadContentAsDouble"
+title: "System::Xml::XmlReader::ReadContentAsDouble metodo"
 linktitle: "ReadContentAsDouble"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadContentAsDouble. Legge il contenuto testuale nella posizione corrente come numero a virgola mobile a doppia precisione in C++."
+description: "System::Xml::XmlReader::ReadContentAsDouble metodo. Legge il contenuto testuale nella posizione corrente come numero a virgola mobile a doppia precisione in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.xml/xmlreader/readcontentasdouble/

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::IXmlSchemaInfo::get_MemberType méthode"
-linktitle: "obtenir_MemberType"
+linktitle: "get_MemberType"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::IXmlSchemaInfo::get_MemberType méthode. Retourne le type de schéma dynamique pour ce nœud XML validé en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::IXmlSchemaInfo::get_
 
 ### ReturnValue
 
-Un objet [XmlSchemaSimpleType](../../xmlschemasimpletype/) qui représente le type de schéma dynamique pour ce nœud XML validé.
+Un objet [XmlSchemaSimpleType](../../xmlschemasimpletype/) qui représente le type de schéma dynamique de ce nœud XML validé.
 
 ## Voir aussi
 

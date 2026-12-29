@@ -19,7 +19,7 @@ void System::Xml::XmlAttributeCollection::CopyTo(const ArrayPtr<SharedPtr<XmlAtt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Le tableau qui est la destination des objets copiés depuis cette collection. |
+| array | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Le tableau qui est la destination des objets copiés depuis cette collection. |
 | indice | int32_t | L'index dans le tableau où la copie commence. |
 
 ## Voir aussi

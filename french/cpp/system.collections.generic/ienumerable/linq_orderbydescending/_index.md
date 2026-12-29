@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderByDescending méthode"
+title: "Méthode System::Collections::Generic::IEnumerable::LINQ_OrderByDescending"
 linktitle: "LINQ_OrderByDescending"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode LINQ_OrderByDescending de la classe System::Collections::Generic::IEnumerable en C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /fr/cpp/system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderByDescending(const Func\<T, Key\>\&) method
 
 
-Trie les éléments d'une séquence par ordre décroissant selon les valeurs de clé sélectionnées par keySelector.
+Trie les éléments d'une séquence par ordre décroissant selon les valeurs clés sélectionnées par keySelector.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderByDescending(const Func<T, Key> &keySelector)
@@ -36,7 +36,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 | Paramètre | Description |
 | --- | --- |
-| keySelector | Une fonction permettant d'extraire une clé d'un élément. |
+| keySelector | Une fonction pour extraire une clé d'un élément. |
 
 ### ReturnValue
 

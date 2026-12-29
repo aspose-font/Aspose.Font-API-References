@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAs metodo"
+title: "Metodo System::Xml::XmlReader::ReadElementContentAs"
 linktitle: "ReadElementContentAs"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadElementContentAs metodo. Legge il contenuto dell'elemento come il tipo richiesto in C++."
+description: "Metodo System::Xml::XmlReader::ReadElementContentAs. Legge il contenuto dell'elemento come il tipo richiesto in C++."
 type: docs
 weight: 5200
 url: /it/cpp/system.xml/xmlreader/readelementcontentas/
@@ -20,7 +20,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Il tipo del valore da restituire. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Un oggetto [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) che viene utilizzato per risolvere eventuali prefissi di namespace relativi alla conversione di tipo. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Un oggetto [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) utilizzato per risolvere eventuali prefissi di namespace relativi alla conversione di tipo. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Il contenuto dell'elemento convertito nell'oggetto tipizzato richiesto.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)
@@ -48,7 +47,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Il tipo del valore da restituire. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Un oggetto [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) che viene utilizzato per risolvere eventuali prefissi di namespace relativi alla conversione di tipo. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Un oggetto [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) utilizzato per risolvere eventuali prefissi di namespace relativi alla conversione di tipo. |
 | localName | Stringa | Il nome locale dell'elemento. |
 | namespaceURI | Stringa | L'URI dello spazio dei nomi dell'elemento. |
 
@@ -59,7 +58,6 @@ Il contenuto dell'elemento convertito nell'oggetto tipizzato richiesto.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [String](../../../system/string/)

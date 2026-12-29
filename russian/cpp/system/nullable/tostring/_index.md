@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::ToString method"
+title: "System::Nullable::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::ToString method. Преобразует значение, представленное текущим объектом, в строку в C++."
+description: "System::Nullable::ToString метод. Преобразует значение, представленное текущим объектом, в строку в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system/nullable/tostring/
@@ -19,7 +19,7 @@ String System::Nullable<T>::ToString() const
 
 ### ReturnValue
 
-Строковое представление значения, представленное текущим объектом, или пустая строка, если значение, представленное текущим объектом, равно null.
+Строковое представление значения, представленного текущим объектом, или пустая строка, если значение, представляемое текущим объектом, равно null
 
 ## См. также
 

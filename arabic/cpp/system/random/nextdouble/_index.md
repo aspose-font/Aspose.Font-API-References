@@ -10,7 +10,7 @@ url: /ar/cpp/system/random/nextdouble/
 ## Random::NextDouble method
 
 
-تُرجع عددًا عشوائيًا بين 0.0 و 1.0.
+يعيد رقمًا عشوائيًا بين 0.0 و 1.0.
 
 ```cpp
 virtual double System::Random::NextDouble()

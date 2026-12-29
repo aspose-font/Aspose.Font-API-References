@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Subtract طريقة"
+title: "طريقة System::Decimal::Subtract"
 linktitle: "طرح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::Subtract. يطرح قيمة Decimal محددة واحدة من أخرى في C++."
+description: "طريقة System::Decimal::Subtract. تُطرح قيمة Decimal محددة من أخرى في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system/decimal/subtract/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/subtract/
 ## Decimal::Subtract method
 
 
-يطرح قيمة [Decimal](../) محددة واحدة من أخرى.
+يطرح قيمة [Decimal](../) محددة من أخرى.
 
 ```cpp
 static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
@@ -19,8 +19,8 @@ static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d1 | const Decimal\& | المُقَلَّم. |
-| d2 | const Decimal\& | المُطرَح. |
+| d1 | const Decimal\& | المُطرح منه. |
+| d2 | const Decimal\& | المُطرح. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

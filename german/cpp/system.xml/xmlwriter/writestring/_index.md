@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteString Methode"
+title: "System::Xml::XmlWriter::WriteString‑Methode"
 linktitle: "WriteString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteString Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie den angegebenen Textinhalt in C++."
+description: "System::Xml::XmlWriter::WriteString‑Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie den angegebenen Textinhalt in C++."
 type: docs
 weight: 3300
 url: /de/cpp/system.xml/xmlwriter/writestring/

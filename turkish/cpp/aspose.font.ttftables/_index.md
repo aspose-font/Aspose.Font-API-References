@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::TtfTables ad alanı"
 linktitle: "Aspose::Font::TtfTables"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::TtfTables ad alanını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::TtfTables ad alanını nasıl kullanılır."
 type: docs
-weight: 2100
+weight: 2300
 url: /tr/cpp/aspose.font.ttftables/
 ---
 
@@ -24,13 +24,13 @@ url: /tr/cpp/aspose.font.ttftables/
 | [TtfHheaTable](./ttfhheatable/) | TTF [Font](../aspose.font/font/) dosyasının "hhea" tablosunu temsil eder. |
 | [TtfHmtxTable](./ttfhmtxtable/) | TTF [Font](../aspose.font/font/) dosyasının "hmtx" tablosunu temsil eder. |
 | [TtfLocaTable](./ttflocatable/) | TTF [Font](../aspose.font/font/) dosyasının "loca" tablosunu temsil eder. |
-| [TtfLtshTable](./ttfltshtable/) | TTF [Font](../aspose.font/font/) dosyasının Linear Threshold tablosunu temsil eder. |
+| [TtfLtshTable](./ttfltshtable/) | TTF [Font](../aspose.font/font/) dosyasının Doğrusal Eşik tablosunu temsil eder. |
 | [TtfMaxpTable](./ttfmaxptable/) | TTF [Font](../aspose.font/font/) dosyasının "maxp" tablosunu temsil eder. |
 | [TtfNameTable](./ttfnametable/) | TTF [Font](../aspose.font/font/) dosyasının "name" tablosunu temsil eder. |
 | [TtfOs2Table](./ttfos2table/) | TTF [Font](../aspose.font/font/) dosyasının "OS/2" tablosunu temsil eder. |
 | [TtfPostTable](./ttfposttable/) | TTF [Font](../aspose.font/font/) dosyasının "post" tablosunu temsil eder. |
 | [TtfPrepTable](./ttfpreptable/) | TTF [Font](../aspose.font/font/) dosyasının "prep" tablosunu temsil eder. |
-| [TtfStatTable](./ttfstattable/) | OpenType fontunun Style Attributes Table(STAT) tablosunu temsil eder. |
+| [TtfStatTable](./ttfstattable/) | OpenType yazı tipinin Stil Özellikleri Tablosu (STAT) temsil eder. |
 | [TtfTableBase](./ttftablebase/) | TTF tablo tanımını temsil eder. |
 | [TtfTableRepository](./ttftablerepository/) | TTF tablolarının deposunu temsil eder. |
 | [TtfVheaTable](./ttfvheatable/) | TTF [Font](../aspose.font/font/) dosyasının "vhea" tablosunu temsil eder. |

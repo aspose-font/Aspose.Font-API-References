@@ -10,7 +10,7 @@ url: /it/cpp/system.net/urischeme/wss/
 ## Wss field
 
 
-La rappresentazione stringa WSS.
+La rappresentazione stringa di WSS.
 
 ```cpp
 static const String System::Net::UriScheme::Wss

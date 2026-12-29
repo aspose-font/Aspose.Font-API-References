@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords méthode"
 linktitle: "ClearAxisRecords"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords method. Supprime tous les enregistrements d'axe de la table en C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords méthode. Supprime tous les enregistrements d'axe de la table en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttfstattable/clearaxisrecords/

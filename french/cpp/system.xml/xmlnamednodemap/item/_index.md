@@ -19,11 +19,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::Item(int32_t index)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| index | int32_t | La position d'index du nœud à récupérer depuis le [XmlNamedNodeMap](../). L'index commence à zéro ; ainsi, l'index du premier nœud est 0 et celui du dernier nœud est [XmlNamedNodeMap::get_Count](../get_count/) - 1. |
+| index | int32_t | La position d'index du nœud à récupérer depuis le [XmlNamedNodeMap](../). L'index est basé sur zéro ; ainsi, l'index du premier nœud est 0 et l'index du dernier nœud est [XmlNamedNodeMap::get_Count](../get_count/) - 1. |
 
 ### ReturnValue
 
-Le [XmlNode](../../xmlnode/) à l'index spécifié. Si **index** est inférieur à 0 ou supérieur ou égal à la valeur de [XmlNamedNodeMap::get_Count](../get_count/), **nullptr** est renvoyé.
+Le [XmlNode](../../xmlnode/) à l'index spécifié. Si **index** est inférieur à 0 ou supérieur ou égal à la valeur [XmlNamedNodeMap::get_Count](../get_count/), **nullptr** est renvoyé.
 
 ## Voir aussi
 

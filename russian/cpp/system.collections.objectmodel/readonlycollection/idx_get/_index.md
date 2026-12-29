@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get method"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get method. Получает элемент в определённой позиции в C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get метод. Получает элемент в определённой позиции в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.objectmodel/readonlycollection/idx_get/
@@ -19,7 +19,7 @@ virtual T System::Collections::ObjectModel::ReadOnlyCollection<T>::idx_get(int i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получить элемент. |
+| index | int | [Index](../../../system/index/) для получения элемента из. |
 
 ### ReturnValue
 

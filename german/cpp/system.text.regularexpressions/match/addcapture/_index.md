@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::AddCapture Methode"
+title: "System::Text::RegularExpressions::Match::AddCapture-Methode"
 linktitle: "AddCapture"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Match::AddCapture Methode. Fügt eine Erfassung zum Match in C++ hinzu."
+description: "System::Text::RegularExpressions::Match::AddCapture-Methode. Fügt eine Erfassung in das Match in C++ ein."
 type: docs
 weight: 200
 url: /de/cpp/system.text.regularexpressions/match/addcapture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/match/addcapture/
 ## Match::AddCapture method
 
 
-Fügt eine Erfassung zum Treffer hinzu.
+Fügt ein Capture zum Match hinzu.
 
 ```cpp
 void System::Text::RegularExpressions::Match::AddCapture(const CapturePtr &item)

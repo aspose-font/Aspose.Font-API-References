@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/rotateat/
 ## Matrix::RotateAt(float, const PointF\&) method
 
 
-يدور المصفوفة الممثلة بواسطة الكائن الحالي باتجاه عقارب الساعة حول النقطة المحددة بالزاوية المحددة.
+يدور المصفوفة التي يمثلها الكائن الحالي باتجاه عقارب الساعة حول النقطة المحددة بالزاوية المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &point)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 ## Matrix::RotateAt(float, const PointF\&, MatrixOrder) method
 
 
-يدور المصفوفة الممثلة بواسطة الكائن الحالي باتجاه عقارب الساعة حول النقطة المحددة بالزاوية المحددة.
+يدور المصفوفة التي يمثلها الكائن الحالي باتجاه عقارب الساعة حول النقطة المحددة بالزاوية المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &point, MatrixOrder order)
@@ -42,7 +42,7 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 | --- | --- | --- |
 | زاوية | float | الزاوية التي يتم تدوير المصفوفة بها |
 | نقطة | const PointF\& | يحدد مركز الدوران |
-| ترتيب | MatrixOrder | الترتيب الذي يتم فيه تطبيق الدوران |
+| الترتيب | MatrixOrder | الترتيب الذي يُطبق فيه الدوران |
 
 ## انظر أيضًا
 

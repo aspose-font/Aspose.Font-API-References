@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/hijricalendar/getdayofweek/
 ## HijriCalendar::GetDayOfWeek method
 
 
-Liefert den Wochentag für den angegebenen Zeitpunkt.
+Ermittelt den Wochentag für den angegebenen Zeitpunkt.
 
 ```cpp
 DayOfWeek System::Globalization::HijriCalendar::GetDayOfWeek(DateTime time) const override
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::HijriCalendar::GetDayOfWeek(DateTime time) cons
 
 ### ReturnValue
 
-Wochentag im übergebenen Zeitpunkt.
+Wochentag zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

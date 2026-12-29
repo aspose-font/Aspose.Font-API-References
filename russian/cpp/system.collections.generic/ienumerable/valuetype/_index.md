@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font для C++"
-description: "Как использовать typedef System::Collections::Generic::IEnumerable::ValueType класса System::Collections::Generic::IEnumerable в C++."
+description: "Как использовать typedef ValueType класса System::Collections::Generic::IEnumerable в C++."
 type: docs
-weight: 3900
+weight: 4700
 url: /ru/cpp/system.collections.generic/ienumerable/valuetype/
 ---
 ## ValueType typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/ienumerable/valuetype/
 
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::ValueType =  T
+using System::Collections::Generic::IEnumerable< T >::ValueType = T
 ```
 
 ## См. также

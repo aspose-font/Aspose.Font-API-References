@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::operator== طريقة"
+title: "System::Net::Http::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator== للصف في C++."

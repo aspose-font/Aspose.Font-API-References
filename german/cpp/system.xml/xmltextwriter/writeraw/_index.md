@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t ind
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Zeichenarray, das den zu schreibenden Text enthält. |
+| Puffer | ArrayPtr\<char16_t\> | Zeichenarray, das den zu schreibenden Text enthält. |
 | Index | int32_t | Die Position im Puffer, die den Beginn des zu schreibenden Textes angibt. |
-| count | int32_t | Die Anzahl der zu schreibenden Zeichen. |
+| Anzahl | int32_t | Die Anzahl der zu schreibenden Zeichen. |
 
 ## Siehe auch
 

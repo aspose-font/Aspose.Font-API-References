@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::WarningHeaderValue::get_Code метод"
 linktitle: "get_Code"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::get_Code method. Информация RTTI в C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::get_Code метод. Информация RTTI в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/warningheadervalue/get_code/

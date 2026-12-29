@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::IFontMetrics::GetKerningValue"
+title: "Aspose::Font::IFontMetrics::GetKerningValue metodo"
 linktitle: "GetKerningValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::IFontMetrics::GetKerningValue. Restituisce il valore di kerning per la coppia di glifi in C++."
+description: "Aspose::Font::IFontMetrics::GetKerningValue metodo. Restituisce il valore di kerning per la coppia di glifi in C++."
 type: docs
 weight: 1500
 url: /it/cpp/aspose.font/ifontmetrics/getkerningvalue/
@@ -13,14 +13,14 @@ url: /it/cpp/aspose.font/ifontmetrics/getkerningvalue/
 Restituisce il valore di kerning per la coppia di glifi.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetKerningValue(System::SharedPtr<Glyphs::GlyphId> prevGlyphId, System::SharedPtr<Glyphs::GlyphId> nextGlyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetKerningValue(const System::SharedPtr<Glyphs::GlyphId> &prevGlyphId, const System::SharedPtr<Glyphs::GlyphId> &nextGlyphId)=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prevGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | Primo glifo nella coppia. |
-| nextGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | Dimensione del [Font](../../font/). |
+| prevGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Primo glifo nella coppia. |
+| nextGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../font/) dimensione. |
 
 ### ReturnValue
 

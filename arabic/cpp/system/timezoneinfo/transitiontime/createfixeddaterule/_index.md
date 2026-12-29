@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/transitiontime/createfixeddaterule/
 ## TransitionTime::CreateFixedDateRule method
 
 
-تنشئ مثيلاً لفئة [TransitionTime](../) التي تمثل قاعدة تاريخ ثابت (تغيير الوقت الذي يحدث في يوم محدد من شهر محدد).
+ينشئ مثيلاً لفئة [TransitionTime](../) التي تمثل قاعدة تاريخ ثابت (تغيير الوقت الذي يحدث في يوم محدد من شهر محدد).
 
 ```cpp
 static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFixedDateRule(DateTime time_of_day, int month, int day)
@@ -29,7 +29,6 @@ static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFixedDateRule(
 
 ## انظر أيضًا
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)

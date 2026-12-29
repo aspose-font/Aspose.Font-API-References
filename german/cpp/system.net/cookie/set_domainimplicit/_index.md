@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_DomainImplicit-Methode"
+title: "System::Net::Cookie::set_DomainImplicit Methode"
 linktitle: "set_DomainImplicit"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_DomainImplicit-Methode. Legt einen Wert fest, der angibt, ob die Domain implizit ist, in C++."
+description: "System::Net::Cookie::set_DomainImplicit Methode. Setzt einen Wert, der angibt, ob die Domain in C++ implizit ist."
 type: docs
 weight: 2900
 url: /de/cpp/system.net/cookie/set_domainimplicit/

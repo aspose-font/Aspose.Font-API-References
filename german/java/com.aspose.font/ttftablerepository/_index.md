@@ -1,9 +1,9 @@
 ---
 title: "TtfTableRepository"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Repository der TTF-Tabellen"
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Repository von TTF-Tabellen"
 type: docs
-weight: 111
+weight: 120
 url: /de/java/com.aspose.font/ttftablerepository/
 ---
 **Inheritance:**
@@ -12,29 +12,29 @@ java.lang.Object
 public class TtfTableRepository
 ```
 
-Repository der TTF-Tabellen
+Repository von TTF-Tabellen
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCMapTable()](#getCMapTable--) | Liest die cmap-Tabelle. |
-| [getCffTable()](#getCffTable--) | Liest die cff-Tabelle. |
+| [getCMapTable()](#getCMapTable--) | Liefert die cmap‑Tabelle. |
+| [getCffTable()](#getCffTable--) | Liefert die cff‑Tabelle. |
 | [getClass()](#getClass--) |  |
-| [getCvtTable()](#getCvtTable--) | Liest die cvt-Tabelle. |
-| [getFpgmTable()](#getFpgmTable--) | Liest die fpgm-Tabelle. |
-| [getGaspTable()](#getGaspTable--) | Liest die GASP-Tabelle. |
-| [getGlyfTable()](#getGlyfTable--) | Liest die glyf-Tabelle. |
-| [getHeadTable()](#getHeadTable--) | Liest die head-Tabelle. |
-| [getHheaTable()](#getHheaTable--) | Liest die hhea-Tabelle. |
-| [getHmtxTable()](#getHmtxTable--) | Liest die hmtx-Tabelle. |
-| [getLocaTable()](#getLocaTable--) | Liest die loca-Tabelle. |
-| [getLtshTable()](#getLtshTable--) | Liest die LTSH-Tabelle. |
-| [getMaxpTable()](#getMaxpTable--) | Liest die maxp-Tabelle. |
-| [getNameTable()](#getNameTable--) | Liest die name-Tabelle. |
-| [getOs2Table()](#getOs2Table--) | Liest die OS/2-Tabelle. |
-| [getPostTable()](#getPostTable--) | Liest die post-Tabelle. |
-| [getPrepTable()](#getPrepTable--) | Liest die prep-Tabelle. |
+| [getCvtTable()](#getCvtTable--) | Liefert die cvt‑Tabelle. |
+| [getFpgmTable()](#getFpgmTable--) | Liefert die fpgm‑Tabelle. |
+| [getGaspTable()](#getGaspTable--) | Liefert die GASP‑Tabelle. |
+| [getGlyfTable()](#getGlyfTable--) | Liefert die glyf‑Tabelle. |
+| [getHeadTable()](#getHeadTable--) | Liefert die head‑Tabelle. |
+| [getHheaTable()](#getHheaTable--) | Liefert die hhea‑Tabelle. |
+| [getHmtxTable()](#getHmtxTable--) | Liefert die hmtx‑Tabelle. |
+| [getLocaTable()](#getLocaTable--) | Liefert die loca‑Tabelle. |
+| [getLtshTable()](#getLtshTable--) | Liefert die LTSH‑Tabelle. |
+| [getMaxpTable()](#getMaxpTable--) | Ruft die maxp-Tabelle ab. |
+| [getNameTable()](#getNameTable--) | Ruft die name-Tabelle ab. |
+| [getOs2Table()](#getOs2Table--) | Ruft die OS/2-Tabelle ab. |
+| [getPostTable()](#getPostTable--) | Ruft die post-Tabelle ab. |
+| [getPrepTable()](#getPrepTable--) | Ruft die prep-Tabelle ab. |
 | [getStatTable()](#getStatTable--) | Ruft die STAT-Tabelle ab. |
 | [getVheaTable()](#getVheaTable--) | Ruft die vhea-Tabelle ab. |
 | [getVmtxTable()](#getVmtxTable--) | Ruft die vmtx-Tabelle ab. |
@@ -66,7 +66,7 @@ public TtfCMapTable getCMapTable()
 ```
 
 
-Liest die cmap-Tabelle.
+Liefert die cmap‑Tabelle.
 
 **Returns:**
 [TtfCMapTable](../../com.aspose.font/ttfcmaptable) - Cmap table.
@@ -76,7 +76,7 @@ public TtfCffTable getCffTable()
 ```
 
 
-Liest die cff-Tabelle.
+Liefert die cff‑Tabelle.
 
 **Returns:**
 [TtfCffTable](../../com.aspose.font/ttfcfftable) - Cff table.
@@ -96,7 +96,7 @@ public TtfCvtTable getCvtTable()
 ```
 
 
-Liest die cvt-Tabelle.
+Liefert die cvt‑Tabelle.
 
 **Returns:**
 [TtfCvtTable](../../com.aspose.font/ttfcvttable) - Cvt table.
@@ -106,7 +106,7 @@ public TtfFpgmTable getFpgmTable()
 ```
 
 
-Liest die fpgm-Tabelle.
+Liefert die fpgm‑Tabelle.
 
 **Returns:**
 [TtfFpgmTable](../../com.aspose.font/ttffpgmtable) - Fpgm table.
@@ -116,7 +116,7 @@ public TtfGaspTable getGaspTable()
 ```
 
 
-Liest die GASP-Tabelle.
+Liefert die GASP‑Tabelle.
 
 **Returns:**
 [TtfGaspTable](../../com.aspose.font/ttfgasptable) - The GASP table.
@@ -126,7 +126,7 @@ public TtfGlyfTable getGlyfTable()
 ```
 
 
-Liest die glyf-Tabelle.
+Liefert die glyf‑Tabelle.
 
 **Returns:**
 [TtfGlyfTable](../../com.aspose.font/ttfglyftable) - Glyf table.
@@ -136,7 +136,7 @@ public TtfHeadTable getHeadTable()
 ```
 
 
-Liest die head-Tabelle.
+Liefert die head‑Tabelle.
 
 **Returns:**
 [TtfHeadTable](../../com.aspose.font/ttfheadtable) - Head table.
@@ -146,7 +146,7 @@ public TtfHheaTable getHheaTable()
 ```
 
 
-Liest die hhea-Tabelle.
+Liefert die hhea‑Tabelle.
 
 **Returns:**
 [TtfHheaTable](../../com.aspose.font/ttfhheatable) - Hhea table.
@@ -156,7 +156,7 @@ public TtfHmtxTable getHmtxTable()
 ```
 
 
-Liest die hmtx-Tabelle.
+Liefert die hmtx‑Tabelle.
 
 **Returns:**
 [TtfHmtxTable](../../com.aspose.font/ttfhmtxtable) - Hmtx table.
@@ -166,7 +166,7 @@ public TtfLocaTable getLocaTable()
 ```
 
 
-Liest die loca-Tabelle.
+Liefert die loca‑Tabelle.
 
 **Returns:**
 [TtfLocaTable](../../com.aspose.font/ttflocatable) - Loca table.
@@ -176,7 +176,7 @@ public TtfLtshTable getLtshTable()
 ```
 
 
-Liest die LTSH-Tabelle.
+Liefert die LTSH‑Tabelle.
 
 **Returns:**
 [TtfLtshTable](../../com.aspose.font/ttfltshtable) - The LTSH table.
@@ -186,7 +186,7 @@ public TtfMaxpTable getMaxpTable()
 ```
 
 
-Liest die maxp-Tabelle.
+Ruft die maxp-Tabelle ab.
 
 **Returns:**
 [TtfMaxpTable](../../com.aspose.font/ttfmaxptable) - Maxp table.
@@ -196,7 +196,7 @@ public TtfNameTable getNameTable()
 ```
 
 
-Liest die name-Tabelle.
+Ruft die name-Tabelle ab.
 
 **Returns:**
 [TtfNameTable](../../com.aspose.font/ttfnametable) - Name table.
@@ -206,7 +206,7 @@ public TtfOs2Table getOs2Table()
 ```
 
 
-Liest die OS/2-Tabelle.
+Ruft die OS/2-Tabelle ab.
 
 **Returns:**
 [TtfOs2Table](../../com.aspose.font/ttfos2table) - OS/2 table.
@@ -216,7 +216,7 @@ public TtfPostTable getPostTable()
 ```
 
 
-Liest die post-Tabelle.
+Ruft die post-Tabelle ab.
 
 **Returns:**
 [TtfPostTable](../../com.aspose.font/ttfposttable) - Post table.
@@ -226,7 +226,7 @@ public TtfPrepTable getPrepTable()
 ```
 
 
-Liest die prep-Tabelle.
+Ruft die prep-Tabelle ab.
 
 **Returns:**
 [TtfPrepTable](../../com.aspose.font/ttfpreptable) - Prep table.

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::SetCookies method"
+title: "System::Net::CookieContainer::SetCookies Methode"
 linktitle: "SetCookies"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieContainer::SetCookies method. Kopiert Cookies aus dem angegebenen Header in die Sammlung und verknüpft sie mit dem angegebenen URI in C++."
+description: "System::Net::CookieContainer::SetCookies Methode. Kopiert Cookies aus dem angegebenen Header in die Sammlung und verknüpft sie mit dem angegebenen URI in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.net/cookiecontainer/setcookies/
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::SetCookies(System::SharedPtr<Uri> uri, String
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | Der URI. |
+| uri | System::SharedPtr\<Uri\> | Die URI. |
 | cookieHeader | String | Der Header, der Cookies enthält. |
 
 ## Siehe auch

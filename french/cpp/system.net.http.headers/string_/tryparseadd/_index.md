@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::TryParseAdd méthode"
-linktitle: "EssayerAnalyserAjout"
+linktitle: "TryParseAdd"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode TryParseAdd de la classe System::Net::Http::Headers::HttpHeaderValueCollection< System::String > en C++."
 type: docs

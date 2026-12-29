@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Extension::get_Critical"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical طريقة"
 linktitle: "get_Critical"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Extension::get_Critical. تتحقق مما إذا كان الامتداد حرجًا في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical طريقة. يتحقق مما إذا كان الامتداد حاسمًا في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extension/get_critical/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Extension::get_Critic
 
 ### ReturnValue
 
-صحيح إذا كان الامتداد حرجًا، خطأ خلاف ذلك.
+صحيح إذا كان الامتداد حاسمًا، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

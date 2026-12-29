@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID метод"
 linktitle: "get_UserID"
 second_title: "Aspose.Font для C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID метод. Получает идентификатор пользователя, используемый для подключения в C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID метод. Получает идентификатор пользователя, используемый для соединения в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_userid/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_userid/
 ## SqlConnectionStringBuilder::get_UserID method
 
 
-Получает идентификатор пользователя, используемый для соединения.
+Получает идентификатор пользователя, используемый для подключения.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_UserID() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_ReadState method"
+title: "طريقة System::Xml::XmlTextReader::get_ReadState"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextReader::get_ReadState method. يعيد حالة القارئ في C++."
+description: "طريقة System::Xml::XmlTextReader::get_ReadState. تُرجع حالة القارئ في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.xml/xmltextreader/get_readstate/

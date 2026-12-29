@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use طريقة"
 linktitle: "get_Use"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use طريقة. يحصل على تنسيق المعلمات في C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use طريقة. يحصل على تنسيق المعاملات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_use/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_use/
 ## SoapDocumentServiceAttribute::get_Use method
 
 
-يحصل على تنسيق المعاملات.
+يحصل على تنسيق المعلمات.
 
 ```cpp
 Description::SoapBindingUse System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_Use()
@@ -19,7 +19,7 @@ Description::SoapBindingUse System::Web::Services::Protocols::SoapDocumentServic
 
 ### ReturnValue
 
-تنسيق المعلمات.
+تنسيق المعاملات.
 
 ## انظر أيضًا
 

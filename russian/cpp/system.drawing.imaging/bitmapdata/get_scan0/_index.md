@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::BitmapData::get_Scan0 метод"
 linktitle: "get_Scan0"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::BitmapData::get_Scan0 метод. Возвращает адрес первых данных пикселя в битмапе в C++."
+description: "System::Drawing::Imaging::BitmapData::get_Scan0 метод. Возвращает адрес первых данных пикселя в bitmap в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing.imaging/bitmapdata/get_scan0/

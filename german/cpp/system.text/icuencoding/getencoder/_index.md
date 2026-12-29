@@ -10,7 +10,7 @@ url: /de/cpp/system.text/icuencoding/getencoder/
 ## ICUEncoding::GetEncoder method
 
 
-Ermittelt einen Encoder, der Anfragen an dieses Objekt weiterleitet.
+Gibt einen Encoder zurück, der Anfragen an dieses Objekt weiterleitet.
 
 ```cpp
 EncoderPtr System::Text::ICUEncoding::GetEncoder() override

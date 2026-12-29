@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlDecodeToBytes méthode"
+title: "Méthode System::Web::HttpUtility::UrlDecodeToBytes"
 linktitle: "UrlDecodeToBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::HttpUtility::UrlDecodeToBytes méthode. Décode le fragment d'URI à partir d'une chaîne d'octets en C++."
+description: "Méthode System::Web::HttpUtility::UrlDecodeToBytes. Décode le fragment URI à partir d'une chaîne d'octets en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web/httputility/urldecodetobytes/
@@ -19,11 +19,11 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment URI encodé. |
+| str | const String\& | Fragment d'URI encodé. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 
@@ -44,12 +44,12 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment URI encodé. |
+| str | const String\& | Fragment d'URI encodé. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Encodage à utiliser. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 
@@ -72,11 +72,11 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI encodé. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI encodé. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 
@@ -96,13 +96,13 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI encodé. |
-| décalage | int32_t | Décalage dans le tableau d'octets fourni. |
-| count | int32_t | Nombre d'octets à lire. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI encodé. |
+| décalage | int32_t | Décalage dans le tableau d'octets donné. |
+| count | int32_t | Nombre d'octets à lire depuis. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 

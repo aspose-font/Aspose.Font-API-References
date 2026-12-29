@@ -1,5 +1,5 @@
 ---
-title: "méthode System::ScopedCulture::operator="
+title: "System::ScopedCulture::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator= de la classe System::ScopedCulture en C++."
@@ -18,7 +18,6 @@ ScopedCulture & System::ScopedCulture::operator=(const ScopedCulture &)=delete
 
 ## Voir aussi
 
-* Class [ScopedCulture](../)
 * Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

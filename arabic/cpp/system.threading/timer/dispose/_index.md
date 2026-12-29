@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Timer::Dispose طريقة"
+title: "طريقة System::Threading::Timer::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Timer::Dispose طريقة. يلغي جدولة المؤقت في C++."
+description: "طريقة System::Threading::Timer::Dispose. يلغي جدولة المؤقت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading/timer/dispose/

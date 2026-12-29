@@ -44,7 +44,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name)
 ## XmlQualifiedName::XmlQualifiedName(const String\&, const String\&) constructor
 
 
-Initialisiert eine neue Instanz der [XmlQualifiedName](../)-Klasse mit dem angegebenen Namen und Namensraum.
+Initialisiert eine neue Instanz der [XmlQualifiedName](../)-Klasse mit dem angegebenen Namen und Namespace.
 
 ```cpp
 System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name, const String &ns)
@@ -54,7 +54,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name, const String
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | name | const String\& | Der lokale Name, der als Name des [XmlQualifiedName](../)-Objekts verwendet werden soll. |
-| ns | const String\& | Der Namensraum für das [XmlQualifiedName](../)-Objekt. |
+| ns | const String\& | Der Namespace für das [XmlQualifiedName](../)-Objekt. |
 
 ## Siehe auch
 

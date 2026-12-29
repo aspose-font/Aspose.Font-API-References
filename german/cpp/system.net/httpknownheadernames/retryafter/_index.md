@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/retryafter/
 ## RetryAfter field
 
 
-Der 'Retry-After'-Header-Name.
+Der 'Retry-After'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::RetryAfter

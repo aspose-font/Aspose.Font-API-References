@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::IO::File::Open"
+title: "System::IO::File::Open طريقة"
 linktitle: "Open"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::File::Open. يفتح الملف المحدد في الوضع المحدد للقراءة والكتابة دون مشاركة في C++."
@@ -19,12 +19,12 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم فتحه |
+| مسار | const String\& | مسار الملف لفتحه |
 | mode | FileMode | يحدد الوضع الذي يُفتح به الملف |
 
 ### ReturnValue
 
-كائن [FileStream](../../filestream/) مرتبط بالملف المفتوح
+كائن [FileStream](../../filestream/) المرتبط بالملف المفتوح
 
 ## انظر أيضًا
 
@@ -46,14 +46,14 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, F
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم فتحه |
+| مسار | const String\& | مسار الملف لفتحه |
 | mode | FileMode | يحدد الوضع الذي يُفتح به الملف |
 | وصول | FileAccess | نوع الوصول المطلوب |
 | share | FileShare | نوع الوصول الذي تمتلكه كائنات [FileStream](../../filestream/) الأخرى إلى الملف المفتوح |
 
 ### ReturnValue
 
-كائن [FileStream](../../filestream/) مرتبط بالملف المفتوح
+كائن [FileStream](../../filestream/) المرتبط بالملف المفتوح
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
 ## CustomLineCap::SetStrokeCaps method
 
 
-Définit les caps de ligne de début et de fin du cap personnalisé représenté par l'objet actuel.
+Définit les bouchons de ligne de début et de fin du bouchon personnalisé représenté par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, LineCap endCap)

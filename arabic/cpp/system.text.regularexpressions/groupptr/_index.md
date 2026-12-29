@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Text::RegularExpressions::GroupPtr"
+title: "System::Text::RegularExpressions::GroupPtr تعريف نوع"
 linktitle: "GroupPtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Text::RegularExpressions::GroupPtr. مؤشر إلى مجموعة في C++."
+description: "System::Text::RegularExpressions::GroupPtr تعريف نوع. مؤشر إلى مجموعة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.text.regularexpressions/groupptr/

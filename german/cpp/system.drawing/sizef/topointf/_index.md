@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::ToPointF Methode"
 linktitle: "ToPointF"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SizeF::ToPointF Methode. Konvertiert das aktuelle Objekt in eine Instanz eines Point-Objekts, indem seine X‑ und Y‑Koordinaten mit den Breiten- und Höhenwerten des aktuellen Objekts entsprechend initialisiert werden in C++."
+description: "System::Drawing::SizeF::ToPointF Methode. Konvertiert das aktuelle Objekt in eine Instanz des Point‑Objekts, indem seine X‑ und Y‑Koordinaten mit den Breite‑ bzw. Höhenwerten des aktuellen Objekts initialisiert werden in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.drawing/sizef/topointf/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/sizef/topointf/
 ## SizeF::ToPointF method
 
 
-Konvertiert das aktuelle Objekt in eine Instanz eines [Point](../../point/) Objekts, indem seine X‑ und Y‑Koordinaten mit den Breiten- und Höhenwerten des aktuellen Objekts entsprechend initialisiert werden.
+Konvertiert das aktuelle Objekt in eine Instanz des [Point](../../point/) Objekts, indem seine X‑ und Y‑Koordinaten mit den Breite‑ bzw. Höhenwerten des aktuellen Objekts initialisiert werden.
 
 ```cpp
 PointF System::Drawing::SizeF::ToPointF() const

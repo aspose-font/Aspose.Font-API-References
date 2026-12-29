@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::TypeInfo::Type"
+title: "System::TypeInfo::Type metodo"
 linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::Type. Restituisce un oggetto TypeInfo che rappresenta la classe TypeInfo in C++."
+description: "System::TypeInfo::Type metodo. Restituisce un oggetto TypeInfo che rappresenta la classe TypeInfo in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/typeinfo/type/
@@ -18,7 +18,6 @@ static const TypeInfo & System::TypeInfo::Type()
 
 ## Vedi anche
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

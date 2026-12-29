@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::SHA256::Create"
+title: "System::Security::Cryptography::SHA256::Create metodo"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::SHA256::Create. Crea un'istanza dell'algoritmo hash in C++."
+description: "System::Security::Cryptography::SHA256::Create metodo. Crea un'istanza dell'algoritmo di hash in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/sha256/create/
@@ -19,12 +19,11 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create()
 
 ### ReturnValue
 
-Istanza dell'hash appena creata.
+Nuova istanza dell'hash creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create(const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| algName | const String\& | Deve essere "System.Security.Cryptography.SHA256". |
+| algName | const String\\& | Deve essere "System.Security.Cryptography.SHA256". |
 
 ### ReturnValue
 
-Istanza dell'hash appena creata.
+Nuova istanza dell'hash creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [String](../../../system/string/)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)

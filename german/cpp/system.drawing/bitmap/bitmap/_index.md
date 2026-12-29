@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::Bitmap-Konstruktor"
+title: "System::Drawing::Bitmap::Bitmap constructor"
 linktitle: "Bitmap"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Bitmap::Bitmap-Konstruktor. Erstellt ein neues Bitmap-Objekt aus dem angegebenen vorhandenen Bild in C++."
+description: "System::Drawing::Bitmap::Bitmap constructor. Erstellt ein neues Bitmap-Objekt aus dem angegebenen vorhandenen Bild in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/bitmap/bitmap/
@@ -19,7 +19,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| original | const SharedPtr\<Image\>\& | Das vorhandene Bild, aus dem das Bitmap-Bild erstellt werden soll |
+| original | const SharedPtr\<Image\>\& | Das vorhandene Bild, aus dem das Bitmap-Bild erstellt wird |
 
 ## Siehe auch
 
@@ -40,8 +40,8 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| original | const SharedPtr\<Image\>\& | Das vorhandene Bild, aus dem das Bitmap-Bild erstellt werden soll |
-| size | const Size\& | Die Größe des neuen Bildes |
+| original | const SharedPtr\<Image\>\& | Das vorhandene Bild, aus dem das Bitmap-Bild erstellt wird |
+| Größe | const Size\& | Die Größe des neuen Bildes |
 
 ## Siehe auch
 
@@ -63,9 +63,9 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| original | const SharedPtr\<Image\>\& | Das vorhandene Bild, aus dem das Bitmap-Bild erstellt werden soll |
-| width | int | Breite des neuen Bildes |
-| height | int | Höhe des neuen Bildes |
+| original | const SharedPtr\<Image\>\& | Das vorhandene Bild, aus dem das Bitmap-Bild erstellt wird |
+| Breite | int | Breite des neuen Bildes |
+| Höhe | int | Höhe des neuen Bildes |
 
 ## Siehe auch
 
@@ -140,7 +140,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
 ## Bitmap::Bitmap(int, int, Imaging::PixelFormat) constructor
 
 
-Erstellt ein neues [Bitmap](../)-Objekt, das ein Bitmap-Bild mit der angegebenen Breite, Höhe, dem Pixelformat und den Pixeldaten darstellt.
+Erstellt ein neues [Bitmap](../)-Objekt, das ein Bitmap-Bild mit der angegebenen Breite, Höhe, dem Pixel-Format und den Pixeldaten darstellt.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat format=Imaging::PixelFormat::Format32bppArgb)
@@ -149,9 +149,9 @@ System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat form
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| width | int | Die Breite des Bildes |
-| height | int | Die Höhe des Bildes |
-| Format | Imaging::PixelFormat | Das Pixelformat des Bildes |
+| Breite | int | Die Breite des Bildes |
+| Höhe | int | Die Höhe des Bildes |
+| Format | Imaging::PixelFormat | Das Pixel-Format des Bildes |
 
 ## Siehe auch
 

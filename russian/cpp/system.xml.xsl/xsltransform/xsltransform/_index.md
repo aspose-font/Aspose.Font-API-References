@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::XslTransform конструктор"
+title: "Конструктор System::Xml::Xsl::XslTransform::XslTransform"
 linktitle: "XslTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslTransform::XslTransform конструктор. Инициализирует новый экземпляр класса XslTransform в C++."
+description: "Конструктор System::Xml::Xsl::XslTransform::XslTransform. Инициализирует новый экземпляр класса XslTransform в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.xsl/xsltransform/xsltransform/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup Methode"
+title: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup-Methode"
 linktitle: "set_Markup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup Methode. Legt ein Array von XmlNode‑Objekten fest, das die appinfo‑Kindknoten in C++ darstellt."
+description: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup-Methode. Legt ein Array von XmlNode-Objekten fest, das die appinfo-Unterknoten in C++ darstellt."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemaappinfo/set_markup/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaappinfo/set_markup/
 ## XmlSchemaAppInfo::set_Markup method
 
 
-Legt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten fest, das die **appinfo**‑Kindknoten darstellt.
+Legt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten fest, das die **appinfo**-Unterknoten darstellt.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAppInfo::set_Markup(const ArrayPtr<SharedPtr<XmlNode>> &value)

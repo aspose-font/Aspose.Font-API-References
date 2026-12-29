@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::get_Aliases méthode"
+title: "Méthode System::Net::IPHostEntry::get_Aliases"
 linktitle: "get_Aliases"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPHostEntry::get_Aliases méthode. Obtient la collection d'alias de l'hôte en C++."
+description: "Méthode System::Net::IPHostEntry::get_Aliases. Obtient la collection d'alias de l'hôte en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/iphostentry/get_aliases/

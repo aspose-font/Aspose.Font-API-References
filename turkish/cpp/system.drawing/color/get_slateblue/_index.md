@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_SlateBlue yöntemi"
+title: "System::Drawing::Color::get_SlateBlue metodu"
 linktitle: "get_SlateBlue"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_SlateBlue yöntemi. ARGB değeri onaltılık gösterimde #FF6A5ACD olan bir rengi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_SlateBlue metodu. Hexadecimal gösterimde ARGB değeri #FF6A5ACD olan bir renk C++'da döndürür."
 type: docs
 weight: 14600
 url: /tr/cpp/system.drawing/color/get_slateblue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_slateblue/
 ## Color::get_SlateBlue method
 
 
-ARGB değeri onaltılık gösterimde #FF6A5ACD olan bir renk döndürür.
+Hexadecimal gösterimde ARGB değeri #FF6A5ACD olan bir renk döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_SlateBlue()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SlateBlue()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

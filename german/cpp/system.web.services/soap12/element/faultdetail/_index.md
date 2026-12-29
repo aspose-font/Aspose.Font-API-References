@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Element::FaultDetail Feld"
 linktitle: "FaultDetail"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Element::FaultDetail Feld. Die Zeichenkettenrepräsentation des ''Detail''-Elementsnamens in C++."
+description: "System::Web::Services::Soap12::Element::FaultDetail Feld. Die Zeichenkettenrepräsentation des ''Detail'' Elementnamens in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services/soap12/element/faultdetail/

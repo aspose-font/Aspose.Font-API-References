@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::Clone metodu"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::HijriCalendar::Clone metodu. C++'de RTTI bilgisi."
+title: "System::Globalization::HijriCalendar::Clone yöntemi"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::HijriCalendar::Clone yöntemi. C++'ta RTTI bilgisi."
 type: docs
 weight: 200
 url: /tr/cpp/system.globalization/hijricalendar/clone/
@@ -23,7 +23,6 @@ Geçerli nesnenin bir kopyasını oluşturur ve ona bir paylaşımlı işaretçi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

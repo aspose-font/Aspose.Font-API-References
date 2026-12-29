@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::UnmanagedMemoryStream::get_CanSeek"
+title: "System::IO::UnmanagedMemoryStream::get_CanSeek метод"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::UnmanagedMemoryStream::get_CanSeek. Определяет, поддерживает ли поток перемещение в C++."
+description: "System::IO::UnmanagedMemoryStream::get_CanSeek метод. Определяет, поддерживает ли поток перемещение в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/unmanagedmemorystream/get_canseek/

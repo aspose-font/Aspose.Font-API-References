@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortVersion::SortVersion yapıcı"
+title: "System::Globalization::SortVersion::SortVersion constructor"
 linktitle: "SortVersion"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Globalization::SortVersion sınıfının SortVersion yapıcısının nasıl kullanılacağını."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Globalization::SortVersion sınıfının SortVersion yapıcısını nasıl kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/system.globalization/sortversion/sortversion/
@@ -18,7 +18,6 @@ System::Globalization::SortVersion::SortVersion(const SortVersion &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

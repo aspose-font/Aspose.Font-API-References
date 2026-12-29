@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(Sys
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où écrire les données. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets dans lequel écrire les données. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
 | count | int32_t | Le nombre d'octets à écrire. |
 | asyncCallback | AsyncCallback | Un rappel à appeler lorsque l'opération se termine. |
@@ -35,7 +35,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

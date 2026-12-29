@@ -3,7 +3,7 @@ title: "TtfPostTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla post del archivo de fuente TTF"
 type: docs
-weight: 107
+weight: 116
 url: /es/java/com.aspose.font/ttfposttable/
 ---
 **Inheritance:**
@@ -20,23 +20,23 @@ Representa la tabla "post" del archivo de fuente TTF
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | Obtiene una matriz de índices de glifos por nombre de glifo |
 | [getClass()](#getClass--) |  |
-| [getFormat()](#getFormat--) | Obtiene el formato fijo (versión) de esta tabla. |
+| [getFormat()](#getFormat--) | Obtiene el formato fijo (\_version) de esta tabla. |
 | [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | Obtiene el índice de glifo por nombre de glifo. |
 | [getGlyphName(long glyphIndex)](#getGlyphName-long-) | Obtiene el nombre de glifo por índice de glifo. |
-| [getItalicAngle()](#getItalicAngle--) | Obtiene fixed italicAngle ángulo itálico en grados. |
+| [getItalicAngle()](#getItalicAngle--) | Obtiene el ángulo de cursiva (italicAngle) fijo en grados. |
 | [getMaxMemType1()](#getMaxMemType1--) | Obtiene uint32 maxMemType1 Uso máximo de memoria cuando una fuente TrueType se descarga como una fuente Type 1. |
 | [getMaxMemType42()](#getMaxMemType42--) | Obtiene uint32 maxMemType42 Uso máximo de memoria cuando una fuente TrueType se descarga como una fuente Type 42. |
-| [getMinMemType1()](#getMinMemType1--) | Obtiene uint32 minMemType1 Uso mínimo de memoria cuando una fuente TrueType se descarga como una fuente Type 1. |
-| [getMinMemType42()](#getMinMemType42--) | Obtiene uint32 minMemType42 Uso mínimo de memoria cuando una fuente TrueType se descarga como una fuente Type 42. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTableFormat()](#getTableFormat--) | Obtiene fixed format (versión) de esta tabla. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getMinMemType1()](#getMinMemType1--) | Obtiene uint32 minMemType1 Uso de memoria mínimo cuando una fuente TrueType se descarga como una fuente Type 1. |
+| [getMinMemType42()](#getMinMemType42--) | Obtiene uint32 minMemType42 Uso de memoria mínimo cuando una fuente TrueType se descarga como una fuente Type 42. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTableFormat()](#getTableFormat--) | Obtiene el formato fijo (\\_version) de esta tabla. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [getUnderlinePosition()](#getUnderlinePosition--) | Obtiene FWord underlinePosition Posición de subrayado. |
 | [getUnderlineThickness()](#getUnderlineThickness--) | Obtiene FWord underlineThickness Grosor del subrayado. |
 | [hasNoPostScriptNames()](#hasNoPostScriptNames--) | Indica que no se proporciona información de nombre PostScript para los glifos en este archivo de fuente. |
 | [hashCode()](#hashCode--) |  |
-| [isFixedPitch()](#isFixedPitch--) | Obtiene uint32 isFixedPitch. 0 si la fuente tiene espaciado proporcional, distinto de cero si la Fuente no tiene espaciado proporcional (es decir, monoespaciada). |
+| [isFixedPitch()](#isFixedPitch--) | Obtiene uint32 isFixedPitch. 0 si la fuente tiene espaciado proporcional, distinto de cero si la fuente no tiene espaciado proporcional (p. ej., monoespaciada). |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -89,10 +89,10 @@ public float getFormat()
 ```
 
 
-Obtiene el formato fijo (versión) de esta tabla.
+Obtiene el formato fijo (\_version) de esta tabla.
 
 **Returns:**
-float - Fixed format (versión) de esta tabla.
+float - Formato fijo (\\_version) de esta tabla.
 ### getGlyphIndex(String glyphName) {#getGlyphIndex-java.lang.String-}
 ```
 public long getGlyphIndex(String glyphName)
@@ -129,10 +129,10 @@ public float getItalicAngle()
 ```
 
 
-Obtiene fixed italicAngle ángulo itálico en grados.
+Obtiene el ángulo de cursiva (italicAngle) fijo en grados.
 
 **Returns:**
-float - Fixed italicAngle ángulo itálico en grados.
+float - italicAngle fijo Ángulo itálico en grados.
 ### getMaxMemType1() {#getMaxMemType1--}
 ```
 public long getMaxMemType1()
@@ -142,7 +142,7 @@ public long getMaxMemType1()
 Obtiene uint32 maxMemType1 Uso máximo de memoria cuando una fuente TrueType se descarga como una fuente Type 1.
 
 **Returns:**
-long - UInt32 maxMemType1 Uso máximo de memoria cuando una fuente TrueType se descarga como una fuente Type 1.
+long - UInt32 maxMemType1 Uso de memoria máximo cuando una fuente TrueType se descarga como una fuente Type 1.
 ### getMaxMemType42() {#getMaxMemType42--}
 ```
 public long getMaxMemType42()
@@ -152,57 +152,57 @@ public long getMaxMemType42()
 Obtiene uint32 maxMemType42 Uso máximo de memoria cuando una fuente TrueType se descarga como una fuente Type 42.
 
 **Returns:**
-long - UInt32 maxMemType42 Uso máximo de memoria cuando una fuente TrueType se descarga como una fuente Type 42.
+long - UInt32 maxMemType42 Uso de memoria máximo cuando una fuente TrueType se descarga como una fuente Type 42.
 ### getMinMemType1() {#getMinMemType1--}
 ```
 public long getMinMemType1()
 ```
 
 
-Obtiene uint32 minMemType1 Uso mínimo de memoria cuando una fuente TrueType se descarga como una fuente Type 1.
+Obtiene uint32 minMemType1 Uso de memoria mínimo cuando una fuente TrueType se descarga como una fuente Type 1.
 
 **Returns:**
-long - UInt32 minMemType1 Uso mínimo de memoria cuando una fuente TrueType se descarga como una fuente Type 1.
+long - UInt32 minMemType1 Uso de memoria mínimo cuando una fuente TrueType se descarga como una fuente Type 1.
 ### getMinMemType42() {#getMinMemType42--}
 ```
 public long getMinMemType42()
 ```
 
 
-Obtiene uint32 minMemType42 Uso mínimo de memoria cuando una fuente TrueType se descarga como una fuente Type 42.
+Obtiene uint32 minMemType42 Uso de memoria mínimo cuando una fuente TrueType se descarga como una fuente Type 42.
 
 **Returns:**
-long - UInt32 minMemType42 Uso mínimo de memoria cuando una fuente TrueType se descarga como una fuente Type 42.
+long - UInt32 minMemType42 Uso de memoria mínimo cuando una fuente TrueType se descarga como una fuente Type 42.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTableFormat() {#getTableFormat--}
 ```
 public Version16Dot16 getTableFormat()
 ```
 
 
-Obtiene fixed format (versión) de esta tabla. Use las propiedades MajorNumber y MinorNUmber del objeto Version16Dot16 en notación hexadecimal para detectar la versión utilizada.
+Obtiene el formato fijo (\\_version) de esta tabla. Use las propiedades MajorNumber y MinorNUmber del objeto Version16Dot16 en notación hexadecimal para detectar el \\_version usado.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (version) of this table.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (\_version) of this table.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -242,7 +242,7 @@ public boolean hasNoPostScriptNames()
 Indica que no se proporciona información de nombre PostScript para los glifos en este archivo de fuente.
 
 **Returns:**
-boolean - Verdadero, si no se proporciona información de nombre PostScript para los glifos en este archivo de fuente. Falso, de lo contrario.
+boolean - Verdadero, si no se proporciona información de nombre PostScript para los glifos en este archivo de fuente. Falso, en caso contrario.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -259,10 +259,10 @@ public long isFixedPitch()
 ```
 
 
-Obtiene uint32 isFixedPitch. 0 si la fuente tiene espaciado proporcional, distinto de cero si la Fuente no tiene espaciado proporcional (es decir, monoespaciada).
+Obtiene uint32 isFixedPitch. 0 si la fuente tiene espaciado proporcional, distinto de cero si la fuente no tiene espaciado proporcional (p. ej., monoespaciada).
 
 **Returns:**
-long - UInt32 isFixedPitch. 0 si la fuente tiene espaciado proporcional, distinto de cero si la Fuente no tiene espaciado proporcional (es decir, monoespaciada).
+long - UInt32 isFixedPitch. 0 si la fuente tiene espaciado proporcional, distinto de cero si la fuente no tiene espaciado proporcional (p. ej., monoespaciada).
 ### notify() {#notify--}
 ```
 public final native void notify()

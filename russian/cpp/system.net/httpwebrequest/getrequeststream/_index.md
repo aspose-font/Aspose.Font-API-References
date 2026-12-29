@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::HttpWebRequest::GetRequestStream"
+title: "System::Net::HttpWebRequest::GetRequestStream метод"
 linktitle: "GetRequestStream"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::GetRequestStream. Возвращает поток для записи данных в ресурс в C++."
+description: "System::Net::HttpWebRequest::GetRequestStream метод. Возвращает поток для записи данных в ресурс в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.net/httpwebrequest/getrequeststream/

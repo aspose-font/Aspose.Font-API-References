@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 ## XPathNavigator::MoveToFollowing(String, String, SharedPtr\<XPathNavigator\>) method
 
 
-Перемещает [XPathNavigator](../) к элементу с указанным локальным именем и URI пространства имён, до указанной границы, в порядке следования в документе.
+Перемещает [XPathNavigator](../) к элементу с указанным локальным именем и URI пространства имён, к указанной границе, в порядке следования в документе.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localName, String namespaceURI, SharedPtr<XPathNavigator> end)
@@ -44,9 +44,9 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
-| end | SharedPtr\<XPathNavigator\> | [XPathNavigator](../) объект, расположенный на границе элемента, которую текущий [XPathNavigator](../) не перейдёт при поиске следующего элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
+| end | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на границе элемента, которую текущий [XPathNavigator](../) не перейдёт при поиске следующего элемента. |
 
 ### ReturnValue
 
@@ -87,7 +87,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 ## XPathNavigator::MoveToFollowing(XPathNodeType, SharedPtr\<XPathNavigator\>) method
 
 
-Перемещает [XPathNavigator](../) к следующему элементу указанного [XPathNodeType](../../xpathnodetype/), до указанной границы, в порядке следования в документе.
+Перемещает [XPathNavigator](../) к следующему элементу указанного [XPathNodeType](../../xpathnodetype/), к указанной границе, в порядке следования в документе.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType type, SharedPtr<XPathNavigator> end)
@@ -97,7 +97,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) элемента. [XPathNodeType](../../xpathnodetype/) не может быть [XPathNodeType::Attribute](../../xpathnodetype/) или [XPathNodeType::Namespace](../../xpathnodetype/). |
-| end | SharedPtr\<XPathNavigator\> | [XPathNavigator](../) объект, расположенный на границе элемента, которую текущий [XPathNavigator](../) не перейдёт при поиске следующего элемента. |
+| end | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на границе элемента, которую текущий [XPathNavigator](../) не перейдёт при поиске следующего элемента. |
 
 ### ReturnValue
 

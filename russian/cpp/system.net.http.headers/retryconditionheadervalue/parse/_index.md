@@ -19,7 +19,7 @@ static System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

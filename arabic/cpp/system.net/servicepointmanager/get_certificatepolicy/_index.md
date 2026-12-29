@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::get_CertificatePolicy method"
+title: "طريقة System::Net::ServicePointManager::get_CertificatePolicy"
 linktitle: "get_CertificatePolicy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::get_CertificatePolicy method. يحصل على سياسة شهادة في C++."
+description: "طريقة System::Net::ServicePointManager::get_CertificatePolicy. يحصل على سياسة شهادة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/servicepointmanager/get_certificatepolicy/

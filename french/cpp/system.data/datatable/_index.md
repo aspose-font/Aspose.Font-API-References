@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable classe"
+title: "Classe System::Data::DataTable"
 linktitle: "DataTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Data::DataTable classe. Données structurées en lignes et colonnes. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Data::DataTable. Données structurées en lignes et colonnes. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.data/datatable/
@@ -21,7 +21,7 @@ class DataTable : public System::Object
 | Méthode | Description |
 | --- | --- |
 | [get_Columns](./get_columns/)() | Obtient les colonnes présentes dans la table. |
-| [get_DataSet](./get_dataset/)() | Obtient le jeu de données auquel la table appartient. |
+| [get_DataSet](./get_dataset/)() | Obtient le jeu de données auquel appartient la table. |
 | [get_Rows](./get_rows/)() | Informations RTTI. |
 | [get_TableName](./get_tablename/)() | Obtient le nom de la table. |
 ## Voir aussi

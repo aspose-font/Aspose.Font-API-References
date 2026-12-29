@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::idx_get metodo"
+title: "System::Data::IDataRecord::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Data::IDataRecord::idx_get metodo. Ottiene il valore all'indice specificato in C++."
+description: "System::Data::IDataRecord::idx_get method. Restituisce il valore all'indice specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data/idatarecord/idx_get/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | const int32_t | Indice per ottenere il valore del campo. |
+| index | const int32_t | [Index](../../../system/index/) per ottenere il valore del campo. |
 
 ### ReturnValue
 

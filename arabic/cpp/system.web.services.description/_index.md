@@ -1,10 +1,10 @@
 ---
-title: "مساحة الاسم System::Web::Services::Description"
+title: "مساحة الأسماء System::Web::Services::Description"
 linktitle: "System::Web::Services::Description"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الاسم System::Web::Services::Description في C++."
+description: "كيفية استخدام مساحة الأسماء System::Web::Services::Description في C++."
 type: docs
-weight: 7400
+weight: 8600
 url: /ar/cpp/system.web.services.description/
 ---
 

@@ -4,13 +4,13 @@ linktitle: "Substring"
 second_title: "Aspose.Font für C++"
 description: "System::String::Substring Methode. Extrahiert Teilzeichenkette in C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /de/cpp/system/string/substring/
 ---
 ## String::Substring(int32_t) const method
 
 
-Extrahiert eine Teilzeichenkette.
+Extrahiert einen Teilstring.
 
 ```cpp
 String System::String::Substring(int32_t startIndex) const
@@ -28,13 +28,12 @@ Extrahierte Teilzeichenkette.
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Substring(int32_t, int32_t) const method
 
 
-Extrahiert eine Teilzeichenkette.
+Extrahiert einen Teilstring.
 
 ```cpp
 String System::String::Substring(int32_t startIndex, int32_t length) const
@@ -52,7 +51,6 @@ Extrahierte Teilzeichenkette.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

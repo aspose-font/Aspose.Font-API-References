@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::Add méthode"
-linktitle: "Add"
+title: "méthode System::Collections::Generic::IKVCollection::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IKVCollection::Add méthode. Ajoute l'élément au conteneur en C++."
+description: "méthode System::Collections::Generic::IKVCollection::Add. Ajoute l'élément au conteneur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/ikvcollection/add/

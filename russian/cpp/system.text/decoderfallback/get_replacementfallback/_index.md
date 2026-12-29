@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallback::get_ReplacementFallback метод"
 linktitle: "get_ReplacementFallback"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderFallback::get_ReplacementFallback метод. Получает реализацию замещающего отката по умолчанию в C++."
+description: "System::Text::DecoderFallback::get_ReplacementFallback метод. Получает реализацию замены по умолчанию для fallback в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.text/decoderfallback/get_replacementfallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderfallback/get_replacementfallback/
 ## DecoderFallback::get_ReplacementFallback method
 
 
-Получает реализацию резервного механизма замены по умолчанию.
+Получает реализацию замены отката по умолчанию.
 
 ```cpp
 static const DecoderFallbackPtr System::Text::DecoderFallback::get_ReplacementFallback()

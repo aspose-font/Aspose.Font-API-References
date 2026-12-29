@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::Clone. معلومات RTTI في C++."
 type: docs
@@ -23,7 +23,6 @@ System::SharedPtr<Object> System::Net::Http::Headers::AuthenticationHeaderValue:
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

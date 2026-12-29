@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## KoreanLunisolarCalendar::GetLeapMonth(int, int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 int System::Globalization::KoreanLunisolarCalendar::GetLeapMonth(int year, int era) const override

@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::SearchForTextOfTag Methode"
 linktitle: "SearchForTextOfTag"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::SearchForTextOfTag Methode. Ermittelt den inneren Text des Kind-Tags anhand des Tag-Namens in C++."
+description: "System::Security::SecurityElement::SearchForTextOfTag Methode. Gibt den inneren Text des Kind-Tags anhand des Tag-Namens in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.security/securityelement/searchfortextoftag/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securityelement/searchfortextoftag/
 ## SecurityElement::SearchForTextOfTag method
 
 
-Ermittelt den inneren Text des untergeordneten Tags anhand des Tag-Namens.
+Ruft den inneren Text des untergeordneten Tags anhand des Tag-Namens ab.
 
 ```cpp
 String System::Security::SecurityElement::SearchForTextOfTag(const String &tag)

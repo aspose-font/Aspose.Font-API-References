@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_SandyBrown Methode"
 linktitle: "get_SandyBrown"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_SandyBrown Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF4A460 ist, in C++."
+description: "System::Drawing::Brushes::get_SandyBrown Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF4A460 in C++ ist."
 type: docs
 weight: 11900
 url: /de/cpp/system.drawing/brushes/get_sandybrown/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_sandybrown/
 ## Brushes::get_SandyBrown method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFF4A460 ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF4A460 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_SandyBrown()

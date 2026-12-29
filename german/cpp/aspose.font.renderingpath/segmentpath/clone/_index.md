@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/segmentpath/clone/
 ## SegmentPath::Clone method
 
 
-Klont Pfad.
+Klonen des Pfads.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::RenderingPath::SegmentPath::Clone() override

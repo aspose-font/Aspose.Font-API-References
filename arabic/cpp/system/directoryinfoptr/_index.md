@@ -1,16 +1,16 @@
 ---
-title: "System::DirectoryInfoPtr تعريف نوع"
+title: "System::DirectoryInfoPtr typedef"
 linktitle: "DirectoryInfoPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::DirectoryInfoPtr تعريف نوع. اسم مستعار لمؤشر ذكي يشير إلى كائن من فئة System::IO::DirectoryInfo في C++."
+description: "System::DirectoryInfoPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::IO::DirectoryInfo في C++."
 type: docs
-weight: 10500
+weight: 11700
 url: /ar/cpp/system/directoryinfoptr/
 ---
 ## DirectoryInfoPtr typedef
 
 
-اسم مستعار لمؤشر ذكي يشير إلى كائن من فئة [System::IO::DirectoryInfo](../../system.io/directoryinfo/).
+اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة [System::IO::DirectoryInfo](../../system.io/directoryinfo/).
 
 ```cpp
 typedef System::SmartPtr<System::IO::DirectoryInfo> System::DirectoryInfoPtr

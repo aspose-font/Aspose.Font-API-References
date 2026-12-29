@@ -1,9 +1,9 @@
 ---
 title: "TtfMaxpTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示 TTF 字体文件的 maxp 表"
+second_title: "Aspose.Font for Java API 参考"
+description: "表示 TTF 字体文件的 maxp 表。"
 type: docs
-weight: 104
+weight: 113
 url: /zh/java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -19,25 +19,25 @@ public class TtfMaxpTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMaxComponentContours()](#getMaxComponentContours--) | 获取 uint16 maxComponentContours 轮廓数（contours），用于复合字形。 |
-| [getMaxComponentDepth()](#getMaxComponentDepth--) | 获取 uint16 maxComponentDepth 递归层级数；如果字体仅包含简单字形，则设为 0。 |
-| [getMaxComponentElements()](#getMaxComponentElements--) | 获取 uint16 maxComponentElements 顶层引用的字形数量。 |
-| [getMaxComponentPoints()](#getMaxComponentPoints--) | 获取 uint16 maxComponentPoints 点数，用于复合字形。 |
-| [getMaxContours()](#getMaxContours--) | 获取 uint16 maxContours 轮廓数（contours），用于非复合字形。 |
-| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | 获取 uint16 maxFunctionDefs FDEF 的数量。 |
-| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | 获取 uint16 maxInstructionDefs IDEF 的数量。 |
-| [getMaxPoints()](#getMaxPoints--) | 获取 uint16 maxPoints 点数，用于非复合字形。 |
-| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | 获取 uint16 maxSizeOfInstructions 字节计数，用于字形指令。 |
-| [getMaxStackElements()](#getMaxStackElements--) | 获取 uint16 maxStackElements 最大堆栈深度。 |
-| [getMaxStorage()](#getMaxStorage--) | 获取 uint16 maxStorage 存储区位置的数量。 |
-| [getMaxTwilightPoints()](#getMaxTwilightPoints--) | 获取 uint16 maxTwilightPoints 在暮光区 (Z0) 中使用的点数。 |
-| [getMaxZones()](#getMaxZones--) | 获取 uint16 maxZones，设为 2。 |
-| [getNumGlyphs()](#getNumGlyphs--) | 获取 uint16 numGlyphs 字体中的字形数量。 |
+| [getMaxComponentContours()](#getMaxComponentContours--) | 获取复合字形中的 uint16 maxComponentContours 轮廓数。 |
+| [getMaxComponentDepth()](#getMaxComponentDepth--) | 获取递归层级的 uint16 maxComponentDepth，如果字体仅包含简单字形则设为 0。 |
+| [getMaxComponentElements()](#getMaxComponentElements--) | 获取顶层引用的字形数量的 uint16 maxComponentElements。 |
+| [getMaxComponentPoints()](#getMaxComponentPoints--) | 获取复合字形中的 uint16 maxComponentPoints 点数。 |
+| [getMaxContours()](#getMaxContours--) | 获取非复合字形中的 uint16 maxContours 轮廓数。 |
+| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | 获取 FDEF 数量的 uint16 maxFunctionDefs。 |
+| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | 获取 IDEF 数量的 uint16 maxInstructionDefs。 |
+| [getMaxPoints()](#getMaxPoints--) | 获取非复合字形中的 uint16 maxPoints 点数。 |
+| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | 获取字形指令的字节计数 uint16 maxSizeOfInstructions。 |
+| [getMaxStackElements()](#getMaxStackElements--) | 获取最大堆栈深度的 uint16 maxStackElements。 |
+| [getMaxStorage()](#getMaxStorage--) | 获取存储区位置数量的 uint16 maxStorage。 |
+| [getMaxTwilightPoints()](#getMaxTwilightPoints--) | 获取 Twilight Zone (Z0) 中使用的 uint16 maxTwilightPoints 点数。 |
+| [getMaxZones()](#getMaxZones--) | 获取 uint16 maxZones，设置为 2。 |
+| [getNumGlyphs()](#getNumGlyphs--) | 获取 Font 中字形数量的 uint16 numGlyphs。 |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
-| [getTableVersion()](#getTableVersion--) | 获取格式版本。 |
+| [getTableVersion()](#getTableVersion--) | 获取 format \_version。 |
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
-| [getVersion()](#getVersion--) | 获取固定版本 0x00010000（如果 version 1.0）。 |
+| [getVersion()](#getVersion--) | 如果 (\_version 1.0)，获取固定值 \_version 0x00010000。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -76,27 +76,27 @@ public int getMaxComponentContours()
 ```
 
 
-获取 uint16 maxComponentContours 轮廓数（contours），用于复合字形。
+获取复合字形中的 uint16 maxComponentContours 轮廓数。
 
 **Returns:**
-int - UInt16 maxComponentContours 复合字形中的轮廓。
+int - 复合字形中的 UInt16 maxComponentContours 轮廓数。
 ### getMaxComponentDepth() {#getMaxComponentDepth--}
 ```
 public int getMaxComponentDepth()
 ```
 
 
-获取 uint16 maxComponentDepth 递归层级数；如果字体仅包含简单字形，则设为 0。
+获取递归层级的 uint16 maxComponentDepth，如果字体仅包含简单字形则设为 0。
 
 **Returns:**
-int - Uint16 maxComponentDepth 递归层级，如果字体仅包含简单字形则设为 0。
+int - 递归层级的 Uint16 maxComponentDepth，如果字体仅包含简单字形则设为 0。
 ### getMaxComponentElements() {#getMaxComponentElements--}
 ```
 public int getMaxComponentElements()
 ```
 
 
-获取 uint16 maxComponentElements 顶层引用的字形数量。
+获取顶层引用的字形数量的 uint16 maxComponentElements。
 
 **Returns:**
 int - UInt16 maxComponentElements 顶层引用的字形数量。
@@ -106,7 +106,7 @@ public int getMaxComponentPoints()
 ```
 
 
-获取 uint16 maxComponentPoints 点数，用于复合字形。
+获取复合字形中的 uint16 maxComponentPoints 点数。
 
 **Returns:**
 int - UInt16 maxComponentPoints 复合字形中的点数。
@@ -116,7 +116,7 @@ public int getMaxContours()
 ```
 
 
-获取 uint16 maxContours 轮廓数（contours），用于非复合字形。
+获取非复合字形中的 uint16 maxContours 轮廓数。
 
 **Returns:**
 int - UInt16 maxContours 非复合字形中的轮廓数。
@@ -126,7 +126,7 @@ public int getMaxFunctionDefs()
 ```
 
 
-获取 uint16 maxFunctionDefs FDEF 的数量。
+获取 FDEF 数量的 uint16 maxFunctionDefs。
 
 **Returns:**
 int - UInt16 maxFunctionDefs FDEF 的数量。
@@ -136,7 +136,7 @@ public int getMaxInstructionDefs()
 ```
 
 
-获取 uint16 maxInstructionDefs IDEF 的数量。
+获取 IDEF 数量的 uint16 maxInstructionDefs。
 
 **Returns:**
 int - UInt16 maxInstructionDefs IDEF 的数量。
@@ -146,7 +146,7 @@ public int getMaxPoints()
 ```
 
 
-获取 uint16 maxPoints 点数，用于非复合字形。
+获取非复合字形中的 uint16 maxPoints 点数。
 
 **Returns:**
 int - UInt16 maxPoints 非复合字形中的点数。
@@ -156,7 +156,7 @@ public int getMaxSizeOfInstructions()
 ```
 
 
-获取 uint16 maxSizeOfInstructions 字节计数，用于字形指令。
+获取字形指令的字节计数 uint16 maxSizeOfInstructions。
 
 **Returns:**
 int - UInt16 maxSizeOfInstructions 字形指令的字节计数。
@@ -166,7 +166,7 @@ public int getMaxStackElements()
 ```
 
 
-获取 uint16 maxStackElements 最大堆栈深度。
+获取最大堆栈深度的 uint16 maxStackElements。
 
 **Returns:**
 int - UInt16 maxStackElements 最大堆栈深度。
@@ -176,7 +176,7 @@ public int getMaxStorage()
 ```
 
 
-获取 uint16 maxStorage 存储区位置的数量。
+获取存储区位置数量的 uint16 maxStorage。
 
 **Returns:**
 int - UInt16 maxStorage 存储区位置的数量。
@@ -186,17 +186,17 @@ public int getMaxTwilightPoints()
 ```
 
 
-获取 uint16 maxTwilightPoints 在暮光区 (Z0) 中使用的点数。
+获取 Twilight Zone (Z0) 中使用的 uint16 maxTwilightPoints 点数。
 
 **Returns:**
-int - UInt16 maxTwilightPoints 在 Twilight Zone (Z0) 中使用的点数。
+int - UInt16 maxTwilightPoints 在暮光区 (Z0) 中使用的点数。
 ### getMaxZones() {#getMaxZones--}
 ```
 public int getMaxZones()
 ```
 
 
-获取 uint16 maxZones，设为 2。
+获取 uint16 maxZones，设置为 2。
 
 **Returns:**
 int - Uint16 maxZones 设置为 2。
@@ -206,7 +206,7 @@ public int getNumGlyphs()
 ```
 
 
-获取 uint16 numGlyphs 字体中的字形数量。
+获取 Font 中字形数量的 uint16 numGlyphs。
 
 **Returns:**
 int - UInt16 numGlyphs 字体中的字形数量。
@@ -226,10 +226,10 @@ public Version16Dot16 getTableVersion()
 ```
 
 
-获取格式版本。使用对象 Version16Dot16 的属性 MajorNumber 和 MinorNUmber（十六进制表示）来检测使用的版本。
+获取格式 \_version。使用对象 Version16Dot16 的属性 MajorNumber 和 MinorNUmber（十六进制表示）来检测使用的 \_version。
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-获取固定版本 0x00010000（如果 version 1.0）。已弃用，请改用 TableVersion 属性。
+获取固定的 \_version 0x00010000（如果 \_version 为 1.0）。已弃用，请改用 TableVersion 属性。
 
 **Returns:**
-float - 固定版本 0x00010000（如果 version 1.0）。
+float - Fixed \_version 0x00010000（如果 \_version 为 1.0）。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemafractiondigitsfacet/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr =  SharedPtr<XmlSchemaFractionDigitsFacet>
+using System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr = SharedPtr<XmlSchemaFractionDigitsFacet>
 ```
 
 ## См. также

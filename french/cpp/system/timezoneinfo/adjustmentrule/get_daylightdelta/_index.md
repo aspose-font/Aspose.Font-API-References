@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta method"
+title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta méthode"
 linktitle: "get_DaylightDelta"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta. Retourne un objet TimeSpan qui représente la durée nécessaire pour former l'heure d'été du fuseau horaire en C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta méthode. Retourne un objet TimeSpan qui représente la durée nécessaire pour former l'heure d'été du fuseau horaire en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/timezoneinfo/adjustmentrule/get_daylightdelta/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Decimal::ToStdString"
+title: "System::Decimal::ToStdString méthode"
 linktitle: "ToStdString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Decimal::ToStdString. Retourne une instance de std::string qui contient la représentation textuelle de la valeur représentée par l’objet en C++."
+description: "System::Decimal::ToStdString méthode. Retourne une instance de std::string qui contient la représentation sous forme de chaîne de la valeur représentée par l'objet en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system/decimal/tostdstring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/decimal/tostdstring/
 ## Decimal::ToStdString method
 
 
-Renvoie une instance de std::string qui contient la représentation sous forme de chaîne de la valeur représentée par l'objet.
+Renvoie une instance de std::string contenant la représentation sous forme de chaîne de la valeur représentée par l'objet.
 
 ```cpp
 std::string System::Decimal::ToStdString() const

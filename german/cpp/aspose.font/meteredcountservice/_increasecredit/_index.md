@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredCountService::_IncreaseCredit Methode"
 linktitle: "_IncreaseCredit"
 second_title: "Aspose.Font für C++"
-description: "Wie man die _IncreaseCredit-Methode der Klasse Aspose::Font::MeteredCountService in C++ verwendet."
+description: "Wie verwendet man die _IncreaseCredit-Methode der Klasse Aspose::Font::MeteredCountService in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/meteredcountservice/_increasecredit/

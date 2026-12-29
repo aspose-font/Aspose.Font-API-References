@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer metodo"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer method"
 linktitle: "set_Referrer"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer metodo. Imposta un valore dell'intestazione ''Referer'' in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httprequestheaders/set_referrer/
 ## HttpRequestHeaders::set_Referrer method
 
 
-Imposta un valore dell'intestazione 'Referer'.
+Imposta un valore per l'intestazione 'Referer'.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Referrer(System::SharedPtr<Uri> value)

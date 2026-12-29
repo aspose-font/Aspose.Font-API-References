@@ -10,7 +10,7 @@ url: /de/cpp/system.io/memorystream/get_canwrite/
 ## MemoryStream::get_CanWrite method
 
 
-Bestimmt, ob der Stream beschreibbar ist.
+Bestimmt, ob der Stream schreibbar ist.
 
 ```cpp
 bool System::IO::MemoryStream::get_CanWrite() const override
@@ -19,7 +19,7 @@ bool System::IO::MemoryStream::get_CanWrite() const override
 
 ### ReturnValue
 
-True, wenn der Stream schreibbar ist; andernfalls - false
+True, wenn der Stream beschreibbar ist; andernfalls - false
 
 ## Siehe auch
 

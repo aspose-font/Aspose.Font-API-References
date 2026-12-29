@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle method"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle metodo. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle method. NON IMPLEMENTATO in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/get_rectangle/

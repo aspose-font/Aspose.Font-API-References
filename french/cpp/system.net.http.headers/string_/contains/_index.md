@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/string_/contains/
 ## String >::Contains method
 
 
-Vérifie si l’élément est présent dans la collection.
+Vérifie si l''élément est présent dans la collection.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Contains(const String &item) const override

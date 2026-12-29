@@ -1,8 +1,8 @@
 ---
-title: "System::String::Contains Methode"
+title: "System::String::Contains-Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::String::Contains Methode. Prüft, ob der String das angegebene Zeichen enthält in C++."
+description: "System::String::Contains-Methode. Prüft, ob die Zeichenkette das angegebene Zeichen in C++ enthält."
 type: docs
 weight: 700
 url: /de/cpp/system/string/contains/
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/contains/
 ## String::Contains(char16_t) const method
 
 
-Prüft, ob die Zeichenkette das angegebene Zeichen enthält.
+Überprüft, ob die Zeichenkette das angegebene Zeichen enthält.
 
 ```cpp
 bool System::String::Contains(char16_t value) const
@@ -33,7 +33,7 @@ true, wenn das Zeichen vorhanden ist, sonst false.
 ## String::Contains(const String\&) const method
 
 
-Prüft, ob str ein Teilstring der aktuellen Zeichenkette ist.
+Prüft, ob str ein Teilstring des aktuellen Strings ist.
 
 ```cpp
 bool System::String::Contains(const String &str) const
@@ -42,7 +42,7 @@ bool System::String::Contains(const String &str) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | Nachschlagezeichenkette. |
+| str | const String\& | Lookup-Zeichenkette. |
 
 ### ReturnValue
 
@@ -50,7 +50,6 @@ true, wenn die Teilzeichenkette vorhanden ist, sonst false.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

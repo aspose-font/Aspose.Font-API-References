@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::get_QualifiedName метод"
+title: "Метод System::Xml::Schema::XmlSchemaType::get_QualifiedName"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaType::get_QualifiedName метод. Возвращает квалифицированное имя типа, построенного из атрибута **Name** этого типа. Это значение после компиляции схемы в C++."
+description: "Метод System::Xml::Schema::XmlSchemaType::get_QualifiedName. Возвращает квалифицированное имя типа, построенного из атрибута **Name** этого типа. Это значение после компиляции схемы в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml.schema/xmlschematype/get_qualifiedname/

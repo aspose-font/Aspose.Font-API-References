@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_EntityHandling Methode"
 linktitle: "get_EntityHandling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_EntityHandling Methode. Gibt einen Wert zurück, der angibt, wie der Reader Entitäten in C++ verarbeitet."
+description: "System::Xml::XmlValidatingReader::get_EntityHandling Methode. Gibt einen Wert zurück, der angibt, wie der Leser Entitäten in C++ verarbeitet."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlvalidatingreader/get_entityhandling/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_entityhandling/
 ## XmlValidatingReader::get_EntityHandling method
 
 
-Gibt einen Wert zurück, der angibt, wie der Leser Entitäten verarbeitet.
+Gibt einen Wert zurück, der festlegt, wie der Leser Entitäten verarbeitet.
 
 ```cpp
 System::Xml::EntityHandling System::Xml::XmlValidatingReader::get_EntityHandling()

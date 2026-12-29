@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Collections::ObjectModel::Collection::SetTemplateWeakPtr method"
+title: "طريقة System::Collections::ObjectModel::Collection::SetTemplateWeakPtr"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::ObjectModel::Collection::SetTemplateWeakPtr. تجعل المؤشرات المخزنة ضعيفة (إذا كان ذلك ممكنًا) في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/collection/settemplateweakptr/
 ## Collection::SetTemplateWeakPtr method
 
 
-يجعل المؤشرات المخزنة ضعيفة (إن كان ذلك ممكناً).
+يجعل المؤشرات المخزنة ضعيفة (إن كان ذلك ممكنًا).
 
 ```cpp
 void System::Collections::ObjectModel::Collection<T>::SetTemplateWeakPtr(uint32_t argument) override

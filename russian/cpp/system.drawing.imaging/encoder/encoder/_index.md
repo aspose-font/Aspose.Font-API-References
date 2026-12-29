@@ -1,8 +1,8 @@
 ---
-title: "Конструктор Encoder в System::Drawing::Imaging::Encoder"
+title: "System::Drawing::Imaging::Encoder::Encoder конструктор"
 linktitle: "Encoder"
 second_title: "Aspose.Font для C++"
-description: "Конструктор Encoder в System::Drawing::Imaging::Encoder. Создаёт новый экземпляр класса Encoder в C++."
+description: "System::Drawing::Imaging::Encoder::Encoder конструктор. Создаёт новый экземпляр класса Encoder в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/encoder/encoder/
@@ -19,7 +19,7 @@ System::Drawing::Imaging::Encoder::Encoder(const Guid &guid)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| guid | const Guid\& | GUID, который определяет набор параметров кодировщика изображений, который должен представлять создаваемый объект. |
+| GUID | const Guid\& | GUID, который определяет набор параметров кодировщика изображений, которые должен представлять создаваемый объект. |
 
 ## См. также
 

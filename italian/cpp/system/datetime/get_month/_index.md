@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_Month metodo"
+title: "System::DateTime::get_Month method"
 linktitle: "get_Month"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::get_Month metodo. Restituisce il numero ordinale del mese nell'anno rappresentato dall'oggetto corrente in C++."
+description: "System::DateTime::get_Month method. Restituisce il numero ordinale del mese nell'anno rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system/datetime/get_month/

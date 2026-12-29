@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNode::set_InnerText méthode"
+title: "méthode System::Xml::XmlNode::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::set_InnerText méthode. Définit les valeurs concaténées du nœud et de tous ses nœuds enfants en C++."
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_InnerText(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

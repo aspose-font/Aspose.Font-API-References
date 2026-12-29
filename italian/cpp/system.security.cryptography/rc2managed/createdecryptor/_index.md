@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RC2Managed::CreateDe
 
 ### ReturnValue
 
-Oggetto decryptor appena creato.
+Nuovo oggetto decryptor creato.
 
 ## Vedi anche
 

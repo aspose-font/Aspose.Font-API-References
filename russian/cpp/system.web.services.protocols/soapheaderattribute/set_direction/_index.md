@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheaderattribute/set_direction/
 ## SoapHeaderAttribute::set_Direction method
 
 
-Устанавливает направление заголовка SOAP.
+Устанавливает направление SOAP‑заголовка.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction(SoapHeaderDirection value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction(SoapHe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SoapHeaderDirection | Значение, которое должно быть установлено. |
+| value | SoapHeaderDirection | Значение, которое должно быть установлено. |
 
 ## См. также
 

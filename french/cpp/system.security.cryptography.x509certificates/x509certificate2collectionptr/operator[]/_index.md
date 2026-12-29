@@ -19,7 +19,7 @@ SharedPtr<X509Certificate2> & System::Security::Cryptography::X509Certificates::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idx | size_t | Indice du certificat à obtenir. |
+| idx | size_t | [Index](../../../system/index/) du certificat à obtenir. |
 
 ### ReturnValue
 

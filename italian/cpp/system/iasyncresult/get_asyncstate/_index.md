@@ -1,8 +1,8 @@
 ---
-title: "metodo System::IAsyncResult::get_AsyncState"
+title: "System::IAsyncResult::get_AsyncState metodo"
 linktitle: "get_AsyncState"
 second_title: "Aspose.Font per C++"
-description: "metodo System::IAsyncResult::get_AsyncState. Restituisce un oggetto che contiene le informazioni sull'operazione asincrona in C++."
+description: "System::IAsyncResult::get_AsyncState metodo. Restituisce un oggetto che contiene le informazioni sull'operazione asincrona in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/iasyncresult/get_asyncstate/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::SortVersion::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Globalization::SortVersion::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::SortVersion::GetHashCode. يحصل على رمز التجزئة للكائن الحالي في C++."
+description: "System::Globalization::SortVersion::GetHashCode طريقة. يحصل على رمز التجزئة للكائن الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/sortversion/gethashcode/

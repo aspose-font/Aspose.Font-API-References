@@ -1,7 +1,7 @@
 ---
 title: "NameToCodeMap.Item"
 second_title: "Aspose.Font for .NET API 参考"
-description: "NameToCodeMap 属性。按名称获取代码"
+description: "NameToCodeMap 属性。根据名称获取代码"
 type: docs
 weight: 20
 url: /zh/net/aspose.font/nametocodemap/item/
@@ -18,7 +18,7 @@ public int this[string name] { get; }
 | --- | --- |
 | name | 字形名称。 |
 
-### 另见
+### 另请参阅
 
 * class [NameToCodeMap](../)
 * namespace [Aspose.Font](../../../aspose.font/)

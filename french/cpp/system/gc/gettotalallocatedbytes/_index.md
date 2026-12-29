@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::GC::GetTotalAllocatedBytes"
+title: "System::GC::GetTotalAllocatedBytes méthode"
 linktitle: "GetTotalAllocatedBytes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::GC::GetTotalAllocatedBytes. Retourne le nombre total d'octets alloués en C++."
+description: "System::GC::GetTotalAllocatedBytes méthode. Retourne le nombre total d'octets alloués en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/gc/gettotalallocatedbytes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/gc/gettotalallocatedbytes/
 ## GC::GetTotalAllocatedBytes method
 
 
-Renvoie le nombre total d'octets alloués.
+Retourne le nombre total d'octets alloués.
 
 ```cpp
 static int64_t System::GC::GetTotalAllocatedBytes(bool precise=false)
@@ -23,7 +23,7 @@ static int64_t System::GC::GetTotalAllocatedBytes(bool precise=false)
 
 ### ReturnValue
 
-Le nombre d'octets de mémoire privée actuellement allouée par le processus en cours.
+Le nombre d'octets de mémoire privée actuellement alloués par le processus en cours.
 ## Remarques
 
 

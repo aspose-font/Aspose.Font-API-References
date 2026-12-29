@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::GetElementsByTagName طريقة"
+title: "طريقة System::Xml::XmlDocument::GetElementsByTagName"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::GetElementsByTagName طريقة. تُرجع XmlNodeList يحتوي على قائمة بجميع العناصر التابعة التي تطابق XmlDocument::get_LocalName و XmlNode::get_NamespaceURI المحددين في C++."
+description: "طريقة System::Xml::XmlDocument::GetElementsByTagName. تُرجع XmlNodeList يحتوي على قائمة بجميع العناصر التابعة التي تطابق XmlDocument::get_LocalName و XmlNode::get_NamespaceURI المحددين في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmldocument/getelementsbytagname/
@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | LocalName المطلوب مطابقة. القيمة الخاصة **\"*\"** تطابق جميع العلامات. |
-| namespaceURI | String | NamespaceURI المطلوب مطابقة. |
+| localName | سلسلة | اسم LocalName للمطابقة. القيمة الخاصة **\"*\"** تطابق جميع الوسوم. |
+| namespaceURI | سلسلة | NamespaceURI للمطابقة. |
 
 ### ReturnValue
 
-[XmlNodeList](../../xmlnodelist/) يحتوي على قائمة بجميع العقد المطابقة. إذا لم تطابق أي عقدة **localName** و **namespaceURI** المحددين، ستكون المجموعة المرجعة فارغة.
+قائمة [XmlNodeList](../../xmlnodelist/) تحتوي على جميع العقد المطابقة. إذا لم تطابق أي عقدة **localName** و **namespaceURI** المحددين، ستكون المجموعة المرجعة فارغة.
 
 ## انظر أيضًا
 
@@ -46,11 +46,11 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للمطابقة. يتم مطابقته مع قيمة **get_Name** للعقدة المطابقة. القيمة الخاصة **\"*\"** تطابق جميع العلامات. |
+| name | سلسلة | الاسم المؤهل للمطابقة. يتم مطابقته مع قيمة **get_Name** للعقدة المطابقة. القيمة الخاصة **\"*\"** تطابق جميع الوسوم. |
 
 ### ReturnValue
 
-قائمة [XmlNodeList](../../xmlnodelist/) تحتوي على جميع العقد المطابقة. إذا لم تتطابق أي عقدة مع **name**، ستكون المجموعة المرتجعة فارغة.
+قائمة [XmlNodeList](../../xmlnodelist/) تحتوي على جميع العقد المطابقة. إذا لم تطابق أي عقدة **name**، ستكون المجموعة المرجعة فارغة.
 
 ## انظر أيضًا
 

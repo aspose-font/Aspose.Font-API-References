@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::NameValueHeaderValue::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::NameValueHeaderValue::get_Name. تُرجع اسم الكائن الحالي في C++."
+description: "طريقة System::Net::Http::Headers::NameValueHeaderValue::get_Name. تُرجع اسم النسخة الحالية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/namevalueheadervalue/get_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/namevalueheadervalue/get_name/
 ## NameValueHeaderValue::get_Name method
 
 
-يرجع اسم النسخة الحالية.
+إرجاع اسم النسخة الحالية.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::get_Name()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::NameValueHeaderValue::get_Name()
 
 ### ReturnValue
 
-اسم الكائن الحالي.
+اسم النسخة الحالية.
 
 ## انظر أيضًا
 

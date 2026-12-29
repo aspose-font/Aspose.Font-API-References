@@ -13,7 +13,7 @@ url: /it/cpp/system.io/basicstdiostreamwrapper/char_type/
 Informazioni RTTI.
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::char_type =  typename BaseType::char_type
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::char_type = typename BaseType::char_type
 ```
 
 ## Vedi anche

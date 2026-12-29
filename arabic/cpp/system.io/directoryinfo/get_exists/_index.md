@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::DirectoryInfo::get_Exists"
+title: "System::IO::DirectoryInfo::get_Exists طريقة"
 linktitle: "get_Exists"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::DirectoryInfo::get_Exists. تحدد ما إذا كان المسار الذي يمثله الكائن الحالي يشير إلى دليل موجود في C++."
+description: "System::IO::DirectoryInfo::get_Exists طريقة. يحدد ما إذا كان المسار الممثل بواسطة الكائن الحالي يشير إلى دليل موجود في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/directoryinfo/get_exists/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directoryinfo/get_exists/
 ## DirectoryInfo::get_Exists method
 
 
-يحدد ما إذا كان المسار الذي يمثله الكائن الحالي يشير إلى دليل موجود.
+يحدد ما إذا كان المسار الممثل بواسطة الكائن الحالي يشير إلى دليل موجود.
 
 ```cpp
 virtual bool System::IO::DirectoryInfo::get_Exists() override

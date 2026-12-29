@@ -20,7 +20,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::ICryptoTransform::Tran
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les données depuis. |
-| inputOffset | int | Décalage du tampon d'entrée. |
+| inputOffset | int | Offset du tampon d'entrée. |
 | inputCount | int | Nombre d'octets à traiter. |
 
 ### ReturnValue

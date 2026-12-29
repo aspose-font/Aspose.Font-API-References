@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::set_ExclusiveAddressUse method"
+title: "Metodo System::Net::Sockets::TcpClient::set_ExclusiveAddressUse"
 linktitle: "set_ExclusiveAddressUse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient::set_ExclusiveAddressUse method. Imposta un valore che indica se l'istanza corrente consente a un solo client di utilizzare una porta in C++."
+description: "Metodo System::Net::Sockets::TcpClient::set_ExclusiveAddressUse. Imposta un valore che indica se l'istanza corrente consente a un solo client di utilizzare una porta in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net.sockets/tcpclient/set_exclusiveaddressuse/

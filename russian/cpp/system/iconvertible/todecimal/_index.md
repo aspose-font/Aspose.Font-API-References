@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToDecimal method"
+title: "Метод System::IConvertible::ToDecimal"
 linktitle: "ToDecimal"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IConvertible::ToDecimal. Преобразует значение этого экземпляра в эквивалентное число System::Decimal, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToDecimal. Преобразует значение этого экземпляра в эквивалентное число System::Decimal с использованием указанной информации о форматировании, зависящей от культуры, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/iconvertible/todecimal/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/todecimal/
 ## IConvertible::ToDecimal method
 
 
-Преобразует значение этого экземпляра в эквивалентное число [System::Decimal](../../decimal/), используя указанные сведения о форматировании, зависящие от культуры.
+Преобразует значение этого экземпляра в эквивалентное число [System::Decimal](../../decimal/) с использованием указанной информации о форматировании, зависящей от культуры.
 
 ```cpp
 virtual System::Decimal System::IConvertible::ToDecimal(System::SharedPtr<System::IFormatProvider> provider)=0

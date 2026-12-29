@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_ReceiveBufferSize Methode"
+title: "System::Net::Sockets::Socket::set_ReceiveBufferSize method"
 linktitle: "set_ReceiveBufferSize"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_ReceiveBufferSize Methode. Legt die Größe des Empfangspuffers in C++ fest."
+description: "System::Net::Sockets::Socket::set_ReceiveBufferSize method. Legt die Größe des Empfangspuffers in C++ fest."
 type: docs
 weight: 5700
 url: /de/cpp/system.net.sockets/socket/set_receivebuffersize/

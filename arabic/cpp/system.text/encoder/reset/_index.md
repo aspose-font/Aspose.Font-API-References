@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::Reset طريقة"
-linktitle: "إعادة تعيين"
+title: "طريقة System::Text::Encoder::Reset"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::Encoder::Reset طريقة. يقوم بتنظيف الحالة الداخلية للمرمز في C++."
+description: "طريقة System::Text::Encoder::Reset. تنظف الحالة الداخلية للترميز في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/encoder/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoder/reset/
 ## Encoder::Reset method
 
 
-ينظف الحالة الداخلية للمشفّر.
+ينظف الحالة الداخلية للمرمز.
 
 ```cpp
 virtual void System::Text::Encoder::Reset()

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_FinalResolved méthode"
 linktitle: "get_FinalResolved"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaType::get_FinalResolved méthode. Renvoie l'interprétation post-compilation de la valeur XmlSchemaType::get_Final en C++."
+description: "System::Xml::Schema::XmlSchemaType::get_FinalResolved méthode. Renvoie l'interprétation post‑compilation de la valeur XmlSchemaType::get_Final en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschematype/get_finalresolved/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschematype/get_finalresolved/
 ## XmlSchemaType::get_FinalResolved method
 
 
-Renvoie l'interprétation post-compilation de la valeur [XmlSchemaType::get_Final](../get_final/).
+Renvoie l'interprétation post‑compilation de la valeur [XmlSchemaType::get_Final](../get_final/).
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_FinalResolved()
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_FinalResolved(
 
 ### ReturnValue
 
-L'interprétation post-compilation de la valeur [XmlSchemaType::get_Final](../get_final/). La valeur par défaut est l'attribut **finalDefault** de l'élément **schema**.
+L'interprétation post‑compilation de la valeur [XmlSchemaType::get_Final](../get_final/). La valeur par défaut est la valeur de l'attribut **finalDefault** de l'élément **schema**.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_LineNumberOffset method"
+title: "Metodo System::Xml::XmlReaderSettings::set_LineNumberOffset"
 linktitle: "set_LineNumberOffset"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::set_LineNumberOffset method. Imposta l'offset del numero di riga dell'oggetto XmlReader in C++."
+description: "Metodo System::Xml::XmlReaderSettings::set_LineNumberOffset. Imposta l'offset del numero di riga dell'oggetto XmlReader in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmlreadersettings/set_linenumberoffset/

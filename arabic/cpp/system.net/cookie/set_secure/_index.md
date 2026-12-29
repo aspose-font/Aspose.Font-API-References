@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::set_Secure"
+title: "System::Net::Cookie::set_Secure طريقة"
 linktitle: "set_Secure"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::set_Secure. يضبط قيمة السمة ''Secure'' في C++."
+description: "System::Net::Cookie::set_Secure طريقة. يضبط قيمة الخاصية ''Secure'' في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.net/cookie/set_secure/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_secure/
 ## Cookie::set_Secure method
 
 
-يضبط قيمة سمة 'Secure'.
+يضبط قيمة الخاصية 'Secure'.
 
 ```cpp
 void System::Net::Cookie::set_Secure(bool value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Secure(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

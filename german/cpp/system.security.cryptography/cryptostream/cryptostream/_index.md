@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::CryptoStream Konstruktor"
+title: "System::Security::Cryptography::CryptoStream::CryptoStream-Konstruktor"
 linktitle: "CryptoStream"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::CryptoStream::CryptoStream Konstruktor. Konstruktor in C++."
+description: "System::Security::Cryptography::CryptoStream::CryptoStream-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/cryptostream/cryptostream/
@@ -19,9 +19,9 @@ System::Security::Cryptography::CryptoStream::CryptoStream(const SharedPtr<Syste
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | const SharedPtr\<System::IO::Stream\>\& | Stream zum Einwickeln. |
-| Transformation | const SharedPtr\<ICryptoTransform\>\& | Transformationsfunktion zur Verarbeitung von Daten beim Senden/Lesen aus dem Stream. |
-| mode | CryptoStreamMode | Stream‑Richtung. |
+| Stream | const SharedPtr\<System::IO::Stream\>\& | Zu umhüllender Stream. |
+| Transformation | const SharedPtr\<ICryptoTransform\>\& | Transformationsfunktion zur Datenverarbeitung beim Senden/Lesen vom bzw. zum Stream. |
+| Modus | CryptoStreamMode | Stream-Richtung. |
 
 ## Siehe auch
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Array::ForEach method"
+title: "System::Array::ForEach метод"
 linktitle: "ForEach"
 second_title: "Aspose.Font для C++"
-description: "System::Array::ForEach method. Выполняет указанное действие для каждого элемента указанного массива в C++."
+description: "System::Array::ForEach метод. Выполняет указанное действие над каждым элементом указанного массива в C++."
 type: docs
-weight: 5400
+weight: 5600
 url: /ru/cpp/system/array/foreach/
 ---
 ## Array::ForEach method
 
 
-Выполняет указанное действие для каждого элемента указанного массива.
+Выполняет указанное действие над каждым элементом указанного массива.
 
 ```cpp
 static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> action)
@@ -20,7 +20,7 @@ static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | arr | const ArrayPtr\<T\>\& | Целевой массив |
-| действие | System::Action\<T\> | Действие, которое необходимо выполнить для каждого элемента массива |
+| action | System::Action\<T\> | Действие, которое необходимо выполнить над каждым элементом массива |
 
 ## См. также
 

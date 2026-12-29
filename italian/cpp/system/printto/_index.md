@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::PrintTo"
+title: "System::PrintTo metodo"
 linktitle: "PrintTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::PrintTo. Scrive il valore rappresentato dall'oggetto specificato nello stream di output specificato in C++."
+description: "System::PrintTo metodo. Scrive il valore rappresentato dall'oggetto specificato nello stream di output specificato in C++."
 type: docs
-weight: 35400
+weight: 37400
 url: /it/cpp/system/printto/
 ---
 ## System::PrintTo(const Decimal\&, ::std::ostream *) method
@@ -88,7 +88,7 @@ template<typename T> void System::PrintTo(const Nullable<T> &value, std::ostream
 Stampa il valore su ostream. Principalmente usato per debug.
 
 ```cpp
-template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
 ## Vedi anche
@@ -102,7 +102,7 @@ template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, v
 Stampa il valore su ostream. Principalmente usato per debug.
 
 ```cpp
-template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
 ## Vedi anche

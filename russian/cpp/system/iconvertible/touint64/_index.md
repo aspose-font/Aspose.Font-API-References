@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToUInt64 метод"
+title: "Метод System::IConvertible::ToUInt64"
 linktitle: "ToUInt64"
 second_title: "Aspose.Font для C++"
-description: "System::IConvertible::ToUInt64 метод. Преобразует значение этого экземпляра в эквивалентное 64‑битное uint32_teger, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToUInt64. Преобразует значение этого экземпляра в эквивалентное 64-битное беззнаковое целое число с использованием указанной информации о форматировании, зависящей от культуры, в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/iconvertible/touint64/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/touint64/
 ## IConvertible::ToUInt64 method
 
 
-Преобразует значение этого экземпляра в эквивалентный 64‑битный uint32_teger, используя указанные сведения о форматировании, зависящие от культуры.
+Преобразует значение этого экземпляра в эквивалентный 64-битный uint32_teger, используя указанные сведения о форматировании, зависящие от культуры.
 
 ```cpp
 virtual uint64_t System::IConvertible::ToUInt64(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual uint64_t System::IConvertible::ToUInt64(System::SharedPtr<System::IForma
 
 ### ReturnValue
 
-64‑битное беззнаковое целое значение, эквивалентное значению этого экземпляра.
+64-битное беззнаковое целое значение, эквивалентное значению этого экземпляра.
 
 ## См. также
 

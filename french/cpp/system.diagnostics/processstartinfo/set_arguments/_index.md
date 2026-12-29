@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Diagnostics::ProcessStartInfo::set_Arguments"
+title: "méthode System::Diagnostics::ProcessStartInfo::set_Arguments"
 linktitle: "set_Arguments"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Diagnostics::ProcessStartInfo::set_Arguments. Définit les arguments du processus en C++."
+description: "méthode System::Diagnostics::ProcessStartInfo::set_Arguments. Définit les arguments du processus en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.diagnostics/processstartinfo/set_arguments/
@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_Arguments(const String &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const String\& | Arguments du [Process](../../process/). |
+| value | const String\& | [Process](../../process/) arguments. |
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/httpknownheadernames/
 ## HttpKnownHeaderNames::HttpKnownHeaderNames constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::HttpKnownHeaderNames::HttpKnownHeaderNames()=delete

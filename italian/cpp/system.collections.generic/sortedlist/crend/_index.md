@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::crend metodo"
 linktitle: "crend"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::crend metodo. Ottiene un iteratore inverso per un elemento qualificato const non esistente prima dell'inizio della collezione in C++."
+description: "System::Collections::Generic::SortedList::crend metodo. Ottiene un iteratore inverso per un elemento const-qualified inesistente prima dell'inizio della collezione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/sortedlist/crend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sortedlist/crend/
 ## SortedList::crend method
 
 
-Ottiene un iteratore inverso per un elemento qualificato const non esistente prima dell'inizio della raccolta.
+Ottiene un iteratore inverso per un elemento const non esistente prima dell'inizio della collezione.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::c
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico qualificato const precedente il primo elemento nella mappa (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico const-qualified precedente il primo elemento nella mappa (ultimo in ordine inverso).
 
 ## Vedi anche
 

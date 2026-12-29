@@ -2,7 +2,7 @@
 title: "System::Text::UTF32Encoding::UTF32_CODE_PAGE Feld"
 linktitle: "UTF32_CODE_PAGE"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF32Encoding::UTF32_CODE_PAGE Feld. Magische Zahl, die von Windows für die Little-Endian-UTF-32-Codepage-ID in C++ verwendet wird."
+description: "System::Text::UTF32Encoding::UTF32_CODE_PAGE Feld. Magische Zahl, die von Windows für little endian UTF-32 Codepage‑ID in C++ verwendet wird."
 type: docs
 weight: 800
 url: /de/cpp/system.text/utf32encoding/utf32_code_page/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf32encoding/utf32_code_page/
 ## UTF32_CODE_PAGE field
 
 
-Magische Zahl, die von [Windows](../../../system.windows/) für die Little-Endian-UTF-32-Codepage-ID verwendet wird.
+Magische Zahl, die von [Windows](../../../system.windows/) für little endian UTF-32 Codepage‑ID verwendet wird.
 
 ```cpp
 static int System::Text::UTF32Encoding::UTF32_CODE_PAGE

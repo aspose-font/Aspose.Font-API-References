@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt metodu"
-linktitle: "Decrypt"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt metodu. C++'da bir akışı çözer."
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt method"
+linktitle: "Şifreyi çöz"
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt method. C++'ta bir akışı şifre çözer."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
 Bir akışı çözer.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| girdi | System::SharedPtr\<System::IO::Stream\> | Şifre çözmek için giriş akışı. |
+| girdi | const System::SharedPtr\<System::IO::Stream\>\& | Şifre çözülecek giriş akışı. |
 
 ### ReturnValue
 

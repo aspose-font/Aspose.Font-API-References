@@ -4,13 +4,13 @@ linktitle: "FlagsAttribute"
 second_title: "Aspose.Font لـ C++"
 description: "System::FlagsAttribute class. يشير إلى أن التعداد يمكن معالجته كحقل بت؛ أي مجموعة في C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /ar/cpp/system/flagsattribute/
 ---
 ## FlagsAttribute class
 
 
-يشير إلى أن التعداد يمكن معالجته كحقل بت؛ أي مجموعة من.
+يشير إلى أن التعداد يمكن التعامل معه كحقل بت؛ أي مجموعة من.
 
 ```cpp
 class FlagsAttribute : public System::Attribute

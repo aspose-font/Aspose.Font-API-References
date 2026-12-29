@@ -1,7 +1,7 @@
 ---
-title: "Funciones de fuente de glifos"
+title: "Funciones de fuentes de glifos"
 second_title: "Aspose.Font para JavaScript vía C++"
-description: "Funciones para trabajar con glifos de archivos de fuente"
+description: "Funciones para trabajar con glifos de archivos de fuentes"
 type: docs
 url: /es/javascript-cpp/glyph/
 ---
@@ -10,13 +10,14 @@ url: /es/javascript-cpp/glyph/
 
 | Nombre | Descripción |
 | -------------- | -------------- |
-| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Obtener el recuento de glifos de la fuente. |
+| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Obtener recuento de glifos de la fuente. |
 | [AsposeFontGetMetrics](./asposefontgetmetrics/) | Obtener métricas de la fuente. |
+| [AsposeFontGetGlyphNames](./asposefontgetglyphnames/) | Obtener nombres de glifos de la fuente. |
 
 
 ## Detailed Description
 
-Funciones para trabajar con glifos de fuente.
+Funciones para trabajar con glifos de fuentes.
 
 ```js
 /* Web Worker*/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Comparer::get_Default Methode"
+title: "System::Collections::Generic::Comparer::get_Default-Methode"
 linktitle: "get_Default"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Comparer::get_Default Methode. Gibt einen Standard‑Sortierreihenfolge‑Comparer für den durch das generische Argument angegebene Typ in C++ zurück."
+description: "System::Collections::Generic::Comparer::get_Default-Methode. Gibt einen Standard‑Sortierreihenfolge‑Comparer für den durch das generische Argument angegebenen Typ in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/comparer/get_default/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/comparer/get_default/
 ## Comparer::get_Default method
 
 
-Gibt einen Standard‑Sortierreihenfolge‑Comparer für den durch das generische Argument angegebenen Typ zurück.
+Gibt einen Standard‑Sortierreihenfolge‑Comparer für den durch das generische Argument angegebene Typ zurück.
 
 ```cpp
 static SharedPtr<IComparer<T>> System::Collections::Generic::Comparer<T>::get_Default()

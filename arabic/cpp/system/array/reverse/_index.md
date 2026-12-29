@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Reverse method"
-linktitle: "Reverse"
+title: "System::Array::Reverse طريقة"
+linktitle: "عكس"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Reverse method. يعكس العناصر في المصفوفة المحددة في C++."
+description: "System::Array::Reverse طريقة. يعكس العناصر في المصفوفة المحددة في C++."
 type: docs
-weight: 5700
+weight: 5900
 url: /ar/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -40,8 +40,8 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | المصفوفة الهدف |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه النطاق المراد عكسه |
-| count | int | حجم النطاق المراد عكسه |
+| startIndex | int | [الفهرس](../../index/) في المصفوفة التي يبدأ عندها النطاق الذي سيتم عكسه |
+| عدد | int | حجم النطاق الذي سيتم عكسه |
 
 ## انظر أيضًا
 

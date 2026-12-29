@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::HttpWebRequest constructor"
+title: "System::Net::HttpWebRequest::HttpWebRequest конструктор"
 linktitle: "HttpWebRequest"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebRequest::HttpWebRequest constructor. Создаёт новый экземпляр в C++."
+description: "System::Net::HttpWebRequest::HttpWebRequest конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/httpwebrequest/httpwebrequest/

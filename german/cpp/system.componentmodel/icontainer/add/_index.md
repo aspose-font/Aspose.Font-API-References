@@ -1,6 +1,6 @@
 ---
 title: "System::ComponentModel::IContainer::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::ComponentModel::IContainer::Add Methode. RTTI-Informationen in C++."
 type: docs
@@ -23,7 +23,7 @@ virtual void System::ComponentModel::IContainer::Add(System::SharedPtr<IComponen
 ## Hinweise
 
 
-Fügt die Komponente dem Container hinzu.
+Fügt die Komponente in den Container ein.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

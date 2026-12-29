@@ -20,10 +20,10 @@ enum class ImageLockMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Lecture seule | 1 | La région est verrouillée uniquement pour la lecture. |
-| Écriture seule | 2 | La région est verrouillée uniquement pour l'écriture. |
+| ReadOnly | 1 | La région est verrouillée uniquement pour la lecture. |
+| ÉcritureSeule | 2 | La région est verrouillée uniquement pour l'écriture. |
 | LectureÉcriture | n/a | La région est verrouillée à la fois pour la lecture et l'écriture. |
-| UserInputBuffer | 4 | L'image se trouve dans un tampon d'entrée utilisateur, dont l'accès est contrôlé par l'utilisateur. |
+| TamponEntréeUtilisateur | 4 | L'image réside dans un tampon d'entrée utilisateur, dont l'accès est contrôlé par l'utilisateur. |
 
 ## Voir aussi
 

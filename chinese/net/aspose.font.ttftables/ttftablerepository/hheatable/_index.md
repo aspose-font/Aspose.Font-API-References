@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.HheaTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 hhea 表"
+description: "TtfTableRepository 属性。获取 hhea 表"
 type: docs
 weight: 80
 url: /zh/net/aspose.font.ttftables/ttftablerepository/hheatable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/hheatable/
 public TtfHheaTable HheaTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../../ttfhheatable/)
 * class [TtfTableRepository](../)

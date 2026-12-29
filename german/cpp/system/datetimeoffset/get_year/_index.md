@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Year Methode"
+title: "System::DateTimeOffset::get_Year-Methode"
 linktitle: "get_Year"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::get_Year Methode. Gibt den Jahresanteil des aktuellen Objekts in C++ zurück."
+description: "System::DateTimeOffset::get_Year-Methode. Gibt den Jahresanteil des aktuellen Objekts in C++ zurück."
 type: docs
 weight: 3000
 url: /de/cpp/system/datetimeoffset/get_year/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/get_year/
 ## DateTimeOffset::get_Year method
 
 
-Ermittelt die Jahreskomponente des aktuellen Objekts.
+Liefert den Jahresanteil des aktuellen Objekts.
 
 ```cpp
 int System::DateTimeOffset::get_Year() const

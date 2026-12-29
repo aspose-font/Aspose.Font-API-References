@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::Encoder::get_Guid"
+title: "System::Drawing::Imaging::Encoder::get_Guid method"
 linktitle: "get_Guid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::Encoder::get_Guid. تُرجع GUID يحدد مجموعة من معلمات مشفر الصورة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Imaging::Encoder::get_Guid method. يُرجِع GUID يحدد مجموعة من معلمات مشفر الصورة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.imaging/encoder/get_guid/

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreadersettings/get_dtdprocessing/
 ## XmlReaderSettings::get_DtdProcessing method
 
 
-Restituisce un valore che determina l'elaborazione delle DTD.
+Restituisce un valore che determina l'elaborazione dei DTD.
 
 ```cpp
 System::Xml::DtdProcessing System::Xml::XmlReaderSettings::get_DtdProcessing()
@@ -19,7 +19,7 @@ System::Xml::DtdProcessing System::Xml::XmlReaderSettings::get_DtdProcessing()
 
 ### ReturnValue
 
-Uno dei valori di enumerazione che determina l'elaborazione dei DTD. Il valore predefinito è [DtdProcessing::Prohibit](../../dtdprocessing/).
+Uno dei valori dell'enumerazione che determina l'elaborazione dei DTD. Il valore predefinito è [DtdProcessing::Prohibit](../../dtdprocessing/).
 
 ## Vedi anche
 

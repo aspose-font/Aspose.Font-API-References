@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime метод"
+title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime method"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime метод. Когда переопределяется в производном классе, получает значение элемента'' как DateTime в C++."
+description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime method. При переопределении в производном классе возвращает значение элемента как DateTime в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/

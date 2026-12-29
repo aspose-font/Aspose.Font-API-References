@@ -10,7 +10,7 @@ url: /it/cpp/system.io/bufferedstream/setlength/
 ## BufferedStream::SetLength method
 
 
-Imposta la lunghezza del flusso rappresentato dall'oggetto corrente.
+Imposta la lunghezza dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 virtual void System::IO::BufferedStream::SetLength(int64_t value) override

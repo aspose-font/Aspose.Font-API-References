@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_Capacity-Methode"
+title: "System::IO::MemoryStream::get_Capacity Methode"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::get_Capacity-Methode. Gibt die aktuelle Kapazität des zugrunde liegenden Speicherpuffers in C++ zurück."
+description: "System::IO::MemoryStream::get_Capacity Methode. Gibt die aktuelle Kapazität des zugrunde liegenden Speicherpuffers zurück in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.io/memorystream/get_capacity/

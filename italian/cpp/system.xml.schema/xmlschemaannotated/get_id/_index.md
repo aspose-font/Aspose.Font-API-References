@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAnnotated::get_Id()
 
 ### ReturnValue
 
-L'ID stringa. Il valore predefinito è [String::Empty](../../../system/string/empty/). Opzionale.
+L'ID stringa. Il valore predefinito è [String::Empty](../../../system/string/empty/). Facoltativo.
 
 ## Vedi anche
 

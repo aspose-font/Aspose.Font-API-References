@@ -1,10 +1,10 @@
 ---
 title: "System::DefaultBoxedValue sınıfı"
 linktitle: "DefaultBoxedValue"
-second_title: "Aspose.Font için C++"
-description: "System::DefaultBoxedValue sınıfı. BoxedValue sınıfının uygulanması. Ortak kodu çoğaltmadan BoxingValue uzmanlaşmalarının ilan edilmesine izin verir. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve C++'da fonksiyonlara argüman olarak geçirmek için bu işaretçiyi kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::DefaultBoxedValue sınıfı. BoxedValue sınıfı uygulaması. Ortak kodu çoğaltmadan BoxingValue özelleştirmelerinin beyan edilmesine izin verir. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) veya operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçmek için kullanın."
 type: docs
-weight: 2000
+weight: 2200
 url: /tr/cpp/system/defaultboxedvalue/
 ---
 ## DefaultBoxedValue class
@@ -22,11 +22,11 @@ template<class T>class DefaultBoxedValue : public System::Object
 | --- | --- |
 | [DefaultBoxedValue](./defaultboxedvalue/)(const T\&) | Belirtilen değeri temsil eden [DefaultBoxedValue](./) sınıfının yeni bir örneğini oluşturur. |
 | [Equals](./equals/)(ptr) override | Geçerli ve belirtilen nesneler tarafından temsil edilen kutulanmış değerlerin eşitliğini belirler. |
-| [GetHashCode](./gethashcode/)() const override | Mevcut nesne için bir karma kodu döndürür. |
+| [GetHashCode](./gethashcode/)() const override | Geçerli nesne için bir karma kodu döndürür. |
 | [GetType](./gettype/)() const override | Nesnenin gerçek türünü alır. |
 | [is](./is/)() const | Geçerli nesne tarafından temsil edilen kutulanmış değerin türünün **V** olup olmadığını belirler. |
-| [ToString](./tostring/)() const override | Kutulanmış değerin dize temsilini döndürür. |
-| [unbox](./unbox/)() const | Kutulanmış değerin kutusunu açar. |
+| [ToString](./tostring/)() const override | Boxed değerinin string temsilini döndürür. |
+| [unbox](./unbox/)() const | Boxed değeri kutudan çıkarır. |
 ## Ayrıca Bakınız
 
 * Class [Object](../object/)

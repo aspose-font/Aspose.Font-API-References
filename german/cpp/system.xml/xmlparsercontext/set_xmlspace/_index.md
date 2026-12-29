@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::set_XmlSpace Methode"
 linktitle: "set_XmlSpace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::set_XmlSpace Methode. Setzt den aktuellen xml:space‑Bereich in C++."
+description: "System::Xml::XmlParserContext::set_XmlSpace Methode. Legt den aktuellen xml:space‑Bereich in C++ fest."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml/xmlparsercontext/set_xmlspace/

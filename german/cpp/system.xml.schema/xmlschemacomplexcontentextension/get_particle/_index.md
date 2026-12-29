@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle-Methode"
 linktitle: "get_Particle"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle Methode. Gibt eine der Klassen XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle-Methode. Gibt eine der Klassen XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_particle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_particle/
 ## XmlSchemaComplexContentExtension::get_Particle method
 
 
-Gibt eine der Klassen [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), oder [XmlSchemaSequence](../../xmlschemasequence/) zurück.
+Gibt eine der [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), oder [XmlSchemaSequence](../../xmlschemasequence/) Klassen zurück.
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexContentExtensi
 
 ### ReturnValue
 
-Eine der Klassen [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), oder [XmlSchemaSequence](../../xmlschemasequence/) Klassen.
+Eine der [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), oder [XmlSchemaSequence](../../xmlschemasequence/) Klassen.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::FontEnvironment::get_FontSpecificEncodings"
+title: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings méthode"
 linktitle: "get_FontSpecificEncodings"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::FontEnvironment::get_FontSpecificEncodings. Stocke les encodages spécifiques pour les polices conscientes du consommateur. Par exemple, les documents PDF utilisent les encodages spécifiques Adobe Symbol et ZapfDingbats en C++."
+description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings méthode. Stocke les encodages spécifiques pour les polices conscientes du consommateur. Par exemple, les documents PDF utilisent les encodages spécifiques Adobe Symbol et ZapfDingbats en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font/fontenvironment/get_fontspecificencodings/

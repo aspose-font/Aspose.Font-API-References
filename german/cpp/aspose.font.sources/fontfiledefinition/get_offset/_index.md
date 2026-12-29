@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontFileDefinition::get_Offset Methode"
 linktitle: "get_Offset"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_Offset Methode. Gibt den Offset innerhalb des Streams in C++ zurück."
+description: "Aspose::Font::Sources::FontFileDefinition::get_Offset Methode. Ruft den Offset innerhalb des Streams in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.sources/fontfiledefinition/get_offset/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/fontfiledefinition/get_offset/
 ## FontFileDefinition::get_Offset method
 
 
-Ruft den Versatz innerhalb des Streams ab.
+Liefert den Offset innerhalb des Streams.
 
 ```cpp
 int64_t Aspose::Font::Sources::FontFileDefinition::get_Offset() const

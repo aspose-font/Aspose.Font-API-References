@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::get_Agent طريقة"
+title: "طريقة System::Net::Http::Headers::WarningHeaderValue::get_Agent"
 linktitle: "get_Agent"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::get_Agent طريقة. يرجع المضيف المرتبط بالتحذير في C++."
+description: "طريقة System::Net::Http::Headers::WarningHeaderValue::get_Agent. تُرجع المضيف المرتبط بالتحذير في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/warningheadervalue/get_agent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/warningheadervalue/get_agent/
 ## WarningHeaderValue::get_Agent method
 
 
-يرجع المضيف المرتبط بالتحذير.
+يعيد المضيف المرتبط بالتحذير.
 
 ```cpp
 String System::Net::Http::Headers::WarningHeaderValue::get_Agent()

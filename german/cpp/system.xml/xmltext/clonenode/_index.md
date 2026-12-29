@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlText::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
+| tief | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
 
 ### ReturnValue
 

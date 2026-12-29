@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_FontBBox طريقة"
+title: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_FontBBox"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_FontBBox طريقة. يحصل على قيمة FontBBox في C++."
+description: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_FontBBox. يحصل على قيمة FontBBox في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_fontbbox/

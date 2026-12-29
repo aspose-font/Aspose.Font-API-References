@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Квалифицированное имя элемента. |
+| name | Строка | Квалифицированное имя элемента. |
 
 ### ReturnValue
 

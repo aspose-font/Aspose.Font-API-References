@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_Role Methode"
 linktitle: "set_Role"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_Role Methode. Setzt die URI des SOAP-Header-Empfängers, wenn die SOAP-Version 1.2 in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapHeader::set_Role Methode. Setzt die URI des SOAP-Header-Empfängers, wenn SOAP-Version 1.2 in C++ verwendet wird."
 type: docs
 weight: 1700
 url: /de/cpp/system.web.services.protocols/soapheader/set_role/

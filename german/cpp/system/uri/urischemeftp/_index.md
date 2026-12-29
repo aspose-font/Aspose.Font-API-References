@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeFtp-Feld"
+title: "System::Uri::UriSchemeFtp Feld"
 linktitle: "UriSchemeFtp"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::UriSchemeFtp-Feld. Gibt an, dass die Uri über das File Transfer Protocol in C++ zugegriffen wird."
+description: "System::Uri::UriSchemeFtp Feld. Gibt an, dass die Uri über das Dateiübertragungsprotokoll in C++ zugegriffen wird."
 type: docs
 weight: 4800
 url: /de/cpp/system/uri/urischemeftp/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/urischemeftp/
 ## UriSchemeFtp field
 
 
-Gibt an, dass die [Uri](../) über das File Transfer Protocol zugegriffen wird.
+Gibt an, dass die [Uri](../) über das Dateiübertragungsprotokoll zugegriffen wird.
 
 ```cpp
 static const String System::Uri::UriSchemeFtp

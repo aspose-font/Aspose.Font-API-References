@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::Dispose method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::Dispose method. يحرّر الموارد المملوكة للكائن الحالي في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::Dispose طريقة. يطلق الموارد المملوكة للكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/dispose/

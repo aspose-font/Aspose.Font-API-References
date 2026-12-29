@@ -2,7 +2,7 @@
 title: "System::DateTime::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::Equals метод. Определяет, представляет ли указанный экземпляр класса DateTime то же значение даты и времени, что и текущий объект в C++."
+description: "System::DateTime::Equals метод. Определяет, представляет ли указанный экземпляр класса DateTime то же значение даты и времени, что и текущий объект, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/datetime/equals/
@@ -19,15 +19,14 @@ bool System::DateTime::Equals(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Экземпляр класса [DateTime](../) для сравнения с текущим объектом. |
+| other | DateTime | Экземпляр класса [DateTime](../), с которым сравнивается текущий объект |
 
 ### ReturnValue
 
-Истина, если **other** и текущий объект представляют одно и то же значение, иначе — ложь
+True, если **other** и текущий объект представляют одно и то же значение, иначе — false
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,16 +42,15 @@ static constexpr bool System::DateTime::Equals(DateTime t1, DateTime t2)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| t1 | DateTime | Первый операнд |
-| t2 | DateTime | Второй операнд |
+| t1 | DateTime | Первый сравниваемый операнд |
+| t2 | DateTime | Второй сравниваемый операнд |
 
 ### ReturnValue
 
-Истина, если **t1** и **t2** представляют одно и то же значение, иначе — ложь.
+True, если **t1** и **t2** представляют одно и то же значение, иначе — false
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

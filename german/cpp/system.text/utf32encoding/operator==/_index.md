@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf32encoding/operator==/
 ## UTF32Encoding::operator== method
 
 
-Vergleicht die Parameter von Codierungen.
+Vergleicht die Parameter von Kodierungen.
 
 ```cpp
 bool System::Text::UTF32Encoding::operator==(const UTF32Encoding &other) const
@@ -27,7 +27,6 @@ Wahr, wenn die Parameter übereinstimmen, sonst falsch.
 
 ## Siehe auch
 
-* Class [UTF32Encoding](../)
 * Class [UTF32Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

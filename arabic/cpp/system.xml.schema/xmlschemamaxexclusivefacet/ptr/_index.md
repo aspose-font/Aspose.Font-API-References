@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr تعريف typedef"
+title: "تعريف System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr تعريف typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
+description: "تعريف System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemamaxexclusivefacet/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlschemamaxexclusivefacet/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr =  SharedPtr<XmlSchemaMaxExclusiveFacet>
+using System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr = SharedPtr<XmlSchemaMaxExclusiveFacet>
 ```
 
 ## انظر أيضًا

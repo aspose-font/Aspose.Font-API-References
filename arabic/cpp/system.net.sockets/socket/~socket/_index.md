@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::~Socket طريقة"
+title: "طريقة System::Net::Sockets::Socket::~Socket"
 linktitle: "~Socket"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::~Socket طريقة. يدمر النسخة الحالية في C++."
+description: "طريقة System::Net::Sockets::Socket::~Socket. يدمر النسخة الحالية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.sockets/socket/~socket/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/~socket/
 ## Socket::~Socket method
 
 
-يدمر النسخة الحالية.
+يدمر المثيل الحالي.
 
 ```cpp
 virtual System::Net::Sockets::Socket::~Socket()

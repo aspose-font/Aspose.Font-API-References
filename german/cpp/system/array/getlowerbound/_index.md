@@ -1,5 +1,5 @@
 ---
-title: "System::Array::GetLowerBound method"
+title: "System::Array::GetLowerBound-Methode"
 linktitle: "GetLowerBound"
 second_title: "Aspose.Font für C++"
 description: "System::Array::GetLowerBound-Methode. Gibt die untere Grenze der angegebenen Dimension in C++ zurück."

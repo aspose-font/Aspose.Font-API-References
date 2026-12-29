@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_systemid/
 ## XmlEntity::get_SystemId method
 
 
-يرجع قيمة المعرف النظامي في إعلان الكيان.
+يرجع قيمة المعرف النظامي في تعريف الكيان.
 
 ```cpp
 String System::Xml::XmlEntity::get_SystemId()

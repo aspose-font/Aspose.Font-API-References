@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::set_Client méthode"
 linktitle: "set_Client"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::set_Client méthode. Définit le socket en C++."
+description: "Méthode System::Net::Sockets::TcpClient::set_Client. Définit le socket en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net.sockets/tcpclient/set_client/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/tcpclient/set_client/
 ## TcpClient::set_Client method
 
 
-Définit la socket.
+Définit le socket.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_Client(System::SharedPtr<Socket> value)

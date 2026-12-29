@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Object::MemberwiseClone"
+title: "System::Object::MemberwiseClone метод"
 linktitle: "MemberwiseClone"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Object::MemberwiseClone. Аналог метода C# Object.MemberwiseClone(). Позволяет клонировать пользовательские типы в C++."
+description: "System::Object::MemberwiseClone метод. Аналог метода C# Object.MemberwiseClone(). Позволяет клонировать пользовательские типы в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/object/memberwiseclone/
@@ -19,7 +19,7 @@ virtual ptr System::Object::MemberwiseClone() const
 
 ### ReturnValue
 
-Указатель на созданную копию объекта.
+Создан указатель на копию объекта.
 
 ## См. также
 

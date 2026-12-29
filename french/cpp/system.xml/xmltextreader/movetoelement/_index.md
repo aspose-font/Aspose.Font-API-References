@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::MoveToElement méthode"
+title: "méthode System::Xml::XmlTextReader::MoveToElement"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::MoveToElement méthode. Se déplace vers l’élément qui contient le nœud d’attribut actuel en C++."
+description: "méthode System::Xml::XmlTextReader::MoveToElement. Se déplace vers l'élément qui contient le nœud d'attribut actuel en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.xml/xmltextreader/movetoelement/

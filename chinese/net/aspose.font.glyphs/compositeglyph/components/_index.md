@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/compositeglyph/components/
 public CompositeGlyphComponentList Components { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [CompositeGlyphComponentList](../../compositeglyphcomponentlist/)
 * class [CompositeGlyph](../)

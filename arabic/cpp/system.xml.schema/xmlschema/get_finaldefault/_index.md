@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_FinalDefault طريقة"
 linktitle: "get_FinalDefault"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::get_FinalDefault طريقة. تُرجع سمة finalDefault التي تحدد القيمة الافتراضية لسمة final على العناصر والأنواع المركبة في مساحة الاسم الهدف للمخطط في C++."
+description: "System::Xml::Schema::XmlSchema::get_FinalDefault طريقة. تُرجع الخاصية finalDefault التي تحدد القيمة الافتراضية للخاصية final على العناصر والأنواع المركبة في مساحة الاسم الهدف للمخطط في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschema/get_finaldefault/

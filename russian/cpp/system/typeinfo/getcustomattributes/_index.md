@@ -1,10 +1,10 @@
 ---
-title: "Метод System::TypeInfo::GetCustomAttributes"
+title: "System::TypeInfo::GetCustomAttributes method"
 linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TypeInfo::GetCustomAttributes. Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу в C++."
+description: "System::TypeInfo::GetCustomAttributes method. Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу в C++."
 type: docs
-weight: 3100
+weight: 3300
 url: /ru/cpp/system/typeinfo/getcustomattributes/
 ---
 ## TypeInfo::GetCustomAttributes() const method
@@ -19,7 +19,6 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes() const
 ## См. также
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,14 +34,12 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes(const TypeInfo &attrib
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| attributeType | const TypeInfo\& | Тип атрибута для поиска. |
+| attributeType | const TypeInfo\& | Тип атрибута, который следует искать. |
 | inherit | bool | Нужно ли также искать унаследованные атрибуты. |
 
 ## См. также
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

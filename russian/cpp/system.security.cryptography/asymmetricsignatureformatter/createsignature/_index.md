@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature"
+title: "метод System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature. Информация RTTI в C++."
+description: "метод System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/asymmetricsignatureformatter/createsignature/
@@ -19,7 +19,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) для вычисления хеша. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Данные](../../../system.data/) для вычисления хеша. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 ## AsymmetricSignatureFormatter::CreateSignature(System::SharedPtr\<HashAlgorithm\>) method
 
 
-Создаёт подпись для указанного значения хеша.
+Создаёт подпись для указанного хеш-значения.
 
 ```cpp
 virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature(System::SharedPtr<HashAlgorithm> hash)
@@ -46,7 +46,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | System::SharedPtr\<HashAlgorithm\> | Алгоритм хеширования, используемый при создании подписи. |
+| хеш | System::SharedPtr\<HashAlgorithm\> | Алгоритм хеширования, используемый при создании подписи. |
 
 ### ReturnValue
 

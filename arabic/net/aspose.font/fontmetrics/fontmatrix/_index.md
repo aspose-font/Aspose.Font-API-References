@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontmetrics/fontmatrix/
 public virtual TransformationMatrix FontMatrix { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../transformationmatrix/)
 * class [FontMetrics](../)

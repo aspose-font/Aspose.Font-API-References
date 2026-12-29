@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/hatchbrush/get_hatchstyle/
 ## HatchBrush::get_HatchStyle method
 
 
-Возвращает значение, указывающее штриховый стиль этой кисти.
+Возвращает значение, указывающее стиль штриховки этой кисти.
 
 ```cpp
 HatchStyle System::Drawing::Drawing2D::HatchBrush::get_HatchStyle() const

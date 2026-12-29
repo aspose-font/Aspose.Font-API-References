@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray class"
+title: "فئة System::Collections::BitArray"
 linktitle: "BitArray"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::BitArray class. مصفوفة من البتات يمكن الوصول إليها عبر الفهرس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Collections::BitArray. مصفوفة من البتات يمكن الوصول إليها عبر الفهرس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيسبّب أخطاء تشغيلية و/أو أعطال تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/bitarray/
@@ -25,8 +25,8 @@ class BitArray : public virtual System::Object,
 
 | طريقة | الوصف |
 | --- | --- |
-| [Add](./add/)(const bool\&) override | يضيف قيمة إلى نهاية الحاوية. |
-| [And](./and/)(const BitArrayPtr\&) | يحسب العملية البتية 'and' بين مجموعتين من BitSets. |
+| [Add](./add/)(const bool\&) override | يضيف القيمة إلى نهاية الحاوية. |
+| [And](./and/)(const BitArrayPtr\&) | يحسب العملية البتية "and" بين مجموعتين من BitSets. |
 | [BitArray](./bitarray/)(const bitset\&) | منشئ النسخ. |
 | [BitArray](./bitarray/)(const BitArray\&) | منشئ النسخ. |
 | [BitArray](./bitarray/)(const BitArrayPtr\&) | منشئ النسخ. |
@@ -43,14 +43,14 @@ class BitArray : public virtual System::Object,
 | [get_Count](./get_count/)() const override | يحصل على حجم الحاوية. |
 | [get_Length](./get_length/)() const | يحصل على حجم الحاوية. |
 | [GetEnumerator](./getenumerator/)() override | ينشئ كائن عداد. |
-| [idx_get](./idx_get/)(int) const | دالة جلب. |
-| [idx_set](./idx_set/)(int, bool) | دالة ضبط. |
+| [idx_get](./idx_get/)(int) const | دالة جالب. |
+| [idx_set](./idx_set/)(int, bool) | دالة مُعيّن. |
 | [Not](./not/)() | يعكس BitSet. |
-| [operator!=](./operator!=/)(const BitArray\&) const | عامل مقارنة بتية. |
-| [operator==](./operator==/)(const BitArray\&) const | عامل مقارنة بتية. |
-| [operator[]](./operator[]/)(int) | دالة وصول. |
-| [Or](./or/)(const BitArrayPtr\&) | يحسب العملية البتية 'or' بين مجموعتين من BitSets. |
-| [Remove](./remove/)(const bool\&) override | يعيد أول ظهور للقيمة المحددة. غير مُنفّذة. |
+| [operator!=](./operator!=/)(const BitArray\&) const | عامل مقارنة بت. |
+| [operator==](./operator==/)(const BitArray\&) const | عامل مقارنة بت. |
+| [operator[]](./operator[]/)(int) | دالة الوصول. |
+| [Or](./or/)(const BitArrayPtr\&) | يحسب 'or' البتية بين مجموعتين من BitSets. |
+| [Remove](./remove/)(const bool\&) override | يرجع أول حدوث للقيمة المحددة. غير مُنفّذ. |
 | [Set](./set/)(int, bool) | يضبط عنصر [BitArray](./). |
 | [SetAll](./setall/)(bool) | يضبط جميع العناصر إلى قيمة محددة. |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | تنفيذ رسمي لآلية وسائط القالب الضعيفة؛ غير قابل للتطبيق على هذه الفئة. |
@@ -58,7 +58,7 @@ class BitArray : public virtual System::Object,
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | يحصل على تنفيذ begin iterator للحاوية الحالية. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | يحصل على تنفيذ end const iterator للحاوية الحالية. |
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | يحصل على تنفيذ end iterator للحاوية الحالية. |
-| [Xor](./xor/)(const BitArrayPtr\&) | يحسب العملية الثنائية 'xor' بين مجموعتي BitSets. |
+| [Xor](./xor/)(const BitArrayPtr\&) | يحسب 'xor' البتية بين مجموعتين من BitSets. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
@@ -86,7 +86,7 @@ void Print(const System::SmartPtr<System::Collections::Generic::IEnumerable<bool
 
 int main()
 {
-  // ينشئ مثيلاً جديدًا من الفئة BitArray.
+  // ينشئ نسخة جديدة من فئة BitArray.
   auto bitArray = MakeObject<System::Collections::BitArray>(3);
 
   // طباعة القيم.

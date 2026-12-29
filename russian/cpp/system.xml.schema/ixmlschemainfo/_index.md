@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::IXmlSchemaInfo класс"
+title: "Класс System::Xml::Schema::IXmlSchemaInfo"
 linktitle: "IXmlSchemaInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::IXmlSchemaInfo класс. Определяет набор информации post-schema-validation проверенного XML‑узла в C++."
+description: "Класс System::Xml::Schema::IXmlSchemaInfo. Определяет набор информации после проверки схемы (post-schema-validation infoset) проверенного XML‑узла в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/ixmlschemainfo/

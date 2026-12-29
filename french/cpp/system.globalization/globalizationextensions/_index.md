@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::GlobalizationExtensions classe"
+title: "System::Globalization::GlobalizationExtensions class"
 linktitle: "GlobalizationExtensions"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::GlobalizationExtensions class. Méthodes liées à la mondialisation en C++."
+description: "System::Globalization::GlobalizationExtensions class. Méthodes liées à la globalisation en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.globalization/globalizationextensions/

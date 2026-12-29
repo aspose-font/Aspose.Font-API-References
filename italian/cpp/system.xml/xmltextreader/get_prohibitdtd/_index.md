@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/get_prohibitdtd/
 ## XmlTextReader::get_ProhibitDtd method
 
 
-Restituisce un valore che indica se consentire l'elaborazione DTD.
+Restituisce un valore che indica se consentire l'elaborazione del DTD.
 
 ```cpp
 bool System::Xml::XmlTextReader::get_ProhibitDtd()
@@ -22,7 +22,7 @@ bool System::Xml::XmlTextReader::get_ProhibitDtd()
 **true** to disallow DTD processing; otherwise **false**. The default is **false**.
 
 ## Deprecated
-Questo metodo è obsoleto. Usa XmlTextReader::get_DtdProcessing invece.
+Questo metodo è obsoleto. Utilizzare XmlTextReader::get_DtdProcessing invece.
 
 ## Vedi anche
 

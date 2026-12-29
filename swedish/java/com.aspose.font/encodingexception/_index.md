@@ -3,7 +3,7 @@ title: "EncodingException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar kodningsundantag."
 type: docs
-weight: 30
+weight: 31
 url: /sv/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ Representerar kodningsundantag. Undantaget kan kastas vid problem med kodning/av
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [EncodingException()](#EncodingException--) | Initierar ett nytt  EncodingException  -objekt. |
-| [EncodingException(String message)](#EncodingException-java.lang.String-) | Initierar ett nytt  EncodingException  -objekt. |
-| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  EncodingException  -objekt. |
+| [EncodingException()](#EncodingException--) | Initierar ett nytt EncodingException-objekt. |
+| [EncodingException(String message)](#EncodingException-java.lang.String-) | Initierar ett nytt EncodingException-objekt. |
+| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt EncodingException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public EncodingException()
 ```
 
 
-Initierar ett nytt  EncodingException  -objekt.
+Initierar ett nytt EncodingException-objekt.
 
 ### EncodingException(String message) {#EncodingException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public EncodingException(String message)
 ```
 
 
-Initierar ett nytt  EncodingException  -objekt.
+Initierar ett nytt EncodingException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public EncodingException(String message, RuntimeException innerException)
 ```
 
 
-Initierar ett nytt  EncodingException  -objekt.
+Initierar ett nytt EncodingException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

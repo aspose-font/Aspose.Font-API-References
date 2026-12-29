@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfTableBase classe"
 linktitle: "TtfTableBase"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfTableBase class. Représente la définition d'une table TTF en C++."
+description: "Aspose::Font::TtfTables::TtfTableBase classe. Représente la définition de la table TTF en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/aspose.font.ttftables/ttftablebase/

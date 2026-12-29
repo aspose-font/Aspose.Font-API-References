@@ -1,9 +1,9 @@
 ---
-title: IFontMetrics
-second_title: Aspose.Font für .NET-API-Referenz
-description: Definiert eine Schnittstelle für FontMetrikTools.
+title: "Schnittstelle IFontMetrics"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.IFontMetrics‑Schnittstelle. Definiert eine Schnittstelle für Schriftmetrik‑Werkzeuge"
 type: docs
-weight: 340
+weight: 540
 url: /de/net/aspose.font/ifontmetrics/
 ---
 ## IFontMetrics interface
@@ -18,34 +18,35 @@ public interface IFontMetrics
 
 | Name | Beschreibung |
 | --- | --- |
-| [Ascender](../../aspose.font/ifontmetrics/ascender) { get; set; } | Ruft den Oberlängenwert der Schriftart in Schriftarteinheiten ab. |
-| [Descender](../../aspose.font/ifontmetrics/descender) { get; set; } | Ruft den Unterlängenwert der Schriftart in Schriftarteinheiten ab. |
-| [FontBBox](../../aspose.font/ifontmetrics/fontbbox) { get; } | Ruft Schriftart-Begrenzungsrahmen ab. |
-| [FontMatrix](../../aspose.font/ifontmetrics/fontmatrix) { get; } | Ruft die Font-Transformationsmatrix ab. |
-| [IsFixedPitch](../../aspose.font/ifontmetrics/isfixedpitch) { get; } | True, wenn die Schriftart monospaced ist. |
-| [LineGap](../../aspose.font/ifontmetrics/linegap) { get; } | Ruft den LineGap-Wert der Schriftart in Schriftarteinheiten ab. |
-| [TypoAscender](../../aspose.font/ifontmetrics/typoascender) { get; set; } | Ruft den typografischen Oberlängenwert der Schriftart in Schriftarteinheiten ab. |
-| [TypoDescender](../../aspose.font/ifontmetrics/typodescender) { get; set; } | Ruft den typografischen Unterlängenwert der Schriftart in Schriftarteinheiten ab. |
-| [TypoLineGap](../../aspose.font/ifontmetrics/typolinegap) { get; } | Ruft den typografischen LineGap-Wert der Schriftart in Schriftarteinheiten ab. |
-| [UnitsPerEM](../../aspose.font/ifontmetrics/unitsperem) { get; set; } | Ruft Einheiten pro em ab. |
+| [Ascender](../../aspose.font/ifontmetrics/ascender/) { get; set; } | Liefert den Aufstiegswert der Schrift in Schrift‑Einheiten. |
+| [Descender](../../aspose.font/ifontmetrics/descender/) { get; set; } | Liefert den Abstiegwert der Schrift in Schrift‑Einheiten. |
+| [FontBBox](../../aspose.font/ifontmetrics/fontbbox/) { get; } | Liefert das Begrenzungsfeld der Schrift. |
+| [FontMatrix](../../aspose.font/ifontmetrics/fontmatrix/) { get; } | Liest die Transformationsmatrix der Schriftart. |
+| [IsFixedPitch](../../aspose.font/ifontmetrics/isfixedpitch/) { get; } | Wahr, wenn die Schrift monospaced ist. |
+| [LineGap](../../aspose.font/ifontmetrics/linegap/) { get; } | Liefert den LineGap‑Wert der Schrift in Schrift‑Einheiten. |
+| [TypoAscender](../../aspose.font/ifontmetrics/typoascender/) { get; set; } | Liefert den typografischen Aufstiegswert der Schrift in Schrift‑Einheiten. |
+| [TypoDescender](../../aspose.font/ifontmetrics/typodescender/) { get; set; } | Liefert den typografischen Abstiegwert der Schrift in Schrift‑Einheiten. |
+| [TypoLineGap](../../aspose.font/ifontmetrics/typolinegap/) { get; } | Liefert den typografischen LineGap‑Wert der Schrift in Schrift‑Einheiten. |
+| [UnitsPerEM](../../aspose.font/ifontmetrics/unitsperem/) { get; set; } | Liefert Einheiten pro Em. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [GetAscender](../../aspose.font/ifontmetrics/getascender)(double) | Gibt Oberlänge für eine bestimmte Schriftgröße zurück. |
-| [GetDescender](../../aspose.font/ifontmetrics/getdescender)(double) | Gibt Unterlänge für eine bestimmte Schriftgröße zurück. |
-| [GetGlyphBBox](../../aspose.font/ifontmetrics/getglyphbbox)(GlyphId) | Gibt die Glyphe BBox. zurück |
-| [GetGlyphWidth](../../aspose.font/ifontmetrics/getglyphwidth)(GlyphId) | Gibt die Glyphenbreite zurück. |
-| [GetKerningValue](../../aspose.font/ifontmetrics/getkerningvalue)(GlyphId, GlyphId) | Gibt den Kerningwert für das Glyphenpaar zurück. |
-| [GetTypoAscender](../../aspose.font/ifontmetrics/gettypoascender)(double) | Gibt typografische Oberlänge für eine bestimmte Schriftgröße zurück. |
-| [GetTypoDescender](../../aspose.font/ifontmetrics/gettypodescender)(double) | Gibt typografische Unterlänge für eine bestimmte Schriftgröße zurück. |
-| [GetTypoLineGap](../../aspose.font/ifontmetrics/gettypolinegap)(double) | Gibt den Zeilenabstand für eine bestimmte Schriftgröße zurück. |
-| [MeasureString](../../aspose.font/ifontmetrics/measurestring)(string, double) | Misst Zeichenfolge und gibt Zeichenfolgenbreite zurück. |
+| [GetAscender](../../aspose.font/ifontmetrics/getascender/)(double) | Gibt den Ascender für eine bestimmte Schriftgröße zurück. |
+| [GetDescender](../../aspose.font/ifontmetrics/getdescender/)(double) | Gibt den Descender für eine bestimmte Schriftgröße zurück. |
+| [GetGlyphBBox](../../aspose.font/ifontmetrics/getglyphbbox/)(GlyphId) | Gibt das Glyph‑BBox zurück. |
+| [GetGlyphWidth](../../aspose.font/ifontmetrics/getglyphwidth/)(GlyphId) | Gibt die Glyph‑Breite zurück. |
+| [GetKerningValue](../../aspose.font/ifontmetrics/getkerningvalue/)(GlyphId, GlyphId) | Gibt den Kerning-Wert für das Glyphenpaar zurück. |
+| [GetTypoAscender](../../aspose.font/ifontmetrics/gettypoascender/)(double) | Gibt den typografischen Aufstieg für eine bestimmte Schriftgröße zurück. |
+| [GetTypoDescender](../../aspose.font/ifontmetrics/gettypodescender/)(double) | Gibt den typografischen Abstieg für eine bestimmte Schriftgröße zurück. |
+| [GetTypoLineGap](../../aspose.font/ifontmetrics/gettypolinegap/)(double) | Gibt den Zeilenabstand für eine bestimmte Schriftgröße zurück. |
+| [MeasureString](../../aspose.font/ifontmetrics/measurestring/)(string, double) | Misst die Zeichenkette und gibt die Zeichenkettenbreite zurück. |
+| [SetGlyphWidth](../../aspose.font/ifontmetrics/setglyphwidth/)(GlyphId, double) | Setzt die Glyphenbreite. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Font](../../aspose.font)
-* Montage [Aspose.Font](../../)
+* namespace [Aspose.Font](../../aspose.font/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

@@ -1,7 +1,7 @@
 ---
 title: "System::Net::Sockets::IPPacketInformation::Equals yöntemi"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::Sockets::IPPacketInformation::Equals yöntemi. C++'ta C# Object.Equals semantiğini kullanarak iki nesneyi karşılaştırır."
 type: docs
 weight: 200
@@ -19,16 +19,15 @@ bool System::Net::Sockets::IPPacketInformation::Equals(System::SharedPtr<Object>
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | Mevcut nesneyle karşılaştırılacak nesne. |
+| karşılaştırılan | System::SharedPtr\<Object\> | Mevcut nesneyle karşılaştırılacak nesne. |
 
 ### ReturnValue
 
-Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlış.
+Nesneler eşit kabul ediliyorsa doğru, aksi takdirde yanlıştır.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPPacketInformation](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

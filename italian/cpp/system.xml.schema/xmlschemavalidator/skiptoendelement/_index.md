@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::SkipToEndElement"
+title: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement metodo"
 linktitle: "SkipToEndElement"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement metodo. Salta la convalida del contenuto dell'elemento corrente e prepara l'oggetto XmlSchemaValidator per convalidare il contenuto nel contesto dell'elemento genitore in C++."

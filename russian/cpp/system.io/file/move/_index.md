@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::Move"
-linktitle: "Переместить"
+title: "System::IO::File::Move метод"
+linktitle: "Move"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::Move. Перемещает указанный файл в новое место в C++."
+description: "System::IO::File::Move метод. Перемещает указанный файл в новое место в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.io/file/move/

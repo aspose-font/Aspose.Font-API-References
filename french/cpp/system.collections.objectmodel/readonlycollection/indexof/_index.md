@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf méthode"
-linktitle: "IndexDe"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf method"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf méthode. Recherche un élément spécifique dans la collection en C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf method. Recherche un élément spécifique dans la collection en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.objectmodel/readonlycollection/indexof/
@@ -23,7 +23,7 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(con
 
 ### ReturnValue
 
-Indice de la première occurrence de l'élément spécifié ou valeur négative si non trouvé.
+[Index](../../../system/index/) of the first occurrence of specified item or negative value if not found.
 
 ## Voir aussi
 

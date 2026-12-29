@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::PtrToStringUTF8"
+title: "méthode System::Runtime::InteropServices::Marshal::PtrToStringUTF8"
 linktitle: "PtrToStringUTF8"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::PtrToStringUTF8. Crée une String gérée à partir d'une chaîne UTF8 terminée par zéro non gérée en C++."
+description: "méthode System::Runtime::InteropServices::Marshal::PtrToStringUTF8. Crée une String gérée à partir d'une chaîne UTF8 terminée par zéro non gérée en C++."
 type: docs
-weight: 800
+weight: 900
 url: /fr/cpp/system.runtime.interopservices/marshal/ptrtostringutf8/
 ---
 ## Marshal::PtrToStringUTF8(IntPtr) method

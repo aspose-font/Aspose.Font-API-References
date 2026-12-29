@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::Clear méthode"
-linktitle: "Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::BaseDictionary::Clear méthode. Supprime tous les éléments en C++."
 type: docs

@@ -2,9 +2,9 @@
 title: "System::String::PadLeft metodo"
 linktitle: "PadLeft"
 second_title: "Aspose.Font per C++"
-description: "System::String::PadLeft metodo. Aggiunge riempimento a sinistra della stringa originale in C++."
+description: "System::String::PadLeft metodo. Aggiunge spaziatura a sinistra della stringa originale in C++."
 type: docs
-weight: 3500
+weight: 3600
 url: /it/cpp/system/string/padleft/
 ---
 ## String::PadLeft method
@@ -28,7 +28,6 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

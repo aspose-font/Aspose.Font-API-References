@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::crend метод"
+title: "Метод System::Collections::ObjectModel::Collection::crend"
 linktitle: "crend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection::crend метод. Получает обратный итератор для несуществующего константно‑квалифицированного элемента перед началом коллекции в C++."
+description: "Метод System::Collections::ObjectModel::Collection::crend. Получает обратный итератор для несуществующего константно‑квалифицированного элемента перед началом коллекции в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.objectmodel/collection/crend/

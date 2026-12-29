@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Text::EncoderFallbackBuffer::Reset"
+title: "System::Text::EncoderFallbackBuffer::Reset méthode"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Text::EncoderFallbackBuffer::Reset. Réinitialise le tampon à son état initial en C++."
+description: "System::Text::EncoderFallbackBuffer::Reset méthode. Réinitialise le tampon à son état initial en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/encoderfallbackbuffer/reset/

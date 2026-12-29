@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.serialization/xmlserializernamespaces/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Serialization::XmlSerializerNamespaces::Ptr =  SharedPtr<XmlSerializerNamespaces>
+using System::Xml::Serialization::XmlSerializerNamespaces::Ptr = SharedPtr<XmlSerializerNamespaces>
 ```
 
 ## Siehe auch

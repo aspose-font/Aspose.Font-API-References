@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_Credentials Methode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_Credentials Methode. Legt Authentifizierungsinformationen fest, die mit der aktuellen Anforderung verknüpft sind, in C++."
+description: "System::Net::HttpWebRequest::set_Credentials Methode. Legt Authentifizierungsinformationen fest, die mit der aktuellen Anfrage verknüpft sind, in C++."
 type: docs
 weight: 4600
 url: /de/cpp/system.net/httpwebrequest/set_credentials/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_credentials/
 ## HttpWebRequest::set_Credentials method
 
 
-Setzt Authentifizierungsinformationen, die mit der aktuellen Anforderung verknüpft sind.
+Legt Authentifizierungsinformationen fest, die mit der aktuellen Anforderung verknüpft sind.
 
 ```cpp
 void System::Net::HttpWebRequest::set_Credentials(System::SharedPtr<ICredentials> value) override

@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_familyname/
 Liest/Schreibt FamilyName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName(const System::String &value)
 ```
 
 ## Siehe auch

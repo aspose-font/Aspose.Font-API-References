@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectTable::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::idx_get méthode. Retourne l'élément du XmlSchemaObjectTable spécifié par le nom qualifié en C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::idx_get méthode. Retourne l'élément dans le XmlSchemaObjectTable spécifié par le nom qualifié en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemaobjecttable/idx_get/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaobjecttable/idx_get/
 ## XmlSchemaObjectTable::idx_get method
 
 
-Renvoie l'élément dans le [XmlSchemaObjectTable](../) spécifié par le nom qualifié.
+Retourne l'élément dans le [XmlSchemaObjectTable](../) spécifié par le nom qualifié.
 
 ```cpp
 SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectTable::idx_get(const SharedPtr<XmlQualifiedName> &name)
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectTable::idx_get(co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const SharedPtr\<XmlQualifiedName\>\& | Le [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) de l'élément à renvoyer. |
+| name | const SharedPtr\<XmlQualifiedName\>\& | Le [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) de l'élément à retourner. |
 
 ### ReturnValue
 

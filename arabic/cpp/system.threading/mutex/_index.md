@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Mutex فئة"
+title: "فئة System::Threading::Mutex"
 linktitle: "Mutex"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Mutex فئة. تنفيذ Mutex. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Threading::Mutex. تنفيذ Mutex. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 900
+weight: 1200
 url: /ar/cpp/system.threading/mutex/
 ---
 ## Mutex class
@@ -21,20 +21,20 @@ class Mutex : public System::Threading::WaitHandle
 | طريقة | الوصف |
 | --- | --- |
 | [Mutex](./mutex/)() | معلومات RTTI. |
-| [Mutex](./mutex/)(bool) | المُنشئ. |
-| [Mutex](./mutex/)(bool, const String\&) | المُنشئ. |
-| [ReleaseMutex](./releasemutex/)() | يطلق القفل. |
-| static [Remove](./remove/)(const String\&) | يمسح قفلًا مسمى من النظام. |
-| virtual [Reset](./reset/)() | يعيد حالة القفل إلى الوضع الأصلي. غير مُنفّذ. |
-| virtual [Set](./set/)() | يضبط القفل على الحالة المعلّمة. غير مُنفّذ. |
-| [WaitOne](./waitone/)() override | يقفل القفل. ينفّذ انتظارًا غير محدود إذا لزم الأمر. |
-| [WaitOne](./waitone/)(int) override | يقفل القفل. ينفّذ انتظارًا إذا لزم الأمر. |
-| [WaitOne](./waitone/)(TimeSpan) override | يقفل القفل. ينفّذ انتظارًا إذا لزم الأمر. |
+| [Mutex](./mutex/)(bool) | منشئ. |
+| [Mutex](./mutex/)(bool, const String\&) | منشئ. |
+| [ReleaseMutex](./releasemutex/)() | يفرج عن الـ mutex. |
+| static [Remove](./remove/)(const String\&) | يمسح mutex مسمى من النظام. |
+| virtual [Reset](./reset/)() | يعيد تعيين حالة الـ mutex. غير مُطبق. |
+| virtual [Set](./set/)() | يضبط الـ mutex إلى الحالة المعلّمة. غير مُطبق. |
+| [WaitOne](./waitone/)() override | يقفل الـ mutex. ينفّذ انتظارًا غير محدود إذا لزم الأمر. |
+| [WaitOne](./waitone/)(int) override | يقفل الـ mutex. ينفّذ انتظارًا إذا لزم الأمر. |
+| [WaitOne](./waitone/)(TimeSpan) override | يقفل الـ mutex. ينفّذ انتظارًا إذا لزم الأمر. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | قيمة خاصة تُعاد من الدالة، وإلا تُعيد فهرس الكائن المُشار إليه في المصفوفة إذا تجاوز المهلة ولم يُشِر شيء. |
+| static [WaitTimeout](../waithandle/waittimeout/) | قيمة خاصة تُرجعها الدالة وإلا تُعيد فهرس الكائن المُشار إليه في المصفوفة، إذا تجاوز المهلة ولم يحدث أي إشارة. |
 ## ملاحظات
 
 

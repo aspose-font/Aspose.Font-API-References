@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileNameStar طريقة"
+title: "طريقة System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileNameStar"
 linktitle: "set_FileNameStar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileNameStar طريقة. يضبط قيمة تحدد كيفية إنشاء أسماء الملفات لتخزين حمولة الرسالة. يتم استخدامها عندما تكون الكيانات منفصلة وتُخزن في ملفات منفصلة في C++."
+description: "طريقة System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileNameStar. تعيين قيمة تحدد كيفية إنشاء أسماء الملفات لتخزين حمولة الرسالة. تُستخدم عندما يتم فصل الكيانات وتخزينها في ملفات منفصلة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_filenamestar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_filenames
 ## ContentDispositionHeaderValue::set_FileNameStar method
 
 
-يضبط قيمة تحدد كيفية إنشاء أسماء الملفات لتخزين حمولة الرسالة. يُستخدم عندما تكون الكيانات منفصلة ومخزنة في ملفات منفصلة.
+يضبط قيمة تحدد كيفية إنشاء أسماء ملفات لتخزين حمولة الرسالة. يُستخدم عندما يتم فصل الكيانات وتخزينها في ملفات منفصلة.
 
 ```cpp
 void System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileNameStar(String value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileNameStar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

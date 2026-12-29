@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::get_Name"
+title: "System::Xml::XPath::XPathNavigator::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::get_Name. Quando sovrascritto in una classe derivata, restituisce il nome qualificato del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::get_Name metodo. Quando viene sovrascritto in una classe derivata, restituisce il nome qualificato del nodo corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_name/
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_Name()=0
 
 ### ReturnValue
 
-Una [String](../../../system/string/) che contiene il [XPathNavigator::get_Name](./) qualificato del nodo corrente, oppure [String::Empty](../../../system/string/empty/) se il nodo corrente non ha un nome (ad esempio nodi di testo o commento).
+Una [String](../../../system/string/) che contiene il nome qualificato di [XPathNavigator::get_Name](./) del nodo corrente, oppure [String::Empty](../../../system/string/empty/) se il nodo corrente non ha un nome (ad esempio nodi di testo o commento).
 
 ## Vedi anche
 

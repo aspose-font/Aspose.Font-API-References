@@ -19,11 +19,11 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HMACSHA512::ComputeHash(const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Quellpuffer. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Quellpuffer. |
 
 ### ReturnValue
 
-Berechneter [HMAC](../../hmac/) Wert.
+Berechneter [HMAC](../../hmac/)-Wert.
 
 ## Siehe auch
 

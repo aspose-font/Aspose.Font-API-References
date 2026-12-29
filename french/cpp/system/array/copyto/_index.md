@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Array::CopyTo"
+title: "Méthode System::Array::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Array::CopyTo. Copie tous les éléments du tableau actuel vers le tableau de destination spécifié. Les éléments sont insérés dans le tableau de destination à partir de l'indice spécifié par l'argument arrayIndex en C++."
+description: "Méthode System::Array::CopyTo. Copie tous les éléments du tableau actuel dans le tableau de destination spécifié. Les éléments sont insérés dans le tableau de destination à partir de l'index indiqué par l'argument arrayIndex en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system/array/copyto/
@@ -20,7 +20,7 @@ virtual void System::Array<T>::CopyTo(ArrayPtr<T> arr, int arrayIndex) override
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | ArrayPtr\<T\> | Tableau de destination |
-| arrayIndex | int | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| arrayIndex | int | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 
 ## Voir aussi
 
@@ -40,12 +40,12 @@ template<typename DstType> void System::Array<T>::CopyTo(const ArrayPtr<DstType>
 
 | Paramètre | Description |
 | --- | --- |
-| DstType | Type des éléments dans le tableau de destination |
+| DstType | Type d'éléments dans le tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | dstArray | const ArrayPtr\<DstType\>\& | Tableau de destination |
-| dstIndex | int64_t | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 
 ## Voir aussi
 
@@ -65,13 +65,13 @@ template<typename DstType> void System::Array<T>::CopyTo(const ArrayPtr<DstType>
 
 | Paramètre | Description |
 | --- | --- |
-| DstType | Type des éléments dans le tableau de destination |
+| DstType | Type d'éléments dans le tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | dstArray | const ArrayPtr\<DstType\>\& | Tableau de destination |
-| srcIndex | int64_t | Indice dans le tableau source où commencer à copier les éléments |
-| dstIndex | int64_t | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source où commencer la copie des éléments |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Nombre d'éléments à copier |
 
 ## Voir aussi
@@ -83,7 +83,7 @@ template<typename DstType> void System::Array<T>::CopyTo(const ArrayPtr<DstType>
 ## Array::CopyTo(const System::Details::ArrayView\<DstType\>\&, int64_t) const method
 
 
-Copie tous les éléments de la vue du tableau actuel vers la vue du tableau de destination spécifiée. Les éléments sont insérés dans la vue du tableau de destination à partir de l'index spécifié par l'argument dstIndex.
+Copie tous les éléments du tableau actuel vers la vue du tableau de destination spécifiée. Les éléments sont insérés dans la vue du tableau de destination à partir de l'index spécifié par l'argument dstIndex.
 
 ```cpp
 template<typename DstType> void System::Array<T>::CopyTo(const System::Details::ArrayView<DstType> &dstArray, int64_t dstIndex) const
@@ -92,12 +92,12 @@ template<typename DstType> void System::Array<T>::CopyTo(const System::Details::
 
 | Paramètre | Description |
 | --- | --- |
-| DstType | Type des éléments dans la vue du tableau de destination |
+| DstType | Type d'éléments dans la vue du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | dstArray | const System::Details::ArrayView\<DstType\>\& | Vue du tableau de destination |
-| dstIndex | int64_t | Indice dans la vue du tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans la vue du tableau de destination où commencer l'insertion des éléments copiés |
 
 ## Voir aussi
 
@@ -116,13 +116,13 @@ template<typename DstType> void System::Array<T>::CopyTo(const System::Details::
 
 | Paramètre | Description |
 | --- | --- |
-| DstType | Type des éléments dans la vue du tableau de destination |
+| DstType | Type d'éléments dans la vue du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | dstArray | const System::Details::ArrayView\<DstType\>\& | Vue du tableau de destination |
-| srcIndex | int64_t | Indice dans le tableau source où commencer à copier les éléments |
-| dstIndex | int64_t | Indice dans la vue du tableau de destination où commencer à insérer les éléments copiés |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source où commencer la copie des éléments |
+| dstIndex | int64_t | [Index](../../index/) dans la vue du tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Nombre d'éléments à copier |
 
 ## Voir aussi

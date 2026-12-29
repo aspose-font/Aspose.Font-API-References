@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::ReadAllLines"
+title: "System::IO::File::ReadAllLines метод"
 linktitle: "ReadAllLines"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::ReadAllLines. Считывает содержимое указанного текстового файла построчно в массив строк, используя указанную кодировку символов в C++."
+description: "System::IO::File::ReadAllLines метод. Считывает содержимое указанного текстового файла построчно в массив строк, используя указанную кодировку символов в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.io/file/readalllines/
@@ -19,7 +19,7 @@ static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно прочитать |
+| path | const String\& | Путь к файлу для чтения |
 | encoding | const EncodingPtr\& | Кодировка символов, которую следует использовать |
 
 ### ReturnValue

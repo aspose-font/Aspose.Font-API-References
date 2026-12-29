@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::TypeConverter class"
+title: "System::ComponentModel::TypeConverter classe"
 linktitle: "TypeConverter"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::TypeConverter class. Classe che gestisce la conversione di tipo nel modello di componenti. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::ComponentModel::TypeConverter classe. Classe che gestisce la conversione di tipo nel modello di componenti. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.componentmodel/typeconverter/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/typeconverter/
 ## TypeConverter class
 
 
-Classe che gestisce la conversione di tipo nel modello di componenti. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Classe che gestisce la conversione di tipo nel modello di componenti. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) funzione. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class TypeConverter : public System::Object

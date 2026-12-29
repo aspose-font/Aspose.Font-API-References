@@ -1,10 +1,10 @@
 ---
 title: "System::DayOfWeek enum"
 linktitle: "DayOfWeek"
-second_title: "Aspose.Font için C++"
-description: "System::DayOfWeek enum. C++'ta haftanın bir gününü temsil eden enum."
+second_title: "Aspose.Font C++ için"
+description: "System::DayOfWeek enum. C++'ta bir haftanın gününü temsil eden enum."
 type: docs
-weight: 8100
+weight: 9000
 url: /tr/cpp/system/dayofweek/
 ---
 ## DayOfWeek enum
@@ -16,9 +16,9 @@ Haftanın gününü temsil eden enum.
 enum class DayOfWeek : int
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | Pazar | 0 |  |
 | Pazartesi | 1 |  |

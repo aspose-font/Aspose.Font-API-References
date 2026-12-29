@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::ReadInnerXml"
 linktitle: "ReadInnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadInnerXml. عند تجاوزها في فئة مشتقة، تقرأ كل المحتوى، بما في ذلك العلامات، كسلسلة نصية في C++."
+description: "طريقة System::Xml::XmlReader::ReadInnerXml. عند تجاوزها في فئة مشتقة، تقرأ كل المحتوى، بما في ذلك العلامات، كـ string في C++."
 type: docs
 weight: 6600
 url: /ar/cpp/system.xml/xmlreader/readinnerxml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readinnerxml/
 ## XmlReader::ReadInnerXml method
 
 
-عند تجاوزها في فئة مشتقة، تقرأ جميع المحتويات، بما في ذلك العلامات، كسلسلة نصية.
+عند تجاوزها في فئة مشتقة، تقرأ كل المحتوى، بما في ذلك العلامات، كسلسلة نصية.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadInnerXml()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex"
+title: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex طريقة"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex. تُرجع كائن خريطة الاسم إلى الرمز في C++."
+description: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex طريقة. تُرجع كائن خريطة الاسم إلى الرمز في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/isupportsnameaddressing/getnametocharcodeindex/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/isupportsnameaddressing/getnametocharcodeindex/
 ## ISupportsNameAddressing::GetNameToCharCodeIndex method
 
 
-يعيد كائن خريطة الاسم إلى الرمز.
+يرجع كائن خريطة الاسم إلى الرمز.
 
 ```cpp
 virtual System::SharedPtr<NameToCodeMap> Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex()=0

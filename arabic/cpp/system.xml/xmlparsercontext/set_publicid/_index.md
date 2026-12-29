@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlParserContext::set_PublicId طريقة"
+title: "System::Xml::XmlParserContext::set_PublicId method"
 linktitle: "set_PublicId"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::XmlParserContext::set_PublicId method. يضبط المعرف العام في C++."
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_PublicId(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

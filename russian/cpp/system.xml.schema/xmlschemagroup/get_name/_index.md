@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::get_Name метод"
+title: "System::Xml::Schema::XmlSchemaGroup::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaGroup::get_Name метод. Возвращает имя группы схемы в C++."
+description: "Метод System::Xml::Schema::XmlSchemaGroup::get_Name. Возвращает имя группы схемы в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemagroup/get_name/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator méthode"
+title: "Méthode System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator"
 linktitle: "get_PercentDecimalSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator méthode. Obtient le séparateur décimal dans les valeurs en pourcentage en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator. Obtient le séparateur décimal dans les valeurs en pourcentage en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.globalization/numberformatinfo/get_percentdecimalseparator/

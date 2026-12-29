@@ -1,10 +1,10 @@
 ---
 title: "System::IsTuple-Methode"
-linktitle: "IsTuple"
+linktitle: "IstTupel"
 second_title: "Aspose.Font für C++"
 description: "System::IsTuple-Methode. Prüft, ob das Objekt ein Tupel ist (implementiert das ITuple-Interface). Wird in der Implementierung von Positionsmustern in C++ verwendet."
 type: docs
-weight: 23100
+weight: 24900
 url: /de/cpp/system/istuple/
 ---
 ## System::IsTuple method
@@ -19,12 +19,12 @@ bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Objekt | const SharedPtr\<Object\>\& | Zu prüfendes Objekt. |
+| Objekt | const SharedPtr\<Object\>\& | Objekt zum Prüfen. |
 | Länge | int32_t | Erwartete Tupellänge |
 
 ### ReturnValue
 
-Ist das Objekt ein Tupel und ist seine Länge gleich der erwarteten?
+Das Objekt ist ein Tupel und seine Länge entspricht der erwarteten
 
 ## Siehe auch
 

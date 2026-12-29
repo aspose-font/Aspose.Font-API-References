@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::get_ContentLength طريقة"
+title: "طريقة System::Net::FileWebResponse::get_ContentLength"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::FileWebResponse::get_ContentLength طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::FileWebResponse::get_ContentLength. معلومات RTTI في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/filewebresponse/get_contentlength/
@@ -19,13 +19,13 @@ int64_t System::Net::FileWebResponse::get_ContentLength() override
 
 ### ReturnValue
 
-عدد البايتات للمورد.
+عدد بايتات المورد.
 ## ملاحظات
 
 
 معلومات RTTI.
 
-تُرجِع عدد البايتات للمورد.
+يعيد عدد بايتات المورد.
 ## انظر أيضًا
 
 * Class [FileWebResponse](../)

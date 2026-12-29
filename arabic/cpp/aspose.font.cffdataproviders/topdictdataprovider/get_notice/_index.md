@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice طريقة"
 linktitle: "get_Notice"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice. يحصل/يضبط Notice في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice طريقة. يحصل/يضبط Notice في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_notice/

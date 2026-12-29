@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/font/get_underline/
 ## Font::get_Underline method
 
 
-Determina se il carattere rappresentato dall'oggetto corrente ha lo stile sottolineato applicato.
+Determina se il font rappresentato dall'oggetto corrente ha lo stile sottolineato applicato.
 
 ```cpp
 bool System::Drawing::Font::get_Underline()

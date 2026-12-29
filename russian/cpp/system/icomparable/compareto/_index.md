@@ -1,8 +1,8 @@
 ---
-title: "System::IComparable::CompareTo метод"
+title: "Метод System::IComparable::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
-description: "System::IComparable::CompareTo метод. Сравнивает текущий объект со указанным объектом в C++."
+description: "Метод System::IComparable::CompareTo. Сравнивает текущий объект со указанным объектом в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/icomparable/compareto/
@@ -19,7 +19,7 @@ virtual int System::IComparable<T>::CompareTo(T other)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| другой | T | Объект, с которым сравнивается текущий объект |
+| другой | T | Объект для сравнения с текущим объектом |
 
 ### ReturnValue
 

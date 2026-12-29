@@ -1,16 +1,16 @@
 ---
-title: "System::Net::CookieCollection classe"
+title: "Classe System::Net::CookieCollection"
 linktitle: "CookieCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection classe. Rappresenta un elenco di cookie ordinati. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::CookieCollection. Rappresenta un elenco di cookie ordinati. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 200
+weight: 300
 url: /it/cpp/system.net/cookiecollection/
 ---
 ## CookieCollection class
 
 
-Rappresenta un elenco di cookie ordinati. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta un elenco di cookie ordinati. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class CookieCollection : public System::Collections::Generic::ICollection<System::SharedPtr<System::Net::Cookie>>
@@ -18,16 +18,16 @@ class CookieCollection : public System::Collections::Generic::ICollection<System
 
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
 | [Stamp](./stamp/) | Informazioni RTTI. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Add](./add/)(const System::SharedPtr\<Cookie\>\&) override | Aggiunge un cookie alla raccolta. |
-| [Add](./add/)(System::SharedPtr\<CookieCollection\>) | Aggiunge i cookie dalla collezione specificata a quella corrente. |
-| [Clear](./clear/)() override | Rimuove tutti i cookie dalla collezione. |
+| [Add](./add/)(const System::SharedPtr\<Cookie\>\&) override | Aggiunge un cookie alla collezione. |
+| [Add](./add/)(System::SharedPtr\<CookieCollection\>) | Aggiunge i cookie dalla raccolta specificata a quella corrente. |
+| [Clear](./clear/)() override | Rimuove tutti i cookie dalla raccolta. |
 | [Contains](./contains/)(const System::SharedPtr\<Cookie\>\&) const override | Verifica se la raccolta contiene il cookie specificato. |
 | [CookieCollection](./cookiecollection/)() | Crea una nuova istanza. |
 | [get_Count](./get_count/)() const override | Ottiene il numero di elementi nella collezione. |

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::DecoderExceptionFallback::get_MaxCharCount"
+title: "System::Text::DecoderExceptionFallback::get_MaxCharCount طريقة"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::DecoderExceptionFallback::get_MaxCharCount. تحصل على الحد الأقصى لعدد الأحرف التي يمكن للنسخة إرجاعها في C++."
+description: "System::Text::DecoderExceptionFallback::get_MaxCharCount طريقة. يحصل على الحد الأقصى لعدد الأحرف التي يمكن للنسخة إرجاعها في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/decoderexceptionfallback/get_maxcharcount/
@@ -19,7 +19,7 @@ virtual int System::Text::DecoderExceptionFallback::get_MaxCharCount() const ove
 
 ### ReturnValue
 
-دائمًا يُعيد 0.
+دائمًا يُرجع 0.
 
 ## انظر أيضًا
 

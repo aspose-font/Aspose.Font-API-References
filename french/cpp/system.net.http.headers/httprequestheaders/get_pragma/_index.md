@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Pragma méthode"
+title: "Méthode System::Net::Http::Headers::HttpRequestHeaders::get_Pragma"
 linktitle: "get_Pragma"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Pragma méthode. Retourne une valeur de l'en-tête ''Pragma'' en C++."
+description: "Méthode System::Net::Http::Headers::HttpRequestHeaders::get_Pragma. Retourne une valeur de l'en-tête ''Pragma'' en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_pragma/

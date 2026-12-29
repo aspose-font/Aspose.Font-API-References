@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes method"
+title: "طريقة System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes"
 linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes method. يملأ عناصر المصفوفة الموجودة ببايتات عشوائية غير صفرية في C++."
+description: "طريقة System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes. يملأ عناصر المصفوفة الموجودة ببايتات عشوائية غير صفرية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobytes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobyt
 ## RNGCryptoServiceProvider::GetNonZeroBytes(ArrayPtr\<uint8_t\>) method
 
 
-يملأ عناصر المصفوفة الحالية ببايتات عشوائية غير صفرية.
+يملأ عناصر المصفوفة الموجودة بالبايتات العشوائية غير الصفرية.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(ArrayPtr<uint8_t> bytes) override
@@ -30,7 +30,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(A
 ## RNGCryptoServiceProvider::GetNonZeroBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-يملأ عناصر عرض المصفوفة الحالية ببايتات عشوائية غير صفرية.
+يملأ عناصر عرض المصفوفة الموجودة بالبايتات العشوائية غير الصفرية.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(System::Details::ArrayView<uint8_t> bytes) override

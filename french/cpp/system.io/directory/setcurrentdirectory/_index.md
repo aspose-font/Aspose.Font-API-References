@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Directory::SetCurrentDirectory"
+title: "System::IO::Directory::SetCurrentDirectory méthode"
 linktitle: "SetCurrentDirectory"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Directory::SetCurrentDirectory. Définit le répertoire actuel en C++."
+description: "System::IO::Directory::SetCurrentDirectory méthode. Définit le répertoire actuel en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.io/directory/setcurrentdirectory/

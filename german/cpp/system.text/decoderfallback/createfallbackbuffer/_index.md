@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderFallback::CreateFallbackBuffer method"
+title: "System::Text::DecoderFallback::CreateFallbackBuffer Methode"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderFallback::CreateFallbackBuffer Methode. Ruft den Puffer ab, der dem Fallback-Algorithmus in C++ zugeordnet ist."
+description: "System::Text::DecoderFallback::CreateFallbackBuffer Methode. Gibt den mit dem Fallback-Algorithmus verbundenen Puffer in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.text/decoderfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/decoderfallback/createfallbackbuffer/
 ## DecoderFallback::CreateFallbackBuffer method
 
 
-Ruft den mit dem Fallback-Algorithmus verbundenen Puffer ab.
+Liefert den Puffer, der dem Fallback-Algorithmus zugeordnet ist.
 
 ```cpp
 virtual DecoderFallbackBufferPtr System::Text::DecoderFallback::CreateFallbackBuffer()=0

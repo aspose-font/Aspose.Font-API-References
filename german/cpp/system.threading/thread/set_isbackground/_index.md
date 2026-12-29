@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::set_IsBackground-Methode"
+title: "System::Threading::Thread::set_IsBackground Methode"
 linktitle: "set_IsBackground"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::set_IsBackground-Methode. Setzt den Thread in den Hintergrund oder Vordergrund in C++."
+description: "System::Threading::Thread::set_IsBackground Methode. Setzt den Thread in den Hintergrund oder Vordergrund in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.threading/thread/set_isbackground/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/set_isbackground/
 ## Thread::set_IsBackground method
 
 
-Setzt den Thread in den Hintergrund oder Vordergrund.
+Setzt den Thread auf Hintergrund oder Vordergrund.
 
 ```cpp
 void System::Threading::Thread::set_IsBackground(bool is_background)
@@ -19,7 +19,7 @@ void System::Threading::Thread::set_IsBackground(bool is_background)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| is_background | bool | Wenn wahr, wird der Thread in den Hintergrund gesetzt, sonst in den Vordergrund. |
+| is_background | bool | Wenn wahr, wird der Thread in den Hintergrund gesetzt, andernfalls in den Vordergrund. |
 
 ## Siehe auch
 

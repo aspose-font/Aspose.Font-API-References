@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator= yöntemi"
+title: "System::SmartPtr::operator= metodu"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::SmartPtr::operator= yöntemi. SmartPtr nesnesini kopya ataması yapar. Gerekli tür dönüşümlerini C++'ta gerçekleştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::SmartPtr::operator= metodu. SmartPtr nesnesini kopya ataması yapar. Gerekli tip dönüşümlerini C++'ta gerçekleştirir."
 type: docs
 weight: 2800
 url: /tr/cpp/system/smartptr/operator=/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/smartptr/operator=/
 ## SmartPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-[SmartPtr](../) nesnesine kopya ataması yapar. Gerekli tür dönüşümlerini gerçekleştirir.
+[SmartPtr](../) nesnesini kopya ataması yapar. Gerekli tip dönüşümlerini gerçekleştirir.
 
 ```cpp
 template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q> &x)
@@ -23,7 +23,7 @@ template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Kopya atama için işaretçi. |
+| x | const SmartPtr\<Q\>\& | Kopya atama için gösterici. |
 
 ### ReturnValue
 
@@ -33,13 +33,12 @@ Bu nesneye referans.
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [SmartPtr](../)
-* Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SmartPtr::operator=(const SmartPtr_\&) method
 
 
-[SmartPtr](../) nesnesine kopya ataması yapar.
+Bir [SmartPtr](../) nesnesine kopya atar.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr_\\& | Kopya atama için işaretçi. |
+| x | const SmartPtr_\& | Kopya atama için gösterici. |
 
 ### ReturnValue
 
@@ -63,7 +62,7 @@ Bu nesneye referans.
 ## SmartPtr::operator=(Pointee_ *) method
 
 
-Ham işaretçiyi [SmartPtr](../) nesnesine atar.
+Ham göstericiyi [SmartPtr](../) nesnesine atar.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(Pointee_ *p)
@@ -72,7 +71,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(Pointee_ *p)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| p | Pointee_ * | Atanacak işaretçi değeri. |
+| p | Pointee_ * | Atanacak gösterici değeri. |
 
 ### ReturnValue
 
@@ -88,7 +87,7 @@ Bu nesneye referans.
 ## SmartPtr::operator=(SmartPtr_\&&) method
 
 
-[SmartPtr](../) nesnesine taşıma ataması yapar. x kullanılamaz hale gelir.
+[SmartPtr](../) nesnesine taşıma ataması yapar. x kullanılamaz hâle gelir.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
@@ -97,7 +96,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Taşıma atama için işaretçi. |
+| x | SmartPtr_\&& | Taşıma atama için gösterici. |
 
 ### ReturnValue
 

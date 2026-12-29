@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr طريقة"
+title: "طريقة Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr طريقة. اضبط الوسيط القالب n''th ليكون مؤشرًا ضعيفًا (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr. تعيين الوسيط القالب رقم n كإشارة ضعيفة (بدلاً من مشتركة). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.glyphs/glyphidlist/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphidlist/settemplateweakptr/
 ## GlyphIdList::SetTemplateWeakPtr method
 
 
-عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف.
+تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف.
 
 ```cpp
 void Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr(uint32_t argument) override

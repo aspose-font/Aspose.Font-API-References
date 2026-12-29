@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/fillmode/
 ## FillMode enum
 
 
-Указывает, как заполнять внутреннюю часть замкнутого пути.
+Указывает, как заполнять внутреннюю часть замкнутого контура.
 
 ```cpp
 enum class FillMode

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueList::idx_get metodo"
+title: "Metodo System::Collections::Generic::_ValueList::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_ValueList::idx_get metodo. Ottiene il valore nella posizione specificata in C++."
+description: "Metodo System::Collections::Generic::_ValueList::idx_get. Ottiene il valore nella posizione specificata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/_valuelist/idx_get/
@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere il valore. |
+| index | int | [Index](../../../system/index/) per ottenere il valore da. |
 
 ### ReturnValue
 

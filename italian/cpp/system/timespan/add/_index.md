@@ -1,6 +1,6 @@
 ---
 title: "System::TimeSpan::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::TimeSpan::Add metodo. Restituisce una nuova istanza della classe TimeSpan che rappresenta un intervallo di tempo che è la somma degli intervalli di tempo rappresentati dall'oggetto corrente e da quello specificato in C++."
 type: docs
@@ -27,7 +27,6 @@ Una nuova istanza della classe [TimeSpan](../) che rappresenta un intervallo di 
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

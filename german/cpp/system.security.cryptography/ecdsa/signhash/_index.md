@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsa::SignHash method"
+title: "System::Security::Cryptography::ECDsa::SignHash-Methode"
 linktitle: "SignHash"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ECDsa::SignHash method. Berechnet die Signatur des angegebenen Eingabewerts in C++."
+description: "System::Security::Cryptography::ECDsa::SignHash-Methode. Berechnet die Signatur des angegebenen Eingabewerts in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography/ecdsa/signhash/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignHash(const ByteA
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | const ByteArrayPtr\& | Hashwert der zu signierenden Daten. |
+| Hash | const ByteArrayPtr\& | Hashwert der zu signierenden Daten. |
 
 ### ReturnValue
 

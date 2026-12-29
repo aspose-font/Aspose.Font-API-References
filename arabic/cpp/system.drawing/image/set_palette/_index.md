@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Drawing::Image::set_Palette"
+title: "System::Drawing::Image::set_Palette طريقة"
 linktitle: "set_Palette"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::set_Palette. تُعيّن لوحة الألوان المستخدمة من قبل الصورة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Image::set_Palette طريقة. تُعيّن لوحة الألوان المستخدمة من قبل الصورة التي يمثلها الكائن الحالي في C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /ar/cpp/system.drawing/image/set_palette/
 ---
 ## Image::set_Palette method
 
 
-يضبط لوحة الألوان المستخدمة بواسطة الصورة التي يمثلها الكائن الحالي.
+يضبط لوحة الألوان المستخدمة من قبل الصورة التي يمثلها الكائن الحالي.
 
 ```cpp
 virtual void System::Drawing::Image::set_Palette(Imaging::ColorPalettePtr value)
@@ -19,7 +19,7 @@ virtual void System::Drawing::Image::set_Palette(Imaging::ColorPalettePtr value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Imaging::ColorPalettePtr | القيمة المراد تعيينها |
+| القيمة | Imaging::ColorPalettePtr | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

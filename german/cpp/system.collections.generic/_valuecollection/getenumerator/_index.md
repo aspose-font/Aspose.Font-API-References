@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::GetEnumerator Methode"
+title: "System::Collections::Generic::_ValueCollection::GetEnumerator-Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::GetEnumerator Methode. Gibt den Enumerator zurück, der durch Werte in C++ iteriert."
+description: "System::Collections::Generic::_ValueCollection::GetEnumerator-Methode. Gibt Enumerator zurück, der durch Werte in C++ iteriert."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/_valuecollection/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuecollection/getenumerator/
 ## _ValueCollection::GetEnumerator method
 
 
-Liefert einen Enumerator, der durch die Werte iteriert.
+Liefert den Enumerator, der durch die Werte iteriert.
 
 ```cpp
 SharedPtr<IEnumerator<TValue>> System::Collections::Generic::_ValueCollection<Dict>::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<IEnumerator<TValue>> System::Collections::Generic::_ValueCollection<Di
 
 ### ReturnValue
 
-Zeiger auf neu erstellten Enumerator.
+Zeiger auf den neu erstellten Enumerator.
 
 ## Siehe auch
 

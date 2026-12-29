@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithm طريقة"
+title: "طريقة GetKeyAlgorithm في System::Security::Cryptography::X509Certificates::X509Certificate"
 linktitle: "GetKeyAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithm طريقة. يحصل على معلومات المفتاح للشهادة الحالية كسلسلة في C++."
+description: "طريقة GetKeyAlgorithm في System::Security::Cryptography::X509Certificates::X509Certificate. يحصل على معلومات المفتاح للشهادة الحالية كسلسلة نصية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithm/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getke
 ## X509Certificate::GetKeyAlgorithm method
 
 
-يحصل على معلومات المفتاح للشهادة الحالية كسلسلة نصية.
+يسترجع معلومات المفتاح للشهادة الحالية كسلسلة.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithm() const

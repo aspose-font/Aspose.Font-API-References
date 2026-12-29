@@ -1,9 +1,9 @@
 ---
 title: "Type1Font"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет шрифт Type1."
 type: docs
-weight: 115
+weight: 126
 url: /ru/java/com.aspose.font/type1font/
 ---
 **Inheritance:**
@@ -18,6 +18,7 @@ public class Type1Font extends Font
 | Метод | Описание |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Преобразует шрифт в другой формат. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Преобразует шрифт в другой формат, используя указанные параметры преобразования. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIds()](#getAllGlyphIds--) | Возвращает массив всех идентификаторов глифов, доступных в шрифте. |
 | [getClass()](#getClass--) |  |
@@ -37,7 +38,7 @@ public class Type1Font extends Font
 | [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Получает представление глифов для текста. |
 | [getMetrics()](#getMetrics--) | Получает метрики шрифта. |
 | [getNumGlyphs()](#getNumGlyphs--) | Получает количество глифов в шрифте. |
-| [getPostscriptNames()](#getPostscriptNames--) | Получает имена PostScript‑шрифта. |
+| [getPostscriptNames()](#getPostscriptNames--) | Получает имена шрифтов PostScript. |
 | [getStyle()](#getStyle--) | Получает стиль шрифта. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -49,7 +50,7 @@ public class Type1Font extends Font
 | [save(OutputStream stream)](#save-java.io.OutputStream-) | Сохраняет шрифт в оригинальном формате. |
 | [save(String fileName)](#save-java.lang.String-) | Сохраняет шрифт в оригинальном формате. |
 | [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Сохраняет шрифт в указанный формат. |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Сеттер семейства шрифта пока не реализован. |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Сеттер семейства шрифтов пока не реализован. |
 | [setFontName(String value)](#setFontName-java.lang.String-) | Сеттер имени гарнитуры шрифта пока не реализован. |
 | [setStyle(String value)](#setStyle-java.lang.String-) | Сеттер стиля пока не реализован. |
 | [toString()](#toString--) |  |
@@ -75,6 +76,24 @@ public Font convert(FontType fontType)
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Преобразует шрифт в другой формат, используя указанные параметры преобразования.
+
+Примечание: теперь поддерживаются только типы шрифтов TTF и CFF.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Тип формата шрифта для преобразования. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Параметры, управляющие процессом преобразования. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -149,7 +168,7 @@ public String getFontName()
 Получает имя гарнитуры шрифта.
 
 **Returns:**
-java.lang.String - Имя гарнитуры шрифта.
+java.lang.String - Название гарнитуры шрифта.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
@@ -179,7 +198,7 @@ public int getFontStyle()
 Получает стиль шрифта. Это значение вычисляется и представляется в обобщённом типе.
 
 **Returns:**
-int - Стиль шрифта. Обычно комбинация константных флагов класса FontStyle или 0.
+int - Стиль шрифта. Обычно комбинация значений константных флагов класса FontStyle или 0.
 ### getFontType() {#getFontType--}
 ```
 public FontType getFontType()
@@ -196,7 +215,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Доступ к глифам шрифта. Получает глифы и идентификаторы глифов.
+Доступ к глифам шрифта. Получает глифы и их идентификаторы.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -266,10 +285,10 @@ public GlyphId[] getGlyphsForText(String text)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| text | java.lang.String | Входной текст. |
+| текст | java.lang.String | Вводимый текст. |
 
 **Returns:**
-com.aspose.font.GlyphId[] — массив GlyphId.
+com.aspose.font.GlyphId[] - массив GlyphId.
 ### getMetrics() {#getMetrics--}
 ```
 public IFontMetrics getMetrics()
@@ -289,14 +308,14 @@ public int getNumGlyphs()
 Получает количество глифов в шрифте.
 
 **Returns:**
-int — количество глифов в шрифте.
+int - количество глифов в шрифте.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Получает имена PostScript‑шрифта.
+Получает имена шрифтов PostScript.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names
@@ -306,10 +325,10 @@ public String getStyle()
 ```
 
 
-Получает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта.
+Получает стиль шрифта. Это необработанное строковое значение, предоставленное файлом шрифта.
 
 **Returns:**
-java.lang.String — стиль шрифта.
+java.lang.String - стиль шрифта.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -379,7 +398,7 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Потоковый источник для шрифта. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Поток-источник для шрифта. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -465,12 +484,12 @@ public void setFontFamily(String value)
 ```
 
 
-Сеттер семейства шрифта пока не реализован.
+Сеттер семейства шрифтов пока не реализован.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | java.lang.String | Новое семейство шрифтов. |
+| значение | java.lang.String | Новое семейство шрифта. |
 
 ### setFontName(String value) {#setFontName-java.lang.String-}
 ```
@@ -491,7 +510,7 @@ public void setStyle(String value)
 ```
 
 
-Сеттер Style пока не реализован. Это необработанное строковое значение, предоставляемое файлом шрифта.
+Сеттер Style пока не реализован. Это необработанное строковое значение, предоставленное файлом шрифта.
 
 **Parameters:**
 | Параметр | Тип | Описание |

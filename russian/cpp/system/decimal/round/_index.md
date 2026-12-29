@@ -2,7 +2,7 @@
 title: "Метод System::Decimal::Round"
 linktitle: "Round"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::Round. Округляет указанное значение до ближайшего значения с заданным количеством знаков после запятой. Параметр указывает поведение функции, если указанное значение равно удалённо от двух ближайших чисел в C++."
+description: "Метод System::Decimal::Round. Округляет указанное значение до ближайшего значения с указанным числом дробных знаков. Параметр определяет поведение функции, если указанное значение одинаково близко к двум ближайшим числам в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system/decimal/round/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/decimal/round/
 ## Decimal::Round(const Decimal\&, int, MidpointRounding) method
 
 
-Округляет указанное значение до ближайшего значения с указанным числом знаков после запятой. Параметр определяет поведение функции, если указанное значение находится на одинаковом расстоянии от двух ближайших чисел.
+Округляет указанное значение до ближайшего значения с указанным числом знаков после запятой. Параметр определяет поведение функции, если указанное значение одинаково близко к двум ближайшим числам.
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRounding mode=MidpointRounding::ToEven)
@@ -20,16 +20,15 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | d | const Decimal\& | Значение для округления |
-| цифры | int | Количество знаков после запятой в округлённом значении |
-| режим | MidpointRounding | Указывает, как выполнять округление, если **value** равно удалённо от двух ближайших чисел. |
+| знаков | int | Количество дробных знаков в округленном значении |
+| режим | MidpointRounding | Указывает, как выполнять округление, если **value** одинаково близко к двум ближайшим числам. |
 
 ### ReturnValue
 
-Число с указанным количеством разрядов, ближайшее к **value**
+Число с указанным количеством знаков, ближайшее к **value**
 
 ## См. также
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -37,7 +36,7 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 ## Decimal::Round(const Decimal\&, MidpointRounding) method
 
 
-Округляет указанное значение до ближайшего целого числа. Параметр определяет поведение функции, если указанное значение находится на одинаковом расстоянии от двух ближайших чисел.
+Округляет указанное значение до ближайшего целого числа. Параметр определяет поведение функции, если указанное значение одинаково близко к двум ближайшим числам.
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=MidpointRounding::ToEven)
@@ -47,7 +46,7 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | d | const Decimal\& | Значение для округления |
-| режим | MidpointRounding | Указывает, как выполнять округление, если **value** равно удалённо от двух ближайших чисел. |
+| режим | MidpointRounding | Указывает, как выполнять округление, если **value** одинаково близко к двум ближайшим числам. |
 
 ### ReturnValue
 
@@ -55,7 +54,6 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 
 ## См. также
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)

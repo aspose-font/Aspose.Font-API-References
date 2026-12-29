@@ -2,7 +2,7 @@
 title: "فئة System::IO::Directory"
 linktitle: "دليل"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::IO::Directory. تحتوي على طرق للتعامل مع الأدلة. هذا نوع ثابت لا يقدم خدمات للنسخ. يجب ألا تنشئ أي نسخ منه بأي وسيلة في C++."
+description: "فئة System::IO::Directory. تحتوي على طرق للتعامل مع الأدلة. هذا نوع ثابت بدون خدمات كائنات. يجب ألا تقوم بإنشاء كائنات منه بأي وسيلة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/directory/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directory/
 ## Directory class
 
 
-يحتوي على طرق لمعالجة الأدلة. هذا نوع ثابت دون خدمات مثيل. لا يجب عليك أبدًا إنشاء مثيلات له بأي طريقة.
+يحتوي على طرق للتعامل مع الأدلة. هذا نوع ثابت لا يوفر خدمات مثيل. يجب ألا تنشئ أي مثيلات له بأي وسيلة.
 
 ```cpp
 class Directory
@@ -21,13 +21,13 @@ class Directory
 | طريقة | الوصف |
 | --- | --- |
 | static [CreateDirectory_](./createdirectory_/)(const String\&) | ينشئ جميع الأدلة في المسار المحدد إذا لم تكن موجودة. |
-| static [Delete](./delete/)(const String\&, bool) | يزيل الملف أو الدليل المحدد. لا يطرح استثناء. |
+| static [Delete](./delete/)(const String\&, bool) | يزيل الملف أو الدليل المحدد. لا يُطلق استثناء. |
 | static [EnumerateDirectories](./enumeratedirectories/)(const String\&, const String\&, SearchOption) | يبحث عن الأدلة التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد. |
 | static [EnumerateFiles](./enumeratefiles/)(const String\&, const String\&, SearchOption) | يبحث عن الملفات التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد. |
 | static [EnumerateFileSystemEntries](./enumeratefilesystementries/)(const String\&, const String\&, SearchOption) | يبحث عن الملفات والأدلة التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد. |
 | static [Exists](./exists/)(const String\&) | يحدد ما إذا كان المسار المحدد يشير إلى دليل موجود. |
-| static [GetCreationTime](./getcreationtime/)(const String\&) | يعيد وقت الإنشاء للكيان المحدد بالتوقيت المحلي. |
-| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | يعيد وقت الإنشاء للكيان المحدد بتوقيت UTC. |
+| static [GetCreationTime](./getcreationtime/)(const String\&) | يعيد وقت إنشاء الكيان المحدد بالتوقيت المحلي. |
+| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | يعيد وقت إنشاء الكيان المحدد بتوقيت UTC. |
 | static [GetCurrentDirectory](./getcurrentdirectory/)() | يعيد الاسم الكامل (بما في ذلك المسار) للدليل الحالي. |
 | static [GetDirectories](./getdirectories/)(const String\&, const String\&, SearchOption) | يبحث عن الأدلة التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد. |
 | static [GetDirectoryRoot](./getdirectoryroot/)(const String\&) | يعيد الدليل الجذر للمسار المحدد. |
@@ -35,23 +35,23 @@ class Directory
 | static [GetFileSystemEntries](./getfilesystementries/)(const String\&, const String\&, SearchOption) | يبحث عن الملفات والأدلة التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد. |
 | static [GetLastAccessTime](./getlastaccesstime/)(const String\&) | يعيد وقت آخر وصول للكيان المحدد بالتوقيت المحلي. |
 | static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | يعيد وقت آخر وصول للكيان المحدد بتوقيت UTC. |
-| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | يعيد وقت الكتابة الأخير للكيان المحدد كوقت محلي. |
-| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | يعيد وقت الكتابة الأخير للكيان المحدد كوقت UTC. |
+| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | يعيد وقت آخر كتابة للكيان المحدد بالتوقيت المحلي. |
+| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | يعيد وقت آخر كتابة للكيان المحدد بتوقيت UTC. |
 | static [GetLogicalDrives](./getlogicaldrives/)() | غير مُنفّذ. |
 | static [GetParent](./getparent/)(const String\&) | يعيد مؤشرًا مشتركًا إلى كائن [DirectoryInfo](../directoryinfo/) الذي يمثل الدليل الأب للكيان المحدد. |
-| static [Move](./move/)(const String\&, const String\&) | ينقل الكيان المحدد إلى الموقع الجديد. إذا كان الكيان المراد نقله دليلًا، يتم نقله مع جميع محتوياته. |
+| static [Move](./move/)(const String\&, const String\&) | ينقل الكيان المحدد إلى الموقع الجديد. إذا كان الكيان المنقول دليلًا، يتم نقله مع جميع محتوياته. |
 | static [SetCreationTime](./setcreationtime/)(const String\&, DateTime) | يضبط وقت الإنشاء للكيان المحدد كوقت محلي. |
 | static [SetCreationTimeUtc](./setcreationtimeutc/)(const String\&, DateTime) | يضبط وقت الإنشاء للكيان المحدد كوقت UTC. |
 | static [SetCurrentDirectory](./setcurrentdirectory/)(const String\&) | يضبط الدليل الحالي. |
-| static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | يضبط وقت الوصول الأخير للكيان المحدد كوقت محلي. |
-| static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | يضبط وقت الوصول الأخير للكيان المحدد كوقت UTC. |
+| static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | يضبط وقت آخر وصول للكيان المحدد كوقت محلي. |
+| static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | يضبط وقت آخر وصول للكيان المحدد كوقت UTC. |
 | static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | يضبط وقت الكتابة الأخير للكيان المحدد كوقت محلي. |
 | static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | يضبط وقت الكتابة الأخير للكيان المحدد كوقت UTC. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [StringEnumerablePtr](./stringenumerableptr/) | اسم مستعار لمؤشر مشترك إلى كائن IEnumerable يُعدّ مجموعة من كائنات [String](../../system/string/). |
+| [StringEnumerablePtr](./stringenumerableptr/) | اسم مستعار لمؤشر مشترك إلى كائن IEnumerable الذي يُعدد مجموعة من كائنات [String](../../system/string/). |
 ## ملاحظات
 
 
@@ -69,17 +69,17 @@ void PrintMessage(const System::String &path)
 
 int main()
 {
-  // إنشاء سلاسل تحتوي على مسارات إلى الأدلة.
+  // إنشاء سلاسل نصية تحتوي على مسارات إلى الأدلة.
   System::String discPath(u"C:\\");
   System::String directoryPath(u"C:\\Some directory");
   auto tempPath = System::IO::Path::GetTempPath();
 
-  // التحقق مما إذا كانت الأدلة موجودة.
+  // تحقق مما إذا كانت الأدلة موجودة.
   PrintMessage(discPath);
   PrintMessage(directoryPath);
   PrintMessage(tempPath);
 
-  // طباعة معلومات دليل المؤقت.
+  // اطبع معلومات الدليل المؤقت.
   std::cout <<
     "Creation Time: " << System::IO::Directory::GetCreationTime(tempPath) << std::endl <<
     "Last Access Time: " << System::IO::Directory::GetLastAccessTime(tempPath) << std::endl <<

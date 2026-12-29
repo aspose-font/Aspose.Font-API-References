@@ -1,6 +1,6 @@
 ---
 title: "RenderingUtils.LineSpacingType"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Tipo di interlinea."
 type: docs
 weight: 10

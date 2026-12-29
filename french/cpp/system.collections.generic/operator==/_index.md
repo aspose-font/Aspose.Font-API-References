@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::operator== méthode. Compare deux paires clé-valeur en utilisant la sémantique ''equals''. Utilise l'opérateur == ou la méthode EqualsTo pour les clés et les valeurs, selon ce qui est défini en C++."
 type: docs
-weight: 5600
+weight: 6100
 url: /fr/cpp/system.collections.generic/operator==/
 ---
 ## System::Collections::Generic::operator== method

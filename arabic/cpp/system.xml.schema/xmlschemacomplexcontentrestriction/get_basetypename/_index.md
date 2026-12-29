@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName. تُرجع اسم النوع المركب الذي يُشتق منه هذا النوع عن طريق التقييد في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName. تُرجِع اسم النوع المركب الذي يُشتق منه هذا النوع عن طريق التقييد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypena
 ## XmlSchemaComplexContentRestriction::get_BaseTypeName method
 
 
-يعيد اسم النوع المركب الذي يُشتق منه هذا النوع عن طريق القيد.
+تُرجِع اسم النوع المركب الذي يُشتق منه هذا النوع عبر التقييد.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName()

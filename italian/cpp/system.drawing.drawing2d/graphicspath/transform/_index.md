@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::Transform method"
-linktitle: "Trasformazione"
+title: "System::Drawing::Drawing2D::GraphicsPath::Transform metodo"
+linktitle: "Transform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Transform method. Trasforma il percorso rappresentato dall'oggetto corrente applicando ad esso la matrice di trasformazione specificata in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Transform metodo. Trasforma il percorso rappresentato dall'oggetto corrente applicando la matrice di trasformazione specificata ad esso in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.drawing.drawing2d/graphicspath/transform/

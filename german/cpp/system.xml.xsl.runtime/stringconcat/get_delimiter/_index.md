@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter Methode"
+title: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter-Methode"
 linktitle: "get_Delimiter"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter Methode. Gibt den String zurück, der zusammengefügte Strings in C++ abgrenzt."
+description: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter-Methode. Gibt die Zeichenkette zurück, die verkettete Zeichenketten in C++ begrenzt."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.xsl.runtime/stringconcat/get_delimiter/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl.runtime/stringconcat/get_delimiter/
 ## StringConcat::get_Delimiter method
 
 
-Gibt den String zurück, der zusammengefügte Strings abgrenzt.
+Gibt die Zeichenkette zurück, die verkettete Zeichenketten begrenzt.
 
 ```cpp
 String System::Xml::Xsl::Runtime::StringConcat::get_Delimiter()
@@ -19,7 +19,7 @@ String System::Xml::Xsl::Runtime::StringConcat::get_Delimiter()
 
 ### ReturnValue
 
-Das String-Trennzeichen.
+Der Zeichenkettenbegrenzer.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::set_CreateNoWindow метод"
+title: "Метод System::Diagnostics::ProcessStartInfo::set_CreateNoWindow"
 linktitle: "set_CreateNoWindow"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::ProcessStartInfo::set_CreateNoWindow метод. Устанавливает свойство NoWindow в C++."
+description: "Метод System::Diagnostics::ProcessStartInfo::set_CreateNoWindow. Устанавливает свойство NoWindow в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.diagnostics/processstartinfo/set_createnowindow/
@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_CreateNoWindow(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Если true, окно не создаётся, иначе false. |
+| value | bool | Если true, окно не создаётся, иначе false. |
 
 ## См. также
 

@@ -23,13 +23,13 @@ Representerar Axis value table-format 2
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | Hämtar det nollbaserade indexet i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för. |
+| [getAxisIndex()](#getAxisIndex--) | Hämtar nollbaserat index i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Hämtar fältet för flaggor i axelvärdestabellen. |
-| [getFormat()](#getFormat--) | Hämtar formatidentifierare (versionsnummer). |
+| [getFormat()](#getFormat--) | Hämtar formatidentifierare (\_version-nummer). |
 | [getNominalValue()](#getNominalValue--) | Ett nominellt numeriskt värde |
-| [getRangeMaxValue()](#getRangeMaxValue--) | Det maximala värdet för ett intervall som är associerat med det angivna namn-ID:t. |
-| [getRangeMinValue()](#getRangeMinValue--) | Det minsta värdet för ett intervall som är associerat med det angivna namn-ID:t. |
+| [getRangeMaxValue()](#getRangeMaxValue--) | Det maximala värdet för ett intervall som är associerat med det angivna namn‑ID:t. |
+| [getRangeMinValue()](#getRangeMinValue--) | Det minsta värdet för ett intervall som är associerat med det angivna namn‑ID:t. |
 | [getValueName()](#getValueName--) | Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [getValueNameId()](#getValueNameId--) | Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [hashCode()](#hashCode--) |  |
@@ -54,8 +54,8 @@ Konstruktor
 | valueNameId | int | Namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde |
 | axisIndex | int | Spec: Nollbaserat index i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för. Måste vara mindre än designAxisCount. |
 | nominalValue | float | Det nominella numeriska värdet för detta attributvärde. |
-| rangeMinValue | float | Det minsta värdet för ett intervall som är associerat med det angivna namn-ID:t. |
-| rangeMaxValue | float | Det maximala värdet för ett intervall som är associerat med det angivna namn-ID:t. |
+| rangeMinValue | float | Det minsta värdet för ett intervall som är associerat med det angivna namn‑ID:t. |
+| rangeMaxValue | float | Det maximala värdet för ett intervall som är associerat med det angivna namn‑ID:t. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -78,10 +78,10 @@ public int getAxisIndex()
 ```
 
 
-Hämtar det nollbaserade indexet i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för.
+Hämtar nollbaserat index i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för.
 
 **Returns:**
-int - Det nollbaserade indexet i axelpostarrayen som identifierar den designvariationsaxeln som axelvärdestabellen gäller för.
+int - Det nollbaserade indexet i axelpostarrayen som identifierar den designvariationsaxel som axelvärdestabellen gäller för.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,10 +108,10 @@ public int getFormat()
 ```
 
 
-Hämtar formatidentifierare (versionsnummer).
+Hämtar formatidentifierare (\_version-nummer).
 
 **Returns:**
-int - Formatidentifieraren (versionsnummer).
+int - Formatidentifieraren (\_version-nummer).
 ### getNominalValue() {#getNominalValue--}
 ```
 public float getNominalValue()
@@ -128,7 +128,7 @@ public float getRangeMaxValue()
 ```
 
 
-Det maximala värdet för ett intervall som är associerat med det angivna namn-ID:t.
+Det maximala värdet för ett intervall som är associerat med det angivna namn‑ID:t.
 
 **Returns:**
 float - Det maximala värdet för ett intervall som är associerat med det angivna namn-ID:t.
@@ -138,7 +138,7 @@ public float getRangeMinValue()
 ```
 
 
-Det minsta värdet för ett intervall som är associerat med det angivna namn-ID:t.
+Det minsta värdet för ett intervall som är associerat med det angivna namn‑ID:t.
 
 **Returns:**
 float - Det minsta värdet för ett intervall som är associerat med det angivna namn-ID:t.
@@ -151,7 +151,7 @@ public String getValueName()
 Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
@@ -161,7 +161,7 @@ public int getValueNameId()
 Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

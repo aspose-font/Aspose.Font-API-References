@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature Methode"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature Methode. RTTI‑Informationen in C++."
+description: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature Methode. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/asymmetricsignatureformatter/createsignature/
@@ -19,11 +19,11 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Daten](../../../system.data/) zum Berechnen des Hashs. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) zum Berechnen des Hashs für. |
 
 ### ReturnValue
 
-Berechnete Signatur in Form eines Byte‑Arrays.
+Berechnete Signatur in Form eines Byte-Arrays.
 ## Hinweise
 
 
@@ -46,11 +46,11 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | System::SharedPtr\<HashAlgorithm\> | Hash-Algorithmus, der beim Erstellen der Signatur verwendet wird. |
+| Hash | System::SharedPtr\<HashAlgorithm\> | Hash-Algorithmus, der beim Erstellen der Signatur verwendet wird. |
 
 ### ReturnValue
 
-Berechnete Signatur in Form eines Byte‑Arrays.
+Berechnete Signatur in Form eines Byte-Arrays.
 
 ## Siehe auch
 

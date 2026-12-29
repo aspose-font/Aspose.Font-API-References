@@ -19,13 +19,12 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نموذج | const SharedPtr\<Font\>\& | الخط الموجود لإنشاء الخط الجديد منه |
+| prototype | const SharedPtr\<Font\>\& | الخط الموجود لإنشاء الخط الجديد منه |
 | new_style | FontStyle | نمط خط لتطبيقه على الخط الجديد |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -44,7 +43,7 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 | --- | --- | --- |
 | العائلة | const SharedPtr\<FontFamily\>\& | عائلة الخط للخط الجديد |
 | em_size | float | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة المعامل **unit** |
-| النمط | FontStyle | نمط الخط الجديد |
+| نمط | FontStyle | نمط الخط الجديد |
 | unit | GraphicsUnit | وحدات القياس للخط الجديد |
 | gdi_charset | uint8_t | مجموعة أحرف GDI تُستخدم للخط الجديد |
 | gdi_vertical_font | bool | صحيح إذا كان الخط الجديد مشتقًا من خط عمودي GDI |
@@ -96,7 +95,7 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 | --- | --- | --- |
 | family_name | const String\& | اسم عائلة الخط للخط الجديد |
 | em_size | float | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة المعامل **unit** |
-| النمط | FontStyle | نمط الخط الجديد |
+| نمط | FontStyle | نمط الخط الجديد |
 | unit | GraphicsUnit | وحدات القياس للخط الجديد |
 | gdi_charset | uint8_t | مجموعة أحرف GDI تُستخدم للخط الجديد |
 | gdi_vertical_font | bool | صحيح إذا كان الخط الجديد مشتقًا من خط عمودي GDI |

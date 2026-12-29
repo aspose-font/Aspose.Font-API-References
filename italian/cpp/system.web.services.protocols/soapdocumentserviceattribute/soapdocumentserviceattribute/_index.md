@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute costruttore"
+title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute constructor"
 linktitle: "SoapDocumentServiceAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute costruttore. Crea una nuova istanza in C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute constructor. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services.protocols/soapdocumentserviceattribute/soapdocumentserviceattribute/
@@ -33,7 +33,7 @@ System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServ
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| usa | Description::SoapBindingUse | La formattazione dei parametri. |
+| uso | Description::SoapBindingUse | La formattazione dei parametri. |
 
 ## Vedi anche
 
@@ -53,8 +53,8 @@ System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServ
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| usa | Description::SoapBindingUse | La formattazione dei parametri. |
-| paramStyle | SoapParameterStyle | Un valore che indica se i parametri sono incapsulati all'interno di un singolo elemento XML sotto l'elemento 'Body'. |
+| uso | Description::SoapBindingUse | La formattazione dei parametri. |
+| paramStyle | SoapParameterStyle | Un valore che indica se i parametri sono incapsulati all'interno di un unico elemento XML sotto l'elemento 'Body'. |
 
 ## Vedi anche
 

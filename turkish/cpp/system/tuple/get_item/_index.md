@@ -1,8 +1,8 @@
 ---
 title: "System::Tuple::get_Item metodu"
 linktitle: "get_Item"
-second_title: "Aspose.Font için C++"
-description: "System::Tuple::get_Item metodu. C++'da Tuple nesnesinin bileşeninin değerini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Tuple::get_Item metodu. Tuple nesnesinin bileşeninin değerini C++'ta alır."
 type: docs
 weight: 300
 url: /tr/cpp/system/tuple/get_item/
@@ -19,10 +19,11 @@ template<int32_t> std::tuple_element<Index, tuple_t>::type System::Tuple<Args>::
 
 | Parametre | Açıklama |
 | --- | --- |
-| İndeks | Sınıfın döndürmesi gereken öğe sayısı. |
+| Index | Sınıfın döndürmesi gereken öğe sayısı. |
 
 ## Ayrıca Bakınız
 
+* Class [Index](../../index/)
 * Class [Tuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

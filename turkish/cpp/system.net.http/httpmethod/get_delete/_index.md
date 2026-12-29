@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMethod::get_Delete yöntemi"
+title: "System::Net::Http::HttpMethod::get_Delete metodu"
 linktitle: "get_Delete"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::HttpMethod::get_Delete yöntemi. C++'ta ''DELETE'' HTTP yöntemini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::HttpMethod::get_Delete metodu. C++'da ''DELETE'' HTTP yöntemini döndürür."
 type: docs
 weight: 100
 url: /tr/cpp/system.net.http/httpmethod/get_delete/
@@ -24,7 +24,6 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Delete()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

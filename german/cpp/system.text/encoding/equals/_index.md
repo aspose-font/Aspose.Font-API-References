@@ -1,8 +1,8 @@
 ---
 title: "System::Text::Encoding::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::Equals Methode. Vergleicht Kodierungen in C++."
+description: "System::Text::Encoding::Equals Methode. Vergleicht Codierungen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.text/encoding/equals/
@@ -19,16 +19,15 @@ bool System::Text::Encoding::Equals(SharedPtr<Object> obj) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) zum Vergleichen. |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) zum Vergleich. |
 
 ### ReturnValue
 
-Wahr, wenn beide Objekte vom selben Kodierungstyp sind, andernfalls falsch.
+True, wenn beide Objekte vom gleichen Codierungstyp sind, sonst false.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

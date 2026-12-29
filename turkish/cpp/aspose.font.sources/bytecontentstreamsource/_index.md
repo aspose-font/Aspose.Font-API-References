@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource sınıfı"
+title: "Aspose::Font::Sources::ByteContentStreamSource class"
 linktitle: "ByteContentStreamSource"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource sınıfı. C++'ta içerik akışına dayalı bir akış kaynağını temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Sources::ByteContentStreamSource sınıfı. C++'da içerik akışına dayalı bir akış kaynağını temsil eder."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.sources/bytecontentstreamsource/
@@ -20,8 +20,8 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | Yeni bir [ByteContentStreamSource](./) nesnesi başlatır. |
-| [Clone](./clone/)() override | [ByteContentStreamSource](./) nesnesini klonlar. |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | Yeni bir [ByteContentStreamSource](./) nesnesi başlatır. |
+| [Clone](./clone/)() override | [ByteContentStreamSource](./) nesnesini kopyalar. |
 | [GetFontStream](./getfontstream/)() override | Yazı tipi dosya akışını döndürür. Kullanımdan sonra akışı kapatmayı unutmayın. |
 ## Ayrıca Bakınız
 

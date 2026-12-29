@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::SignData. تحسب توقيع القيمة المدخلة المحددة في C++."
+description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::SignData. يحسب توقيع القيمة المدخلة المحددة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/signdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) لقراءة البيانات المدخلة من. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) لقراءة بيانات الإدخال من. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) لقراءة البيانات المدخلة من. |
-| إزاحة | int32_t | فهرس بداية شريحة المخزن المؤقت للمدخلات. |
-| count | int32_t | حجم شريحة المخزن المؤقت للمدخلات. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) لقراءة بيانات الإدخال من. |
+| الإزاحة | int32_t | فهرس بداية شريحة مخزن الإدخال. |
+| عدد | int32_t | حجم شريحة مخزن الإدخال. |
 
 ### ReturnValue
 

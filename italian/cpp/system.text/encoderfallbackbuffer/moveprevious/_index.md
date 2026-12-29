@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Text::EncoderFallbackBuffer::MovePrevious"
+title: "System::Text::EncoderFallbackBuffer::MovePrevious method"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Text::EncoderFallbackBuffer::MovePrevious. Sposta la posizione del buffer indietro di un passo, se possibile, in C++."
+description: "System::Text::EncoderFallbackBuffer::MovePrevious method. Sposta la posizione del buffer di un passo indietro, se possibile, in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text/encoderfallbackbuffer/moveprevious/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoderfallbackbuffer/moveprevious/
 ## EncoderFallbackBuffer::MovePrevious method
 
 
-Sposta la posizione del buffer indietro di un passo, se possibile.
+Sposta la posizione del buffer di un passo indietro, se possibile.
 
 ```cpp
 virtual bool System::Text::EncoderFallbackBuffer::MovePrevious()=0
@@ -19,7 +19,7 @@ virtual bool System::Text::EncoderFallbackBuffer::MovePrevious()=0
 
 ### ReturnValue
 
-Vero se è stato fatto un passo indietro, falso altrimenti.
+True se è stato fatto un passo indietro, false altrimenti.
 
 ## Vedi anche
 

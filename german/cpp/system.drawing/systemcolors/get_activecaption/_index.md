@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ActiveCaption Methode"
 linktitle: "get_ActiveCaption"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SystemColors::get_ActiveCaption Methode. Gibt ein Color‑Objekt zurück, das die Farbe des Hintergrunds der Titelleiste des aktiven Fensters in C++ darstellt."
+description: "System::Drawing::SystemColors::get_ActiveCaption Methode. Gibt ein Color-Objekt zurück, das die Farbe des Hintergrunds der Titelleiste des aktiven Fensters in C++ darstellt."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/systemcolors/get_activecaption/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/systemcolors/get_activecaption/
 ## SystemColors::get_ActiveCaption method
 
 
-Gibt ein [Color](../../color/)‑Objekt zurück, das die Farbe des Hintergrunds der Titelleiste des aktiven Fensters darstellt.
+Gibt ein [Color](../../color/) Objekt zurück, das die Farbe des Hintergrunds der Titelleiste des aktiven Fensters darstellt.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ActiveCaption()

@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
 ---
 ## StringIndexDataProvider.GetString method
 
-从 CFF String INDEX 结构获取指定索引处的字符串。
+从 CFF String INDEX 结构中获取指定索引处的字符串。
 
 ```csharp
 public abstract string GetString(int index)
@@ -16,13 +16,13 @@ public abstract string GetString(int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | Int32 | 字符串的索引，索引指的是 CFF INDEX 结构中的序号，而非 SID |
+| 索引 | Int32 | 字符串的索引，索引指的是 CFF INDEX 结构中的序号，而不是 SID |
 
 ### 返回值
 
 String
 
-### 另见
+### 另请参阅
 
 * class [StringIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

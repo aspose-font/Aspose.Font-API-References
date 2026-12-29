@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Globalization::HebrewCalendar::GetMonthsInYear"
+title: "System::Globalization::HebrewCalendar::GetMonthsInYear طريقة"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::HebrewCalendar::GetMonthsInYear طريقة. يحصل على عدد الأشهر في السنة المحددة في C++."
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 
 ### ReturnValue
 
@@ -42,12 +42,12 @@ int System::Globalization::HebrewCalendar::GetMonthsInYear(int year, int era) co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-عدد الأشهر في السنة المحددة للحقبة المحددة.
+عدد الأشهر في السنة المحددة من العصر المحدد.
 
 ## انظر أيضًا
 

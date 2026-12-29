@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension yapıcı"
 linktitle: "X509Extension"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension yapıcı. C++'da RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension yapıcı. C++'ta RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.security.cryptography.x509certificates/x509extension/x509extension/
@@ -20,7 +20,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | encoded_extension | const SharedPtr\<AsnEncodedData\>\& | Sertifikayla ilişkili kodlanmış veri. |
-| critical | bool | Kritiklik işareti. |
+| kritik | bool | Kritiklik işareti. |
 ## Açıklamalar
 
 
@@ -28,7 +28,6 @@ Yapıcı.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,7 +45,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) uzantıyla ilişkili tanımlayıcı. |
 | raw_data | const ByteArrayPtr\& | Sertifikayla ilişkili ham veri. |
-| critical | bool | Kritiklik işareti. |
+| kritik | bool | Kritiklik işareti. |
 
 ## Ayrıca Bakınız
 
@@ -70,7 +69,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | --- | --- | --- |
 | oid | const String\& | [Object](../../../system/object/) uzantıyla ilişkili tanımlayıcı. |
 | raw_data | const ByteArrayPtr\& | Sertifikayla ilişkili ham veri. |
-| critical | bool | Kritiklik işareti. |
+| kritik | bool | Kritiklik işareti. |
 
 ## Ayrıca Bakınız
 

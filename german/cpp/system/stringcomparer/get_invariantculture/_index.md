@@ -2,7 +2,7 @@
 title: "System::StringComparer::get_InvariantCulture Methode"
 linktitle: "get_InvariantCulture"
 second_title: "Aspose.Font für C++"
-description: "System::StringComparer::get_InvariantCulture Methode. Singleton des invarianten Kulturvergleichers in C++."
+description: "System::StringComparer::get_InvariantCulture-Methode. Invariante Kultur-Vergleicher Singleton in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/stringcomparer/get_invariantculture/
@@ -10,7 +10,7 @@ url: /de/cpp/system/stringcomparer/get_invariantculture/
 ## StringComparer::get_InvariantCulture method
 
 
-Singleton des Comparers für die invariant Kultur.
+Singleton des invariant‑Kultur‑Vergleichers.
 
 ```cpp
 static StringComparerPtr System::StringComparer::get_InvariantCulture()
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_InvariantCulture()
 
 ### ReturnValue
 
-Zeiger auf den invarianten Kulturvergleicher.
+Zeiger auf den invarianten Kultur-Vergleicher.
 
 ## Siehe auch
 

@@ -3,7 +3,7 @@ title: TtfHeadTable
 second_title: Aspose.Font for Java API Reference
 description: Represents head table of the TTF Font file.
 type: docs
-weight: 99
+weight: 108
 url: /java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -34,7 +34,7 @@ Represents "head" table of the TTF Font file.
 | [getTag()](#getTag--) | Gets table tag. |
 | [getTtfTables()](#getTtfTables--) | Reference to TTF table repository. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Gets uint16 unitsPerEM range from 64 to 16384. |
-| [getVersion()](#getVersion--) | Fixed version 0x00010000 if (version 1.0). |
+| [getVersion()](#getVersion--) | Fixed \_version 0x00010000 if (\_version 1.0). |
 | [getXMax()](#getXMax--) | Gets FWord xMax for all glyph bounding boxes. |
 | [getXMin()](#getXMin--) | Gets FWord xMin for all glyph bounding boxes. |
 | [getYMax()](#getYMax--) | Gets FWord yMax for all glyph bounding boxes. |
@@ -227,10 +227,10 @@ public float getVersion()
 ```
 
 
-Fixed version 0x00010000 if (version 1.0).
+Fixed \_version 0x00010000 if (\_version 1.0).
 
 **Returns:**
-float - Fixed version 0x00010000 if (version 1.0).
+float - Fixed \_version 0x00010000 if (\_version 1.0).
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()

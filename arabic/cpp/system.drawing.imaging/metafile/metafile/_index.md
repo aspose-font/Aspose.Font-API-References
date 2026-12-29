@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Imaging::Metafile::Metafile"
+title: "System::Drawing::Imaging::Metafile::Metafile منشئ"
 linktitle: "Metafile"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Imaging::Metafile::Metafile. غير مُنفَّذ في C++."
+description: "System::Drawing::Imaging::Metafile::Metafile منشئ. غير مُنفَّذ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/metafile/metafile/

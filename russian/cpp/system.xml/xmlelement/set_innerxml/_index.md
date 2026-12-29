@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::set_InnerXml метод"
+title: "System::Xml::XmlElement::set_InnerXml method"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::set_InnerXml метод. Устанавливает разметку, представляющую только дочерние элементы этого узла, в C++."
+description: "System::Xml::XmlElement::set_InnerXml method. Устанавливает разметку, представляющую только дочерние элементы этого узла, в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.xml/xmlelement/set_innerxml/
@@ -19,7 +19,7 @@ void System::Xml::XmlElement::set_InnerXml(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

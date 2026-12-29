@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::get_VariableType طريقة"
+title: "طريقة System::Xml::Xsl::IXsltContextVariable::get_VariableType"
 linktitle: "get_VariableType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType طريقة. يعيد XPathResultType الذي يمثل نوع لغة مسار XML (XPath) للمتغير في C++."
+description: "طريقة System::Xml::Xsl::IXsltContextVariable::get_VariableType. تُرجع XPathResultType التي تمثل نوع لغة مسار XML (XPath) للمتغيّر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.xsl/ixsltcontextvariable/get_variabletype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/ixsltcontextvariable/get_variabletype/
 ## IXsltContextVariable::get_VariableType method
 
 
-يعيد XPathResultType الذي يمثل نوع لغة مسار XML ([XPath](../../../system.xml.xpath/)) للمتغير.
+تُرجع XPathResultType التي تمثل نوع لغة مسار XML ([XPath](../../../system.xml.xpath/)) للمتغيّر.
 
 ```cpp
 virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextVariable::get_VariableType()=0
@@ -19,7 +19,7 @@ virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextVariab
 
 ### ReturnValue
 
-XPathResultType الذي يمثل نوع [XPath](../../../system.xml.xpath/) للمتغير.
+XPathResultType التي تمثل نوع [XPath](../../../system.xml.xpath/) للمتغيّر.
 
 ## انظر أيضًا
 

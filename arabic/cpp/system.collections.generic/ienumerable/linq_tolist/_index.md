@@ -4,7 +4,7 @@ linktitle: "LINQ_ToList"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_ToList method. ينشئ List<T> من تسلسل في C++."
 type: docs
-weight: 3000
+weight: 3700
 url: /ar/cpp/system.collections.generic/ienumerable/linq_tolist/
 ---
 ## IEnumerable::LINQ_ToList method

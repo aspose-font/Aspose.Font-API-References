@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/getcurrentthreadid/
 ## Thread::GetCurrentThreadId method
 
 
-Liefert die Kennung des aktuellen Threads.
+Ermittelt die Kennung des aktuellen Threads.
 
 ```cpp
 static int System::Threading::Thread::GetCurrentThreadId()
@@ -19,7 +19,7 @@ static int System::Threading::Thread::GetCurrentThreadId()
 
 ### ReturnValue
 
-Pseudo‑einzigartige Kennung des aktuellen Threads.
+Pseudo-eindeutige Kennung des aktuellen Threads.
 
 ## Siehe auch
 

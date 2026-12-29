@@ -1,10 +1,10 @@
 ---
 title: "System::GEqual yöntemi"
 linktitle: "GEşit"
-second_title: "Aspose.Font için C++"
-description: "System::GEqual yöntemi. C++'ta ''>='' relatif desen çevirisini uygular."
+second_title: "Aspose.Font C++ için"
+description: "System::GEqual yöntemi. C++'da ''>='' relatif desen çevirisini uygular."
 type: docs
-weight: 20700
+weight: 22200
 url: /tr/cpp/system/gequal/
 ---
 ## System::GEqual method
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::GEqual(const Expression
 
 | Parametre | Açıklama |
 | --- | --- |
-| ExpressionT | sol ifade türü. |
-| ConstantT | sabit ifadenin türü. |
+| ExpressionT | sol ifade tipi. |
+| ConstantT | sabit ifade türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const ExpressionT\& | denetlenecek ifade. |
-| sabit | const ConstantT\& | soldaki ile karşılaştırılacak ifade. |
+| sabit | const ConstantT\& | sol ifadeyle karşılaştırılacak ifade. |
 
 ### ReturnValue
 
-tip kontrolü başarılıysa true, aksi takdirde false.
+tip denetimi başarılıysa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

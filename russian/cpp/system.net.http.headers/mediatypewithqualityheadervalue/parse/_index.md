@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse. Преобразует переданную строку в экземпляр класса MediaTypeWithQualityHeaderValue на C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса MediaTypeWithQualityHeaderValue на C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/mediatypewithqualityheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<MediaTypeWithQualityHeaderValue> System::Net::Http::Hea
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<MediaTypeWithQualityHeaderValue> System::Net::Http::Hea
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

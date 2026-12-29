@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::Insert metodu"
+title: "System::Collections::ObjectModel::Collection::Insert yöntemi"
 linktitle: "Ekle"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::ObjectModel::Collection::Insert metodu. Öğeyi C++'ta belirtilen konuma ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::ObjectModel::Collection::Insert yöntemi. C++'da öğeyi belirtilen konuma ekler."
 type: docs
 weight: 1400
 url: /tr/cpp/system.collections.objectmodel/collection/insert/
@@ -19,8 +19,8 @@ void System::Collections::ObjectModel::Collection<T>::Insert(int index, const T 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin ekleneceği indeks. |
-| öğe | const T\& | Belirtilen konuma eklenecek öğe. |
+| index | int | [Index](../../../system/index/) öğeyi eklemek için. |
+| öğe | const T\& | Belirtilen konuma eklemek için öğe. |
 
 ## Ayrıca Bakınız
 

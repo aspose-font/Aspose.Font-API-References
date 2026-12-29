@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509RevocationFlag énum"
 linktitle: "X509RevocationFlag"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser System::Security::Cryptography::X509Certificates::X509RevocationFlag enum en C++."
+description: "Comment utiliser l'énum System::Security::Cryptography::X509Certificates::X509RevocationFlag en C++."
 type: docs
-weight: 2400
+weight: 2700
 url: /fr/cpp/system.security.cryptography.x509certificates/x509revocationflag/
 ---
 ## X509RevocationFlag enum
@@ -20,8 +20,8 @@ enum class X509RevocationFlag
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| FinCertificatUniquement | 0 |  |
-| ChaîneEntière | 1 |  |
+| EndCertificateOnly | 0 |  |
+| EntireChain | 1 |  |
 | ExcludeRoot | 2 |  |
 
 ## Voir aussi

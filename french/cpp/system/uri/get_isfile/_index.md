@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_IsFile méthode"
+title: "méthode System::Uri::get_IsFile"
 linktitle: "get_IsFile"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_IsFile méthode. Détermine si l'URI représenté par l'objet actuel est un fichier en C++."
+description: "Méthode System::Uri::get_IsFile. Détermine si l'URI représenté par l'objet actuel est un fichier en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system/uri/get_isfile/

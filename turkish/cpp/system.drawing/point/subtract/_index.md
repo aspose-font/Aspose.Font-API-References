@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Subtract metodu"
+title: "System::Drawing::Point::Subtract yöntemi"
 linktitle: "Çıkar"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Point::Subtract metodu. Belirtilen Size nesnesinin genişlik ve yükseklik değerlerini, belirtilen Point nesnesinin X ve Y koordinat değerlerinden sırasıyla C++'da çıkarır."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Point::Subtract yöntemi. Belirtilen Size nesnesinin genişlik ve yükseklik değerlerini, belirtilen Point nesnesinin X ve Y koordinat değerlerinden C++'da karşılık olarak çıkarır."
 type: docs
 weight: 1800
 url: /tr/cpp/system.drawing/point/subtract/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/point/subtract/
 ## Point::Subtract method
 
 
-Belirtilen [Size](../../size/) nesnesinin genişlik ve yükseklik değerlerini, belirtilen [Point](../) nesnesinin X ve Y koordinat değerlerinden sırasıyla çıkarır.
+Belirtilen [Size](../../size/) nesnesinin genişlik ve yükseklik değerlerini, belirtilen [Point](../) nesnesinin X ve Y koordinat değerlerinden karşılık olarak çıkarır.
 
 ```cpp
 static Point System::Drawing::Point::Subtract(const Point &point, const Size &size)
@@ -20,15 +20,14 @@ static Point System::Drawing::Point::Subtract(const Point &point, const Size &si
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | nokta | const Point\& | Çevrilecek nokta |
-| size | const Size\& | **point**'in koordinat değerlerinden çıkarılacak değerleri belirten [Size](../../size/) nesnesi |
+| size | const Size\& | [Size](../../size/) nesnesi, **point** koordinat değerlerinden çıkarılacak değerleri belirtir |
 
 ### ReturnValue
 
-**size**'ın genişlik değerinin **point**'ın X koordinat değerinden çıkarılması sonucu elde edilen X koordinat değerine ve **size**'ın yükseklik değerinin **point**'ın Y koordinat değerinden çıkarılması sonucu elde edilen Y koordinat değerine eşit olan yeni bir [Point](../) nesnesi
+Yeni bir [Point](../) nesnesi; X koordinat değeri **point**'in X koordinat değerinden **size**'in genişlik değerinin çıkarılması sonucuna, Y koordinat değeri ise **point**'in Y koordinat değerinden **size**'in yükseklik değerinin çıkarılması sonucuna eşittir.
 
 ## Ayrıca Bakınız
 
-* Class [Point](../)
 * Class [Size](../../size/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

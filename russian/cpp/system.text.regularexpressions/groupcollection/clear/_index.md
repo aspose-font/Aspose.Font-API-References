@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Text::RegularExpressions::GroupCollection::Clear"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Text::RegularExpressions::GroupCollection::Clear. Отключает удаление элементов из коллекции в C++."
 type: docs

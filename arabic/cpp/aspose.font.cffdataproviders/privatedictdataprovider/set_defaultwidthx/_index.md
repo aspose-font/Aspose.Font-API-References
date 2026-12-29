@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_DefaultWidthX"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_DefaultWidthX طريقة"
 linktitle: "set_DefaultWidthX"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_DefaultWidthX. يحصل/يضبط defaultWidthX في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_DefaultWidthX طريقة. يحصل/يضبط defaultWidthX في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_defaultwidthx/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_defaultwid
 ## PrivateDictDataProvider::set_DefaultWidthX method
 
 
-الحصول على/تعيين defaultWidthX.
+الحصول/التعيين defaultWidthX.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_DefaultWidthX(int32_t value)

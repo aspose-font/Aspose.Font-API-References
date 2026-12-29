@@ -19,7 +19,7 @@ String System::Net::WebClient::DownloadString(const SharedPtr<Uri> &address) con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | const SharedPtr\<Uri\>\& | Der URI der Ressource. |
+| Adresse | const SharedPtr\<Uri\>\& | Die URI der Ressource. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ String System::Net::WebClient::DownloadString(const String &address) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | const String\& | Der URI der Ressource. |
+| Adresse | const String\& | Die URI der Ressource. |
 
 ### ReturnValue
 

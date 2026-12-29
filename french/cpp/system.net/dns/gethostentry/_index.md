@@ -2,7 +2,7 @@
 title: "System::Net::Dns::GetHostEntry méthode"
 linktitle: "GetHostEntry"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Dns::GetHostEntry méthode. Crée une nouvelle instance IPHostEntry-class en utilisant la chaîne spécifiée qui contient un nom d'hôte ou une adresse IP en C++."
+description: "System::Net::Dns::GetHostEntry méthode. Crée une nouvelle instance de la classe IPHostEntry en utilisant la chaîne spécifiée qui contient un nom d'hôte ou une adresse IP en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net/dns/gethostentry/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/dns/gethostentry/
 ## Dns::GetHostEntry(String) method
 
 
-Crée une nouvelle instance IPHostEntry-class en utilisant la chaîne spécifiée qui contient un nom d'hôte ou une adresse IP.
+Crée une nouvelle instance de la classe IPHostEntry en utilisant la chaîne spécifiée contenant un nom d'hôte ou une adresse IP.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String hostNameOrAddress)
@@ -19,11 +19,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String host
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hostNameOrAddress | String | Une chaîne qui contient un nom d'hôte ou une adresse IP. |
+| hostNameOrAddress | Chaîne | Une chaîne qui contient un nom d'hôte ou une adresse IP. |
 
 ### ReturnValue
 
-Une instance IPHostEntry-class nouvellement créée.
+Une instance de classe IPHostEntry nouvellement créée.
 
 ## Voir aussi
 
@@ -36,7 +36,7 @@ Une instance IPHostEntry-class nouvellement créée.
 ## Dns::GetHostEntry(System::SharedPtr\<IPAddress\>) method
 
 
-Crée une nouvelle instance IPHostEntry-class en utilisant l'adresse IP spécifiée.
+Crée une nouvelle instance de la classe IPHostEntry-class en utilisant l'adresse IP spécifiée.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::SharedPtr<IPAddress> address)
@@ -45,11 +45,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::Sha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::SharedPtr\<IPAddress\> | L'adresse IP. |
+| address | System::SharedPtr\<IPAddress\> | L'adresse IP. |
 
 ### ReturnValue
 
-Une instance IPHostEntry-class nouvellement créée.
+Une instance de classe IPHostEntry nouvellement créée.
 
 ## Voir aussi
 

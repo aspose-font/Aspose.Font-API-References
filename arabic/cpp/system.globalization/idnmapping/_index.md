@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping class"
 linktitle: "IdnMapping"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::IdnMapping class. يُستخدم IdnMapping لتعيين الأسماء إلى Punycode. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام العامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Globalization::IdnMapping class. يُستخدم IdnMapping لتحويل الأسماء إلى Punycode. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/idnmapping/

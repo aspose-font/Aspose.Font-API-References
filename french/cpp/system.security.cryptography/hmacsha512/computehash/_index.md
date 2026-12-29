@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/hmacsha512/computehash/
 ## HMACSHA512::ComputeHash method
 
 
-Calcule le [HMAC](../../hmac/).
+Calcule [HMAC](../../hmac/).
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HMACSHA512::ComputeHash(const ArrayPtr<uint8_t> &buffer)

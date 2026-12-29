@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Equals method"
-linktitle: "Gleich"
+title: "System::Object::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Object::Equals method. Vergleicht Objekte unter Verwendung der C# Object.Equals‑Semantik in C++."
+description: "System::Object::Equals-Methode. Vergleicht Objekte unter Verwendung der C# Object.Equals-Semantik in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/object/equals/
@@ -10,7 +10,7 @@ url: /de/cpp/system/object/equals/
 ## Object::Equals(ptr) method
 
 
-Vergleicht Objekte unter Verwendung der C# [Object.Equals](./) Semantik.
+Vergleicht Objekte anhand der C#-[Object.Equals](./)-Semantik.
 
 ```cpp
 virtual bool System::Object::Equals(ptr obj)
@@ -19,11 +19,11 @@ virtual bool System::Object::Equals(ptr obj)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | ptr | [Object](../) zum Vergleich mit dem aktuellen Objekt. |
+| obj | ptr | [Object](../) zum Vergleich mit dem aktuellen. |
 
 ### ReturnValue
 
-True, wenn Objekte als gleich betrachtet werden, andernfalls false.
+True, wenn Objekte als gleich betrachtet werden, und false sonst.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ True, wenn Objekte als gleich betrachtet werden, andernfalls false.
 ## Object::Equals(double const\&, double const\&) method
 
 
-Emuliert den C#‑artigen Gleitkomma‑Vergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl NaN gemäß IEC 60559:1989 zu keinem Wert, einschließlich NaN, gleich ist.
+Emuliert den C#‑artigen Gleitkommavergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl nach IEC 60559:1989 NaN zu keinem Wert, einschließlich NaN, gleich ist.
 
 ```cpp
 bool System::Object::Equals(double const &objA, double const &objB)
@@ -43,12 +43,12 @@ bool System::Object::Equals(double const &objA, double const &objB)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| objA | double const\& | LHS Fließkommawert. |
-| objB | double const\& | RHS Fließkommawert. |
+| objA | double const\& | LHS Gleitkommawert. |
+| objB | double const\& | RHS Gleitkommawert. |
 
 ### ReturnValue
 
-Wahr, wenn **objA** und **objB** beide NaN oder gleich sind, andernfalls falsch.
+Wahr, wenn **objA** und **objB** beide NaN oder gleich sind, sonst falsch.
 
 ## Siehe auch
 
@@ -58,7 +58,7 @@ Wahr, wenn **objA** und **objB** beide NaN oder gleich sind, andernfalls falsch.
 ## Object::Equals(float const\&, float const\&) method
 
 
-Emuliert den C#‑artigen Gleitkomma‑Vergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl NaN gemäß IEC 60559:1989 zu keinem Wert, einschließlich NaN, gleich ist.
+Emuliert den C#‑artigen Gleitkommavergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl nach IEC 60559:1989 NaN zu keinem Wert, einschließlich NaN, gleich ist.
 
 ```cpp
 bool System::Object::Equals(float const &objA, float const &objB)
@@ -67,41 +67,12 @@ bool System::Object::Equals(float const &objA, float const &objB)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| objA | float const\& | LHS Fließkommawert. |
-| objB | float const\& | RHS Fließkommawert. |
+| objA | float const\& | LHS Gleitkommawert. |
+| objB | float const\& | RHS Gleitkommawert. |
 
 ### ReturnValue
 
-Wahr, wenn **objA** und **objB** beide NaN oder gleich sind, andernfalls falsch.
-
-## Siehe auch
-
-* Class [Object](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## Object::Equals(T1 const\&, T2 const\&) method
-
-
-Vergleicht Referenztyp‑Objekte im C#‑Stil.
-
-```cpp
-template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T1 | Typ des ersten Objekts zum Vergleichen. |
-| T2 | Typ des zweiten Objekts zum Vergleichen. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| objA | T1 const\& | Erstes Objekt zum Vergleichen. |
-| objB | T2 const\& | Zweites Objekt zum Vergleichen. |
-
-### ReturnValue
-
-Wahr, wenn Objekte entweder per Referenz oder semantisch (durch einen [Object.Equals](./)-ähnlichen Vergleich) übereinstimmen, andernfalls falsch.
+Wahr, wenn **objA** und **objB** beide NaN oder gleich sind, sonst falsch.
 
 ## Siehe auch
 
@@ -120,8 +91,8 @@ template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T1 | Typ des ersten Objekts zum Vergleichen. |
-| T2 | Typ des zweiten Objekts zum Vergleichen. |
+| T1 | Typ des ersten zu vergleichenden Objekts. |
+| T2 | Typ des zweiten zu vergleichenden Objekts. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -130,7 +101,36 @@ template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &
 
 ### ReturnValue
 
-Wahr, wenn Objekte als gleich betrachtet werden durch den verfügbaren Gleichheitsoperator, andernfalls falsch.
+Wahr, wenn Objekte als gleich betrachtet werden durch den verfügbaren Gleichheitsoperator, sonst falsch.
+
+## Siehe auch
+
+* Class [Object](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Object::Equals(T1 const\&, T2 const\&) method
+
+
+Vergleicht Referenztyp‑Objekte im C#‑Stil.
+
+```cpp
+template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T1 | Typ des ersten zu vergleichenden Objekts. |
+| T2 | Typ des zweiten zu vergleichenden Objekts. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| objA | T1 const\& | Erstes Objekt zum Vergleichen. |
+| objB | T2 const\& | Zweites Objekt zum Vergleichen. |
+
+### ReturnValue
+
+Wahr, wenn Objekte entweder per Referenz oder semantisch (durch einen [Object.Equals](./)-ähnlichen Vergleich) übereinstimmen, sonst falsch.
 
 ## Siehe auch
 

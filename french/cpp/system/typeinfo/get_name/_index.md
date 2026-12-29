@@ -4,13 +4,13 @@ linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
 description: "System::TypeInfo::get_Name méthode. Renvoie le nom du type représenté par l'objet actuel en C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /fr/cpp/system/typeinfo/get_name/
 ---
 ## TypeInfo::get_Name method
 
 
-Renvoie le nom du type représenté par l’objet actuel.
+Renvoie le nom du type représenté par l'objet actuel.
 
 ```cpp
 String System::TypeInfo::get_Name() const

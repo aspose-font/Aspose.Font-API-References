@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontStyle-Enum"
+title: "System::Drawing::FontStyle Enum"
 linktitle: "FontStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontStyle-Enum. Stellt einen Schriftstil in C++ dar."
+description: "System::Drawing::FontStyle Enum. Stellt einen Schriftstil in C++ dar."
 type: docs
 weight: 3100
 url: /de/cpp/system.drawing/fontstyle/
@@ -20,11 +20,11 @@ enum class FontStyle
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Normal | 0 | Normal. |
-| Fett | 1 | Fett. |
-| Kursiv | 2 | Kursiv. |
-| Unterstrichen | 4 | Unterstrichen. |
-| Durchgestrichen | 8 | Durchgestrichen. |
+| Regular | 0 | Normal. |
+| Bold | 1 | Bold. |
+| Italic | 2 | Italic. |
+| Underline | 4 | Underline. |
+| Strikeout | 8 | Strikeout. |
 
 ## Siehe auch
 

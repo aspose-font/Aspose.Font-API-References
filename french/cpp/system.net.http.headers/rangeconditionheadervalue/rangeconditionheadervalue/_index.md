@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue constructeur"
 linktitle: "RangeConditionHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue constructeur. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/rangeconditionheadervalue/rangeconditionheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| date | DécalageDateHeure | La valeur de date. |
+| date | DateTimeOffset | La valeur de date. |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| entityTag | String | La représentation sous forme de chaîne de la valeur d'en-tête 'ETag'. |
+| entityTag | Chaîne | La représentation sous forme de chaîne de la valeur d'en-tête 'ETag'. |
 
 ## Voir aussi
 

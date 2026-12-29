@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkInformation::HostInformation::get_HostName méthode"
+title: "System::Net::NetworkInformation::HostInformation::get_HostName method"
 linktitle: "get_HostName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::NetworkInformation::HostInformation::get_HostName méthode. Informations RTTI en C++."
+description: "System::Net::NetworkInformation::HostInformation::get_HostName method. Informations RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.networkinformation/hostinformation/get_hostname/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsSubsetOf method"
+title: "System::Collections::Generic::ISet::IsSubsetOf metodo"
 linktitle: "IsSubsetOf"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ISet::IsSubsetOf method. Verifica se l'insieme corrente è un sottoinsieme di un altro contenitore in C++."
+description: "System::Collections::Generic::ISet::IsSubsetOf metodo. Verifica se l'insieme corrente è un sottoinsieme di un altro contenitore in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/iset/issubsetof/

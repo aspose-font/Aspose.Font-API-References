@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableFormat2.NominalValue"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية AxisValueTableFormat2. قيمة رقمية اسمية"
+description: "AxisValueTableFormat2 خاصية. قيمة رقمية اسمية"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/nominalvalue/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/nominalval
 public float NominalValue { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableFormat2](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

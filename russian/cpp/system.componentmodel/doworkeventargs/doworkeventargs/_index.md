@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs constructor"
+title: "Конструктор System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs"
 linktitle: "DoWorkEventArgs"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs constructor. Информация RTTI в C++."
+description: "Конструктор System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.componentmodel/doworkeventargs/doworkeventargs/

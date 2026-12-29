@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode Feld"
 linktitle: "EncodingUntypedValueFaultSubcode"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode Feld. Die String-Darstellung des ''UntypedValue'' SOAP-Version‑1.2‑Code in C++."
+description: "System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode Feld. Die Zeichenkettenrepräsentation des ''UntypedValue'' SOAP-Version‑1.2‑Codes in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services/soap12/code/encodinguntypedvaluefaultsubcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap12/code/encodinguntypedvaluefaultsubcode/
 ## EncodingUntypedValueFaultSubcode field
 
 
-Die Zeichenkettenrepräsentation des SOAP-Version-1.2-Codes 'UntypedValue'.
+Die Zeichenkettenrepräsentation des 'UntypedValue' SOAP-Version 1.2-Codes.
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode

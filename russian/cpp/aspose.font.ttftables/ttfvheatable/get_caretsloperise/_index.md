@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise метод"
 linktitle: "get_CaretSlopeRise"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise method. Получает CaretSlopeRise в C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise метод. Возвращает CaretSlopeRise в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttftables/ttfvheatable/get_caretsloperise/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA1CryptoServiceProvider::SHA1CryptoServiceProvider constructor"
+title: "Costruttore System::Security::Cryptography::SHA1CryptoServiceProvider::SHA1CryptoServiceProvider"
 linktitle: "SHA1CryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SHA1CryptoServiceProvider::SHA1CryptoServiceProvider constructor. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::SHA1CryptoServiceProvider::SHA1CryptoServiceProvider. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/sha1cryptoserviceprovider/sha1cryptoserviceprovider/

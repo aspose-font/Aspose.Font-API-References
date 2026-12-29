@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_OriginalString طريقة"
+title: "طريقة System::Uri::get_OriginalString"
 linktitle: "get_OriginalString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Uri::get_OriginalString طريقة. تُرجع سلسلة URI التي تم تمريرها إلى المُنشئ عندما تم إنشاء الكائن الحالي في C++."
+description: "طريقة System::Uri::get_OriginalString. تُرجع سلسلة URI التي تم تمريرها إلى المُنشئ عندما تم إنشاء الكائن الحالي في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system/uri/get_originalstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_originalstring/
 ## Uri::get_OriginalString method
 
 
-يعيد سلسلة URI التي تم تمريرها إلى المُنشئ عندما تم إنشاء الكائن الحالي.
+يرجع سلسلة URI التي تم تمريرها إلى المُنشئ عندما تم إنشاء الكائن الحالي.
 
 ```cpp
 String System::Uri::get_OriginalString() const

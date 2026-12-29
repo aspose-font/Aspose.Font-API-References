@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_baseuri/
 ## XmlReader::get_BaseURI method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على عنوان URI الأساسي للعقدة الحالية.
+عند تجاوزها في فئة مشتقة، تحصل على المعرف الموحد الأساسي للعقدة الحالية.
 
 ```cpp
 virtual String System::Xml::XmlReader::get_BaseURI()=0

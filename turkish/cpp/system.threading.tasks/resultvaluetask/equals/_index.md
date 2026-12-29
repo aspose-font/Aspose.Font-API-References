@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::Equals yöntemi"
+title: "System::Threading::Tasks::ResultValueTask::Equals method"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::ResultValueTask::Equals yöntemi. Bu örneğin başka bir ResultValueTask örneğiyle eşit olup olmadığını belirler C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::ResultValueTask::Equals yöntemi. C++'ta bu örneğin başka bir ResultValueTask örneğine eşit olup olmadığını belirler."
 type: docs
 weight: 400
 url: /tr/cpp/system.threading.tasks/resultvaluetask/equals/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.threading.tasks/resultvaluetask/equals/
 ## ResultValueTask::Equals(ResultValueTask) method
 
 
-Bu örnek başka bir [ResultValueTask](../) örneğiyle eşit olup olmadığını belirler.
+Bu örneğin başka bir [ResultValueTask](../) örneğine eşit olup olmadığını belirler.
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other) override
@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other)
 
 ### ReturnValue
 
-bool Örnekler eşitse True; aksi takdirde false.
+bool; örnekler eşitse doğru; aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<Syst
 
 ### ReturnValue
 
-bool True if the object is a [ResultValueTask](../) and equal to this instance; otherwise, false.
+bool True nesne bir [ResultValueTask](../) ise ve bu örnekle eşitse; aksi takdirde false.
 
 ## Ayrıca Bakınız
 

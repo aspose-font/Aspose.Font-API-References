@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToSVG"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "يقوم بتحويل الخط إلى تنسيق svg"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "يحوِّل الخط إلى تنسيق svg"
 type: docs
 weight: 10
 url: /ar/javascript-cpp/convert/asposefontconverttosvg/
 ---
 ## AsposeFontConvertToSVG function
 
-يقوم بتحويل الخط إلى تنسيق SVG.
+يحوِّل الخط إلى تنسيق SVG.
 
 ```js
 function AsposeFontConvertToSVG(
@@ -31,7 +31,7 @@ function AsposeFontConvertToSVG(
 | ----- | ----------- |
 |  | errorCode | رمز الخطأ (0 لا خطأ) |
 |  | errorText | نص الخطأ ("" لا خطأ) |
-|  | fileNameResult | اسم ملف النتيجة |
+|  | اسم ملف النتيجة | انظر أيضًا |
 
 ### أمثلة
 
@@ -82,7 +82,7 @@ function AsposeFontConvertToSVG(
 
 ```
 
-### انظر أيضًا
+### AsposeFontGetInfo
 
 * function [AsposeFontConvert](../asposefontconvert/)
 * enum [FontType](../../enumerations/fonttype/)

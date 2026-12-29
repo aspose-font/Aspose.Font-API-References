@@ -1,8 +1,8 @@
 ---
-title: "classe System::Security::Cryptography::RSACryptoServiceProvider"
+title: "System::Security::Cryptography::RSACryptoServiceProvider classe"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Security::Cryptography::RSACryptoServiceProvider. Algorithme RSA sous forme CSP. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument en C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider classe. Algorithme RSA sous forme CSP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en argument en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.security.cryptography/rsacryptoserviceprovider/
@@ -29,7 +29,7 @@ class RSACryptoServiceProvider : public System::Security::Cryptography::RSA,
 | [ExportCspBlob](./exportcspblob/)(bool) override | Exporte le blob contenant les informations sur la clé. Non implémenté. |
 | [ExportParameters](./exportparameters/)(bool) override | Exporte les paramètres CSP. |
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | Obtient un objet [CspKeyContainerInfo](../cspkeycontainerinfo/). |
-| [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Vérifie l'algorithme d'échange de clés associé à l'objet. |
+| [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Vérifie l'algorithme d'échange de clé associé à l'objet. |
 | [get_KeySize](./get_keysize/)() override | Obtient la taille de la clé utilisée par l'algorithme. |
 | [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Vérifie si la clé est persistée dans l'objet CSP. |
 | [get_PublicOnly](./get_publiconly/)() const | Vérifie si seule la clé publique est présente dans l'objet CSP. |

@@ -1,16 +1,16 @@
 ---
-title: "System::String::rend metodo"
+title: "Metodo System::String::rend"
 linktitle: "rend"
 second_title: "Aspose.Font per C++"
-description: "System::String::rend metodo. Restituisce un iteratore inverso al carattere precedente al primo (se presente) del buffer della stringa reale in C++."
+description: "Metodo System::String::rend. Restituisce un iteratore inverso al carattere precedente il primo (se presente) del buffer della stringa reale in C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /it/cpp/system/string/rend/
 ---
 ## String::rend method
 
 
-Restituisce l'iteratore inverso al carattere precedente al primo (se presente) del buffer della stringa attuale.
+Restituisce un iteratore inverso al carattere precedente al primo (se presente) del buffer della stringa reale.
 
 ```cpp
 reverse_iterator System::String::rend() const

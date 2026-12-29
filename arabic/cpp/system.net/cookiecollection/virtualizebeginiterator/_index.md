@@ -2,7 +2,7 @@
 title: "طريقة System::Net::CookieCollection::virtualizeBeginIterator"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieCollection::virtualizeBeginIterator. تحصل على تنفيذ المكرّر البداية للحاوية الحالية في C++."
+description: "طريقة System::Net::CookieCollection::virtualizeBeginIterator. تحصل على تنفيذ المكرّر begin للوعاء الحالي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/cookiecollection/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::SharedPtr<Cookie>> * System::Ne
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::GetAllStrings метод"
+title: "Метод Aspose::Font::MultiLanguageString::GetAllStrings"
 linktitle: "GetAllStrings"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MultiLanguageString::GetAllStrings метод. Возвращает все строки всех языков в C++."
+description: "Метод Aspose::Font::MultiLanguageString::GetAllStrings. Возвращает все строки всех языков в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font/multilanguagestring/getallstrings/

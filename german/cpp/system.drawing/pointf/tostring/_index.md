@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pointf/tostring/
 ## PointF::ToString method
 
 
-Gibt die Zeichenkettenrepräsentation des Paares von X- und Y-Koordinatenwerten zurück, die vom aktuellen Objekt repräsentiert werden.
+Gibt die Zeichenkettenrepräsentation des Paares von X‑ und Y‑Koordinatenwerten zurück, die vom aktuellen Objekt repräsentiert werden.
 
 ```cpp
 System::String System::Drawing::PointF::ToString() const

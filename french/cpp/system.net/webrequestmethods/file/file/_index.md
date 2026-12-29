@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequestMethods::File::File constructeur"
-linktitle: "Fichier"
+linktitle: "File"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::WebRequestMethods::File::File constructeur. Le constructeur par défaut supprimé en C++."
 type: docs

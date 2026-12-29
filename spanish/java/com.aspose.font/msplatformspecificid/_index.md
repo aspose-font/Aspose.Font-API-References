@@ -3,7 +3,7 @@ title: "MSPlatformSpecificId"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la enumeración PlatformSpecificId de la plataforma Microsoft."
 type: docs
-weight: 139
+weight: 150
 url: /es/java/com.aspose.font/msplatformspecificid/
 ---
 **Inheritance:**

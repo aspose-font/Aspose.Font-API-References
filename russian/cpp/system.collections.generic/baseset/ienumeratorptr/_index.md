@@ -4,7 +4,7 @@ linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::BaseSet::IEnumeratorPtr typedef. Указатель перечислителя в C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /ru/cpp/system.collections.generic/baseset/ienumeratorptr/
 ---
 ## IEnumeratorPtr typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/baseset/ienumeratorptr/
 [Enumerator](../enumerator/) pointer.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr =  SharedPtr<IEnumerator<T>>
+using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr = SharedPtr<IEnumerator<T>>
 ```
 
 ## См. также

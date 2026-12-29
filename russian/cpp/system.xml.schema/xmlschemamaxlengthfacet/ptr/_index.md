@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemamaxlengthfacet/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr =  SharedPtr<XmlSchemaMaxLengthFacet>
+using System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr = SharedPtr<XmlSchemaMaxLengthFacet>
 ```
 
 ## См. также

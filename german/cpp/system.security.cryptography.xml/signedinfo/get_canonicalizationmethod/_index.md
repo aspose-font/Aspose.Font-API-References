@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedInfo::get_CanonicalizationMethod Methode"
+title: "System::Security::Cryptography::Xml::SignedInfo::get_CanonicalizationMethod-Methode"
 linktitle: "get_CanonicalizationMethod"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_CanonicalizationMethod der Klasse System::Security::Cryptography::Xml::SignedInfo in C++ verwendet."
+description: "Wie man die get_CanonicalizationMethod-Methode der Klasse System::Security::Cryptography::Xml::SignedInfo in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/signedinfo/get_canonicalizationmethod/

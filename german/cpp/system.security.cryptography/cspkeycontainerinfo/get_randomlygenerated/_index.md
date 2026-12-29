@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated Methode"
 linktitle: "get_RandomlyGenerated"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated Methode. Gibt ein Flag zurück, das angibt, ob ein Schlüssel zufällig generiert wurde in C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated Methode. Gibt ein Flag zurück, das angibt, ob ein Schlüssel zufällig erzeugt wurde in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_randomlygenerated/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_randomlygenera
 ## CspKeyContainerInfo::get_RandomlyGenerated method
 
 
-Ruft ein Flag ab, das angibt, ob ein Schlüssel zufällig erzeugt wurde.
+Liefert ein Flag, das angibt, ob ein Schlüssel zufällig erzeugt wurde.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_yellowgreen/
 ## Color::get_YellowGreen method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF9ACD32 ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF9ACD32 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_YellowGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_YellowGreen()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

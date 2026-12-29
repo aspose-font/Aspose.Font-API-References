@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_AllowWriteStreamBuffering méthode"
 linktitle: "set_AllowWriteStreamBuffering"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebRequest::set_AllowWriteStreamBuffering méthode. Définit une valeur qui indique si le tamponnage est activé pour l'envoi de données en C++."
+description: "System::Net::HttpWebRequest::set_AllowWriteStreamBuffering méthode. Définit une valeur indiquant si le tamponnage est activé pour l'envoi de données en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.net/httpwebrequest/set_allowwritestreambuffering/

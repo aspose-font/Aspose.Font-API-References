@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::JapaneseLunisolarCalendar::GetYear"
+title: "System::Globalization::JapaneseLunisolarCalendar::GetYear طريقة"
 linktitle: "GetYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JapaneseLunisolarCalendar::GetYear. يحصل على السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::GetYear طريقة. يحصل على السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/japaneselunisolarcalendar/getyear/

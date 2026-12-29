@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IntersectWith method"
+title: "System::Collections::Generic::ISet::IntersectWith metodo"
 linktitle: "IntersectWith"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ISet::IntersectWith method. Rimuove gli elementi non presenti in un contenitore diverso in C++."
+description: "Metodo System::Collections::Generic::ISet::IntersectWith. Rimuove gli elementi non presenti in un contenitore diverso in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/iset/intersectwith/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::ISet<T>::IntersectWith(IEnumerablePtr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| altro | IEnumerablePtr | Elementi da conservare (se presenti). |
+| altro | IEnumerablePtr | Elementi da mantenere (se presenti). |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::GetAllLanguageIds метод"
+title: "Метод Aspose::Font::MultiLanguageString::GetAllLanguageIds"
 linktitle: "GetAllLanguageIds"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MultiLanguageString::GetAllLanguageIds метод. Получает идентификаторы языков для всех строк или пустой массив, если строки отсутствуют в C++."
+description: "Метод Aspose::Font::MultiLanguageString::GetAllLanguageIds. Получает идентификаторы языков для всех строк или пустой массив, если строки отсутствуют в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font/multilanguagestring/getalllanguageids/

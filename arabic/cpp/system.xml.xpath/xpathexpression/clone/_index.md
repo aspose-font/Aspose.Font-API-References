@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Xml::XPath::XPathExpression::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathExpression::Clone. عند تجاوزها في فئة مشتقة، تُعيد نسخة متماثلة من هذا XPathExpression في C++."
+description: "طريقة System::Xml::XPath::XPathExpression::Clone. عندما يتم تجاوزها في فئة مشتقة، تُعيد نسخة متماثلة من هذا XPathExpression في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xpath/xpathexpression/clone/
@@ -19,7 +19,7 @@ virtual SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Clone()=
 
 ### ReturnValue
 
-كائن [XPathExpression](../) جديد.
+كائن جديد من نوع [XPathExpression](../).
 
 ## انظر أيضًا
 

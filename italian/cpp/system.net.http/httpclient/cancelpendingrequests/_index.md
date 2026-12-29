@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::CancelPendingRequests metodo"
 linktitle: "CancelPendingRequests"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpClient::CancelPendingRequests. Annulla tutte le richieste in sospeso in C++."
+description: "System::Net::Http::HttpClient::CancelPendingRequests metodo. Annulla tutte le richieste in sospeso in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http/httpclient/cancelpendingrequests/

@@ -21,10 +21,10 @@ enum class EncoderParameterValueType
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | ValueTypeByte | 1 | عدد صحيح غير موقع 8 بت. |
-| ValueTypeAscii | 2 | عدد صحيح غير موقع 8 بت يحتوي على حرف ASCII 7 بت. |
+| ValueTypeAscii | 2 | عدد صحيح غير موقع 8 بت يحتوي على قيمة ASCII 7 بت. |
 | ValueTypeShort | 3 | عدد صحيح غير موقع 16 بت. |
 | ValueTypeLong | 4 | عدد صحيح غير موقع 32 بت. |
-| ValueTypeRational | 5 | كسر محدد بواسطة عددين طويلين - البسط والمقام. |
+| ValueTypeRational | 5 | كسر محدد بواسطة عددين من نوع long - البسط والمقام. |
 | ValueTypeLongRange | 6 | نطاق من الأعداد الصحيحة. |
 | ValueTypeUndefined | 7 |  |
 | ValueTypeRationalRange | 8 | نطاق من الكسور. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::GetHashCode method"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Drawing::SizeF::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::GetHashCode method. Restituisce un codice hash per l'oggetto corrente in C++."
+description: "Metodo System::Drawing::SizeF::GetHashCode. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/sizef/gethashcode/

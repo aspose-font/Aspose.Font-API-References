@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix21 метод"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix21 method"
 linktitle: "get_Matrix21"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Imaging::ColorMatrix::get_Matrix21 метод. Возвращает значение во 2‑й строке и 1‑м столбце в C++."

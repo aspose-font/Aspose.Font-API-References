@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Subtract yöntemi"
+title: "System::DateTimeOffset::Subtract metodu"
 linktitle: "Çıkar"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::Subtract yöntemi. C++'ta belirtilen DateTimeOffset değerini geçerli nesneden çıkarır."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::Subtract metodu. C++'ta geçerli nesneden belirtilen DateTimeOffset değerini çıkarır."
 type: docs
 weight: 4100
 url: /tr/cpp/system/datetimeoffset/subtract/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/subtract/
 ## DateTimeOffset::Subtract(const DateTimeOffset\&) const method
 
 
-Belirtilen bir [DateTimeOffset](../) değerini geçerli nesneden çıkarır.
+Geçerli nesneden belirtilen [DateTimeOffset](../) değerini çıkarır.
 
 ```cpp
 TimeSpan System::DateTimeOffset::Subtract(const DateTimeOffset &value) const
@@ -19,7 +19,7 @@ TimeSpan System::DateTimeOffset::Subtract(const DateTimeOffset &value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const DateTimeOffset\& | Çıkarılacak değer. |
+| value | const DateTimeOffset\& | Çıkarılacak değer. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ TimeSpan System::DateTimeOffset::Subtract(const DateTimeOffset &value) const
 ## Ayrıca Bakınız
 
 * Class [TimeSpan](../../timespan/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,7 +43,7 @@ DateTimeOffset System::DateTimeOffset::Subtract(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TimeSpan | Çıkarılacak değer. |
+| value | TimeSpan | Çıkarılacak değer. |
 
 ### ReturnValue
 
@@ -52,7 +51,6 @@ DateTimeOffset System::DateTimeOffset::Subtract(TimeSpan value) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

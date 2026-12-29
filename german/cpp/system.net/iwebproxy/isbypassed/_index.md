@@ -1,5 +1,5 @@
 ---
-title: "System::Net::IWebProxy::IsBypassed-Methode"
+title: "System::Net::IWebProxy::IsBypassed method"
 linktitle: "IsBypassed"
 second_title: "Aspose.Font für C++"
 description: "System::Net::IWebProxy::IsBypassed-Methode. Gibt einen Wert zurück, der angibt, ob der Proxy für den angegebenen Host in C++ nicht verwendet werden darf."

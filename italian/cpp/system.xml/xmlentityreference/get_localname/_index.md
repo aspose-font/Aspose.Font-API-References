@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_LocalName() override
 
 ### ReturnValue
 
-Per i nodi [XmlEntityReference](../), questo metodo restituisce il nome dell'entità referenziata.
+Per i nodi [XmlEntityReference](../), questo metodo restituisce il nome dell'entità di riferimento.
 
 ## Vedi anche
 

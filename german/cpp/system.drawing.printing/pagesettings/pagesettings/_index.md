@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PageSettings::PageSettings Konstruktor"
 linktitle: "PageSettings"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PageSettings::PageSettings‑Konstruktor. Erstellt eine neue Instanz der Klasse PageSettings in C++."
+description: "System::Drawing::Printing::PageSettings::PageSettings Konstruktor. Erstellt eine neue Instanz der PageSettings-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.printing/pagesettings/pagesettings/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/pagesettings/pagesettings/
 ## PageSettings::PageSettings() constructor
 
 
-Erstellt eine neue Instanz der Klasse [PageSettings](../).
+Erstellt eine neue Instanz der [PageSettings](../)-Klasse.
 
 ```cpp
 System::Drawing::Printing::PageSettings::PageSettings()
@@ -24,7 +24,7 @@ System::Drawing::Printing::PageSettings::PageSettings()
 ## PageSettings::PageSettings(const SharedPtr\<PrinterSettings\>\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [PageSettings](../).
+Erstellt eine neue Instanz der [PageSettings](../)-Klasse.
 
 ```cpp
 System::Drawing::Printing::PageSettings::PageSettings(const SharedPtr<PrinterSettings> &)

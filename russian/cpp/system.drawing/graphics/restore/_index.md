@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Restore метод"
+title: "метод System::Drawing::Graphics::Restore"
 linktitle: "Restore"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::Restore метод. Восстанавливает состояние этого объекта из сохранённого состояния в C++."
+description: "Метод System::Drawing::Graphics::Restore. Восстанавливает состояние этого объекта из сохранённого состояния в C++."
 type: docs
 weight: 7000
 url: /ru/cpp/system.drawing/graphics/restore/

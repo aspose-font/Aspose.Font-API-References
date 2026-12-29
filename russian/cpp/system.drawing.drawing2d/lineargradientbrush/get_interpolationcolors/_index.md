@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/get_interpolationcolor
 ## LinearGradientBrush::get_InterpolationColors method
 
 
-Возвращает объект [ColorBlend](../../colorblend/) объект, определяющий многоцветный линейный градиент.
+Возвращает объект [ColorBlend](../../colorblend/) , определяющий многоцветный линейный градиент.
 
 ```cpp
 SharedPtr<ColorBlend> System::Drawing::Drawing2D::LinearGradientBrush::get_InterpolationColors() const

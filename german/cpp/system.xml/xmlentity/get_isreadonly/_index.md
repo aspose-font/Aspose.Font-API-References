@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntity::get_IsReadOnly-Methode"
+title: "System::Xml::XmlEntity::get_IsReadOnly Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntity::get_IsReadOnly-Methode. Gibt einen Wert zurück, der angibt, ob der Knoten in C++ schreibgeschützt ist."
+description: "System::Xml::XmlEntity::get_IsReadOnly Methode. Gibt einen Wert zurück, der angibt, ob der Knoten in C++ schreibgeschützt ist."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmlentity/get_isreadonly/

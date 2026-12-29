@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype classe"
 linktitle: "reverse_iterator_prototype"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype classe. Itera gli elementi del contenitore sequenziale in ordine inverso in C++."
+description: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype classe. Itera gli elementi del contenitore di sequenza in ordine inverso in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.collections.objectmodel/collection/reverse_iterator_prototype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/collection/reverse_iterator_prototyp
 ## reverse_iterator_prototype class
 
 
-Itera gli elementi del contenitore sequenziale in ordine inverso.
+Itera gli elementi del contenitore di sequenza in ordine inverso.
 
 ```cpp
 template<typename U>class reverse_iterator_prototype : public Details::BaseIterator<std::bidirectional_iterator_tag, U, std::ptrdiff_t>

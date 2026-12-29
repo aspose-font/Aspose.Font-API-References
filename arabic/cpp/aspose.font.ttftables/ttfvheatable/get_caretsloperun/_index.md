@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRun طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRun method"
 linktitle: "get_CaretSlopeRun"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRun طريقة. يحصل على CaretSlopeRun في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRun. تسترجع CaretSlopeRun في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_caretsloperun/

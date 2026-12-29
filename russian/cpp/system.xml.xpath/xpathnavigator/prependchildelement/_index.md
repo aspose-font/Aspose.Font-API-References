@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/prependchildelement/
 ## XPathNavigator::PrependChildElement method
 
 
-Создает новый дочерний элемент в начале списка дочерних узлов текущего узла, используя указанный префикс пространства имен, локальное имя и URI пространства имен, а также указанное значение.
+Создаёт новый дочерний элемент в начале списка дочерних узлов текущего узла, используя указанный префикс пространства имён, локальное имя и URI пространства имён со значением.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChildElement(String prefix, String localName, String namespaceURI, String value)
@@ -19,10 +19,10 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChildElement(String pref
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | String | Префикс пространства имён нового дочернего элемента (если указан). |
-| localName | String | Локальное имя нового дочернего элемента (если указано). |
-| namespaceURI | String | URI пространства имён нового дочернего элемента (если указан). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
-| value | String | Значение нового дочернего элемента. Если передано [String::Empty](../../../system/string/empty/) или **nullptr**, создаётся пустой элемент. |
+| prefix | Строка | Префикс пространства имен нового дочернего элемента (если есть). |
+| localName | Строка | Локальное имя нового дочернего элемента (если есть). |
+| namespaceURI | String | URI пространства имен нового дочернего элемента (если есть). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
+| value | String | Значение нового дочернего элемента. Если переданы [String::Empty](../../../system/string/empty/) или **nullptr**, создаётся пустой элемент. |
 
 ## См. также
 

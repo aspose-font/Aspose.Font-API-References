@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::set_InnerText metodo"
+title: "Metodo System::Xml::XmlElement::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::set_InnerText metodo. Imposta i valori concatenati del nodo e di tutti i suoi figli in C++."
+description: "Metodo System::Xml::XmlElement::set_InnerText. Imposta i valori concatenati del nodo e di tutti i suoi figli in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.xml/xmlelement/set_innertext/

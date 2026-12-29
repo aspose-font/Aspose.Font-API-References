@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/operator+/
 ## TimeSpan::operator+() const method
 
 
-يعيد نفسه.
+يرجع self.
 
 ```cpp
 TimeSpan System::TimeSpan::operator+() const
@@ -19,13 +19,12 @@ TimeSpan System::TimeSpan::operator+() const
 ## انظر أيضًا
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::operator+(TimeSpan) const method
 
 
-تُرجِع نسخة جديدة من فئة [TimeSpan](../) تمثِّل فاصلًا زمنيًا هو مجموع الفواصل الزمنية الممثَّلة بالكائن الحالي والكائن المحدد.
+تُرجع نسخة جديدة من فئة [TimeSpan](../) التي تمثّل فاصلًا زمنيًا هو مجموع الفواصل الزمنية الممثّلة بواسطة الكائن الحالي والكائن المحدد.
 
 ```cpp
 TimeSpan System::TimeSpan::operator+(TimeSpan value) const
@@ -34,15 +33,14 @@ TimeSpan System::TimeSpan::operator+(TimeSpan value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | TimeSpan | كائن [TimeSpan](../) الذي يمثل الفاصل الزمني المراد إضافته |
+| value | TimeSpan | الكائن [TimeSpan](../) الذي يمثل الفاصل الزمني للإضافة |
 
 ### ReturnValue
 
-نسخة جديدة من فئة [TimeSpan](../) تمثِّل فاصلًا زمنيًا هو مجموع الفواصل الزمنية الممثَّلة بالكائن الحالي والكائن المحدد.
+نسخة جديدة من فئة [TimeSpan](../) التي تمثّل فاصلًا زمنيًا هو مجموع الفواصل الزمنية الممثّلة بواسطة الكائن الحالي والكائن المحدد.
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

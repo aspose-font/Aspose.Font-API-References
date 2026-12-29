@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::get_Encoding Methode"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffFont::get_Encoding Methode. Ruft die Schriftkodierung in C++ ab."
+description: "Aspose::Font::Cff::CffFont::get_Encoding Methode. Gibt die Font-Kodierung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.cff/cfffont/get_encoding/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/get_encoding/
 ## CffFont::get_Encoding method
 
 
-Gibt die [Font](../../../aspose.font/font/) Kodierung zurück.
+Gibt die Kodierung der [Font](../../../aspose.font/font/) zurück.
 
 ```cpp
 System::SharedPtr<IFontEncoding> Aspose::Font::Cff::CffFont::get_Encoding() override

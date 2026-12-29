@@ -2,7 +2,7 @@
 title: "Méthode System::Collections::Generic::LinkedList::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::LinkedList::Contains méthode. Vérifie si l'élément est présent dans la liste en C++."
+description: "Méthode System::Collections::Generic::LinkedList::Contains. Vérifie si l'élément est présent dans la liste en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.collections.generic/linkedlist/contains/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à rechercher. |
+| element | const T\& | Élément à rechercher. |
 
 ### ReturnValue
 
-Vrai si **element** est trouvé, faux sinon.
+Vrai si **element** est trouvé, sinon faux.
 
 ## Voir aussi
 

@@ -19,7 +19,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::GetElementById(String el
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elementId | Stringa | L'attributo ID da confrontare. |
+| elementId | Stringa | L'attributo ID da corrispondere. |
 
 ### ReturnValue
 

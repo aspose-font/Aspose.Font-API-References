@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_privatedictpro
 ## TopDictDataProvider::get_PrivateDictProvider method
 
 
-يحصل على الموفر لـ Private DICT أو NULL إذا لم يكن هناك قاموس Private موجود للقاموس العلوي الحالي.
+يحصل على موفر لـ Private DICT أو NULL إذا لم يكن هناك قاموس Private موجود للقاموس الأعلى مستوى الحالي.
 
 ```cpp
 System::SharedPtr<PrivateDictDataProvider> Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider()

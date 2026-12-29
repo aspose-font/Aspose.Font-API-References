@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_To طريقة"
 linktitle: "get_To"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_To. تحصل على الموضع الذي يجب أن يتوقف عنده إرسال البيانات في C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_To طريقة. يحصل على موضع يجب أن يتوقف عنده إرسال البيانات في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/get_to/

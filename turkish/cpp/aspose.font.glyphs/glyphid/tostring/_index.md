@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::ToString yöntemi"
+title: "Aspose::Font::Glyphs::GlyphId::ToString metodu"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphId::ToString yöntemi. C++'de glif kimliğinin dize temsili döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::GlyphId::ToString metodu. C++'de glif kimliğinin string temsilini döndürür."
 type: docs
 weight: 600
 url: /tr/cpp/aspose.font.glyphs/glyphid/tostring/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.glyphs/glyphid/tostring/
 Glif kimliğinin string temsilini döndürür.
 
 ```cpp
-System::String Aspose::Font::Glyphs::GlyphId::ToString() const =0
+System::String Aspose::Font::Glyphs::GlyphId::ToString() const override=0
 ```
 
 

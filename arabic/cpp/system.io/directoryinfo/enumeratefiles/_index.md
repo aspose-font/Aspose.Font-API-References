@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::EnumerateFiles method"
+title: "System::IO::DirectoryInfo::EnumerateFiles طريقة"
 linktitle: "EnumerateFiles"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::DirectoryInfo::EnumerateFiles method. يُرجِع مجموعة قابلة للتعداد تحتوي على جميع الملفات الموجودة في المجلد الممثل بالكائن الحالي في C++."
+description: "System::IO::DirectoryInfo::EnumerateFiles طريقة. تُرجع مجموعة قابلة للتعداد تحتوي على جميع الملفات الموجودة في الدليل الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/directoryinfo/enumeratefiles/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directoryinfo/enumeratefiles/
 ## DirectoryInfo::EnumerateFiles() method
 
 
-يرجع مجموعة قابلة للتعداد تحتوي على جميع الملفات الموجودة في الدليل الذي تمثله الكائن الحالي.
+يعيد مجموعة قابلة للتعداد تحتوي على جميع الملفات الموجودة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles()
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -27,7 +26,7 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles()
 ## DirectoryInfo::EnumerateFiles(const String\&) method
 
 
-يبحث عن الملفات التي تلبي معايير البحث المحددة في الدليل الذي تمثله الكائن الحالي.
+يبحث عن الملفات التي تلبي معايير البحث المحددة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(const String &searchPattern)
@@ -36,16 +35,15 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| searchPattern | const String\& | نمط الاسم للملفات التي يتم البحث عنها |
+| searchPattern | const String\& | نمط اسم الملفات المراد البحث عنها |
 
 ### ReturnValue
 
-المجموعة القابلة للتعداد من المؤشرات المشتركة إلى كائنات [FileInfo](../../fileinfo/) تمثل الملفات التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
+مجموعة قابلة للتعداد من المؤشرات المشتركة إلى كائنات [FileInfo](../../fileinfo/) تمثل الملفات التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -54,7 +52,7 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 ## DirectoryInfo::EnumerateFiles(const String\&, SearchOption) method
 
 
-يبحث عن الملفات التي تلبي معايير البحث المحددة إما في الدليل الذي تمثله الكائن الحالي أو في شجرة الملفات الكاملة التي جذورها الدليل الذي تمثله الكائن الحالي.
+يبحث عن الملفات التي تلبي معايير البحث المحددة إما في الدليل الممثل بواسطة الكائن الحالي أو في شجرة الأدلة الكاملة المتجذرة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(const String &searchPattern, SearchOption searchOption)
@@ -63,17 +61,16 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| searchPattern | const String\& | نمط الاسم للملفات التي يتم البحث عنها |
-| searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في المجلد الممثل بالكائن الحالي فقط أو في شجرة المجلدات الكاملة المتجذرة في المجلد الممثل بالكائن الحالي |
+| searchPattern | const String\& | نمط اسم الملفات المراد البحث عنها |
+| searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في الدليل الذي يمثله الكائن الحالي فقط أم في شجرة الأدلة بالكامل المتجذرة في الدليل الذي يمثله الكائن الحالي |
 
 ### ReturnValue
 
-المجموعة القابلة للتعداد من المؤشرات المشتركة إلى كائنات [FileInfo](../../fileinfo/) تمثل الملفات التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
+مجموعة قابلة للتعداد من المؤشرات المشتركة إلى كائنات [FileInfo](../../fileinfo/) تمثل الملفات التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

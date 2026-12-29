@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICryptoTransform classe"
+title: "System::Security::Cryptography::ICryptoTransform class"
 linktitle: "ICryptoTransform"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Security::Cryptography::ICryptoTransform. Classe de base du transformateur cryptographique. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la passer aux fonctions en argument en C++."
+description: "Classe System::Security::Cryptography::ICryptoTransform. Classe de base du transformateur cryptographique. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.security.cryptography/icryptotransform/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/icryptotransform/
 ## ICryptoTransform class
 
 
-Classe de base du transformateur cryptographique. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la passer aux fonctions en argument.
+Classe de base du transformateur cryptographique. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class ICryptoTransform : public virtual System::Object

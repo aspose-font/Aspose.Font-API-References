@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::ValueType::Equals"
+title: "méthode System::ValueType::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ValueType::Equals. Prend en charge la comparaison des types valeur et des types référence en C++."
+description: "méthode System::ValueType::Equals. Prend en charge la comparaison de types valeur et de types référence en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/valuetype/equals/

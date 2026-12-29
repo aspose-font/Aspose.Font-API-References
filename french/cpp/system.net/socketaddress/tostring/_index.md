@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Net::SocketAddress::ToString"
+title: "Méthode System::Net::SocketAddress::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::SocketAddress::ToString. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/socketaddress/tostring/
 ## SocketAddress::ToString method
 
 
-Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne de caractères.
 
 ```cpp
 String System::Net::SocketAddress::ToString() const override

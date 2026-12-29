@@ -1,8 +1,8 @@
 ---
-title: "System::Char::GetNumericValue méthode"
+title: "System::Char::GetNumericValue method"
 linktitle: "GetNumericValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::GetNumericValue méthode. Convertit le caractère UTF-16 spécifié en valeur numérique à virgule flottante double précision en C++."
+description: "System::Char::GetNumericValue method. Convertit le caractère UTF-16 spécifié en une valeur numérique à virgule flottante double précision en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/char/getnumericvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/char/getnumericvalue/
 ## Char::GetNumericValue method
 
 
-Convertit le caractère UTF-16 spécifié en valeur numérique à virgule flottante double précision.
+Convertit le caractère UTF-16 spécifié en une valeur numérique à virgule flottante double précision.
 
 ```cpp
 static double System::Char::GetNumericValue(char_t c)

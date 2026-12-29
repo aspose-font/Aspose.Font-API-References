@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_Password(const Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa della password. |
+| valore | const String\\& | Stringa della password. |
 
 ## Vedi anche
 

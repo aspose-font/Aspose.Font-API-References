@@ -19,6 +19,5 @@ ScopedCulture & System::ScopedCulture::operator=(const ScopedCulture &)=delete
 ## См. также
 
 * Class [ScopedCulture](../)
-* Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault метод"
 linktitle: "LINQ_ElementAtOrDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault метод. Возвращает элемент по указанному индексу в последовательности в C++."
+description: "Метод System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault. Возвращает элемент с указанным индексом в последовательности в C++."
 type: docs
-weight: 1400
+weight: 1600
 url: /ru/cpp/system.collections.generic/ienumerable/linq_elementatordefault/
 ---
 ## IEnumerable::LINQ_ElementAtOrDefault method
@@ -19,11 +19,11 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int inde
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс для получения элемента. |
+| index | int | [Index](../../../system/index/) для получения элемента. |
 
 ### ReturnValue
 
-Элемент по указанному индексу или значение, созданное по умолчанию, если не найден.
+Элемент с указанным индексом или значение, созданное по умолчанию, если не найден.
 
 ## См. также
 

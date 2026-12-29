@@ -1,10 +1,10 @@
 ---
 title: "Metodo System::ObjectExt::GetHashCode"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::ObjectExt::GetHashCode. Implementa le chiamate GetHashCode(); funziona sia sulle sottoclassi di Object sia su tipi non correlati in C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /it/cpp/system/objectext/gethashcode/
 ---
 ## ObjectExt::GetHashCode method

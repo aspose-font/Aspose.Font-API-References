@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::ToBoost"
+title: "System::IO::Path::ToBoost طريقة"
 linktitle: "ToBoost"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::ToBoost. تُرجِع نسخة من فئة boost::filesystem::path التي تمثل المسار المحدد في C++."
+description: "System::IO::Path::ToBoost طريقة. يُرجِع نسخة من فئة boost::filesystem::path التي تمثل المسار المحدد في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.io/path/toboost/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/path/toboost/
 ## Path::ToBoost method
 
 
-يعيد مثالًا من الفئة boost::filesystem::path التي تمثل المسار المحدد.
+يعيد نسخة من فئة boost::filesystem::path التي تمثل المسار المحدد.
 
 ```cpp
 static boost::filesystem::path System::IO::Path::ToBoost(const String &path)
@@ -23,7 +23,7 @@ static boost::filesystem::path System::IO::Path::ToBoost(const String &path)
 
 ### ReturnValue
 
-مثال جديد من فئة boost::filesystem::path التي تمثل **path**
+نسخة جديدة من فئة boost::filesystem::path التي تمثل **path**
 
 ## انظر أيضًا
 

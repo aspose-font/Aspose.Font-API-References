@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension Konstruktor"
+title: "System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension-Konstruktor"
 linktitle: "XmlSchemaComplexContentExtension"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension Konstruktor. Initialisiert eine neue Instanz der Klasse XmlSchemaComplexContentExtension in C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension-Konstruktor. Initialisiert eine neue Instanz der XmlSchemaComplexContentExtension-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemacomplexcontentextension/xmlschemacomplexcontentextension/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplexcontentextension/xmlschemacomplex
 ## XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XmlSchemaComplexContentExtension](../).
+Initialisiert eine neue Instanz der [XmlSchemaComplexContentExtension](../)-Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension()

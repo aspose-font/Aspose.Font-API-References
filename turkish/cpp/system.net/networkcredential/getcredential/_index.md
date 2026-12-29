@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::GetCredential metodu"
+title: "System::Net::NetworkCredential::GetCredential yöntemi"
 linktitle: "GetCredential"
-second_title: "Aspose.Font için C++"
-description: "System::Net::NetworkCredential::GetCredential metodu. Belirtilen ana bilgisayar adı, bağlantı noktası ve kimlik doğrulama türü için kimlik bilgilerini C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::NetworkCredential::GetCredential yöntemi. Belirtilen ana bilgisayar adı, bağlantı noktası ve kimlik doğrulama türü için kimlik bilgilerini C++'da döndürür."
 type: docs
 weight: 500
 url: /tr/cpp/system.net/networkcredential/getcredential/
@@ -26,7 +26,6 @@ System::SharedPtr<NetworkCredential> System::Net::NetworkCredential::GetCredenti
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NetworkCredential](../)
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)
 * Namespace [System::Net](../../)
@@ -49,7 +48,6 @@ System::SharedPtr<NetworkCredential> System::Net::NetworkCredential::GetCredenti
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NetworkCredential](../)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

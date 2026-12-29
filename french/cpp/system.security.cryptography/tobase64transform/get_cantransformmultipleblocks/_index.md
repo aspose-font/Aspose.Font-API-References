@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks méthode"
-linktitle: "obtenir_CanTransformMultipleBlocks"
+title: "méthode System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks"
+linktitle: "get_CanTransformMultipleBlocks"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks méthode. Obtient une valeur indiquant si plusieurs blocs peuvent être transformés en C++."
+description: "méthode System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks. Obtient une valeur indiquant si plusieurs blocs peuvent être transformés en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography/tobase64transform/get_cantransformmultipleblocks/

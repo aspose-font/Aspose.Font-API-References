@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::MemoryStream::Read"
+title: "System::IO::MemoryStream::Read метод"
 linktitle: "Read"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::Read. Считывает указанное количество байтов из потока и записывает их в заданный массив байтов в C++."
+description: "System::IO::MemoryStream::Read метод. Считывает указанное количество байтов из потока и записывает их в указанный массив байтов в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.io/memorystream/read/
@@ -19,7 +19,7 @@ int32_t System::IO::MemoryStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 
@@ -45,7 +45,7 @@ int32_t System::IO::MemoryStream::Read(const System::Details::ArrayView<uint8_t>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Представление массива байтов, в которое записываются считанные байты |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Представление массива байтов, в которое записываются прочитанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 

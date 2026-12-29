@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/font/set_fontname/
 ## Font::set_FontName method
 
 
-Получает или задаёт имя гарнитуры [Font](../).
+Получает или задает имя гарнитуры [Font](../).
 
 ```cpp
 void Aspose::Font::Font::set_FontName(System::String value) override=0

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ResultValueTask::ConfigureAwait"
+title: "System::Threading::Tasks::ResultValueTask::ConfigureAwait метод"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ResultValueTask::ConfigureAwait. Настраивает awaiter для этой задачи в C++."
+description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait метод. Настраивает awaiter для этой задачи в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading.tasks/resultvaluetask/configureawait/
@@ -19,7 +19,7 @@ Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T> System::Threadi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | true, чтобы попытаться передать продолжение обратно в исходный захваченный контекст; иначе false. |
+| continueOnCapturedContext | bool | true, чтобы попытаться переместить продолжение обратно в исходный захваченный контекст; иначе false. |
 
 ### ReturnValue
 

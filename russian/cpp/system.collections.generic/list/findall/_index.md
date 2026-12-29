@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::List::FindAll"
+title: "System::Collections::Generic::List::FindAll метод"
 linktitle: "FindAll"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::FindAll. Ищет элементы, соответствующие заданному предикату, в C++."
+description: "System::Collections::Generic::List::FindAll метод. Ищет элементы, соответствующие заданному предикату, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.collections.generic/list/findall/

@@ -24,7 +24,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -42,7 +41,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +61,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -82,13 +79,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
 
 
-Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанные форматы, поставщик форматов и стили, и возвращает результат преобразования.
+Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанные форматы, поставщик формата и стили, и возвращает результат преобразования.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles, TimeSpan &result)
@@ -97,15 +93,15 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) строк форматов. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | стили | Globalization::TimeSpanStyles | Определяет элементы, которые могут присутствовать во входной строке. |
 | result | TimeSpan\& | Временной интервал, соответствующий строке. |
 
 ### ReturnValue
 
-True если строка была успешно преобразована; иначе false.
+True, если строка была успешно преобразована; в противном случае — false.
 
 ## См. также
 
@@ -115,13 +111,12 @@ True если строка была успешно преобразована; �
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
 
 
-Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанные форматы и поставщик форматов, и возвращает результат преобразования.
+Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанные форматы и поставщик формата, и возвращает результат преобразования.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, TimeSpan &result)
@@ -130,14 +125,14 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) строк форматов. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | result | TimeSpan\& | Временной интервал, соответствующий строке. |
 
 ### ReturnValue
 
-True если строка была успешно преобразована; иначе false.
+True, если строка была успешно преобразована; в противном случае — false.
 
 ## См. также
 
@@ -145,7 +140,6 @@ True если строка была успешно преобразована; �
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -164,7 +158,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) method
@@ -180,7 +173,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -200,7 +192,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -217,7 +208,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -237,7 +227,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -255,13 +244,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
 
 
-Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанный формат, поставщик форматов и стили, и возвращает результат преобразования.
+Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанный формат, поставщик формата и стили, и возвращает результат преобразования.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles, TimeSpan &result)
@@ -270,15 +258,15 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | формат | const String\& | Стандартная или пользовательская строка формата. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | стили | Globalization::TimeSpanStyles | Определяет элементы, которые могут присутствовать во входной строке. |
 | result | TimeSpan\& | Временной интервал, соответствующий строке. |
 
 ### ReturnValue
 
-True если строка была успешно преобразована; иначе false.
+True, если строка была успешно преобразована; в противном случае — false.
 
 ## См. также
 
@@ -287,13 +275,12 @@ True если строка была успешно преобразована; �
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
 
 
-Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанный формат и поставщик форматов, и возвращает результат преобразования.
+Преобразует строку в эквивалентный объект [TimeSpan](../), используя указанный формат и поставщик формата, и возвращает результат преобразования.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, TimeSpan &result)
@@ -302,21 +289,20 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | формат | const String\& | Стандартная или пользовательская строка формата. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | result | TimeSpan\& | Временной интервал, соответствующий строке. |
 
 ### ReturnValue
 
-True если строка была успешно преобразована; иначе false.
+True, если строка была успешно преобразована; в противном случае — false.
 
 ## См. также
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -334,7 +320,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, std::nullptr_t, TimeSpan\&) method
@@ -349,7 +334,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 ## См. также
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

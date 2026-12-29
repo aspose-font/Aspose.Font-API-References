@@ -4,7 +4,7 @@ linktitle: "InizializzaOggetto"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::InitObject. Avvia l'inizializzazione di un oggetto con proprietà condivisa in C++."
 type: docs
-weight: 21900
+weight: 23600
 url: /it/cpp/system/initobject/
 ---
 ## System::InitObject method

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_SendBufferSize method"
+title: "System::Net::Sockets::Socket::get_SendBufferSize метод"
 linktitle: "get_SendBufferSize"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_SendBufferSize method. Получает размер буфера отправки в C++."
+description: "System::Net::Sockets::Socket::get_SendBufferSize метод. Возвращает размер буфера отправки в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.net.sockets/socket/get_sendbuffersize/

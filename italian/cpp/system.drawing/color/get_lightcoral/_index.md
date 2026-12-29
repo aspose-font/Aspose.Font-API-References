@@ -19,6 +19,5 @@ static Color System::Drawing::Color::get_LightCoral()
 ## Vedi anche
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

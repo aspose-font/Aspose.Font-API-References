@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute classe"
 linktitle: "XmlAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute classe. Rappresenta un attributo. I valori validi e predefiniti per l'attributo sono definiti in una definizione di tipo documento (DTD) o schema in C++."
+description: "System::Xml::XmlAttribute classe. Rappresenta un attributo. I valori validi e predefiniti per l'attributo sono definiti in una definizione di tipo di documento (DTD) o schema in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattribute/
 ## XmlAttribute class
 
 
-Rappresenta un attributo. I valori validi e predefiniti per l'attributo sono definiti in una definizione di tipo documento (DTD) o in uno schema.
+Rappresenta un attributo. I valori validi e predefiniti per l'attributo sono definiti in una definizione di tipo documento (DTD) o schema.
 
 ```cpp
 class XmlAttribute : public System::Xml::XmlNode
@@ -28,7 +28,7 @@ class XmlAttribute : public System::Xml::XmlNode
 | [get_NamespaceURI](./get_namespaceuri/)() override | Restituisce l'URI dello spazio dei nomi di questo nodo. |
 | [get_NodeType](./get_nodetype/)() override | Restituisce il tipo del nodo corrente. |
 | [get_OwnerDocument](./get_ownerdocument/)() override | Restituisce il [XmlDocument](../xmldocument/) a cui appartiene questo nodo. |
-| virtual [get_OwnerElement](./get_ownerelement/)() | Restituisce l'[XmlElement](../xmlelement/) a cui appartiene l'attributo. |
+| virtual [get_OwnerElement](./get_ownerelement/)() | Restituisce lo [XmlElement](../xmlelement/) a cui appartiene l'attributo. |
 | [get_Prefix](./get_prefix/)() override | Restituisce il prefisso dello spazio dei nomi di questo nodo. |
 | [get_SchemaInfo](./get_schemainfo/)() override | Restituisce il post-schema-validation-infoset che è stato assegnato a questo nodo come risultato della convalida dello schema. |
 | virtual [get_Specified](./get_specified/)() | Restituisce un valore che indica se il valore dell'attributo è stato impostato esplicitamente. |
@@ -46,14 +46,14 @@ class XmlAttribute : public System::Xml::XmlNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Salva il nodo nello [XmlWriter](../xmlwriter/) specificato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::DirectoryInfo конструктор"
+title: "Конструктор System::IO::DirectoryInfo::DirectoryInfo"
 linktitle: "DirectoryInfo"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::DirectoryInfo конструктор. Создаёт экземпляр класса DirectoryInfo по указанному пути в C++."
+description: "Конструктор System::IO::DirectoryInfo::DirectoryInfo. Создаёт экземпляр класса DirectoryInfo по указанному пути в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/directoryinfo/directoryinfo/
@@ -19,7 +19,7 @@ System::IO::DirectoryInfo::DirectoryInfo(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь, по которому будет создан экземпляр; путь не обязан указывать на существующий объект |
+| path | const String\& | Путь, по которому будет создан экземпляр; путь не обязан указывать на существующий объект. |
 
 ## См. также
 

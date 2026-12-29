@@ -4,7 +4,7 @@ linktitle: "System::Timers"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::Timers в C++."
 type: docs
-weight: 7100
+weight: 8300
 url: /ru/cpp/system.timers/
 ---
 
@@ -18,6 +18,6 @@ url: /ru/cpp/system.timers/
 | [Timer](./timer/) | [Timer](./timer/) который вызывает делегат в цикле. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [ElapsedEventHandler](./elapsedeventhandler/) | Тип делегата для обработки события таймера. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PixelFormat enum"
+title: "Перечисление System::Drawing::Drawing2D::PixelFormat"
 linktitle: "PixelFormat"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::PixelFormat enum. Указывает формат цветовых данных пикселя в C++."
+description: "Перечисление System::Drawing::Drawing2D::PixelFormat. Указывает формат цветовых данных пикселя в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing.drawing2d/pixelformat/
@@ -20,7 +20,7 @@ enum class PixelFormat
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Format32bppRgb | 2498570 | Указывает, что формат пикселя — 32 бита на пиксель, по 8 бит для каждого из компонентов красного, зелёного и синего, а оставшиеся 8 бит не используются. |
+| Format32bppRgb | 2498570 | Указывает, что формат пикселя — 32 бита на пиксель с 8 битами для каждой из компонентов красного, зелёного и синего, а оставшиеся 8 бит не используются. |
 
 ## См. также
 

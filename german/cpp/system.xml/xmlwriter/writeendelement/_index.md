@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteEndElement Methode"
+title: "System::Xml::XmlWriter::WriteEndElement‑Methode"
 linktitle: "WriteEndElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteEndElement Methode. Wenn in einer abgeleiteten Klasse überschrieben, schließt es ein Element und entfernt den entsprechenden Namensraum‑Scope in C++."
+description: "System::Xml::XmlWriter::WriteEndElement‑Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schließt sie ein Element und entfernt den entsprechenden Namensraum‑Scope in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml/xmlwriter/writeendelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/writeendelement/
 ## XmlWriter::WriteEndElement method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, schließt ein Element und entfernt den entsprechenden Namensraum‑Bereich.
+Wenn in einer abgeleiteten Klasse überschrieben, schließt es ein Element und entfernt den entsprechenden Namensraum‑Bereich.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndElement()=0

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaCollection::get_NameTable"
+title: "méthode System::Xml::Schema::XmlSchemaCollection::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaCollection::get_NameTable. Retourne le XmlNameTable par défaut utilisé par le XmlSchemaCollection lors du chargement de nouveaux schémas en C++."
+description: "méthode System::Xml::Schema::XmlSchemaCollection::get_NameTable. Retourne le XmlNameTable par défaut utilisé par la XmlSchemaCollection lors du chargement de nouveaux schémas en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemacollection/get_nametable/

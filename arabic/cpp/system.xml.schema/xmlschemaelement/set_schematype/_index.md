@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_SchemaType طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaElement::set_SchemaType"
 linktitle: "set_SchemaType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SchemaType طريقة. يحدد نوع العنصر. يمكن أن يكون إما نوعًا مركبًا أو نوعًا بسيطًا في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::set_SchemaType. تُعيّن نوع العنصر. يمكن أن يكون إما نوعًا مركبًا أو نوعًا بسيطًا في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_schematype/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_SchemaType(const SharedPtr<XmlSc
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaType\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaType\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

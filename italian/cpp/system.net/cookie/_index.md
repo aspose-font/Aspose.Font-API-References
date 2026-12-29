@@ -1,16 +1,16 @@
 ---
-title: "classe System::Net::Cookie"
+title: "System::Net::Cookie classe"
 linktitle: "Cookie"
 second_title: "Aspose.Font per C++"
-description: "classe System::Net::Cookie. Rappresenta un cookie HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Cookie classe. Rappresenta un cookie HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 100
+weight: 200
 url: /it/cpp/system.net/cookie/
 ---
 ## Cookie class
 
 
-Rappresenta un cookie HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un cookie HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Cookie : public System::Object
@@ -41,7 +41,7 @@ class Cookie : public System::Object
 | [get_Port](./get_port/)() const | Ottiene il valore dell'attributo 'Port'. |
 | [get_PortList](./get_portlist/)() const | Restituisce la collezione dei valori dell'attributo 'Port'. |
 | [get_Secure](./get_secure/)() const | Ottiene il valore dell'attributo 'Secure'. |
-| [get_TimeStamp](./get_timestamp/)() const | Restituisce il tempo in cui il cookie è stato creato. |
+| [get_TimeStamp](./get_timestamp/)() const | Restituisce l'ora in cui è stato creato il cookie. |
 | [get_Value](./get_value/)() const | Ottiene il valore del cookie. |
 | [get_Variant](./get_variant/)() const | Ottiene la specifica del cookie. |
 | [get_Version](./get_version/)() const | Ottiene il valore dell'attributo '[Version](../../system/version/)'. |
@@ -63,8 +63,8 @@ class Cookie : public System::Object
 | [set_Variant](./set_variant/)(CookieVariant) | Imposta la specifica del cookie. |
 | [set_Version](./set_version/)(int32_t) | Imposta il valore dell'attributo '[Version](../../system/version/)'. |
 | [ToServerString](./toserverstring/)() | Serializza l'istanza corrente nella rappresentazione stringa. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
-| [VerifySetDefaults](./verifysetdefaults/)(CookieVariant, System::SharedPtr\<Uri\>, bool, String, bool, bool) | Verifica e imposta i valori predefiniti dell'attributo. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
+| [VerifySetDefaults](./verifysetdefaults/)(CookieVariant, System::SharedPtr\<Uri\>, bool, String, bool, bool) | Verifica e imposta i valori degli attributi predefiniti. |
 ## Campi
 
 | Campo | Descrizione |
@@ -76,6 +76,8 @@ class Cookie : public System::Object
 | static [EqualsLiteral](./equalsliteral/) | Il separatore usato per separare il nome e il valore di un attributo. |
 | static [ExpiresAttributeName](./expiresattributename/) | Il nome dell'attributo 'Expires'. |
 | static [HttpOnlyAttributeName](./httponlyattributename/) | Il nome dell'attributo 'HttpOnly'. |
+| [IsQuotedDomain](./isquoteddomain/) | Un valore che indica se il dominio è racchiuso tra virgolette. |
+| [IsQuotedVersion](./isquotedversion/) | Un valore che indica se la versione è racchiusa tra virgolette. |
 | static [MaxAgeAttributeName](./maxageattributename/) | Il nome dell'attributo 'Max-Age'. |
 | static [MaxSupportedVersion](./maxsupportedversion/) | Informazioni RTTI. |
 | static [MaxSupportedVersionString](./maxsupportedversionstring/) | La rappresentazione stringa della versione massima supportata. |

@@ -4,7 +4,7 @@ linktitle: "FromHbitmap"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Image::FromHbitmap. Construit un objet Bitmap à partir du bitmap GDI spécifié en C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /fr/cpp/system.drawing/image/fromhbitmap/
 ---
 ## Image::FromHbitmap method
@@ -28,7 +28,6 @@ Un pointeur partagé vers l'objet [Bitmap](../../bitmap/) créé
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../../bitmap/)
 * Class [Image](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

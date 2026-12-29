@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count method"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count метод"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count method. Получает количество элементов контейнера в C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count метод. Получает количество элементов контейнера в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.objectmodel/readonlycollection/get_count/

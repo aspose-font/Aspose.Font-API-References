@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator metodo"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator metodo. Ottiene l'implementazione dell'iteratore begin per il contenitore corrente in C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator metodo. Ottiene l'implementazione dell'iteratore di inizio per il contenitore corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginiterator/

@@ -23,7 +23,7 @@ Die Header, die mit jeder Anfrage gesendet werden.
 ## Hinweise
 
 
-Gibt die Header zurück, die mit jeder Anfrage gesendet werden.
+Ermittelt die Header, die mit jeder Anfrage gesendet werden.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

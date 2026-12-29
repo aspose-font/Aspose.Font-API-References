@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlEntity::get_NodeType() override
 
 ### ReturnValue
 
-Der Knotentyp. Für [XmlEntity](../)-Knoten ist der Wert [XmlNodeType::Entity](../../xmlnodetype/).
+Der Knotentyp. Für [XmlEntity](../)‑Knoten ist der Wert [XmlNodeType::Entity](../../xmlnodetype/).
 
 ## Siehe auch
 

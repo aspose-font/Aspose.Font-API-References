@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction méthode"
+title: "Méthode System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction"
 linktitle: "get_EnableDocumentFunction"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction méthode. Retourne une valeur indiquant s'il faut activer la prise en charge de la fonction XSLT document() en C++."
+description: "Méthode System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction. Retourne une valeur indiquant s'il faut activer la prise en charge de la fonction XSLT document() en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.xsl/xsltsettings/get_enabledocumentfunction/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/xsltsettings/get_enabledocumentfunction/
 ## XsltSettings::get_EnableDocumentFunction method
 
 
-Renvoie une valeur indiquant s'il faut activer la prise en charge de la fonction XSLT **document()**.
+Renvoie une valeur indiquant s’il faut activer le support de la fonction XSLT **document()**.
 
 ```cpp
 bool System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction()

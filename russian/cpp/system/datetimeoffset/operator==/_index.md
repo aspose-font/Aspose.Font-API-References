@@ -28,7 +28,6 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::operator==(std::nullptr_t) const method

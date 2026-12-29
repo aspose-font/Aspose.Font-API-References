@@ -1,8 +1,8 @@
 ---
-title: "méthode Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table::GetAllCodes"
+title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table::GetAllCodes méthode"
 linktitle: "GetAllCodes"
 second_title: "Aspose.Font pour C++"
-description: "méthode Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table::GetAllCodes. Récupère tous les codes de la sous-table du CMap actuel en C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat2Table::GetAllCodes méthode. Obtient tous les codes du sous-tableau du CMap actuel en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttfcmapformats/ttfcmapformat2table/getallcodes/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Collections::Generic::List<uint32_t>> Aspose::Font::Tt
 
 ### ReturnValue
 
-tous les codes de la sous-table du CMap actuel.
+tous les codes du sous-tableau du CMap actuel.
 
 ## Voir aussi
 

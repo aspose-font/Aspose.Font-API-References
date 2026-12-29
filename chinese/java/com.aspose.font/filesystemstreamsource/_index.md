@@ -1,13 +1,13 @@
 ---
 title: "FileSystemStreamSource"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示基于文件系统的流源。"
 type: docs
-weight: 31
+weight: 32
 url: /zh/java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**
-java.lang.Object, [com.aspose.font.StreamSource](../../com.aspose.font/streamsource)
+java.lang.Object，[com.aspose.font.StreamSource](../../com.aspose.font/streamsource)
 ```
 public class FileSystemStreamSource extends StreamSource
 ```
@@ -49,7 +49,7 @@ public FileSystemStreamSource(String fileName)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 文件名 | java.lang.String | 文件名。 |
+| fileName | java.lang.String | 文件名。 |
 
 ### deepClone() {#deepClone--}
 ```
@@ -102,7 +102,7 @@ public InputStream getFontStream()
 ```
 
 
-返回 Font 文件流。使用后请记得关闭流。
+返回 Font 文件流。使用后别忘了关闭流。
 
 **Returns:**
 java.io.InputStream - Font 文件流。
@@ -132,10 +132,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-子类可能阻止流关闭。如果流源希望在使用后关闭流，则返回 true。否则返回 false。
+子类可能阻止流关闭。如果流源希望在使用后关闭流，则返回 true；否则返回 false。
 
 **Returns:**
-boolean - 若流源希望在使用后关闭流，则为 true；否则为 false。
+boolean - 如果流源希望在使用后关闭流则为 true，否则为 false。
 ### notify() {#notify--}
 ```
 public final native void notify()

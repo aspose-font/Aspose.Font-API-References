@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::set_OutParameters yöntemi"
+title: "System::Web::Services::Protocols::SoapMessage::set_OutParameters method"
 linktitle: "set_OutParameters"
-second_title: "Aspose.Font için C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_OutParameters yöntemi. C++'ta XML Web hizmeti metoduna geçirilen çıkış parametrelerini ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Web::Services::Protocols::SoapMessage::set_OutParameters method. Çıktı parametrelerini C++'da XML Web hizmeti metoduna geçirilen şekilde ayarlar."
 type: docs
 weight: 2300
 url: /tr/cpp/system.web.services.protocols/soapmessage/set_outparameters/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.web.services.protocols/soapmessage/set_outparameters/
 ## SoapMessage::set_OutParameters method
 
 
-XML [Web](../../../system.web/) hizmet metoduna geçirilen çıkış parametrelerini ayarlar.
+XML [Web](../../../system.web/) hizmet metoduna geçirilen çıktı parametrelerini ayarlar.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::set_OutParameters(System::ArrayPtr<System::SharedPtr<Object>> value)
@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::set_OutParameters(System::Ar
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Ayarlanması gereken değer. |
+| value | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Ayarlanması gereken değer. |
 
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

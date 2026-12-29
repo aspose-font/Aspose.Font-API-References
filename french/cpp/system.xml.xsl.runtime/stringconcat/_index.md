@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat classe"
+title: "classe System::Xml::Xsl::Runtime::StringConcat"
 linktitle: "StringConcat"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::Runtime::StringConcat classe. Concatène des chaînes lorsque le nombre de chaînes n'est pas connu à l'avance en C++."
+description: "classe System::Xml::Xsl::Runtime::StringConcat. Concatène des chaînes lorsque le nombre de chaînes n'est pas connu à l'avance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xsl.runtime/stringconcat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl.runtime/stringconcat/
 ## StringConcat class
 
 
-Concatène des chaînes lorsque le nombre de chaînes n'est pas connu à l'avance.
+Concatène les chaînes lorsque le nombre de chaînes n'est pas connu à l'avance.
 
 ```cpp
 class StringConcat : public System::Object
@@ -20,10 +20,10 @@ class StringConcat : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [Clear](./clear/)() | Efface la chaîne de résultat. |
+| [Clear](./clear/)() | Efface la chaîne résultat. |
 | [Concat](./concat/)(const String\&) | Concatène une nouvelle chaîne au résultat. |
 | [get_Delimiter](./get_delimiter/)() | Renvoie la chaîne qui délimite les chaînes concaténées. |
-| [GetResult](./getresult/)() | Renvoie la chaîne de résultat. |
+| [GetResult](./getresult/)() | Renvoie la chaîne résultat. |
 | [set_Delimiter](./set_delimiter/)(const String\&) | Définit la chaîne qui délimite les chaînes concaténées. |
 | [StringConcat](./stringconcat/)() | Constructeur par défaut. |
 ## Voir aussi

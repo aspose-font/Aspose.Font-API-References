@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse method"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse-Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse method. Konvertiert einen übergebenen String in eine Instanz der Klasse ContentRangeHeaderValue in C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse-Methode. Konvertiert einen übergebenen String in eine Instanz der ContentRangeHeaderValue-Klasse in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.http.headers/contentrangeheadervalue/parse/
@@ -28,7 +28,6 @@ Eine Instanz der [ContentRangeHeaderValue](../)-Klasse.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentRangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Name Methode. Gibt einen Namen für einen Teil des Inhaltskörpers in C++ zurück."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Name Methode. Ruft einen Namen für einen Teil des Inhaltskörpers in C++ ab."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_name/
 ## ContentDispositionHeaderValue::get_Name method
 
 
-Ruft einen Namen für einen Teil des Inhaltskörpers ab.
+Liefert einen Namen für einen Teil des Inhaltskörpers.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::get_Name()

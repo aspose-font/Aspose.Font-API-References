@@ -1,26 +1,26 @@
 ---
 title: "Metodo System::ExplicitCast"
-linktitle: "CastEsplicito"
+linktitle: "ExplicitCast"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ExplicitCast. Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando il tipo di origine e il tipo di risultato sono gli stessi in C++."
+description: "Metodo System::ExplicitCast. Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il cast tra array in C++."
 type: docs
-weight: 18600
+weight: 20100
 url: /it/cpp/system/explicitcast/
 ---
 ## System::ExplicitCast(const Source\&) method
 
 
-Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando il tipo di origine e il tipo di risultato sono gli stessi.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il cast tra array.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::None, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Array, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -32,78 +32,23 @@ Il risultato del cast.
 
 ## Vedi anche
 
-* Enum [Base64FormattingOptions](../base64formattingoptions/)
+* Class [Array](../array/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato quando è necessario un cast semplice simile a un costruttore.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il cast di nullptr.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Static, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Null, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| value | const Source\& | [Object](../object/) da convertire. |
-
-### ReturnValue
-
-Il risultato del cast.
-
-## Vedi anche
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::ExplicitCast(const Source\&) method
-
-
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per i wrapper di eccezioni.
-
-```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Exception, Result> System::ExplicitCast(const Source &value)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| value | const Source\& | [Object](../object/) da convertire. |
-
-### ReturnValue
-
-Il risultato del cast.
-
-## Vedi anche
-
-* Typedef [Exception](../exception/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::ExplicitCast(const Source\&) method
-
-
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il cast di un oggetto a eccezione.
-
-```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::ObjectToException, Result> System::ExplicitCast(const Source &value)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -120,17 +65,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato quando sia la sorgente sia il risultato sono smart pointer (senza [SmartPtr<...>](../smartptr/) esplicito nel tipo risultato).
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per l'unboxing comune.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Pointer, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Unboxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -147,17 +92,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato quando sia la sorgente sia il risultato sono smart pointer (con [SmartPtr<...>](../smartptr/) esplicito nel tipo risultato).
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per l'unboxing di interfacce.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::PointerToPointer, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceUnboxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -174,17 +119,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il unboxing di un oggetto a nullable.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il boxing di [System::String](../string/).
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::UnboxingToNullable, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::StringBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -201,17 +146,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il boxing di un nullable.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il boxing comune.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableBoxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Boxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -228,17 +173,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il unboxing di un oggetto nullable.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per ottenere interfacce da tipi valore.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableUnboxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -255,7 +200,34 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il boxing di enum.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per copiare i tipi valore sull'heap quando il tipo valore deve essere referenziato come smart pointer (in generici vincolati al tipo interfaccia ma specializzati con una struttura che implementa questa interfaccia).
+
+```cpp
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::HeapifyBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| Origine | Il tipo di origine. |
+| Risultato | Il tipo di risultato. |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| value | const Source\& | [Object](../object/) da convertire. |
+
+### ReturnValue
+
+Il risultato del cast.
+
+## Vedi anche
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::ExplicitCast(const Source\&) method
+
+
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il boxing di enum.
 
 ```cpp
 template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::EnumBoxing, SmartPtr<BoxedValueBase>> System::ExplicitCast(const Source &value)
@@ -265,7 +237,7 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -284,17 +256,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per copiare i tipi valore sull'heap quando il tipo valore deve essere referenziato come smart pointer (in generici vincolati a un tipo interfaccia ma specializzati con una struttura che implementa tale interfaccia).
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per l'unboxing di oggetti nullable.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::HeapifyBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableUnboxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -311,17 +283,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per ottenere interfacce da tipi valore.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il boxing di nullable.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableBoxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -338,17 +310,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il boxing comune.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per l'unboxing di un oggetto a nullable.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Boxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::UnboxingToNullable, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -365,17 +337,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il boxing di [System::String](../string/).
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando sia la sorgente sia il risultato sono smart pointer (con esplicito [SmartPtr<...>](../smartptr/) nel tipo risultato).
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::StringBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::PointerToPointer, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -392,17 +364,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il unboxing di interfacce.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando sia la sorgente sia il risultato sono smart pointer (senza esplicito [SmartPtr<...>](../smartptr/) nel tipo risultato).
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceUnboxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Pointer, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -419,17 +391,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il unboxing comune.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per il cast di un oggetto a eccezione.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Unboxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::ObjectToException, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -446,17 +418,45 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il cast di nullptr.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato per i wrapper di eccezione.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Null, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Exception, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| value | const Source\& | [Object](../object/) da convertire. |
+
+### ReturnValue
+
+Il risultato del cast.
+
+## Vedi anche
+
+* Typedef [Exception](../exception/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::ExplicitCast(const Source\&) method
+
+
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando è necessario un cast semplice simile a un costruttore.
+
+```cpp
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Static, Result> System::ExplicitCast(const Source &value)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| Origine | Il tipo di origine. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -473,17 +473,17 @@ Il risultato del cast.
 ## System::ExplicitCast(const Source\&) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato per il cast tra array.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando i tipi di origine e risultato sono gli stessi.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Array, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::None, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -500,7 +500,7 @@ Il risultato del cast.
 ## System::ExplicitCast(Source) method
 
 
-Esegue il cast del tipo sorgente al tipo risultato usando un cast esplicito. Utilizzato quando si effettua il cast di un puntatore grezzo a smart pointer.
+Converte il tipo di origine nel tipo di risultato usando un cast esplicito. Usato quando si castano puntatori grezzi a smart pointer.
 
 ```cpp
 template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::RawPointer, typename CastResult<std::remove_pointer_t<Result>>::type> System::ExplicitCast(Source value)
@@ -510,7 +510,7 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 | Parametro | Descrizione |
 | --- | --- |
 | Origine | Il tipo di origine. |
-| Result | Il tipo di risultato. |
+| Risultato | Il tipo di risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

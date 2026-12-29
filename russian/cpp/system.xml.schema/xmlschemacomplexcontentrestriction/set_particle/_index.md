@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle метод"
+title: "метод System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle"
 linktitle: "set_Particle"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle метод. Устанавливает один из классов XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll или XmlSchemaSequence в C++."
+description: "метод System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle. Устанавливает один из классов XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll или XmlSchemaSequence в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_particle/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaParticle\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaParticle\>\& | Значение для установки. |
 
 ## См. также
 

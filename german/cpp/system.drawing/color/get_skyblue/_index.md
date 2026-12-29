@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_skyblue/
 ## Color::get_SkyBlue method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF87CEEB ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF87CEEB ist.
 
 ```cpp
 static Color System::Drawing::Color::get_SkyBlue()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SkyBlue()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

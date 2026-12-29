@@ -1,8 +1,8 @@
 ---
-title: "System::Object::SharedCount Methode"
+title: "Methode System::Object::SharedCount"
 linktitle: "SharedCount"
 second_title: "Aspose.Font für C++"
-description: "System::Object::SharedCount Methode. Gibt den aktuellen Wert des gemeinsamen Referenzzählers in C++ zurück."
+description: "Methode System::Object::SharedCount. Gibt den aktuellen Wert des gemeinsamen Referenzzählers in C++ zurück."
 type: docs
 weight: 1500
 url: /de/cpp/system/object/sharedcount/

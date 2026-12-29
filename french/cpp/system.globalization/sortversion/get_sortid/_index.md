@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::SortVersion::get_SortId"
-linktitle: "obtenir_TriId"
+title: "System::Globalization::SortVersion::get_SortId méthode"
+linktitle: "get_SortId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::SortVersion::get_SortId. Obtient l'identifiant unique de cet objet en C++."
+description: "System::Globalization::SortVersion::get_SortId méthode. Obtient l'identifiant unique de cet objet en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/sortversion/get_sortid/
@@ -19,7 +19,7 @@ Guid System::Globalization::SortVersion::get_SortId()
 
 ### ReturnValue
 
-Identifiant unique pour cet objet.
+Identifiant unique de cet objet.
 
 ## Voir aussi
 

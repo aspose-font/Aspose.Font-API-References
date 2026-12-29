@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ISet::Overlaps طريقة"
 linktitle: "Overlaps"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ISet::Overlaps طريقة. يتحقق مما إذا كانت المجموعة تتقاطع مع الحاوية الأخرى في C++."
+description: "System::Collections::Generic::ISet::Overlaps طريقة. يتحقق مما إذا كانت المجموعة تتداخل مع الحاوية الأخرى في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/iset/overlaps/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ISet<T>::Overlaps(IEnumerablePtr othe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | IEnumerablePtr | الحاوية للتحقق ضدها. |
+| أخرى | IEnumerablePtr | الحاوية للتحقق منها. |
 
 ### ReturnValue
 
-صحيح إذا كانت المجموعة الحالية و **other** تشتركان على عنصر واحد على الأقل، وإلا خطأ.
+صحيح إذا كان المجموعة الحالية و **other** يحتويان على عنصر مشترك واحد على الأقل، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

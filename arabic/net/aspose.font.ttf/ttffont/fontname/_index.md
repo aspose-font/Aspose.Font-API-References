@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.FontName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل أو يضبط اسم واجهة الخط"
+description: "خاصية TtfFont. تحصل أو تعيّن اسم واجهة الخط"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.ttf/ttffont/fontname/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/fontname/
 public override string FontName { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfFont](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

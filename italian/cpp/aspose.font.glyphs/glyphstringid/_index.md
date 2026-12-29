@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId class"
+title: "Aspose::Font::Glyphs::GlyphStringId classe"
 linktitle: "GlyphStringId"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphStringId class. Rappresenta l'ID del glifo stringa in C++."
+description: "Aspose::Font::Glyphs::GlyphStringId classe. Rappresenta l'ID del glifo di stringa in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.glyphs/glyphstringid/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyphstringid/
 ## GlyphStringId class
 
 
-Rappresenta l'ID del glifo stringa.
+Rappresenta l'ID del glifo come stringa.
 
 ```cpp
 class GlyphStringId : public Aspose::Font::Glyphs::GlyphId
@@ -25,10 +25,10 @@ class GlyphStringId : public Aspose::Font::Glyphs::GlyphId
 | static [get_NotDefId](./get_notdefid/)() | Ottiene valore non predefinito. |
 | [get_Value](./get_value/)() const | Ottiene valore della stringa. |
 | [GetHashCode](./gethashcode/)() const override | Implementazione di GetHashCode. |
-| [GlyphStringId](./glyphstringid/)(System::String) | Inizializza un nuovo oggetto [GlyphStringId](./). |
-| [set_Value](./set_value/)(System::String) | Imposta valore della stringa. |
+| [GlyphStringId](./glyphstringid/)(const System::String\&) | Inizializza un nuovo oggetto [GlyphStringId](./). |
+| [set_Value](./set_value/)(const System::String\&) | Imposta valore della stringa. |
 | [ToGlyphStringId](./toglyphstringid/)() override | Converti [GlyphId](../glyphid/) in [GlyphStringId](./). |
-| [ToString](./tostring/)() const override | Restituisce il valore stringa dell'ID del glifo. |
+| [ToString](./tostring/)() const override | Restituisce il valore della stringa dell'ID del glifo. |
 ## Vedi anche
 
 * Class [GlyphId](../glyphid/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly method"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly метод"
 linktitle: "get_PublicOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly method. Проверяет, присутствует ли только публичный ключ в объекте CSP в C++."
+description: "Метод System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly. Проверяет, присутствует ли только открытый ключ в объекте CSP в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/get_publiconly/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly() 
 
 ### ReturnValue
 
-True, если публичный ключ присутствует, а приватный отсутствует; в противном случае — false.
+True, если открытый ключ присутствует и закрытый отсутствует, false в противном случае.
 
 ## См. также
 

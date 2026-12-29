@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::set_Indentation metodo"
 linktitle: "set_Indentation"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlTextWriter::set_Indentation. Imposta quanti IndentChars scrivere per ogni livello nella gerarchia quando XmlTextWriter::set_Formatting è impostato su Formatting::Indented in C++."
+description: "System::Xml::XmlTextWriter::set_Indentation metodo. Imposta quanti IndentChars scrivere per ogni livello nella gerarchia quando XmlTextWriter::set_Formatting è impostato su Formatting::Indented in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml/xmltextwriter/set_indentation/

@@ -1,16 +1,16 @@
 ---
 title: "System::Array::LastIndexOf yöntemi"
 linktitle: "LastIndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Array::LastIndexOf yöntemi. Başlangıç indeksi ve aralıktaki öğe sayısı ile belirtilen dizi aralığında belirtilen öğenin son görülüşünün indeksini C++'da belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::LastIndexOf yöntemi. C++'de başlangıç indeksi ve aralıktaki eleman sayısı ile belirtilen aralıkta, belirtilen öğenin son oluşumunun indeksini belirler."
 type: docs
-weight: 5500
+weight: 5700
 url: /tr/cpp/system/array/lastindexof/
 ---
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Başlangıç indeksi ve aralıktaki öğe sayısı ile belirtilen dizi öğeleri aralığında, belirtilen öğenin son oluşumunun dizinini belirler.
+Başlangıç dizini ve aralıktaki öğe sayısı ile belirtilen dizi aralığında, belirtilen öğenin son oluşumunun dizinini belirler.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -19,19 +19,19 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parametre | Açıklama |
 | --- | --- |
-| ArrayType | Hedef dizideki öğelerin türü |
+| ArrayType | Hedef dizideki öğelerin tipi |
 | ValueType | Dizide aranacak öğenin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | Belirtilen öğeyi aramak için [Array](../) |
-| değer | const ValueType\& | Belirlenmesi gereken öğe indeksi |
-| startIndex | int | Aramanın başlatıldığı indeks |
-| count | int | Aranacak aralığın öğe sayısı |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) içinde belirtilen öğeyi aramak için |
+| value | const ValueType& | Belirlenmesi gereken öğe indeksi |
+| startIndex | int | [Index](../../index/) aramanın başlatıldığı yer |
+| sayım | int | Aranacak aralıktaki eleman sayısı |
 
 ### ReturnValue
 
-Öğe bulunursa belirtilen öğenin son görülüşünün indeksi, aksi takdirde -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 
@@ -43,7 +43,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&) method
 
 
-Belirtilen dizide belirtilen öğenin son oluşumunun dizinini belirler.
+Dizide belirtilen öğenin son oluşumunun dizinini belirler.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &items, const ValueType &value)
@@ -52,17 +52,17 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parametre | Açıklama |
 | --- | --- |
-| ArrayType | Hedef dizideki öğelerin türü |
+| ArrayType | Hedef dizideki öğelerin tipi |
 | ValueType | Dizide aranacak öğenin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | Belirtilen öğeyi aramak için [Array](../) |
-| değer | const ValueType\& | Belirlenmesi gereken öğe indeksi |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) içinde belirtilen öğeyi aramak için |
+| value | const ValueType& | Belirlenmesi gereken öğe indeksi |
 
 ### ReturnValue
 
-Öğe bulunursa belirtilen öğenin son görülüşünün indeksi, aksi takdirde -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 
@@ -74,7 +74,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int) method
 
 
-Belirtilen dizide, belirtilen indeksden başlayarak belirtilen öğenin son oluşumunun dizinini belirler.
+Belirtilen dizinden başlayarak dizide belirtilen öğenin son oluşumunun dizinini belirler.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &items, const ValueType &value, int startIndex)
@@ -83,18 +83,18 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parametre | Açıklama |
 | --- | --- |
-| ArrayType | Hedef dizideki öğelerin türü |
+| ArrayType | Hedef dizideki öğelerin tipi |
 | ValueType | Dizide aranacak öğenin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | Belirtilen öğeyi aramak için [Array](../) |
-| değer | const ValueType\& | Belirlenmesi gereken öğe indeksi |
-| startIndex | int | Aramanın başlatıldığı indeks |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) içinde belirtilen öğeyi aramak için |
+| value | const ValueType& | Belirlenmesi gereken öğe indeksi |
+| startIndex | int | [Index](../../index/) aramanın başlatıldığı yer |
 
 ### ReturnValue
 
-Öğe bulunursa belirtilen öğenin son görülüşünün indeksi, aksi takdirde -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 

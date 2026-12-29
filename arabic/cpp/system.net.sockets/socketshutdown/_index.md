@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SocketShutdown enum"
-linktitle: "SocketShutdown"
+title: "SocketShutdown"
+linktitle: "System::Net::Sockets::SocketShutdown enum. يحدد الثوابت المستخدمة بواسطة طريقة Socket.Shutdown في C++."
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::SocketShutdown enum. يعرّف الثوابت المستخدمة بواسطة طريقة Socket.Shutdown في C++."
+description: "يحدد الثوابت المستخدمة بواسطة طريقة [Socket.Shutdown](../socket/shutdown/)."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.sockets/socketshutdown/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socketshutdown/
 ## SocketShutdown enum
 
 
-يعرّف الثوابت المستخدمة بواسطة طريقة [Socket.Shutdown](../socket/shutdown/)
+استقبال
 
 ```cpp
 enum class SocketShutdown
@@ -20,9 +20,9 @@ enum class SocketShutdown
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| استلام | 0 | يعطل المقبس للاستلام. |
-| إرسال | 1 | يعطل المقبس للإرسال. |
-| كلاهما | 2 | يعطل المقبس لكل من الإرسال والاستلام. |
+| يعطل المقبس للاستقبال. | 0 | إرسال |
+| يعطل المقبس للإرسال. | 1 | كلاهما |
+| يعطل المقبس لكل من الإرسال والاستقبال. | 2 | يعطل المقبس للإرسال والاستلام. |
 
 ## انظر أيضًا
 

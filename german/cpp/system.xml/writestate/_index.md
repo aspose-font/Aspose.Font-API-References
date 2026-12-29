@@ -20,12 +20,12 @@ enum class WriteState
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Starten | 0 | Zeigt an, dass die Methode XmlWriter::Write noch nicht aufgerufen wurde. |
+| Start | 0 | Zeigt an, dass die XmlWriter::Write‑Methode noch nicht aufgerufen wurde. |
 | Prolog | 1 | Zeigt an, dass das Prolog geschrieben wird. |
-| Element | 2 | Zeigt an, dass ein Element‑Start‑Tag geschrieben wird. |
-| Attribute | 3 | Zeigt an, dass ein Attributwert geschrieben wird. |
-| Content | 4 | Zeigt an, dass Elementinhalt geschrieben wird. |
-| Closed | 5 | Gibt an, dass die Methode [XmlWriter::Close](../xmlwriter/close/) aufgerufen wurde. |
+| Element | 2 | Zeigt an, dass ein Element-Start-Tag geschrieben wird. |
+| Attribut | 3 | Zeigt an, dass ein Attributwert geschrieben wird. |
+| Inhalt | 4 | Zeigt an, dass Elementinhalt geschrieben wird. |
+| Closed | 5 | Zeigt an, dass die Methode [XmlWriter::Close](../xmlwriter/close/) aufgerufen wurde. |
 | Error | 6 | Eine Ausnahme wurde ausgelöst, die den [XmlWriter](../xmlwriter/) in einen ungültigen Zustand versetzt hat. Sie können die Methode [XmlWriter::Close](../xmlwriter/close/) aufrufen, um den [XmlWriter](../xmlwriter/) in den Zustand [WriteState::Closed](./) zu versetzen. Alle anderen Aufrufe von [XmlWriter](../xmlwriter/)-Methoden führen zu einer InvalidOperationException. |
 
 ## Siehe auch

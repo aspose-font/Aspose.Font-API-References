@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::DataObject::set_Data metodo"
+title: "metodo System::Security::Cryptography::Xml::DataObject::set_Data"
 linktitle: "set_Data"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo set_Data della classe System::Security::Cryptography::Xml::DataObject in C++."

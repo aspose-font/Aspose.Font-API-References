@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::AuthenticatedStream::get_IsServer"
+title: "System::Net::Security::AuthenticatedStream::get_IsServer méthode"
 linktitle: "get_IsServer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::AuthenticatedStream::get_IsServer. Retourne une valeur qui indique si le côté local de la connexion est le serveur en C++."
+description: "System::Net::Security::AuthenticatedStream::get_IsServer méthode. Renvoie une valeur qui indique si le côté local de la connexion est le serveur en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.security/authenticatedstream/get_isserver/

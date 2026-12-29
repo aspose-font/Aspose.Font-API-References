@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::Equals Methode. Bestimmt, ob das aktuelle und das angegebene Color-Objekt dieselbe Farbe darstellen, in C++."
+description: "System::Drawing::Color::Equals Methode. Bestimmt, ob das aktuelle und das angegebene Color-Objekt dieselbe Farbe in C++ darstellen."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/color/equals/
@@ -19,15 +19,14 @@ bool System::Drawing::Color::Equals(const Color &color) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| color | const Color\& | Das [Color](../)-Objekt, mit dem das aktuelle Objekt verglichen wird |
+| color | const Color\& | Das [Color](../)-Objekt, mit dem das aktuelle Objekt verglichen wird. |
 
 ### ReturnValue
 
-Wahr, wenn sowohl das aktuelle als auch das angegebene Objekt dieselbe Farbe darstellen, andernfalls - falsch
+Wahr, wenn sowohl das aktuelle als auch das angegebene Objekt dieselbe Farbe darstellen, andernfalls – false
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

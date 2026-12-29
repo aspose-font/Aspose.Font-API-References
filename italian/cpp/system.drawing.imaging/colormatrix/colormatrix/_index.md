@@ -33,7 +33,7 @@ System::Drawing::Imaging::ColorMatrix::ColorMatrix(const System::ArrayPtr<System
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrice | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | Un array bidimensionale contenente i valori con cui inizializzare la matrice. |
+| matrice | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | Un array bidimensionale contenente il valore con cui inizializzare la matrice. |
 
 ## Vedi anche
 

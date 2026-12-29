@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::StringInfo::set_String"
+title: "System::Globalization::StringInfo::set_String метод"
 linktitle: "set_String"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::StringInfo::set_String. Устанавливает значение объекта StringInfo в C++."
+description: "System::Globalization::StringInfo::set_String метод. Устанавливает значение объекта StringInfo в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/stringinfo/set_string/

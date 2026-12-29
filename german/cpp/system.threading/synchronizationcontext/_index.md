@@ -4,7 +4,7 @@ linktitle: "SynchronizationContext"
 second_title: "Aspose.Font für C++"
 description: "System::Threading::SynchronizationContext Klasse. Bietet die grundlegende Funktionalität zum Weiterleiten eines Synchronisationskontexts über verschiedene Synchronisationsvorgänge in C++."
 type: docs
-weight: 1100
+weight: 1400
 url: /de/cpp/system.threading/synchronizationcontext/
 ---
 ## SynchronizationContext class
@@ -20,7 +20,7 @@ class SynchronizationContext : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [get_Current](./get_current/)() | Liefert den Synchronisationskontext für den aktuellen Thread. |
+| static [get_Current](./get_current/)() | Ermittelt den Synchronisationskontext für den aktuellen Thread. |
 | virtual [Post](./post/)(SendOrPostCallback, SharedPtr\<Object\>) | Führt den Rückruf asynchron aus. |
 | virtual [Send](./send/)(SendOrPostCallback, SharedPtr\<Object\>) | Führt den Rückruf synchron aus. |
 | static [SetSynchronizationContext](./setsynchronizationcontext/)(const SharedPtr\<SynchronizationContext\>\&) | Setzt den Synchronisationskontext für den aktuellen Thread. |
@@ -28,8 +28,8 @@ class SynchronizationContext : public System::Object
 ## Hinweise
 
 
-Diese Klasse ermöglicht die Weitergabe des Synchronisationskontexts zwischen Threads und wird verwendet, um Rückrufe oder Aufrufe an den entsprechenden Thread oder Synchronisationskontext zu marshallen.
-Dummy-Implementierung.
+Diese Klasse ermöglicht die Weitergabe des Synchronisationskontexts zwischen Threads und wird verwendet, um Rückrufe oder Aufrufe zum entsprechenden Thread oder Synchronisationskontext zu marshallen.
+Dummy‑Implementierung.
 
 ## Siehe auch
 

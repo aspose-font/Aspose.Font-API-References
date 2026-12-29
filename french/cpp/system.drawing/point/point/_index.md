@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::Point constructeur"
 linktitle: "Point"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Point::Point constructor. Construit un nouvel objet Point et initialise ses valeurs de coordonnées X et Y à 0 en C++."
+description: "System::Drawing::Point::Point constructeur. Construit un nouvel objet Point et initialise ses valeurs de coordonnées X et Y à 0 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/point/point/

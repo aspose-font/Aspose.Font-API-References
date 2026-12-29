@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XPath::XPathNavigator::InsertBefore"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::InsertBefore. Возвращает объект XmlWriter, используемый для создания нового соседнего узла перед текущим выбранным узлом в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::InsertBefore. Возвращает объект XmlWriter, используемый для создания нового узла‑соседа перед текущим выбранным узлом в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.xml.xpath/xpathnavigator/insertbefore/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/insertbefore/
 ## XPathNavigator::InsertBefore() method
 
 
-Возвращает объект [XmlWriter](../../../system.xml/xmlwriter/), используемый для создания нового соседнего узла перед текущим выбранным узлом.
+Возвращает объект [XmlWriter](../../../system.xml/xmlwriter/), используемый для создания нового узла‑соседа перед текущим выбранным узлом.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertBefore()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertBefore()
 
 ### ReturnValue
 
-Объект [XmlWriter](../../../system.xml/xmlwriter/), используемый для создания нового соседнего узла перед текущим выбранным узлом.
+Объект [XmlWriter](../../../system.xml/xmlwriter/), используемый для создания нового узла‑соседа перед текущим выбранным узлом.
 
 ## См. также
 
@@ -31,7 +31,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertBefore()
 ## XPathNavigator::InsertBefore(SharedPtr\<XmlReader\>) method
 
 
-Создаёт новый соседний узел перед текущим выбранным узлом, используя XML‑содержимое указанного объекта [XmlReader](../../../system.xml/xmlreader/).
+Создаёт новый узел‑сосед перед текущим выбранным узлом, используя XML‑содержимое указанного объекта [XmlReader](../../../system.xml/xmlreader/).
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XmlReader> newSibling)
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XmlReade
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XmlReader\> | Объект [XmlReader](../../../system.xml/xmlreader/), расположенный на XML‑данных нового соседнего узла. |
+| newSibling | SharedPtr\<XmlReader\> | Объект [XmlReader](../../../system.xml/xmlreader/), расположенный на XML‑данных нового узла‑соседа. |
 
 ## См. также
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XmlReade
 ## XPathNavigator::InsertBefore(SharedPtr\<XPathNavigator\>) method
 
 
-Создаёт новый соседний узел перед текущим выбранным узлом, используя узлы из указанного [XPathNavigator](../).
+Создаёт новый узел‑сосед перед текущим выбранным узлом, используя узлы указанного [XPathNavigator](../).
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNavigator> newSibling)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNav
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен как новый соседний узел. |
+| newSibling | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен как новый узел‑сосед. |
 
 ## См. также
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNav
 ## XPathNavigator::InsertBefore(String) method
 
 
-Создаёт новый соседний узел перед текущим выбранным узлом, используя указанную XML‑строку.
+Создаёт новый соседний узел перед текущим выбранным узлом, используя указанную строку XML.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newSibling | String | Строка XML‑данных для нового соседнего узла. |
+| newSibling | Строка | Строка XML‑данных для нового узла‑соседа. |
 
 ## См. также
 

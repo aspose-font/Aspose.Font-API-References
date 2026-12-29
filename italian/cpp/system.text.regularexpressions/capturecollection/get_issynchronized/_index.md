@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized metodo"
 linktitle: "get_IsSynchronized"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized metodo. Segna la collezione come non sincronizzata in C++."
+description: "System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized metodo. Contrassegna la collezione come non sincronizzata in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.text.regularexpressions/capturecollection/get_issynchronized/

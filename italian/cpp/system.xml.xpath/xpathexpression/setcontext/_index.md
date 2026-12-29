@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::SetContext metodo"
+title: "Metodo System::Xml::XPath::XPathExpression::SetContext"
 linktitle: "SetContext"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathExpression::SetContext metodo. Quando sovrascritto in una classe derivata, specifica l'oggetto IXmlNamespaceResolver da utilizzare per la risoluzione dei namespace in C++."
+description: "Metodo System::Xml::XPath::XPathExpression::SetContext. Quando viene sovrascritto in una classe derivata, specifica l'oggetto IXmlNamespaceResolver da utilizzare per la risoluzione dei namespace in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.xpath/xpathexpression/setcontext/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathexpression/setcontext/
 ## XPathExpression::SetContext(SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Quando sovrascritto in una classe derivata, specifica l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) da utilizzare per la risoluzione dei namespace.
+Quando viene sovrascritto in una classe derivata, specifica l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) da utilizzare per la risoluzione dei namespace.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -31,7 +31,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 ## XPathExpression::SetContext(SharedPtr\<XmlNamespaceManager\>) method
 
 
-Quando sovrascritto in una classe derivata, specifica l'oggetto [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) da utilizzare per la risoluzione dei namespace.
+Quando viene sovrascritto in una classe derivata, specifica l'oggetto [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) da utilizzare per la risoluzione dei namespace.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamespaceManager> nsManager)=0

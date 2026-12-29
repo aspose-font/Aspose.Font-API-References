@@ -4,7 +4,7 @@ linktitle: "UnderlyingType"
 second_title: "Aspose.Font pour C++"
 description: "System::Array::UnderlyingType typedef. Alias pour le type utilisé pour représenter chaque élément du tableau en C++."
 type: docs
-weight: 6600
+weight: 6800
 url: /fr/cpp/system/array/underlyingtype/
 ---
 ## UnderlyingType typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/array/underlyingtype/
 Alias pour le type utilisé pour représenter chaque élément du tableau.
 
 ```cpp
-using System::Array< T >::UnderlyingType =  typename System::Details::SelectType<T>::type
+using System::Array< T >::UnderlyingType = typename System::Details::SelectType<T>::type
 ```
 
 ## Voir aussi

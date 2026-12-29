@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClientHandler::HttpClientHandler Konstruktor"
+title: "System::Net::Http::HttpClientHandler::HttpClientHandler constructor"
 linktitle: "HttpClientHandler"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClientHandler::HttpClientHandler Konstruktor. RTTI-Informationen in C++."
+description: "System::Net::Http::HttpClientHandler::HttpClientHandler constructor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http/httpclienthandler/httpclienthandler/
@@ -19,7 +19,7 @@ System::Net::Http::HttpClientHandler::HttpClientHandler()
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Class [HttpClientHandler](../)

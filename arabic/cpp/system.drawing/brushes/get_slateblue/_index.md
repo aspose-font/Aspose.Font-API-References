@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_slateblue/
 ## Brushes::get_SlateBlue method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FF6A5ACD.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FF6A5ACD.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_SlateBlue()

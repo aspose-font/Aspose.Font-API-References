@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::LinkedListNode::get_Next"
+title: "System::Collections::Generic::LinkedListNode::get_Next method"
 linktitle: "get_Next"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedListNode::get_Next. يحصل على العقدة التالية في C++."
+description: "System::Collections::Generic::LinkedListNode::get_Next method. يحصل على العقدة التالية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/linkedlistnode/get_next/
@@ -24,7 +24,6 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedListNode<T>::ge
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [LinkedListNode](../)
 * Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

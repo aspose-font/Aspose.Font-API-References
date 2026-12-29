@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::~Thread"
+title: "System::Threading::Thread::~Thread metodo"
 linktitle: "~Thread"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::~Thread. Distruttore in C++."
+description: "System::Threading::Thread::~Thread metodo. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/thread/~thread/

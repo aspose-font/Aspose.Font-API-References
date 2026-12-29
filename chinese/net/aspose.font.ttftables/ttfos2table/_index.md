@@ -1,14 +1,14 @@
 ---
 title: "类 TtfOs2Table"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.TtfTables.TtfOs2Table 类。表示 TTF 字体文件的 OS/2 表。"
+description: "Aspose.Font.TtfTables.TtfOs2Table 类。表示 TTF 字体文件的 OS/2 表"
 type: docs
-weight: 1270
+weight: 1310
 url: /zh/net/aspose.font.ttftables/ttfos2table/
 ---
 ## TtfOs2Table class
 
-表示 "OS/2" 表的 TTF 字体文件。
+表示 TTF 字体文件中的 "OS/2" 表。
 
 ```csharp
 public class TtfOs2Table : TtfTableBase
@@ -19,18 +19,18 @@ public class TtfOs2Table : TtfTableBase
 | 名称 | 描述 |
 | --- | --- |
 | [AchVendId](../../aspose.font.ttftables/ttfos2table/achvendid/) { get; } | 获取 AchVendId 值。 |
-| [FSSelection](../../aspose.font.ttftables/ttfos2table/fsselection/) { get; } | 包含有关字体模式性质的信息。0 位 1 ITALIC 字体包含斜体字符，否则为正体。1 UNDERSCORE 字符带下划线。2 NEGATIVE 字符的前景色和背景色颠倒。3 OUTLINED 轮廓（空心）字符，否则为实心。4 STRIKEOUT 字符被划线。5 位 0 BOLD 字符加粗。6 REGULAR 字符采用字体的标准粗细/样式。 |
+| [FSSelection](../../aspose.font.ttftables/ttfos2table/fsselection/) { get; } | 包含有关字体模式性质的信息。0 位 1 ITALIC：字体包含斜体字符，否则为正立。1 UNDERSCORE：字符带下划线。2 NEGATIVE：字符的前景和背景颜色颠倒。3 OUTLINED：轮廓（空心）字符，否则为实心。4 STRIKEOUT：字符被划线。5 位 0 BOLD：字符加粗。6 REGULAR：字符采用字体的标准粗细/样式。 |
 | [FSType](../../aspose.font.ttftables/ttfos2table/fstype/) { get; } | 获取 FSType 值。 |
-| [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | 获取 sfnt 开始处的偏移。 |
-| [Panose](../../aspose.font.ttftables/ttfos2table/panose/) { get; } | 这串 10 字节的数字用于描述给定字体的视觉特性。这些特性随后用于将该字体与外观相似但名称不同的其他字体关联。 |
+| [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | 获取相对于 sfnt 开始的偏移量。 |
+| [Panose](../../aspose.font.ttftables/ttfos2table/panose/) { get; } | 这串 10 字节的数字用于描述特定字体的视觉特性。随后这些特性用于将该字体与外观相似但名称不同的其他字体关联。 |
 | [SCapHeight](../../aspose.font.ttftables/ttfos2table/scapheight/) { get; } | 获取 SCapHeight 值。 |
-| [SFamilyClass](../../aspose.font.ttftables/ttfos2table/sfamilyclass/) { get; } | 此参数是字体系列设计的分类。字体类和子类是 IBM 为每个字体系列分配的注册值。此参数用于在请求的字体不可用时选择替代字体。 |
+| [SFamilyClass](../../aspose.font.ttftables/ttfos2table/sfamilyclass/) { get; } | 此参数用于对字体系列设计进行分类。字体类和子类是 IBM 为每个字体系列分配的注册值。该参数旨在在请求的字体不可用时选择替代字体。 |
 | [STypoAscender](../../aspose.font.ttftables/ttfos2table/stypoascender/) { get; } | 获取 STypoAscender 值。 |
 | [STypoDescender](../../aspose.font.ttftables/ttfos2table/stypodescender/) { get; } | 获取 STypoDescender 值。 |
 | [STypoLineGap](../../aspose.font.ttftables/ttfos2table/stypolinegap/) { get; } | 获取 STypoLineGap 值。 |
 | [SupportedTableVersions](../../aspose.font.ttftables/ttfos2table/supportedtableversions/) { get; } | 获取 OS/2 表的受支持版本。 |
 | [SXHeight](../../aspose.font.ttftables/ttfos2table/sxheight/) { get; } | 获取 SXHeight 值。 |
-| [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | 对 TTF 表仓库的引用。 |
+| [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | 指向 TTF 表仓库的引用。 |
 | [ULCodePageRange](../../aspose.font.ttftables/ttfos2table/ulcodepagerange/) { get; } | 获取 ULCodePageRange 值。 |
 | [ULUnicodeRange](../../aspose.font.ttftables/ttfos2table/ulunicoderange/) { get; } | 获取 ULUnicodeRange 值。 |
 | [USBreakChar](../../aspose.font.ttftables/ttfos2table/usbreakchar/) { get; } | 获取 USBreakChar 值。 |
@@ -41,11 +41,11 @@ public class TtfOs2Table : TtfTableBase
 | [USMaxContext](../../aspose.font.ttftables/ttfos2table/usmaxcontext/) { get; } | 获取 USMaxContext 值。 |
 | [USUpperOpticalPointSize](../../aspose.font.ttftables/ttfos2table/usupperopticalpointsize/) { get; } | 获取 USUpperOpticalPointSize 值。 |
 | [USWeightClass](../../aspose.font.ttftables/ttfos2table/usweightclass/) { get; } | 指示字体中字符的视觉粗细（黑度或笔画厚度的程度）。 |
-| [USWidthClass](../../aspose.font.ttftables/ttfos2table/uswidthclass/) { get; } | 指示相对于字体设计师为字体中的字形指定的正常宽高比（宽度与高度之比）的相对变化。 |
+| [USWidthClass](../../aspose.font.ttftables/ttfos2table/uswidthclass/) { get; } | 指示相对于正常宽高比（宽度与高度比例）的相对变化，该比例由字体设计师为字体中的字形指定。 |
 | [USWinAscent](../../aspose.font.ttftables/ttfos2table/uswinascent/) { get; } | 获取 USWinAscent 值。 |
 | [USWinDescent](../../aspose.font.ttftables/ttfos2table/uswindescent/) { get; } | 获取 USWinDescent 值。 |
 | [Version](../../aspose.font.ttftables/ttfos2table/version/) { get; } | 获取 Version 值。 |
-| [XAvgCharWidth](../../aspose.font.ttftables/ttfos2table/xavgcharwidth/) { get; } | 获取 Average Character Width 参数。 |
+| [XAvgCharWidth](../../aspose.font.ttftables/ttfos2table/xavgcharwidth/) { get; } | 获取平均字符宽度参数。 |
 | [YStrikeoutPosition](../../aspose.font.ttftables/ttfos2table/ystrikeoutposition/) { get; } | 获取 YStrikeoutPosition 值。 |
 | [YStrikeoutSize](../../aspose.font.ttftables/ttfos2table/ystrikeoutsize/) { get; } | 获取 YStrikeoutSize 值。 |
 | [YSubscriptXOffset](../../aspose.font.ttftables/ttfos2table/ysubscriptxoffset/) { get; } | 获取 YSubscriptXOffset 值。 |
@@ -64,7 +64,7 @@ public class TtfOs2Table : TtfTableBase
 | --- | --- |
 | [GetLicenseFlags](../../aspose.font.ttftables/ttfos2table/getlicenseflags/)() | 获取对象表示中的嵌入标志 (fsType)。 |
 
-### 另见
+### 另请参阅
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

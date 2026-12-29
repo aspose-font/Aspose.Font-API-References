@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::IXmlSerializable::WriteXml metodo"
 linktitle: "WriteXml"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Serialization::IXmlSerializable::WriteXml metodo. Serializza l'oggetto corrente in una rappresentazione XML in C++."
+description: "System::Xml::Serialization::IXmlSerializable::WriteXml metodo. Serializza l'oggetto corrente nella rappresentazione XML in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.serialization/ixmlserializable/writexml/
@@ -19,7 +19,7 @@ virtual void System::Xml::Serialization::IXmlSerializable::WriteXml(System::Shar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| scrittore | System::SharedPtr\<System::Xml::XmlWriter\> | Il flusso su cui viene scritto la rappresentazione XML dell'oggetto corrente |
+| writer | System::SharedPtr\<System::Xml::XmlWriter\> | Il flusso su cui viene scritta la rappresentazione XML dell'oggetto corrente |
 
 ## Vedi anche
 

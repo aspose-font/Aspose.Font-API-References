@@ -24,7 +24,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertBefore(SharedPtr<XmlNode> ne
 
 ### ReturnValue
 
-Вставленный узел [XmlNode](../../xmlnode/).
+Вставленный [XmlNode](../../xmlnode/).
 
 ## См. также
 

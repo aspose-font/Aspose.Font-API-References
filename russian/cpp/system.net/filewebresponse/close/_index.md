@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::FileWebResponse::Close"
+title: "System::Net::FileWebResponse::Close метод"
 linktitle: "Close"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::FileWebResponse::Close. Закрывает поток ответа в C++."
+description: "System::Net::FileWebResponse::Close метод. Закрывает поток ответа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/filewebresponse/close/

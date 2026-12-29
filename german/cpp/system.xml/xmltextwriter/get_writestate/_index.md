@@ -19,7 +19,7 @@ System::Xml::WriteState System::Xml::XmlTextWriter::get_WriteState() override
 
 ### ReturnValue
 
-Einer der [WriteState](../../writestate/)-Werte.
+Einer der [WriteState](../../writestate/) Werte.
 
 ## Siehe auch
 

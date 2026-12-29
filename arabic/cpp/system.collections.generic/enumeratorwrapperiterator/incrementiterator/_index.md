@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator. تحرك المؤشر خطوة إلى الأمام. يجب تحديث m_is_end و m_pointer في C++."
+description: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator. تحرك المكرر خطوة إلى الأمام. يجب تحديث m_is_end و m_pointer في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/enumeratorwrapperiterator/incrementiterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/enumeratorwrapperiterator/incrementitera
 ## EnumeratorWrapperIterator::IncrementIterator method
 
 
-يحرك المكرّر خطوة إلى الأمام. يجب تحديث m_is_end و m_pointer.
+يحرك خطوة المكرّر إلى الأمام. يجب تحديث m_is_end و m_pointer.
 
 ```cpp
 void System::Collections::Generic::EnumeratorWrapperIterator<Element>::IncrementIterator() override

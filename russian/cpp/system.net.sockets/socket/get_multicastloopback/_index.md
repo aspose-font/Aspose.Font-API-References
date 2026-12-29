@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_MulticastLoopback метод"
 linktitle: "get_MulticastLoopback"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_MulticastLoopback метод. Возвращает значение, указывающее, получает ли сокет исходящие мультикастовые пакеты в C++."
+description: "System::Net::Sockets::Socket::get_MulticastLoopback метод. Получает значение, указывающее, получает ли сокет исходящие мультикастовые пакеты в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.net.sockets/socket/get_multicastloopback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/get_multicastloopback/
 ## Socket::get_MulticastLoopback method
 
 
-Получает значение, указывающее, получает ли сокет исходящие мультикаст‑пакеты.
+Получает значение, указывающее, получает ли сокет исходящие мультикастовые пакеты.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_MulticastLoopback()

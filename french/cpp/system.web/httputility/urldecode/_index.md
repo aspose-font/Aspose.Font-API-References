@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlDecode méthode"
+title: "Méthode System::Web::HttpUtility::UrlDecode"
 linktitle: "UrlDecode"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::HttpUtility::UrlDecode méthode. Décode le fragment d'URI à partir d'un tableau d'octets en C++."
+description: "Méthode System::Web::HttpUtility::UrlDecode. Décode le fragment URI à partir d'un tableau d'octets en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.web/httputility/urldecode/
@@ -19,12 +19,12 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI encodé. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI encodé. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Encodage à utiliser. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 
@@ -47,14 +47,14 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI encodé. |
-| décalage | int32_t | Décalage dans le tableau d'octets fourni. |
-| count | int32_t | Nombre d'octets à lire. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI encodé. |
+| décalage | int32_t | Décalage dans le tableau d'octets donné. |
+| count | int32_t | Nombre d'octets à lire depuis. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Encodage à utiliser. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 
@@ -77,11 +77,11 @@ static String System::Web::HttpUtility::UrlDecode(String str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | String | Fragment URI encodé. |
+| str | Chaîne | Fragment d'URI encodé. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 
@@ -101,12 +101,12 @@ static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | String | Fragment URI encodé. |
+| str | Chaîne | Fragment d'URI encodé. |
 | e | System::SharedPtr\<Text::Encoding\> | Encodage à utiliser. |
 
 ### ReturnValue
 
-Fragment d'URI décodé.
+Fragment URI décodé.
 
 ## Voir aussi
 

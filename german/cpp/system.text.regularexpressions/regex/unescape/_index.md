@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::Regex::Unescape Methode"
-linktitle: "Unescape"
+linktitle: "Entschlüsseln"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::Unescape Methode. Entfernt Escape-Zeichen von Sonderzeichen in einem String, der als Teil des Musters in C++ verwendet wird."
+description: "System::Text::RegularExpressions::Regex::Unescape Methode. Entschlüsselt Sonderzeichen in einem String, der als Teil des Musters in C++ verwendet wird."
 type: docs
 weight: 1200
 url: /de/cpp/system.text.regularexpressions/regex/unescape/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/unescape/
 ## Regex::Unescape method
 
 
-Entschärft Sonderzeichen in einem String, die als Teil des Musters verwendet werden.
+Entfernt Escape-Zeichen von Sonderzeichen in der Zeichenkette, die als Teil des Musters verwendet werden.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Unescape(const String &str)
@@ -19,7 +19,7 @@ static String System::Text::RegularExpressions::Regex::Unescape(const String &st
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) zum Entschärfen von Sonderzeichen in. |
+| str | const String\& | [String](../../../system/string/) zum Entschlüsseln von Sonderzeichen in. |
 
 ### ReturnValue
 

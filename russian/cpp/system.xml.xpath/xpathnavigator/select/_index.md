@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Select метод"
+title: "Метод System::Xml::XPath::XPathNavigator::Select"
 linktitle: "Выбрать"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::Select метод. Выбирает набор узлов, используя указанный XPathExpression в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::Select. Выбирает набор узлов, используя указанный XPathExpression, в C++."
 type: docs
 weight: 7100
 url: /ru/cpp/system.xml.xpath/xpathnavigator/select/
@@ -23,7 +23,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/) указывает на выбранный набор узлов.
+Объект [XPathNodeIterator](../../xpathnodeiterator/), указывающий на выбранный набор узлов.
 
 ## См. также
 
@@ -45,11 +45,11 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xpath | String | Объект [String](../../../system/string/) представляющий выражение [XPath](../../). |
+| xpath | String | [String](../../../system/string/) представляющая выражение [XPath](../../). |
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/) указывает на выбранный набор узлов.
+Объект [XPathNodeIterator](../../xpathnodeiterator/), указывающий на выбранный набор узлов.
 
 ## См. также
 
@@ -71,12 +71,12 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xpath | String | Объект [String](../../../system/string/) представляющий выражение [XPath](../../). |
-| resolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), используемый для разрешения префиксов пространств имен. |
+| xpath | String | [String](../../../system/string/) представляющая выражение [XPath](../../). |
+| resolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), используемый для разрешения префиксов пространств имён. |
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/) указывает на выбранный набор узлов.
+Объект [XPathNodeIterator](../../xpathnodeiterator/), указывающий на выбранный набор узлов.
 
 ## См. также
 

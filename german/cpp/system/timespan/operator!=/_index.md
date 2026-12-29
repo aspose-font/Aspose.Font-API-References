@@ -2,7 +2,7 @@
 title: "System::TimeSpan::operator!= Methode"
 linktitle: "operator!="
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator!=-Methode der System::TimeSpan-Klasse in C++ verwendet."
+description: "Wie man die operator!= Methode der System::TimeSpan Klasse in C++ verwendet."
 type: docs
 weight: 2000
 url: /de/cpp/system/timespan/operator!=/
@@ -24,7 +24,7 @@ bool System::TimeSpan::operator!=(std::nullptr_t) const
 ## TimeSpan::operator!=(TimeSpan) const method
 
 
-Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall nicht dem vom angegebenen Objekt dargestellten Zeitintervall entspricht.
+Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall nicht gleich dem vom angegebenen Objekt dargestellten Zeitintervall ist.
 
 ```cpp
 bool System::TimeSpan::operator!=(TimeSpan value) const
@@ -41,7 +41,6 @@ Wahr, wenn das aktuelle Objekt und das angegebene Objekt unterschiedliche Zeitin
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

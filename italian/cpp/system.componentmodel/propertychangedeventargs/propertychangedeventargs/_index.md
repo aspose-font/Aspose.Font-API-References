@@ -1,8 +1,8 @@
 ---
-title: "costruttore System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs"
+title: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs costruttore"
 linktitle: "PropertyChangedEventArgs"
 second_title: "Aspose.Font per C++"
-description: "costruttore System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs. Inizializza gli argomenti dell'evento PropertyChanged in C++."
+description: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs costruttore. Inizializza gli argomenti dell'evento PropertyChanged in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.componentmodel/propertychangedeventargs/propertychangedeventargs/
@@ -19,7 +19,7 @@ System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs(const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| propertyName | const String\& | Nome della proprietà modificata. |
+| propertyName | const String\\& | Nome della proprietà modificata. |
 
 ## Vedi anche
 

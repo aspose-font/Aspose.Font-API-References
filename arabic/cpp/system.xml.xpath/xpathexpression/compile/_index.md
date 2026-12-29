@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathExpression::Compile"
+title: "System::Xml::XPath::XPathExpression::Compile طريقة"
 linktitle: "Compile"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathExpression::Compile. تُجمع تعبير XPath المحدد وتُرجع كائن XPathExpression يمثل تعبير XPath في C++."
+description: "System::Xml::XPath::XPathExpression::Compile طريقة. يقوم بتجميع تعبير XPath المحدد ويعيد كائن XPathExpression يمثل تعبير XPath في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.xpath/xpathexpression/compile/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathexpression/compile/
 ## XPathExpression::Compile(const String\&) method
 
 
-تجمع تعبير [XPath](../../) المحدد وتُرجع كائن [XPathExpression](../) يمثل تعبير [XPath](../../).
+يقوم بتجميع تعبير [XPath](../../) المحدد ويعيد كائن [XPathExpression](../) يمثل تعبير [XPath](../../).
 
 ```cpp
 static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(const String &xpath)
@@ -36,7 +36,7 @@ static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(c
 ## XPathExpression::Compile(const String\&, const SharedPtr\<IXmlNamespaceResolver\>\&) method
 
 
-تجمع تعبير [XPath](../../) المحدد، مع كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل المسافات الاسمية، وتُرجع كائن [XPathExpression](../) يمثل تعبير [XPath](../../).
+يقوم بتجميع تعبير [XPath](../../) المحدد، مع كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل المسافات الاسمية، ويعيد كائن [XPathExpression](../) يمثل تعبير [XPath](../../).
 
 ```cpp
 static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(const String &xpath, const SharedPtr<IXmlNamespaceResolver> &nsResolver)
@@ -46,7 +46,7 @@ static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | xpath | const String\& | تعبير [XPath](../../). |
-| nsResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | كائن يُنفّذ واجهة [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) لحل المسافات الاسمية. |
+| nsResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | كائن ينفّذ واجهة [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) لحل المسافات الاسمية. |
 
 ### ReturnValue
 

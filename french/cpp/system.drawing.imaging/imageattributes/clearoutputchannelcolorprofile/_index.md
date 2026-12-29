@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannelColorProfile méthode"
-linktitle: "EffacerProfilCouleurCanalSortie"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::ClearOutputChannelColorProfile"
+linktitle: "ClearOutputChannelColorProfile"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannelColorProfile méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::ClearOutputChannelColorProfile. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing.imaging/imageattributes/clearoutputchannelcolorprofile/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MediumOrchid méthode"
-linktitle: "get_OrchidéeMoyenne"
+linktitle: "get_MediumOrchid"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MediumOrchid méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFBA55D3 en C++."
 type: docs

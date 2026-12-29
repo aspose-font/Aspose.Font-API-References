@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::get_Description method"
+title: "System::Web::Services::WebServiceAttribute::get_Description Methode"
 linktitle: "get_Description"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceAttribute::get_Description method. Gibt eine Nachricht zurück, die die XML-Webdienstbeschreibung in C++ enthält."
+description: "System::Web::Services::WebServiceAttribute::get_Description Methode. Gibt eine Nachricht zurück, die die XML-Webdienst-Beschreibung in C++ enthält."
 type: docs
 weight: 200
 url: /de/cpp/system.web.services/webserviceattribute/get_description/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webserviceattribute/get_description/
 ## WebServiceAttribute::get_Description method
 
 
-Gibt eine Nachricht zurück, die die XML [Web](../../../system.web/) Servicebeschreibung enthält.
+Gibt eine Nachricht zurück, die die XML [Web](../../../system.web/) Dienstbeschreibung enthält.
 
 ```cpp
 String System::Web::Services::WebServiceAttribute::get_Description()
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceAttribute::get_Description()
 
 ### ReturnValue
 
-Eine Nachricht, die die XML [Web](../../../system.web/) Servicebeschreibung enthält.
+Eine Nachricht, die die XML [Web](../../../system.web/) Dienstbeschreibung enthält.
 
 ## Siehe auch
 

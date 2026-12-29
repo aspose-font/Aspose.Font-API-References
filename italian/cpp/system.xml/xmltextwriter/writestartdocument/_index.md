@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteStartDocument metodo"
+title: "System::Xml::XmlTextWriter::WriteStartDocument method"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::WriteStartDocument metodo. Scrive la dichiarazione XML con la versione \"1.0\" in C++."
+description: "System::Xml::XmlTextWriter::WriteStartDocument method. Scrive la dichiarazione XML con la versione \"1.0\" in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.xml/xmltextwriter/writestartdocument/

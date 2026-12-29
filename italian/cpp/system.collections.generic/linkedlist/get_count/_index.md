@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_Count di System::Collections::Generic::LinkedList"
+title: "System::Collections::Generic::LinkedList::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_Count di System::Collections::Generic::LinkedList. Restituisce il numero di elementi nella lista in C++."
+description: "System::Collections::Generic::LinkedList::get_Count metodo. Ottiene il numero di elementi nella lista in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.collections.generic/linkedlist/get_count/

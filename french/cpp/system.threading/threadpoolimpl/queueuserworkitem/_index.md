@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::QueueUserWorkItem méthode"
+title: "Méthode System::Threading::ThreadPoolImpl::QueueUserWorkItem"
 linktitle: "QueueUserWorkItem"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::ThreadPoolImpl::QueueUserWorkItem méthode. Ajoute un élément de travail à la file d'attente en C++."
+description: "Méthode System::Threading::ThreadPoolImpl::QueueUserWorkItem. Ajoute un élément de travail à la file d'attente en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.threading/threadpoolimpl/queueuserworkitem/
@@ -20,11 +20,11 @@ bool System::Threading::ThreadPoolImpl::QueueUserWorkItem(WaitCallback callback,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | rappel | WaitCallback | Fonction de rappel à exécuter. |
-| état | const System::SharedPtr\<System::Object\>\& | Argument de la fonction de rappel. |
+| state | const System::SharedPtr\<System::Object\>\& | Argument de la fonction de rappel. |
 
 ### ReturnValue
 
-Retourne toujours vrai.
+Renvoie toujours vrai.
 
 ## Voir aussi
 

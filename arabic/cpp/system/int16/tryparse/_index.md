@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Int16::TryParse"
+title: "System::Int16::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة TryParse من فئة System::Int16 في C++."
@@ -46,7 +46,7 @@ static bool System::Int16::TryParse(const String &value, Globalization::NumberSt
 ## Int16::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int16_t\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح موقع 16‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 16‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
 
 ```cpp
 static bool System::Int16::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, int16_t &result)
@@ -55,10 +55,10 @@ static bool System::Int16::TryParse(const String &value, Globalization::NumberSt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| الأنماط | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles تحدد النمط المسموح به لتمثيل السلسلة للعدد. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| styles | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles التي تحدد النمط المسموح به لتمثيل العدد على شكل نص. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
-| result | int16_t\& | الإشارة إلى متغيّر عدد صحيح موقع 16‑بت حيث يُوضع نتيجة التحويل. |
+| result | int16_t\& | المرجع إلى متغير عدد صحيح موقع 16‑بت حيث يتم وضع نتيجة التحويل. |
 
 ### ReturnValue
 
@@ -92,7 +92,7 @@ static bool System::Int16::TryParse(const String &value, Globalization::NumberSt
 ## Int16::TryParse(const String\&, int16_t\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح موقع 16‑بت مكافئ.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 16‑بت مكافئ.
 
 ```cpp
 static bool System::Int16::TryParse(const String &value, int16_t &result)
@@ -101,8 +101,8 @@ static bool System::Int16::TryParse(const String &value, int16_t &result)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| result | int16_t\& | الإشارة إلى متغيّر عدد صحيح موقع 16‑بت حيث يُوضع نتيجة التحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| result | int16_t\& | المرجع إلى متغير عدد صحيح موقع 16‑بت حيث يتم وضع نتيجة التحويل. |
 
 ### ReturnValue
 

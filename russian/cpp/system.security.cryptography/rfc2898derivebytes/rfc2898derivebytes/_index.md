@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes конструктор"
 linktitle: "Rfc2898DeriveBytes"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes. Информация RTTI в C++."
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/rfc2898derivebytes/rfc2898derivebytes/

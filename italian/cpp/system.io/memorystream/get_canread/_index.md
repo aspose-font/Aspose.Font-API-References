@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_CanRead metodo"
+title: "System::IO::MemoryStream::get_CanRead method"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font per C++"
-description: "System::IO::MemoryStream::get_CanRead metodo. Determina se lo stream è leggibile in C++."
+description: "System::IO::MemoryStream::get_CanRead method. Determina se lo stream è leggibile in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/memorystream/get_canread/

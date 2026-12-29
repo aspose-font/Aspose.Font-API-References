@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::operator! method"
+title: "طريقة System::SmartPtrInfo::operator!"
 linktitle: "operator!"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtrInfo::operator! method. يتحقق مما إذا كان كائن المعلومات لا يشير إلى مؤشر غير فارغ في C++."
+description: "طريقة System::SmartPtrInfo::operator!. يتحقق مما إذا كان كائن المعلومات لا يشير إلى مؤشر غير فارغ في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/smartptrinfo/operator!/

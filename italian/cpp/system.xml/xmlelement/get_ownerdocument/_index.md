@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Xml::XmlElement::get_OwnerDocument"
+title: "Metodo System::Xml::XmlElement::get_OwnerDocument"
 linktitle: "get_OwnerDocument"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::get_OwnerDocument method. Restituisce l'XmlDocument a cui appartiene questo nodo in C++."
+description: "Metodo System::Xml::XmlElement::get_OwnerDocument. Restituisce lo XmlDocument a cui appartiene questo nodo in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmlelement/get_ownerdocument/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlelement/get_ownerdocument/
 ## XmlElement::get_OwnerDocument method
 
 
-Restituisce il [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
+Restituisce lo [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
 
 ```cpp
 SharedPtr<XmlDocument> System::Xml::XmlElement::get_OwnerDocument() override
@@ -19,7 +19,7 @@ SharedPtr<XmlDocument> System::Xml::XmlElement::get_OwnerDocument() override
 
 ### ReturnValue
 
-Il [XmlDocument](../../xmldocument/) a cui appartiene questo elemento.
+Lo [XmlDocument](../../xmldocument/) a cui appartiene questo elemento.
 
 ## Vedi anche
 

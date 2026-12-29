@@ -19,11 +19,11 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Remove(TKey
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | TKey | Chiave da rimuovere. |
+| key | TKey | Chiave da rimuovere. |
 
 ### ReturnValue
 
-Vero se la chiave è trovata e rimossa, falso altrimenti.
+True se la chiave è trovata e rimossa, false altrimenti.
 
 ## Vedi anche
 

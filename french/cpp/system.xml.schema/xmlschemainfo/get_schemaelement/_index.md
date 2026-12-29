@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaInfo::get_SchemaElement méthode"
-linktitle: "obtenir_SchemaElement"
+linktitle: "get_SchemaElement"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaElement méthode. Retourne l'objet XmlSchemaElement compilé qui correspond à ce nœud XML validé en C++."
 type: docs

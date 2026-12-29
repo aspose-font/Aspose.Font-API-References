@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo::GetNumericValue metodo"
+title: "Metodo System::Globalization::CharUnicodeInfo::GetNumericValue"
 linktitle: "GetNumericValue"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CharUnicodeInfo::GetNumericValue metodo. Restituisce il valore numerico associato al carattere specificato in C++."
+description: "Metodo System::Globalization::CharUnicodeInfo::GetNumericValue. Restituisce il valore numerico associato al carattere specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.globalization/charunicodeinfo/getnumericvalue/
@@ -42,7 +42,7 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(const Stri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa contenente il carattere Unicode. |
+| str | const String\\& | La stringa contenente il carattere Unicode. |
 | indice | int | L'indice del carattere Unicode. |
 
 ### ReturnValue

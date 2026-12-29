@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/getlastpoint/
 ## GraphicsPath::GetLastPoint method
 
 
-Возвращает объект [PointF](../../../system.drawing/pointf/) , представляющий последнюю точку пути.
+Возвращает объект [PointF](../../../system.drawing/pointf/), представляющий последнюю точку пути.
 
 ```cpp
 PointF System::Drawing::Drawing2D::GraphicsPath::GetLastPoint() const

@@ -1,7 +1,7 @@
 ---
 title: "AxisValueTableBase"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "轴值表结构的基类。"
+second_title: "Aspose.Font for Java API 参考"
+description: "Axis Value Table 结构的基类。"
 type: docs
 weight: 12
 url: /zh/java/com.aspose.font/axisvaluetablebase/
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class AxisValueTableBase
 ```
 
-Axis Value Table 结构的基类。规范：Axis Value Tables 提供有关设计变体某特定轴上的特定样式属性值，或设计变体轴值组合的详细信息，以及这些值与用作子族名称元素的标签之间的关系。
+Axis Value Table 结构的基类。规范：Axis Value Tables 提供有关设计变体某特定轴上的特定样式属性值，或设计变体轴值组合的详细信息，以及这些值与用作子系列名称元素的标签之间的关系。
 ## 方法
 
 | 方法 | 描述 |
@@ -20,8 +20,8 @@ Axis Value Table 结构的基类。规范：Axis Value Tables 提供有关设计
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | 获取轴值表标志字段。 |
-| [getFormat()](#getFormat--) | 获取格式标识符（版本号）。 |
-| [getValueName()](#getValueName--) | 获取 'name' 表中的名称，为此属性值提供显示字符串。 |
+| [getFormat()](#getFormat--) | 获取格式标识符（\_version 编号）。 |
+| [getValueName()](#getValueName--) | 从 'name' 表获取名称，为此属性值提供显示字符串。 |
 | [getValueNameId()](#getValueNameId--) | 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -71,17 +71,17 @@ public int getFormat()
 ```
 
 
-获取格式标识符（版本号）。
+获取格式标识符（\_version 编号）。
 
 **Returns:**
-int - 格式标识符（版本号）。
+int - 格式标识符（\\_version 编号）。
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-获取 'name' 表中的名称，为此属性值提供显示字符串。
+从 'name' 表获取名称，为此属性值提供显示字符串。
 
 **Returns:**
 java.lang.String - 来自 'name' 表的名称，为此属性值提供显示字符串。
@@ -94,7 +94,7 @@ public int getValueNameId()
 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。
 
 **Returns:**
-int - 'name' 表中条目的名称 ID，用于为此属性值提供显示字符串。
+int - 用于提供此属性值显示字符串的 'name' 表条目的名称 ID。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

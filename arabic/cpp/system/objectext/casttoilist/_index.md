@@ -2,7 +2,7 @@
 title: "طريقة System::ObjectExt::CastToIList"
 linktitle: "CastToIList"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CastToIList في فئة System::ObjectExt في C++."
+description: "كيفية استخدام طريقة CastToIList في فئة System::ObjectExt بلغة C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/objectext/casttoilist/

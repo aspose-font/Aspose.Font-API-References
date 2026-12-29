@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::PrintTo"
+title: "System::PrintTo method"
 linktitle: "PrintTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::PrintTo. تكتب القيمة التي يمثلها الكائن المحدد إلى تدفق الإخراج المحدد في C++."
+description: "System::PrintTo method. يكتب القيمة التي يمثلها الكائن المحدد إلى تدفق الإخراج المحدد في C++."
 type: docs
-weight: 35400
+weight: 37400
 url: /ar/cpp/system/printto/
 ---
 ## System::PrintTo(const Decimal\&, ::std::ostream *) method
 
 
-تكتب القيمة التي يمثلها الكائن المحدد إلى تدفق الإخراج المحدد.
+يكتب القيمة التي يمثلها الكائن المحدد إلى تدفق الإخراج المحدد.
 
 ```cpp
 void System::PrintTo(const Decimal &d, ::std::ostream *os)
@@ -20,7 +20,7 @@ void System::PrintTo(const Decimal &d, ::std::ostream *os)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | d | const Decimal\& | كائن [Decimal](../decimal/) للطباعة إلى التدفق |
-| os | ::std::ostream * | التدفق الذي سيُطبع إليه الكائن المحدد |
+| os | ::std::ostream * | المجرى لطباعة الكائن المحدد إليه |
 
 ## انظر أيضًا
 
@@ -88,7 +88,7 @@ template<typename T> void System::PrintTo(const Nullable<T> &value, std::ostream
 يطبع القيمة إلى ostream. يُستخدم غالبًا للتصحيح.
 
 ```cpp
-template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
 ## انظر أيضًا
@@ -102,7 +102,7 @@ template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, v
 يطبع القيمة إلى ostream. يُستخدم غالبًا للتصحيح.
 
 ```cpp
-template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
 ## انظر أيضًا
@@ -136,7 +136,7 @@ void System::PrintTo(const System::String &value, std::ostream *os)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::String\& | للطباعة. |
+| القيمة | const System::String\& | للطباعة. |
 | os | std::ostream * | ostream الهدف. |
 
 ## انظر أيضًا

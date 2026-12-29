@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Variant метод"
 linktitle: "get_Variant"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::get_Variant метод. Получает спецификацию cookie''s в C++."
+description: "System::Net::Cookie::get_Variant метод. Получает спецификацию куки в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.net/cookie/get_variant/
@@ -19,7 +19,7 @@ CookieVariant System::Net::Cookie::get_Variant() const
 
 ### ReturnValue
 
-Спецификация cookie.
+Спецификация куки.
 
 ## См. также
 

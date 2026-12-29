@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::HtmlEncode метод"
+title: "Метод System::Web::HttpUtility::HtmlEncode"
 linktitle: "HtmlEncode"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::HtmlEncode метод. Кодирует HTML-фрагмент в C++."
+description: "Метод System::Web::HttpUtility::HtmlEncode. Кодирует Html‑фрагмент в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web/httputility/htmlencode/
@@ -19,17 +19,16 @@ static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Object\>\& | HTML-фрагмент для кодирования. |
+| value | const SharedPtr\<Object\>\& | Html‑фрагмент для кодирования. |
 
 ### ReturnValue
 
-Закодированный HTML-фрагмент.
+Закодированный Html‑фрагмент.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpUtility](../)
 * Namespace [System::Web](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -45,11 +44,11 @@ static String System::Web::HttpUtility::HtmlEncode(const String &str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | HTML-фрагмент для кодирования. |
+| str | const String\& | Html‑фрагмент для кодирования. |
 
 ### ReturnValue
 
-Закодированный HTML-фрагмент.
+Закодированный Html‑фрагмент.
 
 ## См. также
 
@@ -69,7 +68,7 @@ static void System::Web::HttpUtility::HtmlEncode(const String &str, const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | HTML-фрагмент для кодирования. |
+| str | const String\& | Html‑фрагмент для кодирования. |
 | вывод | const SharedPtr\<IO::TextWriter\>\& | Объект TextWriter для вывода. |
 
 ## См. также

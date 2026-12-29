@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::StackTrace::~StackTrace Methode"
+title: "System::Diagnostics::StackTrace::~StackTrace-Methode"
 linktitle: "~StackTrace"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::StackTrace::~StackTrace Methode. Destruktor in C++."
+description: "System::Diagnostics::StackTrace::~StackTrace-Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.diagnostics/stacktrace/~stacktrace/

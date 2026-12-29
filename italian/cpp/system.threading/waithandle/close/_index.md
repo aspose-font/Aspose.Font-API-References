@@ -2,7 +2,7 @@
 title: "System::Threading::WaitHandle::Close metodo"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::WaitHandle::Close metodo. Rilascia qualsiasi risorsa associata all'handle in C++."
+description: "System::Threading::WaitHandle::Close metodo. Rilascia qualsiasi risorsa associata al handle in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading/waithandle/close/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/waithandle/close/
 ## WaitHandle::Close method
 
 
-Rilascia qualsiasi risorsa associata all'handle.
+Rilascia qualsiasi risorsa associata al handle.
 
 ```cpp
 virtual void System::Threading::WaitHandle::Close()

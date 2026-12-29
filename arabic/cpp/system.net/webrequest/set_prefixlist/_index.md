@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebRequest::set_PrefixList"
 linktitle: "set_PrefixList"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::set_PrefixList. تُحدد قائمة البادئات في C++."
+description: "طريقة System::Net::WebRequest::set_PrefixList. يضبط قائمة البادئة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/webrequest/set_prefixlist/
@@ -19,7 +19,7 @@ static void System::Net::WebRequest::set_PrefixList(System::SharedPtr<Collection
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | قائمة البادئات التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | قائمة البادئة لتعيينها. |
 
 ## انظر أيضًا
 

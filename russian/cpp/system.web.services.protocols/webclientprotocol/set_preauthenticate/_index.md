@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate(bo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

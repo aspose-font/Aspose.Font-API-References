@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_DarkGreen метод"
 linktitle: "get_DarkGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_DarkGreen метод. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FF006400 в C++."
+description: "System::Drawing::Color::get_DarkGreen метод. Возвращает цвет, чье ARGB‑значение в шестнадцатеричной нотации равно #FF006400 в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system.drawing/color/get_darkgreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

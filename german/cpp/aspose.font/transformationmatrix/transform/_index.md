@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TransformationMatrix::Transform Methode"
-linktitle: "Transformation"
+title: "Aspose::Font::TransformationMatrix::Transform-Methode"
+linktitle: "Transform"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TransformationMatrix::Transform Methode. Transformiert x und y mit der Transformationsmatrix: x1 = A*x + C*y + TX; y1 = B*x + D*y + TY in C++."
+description: "Aspose::Font::TransformationMatrix::Transform-Methode. Transformiert x und y mit der Transformationsmatrix: x1 = A*x + C*y + TX; y1 = B*x + D*y + TY in C++."
 type: docs
 weight: 1800
 url: /de/cpp/aspose.font/transformationmatrix/transform/

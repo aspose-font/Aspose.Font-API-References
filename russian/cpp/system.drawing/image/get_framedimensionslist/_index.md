@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/image/get_framedimensionslist/
 ## Image::get_FrameDimensionsList method
 
 
-Возвращает массив GUID, представляющих размеры кадров в изображении, представленном текущим объектом.
+Возвращает массив GUID, представляющих размеры кадров внутри изображения, представленного текущим объектом.
 
 ```cpp
 ArrayPtr<Guid> System::Drawing::Image::get_FrameDimensionsList() const

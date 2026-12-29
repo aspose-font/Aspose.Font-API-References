@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MediumPurple méthode"
-linktitle: "obtenir_VioletMoyen"
+linktitle: "get_MediumPurple"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MediumPurple méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF9370DB en C++."
 type: docs

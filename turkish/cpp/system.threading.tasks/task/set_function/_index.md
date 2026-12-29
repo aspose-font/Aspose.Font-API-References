@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::set_Function metodu"
+title: "System::Threading::Tasks::Task::set_Function yöntemi"
 linktitle: "set_Function"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::set_Function metodu. C++ içinde yürütülecek dahili fonksiyonu ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::set_Function yöntemi. C++'ta yürütülecek iç fonksiyonu ayarlar."
 type: docs
-weight: 2100
+weight: 2200
 url: /tr/cpp/system.threading.tasks/task/set_function/
 ---
 ## Task::set_Function method
 
 
-Yürütülecek iç fonksiyonu ayarlar.
+Yürütülecek iç işlevi ayarlar.
 
 ```cpp
 void System::Threading::Tasks::Task::set_Function(const FunctionT &fnc)

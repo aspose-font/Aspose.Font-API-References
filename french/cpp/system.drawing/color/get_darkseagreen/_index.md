@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_DarkSeaGreen méthode"
-linktitle: "obtenir_VertMerFoncé"
+linktitle: "get_DarkSeaGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_DarkSeaGreen méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF8FBC8F en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSeaGreen()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

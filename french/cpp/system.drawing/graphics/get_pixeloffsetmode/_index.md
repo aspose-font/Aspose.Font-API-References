@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_PixelOffsetMode méthode"
-linktitle: "obtenir_PixelOffsetMode"
+title: "System::Drawing::Graphics::get_PixelOffsetMode method"
+linktitle: "get_PixelOffsetMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::get_PixelOffsetMode méthode. Retourne une valeur qui indique comment les pixels sont décalés lors du rendu sur la surface représentée par l'objet actuel en C++."
+description: "System::Drawing::Graphics::get_PixelOffsetMode method. Retourne une valeur qui indique comment les pixels sont décalés lors du rendu sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.drawing/graphics/get_pixeloffsetmode/

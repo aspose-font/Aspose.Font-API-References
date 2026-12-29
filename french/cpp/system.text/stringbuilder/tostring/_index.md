@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::ToString méthode"
+title: "méthode System::Text::StringBuilder::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::StringBuilder::ToString méthode. Obtient la chaîne actuellement contenue dans le constructeur en C++."
+description: "méthode System::Text::StringBuilder::ToString. Obtient la chaîne actuellement contenue dans le builder en C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /fr/cpp/system.text/stringbuilder/tostring/
 ---
 ## StringBuilder::ToString() const method

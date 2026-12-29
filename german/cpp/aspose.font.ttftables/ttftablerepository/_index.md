@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository Klasse"
+title: "Aspose::Font::TtfTables::TtfTableRepository class"
 linktitle: "TtfTableRepository"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository Klasse. Stellt ein Repository von TTF-Tabellen in C++ dar."
+description: "Aspose::Font::TtfTables::TtfTableRepository class. Stellt ein Repository von TTF-Tabellen in C++ dar."
 type: docs
 weight: 1900
 url: /de/cpp/aspose.font.ttftables/ttftablerepository/
@@ -20,25 +20,25 @@ class TtfTableRepository : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_CffTable](./get_cfftable/)() const | Ruft die cff-Tabelle ab. |
-| [get_CMapTable](./get_cmaptable/)() const | Ruft die CMap-Tabelle ab. |
-| [get_CvtTable](./get_cvttable/)() const | Ruft die cvt-Tabelle ab. |
-| [get_FpgmTable](./get_fpgmtable/)() const | Ruft die fpgm-Tabelle ab. |
-| [get_GaspTable](./get_gasptable/)() const | Ruft die gasp-Tabelle ab. |
-| [get_GlyfTable](./get_glyftable/)() const | Ruft die glyf-Tabelle ab. |
-| [get_HeadTable](./get_headtable/)() const | Ruft die head-Tabelle ab. |
-| [get_HheaTable](./get_hheatable/)() const | Ruft die hhea-Tabelle ab. |
-| [get_HmtxTable](./get_hmtxtable/)() const | Ruft die hmtx-Tabelle ab. |
-| [get_LocaTable](./get_locatable/)() const | Ruft die loca-Tabelle ab. |
-| [get_LtshTable](./get_ltshtable/)() const | Ruft die LTSH-Tabelle ab. |
-| [get_MaxpTable](./get_maxptable/)() const | Ruft die maxp-Tabelle ab. |
-| [get_NameTable](./get_nametable/)() const | Ruft die name-Tabelle ab. |
-| [get_Os2Table](./get_os2table/)() const | Ruft die OS/2-Tabelle ab. |
-| [get_PostTable](./get_posttable/)() const | Ruft die post-Tabelle ab. |
-| [get_PrepTable](./get_preptable/)() const | Ruft die prep-Tabelle ab. |
-| [get_StatTable](./get_stattable/)() const | Ruft die STAT-Tabelle ab. |
-| [get_VheaTable](./get_vheatable/)() const | Liest vhea-Tabelle. |
-| [get_VmtxTable](./get_vmtxtable/)() const | Liest vmtx-Tabelle. |
+| [get_CffTable](./get_cfftable/)() const | Liefert die cff-Tabelle. |
+| [get_CMapTable](./get_cmaptable/)() const | Liefert die CMap-Tabelle. |
+| [get_CvtTable](./get_cvttable/)() const | Liefert die cvt-Tabelle. |
+| [get_FpgmTable](./get_fpgmtable/)() const | Liefert die fpgm-Tabelle. |
+| [get_GaspTable](./get_gasptable/)() const | Liefert die gasp-Tabelle. |
+| [get_GlyfTable](./get_glyftable/)() const | Liefert die glyf-Tabelle. |
+| [get_HeadTable](./get_headtable/)() const | Liefert die head-Tabelle. |
+| [get_HheaTable](./get_hheatable/)() const | Liefert die hhea-Tabelle. |
+| [get_HmtxTable](./get_hmtxtable/)() const | Liefert die hmtx-Tabelle. |
+| [get_LocaTable](./get_locatable/)() const | Liefert die loca-Tabelle. |
+| [get_LtshTable](./get_ltshtable/)() const | Liefert die LTSH-Tabelle. |
+| [get_MaxpTable](./get_maxptable/)() const | Liefert die maxp-Tabelle. |
+| [get_NameTable](./get_nametable/)() const | Liefert die name-Tabelle. |
+| [get_Os2Table](./get_os2table/)() const | Liefert die OS/2-Tabelle. |
+| [get_PostTable](./get_posttable/)() const | Liefert die post-Tabelle. |
+| [get_PrepTable](./get_preptable/)() const | Liefert die prep-Tabelle. |
+| [get_StatTable](./get_stattable/)() const | Liefert die STAT-Tabelle. |
+| [get_VheaTable](./get_vheatable/)() const | Liest die vhea-Tabelle. |
+| [get_VmtxTable](./get_vmtxtable/)() const | Liest die vmtx-Tabelle. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpcontent/get_headers/
 ## HttpContent::get_Headers method
 
 
-Gibt die HTTP‑Inhaltsheader zurück.
+Gibt die HTTP‑Content‑Header zurück.
 
 ```cpp
 System::SharedPtr<Headers::HttpContentHeaders> System::Net::Http::HttpContent::get_Headers()

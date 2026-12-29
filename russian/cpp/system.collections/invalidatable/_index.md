@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Invalidatable класс"
+title: "Класс System::Collections::Invalidatable"
 linktitle: "Invalidatable"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Invalidatable класс. Класс, позволяющий отслеживать состояние своих потомков через объекты InvalidatableTracker в C++."
+description: "Класс System::Collections::Invalidatable. Класс, позволяющий отслеживать состояние своих потомков через объекты InvalidatableTracker в C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /ru/cpp/system.collections/invalidatable/
 ---
 ## Invalidatable class

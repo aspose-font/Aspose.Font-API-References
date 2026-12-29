@@ -1,8 +1,8 @@
 ---
-title: "System::UriShim::HexUnescape-Methode"
+title: "System::UriShim::HexUnescape Methode"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font für C++"
-description: "System::UriShim::HexUnescape-Methode. Konvertiert ein Zeichen aus der escaped hexadezimalen Form in C++."
+description: "System::UriShim::HexUnescape Methode. Konvertiert ein Zeichen aus der escaped hexadezimalen Form in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/urishim/hexunescape/
@@ -10,7 +10,7 @@ url: /de/cpp/system/urishim/hexunescape/
 ## UriShim::HexUnescape method
 
 
-Konvertiert Zeichen aus escaped Hex-Form.
+Konvertiert ein Zeichen aus der escaped hexadezimalen Form.
 
 ```cpp
 static char16_t System::UriShim::HexUnescape(const String &pattern, int32_t &index)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/point/equals/
 ## Point::Equals method
 
 
-Определяет, равны ли текущий объект и указанный объект, то есть представляют одну и ту же пару значений координат X и Y.
+Определяет, равны ли текущий объект и указанный объект, т.е. представляют одну и ту же пару значений координат X и Y.
 
 ```cpp
 bool System::Drawing::Point::Equals(const Point &point) const
@@ -23,11 +23,10 @@ bool System::Drawing::Point::Equals(const Point &point) const
 
 ### ReturnValue
 
-True если объекты равны, иначе — false
+True, если объекты равны, иначе — false
 
 ## См. также
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

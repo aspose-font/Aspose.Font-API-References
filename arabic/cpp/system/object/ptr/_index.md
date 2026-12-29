@@ -1,8 +1,8 @@
 ---
-title: "System::Object::ptr typedef"
+title: "تعريف نوع System::Object::ptr"
 linktitle: "ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Object::ptr typedef. اسم مستعار لنوع المؤشر الذكي في C++."
+description: "تعريف نوع System::Object::ptr. اسم مستعار لنوع المؤشر الذكي في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system/object/ptr/

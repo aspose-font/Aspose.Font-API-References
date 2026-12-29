@@ -1,10 +1,10 @@
 ---
-title: "Typedef System::DecoderPtr"
+title: "typedef System::DecoderPtr"
 linktitle: "DecoderPtr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::DecoderPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Text::Decoder en C++."
+description: "System::DecoderPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Text::Decoder en C++."
 type: docs
-weight: 10300
+weight: 11500
 url: /fr/cpp/system/decoderptr/
 ---
 ## DecoderPtr typedef

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlLinkedNode Klasse"
 linktitle: "XmlLinkedNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlLinkedNode Klasse. Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht oder folgt, in C++."
+description: "System::Xml::XmlLinkedNode Klasse. Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht oder folgt in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml/xmllinkednode/
@@ -18,7 +18,7 @@ class XmlLinkedNode : public System::Xml::XmlNode
 
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Siehe auch

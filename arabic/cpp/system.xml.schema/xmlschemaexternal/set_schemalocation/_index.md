@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation method"
+title: "طريقة System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation"
 linktitle: "set_SchemaLocation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation method. يضبط موقع معرف الموارد الموحد (URI) للمخطط، والذي يخبر معالج المخطط بمكان وجود المخطط فعليًا في C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation طريقة. يحدد موقع معرف الموارد الموحد (URI) للمخطط، والذي يخبر معالج المخطط أين يقع المخطط فعليًا في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemaexternal/set_schemalocation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaexternal/set_schemalocation/
 ## XmlSchemaExternal::set_SchemaLocation method
 
 
-يضبط موقع معرف الموارد الموحد (URI) للمخطط، والذي يخبر معالج المخطط بمكان وجود المخطط فعليًا.
+يضبط موقع معرف المورد الموحد (URI) للمخطط، والذي يخبر معالج المخطط بمكان وجود المخطط فعليًا.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation(const String &va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

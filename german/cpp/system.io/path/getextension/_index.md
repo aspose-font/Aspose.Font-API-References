@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetExtension Methode"
 linktitle: "GetExtension"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::GetExtension Methode. Gibt die Erweiterung der Datei zurück, auf die der angegebene Pfad in C++ verweist."
+description: "System::IO::Path::GetExtension Methode. Gibt die Erweiterung der Datei zurück, auf die über den angegebenen Pfad in C++ verwiesen wird."
 type: docs
 weight: 500
 url: /de/cpp/system.io/path/getextension/

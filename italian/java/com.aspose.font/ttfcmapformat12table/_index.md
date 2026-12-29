@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormat12Table"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la sottotabella Format8 CMap del file TTF Font."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la sottotabella Format8 CMap del file font TTF."
 type: docs
-weight: 83
+weight: 91
 url: /it/java/com.aspose.font/ttfcmapformat12table/
 ---
 **Inheritance:**
@@ -12,15 +12,15 @@ java.lang.Object, [com.aspose.font.TtfCMapFormatBaseTable](../../com.aspose.font
 public class TtfCMapFormat12Table extends TtfCMapFormatBaseTable
 ```
 
-Rappresenta la sottotabella Format8 CMap del file TTF Font.
+Rappresenta la sottotabella Format8 CMap del file font TTF.
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllCodes()](#getAllCodes--) | Ottiene tutti i codici dalla sottotabella CMap corrente. |
+| [getAllCodes()](#getAllCodes--) | Ottiene tutti i codici dalla sotto-tabella CMap corrente. |
 | [getClass()](#getClass--) |  |
-| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Ottiene l'indice del glifo per un dato codice di carattere. |
+| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Ottiene l'indice del glifo per un dato codice carattere. |
 | [getPlatformId()](#getPlatformId--) | Ottiene PlatformId. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | Ottiene PlatformSpecificId. |
 | [hashCode()](#hashCode--) |  |
@@ -51,7 +51,7 @@ public ArrayList<Long> getAllCodes()
 ```
 
 
-Ottiene tutti i codici dalla sottotabella CMap corrente.
+Ottiene tutti i codici dalla sotto-tabella CMap corrente.
 
 **Returns:**
 java.util.ArrayList<java.lang.Long> - Tutti i codici dalla sottotabella CMap corrente.
@@ -71,7 +71,7 @@ public long getGlyphIndex(long charCode)
 ```
 
 
-Ottiene l'indice del glifo per un dato codice di carattere.
+Ottiene l'indice del glifo per un dato codice carattere.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -79,7 +79,7 @@ Ottiene l'indice del glifo per un dato codice di carattere.
 | charCode | long | Codice carattere |
 
 **Returns:**
-long - indice Glyph.
+long - Indice glifo.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()

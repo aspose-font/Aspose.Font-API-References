@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask classe"
+title: "Classe System::Threading::Tasks::ResultTask"
 linktitle: "ResultTask"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ResultTask classe. Une spécialisation de Task qui renvoie une valeur de résultat à la fin de l'exécution en C++."
+description: "Classe System::Threading::Tasks::ResultTask. Une spécialisation de Task qui renvoie une valeur de résultat à la fin en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading.tasks/resulttask/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/resulttask/
 ## ResultTask class
 
 
-Une spécialisation de [Task](../task/) qui renvoie une valeur de résultat à la fin de l'exécution.
+Une spécialisation de [Task](../task/) qui renvoie une valeur de résultat à la fin.
 
 ```cpp
 template<typename T>class ResultTask : public System::Threading::Tasks::Task
@@ -33,9 +33,9 @@ template<typename T>class ResultTask : public System::Threading::Tasks::Task
 | [get_Result](./get_result/)() | Obtient le résultat de l'opération asynchrone. |
 | [GetAwaiter](./getawaiter/)() const | Obtient un awaiter pour cette tâche de résultat à utiliser avec Await. |
 | [ResultTask](./resulttask/)(const Func\<T\>\&) | Construit un [ResultTask](./) avec une fonction qui renvoie une valeur. |
-| [ResultTask](./resulttask/)() | Implémentation interne. Pas pour le code utilisateur. |
-| [ResultTask](./resulttask/)(const T\&) | Constructeur interne pour créer des tâches de résultat avec un résultat spécifié. |
-| [set_Result](./set_result/)(const T\&) | Définit la valeur de résultat pour la tâche. |
+| [ResultTask](./resulttask/)() | Implémentation interne. Pas destiné au code utilisateur. |
+| [ResultTask](./resulttask/)(const T\&) | Constructeur interne pour créer des tâches de résultat avec le résultat spécifié. |
+| [set_Result](./set_result/)(const T\&) | Définit la valeur du résultat pour la tâche. |
 ## Remarques
 
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::SetAttribute method"
+title: "System::Xml::XmlElement::SetAttribute метод"
 linktitle: "SetAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::SetAttribute method. Устанавливает значение атрибута с указанным локальным именем и URI пространства имён в C++."
+description: "System::Xml::XmlElement::SetAttribute метод. Устанавливает значение атрибута с указанным локальным именем и URI пространства имён в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml/xmlelement/setattribute/
@@ -19,9 +19,9 @@ virtual String System::Xml::XmlElement::SetAttribute(String localName, String na
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
-| значение | String | Значение, которое следует установить для атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
+| value | Строка | Значение, которое следует установить для атрибута. |
 
 ### ReturnValue
 
@@ -45,8 +45,8 @@ virtual void System::Xml::XmlElement::SetAttribute(String name, String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя атрибута, который нужно создать или изменить. Это квалифицированное имя. Если имя содержит двоеточие, оно разбивается на префикс и локальное имя. |
-| значение | String | Значение, которое следует установить для атрибута. |
+| name | Строка | Имя атрибута, который нужно создать или изменить. Это квалифицированное имя. Если имя содержит двоеточие, оно разбивается на префикс и локальное имя. |
+| value | Строка | Значение, которое следует установить для атрибута. |
 
 ## См. также
 

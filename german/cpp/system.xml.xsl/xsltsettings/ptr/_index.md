@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::Ptr Typedef"
+title: "System::Xml::Xsl::XsltSettings::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltSettings::Ptr Typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::Xsl::XsltSettings::Ptr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.xsl/xsltsettings/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.xsl/xsltsettings/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Xsl::XsltSettings::Ptr =  SharedPtr<XsltSettings>
+using System::Xml::Xsl::XsltSettings::Ptr = SharedPtr<XsltSettings>
 ```
 
 ## Siehe auch

@@ -19,7 +19,7 @@ static ThreadPoolImpl & System::Threading::ThreadPool::GetInstance()
 
 ### ReturnValue
 
-Référence de l'objet d'implémentation du pool.
+Référence d'objet d'implémentation du pool.
 ## Remarques
 
 

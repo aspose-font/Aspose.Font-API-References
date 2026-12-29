@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_UrlRetrievalTimeout"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_UrlRetrievalTimeout метод"
 linktitle: "get_UrlRetrievalTimeout"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_UrlRetrievalTimeout класса System::Security::Cryptography::X509Certificates::X509ChainPolicy в C++."

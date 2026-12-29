@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableFormat4"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示轴值表格式 4"
 type: docs
 weight: 16
@@ -26,8 +26,8 @@ public class AxisValueTableFormat4 extends AxisValueTableBase
 | [getAxisValues()](#getAxisValues--) | AxisValue 记录的数组，提供轴值的组合，每个贡献轴对应一个。 |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | 获取轴值表标志字段。 |
-| [getFormat()](#getFormat--) | 获取格式标识符（版本号）。 |
-| [getValueName()](#getValueName--) | 获取 'name' 表中的名称，为此属性值提供显示字符串。 |
+| [getFormat()](#getFormat--) | 获取格式标识符（\_version 编号）。 |
+| [getValueName()](#getValueName--) | 从 'name' 表获取名称，为此属性值提供显示字符串。 |
 | [getValueNameId()](#getValueNameId--) | 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -48,7 +48,7 @@ public AxisValueTableFormat4(int flags, int valueNameId, AxisValue[] axisValues)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 标志 | int | 标志 |
-| valueNameId | int | 用于 'name' 表中条目提供此属性值显示字符串的名称 ID |
+| valueNameId | int | 用于提供此属性值显示字符串的 'name' 表条目的名称 ID |
 | axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | AxisValue 记录的数组，提供轴值的组合，每个贡献轴对应一个。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -102,17 +102,17 @@ public int getFormat()
 ```
 
 
-获取格式标识符（版本号）。
+获取格式标识符（\_version 编号）。
 
 **Returns:**
-int - 格式标识符（版本号）。
+int - 格式标识符（\\_version 编号）。
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-获取 'name' 表中的名称，为此属性值提供显示字符串。
+从 'name' 表获取名称，为此属性值提供显示字符串。
 
 **Returns:**
 java.lang.String - 来自 'name' 表的名称，为此属性值提供显示字符串。
@@ -125,7 +125,7 @@ public int getValueNameId()
 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。
 
 **Returns:**
-int - 'name' 表中条目的名称 ID，用于为此属性值提供显示字符串。
+int - 用于提供此属性值显示字符串的 'name' 表条目的名称 ID。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

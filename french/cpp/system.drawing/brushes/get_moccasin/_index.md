@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Moccasin méthode"
-linktitle: "get_Mocassin"
+linktitle: "get_Moccasin"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Moccasin méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFE4B5 en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::get_B метод"
 linktitle: "get_B"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TransformationMatrix::get_B метод. Получает значение B матрицы преобразования в C++."
+description: "Aspose::Font::TransformationMatrix::get_B метод. Получает значение B в матрице преобразования в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font/transformationmatrix/get_b/

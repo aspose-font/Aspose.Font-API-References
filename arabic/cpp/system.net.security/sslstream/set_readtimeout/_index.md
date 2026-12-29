@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::set_ReadTimeout طريقة"
 linktitle: "set_ReadTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::set_ReadTimeout طريقة. يحدد قيمة تحدد ما إذا كان يمكن أن ينتهي مهلة الدفق الحالي في C++."
+description: "System::Net::Security::SslStream::set_ReadTimeout طريقة. يحدد قيمة تحدد ما إذا كان يمكن للمسار الحالي أن ينتهي مهلة في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.net.security/sslstream/set_readtimeout/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/set_readtimeout/
 ## SslStream::set_ReadTimeout method
 
 
-يضبط قيمة تحدد ما إذا كان التدفق الحالي يمكن أن ينتهي مهله.
+يضبط قيمة تحدد ما إذا كان يمكن أن ينتهي مهلة التدفق الحالي.
 
 ```cpp
 void System::Net::Security::SslStream::set_ReadTimeout(int32_t value) override

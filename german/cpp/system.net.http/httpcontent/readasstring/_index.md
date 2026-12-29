@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpcontent/readasstring/
 ## HttpContent::ReadAsString method
 
 
-Serialisiert den Inhalt und gibt einen String zurück.
+Serialisiert den Inhalt und gibt eine Zeichenkette zurück.
 
 ```cpp
 String System::Net::Http::HttpContent::ReadAsString()
@@ -19,7 +19,7 @@ String System::Net::Http::HttpContent::ReadAsString()
 
 ### ReturnValue
 
-Ein String, der serialisierten Inhalt darstellt.
+Ein String, der den serialisierten Inhalt darstellt.
 
 ## Siehe auch
 

@@ -19,8 +19,8 @@ static Point System::Drawing::Point::Subtract(const Point &point, const Size &si
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقطة | const Point\& | النقطة للترجمة |
-| size | const Size\& | كائن [Size](../../size/) الذي يحدد القيم التي تُطرح من قيم إحداثيات **point** |
+| نقطة | const Point\& | النقطة المراد نقلها |
+| size | const Size\& | كائن [Size](../../size/) الذي يحدد القيم لطرحها من قيم إحداثيات **point** |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static Point System::Drawing::Point::Subtract(const Point &point, const Size &si
 
 ## انظر أيضًا
 
-* Class [Point](../)
 * Class [Size](../../size/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

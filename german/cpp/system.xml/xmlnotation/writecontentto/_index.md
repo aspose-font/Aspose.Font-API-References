@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::WriteContentTo-Methode"
+title: "System::Xml::XmlNotation::WriteContentTo Methode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNotation::WriteContentTo-Methode. Speichert die Kinder des Knotens im angegebenen XmlWriter. Diese Methode hat keine Wirkung auf XmlNotation-Knoten in C++."
+description: "System::Xml::XmlNotation::WriteContentTo Methode. Speichert die Kinder des Knotens im angegebenen XmlWriter. Diese Methode hat keine Wirkung auf XmlNotation-Knoten in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml/xmlnotation/writecontentto/

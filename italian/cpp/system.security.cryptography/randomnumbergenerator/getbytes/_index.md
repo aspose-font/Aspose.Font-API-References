@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetBytes metodo"
+title: "Metodo System::Security::Cryptography::RandomNumberGenerator::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetBytes metodo. Riempie gli elementi dell'array esistente con byte casuali in C++."
+description: "Metodo System::Security::Cryptography::RandomNumberGenerator::GetBytes. Riempie gli elementi dell'array esistente con byte casuali in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
@@ -39,8 +39,8 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| byte | ArrayPtr\<uint8_t\> | Array di byte di cui riempire la porzione. |
-| offset | int | Indice iniziale della porzione. |
+| byte | ArrayPtr\<uint8_t\> | Array di byte da riempire la slice. |
+| offset | int | Indice iniziale della slice. |
 | count | int | Dimensione della slice. |
 
 ## Vedi anche
@@ -80,8 +80,8 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| byte | System::Details::ArrayView\<uint8_t\> | Vista dell'array di byte per riempire la slice di. |
-| offset | int | Indice iniziale della porzione. |
+| byte | System::Details::ArrayView\<uint8_t\> | Vista dell'array di byte da riempire la slice. |
+| offset | int | Indice iniziale della slice. |
 | count | int | Dimensione della slice. |
 
 ## Vedi anche
@@ -120,8 +120,8 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| byte | System::Details::StackArray\<uint8_t, N\>\& | Array di stack di byte per riempire la slice di. |
-| offset | int | Indice iniziale della porzione. |
+| byte | System::Details::StackArray\<uint8_t, N\>\& | Array di byte nello stack da riempire la slice. |
+| offset | int | Indice iniziale della slice. |
 | count | int | Dimensione della slice. |
 
 ## Vedi anche

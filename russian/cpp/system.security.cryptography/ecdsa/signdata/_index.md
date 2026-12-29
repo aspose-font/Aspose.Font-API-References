@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsa::SignData method"
 linktitle: "SignData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsa::SignData method. Вычисляет хеш-значение указанного массива данных с использованием указанного алгоритма хеширования и подписывает результат в C++."
+description: "System::Security::Cryptography::ECDsa::SignData method. Вычисляет хеш‑значение указанного массива данных, используя указанный алгоритм хеширования, и подписывает результат в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security.cryptography/ecdsa/signdata/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/ecdsa/signdata/
 ## ECDsa::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-Вычисляет хеш‑значение указанного массива данных, используя указанный хеш‑алгоритм, и подписывает результат.
+Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм, и подписывает результат.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
@@ -20,7 +20,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Входной массив данных. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает подпись ECDSA для входных данных. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает подпись ECDSA для входных данных. |
 
 ## См. также
 
@@ -31,7 +31,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsa::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) method
 
 
-Вычисляет хеш‑значение указанного массива данных, используя указанный хеш‑алгоритм, и подписывает результат.
+Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм, и подписывает результат.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
@@ -43,7 +43,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 | данные | const ByteArrayPtr\& | Входной массив данных. |
 | смещение | int32_t | Смещение в **data**. |
 | count | int32_t | Количество байтов, используемых в качестве входных данных. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает подпись ECDSA для входных данных. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает подпись ECDSA для входных данных. |
 
 ## См. также
 
@@ -54,7 +54,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsa::SignData(const StreamPtr\&, const HashAlgorithmName\&) method
 
 
-Вычисляет хеш‑значение указанного бинарного потока, используя указанный хеш‑алгоритм, и подписывает результат.
+Вычисляет хеш‑значение указанного бинарного потока, используя указанный алгоритм хеширования, и подписывает результат.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)
@@ -64,7 +64,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const Strea
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | поток | const StreamPtr\& | Бинарный поток. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает подпись ECDSA для входных данных. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает подпись ECDSA для входных данных. |
 
 ## См. также
 

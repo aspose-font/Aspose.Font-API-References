@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/validationeventargs/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::ValidationEventArgs::Ptr =  SharedPtr<ValidationEventArgs>
+using System::Xml::Schema::ValidationEventArgs::Ptr = SharedPtr<ValidationEventArgs>
 ```
 
 ## انظر أيضًا

@@ -1,10 +1,10 @@
 ---
-title: "Метод System::Collections::Generic::IEnumerable::LINQ_Concat"
+title: "System::Collections::Generic::IEnumerable::LINQ_Concat метод"
 linktitle: "LINQ_Concat"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IEnumerable::LINQ_Concat. Объединяет две последовательности в C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Concat метод. Объединяет две последовательности в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.collections.generic/ienumerable/linq_concat/
 ---
 ## IEnumerable::LINQ_Concat method

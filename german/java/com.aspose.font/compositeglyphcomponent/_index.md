@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponent"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt ein zusammengesetztes Glyph-Komponenten-Glyph mit Platzierungsmatrix dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt ein zusammengesetztes Glyphen-Komponenten-Glyphe mit einer Platzierungsmatrix dar."
 type: docs
 weight: 26
 url: /de/java/com.aspose.font/compositeglyphcomponent/
@@ -12,15 +12,15 @@ java.lang.Object
 public class CompositeGlyphComponent
 ```
 
-Stellt ein zusammengesetztes Glyph-Komponente dar (Glyph mit Platzierungs-Matrix).
+Stellt ein Composite‑Glyph‑Komponente (Glyph mit Platzierungs‑Matrix) dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyph()](#getGlyph--) | Liest das Komponenten-Glyph. |
-| [getMatrix()](#getMatrix--) | Liest die Transformationsmatrix der Komponente. |
+| [getGlyph()](#getGlyph--) | Liefert das Komponenten-Glyphe. |
+| [getMatrix()](#getMatrix--) | Liefert die Transformationsmatrix der Komponente. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -59,7 +59,7 @@ public Glyph getGlyph()
 ```
 
 
-Liest das Komponenten-Glyph.
+Liefert das Komponenten-Glyphe.
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - The component glyph.
@@ -69,7 +69,7 @@ public TransformationMatrix getMatrix()
 ```
 
 
-Liest die Transformationsmatrix der Komponente.
+Liefert die Transformationsmatrix der Komponente.
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix) - The component transformation matrix.

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::SmartPtr::operator*"
-linktitle: "opérateur*"
+linktitle: "operator*"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::SmartPtr::operator*. Obtient une référence à l'objet pointé. Vérifie que le pointeur n'est pas nul en C++."
 type: docs
@@ -28,13 +28,13 @@ Référence à l'objet pointé.
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titre: System::SmartPtr::operator< méthode
+titre : System::SmartPtr::operator< method
 linktitle: operator<
 deuxième_titre: Aspose.Font pour C++
-description: 'System::SmartPtr::operator< méthode. Fournit une sémantique de comparaison inférieure pour la classe SmartPtr en C++.'
-type: documentation
+description : 'System::SmartPtr::operator< method. Fournit une sémantique de comparaison inférieure pour la classe SmartPtr en C++.'
+type: docs
 poids: 2700
-url: /cpp/system/smartptr/operator_/
+url : /cpp/system/smartptr/operator_/
 ---
 ## SmartPtr::operator<(SmartPtr\<Y\> const\&) const method
 
@@ -48,19 +48,18 @@ template<class Y> bool System::SmartPtr<T>::operator<(SmartPtr<Y> const &x) cons
 
 | Paramètre | Description |
 | --- | --- |
-| Y | Type de pointeur à comparer avec celui actuel. |
+| Y | Type de pointeur à comparer avec le pointeur actuel. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | SmartPtr\<Y\> const\& | Pointeur à comparer avec celui actuel. |
+| x | SmartPtr\<Y\> const\& | Pointeur à comparer avec le pointeur actuel. |
 
 ### ReturnValue
 
-Vrai si l'objet référencé par [SmartPtr](../) est « moins » que x et faux sinon.
+Vrai si l'objet référencé par [SmartPtr](../) est 'moins' que x et faux sinon.
 
 ## Voir aussi
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -76,15 +75,15 @@ template<class Y> bool System::SmartPtr<T>::operator<(Y *p) const
 
 | Paramètre | Description |
 | --- | --- |
-| Y | Type de pointeur à comparer avec celui actuel. |
+| Y | Type de pointeur à comparer avec le pointeur actuel. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| p | Y * | Pointeur à comparer avec celui actuel. |
+| p | Y * | Pointeur à comparer avec le pointeur actuel. |
 
 ### ReturnValue
 
-Vrai si l'objet référencé par [SmartPtr](../) est « moins » que p et faux sinon.
+Vrai si l'objet référencé par [SmartPtr](../) est 'moins' que p et faux sinon.
 
 ## Voir aussi
 

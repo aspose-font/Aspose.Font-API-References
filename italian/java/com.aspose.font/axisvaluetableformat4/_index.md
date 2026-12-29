@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableFormat4"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta il formato 4 della tabella Axis value."
 type: docs
 weight: 16
@@ -23,12 +23,12 @@ Rappresenta il formato 4 della tabella Axis value.
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisValues()](#getAxisValues--) | Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ciascun asse contributivo. |
+| [getAxisValues()](#getAxisValues--) | Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ogni asse contributo. |
 | [getClass()](#getClass--) |  |
-| [getFlags()](#getFlags--) | Restituisce il campo dei flag della tabella dei valori dell'asse. |
-| [getFormat()](#getFormat--) | Restituisce l'identificatore del formato (numero di versione). |
-| [getValueName()](#getValueName--) | Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo. |
-| [getValueNameId()](#getValueNameId--) | Restituisce l'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo. |
+| [getFlags()](#getFlags--) | Ottiene il campo dei flag della tabella dei valori dell'asse. |
+| [getFormat()](#getFormat--) | Ottiene l'identificatore del formato (\_version number). |
+| [getValueName()](#getValueName--) | Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo. |
+| [getValueNameId()](#getValueNameId--) | Ottiene l'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -48,8 +48,8 @@ Costruttore
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | flag | int | Flag |
-| valueNameId | int | L'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo |
-| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ciascun asse contributivo. |
+| valueNameId | int | L'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo |
+| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ogni asse contributo. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -72,10 +72,10 @@ public AxisValue[] getAxisValues()
 ```
 
 
-Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ciascun asse contributivo.
+Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ogni asse contributo.
 
 **Returns:**
-com.aspose.font.AxisValue[] - Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ciascun asse contributivo.
+com.aspose.font.AxisValue[] - Array di record AxisValue che forniscono la combinazione di valori degli assi, uno per ogni asse contributo.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -92,7 +92,7 @@ public int getFlags()
 ```
 
 
-Restituisce il campo dei flag della tabella dei valori dell'asse.
+Ottiene il campo dei flag della tabella dei valori dell'asse.
 
 **Returns:**
 int - Il campo dei flag della tabella dei valori dell'asse.
@@ -102,30 +102,30 @@ public int getFormat()
 ```
 
 
-Restituisce l'identificatore del formato (numero di versione).
+Ottiene l'identificatore del formato (\_version number).
 
 **Returns:**
-int - L'identificatore del formato (numero di versione).
+int - L'identificatore del formato (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
+Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
 
 **Returns:**
-java.lang.String - Il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+java.lang.String - Il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
 ```
 
 
-Restituisce l'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo.
+Ottiene l'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo.
 
 **Returns:**
-int - L'ID nome per le voci nella tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+int - L'ID nome per le voci nella tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

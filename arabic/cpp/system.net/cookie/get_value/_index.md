@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/get_value/
 ## Cookie::get_Value method
 
 
-يحصل على قيمة الكوكي.
+يحصل على قيمة cookie's'value.
 
 ```cpp
 String System::Net::Cookie::get_Value() const

@@ -26,7 +26,6 @@ System::SharedPtr<Collections::Generic::IDictionary<String, System::SharedPtr<Ob
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../../system.collections.generic/idictionary/)
 * Class [String](../../../system/string/)
-* Class [Object](../../../system/object/)
 * Class [HttpRequestMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

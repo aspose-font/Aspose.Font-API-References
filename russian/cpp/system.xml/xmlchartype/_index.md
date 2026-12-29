@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlCharType класс"
+title: "класс System::Xml::XmlCharType"
 linktitle: "XmlCharType"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlCharType класс. Для внутренних целей. Не используйте этот класс напрямую в C++."

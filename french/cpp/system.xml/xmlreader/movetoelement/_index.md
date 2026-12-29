@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlReader::MoveToElement"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::MoveToElement. Lorsqu'elle est remplacée dans une classe dérivée, elle se déplace vers l'élément qui contient le nœud d'attribut actuel en C++."
+description: "Méthode System::Xml::XmlReader::MoveToElement. Lorsqu’elle est remplacée dans une classe dérivée, elle se déplace vers l’élément qui contient le nœud d’attribut actuel en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.xml/xmlreader/movetoelement/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/movetoelement/
 ## XmlReader::MoveToElement method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, se déplace vers l'élément qui contient le nœud d'attribut actuel.
+Lorsqu'il est remplacé dans une classe dérivée, se déplace vers l'élément qui contient le nœud d'attribut actuel.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToElement()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::Attribute طريقة"
+title: "طريقة Attribute في System::Security::SecurityElement"
 linktitle: "Attribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecurityElement::Attribute طريقة. يحصل على قيمة السمة في C++."
+description: "طريقة Attribute في System::Security::SecurityElement. تحصل على قيمة السمة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security/securityelement/attribute/

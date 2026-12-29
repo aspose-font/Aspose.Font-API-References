@@ -2,7 +2,7 @@
 title: "طريقة System::Web::Services::Protocols::SoapMessage::FindHeader"
 linktitle: "FindHeader"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::FindHeader. ابحث عن تعيين الرأس وفقًا لنوع الرأس المحدد في C++."
+description: "طريقة System::Web::Services::Protocols::SoapMessage::FindHeader. ابحث عن تعيين الرأس بنوع الرأس المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services.protocols/soapmessage/findheader/

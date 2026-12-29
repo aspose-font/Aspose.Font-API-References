@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlNodeReader::get_CanReadBinaryContent"
+title: "System::Xml::XmlNodeReader::get_CanReadBinaryContent méthode"
 linktitle: "get_CanReadBinaryContent"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlNodeReader::get_CanReadBinaryContent. Renvoie une valeur indiquant si le XmlNodeReader implémente les méthodes de lecture de contenu binaire en C++."
+description: "System::Xml::XmlNodeReader::get_CanReadBinaryContent méthode. Retourne une valeur indiquant si le XmlNodeReader implémente les méthodes de lecture de contenu binaire en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlnodereader/get_canreadbinarycontent/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodereader/get_canreadbinarycontent/
 ## XmlNodeReader::get_CanReadBinaryContent method
 
 
-Renvoie une valeur indiquant si le [XmlNodeReader](../) implémente les méthodes de lecture de contenu binaire.
+Retourne une valeur indiquant si le [XmlNodeReader](../) implémente les méthodes de lecture de contenu binaire.
 
 ```cpp
 bool System::Xml::XmlNodeReader::get_CanReadBinaryContent() override

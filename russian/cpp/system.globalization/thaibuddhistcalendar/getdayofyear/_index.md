@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear метод"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear метод. Получает день года для указанного момента времени в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear метод. Возвращает день года для указанного момента времени в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdayofyear/
 ## ThaiBuddhistCalendar::GetDayOfYear method
 
 
-Получает день года для указанной точки во времени.
+Возвращает день года для указанного момента времени.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDayOfYear(DateTime time) const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::set_HostName-Methode"
+title: "System::Net::IPHostEntry::set_HostName Methode"
 linktitle: "set_HostName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPHostEntry::set_HostName-Methode. Setzt den Hostnamen in C++."
+description: "System::Net::IPHostEntry::set_HostName Methode. Setzt den Hostnamen in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net/iphostentry/set_hostname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/iphostentry/set_hostname/
 ## IPHostEntry::set_HostName method
 
 
-Setzt den Hostnamen.
+Legt den Hostnamen fest.
 
 ```cpp
 void System::Net::IPHostEntry::set_HostName(String value)

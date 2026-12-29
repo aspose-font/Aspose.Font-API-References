@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::set_Matrix42 طريقة"
+title: "طريقة System::Drawing::Imaging::ColorMatrix::set_Matrix42"
 linktitle: "set_Matrix42"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix42 طريقة. تُعيّن قيمة في الصف الرابع والعمود الثاني في C++."
+description: "طريقة System::Drawing::Imaging::ColorMatrix::set_Matrix42. تُعيّن قيمة في الصف الرابع والعمود الثاني في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.drawing.imaging/colormatrix/set_matrix42/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/set_matrix42/
 ## ColorMatrix::set_Matrix42 method
 
 
-يضبط قيمة في الصف 4-th والعمود 2-nd.
+يضبط قيمة في الصف 4 والعمود 2.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix42(float value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix42(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | قيمة للتعيين |
+| القيمة | float | قيمة لتعيينها |
 
 ## انظر أيضًا
 

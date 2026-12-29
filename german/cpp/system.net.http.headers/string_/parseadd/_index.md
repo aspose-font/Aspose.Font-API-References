@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ParseAdd Methode"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ParseAdd-Methode"
 linktitle: "ParseAdd"
 second_title: "Aspose.Font für C++"
 description: "Wie man die ParseAdd-Methode der Klasse System::Net::Http::Headers::HttpHeaderValueCollection< System::String > in C++ verwendet."

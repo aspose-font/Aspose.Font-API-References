@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Stream::BeginWrite"
+title: "System::IO::Stream::BeginWrite méthode"
 linktitle: "BeginWrite"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Stream::BeginWrite. Initialise une opération d'écriture asynchrone en C++."
+description: "System::IO::Stream::BeginWrite méthode. Initialise une opération d'écriture asynchrone en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.io/stream/beginwrite/
@@ -20,10 +20,10 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Un tampon contenant les données à écrire |
-| décalage | int | Un décalage à base zéro dans **buffer** indiquant la position à partir de laquelle les données à écrire commencent. |
+| décalage | int | Un décalage basé sur 0 dans **buffer** indiquant la position à partir de laquelle les données à écrire commencent |
 | count | int | Le nombre d'octets à écrire |
-| rappel | System::AsyncCallback | Un callback à appeler lorsque l'opération se termine |
-| état | System::SharedPtr\<System::Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération d'écriture asynchrone |
+| rappel | System::AsyncCallback | Un rappel à appeler lorsque l'opération se termine |
+| state | System::SharedPtr\<System::Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération d'écriture asynchrone |
 
 ### ReturnValue
 

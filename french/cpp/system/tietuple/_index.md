@@ -1,10 +1,10 @@
 ---
-title: "méthode System::TieTuple"
+title: "Méthode System::TieTuple"
 linktitle: "TieTuple"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::TieTuple. Crée un tuple lié à certaines valeurs en C++."
+description: "Méthode System::TieTuple. Crée un tuple lié à certaines valeurs en C++."
 type: docs
-weight: 40100
+weight: 42100
 url: /fr/cpp/system/tietuple/
 ---
 ## System::TieTuple method

@@ -19,7 +19,7 @@ static ArrayPtr<int64_t> System::EnumValuesBase::GetValues(const TypeInfo &type)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | const TypeInfo\& | كائن [TypeInfo](../../typeinfo/) الذي يمثل نوع التعداد الذي تُرجع قيمه. |
+| type | const TypeInfo\& | الكائن [TypeInfo](../../typeinfo/) الذي يمثل نوع التعداد الذي تُرجع قيمه. |
 
 ### ReturnValue
 

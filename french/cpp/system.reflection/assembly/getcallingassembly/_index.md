@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Reflection::Assembly::GetCallingAssembly"
+title: "System::Reflection::Assembly::GetCallingAssembly method"
 linktitle: "GetCallingAssembly"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::Assembly::GetCallingAssembly. Obtient l'assembly appelant en C++."
+description: "System::Reflection::Assembly::GetCallingAssembly method. Obtient l'assembly appelant en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.reflection/assembly/getcallingassembly/
@@ -24,7 +24,6 @@ Pointeur vers l'assembly appelant.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

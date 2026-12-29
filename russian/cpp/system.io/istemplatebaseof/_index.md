@@ -2,7 +2,7 @@
 title: "System::IO::IsTemplateBaseOf typedef"
 linktitle: "IsTemplateBaseOf"
 second_title: "Aspose.Font для C++"
-description: "System::IO::IsTemplateBaseOf typedef. Представляет аналог std::is_base_of<Base, Derived>, определяющий наследование неинстанцированного шаблонного класса Base от инстанцированного шаблонного класса Derived. Не будет работать при множественном наследовании или non-public наследовании от Base в C++."
+description: "System::IO::IsTemplateBaseOf typedef. Представляет аналог std::is_base_of<Base, Derived>, определяющий наследование неинстанцированного шаблонного класса Base от инстанцированного шаблонного класса Derived. Не будет работать при множественном наследовании или ненаправленном (не публичном) наследовании от Base в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.io/istemplatebaseof/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/istemplatebaseof/
 Представляет аналог std::is_base_of<Base, Derived>, определяющий наследование неинстанцированного шаблонного класса Base от инстанцированного шаблонного класса Derived. Не будет работать при множественном наследовании или при non-public наследовании от Base.
 
 ```cpp
-using System::Details::IsTemplateBaseOf =  typename IsTemplateBaseOfImpl<Base, Derived>::type
+using System::Details::IsTemplateBaseOf = typename IsTemplateBaseOfImpl<Base, Derived>::type
 ```
 
 

@@ -24,7 +24,6 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(B
 ## Voir aussi
 
 * Class [BasicSystemOStreamWrapper](../)
-* Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemOStreamWrapper::BasicSystemOStreamWrapper(const BasicSystemOStreamWrapper\&) constructor
@@ -38,7 +37,6 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(c
 
 ## Voir aussi
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,7 +53,7 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | Le pointeur vers le flux |
-| mode | SystemIOStreamWrappingMode | Mode d'enveloppement |
+| mode | SystemIOStreamWrappingMode | Mode d'enveloppe |
 
 ## Voir aussi
 

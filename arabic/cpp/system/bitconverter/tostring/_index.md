@@ -2,7 +2,7 @@
 title: "طريقة System::BitConverter::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BitConverter::ToString. تقوم بتحويل جميع قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية. حالة الأحرف المستخدمة في الترميز الست عشري والفاصل المُدرج بين كل زوج من البايتات المتجاورة يتم تحديدهما عبر المعاملات المقابلة في C++."
+description: "طريقة System::BitConverter::ToString. تحول جميع قيم مصفوفة البايتات المحددة إلى تمثيلها كسلسلة ست عشرية. حالة الأحرف المستخدمة في التمثيل الست عشري والفاصل المُدرج بين كل زوج من البايتات المتجاورة يتم تحديدهما عبر المعاملات المقابلة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system/bitconverter/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/bitconverter/tostring/
 ## BitConverter::ToString(const ArrayPtr\<uint8_t\>\&, bool, const String\&) method
 
 
-يقوم بتحويل جميع قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية. حالة الأحرف المستخدمة في الترميز الست عشري والفاصل المُدرج بين كل زوج من البايتات المتجاورة محددان من خلال الوسائط المقابلة.
+يقوم بتحويل جميع قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية. حالة الأحرف المستخدمة في التدوين الست عشري والفاصل المُدرج بين كل زوج من البايتات المتجاورة تُحددان عبر الوسائط المقابلة.
 
 ```cpp
 static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, bool uppercase=true, const String &separator=u"-")
@@ -20,7 +20,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, boo
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) التي تحتوي على بايتات للتحويل |
-| أحرف كبيرة | bool | يحدد حالة الأحرف المستخدمة في تمثيل الست عشري الناتج |
+| أحرف كبيرة | bool | يحدد حالة الأحرف المستخدمة في التمثيل الست عشري الناتج |
 | فاصل | const String\& | سلسلة تُستخدم كفاصل تُدرج بين كل زوج من البايتات المتجاورة في السلسلة الناتجة |
 
 ### ReturnValue
@@ -47,7 +47,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة المحددة الذي يبدأ التحويل عنده |
+| startIndex | int | [Index](../../index/) في المصفوفة المحددة حيث يبدأ التحويل |
 
 ### ReturnValue
 
@@ -73,8 +73,8 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | const ArrayPtr\<uint8_t\>\& | [Array](../../array/) التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة المحددة الذي يبدأ منه نطاق عناصر مصفوفة البايت للتحويل |
-| الطول | int | طول النطاق لعناصر مصفوفة البايت التي سيتم تحويلها |
+| startIndex | int | [Index](../../index/) في المصفوفة المحددة حيث يبدأ نطاق عناصر مصفوفة البايتات المراد تحويلها |
+| الطول | int | طول النطاق لعناصر مصفوفة البايتات التي سيتم تحويلها |
 
 ### ReturnValue
 

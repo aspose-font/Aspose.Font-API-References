@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::ReadContentAsBase64 Methode"
 linktitle: "ReadContentAsBase64"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::ReadContentAsBase64 Methode. Liest den Inhalt und gibt die Base64‑decodierten Binärbytes in C++ zurück."
+description: "System::Xml::XmlTextReader::ReadContentAsBase64 Methode. Liest den Inhalt und gibt die Base64-dekodierten Binärbytes in C++ zurück."
 type: docs
 weight: 4700
 url: /de/cpp/system.xml/xmltextreader/readcontentasbase64/
@@ -19,9 +19,9 @@ int32_t System::Xml::XmlTextReader::ReadContentAsBase64(ArrayPtr<uint8_t> buffer
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | Der Puffer, in den der resultierende Text kopiert werden soll. Dieser Wert darf nicht **nullptr** sein. |
+| Puffer | ArrayPtr\<uint8_t\> | Der Puffer, in den der resultierende Text kopiert werden soll. Dieser Wert darf nicht **nullptr** sein. |
 | Index | int32_t | Der Offset im Puffer, an dem das Ergebnis kopiert werden soll. |
-| count | int32_t | Die maximale Anzahl von Bytes, die in den Puffer kopiert werden sollen. Die tatsächliche Anzahl kopierter Bytes wird von dieser Methode zurückgegeben. |
+| Anzahl | int32_t | Die maximale Anzahl von Bytes, die in den Puffer kopiert werden sollen. Die tatsächlich kopierte Anzahl von Bytes wird von dieser Methode zurückgegeben. |
 
 ### ReturnValue
 

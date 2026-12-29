@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MediumVioletRed méthode"
-linktitle: "obtenir_VioletRougeMoyen"
+linktitle: "get_MediumVioletRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MediumVioletRed méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFC71585 en C++."
 type: docs

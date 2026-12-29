@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_Width method"
+title: "System::Drawing::Pen::set_Width metodo"
 linktitle: "set_Width"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::set_Width method. Imposta la larghezza dell'oggetto Pen corrente in C++."
+description: "System::Drawing::Pen::set_Width metodo. Imposta la larghezza dell'oggetto Pen corrente in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.drawing/pen/set_width/

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::IXmlNamespaceResolver"
+title: "System::Xml::IXmlNamespaceResolver класс"
 linktitle: "IXmlNamespaceResolver"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::IXmlNamespaceResolver. Предоставляет только для чтения доступ к набору соответствий префиксов и пространств имён в C++."
+description: "System::Xml::IXmlNamespaceResolver класс. Предоставляет только для чтения доступ к набору сопоставлений префикса и пространства имён в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/ixmlnamespaceresolver/
@@ -20,7 +20,7 @@ class IXmlNamespaceResolver : public virtual System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) | Возвращает коллекцию определённых сопоставлений префикс‑пространство имён, которые в данный момент находятся в области видимости. |
+| virtual [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) | Возвращает коллекцию определённых сопоставлений префикса и пространства имён, которые в данный момент находятся в области видимости. |
 | virtual [LookupNamespace](./lookupnamespace/)(const String\&) | Возвращает URI пространства имён, сопоставленный с указанным префиксом. |
 | virtual [LookupPrefix](./lookupprefix/)(const String\&) | Возвращает префикс, сопоставленный с указанным URI пространства имён. |
 ## См. также

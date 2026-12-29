@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::HttpMethod::get_Options"
+title: "System::Net::Http::HttpMethod::get_Options metodo"
 linktitle: "get_Options"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpMethod::get_Options. Restituisce il metodo HTTP ''OPTIONS'' in C++."
+description: "System::Net::Http::HttpMethod::get_Options metodo. Restituisce il metodo HTTP ''OPTIONS'' in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http/httpmethod/get_options/
@@ -24,7 +24,6 @@ Il metodo HTTP 'OPTIONS'.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

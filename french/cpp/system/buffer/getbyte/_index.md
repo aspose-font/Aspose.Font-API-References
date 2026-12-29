@@ -23,7 +23,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Arra
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const SharedPtr\<Array\<T\>\>\& | Le tableau cible |
+| array | const SharedPtr\<Array\<T\>\>\& | Le tableau cible |
 | indice | int | Décalage basé sur zéro de l'octet à récupérer |
 
 ### ReturnValue
@@ -53,7 +53,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const System::Detail
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const System::Details::ArrayView\<T\>\& | La vue du tableau cible |
+| array | const System::Details::ArrayView\<T\>\& | La vue du tableau cible |
 | indice | int | Décalage basé sur zéro de l'octet à récupérer |
 
 ### ReturnValue
@@ -82,7 +82,7 @@ template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const Sy
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const System::Details::StackArray\<T, N\>\& | Le tableau de pile cible |
+| array | const System::Details::StackArray\<T, N\>\& | Le tableau de pile cible |
 | indice | int | Décalage basé sur zéro de l'octet à récupérer |
 
 ### ReturnValue

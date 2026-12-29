@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::set_SourceUri metodo"
+title: "System::Xml::Schema::XmlSchemaObject::set_SourceUri method"
 linktitle: "set_SourceUri"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObject::set_SourceUri metodo. Imposta la posizione di origine per il file che ha caricato lo schema in C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_SourceUri method. Imposta la posizione di origine per il file che ha caricato lo schema in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml.schema/xmlschemaobject/set_sourceuri/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObject::set_SourceUri(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

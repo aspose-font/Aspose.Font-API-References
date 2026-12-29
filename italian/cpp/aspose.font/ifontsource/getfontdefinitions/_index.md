@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::IFontSource::GetFontDefinitions"
+title: "Aspose::Font::IFontSource::GetFontDefinitions metodo"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::IFontSource::GetFontDefinitions. Restituisce l'array di definizioni del font della sorgente Font in C++."
+description: "Aspose::Font::IFontSource::GetFontDefinitions metodo. Restituisce l'array di definizioni del font della sorgente Font in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font/ifontsource/getfontdefinitions/

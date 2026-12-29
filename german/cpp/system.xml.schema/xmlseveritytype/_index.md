@@ -20,8 +20,8 @@ enum class XmlSeverityType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Error | 0 | Gibt an, dass ein Validierungsfehler beim Validieren des Instanzdokuments aufgetreten ist. Dies gilt für Dokumenttypdefinitionen (DTDs) und XML [Schema](../)-Definitionssprachen (XSD)-Schemata. Die Gültigkeitsbeschränkungen des World Wide [Web](../../system.web/) Consortium (W3C) werden als Fehler betrachtet. Wenn kein Validierungsereignis-Handler erstellt wurde, werfen Fehler eine Ausnahme. |
-| Warning | 1 | Gibt an, dass ein Validierungsereignis aufgetreten ist, das kein Fehler ist. Eine Warnung wird typischerweise ausgegeben, wenn kein DTD oder kein XML [Schema](../) vorhanden ist, um ein bestimmtes Element oder Attribut zu validieren. Im Gegensatz zu Fehlern werfen Warnungen keine Ausnahme, wenn kein Validierungsereignis-Handler vorhanden ist. |
+| Error | 0 | Zeigt an, dass ein Validierungsfehler beim Validieren des Instanzdokuments aufgetreten ist. Dies gilt für Dokumenttypdefinitionen (DTDs) und XML [Schema](../) Definition Language (XSD)-Schemata. Die Gültigkeitsbedingungen des World Wide [Web](../../system.web/) Consortium (W3C) werden als Fehler betrachtet. Wenn kein Validierungsereignis‑Handler erstellt wurde, werfen Fehler eine Ausnahme. |
+| Warning | 1 | Zeigt an, dass ein Validierungsereignis aufgetreten ist, das kein Fehler ist. Eine Warnung wird typischerweise ausgegeben, wenn kein DTD oder kein XML [Schema](../) vorhanden ist, um ein bestimmtes Element oder Attribut zu validieren. Im Gegensatz zu Fehlern werfen Warnungen keine Ausnahme, wenn kein Validierungsereignis‑Handler vorhanden ist. |
 
 ## Siehe auch
 

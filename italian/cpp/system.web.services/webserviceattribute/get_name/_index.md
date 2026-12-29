@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::get_Name method"
+title: "System::Web::Services::WebServiceAttribute::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceAttribute::get_Name method. Ottiene il nome del servizio XML Web in C++."
+description: "System::Web::Services::WebServiceAttribute::get_Name metodo. Ottiene il nome del servizio XML Web in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services/webserviceattribute/get_name/

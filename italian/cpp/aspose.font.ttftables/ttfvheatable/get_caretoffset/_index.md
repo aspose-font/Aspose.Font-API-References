@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretOffset metodo"
 linktitle: "get_CaretOffset"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretOffset metodo. Ottiene CaretOffset in C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretOffset metodo. Restituisce CaretOffset in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.ttftables/ttfvheatable/get_caretoffset/

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_Allow метод"
 linktitle: "get_Allow"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_Allow метод. RTTI информация в C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_Allow метод. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http.headers/httpcontentheaders/get_allow/

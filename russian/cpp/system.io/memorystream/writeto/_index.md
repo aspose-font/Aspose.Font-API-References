@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::MemoryStream::WriteTo"
+title: "System::IO::MemoryStream::WriteTo метод"
 linktitle: "WriteTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::WriteTo. Записывает содержимое базового буфера в указанный поток в C++."
+description: "System::IO::MemoryStream::WriteTo метод. Записывает содержимое базового буфера в указанный поток в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.io/memorystream/writeto/
@@ -19,7 +19,7 @@ virtual void System::IO::MemoryStream::WriteTo(SharedPtr<Stream> stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | SharedPtr\<Stream\> | Поток, в который записывать |
+| поток | SharedPtr\<Stream\> | Поток для записи |
 
 ## См. также
 

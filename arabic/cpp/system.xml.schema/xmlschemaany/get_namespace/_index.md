@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAny::get_Namespace طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaAny::get_Namespace"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAny::get_Namespace طريقة. يُرجع مساحات الأسماء التي تحتوي على العناصر التي يمكن استخدامها في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAny::get_Namespace. تُعيد مساحات الأسماء التي تحتوي على العناصر التي يمكن استخدامها في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemaany/get_namespace/

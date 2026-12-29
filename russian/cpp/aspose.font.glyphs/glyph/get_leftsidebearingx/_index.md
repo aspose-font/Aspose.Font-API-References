@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX"
+title: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX метод"
 linktitle: "get_LeftSidebearingX"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX. Получает координату x бокового отступа глифа в C++."
+description: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX метод. Получает координату x бокового отступа глифа в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.glyphs/glyph/get_leftsidebearingx/

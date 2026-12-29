@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Text::UTF32Encoding::UTF32Encoding"
+title: "System::Text::UTF32Encoding::UTF32Encoding منشئ"
 linktitle: "UTF32Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Text::UTF32Encoding::UTF32Encoding. منشئ في C++."
+description: "System::Text::UTF32Encoding::UTF32Encoding منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/utf32encoding/utf32encoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf32encoding/utf32encoding/
 ## UTF32Encoding::UTF32Encoding() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF32Encoding::UTF32Encoding()
@@ -24,7 +24,7 @@ System::Text::UTF32Encoding::UTF32Encoding()
 ## UTF32Encoding::UTF32Encoding(bool, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark)
@@ -33,7 +33,7 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| big_endian | bool | ما إذا كانت مجموعة الترميز ذات ترتيب بايت كبير (big endian) عكس الصغير (little endian). |
+| big_endian | bool | ما إذا كانت صفحة الترميز big endian كعكس little endian. |
 | byte_order_mark | bool | ما إذا كان يجب إدراج BOM. |
 
 ## انظر أيضًا
@@ -44,7 +44,7 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 ## UTF32Encoding::UTF32Encoding(bool, bool, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark, bool throw_on_invalid_characters)
@@ -53,7 +53,7 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| big_endian | bool | ما إذا كانت مجموعة الترميز ذات ترتيب بايت كبير (big endian) عكس الصغير (little endian). |
+| big_endian | bool | ما إذا كانت صفحة الترميز big endian كعكس little endian. |
 | byte_order_mark | bool | ما إذا كان يجب إدراج BOM. |
 | throw_on_invalid_characters | bool | ما إذا كان يجب رمي استثناء على البايتات غير الصالحة كبديل عن استبدالها. |
 

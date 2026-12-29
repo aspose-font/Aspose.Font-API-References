@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Capture::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Capture::ToString метод. Получает захваченную подстроку в C++."
+description: "Метод System::Text::RegularExpressions::Capture::ToString. Получает захваченную подстроку в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text.regularexpressions/capture/tostring/

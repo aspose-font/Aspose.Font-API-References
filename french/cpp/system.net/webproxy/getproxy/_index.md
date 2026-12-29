@@ -2,7 +2,7 @@
 title: "Méthode System::Net::WebProxy::GetProxy"
 linktitle: "GetProxy"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::WebProxy::GetProxy. Retourne l'URI proxifié pour une requête web en C++."
+description: "Méthode System::Net::WebProxy::GetProxy. Retourne l’URI proxifié pour une requête web en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net/webproxy/getproxy/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webproxy/getproxy/
 ## WebProxy::GetProxy method
 
 
-Renvoie l'URI proxy pour une requête web.
+Renvoie l'URI proxifié pour une requête web.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::WebProxy::GetProxy(System::SharedPtr<Uri> destination)
@@ -23,7 +23,7 @@ System::SharedPtr<Uri> System::Net::WebProxy::GetProxy(System::SharedPtr<Uri> de
 
 ### ReturnValue
 
-L'URI proxifié.
+L’URI proxifié.
 
 ## Voir aussi
 

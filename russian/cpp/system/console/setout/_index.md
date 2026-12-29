@@ -4,7 +4,7 @@ linktitle: "SetOut"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Console::SetOut. Присваивает указанный объект свойству Out класса в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system/console/setout/
 ---
 ## Console::SetOut method
@@ -19,7 +19,7 @@ static void System::Console::SetOut(const SharedPtr<System::IO::TextWriter> &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::IO::TextWriter\>\& | Объект TextWrite для назначения свойству Out |
+| value | const SharedPtr\<System::IO::TextWriter\>\& | Объект TextWrite для назначения в свойство Out |
 
 ## См. также
 

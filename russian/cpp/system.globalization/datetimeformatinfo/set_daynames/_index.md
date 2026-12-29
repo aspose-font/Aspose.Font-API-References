@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_DayNames метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::set_DayNames"
 linktitle: "set_DayNames"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::set_DayNames метод. Устанавливает названия дней недели в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::set_DayNames. Устанавливает названия дней в C++."
 type: docs
 weight: 4900
 url: /ru/cpp/system.globalization/datetimeformatinfo/set_daynames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_DayNames(const ArrayPtr<Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) названий дней недели, начиная с воскресенья. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) названий дней, начиная с воскресенья. |
 
 ## См. также
 

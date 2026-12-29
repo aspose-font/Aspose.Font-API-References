@@ -19,7 +19,7 @@ String System::Collections::Specialized::NameValueCollection::idx_get(const Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | имя записи. |
+| name | const String\& | Имя записи. |
 
 ### ReturnValue
 

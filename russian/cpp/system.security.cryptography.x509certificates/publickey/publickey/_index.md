@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey конструктор"
+title: "Конструктор System::Security::Cryptography::X509Certificates::PublicKey::PublicKey"
 linktitle: "PublicKey"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey конструктор. Конструктор в C++."
+description: "Конструктор System::Security::Cryptography::X509Certificates::PublicKey::PublicKey. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/publickey/publickey/
@@ -19,9 +19,9 @@ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey(const Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | Объект-идентификатор, представляющий открытый ключ. |
-| параметры | const SharedPtr\<AsnEncodedData\>\& | ASN.1-закодированные параметры открытого ключа. |
-| key_value | const SharedPtr\<AsnEncodedData\> | ASN.1-закодированное значение открытого ключа. |
+| oid | const SharedPtr\<Oid\>\& | Объект‑идентификатор, представляющий открытый ключ. |
+| параметры | const SharedPtr\<AsnEncodedData\>\& | ASN.1‑закодированные параметры открытого ключа. |
+| key_value | const SharedPtr\\<AsnEncodedData\\> | ASN.1‑закодированное значение открытого ключа. |
 
 ## См. также
 

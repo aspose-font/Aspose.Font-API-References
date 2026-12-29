@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::MoveToNextAttribute метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlTextReader::MoveToNextAttribute метод. Переходит к следующему атрибуту в C++."
 type: docs

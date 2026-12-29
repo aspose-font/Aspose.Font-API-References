@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current metodo"
+title: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current method"
 linktitle: "get_Current"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current metodo. Ottiene la chiave corrente in C++."
+description: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current method. Ottiene la chiave corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/_keycollection/enumerator/get_current/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/_keycollection/enumerator/get_current/
 ## Enumerator::get_Current method
 
 
-Ottiene la chiave corrente.
+Restituisce la chiave corrente.
 
 ```cpp
 MakeConstRef_t<TKey> System::Collections::Generic::_KeyCollection<Dict>::Enumerator::get_Current() const override

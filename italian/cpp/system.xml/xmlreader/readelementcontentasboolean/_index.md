@@ -19,7 +19,7 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean()
 
 ### ReturnValue
 
-Il contenuto dell'elemento come oggetto [Boolean](../../../system/boolean/).
+Il contenuto dell'elemento come un oggetto [Boolean](../../../system/boolean/).
 
 ## Vedi anche
 
@@ -29,7 +29,7 @@ Il contenuto dell'elemento come oggetto [Boolean](../../../system/boolean/).
 ## XmlReader::ReadElementContentAsBoolean(String, String) method
 
 
-Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come oggetto [Boolean](../../../system/boolean/).
+Verifica che il nome locale specificato e l'URI dello spazio dei nomi corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come un oggetto [Boolean](../../../system/boolean/).
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localName, String namespaceURI)
@@ -43,7 +43,7 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localNam
 
 ### ReturnValue
 
-Il contenuto dell'elemento come oggetto [Boolean](../../../system/boolean/).
+Il contenuto dell'elemento come un oggetto [Boolean](../../../system/boolean/).
 
 ## Vedi anche
 

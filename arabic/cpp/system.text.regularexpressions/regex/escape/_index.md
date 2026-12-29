@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Text::RegularExpressions::Regex::Escape"
-linktitle: "ترميز"
+linktitle: "Escape"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Regex::Escape. يرمّز الأحرف الخاصة لاستخدام السلسلة كجزء من النمط في C++."
+description: "طريقة System::Text::RegularExpressions::Regex::Escape. تقوم بترميز الأحرف الخاصة لاستخدام السلسلة كجزء من النمط في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.text.regularexpressions/regex/escape/
@@ -19,7 +19,7 @@ static String System::Text::RegularExpressions::Regex::Escape(const String &str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) لترميز الأحرف الخاصة فيها. |
+| str | const String\& | [String](../../../system/string/) لترميز الأحرف الخاصة في. |
 
 ### ReturnValue
 

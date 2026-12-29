@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::IsLoopback метод"
+title: "Метод System::Net::IPAddress::IsLoopback"
 linktitle: "IsLoopback"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::IsLoopback метод. Возвращает значение, указывающее, является ли указанный адрес адресом обратной петли в C++."
+description: "System::Net::IPAddress::IsLoopback метод. Возвращает значение, указывающее, является ли указанный адрес адресом обратного соединения в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.net/ipaddress/isloopback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/isloopback/
 ## IPAddress::IsLoopback method
 
 
-Возвращает значение, указывающее, является ли указанный адрес адресом обратной связи (loopback).
+Возвращает значение, указывающее, является ли указанный адрес loopback-адресом.
 
 ```cpp
 static bool System::Net::IPAddress::IsLoopback(System::SharedPtr<IPAddress> address)
@@ -23,12 +23,11 @@ static bool System::Net::IPAddress::IsLoopback(System::SharedPtr<IPAddress> addr
 
 ### ReturnValue
 
-Истина, когда указанный адрес является адресом loopback, иначе ложь.
+True, когда указанный адрес является адресом обратного соединения, иначе false.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

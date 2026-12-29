@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.MaxpTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 maxp 表"
+description: "TtfTableRepository 属性。获取 maxp 表"
 type: docs
 weight: 120
 url: /zh/net/aspose.font.ttftables/ttftablerepository/maxptable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/maxptable/
 public TtfMaxpTable MaxpTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfMaxpTable](../../ttfmaxptable/)
 * class [TtfTableRepository](../)

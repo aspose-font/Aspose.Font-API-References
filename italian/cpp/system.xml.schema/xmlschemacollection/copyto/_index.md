@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::CopyTo metodo"
+title: "System::Xml::Schema::XmlSchemaCollection::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaCollection::CopyTo metodo. Copia tutti gli oggetti XmlSchema da questa collezione nell'array fornito a partire dall'indice specificato in C++."
+description: "System::Xml::Schema::XmlSchemaCollection::CopyTo method. Copia tutti gli oggetti XmlSchema da questa raccolta nell'array fornito a partire dall'indice specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemacollection/copyto/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacollection/copyto/
 ## XmlSchemaCollection::CopyTo method
 
 
-Copia tutti gli oggetti [XmlSchema](../../xmlschema/) da questa collezione nell'array fornito a partire dall'indice specificato.
+Copia tutti gli oggetti [XmlSchema](../../xmlschema/) da questa raccolta nell'array fornito a partire dall'indice specificato.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaCollection::CopyTo(const ArrayPtr<SharedPtr<XmlSchema>> &array, int32_t index)

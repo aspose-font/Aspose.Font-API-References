@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readattributevalue/
 ## XmlReader::ReadAttributeValue method
 
 
-Quando sovrascritto in una classe derivata, analizza il valore dell'attributo in uno o più nodi **[Text](../../../system.text/)**, **EntityReference** o **EndEntity**.
+Quando sovrascritto in una classe derivata, analizza il valore dell'attributo in uno o più **[Text](../../../system.text/)**, **EntityReference**, o **EndEntity** nodi.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadAttributeValue()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Int32::MinValue campo"
+title: "Campo System::Int32::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font per C++"
-description: "System::Int32::MinValue campo. Il valore più piccolo possibile in C++."
+description: "Campo System::Int32::MinValue. Il valore più piccolo possibile in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/int32/minvalue/

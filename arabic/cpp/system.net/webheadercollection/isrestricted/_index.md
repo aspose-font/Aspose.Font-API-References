@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::IsRestricted طريقة"
+title: "طريقة System::Net::WebHeaderCollection::IsRestricted"
 linktitle: "IsRestricted"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::IsRestricted طريقة. يختبر ما إذا كان يمكن تعيين الرأس HTTP المحدد للطلب في C++."
+description: "طريقة System::Net::WebHeaderCollection::IsRestricted. تختبر ما إذا كان يمكن تعيين رأس HTTP المحدد للطلب في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/webheadercollection/isrestricted/
@@ -19,7 +19,7 @@ static bool System::Net::WebHeaderCollection::IsRestricted(const String &headerN
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | const String\& | اسم الرأس لاختباره. |
+| headerName | const String\& | اسم الرأس للاختبار. |
 
 ### ReturnValue
 

@@ -4,7 +4,7 @@ linktitle: "get_DeclaredMember"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::get_DeclaredMember. Ottiene l'elenco dei membri con il nome specificato in C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /it/cpp/system/typeinfo/get_declaredmember/
 ---
 ## TypeInfo::get_DeclaredMember method
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::get_Declar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome del membro da ottenere. |
+| nome | const String\\& | Nome del membro da ottenere. |
 
 ### ReturnValue
 

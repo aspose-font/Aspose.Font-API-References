@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultValueTask::get_Result"
+title: "System::Threading::Tasks::ResultValueTask::get_Result طريقة"
 linktitle: "get_Result"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultValueTask::get_Result. يحصل على نتيجة المهمة المكتملة في C++."
+description: "System::Threading::Tasks::ResultValueTask::get_Result طريقة. يحصل على نتيجة المهمة المكتملة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.threading.tasks/resultvaluetask/get_result/

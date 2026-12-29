@@ -19,11 +19,10 @@ Decimal & System::Decimal::operator--()
 
 ### ReturnValue
 
-Ссылка на сам объект
+Ссылка на себя
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

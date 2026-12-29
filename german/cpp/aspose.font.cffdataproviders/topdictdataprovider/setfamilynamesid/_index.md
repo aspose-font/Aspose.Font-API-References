@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid Methode"
 linktitle: "SetFamilyNameSid"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid Methode. Aktualisiert den SID (Zeichenkettenbezeichner)-Wert für das FamilyName-Feld in CFF Top DICT-Daten in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid Methode. Aktualisiert den SID (Zeichenkettenbezeichner)-Wert für das FamilyName-Feld in den CFF Top DICT-Daten in C++."
 type: docs
 weight: 5800
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfamilynamesid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfamilynamesid/
 ## TopDictDataProvider::SetFamilyNameSid method
 
 
-Aktualisiert den SID (String-Identifikator)-Wert für das Feld FamilyName in CFF Top DICT-Daten.
+Aktualisiert den SID (String-Identifikator)-Wert für das FamilyName-Feld in den CFF Top DICT-Daten.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid(int32_t sid)

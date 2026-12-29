@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_CanSeek Methode"
+title: "System::IO::STDIOStreamWrapperBase::get_CanSeek method"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font für C++"
 description: "System::IO::STDIOStreamWrapperBase::get_CanSeek Methode. Bestimmt, ob der Stream das Suchen in C++ unterstützt."

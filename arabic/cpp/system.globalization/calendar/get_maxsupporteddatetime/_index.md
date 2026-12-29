@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/get_maxsupporteddatetime/
 ## Calendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::get_MaxSupportedDateTime() const =0

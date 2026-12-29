@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::TimeSpan::get_TotalMilliseconds"
+title: "System::TimeSpan::get_TotalMilliseconds metodo"
 linktitle: "get_TotalMilliseconds"
 second_title: "Aspose.Font per C++"
 description: "System::TimeSpan::get_TotalMilliseconds metodo. Restituisce il valore dell'oggetto TimeSpan corrente espresso in millisecondi interi e frazionari in C++."

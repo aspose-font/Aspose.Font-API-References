@@ -1,10 +1,10 @@
 ---
-title: "System::String::FromWCS طريقة"
+title: "طريقة System::String::FromWCS"
 linktitle: "FromWCS"
 second_title: "Aspose.Font لـ C++"
-description: "System::String::FromWCS طريقة. ينشئ String من widestring في C++."
+description: "طريقة System::String::FromWCS. تنشئ سلسلة من widestring في C++."
 type: docs
-weight: 7100
+weight: 7200
 url: /ar/cpp/system/string/fromwcs/
 ---
 ## String::FromWCS method
@@ -19,7 +19,7 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| wcs | const std::wstring\& | Widestring للتحويل إلى [String](../). |
+| wcs | const std::wstring\& | widestring للتحويل إلى [String](../). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

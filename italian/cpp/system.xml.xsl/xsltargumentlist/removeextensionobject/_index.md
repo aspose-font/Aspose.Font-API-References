@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject metodo"
+title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject method"
 linktitle: "RemoveExtensionObject"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject metodo. Rimuove l'oggetto con l'URI dello spazio dei nomi dall'XsltArgumentList in C++."
+description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject method. Rimuove l'oggetto con l'URI dello spazio dei nomi da XsltArgumentList in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.xsl/xsltargumentlist/removeextensionobject/
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| namespaceUri | const String\& | L'URI dello spazio dei nomi associato all'oggetto da rimuovere. |
+| namespaceUri | const String\\& | L'URI dello spazio dei nomi associato all'oggetto da rimuovere. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ L'oggetto con l'URI dello spazio dei nomi o **nullptr** se non è stato trovato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

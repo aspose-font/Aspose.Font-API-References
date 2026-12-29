@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfltshtable/numglyphs/
 public ushort NumGlyphs { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfLtshTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

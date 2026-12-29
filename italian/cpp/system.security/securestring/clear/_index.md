@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::Clear metodo"
-linktitle: "Clear"
+title: "Metodo System::Security::SecureString::Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "System::Security::SecureString::Clear metodo. Elimina tutti i caratteri dalla stringa sicura corrente in C++."
+description: "Metodo System::Security::SecureString::Clear. Elimina tutti i caratteri dalla stringa sicura corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security/securestring/clear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security/securestring/clear/
 ## SecureString::Clear method
 
 
-Elimina tutti i caratteri dalla stringa sicura corrente.
+Elimina tutti i caratteri dalla SecureString corrente.
 
 ```cpp
 void System::Security::SecureString::Clear()

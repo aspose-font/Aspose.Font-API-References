@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyphComponent"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta il glifo componente composito con matrice di posizionamento."
 type: docs
 weight: 26

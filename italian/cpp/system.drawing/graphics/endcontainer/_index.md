@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::EndContainer method"
+title: "System::Drawing::Graphics::EndContainer metodo"
 linktitle: "EndContainer"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::EndContainer method. Chiude il contenitore corrente e ripristina lo stato di questo oggetto dallo stato del contenitore salvato in C++."
+description: "System::Drawing::Graphics::EndContainer metodo. Chiude il contenitore corrente e ripristina lo stato di questo oggetto dallo stato del contenitore salvato in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.drawing/graphics/endcontainer/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::EndContainer(const SharedPtr<Drawing2D::Graphics
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| contenitore | const SharedPtr\<Drawing2D::GraphicsContainer\>\& | Il contenitore da cui ripristinare lo stato |
+| container | const SharedPtr\<Drawing2D::GraphicsContainer\>\& | Il contenitore da cui ripristinare lo stato |
 
 ## Vedi anche
 

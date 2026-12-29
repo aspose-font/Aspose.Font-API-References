@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::get_Allow طريقة"
+title: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_Allow"
 linktitle: "get_Allow"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_Allow طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_Allow. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_allow/
@@ -19,11 +19,11 @@ System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::
 
 ### ReturnValue
 
-قيمة لرأس 'Allow'.
+قيمة من رأس 'Allow'.
 ## ملاحظات
 
 
-يسترجع قيمة رأس 'Allow'.
+يحصل على قيمة من رأس 'Allow'.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

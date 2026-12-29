@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlSignificantWhitespace::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlSignificantWhitespace::get_Name. تُعيد الاسم المؤهل للعقدة في C++."
+description: "طريقة System::Xml::XmlSignificantWhitespace::get_Name. تُرجع الاسم المؤهل للعقدة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlsignificantwhitespace/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlSignificantWhitespace::get_Name() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlSignificantWhitespace](../)، تُعيد هذه الطريقة **#significant-whitespace**.
+بالنسبة لعقد [XmlSignificantWhitespace](../)، تُرجع هذه الطريقة **#significant-whitespace**.
 
 ## انظر أيضًا
 

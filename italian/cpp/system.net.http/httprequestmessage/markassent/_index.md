@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::MarkAsSent metodo"
 linktitle: "MarkAsSent"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::MarkAsSent metodo. Contrassegna la richiesta corrente come inviata in C++."
+description: "System::Net::Http::HttpRequestMessage::MarkAsSent metodo. Segna la richiesta corrente come inviata in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http/httprequestmessage/markassent/
@@ -19,7 +19,7 @@ bool System::Net::Http::HttpRequestMessage::MarkAsSent()
 
 ### ReturnValue
 
-Falso quando la richiesta corrente è stata già contrassegnata, altrimenti falso.
+Falso quando la richiesta corrente è stata contrassegnata in precedenza, altrimenti falso.
 
 ## Vedi anche
 

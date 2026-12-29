@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListPtr::ListPtr Konstruktor"
+title: "System::Collections::Generic::ListPtr::ListPtr-Konstruktor"
 linktitle: "ListPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ListPtr::ListPtr Konstruktor. Initialisiert den Zeiger auf die angegebene Liste in C++."
+description: "System::Collections::Generic::ListPtr::ListPtr-Konstruktor. Initialisiert den Zeiger auf die angegebene Liste in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/listptr/listptr/

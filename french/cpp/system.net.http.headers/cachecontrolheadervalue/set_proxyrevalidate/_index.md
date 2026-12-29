@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate méthode"
-linktitle: "définir_ProxyRevalidate"
+linktitle: "set_ProxyRevalidate"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate méthode. Définit la valeur qui détermine si le serveur nécessite la revalidation d'une entrée de cache lorsqu'elle devient obsolète pour les caches d'agents utilisateurs partagés en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/set_proxyrevalidate
 ## CacheControlHeaderValue::set_ProxyRevalidate method
 
 
-Définit la valeur qui détermine si le serveur nécessite une revalidation d'une entrée de cache lorsqu'elle devient obsolète pour les caches d'agents utilisateurs partagés.
+Définit la valeur qui détermine si le serveur exige la revalidation d’une entrée de cache lorsqu’elle devient obsolète pour les caches d’agents utilisateurs partagés.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate(bool value)

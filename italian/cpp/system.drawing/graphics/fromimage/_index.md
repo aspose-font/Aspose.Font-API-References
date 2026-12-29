@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::FromImage"
+title: "System::Drawing::Graphics::FromImage metodo"
 linktitle: "FromImage"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::FromImage. Crea un nuovo oggetto Graphics dall'immagine specificata in C++."
+description: "System::Drawing::Graphics::FromImage metodo. Crea un nuovo oggetto Graphics dall'immagine specificata in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/graphics/fromimage/
@@ -19,7 +19,7 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromImage(const SharedPtr<
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Un oggetto [Image](../../image/) dal quale dovrebbe essere creato un oggetto [Graphics](../) |
+| image | const SharedPtr\<Image\>\& | Un oggetto [Image](../../image/) da cui dovrebbe essere creato un oggetto [Graphics](../) |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ L'oggetto [Graphics](../) creato
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Image](../../image/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

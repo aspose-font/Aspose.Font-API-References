@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Replace method"
+title: "System::Text::RegularExpressions::Regex::Replace метод"
 linktitle: "Заменить"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Regex::Replace method. Заменяет все совпадения регулярного выражения в строке строкой‑заменой в C++."
+description: "System::Text::RegularExpressions::Regex::Replace метод. Заменяет все совпадения регулярного выражения в строке строкой замены в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.text.regularexpressions/regex/replace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text.regularexpressions/regex/replace/
 ## Regex::Replace(const String\&, const char_t *) method
 
 
-Заменяет все совпадения regex в строке строкой‑заменой.
+Заменяет все совпадения regex в строке на строку‑заменитель.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const char_t *replacement)
@@ -19,7 +19,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | замена | const char_t * | Строка замены. |
 
 ### ReturnValue
@@ -35,7 +35,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const MatchEvaluator\&) method
 
 
-Заменяет все совпадения в строке строками‑заменами, сгенерированными делегатом.
+Заменяет все совпадения в строке строками‑заменителями, сгенерированными делегатом.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator)
@@ -44,7 +44,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | оценщик | const MatchEvaluator\& | Делегат для генерации строк замены на основе совпадений. |
 
 ### ReturnValue
@@ -61,7 +61,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const MatchEvaluator\&, int) method
 
 
-Заменяет все совпадения в строке строками‑заменами, сгенерированными делегатом.
+Заменяет все совпадения в строке строками‑заменителями, сгенерированными делегатом.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator, int count)
@@ -70,7 +70,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | оценщик | const MatchEvaluator\& | Делегат для генерации строк замены на основе совпадений. |
 | count | int | Ограничение количества замен. |
 
@@ -88,7 +88,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const MatchEvaluator\&, int, int) method
 
 
-Заменяет все совпадения в строке строками‑заменами, сгенерированными делегатом.
+Заменяет все совпадения в строке строками‑заменителями, сгенерированными делегатом.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator, int count, int startat)
@@ -97,10 +97,10 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | оценщик | const MatchEvaluator\& | Делегат для генерации строк замены на основе совпадений. |
 | count | int | Ограничение количества замен. |
-| startat | int | Индекс во входной строке, с которого начинать замену. |
+| startat | int | [Index](../../../system/index/) в входной строке, с которой начинать замену. |
 
 ### ReturnValue
 
@@ -116,7 +116,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const String\&) method
 
 
-Заменяет все совпадения regex в строке строкой‑заменой.
+Заменяет все совпадения regex в строке на строку‑заменитель.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement)
@@ -125,7 +125,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | замена | const String\& | Строка замены. |
 
 ### ReturnValue
@@ -171,7 +171,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const char_t *, const char_t *) method
 
 
-Заменяет все совпадения regex в строке строкой‑заменой.
+Заменяет все совпадения regex в строке на строку‑заменитель.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const char_t *pattern, const char_t *replacement)
@@ -180,7 +180,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | pattern | const char_t * | [Regex](../) шаблон. |
 | замена | const char_t * | Строка замены. |
 
@@ -197,7 +197,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const char_t *) method
 
 
-Заменяет все совпадения regex в строке строкой‑заменой.
+Заменяет все совпадения regex в строке на строку‑заменитель.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const char_t *replacement)
@@ -206,7 +206,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | pattern | const String\& | [Regex](../) шаблон. |
 | замена | const char_t * | Строка замены. |
 
@@ -223,7 +223,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&) method
 
 
-Заменяет совпадения регулярного выражения.
+Заменяет совпадения regex.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator)
@@ -232,8 +232,8 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| шаблон | const String\& | Шаблон регулярного выражения. |
+| ввод | const String\& | Входная строка. |
+| pattern | const String\& | Шаблон регулярного выражения. |
 | оценщик | const MatchEvaluator\& | Делегат для генерации строки замены для каждого совпадения. |
 
 ### ReturnValue
@@ -259,7 +259,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | pattern | const String\& | [Regex](../) шаблон. |
 | оценщик | const MatchEvaluator\& | Делегат для генерации строк замены на основе совпадений. |
 | options | RegexOptions | [Regex](../) параметры. |
@@ -279,7 +279,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const String\&) method
 
 
-Заменяет совпадения регулярного выражения.
+Заменяет совпадения regex.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement)
@@ -288,8 +288,8 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| шаблон | const String\& | Шаблон регулярного выражения. |
+| ввод | const String\& | Входная строка. |
+| pattern | const String\& | Шаблон регулярного выражения. |
 | замена | const String\& | Строка замены. |
 
 ### ReturnValue
@@ -305,7 +305,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const String\&, RegexOptions) method
 
 
-Заменяет все совпадения regex в строке строкой‑заменой.
+Заменяет все совпадения regex в строке на строку‑заменитель.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement, RegexOptions options)
@@ -314,7 +314,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | pattern | const String\& | [Regex](../) шаблон. |
 | замена | const String\& | Строка замены. |
 | options | RegexOptions | [Regex](../) параметры. |

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseSet::Enumerator::Enumerator منشئ"
-linktitle: "المُعدِّد"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::BaseSet::Enumerator::Enumerator منشئ. ينشئ عدادًا يتنقل عبر كائن المجموعة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/baseset/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ عدادًا يتنقل عبر كائن **set**.
+ينشئ عدادًا يتجول عبر كائن **set**.
 
 ```cpp
 System::Collections::Generic::BaseSet<T, SET_T>::Enumerator::Enumerator(const ThisPtr &set)
@@ -19,7 +19,7 @@ System::Collections::Generic::BaseSet<T, SET_T>::Enumerator::Enumerator(const Th
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | const ThisPtr\& | مجموعة للتنقل عبرها. |
+| مجموعة | const ThisPtr\& | تعيين للتكرار عبر. |
 
 ## انظر أيضًا
 

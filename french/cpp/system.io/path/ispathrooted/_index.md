@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::IsPathRooted méthode"
+title: "System::IO::Path::IsPathRooted method"
 linktitle: "IsPathRooted"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Path::IsPathRooted méthode. Détermine si le chemin spécifié contient une racine en C++."
+description: "System::IO::Path::IsPathRooted method. Détermine si le chemin spécifié contient une racine en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.io/path/ispathrooted/

@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Drawing::Imaging::ImageFormat::ImageFormat"
+title: "System::Drawing::Imaging::ImageFormat::ImageFormat costruttore"
 linktitle: "ImageFormat"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Drawing::Imaging::ImageFormat::ImageFormat. Crea un'istanza della classe ImageFormat che rappresenta un formato immagine associato al GUID specificato in C++."
+description: "System::Drawing::Imaging::ImageFormat::ImageFormat costruttore. Costruisce un'istanza della classe ImageFormat che rappresenta un formato immagine associato al GUID specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.imaging/imageformat/imageformat/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/imageformat/imageformat/
 ## ImageFormat::ImageFormat constructor
 
 
-Crea un'istanza della classe [ImageFormat](../) che rappresenta un formato immagine associato al GUID specificato.
+Costruisce un'istanza della classe [ImageFormat](../) che rappresenta un formato immagine associato al GUID specificato.
 
 ```cpp
 System::Drawing::Imaging::ImageFormat::ImageFormat(const System::Guid &guid)

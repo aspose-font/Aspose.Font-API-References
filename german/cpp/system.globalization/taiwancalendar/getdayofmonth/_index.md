@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetDayOfMonth Methode"
+title: "System::Globalization::TaiwanCalendar::GetDayOfMonth-Methode"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::GetDayOfMonth Methode. Gibt den Tag des Monats für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::GetDayOfMonth-Methode. Gibt den Tag des Monats für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.globalization/taiwancalendar/getdayofmonth/

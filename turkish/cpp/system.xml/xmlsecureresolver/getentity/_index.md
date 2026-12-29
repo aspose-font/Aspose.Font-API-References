@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlSecureResolver::GetEntity yöntemi"
+title: "System::Xml::XmlSecureResolver::GetEntity metodu"
 linktitle: "GetEntity"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlSecureResolver::GetEntity yöntemi. Bir URI'yi gerçek kaynağı içeren bir nesneye C++'ta eşler."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlSecureResolver::GetEntity metodu. Bir URI'yi gerçek kaynağı içeren bir nesneye eşler C++'da."
 type: docs
 weight: 200
 url: /tr/cpp/system.xml/xmlsecureresolver/getentity/
@@ -25,12 +25,11 @@ SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absol
 
 ### ReturnValue
 
-Temel [XmlResolver](../../xmlresolver/) üzerinde **GetEntity** çağrılarak döndürülen akış. Stream dışındaki bir tür belirtilirse, yöntem **nullptr** döndürür.
+Alttaki [XmlResolver](../../xmlresolver/) üzerinde **GetEntity** çağrılarak döndürülen akış. Eğer Stream dışındaki bir tür belirtilirse, metod **nullptr** döndürür.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

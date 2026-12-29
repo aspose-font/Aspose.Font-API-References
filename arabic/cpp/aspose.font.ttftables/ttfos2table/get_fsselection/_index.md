@@ -19,7 +19,7 @@ uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_FSSelection() const
 ## ملاحظات
 
 
-البت 0: 1 ITALIC [Font](../../../aspose.font/font/) يحتوي على أحرف مائلة، وإلا فهي عمودية. 1 UNDERSCORE الأحرف تحتها خط. 2 NEGATIVE الأحرف لديها عكس بين المقدمة والخلفية. 3 OUTLINED أحرف مخططة (مجوفة)، وإلا فهي صلبة. 4 STRIKEOUT الأحرف مشطوبة. 5 البت 0: BOLD الأحرف مغمّسة. 6 REGULAR الأحرف في الوزن/النمط القياسي للـ [Font](../../../aspose.font/font/).
+0 بت 1 ITALIC [Font](../../../aspose.font/font/) يحتوي على أحرف مائلة، وإلا فهي عمودية. 1 UNDERSCORE الأحرف تحتها خط. 2 NEGATIVE الأحرف لديها الخلفية والواجهة مقلوبتان. 3 OUTLINED الأحرف ذات الخط الخارجي (مجوف)، وإلا فهي صلبة. 4 STRIKEOUT الأحرف مشطوبة. 5 بت 0 BOLD الأحرف مغمّسة. 6 REGULAR الأحرف في الوزن/النمط القياسي للـ [Font](../../../aspose.font/font/).
 ## انظر أيضًا
 
 * Class [TtfOs2Table](../)

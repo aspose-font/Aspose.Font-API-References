@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::GetSaturation метод"
 linktitle: "GetSaturation"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::GetSaturation метод. Возвращает насыщенность в модели Hue-Saturation-Brightness (HSB) для цвета, представленного текущим объектом, в C++."
+description: "System::Drawing::Color::GetSaturation метод. Возвращает насыщенность по модели Hue-Saturation-Brightness (HSB) для цвета, представленного текущим объектом, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/color/getsaturation/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/getsaturation/
 ## Color::GetSaturation method
 
 
-Возвращает насыщенность Hue‑Saturation‑Brightness (HSB) для цвета, представленного текущим объектом.
+Возвращает насыщенность Hue-Saturation-Brightness (HSB) для цвета, представленного текущим объектом.
 
 ```cpp
 float System::Drawing::Color::GetSaturation()

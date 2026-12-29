@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/get_prefix/
 ## XPathNavigator::get_Prefix method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient le préfixe d'espace de noms associé au nœud actuel.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient le préfixe d'espace de noms associé au nœud actuel.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_Prefix()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_HasValue méthode"
+title: "System::Xml::XmlTextReader::get_HasValue method"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::get_HasValue méthode. Retourne une valeur indiquant si le nœud actuel peut avoir un XmlTextReader::get_Value différent de String::Empty en C++."
+description: "System::Xml::XmlTextReader::get_HasValue method. Retourne une valeur indiquant si le nœud actuel peut avoir un XmlTextReader::get_Value différent de String::Empty en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmltextreader/get_hasvalue/

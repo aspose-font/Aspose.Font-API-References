@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::ColorBlend::set_Positions method"
+title: "طريقة System::Drawing::Drawing2D::ColorBlend::set_Positions"
 linktitle: "set_Positions"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::ColorBlend::set_Positions. تُعيّن مصفوفة مواضع الدمج على طول تدرّج لوني في C++."
+description: "طريقة System::Drawing::Drawing2D::ColorBlend::set_Positions. تحدد مصفوفة مواضع المزج على طول التدرج في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.drawing2d/colorblend/set_positions/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::ColorBlend::set_Positions(const ArrayPtr<float>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<float\>\& | المصفوفة المراد تعيينها |
+| القيمة | const ArrayPtr\<float\>\& | المصفوفة المراد تعيينها |
 
 ## انظر أيضًا
 

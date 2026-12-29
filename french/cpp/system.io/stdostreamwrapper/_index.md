@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::IO::STDOStreamWrapper"
+title: "System::IO::STDOStreamWrapper typedef"
 linktitle: "STDOStreamWrapper"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::IO::STDOStreamWrapper. Spécialisations de BasicSTDOStreamWrapper pour les types de caractères char en C++."
+description: "System::IO::STDOStreamWrapper typedef. Spécialisations de BasicSTDOStreamWrapper pour les types de caractères char en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system.io/stdostreamwrapper/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/stdostreamwrapper/
 Spécialisations de [BasicSTDOStreamWrapper](../basicstdostreamwrapper/) pour les types de caractères char.
 
 ```cpp
-using System::IO::STDOStreamWrapper =  BasicSTDOStreamWrapper<std::ostream>
+using System::IO::STDOStreamWrapper = BasicSTDOStreamWrapper<std::ostream>
 ```
 
 ## Voir aussi

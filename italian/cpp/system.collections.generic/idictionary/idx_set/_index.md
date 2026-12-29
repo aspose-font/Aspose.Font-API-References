@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::idx_set(co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const TKey\& | Chiave da cercare. |
+| key | const TKey\& | Chiave da cercare. |
 | valore | TValue | Valore da impostare alla chiave specificata. |
 
 ## Vedi anche

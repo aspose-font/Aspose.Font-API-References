@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToPrevious method"
 linktitle: "MoveToPrevious"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::MoveToPrevious. Quando sovrascritto in una classe derivata, sposta lo XPathNavigator al nodo fratello precedente del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToPrevious method. Quando sovrascritto in una classe derivata, sposta il XPathNavigator al nodo fratello precedente del nodo corrente in C++."
 type: docs
 weight: 6400
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetoprevious/

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element::Envelope campo"
+title: "Campo System::Web::Services::Soap::Element::Envelope"
 linktitle: "Envelope"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Element::Envelope campo. La rappresentazione stringa del nome dell'elemento ''Envelope'' in C++."
+description: "Campo System::Web::Services::Soap::Element::Envelope. La rappresentazione stringa del nome dell'elemento ''Envelope'' in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.web.services/soap/element/envelope/

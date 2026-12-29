@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::Empty"
+title: "System::Delegate< ReturnType(ArgumentTypes...)>::Empty طريقة"
 linktitle: "فارغ"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::Empty. تحدد ما إذا كان كائن المفوض الحالي فارغًا، على سبيل المثال لا يشير إلى أي كيان في C++."
+description: "System::Delegate< ReturnType(ArgumentTypes...)>::Empty طريقة. يحدد ما إذا كان كائن المندوب الحالي فارغًا، على سبيل المثال لا يشير إلى أي كيان في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/delegate_returntype(argumenttypes...)_/empty/
@@ -19,7 +19,7 @@ bool System::Delegate<ReturnType(ArgumentTypes...)>::Empty() const
 
 ### ReturnValue
 
-صحيح إذا كان كائن المفوض الحالي لا يشير إلى دالة أو طريقة لكائن دالة، وإلا - خطأ.
+صحيح إذا كان كائن المندوب الحالي لا يشير إلى دالة، أو طريقة لكائن دالة، وإلا - خطأ.
 
 ## انظر أيضًا
 

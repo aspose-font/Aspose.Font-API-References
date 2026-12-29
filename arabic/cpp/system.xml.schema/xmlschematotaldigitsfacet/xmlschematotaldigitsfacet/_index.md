@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet مُنشئ"
+title: "منشئ System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet"
 linktitle: "XmlSchemaTotalDigitsFacet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet مُنشئ. يُنشئ مثلاً جديدًا من الفئة XmlSchemaTotalDigitsFacet في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet. يهيئ مثيلاً جديدًا لفئة XmlSchemaTotalDigitsFacet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschematotaldigitsfacet/xmlschematotaldigitsfacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematotaldigitsfacet/xmlschematotaldigitsfac
 ## XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet constructor
 
 
-يُنشئ مثلاً جديدًا من الفئة [XmlSchemaTotalDigitsFacet](../).
+يهيئ مثيلاً جديدًا للفئة [XmlSchemaTotalDigitsFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet()

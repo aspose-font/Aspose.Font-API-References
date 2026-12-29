@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::GetEra طريقة"
 linktitle: "GetEra"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HebrewCalendar::GetEra طريقة. يحصل على الفترة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::HebrewCalendar::GetEra طريقة. يحصل على العصر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/hebrewcalendar/getera/

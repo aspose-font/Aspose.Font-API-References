@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/indexof/
 ## StringCollection::IndexOf method
 
 
-يبحث عن سلسلة محددة في الحاوية.
+يبحث عن السلسلة المحددة في الحاوية.
 
 ```cpp
 int System::Collections::Specialized::StringCollection::IndexOf(const System::String &value) const
@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::IndexOf(const System::St
 
 ### ReturnValue
 
-مؤشر أول ظهور للسلسلة المحددة أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of first occurrence of specified string or -1 if not found.
 
 ## انظر أيضًا
 

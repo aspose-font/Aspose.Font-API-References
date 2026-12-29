@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::BeginRead méthode"
+title: "Méthode System::Net::Sockets::NetworkStream::BeginRead"
 linktitle: "BeginRead"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::BeginRead méthode. Lance une opération de lecture asynchrone en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::BeginRead. Lance une opération de lecture asynchrone en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.sockets/networkstream/beginread/
@@ -21,9 +21,9 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginRead(S
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les octets lus seront écrits. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à lire. |
+| size | int32_t | Le nombre d'octets à lire. |
 | rappel | AsyncCallback | Un rappel à appeler lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de lecture asynchrone. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de lecture asynchrone. |
 
 ### ReturnValue
 
@@ -35,7 +35,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearColorMatrix طريقة"
+title: "System::Drawing::Imaging::ImageAttributes::ClearColorMatrix method"
 linktitle: "ClearColorMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearColorMatrix طريقة. غير مُنفَّذ في C++."
+description: "طريقة System::Drawing::Imaging::ImageAttributes::ClearColorMatrix. غير مُنفَّذة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.imaging/imageattributes/clearcolormatrix/

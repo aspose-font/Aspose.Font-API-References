@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_Name() override
 
 ### ReturnValue
 
-Der Name der Entität.
+Der Name der Entity.
 
 ## Siehe auch
 

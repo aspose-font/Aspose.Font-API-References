@@ -1,8 +1,8 @@
 ---
-title: "التعداد System::Net::Security::AuthenticationLevel"
+title: "System::Net::Security::AuthenticationLevel enum"
 linktitle: "AuthenticationLevel"
 second_title: "Aspose.Font لـ C++"
-description: "التعداد System::Net::Security::AuthenticationLevel. علامات المصادقة الخاصة بـ WebRequest في C++."
+description: "System::Net::Security::AuthenticationLevel enum. علامات المصادقة الخاصة بـ WebRequest في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.security/authenticationlevel/
@@ -20,9 +20,9 @@ enum class AuthenticationLevel
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لا يلزم أي مصادقة للعميل والخادم. |
+| بدون | 0 | لا يلزم أي مصادقة للعميل والخادم. |
 | MutualAuthRequested | 1 | الطلب لا يفشل إذا لم يتم مصادقة الخادم. |
-| MutualAuthRequired | 2 | ستتلقى التطبيق الحالي استثناء 'IOException' عندما لا يتم توثيق الخادم. |
+| MutualAuthRequired | 2 | ستتلقى التطبيق الحالي استثناء 'IOException' عندما لا يتم مصادقة الخادم. |
 
 ## انظر أيضًا
 

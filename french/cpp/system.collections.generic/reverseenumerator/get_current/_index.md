@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::get_Current méthode"
+title: "Méthode System::Collections::Generic::ReverseEnumerator::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ReverseEnumerator::get_Current méthode. Obtient l'élément ''current'' en C++."
+description: "Méthode System::Collections::Generic::ReverseEnumerator::get_Current. Obtient l'élément ''current'' en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/reverseenumerator/get_current/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/reverseenumerator/get_current/
 ## ReverseEnumerator::get_Current method
 
 
-Obtient l'élément 'courant'.
+Obtient l'élément 'current'.
 
 ```cpp
 virtual MakeConstRef_t<Element> System::Collections::Generic::ReverseEnumerator<Container, Element>::get_Current() const override

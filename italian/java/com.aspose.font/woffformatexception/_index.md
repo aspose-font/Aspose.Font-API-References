@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'eccezione relativa all'elaborazione dei font WOFF."
 type: docs
-weight: 119
+weight: 130
 url: /it/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**

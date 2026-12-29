@@ -1,8 +1,8 @@
 ---
-title: "metodo System::ComponentModel::Container::Dispose"
+title: "System::ComponentModel::Container::Dispose metodo"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "metodo System::ComponentModel::Container::Dispose. Informazioni RTTI in C++."
+description: "System::ComponentModel::Container::Dispose metodo. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.componentmodel/container/dispose/
@@ -19,7 +19,7 @@ void System::ComponentModel::Container::Dispose()
 ## Osservazioni
 
 
-Supporto al pattern Disposable; non fa nulla.
+Supporto al pattern disposable; non fa nulla.
 ## Vedi anche
 
 * Class [Container](../)
@@ -28,7 +28,7 @@ Supporto al pattern Disposable; non fa nulla.
 ## Container::Dispose(bool) method
 
 
-Supporto al pattern Disposable; non fa nulla.
+Supporto al pattern disposable; non fa nulla.
 
 ```cpp
 void System::ComponentModel::Container::Dispose(bool disposing)

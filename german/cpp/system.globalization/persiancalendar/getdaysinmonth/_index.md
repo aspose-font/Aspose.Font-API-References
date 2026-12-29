@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## PersianCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Monat.
+Ermittelt die Anzahl der Tage in einem bestimmten Monat.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -34,7 +34,7 @@ int System::Globalization::PersianCalendar::GetDaysInMonth(int year, int month, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Jahr | int | Jahr. |
-| Monat | int | Monat, um die Anzahl der Tage zu erhalten. |
+| Monat | int | Monat, für den die Anzahl der Tage ermittelt wird. |
 | Ära | int | Ära. |
 
 ### ReturnValue

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::get_Proxy méthode"
-linktitle: "obtenir_Proxy"
+linktitle: "get_Proxy"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::get_Proxy méthode. Obtient le proxy HTTP en C++."
 type: docs

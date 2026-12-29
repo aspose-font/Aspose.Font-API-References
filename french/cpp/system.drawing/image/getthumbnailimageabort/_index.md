@@ -4,7 +4,7 @@ linktitle: "GetThumbnailImageAbort"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Image::GetThumbnailImageAbort typedef. Un rappel pour annuler l'exécution de GetThumbnailImage en C++."
 type: docs
-weight: 3200
+weight: 3400
 url: /fr/cpp/system.drawing/image/getthumbnailimageabort/
 ---
 ## GetThumbnailImageAbort typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system.drawing/image/getthumbnailimageabort/
 Un rappel pour annuler l'exécution de GetThumbnailImage.
 
 ```cpp
-using System::Drawing::Image::GetThumbnailImageAbort =  System::MulticastDelegate<bool()>
+using System::Drawing::Image::GetThumbnailImageAbort = System::MulticastDelegate<bool()>
 ```
 
 ## Voir aussi

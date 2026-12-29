@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::Reference constructor"
+title: "Конструктор System::DynamicWeakPtr::Reference::Reference"
 linktitle: "Reference"
 second_title: "Aspose.Font для C++"
-description: "System::DynamicWeakPtr::Reference::Reference constructor. Создаёт ссылку на умный указатель в C++."
+description: "Конструктор System::DynamicWeakPtr::Reference::Reference. Создаёт ссылку на умный указатель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/dynamicweakptr/reference/reference/
@@ -31,7 +31,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 ## Reference::Reference(Reference\&&) constructor
 
 
-Создаёт ссылку на умный указатель перемещением.
+Перемещающее конструирование ссылки на умный указатель.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference &&reference) noexcept
@@ -44,7 +44,6 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 
 ## См. также
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)

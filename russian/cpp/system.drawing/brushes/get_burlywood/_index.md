@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_BurlyWood метод"
 linktitle: "get_BurlyWood"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_BurlyWood метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFDEB887, в C++."
+description: "System::Drawing::Brushes::get_BurlyWood метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFDEB887 в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/brushes/get_burlywood/

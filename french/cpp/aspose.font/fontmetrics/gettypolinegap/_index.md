@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::FontMetrics::GetTypoLineGap"
+title: "Aspose::Font::FontMetrics::GetTypoLineGap méthode"
 linktitle: "GetTypoLineGap"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::FontMetrics::GetTypoLineGap. Retourne l'écart de ligne pour une taille de police spécifique en C++."
+description: "Aspose::Font::FontMetrics::GetTypoLineGap méthode. Retourne l'écart de ligne pour une taille de police spécifique en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/aspose.font/fontmetrics/gettypolinegap/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/fontmetrics/gettypolinegap/
 ## FontMetrics::GetTypoLineGap method
 
 
-Retourne l'écart de ligne pour une taille de [Font](../../font/) spécifique.
+Renvoie l'écart de ligne pour une taille de [Font](../../font/) spécifique.
 
 ```cpp
 double Aspose::Font::FontMetrics::GetTypoLineGap(double fontSize) override
@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetTypoLineGap(double fontSize) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontSize | double | Taille du [Font](../../font/). |
+| fontSize | double | taille du [Font](../../font/). |
 
 ### ReturnValue
 

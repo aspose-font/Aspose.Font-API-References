@@ -20,9 +20,9 @@ enum class FileShare
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun accès. |
-| Read | 1 | Accès en lecture seule. |
-| Write | 2 | Accès en écriture seule. |
+| None | 0 | Aucun accès. |
+| Lire | 1 | Accès en lecture seule. |
+| Écrire | 2 | Accès en écriture seule. |
 | LectureÉcriture | 3 | Accès en lecture et écriture. |
 | Supprimer | 4 | Le fichier peut être supprimé. |
 | Héritable | 16 | Rend le handle de fichier héritable par les processus enfants. |

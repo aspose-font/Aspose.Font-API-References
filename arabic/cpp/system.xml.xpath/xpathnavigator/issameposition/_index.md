@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::IsSamePosition method"
+title: "طريقة System::Xml::XPath::XPathNavigator::IsSamePosition"
 linktitle: "IsSamePosition"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::IsSamePosition method. عند تجاوزها في فئة مشتقة، تحدد ما إذا كان الـ XPathNavigator الحالي في نفس الموضع مثل الـ XPathNavigator المحدد في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::IsSamePosition. عند تجاوزها في فئة مشتقة، تحدد ما إذا كان الـ XPathNavigator الحالي في نفس الموقع مع الـ XPathNavigator المحدد في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.xml.xpath/xpathnavigator/issameposition/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/issameposition/
 ## XPathNavigator::IsSamePosition method
 
 
-عند تجاوزها في فئة مشتقة، تحدد ما إذا كان الـ [XPathNavigator](../) الحالي في نفس الموضع مثل الـ [XPathNavigator](../) المحدد.
+عند تجاوزها في فئة مشتقة، تحدد ما إذا كان الـ [XPathNavigator](../) الحالي في نفس الموقع مع الـ [XPathNavigator](../) المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::IsSamePosition(SharedPtr<XPathNavigator> other)=0

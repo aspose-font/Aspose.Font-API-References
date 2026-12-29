@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию получения данных. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий асинхронную операцию получения данных. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию получения данных. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий асинхронную операцию получения данных. |
 | errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция приёма завершится неудачей. |
 
 ### ReturnValue

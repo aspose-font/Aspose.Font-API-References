@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::WriteTo method"
+title: "System::Xml::XmlProcessingInstruction::WriteTo metodo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlProcessingInstruction::WriteTo metodo. Salva il nodo nello XmlWriter specificato in C++."
@@ -19,7 +19,7 @@ void System::Xml::XmlProcessingInstruction::WriteTo(const SharedPtr<XmlWriter> &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

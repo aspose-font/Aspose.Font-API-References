@@ -1,8 +1,8 @@
 ---
-title: "System::Object::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+title: "Methode System::Object::GetHashCode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Object::GetHashCode Methode. Analog zur C# Object.GetHashCode() Methode. Ermöglicht das Hashen benutzerdefinierter Objekte in C++."
+description: "Methode System::Object::GetHashCode. Analog zur C#-Methode Object.GetHashCode(). Ermöglicht das Hashen benutzerdefinierter Objekte in C++."
 type: docs
 weight: 600
 url: /de/cpp/system/object/gethashcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system/object/gethashcode/
 ## Object::GetHashCode method
 
 
-Analog zur C# [Object.GetHashCode()](./) Methode. Ermöglicht das Hashen benutzerdefinierter Objekte.
+Analog zur C#-Methode [Object.GetHashCode()](./). Ermöglicht das Hashen benutzerdefinierter Objekte.
 
 ```cpp
 virtual int32_t System::Object::GetHashCode() const
@@ -19,7 +19,7 @@ virtual int32_t System::Object::GetHashCode() const
 
 ### ReturnValue
 
-Hashcode-Wert, wie von der entsprechenden Klasse berechnet.
+Hash‑Code‑Wert, wie von der entsprechenden Klasse berechnet.
 
 ## Siehe auch
 

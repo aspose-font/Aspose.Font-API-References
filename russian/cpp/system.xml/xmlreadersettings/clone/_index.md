@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlReaderSettings::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlReaderSettings::Clone метод. Создаёт копию экземпляра XmlReaderSettings в C++."
 type: docs
@@ -24,7 +24,6 @@ SharedPtr<XmlReaderSettings> System::Xml::XmlReaderSettings::Clone()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlReaderSettings](../)
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(char16_t c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ch | char16_t | Юникод-символ. |
+| ch | char16_t | Символ Unicode. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(const Stri
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Строка, содержащая символ Unicode. |
-| индекс | int | Индекс юникод-символа. |
+| индекс | int | Индекс символа Unicode. |
 
 ### ReturnValue
 

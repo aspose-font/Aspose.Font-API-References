@@ -1,8 +1,8 @@
 ---
-title: "méthode System::IAsyncResult::get_CompletedSynchronously"
+title: "System::IAsyncResult::get_CompletedSynchronously méthode"
 linktitle: "get_CompletedSynchronously"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::IAsyncResult::get_CompletedSynchronously. Retourne une valeur qui indique si l'opération asynchrone s'est terminée de manière synchrone en C++."
+description: "System::IAsyncResult::get_CompletedSynchronously méthode. Retourne une valeur qui indique si l'opération asynchrone s'est terminée de façon synchrone en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/iasyncresult/get_completedsynchronously/
@@ -19,7 +19,7 @@ virtual bool System::IAsyncResult::get_CompletedSynchronously()=0
 
 ### ReturnValue
 
-Vrai si l'opération asynchrone s'est terminée de manière synchrone, sinon - faux
+Vrai si l'opération asynchrone s'est terminée de façon synchrone, sinon - faux
 
 ## Voir aussi
 

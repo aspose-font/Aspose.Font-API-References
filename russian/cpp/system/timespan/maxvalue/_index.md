@@ -2,7 +2,7 @@
 title: "System::TimeSpan::MaxValue поле"
 linktitle: "MaxValue"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::MaxValue поле. Объект TimeSpan, представляющий максимально возможный интервал в C++."
+description: "System::TimeSpan::MaxValue поле. Объект TimeSpan, представляющий максимально возможный интервал, в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system/timespan/maxvalue/

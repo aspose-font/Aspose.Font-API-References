@@ -1,14 +1,14 @@
 ---
 title: "TtfNameTable.GetMultiLanguageNameById"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfNameTable. تُرجع اسمًا حسب nameId"
+description: "طريقة TtfNameTable. تُرجع اسمًا بواسطة nameId"
 type: docs
 weight: 60
 url: /ar/net/aspose.font.ttftables/ttfnametable/getmultilanguagenamebyid/
 ---
 ## GetMultiLanguageNameById(NameId) {#getmultilanguagenamebyid}
 
-يرجع اسمًا حسب nameId.
+يعيد اسمًا بحسب nameId.
 
 ```csharp
 public MultiLanguageString GetMultiLanguageNameById(NameId nameId)
@@ -22,7 +22,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId)
 
 الاسم.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [NameId](../../ttfnametable.nameid/)
@@ -34,7 +34,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId)
 
 ## GetMultiLanguageNameById(NameId, PlatformId) {#getmultilanguagenamebyid_1}
 
-يرجع اسمًا حسب nameId باستخدام معرف المنصة المُمرَّر.
+يعيد اسمًا بحسب nameId باستخدام معرف المنصة الممرَّر.
 
 ```csharp
 public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId platformId)
@@ -49,7 +49,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId pl
 
 الاسم.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [NameId](../../ttfnametable.nameid/)
@@ -62,7 +62,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId pl
 
 ## GetMultiLanguageNameById(NameId, PlatformId, ushort) {#getmultilanguagenamebyid_2}
 
-تُرجع اسمًا ككائن من النوع [`MultiLanguageString`](../../../aspose.font/multilanguagestring/). تجمع الطريقة جميع هياكل NameRecord التي تتطابق مع المعلمات الممررة nameId و platformId و platformSpecificId ثم تُنشئ كائنًا ناتجًا بناءً على قائمة هذه الهياكل.
+تُرجع اسمًا ككائن من النوع [`MultiLanguageString`](../../../aspose.font/multilanguagestring/). تجمع الطريقة جميع هياكل NameRecord التي تتطابق مع المعلمات الممررة nameId و platformId و platformSpecificId ثم تُنشئ الكائن الناتج بناءً على قائمة هذه الهياكل.
 
 ```csharp
 public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId platformId, 
@@ -79,7 +79,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId pl
 
 الاسم.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [NameId](../../ttfnametable.nameid/)

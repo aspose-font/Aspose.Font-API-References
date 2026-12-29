@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::GetAwaiter метод"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Task::GetAwaiter метод. Получает объект awaiter для этой задачи для использования с Await в C++."
+description: "System::Threading::Tasks::Task::GetAwaiter метод. Получает объект ожидания для этой задачи для использования с Await в C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ru/cpp/system.threading.tasks/task/getawaiter/
 ---
 ## Task::GetAwaiter method

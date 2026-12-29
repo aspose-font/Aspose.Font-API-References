@@ -1,8 +1,8 @@
 ---
 title: "System::TestPredicates::TypeTraits::BothArrayOrList typedef"
 linktitle: "BothArrayOrList"
-second_title: "Aspose.Font için C++"
-description: "System::TestPredicates::TypeTraits::BothArrayOrList typedef. Her iki tip argümanının dizi veya liste olup olmadığını kontrol eder. Eğer öyleyse, value üyesi true olarak ayarlanır, aksi takdirde C++'ta false olur."
+second_title: "Aspose.Font C++ için"
+description: "System::TestPredicates::TypeTraits::BothArrayOrList typedef. İki tip argümanının da dizi (array) ya da liste (list) olup olmadığını kontrol eder. Eğer öyleyse, değer üyesi true olarak ayarlanır, aksi takdirde C++'ta false olur."
 type: docs
 weight: 300
 url: /tr/cpp/system.testpredicates.typetraits/botharrayorlist/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.testpredicates.typetraits/botharrayorlist/
 ## BothArrayOrList typedef
 
 
-Her iki tip argümanının da dizi veya liste olup olmadığını kontrol eder. Eğer öyleyse, value üyesi true olarak ayarlanır, aksi takdirde false olur.
+Her iki tip argümanının da dizi veya liste olup olmadığını kontrol eder. Eğer öyleyse, value üyesi true olarak ayarlanır, aksi takdirde false olarak ayarlanır.
 
 ```cpp
-using System::TestPredicates::TypeTraits::BothArrayOrList =  std::integral_constant<bool, (IsArray<T1>::value || IsList<T1>::value) && (IsArray<T2>::value || IsList<T2>::value)>
+using System::TestPredicates::TypeTraits::BothArrayOrList = std::integral_constant<bool, (IsArray<T1>::value || IsList<T1>::value) && (IsArray<T2>::value || IsList<T2>::value)>
 ```
 
 

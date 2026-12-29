@@ -19,7 +19,7 @@ void System::ComponentModel::CancelEventArgs::set_Cancel(bool cancel)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| отмена | bool | Если true, событие должно быть отменено, если false, не должно. |
+| отмена | bool | Если true, событие следует отменить; если false, не следует. |
 
 ## См. также
 

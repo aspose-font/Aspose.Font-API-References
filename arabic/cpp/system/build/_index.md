@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Build"
+title: "System::Build method"
 linktitle: "Build"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Build. أنشئ كائنًا بملكية مباشرة في C++."
+description: "System::Build method. بناء كائن بملكية مباشرة في C++."
 type: docs
-weight: 15100
+weight: 16400
 url: /ar/cpp/system/build/
 ---
 ## System::Build method
 
 
-أنشئ كائنًا بملكية مباشرة.
+بناء كائن بملكية مباشرة.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&... args)
@@ -19,16 +19,16 @@ template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع الكائن الذي سيتم إنشاؤه |
-| المعاملات | أنواع الوسائط لإنشاء الكائن |
+| T | نوع الكائن الذي سيتم بناؤه |
+| Args | أنواع الوسائط لإنشاء الكائن |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | Args\\&&... | الوسائط التي سيتم تمريرها إلى منشئ الكائن |
+| args | Args\&&... | الوسائط لتمريرها إلى مُنشئ الكائن |
 
 ### ReturnValue
 
-ObjectBuilder مكوَّن لإنشاء الكائن مباشرةً
+ObjectBuilder مُكوّن لإنشاء كائن مباشر
 ## ملاحظات
 
 

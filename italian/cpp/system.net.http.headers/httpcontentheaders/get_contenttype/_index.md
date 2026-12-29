@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType method"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType method. Recupera un valore dell'intestazione ''Content-Type'' in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentType method. Ottiene un valore dell'intestazione ''Content-Type'' in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contenttype/

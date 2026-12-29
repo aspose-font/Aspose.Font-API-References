@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::GetGlyphBBox Methode"
+title: "Aspose::Font::FontMetrics::GetGlyphBBox-Methode"
 linktitle: "GetGlyphBBox"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::GetGlyphBBox Methode. Gibt das Glyph-BBox zurück. Gibt FontBBox zurück, wenn für das Glyph kein BBox definiert wurde. Kann in C++ von spezifischen Schriftzeichenkodierungs‑Erben überschrieben werden."
+description: "Aspose::Font::FontMetrics::GetGlyphBBox-Methode. Gibt das Glyph-BBox zurück. Gibt FontBBox zurück, wenn für das Glyph kein BBox definiert wurde. Kann in C++ von spezifischen Schriftkodierungs‑Erben überschrieben werden."
 type: docs
 weight: 1300
 url: /de/cpp/aspose.font/fontmetrics/getglyphbbox/
@@ -10,16 +10,16 @@ url: /de/cpp/aspose.font/fontmetrics/getglyphbbox/
 ## FontMetrics::GetGlyphBBox method
 
 
-Gibt das Glyph-BBox zurück. Gibt [FontBBox](../../fontbbox/) zurück, wenn für das Glyph kein BBox definiert wurde. Kann von spezifischen Schriftzeichenkodierungs‑Erben überschrieben werden.
+Gibt das Glyph-BBox zurück. Gibt [FontBBox](../../fontbbox/) zurück, wenn für das Glyph kein BBox definiert wurde. Kann von spezifischen Schriftkodierungs‑Erben überschrieben werden.
 
 ```cpp
-System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph-Bezeichner. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph-Identifikator. |
 
 ### ReturnValue
 

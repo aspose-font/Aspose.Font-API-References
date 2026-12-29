@@ -44,7 +44,7 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | معالج | System::SharedPtr\<HttpMessageHandler\> | معالج HTTP المستخدم لإرسال الطلبات. |
-| disposeHandler | bool | القيمة التي تشير إلى ما إذا كان يجب إفراغ المعالج عندما يتم إفراغ هذا المثيل. |
+| disposeHandler | bool | القيمة التي تشير إلى ما إذا كان يجب تحرير المعالج عندما يتم تحرير هذا المثيل. |
 
 ## انظر أيضًا
 

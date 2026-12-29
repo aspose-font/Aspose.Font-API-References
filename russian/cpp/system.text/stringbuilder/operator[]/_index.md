@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::operator[] метод"
+title: "System::Text::StringBuilder::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::operator[] метод. Получает символ в указанной позиции в C++."
+description: "System::Text::StringBuilder::operator[] method. Получает символ в указанной позиции в C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /ru/cpp/system.text/stringbuilder/operator[]/
 ---
 ## StringBuilder::operator[] method
@@ -19,7 +19,7 @@ char_t System::Text::StringBuilder::operator[](int index) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Позиция в построителе. |
+| индекс | int | Позиция в builder. |
 
 ### ReturnValue
 

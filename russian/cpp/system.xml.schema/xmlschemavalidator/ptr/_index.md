@@ -1,10 +1,10 @@
 ---
-title: "typedef System::Xml::Schema::XmlSchemaValidator::Ptr"
+title: "System::Xml::Schema::XmlSchemaValidator::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Xml::Schema::XmlSchemaValidator::Ptr. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/ptr/
 ---
 ## Ptr typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemavalidator/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaValidator::Ptr =  SharedPtr<XmlSchemaValidator>
+using System::Xml::Schema::XmlSchemaValidator::Ptr = SharedPtr<XmlSchemaValidator>
 ```
 
 ## См. также

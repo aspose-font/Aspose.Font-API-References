@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECKeyXmlFormat تعداد"
 linktitle: "ECKeyXmlFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::ECKeyXmlFormat تعداد. تنسيق XML لمفاتيح المنحنى القطعي في C++."
+description: "System::Security::Cryptography::ECKeyXmlFormat تعداد. تنسيق XML لمفاتيح المنحنى الإهليلجي في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system.security.cryptography/eckeyxmlformat/
@@ -20,7 +20,7 @@ enum class ECKeyXmlFormat
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Rfc4050 | 0 | RFC-4050 تنسيق. |
+| Rfc4050 | 0 | تنسيق RFC-4050. |
 
 ## انظر أيضًا
 

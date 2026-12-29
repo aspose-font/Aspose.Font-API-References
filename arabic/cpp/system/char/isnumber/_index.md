@@ -2,7 +2,7 @@
 title: "طريقة System::Char::IsNumber"
 linktitle: "IsNumber"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsNumber. تحدد ما إذا كان الحرف المحدد مصنّفًا كرقم في C++."
+description: "طريقة System::Char::IsNumber. يحدد ما إذا كان الحرف المحدد مصنفًا كرقم في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system/char/isnumber/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/isnumber/
 ## Char::IsNumber(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد يُصنَّف كرقم.
+يحدد ما إذا كان الحرف المحدد يُصنّف كعدد.
 
 ```cpp
 static bool System::Char::IsNumber(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsNumber(char_t c)
 ## Char::IsNumber(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في المخزن المؤقت للحروف المحدد يُصنَّف كرقم.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد يُصنّف كعدد.
 
 ```cpp
 static bool System::Char::IsNumber(const char_t *str, int idx)

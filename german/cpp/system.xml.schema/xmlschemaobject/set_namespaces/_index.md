@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobject/set_namespaces/
 ## XmlSchemaObject::set_Namespaces method
 
 
-Setzt die XmlSerializerNamespaces, die mit diesem Schemaobjekt verwendet werden sollen.
+Legt die XmlSerializerNamespaces fest, die mit diesem Schemaobjekt verwendet werden sollen.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObject::set_Namespaces(const SharedPtr<System::Xml::Serialization::XmlSerializerNamespaces> &value)

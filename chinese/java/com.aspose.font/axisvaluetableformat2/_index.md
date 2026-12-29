@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableFormat2"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示轴值表格式 2"
 type: docs
 weight: 14
@@ -23,14 +23,14 @@ public class AxisValueTableFormat2 extends AxisValueTableBase
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | 获取轴记录数组中的零基索引，该索引标识轴值表适用的设计变体轴。 |
+| [getAxisIndex()](#getAxisIndex--) | 获取轴记录数组中零基索引，以标识轴值表适用的设计变体轴。 |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | 获取轴值表标志字段。 |
-| [getFormat()](#getFormat--) | 获取格式标识符（版本号）。 |
-| [getNominalValue()](#getNominalValue--) | 名义数值 |
-| [getRangeMaxValue()](#getRangeMaxValue--) | 与指定名称 ID 关联的范围的最大值。 |
-| [getRangeMinValue()](#getRangeMinValue--) | 与指定名称 ID 关联的范围的最小值。 |
-| [getValueName()](#getValueName--) | 获取 'name' 表中的名称，为此属性值提供显示字符串。 |
+| [getFormat()](#getFormat--) | 获取格式标识符（\_version 编号）。 |
+| [getNominalValue()](#getNominalValue--) | 标称数值 |
+| [getRangeMaxValue()](#getRangeMaxValue--) | 指定名称 ID 关联范围的最大值。 |
+| [getRangeMinValue()](#getRangeMinValue--) | 指定名称 ID 关联范围的最小值。 |
+| [getValueName()](#getValueName--) | 从 'name' 表获取名称，为此属性值提供显示字符串。 |
 | [getValueNameId()](#getValueNameId--) | 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -51,11 +51,11 @@ public AxisValueTableFormat2(int flags, int valueNameId, int axisIndex, float no
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 标志 | int | 标志 |
-| valueNameId | int | 用于 'name' 表中条目提供此属性值显示字符串的名称 ID |
-| axisIndex | int | 规范：指向轴记录数组的零基索引，用于标识设计变体的轴，该轴值表适用于此轴。必须小于 designAxisCount。 |
+| valueNameId | int | 用于提供此属性值显示字符串的 'name' 表条目的名称 ID |
+| axisIndex | int | 规范：零基索引到轴记录数组，用于标识设计变体的轴，该轴值表适用于该轴。必须小于 designAxisCount。 |
 | nominalValue | float | 此属性值的标称数值。 |
-| rangeMinValue | float | 与指定名称 ID 关联的范围的最小值。 |
-| rangeMaxValue | float | 与指定名称 ID 关联的范围的最大值。 |
+| rangeMinValue | float | 指定名称 ID 关联范围的最小值。 |
+| rangeMaxValue | float | 指定名称 ID 关联范围的最大值。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -78,10 +78,10 @@ public int getAxisIndex()
 ```
 
 
-获取轴记录数组中的零基索引，该索引标识轴值表适用的设计变体轴。
+获取轴记录数组中零基索引，以标识轴值表适用的设计变体轴。
 
 **Returns:**
-int - 零基索引，在轴记录数组中标识适用于轴值表的设计变体轴。
+int - 获取轴记录数组中零基索引，以标识轴值表适用的设计变体轴。
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,17 +108,17 @@ public int getFormat()
 ```
 
 
-获取格式标识符（版本号）。
+获取格式标识符（\_version 编号）。
 
 **Returns:**
-int - 格式标识符（版本号）。
+int - 格式标识符（\\_version 编号）。
 ### getNominalValue() {#getNominalValue--}
 ```
 public float getNominalValue()
 ```
 
 
-名义数值
+标称数值
 
 **Returns:**
 float - 标称数值
@@ -128,27 +128,27 @@ public float getRangeMaxValue()
 ```
 
 
-与指定名称 ID 关联的范围的最大值。
+指定名称 ID 关联范围的最大值。
 
 **Returns:**
-float - 与指定名称 ID 关联的范围的最大值。
+float - 指定名称 ID 关联范围的最大值。
 ### getRangeMinValue() {#getRangeMinValue--}
 ```
 public float getRangeMinValue()
 ```
 
 
-与指定名称 ID 关联的范围的最小值。
+指定名称 ID 关联范围的最小值。
 
 **Returns:**
-float - 与指定名称 ID 关联的范围的最小值。
+float - 指定名称 ID 关联范围的最小值。
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-获取 'name' 表中的名称，为此属性值提供显示字符串。
+从 'name' 表获取名称，为此属性值提供显示字符串。
 
 **Returns:**
 java.lang.String - 来自 'name' 表的名称，为此属性值提供显示字符串。
@@ -161,7 +161,7 @@ public int getValueNameId()
 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。
 
 **Returns:**
-int - 'name' 表中条目的名称 ID，用于为此属性值提供显示字符串。
+int - 用于提供此属性值显示字符串的 'name' 表条目的名称 ID。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

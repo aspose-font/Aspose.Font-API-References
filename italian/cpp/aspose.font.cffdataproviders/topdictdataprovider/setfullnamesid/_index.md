@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfullnamesid/
 ## TopDictDataProvider::SetFullNameSid method
 
 
-Aggiorna il valore SID (identificatore di stringa) per il campo FullName nei dati CFF Top DICT.
+Aggiorna il valore SID(string identifier) per il campo FullName nei dati CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullNameSid(int32_t sid)

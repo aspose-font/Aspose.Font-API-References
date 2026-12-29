@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::get_CffFont yöntemi"
+title: "Aspose::Font::Ttf::TtfFont::get_CffFont metodu"
 linktitle: "get_CffFont"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Ttf::TtfFont::get_CffFont yöntemi. C++'ta mevcutsa CFF Yazı tipini alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Ttf::TtfFont::get_CffFont metodu. CFF Font mevcutsa C++'da alır."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.ttf/ttffont/get_cfffont/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.ttf/ttffont/get_cfffont/
 ## TtfFont::get_CffFont method
 
 
-Mevcutsa CFF [Font](../../../aspose.font/font/) alır.
+CFF [Font](../../../aspose.font/font/) mevcutsa alır.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::Ttf::TtfFont::get_CffFont()
@@ -19,7 +19,6 @@ virtual System::SharedPtr<Font> Aspose::Font::Ttf::TtfFont::get_CffFont()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)

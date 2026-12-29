@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderExceptionFallbackBuffer::Fallback طريقة"
-linktitle: "Fallback"
+title: "طريقة System::Text::DecoderExceptionFallbackBuffer::Fallback"
+linktitle: "العودة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderExceptionFallbackBuffer::Fallback طريقة. يتعامل مع فشل فك الترميز في C++."
+description: "طريقة System::Text::DecoderExceptionFallbackBuffer::Fallback. يتعامل مع فشل فك الترميز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/decoderexceptionfallbackbuffer/fallback/
@@ -19,12 +19,12 @@ virtual bool System::Text::DecoderExceptionFallbackBuffer::Fallback(ArrayPtr<uin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) من بايتات غير معروفة؛ تم تجاهلها. |
-| الفهرس | int | إزاحة بايتات غير معروفة؛ تم تجاهلها. |
+| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) من بايتات غير معروفة؛ تم التجاهل. |
+| المؤشر | int | إزاحة بايتات غير معروفة؛ تم التجاهل. |
 
 ### ReturnValue
 
-لا يُعيد أبدًا فعليًا، بل يرمي استثناءً بدلاً من ذلك.
+لا يعود أبداً فعلياً، بل يرمي استثناءً بدلاً من ذلك.
 
 ## انظر أيضًا
 

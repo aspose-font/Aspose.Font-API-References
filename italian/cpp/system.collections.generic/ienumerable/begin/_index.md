@@ -30,7 +30,7 @@ Un iteratore che punta al primo elemento (se presente) della collezione
 ## IEnumerable::begin() const method
 
 
-Restituisce un iteratore che punta al primo elemento (se presente) dell'istanza qualificata come const della collezione.
+Restituisce l'iteratore che punta al primo elemento (se presente) dell'istanza della collezione qualificata come const.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
@@ -39,7 +39,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
 
 ### ReturnValue
 
-Un iteratore che punta al primo elemento (se presente) dell'istanza della collezione qualificata come const
+Un iteratore che punta al primo elemento (se presente) dell'istanza qualificata come const della collezione
 
 ## Vedi anche
 

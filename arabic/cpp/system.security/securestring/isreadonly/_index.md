@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::IsReadOnly method"
+title: "System::Security::SecureString::IsReadOnly طريقة"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecureString::IsReadOnly method. يحصل على العلامة التي تشير إلى ما إذا كان هذا الكائن معلمًا للقراءة فقط في C++."
+description: "System::Security::SecureString::IsReadOnly طريقة. يحصل على العلم الذي يشير إلى ما إذا كان هذا الكائن مُعَلَّم للقراءة فقط في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security/securestring/isreadonly/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securestring/isreadonly/
 ## SecureString::IsReadOnly method
 
 
-يحصل على العلامة التي تشير إلى ما إذا كان هذا الكائن معلمًا للقراءة فقط.
+يحصل على العلامة التي تشير إلى ما إذا كان هذا الكائن مُعلَّمًا للقراءة فقط.
 
 ```cpp
 bool System::Security::SecureString::IsReadOnly() const

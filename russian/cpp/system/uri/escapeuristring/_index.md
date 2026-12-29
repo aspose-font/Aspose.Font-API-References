@@ -2,7 +2,7 @@
 title: "System::Uri::EscapeUriString метод"
 linktitle: "EscapeUriString"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::EscapeUriString method. Преобразует строку URI в её экранированное представление в C++."
+description: "System::Uri::EscapeUriString метод. Преобразует строку URI в её экранированное представление в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system/uri/escapeuristring/
@@ -23,7 +23,7 @@ static String System::Uri::EscapeUriString(const String &stringToEscape)
 
 ### ReturnValue
 
-Строка [String](../../string/), содержащая экранированное представление **stringToEscape**
+Объект [String](../../string/), содержащий экранированное представление **stringToEscape**
 
 ## См. также
 

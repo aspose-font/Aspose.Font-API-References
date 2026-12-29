@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TypeInfo::AddMember"
+title: "System::TypeInfo::AddMember méthode"
 linktitle: "AddMember"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TypeInfo::AddMember. Ajoute le membre spécifié à la liste des membres du type'' en C++."
+description: "System::TypeInfo::AddMember méthode. Ajoute le membre spécifié à la liste des membres du type en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/typeinfo/addmember/

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::FromUnixTimeSeconds méthode"
+title: "Méthode System::DateTimeOffset::FromUnixTimeSeconds"
 linktitle: "FromUnixTimeSeconds"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::FromUnixTimeSeconds method. Convertit le temps Unix en objet DateTimeOffset en C++."
+description: "Méthode System::DateTimeOffset::FromUnixTimeSeconds. Convertit le temps Unix en objet DateTimeOffset en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system/datetimeoffset/fromunixtimeseconds/
@@ -23,11 +23,10 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeSeconds(int64_t second
 
 ### ReturnValue
 
-Date et heure avec décalage nul.
+Date et heure avec un décalage nul.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

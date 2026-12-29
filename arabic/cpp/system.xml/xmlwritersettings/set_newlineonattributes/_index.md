@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_NewLineOnAttributes طريقة"
+title: "طريقة System::Xml::XmlWriterSettings::set_NewLineOnAttributes"
 linktitle: "set_NewLineOnAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriterSettings::set_NewLineOnAttributes طريقة. يحدد قيمة تشير إلى ما إذا كان يجب كتابة السمات في سطر جديد في C++."
+description: "طريقة System::Xml::XmlWriterSettings::set_NewLineOnAttributes. يحدد قيمة تشير إلى ما إذا كان يجب كتابة السمات في سطر جديد في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.xml/xmlwritersettings/set_newlineonattributes/
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_NewLineOnAttributes(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

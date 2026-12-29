@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::IsValid method"
+title: "System::Collections::Generic::ReverseEnumerator::IsValid Methode"
 linktitle: "IsValid"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ReverseEnumerator::IsValid method. Prüft, ob MoveNext() aufgerufen wurde und das Ende nicht erreicht wurde in C++."
+description: "System::Collections::Generic::ReverseEnumerator::IsValid Methode. Prüft, ob MoveNext() aufgerufen wurde und das Ende nicht erreicht wurde in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/reverseenumerator/isvalid/

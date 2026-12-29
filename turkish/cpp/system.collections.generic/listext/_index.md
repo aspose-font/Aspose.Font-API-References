@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::ListExt sınıfı"
 linktitle: "ListExt"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::Generic::ListExt sınıfı. C++'ta IListWrapper arayüzünü uygulayan genel List sınıfı."
 type: docs
-weight: 3400
+weight: 3800
 url: /tr/cpp/system.collections.generic/listext/
 ---
 ## ListExt class
@@ -22,9 +22,9 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | Yöntem | Açıklama |
 | --- | --- |
 | [CreateIListWrapper](./createilistwrapper/)() override | RTTI bilgisi. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) referans tipleri için uygulama yardımcı programı. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) değer tipleri için uygulama yardımcı programı. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) diğer tipler için uygulama yardımcı programı. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Referans tipleri için [IListWrapper](../../system.collections/ilistwrapper/) uygulama yardımcı programı. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Değer tipleri için [IListWrapper](../../system.collections/ilistwrapper/) uygulama yardımcı programı. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Diğer tipler için [IListWrapper](../../system.collections/ilistwrapper/) uygulama yardımcı programı. |
 ## Typedefs
 
 | Typedef | Açıklama |

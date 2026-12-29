@@ -1,8 +1,8 @@
 ---
-title: "méthode System::IAsyncResult::get_AsyncWaitHandle"
+title: "System::IAsyncResult::get_AsyncWaitHandle méthode"
 linktitle: "get_AsyncWaitHandle"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::IAsyncResult::get_AsyncWaitHandle. Retourne une instance de WaitHandle qui peut être utilisée pour attendre la fin de l'opération asynchrone en C++."
+description: "System::IAsyncResult::get_AsyncWaitHandle method. Retourne une instance de WaitHandle qui peut être utilisée pour attendre la fin de l'opération asynchrone en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/iasyncresult/get_asyncwaithandle/

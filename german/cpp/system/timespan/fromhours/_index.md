@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::FromHours-Methode"
+title: "System::TimeSpan::FromHours Methode"
 linktitle: "FromHours"
 second_title: "Aspose.Font für C++"
 description: "System::TimeSpan::FromHours Methode. Gibt ein neues TimeSpan-Objekt zurück, das das angegebene Intervall in C++ darstellt."
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromHours(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | double | Das Zeitintervall ausgedrückt in Stunden. |
+| Wert | double | Das Zeitintervall, ausgedrückt als Anzahl der Stunden. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Ein neues [TimeSpan](../)-Objekt, das das angegebene Intervall darstellt.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

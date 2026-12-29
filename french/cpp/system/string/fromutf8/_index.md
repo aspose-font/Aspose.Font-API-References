@@ -4,7 +4,7 @@ linktitle: "FromUtf8"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::String::FromUtf8. Crée une String à partir d’une chaîne utf8 en C++."
 type: docs
-weight: 7000
+weight: 7100
 url: /fr/cpp/system/string/fromutf8/
 ---
 ## String::FromUtf8(const char *) method
@@ -19,7 +19,7 @@ static String System::String::FromUtf8(const char *utf8)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| utf8 | const char * | Pointeur vers une chaîne terminée par nul encodée en utilisant la page de code utf8. |
+| utf8 | const char * | Pointeur vers une chaîne terminée par un caractère nul encodée en utilisant la page de code utf8. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromUtf8(const char *utf8)
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -53,7 +52,6 @@ static String System::String::FromUtf8(const char *utf8, int len)
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const std::string\&) method
@@ -77,7 +75,6 @@ static String System::String::FromUtf8(const std::string &utf8)
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const uint8_t *) method
@@ -92,7 +89,7 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| utf8 | const uint8_t * | Pointeur vers une chaîne terminée par nul encodée en utilisant la page de code utf8. |
+| utf8 | const uint8_t * | Pointeur vers une chaîne terminée par un caractère nul encodée en utilisant la page de code utf8. |
 
 ### ReturnValue
 
@@ -100,7 +97,6 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

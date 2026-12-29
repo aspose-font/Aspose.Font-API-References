@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlTextReader::set_XmlResolver"
+title: "méthode System::Xml::XmlTextReader::set_XmlResolver"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlTextReader::set_XmlResolver. Définit le XmlResolver utilisé pour résoudre les références DTD en C++."
+description: "System::Xml::XmlTextReader::set_XmlResolver method. Définit le XmlResolver utilisé pour résoudre les références DTD en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system.xml/xmltextreader/set_xmlresolver/

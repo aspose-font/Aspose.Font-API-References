@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::BeginRead طريقة"
+title: "System::IO::Stream::BeginRead method"
 linktitle: "BeginRead"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::BeginRead طريقة. يبدأ عملية قراءة غير متزامنة في C++."
+description: "System::IO::Stream::BeginRead method. يبدأ عملية قراءة غير متزامنة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/stream/beginread/
@@ -19,11 +19,11 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginRead(Sy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مخزن مؤقت للقراءة إليه |
-| إزاحة | int | إزاحة تبدأ من الصفر في **buffer** تشير إلى الموضع الذي يبدأ منه كتابة البيانات المقروءة |
-| count | int | عدد البايتات للقراءة |
-| استدعاء رد | System::AsyncCallback | استدعاء رد نداء يُستدعى عند إكمال العملية |
-| الحالة | System::SharedPtr\<System::Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية قراءة غير متزامنة بشكل فريد |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مخزن للقراءة إليه |
+| الإزاحة | int | إزاحة تبدأ من الصفر في **buffer** تشير إلى الموضع الذي يبدأ منه كتابة البيانات المقروءة |
+| عدد | int | عدد البايتات للقراءة |
+| دالة رد الاتصال | System::AsyncCallback | استدعاء رد نداء يُستدعى عند إكمال العملية |
+| الحالة | System::SharedPtr\<System::Object\> | بيانات يقدمها المستخدم تُستخدم لتحديد كل عملية قراءة غير متزامنة بشكل فريد |
 
 ### ReturnValue
 

@@ -1,0 +1,23 @@
+---
+title: "System::Diagnostics::StackFrame::operator= metod"
+linktitle: "operator="
+second_title: "Aspose.Font för C++"
+description: "System::Diagnostics::StackFrame::operator= metod. Ingen förändring i C++."
+type: docs
+weight: 700
+url: /sv/cpp/system.diagnostics/stackframe/operator=/
+---
+## StackFrame::operator= method
+
+
+Ingen ändring.
+
+```cpp
+const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &) const =delete
+```
+
+## Se även
+
+* Class [StackFrame](../)
+* Namespace [System::Diagnostics](../../)
+* Library [Aspose.Font for C++](../../../)

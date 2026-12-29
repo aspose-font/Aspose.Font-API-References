@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_magicnumber/
 ## TtfHeadTable::get_MagicNumber method
 
 
-Restituisce uint32 magicNumber impostato a 0x5F0F3CF5.
+Ottiene uint32 magicNumber impostato a 0x5F0F3CF5.
 
 ```cpp
 uint32_t Aspose::Font::TtfTables::TtfHeadTable::get_MagicNumber() const

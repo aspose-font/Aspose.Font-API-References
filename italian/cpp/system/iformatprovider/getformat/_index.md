@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IFormatProvider::GetFormat"
+title: "System::IFormatProvider::GetFormat metodo"
 linktitle: "GetFormat"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IFormatProvider::GetFormat. Restituisce un oggetto che fornisce servizi di formattazione per il tipo specificato in C++."
+description: "System::IFormatProvider::GetFormat metodo. Restituisce un oggetto che fornisce servizi di formattazione per il tipo specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/iformatprovider/getformat/
@@ -19,7 +19,7 @@ virtual SharedPtr<Object> System::IFormatProvider::GetFormat(const TypeInfo &for
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formatType | const TypeInfo\& | Il tipo per il quale è richiesto l'oggetto di formattazione |
+| formatType | const TypeInfo\& | Il tipo per cui è richiesto l'oggetto di formattazione |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Un oggetto che fornisce servizi di formattazione per il tipo specificato
 ## Vedi anche
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [IFormatProvider](../)
 * Namespace [System](../../)

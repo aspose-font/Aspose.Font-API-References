@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Decimal::Decimal"
+title: "System::Decimal::Decimal конструктор"
 linktitle: "Decimal"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Decimal::Decimal. Создаёт экземпляр, представляющий 0 в C++."
+description: "System::Decimal::Decimal конструктор. Создает экземпляр, представляющий 0 в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/decimal/decimal/
@@ -24,7 +24,7 @@ System::Decimal::Decimal()
 ## Decimal::Decimal(const ArrayPtr\<int32_t\>\&) constructor
 
 
-Создаёт экземпляр класса [Decimal](../) из целочисленного массива, содержащего двоичное представление.
+Создает экземпляр класса [Decimal](../) из массива целых чисел, содержащего двоичное представление.
 
 ```cpp
 System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
@@ -33,7 +33,7 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| биты | const ArrayPtr\<int32_t\>\& | Целочисленный массив, содержащий двоичное представление. |
+| биты | const ArrayPtr\<int32_t\>\& | Массив целых чисел, содержащий двоичное представление. |
 
 ## См. также
 
@@ -44,7 +44,7 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 ## Decimal::Decimal(const Decimal\&) constructor
 
 
-Создаёт экземпляр класса [Decimal](../), представляющий то же число, что и указанный объект [Decimal](../).
+Создает экземпляр класса [Decimal](../), представляющий то же число, что и указанный объект [Decimal](../).
 
 ```cpp
 System::Decimal::Decimal(const Decimal &d)
@@ -58,13 +58,12 @@ System::Decimal::Decimal(const Decimal &d)
 ## См. также
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::Decimal(const number_type\&) constructor
 
 
-Создаёт экземпляр класса [Decimal](../), представляющий указанное значение.
+Создает экземпляр класса [Decimal](../), представляющий указанное значение.
 
 ```cpp
 System::Decimal::Decimal(const number_type &value)
@@ -73,7 +72,7 @@ System::Decimal::Decimal(const number_type &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const number_type\& | Константная ссылка на значение, которое будет представлено создаваемым объектом |
+| value | const number_type\& | Константная ссылка на значение, которое будет представлено создаваемым объектом |
 
 ## См. также
 
@@ -136,7 +135,7 @@ System::Decimal::Decimal(float f)
 ## Decimal::Decimal(int32_t, int32_t, int32_t, bool, uint8_t) constructor
 
 
-Создаёт объект [Decimal](../) из указанных компонентов.
+Создает объект [Decimal](../) из указанных компонентов.
 
 ```cpp
 System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, uint8_t scale)
@@ -145,11 +144,11 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| lo | int32_t | Нижние 32 бита значения |
+| lo | int32_t | Низкие 32 бита значения |
 | mid | int32_t | Средние 32 бита значения |
-| привет | int32_t | Старшие 32 бита значения |
+| hi | int32_t | Высокие 32 бита значения |
 | isNegative | bool | Указывает, является ли значение отрицательным |
-| масштаб | uint8_t | Степень 10 от 0 до 28 |
+| масштаб | uint8_t | Степень 10 в диапазоне от 0 до 28 |
 
 ## См. также
 
@@ -168,7 +167,7 @@ System::Decimal::Decimal(std::int16_t i)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| i | std::int16_t | 16-битное целочисленное значение, которое будет представлено объектом [Decimal](../), создаваемым |
+| i | std::int16_t | 16-битное целочисленное значение, которое будет представлено создаваемым объектом [Decimal](../) |
 
 ## См. также
 
@@ -187,7 +186,7 @@ System::Decimal::Decimal(std::int32_t i)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| i | std::int32_t | 32-битное целочисленное значение, которое будет представлено объектом [Decimal](../), создаваемым |
+| i | std::int32_t | 32-битное целочисленное значение, которое будет представлено создаваемым объектом [Decimal](../) |
 
 ## См. также
 
@@ -235,7 +234,7 @@ System::Decimal::Decimal(std::int8_t i)
 ## Decimal::Decimal(std::nullptr_t) constructor
 
 
-Всегда генерирует ArgumentNullException.
+Всегда бросает ArgumentNullException.
 
 ```cpp
 System::Decimal::Decimal(std::nullptr_t bits)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_RosyBrown метод"
 linktitle: "get_RosyBrown"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_RosyBrown метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFBC8F8F в C++."
+description: "System::Drawing::Pens::get_RosyBrown метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FFBC8F8F в C++."
 type: docs
 weight: 11500
 url: /ru/cpp/system.drawing/pens/get_rosybrown/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_rosybrown/
 ## Pens::get_RosyBrown method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFBC8F8F.
+Возвращает объект [Pen](../../pen/) шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FFBC8F8F.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_RosyBrown()

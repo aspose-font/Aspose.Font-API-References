@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::GraphicsPath::AddPolygon"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddPolygon metodo"
 linktitle: "AddPolygon"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::GraphicsPath::AddPolygon. Aggiunge il poligono specificato al percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddPolygon metodo. Aggiunge il poligono specificato al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addpolygon/

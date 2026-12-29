@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsnEncodedData::Format"
+title: "System::Security::Cryptography::AsnEncodedData::Format méthode"
 linktitle: "Format"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsnEncodedData::Format. Formate les données sous une forme lisible par l'homme en C++."
+description: "System::Security::Cryptography::AsnEncodedData::Format méthode. Formate les données sous une forme lisible par l'homme en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/asnencodeddata/format/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsnEncodedData::Format(bool multi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| multi_line | bool | Indique s'il faut utiliser une sortie multilignes. |
+| multi_line | bool | Indique s'il faut utiliser une sortie multiligne. |
 
 ### ReturnValue
 

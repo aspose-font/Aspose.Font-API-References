@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Concurrent::ConcurrentDictionary::BaseType typedef"
 linktitle: "BaseType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::BaseType typedef. C++'ta uygulama tipi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Concurrent::ConcurrentDictionary::BaseType typedef. C++'ta uygulama türü."
 type: docs
 weight: 800
 url: /tr/cpp/system.collections.concurrent/concurrentdictionary/basetype/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.concurrent/concurrentdictionary/basetype/
 Uygulama türü.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::BaseType =  System::Collections::Generic::Dictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::BaseType = System::Collections::Generic::Dictionary<TKey, TValue>
 ```
 
 ## Ayrıca Bakınız

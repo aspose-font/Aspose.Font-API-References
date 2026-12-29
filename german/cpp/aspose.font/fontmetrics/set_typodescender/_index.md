@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::set_TypoDescender Methode"
+title: "Aspose::Font::FontMetrics::set_TypoDescender-Methode"
 linktitle: "set_TypoDescender"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::set_TypoDescender Methode. Liefert den TypoDescender-Wert in C++."
+description: "Aspose::Font::FontMetrics::set_TypoDescender-Methode. Gibt den TypoDescender-Wert in C++ zurück."
 type: docs
 weight: 2300
 url: /de/cpp/aspose.font/fontmetrics/set_typodescender/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontmetrics/set_typodescender/
 ## FontMetrics::set_TypoDescender method
 
 
-Gibt den TypoDescender-Wert zurück.
+Liefert den TypoDescender-Wert.
 
 ```cpp
 void Aspose::Font::FontMetrics::set_TypoDescender(double value) override

@@ -2,7 +2,7 @@
 title: "System::Net::WebClient::get_Encoding Methode"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebClient::get_Encoding Methode. Gibt die Kodierung zurück, die zum Herunterladen oder Hochladen von Zeichenketten in C++ verwendet wird."
+description: "System::Net::WebClient::get_Encoding-Methode. Gibt die Kodierung zurück, die zum Herunterladen oder Hochladen von Zeichenketten in C++ verwendet wird."
 type: docs
 weight: 500
 url: /de/cpp/system.net/webclient/get_encoding/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webclient/get_encoding/
 ## WebClient::get_Encoding method
 
 
-Ermittelt die Codierung, die zum Herunterladen oder Hochladen von Zeichenketten verwendet wird.
+Ermittelt die Kodierung, die zum Herunterladen oder Hochladen von Zeichenketten verwendet wird.
 
 ```cpp
 SharedPtr<Text::Encoding> System::Net::WebClient::get_Encoding() const

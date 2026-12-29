@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::ToString"
+title: "System::Xml::XmlConvert::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::ToString. Converte il Boolean in una String in C++."
+description: "System::Xml::XmlConvert::ToString metodo. Converte il Boolean in una String in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml/xmlconvert/tostring/
@@ -93,7 +93,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value, const String &fo
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | DateTime | Il valore da convertire. |
-| formato | const String\& | La struttura del formato che definisce come visualizzare la stringa convertita. I formati validi includono "yyyy-MM-ddTHH:mm:sszzzzzz" e i suoi sottoinsiemi. |
+| formato | const String\\& | La struttura del formato che definisce come visualizzare la stringa convertita. I formati validi includono "yyyy-MM-ddTHH:mm:sszzzzzz" e i suoi sottoinsiemi. |
 
 ### ReturnValue
 
@@ -123,7 +123,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value, XmlDateTimeSeria
 
 ### ReturnValue
 
-Un equivalente [String](../../../system/string/) del [DateTime](../../../system/datetime/).
+Una [String](../../../system/string/) equivalente del [DateTime](../../../system/datetime/).
 
 ## Vedi anche
 
@@ -171,11 +171,11 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const Stri
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | value | DateTimeOffset | Il [DateTimeOffset](../../../system/datetimeoffset/) da convertire. |
-| format | const String\& | Il formato a cui **s** è convertita. Il parametro format può essere qualsiasi sottoinsieme della Raccomandazione W3C per il tipo XML dateTime. Per ulteriori informazioni, vedere la sezione [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) dello [Schema](../../../system.xml.schema/) XML. |
+| format | const String\& | Il formato a cui **s** è convertito. Il parametro format può essere qualsiasi sottoinsieme della Raccomandazione W3C per il tipo XML dateTime. Per ulteriori informazioni, vedere la sezione [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) dello [Schema](../../../system.xml.schema/) XML. |
 
 ### ReturnValue
 
-Una rappresentazione di [String](../../../system/string/) nel formato specificato del [DateTimeOffset](../../../system/datetimeoffset/).
+Una rappresentazione [String](../../../system/string/) nel formato specificato del [DateTimeOffset](../../../system/datetimeoffset/) fornito.
 
 ## Vedi anche
 
@@ -443,7 +443,7 @@ static String System::Xml::XmlConvert::ToString(uint32_t value)
 
 ### ReturnValue
 
-Una rappresentazione stringa di [UInt32](../../../system/uint32/).
+Una rappresentazione stringa del [UInt32](../../../system/uint32/).
 
 ## Vedi anche
 
@@ -467,7 +467,7 @@ static String System::Xml::XmlConvert::ToString(uint64_t value)
 
 ### ReturnValue
 
-Una rappresentazione stringa di [UInt64](../../../system/uint64/).
+Una rappresentazione stringa del [UInt64](../../../system/uint64/).
 
 ## Vedi anche
 
@@ -491,7 +491,7 @@ static String System::Xml::XmlConvert::ToString(uint8_t value)
 
 ### ReturnValue
 
-Una rappresentazione stringa di [Byte](../../../system/byte/).
+Una rappresentazione stringa del [Byte](../../../system/byte/).
 
 ## Vedi anche
 

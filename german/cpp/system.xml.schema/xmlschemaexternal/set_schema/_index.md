@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::set_Schema Methode"
 linktitle: "set_Schema"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaExternal::set_Schema method. Legt das XmlSchema für das referenzierte Schema in C++ fest."
+description: "System::Xml::Schema::XmlSchemaExternal::set_Schema Methode. Legt das XmlSchema für das referenzierte Schema in C++ fest."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.schema/xmlschemaexternal/set_schema/

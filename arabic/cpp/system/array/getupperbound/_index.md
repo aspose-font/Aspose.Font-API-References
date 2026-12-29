@@ -2,7 +2,7 @@
 title: "System::Array::GetUpperBound طريقة"
 linktitle: "GetUpperBound"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::GetUpperBound طريقة. تُرجع الحد الأعلى للبعد المحدد في C++."
+description: "طريقة System::Array::GetUpperBound. تُرجع الحد الأعلى للبعد المحدد في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system/array/getupperbound/
@@ -19,7 +19,7 @@ int System::Array<T>::GetUpperBound(int dimension)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البُعد | int | البعد الذي يُرجع الحد الأعلى له |
+| البُعد | int | البعد الذي سيتم إرجاع الحد الأعلى له |
 
 ### ReturnValue
 

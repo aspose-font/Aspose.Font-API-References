@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::ToLowerInvariant"
+title: "System::Char::ToLowerInvariant méthode"
 linktitle: "ToLowerInvariant"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::ToLowerInvariant. Convertit le caractère spécifié en minuscules en C++."
+description: "System::Char::ToLowerInvariant méthode. Convertit le caractère spécifié en minuscules en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system/char/tolowerinvariant/

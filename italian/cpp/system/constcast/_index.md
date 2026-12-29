@@ -1,10 +1,10 @@
 ---
-title: "System::ConstCast metodo"
-linktitle: "CastCostante"
+title: "metodo System::ConstCast"
+linktitle: "ConstCast"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ConstCast. Fine dei cast deprecati in C++."
+description: "metodo System::ConstCast. Fine dei cast deprecati in C++."
 type: docs
-weight: 16200
+weight: 17600
 url: /it/cpp/system/constcast/
 ---
 ## System::ConstCast method
@@ -32,7 +32,7 @@ Risultato del cast se il cast è consentito o nullptr altrimenti.
 ## Osservazioni
 
 
-Esegue il cast const su oggetti [SmartPtr](../smartptr/).
+Esegue un cast const su oggetti [SmartPtr](../smartptr/).
 ## Vedi anche
 
 * Class [SmartPtr](../smartptr/)

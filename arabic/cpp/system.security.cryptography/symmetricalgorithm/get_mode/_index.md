@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/get_mode/
 ## SymmetricAlgorithm::get_Mode method
 
 
-يحصل على وضع العملية التشفيرية.
+يحصل على وضع عملية التشفير.
 
 ```cpp
 virtual CipherMode System::Security::Cryptography::SymmetricAlgorithm::get_Mode()
@@ -19,7 +19,7 @@ virtual CipherMode System::Security::Cryptography::SymmetricAlgorithm::get_Mode(
 
 ### ReturnValue
 
-وضع التشفير.
+وضع الشيفرة.
 
 ## انظر أيضًا
 

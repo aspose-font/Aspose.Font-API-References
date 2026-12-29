@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::Close-Methode"
+title: "System::IO::MemoryStream::Close Methode"
 linktitle: "Close"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::Close-Methode. Schließt den Stream in C++."
+description: "System::IO::MemoryStream::Close Methode. Schließt den Stream in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.io/memorystream/close/

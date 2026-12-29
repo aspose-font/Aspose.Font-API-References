@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_ProhibitDtd méthode"
+title: "System::Xml::XmlReaderSettings::get_ProhibitDtd method"
 linktitle: "get_ProhibitDtd"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::get_ProhibitDtd méthode. Renvoie une valeur indiquant s'il faut interdire le traitement de la définition de type de document (DTD) en C++."
+description: "System::Xml::XmlReaderSettings::get_ProhibitDtd method. Retourne une valeur indiquant s'il faut interdire le traitement de la définition de type de document (DTD) en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml/xmlreadersettings/get_prohibitdtd/

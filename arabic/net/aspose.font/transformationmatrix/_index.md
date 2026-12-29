@@ -1,9 +1,9 @@
 ---
 title: "فئة TransformationMatrix"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.TransformationMatrix. تمثل مصفوفة تحويل 3x3  A B 0   C D 0   TX TY 1 . تحول الإحداثيات بالطريقة التالية x1  Ax  Cy  TX y1  Bx  Dy  TY"
+description: "فئة Aspose.Font.TransformationMatrix. تمثل مصفوفة تحويل 3×3  A B 0   C D 0   TX TY 1 . تحول الإحداثيات بالطريقة التالية x1 = Ax + Cy + TX y1 = Bx + Dy + TY"
 type: docs
-weight: 810
+weight: 850
 url: /ar/net/aspose.font/transformationmatrix/
 ---
 ## TransformationMatrix class
@@ -29,23 +29,23 @@ public class TransformationMatrix : ICloneable
 | [A](../../aspose.font/transformationmatrix/a/) { get; set; } | يحصل أو يضبط قيمة مصفوفة التحويل A. |
 | [B](../../aspose.font/transformationmatrix/b/) { get; set; } | يحصل أو يضبط قيمة مصفوفة التحويل B. |
 | [C](../../aspose.font/transformationmatrix/c/) { get; set; } | يحصل أو يضبط قيمة مصفوفة التحويل C. |
-| [D](../../aspose.font/transformationmatrix/d/) { get; set; } | يحصل أو يعيّن قيمة مصفوفة التحويل D. |
+| [D](../../aspose.font/transformationmatrix/d/) { get; set; } | يحصل أو يضبط قيمة مصفوفة التحويل D. |
 | [Item](../../aspose.font/transformationmatrix/item/) { get; } | يوفر الوصول إلى المصفوفة الأساسية. |
-| [TX](../../aspose.font/transformationmatrix/tx/) { get; set; } | يحصل أو يعيّن قيمة مصفوفة التحويل TX. |
-| [TY](../../aspose.font/transformationmatrix/ty/) { get; set; } | يحصل أو يعيّن قيمة مصفوفة التحويل TY. |
+| [TX](../../aspose.font/transformationmatrix/tx/) { get; set; } | يحصل أو يضبط قيمة مصفوفة التحويل TX. |
+| [TY](../../aspose.font/transformationmatrix/ty/) { get; set; } | يحصل أو يضبط قيمة مصفوفة التحويل TY. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
 | [Multiply](../../aspose.font/transformationmatrix/multiply/)(TransformationMatrix) | يضرب مع مصفوفة تحويل أخرى. لا يغيّر مصفوفة التحويل الأصلية، ويعيد كائن TransformationMatrix جديد. |
-| [Scale](../../aspose.font/transformationmatrix/scale/)(double, double, out double, out double) | يقوم بتكبير x و y باستخدام مصفوفة التحويل: x1 = A*x + C*y؛ y1 = B*x + D*y. |
+| [Scale](../../aspose.font/transformationmatrix/scale/)(double, double, out double, out double) | يقوم بتكبير x و y باستخدام مصفوفة التحويل: x1 = A*x + C*y; y1 = B*x + D*y. |
 | [ToArray](../../aspose.font/transformationmatrix/toarray/)() | يخصص مصفوفة جديدة، ينسخ مصفوفة التحويل ويعيدها. |
-| [Transform](../../aspose.font/transformationmatrix/transform/)(double, double, out double, out double) | يحوّل x و y باستخدام مصفوفة التحويل: x1 = A*x + C*y + TX؛ y1 = B*x + D*y + TY. |
+| [Transform](../../aspose.font/transformationmatrix/transform/)(double, double, out double, out double) | يحوّل x و y باستخدام مصفوفة التحويل: x1 = A*x + C*y + TX; y1 = B*x + D*y + TY. |
 | [UnScale](../../aspose.font/transformationmatrix/unscale/)(double, double, out double, out double) | يعيد تكبير x1 و y1 ويعيد x و y قبل مصفوفة التحويل. |
 | [UnTransform](../../aspose.font/transformationmatrix/untransform/)(double, double, out double, out double) | يعيد تحويل x1 و y1 ويعيد x و y قبل مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

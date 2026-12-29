@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XPath::IXPathNavigable"
+title: "classe System::Xml::XPath::IXPathNavigable"
 linktitle: "IXPathNavigable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::IXPathNavigable classe. Fornisce un accessore alla classe XPathNavigator in C++."
+description: "classe System::Xml::XPath::IXPathNavigable. Fornisce un accessore alla classe XPathNavigator in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.xpath/ixpathnavigable/

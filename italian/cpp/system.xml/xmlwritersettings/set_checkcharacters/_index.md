@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwritersettings/set_checkcharacters/
 ## XmlWriterSettings::set_CheckCharacters method
 
 
-Imposta un valore che indica se lo scrittore XML deve verificare che tutti i caratteri nel documento siano conformi alla sezione "2.2 Characters" della [Raccomandazione XML 1.0](https://www.w3.org/TR/REC-xml/#charsets) del W3C.
+Imposta un valore che indica se lo scrittore XML deve verificare che tutti i caratteri nel documento siano conformi alla sezione \"2.2 Characters\" della [XML 1.0 Recommendation](https://www.w3.org/TR/REC-xml/#charsets) del W3C.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_CheckCharacters(bool value)

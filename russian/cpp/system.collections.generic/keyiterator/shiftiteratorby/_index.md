@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KeyIterator::ShiftIteratorBy метод"
 linktitle: "ShiftIteratorBy"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::KeyIterator::ShiftIteratorBy метод. Перемещает итератор на указанное количество шагов в C++."
+description: "Метод System::Collections::Generic::KeyIterator::ShiftIteratorBy. Перемещает итератор на указанное количество шагов в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/keyiterator/shiftiteratorby/
@@ -19,7 +19,7 @@ void System::Collections::Generic::KeyIterator<Dict>::ShiftIteratorBy(std::ptrdi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | std::ptrdiff_t | Количество шагов, на которое перемещается итератор. |
+| смещение | std::ptrdiff_t | Количество шагов, на которое нужно переместить итератор. |
 
 ## См. также
 

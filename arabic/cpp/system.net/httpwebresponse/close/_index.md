@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebResponse::Close طريقة. تُغلق تدفق الاستجابة في C++."
+description: "System::Net::HttpWebResponse::Close طريقة. يغلق تدفق الاستجابة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/httpwebresponse/close/

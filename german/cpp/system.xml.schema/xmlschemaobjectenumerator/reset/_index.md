@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset Methode"
-linktitle: "Zurücksetzen"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset Methode. Setzt den Enumerator auf den Anfang der Sammlung in C++ zurück."
 type: docs

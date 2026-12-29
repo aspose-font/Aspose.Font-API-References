@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MethodInfo::MethodInfo constructor"
+title: "System::Reflection::MethodInfo::MethodInfo costruttore"
 linktitle: "MethodInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::MethodInfo::MethodInfo constructor. Inizializza una nuova istanza della classe MethodInfo in C++."
+description: "System::Reflection::MethodInfo::MethodInfo costruttore. Inizializza una nuova istanza della classe MethodInfo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.reflection/methodinfo/methodinfo/
@@ -19,7 +19,7 @@ System::Reflection::MethodInfo::MethodInfo(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome del metodo. |
+| nome | const String\\& | Nome del metodo. |
 
 ## Vedi anche
 

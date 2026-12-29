@@ -1,9 +1,9 @@
 ---
 title: "EncodingException"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un'eccezione di codifica."
 type: docs
-weight: 30
+weight: 31
 url: /it/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class EncodingException extends FontException
 ```
 
-Rappresenta un'eccezione di codifica. L'eccezione può essere generata in caso di problemi con la codifica/decodifica del testo.
+Rappresenta un'eccezione di codifica. L'eccezione può essere sollevata in caso di problemi con la codifica/decodifica del testo.
 ## Costruttori
 
 | Costruttore | Descrizione |

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::BoxedValue::is"
-linktitle: "est"
+linktitle: "is"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::BoxedValue::is. Détermine si le type de la valeur encapsulée représentée par l'objet actuel est V en C++."
 type: docs
@@ -19,7 +19,7 @@ template<class V> bool System::BoxedValue<T>::is() const
 
 | Paramètre | Description |
 | --- | --- |
-| V | Le type qui est comparé au type de la valeur encapsulée représentée par l'objet actuel |
+| V | Le type qui est comparé avec le type de la valeur encapsulée représentée par l'objet actuel |
 
 ### ReturnValue
 

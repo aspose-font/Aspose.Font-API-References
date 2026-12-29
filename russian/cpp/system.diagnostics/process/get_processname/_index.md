@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/get_processname/
 ## Process::get_ProcessName method
 
 
-Возвращает имя процесса.
+Получает имя процесса.
 
 ```cpp
 String System::Diagnostics::Process::get_ProcessName() const

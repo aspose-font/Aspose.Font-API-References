@@ -1,10 +1,10 @@
 ---
-title: "System::ArraySegment classe"
+title: "Classe System::ArraySegment"
 linktitle: "ArraySegment"
 second_title: "Aspose.Font pour C++"
-description: "System::ArraySegment classe. Représente un segment du tableau unidimensionnel. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
+description: "Classe System::ArraySegment. Représente un segment du tableau unidimensionnel. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
-weight: 300
+weight: 500
 url: /fr/cpp/system/arraysegment/
 ---
 ## ArraySegment class
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
 | [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../object/gethashcode/). Permet le hachage d'objets personnalisés. |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## Remarques
 
 
@@ -54,7 +57,7 @@ void Print(const SmartPtr<ArraySegment<String>> &segment)
 
 int main()
 {
-  // Crée et remplit le tableau.
+  // Créez et remplissez le tableau.
   auto array = System::MakeObject<Array<String>>(3);
   array[0] = u"First";
   array[1] = u"Second";
@@ -63,13 +66,13 @@ int main()
   // Créez le segment de tableau qui contient le tableau complet.
   auto fullArray = MakeObject<ArraySegment<String>>(array);
 
-  // Imprimez les éléments du segment de tableau.
+  // Affichez les éléments du segment de tableau.
   Print(fullArray);
 
   // Créez le segment de tableau.
   auto segment = MakeObject<ArraySegment<String>>(array, 1, 2);
 
-  // Imprimez les éléments du segment de tableau.
+  // Affichez les éléments du segment de tableau.
   Print(segment);
 
   return 0;

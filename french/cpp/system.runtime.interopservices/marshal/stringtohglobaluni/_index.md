@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Runtime::InteropServices::Marshal::StringToHGlobalUni"
+title: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni méthode"
 linktitle: "StringToHGlobalUni"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Runtime::InteropServices::Marshal::StringToHGlobalUni. Copie le contenu d’une chaîne spécifiée dans la mémoire non gérée en C++."
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni méthode. Copie le contenu d'une chaîne spécifiée dans la mémoire non gérée en C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /fr/cpp/system.runtime.interopservices/marshal/stringtohglobaluni/
 ---
 ## Marshal::StringToHGlobalUni method
@@ -23,7 +23,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalUni(cons
 
 ### ReturnValue
 
-L’adresse, dans la mémoire non gérée.
+L'adresse, dans la mémoire non gérée.
 
 ## Voir aussi
 

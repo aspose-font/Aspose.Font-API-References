@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::Schema::XmlSchemaValidator::SkipToEndElement"
 linktitle: "SkipToEndElement"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement method. Ignore la validation du contenu de l'élément actuel et prépare l'objet XmlSchemaValidator pour valider le contenu dans le contexte de l'élément parent en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaValidator::SkipToEndElement. Ignore la validation du contenu de l'élément actuel et prépare l'objet XmlSchemaValidator pour valider le contenu dans le contexte de l'élément parent en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml.schema/xmlschemavalidator/skiptoendelement/

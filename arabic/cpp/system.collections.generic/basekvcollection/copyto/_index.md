@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseKVCollection::CopyTo"
+title: "System::Collections::Generic::BaseKVCollection::CopyTo طريقة"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseKVCollection::CopyTo. ينسخ البيانات إلى عناصر المصفوفة الموجودة في C++."
+description: "System::Collections::Generic::BaseKVCollection::CopyTo طريقة. ينسخ البيانات إلى عناصر المصفوفة الموجودة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/basekvcollection/copyto/
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::BaseKVCollection<Dict, KV>::CopyTo(Ar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | ArrayPtr\<KV\> | مصفوفة الوجهة ذات حجم كافٍ. |
-| الفهرس | int | فهرس البداية في مصفوفة الوجهة. |
+| arr | ArrayPtr\<KV\> | مصفوفة الوجهة بحجم كافٍ. |
+| المؤشر | int | فهرس البداية في مصفوفة الوجهة. |
 
 ## انظر أيضًا
 

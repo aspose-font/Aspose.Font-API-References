@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ETag حقل"
 linktitle: "ETag"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ETag حقل. اسم رأس ''ETag'' في C++."
+description: "System::Net::HttpKnownHeaderNames::ETag حقل. اسم الرأس ''ETag'' في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.net/httpknownheadernames/etag/

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation méthode"
-linktitle: "obtenir_EmplacementContenu"
+linktitle: "get_ContentLocation"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation method. Obtient une valeur de l'en-tête ''Content-Location'' en C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation méthode. Obtient une valeur de l'en-tête ''Content-Location'' en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.http.headers/httpcontentheaders/get_contentlocation/

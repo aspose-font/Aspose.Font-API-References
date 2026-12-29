@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_LawnGreen method"
+title: "Metodo System::Drawing::Brushes::get_LawnGreen"
 linktitle: "get_LawnGreen"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_LawnGreen method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FF7CFC00 in C++."
+description: "Metodo System::Drawing::Brushes::get_LawnGreen. Restituisce il colore di riempimento solido il cui valore esadecimale è #FF7CFC00 in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.drawing/brushes/get_lawngreen/

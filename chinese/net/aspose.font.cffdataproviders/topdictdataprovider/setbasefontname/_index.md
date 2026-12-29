@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetBaseFontName"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TopDictDataProvider 方法。为 BaseFontName 字段设置字符串值，并返回与新设置的字符串值关联的 SID"
+description: "TopDictDataProvider 方法。设置 BaseFontName 字段的字符串值并返回与新设置的字符串值关联的 SID"
 type: docs
 weight: 280
 url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
 ---
 ## TopDictDataProvider.SetBaseFontName method
 
-设置 BaseFontName 字段的字符串值，并返回与新设置的字符串值关联的 SID。
+为 BaseFontName 字段设置字符串值，并返回与新设置的字符串值关联的 SID。
 
 ```csharp
 public int SetBaseFontName(string value)
@@ -22,7 +22,7 @@ public int SetBaseFontName(string value)
 
 BaseFontName SID（字符串标识符）
 
-### 另见
+### 另请参阅
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

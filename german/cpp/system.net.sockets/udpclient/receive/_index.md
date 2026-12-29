@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::UdpClient::Receive Methode"
-linktitle: "Receive"
+linktitle: "Empfangen"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Sockets::UdpClient::Receive Methode. Gibt ein vom Server gesendetes Datagramm in C++ zurück."
 type: docs
@@ -23,7 +23,7 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::UdpClient::Receive(System::Share
 
 ### ReturnValue
 
-Ein Byte-Array, dem die empfangenen Daten zugewiesen werden.
+Ein Byte-Array, dem empfangene Daten zugewiesen werden.
 
 ## Siehe auch
 

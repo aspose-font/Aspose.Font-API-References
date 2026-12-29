@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateDocumentFragment метод"
 linktitle: "CreateDocumentFragment"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::CreateDocumentFragment метод. Создаёт XmlDocumentFragment в C++."
+description: "System::Xml::XmlDocument::CreateDocumentFragment метод. Создаёт объект XmlDocumentFragment в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmldocument/createdocumentfragment/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocumentFragment> System::Xml::XmlDocument::CreateDocumentF
 
 ### ReturnValue
 
-Новый объект [XmlDocumentFragment](../../xmldocumentfragment/).
+Новый [XmlDocumentFragment](../../xmldocumentfragment/).
 
 ## См. также
 

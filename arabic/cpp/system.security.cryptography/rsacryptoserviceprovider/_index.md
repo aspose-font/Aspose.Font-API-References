@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::RSACryptoServiceProvider"
+title: "System::Security::Cryptography::RSACryptoServiceProvider فئة"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::RSACryptoServiceProvider. خوارزمية RSA في شكل CSP. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider فئة. خوارزمية RSA في شكل CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/
@@ -22,25 +22,25 @@ class RSACryptoServiceProvider : public System::Security::Cryptography::RSA,
 | طريقة | الوصف |
 | --- | --- |
 | [Decrypt](./decrypt/)(const ByteArrayPtr\&, bool) | يفك تشفير الرسالة. غير مُطبق. |
-| [Decrypt](./decrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) override | يفك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد. |
-| [Dispose](./dispose/)() override | تحرير البيانات المرتبطة بالكائن. |
+| [Decrypt](./decrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) override | فك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد. |
+| [Dispose](./dispose/)() override | يفرغ البيانات المرتبطة بالكائن. |
 | [Encrypt](./encrypt/)(const ByteArrayPtr\&, bool) | يشفر الرسالة. غير مُطبق. |
-| [Encrypt](./encrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) override | يشفر البيانات المدخلة باستخدام وضع الحشو المحدد. |
-| [ExportCspBlob](./exportcspblob/)(bool) override | يصدّر كتلة بيانات تحتوي على معلومات عن المفتاح. غير مُنفّذ. |
+| [Encrypt](./encrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) override | تشفير البيانات المدخلة باستخدام وضع الحشو المحدد. |
+| [ExportCspBlob](./exportcspblob/)(bool) override | يصدّر كتلة بيانات تحتوي على معلومات حول المفتاح. غير مُنفّذ. |
 | [ExportParameters](./exportparameters/)(bool) override | يصدّر معلمات CSP. |
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | يحصل على كائن [CspKeyContainerInfo](../cspkeycontainerinfo/). |
 | [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | يفحص خوارزمية تبادل المفاتيح المرتبطة بالكائن. |
 | [get_KeySize](./get_keysize/)() override | يحصل على حجم المفتاح المستخدم من قبل الخوارزمية. |
 | [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | يفحص ما إذا كان المفتاح محفوظًا في كائن CSP. |
 | [get_PublicOnly](./get_publiconly/)() const | يفحص ما إذا كان المفتاح العام فقط موجودًا في كائن CSP. |
-| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | يحصل على خوارزمية التوقيع المرتبطة بكائن CSP. |
+| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | الحصول على خوارزمية التوقيع المرتبطة بكائن CSP. |
 | static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | يفحص ما إذا كان المفتاح محفوظًا في مخزن الجهاز بدلاً من مخزن المستخدم. |
-| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | يستورد كتلة بيانات تحتوي على معلومات عن المفتاح. غير مُنفّذ. |
+| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | يستورد كتلة بيانات تحتوي على معلومات حول المفتاح. غير مُنفّذ. |
 | [ImportParameters](./importparameters/)(RSAParameters) override | يستورد معلمات CSP. |
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)() | معلومات RTTI. |
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(const SharedPtr\<CspParameters\>\&) | منشئ. غير مُنفّذ. |
-| [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(const RSAParameters\&) | المُنشئ. |
-| [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(int32_t) | المُنشئ. |
+| [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(const RSAParameters\&) | منشئ. |
+| [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(int32_t) | منشئ. |
 | [RSACryptoServiceProvider](./rsacryptoserviceprovider/)(int32_t, const SharedPtr\<CspParameters\>\&) | منشئ. غير مُنفّذ. |
 | [set_PersistKeyInCsp](./set_persistkeyincsp/)(bool) | يحدد ما إذا كان المفتاح محفوظًا في كائن CSP. |
 | static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | يحدد ما إذا كان المفتاح محفوظًا في مخزن الجهاز بدلاً من مخزن المستخدم. |
@@ -48,10 +48,10 @@ class RSACryptoServiceProvider : public System::Security::Cryptography::RSA,
 | [SignData](./signdata/)(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<Object\>\&) | يحسب التوقيع للقيمة المدخلة المحددة. |
 | [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const SharedPtr\<Object\>\&) | يحسب التوقيع للقيمة المدخلة المحددة. |
 | [SignHash](./signhash/)(ByteArrayPtr, HashAlgorithmName, SharedPtr\<RSASignaturePadding\>) override | يحسب التوقيع لقيمة التجزئة المحددة. |
-| [SignHash](./signhash/)(const ByteArrayPtr\&, const String\&) | يحسب التوقيع للقيمة المدخلة المحددة. غير مُنفّذ. |
+| [SignHash](./signhash/)(const ByteArrayPtr\&, const String\&) | يحسب التوقيع للقيمة المدخلة المحددة. غير مُطبق. |
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, const SharedPtr\<Object\>\&, const ByteArrayPtr\&) | يفحص توقيع البيانات. |
 | [VerifyHash](./verifyhash/)(const ByteArrayPtr\&, const String\&, const ByteArrayPtr\&) | يفحص توقيع البيانات. |
-| [VerifyHash](./verifyhash/)(ByteArrayPtr, ByteArrayPtr, const HashAlgorithmName\&, SharedPtr\<RSASignaturePadding\>) override | يتحقق من صحة توقيع التجزئة المحددة. |
+| [VerifyHash](./verifyhash/)(ByteArrayPtr, ByteArrayPtr, const HashAlgorithmName\&, SharedPtr\<RSASignaturePadding\>) override | يتحقق من أن توقيع التجزئة المحددة صالح. |
 ## انظر أيضًا
 
 * Class [RSA](../rsa/)

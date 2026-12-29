@@ -21,7 +21,7 @@ class AxisValueTableFormat2 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 | Methode | Beschreibung |
 | --- | --- |
 | [AxisValueTableFormat2](./axisvaluetableformat2/)(uint16_t, uint16_t, uint16_t, float, float, float) | Konstruktor. |
-| [get_AxisIndex](./get_axisindex/)() const | Liefert den nullbasierten Index in das Achsenaufzeichnungs-Array, das die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt. |
+| [get_AxisIndex](./get_axisindex/)() const | Liefert den nullbasierten Index im Achsenaufzeichnungsarray, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt. |
 | [get_NominalValue](./get_nominalvalue/)() const | Ein nominaler numerischer Wert. |
 | [get_RangeMaxValue](./get_rangemaxvalue/)() const | Der maximale Wert für einen Bereich, der mit der angegebenen Namens-ID verknüpft ist. |
 | [get_RangeMinValue](./get_rangeminvalue/)() const | Der minimale Wert für einen Bereich, der mit der angegebenen Namens-ID verknüpft ist. |

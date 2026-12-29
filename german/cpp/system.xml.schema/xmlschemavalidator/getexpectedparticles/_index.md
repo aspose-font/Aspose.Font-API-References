@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles Methode"
+title: "System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles‑Methode"
 linktitle: "GetExpectedParticles"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles-Methode. Gibt die erwarteten Partikel im aktuellen Elementkontext in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles‑Methode. Gibt die erwarteten Partikel im aktuellen Elementkontext in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemavalidator/getexpectedparticles/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/getexpectedparticles/
 ## XmlSchemaValidator::GetExpectedParticles method
 
 
-Gibt die erwarteten Partikel im aktuellen Elementkontext zurück.
+Gibt die erwarteten Partikel im aktuellen Element‑Kontext zurück.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlSchemaParticle>> System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles()

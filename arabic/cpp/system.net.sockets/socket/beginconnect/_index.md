@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::BeginConnect طريقة"
+title: "طريقة System::Net::Sockets::Socket::BeginConnect"
 linktitle: "BeginConnect"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::BeginConnect method. تبدأ عملية اتصال غير متزامنة في C++."
+description: "طريقة System::Net::Sockets::Socket::BeginConnect. تُبدأ عملية اتصال غير متزامنة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.sockets/socket/beginconnect/
@@ -19,9 +19,9 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | اسم المضيف البعيد. |
-| منفذ | int32_t | رقم المنفذ للمضيف البعيد. |
-| requestCallback | AsyncCallback | استدعاء رد نداء سيتم استدعاؤه عندما تكتمل العملية. |
+| host | سلسلة | اسم المضيف البعيد. |
+| المنفذ | int32_t | رقم المنفذ للمضيف البعيد. |
+| requestCallback | AsyncCallback | دالة رد سيتم استدعاؤها عند اكتمال العملية. |
 | الحالة | System::SharedPtr\<Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية اتصال غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -34,7 +34,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Strin
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,9 +49,9 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العناوين | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | عناوين IP للمضيف البعيد. |
-| منفذ | int32_t | رقم المنفذ للمضيف البعيد. |
-| requestCallback | AsyncCallback | استدعاء رد نداء سيتم استدعاؤه عندما تكتمل العملية. |
+| addresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | عناوين IP للمضيف البعيد. |
+| المنفذ | int32_t | رقم المنفذ للمضيف البعيد. |
+| requestCallback | AsyncCallback | دالة رد سيتم استدعاؤها عند اكتمال العملية. |
 | الحالة | System::SharedPtr\<Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية اتصال غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -66,7 +65,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -82,8 +80,8 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
-| استدعاء رد | AsyncCallback | استدعاء رد نداء سيتم استدعاؤه عندما تكتمل العملية. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
+| دالة رد الاتصال | AsyncCallback | دالة رد سيتم استدعاؤها عند اكتمال العملية. |
 | الحالة | System::SharedPtr\<Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية اتصال غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -96,7 +94,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [EndPoint](../../../system.net/endpoint/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -112,9 +109,9 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | System::SharedPtr\<IPAddress\> | عنوان IP للمضيف البعيد. |
-| منفذ | int32_t | رقم المنفذ للمضيف البعيد. |
-| requestCallback | AsyncCallback | استدعاء رد نداء سيتم استدعاؤه عندما تكتمل العملية. |
+| address | System::SharedPtr\<IPAddress\> | عنوان IP للمضيف البعيد. |
+| المنفذ | int32_t | رقم المنفذ للمضيف البعيد. |
+| requestCallback | AsyncCallback | دالة رد سيتم استدعاؤها عند اكتمال العملية. |
 | الحالة | System::SharedPtr\<Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية اتصال غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -127,7 +124,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

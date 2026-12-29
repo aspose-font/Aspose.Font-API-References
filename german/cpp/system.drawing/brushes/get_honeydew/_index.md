@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Honeydew Methode"
 linktitle: "get_Honeydew"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Honeydew Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFF0FFF0 in C++ ist."
+description: "System::Drawing::Brushes::get_Honeydew Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF0FFF0 ist, in C++."
 type: docs
 weight: 5400
 url: /de/cpp/system.drawing/brushes/get_honeydew/

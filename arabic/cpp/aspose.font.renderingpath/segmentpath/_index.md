@@ -2,7 +2,7 @@
 title: "فئة Aspose::Font::RenderingPath::SegmentPath"
 linktitle: "SegmentPath"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::RenderingPath::SegmentPath. تمثل مسار الرسم في C++."
+description: "فئة Aspose::Font::RenderingPath::SegmentPath. تمثّل مسار الرسم في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.renderingpath/segmentpath/

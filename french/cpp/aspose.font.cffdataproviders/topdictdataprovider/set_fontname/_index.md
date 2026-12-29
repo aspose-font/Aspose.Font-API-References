@@ -1,6 +1,6 @@
 ---
-title: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName"
-linktitle: "définir_NomDePolice"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName méthode"
+linktitle: "set_FontName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName méthode. Obtient/definit FontName en C++."
 type: docs
@@ -10,10 +10,10 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
 ## TopDictDataProvider::set_FontName method
 
 
-Obtient/Définit FontName.
+Obtient/definit FontName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(const System::String &value)
 ```
 
 ## Voir aussi

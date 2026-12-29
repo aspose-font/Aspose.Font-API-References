@@ -1,9 +1,9 @@
 ---
 title: "TtfEncodingParameters"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет параметры кодировки TTF."
 type: docs
-weight: 93
+weight: 101
 url: /ru/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public class TtfEncodingParameters implements IEncodingParameters
 ```
 
-Представляет параметры кодировки TTF. Должен использоваться для запроса конкретной кодировки из шрифта TTF.
+Представляет параметры кодирования TTF. Должен использоваться для запроса конкретного кодирования из шрифта TTF.
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -44,7 +44,7 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-Инициализирует новый экземпляр класса TtfEncodingParameters. Принимает в качестве параметров Platform Id и Platform-specific encoding id. Эти параметры используются для запроса специальной подсубтаблицы CMap из основной таблицы CMap шрифта, см. таблицы 'CMap', 'name' в спецификации файла шрифта OpenType.
+Инициализирует новый экземпляр класса TtfEncodingParameters. Принимает Platform Id, Platform-specific encoding id в качестве параметров. Эти параметры используются для запроса специальной подтаблицы CMap из основной таблицы CMap шрифта, см. таблицу 'CMap', 'name' в спецификации файла шрифта OpenType.
 
 **Parameters:**
 | Параметр | Тип | Описание |

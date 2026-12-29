@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright méthode"
 linktitle: "SetCopyright"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright méthode. Définit la valeur chaîne du champ Copyright et renvoie le SID associé à la chaîne nouvellement définie en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright méthode. Définit la valeur chaîne pour le champ Copyright et renvoie le SID associé à la chaîne nouvellement définie en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
 Définit la valeur de chaîne pour le champ Copyright et renvoie le SID associé à la nouvelle valeur de chaîne.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(const System::String &value)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | System::String | Valeur pour le champ Copyright |
+| valeur | const System::String\& | Valeur pour le champ Copyright |
 
 ### ReturnValue
 

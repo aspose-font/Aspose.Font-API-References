@@ -2,7 +2,7 @@
 title: "System::Net::Http::ByteArrayContent::TryComputeLength метод"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::ByteArrayContent::TryComputeLength. Пытается вычислить длину массива байтов в C++."
+description: "System::Net::Http::ByteArrayContent::TryComputeLength метод. Пытается вычислить длину массива байтов на C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http/bytearraycontent/trycomputelength/
@@ -19,7 +19,7 @@ bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) over
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| длина | int64_t\& | Выходной параметр, в который будет присвоена вычисленная длина. |
+| длина | int64_t\& | Выходной параметр, в который будет записана вычисленная длина. |
 
 ### ReturnValue
 

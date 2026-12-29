@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnaph/
 يحصل/يضبط StemSnapH.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapH(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## انظر أيضًا

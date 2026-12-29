@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::HttpUtility::UrlEncodeUnicode"
+title: "System::Web::HttpUtility::UrlEncodeUnicode طريقة"
 linktitle: "UrlEncodeUnicode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::HttpUtility::UrlEncodeUnicode. تقوم بترميز جزء URI باستخدام Unicode في C++."
+description: "System::Web::HttpUtility::UrlEncodeUnicode طريقة. يقوم بترميز جزء URI باستخدام Unicode في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.web/httputility/urlencodeunicode/
@@ -23,7 +23,7 @@ static String System::Web::HttpUtility::UrlEncodeUnicode(const String &str)
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 

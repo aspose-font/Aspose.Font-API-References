@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsSortable method"
+title: "Metodo System::Globalization::CompareInfo::IsSortable"
 linktitle: "IsSortable"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CompareInfo::IsSortable method. Verifica se un carattere specificato è ordinabile in C++."
+description: "Metodo System::Globalization::CompareInfo::IsSortable. Verifica se un carattere specificato è ordinabile in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.globalization/compareinfo/issortable/
@@ -42,7 +42,7 @@ static bool System::Globalization::CompareInfo::IsSortable(const String &text)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | const String\& | Una stringa. |
+| testo | const String\\& | Una stringa. |
 
 ### ReturnValue
 

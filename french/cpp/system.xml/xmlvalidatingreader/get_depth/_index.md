@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Depth méthode"
 linktitle: "get_Depth"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::get_Depth méthode. Retourne la profondeur du nœud actuel dans le document XML en C++."
+description: "Méthode System::Xml::XmlValidatingReader::get_Depth. Renvoie la profondeur du nœud actuel dans le document XML en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml/xmlvalidatingreader/get_depth/

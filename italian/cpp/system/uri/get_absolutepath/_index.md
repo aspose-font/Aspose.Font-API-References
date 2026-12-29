@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::get_AbsolutePath"
+title: "System::Uri::get_AbsolutePath metodo"
 linktitle: "get_AbsolutePath"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::get_AbsolutePath. Restituisce il percorso assoluto dell'URI in C++."
+description: "System::Uri::get_AbsolutePath metodo. Restituisce il percorso assoluto dell'URI in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/uri/get_absolutepath/

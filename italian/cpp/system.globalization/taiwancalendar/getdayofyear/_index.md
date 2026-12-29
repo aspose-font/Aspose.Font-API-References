@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/taiwancalendar/getdayofyear/
 ## TaiwanCalendar::GetDayOfYear method
 
 
-Restituisce il giorno dell'anno per il punto temporale specificato.
+Ottiene il giorno dell'anno per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetDayOfYear(DateTime time) const override

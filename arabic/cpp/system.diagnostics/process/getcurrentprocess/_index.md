@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::GetCurrentProcess طريقة"
 linktitle: "GetCurrentProcess"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::Process::GetCurrentProcess طريقة. يحصل على معلومات حول العملية الحالية. Windows فقط في C++."
+description: "طريقة System::Diagnostics::Process::GetCurrentProcess. يحصل على معلومات حول العملية الحالية. Windows فقط في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.diagnostics/process/getcurrentprocess/

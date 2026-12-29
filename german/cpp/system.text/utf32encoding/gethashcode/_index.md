@@ -1,8 +1,8 @@
 ---
 title: "System::Text::UTF32Encoding::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF32Encoding::GetHashCode Methode. Gibt den Hashcode der Codierung in C++ zurück."
+description: "System::Text::UTF32Encoding::GetHashCode Methode. Gibt den Hash‑Code der Codierung in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.text/utf32encoding/gethashcode/
@@ -19,7 +19,7 @@ int System::Text::UTF32Encoding::GetHashCode() const override
 
 ### ReturnValue
 
-Hashcode-Wert.
+Hash-Code-Wert.
 
 ## Siehe auch
 

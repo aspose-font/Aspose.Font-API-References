@@ -1,9 +1,9 @@
 ---
 title: "FileSystemStreamSource"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta una sorgente di flusso basata sul file system."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta una sorgente di stream basata sul file system."
 type: docs
-weight: 31
+weight: 32
 url: /it/java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**
@@ -12,12 +12,12 @@ java.lang.Object, [com.aspose.font.StreamSource](../../com.aspose.font/streamsou
 public class FileSystemStreamSource extends StreamSource
 ```
 
-Rappresenta una sorgente di flusso basata sul file system.
+Rappresenta una sorgente di stream basata sul file system.
 ## Costruttori
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | Inizializza un nuovo  FileSystemStreamSource  oggetto. |
+| [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | Inizializza un nuovo oggetto FileSystemStreamSource. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -29,7 +29,7 @@ Rappresenta una sorgente di flusso basata sul file system.
 | [getFontStream()](#getFontStream--) | Restituisce lo stream del file Font. |
 | [getOffset()](#getOffset--) | Ottiene l'offset all'interno della sorgente. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Gli eredi possono impedire la chiusura del stream. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Gli eredi possono impedire la chiusura del flusso. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setFileName(String value)](#setFileName-java.lang.String-) | Imposta il nome del file. |
@@ -44,12 +44,12 @@ public FileSystemStreamSource(String fileName)
 ```
 
 
-Inizializza un nuovo  FileSystemStreamSource  oggetto.
+Inizializza un nuovo oggetto FileSystemStreamSource.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileName | java.lang.String | Nome file. |
+| fileName | java.lang.String | Nome del file. |
 
 ### deepClone() {#deepClone--}
 ```
@@ -132,10 +132,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Gli eredi possono impedire la chiusura del stream. Restituisce true se la sorgente di stream desidera che il stream venga chiuso dopo l'uso. Altrimenti restituisce false.
+Gli eredi possono impedire la chiusura del flusso. Restituisce true se la sorgente del flusso desidera che il flusso venga chiuso dopo l'uso. Altrimenti restituisce false.
 
 **Returns:**
-boolean - True se la sorgente di stream desidera che il stream venga chiuso dopo l'uso, altrimenti false.
+boolean - True se la sorgente del flusso desidera che il flusso venga chiuso dopo l'uso, altrimenti false.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -163,7 +163,7 @@ Imposta il nome del file.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | java.lang.String | Nome file. |
+| valore | java.lang.String | Nome del file. |
 
 ### setOffset(long value) {#setOffset-long-}
 ```

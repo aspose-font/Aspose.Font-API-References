@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writecdata/
 ## XmlTextWriter::WriteCData method
 
 
-Записывает блок **...**, содержащий указанный текст.
+Выводит блок **...**, содержащий указанный текст.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteCData(String text) override

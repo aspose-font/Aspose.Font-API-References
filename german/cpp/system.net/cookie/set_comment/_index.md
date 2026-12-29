@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Comment Methode"
 linktitle: "set_Comment"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_Comment Methode. Legt den Wert des ''Comment'' attribute''s in C++ fest."
+description: "System::Net::Cookie::set_Comment Methode. Setzt den Wert des ''Comment''-Attributs in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.net/cookie/set_comment/

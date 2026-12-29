@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::get_KeepAlive méthode"
-linktitle: "obtenir_GarderEnVie"
+linktitle: "get_KeepAlive"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::get_KeepAlive méthode. Obtient une valeur qui indique si la requête actuelle doit contenir l'en-tête ''Keep-Alive'' en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/httpwebrequest/get_keepalive/
 ## HttpWebRequest::get_KeepAlive method
 
 
-Obtient une valeur indiquant si la requête en cours doit contenir l'en-tête 'Keep-Alive'.
+Obtient une valeur indiquant si la requête actuelle doit contenir l'en-tête 'Keep-Alive'.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_KeepAlive()

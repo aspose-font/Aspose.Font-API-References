@@ -19,7 +19,7 @@ static String System::IO::Path::GetDirectoryName(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso a una directory |
+| percorso | const String\\& | Un percorso a una directory |
 
 ### ReturnValue
 

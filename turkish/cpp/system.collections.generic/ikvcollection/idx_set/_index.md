@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::idx_set metodu"
+title: "System::Collections::Generic::IKVCollection::idx_set yöntemi"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IKVCollection::idx_set metodu. C++'ta ayarlayıcı işlev."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IKVCollection::idx_set yöntemi. C++'da setter işlevi."
 type: docs
 weight: 800
 url: /tr/cpp/system.collections.generic/ikvcollection/idx_set/
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IKVCollection<T>::idx_set(int index, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin ayarlanacağı indeks. |
-| değer | T | Belirtilen öğeye ayarlanacak değer. |
+| index | int | [Index](../../../system/index/) öğeyi ayarlamak için. |
+| value | T | Belirtilen öğeye ayarlanacak değer. |
 
 ## Ayrıca Bakınız
 

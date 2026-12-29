@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase sınıfı"
 linktitle: "AxisValueTableBase"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase sınıfı. Axis Value Table yapısı için temel sınıf. Spec: Axis Value Table'lar, tasarım varyasyonunun belirli bir eksenindeki belirli bir stil-öznitelik değerine veya tasarım-varyasyon eksen değerlerinin bir kombinasyonuna ilişkin ayrıntıları ve bu değerlerin alt aile adlarındaki öğeler olarak kullanılan etiketlerle ilişkisini sağlar (C++)."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase sınıfı. Axis Value Table yapısının temel sınıfı. Spec: Axis Value Tables, tasarım varyasyonu üzerindeki belirli bir eksende belirli bir stil-özniteliği değerine ilişkin ayrıntılar veya tasarım varyasyonu eksen değerlerinin bir kombinasyonu ve bu değerlerin C++'da alt aile adlarında öğe olarak kullanılan etiketlerle ilişkisini sağlar."
 type: docs
 weight: 1500
 url: /tr/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/
 ## AxisValueTableBase class
 
 
-Axis Value Table yapısı için temel sınıf. Spec: Axis Value Table'lar, tasarım varyasyonunun belirli bir eksenindeki belirli bir stil-öznitelik değerine veya tasarım-varyasyon eksen değerlerinin bir kombinasyonuna ilişkin ayrıntıları ve bu değerlerin alt aile adlarındaki öğeler olarak kullanılan etiketlerle ilişkisini sağlar.
+Axis Value Table yapısının temel sınıfı. Spec: Axis Value Tables, tasarım varyasyonu üzerindeki belirli bir eksende belirli bir stil-özniteliği değerine ilişkin ayrıntılar veya tasarım varyasyonu eksen değerlerinin bir kombinasyonu ve bu değerlerin alt aile adlarında öğe olarak kullanılan etiketlerle ilişkisini sağlar.
 
 ```cpp
 class AxisValueTableBase : public System::Object
@@ -20,10 +20,10 @@ class AxisValueTableBase : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [get_Flags](./get_flags/)() const | Eksen değer tablosu bayrakları alanını alır. |
-| [get_Format](./get_format/)() const | Biçim tanımlayıcısını (sürüm numarası) alır |
-| [get_ValueName](./get_valuename/)() | Bu öznitelik değeri için bir görüntüleme dizesi sağlayan 'name' tablosundan adı alır. |
-| [get_ValueNameId](./get_valuenameid/)() const | Bu öznitelik değeri için bir görüntüleme dizesi sağlayan 'name' tablosundaki girişlerin Name ID'sini alır. |
+| [get_Flags](./get_flags/)() const | axis value table bayrakları alanını alır. |
+| [get_Format](./get_format/)() const | format tanımlayıcısını (sürüm numarası) alır. |
+| [get_ValueName](./get_valuename/)() | 'name' tablosundan bu öznitelik değeri için bir görüntüleme dizesi sağlayan adı alır. |
+| [get_ValueNameId](./get_valuenameid/)() const | 'name' tablosundaki bu öznitelik değeri için bir görüntüleme dizesi sağlayan girişlerin ad kimliğini alır. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../../system/object/)

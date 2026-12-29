@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::ToString method. يرجع معلومات الشهادة بصيغة نصية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::ToString method. يعيد معلومات الشهادة بتنسيق نصي في C++."
 type: docs
-weight: 2900
+weight: 2300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/tostring/
 ---
 ## X509Certificate2::ToString() const method
 
 
-يرجع معلومات الشهادة بتنسيق نصي.
+يعيد معلومات الشهادة بصيغة نصية.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::ToString() const override
@@ -30,7 +30,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::ToStr
 ## X509Certificate2::ToString(bool) const method
 
 
-يرجع معلومات الشهادة بتنسيق نصي.
+يعيد معلومات الشهادة بصيغة نصية.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::ToString(bool verbose) const override
@@ -39,7 +39,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::ToStr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مفصل | bool | true لعرض معلومات إضافية عن الشهادة. |
+| verbose | bool | true لعرض معلومات إضافية عن الشهادة. |
 
 ### ReturnValue
 

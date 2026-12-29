@@ -2,11 +2,30 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Min metodo"
 linktitle: "LINQ_Min"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il metodo LINQ_Min della classe System::Collections::Generic::IEnumerable in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Min metodo. Restituisce l'elemento minimo della sequenza in C++."
 type: docs
-weight: 2100
+weight: 2300
 url: /it/cpp/system.collections.generic/ienumerable/linq_min/
 ---
+## IEnumerable::LINQ_Min() method
+
+
+Restituisce l'elemento minimo della sequenza.
+
+```cpp
+Source System::Collections::Generic::IEnumerable<Source>::LINQ_Min()
+```
+
+
+### ReturnValue
+
+Il valore minimo nella sequenza.
+
+## Vedi anche
+
+* Class [IEnumerable](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
 ## IEnumerable::LINQ_Min(const Func\<Source, ResultType\>\&) method
 
 
@@ -38,7 +57,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| selector | const Func\<T, ResultType\>\& | Una funzione di trasformazione da applicare a ciascun elemento. |
+| selector | const Func\<T, ResultType\>\& | Una funzione di trasformazione da applicare a ogni elemento. |
 
 ### ReturnValue
 

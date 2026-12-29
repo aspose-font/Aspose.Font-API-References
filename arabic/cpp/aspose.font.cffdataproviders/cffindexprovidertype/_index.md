@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/cffindexprovidertype/
 ## CffIndexProviderType enum
 
 
-يحدد هياكل INDEX المدعومة من عائلة واجهة موفر الفهرس.
+يحدد هياكل INDEX المدعومة من عائلة واجهة مزود الفهرس.
 
 ```cpp
 enum class CffIndexProviderType
@@ -20,8 +20,8 @@ enum class CffIndexProviderType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| NameIndex | 0 | فهرس الاسم INDEX. |
-| StringIndex | 1 | فهرس السلسلة String INDEX. |
+| NameIndex | 0 | اسم INDEX. |
+| StringIndex | 1 | سلسلة INDEX. |
 
 ## انظر أيضًا
 

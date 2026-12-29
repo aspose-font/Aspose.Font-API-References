@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SoapMessage constructor"
+title: "منشئ System::Web::Services::Protocols::SoapMessage::SoapMessage"
 linktitle: "SoapMessage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::SoapMessage constructor. ينشئ نسخة جديدة في C++."
+description: "منشئ System::Web::Services::Protocols::SoapMessage::SoapMessage. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services.protocols/soapmessage/soapmessage/

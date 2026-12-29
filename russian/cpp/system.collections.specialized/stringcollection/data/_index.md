@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::data method"
+title: "System::Collections::Specialized::StringCollection::data метод"
 linktitle: "данные"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::data method. Доступ к внутренней структуре данных в C++."
+description: "System::Collections::Specialized::StringCollection::data метод. Доступ к внутренней структуре данных в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.collections.specialized/stringcollection/data/

@@ -19,12 +19,12 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String localname, St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localname | String | Le nom local de l’élément. |
-| ns | String | L'URI d'espace de noms de l'élément. |
+| localname | Chaîne | Le nom local de l'élément. |
+| ns | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 
-Le premier [XmlElement](../../xmlelement/) avec le **localname** et le **ns** correspondants. Il renvoie **nullptr** s'il n'y a aucune correspondance.
+Le premier [XmlElement](../../xmlelement/) avec le **localname** et le **ns** correspondants. Il renvoie **nullptr** s’il n’y a aucune correspondance.
 
 ## Voir aussi
 
@@ -46,11 +46,11 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'élément à récupérer. |
+| nom | Chaîne | Le nom qualifié de l’élément à récupérer. |
 
 ### ReturnValue
 
-Le premier [XmlElement](../../xmlelement/) qui correspond au nom spécifié. Il renvoie **nullptr** s'il n'y a aucune correspondance.
+Le premier [XmlElement](../../xmlelement/) qui correspond au nom spécifié. Il renvoie **nullptr** s’il n’y a aucune correspondance.
 
 ## Voir aussi
 

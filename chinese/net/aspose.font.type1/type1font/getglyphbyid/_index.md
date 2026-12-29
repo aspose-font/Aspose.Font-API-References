@@ -1,14 +1,14 @@
 ---
 title: "Type1Font.GetGlyphById"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Type1Font 方法。根据字形 ID 返回字形。"
+description: "Type1Font 方法。根据字形 id 返回字形。"
 type: docs
 weight: 150
 url: /zh/net/aspose.font.type1/type1font/getglyphbyid/
 ---
 ## GetGlyphById(string) {#getglyphbyid_1}
 
-根据字形 id 返回字形。
+根据字形 ID 返回字形。
 
 ```csharp
 public virtual Glyph GetGlyphById(string id)
@@ -22,7 +22,7 @@ public virtual Glyph GetGlyphById(string id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [Type1Font](../)
@@ -33,7 +33,7 @@ public virtual Glyph GetGlyphById(string id)
 
 ## GetGlyphById(uint) {#getglyphbyid_2}
 
-根据字形 id 返回字形。
+根据字形 ID 返回字形。
 
 ```csharp
 public Glyph GetGlyphById(uint id)
@@ -47,7 +47,7 @@ public Glyph GetGlyphById(uint id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [Type1Font](../)
@@ -58,7 +58,7 @@ public Glyph GetGlyphById(uint id)
 
 ## GetGlyphById(GlyphId) {#getglyphbyid}
 
-根据字形 ID 返回字形。字形 ID 是字形的唯一编号，取决于字体类型。Type1 Font 字形 ID 可以是 ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) 类的实例或 ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)) 类的实例。
+根据字形 id 返回字形。Glyph id 是对字形唯一的编号，取决于字体类型。Type1 字体的字形 id 可以是 ([`GlyphStringId`](../../../aspose.font/glyphs/glyphstringid/)) 类的实例或 ([`GlyphUInt32Id`](../../../aspose.font/glyphs/glyphuint32id/)) 类的实例。
 
 ```csharp
 public override Glyph GetGlyphById(GlyphId id)
@@ -72,7 +72,7 @@ public override Glyph GetGlyphById(GlyphId id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

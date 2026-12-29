@@ -4,7 +4,7 @@ linktitle: "set_Capacity"
 second_title: "Aspose.Font für C++"
 description: "System::Text::StringBuilder::set_Capacity Methode. Setzt die aktuelle Kapazität des StringBuilders in C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /de/cpp/system.text/stringbuilder/set_capacity/
 ---
 ## StringBuilder::set_Capacity method

@@ -19,7 +19,7 @@ System::Net::Http::StringContent::StringContent(String content)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المحتوى | String | محتوى HTTP. |
+| content | سلسلة | محتوى HTTP. |
 ## ملاحظات
 
 
@@ -42,7 +42,7 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المحتوى | String | محتوى HTTP. |
+| content | سلسلة | محتوى HTTP. |
 | encoding | System::SharedPtr\<Text::Encoding\> | ترميز محتوى HTTP. |
 
 ## انظر أيضًا
@@ -65,9 +65,9 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المحتوى | String | محتوى HTTP. |
+| content | سلسلة | محتوى HTTP. |
 | encoding | System::SharedPtr\<Text::Encoding\> | ترميز محتوى HTTP. |
-| mediaType | String | نوع MIME. |
+| mediaType | سلسلة | نوع MIME. |
 
 ## انظر أيضًا
 

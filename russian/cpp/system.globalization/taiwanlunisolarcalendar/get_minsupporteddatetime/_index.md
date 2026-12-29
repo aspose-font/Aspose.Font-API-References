@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendar::get_MinSupportedDateTime метод"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::get_MinSupportedDateTime метод. Минимальная точка во времени, поддерживаемая календарём в C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::get_MinSupportedDateTime метод. Минимальная точка во времени, поддерживаемая календарем, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/get_minsupporteddatetime/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkSeaGreen Methode"
 linktitle: "get_DarkSeaGreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DarkSeaGreen Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF8FBC8F in C++ ist."
+description: "System::Drawing::Brushes::get_DarkSeaGreen Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF8FBC8F ist, in C++."
 type: docs
 weight: 3400
 url: /de/cpp/system.drawing/brushes/get_darkseagreen/

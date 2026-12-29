@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlParserContext::get_InternalSubset"
+title: "System::Xml::XmlParserContext::get_InternalSubset метод"
 linktitle: "get_InternalSubset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlParserContext::get_InternalSubset. Возвращает внутренний набор DTD в C++."
+description: "System::Xml::XmlParserContext::get_InternalSubset метод. Возвращает внутренний набор DTD в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlparsercontext/get_internalsubset/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlparsercontext/get_internalsubset/
 ## XmlParserContext::get_InternalSubset method
 
 
-Возвращает внутренний набор DTD.
+Возвращает внутреннее подмножество DTD.
 
 ```cpp
 String System::Xml::XmlParserContext::get_InternalSubset()

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation"
+title: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation مُنشئ"
 linktitle: "XmlSchemaAnnotation"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation. يهيئ مثالًا جديدًا من الفئة XmlSchemaAnnotation في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation مُنشئ. يهيئ نسخة جديدة من فئة XmlSchemaAnnotation في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaannotation/xmlschemaannotation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaannotation/xmlschemaannotation/
 ## XmlSchemaAnnotation::XmlSchemaAnnotation constructor
 
 
-يهيئ مثالًا جديدًا من الفئة [XmlSchemaAnnotation](../).
+يُنشئ مثيلاً جديدًا من الفئة [XmlSchemaAnnotation](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation()

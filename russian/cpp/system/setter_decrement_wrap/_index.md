@@ -1,16 +1,16 @@
 ---
-title: "метод System::setter_decrement_wrap"
+title: "System::setter_decrement_wrap method"
 linktitle: "setter_decrement_wrap"
 second_title: "Aspose.Font для C++"
-description: "метод System::setter_decrement_wrap. Переводчик переводит префиксные операции декремента C#''s, направленные на свойство экземпляра, у которого определены сеттер и геттер, в вызов этой функции (перегрузка для const getter) в C++."
+description: "System::setter_decrement_wrap метод. Переводчик переводит префиксные операции декремента C#'', направленные на свойство экземпляра, у которого определены сеттер и геттер, в вызов этой функции (перегрузка для const‑геттера) в C++."
 type: docs
-weight: 37200
+weight: 39200
 url: /ru/cpp/system/setter_decrement_wrap/
 ---
 ## System::setter_decrement_wrap(Host *const, T(HostConstGet::*)() const, void(HostSet::*)(T)) method
 
 
-Переводчик переводит префиксные операции декремента C#'s, направленные на свойство экземпляра, у которого определены сеттер и геттер, в вызов этой функции (перегрузка для const getter).
+Переводчик переводит префиксные операции декремента C#, направленные на свойство экземпляра, у которого определены сеттер и геттер, в вызов этой функции (перегрузка для const‑геттера).
 
 ```cpp
 template<typename T,typename Host,typename HostConstGet,typename HostSet> std::enable_if<std::is_base_of<HostConstGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_decrement_wrap(Host *const host, T(HostConstGet::*pGetter)() const, void(HostSet::*pSetter)(T))
@@ -26,7 +26,7 @@ template<typename T,typename Host,typename HostConstGet,typename HostSet> std::e
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | Host *const | Экземпляр, для которого вызываются геттеры и сеттеры. |
+| хост | Host *const | Экземпляр, для которого вызываются геттеры и сеттеры. |
 | pGetter | T(HostConstGet::*)() const | Указатель на функцию, указывающий на геттер свойства |
 | pSetter | void(HostSet::*)(T) | Указатель на функцию, указывающий на сеттер свойства |
 
@@ -36,13 +36,12 @@ template<typename T,typename Host,typename HostConstGet,typename HostSet> std::e
 
 ## См. также
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_decrement_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
 
 
-Переводчик переводит выражения с префиксным декрементом C#, направленные на свойство экземпляра, у которого определены сеттер и геттер, в вызов этой функции (перегрузка для неконстантного геттера).
+Переводчик переводит префиксные операции декремента C#, направленные на свойство экземпляра, у которого определены сеттер и геттер, в вызов этой функции (перегрузка для не‑const геттера).
 
 ```cpp
 template<typename T,typename Host,typename HostGet,typename HostSet> std::enable_if<std::is_base_of<HostGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_decrement_wrap(Host *const host, T(HostGet::*pGetter)(), void(HostSet::*pSetter)(T))
@@ -58,7 +57,7 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | Host *const | Экземпляр, для которого вызываются геттеры и сеттеры. |
+| хост | Host *const | Экземпляр, для которого вызываются геттеры и сеттеры. |
 | pGetter | T(HostGet::*)() | Указатель на функцию, указывающий на геттер свойства |
 | pSetter | void(HostSet::*)(T) | Указатель на функцию, указывающий на сеттер свойства |
 
@@ -68,13 +67,12 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 
 ## См. также
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_decrement_wrap(T(*)(), void(*)(T)) method
 
 
-Переводчик переводит выражения с префиксным декрементом C#, направленные на свойство класса, у которого определены сеттер и геттер, в вызов этой функции.
+Переводчик переводит префиксные операции декремента C#, направленные на свойство класса, у которого определены сеттер и геттер, в вызов этой функции.
 
 ```cpp
 template<typename T> T System::setter_decrement_wrap(T(*pGetter)(), void(*pSetter)(T))

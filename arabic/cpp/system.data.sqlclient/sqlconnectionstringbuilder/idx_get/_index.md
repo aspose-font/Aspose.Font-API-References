@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | String | مفتاح العنصر. |
+| key | سلسلة | مفتاح العنصر. |
 
 ### ReturnValue
 
@@ -27,7 +27,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 ## ملاحظات
 
 
-يحصل على الكائن المفتاحي.
+يحصل على الكائن المرتبط بالمفتاح.
 ## انظر أيضًا
 
 * Typedef [ptr](../../../system/object/ptr/)

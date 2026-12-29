@@ -27,7 +27,7 @@ class XmlCharacterData : public System::Xml::XmlLinkedNode
 | virtual [get_Length](./get_length/)() | Renvoie la longueur des données, en caractères. |
 | [get_Value](./get_value/)() override | Renvoie la valeur du nœud. |
 | virtual [InsertData](./insertdata/)(int32_t, String) | Insère la chaîne spécifiée à la position de caractère indiquée. |
-| virtual [ReplaceData](./replacedata/)(int32_t, int32_t, String) | Remplace le nombre spécifié de caractères à partir de l'offset indiqué par la chaîne spécifiée. |
+| virtual [ReplaceData](./replacedata/)(int32_t, int32_t, String) | Remplace le nombre spécifié de caractères à partir de la position indiquée par la chaîne spécifiée. |
 | virtual [set_Data](./set_data/)(String) | Définit les données du nœud. |
 | [set_InnerText](./set_innertext/)(String) override | Définit les valeurs concaténées du nœud et de tous ses enfants. |
 | [set_Value](./set_value/)(String) override | Définit la valeur du nœud. |

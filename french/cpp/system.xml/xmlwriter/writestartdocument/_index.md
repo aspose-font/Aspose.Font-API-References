@@ -34,7 +34,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument(bool standalone)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autonome | bool | Si **true**, il écrit "standalone=yes"; si **false**, il écrit "standalone=no". |
+| standalone | bool | Si **true**, il écrit "standalone=yes"; si **false**, il écrit "standalone=no". |
 
 ## Voir aussi
 

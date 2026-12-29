@@ -1,5 +1,5 @@
 ---
-title: "System::Text::ICUEncoder::Base typedef"
+title: "System::Text::ICUEncoder::Base typedef de base"
 linktitle: "Base"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::ICUEncoder::Base typedef. Type de base en C++."

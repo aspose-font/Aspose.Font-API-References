@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::SignData metodo"
+title: "System::Security::Cryptography::ECDsaBotan::SignData method"
 linktitle: "SignData"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan::SignData metodo. Calcola il valore hash dell'array di dati specificato e firma il risultato in C++."
+description: "System::Security::Cryptography::ECDsaBotan::SignData method. Calcola il valore hash dell'array di dati specificato e firma il risultato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.security.cryptography/ecdsabotan/signdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Array di dati in ingresso. restituisce la firma ECDSA per i dati in ingresso. |
+| dati | const ByteArrayPtr\& | Input data array. restituisce la firma ECDSA per i dati di input. |
 
 ## Vedi anche
 
@@ -54,9 +54,9 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Array di dati in input. |
-| offset | int32_t | Scostamento in **data**. |
-| count | int32_t | Numero di byte da utilizzare come dati in ingresso. restituisce la firma ECDSA per i dati in ingresso. |
+| dati | const ByteArrayPtr\& | Array di dati in ingresso. |
+| offset | int32_t | Offset in **data**. |
+| count | int32_t | Number of bytes to use as input data. restituisce la firma ECDSA per i dati di input. |
 
 ## Vedi anche
 
@@ -91,7 +91,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const StreamPtr\& | Flusso binario. restituisce la firma ECDSA per i dati in ingresso. |
+| flusso | const StreamPtr\& | Binary stream. restituisce la firma ECDSA per i dati di input. |
 
 ## Vedi anche
 

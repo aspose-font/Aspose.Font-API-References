@@ -2,15 +2,15 @@
 title: "طريقة System::TypeInfo::GetConstructors"
 linktitle: "GetConstructors"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::GetConstructors. تُرجع جميع المُنشئات العامة المعرفة للنّوع الحالي في C++."
+description: "طريقة System::TypeInfo::GetConstructors. تُرجع جميع المُنشئات العامة المعرفة للنوع الحالي في C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /ar/cpp/system/typeinfo/getconstructors/
 ---
 ## TypeInfo::GetConstructors() const method
 
 
-يرجع جميع المُنشئات العامة المعرفة للـ Type الحالي.
+يعيد جميع المُنشئات العامة المعرفة للنوع الحالي.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetConstructors() const
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetCo
 ## TypeInfo::GetConstructors(System::Reflection::BindingFlags) const method
 
 
-يبحث عن المُنشئات المعرفة للـ Type الحالي، باستخدام BindingFlags المحددة.
+يبحث عن المُنشئات المعرفة للنوع الحالي، باستخدام BindingFlags المحددة.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetConstructors(System::Reflection::BindingFlags bindingAttr) const

@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/fromstring/
 ## SecurityElement::FromString method
 
 
-Создаёт элемент из XML-кода.
+Создаёт элемент из кода XML.
 
 ```cpp
 static SecurityElement System::Security::SecurityElement::FromString(const String &xml)
@@ -19,7 +19,7 @@ static SecurityElement System::Security::SecurityElement::FromString(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xml | const String\& | XML‑код. |
+| xml | const String\& | XML-код. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static SecurityElement System::Security::SecurityElement::FromString(const Strin
 
 ## См. также
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

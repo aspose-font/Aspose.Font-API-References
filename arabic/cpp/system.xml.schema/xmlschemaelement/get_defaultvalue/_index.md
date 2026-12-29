@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::get_DefaultValue"
+title: "System::Xml::Schema::XmlSchemaElement::get_DefaultValue طريقة"
 linktitle: "get_DefaultValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_DefaultValue. تُرجع القيمة الافتراضية للعنصر إذا كان محتواه من نوع بسيط أو كان محتوى العنصر نصيًا فقط في C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_DefaultValue طريقة. يرجع القيمة الافتراضية للعنصر إذا كان محتواه نوعًا بسيطًا أو محتوى العنصر نصيًا فقط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_defaultvalue/

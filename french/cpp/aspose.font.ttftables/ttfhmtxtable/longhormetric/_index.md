@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric classe"
+title: "Classe Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric"
 linktitle: "LongHorMetric"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric classe. Représente un enregistrement de métriques en C++."
+description: "Classe Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric. Représente un enregistrement de métriques en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/
@@ -22,7 +22,7 @@ class LongHorMetric : public System::Object,
 | Méthode | Description |
 | --- | --- |
 | [get_AdvanceWidth](./get_advancewidth/)() const | Obtient la valeur de la largeur d'avance. |
-| [get_LeftSideBearing](./get_leftsidebearing/)() const | Obtient la valeur du débordement côté gauche. |
+| [get_LeftSideBearing](./get_leftsidebearing/)() const | Obtient la valeur du retrait latéral gauche. |
 | [LongHorMetric](./longhormetric/)() |  |
 ## Voir aussi
 

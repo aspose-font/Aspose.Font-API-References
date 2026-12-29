@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::BitArray::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::GetEnumerator. تنشئ كائن عداد في C++."
+description: "طريقة System::Collections::BitArray::GetEnumerator. ينشئ كائن عداد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections/bitarray/getenumerator/

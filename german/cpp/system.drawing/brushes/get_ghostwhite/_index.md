@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_GhostWhite Methode"
 linktitle: "get_GhostWhite"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_GhostWhite Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFF8F8FF in C++ ist."
+description: "System::Drawing::Brushes::get_GhostWhite Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFF8F8FF in C++ ist."
 type: docs
 weight: 4800
 url: /de/cpp/system.drawing/brushes/get_ghostwhite/

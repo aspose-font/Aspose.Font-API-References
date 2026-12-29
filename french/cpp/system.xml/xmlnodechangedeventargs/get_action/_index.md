@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeChangedEventArgs::get_Action méthode"
 linktitle: "get_Action"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_Action méthode. Retourne une valeur indiquant le type d'événement de modification de nœud qui se produit en C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_Action méthode. Renvoie une valeur indiquant le type d’événement de changement de nœud qui se produit en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlnodechangedeventargs/get_action/
@@ -19,7 +19,7 @@ XmlNodeChangedAction System::Xml::XmlNodeChangedEventArgs::get_Action()
 
 ### ReturnValue
 
-L'une des valeurs d'énumération qui décrit l'événement de modification de nœud. La valeur **[Action](../../../system/action/)** ne différencie pas le moment où l'événement s'est produit (avant ou après). Vous pouvez créer des gestionnaires d'événements distincts pour gérer les deux cas.
+Une des valeurs d’énumération qui décrit l’événement de changement de nœud. La valeur **[Action](../../../system/action/)** ne différencie pas le moment où l’événement s’est produit (avant ou après). Vous pouvez créer des gestionnaires d’événements séparés pour gérer les deux cas.
 
 ## Voir aussi
 

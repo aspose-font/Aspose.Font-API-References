@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::ReadAllBytes méthode"
+title: "Méthode System::IO::File::ReadAllBytes"
 linktitle: "ReadAllBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::ReadAllBytes méthode. Lit le contenu du fichier binaire spécifié dans un tableau d'octets en C++."
+description: "Méthode System::IO::File::ReadAllBytes. Lit le contenu du fichier binaire spécifié dans un tableau d'octets en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.io/file/readallbytes/

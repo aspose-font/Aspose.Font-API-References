@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics class"
 linktitle: "Graphics"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics class. يمثل سطح رسم. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Drawing::Graphics class. يمثل سطح رسم. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing/graphics/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/
 ## Graphics class
 
 
-يمثل سطح رسم. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يمثل سطح رسم. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class Graphics : public virtual System::Object
@@ -21,17 +21,17 @@ class Graphics : public virtual System::Object
 | طريقة | الوصف |
 | --- | --- |
 | [AddMetafileComment](./addmetafilecomment/)(const System::ArrayPtr\<uint8_t\>\&) | غير مُنفّذ. |
-| [BeginContainer](./begincontainer/)() | يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة. |
-| [BeginContainer](./begincontainer/)(Rectangle, Rectangle, GraphicsUnit) | يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة. |
-| [BeginContainer](./begincontainer/)(RectangleF, RectangleF, GraphicsUnit) | يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة. |
+| [BeginContainer](./begincontainer/)() | يحفظ حاوية بحالة هذا الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة. |
+| [BeginContainer](./begincontainer/)(Rectangle, Rectangle, GraphicsUnit) | يحفظ حاوية بحالة هذا الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة. |
+| [BeginContainer](./begincontainer/)(RectangleF, RectangleF, GraphicsUnit) | يحفظ حاوية بحالة هذا الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة. |
 | [Clear](./clear/)(Color) | يمسح سطح الرسم الممثل بالكائن الحالي ويملأه باللون المحدد. |
 | [CopyFromScreen](./copyfromscreen/)(Point, Point, Size, CopyPixelOperation) | غير مُنفّذ. |
 | [CopyFromScreen](./copyfromscreen/)(int32_t, int32_t, int32_t, int32_t, Size, CopyPixelOperation) | غير مُنفّذ. |
 | [Dispose](./dispose/)() | يطلق جميع موارد نظام التشغيل التي حصل عليها الكائن الحالي. |
-| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, Rectangle, float, float) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, RectangleF, float, float) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
+| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, Rectangle, float, float) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawArc](./drawarc/)(const SharedPtr\<Pen\>\&, RectangleF, float, float) | يرسم القوس المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
 | [DrawBezier](./drawbezier/)(const SharedPtr\<Pen\>\&, const Point\&, const Point\&, const Point\&, const Point\&) | غير مُنفّذ. |
 | [DrawBezier](./drawbezier/)(const SharedPtr\<Pen\>\&, const PointF\&, const PointF\&, const PointF\&, const PointF\&) | غير مُنفّذ. |
 | [DrawBezier](./drawbezier/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float, float, float) | غير مُنفّذ. |
@@ -43,10 +43,10 @@ class Graphics : public virtual System::Object
 | [DrawCurve](./drawcurve/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&, float) | يرسم منحنى باستخدام القلم المحدد. |
 | [DrawCurve](./drawcurve/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&, int32_t, int32_t, float) | يرسم منحنى باستخدام القلم المحدد. |
 | [DrawCurve](./drawcurve/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&, int32_t, int32_t, float) | يرسم منحنى باستخدام القلم المحدد. |
-| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, Rectangle) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, RectangleF) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, int, int, int, int) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, float, float, float, float) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
+| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, Rectangle) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, RectangleF) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, int, int, int, int) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawEllipse](./drawellipse/)(const SharedPtr\<Pen\>\&, float, float, float, float) | يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
 | [DrawIcon](./drawicon/)(const SharedPtr\<Icon\>\&, Rectangle) | غير مُنفّذ. |
 | [DrawIcon](./drawicon/)(const SharedPtr\<Icon\>\&, int32_t, int32_t) | غير مُنفّذ. |
 | [DrawIconUnstretched](./drawiconunstretched/)(const SharedPtr\<Icon\>\&, Rectangle) | غير مُنفّذ. |
@@ -90,20 +90,20 @@ class Graphics : public virtual System::Object
 | [DrawLines](./drawlines/)(const SharedPtr\<Pen\>\&, const System::ArrayPtr\<System::Drawing::Point\>\&) | يرسم سلسلة من مقاطع الخط باستخدام القلم المحدد. |
 | [DrawLines](./drawlines/)(const SharedPtr\<Pen\>\&, const System::ArrayPtr\<System::Drawing::PointF\>\&) | يرسم سلسلة من مقاطع الخط باستخدام القلم المحدد. |
 | [DrawPath](./drawpath/)(const SharedPtr\<Pen\>\&, const SharedPtr\<Drawing2D::GraphicsPath\>\&) | يرسم المسار المحدد باستخدام القلم المحدد. |
-| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t) | يرسم قطعة الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float) | يرسم قطعة الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, Rectangle, float, float) | يرسم قطعة الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, RectangleF, float, float) | يرسم قطعة الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
+| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t) | يرسم الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float) | يرسم الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, Rectangle, float, float) | يرسم الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, RectangleF, float, float) | يرسم الفطيرة المحددة باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
 | [DrawPolygon](./drawpolygon/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) | يرسم مضلعًا باستخدام القلم المحدد. |
 | [DrawPolygon](./drawpolygon/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) | يرسم مضلعًا باستخدام القلم المحدد. |
-| [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, int, int, int, int) | يرسم المستطيل المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, float, float, float, float) | يرسم المستطيل المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
-| [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, Rectangle) | يرسم المستطيل المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي. |
+| [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, int, int, int, int) | يرسم المستطيل المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, float, float, float, float) | يرسم المستطيل المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
+| [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, Rectangle) | يرسم المستطيل المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي. |
 | [DrawRectangles](./drawrectangles/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Rectangle\>\&) | يرسم سلسلة من المستطيلات باستخدام القلم المحدد. |
 | [DrawRectangles](./drawrectangles/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<RectangleF\>\&) | يرسم سلسلة من المستطيلات باستخدام القلم المحدد. |
-| [DrawString](./drawstring/)(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, PointF, const System::SharedPtr\<System::Drawing::StringFormat\>\&) | يرسم السلسلة المحددة في الموقع المحدد باستخدام الخط والفرشاة المحددين. |
-| [DrawString](./drawstring/)(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, RectangleF, const System::SharedPtr\<System::Drawing::StringFormat\>\&) | يرسم السلسلة المحددة داخل المستطيل المحدد باستخدام الخط والفرشاة المحددين. |
-| [DrawString](./drawstring/)(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, float, float, const System::SharedPtr\<System::Drawing::StringFormat\>\&) | يرسم السلسلة المحددة في الموقع المحدد باستخدام الخط والفرشاة المحددين. |
+| [DrawString](./drawstring/)(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, PointF, const System::SharedPtr\<System::Drawing::StringFormat\>\&) | يرسم النص المحدد في الموقع المحدد باستخدام الخط والفرشاة المحددين. |
+| [DrawString](./drawstring/)(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, RectangleF, const System::SharedPtr\<System::Drawing::StringFormat\>\&) | يرسم النص المحدد داخل المستطيل المحدد باستخدام الخط والفرشاة المحددين. |
+| [DrawString](./drawstring/)(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, float, float, const System::SharedPtr\<System::Drawing::StringFormat\>\&) | يرسم النص المحدد في الموقع المحدد باستخدام الخط والفرشاة المحددين. |
 | [EndContainer](./endcontainer/)(const SharedPtr\<Drawing2D::GraphicsContainer\>\&) | يغلق الحاوية الحالية ويستعيد حالة هذا الكائن من حالة الحاوية المحفوظة. |
 | [EnumerateMetafile](./enumeratemetafile/)(const SharedPtr\<Imaging::Metafile\>\&, const ArrayPtr\<PointF\>\&, Graphics::EnumerateMetafileProc) | غير مُنفّذ. |
 | [EnumerateMetafile](./enumeratemetafile/)(const SharedPtr\<Imaging::Metafile\>\&, const ArrayPtr\<Point\>\&, Graphics::EnumerateMetafileProc) | غير مُنفّذ. |
@@ -121,16 +121,16 @@ class Graphics : public virtual System::Object
 | [ExcludeClip](./excludeclip/)(const SharedPtr\<Region\>\&) | غير مُنفّذ. |
 | [FillClosedCurve](./fillclosedcurve/)(const SharedPtr\<Brush\>\&, const ArrayPtr\<PointF\>\&, Drawing2D::FillMode, float) | يرسم منحنى مغلق باستخدام الفرشاة المحددة. |
 | [FillClosedCurve](./fillclosedcurve/)(const SharedPtr\<Brush\>\&, const ArrayPtr\<Point\>\&, Drawing2D::FillMode, float) | يرسم منحنى مغلق باستخدام الفرشاة المحددة. |
-| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, Rectangle) | يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة. |
-| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, RectangleF) | يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة. |
-| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, int, int, int, int) | يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة. |
-| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, float, float, float, float) | يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة. |
+| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, Rectangle) | يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة. |
+| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, RectangleF) | يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة. |
+| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, int, int, int, int) | يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة. |
+| [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, float, float, float, float) | يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة. |
 | [FillPath](./fillpath/)(const SharedPtr\<Brush\>\&, const SharedPtr\<Drawing2D::GraphicsPath\>\&) | يملأ داخل المسار المحدد باستخدام الفرشاة المحددة. |
 | [FillPie](./fillpie/)(const SharedPtr\<Brush\>\&, int, int, int, int, int, int) | يملأ الفطيرة المحددة باستخدام الفرشاة المحددة على السطح الممثل بواسطة الكائن الحالي. |
 | [FillPie](./fillpie/)(const SharedPtr\<Brush\>\&, float, float, float, float, float, float) | يملأ الفطيرة المحددة باستخدام الفرشاة المحددة على السطح الممثل بواسطة الكائن الحالي. |
 | [FillPie](./fillpie/)(const SharedPtr\<Brush\>\&, Rectangle, float, float) | يملأ الفطيرة المحددة باستخدام الفرشاة المحددة على السطح الممثل بواسطة الكائن الحالي. |
-| [FillPolygon](./fillpolygon/)(const SharedPtr\<Brush\>\&, const ArrayPtr\<Point\>\&, Drawing2D::FillMode) | يملأ داخل المضلع المحدد باستخدام الفرشاة المحددة. |
-| [FillPolygon](./fillpolygon/)(const SharedPtr\<Brush\>\&, const ArrayPtr\<PointF\>\&, Drawing2D::FillMode) | يملأ داخل المضلع المحدد باستخدام الفرشاة المحددة. |
+| [FillPolygon](./fillpolygon/)(const SharedPtr\<Brush\>\&, const ArrayPtr\<Point\>\&, Drawing2D::FillMode) | يملأ داخل المضلّع المحدد باستخدام الفرشاة المحددة. |
+| [FillPolygon](./fillpolygon/)(const SharedPtr\<Brush\>\&, const ArrayPtr\<PointF\>\&, Drawing2D::FillMode) | يملأ داخل المضلّع المحدد باستخدام الفرشاة المحددة. |
 | [FillRectangle](./fillrectangle/)(const SharedPtr\<Brush\>\&, float, float, float, float) | يملأ المستطيل المحدد بالفرشاة المحددة. |
 | [FillRectangle](./fillrectangle/)(const SharedPtr\<Brush\>\&, int, int, int, int) | يملأ المستطيل المحدد بالفرشاة المحددة. |
 | [FillRectangle](./fillrectangle/)(const SharedPtr\<Brush\>\&, Rectangle) | يملأ المستطيل المحدد بالفرشاة المحددة. |
@@ -142,9 +142,9 @@ class Graphics : public virtual System::Object
 | static [FromHwnd](./fromhwnd/)(IntPtr) | غير مُنفّذ. |
 | static [FromHwndInternal](./fromhwndinternal/)(IntPtr) | غير مُنفّذ. |
 | static [FromImage](./fromimage/)(const SharedPtr\<Image\>\&) | ينشئ كائنًا جديدًا من نوع [Graphics](./) من الصورة المحددة. |
-| [get_Clip](./get_clip/)() | يعيد كائنًا من نوع [Region](../region/) يمثل منطقة تحدّ حدود مساحة الرسم للسطح الممثل بواسطة كائن [Graphics](./) الحالي. |
-| [get_ClipBounds](./get_clipbounds/)() const | يعيد مستطيلًا يحدّ منطقة القص للسطح الممثل بواسطة الكائن الحالي. |
-| [get_CompositingMode](./get_compositingmode/)() | يعيد قيمة تُظهر كيفية رسم الصور المركبة على السطح الممثل بواسطة الكائن الحالي. |
+| [get_Clip](./get_clip/)() | يعيد كائنًا من نوع [Region](../region/) يمثل منطقة تحدّ حدود مساحة الرسم للسطح المرسوم الممثّل بواسطة كائن [Graphics](./) الحالي. |
+| [get_ClipBounds](./get_clipbounds/)() const | يعيد مستطيلًا يحدّ منطقة القص للسطح الممثّل بواسطة الكائن الحالي. |
+| [get_CompositingMode](./get_compositingmode/)() | يعيد قيمة تُظهر كيفية رسم الصور المركبة على السطح الممثّل بواسطة الكائن الحالي. |
 | [get_CompositingQuality](./get_compositingquality/)() | يعيد قيمة تُظهر مستوى الجودة المستخدم عند تركيب الصور. |
 | [get_DpiX](./get_dpix/)() | يعيد الدقة الأفقية. |
 | [get_DpiY](./get_dpiy/)() | يعيد الدقة العمودية. |
@@ -152,14 +152,14 @@ class Graphics : public virtual System::Object
 | [get_IsClipEmpty](./get_isclipempty/)() const | غير مُنفّذ. |
 | [get_IsVisibleClipEmpty](./get_isvisibleclipempty/)() const | غير مُنفّذ. |
 | [get_PageScale](./get_pagescale/)() const | يعيد مقياس التحويل بين وحدات العالم ووحدات الصفحة لكائن [Graphics](./) الحالي. |
-| [get_PageUnit](./get_pageunit/)() const | يعيد وحدات القياس المستخدمة لإحداثيات الصفحة على السطح الممثل بواسطة الكائن الحالي. |
-| [get_PixelOffsetMode](./get_pixeloffsetmode/)() | يعيد قيمة تُظهر كيفية إزاحة البكسلات أثناء التصيير على السطح الممثل بواسطة الكائن الحالي. |
-| [get_RenderingOrigin](./get_renderingorigin/)() const | يعيد كائنًا من نوع [Point](../point/) يمثل أصل التصيير لكائن [Graphics](./) الحالي لتقنية التمويه وللفُرش المتشابكة. |
-| [get_SmoothingMode](./get_smoothingmode/)() | يعيد قيمة تُظهر وضع التهدئة المستخدم أثناء التصيير على السطح الممثل بواسطة الكائن الحالي. |
+| [get_PageUnit](./get_pageunit/)() const | يعيد وحدات القياس المستخدمة لإحداثيات الصفحة على السطح الممثّل بالكائن الحالي. |
+| [get_PixelOffsetMode](./get_pixeloffsetmode/)() | يعيد قيمة تُظهر كيفية إزاحة البكسلات أثناء التصيير على السطح الممثّل بالكائن الحالي. |
+| [get_RenderingOrigin](./get_renderingorigin/)() const | يعيد كائنًا من نوع [Point](../point/) يمثل أصل التصيير لكائن [Graphics](./) الحالي للتنقيط وللفُرش المتشابكة. |
+| [get_SmoothingMode](./get_smoothingmode/)() | يعيد قيمة تُظهر وضع التنعيم المستخدم أثناء التصيير على السطح الممثّل بالكائن الحالي. |
 | [get_TextContrast](./get_textcontrast/)() const | غير مُنفّذ. |
 | [get_TextRenderingHint](./get_textrenderinghint/)() | يعيد قيمة تُظهر جودة تصيير النص. |
-| [get_Transform](./get_transform/)() | يعيد التحويل الهندسي للعالم لكائن [Graphics](./) الحالي. |
-| [get_VisibleClipBounds](./get_visibleclipbounds/)() const | يعيد كائنًا من نوع [RectangleF](../rectanglef/) يمثل مستطيلًا محيطًا لمنطقة القص المرئية لكائن [Graphics](./) الحالي. |
+| [get_Transform](./get_transform/)() | يعيد التحويل الهندسي العالمي لكائن [Graphics](./) الحالي. |
+| [get_VisibleClipBounds](./get_visibleclipbounds/)() const | يعيد كائنًا من نوع [RectangleF](../rectanglef/) يمثل مستطيلًا محيطًا للمنطقة القابلة للقص المرئية لكائن [Graphics](./) الحالي. |
 | [GetHdc](./gethdc/)() | غير مُنفّذ. |
 | [GetNearestColor](./getnearestcolor/)(Color) | غير مُنفّذ. |
 | [GetSkCanvas](./getskcanvas/)() const |  |
@@ -174,49 +174,49 @@ class Graphics : public virtual System::Object
 | [IsVisible](./isvisible/)(float, float) | غير مُنفّذ. |
 | [IsVisible](./isvisible/)(float, float, float, float) | غير مُنفّذ. |
 | [IsVisible](./isvisible/)(int32_t, int32_t, int32_t, int32_t) | غير مُنفّذ. |
-| [MeasureCharacterRanges](./measurecharacterranges/)(const System::String\&, const SharedPtr\<Font\>\&, RectangleF, const SharedPtr\<StringFormat\>\&) | إرجاع مصفوفة من المناطق، كل منها يحد مواضع الأحرف في السلسلة المحددة. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const | إرجاع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const | إرجاع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة. |
+| [MeasureCharacterRanges](./measurecharacterranges/)(const System::String\&, const SharedPtr\<Font\>\&, RectangleF, const SharedPtr\<StringFormat\>\&) | يعيد مصفوفة من المناطق، كل منها يحدّ مواضع الأحرف في السلسلة المحددة. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const | يعيد حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const | يعيد حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد. |
 | [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&, int\&, int\&) const | غير مُنفّذ. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const | إرجاع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة. |
-| [MultiplyTransform](./multiplytransform/)(const SharedPtr\<Drawing2D::Matrix\>\&, Drawing2D::MatrixOrder) | يضرب مصفوفة التحويل العالمي لكائن [Graphics](./) الحالي بالمصفوفة المحددة. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const | يعيد حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد. |
+| [MultiplyTransform](./multiplytransform/)(const SharedPtr\<Drawing2D::Matrix\>\&, Drawing2D::MatrixOrder) | يضرب مصفوفة التحويل العالمية لكائن [Graphics](./) الحالي بالمصفوفة المحددة. |
 | [ReleaseHdc](./releasehdc/)() | غير مُنفّذ. |
 | [ReleaseHdc](./releasehdc/)(IntPtr) | غير مُنفّذ. |
-| [ResetClip](./resetclip/)() | يعيد تعيين منطقة القص لهذا الرسم إلى منطقة لا نهائية. |
-| [ResetTransform](./resettransform/)() | يعيد تعيين مصفوفة التحويل العالمي للكائن الحالي لتصبح مصفوفة هوية. |
+| [ResetClip](./resetclip/)() | يعيد تعيين منطقة القص لهذا الرسوم إلى منطقة لا نهائية. |
+| [ResetTransform](./resettransform/)() | يعيد تعيين مصفوفة التحويل العالمية للكائن الحالي لتصبح مصفوفة هوية. |
 | [Restore](./restore/)(const SharedPtr\<Drawing2D::GraphicsState\>\&) | يستعيد حالة هذا الكائن من الحالة المحفوظة. |
-| [RotateTransform](./rotatetransform/)(float, Drawing2D::MatrixOrder) | يطبق الدوران المحدد على مصفوفة التحويل العالمي لكائن [Graphics](./) الحالي بالترتيب المحدد. |
+| [RotateTransform](./rotatetransform/)(float, Drawing2D::MatrixOrder) | يطبق الدوران المحدد على مصفوفة التحويل العالمية لكائن [Graphics](./) الحالي بالترتيب المحدد. |
 | [Save](./save/)() | يحفظ الحالة الحالية لهذا الكائن ويعيد الحالة المحفوظة. |
-| [ScaleTransform](./scaletransform/)(float, float, Drawing2D::MatrixOrder) | يطبق متجه المقياس المحدد على مصفوفة التحويل العالمي للكائن الحالي. |
-| [set_Clip](./set_clip/)(const SharedPtr\<Region\>\&) | يضبط منطقة تحدد مساحة الرسم لسطح الرسم الممثَّل بواسطة الكائن الحالي. |
-| [set_CompositingMode](./set_compositingmode/)(Drawing2D::CompositingMode) | يضبط قيمة تحدد كيفية رسم الصور المركبة على السطح الممثَّل بواسطة الكائن الحالي. |
+| [ScaleTransform](./scaletransform/)(float, float, Drawing2D::MatrixOrder) | يطبق متجه القياس المحدد على مصفوفة التحويل العالمية للكائن الحالي. |
+| [set_Clip](./set_clip/)(const SharedPtr\<Region\>\&) | يضبط منطقة تحدّ مساحة الرسم لسطح الرسم الممثّل بالكيان الحالي. |
+| [set_CompositingMode](./set_compositingmode/)(Drawing2D::CompositingMode) | يضبط قيمة تحدد كيفية رسم الصور المركبة على السطح الممثّل بالكائن الحالي. |
 | [set_CompositingQuality](./set_compositingquality/)(Drawing2D::CompositingQuality) | يضبط قيمة تحدد مستوى الجودة المستخدم عند تركيب الصور. |
 | [set_InterpolationMode](./set_interpolationmode/)(Drawing2D::InterpolationMode) | يضبط قيمة تشير إلى وضع الاستيفاء المرتبط بالكائن الحالي. |
 | [set_PageScale](./set_pagescale/)(float) | يضبط التحجيم بين وحدات العالم ووحدات الصفحة لكائن [Graphics](./) الحالي. |
-| [set_PageUnit](./set_pageunit/)(GraphicsUnit) | يضبط وحدات القياس المستخدمة لإحداثيات الصفحة على السطح الممثَّل بواسطة الكائن الحالي. |
-| [set_PixelOffsetMode](./set_pixeloffsetmode/)(Drawing2D::PixelOffsetMode) | يضبط قيمة تحدد كيفية إزاحة البكسلات أثناء التصيير على السطح الممثَّل بواسطة الكائن الحالي. |
-| [set_RenderingOrigin](./set_renderingorigin/)(Point) | يضبط كائن [Point](../point/) يحدد أصل التصيير لكائن [Graphics](./) الحالي للتنقيط وللفُرَش المتشابكة. |
-| [set_SmoothingMode](./set_smoothingmode/)(Drawing2D::SmoothingMode) | يضبط قيمة تحدد وضع التنعيم المستخدم أثناء التصيير على السطح الممثَّل بواسطة الكائن الحالي. |
+| [set_PageUnit](./set_pageunit/)(GraphicsUnit) | يضبط وحدات القياس المستخدمة لإحداثيات الصفحة على السطح الممثّل بالكائن الحالي. |
+| [set_PixelOffsetMode](./set_pixeloffsetmode/)(Drawing2D::PixelOffsetMode) | يضبط قيمة تحدد كيفية إزاحة البكسلات أثناء التصيير على السطح الممثّل بالكائن الحالي. |
+| [set_RenderingOrigin](./set_renderingorigin/)(Point) | يضبط كائن [Point](../point/) يحدد أصل التصيير لكائن [Graphics](./) الحالي للتنقيط وللفُرش المتشابكة. |
+| [set_SmoothingMode](./set_smoothingmode/)(Drawing2D::SmoothingMode) | يضبط قيمة تحدد وضع التنعيم المستخدم أثناء التصيير على السطح الممثّل بالكائن الحالي. |
 | [set_TextContrast](./set_textcontrast/)(int32_t) | غير مُنفّذ. |
 | [set_TextRenderingHint](./set_textrenderinghint/)(Text::TextRenderingHint) | يضبط قيمة تحدد جودة تصيير النص. |
 | [set_Transform](./set_transform/)(const SharedPtr\<Drawing2D::Matrix\>\&) | يضبط التحويل الهندسي العالمي لكائن [Graphics](./) الحالي. |
-| [SetClip](./setclip/)(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثَّل بواسطة كائن [Graphics](./) الحالي إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
-| [SetClip](./setclip/)(Rectangle, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثَّل بواسطة كائن [Graphics](./) الحالي إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
-| [SetClip](./setclip/)(RectangleF, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثَّل بواسطة كائن [Graphics](./) الحالي إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
+| [SetClip](./setclip/)(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثّل بكائن [Graphics](./) الحالي لتكون نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
+| [SetClip](./setclip/)(Rectangle, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثّل بكائن [Graphics](./) الحالي لتكون نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
+| [SetClip](./setclip/)(RectangleF, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثّل بكائن [Graphics](./) الحالي لتكون نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
 | [SetClip](./setclip/)(const SharedPtr\<Graphics\>\&, Drawing2D::CombineMode) | غير مُنفّذ. |
-| [SetClip](./setclip/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثَّل بواسطة كائن [Graphics](./) الحالي إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة بواسطة مسار رسومي. |
+| [SetClip](./setclip/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) | يضبط منطقة القص لسطح الرسم الممثّل بكائن [Graphics](./) الحالي لتكون نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة بواسطة مسار رسومي. |
 | [TransformPoints](./transformpoints/)(Drawing2D::CoordinateSpace, Drawing2D::CoordinateSpace, const ArrayPtr\<System::Drawing::Point\>\&) | غير مُنفّذ. |
 | [TransformPoints](./transformpoints/)(Drawing2D::CoordinateSpace, Drawing2D::CoordinateSpace, const ArrayPtr\<System::Drawing::PointF\>\&) | غير مُنفّذ. |
 | [TranslateClip](./translateclip/)(int, int) | غير مُنفّذ. |
 | [TranslateClip](./translateclip/)(float, float) | غير مُنفّذ. |
-| [TranslateTransform](./translatetransform/)(float, float, Drawing2D::MatrixOrder) | يطبق متجه الإزاحة المحدد على مصفوفة التحويل العالمي لكائن [Graphics](./) الحالي. |
+| [TranslateTransform](./translatetransform/)(float, float, Drawing2D::MatrixOrder) | يطبق متجه الإزاحة المحدد على مصفوفة التحويل العالمية لكائن [Graphics](./) الحالي. |
 | [~Graphics](./~graphics/)() |  |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [DrawImageAbort](./drawimageabort/) | نوع كائن دالة رد الاتصال المستخدم كمعامل لطريقة DrawImage. |
-| [EnumerateMetafileProc](./enumeratemetafileproc/) | نوع كائن دالة رد الاتصال المستخدم كمعامل لطريقة EnumerateMetafile. |
+| [DrawImageAbort](./drawimageabort/) | نوع كائن دالة رد النداء المستخدم كمعامل لطريقة DrawImage. |
+| [EnumerateMetafileProc](./enumeratemetafileproc/) | نوع كائن دالة رد النداء المستخدم كمعامل لطريقة EnumerateMetafile. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

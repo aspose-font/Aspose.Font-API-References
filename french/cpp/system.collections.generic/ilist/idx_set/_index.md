@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IList::idx_set méthode"
 linktitle: "idx_set"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IList::idx_set méthode. Définit l'élément à l'index spécifié en C++."
+description: "System::Collections::Generic::IList::idx_set méthode. Définit l'élément à l'index sélectionné en C++."
 type: docs
-weight: 300
+weight: 400
 url: /fr/cpp/system.collections.generic/ilist/idx_set/
 ---
 ## IList::idx_set method
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IList<T>::idx_set(int index, T value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Index de l'élément à définir. |
+| index | int | [Index](../../../system/index/) de l'élément à définir. |
 | valeur | T | Valeur à affecter à l'élément sélectionné. |
 
 ## Voir aussi

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::FillPolygon Methode"
+title: "System::Drawing::Graphics::FillPolygon-Methode"
 linktitle: "FillPolygon"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Graphics::FillPolygon Methode. Füllt die Innenbereiche des angegebenen Polygons mit dem angegebenen Pinsel in C++."
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::FillPolygon(const SharedPtr<Brush> &brush, const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das die Parameter der Füllung angibt |
-| Punkte | const ArrayPtr\<Point\>\& | Ein Array, das die Punkte enthält, die das Polygon definieren |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/)‑Objekt, das die Parameter der Füllung angibt |
+| points | const ArrayPtr\<Point\>\& | Ein Array, das die Punkte enthält, die das Polygon definieren. |
 | fillMode | Drawing2D::FillMode | Der Füllmodus |
 
 ## Siehe auch
@@ -45,8 +45,8 @@ void System::Drawing::Graphics::FillPolygon(const SharedPtr<Brush> &brush, const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das die Parameter der Füllung angibt |
-| Punkte | const ArrayPtr\<PointF\>\& | Ein Array, das die Punkte enthält, die das Polygon definieren |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/)‑Objekt, das die Parameter der Füllung angibt |
+| points | const ArrayPtr\<PointF\>\& | Ein Array, das die Punkte enthält, die das Polygon definieren. |
 | fillMode | Drawing2D::FillMode | Der Füllmodus |
 
 ## Siehe auch

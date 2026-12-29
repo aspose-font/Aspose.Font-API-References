@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientmode/
 ## LinearGradientMode enum
 
 
-يمثل اتجاه تدرج خطي.
+يمثل اتجاه التدرج الخطي.
 
 ```cpp
 enum class LinearGradientMode

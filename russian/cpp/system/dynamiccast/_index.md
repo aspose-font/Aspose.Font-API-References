@@ -2,15 +2,15 @@
 title: "Метод System::DynamicCast"
 linktitle: "DynamicCast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DynamicCast. Выполняет динамическое приведение типов объектов Exception в C++."
+description: "Метод System::DynamicCast. Выполняет динамическое приведение типов к объектам Exception в C++."
 type: docs
-weight: 17000
+weight: 18500
 url: /ru/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
 
 
-Выполняет динамическое приведение типов объектов [Exception](../exception/).
+Выполняет динамическое приведение типов к объектам [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::DynamicCast(const TFrom &obj)
@@ -19,12 +19,12 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
-| TFrom | Тип исходного [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
+| TFrom | Исходный тип [Exception](../exception/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const TFrom\& | Указатель на источник. |
+| obj | const TFrom\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -40,7 +40,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## System::DynamicCast(SmartPtr\<TFrom\> const\&) method
 
 
-Выполняет динамическое приведение к объектам [SmartPtr](../smartptr/).
+Выполняет динамическое приведение объектов [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &&!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::DynamicCast(SmartPtr<TFrom> const &obj)
@@ -49,47 +49,16 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> const\& | Указатель источника. |
 
 ### ReturnValue
 
 Результат приведения, если приведение разрешено.
-
-## Deprecated
-Оставлено для обратной совместимости. Вместо этого используйте ExplicitCast.
-
-## См. также
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-Разворачивает упакованное перечисление с помощью приведения.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| TTo | Целевой тип перечисления. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Указатель на объект, из которого нужно извлечь данные. |
-
-### ReturnValue
-
-Разупакованное значение перечисления.
 
 ## Deprecated
 Оставлено для обратной совместимости. Вместо этого используйте ExplicitCast.
@@ -111,12 +80,12 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
 | TFrom | Тип [Object](../object/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> | Указатель источника. |
 
 ### ReturnValue
 
@@ -131,10 +100,41 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+Разупаковывает упакованное перечисление с помощью приведения.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| TTo | Тип целевого перечисления. |
+| TFrom | Тип исходного указываемого объекта. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | Указатель на объект, из которого нужно разупаковать данные. |
+
+### ReturnValue
+
+Разупакованное значение перечисления.
+
+## Deprecated
+Оставлено для обратной совместимости. Вместо этого используйте ExplicitCast.
+
+## См. также
+
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(std::nullptr_t) method
 
 
-Выполняет динамическое приведение нулевых объектов.
+Выполняет динамическое приведение типов к нулевым объектам.
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t) noexcept
@@ -143,7 +143,7 @@ template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t)
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
 
 ### ReturnValue
 
@@ -159,7 +159,7 @@ nullptr.
 ## System::DynamicCast(TFrom\&) method
 
 
-Выполняет динамическое приведение объектов, не являющихся указателями.
+Выполняет динамическое приведение типов к объектам, не являющимся указателями.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>::value &&!IsSmartPtr<TFrom>::value &&std::is_convertible<TTo, TFrom>::value, TTo>::type System::DynamicCast(TFrom &obj)
@@ -168,8 +168,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Целевой тип. |
-| TFrom | Исходный тип. |
+| TTo | Тип назначения. |
+| TFrom | Тип источника. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -189,7 +189,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 ## System::DynamicCast(TFrom) method
 
 
-Выполняет динамическое приведение из IntPtr в указатель.
+Выполняет динамическое приведение типов из IntPtr в указатель.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value &&std::is_same<IntPtr, TFrom>::value, TTo>::type System::DynamicCast(TFrom value) noexcept
@@ -198,12 +198,12 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Целевой тип. |
-| TFrom | Исходный тип. |
+| TTo | Тип назначения. |
+| TFrom | Тип источника. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TFrom | Исходное значение IntPtr. |
+| value | TFrom | Исходное значение IntPtr. |
 
 ### ReturnValue
 

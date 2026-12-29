@@ -1,16 +1,16 @@
 ---
 title: "System::LEqual-Methode"
-linktitle: "LEqual"
+linktitle: "Lgleich"
 second_title: "Aspose.Font für C++"
-description: "System::LEqual-Methode. Implementiert die ''<='' relative Musterübersetzung in C++."
+description: "System::LEqual-Methode. Implementiert die ''<='' relative Pattern‑Übersetzung in C++."
 type: docs
-weight: 23900
+weight: 25700
 url: /de/cpp/system/lequal/
 ---
 ## System::LEqual method
 
 
-Implementiert die '<=' relative Musterübersetzung.
+Implementiert die '<=' relative Pattern‑Übersetzung.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::LEqual(const ExpressionT &left, const ConstantT &constant)
@@ -20,7 +20,7 @@ template<class ExpressionT,class ConstantT> bool System::LEqual(const Expression
 | Parameter | Beschreibung |
 | --- | --- |
 | ExpressionT | Typ des linken Ausdrucks. |
-| ConstantT | Typ des Konstantenausdrucks. |
+| ConstantT | Typ des konstanten Ausdrucks. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<class ExpressionT,class ConstantT> bool System::LEqual(const Expression
 
 ### ReturnValue
 
-true, wenn die Typprüfung erfolgreich ist, sonst false.
+wahr, wenn die Typprüfung erfolgreich ist, sonst falsch.
 
 ## Siehe auch
 

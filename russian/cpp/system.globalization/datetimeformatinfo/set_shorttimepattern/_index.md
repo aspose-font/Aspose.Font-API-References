@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::set_ShortTimePattern"
 linktitle: "set_ShortTimePattern"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern метод. Устанавливает короткий шаблон времени в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::set_ShortTimePattern. Устанавливает короткий шаблон времени в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/
 ## DateTimeFormatInfo::set_ShortTimePattern method
 
 
-Устанавливает шаблон короткого времени.
+Устанавливает короткий шаблон времени.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_ShortTimePattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortTimePattern(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка формата. |
+| value | const String\& | Строка формата. |
 
 ## См. также
 

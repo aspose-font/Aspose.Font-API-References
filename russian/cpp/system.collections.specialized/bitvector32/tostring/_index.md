@@ -34,7 +34,7 @@ static String System::Collections::Specialized::BitVector32::ToString(const BitV
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const BitVector32\& | объект для преобразования |
+| value | const BitVector32\& | объект для преобразования |
 
 ### ReturnValue
 
@@ -43,7 +43,6 @@ static String System::Collections::Specialized::BitVector32::ToString(const BitV
 ## См. также
 
 * Class [String](../../../system/string/)
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

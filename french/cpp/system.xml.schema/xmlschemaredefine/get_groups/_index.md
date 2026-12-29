@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Xml::Schema::XmlSchemaRedefine::get_Groups"
-linktitle: "obtenir_Groupes"
+linktitle: "get_Groups"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaRedefine::get_Groups. Retourne le XmlSchemaObjectTable, pour tous les groupes du schéma, qui contient l'interprétation post-compilation de la valeur Groups en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaRedefine::get_Groups. Retourne le XmlSchemaObjectTable, pour tous les groupes du schéma, qui contient l'interprétation post‑compilation de la valeur Groups en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemaredefine/get_groups/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaredefine/get_groups/
 ## XmlSchemaRedefine::get_Groups method
 
 
-Retourne le [XmlSchemaObjectTable](../../xmlschemaobjecttable/), pour tous les groupes du schéma, qui contient l'interprétation post-compilation de la valeur **Groups**.
+Retourne le [XmlSchemaObjectTable](../../xmlschemaobjecttable/), pour tous les groupes du schéma, qui contient l'interprétation post‑compilation de la valeur **Groups**.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_Groups()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_Grou
 
 ### ReturnValue
 
-Le [XmlSchemaObjectTable](../../xmlschemaobjecttable/) pour tous les groupes du schéma. L'interprétation post-compilation de la valeur **Groups**.
+Le [XmlSchemaObjectTable](../../xmlschemaobjecttable/) pour tous les groupes du schéma. L'interprétation post‑compilation de la valeur **Groups**.
 
 ## Voir aussi
 

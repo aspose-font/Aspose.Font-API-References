@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_EncodingName метод"
 linktitle: "get_EncodingName"
 second_title: "Aspose.Font для C++"
-description: "System::Text::Encoding::get_EncodingName метод. Получает человекочитаемое название кодировки в C++."
+description: "System::Text::Encoding::get_EncodingName метод. Получает человекочитаемое имя кодировки в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/encoding/get_encodingname/

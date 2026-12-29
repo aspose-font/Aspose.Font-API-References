@@ -2,7 +2,7 @@
 title: "System::Func::Func конструктор"
 linktitle: "Func"
 second_title: "Aspose.Font для C++"
-description: "System::Func::Func конструктор. Конструктор по умолчанию, создающий null-Func в C++."
+description: "System::Func::Func конструктор. Конструктор по умолчанию, создающий null‑Func в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/func/func/
@@ -38,7 +38,6 @@ System::Func<Args>::Func(const Func &func)
 ## См. также
 
 * Class [Func](../)
-* Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(Func\&&) constructor
@@ -57,7 +56,6 @@ System::Func<Args>::Func(Func &&func) noexcept
 
 ## См. также
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

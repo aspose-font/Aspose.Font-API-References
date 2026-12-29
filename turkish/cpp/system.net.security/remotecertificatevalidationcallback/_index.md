@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Security::RemoteCertificateValidationCallback typedef"
 linktitle: "RemoteCertificateValidationCallback"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Security::RemoteCertificateValidationCallback typedef. C++'da uzak SSL sertifikasını doğrulamak için kullanılan bir kullanıcı temsilcisidir."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Security::RemoteCertificateValidationCallback typedef. C++'ta uzak SSL sertifikasını doğrulamak için kullanılan bir kullanıcı temsilcisi."
 type: docs
 weight: 700
 url: /tr/cpp/system.net.security/remotecertificatevalidationcallback/
@@ -13,9 +13,9 @@ url: /tr/cpp/system.net.security/remotecertificatevalidationcallback/
 Uzak SSL sertifikasını doğrulamak için kullanılan bir kullanıcı temsilcisi.
 
 ```cpp
-using System::Net::Security::RemoteCertificateValidationCallback =  System::MulticastDelegate<bool(
-    System::SharedPtr<Object>, System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate>,
-    System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Chain>, SslPolicyErrors)>
+using System::Net::Security::RemoteCertificateValidationCallback = System::MulticastDelegate<bool(
+   System::SharedPtr<Object>, System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate>,
+   System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Chain>, SslPolicyErrors)>
 ```
 
 ## Ayrıca Bakınız

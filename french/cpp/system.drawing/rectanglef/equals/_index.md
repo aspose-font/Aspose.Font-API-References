@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::RectangleF::Equals"
+title: "System::Drawing::RectangleF::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::Equals. Détermine si les rectangles représentés par l'objet actuel et l'objet spécifié sont identiques en C++."
+description: "System::Drawing::RectangleF::Equals méthode. Détermine si les rectangles représentés par l'objet actuel et l'objet spécifié sont identiques en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing/rectanglef/equals/
@@ -23,11 +23,10 @@ bool System::Drawing::RectangleF::Equals(const RectangleF &rect) const
 
 ### ReturnValue
 
-True si les rectangles représentés par l'objet actuel et l'objet spécifié sont identiques, sinon - false
+Vrai si les rectangles représentés par l'objet actuel et l'objet spécifié sont identiques, sinon - faux
 
 ## Voir aussi
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

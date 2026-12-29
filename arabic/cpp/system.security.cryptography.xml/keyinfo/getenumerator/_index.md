@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::GetEnumerator طريقة. يحصل على المُعدِّد في C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::GetEnumerator طريقة. يحصل على المُعدِّد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.xml/keyinfo/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.xml/keyinfo/getenumerator/
 ## KeyInfo::GetEnumerator method
 
 
-يحصل على المُعدِّد.
+يحصل على المُعدِّد.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<KeyInfoClause>>> System::Security::Cryptography::Xml::KeyInfo::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<KeyInfoClause>>> System::S
 
 ### ReturnValue
 
-مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا ويمكن استخدامه للتنقل عبر الكائن المتفاعل.
+مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا والذي يمكن استخدامه للتنقل عبر الكائن المتفاعل.
 
 ## انظر أيضًا
 

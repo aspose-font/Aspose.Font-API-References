@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo classe"
+title: "Aspose::Font::RenderingPath::LineTo class"
 linktitle: "LineTo"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::LineTo classe. Représente l'opération LineTo en C++."
+description: "Aspose::Font::RenderingPath::LineTo class. Représente l'opération LineTo en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.renderingpath/lineto/
@@ -27,7 +27,7 @@ class LineTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y](./get_y/)() const | Obtient la coordonnée y. |
 | [LineTo](./lineto/)(double, double) | Initialise un nouvel objet [LineTo](./). |
 | [Shift](./shift/)(double, double) override | Effectue un décalage selon les coordonnées x et y. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Transforme les coordonnées avec la matrice de transformation. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Transforme les coordonnées avec la matrice de transformation. |
 ## Voir aussi
 
 * Class [IPathSegment](../ipathsegment/)

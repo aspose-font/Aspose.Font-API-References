@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::get_ValidationEventSender Methode"
 linktitle: "get_ValidationEventSender"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::get_ValidationEventSender Methode. Gibt das Objekt zurück, das als Senderobjekt eines Validierungsereignisses in C++ gesendet wird."
+description: "System::Xml::Schema::XmlSchemaValidator::get_ValidationEventSender Methode. Gibt das Objekt zurück, das als Sender eines Validierungsereignisses in C++ übermittelt wird."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemavalidator/get_validationeventsender/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/get_validationeventsender/
 ## XmlSchemaValidator::get_ValidationEventSender method
 
 
-Gibt das Objekt zurück, das als Senderobjekt eines Validierungsereignisses gesendet wird.
+Gibt das als Sender‑Objekt eines Validierungs‑Ereignisses übermittelte Objekt zurück.
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::get_ValidationEventSender()
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::get_ValidationEventSe
 
 ### ReturnValue
 
-Ein [Object](../../../system/object/); standardmäßig ist dies das [XmlSchemaValidator](../)-Objekt.
+Ein [Object](../../../system/object/); standardmäßig ist dies das [XmlSchemaValidator](../) Objekt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

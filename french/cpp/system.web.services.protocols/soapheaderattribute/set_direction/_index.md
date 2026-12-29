@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction méthode"
+title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction method"
 linktitle: "set_Direction"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction méthode. Définit la direction de l'en-tête SOAP en C++."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction method. Définit la direction de l’en-tête SOAP en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.web.services.protocols/soapheaderattribute/set_direction/

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::idx_get metodo"
+title: "Metodo Aspose::Font::CffDataProviders::IStringIndexAdapter::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo idx_get della classe Aspose::Font::CffDataProviders::IStringIndexAdapter in C++."

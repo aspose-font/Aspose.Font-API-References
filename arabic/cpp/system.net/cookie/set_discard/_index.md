@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Cookie::set_Discard"
 linktitle: "set_Discard"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::set_Discard. يضبط قيمة السمة ''Discard'' في C++."
+description: "طريقة System::Net::Cookie::set_Discard. تعيين قيمة السمة ''Discard'' في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.net/cookie/set_discard/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_discard/
 ## Cookie::set_Discard method
 
 
-يضبط قيمة سمة 'Discard'.
+يضبط قيمة الخاصية 'Discard'.
 
 ```cpp
 void System::Net::Cookie::set_Discard(bool value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Discard(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

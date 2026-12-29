@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_NominalWidthX méthode"
-linktitle: "définir_NominalWidthX"
+linktitle: "set_NominalWidthX"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_NominalWidthX méthode. Obtient/definit nominalWidthX en C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_NominalWidthX méthode. Obtient/définit nominalWidthX en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_nominalwidthx/

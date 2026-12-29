@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509VerificationFlags énum"
 linktitle: "X509VerificationFlags"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser System::Security::Cryptography::X509Certificates::X509VerificationFlags enum en C++."
+description: "Comment utiliser l'énum System::Security::Cryptography::X509Certificates::X509VerificationFlags en C++."
 type: docs
-weight: 2500
+weight: 2800
 url: /fr/cpp/system.security.cryptography.x509certificates/x509verificationflags/
 ---
 ## X509VerificationFlags enum
@@ -20,20 +20,20 @@ enum class X509VerificationFlags
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| AucunDrapeau | 0 |  |
-| IgnorerNonValideDansLeTemps | 1 |  |
-| IgnorerCtlNonValideDansLeTemps | 2 |  |
-| IgnorerNonImbriquéDansLeTemps | 4 |  |
-| IgnorerContraintesDeBaseInvalides | 8 |  |
-| AutoriserAutoritéDeCertificationInconnue | 16 |  |
-| IgnorerMauvaiseUtilisation | 32 |  |
-| IgnorerNomInvalide | 64 |  |
-| IgnorerPolitiqueInvalide | 128 |  |
-| IgnorerFinRévocationInconnue | 256 |  |
-| IgnorerCtlSignataireRévocationInconnue | 512 |  |
-| IgnorerAutoritéDeCertificationRévocationInconnue | 1024 |  |
-| IgnorerRacineRévocationInconnue | 2048 |  |
-| TousLesDrapeaux | 4095 |  |
+| NoFlag | 0 |  |
+| IgnoreNotTimeValid | 1 |  |
+| IgnoreCtlNotTimeValid | 2 |  |
+| IgnoreNotTimeNested | 4 |  |
+| IgnoreInvalidBasicConstraints | 8 |  |
+| AllowUnknownCertificateAuthority | 16 |  |
+| IgnoreWrongUsage | 32 |  |
+| IgnoreInvalidName | 64 |  |
+| IgnoreInvalidPolicy | 128 |  |
+| IgnoreEndRevocationUnknown | 256 |  |
+| IgnoreCtlSignerRevocationUnknown | 512 |  |
+| IgnoreCertificateAuthorityRevocationUnknown | 1024 |  |
+| IgnoreRootRevocationUnknown | 2048 |  |
+| AllFlags | 4095 |  |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "طريقة System::TimeZoneInfo::IsAmbiguousTime"
 linktitle: "IsAmbiguousTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::IsAmbiguousTime. يتحقق مما إذا كان التاريخ والوقت المحددان غامضين ويمكن ربطهما بالعديد من توقيتات UTC في C++."
+description: "طريقة System::TimeZoneInfo::IsAmbiguousTime. يتحقق مما إذا كان التاريخ والوقت المحددان غامضين ويمكن ربطهما بالعديد من أوقات UTC في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system/timezoneinfo/isambiguoustime/

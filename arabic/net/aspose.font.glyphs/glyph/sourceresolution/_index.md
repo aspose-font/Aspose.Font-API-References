@@ -1,7 +1,7 @@
 ---
 title: "Glyph.SourceResolution"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Glyph. تسترجع دقة مجموعة أوامر المصدر"
+description: "خاصية Glyph. تحصل على دقة مجموعة الأوامر المصدرية."
 type: docs
 weight: 60
 url: /ar/net/aspose.font.glyphs/glyph/sourceresolution/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.glyphs/glyph/sourceresolution/
 public int SourceResolution { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Glyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

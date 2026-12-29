@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::MoveToFirstAttribute"
+title: "System::Xml::XmlValidatingReader::MoveToFirstAttribute طريقة"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::MoveToFirstAttribute. ينتقل إلى السمة الأولى في C++."
+description: "System::Xml::XmlValidatingReader::MoveToFirstAttribute طريقة. ينتقل إلى السمة الأولى في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.xml/xmlvalidatingreader/movetofirstattribute/

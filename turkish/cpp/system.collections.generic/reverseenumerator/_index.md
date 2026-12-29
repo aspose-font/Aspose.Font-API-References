@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::ReverseEnumerator sınıfı"
 linktitle: "ReverseEnumerator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::ReverseEnumerator sınıfı. Konteyner içinde ters yönde yineleme yapan yineleyici. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::ReverseEnumerator sınıfı. Kap içinde ters yönde yineleme yapan bir Enumerator. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Her zaman bu sınıfı System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 3800
+weight: 4300
 url: /tr/cpp/system.collections.generic/reverseenumerator/
 ---
 ## ReverseEnumerator class
@@ -19,17 +19,17 @@ template<typename Container,typename Element>class ReverseEnumerator : public Sy
 
 | Parametre | Açıklama |
 | --- | --- |
-| Container | İçinden geçilecek konteyner. |
-| Element | Eleman tipi. |
+| Kapsayıcı | İçinde yineleme yapılacak kapsayıcı. |
+| Öğe | Öğe türü. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
 | [get_Current](./get_current/)() const override | 'current' öğesini alır. |
 | [IsValid](./isvalid/)() const | [MoveNext()](./movenext/) çağrılıp çağrılmadığını ve sonun ulaşılmadığını kontrol eder. |
-| [MoveNext](./movenext/)() override | Yineleyici tarzı artış. |
-| [Reset](./reset/)() override | Elemanları yeniden yinelemek için yineleyiciyi sıfırlar. |
-| [ReverseEnumerator](./reverseenumerator/)(const Object::ptr\&, Container\&) | Yineleyiciyi başlatır. |
+| [MoveNext](./movenext/)() override | Enumerator tarzı artırma. |
+| [Reset](./reset/)() override | Elemanları yeniden yinelemek için enumerator'ı sıfırlar. |
+| [ReverseEnumerator](./reverseenumerator/)(const Object::ptr\&, Container\&) | İteratörü başlatır. |
 | virtual [~ReverseEnumerator](./~reverseenumerator/)() | Yıkıcı. |
 
 ## Ayrıca Bakınız

@@ -1,10 +1,10 @@
 ---
 title: "System::MakeScopeGuard yöntemi"
-linktitle: "MakeScopeGuard"
-second_title: "Aspose.Font için C++"
-description: "System::MakeScopeGuard yöntemi. ScopedGuard sınıfının C++ içinde örneklerini oluşturan bir fabrika işlevi."
+linktitle: "KapsamKoruyucuOluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::MakeScopeGuard yöntemi. C++'da ScopedGuard sınıfının örneklerini oluşturan bir fabrika işlevi."
 type: docs
-weight: 24800
+weight: 26600
 url: /tr/cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method

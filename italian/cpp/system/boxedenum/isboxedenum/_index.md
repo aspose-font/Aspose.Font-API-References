@@ -10,7 +10,7 @@ url: /it/cpp/system/boxedenum/isboxedenum/
 ## BoxedEnum::IsBoxedEnum method
 
 
-Determina se l'oggetto corrente rappresenta un valore incapsulato di tipo enum.
+Determina se l'oggetto corrente rappresenta un valore boxed di tipo enum.
 
 ```cpp
 bool System::BoxedEnum<E, UT>::IsBoxedEnum() override

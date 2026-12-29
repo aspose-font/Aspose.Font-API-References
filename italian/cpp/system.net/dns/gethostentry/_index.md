@@ -10,7 +10,7 @@ url: /it/cpp/system.net/dns/gethostentry/
 ## Dns::GetHostEntry(String) method
 
 
-Crea una nuova istanza della classe IPHostEntry utilizzando la stringa specificata che contiene un nome host o un indirizzo IP.
+Crea una nuova istanza della classe IPHostEntry usando la stringa specificata che contiene un nome host o un indirizzo IP.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String hostNameOrAddress)
@@ -36,7 +36,7 @@ Una nuova istanza della classe IPHostEntry.
 ## Dns::GetHostEntry(System::SharedPtr\<IPAddress\>) method
 
 
-Crea una nuova istanza della classe IPHostEntry utilizzando l'indirizzo IP specificato.
+Crea una nuova istanza IPHostEntry-class utilizzando l'indirizzo IP specificato.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::SharedPtr<IPAddress> address)
@@ -45,7 +45,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::Sha
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo IP. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo IP. |
 
 ### ReturnValue
 

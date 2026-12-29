@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/get_ownerelement/
 ## XmlAttribute::get_OwnerElement method
 
 
-تُرجع الـ[XmlElement](../../xmlelement/) التي تنتمي إليها السمة.
+تُرجع [XmlElement](../../xmlelement/) التي تنتمي إليها السمة.
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlAttribute::get_OwnerElement()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlAttribute::get_OwnerElement()
 
 ### ReturnValue
 
-الـ[XmlElement](../../xmlelement/) الذي تنتمي إليه السمة أو **nullptr** إذا لم تكن هذه السمة جزءًا من [XmlElement](../../xmlelement/).
+[XmlElement](../../xmlelement/) التي تنتمي إليها السمة أو **nullptr** إذا لم تكن هذه السمة جزءًا من [XmlElement](../../xmlelement/).
 
 ## انظر أيضًا
 

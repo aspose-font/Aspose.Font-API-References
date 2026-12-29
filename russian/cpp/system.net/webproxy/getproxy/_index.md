@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::GetProxy метод"
 linktitle: "GetProxy"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::GetProxy метод. Возвращает проксируемый URI для веб‑запроса в C++."
+description: "System::Net::WebProxy::GetProxy метод. Возвращает проксированный URI для веб‑запроса в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/webproxy/getproxy/
@@ -23,7 +23,7 @@ System::SharedPtr<Uri> System::Net::WebProxy::GetProxy(System::SharedPtr<Uri> de
 
 ### ReturnValue
 
-Проксируемый URI.
+Проксированный URI.
 
 ## См. также
 

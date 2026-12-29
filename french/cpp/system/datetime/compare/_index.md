@@ -19,8 +19,8 @@ static constexpr int System::DateTime::Compare(DateTime t1, DateTime t2)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| t1 | DateTime | Le premier comparande |
-| t2 | DateTime | Le deuxième comparande |
+| t1 | DateTime | Le premier comparand |
+| t2 | DateTime | Le deuxième comparand |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une valeur inférieure à 0 si **t1** est antérieur à **t2** ; 0 si **t1** e
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

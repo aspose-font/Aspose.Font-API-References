@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode"
+title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method"
 linktitle: "Decode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode. تقوم بفك ترميز الاسم باستخدام المعلمات المحددة بواسطة العلامات في C++."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method. يفك تشفير الاسم باستخدام المعلمات المحددة بواسطة العلامات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.x509certificates/x500distinguishedname/decode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x500distinguishedname
 ## X500DistinguishedName::Decode method
 
 
-يفك شفرة الاسم باستخدام المعلمات المحددة بواسطة العلامات.
+يفك تشفير الاسم باستخدام المعلمات المحددة بواسطة العلامات.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode(X500DistinguishedNameFlags flags) const
@@ -19,11 +19,11 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الأعلام | X500DistinguishedNameFlags | تقاطع بتّي للعلامات التي سيتم استخدامها. |
+| الأعلام | X500DistinguishedNameFlags | تقاطع بتّي للعلامات للاستخدام. |
 
 ### ReturnValue
 
-اسم مفكك الترميز.
+اسم مفكك تشفيره.
 
 ## انظر أيضًا
 

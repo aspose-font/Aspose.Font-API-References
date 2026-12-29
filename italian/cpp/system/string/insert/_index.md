@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::String::Insert"
-linktitle: "Insert"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::Insert. Inserisce una sottostringa nella posizione specificata in C++."
 type: docs
@@ -19,8 +19,8 @@ String System::String::Insert(int startIndex, const String &value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| startIndex | int | Indice in questa stringa da cui iniziare l'inserimento. |
-| valore | const String\& | Stringa da inserire. |
+| startIndex | int | [Index](../../index/) in questa stringa da cui iniziare l'inserimento. |
+| valore | const String\\& | Stringa da inserire. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ String System::String::Insert(int startIndex, const String &value) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509NameType enum"
+title: "تعداد System::Security::Cryptography::X509Certificates::X509NameType"
 linktitle: "X509NameType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509NameType enum. نوع الاسم المحتوى في شهادة X.509 والذي يتعلق إما بالمُصدر أو بالموضوع في الشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509NameType تعداد. نوع الاسم الموجود في شهادة X.509 والذي يتعلق إما بالمُصدر أو بالموضوع في الشهادة في C++."
 type: docs
-weight: 2300
+weight: 2600
 url: /ar/cpp/system.security.cryptography.x509certificates/x509nametype/
 ---
 ## X509NameType enum
@@ -20,7 +20,7 @@ enum class X509NameType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| SimpleName | 0 | الاسم البسيط للموضوع أو المُصدر. |
+| SimpleName | 0 | اسم بسيط للموضوع أو المُصدر. |
 | EmailName | 1 | عنوان البريد الإلكتروني. |
 | UpnName | 2 | اسم UPN. |
 | DnsName | 3 | اسم DNS. |

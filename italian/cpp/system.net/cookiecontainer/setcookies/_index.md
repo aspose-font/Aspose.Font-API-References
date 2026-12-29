@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookiecontainer/setcookies/
 ## CookieContainer::SetCookies method
 
 
-Copia i cookie dall'intestazione specificata alla raccolta e li associa all'URI specificato.
+Copia i cookie dall'intestazione specificata alla collezione e li associa all'URI specificato.
 
 ```cpp
 void System::Net::CookieContainer::SetCookies(System::SharedPtr<Uri> uri, String cookieHeader)

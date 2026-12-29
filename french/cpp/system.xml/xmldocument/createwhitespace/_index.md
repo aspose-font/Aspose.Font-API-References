@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocument::CreateWhitespace"
+title: "System::Xml::XmlDocument::CreateWhitespace méthode"
 linktitle: "CreateWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::CreateWhitespace. Crée un nœud XmlWhitespace en C++."
+description: "System::Xml::XmlDocument::CreateWhitespace méthode. Crée un nœud XmlWhitespace en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml/xmldocument/createwhitespace/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWhitespace> System::Xml::XmlDocument::CreateWhitespace(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const String\& | La chaîne doit contenir uniquement les caractères suivants **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
+| text | const String\& | La chaîne doit contenir uniquement les caractères suivants **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
 
 ### ReturnValue
 

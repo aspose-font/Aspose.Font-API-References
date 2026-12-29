@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::get_Name-Methode"
+title: "System::Xml::XmlDocument::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::get_Name-Methode. Gibt den qualifizierten Namen des Knotens in C++ zurück."

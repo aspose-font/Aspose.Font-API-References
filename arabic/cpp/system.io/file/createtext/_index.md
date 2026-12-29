@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::CreateText"
+title: "System::IO::File::CreateText method"
 linktitle: "CreateText"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::CreateText. تنشئ ملفًا جديدًا أو تفتح ملفًا موجودًا لكتابة نص مشفر بـ UTF-8 في C++."
+description: "System::IO::File::CreateText method. ينشئ ملفًا جديدًا أو يفتح ملفًا موجودًا للكتابة بنص مشفر بـ UTF-8 في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/file/createtext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/createtext/
 ## File::CreateText method
 
 
-ينشئ ملفًا جديدًا أو يفتح ملفًا موجودًا لكتابة نص بترميز UTF-8.
+ينشئ ملفًا جديدًا أو يفتح ملفًا موجودًا لكتابة نص مشفر بترميز UTF-8.
 
 ```cpp
 static StreamWriterPtr System::IO::File::CreateText(const String &path)

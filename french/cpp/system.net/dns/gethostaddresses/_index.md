@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::GetHostAddresses méthode"
+title: "Méthode System::Net::Dns::GetHostAddresses"
 linktitle: "GetHostAddresses"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Dns::GetHostAddresses. Retourne une collection d'adresses IP du nom d'hôte ou de l'adresse IP spécifié en C++."
+description: "Méthode System::Net::Dns::GetHostAddresses. Retourne une collection d'adresses IP du nom d'hôte ou de l'adresse IP spécifié(e) en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net/dns/gethostaddresses/
@@ -19,7 +19,7 @@ static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::GetHostA
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hostNameOrAddress | String | La chaîne qui contient un nom d'hôte ou une adresse IP. |
+| hostNameOrAddress | Chaîne | La chaîne qui contient un nom d'hôte ou une adresse IP. |
 
 ### ReturnValue
 

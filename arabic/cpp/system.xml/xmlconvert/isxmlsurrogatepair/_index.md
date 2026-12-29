@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::IsXmlSurrogatePair"
 linktitle: "IsXmlSurrogatePair"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::IsXmlSurrogatePair. تتحقق مما إذا كان زوج الأحرف البديلة المُمرَّر هو حرف XML صالح في C++."
+description: "طريقة System::Xml::XmlConvert::IsXmlSurrogatePair. يتحقق مما إذا كان زوج الأحرف البديلة الممرّر هو حرف XML صالح في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
 ## XmlConvert::IsXmlSurrogatePair method
 
 
-يفحص ما إذا كان زوج الحروف البديلة المُمرَّ هو حرف XML صالح.
+يتحقق مما إذا كان الزوج البديل من الأحرف المُمرَّر حرف XML صالح.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlSurrogatePair(char16_t lowChar, char16_t highChar)

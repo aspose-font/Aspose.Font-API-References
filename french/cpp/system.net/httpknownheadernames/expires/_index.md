@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Expires champ"
-linktitle: "Expiration"
+linktitle: "Expires"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Expires champ. Le nom d'en-tête ''Expires'' en C++."
 type: docs

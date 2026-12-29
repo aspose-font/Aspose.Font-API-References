@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_CurrentCulture()
 
 ### ReturnValue
 
-مؤشر إلى مُقارن الثقافة الحالية.
+مؤشر إلى مقارن الثقافة الحالية.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAs-Methode"
+title: "System::Xml::XmlReader::ReadElementContentAs Methode"
 linktitle: "ReadElementContentAs"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadElementContentAs-Methode. Liest den Elementinhalt als den angeforderten Typ in C++."
+description: "System::Xml::XmlReader::ReadElementContentAs Methode. Liest den Elementinhalt als den angeforderten Typ in C++."
 type: docs
 weight: 5200
 url: /de/cpp/system.xml/xmlreader/readelementcontentas/
@@ -20,7 +20,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Der Typ des zurückzugebenden Werts. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)-Objekt, das verwendet wird, um alle Namespace-Präfixe im Zusammenhang mit der Typkonvertierung aufzulösen. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) Objekt, das verwendet wird, um alle Namespace‑Präfixe im Zusammenhang mit der Typkonvertierung aufzulösen. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Der Elementinhalt, konvertiert in das angeforderte typisierte Objekt.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)
@@ -38,7 +37,7 @@ Der Elementinhalt, konvertiert in das angeforderte typisierte Objekt.
 ## XmlReader::ReadElementContentAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>, String, String) method
 
 
-Überprüft, ob der angegebene lokale Name und die Namespace-URI mit denen des aktuellen Elements übereinstimmen, und liest anschließend den Elementinhalt als den angeforderten Typ.
+Überprüft, ob der angegebene lokale Name und die Namespace‑URI mit denen des aktuellen Elements übereinstimmen, und liest dann den Elementinhalt als den angeforderten Typ.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> namespaceResolver, String localName, String namespaceURI)
@@ -48,7 +47,7 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAs(const Typ
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Der Typ des zurückzugebenden Werts. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)-Objekt, das verwendet wird, um alle Namespace-Präfixe im Zusammenhang mit der Typkonvertierung aufzulösen. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) Objekt, das verwendet wird, um alle Namespace‑Präfixe im Zusammenhang mit der Typkonvertierung aufzulösen. |
 | localName | String | Der lokale Name des Elements. |
 | namespaceURI | String | Die Namespace-URI des Elements. |
 
@@ -59,7 +58,6 @@ Der Elementinhalt, konvertiert in das angeforderte typisierte Objekt.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [String](../../../system/string/)

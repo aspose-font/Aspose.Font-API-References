@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult méthode"
 linktitle: "GetResult"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult méthode. Termine l'opération d'await en C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult méthode. Termine l’opération await en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/getresult/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/getresu
 ## YieldAwaiter::GetResult method
 
 
-Termine l'opération d'await.
+Termine l'opération d'attente.
 
 ```cpp
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult() const

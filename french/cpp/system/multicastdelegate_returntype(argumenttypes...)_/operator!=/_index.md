@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!= method"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!= méthode"
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!= method. Détermine si deux instances de MulticastDelegate - l'objet actuel et l'objet spécifié - sont inégales en C++."
+description: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=. Détermine si deux instances de MulticastDelegate - l'objet actuel et l'objet spécifié - sont inégales en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator!=/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator!=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=(const MulticastDelegate\&) const method
 
 
-Détermine si deux instances de MulticastDelegate - l'objet actuel et l'objet spécifié - sont inégales.
+Détermine si deux instances de **MulticastDelegate** - l'objet courant et l'objet spécifié - sont inégales.
 
 ```cpp
 bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const MulticastDelegate &other) const
@@ -23,7 +23,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const M
 
 ### ReturnValue
 
-Vrai si les deux objets représentent la même collection de délégués, sinon - false
+Vrai si les deux objets représentent la même collection de délégués, sinon - faux
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const s
 
 ### ReturnValue
 
-Vrai si la collection de délégués n'est pas vide, sinon - false
+Vrai si la collection de délégués n'est pas vide, sinon - faux
 
 ## Voir aussi
 

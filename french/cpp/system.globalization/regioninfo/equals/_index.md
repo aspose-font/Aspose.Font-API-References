@@ -19,7 +19,6 @@ bool System::Globalization::RegionInfo::Equals(SharedPtr<Object> value) override
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

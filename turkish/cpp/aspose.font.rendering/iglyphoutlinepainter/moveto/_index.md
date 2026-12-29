@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo metodu"
+title: "Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo yöntemi"
 linktitle: "MoveTo"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo metodu. C++'da MoveTo işlemini işler."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo yöntemi. C++'ta MoveTo işlemini işler."
 type: docs
 weight: 400
 url: /tr/cpp/aspose.font.rendering/iglyphoutlinepainter/moveto/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.rendering/iglyphoutlinepainter/moveto/
 MoveTo işlemini işler.
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo(System::SharedPtr<Aspose::Font::RenderingPath::MoveTo> moveTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo(const System::SharedPtr<Aspose::Font::RenderingPath::MoveTo> &moveTo)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| moveTo | System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\> | MoveTo referansı |
+| moveTo | const System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\>\& | MoveTo referansı |
 
 ## Ayrıca Bakınız
 

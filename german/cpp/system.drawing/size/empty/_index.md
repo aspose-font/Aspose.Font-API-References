@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Size::Empty Feld"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Size::Empty Feld. Eine leere Instanz der Size-Klasse, deren Breiten- und Höhenwerte 0 sind in C++."
+description: "System::Drawing::Size::Empty Feld. Eine leere Instanz der Size‑Klasse, deren Breiten- und Höhenwerte 0 in C++ sind."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing/size/empty/

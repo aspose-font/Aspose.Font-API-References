@@ -53,7 +53,7 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| port | int32_t | die lokale Portnummer, von der aus Sie kommunizieren möchten. |
+| Port | int32_t | die lokale Portnummer, von der aus Sie kommunizieren möchten. |
 
 ## Siehe auch
 
@@ -72,7 +72,7 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port, AddressFamily family)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| port | int32_t | die lokale Portnummer, von der aus Sie kommunizieren möchten. |
+| Port | int32_t | die lokale Portnummer, von der aus Sie kommunizieren möchten. |
 | Familie | AddressFamily | Wert, der das Adressierungsschema des Sockets angibt. |
 
 ## Siehe auch
@@ -84,7 +84,7 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port, AddressFamily family)
 ## UdpClient::UdpClient(String, int32_t) constructor
 
 
-Erstellt eine neue Instanz der [UdpClient](../)-Klasse und verbindet sich mit dem angegebenen entfernten Host am angegebenen Port.
+Erstellt eine neue Instanz der [UdpClient](../)-Klasse und verbindet sich mit dem angegebenen Remote-Host am angegebenen Port.
 
 ```cpp
 System::Net::Sockets::UdpClient::UdpClient(String hostname, int32_t port)
@@ -93,8 +93,8 @@ System::Net::Sockets::UdpClient::UdpClient(String hostname, int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hostname | String | Der Name des entfernten DNS-Hosts, zu dem Sie sich verbinden möchten. |
-| port | int32_t | Die lokale Portnummer, von der aus Sie kommunizieren möchten. |
+| Hostname | String | Der Name des entfernten DNS-Hosts, zu dem Sie eine Verbindung herstellen möchten. |
+| Port | int32_t | Die lokale Portnummer, von der aus Sie kommunizieren möchten. |
 
 ## Siehe auch
 

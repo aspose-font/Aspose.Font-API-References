@@ -1,5 +1,5 @@
 ---
-title: "constructeur System::ArraySegment::ArraySegment"
+title: "System::ArraySegment::ArraySegment constructeur"
 linktitle: "ArraySegment"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur ArraySegment de la classe System::ArraySegment en C++."

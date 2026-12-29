@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::MoveToAttribute Methode"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::MoveToAttribute Methode. Wechselt zum Attribut mit dem angegebenen Index in C++."
+description: "System::Xml::XmlTextReader::MoveToAttribute Methode. Bewegt sich zum Attribut mit dem angegebenen Index in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system.xml/xmltextreader/movetoattribute/
@@ -29,7 +29,7 @@ void System::Xml::XmlTextReader::MoveToAttribute(int32_t i) override
 ## XmlTextReader::MoveToAttribute(String, String) method
 
 
-Wechselt zum Attribut mit dem angegebenen lokalen Namen und Namespace-URI.
+Wechselt zum Attribut mit dem angegebenen lokalen Namen und der Namespace-URI.
 
 ```cpp
 bool System::Xml::XmlTextReader::MoveToAttribute(String localName, String namespaceURI) override

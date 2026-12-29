@@ -2,15 +2,15 @@
 title: "System::operator* Methode"
 linktitle: "operator*"
 second_title: "Aspose.Font für C++"
-description: "System::operator* Methode. Gibt eine neue Instanz der Decimal‑Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation des angegebenen Wertes und des von dem angegebenen Decimal‑Objekt repräsentierten Wertes in C++ ist."
+description: "System::operator* Methode. Gibt eine neue Instanz der Decimal‑Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation des angegebenen Wertes und des durch das angegebene Decimal‑Objekt repräsentierten Wertes in C++ ist."
 type: docs
-weight: 27500
+weight: 29500
 url: /de/cpp/system/operator_/
 ---
 ## System::operator* method
 
 
-Gibt eine neue Instanz der [Decimal](../decimal/) Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation des angegebenen Wertes und des von dem angegebenen [Decimal](../decimal/) Objekt repräsentierten Wertes ist.
+Gibt eine neue Instanz der [Decimal](../decimal/) Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation des angegebenen Wertes und des durch das angegebene [Decimal](../decimal/) Objekt repräsentierten Wertes ist.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator*(const T &x, const Decimal &d)
@@ -24,7 +24,7 @@ template<typename T,typename _> Decimal System::operator*(const T &x, const Deci
 
 ### ReturnValue
 
-Eine neue Instanz der [Decimal](../decimal/) Klasse, die einen Wert darstellt, der das Ergebnis der Multiplikation von **x** und dem von **d** repräsentierten Wert ist.
+Eine neue Instanz der [Decimal](../decimal/) Klasse, die einen Wert darstellt, der das Ergebnis der Multiplikation von **x** und dem von **d** dargestellten Wert ist.
 
 ## Siehe auch
 
@@ -35,10 +35,10 @@ Eine neue Instanz der [Decimal](../decimal/) Klasse, die einen Wert darstellt, d
 Titel: System::operator< Methode
 Linktitel: operator<
 second_title: Aspose.Font für C++
-description: 'System::operator< Methode. Bestimmt, ob der angegebene Wert kleiner ist als der von dem angegebenen Nullable-Objekt dargestellte Wert, indem operator<() auf diese Werte in C++ angewendet wird.'
+Beschreibung: 'System::operator< Methode. Bestimmt, ob der angegebene Wert kleiner ist als der von dem angegebenen Nullable-Objekt dargestellte Wert, indem operator<() auf diese Werte in C++ angewendet wird.'
 type: docs
-weight: 28700
-url: /cpp/system/operator_/
+Gewicht: 30700
+URL: /cpp/system/operator_/
 ---
 ## System::operator<(const T1\&, const Nullable\<T2\>\&) method
 
@@ -129,10 +129,10 @@ bool System::operator<(std::nullptr_t, TimeSpan)
 Titel: System::operator> Methode
 Linktitel: operator>
 second_title: Aspose.Font für C++
-description: 'System::operator> Methode. Bestimmt, ob der angegebene Wert größer ist als der von dem angegebenen Nullable-Objekt dargestellte Wert, indem operator>() auf diese Werte in C++ angewendet wird.'
+Beschreibung: 'System::operator> Methode. Bestimmt, ob der angegebene Wert größer ist als der von dem angegebenen Nullable-Objekt dargestellte Wert, indem operator>() auf diese Werte in C++ angewendet wird.'
 type: docs
-weight: 34200
-url: /cpp/system/operator_/
+Gewicht: 36200
+URL: /cpp/system/operator_/
 ---
 ## System::operator>(const T1\&, const Nullable\<T2\>\&) method
 

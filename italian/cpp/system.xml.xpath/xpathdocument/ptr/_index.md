@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.xpath/xpathdocument/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XPath::XPathDocument::Ptr =  SharedPtr<XPathDocument>
+using System::Xml::XPath::XPathDocument::Ptr = SharedPtr<XPathDocument>
 ```
 
 ## Vedi anche

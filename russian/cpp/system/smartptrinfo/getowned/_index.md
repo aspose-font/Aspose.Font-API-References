@@ -2,7 +2,7 @@
 title: "System::SmartPtrInfo::getOwned метод"
 linktitle: "getOwned"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtrInfo::getOwned метод. Получает объект, принадлежащий указателю, в C++."
+description: "System::SmartPtrInfo::getOwned метод. Получает указатель, владеющий объектом, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/smartptrinfo/getowned/
@@ -19,7 +19,7 @@ Object * System::SmartPtrInfo::getOwned() const
 
 ### ReturnValue
 
-Необработанный указатель на объект, принадлежащий умному указателю.
+Сырой указатель на объект, которым владеет умный указатель.
 
 ## См. также
 

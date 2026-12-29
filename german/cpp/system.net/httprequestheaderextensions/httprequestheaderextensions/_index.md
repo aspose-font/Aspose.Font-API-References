@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions-Konstruktor"
+title: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions Konstruktor"
 linktitle: "HttpRequestHeaderExtensions"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions-Konstruktor. Der gelöschte Standardkonstruktor in C++."
+description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions Konstruktor. Der gelöschte Standardkonstruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net/httprequestheaderextensions/httprequestheaderextensions/

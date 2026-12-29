@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::TransitionTime::get_IsFixedDateRule"
+title: "System::TimeZoneInfo::TransitionTime::get_IsFixedDateRule méthode"
 linktitle: "get_IsFixedDateRule"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::TransitionTime::get_IsFixedDateRule. Renvoie la valeur qui indique si le changement d'heure se produit à une date et une heure fixes ou à une date et une heure flottantes en C++."
+description: "System::TimeZoneInfo::TransitionTime::get_IsFixedDateRule méthode. Retourne la valeur qui indique si le changement d'heure se produit à une date et une heure fixes ou à une date et une heure flottantes en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/timezoneinfo/transitiontime/get_isfixeddaterule/

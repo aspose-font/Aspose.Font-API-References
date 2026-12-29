@@ -19,7 +19,7 @@ SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputS
 
 ### ReturnValue
 
-Только для чтения объект [XmlWriterSettings](../../../system.xml/xmlwritersettings/), содержащий информацию о выводе, полученную из элемента **xsl:output** таблицы стилей. Это значение может быть **nullptr**.
+Объект [XmlWriterSettings](../../../system.xml/xmlwritersettings/) только для чтения, содержащий информацию о выводе, полученную из элемента **xsl:output** таблицы стилей. Это значение может быть **nullptr**.
 
 ## См. также
 

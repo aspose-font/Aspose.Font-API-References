@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Collections::ICollection"
+title: "classe System::Collections::ICollection"
 linktitle: "ICollection"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Collections::ICollection. Definisce l'interfaccia di collezione non generica in C++."
+description: "classe System::Collections::ICollection. Definisce un'interfaccia di collezione non generica in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections/icollection/
@@ -19,7 +19,7 @@ class ICollection : public System::Collections::IEnumerable
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di elemento. |
+| T | Tipo elemento. |
 ## Metodi
 
 | Metodo | Descrizione |

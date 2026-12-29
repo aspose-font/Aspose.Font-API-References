@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattributecollection/setnameditem/
 ## XmlAttributeCollection::SetNamedItem method
 
 
-Добавляет [XmlNode](../../xmlnode/) используя результат его [XmlNode::get_Name](../../xmlnode/get_name/).
+Добавляет [XmlNode](../../xmlnode/) с использованием результата его [XmlNode::get_Name](../../xmlnode/get_name/).
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttributeCollection::SetNamedItem(SharedPtr<XmlNode> node) override
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttributeCollection::SetNamedItem(SharedPtr<X
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| node | SharedPtr\<XmlNode\> | Узел‑атрибут для хранения в этой коллекции. Позже узел будет доступен по имени узла. Если в коллекции уже присутствует узел с таким именем, он будет заменён новым; в противном случае узел будет добавлен в конец коллекции. |
+| node | SharedPtr\<XmlNode\> | Узел атрибута для хранения в этой коллекции. Позже узел будет доступен по имени узла. Если узел с таким именем уже присутствует в коллекции, он заменяется новым; в противном случае узел добавляется в конец коллекции. |
 
 ### ReturnValue
 

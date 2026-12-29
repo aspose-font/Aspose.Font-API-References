@@ -1,7 +1,7 @@
 ---
-title: "Enum FontSavingFormats"
+title: "Enumeración FontSavingFormats"
 second_title: "Aspose.Font para JavaScript vía C++"
-description: "Aspose.Font.FontSavingFormats enum. Especifica el tipo de fuente"
+description: "Enumeración Aspose.Font.FontSavingFormats. Especifica el tipo de fuente"
 type: docs
 weight: 110
 url: /es/javascript-cpp/enumerations/fontsavingformats/
@@ -19,7 +19,7 @@ public enum FontSavingFormats
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
 | TTF | `0` | Formato de fuente TTF (TrueType). |
-| WOFF | `1` | WOFF (Web Open Font Format). |
+| WOFF | `1` | WOFF (Formato de Fuente Web Abierto). |
 | WOFF2 | `2` | Formato de archivo WOFF 2.0 |
 | SVG | `3` | Formato de fuente SVG (Scalable Vector Graphics) |
 | OTF | `4` | Formato de fuente OTF (OpenType) |

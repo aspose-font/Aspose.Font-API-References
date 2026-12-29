@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::CopyTo метод"
+title: "Метод System::IO::FileInfo::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileInfo::CopyTo метод. Копирует файл, представленный текущим объектом, в указанное место. Если файл назначения уже существует, копирование завершается с ошибкой в C++."
+description: "Метод System::IO::FileInfo::CopyTo. Копирует файл, представленный текущим объектом, в указанное место. Если файл назначения уже существует, копирование завершается неудачей в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/fileinfo/copyto/
@@ -19,7 +19,7 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| destFileName | const String\& | Имя целевого файла |
+| destFileName | const String\& | Имя файла назначения |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName, bool overwr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| destFileName | const String\& | Имя целевого файла |
-| перезаписать | bool | True, если существующий файл назначения следует перезаписать, false, если копирование должно завершиться ошибкой, если файл назначения уже существует |
+| destFileName | const String\& | Имя файла назначения |
+| overwrite | bool | True, если существующий файл назначения следует перезаписать; false, если копирование должно завершиться ошибкой, когда файл назначения уже существует |
 
 ### ReturnValue
 

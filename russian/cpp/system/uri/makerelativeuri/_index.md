@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Uri::MakeRelativeUri"
+title: "System::Uri::MakeRelativeUri метод"
 linktitle: "MakeRelativeUri"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Uri::MakeRelativeUri. Определяет разницу между URI, представленными текущим и указанным объектами Uri, в C++."
+description: "System::Uri::MakeRelativeUri метод. Определяет разницу между URI, представленными текущим и указанным объектами Uri в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system/uri/makerelativeuri/
@@ -28,7 +28,6 @@ SharedPtr<Uri> System::Uri::MakeRelativeUri(const SharedPtr<Uri> &uri)
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

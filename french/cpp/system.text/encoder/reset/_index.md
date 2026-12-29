@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::Reset méthode"
+title: "System::Text::Encoder::Reset method"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoder::Reset méthode. Nettoie l'état interne de l'encodeur en C++."
+description: "System::Text::Encoder::Reset method. Nettoie l'état interne de l'encodeur en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.text/encoder/reset/

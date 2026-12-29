@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes method"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes طريقة"
 linktitle: "get_MemberTypes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes method. يعيد مصفوفة أسماء الأعضاء المؤهلة لأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يُحدَّد بالمساحة الاسمية المحددة) في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes طريقة. تُرجع مصفوفة من أسماء الأعضاء المؤهلة لأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة) في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemasimpletypeunion/get_membertypes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletypeunion/get_membertypes/
 ## XmlSchemaSimpleTypeUnion::get_MemberTypes method
 
 
-يعيد مصفوفة من أسماء الأعضاء المؤهلة للأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة).
+يعيد مصفوفة من أسماء الأعضاء المؤهلة للأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يشير إليه الفضاء الاسمي المحدد).
 
 ```cpp
 ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes()

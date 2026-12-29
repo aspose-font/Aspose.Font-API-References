@@ -1,7 +1,7 @@
 ---
 title: "System::Drawing::Color::get_DarkViolet metodu"
 linktitle: "get_DarkViolet"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Drawing::Color::get_DarkViolet metodu. ARGB değeri onaltılık gösterimde #FF9400D3 olan bir rengi C++'da döndürür."
 type: docs
 weight: 5900
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkViolet()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

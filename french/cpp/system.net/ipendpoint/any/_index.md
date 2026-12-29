@@ -1,6 +1,6 @@
 ---
 title: "System::Net::IPEndPoint::Any champ"
-linktitle: "Tout"
+linktitle: "Any"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::IPEndPoint::Any champ. Le point de terminaison pour toute adresse IPv4 et tout port en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipendpoint/any/
 ## Any field
 
 
-Le point de terminaison pour n'importe quelle adresse IPv4 et n'importe quel port.
+Le point de terminaison pour toute adresse IPv4 et tout port.
 
 ```cpp
 static System::SharedPtr<IPEndPoint> System::Net::IPEndPoint::Any

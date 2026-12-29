@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::DecoderFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::DecoderFallbackBuffer::Fallback طريقة"
+linktitle: "العودة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::DecoderFallbackBuffer::Fallback. ينفّذ إجراء الاحتياطي الفعلي في C++."
+description: "System::Text::DecoderFallbackBuffer::Fallback طريقة. ينفذ إجراء العودة الفعلي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/decoderfallbackbuffer/fallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoderfallbackbuffer/fallback/
 ## DecoderFallbackBuffer::Fallback method
 
 
-تنفذ إجراء الفallback الفعلي.
+ينفّذ إجراء fallback الفعلي.
 
 ```cpp
 virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> bytesUnknown, int index)=0
@@ -19,8 +19,8 @@ virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> byt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) من البايتات بما فيها البايت الذي يفشل المُفكك في فكّ تشفيره. |
-| الفهرس | int | فهرس البايت الذي تسبب في الخطأ. |
+| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) من البايتات بما فيها البايت الذي يفشل المُفكك في فك تشفيره. |
+| index | int | [Index](../../../system/index/) للبايت الذي تسبب في الخطأ. |
 
 ### ReturnValue
 

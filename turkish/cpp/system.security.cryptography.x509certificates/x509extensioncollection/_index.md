@@ -1,16 +1,16 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection sınıf"
 linktitle: "X509ExtensionCollection"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection sınıf. Uzantı nesnelerinin koleksiyonu. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu türün bir örneğini yığıt üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection sınıf. Uzantı nesnelerinin koleksiyonu. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Bu tipin bir örneğini yığın üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 1300
+weight: 1600
 url: /tr/cpp/system.security.cryptography.x509certificates/x509extensioncollection/
 ---
 ## X509ExtensionCollection class
 
 
-Uzantı nesnelerinin koleksiyonu. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu türün bir örneğini yığıt üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Uzantı nesnelerinin koleksiyonu. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu tipin bir örneğini yığın üzerinde ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 ```cpp
 class X509ExtensionCollection : public System::Collections::Generic::List<SharedPtr<X509Extension>>
@@ -20,9 +20,9 @@ class X509ExtensionCollection : public System::Collections::Generic::List<Shared
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [idx_get](./idx_get/)(const String\&) const | Erişici. Henüz uygulanmadı. |
-| [idx_get](./idx_get/)(int) const override | RTTI verisi. |
-| [X509ExtensionCollection](./x509extensioncollection/)() | Boş koleksiyon oluşturur. |
+| [idx_get](./idx_get/)(const String\&) const | Eriştirici. Henüz uygulanmadı. |
+| [idx_get](./idx_get/)(int) const override | RTTI verileri. |
+| [X509ExtensionCollection](./x509extensioncollection/)() | Boş bir koleksiyon oluşturur. |
 ## Ayrıca Bakınız
 
 * Class [List](../../system.collections.generic/list/)

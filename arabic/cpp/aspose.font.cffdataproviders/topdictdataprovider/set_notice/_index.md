@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice طريقة"
 linktitle: "set_Notice"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice طريقة. يحصل/يضبط Notice في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice طريقة. يحصل على/يضبط Notice في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_notice/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_notice/
 يحصل/يضبط Notice.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(const System::String &value)
 ```
 
 ## انظر أيضًا

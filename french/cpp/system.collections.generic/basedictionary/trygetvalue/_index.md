@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/basedictionary/trygetvalue/
 ## BaseDictionary::TryGetValue method
 
 
-Recherche la valeur associée à la clé et la récupère si elle est trouvée.
+Recherche la valeur indexée et la récupère si elle est trouvée.
 
 ```cpp
 bool System::Collections::Generic::BaseDictionary<Map>::TryGetValue(const key_t &key, mapped_t &value) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseDictionary<Map>::TryGetValue(const key_t 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const key_t\& | Clé à rechercher. |
+| key | const key_t\& | Clé à rechercher. |
 | valeur | mapped_t\& | Référence où stocker la valeur trouvée. |
 
 ### ReturnValue

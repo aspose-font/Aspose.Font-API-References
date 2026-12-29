@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_Name метод"
+title: "Метод System::Xml::XmlEntityReference::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlEntityReference::get_Name метод. Возвращает имя узла в C++."
+description: "Метод System::Xml::XmlEntityReference::get_Name. Возвращает имя узла в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlentityreference/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_Name() override
 
 ### ReturnValue
 
-Имя ссылки на сущность.
+Имя ссылочной сущности.
 
 ## См. также
 

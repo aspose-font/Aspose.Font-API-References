@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition Methode"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition-Methode"
 linktitle: "get_UnderlinePosition"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition Methode. Ermittelt den Unterstreichungspositions‑Wert in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition-Methode. Gibt den Unterstreichungspositionswert in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font.type1/type1fontmetrics/get_underlineposition/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1fontmetrics/get_underlineposition/
 ## Type1FontMetrics::get_UnderlinePosition method
 
 
-Liefert den Unterstreichungspositionswert.
+Liefert den Wert der Unterstreichungsposition.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition() const

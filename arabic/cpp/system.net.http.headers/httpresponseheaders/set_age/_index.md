@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/set_age/
 ## HttpResponseHeaders::set_Age method
 
 
-يضبط قيمة رأس 'Age'.
+تعيين قيمة لرأس 'Age'.
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_Age(Nullable<TimeSpan> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_Age(Nullable<TimeSpan>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<TimeSpan\> | القيمة التي يجب تعيينها. |
+| القيمة | Nullable\<TimeSpan\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

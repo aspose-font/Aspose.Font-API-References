@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Fuchsia метод"
 linktitle: "get_Fuchsia"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Fuchsia метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFF00FF в C++."
+description: "System::Drawing::Pens::get_Fuchsia метод. Возвращает объект Pen шириной 1 и у которого цвет ARGB в шестнадцатеричной нотации имеет значение #FFFF00FF в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.drawing/pens/get_fuchsia/

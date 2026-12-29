@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetInfo"
 second_title: "Aspose.Font för Node.js via C++"
-description: "Hämta information (metadata) från en teckensnittsfil."
+description: "Hämta information (metadata) från en Font-file."
 type: docs
 url: /sv/nodejs-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_Hämta information (metadata) från en Font-fil._
+_Hämta information (metadata) från en fontfil._
 
 ```js
 function AsposeFontGetInfo(
@@ -24,12 +24,12 @@ function AsposeFontGetInfo(
 JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | felkod (0 inget fel) |
-|  | errorText | textfel ("" inget fel) |
+|  | errorCode | felkod (0 ingen fel) |
+|  | errorText | feltext ("" ingen fel) |
 |  | poster | Array av JSON-objekt : |
 |  | * NameId | namnidentifierare |
 |  | * PlatformId | plattformidentifierare |
-|  | * PlatformSpecificId | plattformsspecifik identifierare |
+|  | * PlatformSpecificId | plattformspecifik identifierare |
 |  | * LanguageId | språkidentifierare |
 |  | * Info | innehåll i namnpost |
 

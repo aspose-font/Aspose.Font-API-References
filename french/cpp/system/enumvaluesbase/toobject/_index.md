@@ -1,8 +1,8 @@
 ---
-title: "Méthode ToObject de System::EnumValuesBase"
+title: "Méthode System::EnumValuesBase::ToObject"
 linktitle: "ToObject"
 second_title: "Aspose.Font pour C++"
-description: "Méthode ToObject de System::EnumValuesBase. Convertit l'objet spécifié avec une valeur entière en un membre d'énumération en C++."
+description: "Méthode System::EnumValuesBase::ToObject. Convertit l’objet spécifié avec une valeur entière en un membre d’énumération en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/enumvaluesbase/toobject/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/enumvaluesbase/toobject/
 ## EnumValuesBase::ToObject(const TypeInfo\&, const SharedPtr\<Object\>\&) method
 
 
-Convertit l’objet spécifié contenant une valeur entière en un membre d’énumération.
+Convertit l'objet spécifié contenant une valeur entière en un membre d'énumération.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, const SharedPtr<Object> &value)
@@ -19,8 +19,8 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| type | const TypeInfo\& | Le type d'énumération à retourner. |
-| valeur | const SharedPtr\<Object\>\& | La valeur convertie en un membre d'énumération. |
+| type | const TypeInfo\& | Le type d’énumération à retourner. |
+| valeur | const SharedPtr\<Object\>\& | La valeur à convertir en un membre d'énumération. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ Un objet d'énumération dont la valeur est value.
 ## EnumValuesBase::ToObject(const TypeInfo\&, uint64_t) method
 
 
-Convertit la valeur entière non signée 64 bits spécifiée en un membre d’énumération.
+Convertit la valeur entière non signée 64 bits spécifiée en un membre d'énumération.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, uint64_t value)
@@ -46,7 +46,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| type | const TypeInfo\& | Le type d'énumération à retourner. |
+| type | const TypeInfo\& | Le type d’énumération à retourner. |
 | valeur | uint64_t | La valeur à convertir en un membre d'énumération. |
 
 ### ReturnValue

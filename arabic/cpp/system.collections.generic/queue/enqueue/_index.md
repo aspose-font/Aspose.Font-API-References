@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::Queue::Enqueue"
 linktitle: "Enqueue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Queue::Enqueue. يضع العنصر في نهاية الطابور في C++."
+description: "طريقة System::Collections::Generic::Queue::Enqueue. تضع العنصر في نهاية الطابور في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/queue/enqueue/

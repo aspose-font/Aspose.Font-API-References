@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan classe"
+title: "System::Security::Cryptography::ECDsaBotan class"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Security::Cryptography::ECDsaBotan. Algorithme ECDsa sous forme Botan. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "classe System::Security::Cryptography::ECDsaBotan. Algorithme ECDsa sous forme Botan. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.security.cryptography/ecdsabotan/
@@ -34,12 +34,12 @@ class ECDsaBotan : public System::Security::Cryptography::ECDsa
 | [get_HashAlgorithm](./get_hashalgorithm/)() const | Obtient l'algorithme de hachage. |
 | [HashData](./hashdata/)(ByteArrayPtr, int32_t, int32_t, HashAlgorithmName) override | Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage spécifié. |
 | [HashData](./hashdata/)(StreamPtr, HashAlgorithmName) override | Calcule la valeur de hachage du flux binaire spécifié en utilisant l'algorithme de hachage spécifié. |
-| [ImportParameters](./importparameters/)(const ECParameters\&) override | Importe tous les paramètres de la structure de données. |
+| [ImportParameters](./importparameters/)(const ECParameters\&) override | Importe tous les paramètres depuis la structure de données. |
 | [set_HashAlgorithm](./set_hashalgorithm/)(const HashAlgorithmName\&) | Définit l'algorithme de hachage. |
 | [set_KeySize](./set_keysize/)(int32_t) override | Définit la taille de la clé. |
-| [SignData](./signdata/)(const ByteArrayPtr\&) | Calcule la valeur de hachage du tableau de données spécifié, puis signe le résultat. |
-| [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t) | Calcule la valeur de hachage du tableau de données spécifié, puis signe le résultat. |
-| [SignData](./signdata/)(const StreamPtr\&) | Calcule la valeur de hachage du flux binaire spécifié, puis signe le résultat. |
+| [SignData](./signdata/)(const ByteArrayPtr\&) | Calcule la valeur de hachage du tableau de données spécifié et signe le résultat. |
+| [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t) | Calcule la valeur de hachage du tableau de données spécifié et signe le résultat. |
+| [SignData](./signdata/)(const StreamPtr\&) | Calcule la valeur de hachage du flux binaire spécifié et signe le résultat. |
 | virtual [SignData](./signdata/)(const ByteArrayPtr\&, const HashAlgorithmName\&) | Informations RTTI. |
 | virtual [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) | Informations RTTI. |
 | virtual [SignData](./signdata/)(const StreamPtr\&, const HashAlgorithmName\&) | Informations RTTI. |

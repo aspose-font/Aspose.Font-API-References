@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_PapayaWhip méthode"
-linktitle: "obtenir_PapayeCrème"
+linktitle: "get_PapayaWhip"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_PapayaWhip méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFFFEFD5 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PapayaWhip()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

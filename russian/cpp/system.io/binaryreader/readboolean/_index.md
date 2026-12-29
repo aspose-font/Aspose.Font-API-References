@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/readboolean/
 ## BinaryReader::ReadBoolean method
 
 
-Считывает один байт из входного потока и возвращает его булево представление.
+Считывает один байт из входного потока и возвращает его логическое (булево) представление.
 
 ```cpp
 virtual bool System::IO::BinaryReader::ReadBoolean()
@@ -19,7 +19,7 @@ virtual bool System::IO::BinaryReader::ReadBoolean()
 
 ### ReturnValue
 
-Истина, если считанный байт не равен 0, иначе — ложь
+True, если считанный байт не равен 0, иначе — false
 
 ## См. также
 

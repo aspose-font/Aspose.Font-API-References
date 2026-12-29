@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/iswellformedoriginalstring/
 ## Uri::IsWellFormedOriginalString method
 
 
-Gibt an, ob die zum Erstellen dieses [Uri](../) verwendete Zeichenkette wohlgeformt war und nicht weiter escaped werden muss.
+Gibt an, ob die zum Erstellen dieser [Uri](../) verwendete Zeichenkette wohlgeformt war und nicht weiter escaped werden muss.
 
 ```cpp
 bool System::Uri::IsWellFormedOriginalString() const

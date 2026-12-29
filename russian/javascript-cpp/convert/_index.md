@@ -1,7 +1,7 @@
 ---
-title: "Функции конвертации шрифтов"
+title: "Функции преобразования шрифтов"
 second_title: "Aspose.Font для JavaScript через C++"
-description: "Функции конвертации шрифтов в форматы TrueType."
+description: "Функции преобразования шрифтов в форматы TrueType."
 type: docs
 url: /ru/javascript-cpp/convert/
 ---
@@ -10,7 +10,7 @@ url: /ru/javascript-cpp/convert/
 
 | Функция | Описание |
 | -------- | ----------- |
-| [AsposeFontConvert](./asposefontconvert) | Конвертировать шрифт в поддерживаемые форматы. |
+| [AsposeFontConvert](./asposefontconvert) | Преобразовать шрифт в поддерживаемые форматы. |
 | [AsposeFontConvertToTTF](./asposefontconverttottf/) | Преобразовать шрифт в формат TTF. |
 | [AsposeFontConvertToWOFF](./asposefontconverttowoff/) | Преобразовать шрифт в формат WOFF. |
 | [AsposeFontConvertToWOFF2](./asposefontconverttowoff2/) | Преобразовать шрифт в формат WOFF2. |
@@ -18,7 +18,7 @@ url: /ru/javascript-cpp/convert/
 
 ## Detailed Description
 
-Функции конвертации шрифтов в форматы TrueType.
+Функции преобразования шрифтов в форматы TrueType.
 
 ```js
 /* Web Worker*/

@@ -2,9 +2,9 @@
 title: "classe System::Int32"
 linktitle: "Int32"
 second_title: "Aspose.Font per C++"
-description: "classe System::Int32. Contiene metodi per lavorare con l'intero a 32 bit in C++."
+description: "Classe System::Int32. Contiene metodi per lavorare con l'intero a 32 bit in C++."
 type: docs
-weight: 4100
+weight: 4500
 url: /it/cpp/system/int32/
 ---
 ## Int32 class

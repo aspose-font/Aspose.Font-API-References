@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_ReceiveBufferSize طريقة"
+title: "طريقة System::Net::Sockets::Socket::get_ReceiveBufferSize"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::get_ReceiveBufferSize طريقة. يحصل على حجم مخزن الاستقبال في C++."
+description: "طريقة System::Net::Sockets::Socket::get_ReceiveBufferSize. تحصل على حجم مخزن الاستقبال في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.net.sockets/socket/get_receivebuffersize/

@@ -1,16 +1,16 @@
 ---
 title: "System::TypeInfo::GetFields yöntemi"
 linktitle: "GetFields"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetFields yöntemi. C++'da belirtilen bağlama kısıtlamalarını kullanarak mevcut Tip için tanımlı alanları arar."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetFields yöntemi. Belirtilen bağlama kısıtlamalarını kullanarak, geçerli Tip için tanımlı alanları arar C++'ta."
 type: docs
-weight: 3400
+weight: 3600
 url: /tr/cpp/system/typeinfo/getfields/
 ---
 ## TypeInfo::GetFields method
 
 
-Belirtilen bağlama kısıtlamalarını kullanarak geçerli Type için tanımlı alanları arar.
+Belirtilen bağlama kısıtlamalarını kullanarak geçerli Tip için tanımlanan alanları arar.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::FieldInfo>> System::TypeInfo::GetFields(System::Reflection::BindingFlags bindingAttr) const

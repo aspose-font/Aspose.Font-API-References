@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::DefaultComparer classe"
 linktitle: "DefaultComparer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::DefaultComparer classe. Classe de comparateur par défaut. Utilise les opérateurs < et == pour comparer les valeurs. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Collections::Generic::DefaultComparer classe. Classe de comparateur par défaut. Utilise les opérateurs < et == pour comparer les valeurs. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.generic/defaultcomparer/
@@ -10,10 +10,10 @@ url: /fr/cpp/system.collections.generic/defaultcomparer/
 ## DefaultComparer class
 
 
-Classe de comparateur par défaut. Utilise les opérateurs < et == pour comparer les valeurs. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Classe de comparateur par défaut. Utilise les opérateurs < et == pour comparer les valeurs. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
-template<class T>class DefaultComparer : public System::Collections::Generic::IComparer<T>
+template<class T,typename>class DefaultComparer : public System::Collections::Generic::IComparer<T>
 ```
 
 

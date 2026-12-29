@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::MoveToElement"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::MoveToElement. عند تجاوزها في فئة مشتقة، تنتقل إلى العنصر الذي يحتوي على عقدة السمة الحالية في C++."
+description: "طريقة System::Xml::XmlReader::MoveToElement. عند تجاوزها في فئة مشتقة، ينتقل إلى العنصر الذي يحتوي على عقدة السمة الحالية في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.xml/xmlreader/movetoelement/

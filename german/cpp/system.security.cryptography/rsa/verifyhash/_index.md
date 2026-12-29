@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::VerifyHash Methode"
+title: "System::Security::Cryptography::RSA::VerifyHash-Methode"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSA::VerifyHash Methode. Überprüft, ob die Signatur des angegebenen Hashs in C++ gültig ist."
+description: "System::Security::Cryptography::RSA::VerifyHash-Methode. Prüft, ob die Signatur des angegebenen Hashwerts in C++ gültig ist."
 type: docs
 weight: 1400
 url: /de/cpp/system.security.cryptography/rsa/verifyhash/
@@ -19,10 +19,10 @@ virtual bool System::Security::Cryptography::RSA::VerifyHash(ByteArrayPtr hash, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Hashwert der signierten Daten. |
+| Hash | ByteArrayPtr | Hashwert der signierten Daten. |
 | Signatur | ByteArrayPtr | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| Padding | SharedPtr\<RSASignaturePadding\> | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
+| Auffüllung | SharedPtr\<RSASignaturePadding\> | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
 
 ## Siehe auch
 

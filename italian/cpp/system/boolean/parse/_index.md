@@ -19,7 +19,7 @@ static bool System::Boolean::Parse(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 

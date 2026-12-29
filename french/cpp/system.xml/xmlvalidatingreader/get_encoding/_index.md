@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlValidatingReader::get_Encoding méthode"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::get_Encoding méthode. Retourne l'attribut d'encodage du document en C++."
+description: "Méthode System::Xml::XmlValidatingReader::get_Encoding. Renvoie l'attribut d'encodage du document en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlvalidatingreader/get_encoding/

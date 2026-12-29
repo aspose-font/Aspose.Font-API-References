@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::SetLength طريقة"
 linktitle: "SetLength"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::SslStream::SetLength. تُعيّن طول التدفق الممثّل بواسطة الكائن الحالي في C++."
+description: "System::Net::Security::SslStream::SetLength طريقة. يحدد طول التدفق الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.net.security/sslstream/setlength/
@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::SetLength(int64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | الطول بالبايت لتعيينه |
+| القيمة | int64_t | الطول بالبايت لتعيينه |
 
 ## انظر أيضًا
 

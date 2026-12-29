@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ImageFormatConverter::ConvertTo method"
+title: "System::Drawing::ImageFormatConverter::ConvertTo Methode"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::ImageFormatConverter::ConvertTo method. Konvertiert ein Objekt in einen bestimmten Typ in C++."
+description: "System::Drawing::ImageFormatConverter::ConvertTo Methode. Konvertiert das Objekt in einen bestimmten Typ in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/imageformatconverter/convertto/
@@ -31,7 +31,6 @@ Konvertiertes Objekt.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITypeDescriptorContext](../../../system.componentmodel/itypedescriptorcontext/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [TypeInfo](../../../system/typeinfo/)

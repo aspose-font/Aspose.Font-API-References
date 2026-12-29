@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::PointF::IsNull méthode"
-linktitle: "EstNul"
+title: "Méthode System::Drawing::PointF::IsNull"
+linktitle: "IsNull"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::PointF::IsNull. Retourne toujours false en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pointf/isnull/
 ## PointF::IsNull method
 
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ```cpp
 bool System::Drawing::PointF::IsNull() const

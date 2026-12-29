@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::VerifyName"
 linktitle: "VerifyName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::VerifyName. تتحقق من أن الاسم صالح وفقًا لتوصية W3C للغة الترميز الموسعة في C++."
+description: "طريقة System::Xml::XmlConvert::VerifyName. تتحقق من أن الاسم صالح وفقًا لتوصية لغة الترميز الموسعة (W3C) في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.xml/xmlconvert/verifyname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/verifyname/
 ## XmlConvert::VerifyName method
 
 
-يتحقق من أن الاسم هو اسم صالح وفقًا لتوصية لغة الترميز الموسعة W3C.
+يتحقق من أن الاسم هو اسم صالح وفقًا لتوصية لغة الترميز الموسعة (W3C).
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyName(const String &name)

@@ -1,10 +1,10 @@
 ---
-title: "metodo System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi"
+title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi metodo"
 linktitle: "SecureStringToGlobalAllocAnsi"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi. Copia il contenuto della stringa sicura specificata nella memoria non gestita, convertendo nel formato ANSI in C++."
+description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi metodo. Copia il contenuto della stringa sicura specificata nella memoria non gestita, convertendo nel formato ANSI in C++."
 type: docs
-weight: 1200
+weight: 1400
 url: /it/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocansi/
 ---
 ## Marshal::SecureStringToGlobalAllocAnsi method

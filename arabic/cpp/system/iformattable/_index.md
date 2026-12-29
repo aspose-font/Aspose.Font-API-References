@@ -1,10 +1,10 @@
 ---
-title: "فئة System::IFormattable"
+title: "System::IFormattable فئة"
 linktitle: "IFormattable"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::IFormattable. تُعرّف طريقة تُنسّق قيمة الكائن الحالي باستخدام سلسلة التنسيق المحددة ومزود التنسيق في C++."
+description: "System::IFormattable فئة. تعرف طريقة تقوم بتنسيق قيمة الكائن الحالي باستخدام سلسلة التنسيق المحددة ومزود التنسيق في C++."
 type: docs
-weight: 3900
+weight: 4200
 url: /ar/cpp/system/iformattable/
 ---
 ## IFormattable class

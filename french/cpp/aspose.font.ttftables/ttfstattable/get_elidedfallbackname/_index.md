@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName méthode"
 linktitle: "get_ElidedFallbackName"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName méthode. Spéc.: Nom utilisé comme valeur de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous-famille ne contenant que des éléments éligibles à l'élimination en C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName méthode. Spéc.: Nom utilisé comme solution de repli lorsque la projection des noms dans un modèle de police particulier produit un nom de sous-famille contenant uniquement des éléments élidables en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font.ttftables/ttfstattable/get_elidedfallbackname/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfstattable/get_elidedfallbackname/
 ## TtfStatTable::get_ElidedFallbackName method
 
 
-Spec : Nom utilisé comme solution de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous‑famille ne contenant que des éléments éligibles à l'ellipse.
+Spec : Nom utilisé comme solution de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous‑famille ne contenant que des éléments éligibles à l'élision.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName()

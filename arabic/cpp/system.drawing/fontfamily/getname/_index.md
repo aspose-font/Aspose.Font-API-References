@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/fontfamily/getname/
 ## FontFamily::GetName method
 
 
-يرجع اسم عائلة الخطوط التي يمثلها الكائن الحالي.
+يعيد اسم عائلة الخط التي يمثلها الكائن الحالي.
 
 ```cpp
 String System::Drawing::FontFamily::GetName(int language) const

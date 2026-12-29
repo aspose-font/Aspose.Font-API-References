@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::SetAttribute metodo"
 linktitle: "SetAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::SetAttribute metodo. Imposta il valore dell'attributo con il nome locale e l'URI dello spazio dei nomi specificati in C++."
+description: "System::Xml::XmlElement::SetAttribute metodo. Imposta il valore dell'attributo con il nome locale e l'URI di namespace specificati in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.xml/xmlelement/setattribute/
@@ -20,7 +20,7 @@ virtual String System::Xml::XmlElement::SetAttribute(String localName, String na
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 | valore | Stringa | Il valore da impostare per l'attributo. |
 
 ### ReturnValue
@@ -45,7 +45,7 @@ virtual void System::Xml::XmlElement::SetAttribute(String name, String value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | Stringa | Il nome dell'attributo da creare o modificare. Questo è un nome qualificato. Se il nome contiene due punti, viene analizzato in componenti di prefisso e nome locale. |
+| nome | Stringa | Il nome dell'attributo da creare o modificare. Questo è un nome qualificato. Se il nome contiene due punti, viene analizzato in componenti prefisso e nome locale. |
 | valore | Stringa | Il valore da impostare per l'attributo. |
 
 ## Vedi anche

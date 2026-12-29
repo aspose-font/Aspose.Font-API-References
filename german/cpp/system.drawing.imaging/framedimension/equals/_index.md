@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Imaging::FrameDimension::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Imaging::FrameDimension::Equals Methode. Bestimmt, ob das angegebene FrameDimension-Objekt dem aktuellen Objekt in C++ entspricht."
 type: docs

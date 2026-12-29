@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/ienumerator/reset/
 ## IEnumerator::Reset method
 
 
-Réinitialise l'énumérateur à la position précédant le premier élément.
+Réinitialise l'énumérateur à la position avant le premier élément.
 
 ```cpp
 virtual void System::Collections::IEnumerator::Reset()

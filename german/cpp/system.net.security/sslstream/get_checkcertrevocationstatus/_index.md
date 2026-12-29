@@ -19,7 +19,7 @@ virtual bool System::Net::Security::SslStream::get_CheckCertRevocationStatus()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob die Zertifikatswiderrufsliste während der Zertifikatsvalidierung geprüft wird
+Ein Wert, der angibt, ob die Zertifikatswiderrufsliste während der Zertifikatsvalidierung geprüft wird.
 
 ## Siehe auch
 

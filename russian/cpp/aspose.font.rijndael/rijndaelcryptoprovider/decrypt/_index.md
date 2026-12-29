@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt метод"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt method"
 linktitle: "Decrypt"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt метод. Расшифровывает поток в C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt method. Расшифровывает поток в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
 Расшифровывает поток.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | System::SharedPtr\<System::IO::Stream\> | Входной поток для расшифровки. |
+| ввод | const System::SharedPtr\<System::IO::Stream\>\& | Входной поток для расшифровки. |
 
 ### ReturnValue
 

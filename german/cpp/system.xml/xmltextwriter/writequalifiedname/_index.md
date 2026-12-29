@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteQualifiedName Methode"
 linktitle: "WriteQualifiedName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteQualifiedName Methode. Gibt den namespace-qualifizierten Namen aus. Diese Methode sucht das Präfix, das für den angegebenen Namespace im Gültigkeitsbereich ist, in C++."
+description: "System::Xml::XmlTextWriter::WriteQualifiedName Methode. Gibt den namespace-qualifizierten Namen aus. Diese Methode sucht das Präfix, das für den angegebenen Namespace im Gültigkeitsbereich in C++ steht."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmltextwriter/writequalifiedname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writequalifiedname/
 ## XmlTextWriter::WriteQualifiedName method
 
 
-Schreibt den namespace-qualifizierten Namen. Diese Methode sucht das im Geltungsbereich des angegebenen Namespace befindliche Präfix.
+Gibt den namensraumqualifizierten Namen aus. Diese Methode sucht das im Scope befindliche Präfix für den angegebenen Namensraum.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteQualifiedName(const String &localName, const String &ns) override
@@ -20,7 +20,7 @@ void System::Xml::XmlTextWriter::WriteQualifiedName(const String &localName, con
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localName | const String\& | Der lokale Name, der geschrieben werden soll. |
-| ns | const String\& | Der Namespace-URI, der mit dem Namen verknüpft werden soll. |
+| ns | const String\& | Der Namespace-URI, der dem Namen zugeordnet wird. |
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "تعريف System::Globalization::CalendarPtr typedef"
+title: "System::Globalization::CalendarPtr typedef"
 linktitle: "CalendarPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::CalendarPtr typedef. نوع مؤشر التقويم في C++."

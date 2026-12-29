@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/movetoattribute/
 ## XmlNodeReader::MoveToAttribute(int32_t) method
 
 
-Si sposta sull'attributo con l'indice specificato.
+Sposta al attributo con l'indice specificato.
 
 ```cpp
 void System::Xml::XmlNodeReader::MoveToAttribute(int32_t attributeIndex) override
@@ -29,7 +29,7 @@ void System::Xml::XmlNodeReader::MoveToAttribute(int32_t attributeIndex) overrid
 ## XmlNodeReader::MoveToAttribute(String) method
 
 
-Si sposta sull'attributo con il nome specificato.
+Sposta al attributo con il nome specificato.
 
 ```cpp
 bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
@@ -53,7 +53,7 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
 ## XmlNodeReader::MoveToAttribute(String, String) method
 
 
-Si sposta sull'attributo con il nome locale e l'URI dello spazio dei nomi specificati.
+Sposta al attributo con il nome locale e l'URI dello spazio dei nomi specificati.
 
 ```cpp
 bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceURI) override
@@ -63,7 +63,7 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceUR
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::DefaultNamespace field"
+title: "System::Web::Services::WebServiceAttribute::DefaultNamespace campo"
 linktitle: "DefaultNamespace"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::WebServiceAttribute::DefaultNamespace campo. Informazioni RTTI in C++."

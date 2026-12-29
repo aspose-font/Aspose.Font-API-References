@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::InstanceNamespace campo"
+title: "Campo System::Xml::Schema::XmlSchema::InstanceNamespace"
 linktitle: "InstanceNamespace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::InstanceNamespace field. Lo spazio dei nomi di istanza dello schema XML. Questo campo è costante in C++."
+description: "Campo System::Xml::Schema::XmlSchema::InstanceNamespace. Lo spazio dei nomi di istanza dello schema XML. Questo campo è costante in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.xml.schema/xmlschema/instancenamespace/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschema/instancenamespace/
 ## InstanceNamespace field
 
 
-Lo spazio dei nomi dell'istanza XML schema. Questo campo è costante.
+Lo spazio dei nomi dell'istanza dello schema XML. Questo campo è costante.
 
 ```cpp
 static const String System::Xml::Schema::XmlSchema::InstanceNamespace

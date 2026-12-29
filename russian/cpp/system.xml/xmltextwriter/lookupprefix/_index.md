@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::LookupPrefix метод"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::LookupPrefix метод. Возвращает ближайший префикс, определённый в текущей области пространства имён для указанного URI пространства имён в C++."
+description: "Метод System::Xml::XmlTextWriter::LookupPrefix. Возвращает ближайший префикс, определённый в текущей области пространства имён для указанного URI пространства имён в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmltextwriter/lookupprefix/
@@ -19,7 +19,7 @@ String System::Xml::XmlTextWriter::LookupPrefix(String ns) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ns | String | URI пространства имён, префикс которого вы хотите найти. |
+| ns | Строка | URI пространства имён, префикс которого вы хотите найти. |
 
 ### ReturnValue
 

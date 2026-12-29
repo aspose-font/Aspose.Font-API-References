@@ -2,7 +2,7 @@
 title: "طريقة System::Byte::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Byte::Parse. تُحوِّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح غير موقع 8‑بت مكافئ في C++."
+description: "طريقة System::Byte::Parse. تقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل عدد على شكل نص إلى عدد صحيح غير موقع 8‑بت مكافئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/byte/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/byte/parse/
 ## Byte::Parse(const String\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح غير موقع 8‑بت مكافئ.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح غير موقع 8‑بت مكافئ.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value)
@@ -19,7 +19,7 @@ static uint8_t System::Byte::Parse(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
 
 ### ReturnValue
 
@@ -68,7 +68,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<Globaliz
 ## Byte::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح غير موقع 8‑بت مكافئ باستخدام معلومات التنسيق المقدمة.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح غير موقع 8‑بت مكافئ باستخدام معلومات التنسيق المقدمة.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -77,7 +77,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
 
 ### ReturnValue
@@ -131,7 +131,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 ## Byte::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح غير موقع 8‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح غير موقع 8‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -140,8 +140,8 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| الأنماط | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles تحدد النمط المسموح به لتمثيل السلسلة للعدد. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| styles | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles التي تحدد النمط المسموح به لتمثيل العدد على شكل نص. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
 
 ### ReturnValue

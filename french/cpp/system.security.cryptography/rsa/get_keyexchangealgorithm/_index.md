@@ -23,7 +23,7 @@ Nom de l'algorithme d'échange de clés.
 ## Remarques
 
 
-Vérifie l'algorithme d'échange de clés associé à l'objet.
+Vérifie l'algorithme d'échange de clé associé à l'objet.
 ## Voir aussi
 
 * Class [String](../../../system/string/)

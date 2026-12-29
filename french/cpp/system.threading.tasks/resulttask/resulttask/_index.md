@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/resulttask/resulttask/
 ## ResultTask::ResultTask() constructor
 
 
-Implémentation interne. Pas pour le code utilisateur.
+Implémentation interne. Pas destiné au code utilisateur.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask()
@@ -48,7 +48,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
 ## ResultTask::ResultTask(const T\&) constructor
 
 
-Constructeur interne pour créer des tâches de résultat avec un résultat spécifié.
+Constructeur interne pour créer des tâches de résultat avec le résultat spécifié.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask(const T &result)

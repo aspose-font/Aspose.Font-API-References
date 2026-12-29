@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra champ"
-linktitle: "ÈreUmAlQura"
+linktitle: "UmAlQuraEra"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra champ. Ère UmAlQura actuelle en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "Méthode System::IO::File::GetLastWriteTime"
 linktitle: "GetLastWriteTime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::GetLastWriteTime. Retourne la date et l’heure de la dernière écriture de l’entité spécifiée en heure locale en C++."
+description: "Méthode System::IO::File::GetLastWriteTime. Retourne la date et l'heure de la dernière écriture de l'entité spécifiée en heure locale en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.io/file/getlastwritetime/
@@ -19,11 +19,11 @@ static DateTime System::IO::File::GetLastWriteTime(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont la dernière date d'écriture doit être récupérée |
+| chemin | const String\& | L'entité dont la date de dernière écriture doit être récupérée |
 
 ### ReturnValue
 
-Un objet [DateTime](../../../system/datetime/) représentant la date et l’heure de la dernière écriture de l’entité spécifiée en heure locale
+Un objet [DateTime](../../../system/datetime/) représentant la date et l'heure de la dernière écriture de l'entité spécifiée en heure locale
 
 ## Voir aussi
 

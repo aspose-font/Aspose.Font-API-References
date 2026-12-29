@@ -19,6 +19,5 @@ System::Globalization::Calendar::Calendar(const Calendar &)=delete
 ## См. также
 
 * Class [Calendar](../)
-* Class [Calendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

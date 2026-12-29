@@ -2,15 +2,15 @@
 title: "System::String::FromUtf8-Methode"
 linktitle: "FromUtf8"
 second_title: "Aspose.Font für C++"
-description: "System::String::FromUtf8-Methode. Erstellt einen String aus einem utf8-String in C++."
+description: "System::String::FromUtf8-Methode. Erstellt String aus einer utf8‑Zeichenkette in C++."
 type: docs
-weight: 7000
+weight: 7100
 url: /de/cpp/system/string/fromutf8/
 ---
 ## String::FromUtf8(const char *) method
 
 
-Erstellt [String](../) aus einem utf8-String.
+Erstellt [String](../) aus einer utf8‑Zeichenkette.
 
 ```cpp
 static String System::String::FromUtf8(const char *utf8)
@@ -19,7 +19,7 @@ static String System::String::FromUtf8(const char *utf8)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| utf8 | const char * | Zeiger auf einen nullterminierten String, codiert mit der utf8-Codepage. |
+| utf8 | const char * | Zeiger auf nullterminierte Zeichenkette, die mit der utf8‑Codepage kodiert ist. |
 
 ### ReturnValue
 
@@ -28,13 +28,12 @@ static String System::String::FromUtf8(const char *utf8)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const char *, int) method
 
 
-Erstellt [String](../) aus einem utf8-String.
+Erstellt [String](../) aus einer utf8‑Zeichenkette.
 
 ```cpp
 static String System::String::FromUtf8(const char *utf8, int len)
@@ -43,7 +42,7 @@ static String System::String::FromUtf8(const char *utf8, int len)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| utf8 | const char * | Zeiger auf einen String, codiert mit der utf8-Codepage. |
+| utf8 | const char * | Zeiger auf Zeichenkette, die mit der utf8‑Codepage kodiert ist. |
 | len | int | Anzahl der zu verarbeitenden Zeichen. |
 
 ### ReturnValue
@@ -53,13 +52,12 @@ static String System::String::FromUtf8(const char *utf8, int len)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const std::string\&) method
 
 
-Erstellt [String](../) aus einem utf8-String.
+Erstellt [String](../) aus einer utf8‑Zeichenkette.
 
 ```cpp
 static String System::String::FromUtf8(const std::string &utf8)
@@ -68,7 +66,7 @@ static String System::String::FromUtf8(const std::string &utf8)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| utf8 | const std::string\& | Zeiger auf einen String, codiert mit der utf8-Codepage. |
+| utf8 | const std::string\& | Zeiger auf Zeichenkette, die mit der utf8‑Codepage kodiert ist. |
 
 ### ReturnValue
 
@@ -77,13 +75,12 @@ static String System::String::FromUtf8(const std::string &utf8)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const uint8_t *) method
 
 
-Erstellt [String](../) aus einem utf8-String.
+Erstellt [String](../) aus einer utf8‑Zeichenkette.
 
 ```cpp
 static String System::String::FromUtf8(const uint8_t *utf8)
@@ -92,7 +89,7 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| utf8 | const uint8_t * | Zeiger auf einen nullterminierten String, codiert mit der utf8-Codepage. |
+| utf8 | const uint8_t * | Zeiger auf nullterminierte Zeichenkette, die mit der utf8‑Codepage kodiert ist. |
 
 ### ReturnValue
 
@@ -100,7 +97,6 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

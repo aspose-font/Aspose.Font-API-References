@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_SslProtocol طريقة"
 linktitle: "get_SslProtocol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::get_SslProtocol طريقة. يُرجِع بروتوكول SSL في C++."
+description: "System::Net::Security::SslStream::get_SslProtocol طريقة. يرجع بروتوكول SSL في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.net.security/sslstream/get_sslprotocol/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/get_sslprotocol/
 ## SslStream::get_SslProtocol method
 
 
-يعيد بروتوكول SSL.
+يرجع بروتوكول SSL.
 
 ```cpp
 virtual System::Security::Authentication::SslProtocols System::Net::Security::SslStream::get_SslProtocol()

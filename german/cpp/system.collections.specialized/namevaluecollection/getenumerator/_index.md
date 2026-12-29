@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/namevaluecollection/getenumerator/
 ## NameValueCollection::GetEnumerator method
 
 
-Liefert einen Enumerator, um durch die Sammlung zu iterieren.
+Ruft den Enumerator ab, um durch die Sammlung zu iterieren.
 
 ```cpp
 System::SharedPtr<Generic::IEnumerator<String>> System::Collections::Specialized::NameValueCollection::GetEnumerator() override

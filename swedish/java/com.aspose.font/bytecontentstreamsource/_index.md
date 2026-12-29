@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar en strömkälla baserad på _content stream."
+description: "Representerar en strömkälla baserad på _content‑ström."
 type: docs
 weight: 17
 url: /sv/java/com.aspose.font/bytecontentstreamsource/
@@ -17,21 +17,21 @@ Representerar en strömkälla baserad på \_content-strömmen.
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Initierar ett nytt  ByteContentStreamSource  objekt. |
+| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Initierar ett nytt ByteContentStreamSource‑objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
-| [deepClone()](#deepClone--) | Klonar ByteContentStreamSource-objektet. |
+| [deepClone()](#deepClone--) | Klonar ByteContentStreamSource‑objektet. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontStream()](#getFontStream--) | Returnerar Font-filström. |
-| [getOffset()](#getOffset--) | Hämtar förskjutning i källan. |
+| [getFontStream()](#getFontStream--) | Returnerar teckensnittfilström. |
+| [getOffset()](#getOffset--) | Hämtar förskjutning inuti källan. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Avärvade klasser kan förhindra att strömmen stängs. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Arvingarna kan förhindra att strömmen stängs. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setOffset(long value)](#setOffset-long-) | Ställer in förskjutning i källan. |
+| [setOffset(long value)](#setOffset-long-) | Ställer in förskjutning inuti källan. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -42,12 +42,12 @@ public ByteContentStreamSource(byte[] fileContent)
 ```
 
 
-Initierar ett nytt  ByteContentStreamSource  objekt.
+Initierar ett nytt ByteContentStreamSource‑objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fileContent | byte[] | Filbyte. |
+| fileContent | byte[] | Filbytes. |
 
 ### deepClone() {#deepClone--}
 ```
@@ -55,7 +55,7 @@ public Object deepClone()
 ```
 
 
-Klonar ByteContentStreamSource-objektet.
+Klonar ByteContentStreamSource‑objektet.
 
 **Returns:**
 java.lang.Object
@@ -90,20 +90,20 @@ public InputStream getFontStream()
 ```
 
 
-Returnerar Font-filström. Glöm inte att stänga strömmen efter användning.
+Returnerar teckensnittfilström. Glöm inte att stänga strömmen efter användning.
 
 **Returns:**
-java.io.InputStream - Font-filström.
+java.io.InputStream - Teckensnittfilström.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Hämtar förskjutning i källan.
+Hämtar förskjutning inuti källan.
 
 **Returns:**
-long - Förskjutning i källan.
+long - Förskjutning inuti källan.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -120,10 +120,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Avärvade klasser kan förhindra att strömmen stängs. Returnerar true om strömkälla vill att strömmen stängs efter användning. Annars returneras false.
+Arvingarna kan förhindra att strömmen stängs. Returnerar true om strömkällan vill att strömmen ska stängas efter användning. Returnerar annars false.
 
 **Returns:**
-boolean - True om strömkälla vill att strömmen stängs efter användning, annars false.
+boolean - True om strömkällan vill att strömmen ska stängas efter användning, annars false.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -146,12 +146,12 @@ public void setOffset(long value)
 ```
 
 
-Ställer in förskjutning i källan.
+Ställer in förskjutning inuti källan.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | long | Förskjutning i källan. |
+| värde | long | Förskjutning inuti källan. |
 
 ### toString() {#toString--}
 ```

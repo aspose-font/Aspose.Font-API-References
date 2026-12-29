@@ -1,9 +1,9 @@
 ---
-title: "فئة TtfStatTable.AxisValueTableFormat2"
+title: "الفئة TtfStatTable.AxisValueTableFormat2"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.TtfTables.TtfStatTableAxisValueTableFormat2 class. يمثل تنسيق جدول قيمة المحور 2"
+description: "Aspose.Font.TtfTables.TtfStatTableAxisValueTableFormat2 فئة. يمثل تنسيق جدول قيمة المحور 2"
 type: docs
-weight: 1360
+weight: 1400
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/
 ---
 ## TtfStatTable.AxisValueTableFormat2 class
@@ -18,13 +18,13 @@ public class AxisValueTableFormat2 : AxisValueTableBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [AxisValueTableFormat2](../../aspose.font.ttftables/ttfstattable.axisvaluetableformat2/.ctor)(ushort, ushort, ushort, float, float, float) | الباني |
+| [AxisValueTableFormat2](../../aspose.font.ttftables/ttfstattable.axisvaluetableformat2/.ctor)(ushort, ushort, ushort, float, float, float) | منشئ |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AxisIndex](../../aspose.font.ttftables/ttfstattable.axisvaluetableformat2/axisindex) { get; } | يحصل على الفهرس الصفري في مصفوفة سجلات المحور التي تحدد محور التغيّر التصميمي الذي ينطبق عليه جدول قيمة المحور. |
+| [AxisIndex](../../aspose.font.ttftables/ttfstattable.axisvaluetableformat2/axisindex) { get; } | يحصل على الفهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيمة المحور. |
 | [Flags](../../aspose.font.ttftables/ttfstattable.axisvaluetablebase/flags) { get; } | يحصل على حقل أعلام جدول قيمة المحور. |
 | [Format](../../aspose.font.ttftables/ttfstattable.axisvaluetablebase/format) { get; } | يحصل على معرف التنسيق (رقم الإصدار) |
 | [NominalValue](../../aspose.font.ttftables/ttfstattable.axisvaluetableformat2/nominalvalue) { get; } | قيمة عددية اسمية |
@@ -33,7 +33,7 @@ public class AxisValueTableFormat2 : AxisValueTableBase
 | [ValueName](../../aspose.font.ttftables/ttfstattable.axisvaluetablebase/valuename) { get; } | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 | [ValueNameId](../../aspose.font.ttftables/ttfstattable.axisvaluetablebase/valuenameid) { get; } | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableBase](../ttfstattable.axisvaluetablebase/)
 * class [TtfStatTable](../ttfstattable/)

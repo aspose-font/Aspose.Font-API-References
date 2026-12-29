@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemaredefine/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaRedefine::Ptr =  SharedPtr<XmlSchemaRedefine>
+using System::Xml::Schema::XmlSchemaRedefine::Ptr = SharedPtr<XmlSchemaRedefine>
 ```
 
 ## Vedi anche

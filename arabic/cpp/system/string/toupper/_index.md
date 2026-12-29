@@ -4,13 +4,13 @@ linktitle: "ToUpper"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::ToUpper. تحول جميع أحرف السلسلة إلى أحرف كبيرة في C++."
 type: docs
-weight: 5400
+weight: 5500
 url: /ar/cpp/system/string/toupper/
 ---
 ## String::ToUpper() const method
 
 
-يقوم بتحويل جميع أحرف السلسلة إلى أحرف كبيرة.
+يحوّل جميع أحرف السلسلة إلى أحرف كبيرة.
 
 ```cpp
 String System::String::ToUpper() const
@@ -23,7 +23,6 @@ String System::String::ToUpper() const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,6 @@ String System::String::ToUpper(const SharedPtr<System::Globalization::CultureInf
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

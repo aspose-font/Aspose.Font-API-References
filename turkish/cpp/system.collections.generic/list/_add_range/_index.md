@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::_add_range method"
+title: "System::Collections::Generic::List::_add_range metodu"
 linktitle: "_add_range"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::_add_range method. C++'da C++'a özgü."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::_add_range metodu. C++'e özgü."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.generic/list/_add_range/
@@ -13,13 +13,13 @@ url: /tr/cpp/system.collections.generic/list/_add_range/
 C++'a özgü.
 
 ```cpp
-void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list)
+void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| liste | std::initializer_list\<T\> | Konteynere eklenecek aralık. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) konteynere eklemek için. |
 
 ## Ayrıca Bakınız
 

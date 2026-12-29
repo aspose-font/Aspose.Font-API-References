@@ -1,5 +1,5 @@
 ---
-title: "System::IO::DirectoryInfo::MoveTo method"
+title: "Метод System::IO::DirectoryInfo::MoveTo"
 linktitle: "MoveTo"
 second_title: "Aspose.Font для C++"
 description: "System::IO::DirectoryInfo::MoveTo method. Перемещает каталог, представленный текущим объектом, и всё его содержимое в указанное место в C++."
@@ -19,7 +19,7 @@ void System::IO::DirectoryInfo::MoveTo(const String &destDirName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| destDirName | const String\& | Новое местоположение |
+| destDirName | const String\& | Новое расположение |
 
 ## См. также
 

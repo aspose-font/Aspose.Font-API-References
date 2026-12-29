@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_Parent method"
+title: "Metodo System::Xml::Schema::XmlSchemaObject::get_Parent"
 linktitle: "get_Parent"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_Parent method. Restituisce il genitore di questo XmlSchemaObject in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaObject::get_Parent. Restituisce il genitore di questo XmlSchemaObject in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemaobject/get_parent/
@@ -24,7 +24,6 @@ Il genitore [XmlSchemaObject](../) di questo [XmlSchemaObject](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaObject](../)
 * Class [XmlSchemaObject](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

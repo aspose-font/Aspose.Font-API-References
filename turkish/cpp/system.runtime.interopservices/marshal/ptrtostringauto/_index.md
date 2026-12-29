@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto metodu"
+title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto yöntemi"
 linktitle: "PtrToStringAuto"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto metodu. C++'da yönetilmeyen sıfır sonlandırmalı bir dizeden yönetilen String oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto yöntemi. C++'ta yönetilmeyen sıfır sonlandırmalı bir dizeden yönetilen String oluşturur."
 type: docs
-weight: 600
+weight: 700
 url: /tr/cpp/system.runtime.interopservices/marshal/ptrtostringauto/
 ---
 ## Marshal::PtrToStringAuto(IntPtr) method
 
 
-Yönetilen [String](../../../system/string/) nesnesini yönetilmeyen sıfır sonlandırmalı bir dizeden oluşturur.
+Yönetilmeyen sıfır sonlandırmalı bir dizeden yönetilen [String](../../../system/string/) oluşturur.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr)
@@ -34,7 +34,7 @@ Yönetilen bir dize.
 ## Marshal::PtrToStringAuto(IntPtr, int) method
 
 
-Yönetilen [String](../../../system/string/) nesnesini yönetilmeyen bir dizeden oluşturur.
+Yönetilmeyen bir dizeden yönetilen [String](../../../system/string/) oluşturur.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr, int length)

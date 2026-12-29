@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMatrix::set_Matrix13"
+title: "System::Drawing::Imaging::ColorMatrix::set_Matrix13 طريقة"
 linktitle: "set_Matrix13"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::set_Matrix13. تعيين قيمة في الصف الأول والعمود الثالث في C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix13 طريقة. يضبط قيمة في الصف الأول والعمود الثالث في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.drawing.imaging/colormatrix/set_matrix13/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/set_matrix13/
 ## ColorMatrix::set_Matrix13 method
 
 
-يضبط قيمة في الصف 1-st والعمود 3-rd.
+يضبط قيمة في الصف 1 والعمود 3.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix13(float value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix13(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | قيمة للتعيين |
+| القيمة | float | قيمة لتعيينها |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_MaximumAutomaticRedirections Methode"
+title: "System::Net::HttpWebRequest::get_MaximumAutomaticRedirections-Methode"
 linktitle: "get_MaximumAutomaticRedirections"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_MaximumAutomaticRedirections Methode. Gibt die maximal zulässige Anzahl von Weiterleitungen in C++ zurück."
+description: "System::Net::HttpWebRequest::get_MaximumAutomaticRedirections-Methode. Ruft die maximale Anzahl zulässiger Weiterleitungen in C++ ab."
 type: docs
 weight: 2200
 url: /de/cpp/system.net/httpwebrequest/get_maximumautomaticredirections/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/get_maximumautomaticredirections/
 ## HttpWebRequest::get_MaximumAutomaticRedirections method
 
 
-Liest die maximale Anzahl zulässiger Weiterleitungen.
+Gibt die maximale Anzahl zulässiger Weiterleitungen zurück.
 
 ```cpp
 virtual int System::Net::HttpWebRequest::get_MaximumAutomaticRedirections()

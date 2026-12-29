@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::get_NamespaceManager метод"
 linktitle: "get_NamespaceManager"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlParserContext::get_NamespaceManager метод. Возвращает XmlNamespaceManager в C++."
+description: "Метод System::Xml::XmlParserContext::get_NamespaceManager. Возвращает XmlNamespaceManager в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmlparsercontext/get_namespacemanager/
@@ -19,7 +19,7 @@ SharedPtr<XmlNamespaceManager> System::Xml::XmlParserContext::get_NamespaceManag
 
 ### ReturnValue
 
-Элемент [XmlNamespaceManager](../../xmlnamespacemanager/).
+Объект [XmlNamespaceManager](../../xmlnamespacemanager/).
 
 ## См. также
 

@@ -19,7 +19,7 @@ virtual SharedPtr<XmlText> System::Xml::XmlDocument::CreateTextNode(const String
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| text | const String\& | Le texte pour le nœud [Text](../../../system.text/). |
+| text | const String\& | Le texte du nœud [Text](../../../system.text/). |
 
 ### ReturnValue
 

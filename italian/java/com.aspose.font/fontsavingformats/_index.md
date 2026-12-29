@@ -1,9 +1,9 @@
 ---
 title: "FontSavingFormats"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Specifica il tipo di Font."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Specifica il tipo di font."
 type: docs
-weight: 135
+weight: 146
 url: /it/java/com.aspose.font/fontsavingformats/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Enum
 public enum FontSavingFormats extends Enum<FontSavingFormats>
 ```
 
-Specifica il tipo di Font.
+Specifica il tipo di font.
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
 | [OTF](#OTF) | Font OpenType. |
-| [SVG](#SVG) | SVG(Scalable Vector Graphics) formato di carattere |
-| [TTF](#TTF) | TTF (TrueType) formato di carattere. |
+| [SVG](#SVG) | SVG(Scalable Vector Graphics) formato font |
+| [TTF](#TTF) | TTF (TrueType) formato font. |
 | [WOFF](#WOFF) | WOFF(Web Open Font Format). |
 | [WOFF2](#WOFF2) | Formato file WOFF 2.0 |
 ## Metodi
@@ -49,7 +49,7 @@ public static final FontSavingFormats OTF
 ```
 
 
-Font OpenType. Il formato OpenType è un'estensione del formato TrueType, aggiungendo il supporto per i dati dei font PostScript.
+Font OpenType. Il formato Font OpenType è un'estensione del formato Font TrueType, aggiungendo il supporto per i dati Font PostScript.
 
 ### SVG {#SVG}
 ```
@@ -57,7 +57,7 @@ public static final FontSavingFormats SVG
 ```
 
 
-SVG(Scalable Vector Graphics) formato di carattere
+SVG(Scalable Vector Graphics) formato font
 
 ### TTF {#TTF}
 ```
@@ -65,7 +65,7 @@ public static final FontSavingFormats TTF
 ```
 
 
-TTF (TrueType) formato di carattere.
+TTF (TrueType) formato font.
 
 ### WOFF {#WOFF}
 ```

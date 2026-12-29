@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf class"
+title: "System::IO::BasicSystemIOStreamBuf فئة"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BasicSystemIOStreamBuf class. يمثل مخزنًا يلف تدفقات شبيهة بـ System::IO::Stream-like ويسمح باستخدامها كمخزن داخلي لتدفقات شبيهة بـ std::iostream في C++."
+description: "System::IO::BasicSystemIOStreamBuf فئة. تمثل مخزنًا يلتف حول تدفقات تشبه System::IO::Stream ويسمح باستخدامها كمخزن داخلي لتدفقات تشبه std::iostream في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/basicsystemiostreambuf/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicsystemiostreambuf/
 ## BasicSystemIOStreamBuf class
 
 
-يمثل مخزنًا يلف تدفقات شبيهة بـ [System::IO::Stream](../stream/)-like ويسمح باستخدامها كمخزن داخلي لتدفقات شبيهة بـ std::iostream.
+تمثل مخزنًا يلتف حول تدفقات تشبه [System::IO::Stream](../stream/)-like ويسمح باستخدامها كمخزن داخلي لتدفقات تشبه std::iostream.
 
 ```cpp
 template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std::basic_streambuf<Elem, std::char_traits<Elem>>

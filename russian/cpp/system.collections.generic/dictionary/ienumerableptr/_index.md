@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef. Указатель на интерфейс перечисления в C++."
+description: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef. Указатель на интерфейс перечислимого в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/dictionary/ienumerableptr/

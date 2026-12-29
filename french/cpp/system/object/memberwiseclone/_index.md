@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Object::MemberwiseClone"
-linktitle: "ClonerMembreParMembre"
+title: "méthode System::Object::MemberwiseClone"
+linktitle: "MemberwiseClone"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Object::MemberwiseClone. Analogue de la méthode C# Object.MemberwiseClone(). Permet de cloner des types personnalisés en C++."
+description: "méthode System::Object::MemberwiseClone. Analogue de la méthode C# Object.MemberwiseClone(). Permet de cloner des types personnalisés en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/object/memberwiseclone/
@@ -19,7 +19,7 @@ virtual ptr System::Object::MemberwiseClone() const
 
 ### ReturnValue
 
-Pointeur vers la copie de l'objet créé.
+Pointeur vers une copie d'objet créé.
 
 ## Voir aussi
 

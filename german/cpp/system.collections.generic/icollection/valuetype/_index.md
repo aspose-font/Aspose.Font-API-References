@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::ValueType Typedef"
+title: "System::Collections::Generic::ICollection::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ICollection::ValueType Typedef. RTTI-Informationen in C++."
+description: "System::Collections::Generic::ICollection::ValueType typedef. RTTI-Informationen in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections.generic/icollection/valuetype/
@@ -19,7 +19,7 @@ typedef T System::Collections::Generic::ICollection< T >::ValueType
 ## Hinweise
 
 
-Werttypname.
+Name des Werttyps.
 ## Siehe auch
 
 * Class [ICollection](../)

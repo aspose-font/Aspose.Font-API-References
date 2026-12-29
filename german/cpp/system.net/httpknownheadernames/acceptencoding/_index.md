@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::AcceptEncoding Feld"
 linktitle: "AcceptEncoding"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::AcceptEncoding Feld. Der ''Accept-Encoding''-Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::AcceptEncoding Feld. Der ''Accept-Encoding'' Header-Name in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net/httpknownheadernames/acceptencoding/

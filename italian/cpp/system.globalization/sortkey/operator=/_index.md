@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::SortKey::operator= metodo"
+title: "Metodo System::Globalization::SortKey::operator="
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator= della classe System::Globalization::SortKey in C++."
@@ -18,7 +18,6 @@ SortKey & System::Globalization::SortKey::operator=(const SortKey &)=delete
 
 ## Vedi anche
 
-* Class [SortKey](../)
 * Class [SortKey](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

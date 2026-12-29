@@ -19,7 +19,7 @@ bool System::Collections::Generic::ListPtr<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Истина, если указатель [List](../../list/) нулевой, иначе ложь.
+True, если указатель [List](../../list/) нулевой, иначе false.
 
 ## См. также
 

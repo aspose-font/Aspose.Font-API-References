@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::EventWaitHandle::Set-Methode"
+title: "System::Threading::EventWaitHandle::Set Methode"
 linktitle: "Set"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::EventWaitHandle::Set-Methode. Setzt das Ereignis in den signalgebenden Zustand in C++."
+description: "System::Threading::EventWaitHandle::Set Methode. Setzt das Ereignis in den signalisierenden Zustand in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.threading/eventwaithandle/set/

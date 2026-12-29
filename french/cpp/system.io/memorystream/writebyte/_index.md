@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::WriteByte method"
+title: "System::IO::MemoryStream::WriteByte méthode"
 linktitle: "WriteByte"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::WriteByte method. Écrit la valeur entière non signée de 8 bits spécifiée dans le flux en C++."
+description: "System::IO::MemoryStream::WriteByte méthode. Écrit la valeur entière non signée de 8 bits spécifiée dans le flux en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.io/memorystream/writebyte/

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::LinkedList::get_Last method"
+title: "طريقة System::Collections::Generic::LinkedList::get_Last"
 linktitle: "get_Last"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::LinkedList::get_Last method. يحصل على مؤشر إلى العنصر الأخير في القائمة في C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_RefName méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaAttribute::get_RefName"
 linktitle: "get_RefName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_RefName méthode. Retourne le nom d'un attribut déclaré dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié) en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaAttribute::get_RefName. Retourne le nom d'un attribut déclaré dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié) en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml.schema/xmlschemaattribute/get_refname/

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::get_Address méthode"
+title: "System::Net::Sockets::IPPacketInformation::get_Address method"
 linktitle: "get_Address"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::IPPacketInformation::get_Address méthode. Retourne l'adresse depuis laquelle le paquet est reçu en C++."

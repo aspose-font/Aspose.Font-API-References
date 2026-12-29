@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::get_InputTypes"
 linktitle: "get_InputTypes"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_InputTypes لفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform في C++."
+description: "كيفية استخدام طريقة get_InputTypes للفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform/get_inputtypes/

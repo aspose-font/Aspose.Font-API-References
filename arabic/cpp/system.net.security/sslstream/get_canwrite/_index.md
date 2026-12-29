@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Security::SslStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::SslStream::get_CanWrite. تحدد ما إذا كان الدفق قابلًا للكتابة في C++."
+description: "طريقة System::Net::Security::SslStream::get_CanWrite. تحدد ما إذا كان يمكن كتابة البيانات إلى التدفق في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.security/sslstream/get_canwrite/

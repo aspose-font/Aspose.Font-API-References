@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Specialized::NameValueCollection::Set"
 linktitle: "Set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::Set. تضبط قيمة إدخال في C++."
+description: "طريقة System::Collections::Specialized::NameValueCollection::Set. تُعيّن قيمة إدخال في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.specialized/namevaluecollection/set/

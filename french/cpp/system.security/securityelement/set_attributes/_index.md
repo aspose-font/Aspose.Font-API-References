@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::set_Attributes méthode"
+title: "Méthode System::Security::SecurityElement::set_Attributes"
 linktitle: "set_Attributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecurityElement::set_Attributes méthode. Définit les attributs de la balise en C++."
+description: "Méthode System::Security::SecurityElement::set_Attributes. Définit les attributs de la balise en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.security/securityelement/set_attributes/

@@ -1,9 +1,9 @@
 ---
 title: "TtfOs2Table"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella OS/2 del file Font TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella OS/2 del file di carattere TTF."
 type: docs
-weight: 106
+weight: 115
 url: /it/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfOs2Table extends TtfTableBase
 ```
 
-Rappresenta la tabella "OS/2" del file di font TTF.
+Rappresenta la tabella "OS/2" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -20,19 +20,19 @@ Rappresenta la tabella "OS/2" del file di font TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAchVendId()](#getAchVendId--) | Ottiene il valore AchVendId. |
 | [getClass()](#getClass--) |  |
-| [getFSSelection()](#getFSSelection--) | Contiene informazioni sulla natura dei pattern del font. |
+| [getFSSelection()](#getFSSelection--) | Contiene informazioni riguardanti la natura dei pattern del carattere. |
 | [getFSType()](#getFSType--) | Ottiene il valore FSType. |
-| [getLicenseFlags()](#getLicenseFlags--) | Ottiene i flag incorporati (fsType) nella rappresentazione dell'oggetto. |
+| [getLicenseFlags()](#getLicenseFlags--) | Ottiene una flags incorporata (fsType) nella rappresentazione dell'oggetto. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getPanose()](#getPanose--) | Questa serie di 10 byte di numeri è usata per descrivere le caratteristiche visive di un determinato tipo di carattere. |
+| [getPanose()](#getPanose--) | Questa serie di 10 byte di numeri è usata per descrivere le caratteristiche visive di un determinato carattere tipografico. |
 | [getSCapHeight()](#getSCapHeight--) | Ottiene il valore SCapHeight. |
-| [getSFamilyClass()](#getSFamilyClass--) | Questo parametro è una classificazione del design della famiglia di font. |
+| [getSFamilyClass()](#getSFamilyClass--) | Questo parametro è una classificazione del design della famiglia di caratteri. |
 | [getSTypoAscender()](#getSTypoAscender--) | Ottiene il valore STypoAscender. |
 | [getSTypoDescender()](#getSTypoDescender--) | Ottiene il valore STypoDescender. |
 | [getSTypoLineGap()](#getSTypoLineGap--) | Ottiene il valore STypoLineGap. |
 | [getSXHeight()](#getSXHeight--) | Ottiene il valore SXHeight. |
 | [getSupportedTableVersions()](#getSupportedTableVersions--) | Ottiene le versioni supportate della tabella OS/2. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [getULCodePageRange()](#getULCodePageRange--) | Ottiene il valore ULCodePageRange. |
 | [getULUnicodeRange()](#getULUnicodeRange--) | Ottiene il valore ULUnicodeRange. |
@@ -44,7 +44,7 @@ Rappresenta la tabella "OS/2" del file di font TTF.
 | [getUSMaxContext()](#getUSMaxContext--) | Ottiene il valore USMaxContext. |
 | [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Ottiene il valore USUpperOpticalPointSize. |
 | [getUSWeightClass()](#getUSWeightClass--) | Indica il peso visivo (grado di oscurità o spessore dei tratti) dei caratteri nel Font. |
-| [getUSWidthClass()](#getUSWidthClass--) | Indica una variazione relativa dal rapporto d'aspetto normale (rapporto larghezza/altezza) come specificato da un designer di font per i glifi in un Font. |
+| [getUSWidthClass()](#getUSWidthClass--) | Indica una variazione relativa dal rapporto d'aspetto normale (rapporto larghezza/altezza) come specificato da un designer di caratteri per i glifi in un Font. |
 | [getUSWinAscent()](#getUSWinAscent--) | Ottiene il valore USWinAscent. |
 | [getUSWinDescent()](#getUSWinDescent--) | Ottiene il valore USWinDescent. |
 | [getVersion()](#getVersion--) | Ottiene il valore Version. |
@@ -107,7 +107,7 @@ public int getFSSelection()
 ```
 
 
-Contiene informazioni sulla natura dei pattern del font.
+Contiene informazioni riguardanti la natura dei pattern del carattere.
 
 > ```
 > 0	bit 1	ITALIC	Font contains Italic characters, otherwise they are upright.
@@ -131,7 +131,7 @@ Ottiene il valore FSType.
 
 --------------------
 
-Indica i diritti di licenza per l'incorporamento del font per il Font.
+Indica i diritti di licenza per l'incorporamento del font.
 
 **Returns:**
 int - valore FSType.
@@ -141,7 +141,7 @@ public LicenseFlags getLicenseFlags()
 ```
 
 
-Ottiene i flag incorporati (fsType) nella rappresentazione dell'oggetto.
+Ottiene una flags incorporata (fsType) nella rappresentazione dell'oggetto.
 
 **Returns:**
 [LicenseFlags](../../com.aspose.font/licenseflags) - Embedded flags.
@@ -161,10 +161,10 @@ public byte[] getPanose()
 ```
 
 
-Questa serie di 10 byte di numeri è usata per descrivere le caratteristiche visive di un determinato tipo di carattere. Queste caratteristiche sono poi utilizzate per associare il font ad altri font di aspetto simile con nomi diversi.
+Questa serie di 10 byte di numeri è usata per descrivere le caratteristiche visive di un determinato carattere tipografico. Queste caratteristiche sono poi usate per associare il font ad altri font di aspetto simile con nomi diversi.
 
 **Returns:**
-byte[] - Le caratteristiche visive di un determinato tipo di carattere.
+byte[] - Le caratteristiche visive di un determinato carattere tipografico.
 ### getSCapHeight() {#getSCapHeight--}
 ```
 public short getSCapHeight()
@@ -241,10 +241,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -264,7 +264,7 @@ public long[] getULCodePageRange()
 Ottiene il valore ULCodePageRange.
 
 **Returns:**
-long[] - Valore ULCodePageRange.
+long[] - valore ULCodePageRange.
 ### getULUnicodeRange() {#getULUnicodeRange--}
 ```
 public long[] getULUnicodeRange()
@@ -274,7 +274,7 @@ public long[] getULUnicodeRange()
 Ottiene il valore ULUnicodeRange.
 
 **Returns:**
-long[] - Valore ULUnicodeRange.
+long[] - valore ULUnicodeRange.
 ### getUSBreakChar() {#getUSBreakChar--}
 ```
 public int getUSBreakChar()
@@ -284,7 +284,7 @@ public int getUSBreakChar()
 Ottiene il valore USBreakChar.
 
 **Returns:**
-int - Valore USBreakChar.
+int - valore USBreakChar.
 ### getUSDefaultChar() {#getUSDefaultChar--}
 ```
 public int getUSDefaultChar()
@@ -294,7 +294,7 @@ public int getUSDefaultChar()
 Ottiene il valore USDefaultChar.
 
 **Returns:**
-int - Valore USDefaultChar.
+int - valore USDefaultChar.
 ### getUSFirstCharIndex() {#getUSFirstCharIndex--}
 ```
 public int getUSFirstCharIndex()
@@ -304,7 +304,7 @@ public int getUSFirstCharIndex()
 Ottiene il valore USFirstCharIndex.
 
 **Returns:**
-int - Valore USFirstCharIndex.
+int - valore USFirstCharIndex.
 ### getUSLastCharIndex() {#getUSLastCharIndex--}
 ```
 public int getUSLastCharIndex()
@@ -314,7 +314,7 @@ public int getUSLastCharIndex()
 Ottiene il valore USLastCharIndex.
 
 **Returns:**
-int - Valore USLastCharIndex.
+int - valore USLastCharIndex.
 ### getUSLowerOpticalPointSize() {#getUSLowerOpticalPointSize--}
 ```
 public int getUSLowerOpticalPointSize()
@@ -334,7 +334,7 @@ public int getUSMaxContext()
 Ottiene il valore USMaxContext.
 
 **Returns:**
-int - Valore UsMaxContext.
+int - valore UsMaxContext.
 ### getUSUpperOpticalPointSize() {#getUSUpperOpticalPointSize--}
 ```
 public int getUSUpperOpticalPointSize()
@@ -361,7 +361,7 @@ public int getUSWidthClass()
 ```
 
 
-Indica una variazione relativa dal rapporto d'aspetto normale (rapporto larghezza/altezza) come specificato da un designer di font per i glifi in un Font.
+Indica una variazione relativa dal rapporto d'aspetto normale (rapporto larghezza/altezza) come specificato da un designer di caratteri per i glifi in un Font.
 
 **Returns:**
 int - Una variazione relativa dal rapporto d'aspetto normale (rapporto larghezza/altezza) come specificato da un designer di font per i glifi in un Font.
@@ -374,7 +374,7 @@ public int getUSWinAscent()
 Ottiene il valore USWinAscent.
 
 **Returns:**
-int - Valore USWinAscent.
+int - valore USWinAscent.
 ### getUSWinDescent() {#getUSWinDescent--}
 ```
 public int getUSWinDescent()
@@ -384,7 +384,7 @@ public int getUSWinDescent()
 Ottiene il valore USWinDescent.
 
 **Returns:**
-int - Valore USWinDescent.
+int - valore USWinDescent.
 ### getVersion() {#getVersion--}
 ```
 public int getVersion()
@@ -394,7 +394,7 @@ public int getVersion()
 Ottiene il valore Version.
 
 **Returns:**
-int - Valore Versione.
+int - valore Version.
 ### getXAvgCharWidth() {#getXAvgCharWidth--}
 ```
 public short getXAvgCharWidth()
@@ -404,7 +404,7 @@ public short getXAvgCharWidth()
 Ottiene il parametro Average Character Width.
 
 **Returns:**
-short - Il parametro Larghezza Media Carattere.
+short - Il parametro Larghezza Media dei Caratteri.
 ### getYStrikeoutPosition() {#getYStrikeoutPosition--}
 ```
 public short getYStrikeoutPosition()
@@ -414,7 +414,7 @@ public short getYStrikeoutPosition()
 Ottiene il valore YStrikeoutPosition.
 
 **Returns:**
-short - Valore YStrikeoutPosition.
+short - valore YStrikeoutPosition.
 ### getYStrikeoutSize() {#getYStrikeoutSize--}
 ```
 public short getYStrikeoutSize()
@@ -424,7 +424,7 @@ public short getYStrikeoutSize()
 Ottiene il valore YStrikeoutSize.
 
 **Returns:**
-short - Valore YStrikeoutSize.
+short - valore YStrikeoutSize.
 ### getYSubscriptXOffset() {#getYSubscriptXOffset--}
 ```
 public short getYSubscriptXOffset()
@@ -434,7 +434,7 @@ public short getYSubscriptXOffset()
 Ottiene il valore YSubscriptXOffset.
 
 **Returns:**
-short - Valore YSubscriptXOffset.
+short - valore YSubscriptXOffset.
 ### getYSubscriptXSize() {#getYSubscriptXSize--}
 ```
 public short getYSubscriptXSize()
@@ -444,7 +444,7 @@ public short getYSubscriptXSize()
 Ottiene il valore YSubscriptXSize.
 
 **Returns:**
-short - Valore YSubscriptXSize.
+short - valore YSubscriptXSize.
 ### getYSubscriptYOffset() {#getYSubscriptYOffset--}
 ```
 public short getYSubscriptYOffset()
@@ -454,7 +454,7 @@ public short getYSubscriptYOffset()
 Ottiene il valore YSubscriptYOffset.
 
 **Returns:**
-short - Valore YSubscriptYOffset.
+short - valore YSubscriptYOffset.
 ### getYSubscriptYSize() {#getYSubscriptYSize--}
 ```
 public short getYSubscriptYSize()
@@ -464,7 +464,7 @@ public short getYSubscriptYSize()
 Ottiene il valore YSubscriptYSize.
 
 **Returns:**
-short - Valore YSubscriptYSize.
+short - valore YSubscriptYSize.
 ### getYSuperscriptXOffset() {#getYSuperscriptXOffset--}
 ```
 public short getYSuperscriptXOffset()
@@ -474,7 +474,7 @@ public short getYSuperscriptXOffset()
 Ottiene il valore YSuperscriptXOffset.
 
 **Returns:**
-short - Valore YSuperscriptXOffset.
+short - valore YSuperscriptXOffset.
 ### getYSuperscriptXSize() {#getYSuperscriptXSize--}
 ```
 public short getYSuperscriptXSize()
@@ -484,7 +484,7 @@ public short getYSuperscriptXSize()
 Ottiene il valore YSuperscriptXSize.
 
 **Returns:**
-short - Valore YSuperscriptXSize.
+short - valore YSuperscriptXSize.
 ### getYSuperscriptYOffset() {#getYSuperscriptYOffset--}
 ```
 public short getYSuperscriptYOffset()
@@ -494,7 +494,7 @@ public short getYSuperscriptYOffset()
 Ottiene il valore YSuperscriptYOffset.
 
 **Returns:**
-short - Valore YSuperscriptYOffset.
+short - valore YSuperscriptYOffset.
 ### getYSuperscriptYSize() {#getYSuperscriptYSize--}
 ```
 public short getYSuperscriptYSize()

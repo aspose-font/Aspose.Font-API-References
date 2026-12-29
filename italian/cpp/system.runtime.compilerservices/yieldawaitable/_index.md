@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Runtime::CompilerServices::YieldAwaitable"
+title: "System::Runtime::CompilerServices::YieldAwaitable class"
 linktitle: "YieldAwaitable"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Runtime::CompilerServices::YieldAwaitable. Un tipo awaitable restituito da TaskUtils::Yield() in C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable class. Un tipo awaitable restituito da TaskUtils::Yield() in C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /it/cpp/system.runtime.compilerservices/yieldawaitable/
 ---
 ## YieldAwaitable class

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_FontNames method"
+title: "طريقة Aspose::Font::Font::get_FontNames"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::get_FontNames method. يحصل على أسماء الخط في C++."
+description: "طريقة Aspose::Font::Font::get_FontNames. يحصل على أسماء Font في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font/font/get_fontnames/

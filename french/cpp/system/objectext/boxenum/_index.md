@@ -1,8 +1,8 @@
 ---
-title: "System::ObjectExt::BoxEnum method"
+title: "Méthode System::ObjectExt::BoxEnum"
 linktitle: "BoxEnum"
 second_title: "Aspose.Font pour C++"
-description: "System::ObjectExt::BoxEnum method. Emballe les types d'énumération pour être propagés comme Object en C++."
+description: "Méthode System::ObjectExt::BoxEnum. Encapsule les types enum pour être propagés comme Object en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/objectext/boxenum/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/objectext/boxenum/
 ## ObjectExt::BoxEnum method
 
 
-Emballe les types d'énumération pour être propagés comme [Object](../../object/).
+Encapsule les types enum pour être propagés comme [Object](../../object/).
 
 ```cpp
 template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::BoxEnum(T enumValue)
@@ -19,15 +19,15 @@ template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::
 
 | Paramètre | Description |
 | --- | --- |
-| T | [Enum](../../enum/) type à emballer. |
+| T | [Enum](../../enum/) type à encapsuler. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| enumValue | T | [Enum](../../enum/) valeur à emballer. |
+| enumValue | T | [Enum](../../enum/) valeur à encapsuler. |
 
 ### ReturnValue
 
-Valeur d'énumération emballée.
+Valeur enum encapsulée.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentType::get_LocalName-Methode"
+title: "System::Xml::XmlDocumentType::get_LocalName Methode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentType::get_LocalName-Methode. Gibt den lokalen Namen des Knotens in C++ zurück."
+description: "System::Xml::XmlDocumentType::get_LocalName Methode. Gibt den lokalen Namen des Knotens in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmldocumenttype/get_localname/
@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_LocalName() override
 
 ### ReturnValue
 
-Für DocumentType‑Knoten gibt diese Methode den Namen des Dokumenttyps zurück.
+Für DocumentType-Knoten gibt diese Methode den Namen des Dokumenttyps zurück.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::Find метод"
 linktitle: "Find"
 second_title: "Aspose.Font для C++"
-description: "System::Windows::Forms::Control::ControlCollection::Find метод. Ищет именованный элемент управления в коллекции. При необходимости рекурсивно проверяет коллекции вложенных элементов управления в C++."
+description: "System::Windows::Forms::Control::ControlCollection::Find метод. Ищет указанный элемент управления в коллекции. При необходимости рекурсивно проверяет коллекции вложенных элементов управления в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.windows.forms/control/controlcollection/find/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.windows.forms/control/controlcollection/find/
 ## ControlCollection::Find method
 
 
-Ищет указанный элемент управления в коллекции. При необходимости рекурсивно проверяет коллекции вложенных элементов управления.
+Ищет именованный элемент управления в коллекции. При необходимости рекурсивно проверяет коллекции вложенных элементов управления.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Control>> System::Windows::Forms::Control::ControlCollection::Find(const System::String &key, bool searchAllChildren) const

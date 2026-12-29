@@ -19,7 +19,7 @@ void System::UriBuilder::set_Port(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Номер порта URI |
+| value | int | Номер порта URI |
 
 ## См. также
 

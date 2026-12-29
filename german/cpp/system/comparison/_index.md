@@ -1,10 +1,10 @@
 ---
-title: "System::Comparison Klasse"
-linktitle: "Comparison"
+title: "System::Comparison-Klasse"
+linktitle: "Vergleich"
 second_title: "Aspose.Font für C++"
 description: "System::Comparison Klasse. Stellt einen Zeiger auf die Methode dar, die zwei Objekte desselben Typs vergleicht. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die System::SmartPtr Klasse, um Objekte dieses Typs in C++ zu verwalten."
 type: docs
-weight: 1300
+weight: 1500
 url: /de/cpp/system/comparison/
 ---
 ## Comparison class
@@ -24,7 +24,6 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | Erstellt eine Instanz des [Comparison](./) Delegates, das den Zeiger auf die angegebene aufrufbare Entität darstellt. |
 | [operator()](./operator()/)(T, T) | Ruft das aufrufbare Objekt auf, auf das das aktuelle Objekt zeigt. |
 ## Hinweise
 
@@ -41,19 +40,19 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 using namespace System;
 
-// Die Template-Klasse, die ein dynamisches Array darstellt.
+// Die Template‑Klasse, die ein dynamisches Array repräsentiert.
 template <typename T>
 class MyArray
 {
-  // Wird verwendet, um die Array-Daten zu speichern.
+  // Wird verwendet, um die Array‑Daten zu speichern.
   std::vector<T> m_data;
 
 public:
-  // Erstellt eine neue Instanz unseres dynamischen Arrays.
+  // Konstruiert eine neue Instanz unseres dynamischen Arrays.
   MyArray(const std::initializer_list<T>& source) : m_data(source) {};
 
-  // Wird verwendet, um die Array-Daten zu sortieren. Diese Methode akzeptiert eine Instanz von der
-  // 'System::Comparison' Template-Klasse.
+  // Wird verwendet, um die Array‑Daten zu sortieren. Diese Methode akzeptiert eine Instanz von
+  // 'System::Comparison' Template‑Klasse.
   void Sort(Comparison<T> comparison)
   {
     if (comparison.IsNull())
@@ -81,16 +80,16 @@ public:
 };
 
 int main() {
-  // Erstelle eine Instanz der Klasse MyArray mit den angegebenen Elementen.
+  // Erstellt eine Instanz der MyArray‑Klasse mit den angegebenen Elementen.
   MyArray<String> arr = {u"a", u"e", u"c", u"b", u"d"};
 
-  // Sortiere nach aufsteigenden Elementen des dynamischen Arrays.
+  // Sortiert die Elemente des dynamischen Arrays aufsteigend.
   arr.Sort([](const String &a, const String &b) -> int
   {
     return String::Compare(a, b);
   });
 
-  // Gib die Elemente des dynamischen Arrays aus.
+  // Gibt die Elemente des dynamischen Arrays aus.
   for (auto i = 0; i < arr.get_Size(); ++i)
   {
     Console::WriteLine(arr[i]);

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/reverse_iterator/
 ## reverse_iterator typedef
 
 
-Reverse-Iteratortyp.
+Reverse-Iterator-Typ.
 
 ```cpp
 typedef vector_t::reverse_iterator System::Collections::Generic::List< T >::reverse_iterator

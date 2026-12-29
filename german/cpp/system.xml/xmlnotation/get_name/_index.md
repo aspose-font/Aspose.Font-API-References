@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::get_Name-Methode"
+title: "System::Xml::XmlNotation::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNotation::get_Name-Methode. Gibt den Namen des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XmlNotation::get_Name Methode. Gibt den Namen des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmlnotation/get_name/

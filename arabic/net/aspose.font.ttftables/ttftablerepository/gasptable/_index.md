@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/gasptable/
 public TtfGaspTable GaspTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfGaspTable](../../ttfgasptable/)
 * class [TtfTableRepository](../)

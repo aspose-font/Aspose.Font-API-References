@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault Methode"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault-Methode"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault Methode. Gibt einen Wert zurück, der angibt, ob dieser validierte XML-Knoten als Ergebnis eines während der XML Schema Definition Language (XSD) Schema-Validierung in C++ angewendeten Standards gesetzt wurde."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault-Methode. Gibt einen Wert zurück, der anzeigt, ob dieser validierte XML-Knoten als Ergebnis einer während der XML Schema Definition Language (XSD) Schema‑Validierung in C++ angewendeten Vorgabe gesetzt wurde."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/ixmlschemainfo/get_isdefault/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/ixmlschemainfo/get_isdefault/
 ## IXmlSchemaInfo::get_IsDefault method
 
 
-Gibt einen Wert zurück, der angibt, ob dieser validierte XML‑Knoten als Ergebnis einer während der XML‑[Schema](../../)-Definitionssprache (XSD)‑Schema‑Validierung angewendeten Vorgabe gesetzt wurde.
+Gibt einen Wert zurück, der angibt, ob dieser validierte XML-Knoten als Ergebnis einer während der XML [Schema](../../)-Definition Language (XSD)-Schemavalidierung angewendeten Vorgabe gesetzt wurde.
 
 ```cpp
 virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsDefault()=0

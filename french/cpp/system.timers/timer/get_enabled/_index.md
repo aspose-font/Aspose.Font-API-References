@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::Timer::get_Enabled méthode"
-linktitle: "obtenir_Enabled"
+title: "System::Timers::Timer::get_Enabled method"
+linktitle: "get_Enabled"
 second_title: "Aspose.Font pour C++"
-description: "System::Timers::Timer::get_Enabled méthode. Vérifie si le minuteur est actif en C++."
+description: "System::Timers::Timer::get_Enabled method. Vérifie si le minuteur est actif en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.timers/timer/get_enabled/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/get_enabled/
 ## Timer::get_Enabled method
 
 
-Vérifie si la minuterie est active.
+Vérifie si le minuteur est actif.
 
 ```cpp
 bool System::Timers::Timer::get_Enabled() const

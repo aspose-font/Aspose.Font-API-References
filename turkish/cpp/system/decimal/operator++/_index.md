@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::operator++ yöntemi"
 linktitle: "operator++"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::operator++ yöntemi. Geçerli nesnenin temsil ettiği değeri C++'da artırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::operator++ yöntemi. Geçerli nesne tarafından temsil edilen değeri C++ içinde artırır."
 type: docs
 weight: 1600
 url: /tr/cpp/system/decimal/operator++/
@@ -23,7 +23,6 @@ Kendine referans
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

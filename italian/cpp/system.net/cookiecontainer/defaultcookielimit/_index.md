@@ -19,7 +19,7 @@ static const int32_t System::Net::CookieContainer::DefaultCookieLimit
 ## Osservazioni
 
 
-Il numero massimo di elementi della raccolta.
+Il numero massimo di elementi della collezione.
 ## Vedi anche
 
 * Class [CookieContainer](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_SystemId Methode"
+title: "System::Xml::XmlParserContext::set_SystemId-Methode"
 linktitle: "set_SystemId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::set_SystemId Methode. Setzt den Systembezeichner in C++."
+description: "System::Xml::XmlParserContext::set_SystemId-Methode. Legt den Systembezeichner in C++ fest."
 type: docs
 weight: 1900
 url: /de/cpp/system.xml/xmlparsercontext/set_systemid/

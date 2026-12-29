@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteProcessingInstruction method"
+title: "System::Xml::XmlWriter::WriteProcessingInstruction metodo"
 linktitle: "WriteProcessingInstruction"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriter::WriteProcessingInstruction method. Quando sovrascritto in una classe derivata, scrive un'istruzione di elaborazione con uno spazio tra il nome e il testo come segue: <?name text?> in C++."
+description: "System::Xml::XmlWriter::WriteProcessingInstruction metodo. Quando sovrascritto in una classe derivata, scrive un'istruzione di elaborazione con uno spazio tra il nome e il testo come segue: <?name text?> in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.xml/xmlwriter/writeprocessinginstruction/
@@ -25,7 +25,7 @@ virtual void System::Xml::XmlWriter::WriteProcessingInstruction(String name, Str
 
 
 
-Questo metodo viene utilizzato per creare una dichiarazione XML dopo che [XmlWriter::WriteStartDocument](../writestartdocument/) è già stato chiamato.
+Questo metodo viene utilizzato per creare una dichiarazione XML dopo che è stato già chiamato [XmlWriter::WriteStartDocument](../writestartdocument/).
 ## Vedi anche
 
 * Class [String](../../../system/string/)

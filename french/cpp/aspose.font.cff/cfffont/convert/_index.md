@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Cff::CffFont::Convert"
-linktitle: "Convert"
+title: "Aspose::Font::Cff::CffFont::Convert méthode"
+linktitle: "Convertir"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Cff::CffFont::Convert. Convertit la police en un autre format en C++."
+description: "Aspose::Font::Cff::CffFont::Convert méthode. Convertit la police en un autre format en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.cff/cfffont/convert/
@@ -19,7 +19,7 @@ System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontTy
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Type de format du [Font](../../../aspose.font/font/) à convertir. |
+| fontType | Aspose::Font::FontType | type de format du [Font](../../../aspose.font/font/) à convertir. |
 
 ### ReturnValue
 
@@ -27,12 +27,11 @@ System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontTy
 ## Remarques
 
 
-Remarque : le type TTF [Font](../../../aspose.font/font/) est désormais le seul pris en charge.
+Remarque : le type TTF [Font](../../../aspose.font/font/) est maintenant uniquement pris en charge.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)

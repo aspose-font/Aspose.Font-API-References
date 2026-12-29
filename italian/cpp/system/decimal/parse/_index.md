@@ -19,7 +19,7 @@ static Decimal System::Decimal::Parse(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La rappresentazione testuale di un numero |
+| s | const String\\& | La rappresentazione testuale di un numero |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore equivale
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -44,8 +43,8 @@ static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatPr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La rappresentazione testuale di un valore decimale da convertire |
-| provider | const SharedPtr\<IFormatProvider\>\& | Fornitore di formato |
+| s | const String\\& | La rappresentazione testuale di un valore decimale da convertire |
+| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formato |
 
 ### ReturnValue
 
@@ -53,7 +52,6 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore equivale
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -72,8 +70,8 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La rappresentazione testuale di un valore decimale da convertire |
-| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [Decimal](../) |
+| s | const String\\& | La rappresentazione testuale di un valore decimale da convertire |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori di enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [Decimal](../). |
 
 ### ReturnValue
 
@@ -81,7 +79,6 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore equivale
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Class [Decimal](../)
@@ -90,7 +87,7 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore equivale
 ## Decimal::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Converte la rappresentazione testuale di un numero decimale in un'istanza equivalente della classe [Decimal](../) utilizzando lo stile e il fornitore di formato specificati.
+Converte la rappresentazione testuale di un numero decimale in un'istanza equivalente della classe [Decimal](../) utilizzando lo stile e il provider di formato specificati.
 
 ```cpp
 static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -99,9 +96,9 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La rappresentazione testuale di un valore decimale da convertire |
-| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [Decimal](../) |
-| provider | const SharedPtr\<IFormatProvider\>\& | Fornitore di formato |
+| s | const String\\& | La rappresentazione testuale di un valore decimale da convertire |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori di enumerazione che fornisce informazioni aggiuntive su **s**, sugli elementi di stile che possono essere presenti in **s**, o sulla conversione da **s** a un oggetto [Decimal](../). |
+| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formato |
 
 ### ReturnValue
 
@@ -109,7 +106,6 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore equivale
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Typedef [SharedPtr](../../sharedptr/)

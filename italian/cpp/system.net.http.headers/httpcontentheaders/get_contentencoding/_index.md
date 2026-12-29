@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contentencoding/
 ## HttpContentHeaders::get_ContentEncoding method
 
 
-Ottiene un valore dell'intestazione 'Content-Encoding'.
+Ottiene il valore dell'intestazione 'Content-Encoding'.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding()

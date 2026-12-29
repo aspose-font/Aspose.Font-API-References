@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Monitor::Exit"
 linktitle: "Exit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Monitor::Exit. يفرج عن قفل حصري على الكائن المحدد في C++."
+description: "طريقة System::Threading::Monitor::Exit. تُفرج عن قفل حصري على الكائن المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/monitor/exit/
@@ -24,7 +24,6 @@ static void System::Threading::Monitor::Exit(const SharedPtr<Object> &obj)
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

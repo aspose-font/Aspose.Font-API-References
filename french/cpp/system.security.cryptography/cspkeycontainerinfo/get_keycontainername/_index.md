@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName méthode"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName method"
 linktitle: "get_KeyContainerName"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName méthode. Obtient un nom de conteneur de clé en C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName method. Obtient le nom du conteneur de clé en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography/cspkeycontainerinfo/get_keycontainername/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/cspkeycontainerinfo/get_keycontainerna
 ## CspKeyContainerInfo::get_KeyContainerName method
 
 
-Obtient le nom d'un conteneur de clé.
+Obtient le nom du conteneur de clés.
 
 ```cpp
 String System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName() const

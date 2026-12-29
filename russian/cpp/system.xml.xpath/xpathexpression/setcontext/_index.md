@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::SetContext метод"
+title: "Метод System::Xml::XPath::XPathExpression::SetContext"
 linktitle: "SetContext"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathExpression::SetContext метод. Когда переопределяется в производном классе, указывает объект IXmlNamespaceResolver, используемый для разрешения пространств имён в C++."
+description: "Метод System::Xml::XPath::XPathExpression::SetContext. При переопределении в производном классе указывает объект IXmlNamespaceResolver, используемый для разрешения пространств имён в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xpath/xpathexpression/setcontext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathexpression/setcontext/
 ## XPathExpression::SetContext(SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Когда переопределяется в производном классе, указывает объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) для разрешения пространств имён.
+При переопределении в производном классе указывает объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), используемый для разрешения пространств имён.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект, реализующий интерфейс [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) для разрешения пространств имён. |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект, реализующий интерфейс [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) для использования при разрешении пространств имён. |
 
 ## См. также
 
@@ -31,7 +31,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 ## XPathExpression::SetContext(SharedPtr\<XmlNamespaceManager\>) method
 
 
-При переопределении в производном классе указывает объект [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) для разрешения пространств имён.
+При переопределении в производном классе указывает объект [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/), используемый для разрешения пространств имён.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamespaceManager> nsManager)=0
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamesp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nsManager | SharedPtr\<XmlNamespaceManager\> | Объект [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) для разрешения пространств имён. |
+| nsManager | SharedPtr\<XmlNamespaceManager\> | Объект [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/), используемый для разрешения пространств имён. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::GetInstance Methode"
 linktitle: "GetInstance"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::GetInstance Methode. Gibt den mit dem Formatprovider verknüpften Formatierer in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::GetInstance Methode. Gibt den mit dem Formatprovider verknüpften Formatter in C++ zurück."
 type: docs
 weight: 6200
 url: /de/cpp/system.globalization/numberformatinfo/getinstance/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/getinstance/
 ## NumberFormatInfo::GetInstance method
 
 
-Gibt den mit dem Formatprovider verknüpften Formatter zurück.
+Ermittelt den mit dem Formatprovider verknüpften Formatierer.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(const IFormatProviderPtr &provider)
@@ -19,11 +19,11 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Anbieter | const IFormatProviderPtr\& | Anbieter, für den das Format abgerufen wird. |
+| Provider | const IFormatProviderPtr\& | Provider, um das Format zu erhalten. |
 
 ### ReturnValue
 
-Formatierer, der dem Formatprovider zugeordnet ist, oder das Format des aktuellen Threads, falls nicht verfügbar.
+Formatter, der dem Formatprovider zugeordnet ist, oder das Format des aktuellen Threads, falls nicht verfügbar.
 
 ## Siehe auch
 

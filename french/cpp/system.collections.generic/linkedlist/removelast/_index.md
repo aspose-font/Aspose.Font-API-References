@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Collections::Generic::LinkedList::RemoveLast"
+title: "System::Collections::Generic::LinkedList::RemoveLast méthode"
 linktitle: "RemoveLast"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Collections::Generic::LinkedList::RemoveLast. Supprime le dernier nœud de la liste en C++."

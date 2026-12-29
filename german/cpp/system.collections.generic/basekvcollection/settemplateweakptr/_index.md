@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseKVCollection::SetTemplateWeakPtr Methode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseKVCollection::SetTemplateWeakPtr Methode. Ermöglicht die Kompilierung, tut aber tatsächlich nichts, da diese Struktur keine Daten in C++ besitzt."
+description: "System::Collections::Generic::BaseKVCollection::SetTemplateWeakPtr-Methode. Ermöglicht die Kompilierung, macht aber nichts, da diese Struktur keine Daten in C++ besitzt."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/basekvcollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basekvcollection/settemplateweakptr/
 ## BaseKVCollection::SetTemplateWeakPtr method
 
 
-Ermöglicht die Kompilierung, bewirkt jedoch nichts, da diese Struktur keine Daten besitzt.
+Ermöglicht Kompilierung, bewirkt jedoch nichts, da diese Struktur keine Daten besitzt.
 
 ```cpp
 void System::Collections::Generic::BaseKVCollection<Dict, KV>::SetTemplateWeakPtr(uint32_t argument) override

@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Xml::Schema::XmlSchemaInference::InferenceOption"
+title: "System::Xml::Schema::XmlSchemaInference::InferenceOption énum"
 linktitle: "InferenceOption"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Xml::Schema::XmlSchemaInference::InferenceOption. Affecte les informations d'occurrence et de type déduites par la classe XmlSchemaInference pour les éléments et attributs d'un document XML en C++."
+description: "System::Xml::Schema::XmlSchemaInference::InferenceOption énum. Affecte les informations d'occurrence et de type déduites par la classe XmlSchemaInference pour les éléments et attributs d'un document XML en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml.schema/xmlschemainference/inferenceoption/

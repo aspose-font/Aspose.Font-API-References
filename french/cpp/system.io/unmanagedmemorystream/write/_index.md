@@ -1,6 +1,6 @@
 ---
 title: "System::IO::UnmanagedMemoryStream::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::UnmanagedMemoryStream::Write méthode. NON IMPLEMENTÉ en C++."
 type: docs

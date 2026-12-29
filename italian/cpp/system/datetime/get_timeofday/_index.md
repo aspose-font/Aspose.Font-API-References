@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_TimeOfDay metodo"
+title: "Metodo System::DateTime::get_TimeOfDay"
 linktitle: "get_TimeOfDay"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::get_TimeOfDay metodo. Restituisce il valore che rappresenta l'intervallo di tempo dall'inizio della giornata rappresentata dall'oggetto corrente fino al valore di data e ora rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::DateTime::get_TimeOfDay. Restituisce il valore che rappresenta l'intervallo di tempo dall'inizio della giornata rappresentata dall'oggetto corrente fino al valore di data e ora rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system/datetime/get_timeofday/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/get_timeofday/
 ## DateTime::get_TimeOfDay method
 
 
-Restituisce il valore che rappresenta l'intervallo di tempo dall'inizio della giornata rappresentata dall'oggetto corrente fino al valore data e ora rappresentato dall'oggetto corrente.
+Restituisce il valore che rappresenta l'intervallo di tempo dall'inizio della giornata rappresentata dall'oggetto corrente fino al valore di data e ora rappresentato dall'oggetto corrente.
 
 ```cpp
 TimeSpan System::DateTime::get_TimeOfDay() const

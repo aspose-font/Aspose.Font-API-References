@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd метод"
 linktitle: "TryParseAdd"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd. Пытается разобрать строковое представление заголовка и добавить его в текущую коллекцию в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd метод. Пытается разобрать строковое представление заголовка и добавить его в текущую коллекцию в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/tryparseadd/
@@ -19,11 +19,11 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::TryParseAdd(Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строковое представление заголовка. |
+| ввод | Строка | Строковое представление заголовка. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 

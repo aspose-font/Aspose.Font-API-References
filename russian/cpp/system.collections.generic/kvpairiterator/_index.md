@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::KVPairIterator класс"
+title: "Класс System::Collections::Generic::KVPairIterator"
 linktitle: "KVPairIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::KVPairIterator класс. Адаптирующий итератор, оборачивает std::pair в KVPair, ожидаемый от Dictionary в C++."
+description: "Класс System::Collections::Generic::KVPairIterator. Адаптирующий итератор, оборачивает std::pair в KVPair, ожидаемый от Dictionary в C++."
 type: docs
-weight: 3000
+weight: 3400
 url: /ru/cpp/system.collections.generic/kvpairiterator/
 ---
 ## KVPairIterator class
@@ -20,7 +20,7 @@ template<typename KVPair,typename Container>class KVPairIterator
 | Параметр | Описание |
 | --- | --- |
 | KVPair | Требуемый тип возвращаемого значения |
-| Контейнер | Тип обёрнутого контейнера |
+| Контейнер | тип обёрнутого контейнера |
 ## Методы
 
 | Метод | Описание |
@@ -33,7 +33,7 @@ template<typename KVPair,typename Container>class KVPairIterator
 | [operator--](./operator--/)(int) |  |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [difference_type](./difference_type/) |  |
 | [iterator_category](./iterator_category/) |  |

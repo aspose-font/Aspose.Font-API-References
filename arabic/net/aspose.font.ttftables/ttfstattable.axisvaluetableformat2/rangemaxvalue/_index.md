@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableFormat2.RangeMaxValue"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية AxisValueTableFormat2. الحد الأقصى للقيمة لنطاق مرتبط بمعرف الاسم المحدد"
+description: "خاصية AxisValueTableFormat2. القيمة القصوى لنطاق مرتبط بمعرف الاسم المحدد"
 type: docs
 weight: 40
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/rangemaxvalue/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/rangemaxva
 public float RangeMaxValue { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableFormat2](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,7 +1,7 @@
 ---
 title: "MultiLanguageString.Equals"
 second_title: "Aspose.Font for .NET API 参考"
-description: "MultiLanguageString 方法。如果对象被视为相等，则返回 true"
+description: "MultiLanguageString 方法。如果对象被视为相等则返回 true"
 type: docs
 weight: 50
 url: /zh/net/aspose.font/multilanguagestring/equals/
@@ -22,7 +22,7 @@ public override bool Equals(object objToCompare)
 
 比较结果
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

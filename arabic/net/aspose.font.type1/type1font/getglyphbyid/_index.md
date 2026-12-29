@@ -1,14 +1,14 @@
 ---
 title: "Type1Font.GetGlyphById"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة Type1Font. تُرجع الحرف حسب معرف الحرف"
+description: "طريقة Type1Font. تُرجع glyph حسب glyph id"
 type: docs
 weight: 150
 url: /ar/net/aspose.font.type1/type1font/getglyphbyid/
 ---
 ## GetGlyphById(string) {#getglyphbyid_1}
 
-يرجع الرمز حسب معرفه.
+يعيد glyph حسب معرّف glyph.
 
 ```csharp
 public virtual Glyph GetGlyphById(string id)
@@ -16,13 +16,13 @@ public virtual Glyph GetGlyphById(string id)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف | String | معرف الحرف. |
+| معرف | سلسلة | معرف الحرف. |
 
 ### قيمة الإرجاع
 
-Glyph.
+حرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [Type1Font](../)
@@ -33,7 +33,7 @@ Glyph.
 
 ## GetGlyphById(uint) {#getglyphbyid_2}
 
-يرجع الرمز حسب معرفه.
+يعيد glyph حسب معرّف glyph.
 
 ```csharp
 public Glyph GetGlyphById(uint id)
@@ -45,9 +45,9 @@ public Glyph GetGlyphById(uint id)
 
 ### قيمة الإرجاع
 
-Glyph.
+حرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [Type1Font](../)
@@ -58,7 +58,7 @@ Glyph.
 
 ## GetGlyphById(GlyphId) {#getglyphbyid}
 
-تُرجع الحرف حسب معرف الحرف. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف Type1 Font مثالاً على فئة ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) أو فئة ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)).
+إرجاع glyph حسب glyph id. Glyph id هو رقم فريد لـglyph، يعتمد على نوع الخط. يمكن أن يكون معرف glyph لخط Type1 مثالًا من الفئة ([`GlyphStringId`](../../../aspose.font/glyphs/glyphstringid/)) class أو مثالًا من الفئة ([`GlyphUInt32Id`](../../../aspose.font/glyphs/glyphuint32id/)) class.
 
 ```csharp
 public override Glyph GetGlyphById(GlyphId id)
@@ -70,9 +70,9 @@ public override Glyph GetGlyphById(GlyphId id)
 
 ### قيمة الإرجاع
 
-Glyph.
+حرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

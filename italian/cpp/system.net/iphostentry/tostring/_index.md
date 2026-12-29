@@ -2,7 +2,7 @@
 title: "System::Net::IPHostEntry::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPHostEntry::ToString metodo. Analogo del metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
+description: "Metodo System::Net::IPHostEntry::ToString. Analogo al metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net/iphostentry/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/iphostentry/tostring/
 ## IPHostEntry::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::IPHostEntry::ToString() const override

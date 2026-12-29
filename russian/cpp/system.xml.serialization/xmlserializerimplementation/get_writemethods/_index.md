@@ -1,5 +1,5 @@
 ---
-title: "метод System::Xml::Serialization::XmlSerializerImplementation::get_WriteMethods"
+title: "System::Xml::Serialization::XmlSerializerImplementation::get_WriteMethods метод"
 linktitle: "get_WriteMethods"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_WriteMethods класса System::Xml::Serialization::XmlSerializerImplementation в C++."

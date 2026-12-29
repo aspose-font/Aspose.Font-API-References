@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/qualitymode/
 ## QualityMode enum
 
 
-Specifica la qualità complessiva del rendering.
+Specifica una qualità complessiva del rendering.
 
 ```cpp
 enum class QualityMode
@@ -21,9 +21,9 @@ enum class QualityMode
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Invalid | -1 | Modalità di qualità non valida. |
-| Predefinito | 0 | Modalità di qualità predefinita. |
-| Bassa | 1 | Qualità bassa, velocità maggiore. |
-| Alta | 2 | Qualità alta, velocità minore. |
+| Default | 0 | Modalità di qualità predefinita. |
+| Bassa | 1 | Qualità bassa, velocità più alta. |
+| Alta | 2 | Qualità alta, velocità più bassa. |
 
 ## Vedi anche
 

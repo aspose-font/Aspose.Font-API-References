@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Magenta méthode"
+title: "méthode System::Drawing::Pens::get_Magenta"
 linktitle: "get_Magenta"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Magenta méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF00FF en C++."
+description: "Méthode System::Drawing::Pens::get_Magenta. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF00FF en C++."
 type: docs
 weight: 8000
 url: /fr/cpp/system.drawing/pens/get_magenta/

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::RectangleF::Intersect yöntemi"
 linktitle: "Intersect"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::RectangleF::Intersect yöntemi. Geçerli nesne tarafından temsil edilen dikdörtgeni, belirtilen nesne tarafından temsil edilen dikdörtgenle kesişiminden elde edilen dikdörtgenle C++'da değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::RectangleF::Intersect yöntemi. Mevcut nesne tarafından temsil edilen dikdörtgeni, belirtilen nesne tarafından temsil edilen dikdörtgenle kesişiminden elde edilen dikdörtgenle değiştirir (C++)."
 type: docs
 weight: 1700
 url: /tr/cpp/system.drawing/rectanglef/intersect/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/rectanglef/intersect/
 ## RectangleF::Intersect(const RectangleF\&) method
 
 
-Geçerli nesne tarafından temsil edilen dikdörtgeni, belirtilen nesne tarafından temsil edilen dikdörtgenle kesişiminden elde edilen dikdörtgenle değiştirir.
+Mevcut nesne tarafından temsil edilen dikdörtgeni, belirtilen nesne tarafından temsil edilen dikdörtgenle kesişiminden elde edilen dikdörtgenle değiştirir.
 
 ```cpp
 void System::Drawing::RectangleF::Intersect(const RectangleF &rect)
@@ -19,18 +19,17 @@ void System::Drawing::RectangleF::Intersect(const RectangleF &rect)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | const RectangleF\& | Geçerli nesne tarafından temsil edilen dikdörtgenle kesişecek dikdörtgeni temsil eden [RectangleF](../) nesnesi |
+| rect | const RectangleF\& | Mevcut nesne tarafından temsil edilen dikdörtgenle kesişecek dikdörtgeni temsil eden [RectangleF](../) nesnesi |
 
 ## Ayrıca Bakınız
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RectangleF::Intersect(const RectangleF\&, const RectangleF\&) method
 
 
-Belirtilen dikdörtgenlerin kesişiminin sonucu olan bir dikdörtgen döndürür.
+Belirtilen dikdörtgenlerin kesişiminden elde edilen bir dikdörtgen döndürür.
 
 ```cpp
 static RectangleF System::Drawing::RectangleF::Intersect(const RectangleF &a, const RectangleF &b)
@@ -48,7 +47,6 @@ static RectangleF System::Drawing::RectangleF::Intersect(const RectangleF &a, co
 
 ## Ayrıca Bakınız
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,9 +2,9 @@
 title: "System::Array::Copy-Methode"
 linktitle: "Copy"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Copy-Methode. Kopiert die angegebene Anzahl von Elementen vom Quell-Array zum Ziel-Array in C++."
+description: "System::Array::Copy-Methode. Kopiert die angegebene Anzahl von Elementen vom Quellarray in das Zielarray in C++."
 type: docs
-weight: 4900
+weight: 5100
 url: /de/cpp/system/array/copy/
 ---
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, const ArrayPtr\<DstType\>\&, int64_t) method
@@ -19,9 +19,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | const ArrayPtr\<SrcType\>\& | Quellarray |
+| srcArray | const ArrayPtr\<SrcType\>\& | Quell-Array |
 | dstArray | const ArrayPtr\<DstType\>\& | Zielarray |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -32,7 +32,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, int64_t, const ArrayPtr\<DstType\>\&, int64_t, int64_t) method
 
 
-Kopiert eine angegebene Anzahl von Elementen aus dem Quellarray, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray.
+Kopiert eine angegebene Anzahl von Elementen vom Quellarray, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, const ArrayPtr<DstType> &dstArray, int64_t dstIndex, int64_t count)
@@ -41,16 +41,16 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente im Quellarray |
-| DstType | Typ der Elemente im Zielarray |
+| SrcType | Typ der Elemente im Quell-Array |
+| DstType | Typ der Elemente im Ziel-Array |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | const ArrayPtr\<SrcType\>\& | Quellarray |
-| srcIndex | int64_t | Index im Quellarray, der den Beginn des zu kopierenden Elementsbereichs bezeichnet |
+| srcArray | const ArrayPtr\<SrcType\>\& | Quell-Array |
+| srcIndex | int64_t | [Index](../../index/) im Quellarray, das den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
 | dstArray | const ArrayPtr\<DstType\>\& | Zielarray |
-| dstIndex | int64_t | Index im Zielarray, an dem das Einfügen der kopierten Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| dstIndex | int64_t | [Index](../../index/) im Zielarray, an dem das Einfügen der kopierten Elemente beginnt |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -61,7 +61,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, int64_t, System::Details::ArrayView\<DstType\>, int64_t, int64_t) method
 
 
-Kopiert eine angegebene Anzahl von Elementen aus dem Quellarray, beginnend beim angegebenen Index, zur angegebenen Position in der Ziel-Array-Ansicht.
+Kopiert eine angegebene Anzahl von Elementen vom Quellarray, beginnend beim angegebenen Index, zur angegebenen Position in der Zielarray-Ansicht.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, System::Details::ArrayView<DstType> dstArray, int64_t dstIndex, int64_t count)
@@ -70,16 +70,16 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente im Quellarray |
-| DstType | Typ der Elemente in der Ansicht des Zielarrays |
+| SrcType | Typ der Elemente im Quell-Array |
+| DstType | Typ der Elemente in der Zielarray-Ansicht |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | const ArrayPtr\<SrcType\>\& | Quellarray |
-| srcIndex | int64_t | Index im Quellarray, der den Beginn des zu kopierenden Elementsbereichs bezeichnet |
-| dstArray | System::Details::ArrayView\<DstType\> | Ziel-Array-Ansicht |
-| dstIndex | int64_t | Index in der Ziel-Array-Ansicht, an dem das Einfügen kopierter Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | const ArrayPtr\<SrcType\>\& | Quell-Array |
+| srcIndex | int64_t | [Index](../../index/) im Quellarray, das den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
+| dstArray | System::Details::ArrayView\<DstType\> | Zielarray-Ansicht |
+| dstIndex | int64_t | [Index](../../index/) in der Zielarray-Ansicht, an dem das Einfügen der kopierten Elemente beginnt |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -90,7 +90,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, int64_t, System::Details::StackArray\<DstType, N\>\&, int64_t, int64_t) method
 
 
-Kopiert eine angegebene Anzahl von Elementen aus dem Quellarray, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray im Stack.
+Kopiert eine angegebene Anzahl von Elementen vom Quellarray, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray im Stack.
 
 ```cpp
 template<typename SrcType,typename DstType,std::size_t> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, System::Details::StackArray<DstType, N> &dstArray, int64_t dstIndex, int64_t count)
@@ -99,16 +99,16 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente im Quellarray |
-| DstType | Typ der Elemente im Ziel-Array auf dem Stack |
+| SrcType | Typ der Elemente im Quell-Array |
+| DstType | Typ der Elemente im Zielarray im Stack |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | const ArrayPtr\<SrcType\>\& | Quellarray |
-| srcIndex | int64_t | Index im Quellarray, der den Beginn des zu kopierenden Elementsbereichs bezeichnet |
-| dstArray | System::Details::StackArray\<DstType, N\>\& | Ziel-Array auf dem Stack |
-| dstIndex | int64_t | Index im Ziel-Array auf dem Stack, an dem das Einfügen kopierter Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | const ArrayPtr\<SrcType\>\& | Quell-Array |
+| srcIndex | int64_t | [Index](../../index/) im Quellarray, das den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
+| dstArray | System::Details::StackArray\<DstType, N\>\& | Zielarray im Stack |
+| dstIndex | int64_t | [Index](../../index/) im Zielarray im Stack, an dem das Einfügen kopierter Elemente beginnen soll |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -119,7 +119,7 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, System::Details::ArrayView\<DstType\>, int64_t) method
 
 
-Kopiert die angegebene Anzahl von Elementen vom Quellarray zur Ziel-Array-Ansicht.
+Kopiert die angegebene Anzahl von Elementen vom Quellarray zur Zielarray-Ansicht.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, System::Details::ArrayView<DstType> dstArray, int64_t count)
@@ -128,9 +128,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | const ArrayPtr\<SrcType\>\& | Quellarray |
-| dstArray | System::Details::ArrayView\<DstType\> | Ziel-Array-Ansicht |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | const ArrayPtr\<SrcType\>\& | Quell-Array |
+| dstArray | System::Details::ArrayView\<DstType\> | Zielarray-Ansicht |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -150,9 +150,9 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | const ArrayPtr\<SrcType\>\& | Quellarray |
-| dstArray | System::Details::StackArray\<DstType, N\>\& | Ziel-Array auf dem Stack |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | const ArrayPtr\<SrcType\>\& | Quell-Array |
+| dstArray | System::Details::StackArray\<DstType, N\>\& | Zielarray im Stack |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -163,7 +163,7 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 ## Array::Copy(System::Details::ArrayView\<SrcType\>\&, int64_t, System::Details::StackArray\<DstType, ND\>\&, int64_t, int64_t) method
 
 
-Kopiert eine angegebene Anzahl von Elementen aus der Quell-Array-Ansicht, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray im Stack.
+Kopiert eine angegebene Anzahl von Elementen von der Quellarray-Ansicht, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray im Stack.
 
 ```cpp
 template<typename SrcType,typename DstType,std::size_t> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> &srcArray, int64_t srcIndex, System::Details::StackArray<DstType, ND> &dstArray, int64_t dstIndex, int64_t count)
@@ -172,16 +172,16 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente im Quell-Array auf dem Stack |
-| DstType | Typ der Elemente im Ziel-Array auf dem Stack |
+| SrcType | Typ der Elemente im Quellarray im Stack |
+| DstType | Typ der Elemente im Zielarray im Stack |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | System::Details::ArrayView\<SrcType\>\& | Quell-Array-Ansicht |
-| srcIndex | int64_t | Index in der Quell-Array-Ansicht, der den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
-| dstArray | System::Details::StackArray\<DstType, ND\>\& | Ziel-Array auf dem Stack |
-| dstIndex | int64_t | Index im Ziel-Array auf dem Stack, an dem das Einfügen kopierter Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | System::Details::ArrayView\<SrcType\>\& | Quellarray-Ansicht |
+| srcIndex | int64_t | [Index](../../index/) in der Quellarray-Ansicht, die den Beginn des zu kopierenden Bereichs bezeichnet |
+| dstArray | System::Details::StackArray\<DstType, ND\>\& | Zielarray im Stack |
+| dstIndex | int64_t | [Index](../../index/) im Zielarray im Stack, an dem das Einfügen kopierter Elemente beginnen soll |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -191,7 +191,7 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 ## Array::Copy(System::Details::ArrayView\<SrcType\>, const ArrayPtr\<DstType\>\&, int64_t) method
 
 
-Kopiert die angegebene Anzahl von Elementen von der Quell-Array-Ansicht zum Zielarray.
+Kopiert die angegebene Anzahl von Elementen von der Quellarray-Ansicht zum Zielarray.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> srcArray, const ArrayPtr<DstType> &dstArray, int64_t count)
@@ -200,9 +200,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | System::Details::ArrayView\<SrcType\> | Quell-Array-Ansicht |
+| srcArray | System::Details::ArrayView\<SrcType\> | Quellarray-Ansicht |
 | dstArray | const ArrayPtr\<DstType\>\& | Zielarray |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -213,7 +213,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 ## Array::Copy(System::Details::ArrayView\<SrcType\>, int64_t, const ArrayPtr\<DstType\>\&, int64_t, int64_t) method
 
 
-Kopiert eine angegebene Anzahl von Elementen aus der Quell-Array-Ansicht, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray.
+Kopiert eine angegebene Anzahl von Elementen von der Quellarray-Ansicht, beginnend beim angegebenen Index, zur angegebenen Position im Zielarray.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> srcArray, int64_t srcIndex, const ArrayPtr<DstType> &dstArray, int64_t dstIndex, int64_t count)
@@ -222,16 +222,16 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente in der Quell-Array-Ansicht |
-| DstType | Typ der Elemente im Zielarray |
+| SrcType | Typ der Elemente in der Quellarray-Ansicht |
+| DstType | Typ der Elemente im Ziel-Array |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | System::Details::ArrayView\<SrcType\> | Quell-Array-Ansicht |
-| srcIndex | int64_t | Index in der Quell-Array-Ansicht, der den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
+| srcArray | System::Details::ArrayView\<SrcType\> | Quellarray-Ansicht |
+| srcIndex | int64_t | [Index](../../index/) in der Quellarray-Ansicht, die den Beginn des zu kopierenden Bereichs bezeichnet |
 | dstArray | const ArrayPtr\<DstType\>\& | Zielarray |
-| dstIndex | int64_t | Index im Zielarray, an dem das Einfügen der kopierten Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| dstIndex | int64_t | [Index](../../index/) im Zielarray, an dem das Einfügen der kopierten Elemente beginnt |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -242,7 +242,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 ## Array::Copy(System::Details::ArrayView\<SrcType\>, int64_t, System::Details::ArrayView\<DstType\>, int64_t, int64_t) method
 
 
-Kopiert eine angegebene Anzahl von Elementen aus der Quell-Array-Ansicht, beginnend beim angegebenen Index, zur angegebenen Position in der Ziel-Array-Ansicht.
+Kopiert eine angegebene Anzahl von Elementen von der Quellarray-Ansicht, beginnend beim angegebenen Index, zur angegebenen Position in der Zielarray-Ansicht.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> srcArray, int64_t srcIndex, System::Details::ArrayView<DstType> dstArray, int64_t dstIndex, int64_t count)
@@ -251,16 +251,16 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente in der Quell-Array-Ansicht |
-| DstType | Typ der Elemente in der Ansicht des Zielarrays |
+| SrcType | Typ der Elemente in der Quellarray-Ansicht |
+| DstType | Typ der Elemente in der Zielarray-Ansicht |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | System::Details::ArrayView\<SrcType\> | Quell-Array-Ansicht |
-| srcIndex | int64_t | Index in der Quell-Array-Ansicht, der den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
-| dstArray | System::Details::ArrayView\<DstType\> | Ziel-Array-Ansicht |
-| dstIndex | int64_t | Index in der Ziel-Array-Ansicht, an dem das Einfügen kopierter Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | System::Details::ArrayView\<SrcType\> | Quellarray-Ansicht |
+| srcIndex | int64_t | [Index](../../index/) in der Quellarray-Ansicht, die den Beginn des zu kopierenden Bereichs bezeichnet |
+| dstArray | System::Details::ArrayView\<DstType\> | Zielarray-Ansicht |
+| dstIndex | int64_t | [Index](../../index/) in der Zielarray-Ansicht, an dem das Einfügen der kopierten Elemente beginnt |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -270,7 +270,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 ## Array::Copy(System::Details::ArrayView\<SrcType\>, System::Details::ArrayView\<DstType\>, int64_t) method
 
 
-Kopiert die angegebene Anzahl von Elementen von der Quell-Array-Ansicht zur Ziel-Array-Ansicht.
+Kopiert die angegebene Anzahl von Elementen von der Quellarray-Ansicht zur Zielarray-Ansicht.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> srcArray, System::Details::ArrayView<DstType> dstArray, int64_t count)
@@ -279,9 +279,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcArray | System::Details::ArrayView\<SrcType\> | Quell-Array-Ansicht |
-| dstArray | System::Details::ArrayView\<DstType\> | Ziel-Array-Ansicht |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcArray | System::Details::ArrayView\<SrcType\> | Quellarray-Ansicht |
+| dstArray | System::Details::ArrayView\<DstType\> | Zielarray-Ansicht |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -302,7 +302,7 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, N\>\& | Quellarray im Stack |
 | dstArray | const ArrayPtr\<DstType\>\& | Zielarray |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -322,16 +322,16 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente im Quell-Array auf dem Stack |
-| DstType | Typ der Elemente im Zielarray |
+| SrcType | Typ der Elemente im Quellarray im Stack |
+| DstType | Typ der Elemente im Ziel-Array |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, N\>\& | Quellarray im Stack |
-| srcIndex | int64_t | Index im Quellarray im Stack, der den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
+| srcIndex | int64_t | [Index](../../index/) im Quellarray im Stack, der den Beginn des zu kopierenden Bereichs bezeichnet |
 | dstArray | const ArrayPtr\<DstType\>\& | Zielarray |
-| dstIndex | int64_t | Index im Zielarray, an dem das Einfügen der kopierten Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| dstIndex | int64_t | [Index](../../index/) im Zielarray, an dem das Einfügen der kopierten Elemente beginnt |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -351,16 +351,16 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 
 | Parameter | Beschreibung |
 | --- | --- |
-| SrcType | Typ der Elemente im Quell-Array auf dem Stack |
-| DstType | Typ der Elemente im Ziel-Array auf dem Stack |
+| SrcType | Typ der Elemente im Quellarray im Stack |
+| DstType | Typ der Elemente im Zielarray im Stack |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, NS\>\& | Quellarray im Stack |
-| srcIndex | int64_t | Index im Quellarray im Stack, der den Beginn des Bereichs der zu kopierenden Elemente bezeichnet |
-| dstArray | System::Details::StackArray\<DstType, ND\>\& | Ziel-Array auf dem Stack |
-| dstIndex | int64_t | Index im Ziel-Array auf dem Stack, an dem das Einfügen kopierter Elemente beginnt |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| srcIndex | int64_t | [Index](../../index/) im Quellarray im Stack, der den Beginn des zu kopierenden Bereichs bezeichnet |
+| dstArray | System::Details::StackArray\<DstType, ND\>\& | Zielarray im Stack |
+| dstIndex | int64_t | [Index](../../index/) im Zielarray im Stack, an dem das Einfügen kopierter Elemente beginnen soll |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 
@@ -380,8 +380,8 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, NS\>\& | Quellarray im Stack |
-| dstArray | System::Details::StackArray\<DstType, ND\>\& | Ziel-Array auf dem Stack |
-| count | int64_t | Die Anzahl der zu kopierenden Elemente |
+| dstArray | System::Details::StackArray\<DstType, ND\>\& | Zielarray im Stack |
+| Anzahl | int64_t | Die Anzahl der zu kopierenden Elemente |
 
 ## Siehe auch
 

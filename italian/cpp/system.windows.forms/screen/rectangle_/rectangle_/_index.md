@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_::Rectangle_ costruttore"
 linktitle: "Rectangle_"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Screen::Rectangle_ costruttore. Costruttore in C++."
+description: "System::Windows::Forms::Screen::Rectangle_::Rectangle_ costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.windows.forms/screen/rectangle_/rectangle_/

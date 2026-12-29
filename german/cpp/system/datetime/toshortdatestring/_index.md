@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ToShortDateString Methode"
+title: "System::DateTime::ToShortDateString-Methode"
 linktitle: "ToShortDateString"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::ToShortDateString Methode. Gibt eine Zeichenkette zurück, die die Kurzdatumszeichenketten-Darstellung des aktuellen Objekts in C++ enthält."
+description: "System::DateTime::ToShortDateString-Methode. Gibt eine Zeichenkette zurück, die die Kurzdatumsdarstellung des aktuellen Objekts in C++ enthält."
 type: docs
 weight: 5000
 url: /de/cpp/system/datetime/toshortdatestring/

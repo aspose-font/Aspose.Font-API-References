@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern"
+title: "System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern طريقة"
 linktitle: "set_FullDateTimePattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern method. يضبط نمط التاريخ والوقت الكامل في C++."
+description: "System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern طريقة. يضبط نمط التاريخ والوقت الكامل في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_fulldatetimepattern/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern(const St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة التنسيق. |
+| القيمة | const String\& | سلسلة التنسيق. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattribute/appendchild/
 ## XmlAttribute::AppendChild method
 
 
-Добавляет указанный узел в конец списка дочерних узлов этого узла.
+Добавляет указанный узел в конец списка дочерних узлов данного узла.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttribute::AppendChild(SharedPtr<XmlNode> newChild) override
@@ -19,11 +19,11 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::AppendChild(SharedPtr<XmlNode> new
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Элемент [XmlNode](../../xmlnode/) для добавления. |
+| newChild | SharedPtr\<XmlNode\> | Узел [XmlNode](../../xmlnode/) для добавления. |
 
 ### ReturnValue
 
-Элемент [XmlNode](../../xmlnode/) добавлен.
+Добавленный [XmlNode](../../xmlnode/).
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToParent metodo"
 linktitle: "MoveToParent"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToParent metodo. Quando sovrascritto in una classe derivata, sposta il XPathNavigator al nodo genitore del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToParent metodo. Quando sovrascritto in una classe derivata, sposta l'XPathNavigator al nodo padre del nodo corrente in C++."
 type: docs
 weight: 6300
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetoparent/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/movetoparent/
 ## XPathNavigator::MoveToParent method
 
 
-Quando sovrascritto in una classe derivata, sposta il [XPathNavigator](../) al nodo genitore del nodo corrente.
+Quando sovrascritto in una classe derivata, sposta il [XPathNavigator](../) al nodo padre del nodo corrente.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToParent()=0

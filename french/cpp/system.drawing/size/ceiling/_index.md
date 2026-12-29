@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Size::Ceiling méthode"
+title: "System::Drawing::Size::Ceiling method"
 linktitle: "Plafond"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Size::Ceiling. Construit un objet Size à partir de l'objet SizeF spécifié en arrondissant les valeurs de largeur et de hauteur de l'objet SizeF à l'entier supérieur suivant en C++."
+description: "System::Drawing::Size::Ceiling method. Construit un objet Size à partir de l'objet SizeF spécifié en arrondissant les valeurs de largeur et de hauteur de l'objet SizeF à l'entier supérieur suivant en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.drawing/size/ceiling/
@@ -27,7 +27,6 @@ Un objet [Size](../) construit à partir de **size**
 
 ## Voir aussi
 
-* Class [Size](../)
 * Class [SizeF](../../sizef/)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

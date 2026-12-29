@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlProcessingInstruction::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlProcessingInstruction::get_NodeType. تُرجع نوع العقدة الحالية في C++."
+description: "طريقة System::Xml::XmlProcessingInstruction::get_NodeType. تُعيد نوع العقدة الحالية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlprocessinginstruction/get_nodetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlprocessinginstruction/get_nodetype/
 ## XmlProcessingInstruction::get_NodeType method
 
 
-يعيد نوع العقدة الحالية.
+يرجع نوع العقدة الحالية.
 
 ```cpp
 XmlNodeType System::Xml::XmlProcessingInstruction::get_NodeType() override
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlProcessingInstruction::get_NodeType() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlProcessingInstruction](../)، تكون هذه القيمة هي [XmlNodeType::ProcessingInstruction](../../xmlnodetype/).
+بالنسبة لعقد [XmlProcessingInstruction](../)، هذه القيمة هي [XmlNodeType::ProcessingInstruction](../../xmlnodetype/).
 
 ## انظر أيضًا
 

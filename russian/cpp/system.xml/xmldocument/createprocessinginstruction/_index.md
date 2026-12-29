@@ -20,7 +20,7 @@ virtual SharedPtr<XmlProcessingInstruction> System::Xml::XmlDocument::CreateProc
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | target | const String\& | Имя инструкции обработки. |
-| данные | const String\& | Данные инструкции обработки. |
+| данные | const String\& | Данные для инструкции обработки. |
 
 ### ReturnValue
 

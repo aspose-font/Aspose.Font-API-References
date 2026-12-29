@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlWhitespace::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Unterbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Für Whitespace-Knoten enthält der geklonte Knoten immer den Datenwert, unabhängig von der Parametereinstellung. |
+| tief | bool | **true** zum rekursiven Klonen des Unterbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Für Whitespace‑Knoten enthält der geklonte Knoten immer den Datenwert, unabhängig von der Parametereinstellung. |
 
 ### ReturnValue
 

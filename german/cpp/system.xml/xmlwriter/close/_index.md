@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::Close-Methode"
 linktitle: "Close"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::Close-Methode. Wenn in einer abgeleiteten Klasse überschrieben, schließt sie diesen Stream und den zugrunde liegenden Stream in C++."
+description: "System::Xml::XmlWriter::Close Methode. Wenn in einer abgeleiteten Klasse überschrieben, schließt dieser Stream und den zugrunde liegenden Stream in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlwriter/close/

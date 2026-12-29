@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschema/get_includes/
 ## XmlSchema::get_Includes method
 
 
-Restituisce la raccolta di schemi inclusi e importati.
+Restituisce la collezione di schemi inclusi e importati.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Includes()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Include
 
 ### ReturnValue
 
-Una [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) degli schemi inclusi e importati.
+Una [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) dei schemi inclusi e importati.
 
 ## Vedi anche
 

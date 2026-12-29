@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::FormatterConverter::ToChar"
 linktitle: "ToChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::FormatterConverter::ToChar. يقوم بتحويل قيمة إلى char16_t في C++."
+description: "طريقة System::Runtime::Serialization::FormatterConverter::ToChar. يحول قيمة إلى char16_t في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.runtime.serialization/formatterconverter/tochar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/formatterconverter/tochar/
 ## FormatterConverter::ToChar method
 
 
-يقوم بتحويل قيمة إلى char16_t.
+يحوّل قيمة إلى char16_t.
 
 ```cpp
 char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::Shar
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

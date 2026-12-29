@@ -1,10 +1,10 @@
 ---
-title: "Énumération System::Net::WebHeaderCollectionType"
+title: "System::Net::WebHeaderCollectionType énum"
 linktitle: "WebHeaderCollectionType"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Net::WebHeaderCollectionType. Énumère les types de la collection d'en-têtes de protocole en C++."
+description: "System::Net::WebHeaderCollectionType énum. Énumère les types de la collection d'en-têtes de protocole en C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /fr/cpp/system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum
@@ -20,7 +20,7 @@ enum class WebHeaderCollectionType : uint8_t
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Inconnu | 0 | Une collection contient des éléments d'un type inconnu. |
+| Inconnu | 0 | Une collection contient des éléments de type inconnu. |
 | WebRequest | 1 | Une collection contient les en-têtes des requêtes web. |
 | WebResponse | 2 | Une collection contient les en-têtes de la réponse web. |
 

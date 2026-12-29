@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::InsertAfter Methode"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttributeCollection::InsertAfter Methode. Fügt das angegebene Attribut unmittelbar nach dem angegebenen Referenzattribut ein, in C++."
+description: "System::Xml::XmlAttributeCollection::InsertAfter Methode. Fügt das angegebene Attribut unmittelbar nach dem angegebenen Referenzattribut in C++ ein."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlattributecollection/insertafter/
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertAfter(const S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newNode | const SharedPtr\<XmlAttribute\>\& | Das Attribut zum Einfügen. |
+| newNode | const SharedPtr\<XmlAttribute\>\& | Das einzufügende Attribut. |
 | refNode | const SharedPtr\<XmlAttribute\>\& | Das Referenzattribut. **newNode** wird nach dem **refNode** platziert. |
 
 ### ReturnValue

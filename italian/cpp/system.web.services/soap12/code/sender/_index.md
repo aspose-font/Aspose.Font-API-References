@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::Sender campo"
 linktitle: "Sender"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap12::Code::Sender campo. La rappresentazione stringa del codice ''Sender'' SOAP versione 1.2 in C++."
+description: "System::Web::Services::Soap12::Code::Sender campo. La rappresentazione stringa del codice SOAP versione 1.2 ''Sender'' in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.web.services/soap12/code/sender/

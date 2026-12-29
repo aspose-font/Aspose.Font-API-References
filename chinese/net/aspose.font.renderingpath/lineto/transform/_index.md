@@ -1,7 +1,7 @@
 ---
 title: "LineTo.Transform"
 second_title: "Aspose.Font for .NET API 参考"
-description: "LineTo 方法。使用变换矩阵转换坐标"
+description: "LineTo method. 使用变换矩阵转换坐标"
 type: docs
 weight: 60
 url: /zh/net/aspose.font.renderingpath/lineto/transform/
@@ -16,9 +16,9 @@ public void Transform(TransformationMatrix matrix)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | TransformationMatrix | 变换矩阵。 |
+| 矩阵 | TransformationMatrix | 变换矩阵. |
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [LineTo](../)

@@ -7,19 +7,19 @@ type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.ttf/ttffontmetrics/measurestring/
 ---
-## TtfFontMetrics::MeasureString(System::ArrayPtr\<uint32_t\>, double) method
+## TtfFontMetrics::MeasureString(const System::ArrayPtr\<uint32_t\>\&, double) method
 
 
 يقيس النص الممثل كمصفوفة من رموز الأحرف ويعيد عرض السلسلة.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(System::ArrayPtr<uint32_t> charCodes, double fontSize)
+double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(const System::ArrayPtr<uint32_t> &charCodes, double fontSize)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charCodes | System::ArrayPtr\<uint32_t\> | سلسلة النص الممثلة كمصفوفة من رموز الأحرف. |
+| charCodes | const System::ArrayPtr\<uint32_t\>\& | سلسلة نصية ممثلة كمصفوفة من رموز الأحرف. |
 | fontSize | double | [Font](../../../aspose.font/font/) الحجم. |
 
 ### ReturnValue
@@ -32,19 +32,19 @@ double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(System::ArrayPtr<uint32_
 * Class [TtfFontMetrics](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFontMetrics::MeasureString(System::String, double) method
+## TtfFontMetrics::MeasureString(const System::String\&, double) method
 
 
 يقيس السلسلة ويعيد عرض السلسلة.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(System::String unicode, double fontSize) override
+double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(const System::String &unicode, double fontSize) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | System::String | سلسلة يونيكود. |
+| unicode | const System::String\& | سلسلة Unicode. |
 | fontSize | double | [Font](../../../aspose.font/font/) الحجم. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Char::ToUpperInvariant"
+title: "System::Char::ToUpperInvariant metodo"
 linktitle: "ToUpperInvariant"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Char::ToUpperInvariant. Converte il carattere specificato in maiuscolo in C++."
+description: "System::Char::ToUpperInvariant metodo. Converte il carattere specificato in maiuscolo in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system/char/toupperinvariant/

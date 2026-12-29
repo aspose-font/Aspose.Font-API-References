@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_use/
 ## SoapDocumentServiceAttribute::set_Use method
 
 
-يضبط تنسيق المعاملات.
+يحدد تنسيق المعلمات.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use(Description::SoapBindingUse value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use(Des
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Description::SoapBindingUse | القيمة التي يجب تعيينها. |
+| القيمة | Description::SoapBindingUse | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "FontType"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Указывает тип шрифта."
 type: docs
-weight: 136
+weight: 147
 url: /ru/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ public enum FontType extends Enum<FontType>
 
 | Поле | Описание |
 | --- | --- |
-| [CFF](#CFF) | CFF (Compact Font Format) тип шрифта. |
+| [CFF](#CFF) | CFF (Compact font format) тип шрифта. |
 | [OTF](#OTF) | Шрифт OpenType. |
 | [TTF](#TTF) | TTF (TrueType) тип шрифта и связанные с ним. |
 | [Type1](#Type1) | Тип шрифта Type1. |
@@ -48,7 +48,7 @@ public static final FontType CFF
 ```
 
 
-CFF (Compact Font Format) тип шрифта.
+CFF (Compact font format) тип шрифта.
 
 ### OTF {#OTF}
 ```
@@ -217,7 +217,7 @@ public static FontType valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype)

@@ -2,7 +2,7 @@
 title: "Метод System::Net::Dns::GetHostByAddress"
 linktitle: "GetHostByAddress"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Dns::GetHostByAddress. Создает новый экземпляр IPHostEntry-class, используя указанное строковое представление IP-адреса в C++."
+description: "Метод System::Net::Dns::GetHostByAddress. Создаёт новый экземпляр класса IPHostEntry, используя указанное строковое представление IP‑адреса в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net/dns/gethostbyaddress/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/dns/gethostbyaddress/
 ## Dns::GetHostByAddress(String) method
 
 
-Создаёт новый экземпляр IPHostEntry-class, используя указанное строковое представление IP-адреса.
+Создаёт новый экземпляр IPHostEntry-class, используя указанное строковое представление IP‑адреса.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String address)
@@ -19,11 +19,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Строковое представление IP-адреса. |
+| address | Строка | Строковое представление IP‑адреса. |
 
 ### ReturnValue
 
-Новый экземпляр IPHostEntry‑class.
+Новый созданный экземпляр класса IPHostEntry.
 
 ## См. также
 
@@ -36,7 +36,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String 
 ## Dns::GetHostByAddress(System::SharedPtr\<IPAddress\>) method
 
 
-Создаёт новый экземпляр IPHostEntry-class, используя указанный IP-адрес.
+Создаёт новый экземпляр IPHostEntry-class, используя указанный IP‑адрес.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System::SharedPtr<IPAddress> address)
@@ -49,7 +49,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System:
 
 ### ReturnValue
 
-Новый экземпляр IPHostEntry‑class.
+Новый созданный экземпляр класса IPHostEntry.
 
 ## См. также
 

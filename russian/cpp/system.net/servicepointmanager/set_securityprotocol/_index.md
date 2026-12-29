@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_SecurityProtocol метод"
 linktitle: "set_SecurityProtocol"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePointManager::set_SecurityProtocol метод. Устанавливает тип протокола безопасности, используемый экземплярами класса ServicePoint, управляемыми текущим экземпляром, в C++."
+description: "System::Net::ServicePointManager::set_SecurityProtocol метод. Устанавливает тип протокола безопасности, используемый экземплярами класса ServicePoint, которые управляются текущим экземпляром, в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.net/servicepointmanager/set_securityprotocol/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/set_securityprotocol/
 ## ServicePointManager::set_SecurityProtocol method
 
 
-Устанавливает тип протокола безопасности, используемый экземплярами ServicePoint-class, управляемыми текущим экземпляром.
+Устанавливает тип протокола безопасности, используемый экземплярами **ServicePoint-class**, управляемыми текущим экземпляром.
 
 ```cpp
 static void System::Net::ServicePointManager::set_SecurityProtocol(SecurityProtocolType value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_SecurityProtocol(SecurityProto
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SecurityProtocolType | Значение для установки. |
+| value | SecurityProtocolType | Значение для установки. |
 
 ## См. также
 

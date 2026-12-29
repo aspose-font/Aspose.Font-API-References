@@ -28,6 +28,5 @@ Un riferimento a se stesso
 ## Vedi anche
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Guid::Empty Feld"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
-description: "System::Guid::Empty Feld. Stellt eine GUID dar, die in C++ den Wert 0 hat."
+description: "System::Guid::Empty Feld. Stellt ein GUID dar, das in C++ den Wert 0 hat."
 type: docs
 weight: 1400
 url: /de/cpp/system/guid/empty/

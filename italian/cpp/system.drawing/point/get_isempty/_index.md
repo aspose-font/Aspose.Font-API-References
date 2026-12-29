@@ -19,7 +19,7 @@ bool System::Drawing::Point::get_IsEmpty() const
 
 ### ReturnValue
 
-True se entrambi i valori delle coordinate X e Y rappresentati dall'oggetto corrente sono 0; altrimenti - false
+True se entrambe le coordinate X e Y rappresentate dall'oggetto corrente sono 0; altrimenti - false
 
 ## Vedi anche
 

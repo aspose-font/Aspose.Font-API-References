@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Graphics::DrawImageUnscaled"
+title: "System::Drawing::Graphics::DrawImageUnscaled method"
 linktitle: "DrawImageUnscaled"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Drawing::Graphics::DrawImageUnscaled. Рисует указанное изображение, используя его оригинальный физический размер, в указанном месте в C++."
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Изображение для рисования |
-| point | const Point\& | Структура [Point](../../point/), определяющая левый верхний угол рисуемого изображения. |
+| изображение | const SharedPtr\<Image\>\& | Изображение для рисования |
+| point | const Point\& | Структура [Point](../../point/), указывающая верхний левый угол рисуемого изображения. |
 
 ## См. также
 
@@ -42,8 +42,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Изображение для рисования |
-| rect | const Rectangle\& | Прямоугольник, определяющий левый верхний угол рисуемого изображения. Свойства X и Y прямоугольника задают левый верхний угол. Значения ширины и высоты игнорируются. |
+| изображение | const SharedPtr\<Image\>\& | Изображение для рисования |
+| rect | const Rectangle\& | Прямоугольник, указывающий верхний левый угол рисуемого изображения. Свойства X и Y прямоугольника задают верхний левый угол. Значения ширины и высоты игнорируются. |
 
 ## См. также
 
@@ -65,9 +65,9 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Изображение для рисования |
-| x | int | Координата X левого верхнего угла рисуемого изображения |
-| y | int | Координата Y левого верхнего угла рисуемого изображения |
+| изображение | const SharedPtr\<Image\>\& | Изображение для рисования |
+| x | int | Координата X верхнего левого угла рисуемого изображения |
+| y | int | Координата Y рисуемого изображения |
 
 ## См. также
 
@@ -88,11 +88,11 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Изображение для рисования |
-| x | int | Координата X левого верхнего угла рисуемого изображения |
-| y | int | Координата Y левого верхнего угла рисуемого изображения |
-| width | int | Не используется |
-| height | int | Не используется |
+| изображение | const SharedPtr\<Image\>\& | Изображение для рисования |
+| x | int | Координата X верхнего левого угла рисуемого изображения |
+| y | int | Координата Y рисуемого изображения |
+| ширина | int | Не используется |
+| высота | int | Не используется |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::CreateText"
+title: "System::IO::File::CreateText метод"
 linktitle: "CreateText"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::CreateText. Создаёт новый файл или открывает существующий файл для записи текста в кодировке UTF-8 в C++."
+description: "System::IO::File::CreateText метод. Создаёт новый файл или открывает существующий файл для записи текста в кодировке UTF-8 в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.io/file/createtext/
@@ -19,11 +19,11 @@ static StreamWriterPtr System::IO::File::CreateText(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно создать или открыть |
+| path | const String\& | Путь к файлу для создания или открытия |
 
 ### ReturnValue
 
-Умный указатель на объект [StreamWriter](../../streamwriter/), связанный с указанным файлом
+Указатель shared pointer на объект [StreamWriter](../../streamwriter/), связанный с указанным файлом
 
 ## См. также
 

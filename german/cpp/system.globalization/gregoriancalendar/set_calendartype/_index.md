@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/set_calendartype/
 ## GregorianCalendar::set_CalendarType method
 
 
-Setzt den Typ des Gregorianischen Kalenders.
+Legt den Gregorianischen Kalendertyp fest.
 
 ```cpp
 virtual void System::Globalization::GregorianCalendar::set_CalendarType(GregorianCalendarTypes value)

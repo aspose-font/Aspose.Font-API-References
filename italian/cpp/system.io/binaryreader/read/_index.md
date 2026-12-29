@@ -1,6 +1,6 @@
 ---
 title: "System::IO::BinaryReader::Read metodo"
-linktitle: "Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
 description: "System::IO::BinaryReader::Read metodo. Legge un singolo carattere dal flusso di input in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/read/
 ## BinaryReader::Read() method
 
 
-Legge un singolo carattere dallo stream di input.
+Legge un singolo carattere dal flusso di input.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read()
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::Read()
 
 ### ReturnValue
 
-Leggi il carattere codificato con la codifica UTF-16; se il carattere letto è rappresentato da due codepoint nella codifica UTF-16, allora viene restituito solo il surragate alto.
+Leggi il carattere codificato con codifica UTF-16; se il carattere letto è rappresentato da due punti di codice nella codifica UTF-16, viene restituito solo il surrogato alto.
 
 ## Vedi anche
 
@@ -29,7 +29,7 @@ Leggi il carattere codificato con la codifica UTF-16; se il carattere letto è r
 ## BinaryReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Legge il numero specificato di caratteri dallo stream di input, li converte nella codifica UTF-16 e scrive i caratteri UTF-16 risultanti nell'array di caratteri specificato a partire dalla posizione specificata.
+Legge il numero specificato di caratteri dal flusso di input, li converte nella codifica UTF-16 e scrive i caratteri UTF-16 risultanti nell'array di caratteri specificato a partire dalla posizione specificata.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, int count)
@@ -39,7 +39,7 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | ArrayPtr\<char_t\> | L'array di caratteri UTF-16 in cui scrivere i caratteri letti dal flusso di input |
-| indice | int | Un indice basato su 0 in **buffer** a partire dal quale iniziare a scrivere |
+| indice | int | Un indice basato su zero in **buffer** a partire dal quale iniziare la scrittura |
 | count | int | Il numero di caratteri da leggere dal flusso |
 
 ### ReturnValue
@@ -55,7 +55,7 @@ Il numero di caratteri letti dal flusso di input
 ## BinaryReader::Read(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Legge il numero specificato di byte dallo stream di input e li scrive nell'array di byte specificato.
+Legge il numero specificato di byte dal flusso di input e li scrive nell'array di byte specificato.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read(ArrayPtr<uint8_t> buffer, int index, int count)
@@ -65,7 +65,7 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<uint8_t> buffer, int index, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | ArrayPtr\<uint8_t\> | L'array di byte in cui scrivere i byte letti |
-| indice | int | Una posizione a base zero in **buffer** da cui iniziare a scrivere |
+| indice | int | Una posizione basata su 0 in **buffer** da cui iniziare a scrivere |
 | count | int | Il numero di byte da leggere |
 
 ### ReturnValue

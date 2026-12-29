@@ -2,7 +2,7 @@
 title: "System::Uri::GetLeftPart метод"
 linktitle: "GetLeftPart"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::GetLeftPart method. Возвращает указанную часть URI, представленного текущим объектом, в C++."
+description: "System::Uri::GetLeftPart метод. Возвращает указанную часть URI, представленного текущим объектом, в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system/uri/getleftpart/

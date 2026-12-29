@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReaderSettings::set_NameTable"
 linktitle: "set_NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::set_NameTable. تحدد XmlNameTable المستخدم للمقارنات السلسلية المتجذرة في C++."
+description: "طريقة System::Xml::XmlReaderSettings::set_NameTable. تُعيّن XmlNameTable المستخدمة لمقارنات السلاسل الذرية في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmlreadersettings/set_nametable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/set_nametable/
 ## XmlReaderSettings::set_NameTable method
 
 
-يحدد الـ [XmlNameTable](../../xmlnametable/) المستخدم للمقارنات السلسلية المتجذرة.
+تُعيّن [XmlNameTable](../../xmlnametable/) المستخدمة لمقارنات السلاسل الذرية.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_NameTable(const SharedPtr<XmlNameTable> &value)
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_NameTable(const SharedPtr<XmlNameTable>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlNameTable\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlNameTable\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

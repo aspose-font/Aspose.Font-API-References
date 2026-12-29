@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::virtualizeEndConstIterator méthode"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieCollection::virtualizeEndConstIterator méthode. Obtient l'implémentation de l'itérateur const de fin pour le conteneur actuel en C++."
+description: "System::Net::CookieCollection::virtualizeEndConstIterator méthode. Obtient l'implémentation de l'itérateur const end pour le conteneur actuel en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.net/cookiecollection/virtualizeendconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::SharedPtr<Cookie>> * System::Ne
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

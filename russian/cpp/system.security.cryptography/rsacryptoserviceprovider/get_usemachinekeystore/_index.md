@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore метод"
+title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore"
 linktitle: "get_UseMachineKeyStore"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore метод. Проверяет, сохраняется ли ключ в хранилище машины вместо пользовательского хранилища в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore. Проверяет, сохраняется ли ключ в хранилище машины вместо пользовательского хранилища в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/get_usemachinekeystore/

@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_Latin1 Methode"
 linktitle: "get_Latin1"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_Latin1 method. Gibt die Latin1‑Kodierung zurück. FÜR INTERNEN GEBRAUCH in C++."
+description: "System::Text::Encoding::get_Latin1 Methode. Gibt die Latin1‑Codierung zurück. NUR FÜR INTERNEN GEBRAUCH in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.text/encoding/get_latin1/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_latin1/
 ## Encoding::get_Latin1 method
 
 
-Ruft Latin1‑Kodierung ab. NUR FÜR INTERNEN GEBRAUCH.
+Liefert die Latin1‑Codierung. NUR ZUR INTERNEN VERWENDUNG.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Latin1()

@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::get_IsRunning-Methode"
+title: "System::Diagnostics::Stopwatch::get_IsRunning Methode"
 linktitle: "get_IsRunning"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Stopwatch::get_IsRunning-Methode. Prüft, ob die Stoppuhr in C++ läuft."
+description: "System::Diagnostics::Stopwatch::get_IsRunning Methode. Prüft, ob die Stoppuhr in C++ läuft."
 type: docs
 weight: 600
 url: /de/cpp/system.diagnostics/stopwatch/get_isrunning/

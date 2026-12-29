@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_menutext/
 ## SystemColors::get_MenuText method
 
 
-Возвращает объект [Color](../../color/) , который представляет цвет текста в меню.
+Возвращает объект [Color](../../color/), который представляет цвет текста в меню.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_MenuText()

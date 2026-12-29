@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::Is"
+title: "System::String::Is метод"
 linktitle: "Is"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::Is. Проверяет, является ли объект строки типом, указанным в переданном TypeInfo в C++."
+description: "System::String::Is метод. Проверяет, является ли объект строки типом, указанным в переданном TypeInfo в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system/string/is/
@@ -19,7 +19,7 @@ bool System::String::Is(const System::TypeInfo &target) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| target | const System::TypeInfo\& | [TypeInfo](../../typeinfo/) для сравнения. |
+| target | const System::TypeInfo\& | [TypeInfo](../../typeinfo/) для проверки. |
 
 ### ReturnValue
 

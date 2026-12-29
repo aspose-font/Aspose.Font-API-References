@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted-Methode"
+title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted Methode"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted-Methode. Plant die Fortsetzungsaktion, wenn der Yield-Vorgang in C++ abgeschlossen ist."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted Methode. Plant die Fortsetzungsaktion, wenn der Yield‑Vorgang in C++ abgeschlossen ist."
 type: docs
 weight: 300
 url: /de/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompleted/
@@ -10,7 +10,7 @@ url: /de/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompl
 ## YieldAwaiter::OnCompleted method
 
 
-Plant die Fortsetzungsaktion, wenn der Yield-Vorgang abgeschlossen ist.
+Plant die Fortsetzungsaktion, wenn der Yield‑Vorgang abgeschlossen ist.
 
 ```cpp
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted(const Action<> &continuation)
@@ -19,7 +19,7 @@ void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnComplete
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Fortsetzung | const Action<>\& | Die Aktion, die ausgeführt wird, wenn der Yield abgeschlossen ist. |
+| Fortsetzung | const Action<>\& | Die Aktion, die ausgeführt werden soll, wenn das Yield abgeschlossen ist. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::crend méthode"
+title: "System::Collections::Generic::SortedDictionary::crend method"
 linktitle: "crend"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedDictionary::crend méthode. Obtient un itérateur inverse pour un élément const‑qualifié inexistant avant le début de la collection en C++."
+description: "System::Collections::Generic::SortedDictionary::crend method. Obtient un itérateur inverse pour un élément const‑qualifié inexistant avant le début de la collection en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/sorteddictionary/crend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sorteddictionary/crend/
 ## SortedDictionary::crend method
 
 
-Obtient un itérateur inverse pour un élément const inexistant avant le début de la collection.
+Obtient un itérateur inverse pour un élément const-qualified inexistant avant le début de la collection.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::crend() const noexcept

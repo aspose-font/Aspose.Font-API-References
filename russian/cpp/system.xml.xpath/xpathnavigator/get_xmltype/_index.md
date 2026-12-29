@@ -19,7 +19,7 @@ SharedPtr<System::Xml::Schema::XmlSchemaType> System::Xml::XPath::XPathNavigator
 
 ### ReturnValue
 
-Объект XmlSchemaType; значение по умолчанию — **nullptr**.
+Объект XmlSchemaType; по умолчанию **nullptr**.
 
 ## См. также
 

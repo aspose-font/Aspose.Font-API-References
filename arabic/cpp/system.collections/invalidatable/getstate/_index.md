@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Invalidatable::GetState"
-linktitle: "GetState"
+linktitle: "احصل على الحالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Invalidatable::GetState. تُرجع الحالة الحالية في C++."
+description: "طريقة System::Collections::Invalidatable::GetState. تُرجِع الحالة الحالية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/invalidatable/getstate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/invalidatable/getstate/
 ## Invalidatable::GetState method
 
 
-يعيد الحالة الحالية.
+يرجع الحالة الحالية.
 
 ```cpp
 int64_t System::Collections::Invalidatable::GetState()

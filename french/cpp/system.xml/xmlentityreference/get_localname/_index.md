@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_LocalName méthode"
+title: "Méthode System::Xml::XmlEntityReference::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlEntityReference::get_LocalName méthode. Retourne le nom local du nœud en C++."
+description: "Méthode System::Xml::XmlEntityReference::get_LocalName. Retourne le nom local du nœud en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlentityreference/get_localname/
@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_LocalName() override
 
 ### ReturnValue
 
-Pour les nœuds [XmlEntityReference](../), cette méthode renvoie le nom de l'entité référencée.
+Pour les nœuds [XmlEntityReference](../), cette méthode renvoie le nom de l’entité référencée.
 
 ## Voir aussi
 

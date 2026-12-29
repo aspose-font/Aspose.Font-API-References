@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Drawing2D::Blend::get_Factors"
+title: "System::Drawing::Drawing2D::Blend::get_Factors méthode"
 linktitle: "get_Factors"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::Blend::get_Factors. Retourne le tableau des facteurs de mélange du dégradé en C++."
+description: "System::Drawing::Drawing2D::Blend::get_Factors méthode. Retourne le tableau des facteurs de mélange du dégradé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.drawing2d/blend/get_factors/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/blend/get_factors/
 ## Blend::get_Factors method
 
 
-Renvoie le tableau des facteurs de fusion du dégradé.
+Renvoie le tableau des facteurs de mélange du dégradé.
 
 ```cpp
 ArrayPtr<float> System::Drawing::Drawing2D::Blend::get_Factors() const

@@ -24,7 +24,7 @@ System::Drawing::RectangleF::RectangleF()
 ## RectangleF::RectangleF(const PointF\&, const SizeF\&) constructor
 
 
-Создаёт новый экземпляр объекта [RectangleF](../), представляющего прямоугольник с координатами верхнего левого угла, указанными как экземпляр класса [PointF](../../pointf/), и его шириной и высотой, указанными как экземпляр класса [SizeF](../../sizef/).
+Создаёт новый экземпляр объекта [RectangleF](../), представляющего прямоугольник, у которого координаты верхнего левого угла заданы экземпляром класса [PointF](../../pointf/), а его ширина и высота — экземпляром класса [SizeF](../../sizef/).
 
 ```cpp
 System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &size)
@@ -33,7 +33,7 @@ System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &siz
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | const PointF\& | Указывает расположение верхнего левого угла прямоугольника |
+| расположение | const PointF\& | Указывает расположение верхнего левого угла прямоугольника |
 | size | const SizeF\& | Указывает ширину и высоту прямоугольника |
 
 ## См. также
@@ -55,7 +55,7 @@ System::Drawing::RectangleF::RectangleF(const Rectangle &rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const Rectangle\& | Экземпляр класса [Rectangle](../../rectangle/), указывающий позицию и размер прямоугольника, который будет представлен создаваемым объектом |
+| rect | const Rectangle\& | Экземпляр класса [Rectangle](../../rectangle/), который указывает позицию и размер прямоугольника, который будет представлять создаваемый объект. |
 
 ## См. также
 
@@ -77,8 +77,8 @@ System::Drawing::RectangleF::RectangleF(float x, float y, float width, float hei
 | --- | --- | --- |
 | x | float | Значение координаты X верхнего левого угла прямоугольника |
 | y | float | Значение координаты Y верхнего левого угла прямоугольника |
-| width | float | Ширина прямоугольника |
-| height | float | Высота прямоугольника |
+| ширина | float | Ширина прямоугольника |
+| высота | float | Высота прямоугольника |
 
 ## См. также
 

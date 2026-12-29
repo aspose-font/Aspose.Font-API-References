@@ -1,9 +1,9 @@
 ---
 title: "IEncodingParameters"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Общий интерфейс для поддержки параметров кодирования."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Общий интерфейс для поддержки параметров кодировки."
 type: docs
-weight: 121
+weight: 132
 url: /ru/java/com.aspose.font/iencodingparameters/
 ---```
 public interface IEncodingParameters

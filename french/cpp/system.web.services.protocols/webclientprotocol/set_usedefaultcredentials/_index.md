@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials method"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials méthode"
 linktitle: "set_UseDefaultCredentials"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials method. Définit une valeur qui indique si la propriété ''Credential'' est égale à la propriété ''DefaultCredentials'' en C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials méthode. Définit une valeur qui indique si la propriété ''Credential'' est égale à la propriété ''DefaultCredentials'' en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.web.services.protocols/webclientprotocol/set_usedefaultcredentials/

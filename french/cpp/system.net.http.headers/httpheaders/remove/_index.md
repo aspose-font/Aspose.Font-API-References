@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::Remove méthode"
+title: "Méthode System::Net::Http::Headers::HttpHeaders::Remove"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaders::Remove. Essaie de supprimer un élément par le nom spécifié en C++."
+description: "Méthode System::Net::Http::Headers::HttpHeaders::Remove. Tente de supprimer un élément par le nom spécifié en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.http.headers/httpheaders/remove/
@@ -19,11 +19,11 @@ bool System::Net::Http::Headers::HttpHeaders::Remove(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l’en-tête à supprimer. |
+| nom | Chaîne | Le nom de l'en-tête à supprimer. |
 
 ### ReturnValue
 
-Vrai lorsque l’élément a été supprimé avec succès, sinon faux.
+Vrai lorsque l'élément est supprimé avec succès, sinon faux.
 
 ## Voir aussi
 

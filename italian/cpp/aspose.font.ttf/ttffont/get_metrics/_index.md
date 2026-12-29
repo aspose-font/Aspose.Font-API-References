@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::get_Metrics metodo"
+title: "Metodo Aspose::Font::Ttf::TtfFont::get_Metrics"
 linktitle: "get_Metrics"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtfFont::get_Metrics metodo. Ottiene le metriche del Font in C++."
+description: "Metodo Aspose::Font::Ttf::TtfFont::get_Metrics. Ottiene le metriche del Font in C++."
 type: docs
 weight: 1200
 url: /it/cpp/aspose.font.ttf/ttffont/get_metrics/

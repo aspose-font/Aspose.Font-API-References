@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::MeteredBillingService منشئ"
+title: "منشئ Aspose::Font::MeteredBillingService::MeteredBillingService"
 linktitle: "MeteredBillingService"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ MeteredBillingService في فئة Aspose::Font::MeteredBillingService بلغة C++."
+description: "كيفية استخدام منشئ MeteredBillingService لفئة Aspose::Font::MeteredBillingService في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/meteredbillingservice/meteredbillingservice/

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameterPtr typedef"
+title: "typedef System::Drawing::Imaging::EncoderParameterPtr"
 linktitle: "EncoderParameterPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Imaging::EncoderParameterPtr typedef. Un alias pour un pointeur partagé vers une instance de la classe EncoderParameter en C++."

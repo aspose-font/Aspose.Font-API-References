@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::FontFamily::IsStyleAvailable"
+title: "System::Drawing::FontFamily::IsStyleAvailable méthode"
 linktitle: "IsStyleAvailable"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::FontFamily::IsStyleAvailable. Détermine si le style de police spécifié est disponible en C++."
+description: "System::Drawing::FontFamily::IsStyleAvailable méthode. Détermine si le style de police spécifié est disponible en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/fontfamily/isstyleavailable/
@@ -19,7 +19,7 @@ bool System::Drawing::FontFamily::IsStyleAvailable(FontStyle style)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| style | StyleDePolice | Le style de police à tester |
+| style | FontStyle | Le style de police à tester |
 
 ### ReturnValue
 

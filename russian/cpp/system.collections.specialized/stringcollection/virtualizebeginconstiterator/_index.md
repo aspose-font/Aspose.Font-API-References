@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator метод"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator метод. Получает реализацию константного begin‑итератора для текущего контейнера в C++."
+description: "System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator метод. Получает реализацию const‑итератора begin для текущего контейнера в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.collections.specialized/stringcollection/virtualizebeginconstiterator/

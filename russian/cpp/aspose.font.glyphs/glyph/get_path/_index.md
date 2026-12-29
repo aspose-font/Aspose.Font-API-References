@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::Glyph::get_Path метод"
+title: "Метод Aspose::Font::Glyphs::Glyph::get_Path"
 linktitle: "get_Path"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::Glyph::get_Path метод. Получает путь глифа в C++."
+description: "Метод Aspose::Font::Glyphs::Glyph::get_Path. Получает путь глифа в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.glyphs/glyph/get_path/

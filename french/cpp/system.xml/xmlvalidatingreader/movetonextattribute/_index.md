@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlValidatingReader::MoveToNextAttribute"
+title: "System::Xml::XmlValidatingReader::MoveToNextAttribute méthode"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlValidatingReader::MoveToNextAttribute. Déplace le lecteur vers l'attribut suivant en C++."
+description: "Méthode System::Xml::XmlValidatingReader::MoveToNextAttribute. Se déplace vers l'attribut suivant en C++."
 type: docs
 weight: 3800
 url: /fr/cpp/system.xml/xmlvalidatingreader/movetonextattribute/

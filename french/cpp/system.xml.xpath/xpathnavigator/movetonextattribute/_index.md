@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::MoveToNextAttribute"
+title: "System::Xml::XPath::XPathNavigator::MoveToNextAttribute méthode"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::MoveToNextAttribute. Lorsqu'elle est remplacée dans une classe dérivée, déplace le XPathNavigator vers l'attribut suivant en C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNextAttribute méthode. Lorsqu'elle est remplacée dans une classe dérivée, déplace le XPathNavigator vers l'attribut suivant en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.xml.xpath/xpathnavigator/movetonextattribute/

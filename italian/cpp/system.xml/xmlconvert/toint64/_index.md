@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::ToInt64"
+title: "System::Xml::XmlConvert::ToInt64 metodo"
 linktitle: "ToInt64"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::ToInt64. Converte la String in un equivalente Int64 in C++."
+description: "System::Xml::XmlConvert::ToInt64 metodo. Converte la String in un equivalente Int64 in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.xml/xmlconvert/toint64/
@@ -19,7 +19,7 @@ static int64_t System::Xml::XmlConvert::ToInt64(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 

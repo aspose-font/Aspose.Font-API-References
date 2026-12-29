@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::InsertRange yöntemi"
+title: "System::Collections::Generic::List::InsertRange metodu"
 linktitle: "InsertRange"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::InsertRange yöntemi. Belirli bir konuma veri aralığını ekler C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::InsertRange metodu. C++'de belirli bir konuma veri aralığını ekler."
 type: docs
 weight: 3300
 url: /tr/cpp/system.collections.generic/list/insertrange/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/list/insertrange/
 ## List::InsertRange method
 
 
-Veri aralığını belirli konuma ekler.
+Belirli konuma veri aralığını ekler.
 
 ```cpp
 void System::Collections::Generic::List<T>::InsertRange(int index, IEnumerablePtr collection)
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::InsertRange(int index, IEnumerablePt
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Verinin ekleneceği indeks. |
+| index | int | [Index](../../../system/index/) veri eklemek için. |
 | koleksiyon | IEnumerablePtr | Eklenecek öğelerin koleksiyonu. |
 
 ## Ayrıca Bakınız

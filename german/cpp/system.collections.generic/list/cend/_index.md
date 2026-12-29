@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::cend-Methode"
+title: "System::Collections::Generic::List::cend Methode"
 linktitle: "cend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::cend-Methode. Gibt einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung in C++ zurück."
+description: "System::Collections::Generic::List::cend Methode. Gibt einen Iterator für ein nicht existierendes, const-qualifiziertes Element hinter dem Ende der Sammlung in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.generic/list/cend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/cend/
 ## List::cend method
 
 
-Erhält einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung.
+Gibt einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::List<T>::cend() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::List<T>::cend() const noexcept
 
 ### ReturnValue
 
-Ein Iterator, der auf das theoretische const‑qualifizierte Element zeigt, das nach dem letzten Element in der Liste platziert ist.
+Ein Iterator, der auf das theoretische const-qualifizierte Element zeigt, das nach dem letzten Element in der Liste platziert ist.
 
 ## Siehe auch
 

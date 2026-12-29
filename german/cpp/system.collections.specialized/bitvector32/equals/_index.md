@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Specialized::BitVector32::Equals Methode. Bestimmt, ob das angegebene Objekt dasselbe ist wie das aktuelle in C++."
 type: docs
@@ -27,7 +27,6 @@ Wahr, wenn Objekte gleich sind, sonst - falsch
 
 ## Siehe auch
 
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::ColorBlend::set_Colors(const ArrayPtr<Color> &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<Color\>\& | Массив для установки |
+| value | const ArrayPtr\<Color\>\& | Массив для установки |
 
 ## См. также
 

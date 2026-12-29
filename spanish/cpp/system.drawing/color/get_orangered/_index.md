@@ -1,0 +1,23 @@
+---
+title: "Método System::Drawing::Color::get_OrangeRed"
+linktitle: "get_OrangeRed"
+second_title: "Aspose.Font para C++"
+description: "Método System::Drawing::Color::get_OrangeRed. Devuelve un color cuyo valor ARGB en notación hexadecimal es #FFFF4500 en C++."
+type: docs
+weight: 12200
+url: /es/cpp/system.drawing/color/get_orangered/
+---
+## Color::get_OrangeRed method
+
+
+Devuelve un color cuyo valor ARGB en notación hexadecimal es #FFFF4500.
+
+```cpp
+static Color System::Drawing::Color::get_OrangeRed()
+```
+
+## Ver también
+
+* Class [Color](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

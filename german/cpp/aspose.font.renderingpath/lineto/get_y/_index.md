@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/lineto/get_y/
 ## LineTo::get_Y method
 
 
-Liest Koordinate y.
+Liefert die Koordinate y.
 
 ```cpp
 double Aspose::Font::RenderingPath::LineTo::get_Y() const

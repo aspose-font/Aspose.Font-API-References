@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_PaleGoldenrod méthode"
-linktitle: "get_PâleVergeDor"
+linktitle: "get_PaleGoldenrod"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_PaleGoldenrod méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFEEE8AA en C++."
+description: "System::Drawing::Brushes::get_PaleGoldenrod méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFEEE8AA en C++."
 type: docs
 weight: 10300
 url: /fr/cpp/system.drawing/brushes/get_palegoldenrod/

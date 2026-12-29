@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebHeaderCollection::AllKeys"
+title: "System::Net::WebHeaderCollection::AllKeys metodo"
 linktitle: "AllKeys"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebHeaderCollection::AllKeys. Restituisce una collezione di nomi di intestazione memorizzati nella collezione in C++."
+description: "System::Net::WebHeaderCollection::AllKeys metodo. Restituisce una collezione dei nomi delle intestazioni memorizzati nella collezione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net/webheadercollection/allkeys/
@@ -19,7 +19,7 @@ System::ArrayPtr<String> System::Net::WebHeaderCollection::AllKeys()
 
 ### ReturnValue
 
-Una collezione di nomi di intestazione memorizzati nella collezione.
+Una raccolta di nomi di intestazione che sono memorizzati nella raccolta.
 
 ## Vedi anche
 

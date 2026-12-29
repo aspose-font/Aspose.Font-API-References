@@ -19,8 +19,8 @@ System::Resources::ResourceManager::ResourceManager(const String &baseName, cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| baseName | const String\& | Stammname der Ressourcendatei. |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly, dem die Ressourcen gehören. |
+| baseName | const String\& | Root-Name der Ressourcendatei. |
+| Assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly, das die Ressourcen besitzt. |
 ## Hinweise
 
 

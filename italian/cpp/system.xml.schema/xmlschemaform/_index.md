@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaform/
 ## XmlSchemaForm enum
 
 
-Indica se gli attributi o gli elementi devono essere qualificati con un prefisso di namespace.
+Indica se gli attributi o gli elementi devono essere qualificati con un prefisso di spazio dei nomi.
 
 ```cpp
 enum class XmlSchemaForm
@@ -20,9 +20,9 @@ enum class XmlSchemaForm
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | La forma di elemento e attributo non è specificata nello schema. |
+| Nessuno | 0 | La forma di elemento e attributo non è specificata nello schema. |
 | Qualificato | 1 | Gli elementi e gli attributi devono essere qualificati con un prefisso di spazio dei nomi. |
-| Non qualificato | 2 | Gli elementi e gli attributi non sono tenuti a essere qualificati con un prefisso di spazio dei nomi. |
+| Non qualificato | 2 | Gli elementi e gli attributi non è necessario che siano qualificati con un prefisso di spazio dei nomi. |
 
 ## Vedi anche
 

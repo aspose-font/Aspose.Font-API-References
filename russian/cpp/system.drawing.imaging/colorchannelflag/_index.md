@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorChannelFlag enum"
+title: "System::Drawing::Imaging::ColorChannelFlag перечисление"
 linktitle: "ColorChannelFlag"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorChannelFlag enum. Указывает цветовой канал в цветовой модели CMYK в C++."
+description: "System::Drawing::Imaging::ColorChannelFlag перечисление. Указывает цветовой канал в цветовой модели CMYK в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing.imaging/colorchannelflag/
@@ -21,10 +21,10 @@ enum class ColorChannelFlag
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | ColorChannelC | 0 | Циановый цветовой канал. |
-| ColorChannelM | 1 | Маджента цветовой канал. |
-| ColorChannelY | 2 | Желтый цветовой канал. |
-| ColorChannelK | 3 | Черный цветовой канал. |
-| ColorChannelLast | 4 | Должен использоваться последний выбранный канал. |
+| ColorChannelM | 1 | Магентный цветовой канал. |
+| ColorChannelY | 2 | Жёлтый цветовой канал. |
+| ColorChannelK | 3 | Чёрный цветовой канал. |
+| ColorChannelLast | 4 | Следует использовать последний выбранный канал. |
 
 ## См. также
 

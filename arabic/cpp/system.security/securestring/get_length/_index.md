@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecureString::get_Length"
+title: "طريقة get_Length في System::Security::SecureString"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecureString::get_Length. يحصل على عدد الأحرف في هذه السلسلة الآمنة في C++."
+description: "طريقة get_Length في System::Security::SecureString. تحصل على عدد الأحرف في هذه السلسلة الآمنة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security/securestring/get_length/

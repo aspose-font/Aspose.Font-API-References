@@ -1,16 +1,16 @@
 ---
-title: "Метод System::Build"
+title: "System::Build метод"
 linktitle: "Build"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Build. Создаёт объект с прямым владением в C++."
+description: "System::Build метод. Создайте объект с прямым владением в C++."
 type: docs
-weight: 15100
+weight: 16400
 url: /ru/cpp/system/build/
 ---
 ## System::Build method
 
 
-Создаёт объект с прямым владением.
+Создайте объект с прямым владением.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&... args)

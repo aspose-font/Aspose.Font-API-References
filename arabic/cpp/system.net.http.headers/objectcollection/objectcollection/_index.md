@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::Headers::ObjectCollection::ObjectCollection"
+title: "System::Net::Http::Headers::ObjectCollection::ObjectCollection منشئ"
 linktitle: "ObjectCollection"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::ObjectCollection::ObjectCollection. معلومات RTTI في C++."
+description: "System::Net::Http::Headers::ObjectCollection::ObjectCollection منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/objectcollection/objectcollection/
@@ -37,7 +37,7 @@ System::Net::Http::Headers::ObjectCollection<T>::ObjectCollection(Action<T> vali
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مدقق | Action\<T\> | مُفَوَّض يُستخدم للتحقق من صحة العنصر قبل إضافته. |
+| المتحقق | Action\<T\> | مفوض يُستخدم للتحقق من صحة عنصر قبل إضافته. |
 
 ## انظر أيضًا
 

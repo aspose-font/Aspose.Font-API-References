@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue"
+title: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue метод"
 linktitle: "set_DefaultValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue. Устанавливает значение по умолчанию для атрибута в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue метод. Устанавливает значение по умолчанию для атрибута в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/set_defaultvalue/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue(const String &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

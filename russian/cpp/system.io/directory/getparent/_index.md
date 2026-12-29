@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetParent метод"
+title: "System::IO::Directory::GetParent method"
 linktitle: "GetParent"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::GetParent метод. Возвращает shared pointer на объект DirectoryInfo, представляющий родительский каталог указанного объекта в C++."
+description: "System::IO::Directory::GetParent method. Возвращает указатель на объект DirectoryInfo, представляющий родительский каталог указанного объекта в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.io/directory/getparent/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directory/getparent/
 ## Directory::GetParent method
 
 
-Возвращает shared pointer на объект [DirectoryInfo](../../directoryinfo/), представляющий родительский каталог указанного объекта.
+Возвращает указатель на объект [DirectoryInfo](../../directoryinfo/), представляющий родительский каталог указанного объекта.
 
 ```cpp
 static DirectoryInfoPtr System::IO::Directory::GetParent(const String &path)
@@ -19,11 +19,11 @@ static DirectoryInfoPtr System::IO::Directory::GetParent(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к объекту, родитель которого необходимо получить |
+| path | const String\& | Путь к объекту, родитель которого необходимо получить |
 
 ### ReturnValue
 
-Shared pointer к объекту [DirectoryInfo](../../directoryinfo/), представляющему родительский каталог сущности, указанной в **path**
+Указатель на объект [DirectoryInfo](../../directoryinfo/), представляющий родительский каталог объекта, указанного в **path**
 
 ## См. также
 

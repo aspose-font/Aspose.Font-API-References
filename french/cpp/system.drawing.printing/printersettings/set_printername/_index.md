@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrinterSettings::set_PrinterName"
+title: "System::Drawing::Printing::PrinterSettings::set_PrinterName méthode"
 linktitle: "set_PrinterName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrinterSettings::set_PrinterName. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Printing::PrinterSettings::set_PrinterName méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.printing/printersettings/set_printername/

@@ -10,7 +10,7 @@ url: /de/cpp/system.text/stringbuilder/copyto/
 ## StringBuilder::CopyTo method
 
 
-Kopiert die Daten des Builders in vorhandene Array-Positionen.
+Kopiert die Daten des Builders in vorhandene Array‑Positionen.
 
 ```cpp
 void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_t> const &destination, int destinationIndex, int count)
@@ -19,10 +19,10 @@ void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sourceIndex | int | Index im Builder, ab dem kopiert werden soll. |
+| sourceIndex | int | [Index](../../../system/index/) im Builder, ab dem kopiert werden soll. |
 | destination | System::ArrayPtr\<char_t\> const\& | Ziel-Array. |
-| destinationIndex | int | Index im Zielarray, an dem die Einfügung beginnen soll. |
-| count | int | Anzahl der zu kopierenden Zeichen. |
+| destinationIndex | int | [Index](../../../system/index/) im Zielarray, an dem die Einfügung beginnen soll. |
+| Anzahl | int | Anzahl der zu kopierenden Zeichen. |
 
 ## Siehe auch
 

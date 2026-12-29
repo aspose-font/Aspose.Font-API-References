@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Cookie::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Cookie::Clone метод. Создаёт копию текущего экземпляра в C++."
 type: docs
@@ -24,7 +24,6 @@ System::SharedPtr<Cookie> System::Net::Cookie::Clone()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Cookie](../)
 * Class [Cookie](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

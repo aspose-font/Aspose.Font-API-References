@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltContext::ResolveVariable méthode"
 linktitle: "ResolveVariable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltContext::ResolveVariable méthode. Lorsqu'elle est substituée dans une classe dérivée, elle résout une référence de variable et renvoie un IXsltContextVariable représentant la variable en C++."
+description: "System::Xml::Xsl::XsltContext::ResolveVariable méthode. Lorsqu'elle est remplacée dans une classe dérivée, résout une référence de variable et renvoie un IXsltContextVariable représentant la variable en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.xsl/xsltcontext/resolvevariable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/xsltcontext/resolvevariable/
 ## XsltContext::ResolveVariable method
 
 
-Lorsqu'elle est substituée dans une classe dérivée, elle résout une référence de variable et renvoie un [IXsltContextVariable](../../ixsltcontextvariable/) représentant la variable.
+Lorsqu'elle est remplacée dans une classe dérivée, résout une référence de variable et renvoie un [IXsltContextVariable](../../ixsltcontextvariable/) représentant la variable.
 
 ```cpp
 virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVariable(String prefix, String name)=0
@@ -20,7 +20,7 @@ virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVa
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | prefix | String | Le préfixe de la variable tel qu'il apparaît dans l'expression [XPath](../../../system.xml.xpath/). |
-| nom | String | Le nom de la variable. |
+| nom | Chaîne | Le nom de la variable. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm класс"
 linktitle: "HashAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm класс. Базовый класс для алгоритмов хеширования. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::HashAlgorithm класс. Базовый класс для алгоритмов хеширования. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() функции. Никогда не создавайте экземпляр этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.security.cryptography/hashalgorithm/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/hashalgorithm/
 ## HashAlgorithm class
 
 
-Базовый класс для алгоритмов хеширования. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Базовый класс для алгоритмов хеширования. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) функции. Никогда не создавайте экземпляр этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class HashAlgorithm : public System::Security::Cryptography::ICryptoTransform
@@ -20,9 +20,9 @@ class HashAlgorithm : public System::Security::Cryptography::ICryptoTransform
 
 | Метод | Описание |
 | --- | --- |
-| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&) | Вычисляет хеш буфера. |
-| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&, int, int) | Вычисляет хеш части буфера. |
-| [ComputeHash](./computehash/)(SharedPtr\<IO::Stream\> const\&) | Читает поток до конца и вычисляет хеш прочитанных данных. |
+| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&) | Хеширует буфер. |
+| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&, int, int) | Хеширует часть буфера. |
+| [ComputeHash](./computehash/)(SharedPtr\<IO::Stream\> const\&) | Читает поток до конца и вычисляет хеш для прочитанных данных. |
 | static [Create](./create/)(const String\&) | Создаёт алгоритм хеширования по имени. |
 | virtual [get_Hash](./get_hash/)() | Получает значение вычисленного хеш-кода. |
 | virtual [get_HashSize](./get_hashsize/)() | Получает размер вычисленного хеш-значения в байтах. |

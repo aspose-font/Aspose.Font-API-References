@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Xml::XmlReader::Read"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlReader::Read. عند تجاوزها في فئة مشتقة، تقرأ العقدة التالية من الدفق في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/read/
 ## XmlReader::Read method
 
 
-عند تجاوزها في فئة مشتقة، تقرأ العقدة التالية من التدفق.
+عند تجاوزها في فئة مشتقة، تقرأ العقدة التالية من الدفق.
 
 ```cpp
 virtual bool System::Xml::XmlReader::Read()=0

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IEncodingParameters класс"
+title: "Класс Aspose::Font::IEncodingParameters"
 linktitle: "IEncodingParameters"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IEncodingParameters класс. Общий интерфейс для поддержки параметров кодирования. Некоторые типы Font могут иметь несколько алгоритмов/карт кодирования. Поэтому этот интерфейс следует использовать для создания конкретных параметров кодирования шрифтов в C++."
+description: "Класс Aspose::Font::IEncodingParameters. Общий интерфейс для поддержки параметров кодирования. Некоторые типы шрифтов могут иметь несколько алгоритмов/карт кодирования. Поэтому этот интерфейс следует использовать для создания конкретных параметров кодирования шрифтов в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font/iencodingparameters/

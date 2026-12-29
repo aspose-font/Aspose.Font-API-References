@@ -1,9 +1,9 @@
 ---
 title: "TtfStatTable"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: 
 type: docs
-weight: 109
+weight: 118
 url: /de/java/com.aspose.font/ttfstattable/
 ---
 **Inheritance:**
@@ -15,20 +15,20 @@ public class TtfStatTable extends TtfTableBase
 
 | Methode | Beschreibung |
 | --- | --- |
-| [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | Fügt der Tabelle eine Achsenaufzeichnungsstruktur hinzu. |
-| [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | Fügt der Tabelle eine Achsenwerttabellenstruktur hinzu. |
-| [clearAxisRecords()](#clearAxisRecords--) | Entfernt alle Achsenaufzeichnungen aus der Tabelle. |
-| [clearAxisValueTables()](#clearAxisValueTables--) | Entfernt alle Achsenwerttabellen aus der Tabelle. |
+| [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | Fügt der Tabelle eine Axis‑Record‑Struktur hinzu. |
+| [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | Fügt der Tabelle eine Axis‑Value‑Table‑Struktur hinzu. |
+| [clearAxisRecords()](#clearAxisRecords--) | Entfernt alle Achsen‑Records aus der Tabelle. |
+| [clearAxisValueTables()](#clearAxisValueTables--) | Entfernt alle Achsen‑Value‑Tables aus der Tabelle. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisRecords()](#getAxisRecords--) | Gibt das Array der Designachsen zurück. |
-| [getAxisValueCount()](#getAxisValueCount--) | Gibt die Anzahl der Achsenwerttabellen zurück. |
-| [getAxisValueTables()](#getAxisValueTables--) | Gibt ein Array von Achsenwerttabellen zurück. |
+| [getAxisRecords()](#getAxisRecords--) | Gibt das Array der Design‑Achsen zurück. |
+| [getAxisValueCount()](#getAxisValueCount--) | Gibt die Anzahl der Achsen‑Value‑Tables zurück. |
+| [getAxisValueTables()](#getAxisValueTables--) | Gibt ein Array von Axis‑Value‑Tables zurück. |
 | [getClass()](#getClass--) |  |
-| [getDesignAxisCount()](#getDesignAxisCount--) | Gibt die Anzahl der Achsenaufzeichnungen zurück. |
-| [getElidedFallbackName()](#getElidedFallbackName--) | Spez.: Name, der als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterschriftennamen erzeugt, der nur aus entfernbaren Elementen besteht. |
-| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spez.: Namens-ID, die als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterschriftennamen erzeugt, der nur aus entfernbaren Elementen besteht. |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
+| [getDesignAxisCount()](#getDesignAxisCount--) | Gibt die Anzahl der Achsen‑Records zurück. |
+| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Name, der als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterfamiliennamen erzeugt, der nur entbehrliche Elemente enthält. |
+| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: Namens‑ID, die als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterfamiliennamen erzeugt, der nur entbehrliche Elemente enthält. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -43,12 +43,12 @@ public void addAxisRecord(AxisRecord axisRecord)
 ```
 
 
-Fügt der Tabelle eine Achsenaufzeichnungsstruktur hinzu.
+Fügt der Tabelle eine Axis‑Record‑Struktur hinzu.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| axisRecord | [AxisRecord](../../com.aspose.font/axisrecord) | AxisRecord-Struktur |
+| axisRecord | [AxisRecord](../../com.aspose.font/axisrecord) | AxisRecord‑Struktur |
 
 ### addAxisValueTable(AxisValueTableBase axisValueTable) {#addAxisValueTable-com.aspose.font.AxisValueTableBase-}
 ```
@@ -56,12 +56,12 @@ public void addAxisValueTable(AxisValueTableBase axisValueTable)
 ```
 
 
-Fügt der Tabelle eine Achsenwerttabellenstruktur hinzu.
+Fügt der Tabelle eine Axis‑Value‑Table‑Struktur hinzu.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | Achsenwerttabellenstruktur |
+| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | Axis‑Value‑Table‑Struktur |
 
 ### clearAxisRecords() {#clearAxisRecords--}
 ```
@@ -69,7 +69,7 @@ public void clearAxisRecords()
 ```
 
 
-Entfernt alle Achsenaufzeichnungen aus der Tabelle.
+Entfernt alle Achsen‑Records aus der Tabelle.
 
 ### clearAxisValueTables() {#clearAxisValueTables--}
 ```
@@ -77,7 +77,7 @@ public void clearAxisValueTables()
 ```
 
 
-Entfernt alle Achsenwerttabellen aus der Tabelle.
+Entfernt alle Achsen‑Value‑Tables aus der Tabelle.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -100,30 +100,30 @@ public AxisRecord[] getAxisRecords()
 ```
 
 
-Gibt das Array der Designachsen zurück. Das Achsenarray ist ein Array von Strukturen des Typs Axis Record. Spez.: Die Achsenaufzeichnung liefert Informationen über eine einzelne Designachse.
+Gibt das Array der Design‑Achsen zurück. Das Achsen‑Array ist ein Array von Strukturen des Typs Axis Record. Spec: Der Axis‑Record liefert Informationen über eine einzelne Design‑Achse.
 
 **Returns:**
-com.aspose.font.AxisRecord[] - Das Designachsen-Array.
+com.aspose.font.AxisRecord[] – Das Design‑Achsen‑Array.
 ### getAxisValueCount() {#getAxisValueCount--}
 ```
 public int getAxisValueCount()
 ```
 
 
-Gibt die Anzahl der Achsenwerttabellen zurück.
+Gibt die Anzahl der Achsen‑Value‑Tables zurück.
 
 **Returns:**
-int - Die Anzahl der Achsenwerttabellen.
+int – Die Anzahl der Achsen‑Value‑Tables.
 ### getAxisValueTables() {#getAxisValueTables--}
 ```
 public AxisValueTableBase[] getAxisValueTables()
 ```
 
 
-Gibt ein Array von Achsenwerttabellen zurück. Spez.: Achsenwerttabellen liefern Details zu einem bestimmten Stil-Attributwert auf einer bestimmten Achse der Designvariation oder einer Kombination von Designvariations-Achsenwerten sowie die Beziehung dieser Werte zu Bezeichnungen, die als Elemente in Unterschriftennamen verwendet werden.
+Gibt ein Array von Axis‑Value‑Tables zurück. Spec: Axis‑Value‑Tables liefern Details zu einem bestimmten Stil‑Attributwert auf einer bestimmten Achse der Design‑Variation oder einer Kombination von Design‑Variations‑Achsenwerten sowie die Beziehung dieser Werte zu Bezeichnungen, die als Elemente in Unterfamiliennamen verwendet werden.
 
 **Returns:**
-com.aspose.font.AxisValueTableBase[] - Das Array der Achsenwerttabellen.
+com.aspose.font.AxisValueTableBase[] – Das Array der Axis‑Value‑Tables.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -140,50 +140,50 @@ public int getDesignAxisCount()
 ```
 
 
-Gibt die Anzahl der Achsen‑Datensätze zurück. Spezifikation: In einer Schrift mit einer 'fvar'-Tabelle muss dieser Wert größer oder gleich dem axisCount‑Wert in der 'fvar'-Tabelle sein. In allen Schriften muss er größer als null sein, wenn axisValueCount größer als null ist.
+Gibt die Anzahl der Achsen‑Records zurück. Spec: In einer Schrift mit einer 'fvar'-Tabelle muss dieser Wert größer oder gleich dem axisCount‑Wert in der 'fvar'-Tabelle sein. In allen Schriften muss er größer als Null sein, wenn axisValueCount größer als Null ist.
 
 **Returns:**
-int - Die Anzahl der Achsen‑Datensätze.
+int – Die Anzahl der Achsen‑Records.
 ### getElidedFallbackName() {#getElidedFallbackName--}
 ```
 public String getElidedFallbackName()
 ```
 
 
-Spez.: Name, der als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterschriftennamen erzeugt, der nur aus entfernbaren Elementen besteht.
+Spec: Name, der als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterfamiliennamen erzeugt, der nur entbehrliche Elemente enthält.
 
 **Returns:**
-java.lang.String - Der Name, der als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterfamiliennamen erzeugt, der nur entfernbare Elemente enthält.
+java.lang.String - Der Name, der als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Subfamiliennamen erzeugt, der nur aus ausblendbaren Elementen besteht.
 ### getElidedFallbackNameId() {#getElidedFallbackNameId--}
 ```
 public int getElidedFallbackNameId()
 ```
 
 
-Spez.: Namens-ID, die als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterschriftennamen erzeugt, der nur aus entfernbaren Elementen besteht.
+Spec: Namens‑ID, die als Rückfall verwendet wird, wenn die Projektion von Namen in ein bestimmtes Schriftmodell einen Unterfamiliennamen erzeugt, der nur entbehrliche Elemente enthält.
 
 **Returns:**
-int - Die Namens‑ID.
+int - Die Namens-ID.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Tabellen‑Tag.
+java.lang.String - Tabellentag.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

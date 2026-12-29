@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_ListSeparator метод"
+title: "Метод System::Globalization::TextInfo::get_ListSeparator"
 linktitle: "get_ListSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TextInfo::get_ListSeparator метод. Получает разделитель списка в C++."
+description: "Метод System::Globalization::TextInfo::get_ListSeparator. Получает разделитель списка в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.globalization/textinfo/get_listseparator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/textinfo/get_listseparator/
 ## TextInfo::get_ListSeparator method
 
 
-Возвращает разделитель списка.
+Получает разделитель списка.
 
 ```cpp
 virtual String System::Globalization::TextInfo::get_ListSeparator() const

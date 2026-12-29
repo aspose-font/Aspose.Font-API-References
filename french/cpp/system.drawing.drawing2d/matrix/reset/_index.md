@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/reset/
 ## Matrix::Reset method
 
 
-Réinitialise la matrice représentée par l’objet actuel afin qu’elle devienne une matrice identité.
+Réinitialise la matrice représentée par l'objet actuel afin qu'elle devienne une matrice identité.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Reset()

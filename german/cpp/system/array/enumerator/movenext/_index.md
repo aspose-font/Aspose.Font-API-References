@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::MoveNext Methode"
+title: "System::Array::Enumerator::Reset Methode"
 linktitle: "MoveNext"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Enumerator::MoveNext Methode. Prüft, ob der Index des aktuellen Elements'' nicht auf das letzte Element im Array zeigt und erhöht ihn, wenn er es nicht tut, in C++."
+description: "System::Array::Enumerator::Reset Methode. Setzt den Index des aktuellen Elements in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system/array/enumerator/movenext/
@@ -10,7 +10,7 @@ url: /de/cpp/system/array/enumerator/movenext/
 ## Enumerator::MoveNext method
 
 
-Überprüft, ob der Index des aktuellen Elements nicht auf das letzte Element im Array zeigt und erhöht ihn, falls dies nicht der Fall ist.
+Prüft, ob der Index des aktuellen Elements nicht auf das letzte Element im Array zeigt, und erhöht ihn, falls er das nicht tut.
 
 ```cpp
 virtual bool System::Array<T>::Enumerator::MoveNext() override
@@ -19,7 +19,7 @@ virtual bool System::Array<T>::Enumerator::MoveNext() override
 
 ### ReturnValue
 
-Wahr, wenn der Index des aktuellen Elements' nicht auf das letzte Element im Array zeigte, bevor er erhöht wurde, sonst - falsch
+System::Array::Enumerator::Enumerator Konstruktor
 
 ## Siehe auch
 

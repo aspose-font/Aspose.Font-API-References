@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlcomment/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlComment::Ptr =  SharedPtr<XmlComment>
+using System::Xml::XmlComment::Ptr = SharedPtr<XmlComment>
 ```
 
 ## См. также

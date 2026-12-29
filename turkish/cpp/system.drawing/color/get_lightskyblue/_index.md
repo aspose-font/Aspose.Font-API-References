@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_LightSkyBlue yöntemi"
+title: "System::Drawing::Color::get_LightSkyBlue metodu"
 linktitle: "get_LightSkyBlue"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LightSkyBlue yöntemi. C++'ta onaltılık gösterimde ARGB değeri #FF87CEFA olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LightSkyBlue metodu. ARGB değeri onaltılık gösterimde #FF87CEFA olan bir rengi C++'da döndürür."
 type: docs
 weight: 9400
 url: /tr/cpp/system.drawing/color/get_lightskyblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSkyBlue()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

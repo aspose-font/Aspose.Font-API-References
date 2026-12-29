@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::get_MaxSupportedDateTime метод"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::get_MaxSupportedDateTime метод. Максимальный момент времени, поддерживаемый календарём в C++."
+description: "Метод System::Globalization::JulianCalendar::get_MaxSupportedDateTime. Максимальная точка во времени, поддерживаемая календарём в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/juliancalendar/get_maxsupporteddatetime/

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_Relay طريقة"
 linktitle: "get_Relay"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_Relay طريقة. يحصل على قيمة الخاصية ''relay'' في C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_Relay طريقة. يحصل على قيمة السمة ''relay'' في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.web.services.protocols/soapheader/get_relay/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapheader/get_relay/
 ## SoapHeader::get_Relay method
 
 
-يحصل على قيمة السمة 'relay'.
+يحصل على قيمة سمة 'relay'.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapHeader::get_Relay()
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::SoapHeader::get_Relay()
 
 ### ReturnValue
 
-قيمة الخاصية 'relay'.
+قيمة سمة 'relay'.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directory/setlastwritetime/
 ## Directory::SetLastWriteTime method
 
 
-Définit la date et l'heure de dernière écriture de l'entité spécifiée en heure locale.
+Définit la date de dernière écriture de l'entité spécifiée en heure locale.
 
 ```cpp
 static void System::IO::Directory::SetLastWriteTime(const String &path, DateTime date)
@@ -19,8 +19,8 @@ static void System::IO::Directory::SetLastWriteTime(const String &path, DateTime
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont la dernière heure d'écriture doit être définie |
-| date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir en heure locale |
+| chemin | const String\& | L'entité dont la date et l'heure de dernière écriture doivent être définies |
+| date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir comme heure locale |
 
 ## Voir aussi
 

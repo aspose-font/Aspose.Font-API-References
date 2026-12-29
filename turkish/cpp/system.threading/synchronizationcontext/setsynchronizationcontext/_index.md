@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::SynchronizationContext::SetSynchronizationContext yöntemi"
 linktitle: "SetSynchronizationContext"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::SynchronizationContext::SetSynchronizationContext yöntemi. Mevcut iş parçacığı için senkronizasyon bağlamını C++'da ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::SynchronizationContext::SetSynchronizationContext yöntemi. C++'ta geçerli iş parçacığı için eşzamanlama bağlamını ayarlar."
 type: docs
 weight: 500
 url: /tr/cpp/system.threading/synchronizationcontext/setsynchronizationcontext/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.threading/synchronizationcontext/setsynchronizationcontext/
 ## SynchronizationContext::SetSynchronizationContext method
 
 
-Geçerli iş parçacığı için senkronizasyon bağlamını ayarlar.
+Mevcut iş parçacığı için senkronizasyon bağlamını ayarlar.
 
 ```cpp
 static void System::Threading::SynchronizationContext::SetSynchronizationContext(const SharedPtr<SynchronizationContext> &syncContext)
@@ -19,17 +19,16 @@ static void System::Threading::SynchronizationContext::SetSynchronizationContext
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| syncContext | const SharedPtr\<SynchronizationContext\>\& | Mevcut iş parçacığı için ayarlanacak eşzamanlama bağlamı. |
+| syncContext | const SharedPtr\<SynchronizationContext\>\& | Geçerli iş parçacığı için ayarlanacak eşzamanlama bağlamı. |
 ## Açıklamalar
 
 
 
-nullptr geçmek, mevcut iş parçacığı için eşzamanlama bağlamını temizleyecektir.
+nullptr geçmek, geçerli iş parçacığı için eşzamanlama bağlamını temizleyecektir.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

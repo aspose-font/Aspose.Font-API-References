@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute méthode"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute. Définit un XmlSchemaAnyAttribute à utiliser pour la valeur de l'attribut en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute méthode. Définit un XmlSchemaAnyAttribute à utiliser pour la valeur de l'attribut en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_anyattribute/

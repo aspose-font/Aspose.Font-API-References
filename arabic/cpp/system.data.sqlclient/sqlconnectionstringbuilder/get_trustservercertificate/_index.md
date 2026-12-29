@@ -19,7 +19,7 @@ bool System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertifi
 
 ### ReturnValue
 
-صحيح إذا تم توفير شهادة الخادم الموثوقة، خطأ خلاف ذلك.
+صحيح إذا تم توفير شهادة الخادم الموثوقة، وإلا خاطئ.
 
 ## انظر أيضًا
 

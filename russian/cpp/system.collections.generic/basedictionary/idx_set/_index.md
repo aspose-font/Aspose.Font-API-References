@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::BaseDictionary::idx_set"
+title: "System::Collections::Generic::BaseDictionary::idx_set метод"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::BaseDictionary::idx_set. Функция установки по ключу. Изменяет или создаёт элемент в C++."
+description: "System::Collections::Generic::BaseDictionary::idx_set метод. Функция установки по ключу. Изменяет или создает элемент в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.collections.generic/basedictionary/idx_set/
@@ -19,8 +19,8 @@ void System::Collections::Generic::BaseDictionary<Map>::idx_set(const key_t &key
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const key_t\& | Ключ, по которому устанавливается значение. |
-| значение | mapped_t | Значение для установки. |
+| key | const key_t\& | Ключ, в котором устанавливается значение. |
+| value | mapped_t | Значение для установки. |
 
 ## См. также
 

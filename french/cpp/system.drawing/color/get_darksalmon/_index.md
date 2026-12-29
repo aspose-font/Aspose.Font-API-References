@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::get_DarkSalmon"
-linktitle: "obtenir_SaumonSombre"
+title: "System::Drawing::Color::get_DarkSalmon méthode"
+linktitle: "get_DarkSalmon"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::get_DarkSalmon. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFE9967A en C++."
+description: "System::Drawing::Color::get_DarkSalmon méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFE9967A en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/system.drawing/color/get_darksalmon/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSalmon()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

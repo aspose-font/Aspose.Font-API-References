@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::SetValue(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة الجديدة للعقدة. |
+| القيمة | سلسلة | القيمة الجديدة للعقدة. |
 
 ## انظر أيضًا
 

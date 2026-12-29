@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::operator!="
+title: "System::String::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::operator!=. Оператор сравнения на неравенство в C++."
+description: "System::String::operator!= метод. Оператор сравнения на неравенство в C++."
 type: docs
-weight: 2700
+weight: 2800
 url: /ru/cpp/system/string/operator!=/
 ---
 ## String::operator!=(const String\&) const method
@@ -19,15 +19,14 @@ bool System::String::operator!=(const String &str) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | [String](../) для сравнения с текущим. |
+| str | const String\& | [String](../) для сравнения с текущей. |
 
 ### ReturnValue
 
-false если обе строки null или обе не null и совпадают, true в противном случае.
+false, если обе строки null или обе не null и совпадают, иначе true.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::String::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-false если строка null, иначе true.
+false, если строка нулевая, иначе true.
 
 ## См. также
 

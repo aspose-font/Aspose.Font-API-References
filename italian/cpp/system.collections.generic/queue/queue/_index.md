@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Queue::Queue costruttore"
-linktitle: "Coda"
+linktitle: "Queue"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::Queue::Queue costruttore. Costruisce una coda vuota in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/queue/queue/
 ## Queue::Queue() constructor
 
 
-Crea una coda vuota.
+Costruisce una coda vuota.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue()
@@ -45,7 +45,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 ## Queue::Queue(int) constructor
 
 
-Crea una coda vuota.
+Costruisce una coda vuota.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue(int capacity)

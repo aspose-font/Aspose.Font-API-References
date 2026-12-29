@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::GetName metodo"
+title: "System::Data::IDataRecord::GetName method"
 linktitle: "GetName"
 second_title: "Aspose.Font per C++"
-description: "System::Data::IDataRecord::GetName metodo. Ottiene il nome del campo nella posizione specificata in C++."
+description: "System::Data::IDataRecord::GetName method. Restituisce il nome del campo nella posizione specificata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/idatarecord/getname/
@@ -19,7 +19,7 @@ virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | const int32_t | Indice per ottenere il nome del campo. |
+| index | const int32_t | [Index](../../../system/index/) per ottenere il nome del campo. |
 
 ### ReturnValue
 

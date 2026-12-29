@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream класс"
+title: "Класс System::IO::UnmanagedMemoryStream"
 linktitle: "UnmanagedMemoryStream"
 second_title: "Aspose.Font для C++"
-description: "System::IO::UnmanagedMemoryStream класс. Предоставляет доступ к неуправляемой памяти. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::IO::UnmanagedMemoryStream. Предоставляет доступ к неуправляемой памяти. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.io/unmanagedmemorystream/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/unmanagedmemorystream/
 ## UnmanagedMemoryStream class
 
 
-Предоставляет доступ к неуправляемой памяти. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Предоставляет доступ к неуправляемой памяти. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class UnmanagedMemoryStream : public System::IO::Stream
@@ -21,7 +21,7 @@ class UnmanagedMemoryStream : public System::IO::Stream
 | Метод | Описание |
 | --- | --- |
 | [Flush](./flush/)() override | Ничего не делает. |
-| [get_CanRead](./get_canread/)() const override | Определяет, читаем ли поток. |
+| [get_CanRead](./get_canread/)() const override | Определяет, доступен ли поток для чтения. |
 | [get_CanSeek](./get_canseek/)() const override | Определяет, поддерживает ли поток перемещение. |
 | [get_CanWrite](./get_canwrite/)() const override | Определяет, доступен ли поток для записи. |
 | virtual [get_Capacity](./get_capacity/)() const | Возвращает текущую ёмкость базового буфера памяти. |

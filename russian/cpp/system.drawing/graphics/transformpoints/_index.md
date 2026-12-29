@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::TransformPoints метод"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::TransformPoints метод. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Graphics::TransformPoints метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 8700
 url: /ru/cpp/system.drawing/graphics/transformpoints/

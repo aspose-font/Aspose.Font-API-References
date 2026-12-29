@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Intersect-Methode"
+title: "System::Drawing::Region::Intersect Methode"
 linktitle: "Intersect"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::Intersect-Methode. Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Schnittmenge dieser Region und einer durch das angegebene Rechteck definierten Region in C++."
+description: "System::Drawing::Region::Intersect Methode. Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Schnittmenge dieser Region und einer durch das angegebene Rechteck definierten Region in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.drawing/region/intersect/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/intersect/
 ## Region::Intersect(const Rectangle\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch das Ergebnis der Schnittmenge dieser Region und einer durch das angegebene Rechteck definierten Region.
+Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Schnittmenge dieser Region und einer durch das angegebene Rechteck definierten Region.
 
 ```cpp
 void System::Drawing::Region::Intersect(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Intersect(const Rectangle &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das eine Region definiert, mit der diese Region geschnitten wird. |
+| rect | const Rectangle\& | Ein Rechteck, das eine Region definiert, mit der diese Region geschnitten wird |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Intersect(const Rectangle &rect)
 ## Region::Intersect(const RectangleF\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch das Ergebnis der Schnittmenge dieser Region und einer durch das angegebene Rechteck definierten Region.
+Ersetzt die von dem aktuellen Objekt dargestellte Region durch das Ergebnis der Schnittmenge dieser Region und einer durch das angegebene Rechteck definierten Region.
 
 ```cpp
 void System::Drawing::Region::Intersect(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Intersect(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein Rechteck, das eine Region definiert, mit der diese Region geschnitten wird. |
+| rect | const RectangleF\& | Ein Rechteck, das eine Region definiert, mit der diese Region geschnitten wird |
 
 ## Siehe auch
 
@@ -59,7 +59,7 @@ void System::Drawing::Region::Intersect(const SharedPtr<Drawing2D::GraphicsPath>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine Region definiert, mit der diese Region geschnitten wird. |
+| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine Region definiert, mit der diese Region geschnitten wird |
 
 ## Siehe auch
 
@@ -80,12 +80,11 @@ void System::Drawing::Region::Intersect(const SharedPtr<Region> &region)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Region | const SharedPtr\<Region\>\& | Eine Region, mit der diese Region geschnitten wird. |
+| Region | const SharedPtr\<Region\>\& | Eine Region, mit der diese Region geschnitten wird |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,7 +1,7 @@
 ---
 title: "CompressionUtils.EncodeByBrotli"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CompressionUtils 方法。使用 Brotli 算法压缩给定的字节数组"
+description: "CompressionUtils 方法。使用 Brotli 算法压缩给定的字节数组。"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.utils/compressionutils/encodebybrotli/
@@ -22,7 +22,7 @@ public static byte[] EncodeByBrotli(byte[] buff)
 
 压缩后的字节数组。
 
-### 另见
+### 另请参阅
 
 * class [CompressionUtils](../)
 * namespace [Aspose.Font.Utils](../../../aspose.font.utils/)

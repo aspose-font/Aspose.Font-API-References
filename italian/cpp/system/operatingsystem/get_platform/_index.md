@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::OperatingSystem::get_Platform"
+title: "System::OperatingSystem::get_Platform metodo"
 linktitle: "get_Platform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::OperatingSystem::get_Platform. Restituisce l'identificatore della piattaforma del sistema operativo rappresentato dall'oggetto corrente in C++."
+description: "System::OperatingSystem::get_Platform metodo. Restituisce l'identificatore della piattaforma del sistema operativo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/operatingsystem/get_platform/

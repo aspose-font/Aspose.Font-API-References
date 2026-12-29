@@ -23,11 +23,10 @@ bool System::DateTimeOffset::Equals(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-true, если текущий объект равен **other**, иначе — false.
+true если текущий объект равен **other**, иначе — false.
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ bool System::DateTimeOffset::Equals(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-true, если текущий объект равен **obj**, иначе — false.
+true если текущий объект равен **obj**, иначе — false.
 
 ## См. также
 
@@ -59,7 +58,7 @@ true, если текущий объект равен **obj**, иначе — fa
 ## DateTimeOffset::Equals(const DateTimeOffset\&, const DateTimeOffset\&) method
 
 
-Проверяет, представляют ли два объекта [DateTimeOffset](../) один и тот же момент времени.
+Проверяет, представляют ли два объекта [DateTimeOffset](../) одну и ту же точку времени.
 
 ```cpp
 static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const DateTimeOffset &second)
@@ -73,11 +72,10 @@ static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const Da
 
 ### ReturnValue
 
-true, если **first** равен **second**, иначе — false.
+true если **first** равен **second**, иначе — false.
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

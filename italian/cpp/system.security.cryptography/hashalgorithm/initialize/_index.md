@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::HashAlgorithm::Initialize"
+title: "System::Security::Cryptography::HashAlgorithm::Initialize metodo"
 linktitle: "Inizializza"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::HashAlgorithm::Initialize. Reimposta l'hash in stato iniziale in C++."
+description: "System::Security::Cryptography::HashAlgorithm::Initialize metodo. Reimposta l'hash in stato iniziale in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/hashalgorithm/initialize/

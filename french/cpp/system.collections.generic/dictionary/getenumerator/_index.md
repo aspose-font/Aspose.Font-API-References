@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::Dictionary::GetEnumerator"
+title: "System::Collections::Generic::Dictionary::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::Dictionary::GetEnumerator. Crée un objet énumérateur en C++."
+description: "System::Collections::Generic::Dictionary::GetEnumerator méthode. Crée un objet énumérateur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/dictionary/getenumerator/

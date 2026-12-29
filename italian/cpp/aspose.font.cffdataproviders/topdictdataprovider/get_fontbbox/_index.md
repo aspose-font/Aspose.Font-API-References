@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontBBox method"
+title: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontBBox"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontBBox method. Ottiene/imposta FontBBox in C++."
+description: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontBBox. Ottiene/imposta FontBBox in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_fontbbox/

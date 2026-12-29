@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::IsLeapYear Methode"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::IsLeapYear Methode. Überprüft, ob das Jahr ein Schaltjahr ist in C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::IsLeapYear Methode. Prüft, ob das Jahr ein Schaltjahr ist in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/japaneselunisolarcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ bool System::Globalization::JapaneseLunisolarCalendar::IsLeapYear(int year, int 
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 

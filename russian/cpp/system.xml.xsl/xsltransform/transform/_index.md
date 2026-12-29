@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::Transform метод"
+title: "Метод System::Xml::Xsl::XslTransform::Transform"
 linktitle: "Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslTransform::Transform метод. Преобразует XML‑данные в IXPathNavigable, используя указанные args, и выводит результат в XmlReader в C++."
+description: "Метод System::Xml::Xsl::XslTransform::Transform. Преобразует XML‑данные в IXPathNavigable, используя указанные args, и выводит результат в XmlReader в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.xsl/xsltransform/transform/
@@ -19,12 +19,12 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
 
 ### ReturnValue
 
-[XmlReader](../../../system.xml/xmlreader/) содержащий результаты преобразования.
+[XmlReader](../../../system.xml/xmlreader/) с результатами преобразования.
 
 ## См. также
 
@@ -38,7 +38,7 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в поток Stream.
+Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в Stream.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::IXPathNavigable> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output)
@@ -47,9 +47,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
 
 ## См. также
 
@@ -63,7 +63,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в поток Stream.
+Преобразует XML-данные в IXPathNavigable, используя указанные **args**, и выводит результат в Stream.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::IXPathNavigable> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -72,10 +72,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения метода [XslTransform::Transform](./). |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения метода [XslTransform::Transform](./). |
 
 ## См. также
 
@@ -99,9 +99,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
 
 ## См. также
 
@@ -124,10 +124,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -151,13 +151,13 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ### ReturnValue
 
-[XmlReader](../../../system.xml/xmlreader/) содержащий результаты преобразования.
+[XmlReader](../../../system.xml/xmlreader/) с результатами преобразования.
 
 ## См. также
 
@@ -181,9 +181,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите вывести данные. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/), в который следует вывести данные. |
 
 ## См. также
 
@@ -206,10 +206,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите вывести данные. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/), в который следует вывести данные. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -233,12 +233,12 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
 
 ### ReturnValue
 
-[XmlReader](../../../system.xml/xmlreader/) содержащий результаты преобразования.
+[XmlReader](../../../system.xml/xmlreader/) с результатами преобразования.
 
 ## См. также
 
@@ -252,7 +252,7 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в поток Stream.
+Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в Stream.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::XPathNavigator> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output)
@@ -261,9 +261,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
 
 ## См. также
 
@@ -277,7 +277,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в поток Stream.
+Преобразует XML-данные в XPathNavigator, используя указанные **args**, и выводит результат в Stream.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::XPathNavigator> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -286,10 +286,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -313,9 +313,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
 
 ## См. также
 
@@ -338,10 +338,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| вывод | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -365,13 +365,13 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ### ReturnValue
 
-[XmlReader](../../../system.xml/xmlreader/) содержащий результаты преобразования.
+[XmlReader](../../../system.xml/xmlreader/) с результатами преобразования.
 
 ## См. также
 
@@ -395,9 +395,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите вывести данные. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/), в который следует вывести данные. |
 
 ## См. также
 
@@ -420,10 +420,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
-| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. |
-| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите вывести данные. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| ввод | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | XPathNavigator, содержащий данные для преобразования. |
+| args | const SharedPtr\<XsltArgumentList\>\& | [XsltArgumentList](../../xsltargumentlist/) с аргументами, квалифицированными пространством имён, используемыми в качестве входных данных для преобразования. |
+| output | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/), в который следует вывести данные. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -447,7 +447,7 @@ void System::Xml::Xsl::XslTransform::Transform(const String &inputfile, const St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputfile | const String\& | URL исходного документа, который будет преобразован. |
+| inputfile | const String\& | URL исходного документа для преобразования. |
 | outputfile | const String\& | URL выходного файла. |
 
 ## См. также
@@ -468,9 +468,9 @@ void System::Xml::Xsl::XslTransform::Transform(const String &inputfile, const St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputfile | const String\& | URL исходного документа, который будет преобразован. |
+| inputfile | const String\& | URL исходного документа для преобразования. |
 | outputfile | const String\& | URL выходного файла. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения метода [XslTransform::Transform](./). |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения функции XSLT **document()**. Если он равен **nullptr**, функция **document()** не разрешается. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения метода [XslTransform::Transform](./). |
 
 ## См. также
 

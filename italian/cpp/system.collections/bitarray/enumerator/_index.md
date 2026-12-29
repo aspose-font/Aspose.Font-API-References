@@ -22,7 +22,7 @@ class Enumerator : public virtual System::Object,
 | Metodo | Descrizione |
 | --- | --- |
 | [Enumerator](./enumerator/)(const SharedPtr\<BitArray\>\&) | Crea enumeratore. |
-| [get_Current](./get_current/)() const override | Ottiene il bit indicizzato in forma booleana. |
+| [get_Current](./get_current/)() const override | Ottiene il bit indirizzato in forma booleana. |
 | [MoveNext](./movenext/)() override | Passa al bit successivo. |
 | [Reset](./reset/)() override | Reimposta l'enumeratore alla posizione precedente al primo elemento. |
 ## Vedi anche

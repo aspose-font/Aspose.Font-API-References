@@ -2,15 +2,15 @@
 title: "System::String::FromWCS Methode"
 linktitle: "FromWCS"
 second_title: "Aspose.Font für C++"
-description: "System::String::FromWCS Methode. Erstellt einen String aus einem Wide-String in C++."
+description: "System::String::FromWCS Methode. Erstellt einen String aus einem WideString in C++."
 type: docs
-weight: 7100
+weight: 7200
 url: /de/cpp/system/string/fromwcs/
 ---
 ## String::FromWCS method
 
 
-Erstellt [String](../) aus einer Wide-String.
+Erstellt [String](../) aus einem Wide‑String.
 
 ```cpp
 static String System::String::FromWCS(const std::wstring &wcs)
@@ -19,7 +19,7 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| wcs | const std::wstring\& | Wide-String, der in [String](../) konvertiert werden soll. |
+| wcs | const std::wstring\& | Wide‑String, der in [String](../) konvertiert werden soll. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

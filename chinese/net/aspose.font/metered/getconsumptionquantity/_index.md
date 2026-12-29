@@ -18,7 +18,7 @@ public static decimal GetConsumptionQuantity()
 
 消耗数量
 
-### 另见
+### 另请参阅
 
 * class [Metered](../)
 * namespace [Aspose.Font](../../../aspose.font/)

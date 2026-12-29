@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Point::Offset"
+title: "System::Drawing::Point::Offset metodo"
 linktitle: "Offset"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Point::Offset. Sposta il valore delle coordinate X e Y rappresentato dall'oggetto corrente dei valori specificati in C++."
+description: "System::Drawing::Point::Offset metodo. Sposta il valore delle coordinate X e Y rappresentato dall'oggetto corrente dei valori specificati in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/point/offset/
@@ -43,7 +43,6 @@ void System::Drawing::Point::Offset(Point point)
 
 ## Vedi anche
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::GregorianCalendarPtr Typedef"
+title: "System::Globalization::GregorianCalendarPtr typedef"
 linktitle: "GregorianCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::GregorianCalendarPtr Typedef. GregorianCalendar-Zeigertyp in C++."
+description: "System::Globalization::GregorianCalendarPtr typedef. GregorianCalendar Zeigertyp in C++."
 type: docs
 weight: 4800
 url: /de/cpp/system.globalization/gregoriancalendarptr/

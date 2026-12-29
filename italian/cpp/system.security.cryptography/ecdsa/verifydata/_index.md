@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsa::VerifyData metodo"
 linktitle: "VerifyData"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsa::VerifyData metodo. Verifica che la firma dei dati specificati sia valida in C++."
+description: "System::Security::Cryptography::ECDsa::VerifyData method. Verifica che la firma dei dati specificati sia valida in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.security.cryptography/ecdsa/verifydata/
@@ -20,7 +20,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | dati | const ByteArrayPtr\& | Dati firmati. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
 | hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -42,9 +42,9 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | dati | const ByteArrayPtr\& | Dati firmati. |
-| offset | int32_t | Scostamento in **data**. |
+| offset | int32_t | Offset in **data**. |
 | count | int32_t | Numero di byte da hashare. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
 | hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -65,8 +65,8 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const StreamPtr\& | Dati firmati. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
+| flusso | const StreamPtr\& | Dati firmati. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
 | hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche

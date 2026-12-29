@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldeclaration/get_version/
 ## XmlDeclaration::get_Version method
 
 
-Gibt die XML‑Version des Dokuments zurück.
+Gibt die XML-Version des Dokuments zurück.
 
 ```cpp
 String System::Xml::XmlDeclaration::get_Version()

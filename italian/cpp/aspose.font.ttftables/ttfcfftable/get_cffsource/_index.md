@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfCffTable::get_CffSource"
 linktitle: "get_CffSource"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource metodo. Byte grezzi per i contorni nella rappresentazione Compact Font Format in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfCffTable::get_CffSource. Byte grezzi per i contorni nella rappresentazione Compact Font Format in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfcfftable/get_cffsource/

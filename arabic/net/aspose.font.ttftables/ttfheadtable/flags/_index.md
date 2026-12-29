@@ -1,7 +1,7 @@
 ---
 title: "TtfHeadTable.Flags"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfHeadTable خاصية. يحصل على uint16 flags"
+description: "خاصية TtfHeadTable. تحصل على uint16 flags"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttfheadtable/flags/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/flags/
 public ushort Flags { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::Collection::IndexOf"
+title: "System::Collections::ObjectModel::Collection::IndexOf метод"
 linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::IndexOf. Ищет элемент в коллекции в C++."
+description: "System::Collections::ObjectModel::Collection::IndexOf метод. Ищет элемент в коллекции в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections.objectmodel/collection/indexof/
@@ -19,11 +19,11 @@ int System::Collections::ObjectModel::Collection<T>::IndexOf(const T &item) cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента или -1, если не найден.
+[Index](../../../system/index/) of first occurrence of specified item or -1 if not found.
 
 ## См. также
 

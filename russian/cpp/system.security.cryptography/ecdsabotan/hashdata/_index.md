@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::HashData метод"
+title: "Метод System::Security::Cryptography::ECDsaBotan::HashData"
 linktitle: "HashData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::HashData метод. Вычисляет хеш-значение указанного массива данных с использованием указанного хеш-алгоритма в C++."
+description: "Метод System::Security::Cryptography::ECDsaBotan::HashData. Вычисляет хеш-значение указанного массива данных, используя указанный алгоритм хеширования в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security.cryptography/ecdsabotan/hashdata/

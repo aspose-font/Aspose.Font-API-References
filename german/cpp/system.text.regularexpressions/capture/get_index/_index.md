@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Capture::get_Index Methode"
+title: "System::Text::RegularExpressions::Capture::get_Index-Methode"
 linktitle: "get_Index"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Capture::get_Index Methode. Gibt den Index der erfassten Teilzeichenkette in C++ zurück."
+description: "System::Text::RegularExpressions::Capture::get_Index Methode. Gibt den Index des erfassten Teilstrings in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.text.regularexpressions/capture/get_index/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/capture/get_index/
 ## Capture::get_Index method
 
 
-Gibt den Index der erfassten Teilzeichenfolge zurück.
+Ermittelt den Index des erfassten Teilstrings.
 
 ```cpp
 int System::Text::RegularExpressions::Capture::get_Index() const
@@ -19,7 +19,7 @@ int System::Text::RegularExpressions::Capture::get_Index() const
 
 ### ReturnValue
 
-Index des Beginns der erfassten Teilzeichenkette.
+[Index](../../../system/index/) of beginning of captured substring.
 
 ## Siehe auch
 

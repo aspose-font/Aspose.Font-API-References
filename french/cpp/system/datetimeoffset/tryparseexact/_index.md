@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::TryParseExact méthode"
+title: "Méthode System::DateTimeOffset::TryParseExact"
 linktitle: "TryParseExact"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::TryParseExact méthode. Tente de convertir la chaîne spécifiée en objet DateTimeOffset en utilisant les formats spécifiés, le fournisseur de format et le style de formatage en C++."
+description: "Méthode System::DateTimeOffset::TryParseExact. Tente de convertir la chaîne spécifiée en objet DateTimeOffset en utilisant les formats spécifiés, le fournisseur de format et le style de formatage en C++."
 type: docs
 weight: 5800
 url: /fr/cpp/system/datetimeoffset/tryparseexact/
@@ -27,7 +27,7 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 
 ### ReturnValue
 
-true si l'**input** a été converti avec succès, sinon - false.
+vrai si le **input** a été converti avec succès, sinon - faux.
 
 ## Voir aussi
 
@@ -36,7 +36,6 @@ true si l'**input** a été converti avec succès, sinon - false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -60,7 +59,7 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 
 ### ReturnValue
 
-true si l'**input** a été converti avec succès, sinon - false.
+vrai si le **input** a été converti avec succès, sinon - faux.
 
 ## Voir aussi
 
@@ -68,7 +67,6 @@ true si l'**input** a été converti avec succès, sinon - false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

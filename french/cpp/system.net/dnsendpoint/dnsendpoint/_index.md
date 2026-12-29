@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::DnsEndPoint::DnsEndPoint"
+title: "constructeur System::Net::DnsEndPoint::DnsEndPoint"
 linktitle: "DnsEndPoint"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::DnsEndPoint::DnsEndPoint. Crée une nouvelle instance en C++."
+description: "constructeur System::Net::DnsEndPoint::DnsEndPoint. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/dnsendpoint/dnsendpoint/
@@ -19,7 +19,7 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Le nom d'hôte. |
+| hôte | Chaîne | Le nom d'hôte. |
 | port | int32_t | Le numéro de port. |
 
 ## Voir aussi
@@ -40,9 +40,9 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port, System::Net::So
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Le nom d'hôte. |
+| hôte | Chaîne | Le nom d'hôte. |
 | port | int32_t | Le numéro de port. |
-| familleAdresse | System::Net::Sockets::AddressFamily | Une famille d'adresses à laquelle une instance de classe nouvellement créée doit appartenir. |
+| addressFamily | System::Net::Sockets::AddressFamily | Une famille d'adresses à laquelle une instance de classe nouvellement créée doit appartenir. |
 
 ## Voir aussi
 

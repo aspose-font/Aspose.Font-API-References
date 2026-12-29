@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles method"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles Methode"
 linktitle: "AddRectangles"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles-Methode. Fügt die angegebene Reihe von Rechtecken zum Pfad hinzu, der durch das aktuelle Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles Methode. Fügt die angegebene Reihe von Rechtecken zum Pfad hinzu, der durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 1500
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addrectangles/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rects | const ArrayPtr\<Rectangle\>\& | Ein Array von [Rectangle](../../../system.drawing/rectangle/)-Objekten, das die hinzuzufügenden Rechtecke darstellt. |
+| rects | const ArrayPtr\<Rectangle\>\& | Ein Array von [Rectangle](../../../system.drawing/rectangle/) Objekten, das die hinzuzufügenden Rechtecke darstellt |
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rects | const ArrayPtr\<RectangleF\>\& | Ein Array von [RectangleF](../../../system.drawing/rectanglef/)-Objekten, das die hinzuzufügenden Rechtecke darstellt. |
+| rects | const ArrayPtr\<RectangleF\>\& | Ein Array von [RectangleF](../../../system.drawing/rectanglef/) Objekten, das die hinzuzufügenden Rechtecke darstellt |
 
 ## Siehe auch
 

@@ -37,7 +37,7 @@ System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFor
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Algorithme dont extraire la clé. |
+| key | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Algorithme à partir duquel extraire la clé. |
 
 ## Voir aussi
 

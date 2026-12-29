@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/get_windowstyle/
 ## ProcessStartInfo::get_WindowStyle method
 
 
-Liest den Fensterstil.
+Liest Fensterstil.
 
 ```cpp
 ProcessWindowStyle System::Diagnostics::ProcessStartInfo::get_WindowStyle() const

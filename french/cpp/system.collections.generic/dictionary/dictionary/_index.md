@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::Generic::Dictionary::Dictionary"
-linktitle: "Dictionnaire"
+title: "System::Collections::Generic::Dictionary::Dictionary constructeur"
+linktitle: "Dictionary"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::Generic::Dictionary::Dictionary. Crée un dictionnaire vide en C++."
+description: "System::Collections::Generic::Dictionary::Dictionary constructeur. Crée un dictionnaire vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/dictionary/dictionary/
@@ -74,7 +74,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | Dictionnaire source. |
+| src | const SharedPtr\\<IDictionary\\<TKey, TValue\\>\\>\\& | Dictionnaire source. |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) objet à utiliser. |
 
 ## Voir aussi
@@ -118,7 +118,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| capacité | int | Capacité à allouer ; ignorée. |
+| capacité | int | Capacité d'allocation ; ignorée. |
 
 ## Voir aussi
 
@@ -137,7 +137,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity,
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| capacity | int | Capacité du [Dictionary](../) après création ; ignorée. |
+| capacity | int | [Dictionary](../) capacité après création ; ignorée. |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) à utiliser. |
 
 ## Voir aussi

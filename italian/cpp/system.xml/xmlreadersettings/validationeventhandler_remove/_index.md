@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::ValidationEventHandler_remove metodo"
+title: "System::Xml::XmlReaderSettings::ValidationEventHandler_remove method"
 linktitle: "ValidationEventHandler_remove"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::ValidationEventHandler_remove metodo. Rimuove un gestore di eventi che si verifica quando il lettore incontra errori di convalida in C++."
+description: "System::Xml::XmlReaderSettings::ValidationEventHandler_remove method. Rimuove un gestore di eventi che si verifica quando il lettore incontra errori di convalida in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.xml/xmlreadersettings/validationeventhandler_remove/

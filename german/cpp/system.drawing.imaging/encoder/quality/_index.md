@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoder/quality/
 ## Quality field
 
 
-Eine Instanz der [Encoder](../)‑Klasse, die die Qualitäts‑Parameterkategorie darstellt.
+Eine Instanz der [Encoder](../)-Klasse, die die Qualitäts‑Parameterkategorie darstellt.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::Quality

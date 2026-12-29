@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_PublicId Methode"
+title: "System::Xml::XmlParserContext::get_PublicId-Methode"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::get_PublicId Methode. Gibt den öffentlichen Bezeichner in C++ zurück."
+description: "System::Xml::XmlParserContext::get_PublicId-Methode. Gibt den öffentlichen Bezeichner in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlparsercontext/get_publicid/

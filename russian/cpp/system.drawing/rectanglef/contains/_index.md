@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Contains метод"
+title: "Метод System::Drawing::RectangleF::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::Contains метод. Определяет, находится ли указанная точка внутри прямоугольника, представленного текущим объектом, в C++."
+description: "Метод System::Drawing::RectangleF::Contains. Определяет, находится ли указанная точка внутри прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/rectanglef/contains/
@@ -52,7 +52,6 @@ True, если указанный прямоугольник находится 
 ## См. также
 
 * Class [RectangleF](../)
-* Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RectangleF::Contains(float, float) method
@@ -67,8 +66,8 @@ bool System::Drawing::RectangleF::Contains(float x, float y)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | float | Координата X проверяемой точки |
-| y | float | Координата Y проверяемой точки |
+| x | float | Координата X точки для проверки |
+| y | float | Координата Y точки для проверки |
 
 ### ReturnValue
 

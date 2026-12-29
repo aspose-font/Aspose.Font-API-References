@@ -2,7 +2,7 @@
 title: "System::Xml::XmlUrlResolver::set_CachePolicy méthode"
 linktitle: "set_CachePolicy"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlUrlResolver::set_CachePolicy méthode. Définit la politique de cache pour l'objet WebRequest sous-jacent en C++."
+description: "System::Xml::XmlUrlResolver::set_CachePolicy méthode. Définit la politique de cache pour l’objet WebRequest sous-jacent en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlurlresolver/set_cachepolicy/

@@ -1,7 +1,7 @@
 ---
 title: "TransformationMatrix.B"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TransformationMatrix. يسترجع أو يعيّن قيمة مصفوفة التحويل B"
+description: "خاصية TransformationMatrix. تحصل أو تعيين قيمة مصفوفة التحويل B"
 type: docs
 weight: 30
 url: /ar/net/aspose.font/transformationmatrix/b/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/transformationmatrix/b/
 public double B { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

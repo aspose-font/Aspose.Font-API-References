@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::set_Style metodo"
+title: "Metodo Aspose::Font::Ttf::TtfFont::set_Style"
 linktitle: "set_Style"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtfFont::set_Style metodo. Ottiene o imposta lo stile del Font. Questo è un valore stringa grezzo fornito dal file Font in C++."
+description: "Metodo Aspose::Font::Ttf::TtfFont::set_Style. Ottiene o imposta lo stile del Font. Questo è un valore stringa grezzo fornito dal file del Font in C++."
 type: docs
 weight: 2300
 url: /it/cpp/aspose.font.ttf/ttffont/set_style/

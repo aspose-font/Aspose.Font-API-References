@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::get_Length metodo"
 linktitle: "get_Length"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CryptoStream::get_Length metodo. Ottiene la lunghezza del flusso. Non supportato in C++."
+description: "System::Security::Cryptography::CryptoStream::get_Length metodo. Ottiene la lunghezza dello stream. Non supportato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography/cryptostream/get_length/

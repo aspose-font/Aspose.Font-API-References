@@ -2,7 +2,7 @@
 title: "System::Globalization::TextElementEnumeratorPtr typedef"
 linktitle: "TextElementEnumeratorPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextElementEnumeratorPtr typedef. TextElementEnumerator Zeigertyp in C++."
+description: "System::Globalization::TextElementEnumeratorPtr typedef. TextElementEnumerator-Zeigertyp in C++."
 type: docs
 weight: 6500
 url: /de/cpp/system.globalization/textelementenumeratorptr/

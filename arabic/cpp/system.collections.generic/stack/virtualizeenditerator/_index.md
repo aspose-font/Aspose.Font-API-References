@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::virtualizeEndIterator method"
+title: "System::Collections::Generic::Stack::virtualizeEndIterator طريقة"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Stack::virtualizeEndIterator method. يحصل على تنفيذ نهاية المؤشر للحاوية الحالية في C++."
+description: "System::Collections::Generic::Stack::virtualizeEndIterator طريقة. يحصل على تنفيذ iterator النهاية للحاوية الحالية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections.generic/stack/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Stac
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

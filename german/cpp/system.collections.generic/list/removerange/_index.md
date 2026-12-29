@@ -20,7 +20,7 @@ void System::Collections::Generic::List<T>::RemoveRange(int index, int count)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Index | int | Startposition des Abschnitts. |
-| count | int | Anzahl der zu entfernenden Elemente. |
+| Anzahl | int | Anzahl der zu entfernenden Elemente. |
 
 ## Siehe auch
 

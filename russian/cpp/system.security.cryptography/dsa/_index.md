@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA класс"
 linktitle: "DSA"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSA класс. Базовый класс для реализаций алгоритма DSA. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::DSA класс. Базовый класс для реализаций алгоритма DSA. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography/dsa/
@@ -24,14 +24,14 @@ class DSA : public System::Security::Cryptography::AsymmetricAlgorithm
 | static [Create](./create/)(const String\&) | Создаёт реализацию алгоритма [DSA](./) по умолчанию. |
 | static [Create](./create/)(int32_t) | Создаёт реализацию алгоритма [DSA](./) по умолчанию с указанным размером ключа. |
 | static [Create](./create/)(const DSAParameters\&) | Создаёт реализацию алгоритма [DSA](./) по умолчанию с указанными параметрами. |
-| static [CreateFromXmlString](./createfromxmlstring/)(const String\&) | Создаёт реализацию алгоритма [DSA](./) по умолчанию с указанными XML‑закодированными параметрами. |
+| static [CreateFromXmlString](./createfromxmlstring/)(const String\&) | Создаёт реализацию алгоритма [DSA](./) по умолчанию с указанными параметрами, закодированными в XML. |
 | virtual [CreateSignature](./createsignature/)(ByteArrayPtr) | Информация RTTI. |
 | virtual [ExportParameters](./exportparameters/)(bool) | Экспортирует все параметры. |
-| [FromXmlString](./fromxmlstring/)(String) override | Инициализирует объект, используя параметры, закодированные в XML. |
+| [FromXmlString](./fromxmlstring/)(String) override | Инициализирует объект с использованием параметров, закодированных в XML. |
 | virtual [ImportParameters](./importparameters/)(DSAParameters) | Импортирует все параметры из структуры данных. |
-| [SignData](./signdata/)(const ByteArrayPtr\&, const HashAlgorithmName\&) | Вычисляет хеш‑значение указанного массива данных, используя указанный хеш‑алгоритм, и подписывает результат. |
-| [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) | Вычисляет хеш‑значение указанного массива данных, используя указанный хеш‑алгоритм, и подписывает результат. |
-| [SignData](./signdata/)(const StreamPtr\&, const HashAlgorithmName\&) | Вычисляет хеш‑значение указанного бинарного потока, используя указанный хеш‑алгоритм, и подписывает результат. |
+| [SignData](./signdata/)(const ByteArrayPtr\&, const HashAlgorithmName\&) | Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм, и подписывает результат. |
+| [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) | Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм, и подписывает результат. |
+| [SignData](./signdata/)(const StreamPtr\&, const HashAlgorithmName\&) | Вычисляет хеш‑значение указанного бинарного потока, используя указанный алгоритм хеширования, и подписывает результат. |
 | [ToXmlString](./toxmlstring/)(bool) override | Экспортирует все параметры в формате XML. |
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | Проверяет, что подпись указанных данных действительна. |
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, int32_t, int32_t, const ByteArrayPtr\&, const HashAlgorithmName\&) | Проверяет, что подпись указанных данных действительна. |

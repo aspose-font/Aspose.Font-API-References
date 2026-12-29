@@ -1,10 +1,10 @@
 ---
-title: "System::StringComparison enum'ı"
+title: "System::StringComparison enum"
 linktitle: "StringComparison"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::StringComparison enum. C++'ta dize karşılaştırma stilini tanımlar."
 type: docs
-weight: 8600
+weight: 9600
 url: /tr/cpp/system/stringcomparison/
 ---
 ## StringComparison enum
@@ -16,16 +16,16 @@ Dize karşılaştırma stilini tanımlar.
 enum class StringComparison
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| CurrentCulture | 0 | Geçerli kültürü kullan. |
-| CurrentCultureIgnoreCase | 1 | Geçerli kültürü kullan, ancak büyük/küçük harfe duyarsız ol. |
+| CurrentCulture | 0 | Mevcut kültürü kullan. |
+| CurrentCultureIgnoreCase | 1 | Geçerli kültürü kullan, ancak harf duyarlılığını yoksay. |
 | InvariantCulture | 2 | Değişmez kültürü kullan. |
-| InvariantCultureIgnoreCase | 3 | Değişmez kültürü kullan, ancak büyük/küçük harfe duyarsız ol. |
+| InvariantCultureIgnoreCase | 3 | Değişmez kültürü kullan, ancak harf duyarlılığını yoksay. |
 | Ordinal | 4 | Ordinal sıralama kurallarını kullan. |
-| OrdinalIgnoreCase | 5 | Ordinal sıralama kurallarını kullan, ancak büyük/küçük harfe duyarsız ol. |
+| OrdinalIgnoreCase | 5 | Ordinal sıralama kurallarını kullan, ancak harf duyarlılığını yoksay. |
 
 ## Ayrıca Bakınız
 

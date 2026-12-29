@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::ToString طريقة"
+title: "طريقة System::Net::Cache::HttpRequestCachePolicy::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::ToString طريقة. تمثيل لطريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
+description: "طريقة System::Net::Cache::HttpRequestCachePolicy::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.cache/httprequestcachepolicy/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.cache/httprequestcachepolicy/tostring/
 ## HttpRequestCachePolicy::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Cache::HttpRequestCachePolicy::ToString() const override

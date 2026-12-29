@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentRange(System::Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\\<ContentRangeHeaderValue\\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<ContentRangeHeaderValue\> | Значение, которое будет установлено. |
 
 ## См. также
 

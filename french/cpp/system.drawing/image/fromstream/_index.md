@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Drawing::Image::FromStream"
+title: "System::Drawing::Image::FromStream méthode"
 linktitle: "FromStream"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Image::FromStream. Crée un objet Image à partir du flux spécifié en C++."
+description: "System::Drawing::Image::FromStream méthode. Crée un objet Image à partir du flux spécifié en C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /fr/cpp/system.drawing/image/fromstream/
 ---
 ## Image::FromStream method
@@ -19,7 +19,7 @@ static SharedPtr<Image> System::Drawing::Image::FromStream(const SharedPtr<Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<System::IO::Stream\>\& | Un flux qui contient des données d'image |
+| flux | const SharedPtr\<System::IO::Stream\>\& | Un flux contenant des données d'image |
 | use_embedded_color_management | bool | IGNORED |
 | validate_image_data | bool | IGNORED |
 

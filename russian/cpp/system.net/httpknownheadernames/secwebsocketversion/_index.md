@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::SecWebSocketVersion"
+title: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion поле"
 linktitle: "SecWebSocketVersion"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Net::HttpKnownHeaderNames::SecWebSocketVersion. Имя заголовка ''Sec-WebSocket-Version'' в C++."
+description: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion поле. Имя заголовка ''Sec-WebSocket-Version'' в C++."
 type: docs
 weight: 5000
 url: /ru/cpp/system.net/httpknownheadernames/secwebsocketversion/

@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::GetEra metodo"
 linktitle: "GetEra"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetEra metodo. Ottiene l'era per il punto temporale specificato in C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::GetEra metodo. Restituisce l'era per il punto temporale specificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.globalization/japaneselunisolarcalendar/getera/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/japaneselunisolarcalendar/getera/
 ## JapaneseLunisolarCalendar::GetEra method
 
 
-Restituisce l'era per il punto temporale specificato.
+Ottiene l'era per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::JapaneseLunisolarCalendar::GetEra(DateTime time) const override

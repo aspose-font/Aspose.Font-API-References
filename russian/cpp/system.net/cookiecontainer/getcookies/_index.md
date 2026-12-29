@@ -23,7 +23,7 @@ System::SharedPtr<CookieCollection> System::Net::CookieContainer::GetCookies(Sys
 
 ### ReturnValue
 
-Коллекция кук, связанных с указанным URI.
+Коллекция cookies, связанных с указанным URI.
 
 ## См. также
 

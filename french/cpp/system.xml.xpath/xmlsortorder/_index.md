@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Xml::XPath::XmlSortOrder"
+title: "Énumération System::Xml::XPath::XmlSortOrder"
 linktitle: "XmlSortOrder"
 second_title: "Aspose.Font pour C++"
-description: "énumération System::Xml::XPath::XmlSortOrder. Spécifie l'ordre de tri en C++."
+description: "Énumération System::Xml::XPath::XmlSortOrder. Spécifie l'ordre de tri en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml.xpath/xmlsortorder/

@@ -1,9 +1,9 @@
 ---
 title: "TtfFontMetrics"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет метрики шрифта TTF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет метрики TTF‑шрифта."
 type: docs
-weight: 95
+weight: 104
 url: /ru/java/com.aspose.font/ttffontmetrics/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.FontMetrics](../../com.aspose.font/fontmetric
 public class TtfFontMetrics extends FontMetrics
 ```
 
-Представляет метрики шрифта TTF.
+Представляет метрики TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -26,15 +26,15 @@ public class TtfFontMetrics extends FontMetrics
 | [getFontBBox()](#getFontBBox--) | Получает значение FontBBox. |
 | [getFontMatrix()](#getFontMatrix--) | Получает значение FontBBox. |
 | [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | Возвращает Bbox глифа. |
-| [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | Возвращает ширину глифов по идентификатору глифа. |
+| [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | Возвращает ширину глифа по glyph id. |
 | [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | Возвращает значение кернинга для пары глифов. |
 | [getLineGap()](#getLineGap--) | Получает значение LineGap. |
 | [getTypoAscender()](#getTypoAscender--) | Получает значение TypoAscender. |
-| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Возвращает типографический восходящий показатель для конкретного размера шрифта. |
+| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Возвращает типографический восходящий элемент для конкретного размера Font. |
 | [getTypoDescender()](#getTypoDescender--) | Получает значение TypoDescender. |
-| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Возвращает типографический нисходящий показатель для конкретного размера шрифта. |
+| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Возвращает типографический нисходящий элемент для конкретного размера шрифта |
 | [getTypoLineGap()](#getTypoLineGap--) | Получает значение TypoLineGap. |
-| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Возвращает межстрочный интервал для конкретного размера шрифта. |
+| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Возвращает межстрочный интервал для конкретного размера Font. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Получает значение UnitsPerEM. |
 | [hashCode()](#hashCode--) |  |
 | [isFixedPitch()](#isFixedPitch--) | Получает значение IsFixedPitch. |
@@ -43,7 +43,7 @@ public class TtfFontMetrics extends FontMetrics
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setAscender(double value)](#setAscender-double-) | Устанавливает значение ascender. |
-| [setDescender(double value)](#setDescender-double-) | Устанавливает значение нижнего выносного знака. |
+| [setDescender(double value)](#setDescender-double-) | Устанавливает значение descender. |
 | [setGlyphWidth(GlyphId glyphId, double value)](#setGlyphWidth-com.aspose.font.GlyphId-double-) | Устанавливает ширину глифа. |
 | [setTypoAscender(double value)](#setTypoAscender-double-) | Устанавливает значение TypoAscender. |
 | [setTypoDescender(double value)](#setTypoDescender-double-) | Устанавливает значение TypoDescender. |
@@ -76,7 +76,7 @@ public double getAscender()
 Получает значение ascender.
 
 **Returns:**
-double — значение Ascender.
+double - значение Ascender.
 ### getAscender(double fontSize) {#getAscender-double-}
 ```
 public double getAscender(double fontSize)
@@ -91,7 +91,7 @@ public double getAscender(double fontSize)
 | fontSize | double | Размер шрифта. |
 
 **Returns:**
-double — значение Ascender.
+double - значение Ascender.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -111,7 +111,7 @@ public double getDescender()
 Получает значение descender.
 
 **Returns:**
-double — значение Descender.
+double - значение Descender.
 ### getDescender(double fontSize) {#getDescender-double-}
 ```
 public double getDescender(double fontSize)
@@ -126,7 +126,7 @@ public double getDescender(double fontSize)
 | fontSize | double | Размер шрифта. |
 
 **Returns:**
-double — значение Descender.
+double - значение Descender.
 ### getFontBBox() {#getFontBBox--}
 ```
 public FontBBox getFontBBox()
@@ -168,7 +168,7 @@ public double getGlyphWidth(GlyphId glyphId)
 ```
 
 
-Возвращает ширину глифов по идентификатору глифа.
+Возвращает ширину глифа по glyph id.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -192,7 +192,7 @@ public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 | nextGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Размер шрифта. |
 
 **Returns:**
-double - значение кернинга
+double - значение Kerning
 ### getLineGap() {#getLineGap--}
 ```
 public double getLineGap()
@@ -219,7 +219,7 @@ public double getTypoAscender(double fontSize)
 ```
 
 
-Возвращает типографический восходящий показатель для конкретного размера шрифта.
+Возвращает типографический восходящий элемент для конкретного размера Font.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -227,7 +227,7 @@ public double getTypoAscender(double fontSize)
 | fontSize | double | Размер шрифта. |
 
 **Returns:**
-double - значение типографского восходящего знака.
+double - значение типографического восходящего.
 ### getTypoDescender() {#getTypoDescender--}
 ```
 public double getTypoDescender()
@@ -244,7 +244,7 @@ public double getTypoDescender(double fontSize)
 ```
 
 
-Возвращает типографический нисходящий показатель для конкретного размера шрифта.
+Возвращает типографический нисходящий элемент для конкретного размера шрифта
 
 param fontSize Размер шрифта.
 
@@ -254,7 +254,7 @@ param fontSize Размер шрифта.
 | fontSize | double |  |
 
 **Returns:**
-double - значение типографского нисходящего знака.
+double - значение типографического нисходящего.
 ### getTypoLineGap() {#getTypoLineGap--}
 ```
 public double getTypoLineGap()
@@ -271,7 +271,7 @@ public double getTypoLineGap(double fontSize)
 ```
 
 
-Возвращает межстрочный интервал для конкретного размера шрифта.
+Возвращает межстрочный интервал для конкретного размера Font.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -279,7 +279,7 @@ public double getTypoLineGap(double fontSize)
 | fontSize | double | Размер шрифта. |
 
 **Returns:**
-double - значение промежутка строк.
+double - значение промежутка строки.
 ### getUnitsPerEM() {#getUnitsPerEM--}
 ```
 public long getUnitsPerEM()
@@ -337,7 +337,7 @@ public double measureString(long[] charCodes, double fontSize)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| charCodes | long[] | Текстовая строка, представленная как массив кодов символов. |
+| charCodes | long[] | Текстовая строка, представленная массивом кодов символов. |
 | fontSize | double | Размер шрифта. |
 
 **Returns:**
@@ -369,7 +369,7 @@ public void setAscender(double value)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение восходящего знака. |
+| значение | double | Значение восходящего. |
 
 ### setDescender(double value) {#setDescender-double-}
 ```
@@ -377,12 +377,12 @@ public void setDescender(double value)
 ```
 
 
-Устанавливает значение нижнего выносного знака.
+Устанавливает значение descender.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение нисходящего знака. |
+| значение | double | Значение нисходящего. |
 
 ### setGlyphWidth(GlyphId glyphId, double value) {#setGlyphWidth-com.aspose.font.GlyphId-double-}
 ```

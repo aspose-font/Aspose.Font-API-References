@@ -1,8 +1,8 @@
 ---
 title: "منشئ System::Version::Version"
-linktitle: "الإصدار"
+linktitle: "Version"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Version::Version. يُنشئ نسخة تمثل رقم الإصدار 0.0.-1.-1 في C++."
+description: "منشئ System::Version::Version. ينشئ مثيلًا يمثل رقم الإصدار 0.0.-1.-1 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/version/version/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/version/version/
 ## Version::Version() constructor
 
 
-يبني نسخة تمثل رقم الإصدار 0.0.-1.-1.
+ينشئ نسخة تمثل رقم الإصدار 0.0.-1.-1.
 
 ```cpp
 System::Version::Version()
@@ -24,7 +24,7 @@ System::Version::Version()
 ## Version::Version(const String\&) constructor
 
 
-يبني نسخة تمثل رقم الإصدار الممثل كنص.
+ينشئ نسخة تمثل رقم الإصدار الممثل كسلسلة.
 
 ```cpp
 System::Version::Version(const String &version)
@@ -44,7 +44,7 @@ System::Version::Version(const String &version)
 ## Version::Version(int, int) constructor
 
 
-يبني نسخة تمثل القيم المحددة للإصدار الرئيسي والقيم.
+ينشئ نسخة تمثل الرقم الرئيسي والقيم المحددة.
 
 ```cpp
 System::Version::Version(int major, int minor)
@@ -64,7 +64,7 @@ System::Version::Version(int major, int minor)
 ## Version::Version(int, int, int) constructor
 
 
-يبني نسخة تمثل القيم المحددة للإصدار الرئيسي والفرعي والبناء.
+ينشئ نسخة تمثل القيم المحددة للرقم الرئيسي، الثانوي والبناء.
 
 ```cpp
 System::Version::Version(int major, int minor, int build)
@@ -85,7 +85,7 @@ System::Version::Version(int major, int minor, int build)
 ## Version::Version(int, int, int, int) constructor
 
 
-يبني نسخة تمثل القيم المحددة للإصدار الرئيسي والفرعي والبناء والمراجعة.
+ينشئ نسخة تمثل القيم المحددة للرقم الرئيسي، الثانوي، البناء والإصدار.
 
 ```cpp
 System::Version::Version(int major, int minor, int build, int revision)

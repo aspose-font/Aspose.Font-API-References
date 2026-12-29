@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetLeapMonth méthode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::GregorianCalendar::GetLeapMonth méthode. Obtient le mois intercalaire pour l'année spécifiée en C++."
+description: "System::Globalization::GregorianCalendar::GetLeapMonth méthode. Récupère le mois intercalaire pour l'année spécifiée en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/gregoriancalendar/getleapmonth/
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ int System::Globalization::GregorianCalendar::GetLeapMonth(int year, int era) co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

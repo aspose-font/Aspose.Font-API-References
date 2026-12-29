@@ -64,7 +64,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const String &filename, const SharedPt
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | filename | const String\& | Имя файла для записи. Если файл существует, он усекается и перезаписывается новым содержимым. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | Кодировка для генерации. Если кодировка **nullptr**, файл записывается как UTF-8 и атрибут кодировки опускается в **ProcessingInstruction**. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Кодировка для генерации. Если кодировка **nullptr**, файл записывается в UTF-8 и атрибут кодировки опускается в **ProcessingInstruction**. |
 
 ## См. также
 

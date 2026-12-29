@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Color::get_IsNamedColor"
+title: "System::Drawing::Color::get_IsNamedColor metodo"
 linktitle: "get_IsNamedColor"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Color::get_IsNamedColor. Restituisce un valore che determina se la struttura Color rappresenta un colore denominato o un membro dell'enumerazione KnownColor in C++."
+description: "System::Drawing::Color::get_IsNamedColor metodo. Restituisce un valore che determina se la struttura Color rappresenta un colore denominato o un membro dell'enumerazione KnownColor in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/color/get_isnamedcolor/
@@ -19,7 +19,7 @@ bool System::Drawing::Color::get_IsNamedColor() const
 
 ### ReturnValue
 
-True se il [Color](../) è stato creato usando il metodo FromName(String) o il metodo [FromKnownColor(KnownColor)](../fromknowncolor/); altrimenti, restituisce false.
+Vero se il [Color](../) è stato creato utilizzando il metodo FromName(String) o il metodo [FromKnownColor(KnownColor)](../fromknowncolor/); altrimenti, restituisce false.
 
 ## Vedi anche
 

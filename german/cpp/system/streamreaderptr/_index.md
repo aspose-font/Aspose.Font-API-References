@@ -1,16 +1,16 @@
 ---
-title: "System::StreamReaderPtr typedef"
+title: "System::StreamReaderPtr Typedef"
 linktitle: "StreamReaderPtr"
 second_title: "Aspose.Font für C++"
-description: "System::StreamReaderPtr typedef. Ein Alias für einen Smart‑Pointer, der auf eine Instanz der Klasse System::IO::StreamReader in C++ zeigt."
+description: "System::StreamReaderPtr Typedef. Ein Alias für einen Smart Pointer, der auf eine Instanz der System::IO::StreamReader Klasse in C++ zeigt."
 type: docs
-weight: 13000
+weight: 14300
 url: /de/cpp/system/streamreaderptr/
 ---
 ## StreamReaderPtr typedef
 
 
-Ein Alias für einen Smart-Pointer, der auf eine Instanz der Klasse [System::IO::StreamReader](../../system.io/streamreader/) zeigt.
+Ein Alias für einen Smart Pointer, der auf eine Instanz der [System::IO::StreamReader](../../system.io/streamreader/) Klasse zeigt.
 
 ```cpp
 typedef System::SmartPtr<System::IO::StreamReader> System::StreamReaderPtr

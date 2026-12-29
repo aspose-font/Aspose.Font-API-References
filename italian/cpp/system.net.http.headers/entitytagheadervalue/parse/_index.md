@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::Parse"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::Parse. Converte una stringa fornita in un'istanza della classe EntityTagHeaderValue in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::Parse metodo. Converte una stringa fornita in un'istanza della classe EntityTagHeaderValue in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/entitytagheadervalue/parse/
@@ -28,7 +28,6 @@ Un'istanza della classe [EntityTagHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

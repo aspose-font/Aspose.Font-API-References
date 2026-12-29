@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readtofollowing/
 ## XmlReader::ReadToFollowing(String, String) method
 
 
-Liest, bis ein Element mit dem angegebenen lokalen Namen und Namespace‑URI gefunden wird.
+Liest, bis ein Element mit dem angegebenen lokalen Namen und Namespace-URI gefunden wird.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String namespaceURI)

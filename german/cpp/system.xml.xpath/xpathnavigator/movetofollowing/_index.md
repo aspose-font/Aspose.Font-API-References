@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToFollowing-Methode"
 linktitle: "MoveToFollowing"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToFollowing-Methode. Verschiebt den XPathNavigator zum Element mit dem angegebenen lokalen Namen und Namespace-URI in Dokumentreihenfolge in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFollowing-Methode. Bewegt den XPathNavigator zum Element mit dem angegebenen lokalen Namen und Namespace-URI in Dokumentreihenfolge in C++."
 type: docs
 weight: 5700
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetofollowing/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetofollowing/
 ## XPathNavigator::MoveToFollowing(String, String) method
 
 
-Verschiebt den [XPathNavigator](../) zum Element mit dem angegebenen lokalen Namen und Namespace-URI in Dokumentreihenfolge.
+Bewegt den [XPathNavigator](../) zum Element mit dem angegebenen lokalen Namen und Namespace-URI in Dokumentreihenfolge.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localName, String namespaceURI)
@@ -35,7 +35,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 ## XPathNavigator::MoveToFollowing(String, String, SharedPtr\<XPathNavigator\>) method
 
 
-Verschiebt den [XPathNavigator](../) zum Element mit dem angegebenen lokalen Namen und Namespace-URI, bis zur angegebenen Grenze, in Dokumentreihenfolge.
+Bewegt den [XPathNavigator](../) zum Element mit dem angegebenen lokalen Namen und Namespace-URI, bis zur angegebenen Grenze, in Dokumentreihenfolge.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localName, String namespaceURI, SharedPtr<XPathNavigator> end)
@@ -46,7 +46,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 | --- | --- | --- |
 | localName | String | Der lokale Name des Elements. |
 | namespaceURI | String | Die Namespace-URI des Elements. |
-| end | SharedPtr\<XPathNavigator\> | Das [XPathNavigator](../)-Objekt, das an der Elementgrenze positioniert ist, die der aktuelle [XPathNavigator](../) beim Suchen des folgenden Elements nicht überschreiten wird. |
+| end | SharedPtr\<XPathNavigator\> | Das [XPathNavigator](../)-Objekt, das auf der Elementgrenze positioniert ist, die der aktuelle [XPathNavigator](../) beim Suchen des nächsten Elements nicht überschreiten wird. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 ## XPathNavigator::MoveToFollowing(XPathNodeType) method
 
 
-Verschiebt den [XPathNavigator](../) zum folgenden Element des angegebenen [XPathNodeType](../../xpathnodetype/) in Dokumentreihenfolge.
+Bewegt den [XPathNavigator](../) zum folgenden Element des angegebenen [XPathNodeType](../../xpathnodetype/) in Dokumentreihenfolge.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType type)
@@ -87,7 +87,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 ## XPathNavigator::MoveToFollowing(XPathNodeType, SharedPtr\<XPathNavigator\>) method
 
 
-Verschiebt den [XPathNavigator](../) zum folgenden Element des angegebenen [XPathNodeType](../../xpathnodetype/), bis zur angegebenen Grenze, in Dokumentreihenfolge.
+Bewegt den [XPathNavigator](../) zum folgenden Element des angegebenen [XPathNodeType](../../xpathnodetype/), bis zur angegebenen Grenze, in Dokumentreihenfolge.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType type, SharedPtr<XPathNavigator> end)
@@ -97,7 +97,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | type | XPathNodeType | Der [XPathNodeType](../../xpathnodetype/) des Elements. Der [XPathNodeType](../../xpathnodetype/) kann nicht [XPathNodeType::Attribute](../../xpathnodetype/) oder [XPathNodeType::Namespace](../../xpathnodetype/) sein. |
-| end | SharedPtr\<XPathNavigator\> | Das [XPathNavigator](../)-Objekt, das an der Elementgrenze positioniert ist, die der aktuelle [XPathNavigator](../) beim Suchen des folgenden Elements nicht überschreiten wird. |
+| end | SharedPtr\<XPathNavigator\> | Das [XPathNavigator](../)-Objekt, das auf der Elementgrenze positioniert ist, die der aktuelle [XPathNavigator](../) beim Suchen des nächsten Elements nicht überschreiten wird. |
 
 ### ReturnValue
 

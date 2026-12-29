@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FtpWebResponse::get_ContentLength metodo"
+title: "System::Net::FtpWebResponse::get_ContentLength method"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::FtpWebResponse::get_ContentLength metodo. Informazioni RTTI in C++."
+description: "System::Net::FtpWebResponse::get_ContentLength method. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/ftpwebresponse/get_contentlength/

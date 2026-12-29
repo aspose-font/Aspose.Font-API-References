@@ -1,5 +1,5 @@
 ---
-title: "typedef System::IO::BasicSTDIOStreamWrapper::BaseOType"
+title: "System::IO::BasicSTDIOStreamWrapper::BaseOType typedef"
 linktitle: "BaseOType"
 second_title: "Aspose.Font для C++"
 description: "Как использовать typedef System::IO::BasicSTDIOStreamWrapper::BaseOType класса System::IO::BasicSTDIOStreamWrapper в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/basicstdiostreamwrapper/baseotype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseOType =  BasicSTDOStreamWrapper<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseOType = BasicSTDOStreamWrapper<T>
 ```
 
 ## См. также

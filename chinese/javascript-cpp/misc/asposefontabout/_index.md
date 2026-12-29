@@ -19,11 +19,11 @@ function AsposeFontAbout()
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-| errorCode | 错误代码（0 表示无错误） |
-| errorText | 错误文本（"" 表示无错误） |
+| errorCode | 错误代码 (0 表示无错误) |
+| errorText | 错误文本 (\"\" 表示无错误) |
 | 产品 | 产品名称 |
 | 版本 | 产品版本 |
-| 已授权 | 产品已授权 |
+| islicensed | 产品 已 获得 许可 |
 
 
 **Web Worker example**:

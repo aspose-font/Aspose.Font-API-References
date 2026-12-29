@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Globalization::DateTimeFormatInfo::set_MonthDayPattern"
+title: "System::Globalization::DateTimeFormatInfo::set_MonthDayPattern metodo"
 linktitle: "set_MonthDayPattern"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::set_MonthDayPattern method. Imposta il modello giorno-mese in C++."
+description: "System::Globalization::DateTimeFormatInfo::set_MonthDayPattern metodo. Imposta il modello giorno del mese in C++."
 type: docs
 weight: 5400
 url: /it/cpp/system.globalization/datetimeformatinfo/set_monthdaypattern/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/set_monthdaypattern/
 ## DateTimeFormatInfo::set_MonthDayPattern method
 
 
-Imposta il modello di giorno del mese.
+Imposta il modello giorno del mese.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_MonthDayPattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_MonthDayPattern(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di formato. |
+| valore | const String\\& | Stringa di formato. |
 
 ## Vedi anche
 

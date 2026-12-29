@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::get_IssuerSerials метод"
+title: "Метод System::Security::Cryptography::Xml::KeyInfoX509Data::get_IssuerSerials"
 linktitle: "get_IssuerSerials"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_IssuerSerials класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

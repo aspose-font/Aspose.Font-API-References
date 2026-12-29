@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::BinaryReader::ReadByte"
+title: "System::IO::BinaryReader::ReadByte method"
 linktitle: "ReadByte"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::BinaryReader::ReadByte. Legge un singolo byte dal flusso di input in C++."
+description: "System::IO::BinaryReader::ReadByte method. Legge un singolo byte dallo stream di input in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/binaryreader/readbyte/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readbyte/
 ## BinaryReader::ReadByte method
 
 
-Legge un singolo byte dallo stream di input.
+Legge un singolo byte dal flusso di input.
 
 ```cpp
 virtual uint8_t System::IO::BinaryReader::ReadByte()

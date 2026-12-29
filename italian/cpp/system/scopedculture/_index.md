@@ -4,7 +4,7 @@ linktitle: "ScopedCulture"
 second_title: "Aspose.Font per C++"
 description: "System::ScopedCulture classe. Rappresenta una cultura utilizzata all'interno dell'ambito in C++."
 type: docs
-weight: 5400
+weight: 6200
 url: /it/cpp/system/scopedculture/
 ---
 ## ScopedCulture class

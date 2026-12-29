@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::Point::Ceiling"
-linktitle: "السقف"
+linktitle: "سقف"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Point::Ceiling. تُنشئ كائن Point من كائن PointF المحدد عن طريق تقريب قيم إحداثيات X و Y لكائن PointF إلى القيم الصحيحة الأعلى التالية في C++."
 type: docs
@@ -19,7 +19,7 @@ static Point System::Drawing::Point::Ceiling(const PointF &point)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | const PointF\& | كائن [PointF](../../pointf/) لبناء كائن [Point](../) منه |
+| point | const PointF\& | كائن [PointF](../../pointf/) لإنشاء كائن [Point](../) منه |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static Point System::Drawing::Point::Ceiling(const PointF &point)
 
 ## انظر أيضًا
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

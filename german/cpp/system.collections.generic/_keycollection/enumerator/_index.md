@@ -21,7 +21,7 @@ class Enumerator : public System::Collections::Generic::BaseEnumerator<Dict::map
 | Methode | Beschreibung |
 | --- | --- |
 | [Enumerator](./enumerator/)(const typename Dict::Ptr\&) | Erstellt einen Schlüssel-Enumerator für das angegebene Wörterbuch. |
-| [get_Current](./get_current/)() const override | Liefert den aktuellen Schlüssel. |
+| [get_Current](./get_current/)() const override | Gibt den aktuellen Schlüssel zurück. |
 ## Siehe auch
 
 * Class [BaseEnumerator](../../baseenumerator/)

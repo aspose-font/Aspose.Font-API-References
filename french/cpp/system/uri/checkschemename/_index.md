@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::CheckSchemeName méthode"
+title: "Méthode System::Uri::CheckSchemeName"
 linktitle: "CheckSchemeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::CheckSchemeName méthode. Détermine si le schéma spécifié est valide en C++."
+description: "Méthode System::Uri::CheckSchemeName. Détermine si le schéma spécifié est valide en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system/uri/checkschemename/

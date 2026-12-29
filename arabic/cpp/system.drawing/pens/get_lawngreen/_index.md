@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_LawnGreen method"
 linktitle: "get_LawnGreen"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_LawnGreen method. يُرجِع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FF7CFC00 في C++."
+description: "System::Drawing::Pens::get_LawnGreen method. يُرجِع كائن Pen بعرض 1 ولون ARGB في التدوين السداسي العشري له القيمة #FF7CFC00 في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.drawing/pens/get_lawngreen/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_lawngreen/
 ## Pens::get_LawnGreen method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FF7CFC00.
+يُرجِع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في التدوين السداسي العشري له القيمة #FF7CFC00.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LawnGreen()

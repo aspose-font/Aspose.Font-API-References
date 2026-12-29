@@ -3,7 +3,7 @@ title: "TtfEncoding"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la codificación de la fuente TTF."
 type: docs
-weight: 92
+weight: 100
 url: /es/java/com.aspose.font/ttfencoding/
 ---
 **Inheritance:**
@@ -20,8 +20,8 @@ Representa la codificación de la fuente TTF.
 
 | Método | Descripción |
 | --- | --- |
-| [decodeToGid(long unicode)](#decodeToGid-long-) | La implementación DecodeToGlyphId de la fuente TTF busca la tabla unicode y devuelve el id de glifo para el carácter unicode. |
-| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | La versión parametrizada permite usar una tabla CMap específica (no unicode). |
+| [decodeToGid(long unicode)](#decodeToGid-long-) | La implementación DecodeToGlyphId de la fuente TTF encuentra la tabla unicode y devuelve el id de glifo para el carácter unicode. |
+| [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | La \_version parametrizada permite usar una tabla CMap específica (no unicode). |
 | [encode(long gid, long charCode)](#encode-long-long-) | Codifica el glifo. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
@@ -40,12 +40,12 @@ public GlyphId decodeToGid(long unicode)
 ```
 
 
-La implementación DecodeToGlyphId de la fuente TTF busca la tabla unicode y devuelve el id de glifo para el carácter unicode. El id de glifo es un número único para un glifo, que depende del tipo de fuente. Por ejemplo: el id de Type1 es un nombre de glifo, instancia de la clase ( GlyphStringId ). El id de TTF es un índice entero, instancia de la clase ( GlyphUInt32Id ).
+La implementación DecodeToGlyphId de la fuente TTF encuentra la tabla unicode y devuelve el id de glifo para el carácter unicode. El id de glifo es un número único para un glifo, que depende del tipo de fuente. Por ejemplo: el id de Type1 es un nombre de glifo, instancia de la clase ( GlyphStringId ). El id de TTF es un índice entero, instancia de la clase ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| unicode | long | Código de carácter para obtener el identificador del glifo. |
+| unicode | long | Código de carácter para obtener el identificador de glifo. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -55,7 +55,7 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-La versión parametrizada permite usar una tabla CMap específica (no unicode).
+La \_version parametrizada permite usar una tabla CMap específica (no unicode).
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -166,7 +166,7 @@ Decodifica un unicode y devuelve el id de glifo.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| unicode | long | Unicode para obtener el identificador del glifo. |
+| unicode | long | Unicode para obtener el identificador de glifo. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

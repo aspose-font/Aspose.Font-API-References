@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты на C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет выполнять хеширование пользовательских объектов в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http.headers/rangeitemheadervalue/gethashcode/

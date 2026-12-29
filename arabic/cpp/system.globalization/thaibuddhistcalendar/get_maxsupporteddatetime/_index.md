@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime"
+title: "System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime method"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime. أقصى نقطة زمنية يدعمها التقويم في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime method. أقصى نقطة زمنية يدعمها التقويم في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/thaibuddhistcalendar/get_maxsupporteddatetime/
 ## ThaiBuddhistCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime() const override

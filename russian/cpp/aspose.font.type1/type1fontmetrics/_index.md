@@ -25,7 +25,7 @@ class Type1FontMetrics : public Aspose::Font::FontMetrics
 | [get_Descender](./get_descender/)() override | Получает значение descender. |
 | [get_FontBBox](./get_fontbbox/)() override | Получает значение [FontBBox](../../aspose.font/fontbbox/). |
 | [get_FontMatrix](./get_fontmatrix/)() override | Получает матрицу преобразования [Font](../../aspose.font/font/). |
-| [get_ItalicAngle](./get_italicangle/)() const | Получает значение угла наклона курсивного текста. |
+| [get_ItalicAngle](./get_italicangle/)() const | Получает значение угла наклона курсивом. |
 | [get_StdHW](./get_stdhw/)() const | Получает значение StdHW. |
 | [get_StdVW](./get_stdvw/)() const | Получает значение StdVW. |
 | [get_UnderlinePosition](./get_underlineposition/)() const | Получает значение позиции подчеркивания. |
@@ -33,10 +33,10 @@ class Type1FontMetrics : public Aspose::Font::FontMetrics
 | [get_UnitsPerEM](./get_unitsperem/)() override | Получает значение UnitsPerEM подчеркивания. |
 | [get_Weight](./get_weight/)() const | Получает вес. |
 | [get_XHeight](./get_xheight/)() const | Получает значение XHeight. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Возвращает ширину глифа. Может быть переопределено наследниками конкретного кодирования шрифта. |
-| [MeasureString](./measurestring/)(System::String, double) override | Измеряет строку и возвращает её ширину. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Возвращает ширину глифа. Может быть переопределено наследниками конкретных кодировок шрифтов. |
+| [MeasureString](./measurestring/)(const System::String\&, double) override | Измеряет строку и возвращает её ширину. |
 | [set_UnitsPerEM](./set_unitsperem/)(uint32_t) override | Получает значение UnitsPerEM подчеркивания. |
-| [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) override | Устанавливает ширину глифа. |
+| [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) override | Устанавливает ширину глифа. В настоящее время не поддерживается. |
 ## См. также
 
 * Class [FontMetrics](../../aspose.font/fontmetrics/)

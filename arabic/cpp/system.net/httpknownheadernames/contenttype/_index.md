@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ContentType حقل"
 linktitle: "ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ContentType حقل. اسم رأس ''Content-Type'' في C++."
+description: "System::Net::HttpKnownHeaderNames::ContentType حقل. اسم الرأس ''Content-Type'' في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.net/httpknownheadernames/contenttype/

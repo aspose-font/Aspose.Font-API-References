@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontSource::GetFontDefinitions метод"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontSource::GetFontDefinitions метод. Возвращает массив определений шрифтов источника Font в C++."
+description: "Aspose::Font::IFontSource::GetFontDefinitions method. Возвращает массив определений шрифтов источника шрифта в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/ifontsource/getfontdefinitions/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontsource/getfontdefinitions/
 ## IFontSource::GetFontDefinitions method
 
 
-Возвращает массив определений шрифтов [Font](../../font/) источника.
+Возвращает массив определений шрифтов источника [Font](../../font/).
 
 ```cpp
 virtual System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::IFontSource::GetFontDefinitions()=0

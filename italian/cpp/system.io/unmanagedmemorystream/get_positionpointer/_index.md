@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::get_PositionPointer"
+title: "System::IO::UnmanagedMemoryStream::get_PositionPointer metodo"
 linktitle: "get_PositionPointer"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::get_PositionPointer. NON IMPLEMENTATO in C++."
+description: "System::IO::UnmanagedMemoryStream::get_PositionPointer metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/unmanagedmemorystream/get_positionpointer/

@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/get_authority/
 ## Uri::get_Authority method
 
 
-Gibt den Hostnamen und die Portnummer eines Servers zurück.
+Gibt den Hostnamen und die Portnummer für einen Server zurück.
 
 ```cpp
 String System::Uri::get_Authority() const

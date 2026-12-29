@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Contains Methode"
+title: "Aspose::Font::Glyphs::Contains-Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Contains Methode. Gibt true zurück, falls die glyph id in der Liste ist, in C++."
+description: "Aspose::Font::Glyphs::Contains-Methode. Gibt true zurück, wenn die Glyph-ID in der Liste in C++ ist."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.glyphs/glyphidlist/contains/
@@ -19,11 +19,11 @@ bool Aspose::Font::Glyphs::GlyphIdList::Contains(const System::SharedPtr<GlyphId
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | const System::SharedPtr\<GlyphId\>\& | Glyph‑Bezeichner |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | Glyph-Identifikator |
 
 ### ReturnValue
 
-true, falls die glyph id in der Liste ist, andernfalls false
+true, wenn die Glyph-ID in der Liste ist, andernfalls false
 
 ## Siehe auch
 

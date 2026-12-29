@@ -1,5 +1,5 @@
 ---
-title: "Enum TtfNameTablePlatformId"
+title: "Enumeración TtfNameTablePlatformId"
 second_title: "Referencia de API de Aspose.Font para .NET"
 description: "Aspose.Font.TtfNameTablePlatformId enum. Especifica PlatformId"
 type: docs
@@ -19,6 +19,6 @@ Especifica PlatformId.
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
 |  | Unicode | `0` | Unicode |
-|  | Macintosh | `1` | Código del Administrador de Scripts de Macintosh. |
-|  | ISO | `2` | Especificación de Apple: (reservado; no usar) Especificación de MS: codificación ISO. Tenga en cuenta que la ID de plataforma 2 (ISO) ha sido obsoleta a partir de la Especificación OpenType v1.3. Se pretendía representar ISO/IEC 10646, en contraste con Unicode; ambos estándares tienen asignaciones de códigos de caracteres idénticas. |
+|  | Macintosh | `1` | Código del Macintosh Script Manager. |
+|  | ISO | `2` | Especificación de Apple: (reservado; no usar) Especificación de MS: codificación ISO. Tenga en cuenta que la ID de plataforma 2 (ISO) ha quedado obsoleta a partir de la OpenType Specification v1.3. Se pretendía representar ISO/IEC 10646, en contraste con Unicode; ambos estándares tienen asignaciones de códigos de caracteres idénticas. |
 |  | Microsoft | `3` | Codificación de Microsoft. |

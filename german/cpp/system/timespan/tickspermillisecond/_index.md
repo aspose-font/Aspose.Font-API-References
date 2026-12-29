@@ -10,7 +10,7 @@ url: /de/cpp/system/timespan/tickspermillisecond/
 ## TicksPerMillisecond field
 
 
-Die Anzahl der 100‑Nanosekunden‑Intervalle in einer Millisekunde.
+Die Anzahl der 100-nanosekunden-Intervalle in einer Millisekunde.
 
 ```cpp
 static int64_t System::TimeSpan::TicksPerMillisecond

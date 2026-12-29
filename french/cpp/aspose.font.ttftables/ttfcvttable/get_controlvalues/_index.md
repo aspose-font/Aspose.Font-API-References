@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues méthode"
 linktitle: "get_ControlValues"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues méthode. Obtient la liste des valeurs référencées par les instructions en C++."
+description: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues méthode. Obtient la liste des valeurs référencables par les instructions en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfcvttable/get_controlvalues/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::virtualizeEndIterator method"
+title: "System::Collections::Generic::LinkedList::virtualizeEndIterator طريقة"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::virtualizeEndIterator method. يحصل على تنفيذ مكرر النهاية للحاوية الحالية في C++."
+description: "System::Collections::Generic::LinkedList::virtualizeEndIterator طريقة. يحصل على تنفيذ مكرر النهاية للحاوية الحالية في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.collections.generic/linkedlist/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Link
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

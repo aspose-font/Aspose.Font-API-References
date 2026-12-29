@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::get_Name method"
+title: "طريقة System::Net::Http::Headers::ProductHeaderValue::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::ProductHeaderValue::get_Name. معلومات RTTI في C++."

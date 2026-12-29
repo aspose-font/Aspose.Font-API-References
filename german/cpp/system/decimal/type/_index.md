@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Type-Methode"
+title: "System::Decimal::Type Methode"
 linktitle: "Typ"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Type-Methode. Gibt eine Referenz auf das TypeInfo-Objekt zurück, das die Typinformationen der Decimal-Klasse in C++ darstellt."
+description: "System::Decimal::Type Methode. Gibt eine Referenz auf das TypeInfo‑Objekt zurück, das die Typinformationen der Decimal‑Klasse in C++ darstellt."
 type: docs
 weight: 5900
 url: /de/cpp/system/decimal/type/
@@ -10,7 +10,7 @@ url: /de/cpp/system/decimal/type/
 ## Decimal::Type method
 
 
-Gibt eine Referenz auf das [TypeInfo](../../typeinfo/)-Objekt zurück, das die Typinformationen der [Decimal](../)-Klasse darstellt.
+Gibt eine Referenz auf das [TypeInfo](../../typeinfo/)‑Objekt zurück, das die Typinformationen der [Decimal](../)‑Klasse darstellt.
 
 ```cpp
 static const TypeInfo & System::Decimal::Type()

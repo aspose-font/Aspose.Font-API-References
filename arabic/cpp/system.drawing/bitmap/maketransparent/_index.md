@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::MakeTransparent method"
+title: "طريقة System::Drawing::Bitmap::MakeTransparent"
 linktitle: "MakeTransparent"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::MakeTransparent method. يغيّر لون جميع البكسلات ذات اللون المحدد إلى شفاف في C++."
+description: "طريقة System::Drawing::Bitmap::MakeTransparent. تغير لون جميع البكسلات ذات اللون المحدد إلى شفاف في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing/bitmap/maketransparent/
@@ -19,7 +19,7 @@ void System::Drawing::Bitmap::MakeTransparent(Color transparent_color=Color::get
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| transparent_color | Color | لون البكسلات التي سيتم تغيير لونها |
+| transparent_color | اللون | لون البكسلات التي سيتم تغيير لونها |
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет специфичное для Unicode платформы перечисление."
 type: docs
-weight: 143
+weight: 155
 url: /ru/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -17,11 +17,11 @@ public enum UnicodePlatformSpecificId extends Enum<UnicodePlatformSpecificId>
 
 | Поле | Описание |
 | --- | --- |
-| [Default](#Default) | Значение 0 Семантика по умолчанию (Unicode 1.0). |
-| [ISO10646_1993](#ISO10646-1993) | Значение 2 Семантика ISO 10646 1993 (устарело). |
-| [Unicode1_1](#Unicode1-1) | Значение 1 Семантика Unicode 1.1. |
-| [Unicode2_0](#Unicode2-0) | Значение 3 Семантика Unicode 2.0 или более поздней версии. |
-| [Unicode2_0_Full](#Unicode2-0-Full) | Значение 4 Семантика Unicode 2.0 и последующих версий (разрешены символы за пределами BMP), полный набор Unicode. |
+| [Default](#Default) | Значение 0 — семантика по умолчанию (Unicode 1.0). |
+| [ISO10646_1993](#ISO10646-1993) | Значение 2 — семантика ISO 10646 1993 (устарело). |
+| [Unicode1_1](#Unicode1-1) | Значение 1 — семантика Unicode 1.1. |
+| [Unicode2_0](#Unicode2-0) | Значение 3: семантика Unicode 2.0 или более поздней версии. |
+| [Unicode2_0_Full](#Unicode2-0-Full) | Значение 4: семантика Unicode 2.0 и последующих версий (разрешены символы за пределами BMP), полный набор Unicode. |
 ## Методы
 
 | Метод | Описание |
@@ -49,7 +49,7 @@ public static final UnicodePlatformSpecificId Default
 ```
 
 
-Значение 0 Семантика по умолчанию (Unicode 1.0).
+Значение 0 — семантика по умолчанию (Unicode 1.0).
 
 ### ISO10646_1993 {#ISO10646-1993}
 ```
@@ -57,7 +57,7 @@ public static final UnicodePlatformSpecificId ISO10646_1993
 ```
 
 
-Значение 2 Семантика ISO 10646 1993 (устарело).
+Значение 2 — семантика ISO 10646 1993 (устарело).
 
 ### Unicode1_1 {#Unicode1-1}
 ```
@@ -65,7 +65,7 @@ public static final UnicodePlatformSpecificId Unicode1_1
 ```
 
 
-Значение 1 Семантика Unicode 1.1.
+Значение 1 — семантика Unicode 1.1.
 
 ### Unicode2_0 {#Unicode2-0}
 ```
@@ -73,7 +73,7 @@ public static final UnicodePlatformSpecificId Unicode2_0
 ```
 
 
-Значение 3 Семантика Unicode 2.0 или более поздней версии. Только BMP Unicode.
+Значение 3: семантика Unicode 2.0 или более поздней версии. Только BMP Unicode.
 
 ### Unicode2_0_Full {#Unicode2-0-Full}
 ```
@@ -81,7 +81,7 @@ public static final UnicodePlatformSpecificId Unicode2_0_Full
 ```
 
 
-Значение 4 Семантика Unicode 2.0 и последующих версий (разрешены символы за пределами BMP), полный набор Unicode.
+Значение 4: семантика Unicode 2.0 и последующих версий (разрешены символы за пределами BMP), полный набор Unicode.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```
@@ -226,7 +226,7 @@ public static UnicodePlatformSpecificId valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [UnicodePlatformSpecificId](../../com.aspose.font/unicodeplatformspecificid)

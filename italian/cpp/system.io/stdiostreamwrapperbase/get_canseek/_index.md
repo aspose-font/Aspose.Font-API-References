@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_CanSeek metodo"
+title: "Metodo get_CanSeek di System::IO::STDIOStreamWrapperBase"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font per C++"
-description: "System::IO::STDIOStreamWrapperBase::get_CanSeek metodo. Determina se lo stream supporta la ricerca in C++."
+description: "Metodo get_CanSeek di System::IO::STDIOStreamWrapperBase. Determina se il flusso supporta lo spostamento (seek) in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/stdiostreamwrapperbase/get_canseek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stdiostreamwrapperbase/get_canseek/
 ## STDIOStreamWrapperBase::get_CanSeek method
 
 
-Determina se il flusso supporta il posizionamento.
+Determina se lo stream supporta il posizionamento.
 
 ```cpp
 virtual bool System::IO::STDIOStreamWrapperBase<T, typename>::get_CanSeek() const override

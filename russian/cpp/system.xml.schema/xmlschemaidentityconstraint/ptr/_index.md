@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaidentityconstraint/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr =  SharedPtr<XmlSchemaIdentityConstraint>
+using System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr = SharedPtr<XmlSchemaIdentityConstraint>
 ```
 
 ## См. также

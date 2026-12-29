@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaImport::set_Namespace metodo"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaImport::set_Namespace metodo. Imposta il namespace di destinazione per lo schema importato come riferimento Uniform Resource Identifier (URI) in C++."
+description: "System::Xml::Schema::XmlSchemaImport::set_Namespace metodo. Imposta lo spazio dei nomi di destinazione per lo schema importato come riferimento Uniform Resource Identifier (URI) in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemaimport/set_namespace/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaImport::set_Namespace(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

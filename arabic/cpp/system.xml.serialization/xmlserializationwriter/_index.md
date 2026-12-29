@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Xml::Serialization::XmlSerializationWriter"
+title: "فئة System::Xml::Serialization::XmlSerializationWriter"
 linktitle: "XmlSerializationWriter"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::Serialization::XmlSerializationWriter. فئة خدمة تحسّن تجربة XmlWriter في C++."
+description: "فئة System::Xml::Serialization::XmlSerializationWriter. فئة خدمة تُحسّن تجربة XmlWriter في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.serialization/xmlserializationwriter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlserializationwriter/
 ## XmlSerializationWriter class
 
 
-فئة خدمة تحسّن تجربة [XmlWriter](../../system.xml/xmlwriter/).
+فئة خدمة تُحسّن تجربة [XmlWriter](../../system.xml/xmlwriter/).
 
 ```cpp
 class XmlSerializationWriter : public System::Object

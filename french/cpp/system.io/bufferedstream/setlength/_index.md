@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::SetLength méthode"
 linktitle: "SetLength"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BufferedStream::SetLength méthode. Définit la longueur du flux représenté par l'objet actuel en C++."
+description: "System::IO::BufferedStream::SetLength méthode. Définit la longueur du flux représenté par l’objet actuel en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.io/bufferedstream/setlength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/bufferedstream/setlength/
 ## BufferedStream::SetLength method
 
 
-Définit la longueur du flux représentée par l'objet actuel.
+Définit la longueur du flux représenté par l'objet actuel.
 
 ```cpp
 virtual void System::IO::BufferedStream::SetLength(int64_t value) override

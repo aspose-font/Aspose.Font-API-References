@@ -3,7 +3,7 @@ title: FontCharactersMerger
 second_title: Aspose.Font for Java API Reference
 description: Declares functionality to merge fonts of different types.
 type: docs
-weight: 35
+weight: 36
 url: /java/com.aspose.font/fontcharactersmerger/
 ---
 **Inheritance:**
@@ -24,7 +24,7 @@ Declares functionality to merge fonts of different types. Fonts pair is needed f
 | [hashCode()](#hashCode--) |  |
 | [mergeFonts(GlyphId[] primaryFontGlyphs, GlyphId[] secondaryFontGlyphs, String newFontName)](#mergeFonts-com.aspose.font.GlyphId---com.aspose.font.GlyphId---java.lang.String-) | Merges fonts based on glyphs lists passed. |
 | [mergeFonts(int[] primaryFontCharCodes, int[] secondaryFontCharCodes, String newFontName)](#mergeFonts-int---int---java.lang.String-) | Merges fonts based on character codes lists passed. |
-| [mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Integer,GlyphId> secondaryFontDict, String newFontName)](#mergeFonts-java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.lang.String-) | This method version is designed for cases when you want to set character codes for glyphs in the resultant font explicitly. |
+| [mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Integer,GlyphId> secondaryFontDict, String newFontName)](#mergeFonts-java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.lang.String-) | This method \_version is designed for cases when you want to set character codes for glyphs in the resultant font explicitly. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -126,7 +126,7 @@ public abstract Font mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Intege
 ```
 
 
-This method version is designed for cases when you want to set character codes for glyphs in the resultant font explicitly. It's not mandatory that the code for the glyph you provided is included in the original font. The purpose of the code passed is that it will be associated with the corresponding glyph identifier in the resultant font. Thus, the rule to process every pair passed by the dictionary parameter [code, glyph identifier] is that only the glyph identifier will be taken from the original font and then it will be linked with the corresponding code in the resultant font. This can be helpful when some codes from the first font conflict with the same codes from the second font.
+This method \_version is designed for cases when you want to set character codes for glyphs in the resultant font explicitly. It's not mandatory that the code for the glyph you provided is included in the original font. The purpose of the code passed is that it will be associated with the corresponding glyph identifier in the resultant font. Thus, the rule to process every pair passed by the dictionary parameter [code, glyph identifier] is that only the glyph identifier will be taken from the original font and then it will be linked with the corresponding code in the resultant font. This can be helpful when some codes from the first font conflict with the same codes from the second font.
 
 **Parameters:**
 | Parameter | Type | Description |

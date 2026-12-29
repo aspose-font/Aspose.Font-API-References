@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNamespaceScope Enum"
+title: "System::Xml::XPath::XPathNamespaceScope Aufzählung"
 linktitle: "XPathNamespaceScope"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNamespaceScope Enum. Definiert den Namensraumumfang in C++."
+description: "System::Xml::XPath::XPathNamespaceScope enum. Definiert den Namensbereich im C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.xpath/xpathnamespacescope/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnamespacescope/
 ## XPathNamespaceScope enum
 
 
-Definiert den Namensbereich.
+Definiert den Namespace‑Geltungsbereich.
 
 ```cpp
 enum class XPathNamespaceScope
@@ -20,9 +20,9 @@ enum class XPathNamespaceScope
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Alle | 0 | Gibt alle im Geltungsbereich des aktuellen Knotens definierten Namensräume zurück. Dies schließt den **xmlns:xml**-Namensraum ein, der immer implizit deklariert wird. Die Reihenfolge der zurückgegebenen Namensräume ist nicht definiert. |
-| ExcludeXml | 1 | Gibt alle im Geltungsbereich des aktuellen Knotens definierten Namensräume zurück, ausgenommen den **xmlns:xml**-Namensraum. Der **xmlns:xml**-Namensraum wird immer implizit deklariert. Die Reihenfolge der zurückgegebenen Namensräume ist nicht definiert. |
-| Local | 2 | Gibt alle Namensräume zurück, die lokal am aktuellen Knoten definiert sind. |
+| Alle | 0 | Gibt alle im Geltungsbereich des aktuellen Knotens definierten Namespaces zurück. Dies schließt den **xmlns:xml** Namespace ein, der immer implizit deklariert wird. Die Reihenfolge der zurückgegebenen Namespaces ist nicht definiert. |
+| ExcludeXml | 1 | Gibt alle im Geltungsbereich des aktuellen Knotens definierten Namespaces zurück, ausgenommen den **xmlns:xml** Namespace. Der **xmlns:xml** Namespace wird immer implizit deklariert. Die Reihenfolge der zurückgegebenen Namespaces ist nicht definiert. |
+| Local | 2 | Gibt alle Namespaces zurück, die lokal am aktuellen Knoten definiert sind. |
 
 ## Siehe auch
 

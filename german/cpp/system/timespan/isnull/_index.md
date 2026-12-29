@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::IsNull-Methode"
-linktitle: "IsNull"
+title: "System::TimeSpan::IsNull Methode"
+linktitle: "IstNull"
 second_title: "Aspose.Font für C++"
-description: "Wie man die IsNull-Methode der System::TimeSpan-Klasse in C++ verwendet."
+description: "Wie man die IsNull‑Methode der System::TimeSpan‑Klasse in C++ verwendet."
 type: docs
 weight: 1800
 url: /de/cpp/system/timespan/isnull/

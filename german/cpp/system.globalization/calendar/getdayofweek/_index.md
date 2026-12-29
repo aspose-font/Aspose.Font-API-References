@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetDayOfWeek-Methode"
+title: "System::Globalization::Calendar::GetDayOfWeek Methode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::GetDayOfWeek-Methode. Gibt den Wochentag für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::Calendar::GetDayOfWeek Methode. Gibt den Wochentag für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 2000
 url: /de/cpp/system.globalization/calendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/getdayofweek/
 ## Calendar::GetDayOfWeek method
 
 
-Liefert den Wochentag für den angegebenen Zeitpunkt.
+Ermittelt den Wochentag für den angegebenen Zeitpunkt.
 
 ```cpp
 virtual DayOfWeek System::Globalization::Calendar::GetDayOfWeek(DateTime time) const
@@ -23,7 +23,7 @@ virtual DayOfWeek System::Globalization::Calendar::GetDayOfWeek(DateTime time) c
 
 ### ReturnValue
 
-Wochentag im übergebenen Zeitpunkt.
+Wochentag zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

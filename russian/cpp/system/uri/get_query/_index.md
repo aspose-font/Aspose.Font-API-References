@@ -2,7 +2,7 @@
 title: "System::Uri::get_Query метод"
 linktitle: "get_Query"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::get_Query метод. Возвращает информацию о запросе, включённую в URI, представленный текущим объектом в C++."
+description: "System::Uri::get_Query метод. Возвращает информацию о запросе, включённую в URI, представленный текущим объектом, в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system/uri/get_query/

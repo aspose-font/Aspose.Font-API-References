@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
 ## TopDictDataProvider::SetCopyright method
 
 
-Imposta il valore stringa per il campo Copyright e restituisce il SID associato al nuovo valore stringa impostato.
+Imposta il valore della stringa per il campo Copyright e restituisce il SID associato al nuovo valore della stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore per il campo Copyright |
+| valore | const System::String\& | Valore per il campo Copyright |
 
 ### ReturnValue
 

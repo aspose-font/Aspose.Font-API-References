@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation::CanSerialize طريقة"
+title: "طريقة System::Xml::Serialization::XmlSerializerImplementation::CanSerialize"
 linktitle: "CanSerialize"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CanSerialize في فئة System::Xml::Serialization::XmlSerializerImplementation بلغة C++."
+description: "كيفية استخدام طريقة CanSerialize من فئة System::Xml::Serialization::XmlSerializerImplementation في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/xmlserializerimplementation/canserialize/

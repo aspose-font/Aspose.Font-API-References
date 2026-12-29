@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IXmlLineInfo classe"
+title: "classe System::Xml::IXmlLineInfo"
 linktitle: "IXmlLineInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::IXmlLineInfo classe. Fournit une interface permettant à une classe de renvoyer les informations de ligne et de position en C++."
+description: "classe System::Xml::IXmlLineInfo. Fournit une interface permettant à une classe de renvoyer des informations de ligne et de position en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/ixmllineinfo/

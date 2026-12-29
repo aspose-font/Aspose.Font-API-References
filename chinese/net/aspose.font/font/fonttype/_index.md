@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/fonttype/
 public abstract FontType FontType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../fonttype/)
 * class [Font](../)

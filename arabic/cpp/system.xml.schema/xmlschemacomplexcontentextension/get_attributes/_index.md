@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes. تُرجع مجموعة السمات للمحتوى المركب. تحتوي على عناصر XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes. تُرجع مجموعة السمات للمحتوى المعقّد. تحتوي على عناصر XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_attributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_attributes/
 ## XmlSchemaComplexContentExtension::get_Attributes method
 
 
-تُرجع مجموعة السمات للمحتوى المركب. تحتوي على عناصر [XmlSchemaAttribute](../../xmlschemaattribute/) و [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/).
+تُرجع مجموعة السمات للمحتوى المعقّد. تحتوي على عناصر [XmlSchemaAttribute](../../xmlschemaattribute/) و[XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/).
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexConten
 
 ### ReturnValue
 
-مجموعة السمات للمحتوى المركب.
+مجموعة السمات للمحتوى المعقّد.
 
 ## انظر أيضًا
 

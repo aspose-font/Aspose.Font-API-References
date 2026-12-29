@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltContext::get_Whitespace method"
 linktitle: "get_Whitespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::XsltContext::get_Whitespace method. عند تجاوزها في فئة مشتقة، يحصل على قيمة تشير إلى ما إذا كان يجب تضمين عقد المسافات البيضاء في الناتج في C++."
+description: "System::Xml::Xsl::XsltContext::get_Whitespace method. عند تجاوزها في فئة مشتقة، يحصل على قيمة تشير إلى ما إذا كان يجب تضمين عقد المسافات البيضاء في الإخراج في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xsl/xsltcontext/get_whitespace/

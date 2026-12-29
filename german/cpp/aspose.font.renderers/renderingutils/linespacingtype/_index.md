@@ -21,7 +21,7 @@ enum class LineSpacingType
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Pixel | 0 | Der Wert des Zeilenabstands wird in Pixeln festgelegt. |
-| PercentOfFontHeight | 1 | Der Wert des Zeilenabstands wird in Prozent der Schriftgröße festgelegt. |
+| PercentOfFontHeight | 1 | Der Wert des Zeilenabstands wird als Prozentsatz der Schriftgröße festgelegt. |
 
 ## Siehe auch
 

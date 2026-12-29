@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::SystemColors::get_WindowText méthode"
-linktitle: "obtenir_WindowText"
+linktitle: "get_WindowText"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::SystemColors::get_WindowText méthode. Retourne un objet Color qui représente la couleur du texte dans la zone client d'une fenêtre en C++."
 type: docs

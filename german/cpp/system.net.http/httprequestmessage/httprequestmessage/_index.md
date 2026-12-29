@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::HttpRequestMessage Konstruktor"
+title: "System::Net::Http::HttpRequestMessage::HttpRequestMessage constructor"
 linktitle: "HttpRequestMessage"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage Konstruktor. Erzeugt eine neue Instanz in C++."
+description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage constructor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http/httprequestmessage/httprequestmessage/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httprequestmessage/httprequestmessage/
 ## HttpRequestMessage::HttpRequestMessage() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpRequestMessage::HttpRequestMessage()
@@ -24,7 +24,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage()
 ## HttpRequestMessage::HttpRequestMessage(System::SharedPtr\<HttpMethod\>, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<HttpMethod> method, String requestUri)
@@ -33,7 +33,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Methode | System::SharedPtr\<HttpMethod\> | Die HTTP-Methode. |
+| Methode | System::SharedPtr\<HttpMethod\> | Die HTTP‑Methode. |
 | requestUri | String | Die URI der angeforderten Ressource. |
 
 ## Siehe auch
@@ -47,7 +47,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 ## HttpRequestMessage::HttpRequestMessage(System::SharedPtr\<HttpMethod\>, System::SharedPtr\<Uri\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<HttpMethod> method, System::SharedPtr<Uri> requestUri)
@@ -56,7 +56,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Methode | System::SharedPtr\<HttpMethod\> | Die HTTP-Methode. |
+| Methode | System::SharedPtr\<HttpMethod\> | Die HTTP‑Methode. |
 | requestUri | System::SharedPtr\<Uri\> | Die URI der angeforderten Ressource. |
 
 ## Siehe auch

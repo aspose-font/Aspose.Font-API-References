@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ContentType champ"
-linktitle: "TypeDeContenu"
+linktitle: "ContentType"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ContentType champ. Le nom d'en-tête ''Content-Type'' en C++."
 type: docs

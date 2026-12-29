@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_LocalName method"
+title: "System::Xml::XmlProcessingInstruction::get_LocalName metodo"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlProcessingInstruction::get_LocalName method. Restituisce il nome locale del nodo in C++."
+description: "System::Xml::XmlProcessingInstruction::get_LocalName metodo. Restituisce il nome locale del nodo in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlprocessinginstruction/get_localname/

@@ -33,7 +33,7 @@ System::Text::UTF7Encoding::UTF7Encoding(bool allow_optionals)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| allow_optionals | bool | Gibt an, ob Zeichen, die unkodiert bleiben dürfen, (false) kodiert werden sollen oder unverändert (true) bleiben. |
+| allow_optionals | bool | Ob Zeichen, die unkodiert bleiben dürfen, (false) kodiert oder unverändert (true) belassen werden sollen. |
 
 ## Siehe auch
 

@@ -21,23 +21,22 @@ static bool System::Uri::TryCreate(const SharedPtr<Uri> &baseUri, const SharedPt
 | --- | --- | --- |
 | baseUri | const SharedPtr\<Uri\>\& | L'URI de base |
 | relativeUri | const SharedPtr\<Uri\>\& | L'URI relatif qui est ajouté à l'URI de base |
-| result | SharedPtr\<Uri\>\& | L'argument de sortie qui, si la construction réussit, pointe vers le nouvel objet [Uri](../) construit lors du retour de la méthode |
+| result | SharedPtr\<Uri\>\& | Le paramètre de sortie qui, si la construction réussit, pointe vers le nouvel objet [Uri](../) créé au retour de la méthode |
 
 ### ReturnValue
 
-Vrai si la construction a réussi, sinon - false
+Vrai si la construction a réussi, sinon - faux
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Uri::TryCreate(const SharedPtr\<Uri\>\&, const String\&, SharedPtr\<Uri\>\&) method
 
 
-Construit un objet [Uri](../) à partir de l'objet [Uri](../) spécifié représentant l'URI de base et de la représentation sous forme de chaîne de l'URI relative.
+Construit un [Uri](../) à partir de l'objet [Uri](../) spécifié représentant l'URI de base et la représentation sous forme de chaîne de l'URI relative.
 
 ```cpp
 static bool System::Uri::TryCreate(const SharedPtr<Uri> &baseUri, const String &relativeUri, SharedPtr<Uri> &result)
@@ -48,16 +47,15 @@ static bool System::Uri::TryCreate(const SharedPtr<Uri> &baseUri, const String &
 | --- | --- | --- |
 | baseUri | const SharedPtr\<Uri\>\& | L'URI de base |
 | relativeUri | const String\& | L'URI relatif qui est ajouté à l'URI de base |
-| result | SharedPtr\<Uri\>\& | L'argument de sortie qui, si la construction réussit, pointe vers le nouvel objet [Uri](../) construit lors du retour de la méthode |
+| result | SharedPtr\<Uri\>\& | Le paramètre de sortie qui, si la construction réussit, pointe vers le nouvel objet [Uri](../) créé au retour de la méthode |
 
 ### ReturnValue
 
-Vrai si la construction a réussi, sinon - false
+Vrai si la construction a réussi, sinon - faux
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -76,18 +74,17 @@ static bool System::Uri::TryCreate(const String &uriString, UriKind uriKind, Sha
 | --- | --- | --- |
 | uriString | const String\& | La chaîne URI à représenter par l'objet en cours de construction |
 | uriKind | UriKind | Spécifie le type d'URI |
-| result | SharedPtr\<Uri\>\& | L'argument de sortie qui, si la construction réussit, pointe vers le nouvel objet [Uri](../) construit lors du retour de la méthode |
+| result | SharedPtr\<Uri\>\& | Le paramètre de sortie qui, si la construction réussit, pointe vers le nouvel objet [Uri](../) créé au retour de la méthode |
 
 ### ReturnValue
 
-Vrai si la construction a réussi, sinon - false
+Vrai si la construction a réussi, sinon - faux
 
 ## Voir aussi
 
 * Class [String](../../string/)
 * Enum [UriKind](../../urikind/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

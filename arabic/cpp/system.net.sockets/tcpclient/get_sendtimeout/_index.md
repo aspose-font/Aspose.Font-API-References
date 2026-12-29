@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_SendTimeout طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::get_SendTimeout"
 linktitle: "get_SendTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::get_SendTimeout طريقة. تُعيد قيمة تُشير إلى مقدار الوقت الذي بعده ينتهي مهلة إرسال البيانات في C++."
+description: "طريقة System::Net::Sockets::TcpClient::get_SendTimeout. تحصل على قيمة تشير إلى مقدار الوقت الذي بعده سينتهي إرسال البيانات في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net.sockets/tcpclient/get_sendtimeout/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::TcpClient::get_SendTimeout()
 
 ### ReturnValue
 
-قيمة تُشير إلى مقدار الوقت الذي بعده ينتهي مهلة إرسال البيانات.
+قيمة تشير إلى مقدار الوقت الذي بعده سينتهي إرسال البيانات.
 
 ## انظر أيضًا
 

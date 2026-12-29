@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::CompositeGlyphComponentList classe"
 linktitle: "CompositeGlyphComponentList"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponentList classe. Rappresenta l'elenco dei componenti di glifo composito in C++."
+description: "Aspose::Font::Glyphs::CompositeGlyphComponentList classe. Rappresenta l'elenco dei componenti del glifo composito in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.glyphs/compositeglyphcomponentlist/
@@ -20,7 +20,7 @@ class CompositeGlyphComponentList : public System::Collections::Generic::List<Sy
 
 | Metodo | Descrizione |
 | --- | --- |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Imposta il n‑esimo argomento del template a un puntatore debole (invece di condiviso). Consente di passare i puntatori nei contenitori alla modalità debole. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Imposta il n‑esimo argomento del modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole. |
 ## Vedi anche
 
 * Class [List](../../system.collections.generic/list/)

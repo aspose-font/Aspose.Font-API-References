@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::IndexOfKey metodo"
 linktitle: "IndexOfKey"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Control::ControlCollection::IndexOfKey metodo. Cerca un controllo con nome nella collezione in C++."
+description: "System::Windows::Forms::Control::ControlCollection::IndexOfKey metodo. Cerca il controllo nominato nella collezione in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.windows.forms/control/controlcollection/indexofkey/
@@ -10,7 +10,7 @@ url: /it/cpp/system.windows.forms/control/controlcollection/indexofkey/
 ## ControlCollection::IndexOfKey method
 
 
-Cerca il controllo con nome nella collezione.
+Cerca un controllo con nome nella raccolta.
 
 ```cpp
 virtual int System::Windows::Forms::Control::ControlCollection::IndexOfKey(System::String key) const

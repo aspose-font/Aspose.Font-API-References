@@ -2,9 +2,9 @@
 title: "System::DecoderReplacementFallbackPtr typedef"
 linktitle: "DecoderReplacementFallbackPtr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::DecoderReplacementFallbackPtr. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::DecoderReplacementFallback в C++."
+description: "System::DecoderReplacementFallbackPtr typedef. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::DecoderReplacementFallback в C++."
 type: docs
-weight: 10400
+weight: 11600
 url: /ru/cpp/system/decoderreplacementfallbackptr/
 ---
 ## DecoderReplacementFallbackPtr typedef

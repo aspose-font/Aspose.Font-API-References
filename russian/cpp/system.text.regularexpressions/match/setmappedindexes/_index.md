@@ -1,5 +1,5 @@
 ---
-title: "System::Text::RegularExpressions::Match::SetMappedIndexes метод"
+title: "Метод System::Text::RegularExpressions::Match::SetMappedIndexes"
 linktitle: "SetMappedIndexes"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод SetMappedIndexes класса System::Text::RegularExpressions::Match в C++."

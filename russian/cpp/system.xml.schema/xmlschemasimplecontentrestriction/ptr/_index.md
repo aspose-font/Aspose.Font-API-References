@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr =  SharedPtr<XmlSchemaSimpleContentRestriction>
+using System::Xml::Schema::XmlSchemaSimpleContentRestriction::Ptr = SharedPtr<XmlSchemaSimpleContentRestriction>
 ```
 
 ## См. также

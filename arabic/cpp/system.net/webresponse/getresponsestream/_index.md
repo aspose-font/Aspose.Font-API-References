@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebResponse::GetResponseStream"
 linktitle: "GetResponseStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebResponse::GetResponseStream. تُرجع تدفق الاستجابة في C++."
+description: "طريقة System::Net::WebResponse::GetResponseStream. إرجاع تدفق الاستجابة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/webresponse/getresponsestream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webresponse/getresponsestream/
 ## WebResponse::GetResponseStream method
 
 
-يعيد تدفق الاستجابة.
+إرجاع تدفق الاستجابة.
 
 ```cpp
 virtual System::SharedPtr<IO::Stream> System::Net::WebResponse::GetResponseStream()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode method"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode-Methode"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode method. Gibt den Wrap-Modus in C++ zurück."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode-Methode. Gibt den Wrap-Modus in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/get_wrapmode/

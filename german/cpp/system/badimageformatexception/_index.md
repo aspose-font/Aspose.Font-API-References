@@ -1,10 +1,10 @@
 ---
-title: "System::BadImageFormatException Typedef"
+title: "System::BadImageFormatException typedef"
 linktitle: "BadImageFormatException"
 second_title: "Aspose.Font für C++"
-description: "System::BadImageFormatException Typedef. Die Ausnahme, die ausgelöst wird, wenn das Dateiabild einer dynamischen Linkbibliothek (DLL) oder eines ausführbaren Programms ungültig ist. Wickeln Sie die BadImageFormatException-Klasseninstanzen niemals in System::SmartPtr in C++ ein."
+description: "System::BadImageFormatException typedef. Die Ausnahme, die ausgelöst wird, wenn das Dateiabild einer dynamischen Linkbibliothek (DLL) oder eines ausführbaren Programms ungültig ist. Wickeln Sie die BadImageFormatException-Klasseninstanzen niemals in System::SmartPtr in C++ ein."
 type: docs
-weight: 9800
+weight: 11000
 url: /de/cpp/system/badimageformatexception/
 ---
 ## BadImageFormatException typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system/badimageformatexception/
 Die Ausnahme, die ausgelöst wird, wenn das Dateiabild einer dynamischen Linkbibliothek (DLL) oder eines ausführbaren Programms ungültig ist. Wickeln Sie die [BadImageFormatException](./)-Klasseninstanzen niemals in [System::SmartPtr](../smartptr/) ein.
 
 ```cpp
-using System::BadImageFormatException =  System::ExceptionWrapper<Details_BadImageFormatException>
+using System::BadImageFormatException = System::ExceptionWrapper<Details_BadImageFormatException>
 ```
 
 ## Siehe auch

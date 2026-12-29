@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httprequestheaders/get_range/
 ## HttpRequestHeaders::get_Range method
 
 
-Ottiene un valore dell'intestazione 'Range'.
+Ottiene un valore dell'intestazione '[Range](../../../system/range/)'
 
 ```cpp
 System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::HttpRequestHeaders::get_Range()
@@ -19,7 +19,7 @@ System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::HttpRequestHeade
 
 ### ReturnValue
 
-Un valore dell'intestazione 'Range'.
+Un valore dell'intestazione '[Range](../../../system/range/)'
 
 ## Vedi anche
 

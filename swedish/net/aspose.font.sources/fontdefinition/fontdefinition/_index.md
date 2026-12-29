@@ -1,14 +1,14 @@
 ---
-title: FontDefinition
-second_title: Aspose.Font för .NET API-referens
-description: Skapar en typsnittsdefinition för en fil.
+title: "FontDefinition.FontDefinition"
+second_title: "Aspose.Font för .NET API-referens"
+description: "FontDefinition-konstruktor. Skapar enstaka fil-teckensnittdefinition"
 type: docs
 weight: 10
 url: /sv/net/aspose.font.sources/fontdefinition/fontdefinition/
 ---
 ## FontDefinition(FontType, string, StreamSource) {#constructor_3}
 
-Skapar en typsnittsdefinition för en fil.
+Skapar en enkelfilsdefinition för teckensnitt.
 
 ```csharp
 public FontDefinition(FontType fontType, string fileExtension, StreamSource streamSource)
@@ -16,23 +16,23 @@ public FontDefinition(FontType fontType, string fileExtension, StreamSource stre
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | FontType | Typsnitt. |
-| fileExtension | String | Font filtillägg. |
-| streamSource | StreamSource | Fontströmkälla. |
+| fontType | FontType | Teckensnittstyp. |
+| fileExtension | Sträng | Teckensnittfilens filändelse. |
+| streamSource | StreamSource | Källa för teckensnittström. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, StreamSource) {#constructor_2}
 
-Skapar en typsnittsdefinition för en fil.
+Skapar en enkelfilsdefinition för teckensnitt.
 
 ```csharp
 public FontDefinition(FontType fontType, StreamSource streamSource)
@@ -40,22 +40,22 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | FontType | Typsnitt. |
-| streamSource | StreamSource | Fontströmkälla. |
+| fontType | FontType | Teckensnittstyp. |
+| streamSource | StreamSource | Källa för teckensnittström. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, FontType, string, StreamSource) {#constructor_7}
 
-Skapar en typsnittsdefinition för en fil.
+Skapar en enkelfilsdefinition för teckensnitt.
 
 ```csharp
 public FontDefinition(string fontName, FontType fontType, string fileExtension, 
@@ -64,24 +64,24 @@ public FontDefinition(string fontName, FontType fontType, string fileExtension,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | String | Teckensnittsnamn. |
-| fontType | FontType | Typsnitt. |
-| fileExtension | String | Font filtillägg. |
-| streamSource | StreamSource | Fontströmkälla. |
+| fontName | Sträng | Teckensnittsnamn. |
+| fontType | FontType | Teckensnittstyp. |
+| fileExtension | Sträng | Teckensnittfilens filändelse. |
+| streamSource | StreamSource | Källa för teckensnittström. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, FontFileDefinition) {#constructor}
 
-Skapar en typsnittsdefinition för en fil.
+Skapar en enkelfilsdefinition för teckensnitt.
 
 ```csharp
 public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
@@ -89,22 +89,22 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | FontType | Typsnitt. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, FontType, FontFileDefinition) {#constructor_6}
 
-Skapar en typsnittsdefinition för en fil.
+Skapar en enkelfilsdefinition för teckensnitt.
 
 ```csharp
 public FontDefinition(string fontName, FontType fontType, FontFileDefinition fileDefinition)
@@ -112,23 +112,23 @@ public FontDefinition(string fontName, FontType fontType, FontFileDefinition fil
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | String | Teckensnittsnamn. |
-| fontType | FontType | Typsnitt. |
+| fontName | Sträng | Teckensnittsnamn. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, string, FontType, FontFileDefinition) {#constructor_8}
 
-Skapar en typsnittsdefinition för en fil.
+Skapar en enkelfilsdefinition för teckensnitt.
 
 ```csharp
 public FontDefinition(string fontName, string postscriptName, FontType fontType, 
@@ -137,24 +137,24 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | String | Teckensnittsnamn. |
-| postscriptName | String | Postscript-teckensnittsnamn. |
-| fontType | FontType | Typsnitt. |
+| fontName | Sträng | Teckensnittsnamn. |
+| postscriptName | Sträng | Postscript-teckensnittsnamn. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, FontFileDefinition[]) {#constructor_1}
 
-Skapar teckensnittsdefinition för flera filer.
+Skapar en teckensnittdefinition med flera filer.
 
 ```csharp
 public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
@@ -162,22 +162,22 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | FontType | Typsnitt. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinitions | FontFileDefinition[] | Array av FontFileDefinition-objekt. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, string, FontType, FontFileDefinition[]) {#constructor_9}
 
-Skapar teckensnittsdefinition för flera filer.
+Skapar en teckensnittdefinition med flera filer.
 
 ```csharp
 public FontDefinition(string fontName, string postscriptName, FontType fontType, 
@@ -186,24 +186,24 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | String | Teckensnittsnamn. |
-| postscriptName | String | Postscript-teckensnittsnamn. |
-| fontType | FontType | Typsnitt. |
+| fontName | Sträng | Teckensnittsnamn. |
+| postscriptName | Sträng | Postscript-teckensnittsnamn. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinitions | FontFileDefinition[] | Array av FontFileDefinition-objekt. |
 
 ### Se även
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) {#constructor_4}
 
-Skapar teckensnittsdefinition för flera filer.
+Skapar en teckensnittdefinition med flera filer.
 
 ```csharp
 public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, 
@@ -212,25 +212,25 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontNames | MultiLanguageString | Teckensnittsnamn. |
-| postscriptNames | MultiLanguageString | Postscript-teckensnittsnamn. |
-| fontType | FontType | Typsnitt. |
+| fontNames | MultiLanguageString | Typsnittsnamn. |
+| postscriptNames | MultiLanguageString | Postscript-typsnittsnamn. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
 ### Se även
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) {#constructor_5}
 
-Skapar teckensnittsdefinition för flera filer.
+Skapar en teckensnittdefinition med flera filer.
 
 ```csharp
 public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, 
@@ -239,18 +239,18 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontNames | MultiLanguageString | Teckensnittsnamn. |
-| postscriptNames | MultiLanguageString | Postscript-teckensnittsnamn. |
-| fontType | FontType | Typsnitt. |
+| fontNames | MultiLanguageString | Typsnittsnamn. |
+| postscriptNames | MultiLanguageString | Postscript-typsnittsnamn. |
+| fontType | FontType | Teckensnittstyp. |
 | fileDefinitions | FontFileDefinition[] | Array av FontFileDefinition-objekt. |
 
 ### Se även
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* namnutrymme [Aspose.Font.Sources](../../fontdefinition)
-* hopsättning [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

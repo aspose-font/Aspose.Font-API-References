@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges"
+title: "Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges метод"
 linktitle: "get_NumRanges"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges. Получает записи GaspRange в C++."
+description: "Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges метод. Получает записи GaspRange в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfgasptable/get_numranges/

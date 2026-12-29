@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::SetTypedValue"
+title: "System::Xml::XPath::XPathNavigator::SetTypedValue méthode"
 linktitle: "SetTypedValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::SetTypedValue. Définit la valeur typée du nœud actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::SetTypedValue méthode. Définit la valeur typée du nœud actuel en C++."
 type: docs
 weight: 7800
 url: /fr/cpp/system.xml.xpath/xpathnavigator/settypedvalue/
@@ -24,7 +24,6 @@ virtual void System::Xml::XPath::XPathNavigator::SetTypedValue(SharedPtr<Object>
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

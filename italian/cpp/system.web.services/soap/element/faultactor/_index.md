@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element::FaultActor campo"
+title: "Campo System::Web::Services::Soap::Element::FaultActor"
 linktitle: "FaultActor"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Element::FaultActor campo. La rappresentazione stringa del nome dell'elemento ''faultactor'' in C++."
+description: "Campo System::Web::Services::Soap::Element::FaultActor. La rappresentazione stringa del nome dell'elemento ''faultactor'' in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.web.services/soap/element/faultactor/

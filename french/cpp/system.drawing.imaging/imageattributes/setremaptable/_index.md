@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetRemapTable méthode"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::SetRemapTable"
 linktitle: "SetRemapTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetRemapTable méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::SetRemapTable. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.drawing.imaging/imageattributes/setremaptable/

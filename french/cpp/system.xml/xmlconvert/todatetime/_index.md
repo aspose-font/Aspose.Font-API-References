@@ -72,7 +72,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Strin
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | s | const String\& | La chaîne à convertir. |
-| format | const String\& | La structure de format à appliquer au [DateTime](../../../system/datetime/) converti. Les formats valides incluent "yyyy-MM-ddTHH:mm:sszzzzzz" et leurs sous-ensembles. La chaîne est validée selon ce format. |
+| format | const String\& | La structure de format à appliquer au [DateTime](../../../system/datetime/) converti. Les formats valides incluent "yyyy-MM-ddTHH:mm:sszzzzzz" et leurs sous-ensembles. La chaîne est validée par rapport à ce format. |
 
 ### ReturnValue
 
@@ -98,7 +98,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTime
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | s | const String\& | La valeur [String](../../../system/string/) à convertir. |
-| optionDateHeure | XmlDateTimeSerializationMode | L'une des valeurs d'énumération qui spécifient si la date doit être convertie en heure locale ou conservée en Temps Universel Coordonné (UTC), si c'est une date UTC. |
+| dateTimeOption | XmlDateTimeSerializationMode | L'une des valeurs d'énumération qui spécifient si la date doit être convertie à l'heure locale ou conservée en Temps Universel Coordonné (UTC), si c'est une date UTC. |
 
 ### ReturnValue
 

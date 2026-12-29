@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph metodo"
+title: "Metodo Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph"
 linktitle: "GetFontMatrixForGlyph"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph metodo. Calcola la matrice di trasformazione per il glifo specificato dall'id in C++."
+description: "Metodo Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph. Calcola la matrice di trasformazione per il glifo specificato dall'ID in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
 ## CffFontMetrics::GetFontMatrixForGlyph method
 
 
-Calcola la matrice di trasformazione per il glifo specificato dall'ID.
+Calcola la matrice di trasformazione per il glifo specificato per ID.
 
 ```cpp
-System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(System::SharedPtr<Glyphs::GlyphId> glyphId)
+System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(const System::SharedPtr<Glyphs::GlyphId> &glyphId)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Identificatore del glifo. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identificatore del glifo. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameters::set_Param метод"
+title: "Метод System::Drawing::Imaging::EncoderParameters::set_Param"
 linktitle: "set_Param"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::EncoderParameters::set_Param метод. Присваивает массив объектов EncoderParameter текущему объекту EncoderParameters в C++."
+description: "Метод System::Drawing::Imaging::EncoderParameters::set_Param. Присваивает массив объектов EncoderParameter текущему объекту EncoderParameters в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing.imaging/encoderparameters/set_param/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::EncoderParameters::set_Param(const System::ArrayP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::ArrayPtr\<EncoderParameterPtr\>\& | Массив для присваивания |
+| value | const System::ArrayPtr\<EncoderParameterPtr\>\& | Массив для присваивания |
 
 ## См. также
 

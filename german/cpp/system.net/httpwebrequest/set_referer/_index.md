@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_referer/
 ## HttpWebRequest::set_Referer method
 
 
-Legt einen Wert des 'Referer'-Headers fest.
+Legt einen Wert des Headers 'Referer' fest.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_Referer(System::String value)

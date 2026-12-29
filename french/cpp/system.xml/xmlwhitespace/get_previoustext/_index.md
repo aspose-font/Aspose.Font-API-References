@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWhitespace::get_PreviousText méthode"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWhitespace::get_PreviousText méthode. Retourne le nœud texte qui précède immédiatement ce nœud en C++."
+description: "System::Xml::XmlWhitespace::get_PreviousText méthode. Renvoie le nœud texte qui précède immédiatement ce nœud en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlwhitespace/get_previoustext/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlWhitespace::get_PreviousText() override
 
 ### ReturnValue
 
-Retourne [XmlNode](../../xmlnode/).
+Renvoie [XmlNode](../../xmlnode/).
 
 ## Voir aussi
 

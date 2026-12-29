@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebClient::get_Encoding طريقة"
+title: "طريقة System::Net::WebClient::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebClient::get_Encoding طريقة. يحصل على الترميز المستخدم لتنزيل أو رفع السلاسل في C++."
+description: "طريقة System::Net::WebClient::get_Encoding. يحصل على الترميز المستخدم لتنزيل أو رفع السلاسل في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/webclient/get_encoding/

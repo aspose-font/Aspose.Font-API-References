@@ -27,7 +27,6 @@ Una nuova istanza della classe [DateTimeOffset](../) che rappresenta il valore d
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

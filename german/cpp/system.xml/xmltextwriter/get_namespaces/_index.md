@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_Namespaces Methode"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::get_Namespaces Methode. Gibt einen Wert zurück, der angibt, ob Namespace-Unterstützung in C++ verwendet werden soll."
+description: "System::Xml::XmlTextWriter::get_Namespaces Methode. Gibt einen Wert zurück, der angibt, ob Namespace‑Unterstützung in C++ verwendet wird."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmltextwriter/get_namespaces/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/get_namespaces/
 ## XmlTextWriter::get_Namespaces method
 
 
-Gibt einen Wert zurück, der angibt, ob Namespace-Unterstützung verwendet werden soll.
+Gibt einen Wert zurück, der angibt, ob Namespace‑Unterstützung aktiviert ist.
 
 ```cpp
 bool System::Xml::XmlTextWriter::get_Namespaces()

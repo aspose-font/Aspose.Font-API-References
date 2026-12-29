@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_BaseStream metodo"
+title: "Metodo System::Xml::XmlTextWriter::get_BaseStream"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::get_BaseStream metodo. Restituisce l'oggetto stream sottostante in C++."
+description: "Metodo System::Xml::XmlTextWriter::get_BaseStream. Restituisce l'oggetto stream sottostante in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmltextwriter/get_basestream/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/get_basestream/
 ## XmlTextWriter::get_BaseStream method
 
 
-Restituisce l'oggetto flusso sottostante.
+Restituisce l'oggetto stream sottostante.
 
 ```cpp
 SharedPtr<IO::Stream> System::Xml::XmlTextWriter::get_BaseStream()
@@ -19,7 +19,7 @@ SharedPtr<IO::Stream> System::Xml::XmlTextWriter::get_BaseStream()
 
 ### ReturnValue
 
-Lo stream su cui il [XmlTextWriter](../) sta scrivendo o **nullptr** se il [XmlTextWriter](../) è stato costruito usando un TextWriter che non eredita dalla classe StreamWriter.
+Lo stream su cui [XmlTextWriter](../) sta scrivendo o **nullptr** se [XmlTextWriter](../) è stato costruito usando un TextWriter che non eredita dalla classe StreamWriter.
 
 ## Vedi anche
 

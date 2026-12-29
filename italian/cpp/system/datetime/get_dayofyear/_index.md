@@ -2,7 +2,7 @@
 title: "Metodo System::DateTime::get_DayOfYear"
 linktitle: "get_DayOfYear"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::get_DayOfYear metodo. Restituisce il numero ordinale del giorno dell'anno rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::DateTime::get_DayOfYear. Restituisce il numero ordinale del giorno dell'anno rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system/datetime/get_dayofyear/

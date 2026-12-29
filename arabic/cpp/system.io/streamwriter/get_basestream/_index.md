@@ -2,7 +2,7 @@
 title: "طريقة System::IO::StreamWriter::get_BaseStream"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::StreamWriter::get_BaseStream. تُرجع مؤشرًا مشتركًا إلى كائن يمثل الدفق الأساسي في C++."
+description: "طريقة System::IO::StreamWriter::get_BaseStream. تُرجع مؤشرًا مشتركًا إلى كائن يمثل التيار الأساسي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/streamwriter/get_basestream/

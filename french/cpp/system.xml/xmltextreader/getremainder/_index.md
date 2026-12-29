@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::GetRemainder méthode"
+title: "méthode System::Xml::XmlTextReader::GetRemainder"
 linktitle: "GetRemainder"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::GetRemainder méthode. Retourne le reste du XML mis en mémoire tampon en C++."
+description: "méthode System::Xml::XmlTextReader::GetRemainder. Retourne le reste du XML tamponné en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml/xmltextreader/getremainder/
@@ -19,7 +19,7 @@ SharedPtr<IO::TextReader> System::Xml::XmlTextReader::GetRemainder()
 
 ### ReturnValue
 
-Un TextReader contenant le reste du XML mis en mémoire tampon.
+Un TextReader contenant le reste du XML tamponné.
 
 ## Voir aussi
 

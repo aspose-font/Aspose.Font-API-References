@@ -4,13 +4,13 @@ linktitle: "DayOfWeek"
 second_title: "Aspose.Font für C++"
 description: "System::DayOfWeek Enum. Aufzählung, die einen Wochentag in C++ darstellt."
 type: docs
-weight: 8100
+weight: 9000
 url: /de/cpp/system/dayofweek/
 ---
 ## DayOfWeek enum
 
 
-Aufzählung, die einen Wochentag darstellt.
+Aufzählung, die einen Wochentag repräsentiert.
 
 ```cpp
 enum class DayOfWeek : int

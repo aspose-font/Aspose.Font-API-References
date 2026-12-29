@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully"
+title: "System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully метод"
 linktitle: "get_IsCompletedSuccessfully"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully. Возвращает значение, указывающее, завершилась ли задача успешно в C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully метод. Возвращает значение, указывающее, завершилась ли задача успешно в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.threading.tasks/resultvaluetask/get_iscompletedsuccessfully/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompletedSuccessfully()
 
 ### ReturnValue
 
-bool True, если задача завершилась до конца или содержит прямой результат; иначе false.
+bool True если задача завершилась успешно или содержит прямой результат; иначе false.
 
 ## См. также
 

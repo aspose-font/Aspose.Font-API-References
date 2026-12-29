@@ -1,16 +1,16 @@
 ---
-title: "Класс System::StringComparer"
+title: "System::StringComparer класс"
 linktitle: "StringComparer"
 second_title: "Aspose.Font для C++"
-description: "Класс System::StringComparer. Сравнивает строки, используя различные режимы сравнения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::StringComparer класс. Сравнивает строки, используя различные режимы сравнения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 5900
+weight: 6800
 url: /ru/cpp/system/stringcomparer/
 ---
 ## StringComparer class
 
 
-Сравнивает строки, используя разные режимы сравнения. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Сравнивает строки, используя различные режимы сравнения. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class StringComparer : public virtual System::Object,
@@ -26,15 +26,15 @@ class StringComparer : public virtual System::Object,
 | static [Create](./create/)(const System::SharedPtr\<System::Globalization::CultureInfo\>\&, bool) | Создаёт сравниватель, специфичный для культуры. |
 | [Equals](./equals/)(String, String) const override | Проверяет, равны ли две строки, используя текущие настройки. |
 | static [get_CurrentCulture](./get_currentculture/)() | Синглтон сравнивателя текущей культуры. |
-| static [get_CurrentCultureIgnoreCase](./get_currentcultureignorecase/)() | Синглтон сравнивателя текущей культуры, игнорирующего регистр. |
+| static [get_CurrentCultureIgnoreCase](./get_currentcultureignorecase/)() | Синглтон сравнивателя текущей культуры без учёта регистра. |
 | static [get_InvariantCulture](./get_invariantculture/)() | Синглтон сравнивателя инвариантной культуры. |
-| static [get_InvariantCultureIgnoreCase](./get_invariantcultureignorecase/)() | Синглтон сравнивателя инвариантной культуры, игнорирующего регистр. |
+| static [get_InvariantCultureIgnoreCase](./get_invariantcultureignorecase/)() | Синглтон сравнивателя инвариантной культуры без учёта регистра. |
 | static [get_Ordinal](./get_ordinal/)() | Синглтон ординального сравнивателя. |
-| static [get_OrdinalIgnoreCase](./get_ordinalignorecase/)() | Синглтон ординального сравнивателя, игнорирующего регистр. |
+| static [get_OrdinalIgnoreCase](./get_ordinalignorecase/)() | Синглтон ординального сравнивателя без учёта регистра. |
 | [GetHashCode](./gethashcode/)(String) const override | Получает хеш‑код строки. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [args_type](./args_type/) | Информация RTTI. |
 ## См. также

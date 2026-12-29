@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::BitConverter::ToBoolean"
-linktitle: "VersBooléen"
+linktitle: "ToBoolean"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::BitConverter::ToBoolean. Convertit un octet du tableau spécifié à partir de l'index indiqué en une valeur booléenne en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system/bitconverter/toboolean/
 ## BitConverter::ToBoolean(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Convertit un octet du tableau spécifié à partir de l'index spécifié en valeur booléenne.
+Convertit un octet du tableau spécifié à partir de l'index spécifié en une valeur booléenne.
 
 ```cpp
 static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) qui contient les octets à convertir |
-| startIndex | int | Index dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
+| startIndex | int | [Index](../../index/) dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 ## BitConverter::ToBoolean(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Convertit un octet du tableau spécifié à partir de l'index spécifié en valeur booléenne.
+Convertit un octet du tableau spécifié à partir de l'index spécifié en une valeur booléenne.
 
 ```cpp
 static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,7 +45,7 @@ static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uin
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const System::Details::ArrayView\<uint8_t\>\& | ArrayView qui contient les octets à convertir |
-| startIndex | int | Index dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
+| startIndex | int | [Index](../../index/) dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
 
 ### ReturnValue
 

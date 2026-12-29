@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_CanRead Methode"
+title: "System::IO::STDIOStreamWrapperBase::get_CanRead method"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font für C++"
 description: "System::IO::STDIOStreamWrapperBase::get_CanRead Methode. Bestimmt, ob der Stream das Lesen in C++ unterstützt."

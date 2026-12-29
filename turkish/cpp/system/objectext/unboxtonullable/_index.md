@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectExt::UnboxToNullable method"
+title: "System::ObjectExt::UnboxToNullable yöntemi"
 linktitle: "UnboxToNullable"
-second_title: "Aspose.Font için C++"
-description: "System::ObjectExt::UnboxToNullable method. object'i C++'da nullable türe kutudan çıkarır."
+second_title: "Aspose.Font C++ için"
+description: "System::ObjectExt::UnboxToNullable yöntemi. Nesneyi nullable tipe kutusuz hale getirir."
 type: docs
-weight: 1700
+weight: 1800
 url: /tr/cpp/system/objectext/unboxtonullable/
 ---
 ## ObjectExt::UnboxToNullable method
 
 
-Nesnenin kutlamasını kaldırarak nullable tipe dönüştürür.
+Nesneyi nullable tipe kutudan çıkarır.
 
 ```cpp
 template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const SmartPtr<Object> &obj, bool safe=true)
@@ -19,16 +19,16 @@ template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const Sm
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Hedef tür. |
+| T | Hedef tip. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) kutusundan çıkarmak için. |
-| güvenli | bool | Doğru ise, başarısızlıkta nullptr döndür, aksi takdirde InvalidCastException fırlat. |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) unbox etmek için. |
+| güvenli | bool | Doğruysa, başarısızlıkta nullptr döndürür, aksi takdirde InvalidCastException fırlatır. |
 
 ### ReturnValue
 
-Kutu dışı bırakılmış nullable değer (null olabilir).
+Kutusuz nullable değer (null olabilir).
 
 ## Ayrıca Bakınız
 

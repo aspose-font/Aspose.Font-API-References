@@ -19,7 +19,7 @@ String System::Xml::XmlWriterSettings::get_NewLineChars()
 
 ### ReturnValue
 
-Die Zeichenkette, die für Zeilenumbrüche verwendet wird. Diese kann auf jeden Zeichenkettenwert gesetzt werden. Um jedoch gültiges XML zu gewährleisten, sollten Sie nur gültige Leerzeichenzeichen angeben, wie Leerzeichen, Tabulatoren, Wagenrückläufe oder Zeilenumbrüche. Der Standardwert ist **\\r\\n** (Wagenrücklauf, neue Zeile).
+Die Zeichenkette, die für Zeilenumbrüche verwendet wird. Diese kann auf jeden Zeichenfolgewert gesetzt werden. Um jedoch gültiges XML sicherzustellen, sollten Sie nur gültige Leerzeichenzeichen angeben, wie Leerzeichen, Tabs, Wagenrückläufe oder Zeilenumbrüche. Der Standardwert ist **\r\n** (Wagenrücklauf, neue Zeile).
 
 ## Siehe auch
 

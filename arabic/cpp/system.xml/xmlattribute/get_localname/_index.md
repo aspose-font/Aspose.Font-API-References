@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_LocalName() override
 
 ### ReturnValue
 
-اسم عقدة السمة بعد إزالة البادئة. في المثال التالي **<book bk:genre= 'novel'>**, يكون **LocalName** للصفة هو **genre**.
+اسم عقدة السمة بعد إزالة البادئة. في المثال التالي **<book bk:genre= 'novel'>**، **LocalName** للخاصية هو **genre**.
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Guid::~Guid méthode"
+title: "Méthode System::Guid::~Guid"
 linktitle: "~Guid"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Guid::~Guid. Destructeur en C++."

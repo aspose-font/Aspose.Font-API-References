@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::XmlSchemaIdentityConstraint Konstruktor"
 linktitle: "XmlSchemaIdentityConstraint"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::XmlSchemaIdentityConstraint Konstruktor. Initialisiert eine neue Instanz der XmlSchemaIdentityConstraint-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::XmlSchemaIdentityConstraint Konstruktor. Initialisiert eine neue Instanz der XmlSchemaIdentityConstraint‑Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaidentityconstraint/xmlschemaidentityconstraint/

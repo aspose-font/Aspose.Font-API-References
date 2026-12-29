@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Magenta metodo"
+title: "Metodo System::Drawing::Pens::get_Magenta"
 linktitle: "get_Magenta"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Magenta metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF00FF in C++."
+description: "Metodo System::Drawing::Pens::get_Magenta. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF00FF in C++."
 type: docs
 weight: 8000
 url: /it/cpp/system.drawing/pens/get_magenta/

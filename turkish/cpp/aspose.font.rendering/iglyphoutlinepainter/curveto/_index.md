@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo metodu"
+title: "Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo yöntemi"
 linktitle: "CurveTo"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo metodu. C++'da CurveTo işlemini işler."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo yöntemi. C++'ta CurveTo işlemini işler."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.rendering/iglyphoutlinepainter/curveto/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.rendering/iglyphoutlinepainter/curveto/
 CurveTo işlemini işler.
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo(System::SharedPtr<Aspose::Font::RenderingPath::CurveTo> curveTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo(const System::SharedPtr<Aspose::Font::RenderingPath::CurveTo> &curveTo)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| curveTo | System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\> | CurveTo referansı |
+| curveTo | const System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\>\& | CurveTo referansı |
 
 ## Ayrıca Bakınız
 

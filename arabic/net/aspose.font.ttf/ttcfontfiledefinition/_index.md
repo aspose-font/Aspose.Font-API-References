@@ -1,14 +1,14 @@
 ---
 title: "الفئة TtcFontFileDefinition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.Ttf.TtcFontFileDefinition. تمثل تعريف الملف لخط TTC"
+description: "الفئة Aspose.Font.Ttf.TtcFontFileDefinition. تمثّل تعريف الملف لخط TTC."
 type: docs
-weight: 830
+weight: 870
 url: /ar/net/aspose.font.ttf/ttcfontfiledefinition/
 ---
 ## TtcFontFileDefinition class
 
-يمثل تعريف الملف لخط TTC.
+يمثل تعريف ملف لخط TTC.
 
 ```csharp
 public class TtcFontFileDefinition : FontFileDefinition
@@ -30,7 +30,7 @@ public class TtcFontFileDefinition : FontFileDefinition
 | [Offset](../../aspose.font.sources/fontfiledefinition/offset/) { get; } | يحصل على الإزاحة داخل الدفق. |
 | [StreamSource](../../aspose.font.sources/fontfiledefinition/streamsource/) { get; } | يحصل على مصدر الدفق. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontFileDefinition](../../aspose.font.sources/fontfiledefinition/)
 * namespace [Aspose.Font.Ttf](../../aspose.font.ttf/)

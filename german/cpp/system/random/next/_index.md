@@ -1,8 +1,8 @@
 ---
-title: "System::Random::Next-Methode"
+title: "System::Random::Next‑Methode"
 linktitle: "Next"
 second_title: "Aspose.Font für C++"
-description: "System::Random::Next-Methode. Gibt eine nichtnegative Zufallszahl zurück, die kleiner ist als der maximale int32‑Wert in C++."
+description: "System::Random::Next‑Methode. Gibt eine nichtnegative Zufallszahl zurück, die kleiner als der maximale int32‑Wert in C++ ist."
 type: docs
 weight: 300
 url: /de/cpp/system/random/next/
@@ -10,7 +10,7 @@ url: /de/cpp/system/random/next/
 ## Random::Next() method
 
 
-Gibt eine nichtnegative Zufallszahl zurück, die kleiner als der maximale int32-Wert ist.
+Gibt eine nichtnegative Zufallszahl zurück, die kleiner als der maximale int32‑Wert ist.
 
 ```cpp
 virtual int32_t System::Random::Next()

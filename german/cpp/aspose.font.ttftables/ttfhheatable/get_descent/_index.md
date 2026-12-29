@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_Descent Methode"
 linktitle: "get_Descent"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_Descent method. Gibt den Abstieg in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_Descent Methode. Gibt den descent in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.ttftables/ttfhheatable/get_descent/
@@ -19,7 +19,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_Descent() const
 ## Hinweise
 
 
-Der Abstieg.
+Der descent.
 ## Siehe auch
 
 * Class [TtfHheaTable](../)

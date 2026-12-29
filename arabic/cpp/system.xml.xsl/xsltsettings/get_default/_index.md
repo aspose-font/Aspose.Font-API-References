@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltSettings::get_Default"
+title: "System::Xml::Xsl::XsltSettings::get_Default method"
 linktitle: "get_Default"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltSettings::get_Default. تُرجع كائن XsltSettings بالإعدادات الافتراضية. الدعم لدالة XSLT document() وكتل السكريبت المدمجة معطل في C++."
+description: "System::Xml::Xsl::XsltSettings::get_Default method. يُرجِع كائن XsltSettings بالإعدادات الافتراضية. تم تعطيل دعم دالة XSLT document() والكتل البرمجية المدمجة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xsl/xsltsettings/get_default/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltsettings/get_default/
 ## XsltSettings::get_Default method
 
 
-يرجع كائنًا من النوع [XsltSettings](../) بالإعدادات الافتراضية. الدعم لدالة XSLT **document()** وكتل السكريبت المدمجة معطل.
+يرجع كائن [XsltSettings](../) بإعدادات افتراضية. تم تعطيل الدعم لدالة XSLT **document()** وكتل السكريبت المدمجة.
 
 ```cpp
 static SharedPtr<XsltSettings> System::Xml::Xsl::XsltSettings::get_Default()
@@ -24,7 +24,6 @@ static SharedPtr<XsltSettings> System::Xml::Xsl::XsltSettings::get_Default()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XsltSettings](../)
 * Class [XsltSettings](../)
 * Namespace [System::Xml::Xsl](../../)
 * Library [Aspose.Font for C++](../../../)

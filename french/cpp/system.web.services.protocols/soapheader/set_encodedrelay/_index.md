@@ -19,12 +19,12 @@ void System::Web::Services::Protocols::SoapHeader::set_EncodedRelay(String value
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 ## Remarques
 
 
 
-Valeurs possibles : '0', 'false', '1' et 'true'.
+Valeurs possibles : '0', 'false', '1' et 'true'.
 
 ## Voir aussi
 

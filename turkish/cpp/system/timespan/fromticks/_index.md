@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::FromTicks method"
+title: "System::TimeSpan::FromTicks yöntemi"
 linktitle: "FromTicks"
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan::FromTicks yöntemi. Belirtilen aralığı temsil eden yeni bir TimeSpan nesnesi döndürür C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan::FromTicks yöntemi. C++'de belirtilen aralığı temsil eden yeni bir TimeSpan nesnesi döndürür."
 type: docs
 weight: 4100
 url: /tr/cpp/system/timespan/fromticks/
@@ -27,7 +27,6 @@ Belirtilen aralığı temsil eden yeni bir [TimeSpan](../) nesnesi.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

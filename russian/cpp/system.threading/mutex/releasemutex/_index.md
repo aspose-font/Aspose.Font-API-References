@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Mutex::ReleaseMutex метод"
+title: "Метод System::Threading::Mutex::ReleaseMutex"
 linktitle: "ReleaseMutex"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Mutex::ReleaseMutex метод. Освобождает мьютекс в C++."
+description: "Метод System::Threading::Mutex::ReleaseMutex. Освобождает мьютекс в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading/mutex/releasemutex/

@@ -19,7 +19,7 @@ String System::Xml::XmlDocument::get_Name() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlDocument](../)، يكون الاسم هو #document.
+بالنسبة لعقد [XmlDocument](../)، يكون الاسم #document.
 
 ## انظر أيضًا
 

@@ -1,16 +1,16 @@
 ---
-title: "classe System::Collections::Generic::IKVCollection"
+title: "System::Collections::Generic::IKVCollection class"
 linktitle: "IKVCollection"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::IKVCollection. Interfaccia di un contenitore che contiene chiavi o valori del contenitore simile a un dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Collections::Generic::IKVCollection class. Interfaccia di un contenitore che contiene chiavi o valori del contenitore simile a un dizionario. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /it/cpp/system.collections.generic/ikvcollection/
 ---
 ## IKVCollection class
 
 
-Interfaccia di un contenitore che contiene chiavi o valori del contenitore simile a un dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Interfaccia di un contenitore che contiene chiavi o valori del contenitore simile a un dizionario. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<typename T>class IKVCollection : public System::Collections::Generic::IList<T>
@@ -24,7 +24,7 @@ template<typename T>class IKVCollection : public System::Collections::Generic::I
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Add](./add/)(const T\&) override | Aggiunge un elemento al contenitore. |
+| [Add](./add/)(const T\&) override | Aggiunge l'elemento al contenitore. |
 | [Clear](./clear/)() override | Elimina tutti gli elementi dal contenitore. |
 | [Contains](./contains/)(const T\&) const override | Verifica se l'elemento è presente nel contenitore. |
 | virtual [get_Count](./get_count/)() const | Restituisce il numero di elementi nel contenitore. |

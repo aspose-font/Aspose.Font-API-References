@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::StringBuilder::Clear"
-linktitle: "Clear"
+title: "System::Text::StringBuilder::Clear طريقة"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::StringBuilder::Clear. يزيل جميع الأحرف من الـ builder في C++."
+description: "System::Text::StringBuilder::Clear طريقة. يزيل جميع الأحرف من المُنشئ في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/stringbuilder/clear/
@@ -19,11 +19,10 @@ StringBuilder * System::Text::StringBuilder::Clear()
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

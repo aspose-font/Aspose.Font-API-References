@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse metodu. Verilen bir dizeyi C++'da StringWithQualityHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse yöntemi"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse yöntemi. Verilen bir dizeyi C++'ta StringWithQualityHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 800
 url: /tr/cpp/system.net.http.headers/stringwithqualityheadervalue/parse/
@@ -28,7 +28,6 @@ static System::SharedPtr<StringWithQualityHeaderValue> System::Net::Http::Header
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

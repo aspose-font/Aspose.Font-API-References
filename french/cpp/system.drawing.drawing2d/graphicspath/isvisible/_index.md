@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/graphicspath/isvisible/
 ## GraphicsPath::IsVisible(const PointF\&) method
 
 
-Détermine si le point spécifié est contenu dans le chemin représenté par l'objet actuel.
+Détermine si le point spécifié est contenu dans le tracé représenté par l'objet actuel.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
@@ -30,7 +30,7 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
 ## GraphicsPath::IsVisible(float, float) method
 
 
-Détermine si le point spécifié est contenu dans le chemin représenté par l'objet actuel.
+Détermine si le point spécifié est contenu dans le tracé représenté par l'objet actuel.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)

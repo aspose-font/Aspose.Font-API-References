@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData classe"
+title: "System::Security::Cryptography::AsnEncodedData class"
 linktitle: "AsnEncodedData"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::AsnEncodedData. Dati codificati ASN.1. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "System::Security::Cryptography::AsnEncodedData class. Dati codificati ASN.1. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/asnencodeddata/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/asnencodeddata/
 ## AsnEncodedData class
 
 
-Dati codificati ASN.1. Objects of this class should only be allocated using [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Dati codificati ASN.1. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class AsnEncodedData : public System::Object

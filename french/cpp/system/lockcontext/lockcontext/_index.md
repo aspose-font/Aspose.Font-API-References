@@ -1,8 +1,8 @@
 ---
-title: "System::LockContext::LockContext constructeur"
+title: "Constructeur System::LockContext::LockContext"
 linktitle: "LockContext"
 second_title: "Aspose.Font pour C++"
-description: "System::LockContext::LockContext constructeur. Verrouille l’objet en C++."
+description: "Constructeur System::LockContext::LockContext. Verrouille l'objet en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/lockcontext/lockcontext/

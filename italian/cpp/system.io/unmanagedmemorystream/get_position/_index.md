@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::get_Position"
+title: "System::IO::UnmanagedMemoryStream::get_Position metodo"
 linktitle: "get_Position"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::get_Position. Restituisce la posizione corrente dello stream in C++."
+description: "System::IO::UnmanagedMemoryStream::get_Position metodo. Restituisce la posizione corrente dello stream in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/unmanagedmemorystream/get_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/unmanagedmemorystream/get_position/
 ## UnmanagedMemoryStream::get_Position method
 
 
-Restituisce la posizione corrente del flusso.
+Restituisce la posizione corrente dello stream.
 
 ```cpp
 virtual int64_t System::IO::UnmanagedMemoryStream::get_Position() const override

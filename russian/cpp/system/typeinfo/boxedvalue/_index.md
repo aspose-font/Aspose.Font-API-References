@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::BoxedValue структура"
+title: "Структура System::TypeInfo::BoxedValue"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::BoxedValue структура. Структура TypeInfo для класса BoxedValue в C++."
+description: "Структура System::TypeInfo::BoxedValue. Структура TypeInfo для класса BoxedValue в C++."
 type: docs
-weight: 5700
+weight: 6100
 url: /ru/cpp/system/typeinfo/boxedvalue/
 ---
 ## BoxedValue struct
@@ -21,6 +21,11 @@ template<class T>class BoxedValue : public System::TypeInfoPtr
 | Метод | Описание |
 | --- | --- |
 | [BoxedValue](./boxedvalue/)() | Заполняет соответствующее имя типа. |
+## Поля
+
+| Поле | Описание |
+| --- | --- |
+| [ptr](../../typeinfoptr/ptr/) | Уникальный указатель на объект [TypeInfo](../). |
 ## См. также
 
 * Class [TypeInfo](../)

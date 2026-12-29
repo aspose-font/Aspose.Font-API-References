@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId method"
+title: "طريقة Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId"
 linktitle: "set_PlatformSpecificId"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId. تعيين قيمة PlatformSpecificId في C++."

@@ -1,21 +1,25 @@
 ---
-title: "System::Security::Cryptography::DSASignatureFormatter::SetHashAlgorithm yöntemi"
+title: "System::Security::Cryptography::DSASignatureFormatter::SetHashAlgorithm metodu"
 linktitle: "SetHashAlgorithm"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::DSASignatureFormatter::SetHashAlgorithm yöntemi. C++'ta UYGULANMADI."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::DSASignatureFormatter::SetHashAlgorithm metodu. C++'ta kullanılacak hash algoritmasını ayarlar."
 type: docs
-weight: 200
+weight: 300
 url: /tr/cpp/system.security.cryptography/dsasignatureformatter/sethashalgorithm/
 ---
 ## DSASignatureFormatter::SetHashAlgorithm method
 
 
-UYGULANMADI.
+Kullanılacak özet algoritmasını ayarlar.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureFormatter::SetHashAlgorithm(String strName) override
 ```
 
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| strName | Dize | Hash algoritması adı. "SHA1", "SHA256", "SHA384" veya "SHA512" olmalıdır. |
 
 ## Ayrıca Bakınız
 

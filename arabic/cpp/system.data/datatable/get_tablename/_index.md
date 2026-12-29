@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable::get_TableName طريقة"
+title: "طريقة System::Data::DataTable::get_TableName"
 linktitle: "get_TableName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataTable::get_TableName طريقة. يحصل على اسم الجدول في C++."
+description: "طريقة System::Data::DataTable::get_TableName. يحصل على اسم الجدول في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.data/datatable/get_tablename/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::ToString method"
+title: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::ToString method. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
+description: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::ToString. نظير طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/tostring/
 ## ContentRangeHeaderValue::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::Headers::ContentRangeHeaderValue::ToString() const override

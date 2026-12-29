@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix04 metodo"
 linktitle: "get_Matrix04"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix04 metodo. Restituisce un valore nella riga 0 e nella colonna 4 in C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix04 metodo. Restituisce un valore nella 0ª riga e nella 4ª colonna in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing.imaging/colormatrix/get_matrix04/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::set_InnerXml method"
+title: "System::Xml::XmlNode::set_InnerXml طريقة"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::set_InnerXml method. يضبط الترميز الذي يمثل فقط العقد الفرعية لهذه العقدة في C++."
+description: "System::Xml::XmlNode::set_InnerXml طريقة. يحدد الترميز الذي يمثل فقط العقد الفرعية لهذه العقدة في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.xml/xmlnode/set_innerxml/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_InnerXml(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

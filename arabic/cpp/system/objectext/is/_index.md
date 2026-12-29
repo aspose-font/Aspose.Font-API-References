@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::ObjectExt::Is"
-linktitle: "هو"
+linktitle: "هل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectExt::Is. تنفذ ترجمة المشغل ''is''. تخصيص للثابت النصي في C++."
+description: "طريقة System::ObjectExt::Is. تنفّذ ترجمة العامل ''is''. تخصيص للثابت النصي في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system/objectext/is/
 ---
 ## ObjectExt::Is(const char16_t *) method
@@ -19,7 +19,7 @@ template<class T> static bool System::ObjectExt::Is(const char16_t *str)
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ template<class T> static bool System::ObjectExt::Is(const char16_t *str)
 ## ObjectExt::Is(const ExceptionWrapper\<U\>\&) method
 
 
-ينفّذ ترجمة العامل 'is'. تخصيص لأنواع غلاف الاستثناء.
+يُنفّذ ترجمة عامل 'is'. تخصيص لأنواع غلاف الاستثناء.
 
 ```cpp
 template<class T,class U> static std::enable_if<IsExceptionWrapper<T>::value, bool>::type System::ObjectExt::Is(const ExceptionWrapper<U> &obj)
@@ -46,11 +46,11 @@ template<class T,class U> static std::enable_if<IsExceptionWrapper<T>::value, bo
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const ExceptionWrapper\<U\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const ExceptionWrapper\<U\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -65,7 +65,7 @@ template<class T,class U> static std::enable_if<IsExceptionWrapper<T>::value, bo
 ## ObjectExt::Is(const Nullable\<U\>\&) method
 
 
-تنفذ ترجمة المشغل 'is'. تخصيص لنوع [Nullable](../../nullable/).
+تنفّذ ترجمة العامل 'is'. تخصيص للنوع [Nullable](../../nullable/).
 
 ```cpp
 template<class T,class U> static bool System::ObjectExt::Is(const Nullable<U> &value)
@@ -74,7 +74,7 @@ template<class T,class U> static bool System::ObjectExt::Is(const Nullable<U> &v
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -93,35 +93,7 @@ template<class T,class U> static bool System::ObjectExt::Is(const Nullable<U> &v
 ## ObjectExt::Is(const Object\&) method
 
 
-ينفّذ ترجمة العامل 'is'. تخصيص للأنواع القيمية.
-
-```cpp
-template<class T> static std::enable_if<std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | النوع الهدف. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| obj | const Object\& | [Object](../../object/) لاختبار المشغل 'is'. |
-
-### ReturnValue
-
-صحيح إذا كان 'is' يُعيد true، وإلا false.
-
-## انظر أيضًا
-
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const Object\&) method
-
-
-ينفّذ ترجمة العامل 'is'. تخصيص للأنواع غير القابلة للتحويل.
+يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع غير القابلة للتحويل.
 
 ```cpp
 template<class T> static std::enable_if<!std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
@@ -130,11 +102,11 @@ template<class T> static std::enable_if<!std::is_convertible<T, Object>::value, 
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const Object\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const Object\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -146,23 +118,51 @@ template<class T> static std::enable_if<!std::is_convertible<T, Object>::value, 
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const SmartPtr\<Object\>\&) method
+## ObjectExt::Is(const Object\&) method
 
 
-يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القابلة للإلغاء.
+يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القيمية.
 
 ```cpp
-template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const Object\& | [Object](../../object/) لاختبار العامل 'is'. |
+
+### ReturnValue
+
+صحيح إذا كان 'is' يُعيد true، وإلا false.
+
+## انظر أيضًا
+
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const SmartPtr\<Object\>\&) method
+
+
+يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القابلة للتعبئة بدون تعريف عامل ==.
+
+```cpp
+template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع الهدف. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -187,11 +187,11 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -207,20 +207,20 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 ## ObjectExt::Is(const SmartPtr\<Object\>\&) method
 
 
-يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القابلة للتعبئة بدون تعريف عامل ==.
+يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القابلة للعدم.
 
 ```cpp
-template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -230,34 +230,6 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const SmartPtr\<U\>\&) method
-
-
-ينفّذ ترجمة العامل 'is'. تخصيص لأنواع المؤشرات.
-
-```cpp
-template<class T,class U> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<U> &obj)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | النوع الهدف. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| obj | const SmartPtr\<U\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
-
-### ReturnValue
-
-صحيح إذا كان 'is' يُعيد true، وإلا false.
-
-## انظر أيضًا
-
-* Class [SmartPtr](../../smartptr/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -273,12 +245,40 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 | U | نوع الكائن المشار إليه. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SmartPtr\<U\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const SmartPtr\<U\>\& | [Object](../../object/) لاختبار العامل 'is'. |
+
+### ReturnValue
+
+صحيح إذا كان 'is' يُعيد true، وإلا false.
+
+## انظر أيضًا
+
+* Class [SmartPtr](../../smartptr/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const SmartPtr\<U\>\&) method
+
+
+يُنفّذ ترجمة عامل 'is'. تخصيص لأنواع المؤشرات.
+
+```cpp
+template<class T,class U> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<U> &obj)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع الهدف. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| obj | const SmartPtr\<U\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -293,7 +293,7 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 ## ObjectExt::Is(const SmartPtr\<V\>\&) method
 
 
-يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القيمية المُعبأة إلى الواجهات.
+يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القيمية المعبأة إلى الواجهات.
 
 ```cpp
 template<class T,class V> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!std::is_same<V, Object>::value, bool>::type System::ObjectExt::Is(const SmartPtr<V> &obj)
@@ -302,12 +302,12 @@ template<class T,class V> static std::enable_if<System::IsBoxable<T>::value &&!I
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 | V | نوع الكائن المشار إليه. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SmartPtr\<V\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const SmartPtr\<V\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -323,7 +323,7 @@ template<class T,class V> static std::enable_if<System::IsBoxable<T>::value &&!I
 ## ObjectExt::Is(const T\&) method
 
 
-ينفّذ ترجمة العامل 'is'. تخصيص للأنواع القابلة للتعبئة (القيمية) التي هي بالضبط ذلك.
+يُنفّذ ترجمة عامل 'is'. تخصيص للأنواع القابلة للتعبئة (القيمية) وهو ما يعني أنها كذلك.
 
 ```cpp
 template<class T> static std::enable_if<System::IsBoxable<T>::value, bool>::type System::ObjectExt::Is(const T &obj)
@@ -332,11 +332,11 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value, bool>::type
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const T\& | [Object](../../object/) لاختبار المشغل 'is'. مُهمل. |
+| obj | const T\& | [Object](../../object/) لاختبار العامل 'is'. مُهمل. |
 
 ### ReturnValue
 
@@ -350,21 +350,21 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value, bool>::type
 ## ObjectExt::Is(const U\&) method
 
 
-ينفّذ ترجمة العامل 'is'. تخصيص لأنواع المؤشرات المُحسّنة للفئات 'final'.
+يُنفّذ ترجمة عامل 'is'. تخصيص لأنواع المؤشرات.
 
 ```cpp
-template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
+template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&!std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 | U | النوع المختبر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const U\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const U\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -379,21 +379,21 @@ template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::
 ## ObjectExt::Is(const U\&) method
 
 
-ينفّذ ترجمة العامل 'is'. تخصيص لأنواع المؤشرات.
+يُنفّذ ترجمة عامل 'is'. تخصيص لأنواع المؤشرات محسّن للفئات 'final'.
 
 ```cpp
-template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&!std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
+template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 | U | النوع المختبر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const U\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const U\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -417,12 +417,12 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 | U | نوع الكائن المشار إليه. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const WeakPtr\<U\>\& | [Object](../../object/) لاختبار المشغل 'is'. |
+| obj | const WeakPtr\<U\>\& | [Object](../../object/) لاختبار العامل 'is'. |
 
 ### ReturnValue
 
@@ -446,11 +446,11 @@ template<class T> static bool System::ObjectExt::Is(int32_t value)
 
 | معامل | الوصف |
 | --- | --- |
-| T | النوع الهدف. |
+| T | نوع الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | ثابت عدد صحيح. |
+| القيمة | int32_t | ثابت عدد صحيح. |
 
 ### ReturnValue
 

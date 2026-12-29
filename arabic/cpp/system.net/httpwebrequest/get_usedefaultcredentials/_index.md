@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/get_usedefaultcredentials/
 ## HttpWebRequest::get_UseDefaultCredentials method
 
 
-يحصل على قيمة تشير إلى ما إذا كانت الخاصية 'Credential' مساوية للخاصية 'DefaultCredentials'.
+يحصل على قيمة تشير إلى ما إذا كانت خاصية 'Credential' مساوية لخاصية 'DefaultCredentials'.
 
 ```cpp
 bool System::Net::HttpWebRequest::get_UseDefaultCredentials() override

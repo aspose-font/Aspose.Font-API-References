@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::DynamicWeakPtr::DynamicWeakPtr"
+title: "System::DynamicWeakPtr::DynamicWeakPtr مُنشئ"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::DynamicWeakPtr::DynamicWeakPtr. يبني نسخة من المؤشر الذكي في C++."
+description: "System::DynamicWeakPtr::DynamicWeakPtr مُنشئ. ينشئ نسخة من المؤشر الذكي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/dynamicweakptr/dynamicweakptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/dynamicweakptr/dynamicweakptr/
 ## DynamicWeakPtr::DynamicWeakPtr(const DynamicWeakPtr_\&) constructor
 
 
-ينشئ نسخة بنائية من المؤشر الذكي.
+ينشئ المؤشر الذكي عبر النسخ.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWeakPtr_ &ptr)
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | const DynamicWeakPtr_\& | مؤشر ذكي لنسخ معلومات العنصر المشار إليه من. |
+| ptr | const DynamicWeakPtr_\& | مؤشر ذكي لنسخ معلومات الـ pointee منه. |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 ## DynamicWeakPtr::DynamicWeakPtr(const SmartPtr\<Q\>\&) constructor
 
 
-ينشئ نسخة بنائية من المؤشر الذكي.
+ينشئ المؤشر الذكي عبر النسخ.
 
 ```cpp
 template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr<Q> &x)
@@ -39,22 +39,21 @@ template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPt
 
 | معامل | الوصف |
 | --- | --- |
-| Q | نوع العنصر المشار إليه من مؤشر المصدر. |
+| Q | نوع العنصر المشار إليه بواسطة المؤشر المصدر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | مؤشر ذكي لنسخ معلومات العنصر المشار إليه من. |
+| x | const SmartPtr\<Q\>\& | مؤشر ذكي لنسخ معلومات الـ pointee منه. |
 
 ## انظر أيضًا
 
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::DynamicWeakPtr(const SmartPtr_\&) constructor
 
 
-ينشئ نسخة بنائية من المؤشر الذكي.
+ينشئ المؤشر الذكي عبر النسخ.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ &ptr)
@@ -63,7 +62,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | const SmartPtr_\& | مؤشر ذكي لنسخ معلومات العنصر المشار إليه من. |
+| ptr | const SmartPtr_\& | مؤشر ذكي لنسخ معلومات الـ pointee منه. |
 
 ## انظر أيضًا
 
@@ -94,7 +93,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(Pointee_ *object
 ## DynamicWeakPtr::DynamicWeakPtr(SmartPtr_\&&) constructor
 
 
-ينشئ نسخة بنائية من المؤشر الذكي باستخدام النقل.
+ينشئ المؤشر الذكي عبر النقل.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
@@ -103,7 +102,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | SmartPtr_\&& | مؤشر ذكي لنقل معلومات العنصر المشار إليه من. يصبح غير قابل للاستخدام بعد الاستدعاء. |
+| x | SmartPtr_\&& | مؤشر ذكي لنقل معلومات الـ pointee منه. يصبح غير قابل للاستخدام بعد الاستدعاء. |
 
 ## انظر أيضًا
 

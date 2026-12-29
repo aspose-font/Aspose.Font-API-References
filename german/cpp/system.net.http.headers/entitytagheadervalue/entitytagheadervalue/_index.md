@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue Konstruktor"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue-Konstruktor"
 linktitle: "EntityTagHeaderValue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue-Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/entitytagheadervalue/entitytagheadervalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/entitytagheadervalue/entitytagheadervalue/
 ## EntityTagHeaderValue::EntityTagHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String tag)
@@ -19,7 +19,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Tag | String | Eine String-Darstellung einer EntityTagHeaderValue-Instanz. |
+| Tag | String | Eine String-Darstellung einer EntityTagHeaderValue-Klasseninstanz. |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 ## EntityTagHeaderValue::EntityTagHeaderValue(String, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String tag, bool isWeak)
@@ -39,7 +39,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Tag | String | Eine String-Darstellung einer EntityTagHeaderValue-Instanz. |
+| Tag | String | Eine String-Darstellung einer EntityTagHeaderValue-Klasseninstanz. |
 | isWeak | bool | Ein Wert, der angibt, ob die aktuelle Instanz ein schwacher Validator ist. |
 
 ## Siehe auch

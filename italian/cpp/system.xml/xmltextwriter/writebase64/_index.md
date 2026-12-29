@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteBase64 metodo"
 linktitle: "WriteBase64"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::WriteBase64 metodo. Codifica i byte binari specificati in base64 e scrive il testo risultante in C++."
+description: "System::Xml::XmlTextWriter::WriteBase64 metodo. Codifica i byte binari specificati come base64 e scrive il testo risultante in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml/xmltextwriter/writebase64/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteBase64(ArrayPtr<uint8_t> buffer, int32_t i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) array da codificare. |
+| buffer | ArrayPtr\<uint8_t\> | Array di [Byte](../../../system/byte/) da codificare. |
 | indice | int32_t | La posizione all'interno del buffer che indica l'inizio dei byte da scrivere. |
 | count | int32_t | Il numero di byte da scrivere. |
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlEntityReference::get_Value"
+title: "System::Xml::XmlEntityReference::get_Value metodo"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlEntityReference::get_Value. Restituisce il valore del nodo in C++."
+description: "System::Xml::XmlEntityReference::get_Value metodo. Restituisce il valore del nodo in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlentityreference/get_value/

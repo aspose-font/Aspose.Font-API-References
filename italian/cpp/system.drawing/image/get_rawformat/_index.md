@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_RawFormat metodo"
 linktitle: "get_RawFormat"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Image::get_RawFormat. Restituisce il formato file dell'immagine rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Image::get_RawFormat method. Restituisce il formato file dell'immagine rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing/image/get_rawformat/

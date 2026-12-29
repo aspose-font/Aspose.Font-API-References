@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/idnmapping/get_allowunassigned/
 ## IdnMapping::get_AllowUnassigned method
 
 
-Obtient le drapeau indiquant si des points de code non assignés sont utilisés dans les opérations.
+Obtient le drapeau qui indique si des points de code non assignés sont utilisés dans les opérations.
 
 ```cpp
 bool System::Globalization::IdnMapping::get_AllowUnassigned() const

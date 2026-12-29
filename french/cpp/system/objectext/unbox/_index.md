@@ -1,12 +1,96 @@
 ---
-title: "méthode System::ObjectExt::Unbox"
+title: "Méthode System::ObjectExt::Unbox"
 linktitle: "Déballer"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::ObjectExt::Unbox. Déballe les types valeur après les avoir convertis en Object. Implémentation pour les types enum en C++."
+description: "Méthode System::ObjectExt::Unbox. Déballe les valeurs de chaîne en C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /fr/cpp/system/objectext/unbox/
 ---
+## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
+
+
+Déboxe les valeurs chaîne.
+
+```cpp
+String System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer |
+
+### ReturnValue
+
+[String](../../string/) representation of boxed string, can be null if boxed string was null.
+
+## Voir aussi
+
+* Class [String](../../string/)
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
+
+
+Déballe les types valeur après les avoir convertis en [Object](../../object/). Implémentation pour les types non enum et non nullable.
+
+```cpp
+template<class T> static std::enable_if<!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type valeur. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer. |
+
+### ReturnValue
+
+Valeur déballée.
+
+## Voir aussi
+
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
+
+
+Déballe les types valeur après les avoir convertis en [Object](../../object/). Implémentation pour les types non enum et non nullable.
+
+```cpp
+template<class T> static std::enable_if<!std::is_enum<T>::value &&detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type valeur. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer. |
+
+### ReturnValue
+
+Valeur déballée.
+
+## Voir aussi
+
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
 
 
@@ -36,118 +120,6 @@ template<typename T> static std::enable_if<std::is_enum<T>::value, T>::type Syst
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
-
-
-Déballe les types valeur après les avoir convertis en [Object](../../object/). Implémentation pour les types non-enum et non-nullables.
-
-```cpp
-template<class T> static std::enable_if<!std::is_enum<T>::value &&detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type valeur. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer. |
-
-### ReturnValue
-
-Valeur déballée.
-
-## Voir aussi
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
-
-
-Déballe les types valeur après les avoir convertis en [Object](../../object/). Implémentation pour les types non-enum et non-nullables.
-
-```cpp
-template<class T> static std::enable_if<!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type valeur. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer. |
-
-### ReturnValue
-
-Valeur déballée.
-
-## Voir aussi
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
-
-
-Déboîte les valeurs de chaîne.
-
-```cpp
-String System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
-```
-
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer |
-
-### ReturnValue
-
-[String](../../string/) representation of boxed string, can be null if boxed string was null.
-
-## Voir aussi
-
-* Class [String](../../string/)
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Unbox(E) method
-
-
-Déboîte les types enum en entier.
-
-```cpp
-template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::numeric_limits<T>::is_integer, T>::type System::ObjectExt::Unbox(E e)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type entier de destination. |
-| E | Type enum source. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| e | E | Valeur à déballer. |
-
-### ReturnValue
-
-Représentation entière de l’enum.
-
-## Voir aussi
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::Unbox(E) method
 
 
@@ -160,16 +132,44 @@ template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::is
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type enum de destination. |
-| E | Type enum source. |
+| T | type enum de destination. |
+| E | type enum source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| e | E | Valeur à déballer. |
+| e | E | Valeur à désencapsuler. |
 
 ### ReturnValue
 
-Valeur d’enum convertie.
+Valeur d'énumération convertie.
+
+## Voir aussi
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Unbox(E) method
+
+
+Déboxe les types enum en entier.
+
+```cpp
+template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::numeric_limits<T>::is_integer, T>::type System::ObjectExt::Unbox(E e)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type entier de destination. |
+| E | type enum source. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| e | E | Valeur à désencapsuler. |
+
+### ReturnValue
+
+Représentation entière de l'énumération.
 
 ## Voir aussi
 

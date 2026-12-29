@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_GreenYellow Methode"
 linktitle: "get_GreenYellow"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_GreenYellow Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFADFF2F ist, in C++."
+description: "System::Drawing::Brushes::get_GreenYellow Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFADFF2F in C++ ist."
 type: docs
 weight: 5300
 url: /de/cpp/system.drawing/brushes/get_greenyellow/

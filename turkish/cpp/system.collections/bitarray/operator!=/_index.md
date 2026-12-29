@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::BitArray::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "System::Collections::BitArray::operator!= yöntemi. C++'ta bit düzeyinde karşılaştırma operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::BitArray::operator!= yöntemi. C++'da bit düzeyinde karşılaştırma operatörü."
 type: docs
 weight: 1500
 url: /tr/cpp/system.collections/bitarray/operator!=/
@@ -19,15 +19,14 @@ bool System::Collections::BitArray::operator!=(const BitArray &other) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | const BitArray\& | Sağ taraf operandı. |
+| diğer | const BitArray\& | RHS işlenen. |
 
 ### ReturnValue
 
-Eğer boyutlar ve tüm bitler eşleşiyorsa false, aksi takdirde true.
+Boyutlar ve tüm bitler eşleşiyorsa false, aksi takdirde true.
 
 ## Ayrıca Bakınız
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

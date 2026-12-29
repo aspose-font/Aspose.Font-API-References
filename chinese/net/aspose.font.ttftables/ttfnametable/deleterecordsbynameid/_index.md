@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfnametable/deleterecordsbynameid/
 ---
 ## TtfNameTable.DeleteRecordsByNameId method
 
-删除所有与传入 nameId 参数相关的记录。
+删除所有与传入 nameId 参数相关的记录
 
 ```csharp
 public void DeleteRecordsByNameId(NameId nameId)
@@ -16,9 +16,9 @@ public void DeleteRecordsByNameId(NameId nameId)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nameId | NameId | 名称标识符、逻辑字符串类别，由[`NameId`](../../ttfnametable.nameid/) 枚举指定 |
+| nameId | NameId | 名称标识符、逻辑字符串类别，由 [`NameId`](../../ttfnametable.nameid/) 枚举指定 |
 
-### 另见
+### 另请参阅
 
 * enum [NameId](../../ttfnametable.nameid/)
 * class [TtfNameTable](../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::Equals-Methode"
-linktitle: "Gleich"
+title: "Aspose::Font::Glyphs::GlyphId::Equals Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphId::Equals-Methode. Gibt true zurück, wenn zwei Glyph-IDs nicht gleich sind in C++."
+description: "Aspose::Font::Glyphs::GlyphId::Equals Methode. Gibt true zurück, wenn zwei Glyph-IDs in C++ nicht gleich sind."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.glyphs/glyphid/equals/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyphid/equals/
 ## GlyphId::Equals method
 
 
-Gibt true zurück, wenn zwei Glyph‑IDs nicht gleich sind.
+Gibt true zurück, wenn zwei Glyph-IDs nicht gleich sind.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphId::Equals(System::SharedPtr<System::Object> obj) override
@@ -19,11 +19,11 @@ bool Aspose::Font::Glyphs::GlyphId::Equals(System::SharedPtr<System::Object> obj
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | Identifier zum Vergleich mit [Glyph](../../glyph/). |
+| obj | System::SharedPtr\<System::Object\> | [Glyph](../../glyph/) Bezeichner zum Vergleichen mit. |
 
 ### ReturnValue
 
-Vergleichsergebnis.
+Ergebnis des Vergleichs.
 
 ## Siehe auch
 

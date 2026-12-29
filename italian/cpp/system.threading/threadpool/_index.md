@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::ThreadPool classe"
+title: "Classe System::Threading::ThreadPool"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::ThreadPool classe. API del pool di thread che consente di inserire lavori nella coda da leggere da un pool di thread di lavoro. Questo è un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso in alcun modo in C++."
+description: "Classe System::Threading::ThreadPool. API del pool di thread che consente di inserire lavori nella coda da leggere da un pool di thread di lavoro. Si tratta di un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di questo tipo in alcun modo in C++."
 type: docs
-weight: 1300
+weight: 1600
 url: /it/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -24,7 +24,7 @@ class ThreadPool : public System::Object
 | static [GetInstance](./getinstance/)() | Informazioni RTTI. |
 | static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | Ottiene il numero massimo di thread concorrenti. |
 | static [GetMinThreads](./getminthreads/)(int\&, int\&) | Ottiene il numero minimo di thread creati dal pool. |
-| static [JoinAllThreads](./joinallthreads/)() | Unisce tutti i thread posseduti. Attende indefinitamente. |
+| static [JoinAllThreads](./joinallthreads/)() | Unisce tutti i thread posseduti. Attende all'infinito. |
 | [operator=](./operator=/)(const ThreadPool\&) | Nessuna copia. |
 | static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Inserisce l'elemento di lavoro nella coda, presente con un callback senza parametri. |
 | static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Inserisce l'elemento di lavoro nella coda, presente con un callback senza parametri. |

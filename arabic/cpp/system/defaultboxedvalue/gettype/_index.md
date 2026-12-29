@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DefaultBoxedValue::GetType"
+title: "System::DefaultBoxedValue::GetType طريقة"
 linktitle: "GetType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DefaultBoxedValue::GetType. يحصل على النوع الفعلي للكائن في C++."
+description: "System::DefaultBoxedValue::GetType طريقة. يحصل على النوع الفعلي للكائن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/defaultboxedvalue/gettype/

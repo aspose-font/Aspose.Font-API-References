@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse metodu"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse metodu. Geçilen bir dizeyi C++'da ContentDispositionHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse yöntemi. Geçilen bir dizeyi C++'ta ContentDispositionHeaderValue sınıfının bir örneğine dönüştürmeyi dener."
 type: docs
 weight: 2400
 url: /tr/cpp/system.net.http.headers/contentdispositionheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/contentdispositionheadervalue/tryparse/
 ## ContentDispositionHeaderValue::TryParse method
 
 
-Geçilen bir dizeyi [ContentDispositionHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
+Geçilen bir dizeyi [ContentDispositionHeaderValue](../) sınıfının bir örneğine dönüştürmeyi dener.
 
 ```cpp
 static bool System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse(String input, System::SharedPtr<ContentDispositionHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse(
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

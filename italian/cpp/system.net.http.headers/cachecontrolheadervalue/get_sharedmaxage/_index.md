@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge metodo"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge method"
 linktitle: "get_SharedMaxAge"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge metodo. Ottiene il valore di età massima condivisa in secondi che sovrascrive la direttiva ''max-age'' nell'intestazione ''Cache-Control'' o l'intestazione ''Expires'' per una cache condivisa in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge method. Restituisce il valore di età massima condivisa in secondi che sovrascrive la direttiva ''max-age'' nell''header ''Cache-Control'' o l''header ''Expires'' per una cache condivisa in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_sharedmaxage/
@@ -19,7 +19,7 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_Shar
 
 ### ReturnValue
 
-Il valore di età massima condivisa in secondi che sovrascrive la direttiva 'max-age' nell'intestazione 'Cache-Control'. intestazione o l'intestazione 'Expires' per una cache condivisa.
+Il valore di età massima condivisa in secondi che sovrascrive la direttiva 'max-age' nell'header 'Cache-Control' o l'header 'Expires' per una cache condivisa.
 
 ## Vedi anche
 

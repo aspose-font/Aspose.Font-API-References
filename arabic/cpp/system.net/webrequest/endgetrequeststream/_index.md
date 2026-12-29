@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebRequest::EndGetRequestStream"
+title: "System::Net::WebRequest::EndGetRequestStream طريقة"
 linktitle: "EndGetRequestStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::EndGetRequestStream. تنتظر حتى يكتمل العملية غير المتزامنة المحددة للحصول على تدفق في C++."
+description: "System::Net::WebRequest::EndGetRequestStream طريقة. ينتظر حتى تكتمل العملية غير المتزامنة المحددة للحصول على تدفق في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/webrequest/endgetrequeststream/

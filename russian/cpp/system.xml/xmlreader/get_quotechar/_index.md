@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::get_QuoteChar"
+title: "System::Xml::XmlReader::get_QuoteChar метод"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::get_QuoteChar. При переопределении в производном классе возвращает символ кавычки, используемый для заключения значения узла атрибута в C++."
+description: "System::Xml::XmlReader::get_QuoteChar метод. При переопределении в производном классе получает символ кавычки, используемый для заключения значения узла атрибута в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml/xmlreader/get_quotechar/
@@ -19,7 +19,7 @@ virtual char16_t System::Xml::XmlReader::get_QuoteChar()
 
 ### ReturnValue
 
-Символ кавычки (\" or ') используемый для заключения значения узла атрибута.
+Символ кавычки (\" or ') , используемый для заключения значения узла атрибута.
 
 ## См. также
 

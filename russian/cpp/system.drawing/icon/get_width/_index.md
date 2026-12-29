@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/icon/get_width/
 ## Icon::get_Width method
 
 
-Возвращает ширину иконки.
+Возвращает ширину значка.
 
 ```cpp
 int32_t System::Drawing::Icon::get_Width() const

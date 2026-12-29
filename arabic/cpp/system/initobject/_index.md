@@ -1,16 +1,16 @@
 ---
-title: "الطريقة System::InitObject"
+title: "طريقة System::InitObject"
 linktitle: "تهيئة الكائن"
 second_title: "Aspose.Font لـ C++"
-description: "الطريقة System::InitObject. تبدأ تهيئة كائن بملكية مشتركة في C++."
+description: "طريقة System::InitObject. يبدأ تهيئة كائن بملكية مشتركة في C++."
 type: docs
-weight: 21900
+weight: 23600
 url: /ar/cpp/system/initobject/
 ---
 ## System::InitObject method
 
 
-تبدأ تهيئة كائن بملكية مشتركة.
+يبدأ تهيئة كائن بملكية مشتركة.
 
 ```cpp
 template<typename T> Details::ObjectBuilder<T, SharedPtr<T>> System::InitObject(const SharedPtr<T> &object)

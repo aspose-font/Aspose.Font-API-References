@@ -1,6 +1,6 @@
 ---
 title: "System::Runtime::Serialization::IFormatterConverter::Convert méthode"
-linktitle: "Convert"
+linktitle: "Convertir"
 second_title: "Aspose.Font pour C++"
 description: "System::Runtime::Serialization::IFormatterConverter::Convert méthode. Informations RTTI en C++."
 type: docs
@@ -28,11 +28,10 @@ La valeur convertie.
 ## Remarques
 
 
-Convertit une valeur en le [System::TypeInfo](../../../system/typeinfo/) spécifié.
+Convertit une valeur vers le [System::TypeInfo](../../../system/typeinfo/) donné.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -40,7 +39,7 @@ Convertit une valeur en le [System::TypeInfo](../../../system/typeinfo/) spécif
 ## IFormatterConverter::Convert(System::SharedPtr\<Object\>, TypeCode) method
 
 
-Convertit une valeur en le [System::TypeCode](../../../system/typecode/) spécifié.
+Convertit une valeur vers le [System::TypeCode](../../../system/typecode/) donné.
 
 ```cpp
 virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConverter::Convert(System::SharedPtr<Object> value, TypeCode typeCode)=0
@@ -59,7 +58,6 @@ La valeur convertie.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

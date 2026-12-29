@@ -10,10 +10,10 @@ url: /fr/cpp/aspose.font.glyphs/glyphstringid/set_value/
 ## GlyphStringId::set_Value method
 
 
-Définit la valeur de la chaîne.
+Définit la valeur de chaîne.
 
 ```cpp
-void Aspose::Font::Glyphs::GlyphStringId::set_Value(System::String value)
+void Aspose::Font::Glyphs::GlyphStringId::set_Value(const System::String &value)
 ```
 
 ## Voir aussi

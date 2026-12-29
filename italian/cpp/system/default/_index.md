@@ -1,34 +1,16 @@
 ---
 title: "System::Default metodo"
-linktitle: "Predefinito"
+linktitle: "Default"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Default. Restituisce il riferimento all'unica istanza costruita con il costruttore predefinito del tipo di eccezione in C++."
+description: "System::Default metodo. Restituisce il riferimento all'unica istanza costruita di default del tipo non-eccezione in C++."
 type: docs
-weight: 16300
+weight: 17800
 url: /it/cpp/system/default/
 ---
 ## System::Default() method
 
 
-Restituisce il riferimento all'unica istanza costruita con il costruttore predefinito del tipo di eccezione.
-
-```cpp
-template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::type System::Default()
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | Il tipo la cui istanza viene restituita |
-
-## Vedi anche
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::Default() method
-
-
-Restituisce il riferimento all'unica istanza costruita con il costruttore predefinito del tipo non eccezione.
+Restituisce il riferimento all'unica istanza costruita di default del tipo non-eccezione.
 
 ```cpp
 template<typename T> std::enable_if<!IsExceptionWrapper<T>::value, constT &>::type System::Default()
@@ -37,7 +19,25 @@ template<typename T> std::enable_if<!IsExceptionWrapper<T>::value, constT &>::ty
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Il tipo la cui istanza viene restituita |
+| T | Il tipo la cui istanza è restituita |
+
+## Vedi anche
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::Default() method
+
+
+Restituisce il riferimento all'unica istanza creata con costruttore predefinito del tipo di eccezione.
+
+```cpp
+template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::type System::Default()
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Il tipo la cui istanza è restituita |
 
 ## Vedi anche
 

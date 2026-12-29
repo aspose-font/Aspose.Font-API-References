@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevalueheadervalue/get_value/
 ## NameValueHeaderValue::get_Value method
 
 
-Ermittelt den Wert der aktuellen Instanz.
+Ermittelt einen Wert der aktuellen Instanz.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::get_Value()

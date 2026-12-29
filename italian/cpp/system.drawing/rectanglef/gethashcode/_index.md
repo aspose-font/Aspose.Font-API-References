@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::RectangleF::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::RectangleF::GetHashCode metodo. Restituisce un codice hash dell'oggetto corrente in C++."
 type: docs

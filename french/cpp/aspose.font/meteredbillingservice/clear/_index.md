@@ -1,6 +1,6 @@
 ---
 title: "Méthode Clear de Aspose::Font::MeteredBillingService"
-linktitle: "Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode Clear de la classe Aspose::Font::MeteredBillingService en C++."
 type: docs

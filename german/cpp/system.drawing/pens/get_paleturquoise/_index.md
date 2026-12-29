@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_paleturquoise/
 ## Pens::get_PaleTurquoise method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFAFEEEE hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFAFEEEE hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PaleTurquoise()

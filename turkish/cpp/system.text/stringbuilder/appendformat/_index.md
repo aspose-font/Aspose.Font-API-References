@@ -1,8 +1,8 @@
 ---
 title: "System::Text::StringBuilder::AppendFormat yöntemi"
 linktitle: "AppendFormat"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::AppendFormat yöntemi. Biçimlendirilmiş dizeyi C++'ta oluşturucuya ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::AppendFormat yöntemi. C++'da biçimlendirilmiş dizeyi builder'a ekler."
 type: docs
 weight: 400
 url: /tr/cpp/system.text/stringbuilder/appendformat/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text/stringbuilder/appendformat/
 ## StringBuilder::AppendFormat(const SharedPtr\<IFormatProvider\>\&, const String\&, const TArgs\&...) method
 
 
-Builder'a biçimlendirilmiş dize ekler.
+Biçimlendirilmiş dizeyi yapıcıya ekler.
 
 ```cpp
 template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(const SharedPtr<IFormatProvider> &fp, const String &format, const TArgs &... args)
@@ -23,17 +23,16 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fp | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı; yok sayıldı. |
+| fp | const SharedPtr\<IFormatProvider\>\& | Biçim sağlayıcı; yok sayılır. |
 | biçim | const String\& | Biçim dizesi. |
 | args | const TArgs\&... | Biçim dizesi konumlarına eklenecek argümanlar. |
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFormatProvider](../../../system/iformatprovider/)
 * Class [String](../../../system/string/)
@@ -43,7 +42,7 @@ Bu gösterici.
 ## StringBuilder::AppendFormat(const String\&, const TArgs\&...) method
 
 
-Builder'a biçimlendirilmiş dize ekler.
+Biçimlendirilmiş dizeyi yapıcıya ekler.
 
 ```cpp
 template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(const String &format, const TArgs &... args)
@@ -61,11 +60,10 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

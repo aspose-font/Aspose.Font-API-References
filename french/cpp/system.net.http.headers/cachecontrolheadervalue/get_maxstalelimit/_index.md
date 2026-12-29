@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstalelimit/
 ## CacheControlHeaderValue::get_MaxStaleLimit method
 
 
-Obtient la valeur en secondes qui détermine la période pendant laquelle le client acceptera les réponses expirées.
+Obtient la valeur en secondes qui détermine la durée pendant laquelle le client acceptera les réponses expirées.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit()

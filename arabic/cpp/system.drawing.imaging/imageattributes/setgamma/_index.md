@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetGamma طريقة"
+title: "طريقة System::Drawing::Imaging::ImageAttributes::SetGamma"
 linktitle: "SetGamma"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ImageAttributes::SetGamma. غير مطبق في C++."
+description: "طريقة System::Drawing::Imaging::ImageAttributes::SetGamma. غير مُنفَّذة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing.imaging/imageattributes/setgamma/

@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filesysteminfo/set_creationtime/
 ## FileSystemInfo::set_CreationTime method
 
 
-Imposta l'ora di creazione dell'entità rappresentata dall'oggetto corrente come ora locale.
+Imposta la data di creazione dell'entità rappresentata dall'oggetto corrente in ora locale.
 
 ```cpp
 void System::IO::FileSystemInfo::set_CreationTime(DateTime value)

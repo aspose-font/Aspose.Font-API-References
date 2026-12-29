@@ -2,7 +2,7 @@
 title: "System::Decimal::ToByte метод"
 linktitle: "ToByte"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::ToByte метод. Преобразует значение Decimal в беззнаковое 8-битное целое значение в C++."
+description: "System::Decimal::ToByte метод. Преобразует значение Decimal в беззнаковое 8‑битное целое значение в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system/decimal/tobyte/
@@ -18,7 +18,6 @@ static uint8_t System::Decimal::ToByte(Decimal value)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

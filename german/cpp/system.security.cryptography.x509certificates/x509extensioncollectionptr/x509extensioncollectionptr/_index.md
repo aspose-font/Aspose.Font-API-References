@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr Konstruktor"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr-Konstruktor"
 linktitle: "X509ExtensionCollectionPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr Konstruktor. Null‑Pointer‑Konstruktor in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr-Konstruktor. Null-Pointer-Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/x509extensioncollectionptr/

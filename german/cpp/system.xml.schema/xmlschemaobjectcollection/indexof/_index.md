@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf Methode"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf-Methode"
 linktitle: "IndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf Methode. Gibt den Sammlungsindex zurück, der dem angegebenen XmlSchemaObject in C++ entspricht."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf-Methode. Gibt den Sammlungsindex zurück, der dem angegebenen XmlSchemaObject in C++ entspricht."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemaobjectcollection/indexof/

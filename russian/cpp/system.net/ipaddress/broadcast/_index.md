@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::Broadcast поле"
+title: "Поле System::Net::IPAddress::Broadcast"
 linktitle: "Broadcast"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::Broadcast поле. IPv4 широковещательный адрес в C++."
+description: "Поле System::Net::IPAddress::Broadcast. IPv4 широковещательный адрес в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net/ipaddress/broadcast/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/broadcast/
 ## Broadcast field
 
 
-IPv4‑широковещательный адрес.
+IPv4 широковещательный адрес.
 
 ```cpp
 static System::SharedPtr<IPAddress> System::Net::IPAddress::Broadcast

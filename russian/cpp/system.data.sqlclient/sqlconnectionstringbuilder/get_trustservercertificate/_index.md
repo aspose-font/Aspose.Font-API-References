@@ -19,7 +19,7 @@ bool System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertifi
 
 ### ReturnValue
 
-True если доверенный сертификат сервера предоставлен, иначе false.
+True, если предоставлен доверенный сертификат сервера, иначе false.
 
 ## См. также
 

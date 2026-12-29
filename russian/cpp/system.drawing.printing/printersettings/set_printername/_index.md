@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Printing::PrinterSettings::set_PrinterName"
+title: "System::Drawing::Printing::PrinterSettings::set_PrinterName метод"
 linktitle: "set_PrinterName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PrinterSettings::set_PrinterName. НЕ РЕАЛИЗОВАН в C++."
+description: "метод System::Drawing::Printing::PrinterSettings::set_PrinterName. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.printing/printersettings/set_printername/

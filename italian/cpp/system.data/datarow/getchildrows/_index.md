@@ -1,8 +1,8 @@
 ---
-title: "Metodo GetChildRows di System::Data::DataRow"
+title: "Metodo System::Data::DataRow::GetChildRows"
 linktitle: "GetChildRows"
 second_title: "Aspose.Font per C++"
-description: "Metodo GetChildRows di System::Data::DataRow. Ottiene le righe considerate figlie tramite la relazione specificata in C++."
+description: "Metodo System::Data::DataRow::GetChildRows. Ottiene le righe considerate figlie tramite la relazione specificata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/datarow/getchildrows/
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<System::Data::DataRow>> System::Data::DataRow
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| relation | const System::SharedPtr\<System::Data::DataRelation\>\& | Oggetto di relazione per specificare la relazione riga genitore - riga figlio. |
+| relazione | const System::SharedPtr\<System::Data::DataRelation\>\& | Oggetto Relation per specificare la relazione riga padre - riga figlio. |
 
 ### ReturnValue
 

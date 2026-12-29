@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::MatchCollection classe"
 linktitle: "MatchCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::MatchCollection classe. Collezione di corrispondenze ottenuta applicando ripetutamente l'espressione regolare alla stringa. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Text::RegularExpressions::MatchCollection classe. Collezione di corrispondenze ottenuta applicando ripetutamente l'espressione regolare alla stringa. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.text.regularexpressions/matchcollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/matchcollection/
 ## MatchCollection class
 
 
-Collezione di corrispondenze ottenuta applicando ripetutamente l'espressione regolare alla stringa. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Collezione di corrispondenze ottenuta applicando ripetutamente l'espressione regolare alla stringa. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class MatchCollection : public System::Collections::Generic::List<MatchPtr>

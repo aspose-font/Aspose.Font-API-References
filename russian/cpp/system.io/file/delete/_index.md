@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Delete метод"
+title: "метод System::IO::File::Delete"
 linktitle: "Удалить"
 second_title: "Aspose.Font для C++"
-description: "System::IO::File::Delete метод. Удаляет указанный файл или каталог в C++."
+description: "метод System::IO::File::Delete. Удаляет указанный файл или каталог в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.io/file/delete/
@@ -19,7 +19,7 @@ static void System::IO::File::Delete(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу или каталогу для удаления |
+| path | const String\& | Путь к файлу или каталогу для удаления |
 
 ## См. также
 

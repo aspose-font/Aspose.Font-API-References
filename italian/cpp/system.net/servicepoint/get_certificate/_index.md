@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::ServicePoint::get_Certificate"
+title: "System::Net::ServicePoint::get_Certificate method"
 linktitle: "get_Certificate"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::ServicePoint::get_Certificate. Restituisce un certificato utilizzato dall'istanza corrente in C++."
+description: "System::Net::ServicePoint::get_Certificate method. Restituisce un certificato utilizzato dall'istanza corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net/servicepoint/get_certificate/

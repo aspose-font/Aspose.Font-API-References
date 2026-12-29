@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebClient::DownloadString method"
+title: "System::Net::WebClient::DownloadString metodo"
 linktitle: "DownloadString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebClient::DownloadString. Scarica la risorsa specificata come stringa in C++."
+description: "System::Net::WebClient::DownloadString metodo. Scarica la risorsa specificata come stringa in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net/webclient/downloadstring/
@@ -19,7 +19,7 @@ String System::Net::WebClient::DownloadString(const SharedPtr<Uri> &address) con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | const SharedPtr\<Uri\>\& | L'URI della risorsa. |
+| address | const SharedPtr\<Uri\>\& | L'URI della risorsa. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ String System::Net::WebClient::DownloadString(const String &address) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | const String\& | L'URI della risorsa. |
+| address | const String\\& | L'URI della risorsa. |
 
 ### ReturnValue
 

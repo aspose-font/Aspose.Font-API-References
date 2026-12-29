@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HeaderFunc typedef"
 linktitle: "HeaderFunc"
 second_title: "Aspose.Font для C++"
-description: "Как использовать typedef System::Net::Http::Headers::HeaderFunc в C++."
+description: "Как использовать System::Net::Http::Headers::HeaderFunc typedef в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.net.http.headers/headerfunc/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.net.http.headers/headerfunc/
 
 
 ```cpp
-using System::Net::Http::Headers::HeaderFunc =  System::MulticastDelegate<TResult()>
+using System::Net::Http::Headers::HeaderFunc = System::MulticastDelegate<TResult()>
 ```
 
 ## См. также

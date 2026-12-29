@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_IsNode طريقة"
+title: "System::Xml::Schema::XmlAtomicValue::get_IsNode method"
 linktitle: "get_IsNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_IsNode طريقة. تُرجع قيمة تشير إلى ما إذا كان العنصر أو السمة XML المُتحققة عقدة XPath أو قيمة ذرية في C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_IsNode method. يُرجِع قيمة تُشير إلى ما إذا كان العنصر أو السمة XML المُتحقق منها عقدة XPath أو قيمة ذرية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_isnode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_isnode/
 ## XmlAtomicValue::get_IsNode method
 
 
-تُرجع قيمة تشير إلى ما إذا كان العنصر أو السمة XML المُتحققة عقدة [XPath](../../../system.xml.xpath/) أو قيمة ذرية.
+يُرجِع قيمة تُشير إلى ما إذا كان العنصر أو السمة XML المُتحقق منها عقدة [XPath](../../../system.xml.xpath/) أو قيمة ذرية.
 
 ```cpp
 bool System::Xml::Schema::XmlAtomicValue::get_IsNode() override

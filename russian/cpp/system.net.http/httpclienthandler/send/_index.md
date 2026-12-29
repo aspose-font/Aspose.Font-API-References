@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpClientHandler::Send метод"
-linktitle: "Отправка"
+linktitle: "Send"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::HttpClientHandler::Send метод. Информация RTTI в C++."
 type: docs
@@ -23,7 +23,7 @@ System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpClientHandler::Sen
 
 ### ReturnValue
 
-Сообщение HTTP‑ответа.
+Сообщение HTTP-ответа.
 ## Примечания
 
 

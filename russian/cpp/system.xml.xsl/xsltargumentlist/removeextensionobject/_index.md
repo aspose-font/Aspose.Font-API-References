@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject метод"
+title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject method"
 linktitle: "RemoveExtensionObject"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject метод. Удаляет объект с URI пространства имён из XsltArgumentList в C++."
+description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject method. Удаляет объект с URI пространства имён из XsltArgumentList в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.xsl/xsltargumentlist/removeextensionobject/
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| namespaceUri | const String\& | URI пространства имён, связанный с удаляемым объектом. |
+| namespaceUri | const String\& | URI пространства имён, связанное с объектом для удаления. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(cons
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

@@ -18,9 +18,9 @@ public enum FontSavingFormats
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| TTF | `0` | TTF (TrueType) формат шрифта. |
+| TTF | `0` | Формат шрифта TTF (TrueType). |
 | WOFF | `1` | WOFF (Web Open Font Format). |
 | WOFF2 | `2` | Формат файла WOFF 2.0 |
-| SVG | `3` | SVG(Scalable Vector Graphics) формат шрифта |
-| OTF | `4` | OTF (OpenType) формат шрифта |
+| SVG | `3` | Формат шрифта SVG (Scalable Vector Graphics) |
+| OTF | `4` | Формат шрифта OTF (OpenType) |
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::SortedList::IndexOfValue"
+title: "System::Collections::Generic::SortedList::IndexOfValue طريقة"
 linktitle: "IndexOfValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::SortedList::IndexOfValue. تبحث عن قيمة محددة في C++."
+description: "System::Collections::Generic::SortedList::IndexOfValue طريقة. يبحث عن قيمة محددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.generic/sortedlist/indexofvalue/
@@ -19,11 +19,11 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfValue(TValue 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | TValue | القيمة المراد البحث عنها. |
+| القيمة | TValue | القيمة المراد البحث عنها. |
 
 ### ReturnValue
 
-فهرس أول ظهور للقيمة المحددة أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of the first occurrence of specified value or -1 if not found.
 
 ## انظر أيضًا
 

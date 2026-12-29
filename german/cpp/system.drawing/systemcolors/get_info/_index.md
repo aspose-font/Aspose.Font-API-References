@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_Info Methode"
 linktitle: "get_Info"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SystemColors::get_Info Methode. Gibt ein Color-Objekt zurück, das die Farbe des Hintergrunds des ToolTip's darstellt, in C++."
+description: "System::Drawing::SystemColors::get_Info Methode. Gibt ein Color-Objekt zurück, das die Farbe des Hintergrunds des ToolTip darstellt."
 type: docs
 weight: 2400
 url: /de/cpp/system.drawing/systemcolors/get_info/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/systemcolors/get_info/
 ## SystemColors::get_Info method
 
 
-Gibt ein [Color](../../color/) Objekt zurück, das die Farbe des Hintergrunds des ToolTip's darstellt.
+Gibt ein [Color](../../color/) Objekt zurück, das die Farbe des Hintergrunds des ToolTip darstellt.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Info()

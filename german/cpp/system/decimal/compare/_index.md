@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Compare-Methode"
+title: "System::Decimal::Compare Methode"
 linktitle: "Compare"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Compare-Methode. Bestimmt, ob der von dem ersten Decimal-Objekt dargestellte Wert kleiner, gleich oder größer ist als der von dem zweiten Decimal-Objekt dargestellte Wert in C++."
+description: "System::Decimal::Compare Methode. Bestimmt, ob der von dem ersten Decimal-Objekt dargestellte Wert kleiner, gleich oder größer ist als der von dem zweiten Decimal-Objekt dargestellte Wert in C++."
 type: docs
 weight: 3400
 url: /de/cpp/system/decimal/compare/
@@ -28,7 +28,6 @@ static int System::Decimal::Compare(const Decimal &d1, const Decimal &d2)
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

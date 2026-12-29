@@ -10,7 +10,7 @@ url: /de/cpp/system.io/fileinfo/moveto/
 ## FileInfo::MoveTo method
 
 
-Verschiebt die vom aktuellen Objekt repräsentierte Datei an den angegebenen Ort.
+Verschiebt die durch das aktuelle Objekt repräsentierte Datei an den angegebenen Ort.
 
 ```cpp
 void System::IO::FileInfo::MoveTo(const String &destFileName)

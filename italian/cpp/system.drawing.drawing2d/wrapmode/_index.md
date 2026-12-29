@@ -21,9 +21,9 @@ enum class WrapMode
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Tile | 0 | Ripete il gradiente o la texture. |
-| TileFlipX | 1 | Inverte la texture o il gradiente orizzontalmente e poi ripete la texture o il gradiente. |
-| TileFlipY | 2 | Inverte la texture o il gradiente verticalmente e poi ripete la texture o il gradiente. |
-| TileFlipXY | 3 | Inverte la texture o il gradiente orizzontalmente e verticalmente e poi ripete la texture o il gradiente. |
+| TileFlipX | 1 | Inverte orizzontalmente la texture o il gradiente e poi ripete la texture o il gradiente. |
+| TileFlipY | 2 | Inverte verticalmente la texture o il gradiente e poi ripete la texture o il gradiente. |
+| TileFlipXY | 3 | Inverte orizzontalmente e verticalmente la texture o il gradiente e poi ripete la texture o il gradiente. |
 | Clamp | 4 | Fissa la texture o il gradiente al bordo dell'oggetto. |
 
 ## Vedi anche

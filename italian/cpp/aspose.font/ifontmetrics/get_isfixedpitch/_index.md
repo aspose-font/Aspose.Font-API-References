@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::IFontMetrics::get_IsFixedPitch"
+title: "Aspose::Font::IFontMetrics::get_IsFixedPitch metodo"
 linktitle: "get_IsFixedPitch"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::IFontMetrics::get_IsFixedPitch. True, se il Font è a larghezza fissa in C++."
+description: "Aspose::Font::IFontMetrics::get_IsFixedPitch metodo. True, se il Font è a larghezza fissa in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font/ifontmetrics/get_isfixedpitch/

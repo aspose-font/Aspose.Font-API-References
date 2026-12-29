@@ -13,17 +13,17 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfamilyname/
 Устанавливает строковое значение поля FamilyName и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyName(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля FamilyName |
+| value | const System::String\& | Значение для поля FamilyName |
 
 ### ReturnValue
 
-FamilyName SID(строковый идентификатор)
+FamilyName SID(string identifier)
 
 ## См. также
 

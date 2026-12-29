@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator-Methode"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator-Methode. Gibt die Implementierung des const‑Begin‑Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator-Methode. Liefert die Implementierung des begin const iterator für den aktuellen Container in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.collections.specialized/stringcollection/virtualizebeginconstiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/virtualizebegincons
 ## StringCollection::virtualizeBeginConstIterator method
 
 
-Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<System::String> * System::Collections::Specialized::StringCollection::virtualizeBeginConstIterator() const override

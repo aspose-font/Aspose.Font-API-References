@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_Length method"
+title: "Метод System::IO::STDIOStreamWrapperBase::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
-description: "System::IO::STDIOStreamWrapperBase::get_Length метод. Возвращает длину потока в C++."
+description: "Метод System::IO::STDIOStreamWrapperBase::get_Length. Возвращает длину потока в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/stdiostreamwrapperbase/get_length/

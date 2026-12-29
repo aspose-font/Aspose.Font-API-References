@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/gregoriancalendar/get_minsupporteddatetime/
 ## GregorianCalendar::get_MinSupportedDateTime method
 
 
-Point temporel minimal pris en charge par le calendrier.
+Point minimal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::GregorianCalendar::get_MinSupportedDateTime() const override

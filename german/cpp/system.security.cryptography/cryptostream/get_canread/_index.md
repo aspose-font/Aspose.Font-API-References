@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::get_CanRead Methode"
+title: "System::Security::Cryptography::CryptoStream::get_CanRead-Methode"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::CryptoStream::get_CanRead Methode. Prüft, ob der Stream in C++ lesbar ist."
+description: "System::Security::Cryptography::CryptoStream::get_CanRead-Methode. Prüft, ob der Stream in C++ lesbar ist."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography/cryptostream/get_canread/

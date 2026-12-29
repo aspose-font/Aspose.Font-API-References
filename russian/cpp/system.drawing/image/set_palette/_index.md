@@ -4,13 +4,13 @@ linktitle: "set_Palette"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::set_Palette метод. Устанавливает цветовую палитру, используемую изображением, представленным текущим объектом, в C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /ru/cpp/system.drawing/image/set_palette/
 ---
 ## Image::set_Palette method
 
 
-Устанавливает цветовую палитру, используемую изображением, представленным текущим объектом.
+Устанавливает цветовую палитру, используемую изображением, представляемым текущим объектом.
 
 ```cpp
 virtual void System::Drawing::Image::set_Palette(Imaging::ColorPalettePtr value)
@@ -19,7 +19,7 @@ virtual void System::Drawing::Image::set_Palette(Imaging::ColorPalettePtr value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Imaging::ColorPalettePtr | Значение для установки |
+| value | Imaging::ColorPalettePtr | Значение для установки |
 
 ## См. также
 

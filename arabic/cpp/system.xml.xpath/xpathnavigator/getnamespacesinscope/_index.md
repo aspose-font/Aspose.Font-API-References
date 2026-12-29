@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope طريقة"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope طريقة. تُرجع مساحات الأسماء النشطة للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope طريقة. تُرجِع مساحات الأسماء ضمن النطاق للعقدة الحالية في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.xml.xpath/xpathnavigator/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/getnamespacesinscope/
 ## XPathNavigator::GetNamespacesInScope method
 
 
-يعيد النطاقات داخل نطاق العقدة الحالية.
+يرجع مساحات الاسم المتاحة ضمن نطاق العقدة الحالية.
 
 ```cpp
 SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XPath::XPathNavigator::GetNamespacesInScope(XmlNamespaceScope scope) override
@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XPath:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | قيمة [XmlNamespaceScope](../../../system.xml/xmlnamespacescope/) تحدد المساحات الاسمية التي يجب إرجاعها. |
+| scope | XmlNamespaceScope | قيمة [XmlNamespaceScope](../../../system.xml/xmlnamespacescope/) تحدد مساحات الأسماء التي سيتم إرجاعها. |
 
 ### ReturnValue
 
-مجموعة IDictionary لأسماء المساحات الاسمية مفهرسة حسب البادئة.
+مجموعة IDictionary من أسماء المساحات الاسمية مفهرسة حسب البادئة.
 
 ## انظر أيضًا
 

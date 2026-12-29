@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| offset | int32_t | La posizione nella stringa in cui iniziare la sostituzione. |
+| offset | int32_t | La posizione nella stringa da cui iniziare la sostituzione. |
 | count | int32_t | Il numero di caratteri da sostituire. |
 | strData | Stringa | I nuovi dati che sostituiscono i vecchi dati della stringa. |
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName Methode"
 linktitle: "set_SchemaTypeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName Methode. Legt den Namen eines im Schema definierten eingebauten Datentyps oder eines anderen Schemas fest, das durch den angegebenen Namensraum in C++ angegeben wird."
+description: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName Methode. Legt den Namen eines im Schema definierten eingebauten Datentyps fest oder eines anderen Schemas, das durch den angegebenen Namespace in C++ angegeben wird."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml.schema/xmlschemaelement/set_schematypename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/set_schematypename/
 ## XmlSchemaElement::set_SchemaTypeName method
 
 
-Legt den Namen eines integrierten Datentyps fest, der in diesem Schema oder einem anderen durch den angegebenen Namespace angegebenen Schema definiert ist.
+Setzt den Namen eines im Schema (oder einem anderen, durch den angegebenen Namespace bezeichneten) definierten eingebauten Datentyps.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName(const SharedPtr<XmlQualifiedName> &value)

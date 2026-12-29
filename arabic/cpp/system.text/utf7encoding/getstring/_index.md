@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UTF7Encoding::GetString"
+title: "System::Text::UTF7Encoding::GetString طريقة"
 linktitle: "GetString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF7Encoding::GetString. يفك تشفير مخزن من البايتات إلى سلسلة في C++."
+description: "System::Text::UTF7Encoding::GetString طريقة. يفك تشفير مخزن من البايتات إلى سلسلة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.text/utf7encoding/getstring/
@@ -19,7 +19,7 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
 
 ### ReturnValue
 
@@ -44,9 +44,9 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
-| الفهرس | int | إزاحة مخزن الإدخال. |
-| count | int | حجم المخزن المؤقت للإدخال. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+| المؤشر | int | إزاحة مخزن الإدخال. |
+| عدد | int | حجم مخزن الإدخال. |
 
 ### ReturnValue
 
@@ -56,6 +56,31 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [UTF7Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
+## UTF7Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+يفك تشفير مخزن مؤقت من البايتات إلى سلسلة.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## انظر أيضًا
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,7 +96,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
+| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
 
 ### ReturnValue
 
@@ -95,9 +120,9 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
-| الفهرس | int | إزاحة مخزن الإدخال. |
-| count | int | حجم المخزن المؤقت للإدخال. |
+| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+| المؤشر | int | إزاحة مخزن الإدخال. |
+| عدد | int | حجم مخزن الإدخال. |
 
 ### ReturnValue
 
@@ -121,7 +146,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | System::Details::StackArray\<uint8_t, N\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
+| bytes | System::Details::StackArray\<uint8_t, N\>\& | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
 
 ### ReturnValue
 
@@ -145,9 +170,9 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | System::Details::StackArray\<uint8_t, N\> | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
-| الفهرس | int | إزاحة مخزن الإدخال. |
-| count | int | حجم المخزن المؤقت للإدخال. |
+| bytes | System::Details::StackArray\<uint8_t, N\> | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+| المؤشر | int | إزاحة مخزن الإدخال. |
+| عدد | int | حجم مخزن الإدخال. |
 
 ### ReturnValue
 
@@ -171,8 +196,8 @@ virtual String System::Text::Encoding::GetString(uint8_t *bytes, int byte_count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | uint8_t * | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
-| byte_count | int | حجم المخزن المؤقت للإدخال. |
+| bytes | uint8_t * | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+| byte_count | int | حجم مخزن الإدخال. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/path/toboost/
 ## Path::ToBoost method
 
 
-Возвращает экземпляр класса boost::filesystem::path, представляющий указанный путь.
+Возвращает экземпляр класса boost::filesystem::path, представляющего указанный путь.
 
 ```cpp
 static boost::filesystem::path System::IO::Path::ToBoost(const String &path)
@@ -19,7 +19,7 @@ static boost::filesystem::path System::IO::Path::ToBoost(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь |
+| path | const String\& | Путь |
 
 ### ReturnValue
 

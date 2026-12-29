@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::Close method"
+title: "System::Net::Sockets::TcpClient::Close metodo"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient::Close method. Chiude la connessione e rilascia l'istanza corrente in C++."
+description: "System::Net::Sockets::TcpClient::Close metodo. Chiude la connessione e rilascia l'istanza corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.sockets/tcpclient/close/

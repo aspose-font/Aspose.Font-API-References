@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::UdpClient::Connect metodo"
+title: "System::Net::Sockets::UdpClient::Connect method"
 linktitle: "Connect"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::UdpClient::Connect metodo. Stabilisce una connessione alla porta specificata sull'host specificato in C++."
+description: "System::Net::Sockets::UdpClient::Connect method. Stabilisce una connessione alla porta specificata sull'host specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.sockets/udpclient/connect/
@@ -19,7 +19,7 @@ void System::Net::Sockets::UdpClient::Connect(String hostname, int32_t port)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome host | Stringa | Il nome dell'host DNS remoto a cui si intende connettersi. |
+| hostname | Stringa | Il nome dell'host DNS remoto a cui si intende connettersi. |
 | porta | int32_t | Il numero di porta locale da cui si intende comunicare. |
 
 ## Vedi anche

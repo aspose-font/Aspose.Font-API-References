@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::AcceptCharset حقل"
+title: "System::Net::HttpKnownHeaderNames::AcceptCharset الحقل"
 linktitle: "AcceptCharset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::AcceptCharset حقل. اسم رأس ''Accept-Charset'' في C++."
+description: "System::Net::HttpKnownHeaderNames::AcceptCharset الحقل. اسم الرأس ''Accept-Charset'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/httpknownheadernames/acceptcharset/

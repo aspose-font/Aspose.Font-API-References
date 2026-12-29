@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::StringBuilder::AppendLine"
+title: "System::Text::StringBuilder::AppendLine طريقة"
 linktitle: "AppendLine"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::StringBuilder::AppendLine. يضيف حرف سطر جديد إلى الـ builder في C++."
+description: "System::Text::StringBuilder::AppendLine طريقة. يضيف حرف سطر جديد إلى المُنشئ في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text/stringbuilder/appendline/
@@ -19,11 +19,10 @@ StringBuilder * System::Text::StringBuilder::AppendLine()
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,11 +42,10 @@ StringBuilder * System::Text::StringBuilder::AppendLine(const String &str)
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

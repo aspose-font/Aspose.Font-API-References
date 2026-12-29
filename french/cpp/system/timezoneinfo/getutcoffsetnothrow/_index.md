@@ -2,7 +2,7 @@
 title: "Méthode System::TimeZoneInfo::GetUtcOffsetNoThrow"
 linktitle: "GetUtcOffsetNoThrow"
 second_title: "Aspose.Font pour C++"
-description: "System::TimeZoneInfo::GetUtcOffsetNoThrow méthode. Calcule la différence entre l'heure dans ce fuseau horaire et le fuseau horaire UTC pour une date et une heure spécifiées. POUR USAGE INTERNE en C++."
+description: "System::TimeZoneInfo::GetUtcOffsetNoThrow method. Calcule la différence entre l'heure de ce fuseau horaire et le fuseau horaire UTC pour une date et une heure spécifiées. POUR USAGE INTERNE en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system/timezoneinfo/getutcoffsetnothrow/

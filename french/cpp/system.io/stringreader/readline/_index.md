@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stringreader/readline/
 ## StringReader::ReadLine method
 
 
-Lit les caractères du flux jusqu'à la fin de la ligne actuelle.
+Lit les caractères du flux jusqu'à la fin de la ligne courante.
 
 ```cpp
 virtual String System::IO::StringReader::ReadLine() override

@@ -2,7 +2,7 @@
 title: "System::Xml::IHasXmlNode class"
 linktitle: "IHasXmlNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::IHasXmlNode class. Позволяет классу возвращать XmlNode из текущего контекста или позиции в C++."
+description: "System::Xml::IHasXmlNode class. Позволяет классу вернуть XmlNode из текущего контекста или позиции в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/ihasxmlnode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/ihasxmlnode/
 ## IHasXmlNode class
 
 
-Позволяет классу возвращать [XmlNode](../xmlnode/) из текущего контекста или позиции.
+Позволяет классу вернуть [XmlNode](../xmlnode/) из текущего контекста или позиции.
 
 ```cpp
 class IHasXmlNode : public virtual System::Object

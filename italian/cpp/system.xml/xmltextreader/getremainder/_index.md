@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::GetRemainder metodo"
 linktitle: "GetRemainder"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextReader::GetRemainder metodo. Restituisce il resto dell'XML bufferizzato in C++."
+description: "System::Xml::XmlTextReader::GetRemainder metodo. Restituisce il resto dell'XML memorizzato nel buffer in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml/xmltextreader/getremainder/
@@ -19,7 +19,7 @@ SharedPtr<IO::TextReader> System::Xml::XmlTextReader::GetRemainder()
 
 ### ReturnValue
 
-Un TextReader contenente il resto dell'XML bufferizzato.
+Un TextReader contenente il resto dell'XML memorizzato nel buffer.
 
 ## Vedi anche
 

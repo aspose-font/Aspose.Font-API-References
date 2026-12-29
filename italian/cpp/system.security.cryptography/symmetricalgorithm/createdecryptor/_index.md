@@ -19,7 +19,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Oggetto decryptor appena creato.
+Nuovo oggetto decryptor creato.
 
 ## Vedi anche
 
@@ -45,7 +45,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Oggetto decryptor appena creato.
+Nuovo oggetto decryptor creato.
 
 ## Vedi anche
 

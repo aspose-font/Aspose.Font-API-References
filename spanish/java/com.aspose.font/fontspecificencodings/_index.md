@@ -3,7 +3,7 @@ title: "FontSpecificEncodings"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa codificaciones específicas para fuentes conscientes del consumidor."
 type: docs
-weight: 46
+weight: 48
 url: /es/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**
@@ -22,7 +22,7 @@ Representa codificaciones específicas para fuentes conscientes del consumidor.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | Registrar codificación para Fuentes conscientes del consumidor. |
+| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | Registra la codificación para fuentes conscientes del consumidor. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -84,7 +84,7 @@ public void registerEncoding(String fontName, String[] encoding)
 ```
 
 
-Registrar codificación para Fuentes conscientes del consumidor.
+Registra la codificación para fuentes conscientes del consumidor.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

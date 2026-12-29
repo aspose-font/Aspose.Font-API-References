@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Imaging::EncoderParameter::get_Type"
+title: "System::Drawing::Imaging::EncoderParameter::get_Type method"
 linktitle: "get_Type"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Imaging::EncoderParameter::get_Type. Возвращает тип значения(й), представляемого текущим объектом в C++."
+description: "System::Drawing::Imaging::EncoderParameter::get_Type method. Возвращает тип значения(й), представляемого текущим объектом в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing.imaging/encoderparameter/get_type/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/encoderparameter/get_type/
 ## EncoderParameter::get_Type method
 
 
-Возвращает тип значения(й), представленного текущим объектом.
+Возвращает тип значения(й), представленных текущим объектом.
 
 ```cpp
 EncoderParameterValueType System::Drawing::Imaging::EncoderParameter::get_Type() const

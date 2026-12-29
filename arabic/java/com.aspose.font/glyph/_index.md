@@ -1,9 +1,9 @@
 ---
-title: "Glyph"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+title: "رمز"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل حرفًا من الخط."
 type: docs
-weight: 49
+weight: 51
 url: /ar/java/com.aspose.font/glyph/
 ---
 **Inheritance:**
@@ -20,19 +20,19 @@ public class Glyph implements Cloneable
 
 | طريقة | الوصف |
 | --- | --- |
-| [clone()](#clone--) | يعيد نسخة من glyph. |
+| [clone()](#clone--) | يعيد نسخة من الرمز. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyphBBox()](#getGlyphBBox--) | يحصل على BBox للglyph. |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | يحصل على إحداثي x للجانب الجانبي للglyph. |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | يحصل على إحداثي y للجانب الجانبي للglyph. |
-| [getPath()](#getPath--) | يحصل على مسار الـ glyph. |
+| [getGlyphBBox()](#getGlyphBBox--) | يحصل على BBox الرمز. |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | يحصل على إحداثي x للجانب الحامل للرمز. |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | يحصل على إحداثي y للجانب الحامل للرمز. |
+| [getPath()](#getPath--) | يحصل على مسار الرمز. |
 | [getSourceResolution()](#getSourceResolution--) | يحصل على دقة مجموعة الأوامر المصدر. |
-| [getState()](#getState--) | يحصل على حالة الـ glyph. |
-| [getWidthVectorX()](#getWidthVectorX--) | يحصل على متجه عرض الـ glyph. |
-| [getWidthVectorY()](#getWidthVectorY--) | يحصل على متجه عرض الـ glyph. |
+| [getState()](#getState--) | يحصل على حالة الرمز. |
+| [getWidthVectorX()](#getWidthVectorX--) | يحصل على متجه عرض الرمز. |
+| [getWidthVectorY()](#getWidthVectorY--) | يحصل على متجه عرض الرمز. |
 | [hashCode()](#hashCode--) |  |
-| [isEmpty()](#isEmpty--) | صحيح إذا لم يحتوي الـ glyph على تعليمات الرسم. |
+| [isEmpty()](#isEmpty--) | صحيح إذا كان الرمز لا يحتوي على تعليمات رسم. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -45,10 +45,10 @@ public Object clone()
 ```
 
 
-يعيد نسخة من glyph.
+يعيد نسخة من الرمز.
 
 **Returns:**
-java.lang.Object - نسخة من الـ Glyph.
+java.lang.Object - نسخة من الرمز.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -80,7 +80,7 @@ public FontBBox getGlyphBBox()
 ```
 
 
-يحصل على BBox للglyph.
+يحصل على BBox الرمز.
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - Glyph BBox
@@ -90,27 +90,27 @@ public double getLeftSidebearingX()
 ```
 
 
-يحصل على إحداثي x للجانب الجانبي للglyph.
+يحصل على إحداثي x للجانب الحامل للرمز.
 
 **Returns:**
-double - إحداثي x للجانب الجانبي للglyph.
+double - إحداثي x للجانب الجانبي للرمز.
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-يحصل على إحداثي y للجانب الجانبي للglyph.
+يحصل على إحداثي y للجانب الحامل للرمز.
 
 **Returns:**
-double - إحداثي y للجانب الجانبي للglyph.
+double - إحداثي y للجانب الجانبي للرمز.
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()
 ```
 
 
-يحصل على مسار الـ glyph.
+يحصل على مسار الرمز.
 
 **Returns:**
 [SegmentPath](../../com.aspose.font/segmentpath) - Glyph path.
@@ -130,7 +130,7 @@ public GlyphState getState()
 ```
 
 
-يحصل على حالة الـ glyph.
+يحصل على حالة الرمز.
 
 **Returns:**
 [GlyphState](../../com.aspose.font/glyphstate) - Glyph state.
@@ -140,20 +140,20 @@ public double getWidthVectorX()
 ```
 
 
-يحصل على متجه عرض الـ glyph. الإحداثي x.
+يحصل على متجه عرض الرمز. الإحداثي x.
 
 **Returns:**
-double - متجه عرض الـ glyph. الإحداثي x.
+double - متجه عرض الرمز. الإحداثي x.
 ### getWidthVectorY() {#getWidthVectorY--}
 ```
 public double getWidthVectorY()
 ```
 
 
-يحصل على متجه عرض الـ glyph. الإحداثي y.
+يحصل على متجه عرض الرمز. الإحداثي y.
 
 **Returns:**
-double - متجه عرض الـ glyph. الإحداثي y.
+double - متجه عرض الرمز. الإحداثي y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -170,10 +170,10 @@ public boolean isEmpty()
 ```
 
 
-صحيح إذا لم يحتوي الـ glyph على تعليمات الرسم.
+صحيح إذا كان الرمز لا يحتوي على تعليمات رسم.
 
 **Returns:**
-boolean - صحيح إذا لم يحتوي الـ glyph على تعليمات الرسم.
+boolean - صحيح إذا كان الرمز لا يحتوي على تعليمات رسم.
 ### notify() {#notify--}
 ```
 public final native void notify()

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaException typedef"
-linktitle: "ExceptionXmlSchema"
+linktitle: "XmlSchemaException"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::Xml::Schema::XmlSchemaException en C++."
 type: docs
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaexception/
 
 
 ```cpp
-using System::Xml::Schema::XmlSchemaException =  System::ExceptionWrapper<Details_XmlSchemaException>
+using System::Xml::Schema::XmlSchemaException = System::ExceptionWrapper<Details_XmlSchemaException>
 ```
 
 ## Voir aussi

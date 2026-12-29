@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebRequest::set_CachePolicy"
 linktitle: "set_CachePolicy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::set_CachePolicy. تحدد سياسة التخزين المؤقت في C++."
+description: "طريقة System::Net::WebRequest::set_CachePolicy. يضبط سياسة التخزين المؤقت في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.net/webrequest/set_cachepolicy/
@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_CachePolicy(System::SharedPtr<System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<System::Net::Cache::RequestCachePolicy\> | سياسة التخزين المؤقت المراد تحديدها. |
+| القيمة | System::SharedPtr\<System::Net::Cache::RequestCachePolicy\> | سياسة التخزين المؤقت لتعيينها. |
 
 ## انظر أيضًا
 

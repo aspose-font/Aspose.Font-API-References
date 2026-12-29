@@ -1,8 +1,8 @@
 ---
-title: "System::Net::UriScheme::Http Feld"
+title: "System::Net::UriScheme::Http-Feld"
 linktitle: "Http"
 second_title: "Aspose.Font für C++"
-description: "System::Net::UriScheme::Http Feld. RTTI-Informationen in C++."
+description: "System::Net::UriScheme::Http-Feld. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/urischeme/http/

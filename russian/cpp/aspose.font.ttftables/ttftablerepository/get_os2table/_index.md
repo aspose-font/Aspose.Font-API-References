@@ -19,7 +19,6 @@ System::SharedPtr<TtfOs2Table> Aspose::Font::TtfTables::TtfTableRepository::get_
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfOs2Table](../../ttfos2table/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

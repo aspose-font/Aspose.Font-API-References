@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Collections::ObjectModel::KeyedCollection::defaultThreshold"
+title: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold поле"
 linktitle: "defaultThreshold"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Collections::ObjectModel::KeyedCollection::defaultThreshold. Порог создания словаря поиска, значение по умолчанию в C++."
+description: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold поле. Порог создания словаря поиска, значение по умолчанию в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.objectmodel/keyedcollection/defaultthreshold/

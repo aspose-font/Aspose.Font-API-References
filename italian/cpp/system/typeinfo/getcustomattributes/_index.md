@@ -4,7 +4,7 @@ linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::GetCustomAttributes. Restituisce un array contenente oggetti che rappresentano tutti gli attributi personalizzati applicati al tipo in C++."
 type: docs
-weight: 3100
+weight: 3300
 url: /it/cpp/system/typeinfo/getcustomattributes/
 ---
 ## TypeInfo::GetCustomAttributes() const method
@@ -19,7 +19,6 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes() const
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,13 +35,11 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes(const TypeInfo &attrib
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | attributeType | const TypeInfo\& | Tipo dell'attributo da cercare. |
-| inherit | bool | Indica se cercare anche gli attributi ereditati. |
+| inherit | bool | Se cercare anche gli attributi ereditati. |
 
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

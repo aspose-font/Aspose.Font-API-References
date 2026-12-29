@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AddAxisValueTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfStatTable. تُضيف بنية جدول قيمة المحور إلى الجدول"
+description: "طريقة TtfStatTable. تُضيف هيكل جدول قيمة المحور إلى الجدول"
 type: docs
 weight: 80
 url: /ar/net/aspose.font.ttftables/ttfstattable/addaxisvaluetable/
@@ -16,9 +16,9 @@ public void AddAxisValueTable(AxisValueTableBase axisValueTable)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| axisValueTable | AxisValueTableBase | بنية جدول قيمة المحور |
+| axisValueTable | AxisValueTableBase | هيكل جدول قيمة المحور |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableBase](../../ttfstattable.axisvaluetablebase/)
 * class [TtfStatTable](../)

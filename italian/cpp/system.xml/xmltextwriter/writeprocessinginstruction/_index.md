@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteProcessingInstruction metodo"
+title: "Metodo System::Xml::XmlTextWriter::WriteProcessingInstruction"
 linktitle: "WriteProcessingInstruction"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::WriteProcessingInstruction metodo. Scrive un'istruzione di elaborazione con uno spazio tra il nome e il testo come segue: <?name text?> in C++."
+description: "Metodo System::Xml::XmlTextWriter::WriteProcessingInstruction. Scrive un'istruzione di elaborazione con uno spazio tra il nome e il testo come segue: <?name text?> in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.xml/xmltextwriter/writeprocessinginstruction/

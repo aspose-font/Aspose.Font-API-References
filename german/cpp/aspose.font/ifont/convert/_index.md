@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFont::Convert Methode"
 linktitle: "Convert"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::Convert Methode. Konvertiert den Font in ein anderes Format in C++."
+description: "Aspose::Font::IFont::Convert Methode. Konvertiert die Font in ein anderes Format in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font/ifont/convert/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/convert/
 ## IFont::Convert method
 
 
-Konvertiert den [Font](../../font/) in ein anderes Format.
+Konvertiert die [Font](../../font/) in ein anderes Format.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::IFont::Convert(Aspose::Font::FontType fontType)=0
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Font> Aspose::Font::IFont::Convert(Aspose::Font::FontT
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Typ, in den der Font konvertiert werden soll |
+| fontType | Aspose::Font::FontType | Typ, in den die Schrift konvertiert werden soll |
 
 ### ReturnValue
 
-Font in das angegebene Format konvertiert
+Schrift in das angegebene Format konvertiert
 
 ## Siehe auch
 

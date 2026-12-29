@@ -2,7 +2,7 @@
 title: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions constructeur"
 linktitle: "HttpResponseHeaderExtensions"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions constructor. Le constructeur par défaut supprimé en C++."
+description: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions constructeur. Le constructeur par défaut supprimé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/httpresponseheaderextensions/httpresponseheaderextensions/

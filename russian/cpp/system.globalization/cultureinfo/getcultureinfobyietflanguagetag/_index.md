@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag"
+title: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag метод"
 linktitle: "GetCultureInfoByIetfLanguageTag"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag. Устарело. Получает объект CultureInfo только для чтения по указанному языковому тегу RFC 4646 в C++."
+description: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag метод. Устарело. Получает только для чтения объект CultureInfo по указанному языковому тегу RFC 4646 в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
 ## CultureInfo::GetCultureInfoByIetfLanguageTag method
 
 
-Устарело. Получает объект [CultureInfo](../) только для чтения по указанному языковому тегу RFC 4646.
+Устарело. Получает только для чтения объект [CultureInfo](../) по указанному языковому тегу RFC 4646.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag(const String &name)
@@ -19,11 +19,11 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Название языка. |
+| name | const String\& | Название языка. |
 
 ### ReturnValue
 
-Объект [CultureInfo](../) только для чтения.
+Только для чтения объект [CultureInfo](../).
 
 ## См. также
 

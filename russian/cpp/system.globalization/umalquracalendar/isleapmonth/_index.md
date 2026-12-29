@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::UmAlQuraCalendar::IsLeapMonth"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapMonth метод"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::UmAlQuraCalendar::IsLeapMonth. Проверяет, является ли месяц високосным в C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapMonth метод. Проверяет, является ли месяц високосным в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.globalization/umalquracalendar/isleapmonth/
@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 
@@ -49,7 +49,7 @@ bool System::Globalization::UmAlQuraCalendar::IsLeapMonth(int year, int month, i
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 

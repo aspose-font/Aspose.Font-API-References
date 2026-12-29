@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::get_DayNames"
+title: "System::Globalization::DateTimeFormatInfo::get_DayNames طريقة"
 linktitle: "get_DayNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_DayNames. تحصل على أسماء الأيام في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_DayNames طريقة. يحصل على أسماء الأيام في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_daynames/

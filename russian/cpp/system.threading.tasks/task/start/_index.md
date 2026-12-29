@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::Start метод"
-linktitle: "Запуск"
+title: "System::Threading::Tasks::Task::Start method"
+linktitle: "Start"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::Start метод. Запускает выполнение задачи, используя планировщик по умолчанию в C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /ru/cpp/system.threading.tasks/task/start/
 ---
 ## Task::Start() method
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::Start(const SharedPtr<TaskScheduler> &sched
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | Планировщик, используемый для выполнения. |
+| scheduler | const SharedPtr\<TaskScheduler\>\& | Планировщик, используемый для выполнения |
 
 ## См. также
 

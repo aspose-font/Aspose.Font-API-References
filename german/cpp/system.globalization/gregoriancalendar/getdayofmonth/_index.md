@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetDayOfMonth Methode"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::GregorianCalendar::GetDayOfMonth Methode. Ermittelt den Tag des Monats für den angegebenen Zeitpunkt in C++."
+description: "System::Globalization::GregorianCalendar::GetDayOfMonth Methode. Gibt den Tag des Monats für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/gregoriancalendar/getdayofmonth/

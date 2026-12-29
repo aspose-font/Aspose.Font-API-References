@@ -4,7 +4,7 @@ linktitle: "BaseType"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::BaseSet::BaseType typedef. Реализованный интерфейс в C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ru/cpp/system.collections.generic/baseset/basetype/
 ---
 ## BaseType typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/baseset/basetype/
 Реализованный интерфейс.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::BaseType =  ICollection<T>
+using System::Collections::Generic::BaseSet< T, SET_T >::BaseType = ICollection<T>
 ```
 
 ## См. также

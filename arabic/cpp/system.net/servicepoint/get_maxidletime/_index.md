@@ -2,7 +2,7 @@
 title: "طريقة System::Net::ServicePoint::get_MaxIdleTime"
 linktitle: "get_MaxIdleTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePoint::get_MaxIdleTime. تحصل على مقدار الوقت بالمللي ثانية الذي بعده يتم إغلاق الاتصال الخامل في C++."
+description: "طريقة System::Net::ServicePoint::get_MaxIdleTime. يحصل على مقدار من الوقت بالمللي ثانية الذي بعده سيتم إغلاق الاتصال الخامل في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/servicepoint/get_maxidletime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepoint/get_maxidletime/
 ## ServicePoint::get_MaxIdleTime method
 
 
-يحصل على مقدار الوقت بالمللي ثانية يتم بعده إغلاق اتصال خامل.
+يحصل على مقدار الوقت بالمللي ثانية، بعد انتهاءه سيتم إغلاق الاتصال الخامل.
 
 ```cpp
 int32_t System::Net::ServicePoint::get_MaxIdleTime()
@@ -19,7 +19,7 @@ int32_t System::Net::ServicePoint::get_MaxIdleTime()
 
 ### ReturnValue
 
-مقدار من الوقت بالمللي ثانية الذي بعده يتم إغلاق الاتصال الخامل.
+مقدار من الوقت بالمللي ثانية الذي بعده سيتم إغلاق الاتصال الخامل.
 
 ## انظر أيضًا
 

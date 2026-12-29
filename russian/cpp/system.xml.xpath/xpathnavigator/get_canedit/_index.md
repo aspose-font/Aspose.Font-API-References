@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::get_CanEdit"
+title: "System::Xml::XPath::XPathNavigator::get_CanEdit метод"
 linktitle: "get_CanEdit"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::get_CanEdit. Возвращает значение, указывающее, может ли XPathNavigator редактировать базовые XML‑данные в C++."
+description: "System::Xml::XPath::XPathNavigator::get_CanEdit метод. Возвращает значение, указывающее, может ли XPathNavigator редактировать базовые XML‑данные в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_canedit/

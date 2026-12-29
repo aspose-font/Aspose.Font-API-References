@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo Methode"
 linktitle: "GetNameInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo Methode. Gibt den Subjekt‑ oder Aussteller‑Namen aus dem Zertifikat in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo Methode. Gibt den Namen des Subjekts oder des Ausstellers aus dem Zertifikat zurück, in C++."
 type: docs
-weight: 2100
+weight: 1700
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/getnameinfo/
 ---
 ## X509Certificate2::GetNameInfo method
 
 
-Liefert den Betreff- oder Ausstellernamen aus dem Zertifikat.
+Gibt den Betreff- oder Ausstellernamen aus dem Zertifikat zurück.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo(X509NameType name_type, bool for_issuer) const
@@ -20,11 +20,11 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNa
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | name_type | X509NameType | Optionen zur Namensformatierung. |
-| for_issuer | bool | Wenn true, wird der Ausstellername zurückgegeben, sonst der Subjektname. |
+| for_issuer | bool | Wenn true, wird der Ausstellername zurückgegeben, andernfalls der Subjektname. |
 
 ### ReturnValue
 
-Formatierter Aussteller‑ oder Subjektname.
+Formatierter Aussteller- oder Subjektname.
 
 ## Siehe auch
 

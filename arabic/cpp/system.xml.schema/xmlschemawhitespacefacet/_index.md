@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet class"
+title: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet فئة"
 linktitle: "XmlSchemaWhiteSpaceFacet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet class. يمثل خاصية whiteSpace الخاصة بـ World Wide Web Consortium (W3C) في C++."
+description: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet فئة. تمثّل خاصية whiteSpace الخاصة بالاتحاد العالمي للويب (W3C) في C++."
 type: docs
 weight: 7100
 url: /ar/cpp/system.xml.schema/xmlschemawhitespacefacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemawhitespacefacet/
 ## XmlSchemaWhiteSpaceFacet class
 
 
-يمثل الخاصية **whiteSpace** الخاصة بـ World Wide [Web](../../system.web/) Consortium (W3C).
+يمثّل **whiteSpace** الخاص بـ World Wide [Web](../../system.web/) Consortium (W3C).
 
 ```cpp
 class XmlSchemaWhiteSpaceFacet : public System::Xml::Schema::XmlSchemaFacet
@@ -20,17 +20,17 @@ class XmlSchemaWhiteSpaceFacet : public System::Xml::Schema::XmlSchemaFacet
 
 | طريقة | الوصف |
 | --- | --- |
-| [XmlSchemaWhiteSpaceFacet](./xmlschemawhitespacefacet/)() | ينشئ مثيلاً جديداً من الفئة [XmlSchemaWhiteSpaceFacet](./). |
+| [XmlSchemaWhiteSpaceFacet](./xmlschemawhitespacefacet/)() | يُنشئ مثلاً جديداً من فئة [XmlSchemaWhiteSpaceFacet](./). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

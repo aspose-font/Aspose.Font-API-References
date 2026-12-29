@@ -1,10 +1,10 @@
 ---
-title: "typedef System::Action"
+title: "System::Action typedef"
 linktitle: "Action"
 second_title: "Aspose.Font pour C++"
-description: "typedef System::Action. Type de délégué qui référence des méthodes ne retournant aucune valeur en C++."
+description: "System::Action typedef. Type de délégué qui référence des méthodes qui n'ont pas de valeur de retour en C++."
 type: docs
-weight: 9400
+weight: 10400
 url: /fr/cpp/system/action/
 ---
 ## Action typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/action/
 Type de délégué qui référence des méthodes qui n'ont pas de valeur de retour.
 
 ```cpp
-using System::Action =  MulticastDelegate<void(Args...)>
+using System::Action = MulticastDelegate<void(Args...)>
 ```
 
 ## Remarques

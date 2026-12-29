@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PercentPositivePattern метод"
 linktitle: "get_PercentPositivePattern"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentPositivePattern метод. Получает шаблон положительного процента в C++."
+description: "System::Globalization::NumberFormatInfo::get_PercentPositivePattern метод. Получает положительный шаблон процента в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.globalization/numberformatinfo/get_percentpositivepattern/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/get_percentpositivepattern/
 ## NumberFormatInfo::get_PercentPositivePattern method
 
 
-Получает положительный шаблон процента.
+Получает шаблон положительного процента.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_PercentPositivePattern() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_PercentPositivePattern() const
 
 ### ReturnValue
 
-Индекс шаблона в массиве {"n %", "n%", "%n", "% n"}, где "n" — число, а "%" — знак процента.
+[Index](../../../system/index/) of the pattern in array {"n %", "n%", "%n", "% n"}, where "n" is number and "%" is percent sign.
 
 ## См. также
 

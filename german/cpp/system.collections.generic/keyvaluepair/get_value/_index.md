@@ -19,7 +19,7 @@ const TValue & System::Collections::Generic::KeyValuePair<TKey, TValue>::get_Val
 
 ### ReturnValue
 
-Konstante Referenz auf den Wert.
+Konstante Referenz auf Wert.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::DnsEndPoint::GetHashCode"
+title: "System::Net::DnsEndPoint::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::DnsEndPoint::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет выполнять хеширование пользовательских объектов в C++."
+description: "System::Net::DnsEndPoint::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/dnsendpoint/gethashcode/

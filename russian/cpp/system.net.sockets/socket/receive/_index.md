@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Receive метод"
-linktitle: "Получить"
+title: "System::Net::Sockets::Socket::Receive method"
+linktitle: "Receive"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::Receive метод. Принимает данные из сокета и записывает их в указанный массив байтов в C++."
+description: "System::Net::Sockets::Socket::Receive method. Принимает данные из сокета и записывает их в указанный массив байтов в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.net.sockets/socket/receive/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags | Поведение приёма. |
@@ -71,7 +71,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags | Поведение приёма. |
@@ -101,7 +101,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | size | int32_t | Количество байтов для получения. |
 | socketFlags | SocketFlags | Поведение приёма. |
 
@@ -128,7 +128,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | socketFlags | SocketFlags | Поведение приёма. |
 
 ### ReturnValue
@@ -154,7 +154,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 
 ### ReturnValue
 
@@ -177,7 +177,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags | Поведение приёма. |
@@ -204,7 +204,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags | Поведение приёма. |
@@ -233,7 +233,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | size | int32_t | Количество байтов для получения. |
 | socketFlags | SocketFlags | Поведение приёма. |
 
@@ -259,7 +259,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | socketFlags | SocketFlags | Поведение приёма. |
 
 ### ReturnValue
@@ -284,7 +284,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
 
 ### ReturnValue
 
@@ -307,7 +307,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags | Поведение приёма. |
@@ -334,7 +334,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags | Поведение приёма. |
@@ -363,7 +363,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
 | size | int32_t | Количество байтов для получения. |
 | socketFlags | SocketFlags | Поведение приёма. |
 
@@ -389,7 +389,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
 | socketFlags | SocketFlags | Поведение приёма. |
 
 ### ReturnValue
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| буферы | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Массивы байтов, в которые будут записаны полученные данные. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Массивы байтов, в которые будут записаны полученные данные. |
 
 ### ReturnValue
 
@@ -440,8 +440,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| буферы | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Массивы байтов, в которые будут записаны полученные данные. |
-| socketFlags | SocketFlags | Поведение при получении. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Массивы байтов, в которые будут записаны полученные данные. |
+| socketFlags | SocketFlags | Поведение приёма. |
 
 ### ReturnValue
 
@@ -468,8 +468,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| буферы | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Массивы байтов, в которые будут записаны полученные данные. |
-| socketFlags | SocketFlags | Поведение при получении. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Массивы байтов, в которые будут записаны полученные данные. |
+| socketFlags | SocketFlags | Поведение приёма. |
 | errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция приёма завершится неудачей. |
 
 ### ReturnValue

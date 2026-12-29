@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm طريقة"
+title: "طريقة System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm طريقة. يحدد خوارزمية التجزئة للاستخدام في C++."
+description: "طريقة System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm. تعيين خوارزمية التجزئة للاستخدام في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/sethashalgorithm/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/sethashal
 ## RSAPKCS1SignatureDeformatter::SetHashAlgorithm method
 
 
-يضبط خوارزمية التجزئة للاستخدام.
+يضبط خوارزمية التجزئة المستخدمة.
 
 ```cpp
 virtual void System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm(System::String strName) override

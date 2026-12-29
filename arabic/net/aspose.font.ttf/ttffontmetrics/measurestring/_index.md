@@ -16,14 +16,14 @@ public override double MeasureString(string unicode, double fontSize)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | String | سلسلة يونيكود. |
+| unicode | سلسلة | سلسلة Unicode. |
 | fontSize | Double | حجم الخط. |
 
 ### قيمة الإرجاع
 
 عرض السلسلة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
@@ -48,7 +48,7 @@ public double MeasureString(uint[] charCodes, double fontSize)
 
 عرض السلسلة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

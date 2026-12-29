@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::DashStyle énumération"
+title: "System::Drawing::Drawing2D::DashStyle enum"
 linktitle: "DashStyle"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::DashStyle enum. Spécifie le style d'une ligne pointillée en C++."
@@ -20,12 +20,12 @@ enum class DashStyle
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Solide | 0 | Ligne solide. |
-| Tiret | 1 | Ligne pointillée. |
-| Point | 2 | Une ligne composée de points. |
-| TiretPoint | 3 | Une ligne tiret-point. |
-| TiretPointPoint | 4 | Une ligne tiret-point-point. |
-| Personnalisé | 5 | Style de tiret personnalisé. |
+| Solid | 0 | Ligne solide. |
+| Dash | 1 | Ligne pointillée. |
+| Dot | 2 | Une ligne composée de points. |
+| DashDot | 3 | Une ligne tiret-point. |
+| DashDotDot | 4 | Une ligne tiret-point-point. |
+| Custom | 5 | Style de tiret personnalisé. |
 
 ## Voir aussi
 

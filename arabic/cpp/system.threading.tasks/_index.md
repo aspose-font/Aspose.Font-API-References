@@ -1,10 +1,10 @@
 ---
-title: "نطاق System::Threading::Tasks"
+title: "مساحة الأسماء System::Threading::Tasks"
 linktitle: "System::Threading::Tasks"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام نطاق System::Threading::Tasks في C++."
+description: "كيفية استخدام مساحة الأسماء System::Threading::Tasks في C++."
 type: docs
-weight: 7000
+weight: 8200
 url: /ar/cpp/system.threading.tasks/
 ---
 
@@ -16,8 +16,8 @@ url: /ar/cpp/system.threading.tasks/
 | --- | --- |
 | [Parallel](./parallel/) | يوفر دعمًا للحلقات المتوازية والمناطق. |
 | [ParallelLoopResult](./parallelloopresult/) | يوفر حالة إكمال حلقة [Parallel](./parallel/). |
-| [ParallelOptions](./paralleloptions/) | يخزن الخيارات التي تُكوّن تشغيل الأساليب على الفئة [Parallel](./parallel/). |
-| [ResultTask](./resulttask/) | تخصص لـ [Task](./task/) يُعيد قيمة النتيجة عند الانتهاء. |
+| [ParallelOptions](./paralleloptions/) | يخزن الخيارات التي تُكوّن تشغيل الطرق على الفئة [Parallel](./parallel/). |
+| [ResultTask](./resulttask/) | تخصص لـ [Task](./task/) يُعيد قيمة نتيجة عند الانتهاء. |
 | [ResultValueTask](./resultvaluetask/) | يمثل نوعًا هجينًا شبيهًا بالمهمة يمكنه تغليف إما قيمة نتيجة مباشرة أو [ResultTask<T>](./resulttask/). |
 | [Task](./task/) | يمثل عملية غير متزامنة يمكن انتظارها وتكوينها مع مهام أخرى. |
 | [TaskScheduler](./taskscheduler/) | يمثل كائنًا يتعامل مع العمل منخفض المستوى لصفّ المهام على الخيوط. |

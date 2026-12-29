@@ -2,7 +2,7 @@
 title: "System::TimeSpan::operator< Methode"
 linktitle: "operator<"
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator<-Methode der System::TimeSpan-Klasse in C++ verwendet."
+description: "Wie man die operator< Methode der System::TimeSpan Klasse in C++ verwendet."
 type: docs
 weight: 2700
 url: /de/cpp/system/timespan/operator_/
@@ -42,17 +42,16 @@ Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall kürzer ist als d
 ## Siehe auch
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::TimeSpan::operator> Methode
+Titel: System::TimeSpan::operator> Methode
 Linktitel: operator>
 second_title: Aspose.Font für C++
-description: 'Wie man die operator>-Methode der System::TimeSpan-Klasse in C++ verwendet.'
+Beschreibung: 'Wie man die operator> Methode der System::TimeSpan Klasse in C++ verwendet.'
 type: docs
-weight: 3100
-url: /cpp/system/timespan/operator_/
+Gewicht: 3100
+URL: /cpp/system/timespan/operator_/
 ---
 ## TimeSpan::operator>(std::nullptr_t) const method
 
@@ -88,7 +87,6 @@ Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall länger ist als d
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

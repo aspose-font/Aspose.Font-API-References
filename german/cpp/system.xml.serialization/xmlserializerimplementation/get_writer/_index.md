@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializerImplementation::get_Writer Methode"
 linktitle: "get_Writer"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_Writer der Klasse System::Xml::Serialization::XmlSerializerImplementation in C++ verwendet."
+description: "Wie man die get_Writer-Methode der Klasse System::Xml::Serialization::XmlSerializerImplementation in C++ verwendet."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.serialization/xmlserializerimplementation/get_writer/

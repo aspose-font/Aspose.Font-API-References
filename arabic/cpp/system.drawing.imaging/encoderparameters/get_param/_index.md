@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoderparameters/get_param/
 ## EncoderParameters::get_Param method
 
 
-تُرجع مصفوفة من كائنات [EncoderParameter](../../encoderparameter/) التي يمثلها كائن [EncoderParameters](../) الحالي.
+تُرجع مصفوفة من كائنات [EncoderParameter](../../encoderparameter/) التي يمثلها الكائن الحالي [EncoderParameters](../).
 
 ```cpp
 System::ArrayPtr<EncoderParameterPtr> System::Drawing::Imaging::EncoderParameters::get_Param() const

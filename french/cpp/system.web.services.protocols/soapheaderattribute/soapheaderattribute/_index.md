@@ -19,7 +19,7 @@ System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute(Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| memberName | String | Un nom de variable membre du service XML SOAP qui est utilisé pour recevoir le contenu de l'en-tête SOAP. |
+| memberName | Chaîne | Un nom de variable membre du service XML SOAP utilisé pour recevoir le contenu de l’en-tête SOAP. |
 
 ## Voir aussi
 

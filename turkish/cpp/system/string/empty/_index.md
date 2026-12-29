@@ -1,10 +1,10 @@
 ---
 title: "System::String::Empty alanı"
 linktitle: "Boş"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::String::Empty alanı. C++'ta boş dize."
 type: docs
-weight: 7400
+weight: 7500
 url: /tr/cpp/system/string/empty/
 ---
 ## Empty field

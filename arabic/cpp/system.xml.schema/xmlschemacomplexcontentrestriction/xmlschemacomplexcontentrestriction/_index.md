@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction constructor"
+title: "منشئ System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction"
 linktitle: "XmlSchemaComplexContentRestriction"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction constructor. يهيئ نسخة جديدة من فئة XmlSchemaComplexContentRestriction في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction. يُنشئ مثيلاً جديداً لفئة XmlSchemaComplexContentRestriction في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/xmlschemacomplexcontentrestriction/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/xmlschemacompl
 ## XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlSchemaComplexContentRestriction](../).
+يُنشئ مثيلاً جديداً لفئة [XmlSchemaComplexContentRestriction](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction()

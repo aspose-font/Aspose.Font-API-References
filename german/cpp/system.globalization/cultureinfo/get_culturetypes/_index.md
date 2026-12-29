@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_CultureTypes Methode"
+title: "System::Globalization::CultureInfo::get_CultureTypes-Methode"
 linktitle: "get_CultureTypes"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_CultureTypes Methode. Gibt die bitweise Verknüpfung der Kulturtypen zurück, die die aktuelle Kultur in C++ beschreiben."
+description: "System::Globalization::CultureInfo::get_CultureTypes-Methode. Gibt die bitweise Verknüpfung der Kulturtypen zurück, die die aktuelle Kultur in C++ beschreiben."
 type: docs
 weight: 700
 url: /de/cpp/system.globalization/cultureinfo/get_culturetypes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_culturetypes/
 ## CultureInfo::get_CultureTypes method
 
 
-Gibt die bitweise Verknüpfung der Kulturtypen zurück, die die aktuelle Kultur beschreiben.
+Liefert die bitweise Verknüpfung der Kulturtypen, die die aktuelle Kultur beschreiben.
 
 ```cpp
 CultureTypes System::Globalization::CultureInfo::get_CultureTypes() const

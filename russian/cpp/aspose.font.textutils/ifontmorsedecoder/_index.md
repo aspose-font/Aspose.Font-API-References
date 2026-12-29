@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::TextUtils::IFontMorseDecoder"
+title: "Aspose::Font::TextUtils::IFontMorseDecoder класс"
 linktitle: "IFontMorseDecoder"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::TextUtils::IFontMorseDecoder. Объявляет функциональность для декодирования азбуки Морзе в глифы указанного шрифта в C++."
+description: "Aspose::Font::TextUtils::IFontMorseDecoder класс. Объявляет функциональность для декодирования кода Морзе в глифы указанного шрифта в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.textutils/ifontmorsedecoder/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.textutils/ifontmorsedecoder/
 ## IFontMorseDecoder class
 
 
-Объявляет функциональность для декодирования кода Морзе в глифы указанного шрифта.
+Объявляет функциональность для декодирования азбуки Морзе в глифы указанного шрифта.
 
 ```cpp
 class IFontMorseDecoder : public virtual System::Object
@@ -20,8 +20,8 @@ class IFontMorseDecoder : public virtual System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, System::SharedPtr\<IFont\>, MorseAlphabets, char16_t, char16_t) | Расшифровывает азбуку Морзе в глифы указанного шрифта. |
-| virtual [Decode](./decode/)(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) | Расшифровывает азбуку Морзе и рисует результат в формате PNG. |
+| virtual [Decode](./decode/)(const System::String\&, const System::SharedPtr\<IFont\>\&, MorseAlphabets, char16_t, char16_t) | Декодирует азбуку Морзе в глифы указанного шрифта. |
+| virtual [Decode](./decode/)(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) | Декодирует азбуку Морзе и выводит результат в формате PNG. |
 ## См. также
 
 * Class [Object](../../system/object/)

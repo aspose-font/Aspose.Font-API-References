@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffontmetrics/typolinegap/
 public override double TypoLineGap { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

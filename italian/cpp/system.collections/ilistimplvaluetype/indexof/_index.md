@@ -23,7 +23,7 @@ virtual int System::Collections::IListImplValueType<T>::IndexOf(System::SharedPt
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento nel contenitore o -1 se non trovato.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## Vedi anche
 

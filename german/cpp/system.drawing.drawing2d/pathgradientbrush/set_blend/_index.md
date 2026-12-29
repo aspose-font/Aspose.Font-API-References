@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/set_blend/
 ## PathGradientBrush::set_Blend method
 
 
-Legt eine Mischung fest, die Faktoren und Positionen der Grundfarben für diesen Pinsel angibt.
+Legt eine Mischung fest, die Faktoren und Positionen der Basisfarben für diesen Pinsel angibt.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_Blend(const SharedPtr<Blend> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_Blend(const SharedPtr<Bl
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const SharedPtr\<Blend\>\& | Neuer Blendwert |
+| Wert | const SharedPtr\<Blend\>\& | Neuer Mischwert |
 
 ## Siehe auch
 

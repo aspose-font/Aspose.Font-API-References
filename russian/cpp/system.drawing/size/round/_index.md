@@ -19,7 +19,7 @@ static Size System::Drawing::Size::Round(const SizeF &size)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| size | const SizeF\& | Объект [SizeF](../../sizef/) для преобразования при построении объекта [Size](../) |
+| size | const SizeF\& | Объект [SizeF](../../sizef/) для преобразования при создании объекта [Size](../) |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static Size System::Drawing::Size::Round(const SizeF &size)
 
 ## См. также
 
-* Class [Size](../)
 * Class [SizeF](../../sizef/)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

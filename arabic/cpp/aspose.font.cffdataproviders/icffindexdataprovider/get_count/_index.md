@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count method"
+title: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count method. عدد الكائنات في بنية CFF INDEX في C++."
+description: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count طريقة. عدد الكائنات في بنية فهرس CFF في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.cffdataproviders/icffindexdataprovider/get_count/

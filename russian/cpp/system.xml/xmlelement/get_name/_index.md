@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlelement/get_name/
 ## XmlElement::get_Name method
 
 
-Возвращает квалифицированное имя узла.
+Возвращает полное (квалифицированное) имя узла.
 
 ```cpp
 String System::Xml::XmlElement::get_Name() override

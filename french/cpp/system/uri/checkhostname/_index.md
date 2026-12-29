@@ -19,7 +19,7 @@ static UriHostNameType System::Uri::CheckHostName(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom d’hôte à tester |
+| nom | Chaîne | Le nom d’hôte à tester |
 
 ### ReturnValue
 

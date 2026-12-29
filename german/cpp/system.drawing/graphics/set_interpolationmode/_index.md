@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::set_InterpolationMode‑Methode"
+title: "System::Drawing::Graphics::set_InterpolationMode-Methode"
 linktitle: "set_InterpolationMode"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::set_InterpolationMode‑Methode. Legt einen Wert fest, der den Interpolationsmodus angibt, der dem aktuellen Objekt in C++ zugeordnet ist."
+description: "System::Drawing::Graphics::set_InterpolationMode-Methode. Legt einen Wert fest, der den Interpolationsmodus angibt, der dem aktuellen Objekt in C++ zugeordnet ist."
 type: docs
 weight: 7700
 url: /de/cpp/system.drawing/graphics/set_interpolationmode/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::set_InterpolationMode(Drawing2D::InterpolationMo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| mode | Drawing2D::InterpolationMode | Der zu setzende Wert |
+| Modus | Drawing2D::InterpolationMode | Der zu setzende Wert |
 
 ## Siehe auch
 

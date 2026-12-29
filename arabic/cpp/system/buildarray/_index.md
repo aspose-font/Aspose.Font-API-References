@@ -2,15 +2,15 @@
 title: "طريقة System::BuildArray"
 linktitle: "BuildArray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BuildArray. إنشاء مصفوفة في C++."
+description: "طريقة System::BuildArray. بناء مصفوفة في C++."
 type: docs
-weight: 15200
+weight: 16500
 url: /ar/cpp/system/buildarray/
 ---
 ## System::BuildArray method
 
 
-إنشاء مصفوفة.
+بناء مصفوفة.
 
 ```cpp
 template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::BuildArray()
@@ -23,7 +23,7 @@ template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::Bu
 
 ### ReturnValue
 
-ObjectBuilder مُكوَّن لإنشاء المصفوفة
+ObjectBuilder مكوَّن لإنشاء المصفوفة
 ## ملاحظات
 
 

@@ -21,8 +21,8 @@ class LongVerMetric : public System::Object,
 
 | Méthode | Description |
 | --- | --- |
-| [get_AdvanceHeight](./get_advanceheight/)() const | Obtient la valeur de la hauteur d'avance. |
-| [get_TopSideBearing](./get_topsidebearing/)() const | Obtient la valeur du top side bearing. |
+| [get_AdvanceHeight](./get_advanceheight/)() const | Obtient la valeur de hauteur d'avance. |
+| [get_TopSideBearing](./get_topsidebearing/)() const | Obtient la valeur de la bordure latérale supérieure. |
 | [LongVerMetric](./longvermetric/)() |  |
 ## Voir aussi
 

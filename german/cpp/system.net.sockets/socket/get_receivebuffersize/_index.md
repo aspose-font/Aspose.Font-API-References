@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_ReceiveBufferSize Methode"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_ReceiveBufferSize Methode. Gibt die Größe des Empfangspuffers in C++ zurück."
+description: "System::Net::Sockets::Socket::get_ReceiveBufferSize method. Gibt die Empfangspuffergröße in C++ zurück."
 type: docs
 weight: 3100
 url: /de/cpp/system.net.sockets/socket/get_receivebuffersize/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::get_ReceiveBufferSize()
 
 ### ReturnValue
 
-Die Größe des Empfangspuffers.
+Die Empfangspuffergröße.
 
 ## Siehe auch
 

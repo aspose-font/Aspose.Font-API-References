@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/monitor/pulse/
 ## Monitor::Pulse method
 
 
-Уведомляет поток в очереди ожидания об изменении состояния заблокированного объекта Не реализовано.
+Уведомляет поток в очереди ожидания об изменении состояния заблокированного объекта. Не реализовано.
 
 ```cpp
 static void System::Threading::Monitor::Pulse(const SharedPtr<Object> &obj)
@@ -20,7 +20,6 @@ static void System::Threading::Monitor::Pulse(const SharedPtr<Object> &obj)
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

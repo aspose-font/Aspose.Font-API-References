@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/encryptvalue/
 ## RSA::EncryptValue method
 
 
-يشفر القيمة باستخدام المفتاح الخاص.
+تشفير القيمة باستخدام المفتاح الخاص.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::RSA::EncryptValue(ByteArrayPtr rgb)
@@ -19,11 +19,11 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::EncryptValue(ByteArray
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgb | ByteArrayPtr | [Byte](../../../system/byte/) مصفوفة لتشفيرها. |
+| rgb | ByteArrayPtr | مصفوفة [Byte](../../../system/byte/) للتشفير. |
 
 ### ReturnValue
 
-بيانات مشفّرة بصيغة مصفوفة بايت.
+البيانات المشفرة في صيغة مصفوفة بايت.
 
 ## انظر أيضًا
 

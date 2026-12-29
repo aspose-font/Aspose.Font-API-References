@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_Formatting(System::Xml::Formatting value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::Formatting | Значение для установки. |
+| value | System::Xml::Formatting | Значение для установки. |
 
 ## См. также
 

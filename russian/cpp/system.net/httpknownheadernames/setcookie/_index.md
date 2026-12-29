@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::SetCookie поле"
 linktitle: "SetCookie"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::SetCookie поле. Имя заголовка ''Set-Cookie'' в C++."
+description: "System::Net::HttpKnownHeaderNames::SetCookie поле. ''Set-Cookie'' заголовок в C++."
 type: docs
 weight: 5200
 url: /ru/cpp/system.net/httpknownheadernames/setcookie/

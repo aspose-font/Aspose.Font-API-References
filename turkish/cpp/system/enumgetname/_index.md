@@ -1,10 +1,10 @@
 ---
-title: "System::EnumGetName method"
+title: "System::EnumGetName yöntemi"
 linktitle: "EnumAdAl"
-second_title: "Aspose.Font için C++"
-description: "C++'da sınıfın EnumGetName yöntemi nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta  sınıfının EnumGetName yöntemini nasıl kullanılır?"
 type: docs
-weight: 18100
+weight: 19600
 url: /tr/cpp/system/enumgetname/
 ---
 ## System::EnumGetName(T) method

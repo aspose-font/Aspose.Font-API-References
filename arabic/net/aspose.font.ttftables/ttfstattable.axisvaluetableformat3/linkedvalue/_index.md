@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableFormat3.LinkedValue"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية AxisValueTableFormat3. القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة"
+description: "خاصية AxisValueTableFormat3. القيمة الرقمية لتخطيط مرتبط بالنمط من هذه القيمة."
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat3/linkedvalue/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat3/linkedvalu
 public float LinkedValue { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableFormat3](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

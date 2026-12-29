@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::get_Elapsed metodo"
+title: "Metodo System::Diagnostics::Stopwatch::get_Elapsed"
 linktitle: "get_Elapsed"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::Stopwatch::get_Elapsed metodo. Restituisce il tempo totale trascorso misurato dall'istanza corrente in C++."
+description: "Metodo System::Diagnostics::Stopwatch::get_Elapsed. Restituisce il tempo totale trascorso misurato dall'istanza corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.diagnostics/stopwatch/get_elapsed/
@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/stopwatch/get_elapsed/
 ## Stopwatch::get_Elapsed method
 
 
-Restituisce il tempo totale trascorso misurato dall'istanza corrente.
+Ottiene il tempo totale trascorso misurato dall'istanza corrente.
 
 ```cpp
 TimeSpan System::Diagnostics::Stopwatch::get_Elapsed() const

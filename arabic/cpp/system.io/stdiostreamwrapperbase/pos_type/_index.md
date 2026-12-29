@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::IO::STDIOStreamWrapperBase::pos_type"
+title: "System::IO::STDIOStreamWrapperBase::pos_type typedef"
 linktitle: "pos_type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع System::IO::STDIOStreamWrapperBase::pos_type في فئة System::IO::STDIOStreamWrapperBase في C++."
+description: "كيفية استخدام System::IO::STDIOStreamWrapperBase::pos_type typedef من الفئة System::IO::STDIOStreamWrapperBase في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.io/stdiostreamwrapperbase/pos_type/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/stdiostreamwrapperbase/pos_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::pos_type =  typename T::pos_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::pos_type = typename T::pos_type
 ```
 
 ## انظر أيضًا

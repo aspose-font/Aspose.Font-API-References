@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_xavgcharwidth/
 ## TtfOs2Table::get_XAvgCharWidth method
 
 
-Ruft den Parameter Average Character Width ab.
+Liest den Parameter für die durchschnittliche Zeichenbreite.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth() const

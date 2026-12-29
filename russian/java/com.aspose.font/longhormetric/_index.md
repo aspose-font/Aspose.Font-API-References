@@ -1,6 +1,6 @@
 ---
 title: "TtfHmtxTable.LongHorMetric"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет запись метрик."
 type: docs
 weight: 10
@@ -25,7 +25,7 @@ public static class TtfHmtxTable.LongHorMetric
 | [clone()](#clone--) |  |
 | [equals(TtfHmtxTable.LongHorMetric obj1, TtfHmtxTable.LongHorMetric obj2)](#equals-com.aspose.font.TtfHmtxTable.LongHorMetric-com.aspose.font.TtfHmtxTable.LongHorMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceWidth()](#getAdvanceWidth--) | Получает значение ширины продвижения. |
+| [getAdvanceWidth()](#getAdvanceWidth--) | Получает значение ширины шага. |
 | [getClass()](#getClass--) |  |
 | [getLeftSideBearing()](#getLeftSideBearing--) | Получает значение левого бокового отступа. |
 | [hashCode()](#hashCode--) |  |
@@ -88,10 +88,10 @@ public int getAdvanceWidth()
 ```
 
 
-Получает значение ширины продвижения.
+Получает значение ширины шага.
 
 **Returns:**
-int — значение ширины выноса.
+int — значение ширины шага.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()

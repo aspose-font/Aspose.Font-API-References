@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::TryGetValues method"
+title: "System::Net::Http::Headers::HttpHeaders::TryGetValues metodo"
 linktitle: "TryGetValues"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryGetValues method. Prova a ottenere i valori corrispondenti con il nome specificato in C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryGetValues metodo. Prova a ottenere i valori corrispondenti per il nome specificato in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net.http.headers/httpheaders/trygetvalues/
@@ -24,7 +24,7 @@ bool System::Net::Http::Headers::HttpHeaders::TryGetValues(String name, System::
 
 ### ReturnValue
 
-True quando i valori dell'intestazione sono trovati con il nome specificato, altrimenti false.
+True quando i valori dell'intestazione sono trovati per il nome specificato, altrimenti false.
 
 ## Vedi anche
 

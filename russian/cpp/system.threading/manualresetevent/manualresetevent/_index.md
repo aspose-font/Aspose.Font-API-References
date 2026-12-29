@@ -19,7 +19,7 @@ System::Threading::ManualResetEvent::ManualResetEvent(bool initialState)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| initialState | bool | True для сигнального состояния, false для несигнального. |
+| initialState | bool | True означает сигнализировано, false — не сигнализировано. |
 ## Примечания
 
 

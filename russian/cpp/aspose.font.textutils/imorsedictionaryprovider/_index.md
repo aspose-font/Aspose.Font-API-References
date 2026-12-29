@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.textutils/imorsedictionaryprovider/
 ## IMorseDictionaryProvider class
 
 
-Объявляет функциональность для получения словарей Морзе.
+Объявляет функциональность для получения словарей азбуки Морзе.
 
 ```cpp
 class IMorseDictionaryProvider : public System::Object

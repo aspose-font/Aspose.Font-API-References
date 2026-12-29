@@ -19,8 +19,8 @@ int System::String::FastToAscii(char buffer[], int buffer_size) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | char | Ein Puffer zum Speichern des resultierenden Strings. |
-| buffer_size | int | Größe von [Buffer](../../buffer/). |
+| Puffer | char | Ein Puffer zum Speichern des resultierenden Strings. |
+| buffer_size | int | [Buffer](../../buffer/)-Größe. |
 
 ### ReturnValue
 

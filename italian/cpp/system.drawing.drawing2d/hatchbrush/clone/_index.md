@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::HatchBrush::Clone"
-linktitle: "Clona"
+title: "System::Drawing::Drawing2D::HatchBrush::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::HatchBrush::Clone. Crea una copia esatta dell'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::HatchBrush::Clone metodo. Crea una copia esatta dell'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.drawing2d/hatchbrush/clone/
@@ -19,7 +19,6 @@ virtual SharedPtr<Object> System::Drawing::Drawing2D::HatchBrush::Clone() overri
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HatchBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

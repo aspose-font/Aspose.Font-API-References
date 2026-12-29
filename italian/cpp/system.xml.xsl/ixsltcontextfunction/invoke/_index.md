@@ -20,7 +20,7 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextFunction::Invoke(SharedP
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | xsltContext | SharedPtr\<XsltContext\> | Il contesto XSLT per la chiamata della funzione. |
-| argomenti | ArrayPtr\<SharedPtr\<Object\>\> | Gli argomenti della chiamata della funzione. Ogni argomento è un elemento nell'array. |
+| args | ArrayPtr\<SharedPtr\<Object\>\> | Gli argomenti della chiamata della funzione. Ogni argomento è un elemento nell'array. |
 | docContext | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Il nodo di contesto per la chiamata della funzione. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ Un [Object](../../../system/object/) che rappresenta il valore di ritorno della 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)

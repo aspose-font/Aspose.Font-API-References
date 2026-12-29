@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddArc metodo"
 linktitle: "AddArc"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddArc method. Aggiunge l'arco ellittico specificato al percorso rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Drawing2D::GraphicsPath::AddArc. Aggiunge l'arco ellittico specificato al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addarc/
@@ -65,8 +65,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddArc(float x, float y, float wi
 | --- | --- | --- |
 | x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
-| larghezza | float | La larghezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
-| altezza | float | L'altezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
+| larghezza | float | La larghezza del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
+| altezza | float | L'altezza del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
 | startAngle | float | Specifica l'angolo iniziale dell'arco in gradi, misurato in senso orario dall'asse X |
 | sweepAngle | float | Specifica l'angolo tra l'angolo iniziale e la fine dell'arco |
 
@@ -89,8 +89,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddArc(int x, int y, int width, i
 | --- | --- | --- |
 | x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
 | y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
-| larghezza | int | La larghezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
-| altezza | int | L'altezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
+| larghezza | int | La larghezza del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
+| altezza | int | L'altezza del rettangolo che delimita l'ellisse da cui è disegnato l'arco |
 | startAngle | float | Specifica l'angolo iniziale dell'arco in gradi, misurato in senso orario dall'asse X |
 | sweepAngle | float | Specifica l'angolo tra l'angolo iniziale e la fine dell'arco |
 

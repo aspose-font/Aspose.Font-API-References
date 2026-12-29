@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::KeyValuePairType typedef"
+title: "typedef System::Collections::Generic::IDictionary::KeyValuePairType"
 linktitle: "KeyValuePairType"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IDictionary::KeyValuePairType typedef. Тип пары ключ‑значение в C++."
+description: "typedef System::Collections::Generic::IDictionary::KeyValuePairType. Тип пары ключ‑значение в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.collections.generic/idictionary/keyvaluepairtype/

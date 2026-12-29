@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect méthode"
+title: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect"
 linktitle: "disconnect"
 second_title: "Aspose.Font pour C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect méthode. Supprime le délégué spécifié de la collection de délégués en C++."
+description: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect. Supprime le délégué spécifié de la collection de délégués en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/disconnect/
@@ -93,7 +93,7 @@ Une référence à l'objet lui-même
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect(MulticastDelegate\&) method
 
 
-Supprime l'objet MulticastDelegate spécifié de la collection de délégués.
+Supprime l'objet **MulticastDelegate** spécifié de la collection de délégués.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(MulticastDelegate &other)
@@ -103,6 +103,33 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::dis
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | autre | MulticastDelegate\& | Une instance de la classe MulticastDelegate à supprimer de la collection de délégués |
+
+### ReturnValue
+
+Une référence à l'objet lui-même
+
+## Voir aussi
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect(T\&&) method
+
+
+Supprime les délégués de l'objet **MulticastDelegate** temporaire spécifié de la collection de délégués.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(T &&other)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Doit être exactement MulticastDelegate (rvalue uniquement) ; contraint afin que les autres appelables résolvent toujours vers [disconnect(Callback)](./) |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| autre | T\&& | Une instance temporaire de la classe MulticastDelegate à supprimer de la collection de délégués |
 
 ### ReturnValue
 

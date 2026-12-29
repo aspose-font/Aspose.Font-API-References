@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDerivationMethod énum"
-linktitle: "MéthodeDeDérivationXmlSchema"
+title: "System::Xml::Schema::XmlSchemaDerivationMethod enum"
+linktitle: "XmlSchemaDerivationMethod"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaDerivationMethod énum. Fournit différentes méthodes pour empêcher la dérivation en C++."
+description: "System::Xml::Schema::XmlSchemaDerivationMethod enum. Fournit différentes méthodes pour empêcher la dérivation en C++."
 type: docs
 weight: 7600
 url: /fr/cpp/system.xml.schema/xmlschemaderivationmethod/
@@ -24,10 +24,10 @@ enum class XmlSchemaDerivationMethod
 | Substitution | 1 | Fait référence aux dérivations par **Substitution**. |
 | Extension | 2 | Fait référence aux dérivations par **Extension**. |
 | Restriction | 4 | Fait référence aux dérivations par **Restriction**. |
-| List | 8 | Fait référence aux dérivations par **List**. |
+| Liste | 8 | Fait référence aux dérivations par **List**. |
 | Union | 16 | Fait référence aux dérivations par **Union**. |
 | Tous | 255 | **#all**. Fait référence à toutes les méthodes de dérivation. |
-| Aucun | 256 | Accepte la méthode de dérivation par défaut. |
+| None | 256 | Accepte la méthode de dérivation par défaut. |
 
 ## Voir aussi
 

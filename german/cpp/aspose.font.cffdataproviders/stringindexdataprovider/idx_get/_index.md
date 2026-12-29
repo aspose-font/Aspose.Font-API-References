@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get-Methode"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get-Methode. Liest/setzt die Zeichenkette am angegebenen Index in C++."
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get Methode. Liest/Schreibt die Zeichenkette am angegebenen Index in C++."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_get/
 ## StringIndexDataProvider::idx_get method
 
 
-Liest/setzt die Zeichenkette am angegebenen Index.
+Liest/setzt den String am angegebenen Index.
 
 ```cpp
 virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get(int32_t index)=0
@@ -19,7 +19,7 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int32_t | Index der Zeichenkette, Index bedeutet eine Ordnungszahl in der CFF INDEX‑Struktur, nicht SID |
+| Index | int32_t | Index der Zeichenkette, Index bedeutet eine Ordnungszahl in der CFF INDEX-Struktur, nicht SID |
 
 ### ReturnValue
 

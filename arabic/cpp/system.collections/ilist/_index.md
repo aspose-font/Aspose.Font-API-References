@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::IList class"
+title: "فئة System::Collections::IList"
 linktitle: "IList"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IList class. IList تمثل مجموعة غير عامة من الكائنات يمكن الوصول إليها فرديًا عبر الفهرس في C++."
+description: "فئة System::Collections::IList. IList تمثل مجموعة غير عامة من الكائنات يمكن الوصول إليها فرديًا عبر الفهرس في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system.collections/ilist/
 ---
 ## IList class
@@ -20,14 +20,14 @@ class IList : public virtual System::Collections::ICollection
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [Add](./add/)(SharedPtr\<System::Object\>) | يضيف عنصرًا إلى نهاية القائمة. |
+| virtual [Add](./add/)(SharedPtr\<System::Object\>) | يضيف العنصر إلى نهاية القائمة. |
 | virtual [Clear](./clear/)() | يزيل جميع العناصر من القائمة. |
 | virtual [Contains](./contains/)(SharedPtr\<System::Object\>) const | يتحقق مما إذا كان العنصر موجودًا في القائمة. |
 | virtual [get_IsFixedSize](./get_isfixedsize/)() const | يحصل على قيمة تشير إلى ما إذا كانت القائمة ذات حجم ثابت. |
 | virtual [idx_get](./idx_get/)(int, int) const | معلومات RTTI. |
 | virtual [IndexOf](./indexof/)(SharedPtr\<System::Object\>) const | يحصل على الفهرس الأول للعنصر المحدد. |
 | virtual [Insert](./insert/)(int, SharedPtr\<System::Object\>) | يدرج العنصر في القائمة عند الفهرس المحدد. |
-| virtual [Remove](./remove/)(SharedPtr\<System::Object\>) | يزيل أول نسخة من العنصر المحدد من القائمة. |
+| virtual [Remove](./remove/)(SharedPtr\<System::Object\>) | يزيل النسخة الأولى للعنصر المحدد من القائمة. |
 | virtual [RemoveAt](./removeat/)(int) | يزيل العنصر من القائمة عند الفهرس المحدد. |
 ## انظر أيضًا
 

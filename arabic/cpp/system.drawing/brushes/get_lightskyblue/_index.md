@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightSkyBlue طريقة"
 linktitle: "get_LightSkyBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_LightSkyBlue طريقة. تُعيد اللون الصلب للتعبئة الذي قيمته الست عشرية هي #FF87CEFA في C++."
+description: "System::Drawing::Brushes::get_LightSkyBlue طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF87CEFA في C++."
 type: docs
 weight: 7300
 url: /ar/cpp/system.drawing/brushes/get_lightskyblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_lightskyblue/
 ## Brushes::get_LightSkyBlue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF87CEFA.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FF87CEFA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSkyBlue()

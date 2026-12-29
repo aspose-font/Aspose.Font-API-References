@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschema/get_finaldefault/
 ## XmlSchema::get_FinalDefault method
 
 
-Возвращает атрибут **finalDefault**, который задаёт значение по умолчанию атрибута **final** для элементов и сложных типов в целевом пространстве имён схемы.
+Возвращает атрибут **finalDefault**, который задаёт значение по умолчанию атрибута **final** у элементов и сложных типов в целевом пространстве имён схемы.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchema::get_FinalDefault()

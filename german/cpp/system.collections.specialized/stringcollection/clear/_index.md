@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Clear-Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Specialized::StringCollection::Clear-Methode. Löscht alle Elemente in C++."
 type: docs

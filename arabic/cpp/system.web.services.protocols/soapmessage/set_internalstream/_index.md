@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::set_InternalStream طريقة"
+title: "System::Web::Services::Protocols::SoapMessage::set_InternalStream method"
 linktitle: "set_InternalStream"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_InternalStream طريقة. يضبط الدفق الذي يحتوي على بيانات رسالة SOAP في C++."
+description: "System::Web::Services::Protocols::SoapMessage::set_InternalStream method. يضبط الدفق الذي يحتوي على بيانات رسالة SOAP في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.web.services.protocols/soapmessage/set_internalstream/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::set_InternalStream(System::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<System::IO::Stream\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<System::IO::Stream\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

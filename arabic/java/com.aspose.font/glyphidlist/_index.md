@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdList"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل قائمة معرّفات الحروف."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل قائمة معرفات الحروف."
 type: docs
-weight: 51
+weight: 53
 url: /ar/java/com.aspose.font/glyphidlist/
 ---
 **Inheritance:**
@@ -12,26 +12,26 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class GlyphIdList extends ArrayList<GlyphId>
 ```
 
-يمثل قائمة معرّفات الحروف.
+يمثل قائمة معرفات الحروف.
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [<T>toArray(T[] arg0)](#-T-toArray-T---) |  |
 | [add(E arg0)](#add-E-) |  |
-| [add(GlyphId glyphId)](#add-com.aspose.font.GlyphId-) | يضيف معرف الشكل إلى القائمة. |
+| [add(GlyphId glyphId)](#add-com.aspose.font.GlyphId-) | يضيف معرف الرمز إلى القائمة. |
 | [add(int arg0, E arg1)](#add-int-E-) |  |
 | [addAll(int arg0, Collection<? extends E> arg1)](#addAll-int-java.util.Collection---extends-E--) |  |
 | [addAll(Collection<? extends E> arg0)](#addAll-java.util.Collection---extends-E--) |  |
 | [clear()](#clear--) | يمسح القائمة. |
 | [clone()](#clone--) |  |
-| [contains(GlyphId glyphId)](#contains-com.aspose.font.GlyphId-) | يرجع true في حال كان معرف glyph موجودًا في القائمة. |
+| [contains(GlyphId glyphId)](#contains-com.aspose.font.GlyphId-) | يرجع true إذا كان معرف الرمز موجودًا في القائمة. |
 | [contains(Object arg0)](#contains-java.lang.Object-) |  |
 | [containsAll(Collection<?> arg0)](#containsAll-java.util.Collection----) |  |
 | [ensureCapacity(int arg0)](#ensureCapacity-int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [forEach(Consumer<? super E> arg0)](#forEach-java.util.function.Consumer---super-E--) |  |
-| [get(int index)](#get-int-) | يرجع معرف glyph حسب الفهرس. |
+| [get(int index)](#get-int-) | يرجع معرف الرمز حسب الفهرس. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [indexOf(Object arg0)](#indexOf-java.lang.Object-) |  |
@@ -42,7 +42,7 @@ public class GlyphIdList extends ArrayList<GlyphId>
 | [listIterator(int arg0)](#listIterator-int-) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [remove(GlyphId glyphId)](#remove-com.aspose.font.GlyphId-) | يزيل معرف glyph من القائمة. |
+| [remove(GlyphId glyphId)](#remove-com.aspose.font.GlyphId-) | يزيل معرف الرمز من القائمة. |
 | [remove(int arg0)](#remove-int-) |  |
 | [remove(Object arg0)](#remove-java.lang.Object-) |  |
 | [removeAll(Collection<?> arg0)](#removeAll-java.util.Collection----) |  |
@@ -96,12 +96,12 @@ public boolean add(GlyphId glyphId)
 ```
 
 
-يضيف معرف الشكل إلى القائمة.
+يضيف معرف الرمز إلى القائمة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز |
 
 **Returns:**
 boolean
@@ -174,15 +174,15 @@ public boolean contains(GlyphId glyphId)
 ```
 
 
-يرجع true في حال كان معرف glyph موجودًا في القائمة.
+يرجع true إذا كان معرف الرمز موجودًا في القائمة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز |
 
 **Returns:**
-boolean - true في حال كان معرف glyph موجودًا في القائمة، وإلا false
+boolean - true إذا كان معرف الرمز موجودًا في القائمة، وإلا false
 ### contains(Object arg0) {#contains-java.lang.Object-}
 ```
 public boolean contains(Object arg0)
@@ -260,12 +260,12 @@ public GlyphId get(int index)
 ```
 
 
-يرجع معرف glyph حسب الفهرس.
+يرجع معرف الرمز حسب الفهرس.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | int | فهرس glyph في القائمة |
+| فهرس | int | فهرس الرمز في القائمة |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid)
@@ -386,12 +386,12 @@ public boolean remove(GlyphId glyphId)
 ```
 
 
-يزيل معرف glyph من القائمة.
+يزيل معرف الرمز من القائمة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف glyph |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز |
 
 **Returns:**
 boolean - true إذا تم إزالة العنصر بنجاح؛ وإلا false

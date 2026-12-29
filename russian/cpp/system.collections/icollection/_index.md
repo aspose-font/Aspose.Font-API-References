@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ICollection класс"
+title: "Класс System::Collections::ICollection"
 linktitle: "ICollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ICollection класс. Определяет необобщённый интерфейс коллекции в C++."
+description: "Класс System::Collections::ICollection. Определяет необобщённый интерфейс коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections/icollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/icollection/
 ## ICollection class
 
 
-Определяет интерфейс необобщённой коллекции.
+Определяет интерфейс неуниверсальной коллекции.
 
 ```cpp
 class ICollection : public System::Collections::IEnumerable

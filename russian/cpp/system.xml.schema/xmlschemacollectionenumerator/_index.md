@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::Schema::XmlSchemaCollectionEnumerator"
+title: "System::Xml::Schema::XmlSchemaCollectionEnumerator класс"
 linktitle: "XmlSchemaCollectionEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::Schema::XmlSchemaCollectionEnumerator. Поддерживает простую итерацию по коллекции. Этот класс нельзя наследовать в C++."
+description: "System::Xml::Schema::XmlSchemaCollectionEnumerator класс. Поддерживает простую итерацию по коллекции. Этот класс не может быть унаследован в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml.schema/xmlschemacollectionenumerator/
@@ -26,14 +26,14 @@ class XmlSchemaCollectionEnumerator : public System::Collections::Generic::IEnum
 | [MoveNext](./movenext/)() override | Перемещает перечислитель к следующей схеме в коллекции. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

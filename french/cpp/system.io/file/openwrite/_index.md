@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::OpenWrite method"
+title: "méthode System::IO::File::OpenWrite"
 linktitle: "OpenWrite"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::OpenWrite méthode. Ouvre le fichier spécifié en écriture seule, en mode ''OpenOrCreate'' sans partage en C++."
+description: "Méthode System::IO::File::OpenWrite. Ouvre le fichier spécifié en écriture seule, en mode ''OpenOrCreate'' sans partage en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.io/file/openwrite/
@@ -23,7 +23,7 @@ static FileStreamPtr System::IO::File::OpenWrite(const String &path)
 
 ### ReturnValue
 
-Un objet [FileStream](../../filestream/) associé au fichier ouvert.
+Un objet [FileStream](../../filestream/) associé au fichier ouvert
 
 ## Voir aussi
 

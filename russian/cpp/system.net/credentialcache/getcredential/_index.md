@@ -2,7 +2,7 @@
 title: "Метод System::Net::CredentialCache::GetCredential"
 linktitle: "GetCredential"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::CredentialCache::GetCredential. Возвращает учетные данные для указанного имени хоста, порта и типа аутентификации в C++."
+description: "Метод System::Net::CredentialCache::GetCredential. Возвращает учётные данные для указанного имени хоста, порта и типа аутентификации в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/credentialcache/getcredential/
@@ -19,9 +19,9 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Имя хоста, с которым связаны учетные данные. |
-| port | int32_t | Номер порта. |
-| authenticationType | String | Тип аутентификации. |
+| хост | Строка | Имя хоста, с которым связаны учётные данные. |
+| порт | int32_t | Номер порта. |
+| authenticationType | Строка | Тип аутентификации. |
 
 ## См. также
 
@@ -34,7 +34,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 ## CredentialCache::GetCredential(System::SharedPtr\<Uri\>, String) method
 
 
-Возвращает учётные данные для указанного префикса URI и типа аутентификации.
+Возвращает учетные данные для указанного префикса URI и типа аутентификации.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(System::SharedPtr<Uri> uriPrefix, String authenticationType) override
@@ -44,7 +44,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | Префикс URI. |
-| authenticationType | String | Тип аутентификации. |
+| authenticationType | Строка | Тип аутентификации. |
 
 ## См. также
 

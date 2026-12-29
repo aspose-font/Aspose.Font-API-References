@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd Methode"
 linktitle: "ParseAdd"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd Methode. Analysiert eine Header-Zeichenketten-Darstellung und fügt sie der aktuellen Sammlung in C++ hinzu."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd Methode. Parst eine Header-String-Darstellung und fügt sie der aktuellen Sammlung in C++ hinzu."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
 ## HttpHeaderValueCollection::ParseAdd method
 
 
-Parst eine Header‑Zeichenkettenrepräsentation und fügt sie der aktuellen Sammlung hinzu.
+Parst eine Header‑Zeichenketten‑Darstellung und fügt sie der aktuellen Sammlung hinzu.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String input)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | String | Eine Zeichenketten-Darstellung eines Headers. |
+| Eingabe | String | Eine Zeichenkettenrepräsentation eines Headers. |
 
 ## Siehe auch
 

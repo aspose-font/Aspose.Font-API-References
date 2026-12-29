@@ -1,7 +1,7 @@
 ---
 title: "IFontMorseDecoder"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يعلن عن وظائف لفك شفرة مورس إلى رموز الخط المحدد."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يعلن عن وظائف لفك شفرة مورس إلى رموز الحرف للخط المحدد."
 type: docs
 weight: 11
 url: /ar/java/com.aspose.font.textutils/ifontmorsedecoder/

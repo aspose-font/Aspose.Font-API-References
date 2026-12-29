@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZone::GetDaylightChanges метод"
+title: "Метод System::TimeZone::GetDaylightChanges"
 linktitle: "GetDaylightChanges"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZone::GetDaylightChanges метод. Возвращает период летнего времени для определённого года в C++."
+description: "Метод System::TimeZone::GetDaylightChanges. Возвращает период летнего времени для конкретного года, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/timezone/getdaylightchanges/

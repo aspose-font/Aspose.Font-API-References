@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_XmlSpace(System::Xml::XmlSpace value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::XmlSpace | Значение для установки. |
+| value | System::Xml::XmlSpace | Значение для установки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_LinePosition Methode"
+title: "System::Xml::XmlValidatingReader::get_LinePosition-Methode"
 linktitle: "get_LinePosition"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_LinePosition Methode. Gibt die aktuelle Zeilenposition in C++ zurück."
+description: "System::Xml::XmlValidatingReader::get_LinePosition-Methode. Gibt die aktuelle Zeilenposition in C++ zurück."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlvalidatingreader/get_lineposition/

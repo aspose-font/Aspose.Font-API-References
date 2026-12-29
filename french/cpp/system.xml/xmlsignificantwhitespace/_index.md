@@ -2,7 +2,7 @@
 title: "Classe System::Xml::XmlSignificantWhitespace"
 linktitle: "XmlSignificantWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::XmlSignificantWhitespace. Représente l'espace blanc entre le balisage dans un nœud à contenu mixte ou l'espace blanc à l'intérieur d'une portée xml:space=''preserve''. Cela est également appelé espace blanc significatif en C++."
+description: "Classe System::Xml::XmlSignificantWhitespace. Représente l'espace blanc entre les balises dans un nœud à contenu mixte ou l'espace blanc à l'intérieur d'une portée xml:space=''preserve''. Cela est également appelé espace blanc significatif en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.xml/xmlsignificantwhitespace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlsignificantwhitespace/
 ## XmlSignificantWhitespace class
 
 
-Représente les espaces blancs entre les balises dans un nœud à contenu mixte ou les espaces blancs à l'intérieur d'une portée **xml:space='preserve'**. Cela est également appelé espace blanc significatif.
+Représente les espaces blancs entre le balisage dans un nœud à contenu mixte ou les espaces blancs à l'intérieur d'une portée **xml:space='preserve'**. Cela est également appelé espaces blancs significatifs.
 
 ```cpp
 class XmlSignificantWhitespace : public System::Xml::XmlCharacterData
@@ -38,7 +38,7 @@ class XmlSignificantWhitespace : public System::Xml::XmlCharacterData
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::Create"
+title: "System::Xml::XmlWriter::Create metodo"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::Create. Crea una nuova istanza di XmlWriter utilizzando lo stream specificato in C++."
+description: "System::Xml::XmlWriter::Create metodo. Crea una nuova istanza di XmlWriter utilizzando lo stream specificato in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.xml/xmlwriter/create/
@@ -19,7 +19,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::Stream\>\& | Lo stream su cui vuoi scrivere. Il [XmlWriter](../) scrive la sintassi testuale XML 1.0 e la aggiunge allo stream specificato. |
+| output | const SharedPtr\<IO::Stream\>\& | Lo stream su cui desideri scrivere. Il [XmlWriter](../) scrive la sintassi di testo XML 1.0 e lo aggiunge allo stream specificato. |
 
 ### ReturnValue
 
@@ -45,8 +45,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::Stream\>\& | Lo stream su cui vuoi scrivere. Il [XmlWriter](../) scrive la sintassi testuale XML 1.0 e la aggiunge allo stream specificato. |
-| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) usato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti usare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
+| output | const SharedPtr\<IO::Stream\>\& | Lo stream su cui desideri scrivere. Il [XmlWriter](../) scrive la sintassi di testo XML 1.0 e lo aggiunge allo stream specificato. |
+| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) utilizzato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti utilizzare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
 
 ### ReturnValue
 
@@ -73,7 +73,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::TextWriter\>\& | Il TextWriter su cui vuoi scrivere. Il [XmlWriter](../) scrive la sintassi testuale XML 1.0 e la aggiunge al TextWriter specificato. |
+| output | const SharedPtr\<IO::TextWriter\>\& | Il TextWriter su cui desideri scrivere. Il [XmlWriter](../) scrive la sintassi di testo XML 1.0 e lo aggiunge al TextWriter specificato. |
 
 ### ReturnValue
 
@@ -99,8 +99,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::TextWriter\>\& | Il TextWriter su cui vuoi scrivere. Il [XmlWriter](../) scrive la sintassi testuale XML 1.0 e la aggiunge al TextWriter specificato. |
-| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) usato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti usare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
+| output | const SharedPtr\<IO::TextWriter\>\& | Il TextWriter su cui desideri scrivere. Il [XmlWriter](../) scrive la sintassi di testo XML 1.0 e lo aggiunge al TextWriter specificato. |
+| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) utilizzato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti utilizzare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
 
 ### ReturnValue
 
@@ -127,7 +127,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<Text::StringBuilder\>\& | Il [Text::StringBuilder](../../../system.text/stringbuilder/) su cui scrivere. Il contenuto scritto dal [XmlWriter](../) viene aggiunto al [Text::StringBuilder](../../../system.text/stringbuilder/). |
+| output | const SharedPtr\<Text::StringBuilder\>\& | Il [Text::StringBuilder](../../../system.text/stringbuilder/) su cui scrivere. Il contenuto scritto da [XmlWriter](../) viene aggiunto al [Text::StringBuilder](../../../system.text/stringbuilder/). |
 
 ### ReturnValue
 
@@ -144,7 +144,7 @@ Un oggetto [XmlWriter](../).
 ## XmlWriter::Create(const SharedPtr\<Text::StringBuilder\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-Crea una nuova istanza di [XmlWriter](../) utilizzando il [Text::StringBuilder](../../../system.text/stringbuilder/) e gli oggetti [XmlWriterSettings](../../xmlwritersettings/).
+Crea una nuova istanza di [XmlWriter](../) utilizzando gli oggetti [Text::StringBuilder](../../../system.text/stringbuilder/) e [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text::StringBuilder> &output, SharedPtr<XmlWriterSettings> settings)
@@ -153,8 +153,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<Text::StringBuilder\>\& | Il [Text::StringBuilder](../../../system.text/stringbuilder/) su cui scrivere. Il contenuto scritto dal [XmlWriter](../) viene aggiunto al [Text::StringBuilder](../../../system.text/stringbuilder/). |
-| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) usato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti usare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
+| output | const SharedPtr\<Text::StringBuilder\>\& | Il [Text::StringBuilder](../../../system.text/stringbuilder/) su cui scrivere. Il contenuto scritto da [XmlWriter](../) viene aggiunto al [Text::StringBuilder](../../../system.text/stringbuilder/). |
+| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) utilizzato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti utilizzare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
 
 ### ReturnValue
 
@@ -181,11 +181,11 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<XmlWriter\>\& | L'oggetto [XmlWriter](../) che desideri utilizzare come scrittore sottostante. |
+| output | const SharedPtr\<XmlWriter\>\& | L'oggetto [XmlWriter](../) che desideri utilizzare come writer sottostante. |
 
 ### ReturnValue
 
-Un oggetto [XmlWriter](../) che avvolge l'oggetto [XmlWriter](../) specificato.
+Un oggetto [XmlWriter](../) avvolto attorno all'oggetto [XmlWriter](../) specificato.
 
 ## Vedi anche
 
@@ -206,12 +206,12 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| output | const SharedPtr\<XmlWriter\>\& | L'oggetto [XmlWriter](../) che desideri utilizzare come scrittore sottostante. |
-| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) usato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti usare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
+| output | const SharedPtr\<XmlWriter\>\& | L'oggetto [XmlWriter](../) che desideri utilizzare come writer sottostante. |
+| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) utilizzato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti utilizzare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
 
 ### ReturnValue
 
-Un oggetto [XmlWriter](../) che avvolge l'oggetto [XmlWriter](../) specificato.
+Un oggetto [XmlWriter](../) avvolto attorno all'oggetto [XmlWriter](../) specificato.
 
 ## Vedi anche
 
@@ -233,7 +233,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| outputFileName | const String\& | Il file su cui vuoi scrivere. Il [XmlWriter](../) crea un file nel percorso specificato e vi scrive in sintassi testuale XML 1.0. Il **outputFileName** deve essere un percorso del file system. |
+| outputFileName | const String\& | Il file su cui desideri scrivere. Il [XmlWriter](../) crea un file nel percorso specificato e vi scrive in sintassi di testo XML 1.0. Il **outputFileName** deve essere un percorso del file system. |
 
 ### ReturnValue
 
@@ -259,8 +259,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| outputFileName | const String\& | Il file su cui vuoi scrivere. Il [XmlWriter](../) crea un file nel percorso specificato e vi scrive in sintassi testuale XML 1.0. Il **outputFileName** deve essere un percorso del file system. |
-| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) usato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti usare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
+| outputFileName | const String\& | Il file su cui desideri scrivere. Il [XmlWriter](../) crea un file nel percorso specificato e vi scrive in sintassi di testo XML 1.0. Il **outputFileName** deve essere un percorso del file system. |
+| settings | SharedPtr\<XmlWriterSettings\> | L'oggetto [XmlWriterSettings](../../xmlwritersettings/) utilizzato per configurare la nuova istanza di [XmlWriter](../). Se è **nullptr**, viene utilizzato un [XmlWriterSettings](../../xmlwritersettings/) con impostazioni predefinite. Se il [XmlWriter](../) viene usato con il metodo XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>), dovresti utilizzare il valore XslCompiledTransform::get_OutputSettings per ottenere un oggetto [XmlWriterSettings](../../xmlwritersettings/) con le impostazioni corrette. Questo garantisce che l'oggetto [XmlWriter](../) creato abbia le impostazioni di output corrette. |
 
 ### ReturnValue
 

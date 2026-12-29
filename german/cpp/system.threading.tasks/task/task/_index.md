@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::Task Konstruktor"
+title: "System::Threading::Tasks::Task::Task-Konstruktor"
 linktitle: "Task"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::Task Konstruktor. Interner Konstruktor zum Erstellen nicht initialisierter Aufgaben in C++."
+description: "System::Threading::Tasks::Task::Task-Konstruktor. Interner Konstruktor zum Erstellen nicht initialisierter Aufgaben in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.threading.tasks/task/task/
@@ -24,7 +24,7 @@ System::Threading::Tasks::Task::Task()
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) constructor
 
 
-Erstellt ein [Task](../) mit einer zustandsbehafteten Aktion und Zustandsobjekt.
+Konstruiert ein [Task](../) mit einer zustandsbehafteten Aktion und einem Zustandsobjekt.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state)
@@ -33,14 +33,13 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aktion | const Action\<SharedPtr\<Object\>\>\& | Die auszuführende Aktion (akzeptiert Zustandsobjekt) |
+| Aktion | const Action\<SharedPtr\<Object\>\>\& | Die auszuführende Aktion (akzeptiert ein Zustandsobjekt) |
 | Zustand | const SharedPtr\<Object\>\& | Benutzerdefiniertes Zustandsobjekt, das an die Aktion übergeben wird |
 
 ## Siehe auch
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -56,7 +55,7 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aktion | const Action\<SharedPtr\<Object\>\>\& | Die auszuführende Aktion (akzeptiert Zustandsobjekt) |
+| Aktion | const Action\<SharedPtr\<Object\>\>\& | Die auszuführende Aktion (akzeptiert ein Zustandsobjekt) |
 | Zustand | const SharedPtr\<Object\>\& | Benutzerdefiniertes Zustandsobjekt, das an die Aktion übergeben wird |
 | cancellationToken | const CancellationToken\& | Token zur Überwachung von Abbruchanforderungen |
 
@@ -64,7 +63,6 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -81,7 +79,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aktion | const Action<>\& | Die asynchron auszuführende Aktion |
+| Aktion | const Action<>\& | Die Aktion, die asynchron ausgeführt wird |
 
 ## Siehe auch
 
@@ -101,7 +99,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationT
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aktion | const Action<>\& | Die asynchron auszuführende Aktion |
+| Aktion | const Action<>\& | Die Aktion, die asynchron ausgeführt wird |
 | cancellationToken | const CancellationToken\& | Token zur Überwachung von Abbruchanforderungen |
 
 ## Siehe auch

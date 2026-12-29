@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_CornflowerBlue طريقة"
+title: "طريقة System::Drawing::Brushes::get_CornflowerBlue"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_CornflowerBlue طريقة. يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF6495ED في C++."
+description: "طريقة System::Drawing::Brushes::get_CornflowerBlue. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF6495ED في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing/brushes/get_cornflowerblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_cornflowerblue/
 ## Brushes::get_CornflowerBlue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FF6495ED.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF6495ED.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_CornflowerBlue()

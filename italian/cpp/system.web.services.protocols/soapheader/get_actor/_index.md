@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeader::get_Actor method"
+title: "System::Web::Services::Protocols::SoapHeader::get_Actor metodo"
 linktitle: "get_Actor"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Protocols::SoapHeader::get_Actor method. Ottiene l'URI del destinatario dell'intestazione SOAP quando viene utilizzata la versione 1.1 di SOAP in C++."

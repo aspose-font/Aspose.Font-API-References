@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders method"
 linktitle: "AddKnownHeaders"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders method. Aggiunge le intestazioni conosciute alla raccolta specificata in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders method. Aggiunge le intestazioni note alla raccolta specificata in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.net.http.headers/httpresponseheaders/addknownheaders/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/addknownheaders/
 ## HttpResponseHeaders::AddKnownHeaders method
 
 
-Aggiunge le intestazioni conosciute alla raccolta specificata.
+Aggiunge le intestazioni note alla collezione specificata.
 
 ```cpp
 static void System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders(System::SharedPtr<Collections::Generic::HashSet<String>> headerSet)
@@ -19,7 +19,7 @@ static void System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders(Sys
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | Una raccolta a cui verranno aggiunte le intestazioni note. |
+| headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | Una collezione a cui verranno aggiunte le intestazioni note. |
 
 ## Vedi anche
 

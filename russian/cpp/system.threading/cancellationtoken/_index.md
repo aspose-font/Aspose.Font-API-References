@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::CancellationToken class"
+title: "System::Threading::CancellationToken класс"
 linktitle: "CancellationToken"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationToken class. Распространяет уведомление о том, что операции должны быть отменены. Этот класс предоставляет механизм кооперативной отмены между потоками, позволяя одному потоку уведомлять другие, что операция должна быть отменена в C++."
+description: "System::Threading::CancellationToken класс. Распространяет уведомление о том, что операции должны быть отменены. Этот класс предоставляет механизм кооперативной отмены между потоками, позволяя одному потоку уведомлять другие, что операция должна быть отменена в C++."
 type: docs
-weight: 200
+weight: 300
 url: /ru/cpp/system.threading/cancellationtoken/
 ---
 ## CancellationToken class
 
 
-Распространяет уведомление о том, что операции должны быть отменены. Этот класс предоставляет механизм кооперативной отмены между потоками, позволяя одному потоку уведомлять другие о необходимости отмены операции.
+Распространяет уведомление о том, что операции должны быть отменены. Этот класс предоставляет механизм кооперативной отмены между потоками, позволяя одному потоку уведомлять другие, что операция должна быть отменена.
 
 ```cpp
 class CancellationToken : public System::Details::BoxableObjectBase
@@ -21,16 +21,16 @@ class CancellationToken : public System::Details::BoxableObjectBase
 | Метод | Описание |
 | --- | --- |
 | [CancellationToken](./cancellationtoken/)() | Конструктор по умолчанию. |
-| [get_CanBeCanceled](./get_canbecanceled/)() const | Определяет, может ли этот токен находиться в состоянии отмены. |
-| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | Определяет, была ли запрошена отмена для этого токена. |
+| [get_CanBeCanceled](./get_canbecanceled/)() const | Возвращает, может ли этот токен находиться в состоянии отмены. |
+| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | Возвращает, был ли запрошен запрос отмены для этого токена. |
 | static [get_None](./get_none/)() | Возвращает пустое значение [System::Threading::CancellationToken](./). |
 | [Register](./register/)(const Action<>\&) const | Регистрирует обратный вызов, который будет выполнен при запросе отмены. |
-| [ThrowIfCancellationRequested](./throwifcancellationrequested/)() const | Выбрасывает OperationCanceledException, если отмена была запрошена. |
+| [ThrowIfCancellationRequested](./throwifcancellationrequested/)() const | Выбрасывает OperationCanceledException, если была запрошена отмена. |
 ## Примечания
 
 
 
-Токен [CancellationToken](./) может быть отменён только через связанный [CancellationTokenSource](../cancellationtokensource/).
+[CancellationToken](./) может быть отменён только через связанный [CancellationTokenSource](../cancellationtokensource/).
 
 ## См. также
 

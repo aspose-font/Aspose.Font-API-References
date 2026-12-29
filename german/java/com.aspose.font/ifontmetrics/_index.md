@@ -1,9 +1,9 @@
 ---
 title: "IFontMetrics"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Definiert eine Schnittstelle für Schriftmetriken-Werkzeuge."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Definiert eine Schnittstelle für Werkzeuge zur Schriftmetriken."
 type: docs
-weight: 125
+weight: 136
 url: /de/java/com.aspose.font/ifontmetrics/
 ---```
 public interface IFontMetrics

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::GetEncoder méthode"
+title: "Méthode System::Text::Encoding::GetEncoder"
 linktitle: "GetEncoder"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::GetEncoder méthode. Obtient un encodeur qui transmet les requêtes à cet objet en C++."
+description: "Méthode System::Text::Encoding::GetEncoder. Obtient un encodeur qui transmet les requêtes à cet objet en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.text/encoding/getencoder/

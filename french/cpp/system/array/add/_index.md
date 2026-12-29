@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Array::Add"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Array::Add. Non prise en charge car le tableau représenté par l'objet actuel est en lecture seule en C++."
+description: "Méthode System::Array::Add. Non pris en charge car le tableau représenté par l'objet actuel est en lecture seule en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/array/add/

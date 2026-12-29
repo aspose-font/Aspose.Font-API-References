@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::IsLeapMonth"
+title: "System::Globalization::HebrewCalendar::IsLeapMonth méthode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::IsLeapMonth. Vérifie si le mois est bissextile en C++."
+description: "System::Globalization::HebrewCalendar::IsLeapMonth méthode. Vérifie si le mois est intercalaire en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/hebrewcalendar/isleapmonth/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/hebrewcalendar/isleapmonth/
 ## HebrewCalendar::IsLeapMonth(int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -34,7 +34,7 @@ Vrai si le mois spécifié est bissextile, faux sinon.
 ## HebrewCalendar::IsLeapMonth(int, int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 bool System::Globalization::HebrewCalendar::IsLeapMonth(int year, int month, int era) const override

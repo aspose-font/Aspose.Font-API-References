@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/get_localname/
 ## XmlNotation::get_LocalName method
 
 
-يعيد اسم العقدة الحالية دون بادئة النطاق.
+يعيد اسم العقدة الحالية بدون بادئة مساحة الاسم.
 
 ```cpp
 String System::Xml::XmlNotation::get_LocalName() override

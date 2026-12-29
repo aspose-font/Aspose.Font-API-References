@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::GetInstance méthode"
 linktitle: "GetInstance"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::GetInstance méthode. Obtient le formatteur associé au fournisseur de format en C++."
+description: "System::Globalization::NumberFormatInfo::GetInstance méthode. Obtient le formateur associé au fournisseur de format en C++."
 type: docs
 weight: 6200
 url: /fr/cpp/system.globalization/numberformatinfo/getinstance/

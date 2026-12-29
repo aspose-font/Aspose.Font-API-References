@@ -10,7 +10,7 @@ url: /de/cpp/system.net/ipendpoint/ipendpoint/
 ## IPEndPoint::IPEndPoint(int64_t, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPEndPoint::IPEndPoint(int64_t address, int32_t port)
@@ -19,8 +19,8 @@ System::Net::IPEndPoint::IPEndPoint(int64_t address, int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | int64_t | Die Host-IP-Adresse. |
-| port | int32_t | Die Portnummer. |
+| Adresse | int64_t | Die Host-IP-Adresse. |
+| Port | int32_t | Die Portnummer. |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ System::Net::IPEndPoint::IPEndPoint(int64_t address, int32_t port)
 ## IPEndPoint::IPEndPoint(System::SharedPtr\<IPAddress\>, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPEndPoint::IPEndPoint(System::SharedPtr<IPAddress> address, int32_t port)
@@ -39,8 +39,8 @@ System::Net::IPEndPoint::IPEndPoint(System::SharedPtr<IPAddress> address, int32_
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | Die Host-IP-Adresse. |
-| port | int32_t | Die Portnummer. |
+| Adresse | System::SharedPtr\<IPAddress\> | Die Host-IP-Adresse. |
+| Port | int32_t | Die Portnummer. |
 
 ## Siehe auch
 

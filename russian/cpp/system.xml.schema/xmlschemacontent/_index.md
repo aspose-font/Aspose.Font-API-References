@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaContent class"
+title: "System::Xml::Schema::XmlSchemaContent класс"
 linktitle: "XmlSchemaContent"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaContent class. Абстрактный класс для содержимого схемы в C++."
+description: "System::Xml::Schema::XmlSchemaContent класс. Абстрактный класс для содержимого схемы в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml.schema/xmlschemacontent/
@@ -18,7 +18,7 @@ class XmlSchemaContent : public System::Xml::Schema::XmlSchemaAnnotated
 
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Remove method"
+title: "System::Collections::Generic::List::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::Remove method. Supprime la première occurrence d'un élément spécifique de la liste en C++."
+description: "System::Collections::Generic::List::Remove méthode. Supprime la première occurrence d'un élément spécifique de la liste en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.collections.generic/list/remove/

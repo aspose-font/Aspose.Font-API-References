@@ -19,7 +19,7 @@ System::String & System::Collections::Specialized::StringCollectionPtr::operator
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| idx | int | Indice per ottenere l'elemento. |
+| idx | int | [Index](../../../system/index/) per ottenere l'elemento a. |
 
 ### ReturnValue
 

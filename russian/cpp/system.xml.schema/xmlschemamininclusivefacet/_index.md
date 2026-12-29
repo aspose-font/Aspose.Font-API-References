@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMinInclusiveFacet class"
+title: "System::Xml::Schema::XmlSchemaMinInclusiveFacet класс"
 linktitle: "XmlSchemaMinInclusiveFacet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaMinInclusiveFacet class. Представляет элемент minInclusive из XML Schema, определённый World Wide Web Consortium (W3C). Этот класс можно использовать для указания ограничения минимального значения элемента simpleType. Значение элемента должно быть больше или равно значению элемента minInclusive в C++."
+description: "System::Xml::Schema::XmlSchemaMinInclusiveFacet класс. Представляет элемент minInclusive из XML Schema, как определено World Wide Web Consortium (W3C). Этот класс можно использовать для указания ограничения минимального значения элемента simpleType. Значение элемента должно быть больше или равно значению элемента minInclusive в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.xml.schema/xmlschemamininclusivefacet/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemamininclusivefacet/
 ## XmlSchemaMinInclusiveFacet class
 
 
-Представляет элемент **minInclusive** из XML [Schema](../) согласно World Wide [Web](../../system.web/) Consortium (W3C). Этот класс можно использовать для указания ограничения минимального значения элемента simpleType. Значение элемента должно быть больше или равно значению элемента **minInclusive**.
+Представляет элемент **minInclusive** из XML [Schema](../) в соответствии с World Wide [Web](../../system.web/) Consortium (W3C). Этот класс может использоваться для указания ограничения минимального значения элемента simpleType. Значение элемента должно быть больше или равно значению элемента **minInclusive**.
 
 ```cpp
 class XmlSchemaMinInclusiveFacet : public System::Xml::Schema::XmlSchemaFacet
@@ -23,14 +23,14 @@ class XmlSchemaMinInclusiveFacet : public System::Xml::Schema::XmlSchemaFacet
 | [XmlSchemaMinInclusiveFacet](./xmlschemamininclusivefacet/)() | Инициализирует новый экземпляр класса [XmlSchemaMinInclusiveFacet](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow method"
+title: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow metodo"
 linktitle: "IsDaylightSavingTimeNoThrow"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow method. Verifica se la data e l'ora specificate rientrano nell'intervallo dell'ora legale in C++."
+description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow metodo. Verifica se la data e l'ora specificate rientrano nell'intervallo dell'ora legale in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system/timezoneinfo/isdaylightsavingtimenothrow/

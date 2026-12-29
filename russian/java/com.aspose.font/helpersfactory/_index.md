@@ -1,9 +1,9 @@
 ---
 title: "HelpersFactory"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Создаёт объекты, связанные с пространством имён TtfHelpers"
 type: docs
-weight: 56
+weight: 58
 url: /ru/java/com.aspose.font/helpersfactory/
 ---
 **Inheritance:**
@@ -63,7 +63,7 @@ public static IFontCharactersMerger getFontCharactersMerger(TtfFont font1, TtfFo
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| font1 | [TtfFont](../../com.aspose.font/ttffont) | Первый шрифт для объединения, этот шрифт будет рассматриваться как основной |
+| font1 | [TtfFont](../../com.aspose.font/ttffont) | Первый шрифт для объединения, этот шрифт будет рассматриваться как основной шрифт |
 | font2 | [TtfFont](../../com.aspose.font/ttffont) | Второй шрифт для объединения |
 
 **Returns:**

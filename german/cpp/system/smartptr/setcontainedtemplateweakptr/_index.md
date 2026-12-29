@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::SetContainedTemplateWeakPtr-Methode"
+title: "System::SmartPtr::SetContainedTemplateWeakPtr Methode"
 linktitle: "SetContainedTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::SetContainedTemplateWeakPtr-Methode. Ruft die SetTemplateWeakPtr()-Methode auf dem referenzierten Objekt (falls vorhanden) in C++ auf."
+description: "System::SmartPtr::SetContainedTemplateWeakPtr Methode. Ruft die SetTemplateWeakPtr()-Methode auf dem referenzierten Objekt (falls vorhanden) in C++ auf."
 type: docs
 weight: 3400
 url: /de/cpp/system/smartptr/setcontainedtemplateweakptr/

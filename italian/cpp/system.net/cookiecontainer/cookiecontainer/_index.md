@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::CookieContainer costruttore"
+title: "costruttore System::Net::CookieContainer::CookieContainer"
 linktitle: "CookieContainer"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieContainer::CookieContainer costruttore. Costruisce una nuova istanza in C++."
+description: "costruttore System::Net::CookieContainer::CookieContainer. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/cookiecontainer/cookiecontainer/
@@ -53,7 +53,7 @@ System::Net::CookieContainer::CookieContainer(int32_t capacity, int32_t perDomai
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | capacità | int32_t | La capacità della raccolta. |
-| perDomainCapacity | int32_t | La capacità della collezione per dominio. |
+| perDomainCapacity | int32_t | La capacità della raccolta per dominio. |
 | maxCookieSize | int32_t | La dimensione massima del cookie. |
 
 ## Vedi anche

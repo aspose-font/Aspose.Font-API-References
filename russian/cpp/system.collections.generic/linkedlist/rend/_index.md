@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::rend метод"
 linktitle: "rend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::rend метод. Возвращает обратный итератор для несуществующего элемента перед началом константно‑квалифицированной коллекции в C++."
+description: "System::Collections::Generic::LinkedList::rend метод. Получает обратный итератор для несуществующего элемента перед началом константно-квалифицированной коллекции в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.collections.generic/linkedlist/rend/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rend() const
 
 ### ReturnValue
 
-Обратный итератор, указывающий на теоретический элемент, предшествующий первому элементу в константно‑квалифицированном связанном списке (последний в обратном порядке).
+Обратный итератор, указывающий на теоретический элемент, предшествующий первому элементу в константно-квалифицированном связанном списке (последний в обратном порядке).
 
 ## См. также
 

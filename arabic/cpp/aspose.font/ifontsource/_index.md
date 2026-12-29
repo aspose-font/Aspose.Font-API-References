@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSource فئة"
+title: "فئة Aspose::Font::IFontSource"
 linktitle: "IFontSource"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontSource فئة. تمثل مصدر خط غالبًا ما يكون مجموعة خطوط مثال: ملفات ttc، مجلدات إلخ في C++."
+description: "فئة Aspose::Font::IFontSource. تمثل مصدر خط، غالبًا ما يكون مجموعة خطوط مثل ملفات ttc أو مجلدات إلخ في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/aspose.font/ifontsource/

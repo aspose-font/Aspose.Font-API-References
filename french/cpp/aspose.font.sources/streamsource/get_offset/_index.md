@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::get_Offset méthode"
-linktitle: "obtenir_Décalage"
+title: "Méthode Aspose::Font::Sources::StreamSource::get_Offset"
+linktitle: "get_Offset"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::StreamSource::get_Offset méthode. Obtient le décalage à l'intérieur de la source en C++."
+description: "Méthode Aspose::Font::Sources::StreamSource::get_Offset. Obtient le décalage à l'intérieur de la source en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.sources/streamsource/get_offset/

@@ -2,15 +2,15 @@
 title: "Metodo System::StaticCast_noexcept"
 linktitle: "StaticCast_noexcept"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::StaticCast_noexcept. Esegue il cast statico su oggetti Exception in C++."
+description: "Metodo System::StaticCast_noexcept. Esegue cast statico su oggetti Exception in C++."
 type: docs
-weight: 39500
+weight: 41500
 url: /it/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
 
 
-Esegue il cast statico su oggetti [Exception](../exception/).
+Esegue cast statico su oggetti [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast_noexcept(const TFrom &obj)
@@ -71,7 +71,7 @@ Mantenuto per compatibilità retroattiva. Usa AsCast invece.
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-Esegue cast statico su oggetti Object a oggetti [Exception](../exception/).
+Esegue cast statico su oggetti Objects verso oggetti [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IXmlNamespaceResolver::LookupNamespace Methode"
+title: "System::Xml::IXmlNamespaceResolver::LookupNamespace-Methode"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::IXmlNamespaceResolver::LookupNamespace Methode. Gibt die dem angegebenen Präfix zugeordnete Namespace-URI in C++ zurück."
+description: "System::Xml::IXmlNamespaceResolver::LookupNamespace-Methode. Gibt die dem angegebenen Präfix zugeordnete Namespace-URI in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/ixmlnamespaceresolver/lookupnamespace/
@@ -23,7 +23,7 @@ virtual String System::Xml::IXmlNamespaceResolver::LookupNamespace(const String 
 
 ### ReturnValue
 
-Die Namespace-URI, die dem Präfix zugeordnet ist; **nullptr**, wenn das Präfix keiner Namespace-URI zugeordnet ist.
+Die dem Präfix zugeordnete Namespace-URI; **nullptr**, wenn das Präfix keiner Namespace-URI zugeordnet ist.
 
 ## Siehe auch
 

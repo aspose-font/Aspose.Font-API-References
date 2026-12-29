@@ -23,7 +23,7 @@ Die SOAP-Header-Richtung.
 ## Hinweise
 
 
-Ermittelt die SOAP-Header-Richtung.
+Ruft die SOAP-Header-Richtung ab.
 ## Siehe auch
 
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)

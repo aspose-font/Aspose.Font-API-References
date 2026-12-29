@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Warning الحقل"
+title: "System::Net::HttpKnownHeaderNames::Warning حقل"
 linktitle: "Warning"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Warning الحقل. اسم الرأس ''Warning'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Warning حقل. اسم الترويسة ''Warning'' في C++."
 type: docs
 weight: 6100
 url: /ar/cpp/system.net/httpknownheadernames/warning/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/warning/
 ## Warning field
 
 
-اسم الرأس 'Warning'.
+اسم رأس 'Warning'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Warning

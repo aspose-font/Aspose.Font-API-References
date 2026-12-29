@@ -2,7 +2,7 @@
 title: "System::Data::DataRelation::get_ChildTable Methode"
 linktitle: "get_ChildTable"
 second_title: "Aspose.Font für C++"
-description: "System::Data::DataRelation::get_ChildTable Methode. Ruft die Informationen der Kindtabelle in C++ ab."
+description: "System::Data::DataRelation::get_ChildTable Methode. Gibt die Informationen der Kindtabelle in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.data/datarelation/get_childtable/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Child
 
 ### ReturnValue
 
-Tabellenobjekt.
+Table-Objekt.
 
 ## Siehe auch
 

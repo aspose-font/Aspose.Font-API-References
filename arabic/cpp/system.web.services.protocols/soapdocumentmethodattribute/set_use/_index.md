@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Use طريقة"
+title: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Use"
 linktitle: "set_Use"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Use طريقة. يحدد قيمة تحدد طريقة ترميز الرسالة في C++."
+description: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Use. تعيين قيمة تحدد طريقة ترميز الرسالة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_use/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Use(Desc
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Description::SoapBindingUse | القيمة التي يجب تعيينها. |
+| القيمة | Description::SoapBindingUse | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

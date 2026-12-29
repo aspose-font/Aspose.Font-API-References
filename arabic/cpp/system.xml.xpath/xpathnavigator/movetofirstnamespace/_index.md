@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::MoveToFirstNamespace"
+title: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace طريقة"
 linktitle: "MoveToFirstNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToFirstNamespace. تنقل XPathNavigator إلى أول عقدة مساحة اسم للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace طريقة. ينقل الـ XPathNavigator إلى أول عقدة مساحة اسم للعقدة الحالية في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetofirstnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetofirstnamespace/
 ## XPathNavigator::MoveToFirstNamespace() method
 
 
-تنقل [XPathNavigator](../) إلى أول عقدة مساحة اسم للعقدة الحالية.
+ينقل الـ [XPathNavigator](../) إلى أول عقدة مساحة اسم للعقدة الحالية.
 
 ```cpp
 bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace()
@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace()
 ## XPathNavigator::MoveToFirstNamespace(XPathNamespaceScope) method
 
 
-عند تجاوزها في فئة مشتقة، تنقل [XPathNavigator](../) إلى أول عقدة مساحة اسم تطابق [XPathNamespaceScope](../../xpathnamespacescope/) المحدد.
+عند تجاوزها في فئة مشتقة، تنقل الـ [XPathNavigator](../) إلى أول عقدة مساحة اسم تتطابق مع الـ [XPathNamespaceScope](../../xpathnamespacescope/) المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace(XPathNamespaceScope namespaceScope)=0

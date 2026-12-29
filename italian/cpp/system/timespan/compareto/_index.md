@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::CompareTo method"
+title: "Metodo System::TimeSpan::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::CompareTo method. Confronta l'oggetto corrente con quello specificato in C++."
+description: "Metodo System::TimeSpan::CompareTo. Confronta l'oggetto corrente con quello specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/timespan/compareto/
@@ -19,7 +19,7 @@ int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| obj | const SharedPtr\<Object\>\& | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | TimeSpan | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| value | TimeSpan | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
@@ -52,7 +52,6 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

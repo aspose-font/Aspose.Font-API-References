@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters. تعيد المعاملات في C++."
+description: "طريقة System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters. تُرجِع المعلمات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/transfercodingheadervalue/get_parameters/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 ### ReturnValue
 
-المعاملات.
+المعلمات.
 
 ## انظر أيضًا
 

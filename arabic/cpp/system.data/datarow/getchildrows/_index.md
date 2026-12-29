@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<System::Data::DataRow>> System::Data::DataRow
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| relation | const System::SharedPtr\<System::Data::DataRelation\>\& | كائن العلاقة لتحديد علاقة الصف الأب - الصف الابن. |
+| relation | const System::SharedPtr\<System::Data::DataRelation\>\& | كائن Relation لتحديد علاقة الصف الأب - الصف الابن. |
 
 ### ReturnValue
 

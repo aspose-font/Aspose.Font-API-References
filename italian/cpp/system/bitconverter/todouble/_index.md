@@ -2,7 +2,7 @@
 title: "Metodo System::BitConverter::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::BitConverter::ToDouble. Converte otto byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a doppia precisione in C++."
+description: "System::BitConverter::ToDouble metodo. Converte otto byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a doppia precisione in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/bitconverter/todouble/
@@ -10,7 +10,7 @@ url: /it/cpp/system/bitconverter/todouble/
 ## BitConverter::ToDouble(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Converte otto byte dall'array specificato a partire dall'indice specificato in valore a virgola mobile a doppia precisione.
+Converte otto byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a doppia precisione.
 
 ```cpp
 static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -19,8 +19,8 @@ static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &va
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Valore a virgola mobile a doppia precisione risultante dalla conversione
 ## BitConverter::ToDouble(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Converte otto byte dall'array specificato a partire dall'indice specificato in valore a virgola mobile a doppia precisione.
+Converte otto byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a doppia precisione.
 
 ```cpp
 static double System::BitConverter::ToDouble(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static double System::BitConverter::ToDouble(const System::Details::ArrayView<ui
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 

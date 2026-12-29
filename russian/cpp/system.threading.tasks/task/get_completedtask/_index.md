@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_CompletedTask метод"
 linktitle: "get_CompletedTask"
 second_title: "Aspose.Font для C++"
-description: "метод System::Threading::Tasks::Task::get_CompletedTask. Возвращает завершённую задачу (singleton) в C++."
+description: "System::Threading::Tasks::Task::get_CompletedTask метод. Получает завершённую задачу (singleton) в C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /ru/cpp/system.threading.tasks/task/get_completedtask/
 ---
 ## Task::get_CompletedTask method

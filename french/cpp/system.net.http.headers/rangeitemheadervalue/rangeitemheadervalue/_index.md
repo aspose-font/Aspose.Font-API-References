@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue"
+title: "System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue constructeur"
 linktitle: "RangeItemHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/rangeitemheadervalue/rangeitemheadervalue/
@@ -19,8 +19,8 @@ System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue(Nullable<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| de | Nullable\<int64_t\> | La position à laquelle l'envoi des données doit commencer. |
-| à | Nullable\<int64_t\> | La position à laquelle l'envoi des données doit s'arrêter. |
+| de | Nullable\<int64_t\> | La position à laquelle l'envoi de données doit commencer. |
+| à | Nullable\<int64_t\> | La position à laquelle l'envoi de données doit s'arrêter. |
 
 ## Voir aussi
 

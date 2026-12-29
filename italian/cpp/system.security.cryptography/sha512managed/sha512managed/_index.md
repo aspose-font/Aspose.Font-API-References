@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA512Managed::SHA512Managed costruttore"
+title: "Costruttore SHA512Managed di System::Security::Cryptography::SHA512Managed"
 linktitle: "SHA512Managed"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SHA512Managed::SHA512Managed costruttore. Costruttore in C++."
+description: "System::Security::Cryptography::SHA512Managed::SHA512Managed constructor. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/sha512managed/sha512managed/

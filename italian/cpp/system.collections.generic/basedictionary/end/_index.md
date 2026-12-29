@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::end metodo"
 linktitle: "end"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseDictionary::end metodo. Restituisce un iteratore al wrapper KVPair per l'elemento chiave-valore che segue l'ultimo elemento del contenitore. Implementato in stile C# - l'iteratore dovrebbe restituire l'oggetto KVPair con l'interfaccia get_Key() e get_Value(). Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
+description: "System::Collections::Generic::BaseDictionary::end metodo. Restituisce un iteratore al KVPair-wrapper per l'elemento chiave-valore che segue l'ultimo elemento del contenitore. Implementato in stile C# - l'iteratore dovrebbe restituire l'oggetto KVPair con l'interfaccia get_Key() e get_Value(). Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.collections.generic/basedictionary/end/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/basedictionary/end/
 ## BaseDictionary::end method
 
 
-Restituisce un iteratore al wrapper KVPair per l'elemento chiave-valore successivo all'ultimo elemento del contenitore. Implementato in stile C# - l'iteratore dovrebbe restituire l'oggetto KVPair con l'interfaccia get_Key() e get_Value(). Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
+Restituisce un iteratore al wrapper KVPair per l'elemento chiave-valore successivo all'ultimo elemento del contenitore. Implementato in stile C# – l'iteratore dovrebbe restituire l'oggetto KVPair con l'interfaccia get_Key() e get_Value(). Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseDictionary<Map>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseDictionary<Map>::end() const no
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico posizionato dopo l'ultimo elemento della collezione.
+Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale della collezione.
 
 ## Vedi anche
 

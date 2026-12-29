@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font.utils/compressionutils/decodebybrotli/
 Dekomprimiert das gegebene Brotli-komprimierte Byte-Array.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(System::ArrayPtr<uint8_t> input)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(const System::ArrayPtr<uint8_t> &input)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | System::ArrayPtr\<uint8_t\> | Die komprimierten Daten. |
+| Eingabe | const System::ArrayPtr\<uint8_t\>\& | Die komprimierten Daten. |
 
 ### ReturnValue
 

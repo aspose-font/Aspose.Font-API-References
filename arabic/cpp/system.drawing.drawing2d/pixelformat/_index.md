@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PixelFormat enum"
+title: "System::Drawing::Drawing2D::PixelFormat تعداد"
 linktitle: "PixelFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PixelFormat enum. يحدد تنسيق بيانات اللون للبكسل في C++."
+description: "System::Drawing::Drawing2D::PixelFormat تعداد. يحدد تنسيق بيانات اللون للبكسل في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.drawing.drawing2d/pixelformat/
@@ -20,7 +20,7 @@ enum class PixelFormat
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Format32bppRgb | 2498570 | يحدد أن تنسيق البكسل هو 32 بت لكل بكسل مع 8 بت لكل من مكونات الأحمر والأخضر والأزرق و8 بت المتبقية غير مستخدمة. |
+| Format32bppRgb | 2498570 | يحدد أن تنسيق البكسل هو 32 بت لكل بكسل مع 8 بت لكل من مكونات الأحمر والأخضر والأزرق و8 بت متبقية غير مستخدمة. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_pragma/
 ## HttpResponseHeaders::get_Pragma method
 
 
-يعيد قيمة رأس 'Pragma'.
+يرجع قيمة من رأس 'Pragma'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<NameValueHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_Pragma()

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontmetrics/typodescender/
 public virtual double TypoDescender { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

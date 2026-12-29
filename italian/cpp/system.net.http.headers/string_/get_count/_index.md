@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count metodo"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::metodo get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count metodo. Ottiene il numero di elementi nella collezione in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::metodo get_Count. Restituisce il numero di elementi nella collezione in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http.headers/string_/get_count/

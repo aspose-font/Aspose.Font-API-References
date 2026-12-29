@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings метод"
 linktitle: "GetHeaderStrings"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings метод. Возвращает коллекцию, содержащую строковые представления значений заголовков в C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings метод. Возвращает коллекцию, содержащую строковые представления значений заголовков'' в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/httpheaders/getheaderstrings/

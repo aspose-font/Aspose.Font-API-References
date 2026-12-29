@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::ICUEncoding конструктор"
+title: "Конструктор System::Text::ICUEncoding::ICUEncoding"
 linktitle: "ICUEncoding"
 second_title: "Aspose.Font для C++"
-description: "System::Text::ICUEncoding::ICUEncoding конструктор. Конструктор в C++."
+description: "Конструктор System::Text::ICUEncoding::ICUEncoding. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/icuencoding/icuencoding/

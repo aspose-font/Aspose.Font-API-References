@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlProcessingInstruction::Ptr typedef. Ein Alias für einen Shared Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::XmlProcessingInstruction::Ptr typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml/xmlprocessinginstruction/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlprocessinginstruction/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlProcessingInstruction::Ptr =  SharedPtr<XmlProcessingInstruction>
+using System::Xml::XmlProcessingInstruction::Ptr = SharedPtr<XmlProcessingInstruction>
 ```
 
 ## Siehe auch

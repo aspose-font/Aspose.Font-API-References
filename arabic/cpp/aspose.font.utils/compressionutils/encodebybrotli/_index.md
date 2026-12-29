@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.utils/compressionutils/encodebybrotli/
 يضغط مصفوفة البايتات المعطاة باستخدام خوارزمية **Brotli**.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(System::ArrayPtr<uint8_t> buff)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(const System::ArrayPtr<uint8_t> &buff)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buff | System::ArrayPtr\<uint8_t\> | المخزن الإدخالي للضغط. |
+| buff | const System::ArrayPtr\<uint8_t\>\& | المخزن المؤقت الإدخالي للضغط. |
 
 ### ReturnValue
 

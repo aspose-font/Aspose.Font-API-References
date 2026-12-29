@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::CheckHostName طريقة"
+title: "طريقة System::Uri::CheckHostName"
 linktitle: "CheckHostName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Uri::CheckHostName طريقة. تحدد نوع اسم المضيف المحدد في C++."
+description: "طريقة System::Uri::CheckHostName. تحدد نوع اسم المضيف المحدد في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system/uri/checkhostname/
@@ -19,7 +19,7 @@ static UriHostNameType System::Uri::CheckHostName(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم المضيف للاختبار |
+| name | سلسلة | اسم المضيف المراد اختباره |
 
 ### ReturnValue
 

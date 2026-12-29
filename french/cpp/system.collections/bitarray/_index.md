@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Collections::BitArray"
+title: "classe System::Collections::BitArray"
 linktitle: "BitArray"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::BitArray. Tableau de bits pouvant être adressés par indice. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "classe System::Collections::BitArray. Tableau de bits pouvant être adressés par indice. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/bitarray/
@@ -26,7 +26,7 @@ class BitArray : public virtual System::Object,
 | Méthode | Description |
 | --- | --- |
 | [Add](./add/)(const bool\&) override | Ajoute une valeur à la fin du conteneur. |
-| [And](./and/)(const BitArrayPtr\&) | Calcule le 'and' bit à bit entre deux BitSets. |
+| [And](./and/)(const BitArrayPtr\&) | Calcule le 'et' bit à bit entre deux BitSets. |
 | [BitArray](./bitarray/)(const bitset\&) | Constructeur de copie. |
 | [BitArray](./bitarray/)(const BitArray\&) | Constructeur de copie. |
 | [BitArray](./bitarray/)(const BitArrayPtr\&) | Constructeur de copie. |
@@ -39,21 +39,21 @@ class BitArray : public virtual System::Object,
 | [CopyTo](./copyto/)(System::ArrayPtr\<bool\>, int) override | Copie les données dans les éléments existants du tableau. |
 | [data](./data/)() | Accès à la structure de données sous-jacente. |
 | [data](./data/)() const | Accès à la structure de données sous-jacente. |
-| [Get](./get/)(int) const | Obtient l'élément de [BitArray](./). |
+| [Get](./get/)(int) const | Obtient l'élément [BitArray](./). |
 | [get_Count](./get_count/)() const override | Obtient la taille du conteneur. |
 | [get_Length](./get_length/)() const | Obtient la taille du conteneur. |
 | [GetEnumerator](./getenumerator/)() override | Crée un objet énumérateur. |
-| [idx_get](./idx_get/)(int) const | Fonction d'accès (getter). |
-| [idx_set](./idx_set/)(int, bool) | Fonction de modification (setter). |
+| [idx_get](./idx_get/)(int) const | Fonction d'accès. |
+| [idx_set](./idx_set/)(int, bool) | Fonction de définition. |
 | [Not](./not/)() | Négation du BitSet. |
 | [operator!=](./operator!=/)(const BitArray\&) const | Opérateur de comparaison bit à bit. |
 | [operator==](./operator==/)(const BitArray\&) const | Opérateur de comparaison bit à bit. |
 | [operator[]](./operator[]/)(int) | Fonction d'accès. |
 | [Or](./or/)(const BitArrayPtr\&) | Calcule le 'ou' bit à bit entre deux BitSets. |
 | [Remove](./remove/)(const bool\&) override | Renvoie la première occurrence de la valeur spécifiée. Non implémenté. |
-| [Set](./set/)(int, bool) | Définit l'élément de [BitArray](./). |
+| [Set](./set/)(int, bool) | Définit l'élément [BitArray](./). |
 | [SetAll](./setall/)(bool) | Définit tous les éléments à une valeur spécifique. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Implémentation formelle du mécanisme d'arguments de modèle faibles ; non applicable à cette classe. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Implémentation formelle du mécanisme d'arguments de modèle faibles ; inapplicable à cette classe. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Obtient l'implémentation de l'itérateur const begin pour le conteneur actuel. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Obtient l'implémentation de l'itérateur begin pour le conteneur actuel. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Obtient l'implémentation de l'itérateur const end pour le conteneur actuel. |

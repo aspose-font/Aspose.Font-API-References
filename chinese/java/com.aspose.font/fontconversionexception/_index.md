@@ -1,9 +1,9 @@
 ---
 title: "FontConversionException"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Font 转换异常。"
 type: docs
-weight: 36
+weight: 37
 url: /zh/java/com.aspose.font/fontconversionexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontConversionException extends FontException
 ```
 
-表示字体转换异常。该异常可能在字体转换过程出现错误时抛出。
+表示字体转换异常。该异常可能在字体转换过程中的错误情况下抛出。
 ## 构造函数
 
 | 构造函数 | 描述 |
 | --- | --- |
-| [FontConversionException()](#FontConversionException--) | 初始化新的 FontConversionException 对象。 |
-| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | 初始化新的 FontConversionException 对象。 |
-| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | 初始化新的 FontConversionException 对象。 |
+| [FontConversionException()](#FontConversionException--) | 初始化新的  FontConversionException  对象。 |
+| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | 初始化新的  FontConversionException  对象。 |
+| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | 初始化新的  FontConversionException  对象。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -51,7 +51,7 @@ public FontConversionException()
 ```
 
 
-初始化新的 FontConversionException 对象。
+初始化新的  FontConversionException  对象。
 
 ### FontConversionException(String message) {#FontConversionException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontConversionException(String message)
 ```
 
 
-初始化新的 FontConversionException 对象。
+初始化新的  FontConversionException  对象。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -72,13 +72,13 @@ public FontConversionException(String message, RuntimeException innerException)
 ```
 
 
-初始化新的 FontConversionException 对象。
+初始化新的  FontConversionException  对象。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | message | java.lang.String | 描述错误的消息。 |
-| innerException | java.lang.RuntimeException | 导致当前异常的根本异常。 |
+| innerException | java.lang.RuntimeException | 导致当前异常的异常。 |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

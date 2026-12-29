@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator metodu"
+title: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator yöntemi"
 linktitle: "virtualizeBeginConstIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator metodu. C++'da mevcut konteyner için begin const yineleyicisinin uygulamasını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator yöntemi. Mevcut konteyner için begin const iterator'ın uygulamasını alır C++'da."
 type: docs
-weight: 3200
+weight: 4000
 url: /tr/cpp/system.collections.generic/ienumerable/virtualizebeginconstiterator/
 ---
 ## IEnumerable::virtualizeBeginConstIterator method

@@ -2,7 +2,7 @@
 title: "Поле System::Security::Cryptography::Xml::SignedXml::XmlDsigC14NTransformUrl"
 linktitle: "XmlDsigC14NTransformUrl"
 second_title: "Aspose.Font для C++"
-description: "Как использовать поле XmlDsigC14NTransformUrl класса System::Security::Cryptography::Xml::SignedXml на C++."
+description: "Как использовать поле XmlDsigC14NTransformUrl класса System::Security::Cryptography::Xml::SignedXml в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.security.cryptography.xml/signedxml/xmldsigc14ntransformurl/

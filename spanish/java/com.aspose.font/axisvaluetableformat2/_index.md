@@ -1,7 +1,7 @@
 ---
 title: "AxisValueTableFormat2"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el formato 2 de la tabla de valores de eje"
+description: "Representa el formato 2 de la tabla de valores Axis"
 type: docs
 weight: 14
 url: /es/java/com.aspose.font/axisvaluetableformat2/
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axi
 public class AxisValueTableFormat2 extends AxisValueTableBase
 ```
 
-Representa el formato 2 de la tabla de valores de eje
+Representa el formato 2 de la tabla de valores Axis
 ## Constructores
 
 | Constructor | Descripción |
@@ -23,10 +23,10 @@ Representa el formato 2 de la tabla de valores de eje
 | Método | Descripción |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | Obtiene el índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. |
+| [getAxisIndex()](#getAxisIndex--) | Obtiene el índice base cero en la matriz de registros de eje que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Obtiene el campo de indicadores de la tabla de valores del eje. |
-| [getFormat()](#getFormat--) | Obtiene el identificador de formato (número de versión). |
+| [getFormat()](#getFormat--) | Obtiene el identificador de formato (número \_version). |
 | [getNominalValue()](#getNominalValue--) | Un valor numérico nominal |
 | [getRangeMaxValue()](#getRangeMaxValue--) | El valor máximo para un rango asociado con el ID de nombre especificado. |
 | [getRangeMinValue()](#getRangeMinValue--) | El valor mínimo para un rango asociado con el ID de nombre especificado. |
@@ -52,7 +52,7 @@ Constructor
 | --- | --- | --- |
 | indicadores | int | Indicadores |
 | valueNameId | int | El ID de nombre para las entradas en la tabla 'name' que proporcionan una cadena de visualización para este valor de atributo |
-| axisIndex | int | Especificación: Índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. Debe ser menor que designAxisCount. |
+| axisIndex | int | Especificación: índice Zero-base en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje. Debe ser menor que designAxisCount. |
 | nominalValue | float | El valor numérico nominal para este valor de atributo. |
 | rangeMinValue | float | El valor mínimo para un rango asociado con el ID de nombre especificado. |
 | rangeMaxValue | float | El valor máximo para un rango asociado con el ID de nombre especificado. |
@@ -78,10 +78,10 @@ public int getAxisIndex()
 ```
 
 
-Obtiene el índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
+Obtiene el índice base cero en la matriz de registros de eje que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
 
 **Returns:**
-int - El índice base cero en la matriz de registros de eje que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
+int - El índice base cero en la matriz de registros de ejes que identifica el eje de variación de diseño al que se aplica la tabla de valores del eje.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,10 +108,10 @@ public int getFormat()
 ```
 
 
-Obtiene el identificador de formato (número de versión).
+Obtiene el identificador de formato (número \_version).
 
 **Returns:**
-int - El identificador de formato (número de versión).
+int - El identificador de formato (número \_version).
 ### getNominalValue() {#getNominalValue--}
 ```
 public float getNominalValue()

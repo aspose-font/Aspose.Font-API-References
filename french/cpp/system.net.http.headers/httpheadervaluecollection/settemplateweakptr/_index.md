@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr méthode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr méthode. Définit le n''th argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr méthode. Définit le nᵉ argument du modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/settemplateweakptr/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::SetTemplateWeakPt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| argument | uint32_t | Indice de l'argument de modèle à traiter comme pointeur faible. |
+| argument | uint32_t | [Index](../../../system/index/) de l'argument de modèle à traiter comme pointeur faible. |
 
 ## Voir aussi
 

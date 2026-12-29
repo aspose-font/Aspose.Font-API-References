@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::cend-Methode"
+title: "System::Xml::XmlNamedNodeMap::cend Methode"
 linktitle: "cend"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamedNodeMap::cend-Methode. Liefert einen Iterator für ein nicht existierendes Element hinter dem letzten Element der Sammlung in C++."
+description: "System::Xml::XmlNamedNodeMap::cend Methode. Gibt einen Iterator für ein nicht vorhandenes Element hinter dem letzten Element der Sammlung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlnamednodemap/cend/

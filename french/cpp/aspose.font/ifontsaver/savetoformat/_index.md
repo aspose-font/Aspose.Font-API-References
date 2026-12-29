@@ -2,7 +2,7 @@
 title: "Méthode Aspose::Font::IFontSaver::SaveToFormat"
 linktitle: "SaveToFormat"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::IFontSaver::SaveToFormat. Enregistre la police dans le format spécifié en C++."
+description: "Méthode Aspose::Font::IFontSaver::SaveToFormat. Enregistre le Font dans le format spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font/ifontsaver/savetoformat/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font/ifontsaver/savetoformat/
 Enregistre le [Font](../../font/) dans le format spécifié.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::SaveToFormat(System::SharedPtr<System::IO::Stream> stream, FontSavingFormats outFormat)=0
+virtual void Aspose::Font::IFontSaver::SaveToFormat(const System::SharedPtr<System::IO::Stream> &stream, FontSavingFormats outFormat)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | System::SharedPtr\<System::IO::Stream\> | flux pour enregistrer la police |
+| flux | const System::SharedPtr\<System::IO::Stream\>\& | flux pour enregistrer le font |
 | outFormat | FontSavingFormats | format souhaité |
 
 ## Voir aussi

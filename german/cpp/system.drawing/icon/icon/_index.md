@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Icon::Icon-Konstruktor"
-linktitle: "Icon"
+title: "System::Drawing::Icon::Icon Konstruktor"
+linktitle: "Symbol"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Icon::Icon-Konstruktor. Erstellt eine neue Instanz der Icon-Klasse, die ein Symbol aus der angegebenen Datei in C++ darstellt."
+description: "System::Drawing::Icon::Icon Konstruktor. Erstellt eine neue Instanz der Icon-Klasse, die ein Symbol aus der angegebenen Datei in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/icon/icon/
@@ -19,7 +19,7 @@ System::Drawing::Icon::Icon(const String &filename)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | const String\& | Der Name der Datei, aus der das Symbol geladen werden soll |
+| filename | const String\& | Ein Name der Datei, aus der das Symbol geladen werden soll |
 
 ## Siehe auch
 

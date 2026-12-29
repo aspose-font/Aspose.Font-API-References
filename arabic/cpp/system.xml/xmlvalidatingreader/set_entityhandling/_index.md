@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::set_EntityHandling طريقة"
+title: "طريقة System::Xml::XmlValidatingReader::set_EntityHandling"
 linktitle: "set_EntityHandling"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::set_EntityHandling طريقة. تُعيّن قيمة تحدد كيفية تعامل القارئ مع الكيانات في C++."
+description: "طريقة System::Xml::XmlValidatingReader::set_EntityHandling. تُعيّن قيمة تُحدد كيفية تعامل القارئ مع الكيانات في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/system.xml/xmlvalidatingreader/set_entityhandling/
@@ -19,7 +19,7 @@ void System::Xml::XmlValidatingReader::set_EntityHandling(System::Xml::EntityHan
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Xml::EntityHandling | القيمة التي سيتم تعيينها. |
+| القيمة | System::Xml::EntityHandling | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -21,11 +21,11 @@ System::ComponentModel::RunWorkerCompletedEventArgs::RunWorkerCompletedEventArgs
 | --- | --- | --- |
 | result | const System::SharedPtr\<System::Object\>\& | نتيجة عملية غير متزامنة. |
 | خطأ | const System::Exception\& | أي خطأ حدث أثناء العملية غير المتزامنة. |
-| ملغاة | bool | قيمة تشير إلى ما إذا كانت العملية غير المتزامنة قد أُلغيت. |
+| ملغى | bool | قيمة تشير إلى ما إذا تم إلغاء العملية غير المتزامنة. |
 ## ملاحظات
 
 
-منشئ
+Constructor
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

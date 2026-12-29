@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::IPAddress конструктор"
+title: "Конструктор System::Net::IPAddress::IPAddress"
 linktitle: "IPAddress"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::IPAddress конструктор. Создаёт новый экземпляр в C++."
+description: "Конструктор System::Net::IPAddress::IPAddress. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/ipaddress/ipaddress/

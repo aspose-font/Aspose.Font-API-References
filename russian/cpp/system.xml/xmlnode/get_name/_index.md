@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlNode::get_Name"
+title: "System::Xml::XmlNode::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlNode::get_Name. Возвращает квалифицированное имя узла, когда переопределён в производном классе на C++."
+description: "System::Xml::XmlNode::get_Name метод. Возвращает квалифицированное имя узла, когда переопределено в производном классе в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.xml/xmlnode/get_name/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/get_name/
 ## XmlNode::get_Name method
 
 
-Возвращает полное (квалифицированное) имя узла, когда переопределяется в производном классе.
+Возвращает квалифицированное имя узла, когда переопределяется в производном классе.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_Name()=0
@@ -35,9 +35,9 @@ virtual String System::Xml::XmlNode::get_Name()=0
 | DocumentType | Имя типа документа. |
 | Element | Квалифицированное имя элемента. |
 | Entity | Имя сущности. |
-| EntityReference | Имя ссылки на сущность. |
+| EntityReference | Имя ссылочной сущности. |
 | Notation | Имя нотации. |
-| ProcessingInstruction | Цель инструкции обработки. |
+| ProcessingInstruction | Цель инструкций обработки. |
 | Text | #text |
 | Whitespace | #whitespace |
 | SignificantWhitespace | #significant-whitespace |

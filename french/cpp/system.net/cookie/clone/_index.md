@@ -25,6 +25,5 @@ Une copie de l'instance actuelle.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../)
-* Class [Cookie](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

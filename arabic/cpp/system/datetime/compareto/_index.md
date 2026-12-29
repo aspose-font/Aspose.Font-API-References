@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::CompareTo"
+title: "System::DateTime::CompareTo طريقة"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::CompareTo. تقارن قيمتين للتاريخ والوقت تم تمثيلهما بواسطة الكائن الحالي والنسخة المحددة من فئة DateTime وتعيد القيمة التي تشير إلى المواضع النسبية للقيم على خط الزمن في C++."
+description: "System::DateTime::CompareTo طريقة. تقارن قيمتين للتاريخ والوقت ممثلتين بواسطة الكائن الحالي والنسخة المحددة من فئة DateTime وتعيد القيمة التي تشير إلى المواقع النسبية للقيم على خط الزمن في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/datetime/compareto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/compareto/
 ## DateTime::CompareTo method
 
 
-يقارن قيمتين للتاريخ والوقت تم تمثيلهما بواسطة الكائن الحالي والنسخة المحددة من فئة [DateTime](../) ويعيد القيمة التي تشير إلى المواضع النسبية للقيم على خط الزمن.
+يقارن قيمتين للتاريخ والوقت ممثلتين بواسطة الكائن الحالي والنسخة المحددة من فئة [DateTime](../) ويعيد القيمة التي تشير إلى المواقع النسبية للقيم على خط الزمن.
 
 ```cpp
 int System::DateTime::CompareTo(DateTime value) const
@@ -19,7 +19,7 @@ int System::DateTime::CompareTo(DateTime value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | DateTime | نسخة من فئة [DateTime](../) للمقارنة مع الكائن الحالي. |
+| value | DateTime | كائن من فئة [DateTime](../) للمقارنة مع الكائن الحالي. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ int System::DateTime::CompareTo(DateTime value) const
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

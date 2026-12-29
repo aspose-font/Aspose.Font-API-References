@@ -1,8 +1,8 @@
 ---
-title: "конструктор System::Threading::Tasks::Task::Task"
+title: "System::Threading::Tasks::Task::Task конструктор"
 linktitle: "Task"
 second_title: "Aspose.Font для C++"
-description: "конструктор System::Threading::Tasks::Task::Task. Внутренний конструктор для создания неинициализированных задач в C++."
+description: "System::Threading::Tasks::Task::Task конструктор. Внутренний конструктор для создания неинициализированных задач в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/task/task/
@@ -33,14 +33,13 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | const Action\<SharedPtr\<Object\>\>\& | Действие для выполнения (принимает объект состояния) |
-| состояние | const SharedPtr\<Object\>\& | Определяемый пользователем объект состояния, передаваемый действию |
+| action | const Action\<SharedPtr\<Object\>\>\& | Действие для выполнения (принимает объект состояния) |
+| состояние | const SharedPtr\<Object\>\& | Пользовательский объект состояния, передаваемый действию |
 
 ## См. также
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -56,15 +55,14 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | const Action\<SharedPtr\<Object\>\>\& | Действие для выполнения (принимает объект состояния) |
-| состояние | const SharedPtr\<Object\>\& | Определяемый пользователем объект состояния, передаваемый действию |
+| action | const Action\<SharedPtr\<Object\>\>\& | Действие для выполнения (принимает объект состояния) |
+| состояние | const SharedPtr\<Object\>\& | Пользовательский объект состояния, передаваемый действию |
 | cancellationToken | const CancellationToken\& | Токен для отслеживания запросов отмены |
 
 ## См. также
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -81,7 +79,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | const Action<>\& | Действие для асинхронного выполнения |
+| action | const Action<>\& | Действие для асинхронного выполнения |
 
 ## См. также
 
@@ -101,7 +99,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | const Action<>\& | Действие для асинхронного выполнения |
+| action | const Action<>\& | Действие для асинхронного выполнения |
 | cancellationToken | const CancellationToken\& | Токен для отслеживания запросов отмены |
 
 ## См. также

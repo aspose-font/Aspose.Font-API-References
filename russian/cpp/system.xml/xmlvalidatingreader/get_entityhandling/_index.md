@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_EntityHandling метод"
+title: "System::Xml::XmlValidatingReader::get_EntityHandling method"
 linktitle: "get_EntityHandling"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_EntityHandling метод. Возвращает значение, определяющее, как читатель обрабатывает сущности в C++."
+description: "System::Xml::XmlValidatingReader::get_EntityHandling method. Возвращает значение, определяющее, как читатель обрабатывает сущности в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_entityhandling/

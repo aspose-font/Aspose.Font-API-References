@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlSecureResolver::GetEntity"
+title: "System::Xml::XmlSecureResolver::GetEntity метод"
 linktitle: "GetEntity"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlSecureResolver::GetEntity. Отображает URI в объект, содержащий реальный ресурс в C++."
+description: "System::Xml::XmlSecureResolver::GetEntity метод. Преобразует URI в объект, содержащий фактический ресурс, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlsecureresolver/getentity/
@@ -19,9 +19,9 @@ SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absol
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | URI, возвращаемый вызовом [XmlSecureResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
-| роль | String | В настоящее время не используется. |
-| ofObjectToReturn | const TypeInfo\& | Тип возвращаемого объекта. Текущая версия возвращает только объекты Stream. |
+| absoluteUri | SharedPtr\<Uri\> | URI, который возвращается вызовом [XmlSecureResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
+| role | Строка | В настоящее время не используется. |
+| ofObjectToReturn | const TypeInfo\& | Тип объекта, который следует вернуть. Текущая версия возвращает только объекты Stream. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absol
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

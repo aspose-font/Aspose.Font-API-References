@@ -18,7 +18,7 @@ public void AddAxisValueTable(AxisValueTableBase axisValueTable)
 | --- | --- | --- |
 | axisValueTable | AxisValueTableBase | 轴值表结构 |
 
-### 另见
+### 另请参阅
 
 * class [AxisValueTableBase](../../ttfstattable.axisvaluetablebase/)
 * class [TtfStatTable](../)

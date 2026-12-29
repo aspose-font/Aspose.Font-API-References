@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics méthode"
-linktitle: "obtenir_VMetrics"
+title: "Méthode Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics"
+linktitle: "get_VMetrics"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics méthode. Obtient les métriques verticales en C++."
+description: "Méthode Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics. Obtient les métriques verticales en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttftables/ttfvmtxtable/get_vmetrics/

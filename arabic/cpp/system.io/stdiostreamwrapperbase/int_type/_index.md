@@ -1,8 +1,8 @@
 ---
-title: "typedef System::IO::STDIOStreamWrapperBase::int_type"
+title: "System::IO::STDIOStreamWrapperBase::int_type typedef"
 linktitle: "int_type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام typedef System::IO::STDIOStreamWrapperBase::int_type لفئة System::IO::STDIOStreamWrapperBase في C++."
+description: "كيفية استخدام System::IO::STDIOStreamWrapperBase::int_type typedef من الفئة System::IO::STDIOStreamWrapperBase في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.io/stdiostreamwrapperbase/int_type/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/stdiostreamwrapperbase/int_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::int_type =  typename T::int_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::int_type = typename T::int_type
 ```
 
 ## انظر أيضًا

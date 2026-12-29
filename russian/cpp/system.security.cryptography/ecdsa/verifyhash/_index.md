@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsa::VerifyHash method"
+title: "System::Security::Cryptography::ECDsa::VerifyHash метод"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsa::VerifyHash method. Проверяет подпись данных в C++."
+description: "System::Security::Cryptography::ECDsa::VerifyHash метод. Проверяет подпись данных в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.security.cryptography/ecdsa/verifyhash/
@@ -19,12 +19,12 @@ virtual bool System::Security::Cryptography::ECDsa::VerifyHash(ByteArrayPtr hash
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Хеш, вычисленный для полученных данных. |
-| signature | ByteArrayPtr | Подпись в полученном виде. |
+| хеш | ByteArrayPtr | Хеш, вычисленный для полученных данных. |
+| подпись | ByteArrayPtr | Подпись как получена. |
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 

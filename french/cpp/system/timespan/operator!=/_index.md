@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::operator!= méthode"
+title: "Méthode System::TimeSpan::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator!= de la classe System::TimeSpan en C++."
@@ -41,7 +41,6 @@ Vrai si l'objet actuel et l'objet spécifié représentent des intervalles de te
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

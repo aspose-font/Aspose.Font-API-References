@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections/collectionbase/listimpl/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Collections::CollectionBase< T >::ListImpl::Ptr =  SharedPtr<ListImpl>
+using System::Collections::CollectionBase< T >::ListImpl::Ptr = SharedPtr<ListImpl>
 ```
 
 ## См. также

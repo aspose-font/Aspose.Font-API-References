@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_NextSibling طريقة"
 linktitle: "get_NextSibling"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_NextSibling طريقة. يعيد العقدة التي تلي هذه العقدة مباشرة في C++."
+description: "System::Xml::XmlNode::get_NextSibling طريقة. تُرجع العقدة التي تلي هذه العقدة مباشرةً في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml/xmlnode/get_nextsibling/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_NextSibling() final
 
 ### ReturnValue
 
-العقدة التالية [XmlNode](../). إذا لم توجد عقدة تالية، يتم إرجاع **nullptr**.
+العقدة التالية [XmlNode](../). إذا لم يكن هناك عقدة تالية، يتم إرجاع **nullptr**.
 
 ## انظر أيضًا
 

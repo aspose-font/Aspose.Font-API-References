@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::TextureBrush::get_Image"
 linktitle: "get_Image"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::TextureBrush::get_Image. تُرجع صورة يستخدمها كائن TextureBrush الحالي في C++."
+description: "طريقة System::Drawing::TextureBrush::get_Image. تُعيد صورة يستخدمها كائن TextureBrush الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing/texturebrush/get_image/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/texturebrush/get_image/
 ## TextureBrush::get_Image method
 
 
-تُرجع صورة يستخدمها الكائن الحالي [TextureBrush](../).
+تُعيد صورة يستخدمها الكائن الحالي [TextureBrush](../).
 
 ```cpp
 SharedPtr<Image> System::Drawing::TextureBrush::get_Image()

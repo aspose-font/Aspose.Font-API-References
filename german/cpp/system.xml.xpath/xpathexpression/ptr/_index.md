@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.xpath/xpathexpression/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XPath::XPathExpression::Ptr =  SharedPtr<XPathExpression>
+using System::Xml::XPath::XPathExpression::Ptr = SharedPtr<XPathExpression>
 ```
 
 ## Siehe auch

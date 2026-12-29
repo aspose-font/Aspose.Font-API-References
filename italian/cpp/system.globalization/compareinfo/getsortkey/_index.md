@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::CompareInfo::GetSortKey"
+title: "System::Globalization::CompareInfo::GetSortKey method"
 linktitle: "GetSortKey"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CompareInfo::GetSortKey. Ottiene l'oggetto SortKey per la stringa specificata in C++."
+description: "System::Globalization::CompareInfo::GetSortKey method. Ottiene l'oggetto SortKey per la stringa specificata in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/compareinfo/getsortkey/
@@ -19,7 +19,7 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di input. |
+| valore | const String\\& | Stringa di input. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 ## CompareInfo::GetSortKey(const String\&, CompareOptions) const method
 
 
-Ottiene l'oggetto [SortKey](../../sortkey/) per la stringa specificata utilizzando le opzioni di confronto specificate.
+Ottiene l'oggetto [SortKey](../../sortkey/) per la stringa specificata usando le opzioni di confronto specificate.
 
 ```cpp
 virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &value, CompareOptions options) const
@@ -44,8 +44,8 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di input. |
-| opzioni | CompareOptions | Opzioni di confronto. |
+| valore | const String\\& | Stringa di input. |
+| options | CompareOptions | Opzioni di confronto. |
 
 ### ReturnValue
 

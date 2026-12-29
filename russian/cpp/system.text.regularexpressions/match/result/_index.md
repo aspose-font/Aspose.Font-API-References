@@ -1,6 +1,6 @@
 ---
 title: "System::Text::RegularExpressions::Match::Result метод"
-linktitle: "Result"
+linktitle: "Результат"
 second_title: "Aspose.Font для C++"
 description: "System::Text::RegularExpressions::Match::Result метод. Форматирует строку, заменяя ссылки на подсовпадения их значениями в C++."
 type: docs
@@ -23,7 +23,7 @@ virtual String System::Text::RegularExpressions::Match::Result(const String &rep
 
 ### ReturnValue
 
-Строка формата с выполненными подстановками.
+Строка отформатирована с выполненными подстановками.
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/hijricalendar/get_algorithmtype/
 ## HijriCalendar::get_AlgorithmType method
 
 
-Restituisce il tipo di algoritmo.
+Ottiene il tipo di algoritmo.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::HijriCalendar::get_AlgorithmType() const override

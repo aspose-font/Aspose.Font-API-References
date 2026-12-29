@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle metodo"
+title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle method"
 linktitle: "get_ParameterStyle"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle metodo. Informazioni RTTI in C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle method. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_parameterstyle/

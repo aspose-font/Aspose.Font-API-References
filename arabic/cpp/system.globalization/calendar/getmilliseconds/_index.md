@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetMilliseconds طريقة"
+title: "طريقة System::Globalization::Calendar::GetMilliseconds"
 linktitle: "GetMilliseconds"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::GetMilliseconds طريقة. يحصل على الميليثانية للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::Calendar::GetMilliseconds طريقة. يحصل على المللي ثانية للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.globalization/calendar/getmilliseconds/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/getmilliseconds/
 ## Calendar::GetMilliseconds method
 
 
-يحصل على الميليثواني للنقطة الزمنية المحددة.
+يحصل على ميليثواني للنقطة الزمنية المحددة.
 
 ```cpp
 virtual double System::Globalization::Calendar::GetMilliseconds(DateTime time) const
@@ -23,7 +23,7 @@ virtual double System::Globalization::Calendar::GetMilliseconds(DateTime time) c
 
 ### ReturnValue
 
-الميليثانية في النقطة الزمنية الممررة.
+المللي ثانية في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::DateTime::DateTime-Konstruktor"
 linktitle: "DateTime"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::DateTime-Konstruktor. Erstellt eine Instanz, die den kleinsten möglichen Datums- und Zeitwert, gleich MinValue, in C++ darstellt."
+description: "System::DateTime::DateTime-Konstruktor. Erstellt eine Instanz, die den kleinstmöglichen Datum‑ und Uhrzeitwert, gleich MinValue, in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/datetime/datetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/datetime/
 ## DateTime::DateTime() constructor
 
 
-Konstruiert eine Instanz, die den kleinsten möglichen Datum‑ und Zeitwert darstellt, gleich MinValue.
+Konstruiert eine Instanz, die den kleinsten möglichen Datums- und Uhrzeitwert darstellt, der MinValue entspricht.
 
 ```cpp
 System::DateTime::DateTime()
@@ -24,7 +24,7 @@ System::DateTime::DateTime()
 ## DateTime::DateTime(const DateTime\&) constructor
 
 
-Kopierkonstruiert eine Instanz.
+Kopiert eine Instanz.
 
 ```cpp
 System::DateTime::DateTime(const DateTime &dt)=default
@@ -33,18 +33,17 @@ System::DateTime::DateTime(const DateTime &dt)=default
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| dt | const DateTime\& | Eine Instanz der [DateTime](../)-Klasse, von der der dargestellte Datums- und Uhrzeitwert kopiert werden soll |
+| dt | const DateTime\& | Eine Instanz der [DateTime](../)-Klasse, aus der der repräsentierte Datums- und Zeitwert kopiert werden soll |
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::DateTime(int, int, int) constructor
 
 
-Konstruiert eine Instanz, die einen Datums‑ und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat und Tag angegeben ist.
+Konstruiert eine Instanz, die einen Datums- und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat und Tag angegeben ist.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day)
@@ -53,9 +52,9 @@ System::DateTime::DateTime(int year, int month, int day)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
 
 ## Siehe auch
 
@@ -65,7 +64,7 @@ System::DateTime::DateTime(int year, int month, int day)
 ## DateTime::DateTime(int, int, int, const SharedPtr\<Globalization::Calendar\>\&) constructor
 
 
-Konstruiert eine Instanz, die einen Datums‑ und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat und Tag im angegebenen Kalender angegeben ist.
+Konstruiert eine Instanz, die einen Datums- und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat und Tag im angegebenen Kalender angegeben ist.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globalization::Calendar> &calendar)
@@ -74,9 +73,9 @@ System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globali
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
 | Kalender | const SharedPtr\<Globalization::Calendar\>\& | Der Kalender, der verwendet wird, um das angegebene **year**, **month** und **day** zu interpretieren. |
 
 ## Siehe auch
@@ -89,7 +88,7 @@ System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globali
 ## DateTime::DateTime(int, int, int, int, int, int) constructor
 
 
-Konstruiert eine Instanz, die einen Datums‑ und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute und Sekunde angegeben ist.
+Konstruiert eine Instanz, die einen Datums- und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute und Sekunde angegeben ist.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second)
@@ -98,12 +97,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
-| Stunde | int | Die Stunde des **day**-Tages, das von der zu erstellenden Instanz dargestellt wird. |
-| Minute | int | Die Minute der **hour**-Stunde, das von der zu erstellenden Instanz dargestellt wird. |
-| Sekunde | int | Die Sekunde der **minute**-Minute, die von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
+| Stunde | int | Die Stunde des **day**, die von der zu erstellenden Instanz dargestellt wird. |
+| Minute | int | Die Minute der **hour**, die von der zu erstellenden Instanz dargestellt wird. |
+| Sekunde | int | Die Sekunde der **minute**, die von der zu erstellenden Instanz dargestellt wird. |
 
 ## Siehe auch
 
@@ -113,7 +112,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, const SharedPtr\<Globalization::Calendar\>\&) constructor
 
 
-Konstruiert eine Instanz, die einen Datums‑ und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute und Sekunde im angegebenen Kalender angegeben ist.
+Konstruiert eine Instanz, die einen Datums- und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute und Sekunde im angegebenen Kalender angegeben ist.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, const SharedPtr<Globalization::Calendar> &calendar)
@@ -122,12 +121,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
-| Stunde | int | Die Stunde des **day**-Tages, das von der zu erstellenden Instanz dargestellt wird. |
-| Minute | int | Die Minute der **hour**-Stunde, das von der zu erstellenden Instanz dargestellt wird. |
-| Sekunde | int | Die Sekunde der **minute**-Minute, die von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
+| Stunde | int | Die Stunde des **day**, die von der zu erstellenden Instanz dargestellt wird. |
+| Minute | int | Die Minute der **hour**, die von der zu erstellenden Instanz dargestellt wird. |
+| Sekunde | int | Die Sekunde der **minute**, die von der zu erstellenden Instanz dargestellt wird. |
 | Kalender | const SharedPtr\<Globalization::Calendar\>\& | Der Kalender, der verwendet wird, um das angegebene **year**, **month** und **day** zu interpretieren. |
 
 ## Siehe auch
@@ -140,7 +139,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, DateTimeKind) constructor
 
 
-Konstruiert eine Instanz, die einen Datums‑ und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute und Sekunde angegeben ist.
+Konstruiert eine Instanz, die einen Datums- und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute und Sekunde angegeben ist.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, DateTimeKind kind)
@@ -149,12 +148,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
-| Stunde | int | Die Stunde des **day**-Tages, das von der zu erstellenden Instanz dargestellt wird. |
-| Minute | int | Die Minute der **hour**-Stunde, das von der zu erstellenden Instanz dargestellt wird. |
-| Sekunde | int | Die Sekunde der **minute**-Minute, die von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
+| Stunde | int | Die Stunde des **day**, die von der zu erstellenden Instanz dargestellt wird. |
+| Minute | int | Die Minute der **hour**, die von der zu erstellenden Instanz dargestellt wird. |
+| Sekunde | int | Die Sekunde der **minute**, die von der zu erstellenden Instanz dargestellt wird. |
 | Art | DateTimeKind | Der Wert, der angibt, ob die bereitgestellten Datums- und Zeitparameter eine lokale Zeit, UTC-Zeit oder keine von beiden angeben. |
 
 ## Siehe auch
@@ -175,12 +174,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
-| Stunde | int | Die Stunde des **day**-Tages, das von der zu erstellenden Instanz dargestellt wird. |
-| Minute | int | Die Minute der **hour**-Stunde, das von der zu erstellenden Instanz dargestellt wird. |
-| Sekunde | int | Die Sekunde der **minute**-Minute, die von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
+| Stunde | int | Die Stunde des **day**, die von der zu erstellenden Instanz dargestellt wird. |
+| Minute | int | Die Minute der **hour**, die von der zu erstellenden Instanz dargestellt wird. |
+| Sekunde | int | Die Sekunde der **minute**, die von der zu erstellenden Instanz dargestellt wird. |
 | Millisekunde | int | Die Millisekunde der **second**, die von der zu erstellenden Instanz dargestellt wird. |
 | Art | const SharedPtr\<Globalization::Calendar\>\& | Der Wert, der angibt, ob die bereitgestellten Datums- und Zeitparameter eine lokale Zeit, UTC-Zeit oder keine von beiden angeben. |
 | Kalender | DateTimeKind | Der Kalender, der verwendet wird, um das angegebene **year**, **month** und **day** zu interpretieren. |
@@ -196,7 +195,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, int, DateTimeKind) constructor
 
 
-Konstruiert eine Instanz, die einen Datums‑ und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute, Sekunde und Millisekunde angegeben ist.
+Konstruiert eine Instanz, die einen Datums- und Uhrzeitwert darstellt, der als bestimmtes Jahr, Monat, Tag, Stunde, Minute, Sekunde und Millisekunde angegeben ist.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, DateTimeKind kind=DateTimeKind::Unspecified)
@@ -205,12 +204,12 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt werden soll. |
-| Monat | int | Der Monat des **year**-Jahres, das von der zu erstellenden Instanz dargestellt wird. |
-| Tag | int | Der Tag des **month**-Monats, das von der zu erstellenden Instanz dargestellt wird. |
-| Stunde | int | Die Stunde des **day**-Tages, das von der zu erstellenden Instanz dargestellt wird. |
-| Minute | int | Die Minute der **hour**-Stunde, das von der zu erstellenden Instanz dargestellt wird. |
-| Sekunde | int | Die Sekunde der **minute**-Minute, die von der zu erstellenden Instanz dargestellt wird. |
+| Jahr | int | Das Jahr, das von der zu erstellenden Instanz dargestellt wird. |
+| Monat | int | Der Monat des **year**, der von der zu erstellenden Instanz dargestellt wird. |
+| Tag | int | Der Tag des **month**, der von der zu erstellenden Instanz dargestellt wird. |
+| Stunde | int | Die Stunde des **day**, die von der zu erstellenden Instanz dargestellt wird. |
+| Minute | int | Die Minute der **hour**, die von der zu erstellenden Instanz dargestellt wird. |
+| Sekunde | int | Die Sekunde der **minute**, die von der zu erstellenden Instanz dargestellt wird. |
 | Millisekunde | int | Die Millisekunde der **second**, die von der zu erstellenden Instanz dargestellt wird. |
 | Art | DateTimeKind | Der Wert, der angibt, ob die bereitgestellten Datums- und Zeitparameter eine lokale Zeit, UTC-Zeit oder keine von beiden angeben. |
 
@@ -232,9 +231,9 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_l
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ticks | int64_t | Die Anzahl der 100‑ns‑Intervalle, die seit dem 1. Januar 0001 00:00:00.000 im georgischen Kalender vergangen sind. |
+| ticks | int64_t | Die Anzahl der 100‑ns‑Intervalle, die seit dem 1. Januar 0001 00:00:00.000 im Gregorianischen Kalender vergangen sind. |
 | Art | DateTimeKind | Der Wert, der angibt, ob der **ticks**‑Parameter eine lokale Zeit, UTC‑Zeit oder keine von beiden angibt. |
-| is_ambiguous_local_dst | bool | Wahr, wenn das angegebene Datum und die Uhrzeit mehrdeutig sind und auf viele UTC‑Zeiten abgebildet werden können. |
+| is_ambiguous_local_dst | bool | Wahr, wenn das angegebene Datum und die Uhrzeit mehrdeutig sind und mehreren UTC‑Zeiten zugeordnet werden können. |
 
 ## Siehe auch
 
@@ -254,7 +253,7 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind=DateTimeKind::Unspec
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ticks | int64_t | Die Anzahl der 100‑ns‑Intervalle, die seit dem 1. Januar 0001 00:00:00.000 im georgischen Kalender vergangen sind. |
+| ticks | int64_t | Die Anzahl der 100‑ns‑Intervalle, die seit dem 1. Januar 0001 00:00:00.000 im Gregorianischen Kalender vergangen sind. |
 | Art | DateTimeKind | Der Wert, der angibt, ob der **ticks**‑Parameter eine lokale Zeit, UTC‑Zeit oder keine von beiden angibt. |
 
 ## Siehe auch

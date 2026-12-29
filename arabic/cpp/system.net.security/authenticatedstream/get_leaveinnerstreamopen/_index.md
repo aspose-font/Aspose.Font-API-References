@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen"
+title: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen طريقة"
 linktitle: "get_LeaveInnerStreamOpen"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen. معلومات RTTI في C++."
+description: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen طريقة. معلومات RTTI في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.security/authenticatedstream/get_leaveinnerstreamopen/
@@ -19,11 +19,11 @@ bool System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen() cons
 
 ### ReturnValue
 
-التدفق الذي يستخدمه كائنات الفئة الحالية لإرسال واستقبال البيانات.
+المسار الذي يستخدمه كائنات الفئة الحالية لإرسال واستقبال البيانات.
 ## ملاحظات
 
 
-تُرجع التدفق الذي يستخدمه كائنات الفئة الحالية لإرسال واستقبال البيانات.
+يعيد المسار الذي يستخدمه كائنات الفئة الحالية لإرسال واستقبال البيانات.
 ## انظر أيضًا
 
 * Class [AuthenticatedStream](../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::ProcessStartInfo::set_WindowStyle"
+title: "System::Diagnostics::ProcessStartInfo::set_WindowStyle metodo"
 linktitle: "set_WindowStyle"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::ProcessStartInfo::set_WindowStyle. Imposta lo stile della finestra in C++."
+description: "System::Diagnostics::ProcessStartInfo::set_WindowStyle metodo. Imposta lo stile della finestra in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.diagnostics/processstartinfo/set_windowstyle/

@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::Drawing2D::LinearGradientBrush::set_Transform"
 linktitle: "set_Transform"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Drawing2D::LinearGradientBrush::set_Transform. Устанавливает объект Matrix, который задает геометрические преобразования для кисти, представленной текущим объектом, в C++."
+description: "Метод System::Drawing::Drawing2D::LinearGradientBrush::set_Transform. Устанавливает объект Matrix, который задает геометрические преобразования кисти, представленной текущим объектом, в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/set_transform/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/set_transform/
 ## LinearGradientBrush::set_Transform method
 
 
-Устанавливает объект [Matrix](../../matrix/), который задает геометрические преобразования для кисти, представленной текущим объектом.
+Устанавливает объект [Matrix](../../matrix/), который задает геометрические преобразования кисти, представленной текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::set_Transform(const SharedPtr<Matrix> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_Transform(const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Matrix\>\& | Значение для установки |
+| value | const SharedPtr\<Matrix\>\& | Значение для установки |
 
 ## См. также
 

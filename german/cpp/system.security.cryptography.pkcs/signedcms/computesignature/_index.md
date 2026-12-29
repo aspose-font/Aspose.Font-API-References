@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature Methode"
+title: "System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature-Methode"
 linktitle: "ComputeSignature"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature Methode. Erstellt eine Signatur in C++."
+description: "System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature-Methode. Erstellt eine Signatur in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.pkcs/signedcms/computesignature/
@@ -20,7 +20,7 @@ void System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature(const Sha
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Unterzeichner | const SharedPtr\<CmsSigner\>\& | Zu verwendender Unterzeichner. |
-| still | bool | Ob die Abfrage des Benutzers nach einem gültigen Zertifikat unterdrückt werden soll, wenn das mit **signer** verbundene Zertifikat nicht gültig ist. |
+| still | bool | Ob das Nachfragen beim Benutzer nach einem gültigen Zertifikat unterdrückt werden soll, wenn das mit **signer** verbundene Zertifikat nicht gültig ist. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes"
-linktitle: "définir_UnhandledAttributes"
+title: "System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes méthode"
+linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes. Définit les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma en C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes méthode. Définit les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml.schema/xmlschemaexternal/set_unhandledattributes/

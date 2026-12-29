@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset طريقة"
 linktitle: "get_AcceptCharset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset. يُرجع قيمة رأس ''Accept-Charset'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset. تُرجع قيمة رأس ''Accept-Charset'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_acceptcharset/
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<StringWithQualityH
 
 ### ReturnValue
 
-قيمة لعنوان 'Accept-Charset'.
+قيمة لرأس 'Accept-Charset'.
 
 ## انظر أيضًا
 

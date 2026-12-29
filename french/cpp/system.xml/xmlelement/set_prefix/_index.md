@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::set_Prefix méthode"
+title: "Méthode System::Xml::XmlElement::set_Prefix"
 linktitle: "set_Prefix"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlElement::set_Prefix méthode. Définit le préfixe d'espace de noms de ce nœud en C++."
+description: "Méthode System::Xml::XmlElement::set_Prefix. Définit le préfixe d'espace de noms de ce nœud en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml/xmlelement/set_prefix/
@@ -19,7 +19,7 @@ void System::Xml::XmlElement::set_Prefix(String value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

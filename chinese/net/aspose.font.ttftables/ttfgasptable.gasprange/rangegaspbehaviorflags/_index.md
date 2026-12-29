@@ -1,7 +1,7 @@
 ---
 title: "TtfGaspTable.GaspRange.RangeGaspBehaviorFlags"
 second_title: "Aspose.Font for .NET API 参考"
-description: "GaspRange 属性. 描述所需光栅化行为的标志"
+description: "GaspRange 属性。描述所需光栅化行为的标志"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.ttftables/ttfgasptable.gasprange/rangegaspbehaviorflags/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfgasptable.gasprange/rangegaspbehaviorflags
 public RangeGaspBehaviorFlags RangeGaspBehaviorFlags { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [RangeGaspBehaviorFlags](../../ttfgasptable.rangegaspbehaviorflags/)
 * struct [GaspRange](../)

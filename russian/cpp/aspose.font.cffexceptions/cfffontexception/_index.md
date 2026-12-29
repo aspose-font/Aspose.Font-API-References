@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.cffexceptions/cfffontexception/
 
 
 ```cpp
-using Aspose::Font::CffExceptions::CffFontException =  System::ExceptionWrapper<Details_CffFontException>
+using Aspose::Font::CffExceptions::CffFontException = System::ExceptionWrapper<Details_CffFontException>
 ```
 
 ## См. также

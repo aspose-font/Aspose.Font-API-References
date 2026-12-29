@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::FillRegion"
+title: "System::Drawing::Graphics::FillRegion method"
 linktitle: "FillRegion"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::FillRegion. تُملأ داخل المنطقة المحددة باستخدام الفرشاة المحددة في C++."
+description: "System::Drawing::Graphics::FillRegion method. يملأ داخل المنطقة المحددة باستخدام الفرشاة المحددة في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.drawing/graphics/fillregion/
@@ -26,7 +26,6 @@ void System::Drawing::Graphics::FillRegion(const SharedPtr<Brush> &brush, const 
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

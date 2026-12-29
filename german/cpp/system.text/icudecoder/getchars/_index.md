@@ -2,7 +2,7 @@
 title: "System::Text::ICUDecoder::GetChars Methode"
 linktitle: "GetChars"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUDecoder::GetChars Methode. Gibt die Zeichen zurück, die beim Dekodieren eines Puffers in C++ entstehen."
+description: "System::Text::ICUDecoder::GetChars Methode. Gibt die Zeichen zurück, die durch das Dekodieren eines Puffers in C++ entstehen."
 type: docs
 weight: 500
 url: /de/cpp/system.text/icudecoder/getchars/
@@ -20,9 +20,9 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| byteIndex | int | Versatz des Eingabepuffers. |
+| byteIndex | int | Offset des Eingabepuffers. |
 | byteCount | int | Größe des Eingabepuffers. |
-| chars | ArrayPtr\<char_t\> | Zielzeichenpuffer. |
+| chars | ArrayPtr\<char_t\> | Ziel‑Zeichenpuffer. |
 | charIndex | int | Versatz des Zielarrays. |
 
 ### ReturnValue
@@ -48,11 +48,11 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| byteIndex | int | Versatz des Eingabepuffers. |
+| byteIndex | int | Offset des Eingabepuffers. |
 | byteCount | int | Größe des Eingabepuffers. |
-| chars | ArrayPtr\<char_t\> | Zielzeichenpuffer. |
+| chars | ArrayPtr\<char_t\> | Ziel‑Zeichenpuffer. |
 | charIndex | int | Versatz des Zielarrays. |
-| flush | bool | Falls wahr, wird der interne Decoder-Zustand nach der Berechnung bereinigt. |
+| flush | bool | Falls wahr, wird der interne Decoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 
@@ -78,9 +78,9 @@ virtual int System::Text::ICUDecoder::GetChars(const uint8_t *bytes, int byteCou
 | --- | --- | --- |
 | Bytes | const uint8_t * | Bytes zum Dekodieren. |
 | byteCount | int | Größe des Eingabepuffers. |
-| chars | char_t * | Zielzeichenpuffer. |
+| chars | char_t * | Ziel‑Zeichenpuffer. |
 | charCount | int | Größe des Zielarrays. |
-| flush | bool | Falls wahr, wird der interne Decoder-Zustand nach der Berechnung bereinigt. |
+| flush | bool | Falls wahr, wird der interne Decoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 

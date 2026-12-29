@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_version/
 Obtient/Définit version.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(const System::String &value)
 ```
 
 ## Voir aussi

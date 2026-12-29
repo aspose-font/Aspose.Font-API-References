@@ -1,9 +1,9 @@
 ---
 title: "Type1Encoding"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la codifica del Font Type1."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la codifica del font Type1."
 type: docs
-weight: 114
+weight: 125
 url: /it/java/com.aspose.font/type1encoding/
 ---
 **Inheritance:**
@@ -15,12 +15,12 @@ java.lang.Object
 public class Type1Encoding implements IFontEncoding, ISupportsNameAddressing
 ```
 
-Rappresenta la codifica del Font Type1.
+Rappresenta la codifica del font Type1.
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [decodeToGid(long charCode)](#decodeToGid-long-) | Decodifica Gid in unicode. |
+| [decodeToGid(long charCode)](#decodeToGid-long-) | Decodifica Gid in Unicode. |
 | [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Metodo di decodifica parametrizzato. |
 | [encode(long gid, long charCode)](#encode-long-long-) | Codifica il glifo. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
@@ -31,7 +31,7 @@ Rappresenta la codifica del Font Type1.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Restituisce GlyphId per unicode. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Restituisce GlyphId per Unicode. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -41,7 +41,7 @@ public GlyphId decodeToGid(long charCode)
 ```
 
 
-Decodifica Gid in unicode. Glyph id è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: l'id di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'id di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
+Decodifica Gid in Unicode. L'ID del glifo è un numero univoco per un glifo, dipendente dal tipo di carattere. Per esempio: l'ID di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'ID di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -56,13 +56,13 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Metodo di decodifica parametrizzato. Non supportato per il tipo di Font Type1.
+Metodo di decodifica parametrizzato. Non supportato per il tipo di font Type1.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Non supportato per il tipo di Font Type1. |
-| charCode | long | Non supportato per il tipo di Font Type1. |
+| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Non supportato per il tipo di font Type1. |
+| charCode | long | Non supportato per il tipo di font Type1. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Not supported for Type1 Font type.
@@ -72,13 +72,13 @@ public void encode(long gid, long charCode)
 ```
 
 
-Codifica il glifo. Per i Font TTF il codice carattere è unicode. Non supportato per i tipi di Font Type1.
+Codifica il glifo. Per i font TTF il codice carattere è Unicode. Non supportato per i tipi di font Type1.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| gid | long | ID glifo. |
-| charCode | long | Codice carattere associato all'id del glifo. |
+| gid | long | Id del glifo. |
+| charCode | long | Codice carattere associato all'ID del glifo. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -111,7 +111,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-Restituisce la mappa di codifica nome a codice carattere. Nota: il codice carattere non è un unicode. Il codice carattere è un indice di carattere nella \"tabella\" di codifica del Font.
+Restituisce la mappa di codifica nome → codice carattere. Nota: il codice carattere non è Unicode. Il codice carattere è un indice di carattere nella "tabella" di codifica del font.
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -121,7 +121,7 @@ public long gidToUnicode(GlyphId gid)
 ```
 
 
-Decodifica Gid in Unicode. Glyph id è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: l'id di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'id di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
+Decodifica Gid in Unicode. L'ID del glifo è un numero univoco per un glifo, dipendente dal tipo di font. Per esempio: l'ID di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'ID di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -129,7 +129,7 @@ Decodifica Gid in Unicode. Glyph id è un numero unico per un glifo, dipendente 
 | gid | [GlyphId](../../com.aspose.font/glyphid) | Identificatore del glifo del simbolo da decodificare. |
 
 **Returns:**
-long - Valore Unicode relativo all'id del glifo passato.
+long - valore Unicode relativo all'ID del glifo fornito.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -172,7 +172,7 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Restituisce GlyphId per unicode. O notdef se il font non contiene un glifo per l'unicode. Glyph id è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: l'id di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'id di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
+Restituisce GlyphId per Unicode. O notdef se il font non contiene un glifo per l'Unicode. L'ID del glifo è un numero univoco per un glifo, dipendente dal tipo di font. Per esempio: l'ID di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'ID di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

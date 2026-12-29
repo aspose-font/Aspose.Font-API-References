@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_RosyBrown méthode"
-linktitle: "obtenir_RosyBrown"
+linktitle: "get_RosyBrown"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_RosyBrown méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFBC8F8F en C++."
 type: docs

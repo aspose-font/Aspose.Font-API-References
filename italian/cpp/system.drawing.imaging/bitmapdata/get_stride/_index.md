@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Imaging::BitmapData::get_Stride"
+title: "System::Drawing::Imaging::BitmapData::get_Stride metodo"
 linktitle: "get_Stride"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Imaging::BitmapData::get_Stride. Restituisce la larghezza dello stride dell'immagine in byte in C++."
+description: "System::Drawing::Imaging::BitmapData::get_Stride metodo. Restituisce la larghezza dello stride dell'immagine in byte in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.imaging/bitmapdata/get_stride/

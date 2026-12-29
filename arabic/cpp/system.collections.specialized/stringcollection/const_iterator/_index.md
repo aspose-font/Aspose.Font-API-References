@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::const_iterator تعريف نوع"
+title: "System::Collections::Specialized::StringCollection::const_iterator typedef"
 linktitle: "const_iterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::const_iterator typedef. نوع المكرّر الثابت في C++."
+description: "System::Collections::Specialized::StringCollection::const_iterator typedef. نوع المُكرِّر الثابت في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.collections.specialized/stringcollection/const_iterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/const_iterator/
 ## const_iterator typedef
 
 
-نوع المكرر الثابت.
+نوع المكرِّر الثابت.
 
 ```cpp
 typedef std::vector<System::String>::const_iterator System::Collections::Specialized::StringCollection::const_iterator

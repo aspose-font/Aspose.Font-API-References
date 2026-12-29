@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ForceBold méthode"
-linktitle: "obtenir_ForceBold"
+linktitle: "get_ForceBold"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ForceBold méthode. Obtient/définit ForceBold en C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ForceBold méthode. Obtient/Définit ForceBold en C++."
 type: docs
 weight: 900
 url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_forcebold/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_forcebold/
 ## PrivateDictDataProvider::get_ForceBold method
 
 
-Obtient/definit ForceBold.
+Obtient/Définit ForceBold.
 
 ```cpp
 bool Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ForceBold()

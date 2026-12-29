@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr-Methode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr-Methode. Setzt das n‑te Template‑Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den schwachen Modus in C++."
+description: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr-Methode. Setzt das n‑te Template‑Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak‑Modus in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/
 ## PathSegmentCollection::SetTemplateWeakPtr method
 
 
-Setzt das n‑te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak‑Modus.
+Setzt das n'te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den schwachen Modus.
 
 ```cpp
 void Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr(uint
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Argument | uint32_t | Index des Template‑Arguments, das als schwacher Zeiger behandelt werden soll. |
+| Argument | uint32_t | Index des Template-Arguments, das als schwacher Zeiger behandelt werden soll. |
 
 ## Siehe auch
 

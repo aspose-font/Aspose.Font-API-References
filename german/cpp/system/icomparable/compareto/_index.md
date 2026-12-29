@@ -19,11 +19,11 @@ virtual int System::IComparable<T>::CompareTo(T other)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | T | Das Objekt, das mit dem aktuellen Objekt verglichen werden soll |
+| anderes | T | Das Objekt, das mit dem aktuellen Objekt verglichen werden soll |
 
 ### ReturnValue
 
-Eine negative Zahl, wenn das aktuelle Objekt im Sortierreihenfolge vor dem angegebenen Objekt liegt; 0, wenn die verglichenen Objekte gleich sind; eine positive Zahl, wenn das aktuelle Objekt im Sortierreihenfolge nach dem angegebenen Objekt liegt
+Eine negative Zahl, wenn das aktuelle Objekt dem angegebenen Objekt in der Sortierreihenfolge vorausgeht; 0, wenn die verglichenen Objekte gleich sind; eine positive Zahl, wenn das aktuelle Objekt dem angegebenen Objekt in der Sortierreihenfolge folgt.
 
 ## Siehe auch
 

@@ -19,8 +19,8 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\> | مصفوفة الوجهة. |
-| الفهرس | int | الفهرس في مصفوفة الوجهة. |
+| arr | ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\> | المصفوفة الوجهة. |
+| index | int | [Index](../../../system/index/) في مصفوفة الوجهة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::WaitHandle::WaitAll"
+title: "System::Threading::WaitHandle::WaitAll метод"
 linktitle: "WaitAll"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::WaitHandle::WaitAll. Ожидает, пока все дескрипторы не будут активированы в C++."
+description: "System::Threading::WaitHandle::WaitAll метод. Ожидает срабатывания всех дескрипторов в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/waithandle/waitall/
@@ -23,13 +23,12 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 ### ReturnValue
 
-Истина, когда каждый элемент в waitHandles получил сигнал; в противном случае метод никогда не возвращается.
+True, когда каждый элемент в waitHandles получил сигнал; иначе метод никогда не возвращается.
 
 ## См. также
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,7 +49,7 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 ### ReturnValue
 
-Истина, если все дескрипторы сработали, ложь, если тайм-аут превышен.
+True, если все дескрипторы сработали, false если тайм-аут превышен.
 ## Примечания
 
 
@@ -59,7 +58,6 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -76,17 +74,16 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Дескрипторы для ожидания. |
-| timeout | TimeSpan | [System::TimeSpan](../../../system/timespan/) представляющий количество миллисекунд для ожидания, или [System::TimeSpan](../../../system/timespan/) представляющий -1 миллисекунд для бесконечного ожидания. |
+| timeout | TimeSpan | Объект [System::TimeSpan](../../../system/timespan/) представляющий количество миллисекунд для ожидания, либо [System::TimeSpan](../../../system/timespan/) представляющий -1 миллисекунд для бесконечного ожидания. |
 
 ### ReturnValue
 
-Истина, если все дескрипторы сработали, ложь, если тайм-аут превышен.
+True, если все дескрипторы сработали, false если тайм-аут превышен.
 
 ## См. также
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

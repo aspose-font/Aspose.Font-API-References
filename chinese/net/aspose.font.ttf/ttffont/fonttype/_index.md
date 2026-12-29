@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/fonttype/
 public override FontType FontType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [TtfFont](../)

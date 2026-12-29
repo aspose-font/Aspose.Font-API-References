@@ -1,10 +1,10 @@
 ---
-title: "Тип-определение System::Reflection::ReflectionTypeLoadException"
+title: "System::Reflection::ReflectionTypeLoadException typedef"
 linktitle: "ReflectionTypeLoadException"
 second_title: "Aspose.Font для C++"
-description: "Тип-определение System::Reflection::ReflectionTypeLoadException. ReflectionTypeLoadException выбрасывается методом Module.GetTypes, если любые классы в модуле не удалось загрузить. Никогда не оборачивайте экземпляры класса ReflectionTypeLoadException в System::SmartPtr в C++."
+description: "typedef System::Reflection::ReflectionTypeLoadException. ReflectionTypeLoadException выбрасывается методом Module.GetTypes, если какие-либо классы в модуле не удалось загрузить. Никогда не оборачивайте экземпляры класса ReflectionTypeLoadException в System::SmartPtr в C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /ru/cpp/system.reflection/reflectiontypeloadexception/
 ---
 ## ReflectionTypeLoadException typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.reflection/reflectiontypeloadexception/
 [ReflectionTypeLoadException](./) is thrown by the Module.GetTypes method if any of the classes in a module fail to load. Never wrap the [ReflectionTypeLoadException](./) class instances into [System::SmartPtr](../../system/smartptr/).
 
 ```cpp
-using System::Reflection::ReflectionTypeLoadException =  System::ExceptionWrapper<Details_ReflectionTypeLoadException>
+using System::Reflection::ReflectionTypeLoadException = System::ExceptionWrapper<Details_ReflectionTypeLoadException>
 ```
 
 ## См. также

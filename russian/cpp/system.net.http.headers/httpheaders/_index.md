@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders класс"
 linktitle: "HttpHeaders"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaders класс. Коллекция HTTP‑заголовков. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::Headers::HttpHeaders класс. Коллекция HTTP‑заголовков. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/httpheaders/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/httpheaders/
 ## HttpHeaders class
 
 
-Коллекция HTTP‑заголовков. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Коллекция HTTP‑заголовков. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class HttpHeaders : public System::Collections::Generic::IEnumerable<System::Collections::Generic::KeyValuePair<System::String, System::SharedPtr<System::Collections::Generic::IEnumerable<System::String>>>>
@@ -20,10 +20,10 @@ class HttpHeaders : public System::Collections::Generic::IEnumerable<System::Col
 
 | Метод | Описание |
 | --- | --- |
-| [Add](./add/)(String, System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>) | Проверяет новую пару имён‑значений и добавляет её в текущую коллекцию. |
+| [Add](./add/)(String, System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>) | Проверяет новую пару имя‑значение и добавляет её в текущую коллекцию. |
 | [Add](./add/)(String, String) | Проверяет новую пару имя‑значение и добавляет её в текущую коллекцию. |
-| virtual [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) | Объединяет указанный экземпляр класса HttpHeaders с текущим. |
-| [AddParsedValue](./addparsedvalue/)(String, System::SharedPtr\<Object\>) | Получает заголовок по указанному имени и добавляет разобранное значение в заголовок. |
+| virtual [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) | Объединяет указанный экземпляр HttpHeaders-класса с текущим. |
+| [AddParsedValue](./addparsedvalue/)(String, System::SharedPtr\<Object\>) | Получает заголовок по указанному имени и добавляет разобранное значение к заголовку. |
 | [Clear](./clear/)() | Удаляет все элементы из коллекции. |
 | [Contains](./contains/)(String) |  |
 | [ContainsParsedValue](./containsparsedvalue/)(String, System::SharedPtr\<Object\>) | Проверяет, содержит ли заголовок указанное значение. |

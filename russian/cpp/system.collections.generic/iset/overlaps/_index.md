@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::Overlaps метод"
-linktitle: "Overlaps"
+title: "Метод System::Collections::Generic::ISet::Overlaps"
+linktitle: "Перекрытия"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::Overlaps метод. Проверяет, пересекается ли набор с другим контейнером в C++."
+description: "Метод System::Collections::Generic::ISet::Overlaps. Проверяет, перекрывается ли набор с другим контейнером в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.generic/iset/overlaps/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ISet<T>::Overlaps(IEnumerablePtr othe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| другой | IEnumerablePtr | Контейнер для проверки. |
+| другой | IEnumerablePtr | Контейнер для сравнения. |
 
 ### ReturnValue
 

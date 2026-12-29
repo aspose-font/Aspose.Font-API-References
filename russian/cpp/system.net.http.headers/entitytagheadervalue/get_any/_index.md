@@ -25,6 +25,5 @@ static System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::Entit
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EntityTagHeaderValue](../)
-* Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/get_schemainfo/
 ## XPathNavigator::get_SchemaInfo method
 
 
-Restituisce le informazioni dello schema che sono state assegnate al nodo corrente a seguito della convalida dello schema.
+Restituisce le informazioni di schema che sono state assegnate al nodo corrente a seguito della convalida dello schema.
 
 ```cpp
 virtual SharedPtr<System::Xml::Schema::IXmlSchemaInfo> System::Xml::XPath::XPathNavigator::get_SchemaInfo()

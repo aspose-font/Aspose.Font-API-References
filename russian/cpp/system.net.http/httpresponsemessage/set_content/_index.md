@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_Content(System::SharedPtr<HttpC
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<HttpContent\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<HttpContent\> | Значение, которое будет установлено. |
 
 ## См. также
 

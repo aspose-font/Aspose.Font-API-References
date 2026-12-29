@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Data::DataRelation::get_ChildTable"
+title: "System::Data::DataRelation::get_ChildTable method"
 linktitle: "get_ChildTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::DataRelation::get_ChildTable. يحصل على معلومات جدول الابن في C++."
+description: "System::Data::DataRelation::get_ChildTable method. يحصل على معلومات جدول الطفل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/datarelation/get_childtable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data/datarelation/get_childtable/
 ## DataRelation::get_ChildTable method
 
 
-يحصل على معلومات الجدول الفرعي.
+يحصل على معلومات جدول الطفل.
 
 ```cpp
 System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_ChildTable()

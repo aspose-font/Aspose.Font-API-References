@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/meteredstate/
 ## MeteredState enum
 
 
-Rappresenta gli stati di misurazione possibili.
+Rappresenta gli stati possibili a consumo.
 
 ```cpp
 enum class MeteredState
@@ -20,8 +20,8 @@ enum class MeteredState
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Valutazione | 0 | Il metered è di valutazione. |
-| Pagato | 1 | Il metered è un cliente a pagamento. |
+| Valutazione | 0 | Il metered è in valutazione. |
+| A pagamento | 1 | Il metered è un cliente a pagamento. |
 
 ## Vedi anche
 

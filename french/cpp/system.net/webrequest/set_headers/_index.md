@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_Headers méthode"
+title: "Méthode System::Net::WebRequest::set_Headers"
 linktitle: "set_Headers"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest::set_Headers méthode. Définit la collection des en-têtes HTTP en C++."
+description: "Méthode System::Net::WebRequest::set_Headers. Définit la collection des en-têtes HTTP en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system.net/webrequest/set_headers/

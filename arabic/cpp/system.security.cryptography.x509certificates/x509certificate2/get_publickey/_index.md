@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey طريقة"
 linktitle: "get_PublicKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey طريقة. يحصل على كائن PublicKey للشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey طريقة. يحصل على كائن PublicKey لشهادة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_publickey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_PublicKey method
 
 
-يحصل على كائن [PublicKey](../../publickey/) للشهادة.
+يحصل على كائن [PublicKey](../../publickey/) لشهادة.
 
 ```cpp
 SharedPtr<PublicKey> System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey() const
@@ -19,7 +19,7 @@ SharedPtr<PublicKey> System::Security::Cryptography::X509Certificates::X509Certi
 
 ### ReturnValue
 
-كائن [PublicKey](../../publickey/).
+كائن [PublicKey](../../publickey/)
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::FtpWebResponse::get_ContentType"
+title: "System::Net::FtpWebResponse::get_ContentType طريقة"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FtpWebResponse::get_ContentType. غير مُنفّذة في C++."
+description: "System::Net::FtpWebResponse::get_ContentType طريقة. غير مُنفّذ في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/ftpwebresponse/get_contenttype/

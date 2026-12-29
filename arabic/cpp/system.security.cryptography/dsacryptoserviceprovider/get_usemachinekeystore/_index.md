@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore method"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore طريقة"
 linktitle: "get_UseMachineKeyStore"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore method. يتحقق مما إذا كان المفتاح يُحفظ في مخزن الجهاز بدلاً من مخزن المستخدم في C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore طريقة. يتحقق مما إذا كان المفتاح محفوظًا في مخزن الجهاز بدلاً من مخزن المستخدم في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/get_usemachinekeystore/

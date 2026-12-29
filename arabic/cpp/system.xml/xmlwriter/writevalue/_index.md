@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriter::WriteValue"
+title: "System::Xml::XmlWriter::WriteValue طريقة"
 linktitle: "WriteValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::WriteValue. تكتب قيمة منطقية في C++."
+description: "System::Xml::XmlWriter::WriteValue طريقة. يكتب قيمة منطقية في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.xml/xmlwriter/writevalue/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteValue(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | bool | قيمة [Boolean](../../../system/boolean/) التي سيتم كتابتها. |
+| value | bool | قيمة [Boolean](../../../system/boolean/) للكتابة. |
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ virtual void System::Xml::XmlWriter::WriteValue(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const String\& | قيمة [String](../../../system/string/) التي سيتم كتابتها. |
+| value | const String\& | قيمة [String](../../../system/string/) للكتابة. |
 
 ## انظر أيضًا
 
@@ -128,7 +128,7 @@ virtual void System::Xml::XmlWriter::WriteValue(double value)
 ## XmlWriter::WriteValue(float) method
 
 
-يكتب عددًا عائمًا بدقة أحادية.
+يكتب عددًا عائمًا بدقة مفردة.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(float value)
@@ -137,7 +137,7 @@ virtual void System::Xml::XmlWriter::WriteValue(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | العدد العائم ذو الدقة المفردة للكتابة. |
+| القيمة | float | العدد العائم ذو الدقة المفردة للكتابة. |
 
 ## انظر أيضًا
 
@@ -194,12 +194,11 @@ virtual void System::Xml::XmlWriter::WriteValue(SharedPtr<Object> value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<Object\> | قيمة الكائن للكتابة. |
+| القيمة | SharedPtr\<Object\> | قيمة الكائن للكتابة. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoName::KeyInfoName منشئ"
+title: "منشئ System::Security::Cryptography::Xml::KeyInfoName::KeyInfoName"
 linktitle: "KeyInfoName"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ KeyInfoName من فئة System::Security::Cryptography::Xml::KeyInfoName في C++."
+description: "كيفية استخدام منشئ KeyInfoName في فئة System::Security::Cryptography::Xml::KeyInfoName بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/keyinfoname/keyinfoname/

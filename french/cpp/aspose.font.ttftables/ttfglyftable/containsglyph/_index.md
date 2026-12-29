@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph méthode"
 linktitle: "ContainsGlyph"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph méthode. Retourne true si la table contient le glyphe avec glyphIndex en C++."
+description: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph méthode. Retourne true dans le cas où la table contient le glyphe avec glyphIndex en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfglyftable/containsglyph/
@@ -19,7 +19,7 @@ virtual bool Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph(int32_t glyphI
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| glyphIndex | int32_t | Index du glyphe. |
+| glyphIndex | int32_t | Indice du glyphe. |
 
 ### ReturnValue
 

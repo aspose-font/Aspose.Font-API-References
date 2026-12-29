@@ -19,16 +19,15 @@ bool System::Net::Sockets::IPPacketInformation::Equals(System::SharedPtr<Object>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | Объект, с которым сравнивается текущий. |
+| comparand | System::SharedPtr\<Object\> | Объект, с которым сравнивается текущий объект. |
 
 ### ReturnValue
 
-Истина, если объекты считаются равными, и ложь в противном случае.
+True, если объекты считаются равными, и false в противном случае.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPPacketInformation](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

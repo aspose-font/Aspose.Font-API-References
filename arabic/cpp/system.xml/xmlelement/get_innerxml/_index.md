@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::get_InnerXml"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::get_InnerXml. تُرجع الترميز الذي يمثل فقط أبناء هذا العقدة في C++."
+description: "طريقة System::Xml::XmlElement::get_InnerXml. تُرجع الترميز الذي يمثل فقط أطفال هذه العقدة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlelement/get_innerxml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/get_innerxml/
 ## XmlElement::get_InnerXml method
 
 
-يعيد العلامة التي تمثل فقط أبناء هذه العقدة.
+يرجع العلامة التي تمثل فقط أبناء هذه العقدة.
 
 ```cpp
 String System::Xml::XmlElement::get_InnerXml() override
@@ -19,7 +19,7 @@ String System::Xml::XmlElement::get_InnerXml() override
 
 ### ReturnValue
 
-الترميز لأبناء هذا العقدة.
+الترميز لأطفال هذه العقدة.
 
 ## انظر أيضًا
 

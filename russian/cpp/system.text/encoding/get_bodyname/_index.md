@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_bodyname/
 ## Encoding::get_BodyName method
 
 
-Получает имя кодировки, совместимой с телом почтового агента.
+Получает имя кодировки, совместимое с телом почтового агента.
 
 ```cpp
 virtual String System::Text::Encoding::get_BodyName()

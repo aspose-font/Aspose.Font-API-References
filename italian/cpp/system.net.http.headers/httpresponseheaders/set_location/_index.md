@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::set_Location metodo"
+title: "System::Net::Http::Headers::HttpResponseHeaders::set_Location method"
 linktitle: "set_Location"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_Location metodo. Imposta un valore dell'intestazione ''Location'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_Location method. Imposta un valore dell'intestazione ''Location'' in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.net.http.headers/httpresponseheaders/set_location/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/set_location/
 ## HttpResponseHeaders::set_Location method
 
 
-Imposta un valore per l'intestazione 'Location'.
+Imposta un valore dell'intestazione 'Location'.
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_Location(System::SharedPtr<Uri> value)

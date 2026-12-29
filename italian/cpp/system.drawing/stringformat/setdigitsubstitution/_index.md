@@ -20,7 +20,7 @@ void System::Drawing::StringFormat::SetDigitSubstitution(int32_t language, Strin
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | lingua | int32_t | Una lingua da utilizzare quando le cifre locali vengono sostituite con cifre occidentali. |
-| sostituzione | StringDigitSubstitute | Specifica come vengono visualizzate le cifre |
+| sostituisci | StringDigitSubstitute | Specifica come vengono visualizzate le cifre |
 
 ## Vedi anche
 

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::Font::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Font::Clone. تُرجع نسخة من الخط الحالي في C++."
 type: docs
@@ -19,7 +19,6 @@ SharedPtr<Font> System::Drawing::Font::Clone()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

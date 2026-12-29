@@ -2,7 +2,7 @@
 title: "System::Uri::UriSchemeHttp Feld"
 linktitle: "UriSchemeHttp"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::UriSchemeHttp Feld. Gibt an, dass die Uri über das Hypertext-Übertragungsprotokoll in C++ zugegriffen wird."
+description: "System::Uri::UriSchemeHttp Feld. Gibt an, dass die Uri über das Hypertext Transfer Protocol in C++ aufgerufen wird."
 type: docs
 weight: 5000
 url: /de/cpp/system/uri/urischemehttp/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/urischemehttp/
 ## UriSchemeHttp field
 
 
-Gibt an, dass die [Uri](../) über das Hypertext-Übertragungsprotokoll zugegriffen wird.
+Gibt an, dass die [Uri](../) über das Hypertext Transfer Protocol aufgerufen wird.
 
 ```cpp
 static const String System::Uri::UriSchemeHttp

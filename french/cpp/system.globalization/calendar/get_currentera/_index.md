@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::get_CurrentEra méthode"
-linktitle: "obtenir_ÈreActuelle"
+linktitle: "get_CurrentEra"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::get_CurrentEra méthode. Obtient l'index de l'ère actuelle en C++."
 type: docs

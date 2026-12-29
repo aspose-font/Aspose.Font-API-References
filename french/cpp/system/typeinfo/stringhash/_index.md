@@ -1,8 +1,8 @@
 ---
-title: "méthode System::TypeInfo::StringHash"
+title: "Méthode System::TypeInfo::StringHash"
 linktitle: "StringHash"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::TypeInfo::StringHash. Calcule le hachage pour la chaîne spécifiée en C++."
+description: "Méthode System::TypeInfo::StringHash. Calcule le hachage pour la chaîne spécifiée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/typeinfo/stringhash/

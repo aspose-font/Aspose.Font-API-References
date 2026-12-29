@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression метод"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression method"
 linktitle: "set_EnableDecompression"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression метод. Устанавливает значение, указывающее, включено ли распаковывание в C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression method. Устанавливает значение, указывающее, включено ли распаковывание в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/set_enabledecompression/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/set_enabledecom
 ## HttpWebClientProtocol::set_EnableDecompression method
 
 
-Устанавливает значение, указывающее, включена ли декомпрессия.
+Устанавливает значение, указывающее, включено ли распаковывание.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression(bool value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompre
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

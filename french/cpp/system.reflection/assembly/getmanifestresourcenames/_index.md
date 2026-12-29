@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetManifestResourceNames méthode"
+title: "Méthode System::Reflection::Assembly::GetManifestResourceNames"
 linktitle: "GetManifestResourceNames"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::Assembly::GetManifestResourceNames méthode. Obtient les noms des ressources du manifeste en C++."
+description: "Méthode System::Reflection::Assembly::GetManifestResourceNames. Obtient les noms des ressources manifestes en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.reflection/assembly/getmanifestresourcenames/

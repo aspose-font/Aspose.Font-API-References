@@ -2,7 +2,7 @@
 title: "System::Globalization::TextInfoPtr typedef"
 linktitle: "TextInfoPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfoPtr typedef. TextInfo-Zeigertyp in C++."
+description: "System::Globalization::TextInfoPtr typedef. TextInfo Zeigertyp in C++."
 type: docs
 weight: 6600
 url: /de/cpp/system.globalization/textinfoptr/

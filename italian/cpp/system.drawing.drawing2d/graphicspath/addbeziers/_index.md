@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers metodo"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method"
 linktitle: "AddBeziers"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers metodo. Aggiunge una sequenza di curve Bézier cubiche connesse alla figura corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method. Aggiunge una sequenza di curve Bézier cubiche connesse alla figura corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addbeziers/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/graphicspath/addbeziers/
 ## GraphicsPath::AddBeziers(const ArrayPtr\<Point\>\&) method
 
 
-Aggiunge una sequenza di curve cubiche di Bezier collegate alla figura corrente.
+Aggiunge una sequenza di curve Bezier cubiche connesse alla figura corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<Point> &points)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<Point> 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| points | const ArrayPtr\<Point\>\& | Un array di strutture [Point](../../../system.drawing/point/) che rappresentano i punti che definiscono le curve |
+| points | const ArrayPtr\<Point\>\& | Un array di strutture [Point](../../../system.drawing/point/) che rappresenta i punti che definiscono le curve |
 
 ## Vedi anche
 
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<Point> 
 ## GraphicsPath::AddBeziers(const ArrayPtr\<PointF\>\&) method
 
 
-Aggiunge una sequenza di curve cubiche di Bezier collegate alla figura corrente.
+Aggiunge una sequenza di curve Bezier cubiche connesse alla figura corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<PointF> &points)
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<PointF>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| points | const ArrayPtr\<PointF\>\& | Un array di strutture [PointF](../../../system.drawing/pointf/) che rappresentano i punti che definiscono le curve |
+| points | const ArrayPtr\<PointF\>\& | Un array di strutture [PointF](../../../system.drawing/pointf/) che rappresenta i punti che definiscono le curve |
 
 ## Vedi anche
 

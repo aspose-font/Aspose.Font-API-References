@@ -19,11 +19,11 @@ HttpRequestCacheLevel System::Net::Cache::HttpRequestCachePolicy::get_Level() co
 
 ### ReturnValue
 
-La valeur [HttpRequestCacheLevel](../../httprequestcachelevel/) spécifiée.
+La valeur spécifiée [HttpRequestCacheLevel](../../httprequestcachelevel/).
 ## Remarques
 
 
-Obtient la valeur [HttpRequestCacheLevel](../../httprequestcachelevel/) spécifiée.
+Obtient la valeur spécifiée [HttpRequestCacheLevel](../../httprequestcachelevel/).
 ## Voir aussi
 
 * Enum [HttpRequestCacheLevel](../../httprequestcachelevel/)

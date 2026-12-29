@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::MemoryStream::set_Capacity"
+title: "System::IO::MemoryStream::set_Capacity metodo"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::MemoryStream::set_Capacity. Imposta la capacità del buffer di memoria sottostante in C++."
+description: "System::IO::MemoryStream::set_Capacity metodo. Imposta la capacità del buffer di memoria sottostante in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.io/memorystream/set_capacity/

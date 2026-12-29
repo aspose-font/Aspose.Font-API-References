@@ -10,7 +10,7 @@ url: /ru/cpp/system/object/sharedcount/
 ## Object::SharedCount method
 
 
-Получает текущее значение счётчика совместных ссылок.
+Получает текущее значение общего счётчика ссылок.
 
 ```cpp
 int System::Object::SharedCount() const

@@ -2,7 +2,7 @@
 title: "System::IO::Directory::Delete method"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Directory::Delete method. Supprime le fichier ou le répertoire spécifié. Ne lève pas d'exception en C++."
+description: "System::IO::Directory::Delete method. Supprime le fichier ou le répertoire spécifié. Ne génère pas d'exception en C++"
 type: docs
 weight: 200
 url: /fr/cpp/system.io/directory/delete/
@@ -20,7 +20,7 @@ static void System::IO::Directory::Delete(const String &path, bool recursive=fal
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du répertoire ou du fichier à supprimer |
-| recursive | bool | Si **path** spécifie un répertoire non vide alors **recursive** indique si le contenu complet du répertoire doit être supprimé de manière récursive ; si le répertoire spécifié par **path** n'est pas vide et que **recursive** est « false », l'opération échoue |
+| recursive | bool | Si **path** spécifie un répertoire non vide, alors **recursive** indique si le contenu complet du répertoire doit être supprimé de manière récursive ; si le répertoire spécifié par **path** n'est pas vide et que **recursive** est « false », alors l'opération échoue |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::Oid::set_Value"
+title: "System::Security::Cryptography::Oid::set_Value метод"
 linktitle: "set_Value"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::Oid::set_Value. Устанавливает строку идентификатора объекта в C++."
+description: "System::Security::Cryptography::Oid::set_Value метод. Устанавливает строку идентификатора объекта в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/oid/set_value/

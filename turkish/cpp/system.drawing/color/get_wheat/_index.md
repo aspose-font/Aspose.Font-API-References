@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_Wheat yöntemi"
 linktitle: "get_Wheat"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Wheat yöntemi. ARGB değeri onaltılık gösterimde #FFF5DEB3 olan bir rengi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Wheat yöntemi. ARGB değeri onaltılık gösterimde #FFF5DEB3 olan bir renk döndürür C++'da."
 type: docs
 weight: 15800
 url: /tr/cpp/system.drawing/color/get_wheat/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Wheat()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

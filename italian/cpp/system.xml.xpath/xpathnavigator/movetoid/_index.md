@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToId metodo"
+title: "System::Xml::XPath::XPathNavigator::MoveToId method"
 linktitle: "MoveToId"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToId metodo. Quando sovrascritto in una classe derivata, sposta al nodo che ha un attributo di tipo ID il cui valore corrisponde alla Stringa specificata in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToId method. Quando sovrascritto in una classe derivata, si sposta al nodo che ha un attributo di tipo ID il cui valore corrisponde alla Stringa specificata in C++."
 type: docs
 weight: 5800
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetoid/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/movetoid/
 ## XPathNavigator::MoveToId method
 
 
-Quando sovrascritto in una classe derivata, sposta al nodo che ha un attributo di tipo **ID** il cui valore corrisponde alla [String](../../../system/string/) specificata.
+Quando sovrascritto in una classe derivata, si sposta al nodo che ha un attributo di tipo **ID** il cui valore corrisponde al [String](../../../system/string/) specificato.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToId(String id)=0
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToId(String id)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| id | String | Una [String](../../../system/string/) che rappresenta il valore **ID** del nodo verso cui si desidera spostarsi. |
+| id | String | Una [String](../../../system/string/) che rappresenta il valore **ID** del nodo a cui si desidera spostarsi. |
 
 ### ReturnValue
 

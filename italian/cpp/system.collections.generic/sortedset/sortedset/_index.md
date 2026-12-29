@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSet::SortedSet costruttore"
+title: "System::Collections::Generic::SortedSet::SortedSet constructor"
 linktitle: "SortedSet"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedSet::SortedSet costruttore. Informazioni RTTI in C++."
+description: "System::Collections::Generic::SortedSet::SortedSet constructor. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/sortedset/sortedset/
@@ -37,7 +37,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IComparer\<T\>\>\& | oggetto [Comparer](../../comparer/) da associare a [SortedSet](../). |
+| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) oggetto da associare a [SortedSet](../). |
 
 ## Vedi anche
 

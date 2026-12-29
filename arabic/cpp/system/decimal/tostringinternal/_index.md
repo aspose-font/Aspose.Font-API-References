@@ -2,7 +2,7 @@
 title: "طريقة System::Decimal::ToStringInternal"
 linktitle: "ToStringInternal"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::ToStringInternal. تُعيد تمثيل السلسلة النصية للقيمة التي يمثلها الكائن. للاستخدام الداخلي في C++."
+description: "طريقة System::Decimal::ToStringInternal. تُرجع تمثيل السلسلة النصية للقيمة التي يمثلها الكائن. للاستخدام الداخلي في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system/decimal/tostringinternal/

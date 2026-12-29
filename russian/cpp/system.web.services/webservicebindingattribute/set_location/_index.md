@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_Location method"
+title: "System::Web::Services::WebServiceBindingAttribute::set_Location метод"
 linktitle: "set_Location"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Location method. Устанавливает место, где определена привязка, в C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_Location метод. Устанавливает место, где определена привязка в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.web.services/webservicebindingattribute/set_location/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/webservicebindingattribute/set_location/
 ## WebServiceBindingAttribute::set_Location method
 
 
-Устанавливает расположение, где определена привязка.
+Устанавливает место, где определена привязка.
 
 ```cpp
 void System::Web::Services::WebServiceBindingAttribute::set_Location(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_Location(String valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

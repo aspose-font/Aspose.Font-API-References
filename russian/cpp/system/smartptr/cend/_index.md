@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::cend метод"
+title: "Метод System::SmartPtr::cend"
 linktitle: "cend"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::cend метод. Доступ к методу cend() базовой коллекции. Компилируется только если SmartPtr_ является типом‑специализацией с методом cend() в C++."
+description: "Метод System::SmartPtr::cend. Доступ к методу cend() базовой коллекции. Компилируется только если SmartPtr_ является специализацией с методом cend() в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/smartptr/cend/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/cend/
 ## SmartPtr::cend method
 
 
-Доступ к методу [cend()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является типом‑специализацией с методом [cend()](./).
+Доступ к методу [cend()](./) базовой коллекции. Компилируется только если [SmartPtr_](../smartptr_/) является специализацией с методом [cend()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().cend()) System::SmartPtr<T>::cend() const

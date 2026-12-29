@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm::get_HashSize метод"
 linktitle: "get_HashSize"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_HashSize method. Возвращает размер вычисленного хеш-значения в байтах в C++."
+description: "System::Security::Cryptography::HashAlgorithm::get_HashSize метод. Получает размер вычисленного значения хеша в байтах в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography/hashalgorithm/get_hashsize/
@@ -19,7 +19,7 @@ virtual int System::Security::Cryptography::HashAlgorithm::get_HashSize()
 
 ### ReturnValue
 
-Количество байтов в вычисленном хеш-значении.
+Количество байтов в вычисленном значении хеша.
 
 ## См. также
 

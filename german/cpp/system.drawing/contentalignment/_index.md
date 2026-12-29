@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/contentalignment/
 ## ContentAlignment enum
 
 
-Gibt die Inhaltsausrichtung an.
+Gibt die Ausrichtung des Inhalts an.
 
 ```cpp
 enum class ContentAlignment
@@ -21,14 +21,14 @@ enum class ContentAlignment
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | TopLeft | 1 | Vertikal oben ausgerichtet und horizontal links. |
-| TopCenter | 2 | Vertikal am oberen Rand und horizontal in der Mitte ausgerichtet. |
-| TopRight | 4 | Vertikal am oberen Rand und horizontal rechts ausgerichtet. |
-| MiddleLeft | 16 | Vertikal in der Mitte und horizontal links ausgerichtet. |
-| MiddleCenter | 32 | Vertikal in der Mitte und horizontal zentriert ausgerichtet. |
-| MiddleRight | 64 | Vertikal in der Mitte und horizontal rechts ausgerichtet. |
-| BottomLeft | 256 | Vertikal am unteren Rand und horizontal links ausgerichtet. |
-| BottomCenter | 512 | Vertikal am unteren Rand und horizontal zentriert ausgerichtet. |
-| BottomRight | 1024 | Vertikal am unteren Rand und horizontal rechts ausgerichtet. |
+| TopCenter | 2 | Vertikal oben ausgerichtet und horizontal zentriert. |
+| TopRight | 4 | Vertikal oben ausgerichtet und horizontal rechts. |
+| MiddleLeft | 16 | Vertikal mittig ausgerichtet und horizontal links. |
+| MiddleCenter | 32 | Vertikal mittig ausgerichtet und horizontal zentriert. |
+| MiddleRight | 64 | Vertikal mittig ausgerichtet und horizontal rechts. |
+| BottomLeft | 256 | Vertikal unten ausgerichtet und horizontal links. |
+| BottomCenter | 512 | Vertikal unten ausgerichtet und horizontal zentriert. |
+| BottomRight | 1024 | Vertikal unten ausgerichtet und horizontal rechts. |
 
 ## Siehe auch
 

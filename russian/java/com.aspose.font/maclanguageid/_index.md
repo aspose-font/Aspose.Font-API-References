@@ -1,9 +1,9 @@
 ---
 title: "MacLanguageId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Перечисление идентификаторов языков платформы Macintosh."
 type: docs
-weight: 63
+weight: 66
 url: /ru/java/com.aspose.font/maclanguageid/
 ---
 **Inheritance:**
@@ -17,89 +17,89 @@ public final class MacLanguageId
 
 | Поле | Описание |
 | --- | --- |
-| [Afrikaans](#Afrikaans) | Значение LanguageId для Afrikaans |
-| [Albanian](#Albanian) | Значение LanguageId для Albanian |
-| [Amharic](#Amharic) | Значение LanguageId для Amharic |
-| [Arabic](#Arabic) | Значение LanguageId для Arabic |
-| [Armenian](#Armenian) | Значение LanguageId для Armenian |
-| [Assamese](#Assamese) | Значение LanguageId для Assamese |
-| [Aymara](#Aymara) | Aymara LanguageId значение |
-| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | Azerbaijani (Arabic script) LanguageId значение |
-| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | Azerbaijani (Cyrillic script) LanguageId значение |
-| [Azerbaijani_Roman](#Azerbaijani-Roman) | Azerbaijani (Roman script) LanguageId значение |
-| [Basque](#Basque) | Basque LanguageId значение |
-| [Bengali](#Bengali) | Bengali LanguageId значение |
-| [Breton](#Breton) | Breton LanguageId значение |
-| [Bulgarian](#Bulgarian) | Bulgarian LanguageId значение |
-| [Burmese](#Burmese) | Burmese LanguageId значение |
-| [Byelorussian](#Byelorussian) | Byelorussian LanguageId значение |
-| [Catalan](#Catalan) | Catalan LanguageId значение |
-| [Chinese_Simplified](#Chinese-Simplified) | Chinese (Simplified) LanguageId значение |
-| [Chinese_Traditional](#Chinese-Traditional) | Chinese (Traditional) LanguageId значение |
-| [Croatian](#Croatian) | Croatian LanguageId значение |
-| [Czech](#Czech) | Czech LanguageId значение |
-| [Danish](#Danish) | Danish LanguageId значение |
-| [Dutch](#Dutch) | Dutch LanguageId значение |
-| [Dzongkha](#Dzongkha) | Dzongkha LanguageId значение |
-| [English](#English) | English LanguageId значение |
-| [Esperanto](#Esperanto) | Esperanto LanguageId значение |
-| [Estonian](#Estonian) | Estonian LanguageId значение |
-| [Faroese](#Faroese) | Faroese LanguageId значение |
-| [Farsi_Persian](#Farsi-Persian) | Farsi/Persian LanguageId значение |
-| [Finnish](#Finnish) | Finnish LanguageId значение |
-| [Flemish](#Flemish) | Flemish LanguageId значение |
-| [French](#French) | Французский LanguageId значение |
-| [Galician](#Galician) | Галисийский LanguageId значение |
-| [Galla](#Galla) | Галльский LanguageId значение |
-| [Georgian](#Georgian) | Грузинский LanguageId значение |
-| [German](#German) | Немецкий LanguageId значение |
-| [Greek](#Greek) | Греческий LanguageId значение |
-| [Greek_Polytonic](#Greek-Polytonic) | Греческий (политонический) LanguageId значение |
-| [Greenlandic](#Greenlandic) | Гренландский LanguageId значение |
-| [Guarani](#Guarani) | Гуарани LanguageId значение |
-| [Gujarati](#Gujarati) | Гуджарати LanguageId значение |
-| [Hebrew](#Hebrew) | Иврит LanguageId значение |
-| [Hindi](#Hindi) | Хинди LanguageId значение |
-| [Hungarian](#Hungarian) | Венгерский LanguageId значение |
-| [Icelandic](#Icelandic) | Исландский LanguageId значение |
-| [Indonesian](#Indonesian) | Индонезийский LanguageId значение |
-| [Inuktitut](#Inuktitut) | Инуктитут LanguageId значение |
-| [Irish_Gaelic](#Irish-Gaelic) | Ирландский гэльский LanguageId значение |
-| [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | Ирландский гэльский (с точкой сверху) LanguageId значение |
-| [Italian](#Italian) | Итальянский LanguageId значение |
-| [Japanese](#Japanese) | Японский LanguageId значение |
+| [Afrikaans](#Afrikaans) | Значение LanguageId для языка африкаанс |
+| [Albanian](#Albanian) | Албанский LanguageId значение |
+| [Amharic](#Amharic) | Амхарский LanguageId значение |
+| [Arabic](#Arabic) | Арабский LanguageId значение |
+| [Armenian](#Armenian) | Армянский LanguageId значение |
+| [Assamese](#Assamese) | Ассамский LanguageId значение |
+| [Aymara](#Aymara) | Аймара LanguageId значение |
+| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | Азербайджанский (арабское письмо) LanguageId значение |
+| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | Азербайджанский (кириллическое письмо) LanguageId значение |
+| [Azerbaijani_Roman](#Azerbaijani-Roman) | Азербайджанский (латинское письмо) LanguageId значение |
+| [Basque](#Basque) | Баскский LanguageId значение |
+| [Bengali](#Bengali) | Бенгальский LanguageId значение |
+| [Breton](#Breton) | Бретонский LanguageId значение |
+| [Bulgarian](#Bulgarian) | Болгарский LanguageId значение |
+| [Burmese](#Burmese) | Бирманский LanguageId значение |
+| [Byelorussian](#Byelorussian) | Белорусский LanguageId значение |
+| [Catalan](#Catalan) | Каталонский LanguageId значение |
+| [Chinese_Simplified](#Chinese-Simplified) | Китайский (упрощённый) LanguageId значение |
+| [Chinese_Traditional](#Chinese-Traditional) | Китайский (традиционный) LanguageId значение |
+| [Croatian](#Croatian) | Хорватский LanguageId значение |
+| [Czech](#Czech) | Чешский LanguageId значение |
+| [Danish](#Danish) | Датский LanguageId значение |
+| [Dutch](#Dutch) | Голландский LanguageId значение |
+| [Dzongkha](#Dzongkha) | Дзонгкэ LanguageId значение |
+| [English](#English) | Английский LanguageId значение |
+| [Esperanto](#Esperanto) | Эсперанто LanguageId значение |
+| [Estonian](#Estonian) | Эстонский LanguageId value |
+| [Faroese](#Faroese) | Фарерский LanguageId value |
+| [Farsi_Persian](#Farsi-Persian) | Фарси/Персидский LanguageId value |
+| [Finnish](#Finnish) | Финский LanguageId value |
+| [Flemish](#Flemish) | Фламандский LanguageId value |
+| [French](#French) | Французский LanguageId value |
+| [Galician](#Galician) | Галисийский LanguageId value |
+| [Galla](#Galla) | Галла LanguageId value |
+| [Georgian](#Georgian) | Грузинский LanguageId value |
+| [German](#German) | Немецкий LanguageId value |
+| [Greek](#Greek) | Греческий LanguageId value |
+| [Greek_Polytonic](#Greek-Polytonic) | Греческий (политонический) LanguageId value |
+| [Greenlandic](#Greenlandic) | Гренландский LanguageId value |
+| [Guarani](#Guarani) | Гуарани LanguageId value |
+| [Gujarati](#Gujarati) | Гуджарати LanguageId value |
+| [Hebrew](#Hebrew) | Иврит LanguageId value |
+| [Hindi](#Hindi) | Хинди LanguageId value |
+| [Hungarian](#Hungarian) | Венгерский LanguageId value |
+| [Icelandic](#Icelandic) | Исландский LanguageId value |
+| [Indonesian](#Indonesian) | Индонезийский LanguageId value |
+| [Inuktitut](#Inuktitut) | Инуктитут LanguageId value |
+| [Irish_Gaelic](#Irish-Gaelic) | Ирландский гэльский LanguageId value |
+| [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | Ирландский гэльский (с точкой сверху) LanguageId value |
+| [Italian](#Italian) | Итальянский LanguageId value |
+| [Japanese](#Japanese) | Японский LanguageId value |
 | [Javanese](#Javanese) | Яванский (латинская письменность) LanguageId значение |
 | [Kannada](#Kannada) | Каннада LanguageId значение |
-| [Kashmiri](#Kashmiri) | Кашмири LanguageId значение |
+| [Kashmiri](#Kashmiri) | Кашмирский LanguageId значение |
 | [Kazakh](#Kazakh) | Казахский LanguageId значение |
 | [Khmer](#Khmer) | Кхмерский LanguageId значение |
-| [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | Kinyarwanda/Ruanda LanguageId значение |
-| [Kirghiz](#Kirghiz) | Kirghiz LanguageId значение |
-| [Korean](#Korean) | Korean LanguageId значение |
-| [Kurdish](#Kurdish) | Kurdish LanguageId значение |
-| [Lao](#Lao) | Lao LanguageId значение |
-| [Latin](#Latin) | Latin LanguageId значение |
-| [Latvian](#Latvian) | Latvian LanguageId значение |
-| [Lithuanian](#Lithuanian) | Lithuanian LanguageId значение |
-| [Macedonian](#Macedonian) | Macedonian LanguageId значение |
-| [Malagasy](#Malagasy) | Malagasy LanguageId значение |
-| [Malay_Arabic](#Malay-Arabic) | Malay (Arabic script) LanguageId значение |
-| [Malay_Roman](#Malay-Roman) | Malay (Roman script) LanguageId значение |
-| [Malayalam](#Malayalam) | Malayalam LanguageId значение |
-| [Maltese](#Maltese) | Maltese LanguageId значение |
-| [Manx_Gaelic](#Manx-Gaelic) | Manx Gaelic LanguageId значение |
-| [Marathi](#Marathi) | Marathi LanguageId значение |
-| [Moldavian](#Moldavian) | Moldavian LanguageId значение |
-| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Mongolian (Cyrillic script) LanguageId значение |
-| [Mongolian_Mongolian](#Mongolian-Mongolian) | Mongolian (Mongolian script) LanguageId значение |
-| [Nepali](#Nepali) | Nepali LanguageId значение |
-| [Norwegian](#Norwegian) | Norwegian LanguageId значение |
-| [Nyanja_Chewa](#Nyanja-Chewa) | Nyanja/Chewa LanguageId значение |
-| [Oriya](#Oriya) | Oriya LanguageId значение |
-| [Pashto](#Pashto) | Pashto LanguageId значение |
-| [Polish](#Polish) | Polish LanguageId значение |
+| [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | Киньяруанда/руандийский LanguageId значение |
+| [Kirghiz](#Kirghiz) | Киргизский LanguageId значение |
+| [Korean](#Korean) | Корейский LanguageId значение |
+| [Kurdish](#Kurdish) | Курдский LanguageId значение |
+| [Lao](#Lao) | Лаосский LanguageId значение |
+| [Latin](#Latin) | Латинский LanguageId значение |
+| [Latvian](#Latvian) | Латвийский LanguageId значение |
+| [Lithuanian](#Lithuanian) | Литовский LanguageId значение |
+| [Macedonian](#Macedonian) | Македонский LanguageId значение |
+| [Malagasy](#Malagasy) | Малагасийский LanguageId значение |
+| [Malay_Arabic](#Malay-Arabic) | Малайский (арабское письмо) LanguageId значение |
+| [Malay_Roman](#Malay-Roman) | Малайский (латинская письменность) LanguageId значение |
+| [Malayalam](#Malayalam) | Малаялам LanguageId значение |
+| [Maltese](#Maltese) | Мальтийский LanguageId значение |
+| [Manx_Gaelic](#Manx-Gaelic) | Манкский (гэльский) LanguageId значение |
+| [Marathi](#Marathi) | Маратхи LanguageId значение |
+| [Moldavian](#Moldavian) | Молдавский LanguageId значение |
+| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Монгольский (кириллица) LanguageId значение |
+| [Mongolian_Mongolian](#Mongolian-Mongolian) | Монгольский (монгольское письмо) LanguageId значение |
+| [Nepali](#Nepali) | Непальский LanguageId значение |
+| [Norwegian](#Norwegian) | Норвежский LanguageId value |
+| [Nyanja_Chewa](#Nyanja-Chewa) | Ньянджа/Чева LanguageId value |
+| [Oriya](#Oriya) | Ория LanguageId value |
+| [Pashto](#Pashto) | Пушту LanguageId value |
+| [Polish](#Polish) | Польский LanguageId value |
 | [Portuguese](#Portuguese) | Португальский LanguageId value |
-| [Punjabi](#Punjabi) | Панджабский LanguageId value |
+| [Punjabi](#Punjabi) | Панджаби LanguageId value |
 | [Quechua](#Quechua) | Кечуа LanguageId value |
 | [Romanian](#Romanian) | Румынский LanguageId value |
 | [Rundi](#Rundi) | Рунди LanguageId value |
@@ -118,23 +118,23 @@ public final class MacLanguageId
 | [Swahili](#Swahili) | Суахили LanguageId value |
 | [Swedish](#Swedish) | Шведский LanguageId value |
 | [Tagalog](#Tagalog) | Тагальский LanguageId value |
-| [Tajiki](#Tajiki) | Таджикский LanguageId value |
-| [Tamil](#Tamil) | Тамильский LanguagLanguageIdeID value |
-| [Tatar](#Tatar) | Татарский LanguageId value |
-| [Telugu](#Telugu) | Телугу LanguageId value |
-| [Thai](#Thai) | Тайский LanguageId value |
-| [Tibetan](#Tibetan) | Значение LanguageId тибетского языка |
-| [Tigrinya](#Tigrinya) | Значение LanguageId тигринья |
-| [Tongan](#Tongan) | Значение LanguageId тонганского языка |
-| [Turkish](#Turkish) | Значение LanguageId турецкого языка |
-| [Turkmen](#Turkmen) | Значение LanguageId туркменского языка |
-| [Uighur](#Uighur) | Значение LanguageId уйгурского языка |
-| [Ukrainian](#Ukrainian) | Значение LanguageId украинского языка |
-| [Urdu](#Urdu) | Значение LanguageId урду |
-| [Uzbek](#Uzbek) | Значение LanguageId узбекского языка |
-| [Vietnamese](#Vietnamese) | Значение LanguageId вьетнамского языка |
-| [Welsh](#Welsh) | Значение LanguageId валлийского языка |
-| [Yiddish](#Yiddish) | Значение LanguageId идиша |
+| [Tajiki](#Tajiki) | Значение LanguageId для таджикского языка |
+| [Tamil](#Tamil) | Значение LanguageId для тамильского языка |
+| [Tatar](#Tatar) | Значение LanguageId для татарского языка |
+| [Telugu](#Telugu) | Значение LanguageId для телугу |
+| [Thai](#Thai) | Значение LanguageId для тайского языка |
+| [Tibetan](#Tibetan) | Значение LanguageId для тибетского языка |
+| [Tigrinya](#Tigrinya) | Значение LanguageId для тигринья |
+| [Tongan](#Tongan) | Значение LanguageId для тонганского языка |
+| [Turkish](#Turkish) | Значение LanguageId для турецкого языка |
+| [Turkmen](#Turkmen) | Значение LanguageId для туркменского языка |
+| [Uighur](#Uighur) | Значение LanguageId для уйгурского языка |
+| [Ukrainian](#Ukrainian) | Значение LanguageId для украинского языка |
+| [Urdu](#Urdu) | Значение LanguageId для урду |
+| [Uzbek](#Uzbek) | Значение LanguageId для узбекского языка |
+| [Vietnamese](#Vietnamese) | Значение LanguageId для вьетнамского языка |
+| [Welsh](#Welsh) | Значение LanguageId для валлийского языка |
+| [Yiddish](#Yiddish) | Значение LanguageId для идиша |
 ## Методы
 
 | Метод | Описание |
@@ -155,7 +155,7 @@ public static final MacLanguageId Afrikaans
 ```
 
 
-Значение LanguageId для Afrikaans
+Значение LanguageId для языка африкаанс
 
 ### Albanian {#Albanian}
 ```
@@ -163,7 +163,7 @@ public static final MacLanguageId Albanian
 ```
 
 
-Значение LanguageId для Albanian
+Албанский LanguageId значение
 
 ### Amharic {#Amharic}
 ```
@@ -171,7 +171,7 @@ public static final MacLanguageId Amharic
 ```
 
 
-Значение LanguageId для Amharic
+Амхарский LanguageId значение
 
 ### Arabic {#Arabic}
 ```
@@ -179,7 +179,7 @@ public static final MacLanguageId Arabic
 ```
 
 
-Значение LanguageId для Arabic
+Арабский LanguageId значение
 
 ### Armenian {#Armenian}
 ```
@@ -187,7 +187,7 @@ public static final MacLanguageId Armenian
 ```
 
 
-Значение LanguageId для Armenian
+Армянский LanguageId значение
 
 ### Assamese {#Assamese}
 ```
@@ -195,7 +195,7 @@ public static final MacLanguageId Assamese
 ```
 
 
-Значение LanguageId для Assamese
+Ассамский LanguageId значение
 
 ### Aymara {#Aymara}
 ```
@@ -203,7 +203,7 @@ public static final MacLanguageId Aymara
 ```
 
 
-Aymara LanguageId значение
+Аймара LanguageId значение
 
 ### Azerbaijani_Arabic {#Azerbaijani-Arabic}
 ```
@@ -211,7 +211,7 @@ public static final MacLanguageId Azerbaijani_Arabic
 ```
 
 
-Azerbaijani (Arabic script) LanguageId значение
+Азербайджанский (арабское письмо) LanguageId значение
 
 ### Azerbaijani_Cyrillic {#Azerbaijani-Cyrillic}
 ```
@@ -219,7 +219,7 @@ public static final MacLanguageId Azerbaijani_Cyrillic
 ```
 
 
-Azerbaijani (Cyrillic script) LanguageId значение
+Азербайджанский (кириллическое письмо) LanguageId значение
 
 ### Azerbaijani_Roman {#Azerbaijani-Roman}
 ```
@@ -227,7 +227,7 @@ public static final MacLanguageId Azerbaijani_Roman
 ```
 
 
-Azerbaijani (Roman script) LanguageId значение
+Азербайджанский (латинское письмо) LanguageId значение
 
 ### Basque {#Basque}
 ```
@@ -235,7 +235,7 @@ public static final MacLanguageId Basque
 ```
 
 
-Basque LanguageId значение
+Баскский LanguageId значение
 
 ### Bengali {#Bengali}
 ```
@@ -243,7 +243,7 @@ public static final MacLanguageId Bengali
 ```
 
 
-Bengali LanguageId значение
+Бенгальский LanguageId значение
 
 ### Breton {#Breton}
 ```
@@ -251,7 +251,7 @@ public static final MacLanguageId Breton
 ```
 
 
-Breton LanguageId значение
+Бретонский LanguageId значение
 
 ### Bulgarian {#Bulgarian}
 ```
@@ -259,7 +259,7 @@ public static final MacLanguageId Bulgarian
 ```
 
 
-Bulgarian LanguageId значение
+Болгарский LanguageId значение
 
 ### Burmese {#Burmese}
 ```
@@ -267,7 +267,7 @@ public static final MacLanguageId Burmese
 ```
 
 
-Burmese LanguageId значение
+Бирманский LanguageId значение
 
 ### Byelorussian {#Byelorussian}
 ```
@@ -275,7 +275,7 @@ public static final MacLanguageId Byelorussian
 ```
 
 
-Byelorussian LanguageId значение
+Белорусский LanguageId значение
 
 ### Catalan {#Catalan}
 ```
@@ -283,7 +283,7 @@ public static final MacLanguageId Catalan
 ```
 
 
-Catalan LanguageId значение
+Каталонский LanguageId значение
 
 ### Chinese_Simplified {#Chinese-Simplified}
 ```
@@ -291,7 +291,7 @@ public static final MacLanguageId Chinese_Simplified
 ```
 
 
-Chinese (Simplified) LanguageId значение
+Китайский (упрощённый) LanguageId значение
 
 ### Chinese_Traditional {#Chinese-Traditional}
 ```
@@ -299,7 +299,7 @@ public static final MacLanguageId Chinese_Traditional
 ```
 
 
-Chinese (Traditional) LanguageId значение
+Китайский (традиционный) LanguageId значение
 
 ### Croatian {#Croatian}
 ```
@@ -307,7 +307,7 @@ public static final MacLanguageId Croatian
 ```
 
 
-Croatian LanguageId значение
+Хорватский LanguageId значение
 
 ### Czech {#Czech}
 ```
@@ -315,7 +315,7 @@ public static final MacLanguageId Czech
 ```
 
 
-Czech LanguageId значение
+Чешский LanguageId значение
 
 ### Danish {#Danish}
 ```
@@ -323,7 +323,7 @@ public static final MacLanguageId Danish
 ```
 
 
-Danish LanguageId значение
+Датский LanguageId значение
 
 ### Dutch {#Dutch}
 ```
@@ -331,7 +331,7 @@ public static final MacLanguageId Dutch
 ```
 
 
-Dutch LanguageId значение
+Голландский LanguageId значение
 
 ### Dzongkha {#Dzongkha}
 ```
@@ -339,7 +339,7 @@ public static final MacLanguageId Dzongkha
 ```
 
 
-Dzongkha LanguageId значение
+Дзонгкэ LanguageId значение
 
 ### English {#English}
 ```
@@ -347,7 +347,7 @@ public static final MacLanguageId English
 ```
 
 
-English LanguageId значение
+Английский LanguageId значение
 
 ### Esperanto {#Esperanto}
 ```
@@ -355,7 +355,7 @@ public static final MacLanguageId Esperanto
 ```
 
 
-Esperanto LanguageId значение
+Эсперанто LanguageId значение
 
 ### Estonian {#Estonian}
 ```
@@ -363,7 +363,7 @@ public static final MacLanguageId Estonian
 ```
 
 
-Estonian LanguageId значение
+Эстонский LanguageId value
 
 ### Faroese {#Faroese}
 ```
@@ -371,7 +371,7 @@ public static final MacLanguageId Faroese
 ```
 
 
-Faroese LanguageId значение
+Фарерский LanguageId value
 
 ### Farsi_Persian {#Farsi-Persian}
 ```
@@ -379,7 +379,7 @@ public static final MacLanguageId Farsi_Persian
 ```
 
 
-Farsi/Persian LanguageId значение
+Фарси/Персидский LanguageId value
 
 ### Finnish {#Finnish}
 ```
@@ -387,7 +387,7 @@ public static final MacLanguageId Finnish
 ```
 
 
-Finnish LanguageId значение
+Финский LanguageId value
 
 ### Flemish {#Flemish}
 ```
@@ -395,7 +395,7 @@ public static final MacLanguageId Flemish
 ```
 
 
-Flemish LanguageId значение
+Фламандский LanguageId value
 
 ### French {#French}
 ```
@@ -403,7 +403,7 @@ public static final MacLanguageId French
 ```
 
 
-Французский LanguageId значение
+Французский LanguageId value
 
 ### Galician {#Galician}
 ```
@@ -411,7 +411,7 @@ public static final MacLanguageId Galician
 ```
 
 
-Галисийский LanguageId значение
+Галисийский LanguageId value
 
 ### Galla {#Galla}
 ```
@@ -419,7 +419,7 @@ public static final MacLanguageId Galla
 ```
 
 
-Галльский LanguageId значение
+Галла LanguageId value
 
 ### Georgian {#Georgian}
 ```
@@ -427,7 +427,7 @@ public static final MacLanguageId Georgian
 ```
 
 
-Грузинский LanguageId значение
+Грузинский LanguageId value
 
 ### German {#German}
 ```
@@ -435,7 +435,7 @@ public static final MacLanguageId German
 ```
 
 
-Немецкий LanguageId значение
+Немецкий LanguageId value
 
 ### Greek {#Greek}
 ```
@@ -443,7 +443,7 @@ public static final MacLanguageId Greek
 ```
 
 
-Греческий LanguageId значение
+Греческий LanguageId value
 
 ### Greek_Polytonic {#Greek-Polytonic}
 ```
@@ -451,7 +451,7 @@ public static final MacLanguageId Greek_Polytonic
 ```
 
 
-Греческий (политонический) LanguageId значение
+Греческий (политонический) LanguageId value
 
 ### Greenlandic {#Greenlandic}
 ```
@@ -459,7 +459,7 @@ public static final MacLanguageId Greenlandic
 ```
 
 
-Гренландский LanguageId значение
+Гренландский LanguageId value
 
 ### Guarani {#Guarani}
 ```
@@ -467,7 +467,7 @@ public static final MacLanguageId Guarani
 ```
 
 
-Гуарани LanguageId значение
+Гуарани LanguageId value
 
 ### Gujarati {#Gujarati}
 ```
@@ -475,7 +475,7 @@ public static final MacLanguageId Gujarati
 ```
 
 
-Гуджарати LanguageId значение
+Гуджарати LanguageId value
 
 ### Hebrew {#Hebrew}
 ```
@@ -483,7 +483,7 @@ public static final MacLanguageId Hebrew
 ```
 
 
-Иврит LanguageId значение
+Иврит LanguageId value
 
 ### Hindi {#Hindi}
 ```
@@ -491,7 +491,7 @@ public static final MacLanguageId Hindi
 ```
 
 
-Хинди LanguageId значение
+Хинди LanguageId value
 
 ### Hungarian {#Hungarian}
 ```
@@ -499,7 +499,7 @@ public static final MacLanguageId Hungarian
 ```
 
 
-Венгерский LanguageId значение
+Венгерский LanguageId value
 
 ### Icelandic {#Icelandic}
 ```
@@ -507,7 +507,7 @@ public static final MacLanguageId Icelandic
 ```
 
 
-Исландский LanguageId значение
+Исландский LanguageId value
 
 ### Indonesian {#Indonesian}
 ```
@@ -515,7 +515,7 @@ public static final MacLanguageId Indonesian
 ```
 
 
-Индонезийский LanguageId значение
+Индонезийский LanguageId value
 
 ### Inuktitut {#Inuktitut}
 ```
@@ -523,7 +523,7 @@ public static final MacLanguageId Inuktitut
 ```
 
 
-Инуктитут LanguageId значение
+Инуктитут LanguageId value
 
 ### Irish_Gaelic {#Irish-Gaelic}
 ```
@@ -531,7 +531,7 @@ public static final MacLanguageId Irish_Gaelic
 ```
 
 
-Ирландский гэльский LanguageId значение
+Ирландский гэльский LanguageId value
 
 ### Irish_Gaelic_WDA {#Irish-Gaelic-WDA}
 ```
@@ -539,7 +539,7 @@ public static final MacLanguageId Irish_Gaelic_WDA
 ```
 
 
-Ирландский гэльский (с точкой сверху) LanguageId значение
+Ирландский гэльский (с точкой сверху) LanguageId value
 
 ### Italian {#Italian}
 ```
@@ -547,7 +547,7 @@ public static final MacLanguageId Italian
 ```
 
 
-Итальянский LanguageId значение
+Итальянский LanguageId value
 
 ### Japanese {#Japanese}
 ```
@@ -555,7 +555,7 @@ public static final MacLanguageId Japanese
 ```
 
 
-Японский LanguageId значение
+Японский LanguageId value
 
 ### Javanese {#Javanese}
 ```
@@ -579,7 +579,7 @@ public static final MacLanguageId Kashmiri
 ```
 
 
-Кашмири LanguageId значение
+Кашмирский LanguageId значение
 
 ### Kazakh {#Kazakh}
 ```
@@ -603,7 +603,7 @@ public static final MacLanguageId Kinyarwanda_Ruanda
 ```
 
 
-Kinyarwanda/Ruanda LanguageId значение
+Киньяруанда/руандийский LanguageId значение
 
 ### Kirghiz {#Kirghiz}
 ```
@@ -611,7 +611,7 @@ public static final MacLanguageId Kirghiz
 ```
 
 
-Kirghiz LanguageId значение
+Киргизский LanguageId значение
 
 ### Korean {#Korean}
 ```
@@ -619,7 +619,7 @@ public static final MacLanguageId Korean
 ```
 
 
-Korean LanguageId значение
+Корейский LanguageId значение
 
 ### Kurdish {#Kurdish}
 ```
@@ -627,7 +627,7 @@ public static final MacLanguageId Kurdish
 ```
 
 
-Kurdish LanguageId значение
+Курдский LanguageId значение
 
 ### Lao {#Lao}
 ```
@@ -635,7 +635,7 @@ public static final MacLanguageId Lao
 ```
 
 
-Lao LanguageId значение
+Лаосский LanguageId значение
 
 ### Latin {#Latin}
 ```
@@ -643,7 +643,7 @@ public static final MacLanguageId Latin
 ```
 
 
-Latin LanguageId значение
+Латинский LanguageId значение
 
 ### Latvian {#Latvian}
 ```
@@ -651,7 +651,7 @@ public static final MacLanguageId Latvian
 ```
 
 
-Latvian LanguageId значение
+Латвийский LanguageId значение
 
 ### Lithuanian {#Lithuanian}
 ```
@@ -659,7 +659,7 @@ public static final MacLanguageId Lithuanian
 ```
 
 
-Lithuanian LanguageId значение
+Литовский LanguageId значение
 
 ### Macedonian {#Macedonian}
 ```
@@ -667,7 +667,7 @@ public static final MacLanguageId Macedonian
 ```
 
 
-Macedonian LanguageId значение
+Македонский LanguageId значение
 
 ### Malagasy {#Malagasy}
 ```
@@ -675,7 +675,7 @@ public static final MacLanguageId Malagasy
 ```
 
 
-Malagasy LanguageId значение
+Малагасийский LanguageId значение
 
 ### Malay_Arabic {#Malay-Arabic}
 ```
@@ -683,7 +683,7 @@ public static final MacLanguageId Malay_Arabic
 ```
 
 
-Malay (Arabic script) LanguageId значение
+Малайский (арабское письмо) LanguageId значение
 
 ### Malay_Roman {#Malay-Roman}
 ```
@@ -691,7 +691,7 @@ public static final MacLanguageId Malay_Roman
 ```
 
 
-Malay (Roman script) LanguageId значение
+Малайский (латинская письменность) LanguageId значение
 
 ### Malayalam {#Malayalam}
 ```
@@ -699,7 +699,7 @@ public static final MacLanguageId Malayalam
 ```
 
 
-Malayalam LanguageId значение
+Малаялам LanguageId значение
 
 ### Maltese {#Maltese}
 ```
@@ -707,7 +707,7 @@ public static final MacLanguageId Maltese
 ```
 
 
-Maltese LanguageId значение
+Мальтийский LanguageId значение
 
 ### Manx_Gaelic {#Manx-Gaelic}
 ```
@@ -715,7 +715,7 @@ public static final MacLanguageId Manx_Gaelic
 ```
 
 
-Manx Gaelic LanguageId значение
+Манкский (гэльский) LanguageId значение
 
 ### Marathi {#Marathi}
 ```
@@ -723,7 +723,7 @@ public static final MacLanguageId Marathi
 ```
 
 
-Marathi LanguageId значение
+Маратхи LanguageId значение
 
 ### Moldavian {#Moldavian}
 ```
@@ -731,7 +731,7 @@ public static final MacLanguageId Moldavian
 ```
 
 
-Moldavian LanguageId значение
+Молдавский LanguageId значение
 
 ### Mongolian_Cyrillic {#Mongolian-Cyrillic}
 ```
@@ -739,7 +739,7 @@ public static final MacLanguageId Mongolian_Cyrillic
 ```
 
 
-Mongolian (Cyrillic script) LanguageId значение
+Монгольский (кириллица) LanguageId значение
 
 ### Mongolian_Mongolian {#Mongolian-Mongolian}
 ```
@@ -747,7 +747,7 @@ public static final MacLanguageId Mongolian_Mongolian
 ```
 
 
-Mongolian (Mongolian script) LanguageId значение
+Монгольский (монгольское письмо) LanguageId значение
 
 ### Nepali {#Nepali}
 ```
@@ -755,7 +755,7 @@ public static final MacLanguageId Nepali
 ```
 
 
-Nepali LanguageId значение
+Непальский LanguageId значение
 
 ### Norwegian {#Norwegian}
 ```
@@ -763,7 +763,7 @@ public static final MacLanguageId Norwegian
 ```
 
 
-Norwegian LanguageId значение
+Норвежский LanguageId value
 
 ### Nyanja_Chewa {#Nyanja-Chewa}
 ```
@@ -771,7 +771,7 @@ public static final MacLanguageId Nyanja_Chewa
 ```
 
 
-Nyanja/Chewa LanguageId значение
+Ньянджа/Чева LanguageId value
 
 ### Oriya {#Oriya}
 ```
@@ -779,7 +779,7 @@ public static final MacLanguageId Oriya
 ```
 
 
-Oriya LanguageId значение
+Ория LanguageId value
 
 ### Pashto {#Pashto}
 ```
@@ -787,7 +787,7 @@ public static final MacLanguageId Pashto
 ```
 
 
-Pashto LanguageId значение
+Пушту LanguageId value
 
 ### Polish {#Polish}
 ```
@@ -795,7 +795,7 @@ public static final MacLanguageId Polish
 ```
 
 
-Polish LanguageId значение
+Польский LanguageId value
 
 ### Portuguese {#Portuguese}
 ```
@@ -811,7 +811,7 @@ public static final MacLanguageId Punjabi
 ```
 
 
-Панджабский LanguageId value
+Панджаби LanguageId value
 
 ### Quechua {#Quechua}
 ```
@@ -963,7 +963,7 @@ public static final MacLanguageId Tajiki
 ```
 
 
-Таджикский LanguageId value
+Значение LanguageId для таджикского языка
 
 ### Tamil {#Tamil}
 ```
@@ -971,7 +971,7 @@ public static final MacLanguageId Tamil
 ```
 
 
-Тамильский LanguagLanguageIdeID value
+Значение LanguageId для тамильского языка
 
 ### Tatar {#Tatar}
 ```
@@ -979,7 +979,7 @@ public static final MacLanguageId Tatar
 ```
 
 
-Татарский LanguageId value
+Значение LanguageId для татарского языка
 
 ### Telugu {#Telugu}
 ```
@@ -987,7 +987,7 @@ public static final MacLanguageId Telugu
 ```
 
 
-Телугу LanguageId value
+Значение LanguageId для телугу
 
 ### Thai {#Thai}
 ```
@@ -995,7 +995,7 @@ public static final MacLanguageId Thai
 ```
 
 
-Тайский LanguageId value
+Значение LanguageId для тайского языка
 
 ### Tibetan {#Tibetan}
 ```
@@ -1003,7 +1003,7 @@ public static final MacLanguageId Tibetan
 ```
 
 
-Значение LanguageId тибетского языка
+Значение LanguageId для тибетского языка
 
 ### Tigrinya {#Tigrinya}
 ```
@@ -1011,7 +1011,7 @@ public static final MacLanguageId Tigrinya
 ```
 
 
-Значение LanguageId тигринья
+Значение LanguageId для тигринья
 
 ### Tongan {#Tongan}
 ```
@@ -1019,7 +1019,7 @@ public static final MacLanguageId Tongan
 ```
 
 
-Значение LanguageId тонганского языка
+Значение LanguageId для тонганского языка
 
 ### Turkish {#Turkish}
 ```
@@ -1027,7 +1027,7 @@ public static final MacLanguageId Turkish
 ```
 
 
-Значение LanguageId турецкого языка
+Значение LanguageId для турецкого языка
 
 ### Turkmen {#Turkmen}
 ```
@@ -1035,7 +1035,7 @@ public static final MacLanguageId Turkmen
 ```
 
 
-Значение LanguageId туркменского языка
+Значение LanguageId для туркменского языка
 
 ### Uighur {#Uighur}
 ```
@@ -1043,7 +1043,7 @@ public static final MacLanguageId Uighur
 ```
 
 
-Значение LanguageId уйгурского языка
+Значение LanguageId для уйгурского языка
 
 ### Ukrainian {#Ukrainian}
 ```
@@ -1051,7 +1051,7 @@ public static final MacLanguageId Ukrainian
 ```
 
 
-Значение LanguageId украинского языка
+Значение LanguageId для украинского языка
 
 ### Urdu {#Urdu}
 ```
@@ -1059,7 +1059,7 @@ public static final MacLanguageId Urdu
 ```
 
 
-Значение LanguageId урду
+Значение LanguageId для урду
 
 ### Uzbek {#Uzbek}
 ```
@@ -1067,7 +1067,7 @@ public static final MacLanguageId Uzbek
 ```
 
 
-Значение LanguageId узбекского языка
+Значение LanguageId для узбекского языка
 
 ### Vietnamese {#Vietnamese}
 ```
@@ -1075,7 +1075,7 @@ public static final MacLanguageId Vietnamese
 ```
 
 
-Значение LanguageId вьетнамского языка
+Значение LanguageId для вьетнамского языка
 
 ### Welsh {#Welsh}
 ```
@@ -1083,7 +1083,7 @@ public static final MacLanguageId Welsh
 ```
 
 
-Значение LanguageId валлийского языка
+Значение LanguageId для валлийского языка
 
 ### Yiddish {#Yiddish}
 ```
@@ -1091,7 +1091,7 @@ public static final MacLanguageId Yiddish
 ```
 
 
-Значение LanguageId идиша
+Значение LanguageId для идиша
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

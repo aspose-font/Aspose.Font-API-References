@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/idx_get/
 ## MetricList::idx_get method
 
 
-Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings метод. Получает левый боковой отступ в C++.
+Получает метрики по индексу глифа.
 
 ```cpp
 TtfHmtxTable::LongHorMetric Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get(int32_t glyphIndex)

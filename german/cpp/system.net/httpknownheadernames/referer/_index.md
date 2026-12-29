@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/referer/
 ## Referer field
 
 
-Der 'Referer'-Header-Name.
+Der 'Referer'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Referer

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::GetValueOrDefault Methode"
+title: "System::Collections::Generic::IDictionary::GetValueOrDefault-Methode"
 linktitle: "GetValueOrDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::GetValueOrDefault Methode. Gibt den Wert zurück, wenn gefunden; sonst Value() in C++."
+description: "System::Collections::Generic::IDictionary::GetValueOrDefault-Methode. Gibt den Wert zurück, falls gefunden; andernfalls Value() in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.collections.generic/idictionary/getvalueordefault/

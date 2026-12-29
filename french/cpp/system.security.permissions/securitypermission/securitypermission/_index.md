@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermission::SecurityPermission constructeur"
+title: "Constructeur System::Security::Permissions::SecurityPermission::SecurityPermission"
 linktitle: "SecurityPermission"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Permissions::SecurityPermission::SecurityPermission constructeur. Constructeur en C++."
+description: "Constructeur System::Security::Permissions::SecurityPermission::SecurityPermission. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.permissions/securitypermission/securitypermission/
@@ -19,7 +19,7 @@ System::Security::Permissions::SecurityPermission::SecurityPermission(Permission
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| état | PermissionState | État de l'autorisation. |
+| state | PermissionState | État d’autorisation. |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ System::Security::Permissions::SecurityPermission::SecurityPermission(SecurityPe
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| drapeau | SecurityPermissionFlag | Drapeau d'autorisation. |
+| drapeau | SecurityPermissionFlag | Drapeau d’autorisation. |
 
 ## Voir aussi
 

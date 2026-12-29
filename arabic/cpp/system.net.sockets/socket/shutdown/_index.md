@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::Socket::Shutdown"
-linktitle: "Shutdown"
+title: "System::Net::Sockets::Socket::Shutdown طريقة"
+linktitle: "إغلاق"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::Shutdown. تعطيل عمليات الإرسال والاستقبال للمقبس في C++."
+description: "System::Net::Sockets::Socket::Shutdown طريقة. يعطل عمليات الإرسال والاستقبال للمقبس في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system.net.sockets/socket/shutdown/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Shutdown(SocketShutdown how)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كيف | SocketShutdown | يحدد العملية التي لن يُسمح بها بعد الآن. |
+| كيف | System::Net::Sockets::SocketShutdown enum. يحدد الثوابت المستخدمة بواسطة طريقة Socket.Shutdown في C++. | يحدد العملية التي لن يُسمح بها بعد الآن. |
 
 ## انظر أيضًا
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Console::SetIn méthode"
+title: "méthode System::Console::SetIn"
 linktitle: "SetIn"
 second_title: "Aspose.Font pour C++"
-description: "System::Console::SetIn méthode. Définit la propriété In à l'objet TextReader spécifié en C++."
+description: "méthode System::Console::SetIn. Définit la propriété In avec l'objet TextReader spécifié en C++."
 type: docs
-weight: 800
+weight: 900
 url: /fr/cpp/system/console/setin/
 ---
 ## Console::SetIn method
 
 
-Définit la propriété In avec l'objet TextReader spécifié.
+Définit la propriété In avec l’objet TextReader spécifié.
 
 ```cpp
 static void System::Console::SetIn(const SharedPtr<System::IO::TextReader> &value)
@@ -19,7 +19,7 @@ static void System::Console::SetIn(const SharedPtr<System::IO::TextReader> &valu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const SharedPtr\<System::IO::TextReader\>\& | L'objet TextReader à affecter à la propriété In |
+| valeur | const SharedPtr\<System::IO::TextReader\>\& | L'objet TextReader à assigner à la propriété In |
 
 ## Voir aussi
 

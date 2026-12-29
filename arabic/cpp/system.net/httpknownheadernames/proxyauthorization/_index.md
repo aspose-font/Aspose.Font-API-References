@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::ProxyAuthorization حقل"
+title: "System::Net::HttpKnownHeaderNames::ProxyAuthorization الحقل"
 linktitle: "ProxyAuthorization"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ProxyAuthorization حقل. اسم رأس ''Proxy-Authorization'' في C++."
+description: "System::Net::HttpKnownHeaderNames::ProxyAuthorization الحقل. اسم الرأس ''Proxy-Authorization'' في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.net/httpknownheadernames/proxyauthorization/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/proxyauthorization/
 ## ProxyAuthorization field
 
 
-اسم الرأس 'Proxy-Authorization'.
+اسم رأس 'Proxy-Authorization'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyAuthorization

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::IXmlSchemaInfo::get_MemberType Methode"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_MemberType-Methode"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_MemberType Methode. Gibt den dynamischen Schematyp für diesen validierten XML-Knoten in C++ zurück."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_MemberType-Methode. Gibt den dynamischen Schematyp für diesen validierten XML-Knoten in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/ixmlschemainfo/get_membertype/

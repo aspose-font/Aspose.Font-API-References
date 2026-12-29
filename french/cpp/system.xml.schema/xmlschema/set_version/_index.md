@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_Version méthode"
+title: "méthode System::Xml::Schema::XmlSchema::set_Version"
 linktitle: "set_Version"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchema::set_Version méthode. Définit la version du schéma en C++."
+description: "méthode System::Xml::Schema::XmlSchema::set_Version. Définit la version du schéma en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml.schema/xmlschema/set_version/

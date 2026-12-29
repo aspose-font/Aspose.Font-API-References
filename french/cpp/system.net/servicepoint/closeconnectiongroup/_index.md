@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::CloseConnectionGroup méthode"
-linktitle: "FermerConnectionGroup"
+title: "Méthode System::Net::ServicePoint::CloseConnectionGroup"
+linktitle: "CloseConnectionGroup"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePoint::CloseConnectionGroup méthode. Ferme et supprime les connexions qui appartiennent au groupe de connexion spécifié en C++."
+description: "System::Net::ServicePoint::CloseConnectionGroup méthode. Ferme et supprime les connexions appartenant au groupe de connexion spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/servicepoint/closeconnectiongroup/
@@ -19,7 +19,7 @@ bool System::Net::ServicePoint::CloseConnectionGroup(String connectionGroupName)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nomGroupeConnexion | String | Le nom du groupe de connexion. |
+| connectionGroupName | Chaîne | Le nom du groupe de connexion. |
 
 ### ReturnValue
 

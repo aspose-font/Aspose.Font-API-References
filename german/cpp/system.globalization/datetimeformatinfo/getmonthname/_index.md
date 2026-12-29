@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetMonthName Methode"
 linktitle: "GetMonthName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::GetMonthName Methode. Ermittelt den Monatsnamen in C++."
+description: "System::Globalization::DateTimeFormatInfo::GetMonthName Methode. Ruft den Monatsnamen in C++ ab."
 type: docs
 weight: 3900
 url: /de/cpp/system.globalization/datetimeformatinfo/getmonthname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getmonthname/
 ## DateTimeFormatInfo::GetMonthName method
 
 
-Ermittelt Monatsnamen.
+Ruft den Monatsnamen ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetMonthName(int month) const

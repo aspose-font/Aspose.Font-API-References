@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsDigit метод"
+title: "Метод System::Char::IsDigit"
 linktitle: "IsDigit"
 second_title: "Aspose.Font для C++"
-description: "System::Char::IsDigit метод. Определяет, является ли указанный символ классифицированным как десятичная цифра в C++."
+description: "Метод System::Char::IsDigit. Определяет, классифицируется ли указанный символ как десятичная цифра в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/char/isdigit/
@@ -23,7 +23,7 @@ static bool System::Char::IsDigit(char_t c)
 
 ### ReturnValue
 
-Истина, если указанный символ является десятичной цифрой, иначе - ложь
+True, если указанный символ является десятичной цифрой, иначе — false
 
 ## См. также
 
@@ -33,7 +33,7 @@ static bool System::Char::IsDigit(char_t c)
 ## Char::IsDigit(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанном буфере символов как десятичная цифра.
+Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как десятичная цифра.
 
 ```cpp
 static bool System::Char::IsDigit(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsDigit(const char_t *str, int idx)
 
 ### ReturnValue
 
-Истина, если символ по указанному индексу является десятичной цифрой, иначе - ложь
+True, если символ по указанному индексу является десятичной цифрой, иначе — false
 
 ## См. также
 
@@ -57,7 +57,7 @@ static bool System::Char::IsDigit(const char_t *str, int idx)
 ## Char::IsDigit(const String\&, const int32_t) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанной строке как десятичная цифра.
+Определяет, классифицируется ли символ в указанном индексе заданной строки как десятичная цифра.
 
 ```cpp
 static bool System::Char::IsDigit(const String &str, const int32_t idx)
@@ -71,7 +71,7 @@ static bool System::Char::IsDigit(const String &str, const int32_t idx)
 
 ### ReturnValue
 
-Истина, если символ по указанному индексу является десятичной цифрой, иначе - ложь
+True, если символ по указанному индексу является десятичной цифрой, иначе — false
 
 ## См. также
 

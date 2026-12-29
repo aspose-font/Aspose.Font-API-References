@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::MeasureString metodu"
+title: "System::Drawing::Graphics::MeasureString yöntemi"
 linktitle: "MeasureString"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Graphics::MeasureString metodu. Belirtilen yazı tipinde ve belirtilen biçimde C++'da çizildiğinde belirtilen dizeye ait bir boyut döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Graphics::MeasureString yöntemi. C++'ta belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde belirtilen dizenin boyutunu döndürür."
 type: docs
 weight: 6500
 url: /tr/cpp/system.drawing/graphics/measurestring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/graphics/measurestring/
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-Belirtilen dize, belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde boyutunu döndürür.
+Belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde belirtilen dizenin boyutunu döndürür.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, int width, System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -20,20 +20,19 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | String const\& | Boyutu hesaplanacak dize |
-| font | System::SharedPtr\<Font\> const\& | Dizeyi çizmek için kullanılan yazı tipi |
+| yazı tipi | System::SharedPtr\<Font\> const\& | Dizeyi çizerken kullanılan yazı tipi |
 | width | int | Dizenin maksimum genişliği |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Dize biçimini belirtir |
 
 ### ReturnValue
 
-Geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm birimlerinde dize boyutunu temsil eden bir [SizeF](../../sizef/) nesnesi.
+Dizenin boyutunu, geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm birimlerinde temsil eden bir [SizeF](../../sizef/) nesnesi.
 
 ## Ayrıca Bakınız
 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -41,7 +40,7 @@ Geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-Belirtilen dize, belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde boyutunu döndürür.
+Belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde belirtilen dizenin boyutunu döndürür.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, PointF const &origin=PointF(0, 0), System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -51,20 +50,19 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | String const\& | Boyutu hesaplanacak dize |
-| font | System::SharedPtr\<Font\> const\& | Dizeyi çizmek için kullanılan yazı tipi |
-| origin | PointF const\& | Dizenin sol üst köşesinin konumunu belirtir |
+| yazı tipi | System::SharedPtr\<Font\> const\& | Dizeyi çizerken kullanılan yazı tipi |
+| orijin | PointF const\& | Dizenin sol üst köşesinin konumunu belirtir |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Dize biçimini belirtir |
 
 ### ReturnValue
 
-Geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm birimlerinde dize boyutunu temsil eden bir [SizeF](../../sizef/) nesnesi.
+Dizenin boyutunu, geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm birimlerinde temsil eden bir [SizeF](../../sizef/) nesnesi.
 
 ## Ayrıca Bakınız
 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -85,7 +83,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -93,7 +90,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-Belirtilen dize, belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde boyutunu döndürür.
+Belirtilen yazı tipinde ve belirtilen biçimde çizildiğinde belirtilen dizenin boyutunu döndürür.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, SizeF const &layoutArea, System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -103,20 +100,19 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | str | String const\& | Boyutu hesaplanacak dize |
-| font | System::SharedPtr\<Font\> const\& | Dizeyi çizmek için kullanılan yazı tipi |
+| yazı tipi | System::SharedPtr\<Font\> const\& | Dizeyi çizerken kullanılan yazı tipi |
 | layoutArea | SizeF const\& | Dizenin maksimum düzen alanı |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Dize biçimini belirtir |
 
 ### ReturnValue
 
-Geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm birimlerinde dize boyutunu temsil eden bir [SizeF](../../sizef/) nesnesi.
+Dizenin boyutunu, geçerli Graphics nesnesinin PageUnit özelliği tarafından belirtilen ölçüm birimlerinde temsil eden bir [SizeF](../../sizef/) nesnesi.
 
 ## Ayrıca Bakınız
 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

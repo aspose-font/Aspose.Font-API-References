@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlWriter::WriteChars"
 linktitle: "WriteChars"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::WriteChars. Lorsqu'elle est remplacée dans une classe dérivée, écrit le texte un tampon à la fois en C++."
+description: "Méthode System::Xml::XmlWriter::WriteChars. Lorsqu'elle est remplacée dans une classe dérivée, elle écrit le texte un tampon à la fois en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml/xmlwriter/writechars/

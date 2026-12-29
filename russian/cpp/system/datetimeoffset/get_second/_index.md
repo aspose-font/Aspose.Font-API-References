@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Second метод"
+title: "Метод System::DateTimeOffset::get_Second"
 linktitle: "get_Second"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_Second метод. Получает компонент секунды текущего объекта в C++."
+description: "Метод System::DateTimeOffset::get_Second. Получает компонент секунды текущего объекта в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system/datetimeoffset/get_second/

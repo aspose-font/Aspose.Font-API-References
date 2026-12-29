@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::Save метод"
-linktitle: "Save"
+title: "Метод System::Xml::XmlDocument::Save"
+linktitle: "Сохранить"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::Save метод. Сохраняет XML-документ в указанный поток в C++."
+description: "Метод System::Xml::XmlDocument::Save. Сохраняет XML‑документ в указанный поток в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.xml/xmldocument/save/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/save/
 ## XmlDocument::Save(SharedPtr\<IO::Stream\>) method
 
 
-Сохраняет XML-документ в указанный поток.
+Сохраняет XML‑документ в указанный поток.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::Stream> outStream)
@@ -31,7 +31,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::Stream> outStream)
 ## XmlDocument::Save(SharedPtr\<IO::TextWriter\>) method
 
 
-Сохраняет XML-документ в указанный TextWriter.
+Сохраняет XML‑документ в указанный TextWriter.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| писатель | SharedPtr\<IO::TextWriter\> | TextWriter, в который вы хотите сохранить. |
+| writer | SharedPtr\<IO::TextWriter\> | Объект TextWriter, в который вы хотите сохранить. |
 
 ## См. также
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 ## XmlDocument::Save(SharedPtr\<XmlWriter\>) method
 
 
-Сохраняет XML-документ в указанный [XmlWriter](../../xmlwriter/).
+Сохраняет XML‑документ в указанный [XmlWriter](../../xmlwriter/).
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
@@ -61,7 +61,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | SharedPtr\<XmlWriter\> | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | SharedPtr\<XmlWriter\> | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
 ## XmlDocument::Save(String) method
 
 
-Сохраняет XML-документ в указанный файл. Если указанный файл существует, этот метод перезапишет его.
+Сохраняет XML‑документ в указанный файл. Если указанный файл существует, этот метод перезапишет его.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(String filename)
@@ -82,7 +82,7 @@ virtual void System::Xml::XmlDocument::Save(String filename)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | String | Местоположение файла, в котором вы хотите сохранить документ. |
+| filename | Строка | Путь к файлу, в который вы хотите сохранить документ. |
 
 ## См. также
 

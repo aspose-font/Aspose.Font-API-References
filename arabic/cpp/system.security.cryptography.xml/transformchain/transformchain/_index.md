@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::Xml::TransformChain::TransformChain"
 linktitle: "TransformChain"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ TransformChain الخاص بفئة System::Security::Cryptography::Xml::TransformChain في C++."
+description: "كيفية استخدام منشئ TransformChain في فئة System::Security::Cryptography::Xml::TransformChain بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/transformchain/transformchain/

@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::ClosePath::get_Y"
+title: "Aspose::Font::RenderingPath::ClosePath::get_Y метод"
 linktitle: "get_Y"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::ClosePath::get_Y. Возвращает координату y в C++."
+description: "Aspose::Font::RenderingPath::ClosePath::get_Y метод. Получает координату y в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.renderingpath/closepath/get_y/

@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::_IsLittleEndian Methode"
+title: "Methode System::BitConverter::_IsLittleEndian"
 linktitle: "_IsLittleEndian"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::_IsLittleEndian Methode. Gibt die Endianness der aktuellen Architektur in C++ an."
+description: "Methode System::BitConverter::_IsLittleEndian. Gibt die Endianness der aktuellen Architektur in C++ an."
 type: docs
 weight: 100
 url: /de/cpp/system/bitconverter/_islittleendian/

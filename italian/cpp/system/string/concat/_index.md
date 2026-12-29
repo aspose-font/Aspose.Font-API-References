@@ -1,16 +1,16 @@
 ---
-title: "System::String::Concat metodo"
+title: "Metodo System::String::Concat"
 linktitle: "Concat"
 second_title: "Aspose.Font per C++"
-description: "System::String::Concat metodo. Concatenza le stringhe in C++."
+description: "Metodo System::String::Concat. Concatenza le stringhe in C++."
 type: docs
-weight: 6400
+weight: 6500
 url: /it/cpp/system/string/concat/
 ---
 ## String::Concat(const ArrayPtr\<String\>\&) method
 
 
-Concatena stringhe.
+Concatena le stringhe.
 
 ```cpp
 static String System::String::Concat(const ArrayPtr<String> &parts)
@@ -27,7 +27,6 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -35,7 +34,7 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 ## String::Concat(const String\&, const String\&) method
 
 
-Concatena stringhe.
+Concatena le stringhe.
 
 ```cpp
 static String System::String::Concat(const String &str0, const String &str1)
@@ -44,8 +43,8 @@ static String System::String::Concat(const String &str0, const String &str1)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str0 | const String\& | Prima stringa da concatenare. |
-| str1 | const String\& | Seconda stringa da concatenare. |
+| str0 | const String\\& | Prima stringa da concatenare. |
+| str1 | const String\\& | Seconda stringa da concatenare. |
 
 ### ReturnValue
 
@@ -54,13 +53,12 @@ static String System::String::Concat(const String &str0, const String &str1)
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Concat(const String\&, const String\&, const String\&) method
 
 
-Concatena stringhe.
+Concatena le stringhe.
 
 ```cpp
 static String System::String::Concat(const String &str0, const String &str1, const String &str2)
@@ -69,9 +67,9 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str0 | const String\& | Prima stringa da concatenare. |
-| str1 | const String\& | Seconda stringa da concatenare. |
-| str2 | const String\& | Terza stringa da concatenare. |
+| str0 | const String\\& | Prima stringa da concatenare. |
+| str1 | const String\\& | Seconda stringa da concatenare. |
+| str2 | const String\\& | Terza stringa da concatenare. |
 
 ### ReturnValue
 
@@ -80,13 +78,12 @@ static String System::String::Concat(const String &str0, const String &str1, con
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Concat(const String\&, const String\&, const String\&, const String\&) method
 
 
-Concatena stringhe.
+Concatena le stringhe.
 
 ```cpp
 static String System::String::Concat(const String &str0, const String &str1, const String &str2, const String &str3)
@@ -95,10 +92,10 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str0 | const String\& | Prima stringa da concatenare. |
-| str1 | const String\& | Seconda stringa da concatenare. |
-| str2 | const String\& | Terza stringa da concatenare. |
-| str3 | const String\& | Quarta stringa da concatenare. |
+| str0 | const String\\& | Prima stringa da concatenare. |
+| str1 | const String\\& | Seconda stringa da concatenare. |
+| str2 | const String\\& | Terza stringa da concatenare. |
+| str3 | const String\\& | Quarta stringa da concatenare. |
 
 ### ReturnValue
 
@@ -106,7 +103,6 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

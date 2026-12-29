@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapmessage/set_internalstream/
 ## SoapMessage::set_InternalStream method
 
 
-Устанавливает поток, содержащий данные SOAP‑сообщения.
+Устанавливает поток, содержащий данные сообщения SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::set_InternalStream(System::SharedPtr<System::IO::Stream> value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::set_InternalStream(System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<System::IO::Stream\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<System::IO::Stream\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

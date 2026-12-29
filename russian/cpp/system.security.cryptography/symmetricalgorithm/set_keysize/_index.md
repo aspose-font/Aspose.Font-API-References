@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_KeySize(int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Размер ключа в битах. |
+| value | int | Размер ключа в битах. |
 
 ## См. также
 

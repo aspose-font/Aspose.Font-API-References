@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::operator==. عامل مقارنة المساواة في C++."
 type: docs
-weight: 3200
+weight: 3300
 url: /ar/cpp/system/string/operator==/
 ---
 ## String::operator==(const String\&) const method
@@ -19,15 +19,14 @@ bool System::String::operator==(const String &str) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | [String](../) لمقارنة الحالية به. |
+| str | const String\& | [String](../) للمقارنة بالنسخة الحالية. |
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلتان كلاهما null أو كلاهما غير null ومتطابقتان، خطأ خلاف ذلك.
+صحيح إذا كانت السلسلتان كلاهما null أو كلاهما غير null وتطابقان، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::String::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة null، خطأ خلاف ذلك.
+true إذا كانت السلسلة null، false خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::set_CompoundArray"
+title: "System::Drawing::Pen::set_CompoundArray metodo"
 linktitle: "set_CompoundArray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::set_CompoundArray. Imposta un array di valori che specifica una penna composta in C++."
+description: "System::Drawing::Pen::set_CompoundArray metodo. Imposta un array di valori che specifica una penna composta in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.drawing/pen/set_compoundarray/

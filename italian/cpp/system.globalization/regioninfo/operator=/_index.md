@@ -19,6 +19,5 @@ RegionInfo & System::Globalization::RegionInfo::operator=(const RegionInfo &)=de
 ## Vedi anche
 
 * Class [RegionInfo](../)
-* Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

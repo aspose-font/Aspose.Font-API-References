@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStreamMode énumération"
+title: "Énumération System::Security::Cryptography::CryptoStreamMode"
 linktitle: "CryptoStreamMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::CryptoStreamMode énumération. Direction du CryptoStream en C++."
+description: "Énumération System::Security::Cryptography::CryptoStreamMode. Direction du CryptoStream en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/system.security.cryptography/cryptostreammode/
@@ -20,8 +20,8 @@ enum class CryptoStreamMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Read | 0 | Le flux est uniquement en lecture. |
-| Write | 1 | Le flux est uniquement en écriture. |
+| Lire | 0 | Le flux est uniquement en lecture. |
+| Écrire | 1 | Le flux est uniquement en écriture. |
 
 ## Voir aussi
 

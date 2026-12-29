@@ -19,13 +19,13 @@ int64_t System::Net::HttpWebResponse::get_ContentLength() override
 
 ### ReturnValue
 
-عدد البايتات للمورد.
+عدد بايتات المورد.
 ## ملاحظات
 
 
 معلومات RTTI.
 
-تُرجِع عدد البايتات للمورد.
+يعيد عدد بايتات المورد.
 ## انظر أيضًا
 
 * Class [HttpWebResponse](../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Metered::GetConsumptionCredit метод"
+title: "Метод Aspose::Font::Metered::GetConsumptionCredit"
 linktitle: "GetConsumptionCredit"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Metered::GetConsumptionCredit метод. Получает кредит потребления в C++."
+description: "Метод Aspose::Font::Metered::GetConsumptionCredit. Получает кредит потребления в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font/metered/getconsumptioncredit/
@@ -19,7 +19,7 @@ static System::Decimal Aspose::Font::Metered::GetConsumptionCredit()
 
 ### ReturnValue
 
-количество потребления
+объём потребления
 
 ## См. также
 

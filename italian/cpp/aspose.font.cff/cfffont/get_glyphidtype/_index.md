@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Cff::CffFont::get_GlyphIdType"
+title: "Aspose::Font::Cff::CffFont::get_GlyphIdType metodo"
 linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Cff::CffFont::get_GlyphIdType. Ottiene la specifica del tipo di ID glifo in C++."
+description: "Aspose::Font::Cff::CffFont::get_GlyphIdType metodo. Ottiene la specifica del tipo di ID glifo in C++."
 type: docs
 weight: 1000
 url: /it/cpp/aspose.font.cff/cfffont/get_glyphidtype/

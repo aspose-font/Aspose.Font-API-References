@@ -161,7 +161,7 @@ Transformerar koordinater med transformationsmatrisen.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| matrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Transformationsmatris för transformation. |
+| matrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Transformationsmatris. |
 
 ### wait() {#wait--}
 ```

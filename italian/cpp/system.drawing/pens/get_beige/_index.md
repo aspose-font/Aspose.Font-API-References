@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Beige metodo"
+title: "Metodo System::Drawing::Pens::get_Beige"
 linktitle: "get_Beige"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Beige metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF5F5DC in C++."
+description: "Metodo System::Drawing::Pens::get_Beige. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF5F5DC in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/pens/get_beige/

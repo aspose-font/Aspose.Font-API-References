@@ -1,10 +1,10 @@
 ---
-title: "méthode System::MemberwiseClone"
-linktitle: "ClonerMembreParMembre"
+title: "Méthode System::MemberwiseClone"
+linktitle: "MemberwiseClone"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::MemberwiseClone. Effectue un clonage champ par champ en utilisant le constructeur de copie en C++."
+description: "Méthode System::MemberwiseClone. Effectue un clonage champ par champ en utilisant le constructeur de copie en C++."
 type: docs
-weight: 25600
+weight: 27600
 url: /fr/cpp/system/memberwiseclone/
 ---
 ## System::MemberwiseClone method
@@ -23,7 +23,7 @@ template<typename T> SmartPtr<Object> System::MemberwiseClone(T *ptr)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | T * | Pointeur vers l’objet à cloner. |
+| ptr | T * | Pointeur vers l'objet à cloner. |
 
 ### ReturnValue
 

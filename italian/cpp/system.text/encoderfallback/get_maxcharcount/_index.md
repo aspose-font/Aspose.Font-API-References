@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoderfallback/get_maxcharcount/
 ## EncoderFallback::get_MaxCharCount method
 
 
-Ottiene il numero massimo di caratteri che può essere restituito dal fallback.
+Ottiene il numero massimo di caratteri che il fallback può restituire.
 
 ```cpp
 virtual int System::Text::EncoderFallback::get_MaxCharCount() const =0

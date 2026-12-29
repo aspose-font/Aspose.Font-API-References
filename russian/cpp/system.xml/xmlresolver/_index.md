@@ -2,7 +2,7 @@
 title: "Класс System::Xml::XmlResolver"
 linktitle: "XmlResolver"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::XmlResolver. Разрешает внешние XML-ресурсы, указанные Унифицированным Идентификатором Ресурса (URI), в C++."
+description: "System::Xml::XmlResolver класс. Разрешает внешние XML-ресурсы, указанные Унифицированным Идентификатором Ресурса (URI) в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.xml/xmlresolver/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlresolver/
 ## XmlResolver class
 
 
-Разрешает внешние XML‑ресурсы, указанные унифицированным идентификатором ресурса (URI).
+Разрешает внешние XML-ресурсы, указанные универсальным идентификатором ресурса (URI).
 
 ```cpp
 class XmlResolver : public System::Object
@@ -26,7 +26,7 @@ class XmlResolver : public System::Object
 | virtual [SupportsType](./supportstype/)(SharedPtr\<Uri\>, const TypeInfo\&) | Позволяет разрешателю возвращать типы, отличные от Stream. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

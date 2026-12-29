@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue"
+title: "System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue منشئ"
 linktitle: "RangeHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue منشئ. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/rangeheadervalue/rangeheadervalue/
@@ -33,8 +33,8 @@ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue(Nullable<int64_t>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| from | Nullable\<int64_t\> | الموضع الذي يجب أن يبدأ منه إرسال البيانات. |
-| to | Nullable\<int64_t\> | الموضع الذي يجب أن يتوقف عنده إرسال البيانات. |
+| من | Nullable\<int64_t\> | الموضع الذي يجب أن يبدأ منه إرسال البيانات. |
+| إلى | Nullable\<int64_t\> | الموضع الذي يجب أن يتوقف منه إرسال البيانات. |
 
 ## انظر أيضًا
 

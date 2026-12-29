@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::RunSynchronously metodu"
+title: "System::Threading::Tasks::Task::RunSynchronously yöntemi"
 linktitle: "RunSynchronously"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::RunSynchronously metodu. Görevi mevcut iş parçacığında senkron olarak C++'ta çalıştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::RunSynchronously yöntemi. Görevi C++'da geçerli iş parçacığında senkron olarak çalıştırır."
 type: docs
-weight: 2000
+weight: 2100
 url: /tr/cpp/system.threading.tasks/task/runsynchronously/
 ---
 ## Task::RunSynchronously() method
@@ -25,7 +25,7 @@ void System::Threading::Tasks::Task::RunSynchronously()
 ## Task::RunSynchronously(const SharedPtr\<TaskScheduler\>\&) method
 
 
-Görevi belirtilen zamanlayıcıyı kullanarak senkron olarak çalıştırır.
+Belirtilen zamanlayıcıyı kullanarak görevi senkron olarak çalıştırır.
 
 ```cpp
 void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskScheduler> &scheduler)
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskSchedu
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | Yürütme için kullanılacak zamanlayıcı |
+| zamanlayıcı | const SharedPtr\<TaskScheduler\>\& | Yürütme için kullanılacak zamanlayıcı |
 
 ## Ayrıca Bakınız
 

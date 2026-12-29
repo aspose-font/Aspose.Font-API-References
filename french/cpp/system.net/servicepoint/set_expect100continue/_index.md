@@ -1,6 +1,6 @@
 ---
-title: "System::Net::ServicePoint::set_Expect100Continue méthode"
-linktitle: "définir_Expect100Continue"
+title: "Méthode System::Net::ServicePoint::set_Expect100Continue"
+linktitle: "set_Expect100Continue"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::ServicePoint::set_Expect100Continue méthode. Définit une valeur qui indique si le comportement 100-Continue est utilisé en C++."
 type: docs

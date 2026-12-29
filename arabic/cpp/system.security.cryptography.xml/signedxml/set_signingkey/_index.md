@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::SignedXml::set_SigningKey"
+title: "الطريقة System::Security::Cryptography::Xml::SignedXml::set_SigningKey"
 linktitle: "set_SigningKey"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_SigningKey في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الطريقة set_SigningKey من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.security.cryptography.xml/signedxml/set_signingkey/

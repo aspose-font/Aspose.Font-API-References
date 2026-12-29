@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/icudecoder/icudecoder/
 ## ICUDecoder::ICUDecoder constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::ICUDecoder::ICUDecoder(ICUEncoding *encoding)
@@ -19,7 +19,7 @@ System::Text::ICUDecoder::ICUDecoder(ICUEncoding *encoding)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| encoding | ICUEncoding * | [Encoding](../../encoding/) لنسخ المعلمات منه. |
+| encoding | ICUEncoding * | [Encoding](../../encoding/) للنسخ من المعلمات. |
 
 ## انظر أيضًا
 

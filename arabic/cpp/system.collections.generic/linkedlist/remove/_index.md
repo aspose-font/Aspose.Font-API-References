@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::LinkedList::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedList::Remove. تُزيل العقدة من القائمة في C++."
+description: "طريقة System::Collections::Generic::LinkedList::Remove. يزيل العقدة من القائمة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.collections.generic/linkedlist/remove/
@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::Remove(const SharedPtr<LinkedL
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة التي ستُزال. |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | العقدة لإزالتها. |
 
 ## انظر أيضًا
 
@@ -40,11 +40,11 @@ bool System::Collections::Generic::LinkedList<T>::Remove(const T &element) overr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عنصر | const T\& | العنصر الذي سيُزال. |
+| element | const T\& | العنصر المراد إزالته. |
 
 ### ReturnValue
 
-صحيح إذا تم العثور على **element** وإزالته، خطأ خلاف ذلك.
+صحيح إذا تم العثور على **element** وإزالته، وإلا خاطئ.
 
 ## انظر أيضًا
 

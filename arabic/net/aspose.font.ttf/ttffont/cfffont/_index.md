@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.CffFont"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. تحصل على خط CFF إذا كان موجودًا."
+description: "خاصية TtfFont. تحصل على خط CFF إذا كان موجودًا"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttf/ttffont/cfffont/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/cfffont/
 public virtual Font CffFont { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * class [TtfFont](../)

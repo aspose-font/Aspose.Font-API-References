@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::ICUEncoding::GetChars"
+title: "System::Text::ICUEncoding::GetChars metodo"
 linktitle: "GetChars"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::ICUEncoding::GetChars. Ottieni i caratteri risultanti dalla decodifica di un buffer di byte in C++."
+description: "System::Text::ICUEncoding::GetChars metodo. Restituisce i caratteri risultanti dalla decodifica di un buffer di byte in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.text/icuencoding/getchars/

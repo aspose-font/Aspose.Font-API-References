@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/buildversioninfo/product/
 public static string Product { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [BuildVersionInfo](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData طريقة"
 linktitle: "get_RawData"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData طريقة. يسترجع البيانات الأولية للشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData طريقة. يحصل على البيانات الأولية للشهادة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_rawdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2:
 
 ### ReturnValue
 
-بيانات البايت الأولية للشهادة.
+البيانات البايتية الخام للشهادة.
 
 ## انظر أيضًا
 

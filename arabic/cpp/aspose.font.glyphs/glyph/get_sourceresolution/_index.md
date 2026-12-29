@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::get_SourceResolution"
+title: "Aspose::Font::Glyphs::Glyph::get_SourceResolution طريقة"
 linktitle: "get_SourceResolution"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::get_SourceResolution. يحصل على دقة مجموعة أوامر المصدر في C++."
+description: "Aspose::Font::Glyphs::Glyph::get_SourceResolution طريقة. يحصل على دقة مجموعة أوامر المصدر في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.glyphs/glyph/get_sourceresolution/

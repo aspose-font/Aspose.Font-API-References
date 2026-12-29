@@ -1,5 +1,5 @@
 ---
-title: "Classe System::Net::Http::Headers::WarningHeaderValue"
+title: "System::Net::Http::Headers::WarningHeaderValue classe"
 linktitle: "WarningHeaderValue"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Net::Http::Headers::WarningHeaderValue. Représente une valeur de l'en-tête ''Warning''. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
@@ -25,7 +25,7 @@ class WarningHeaderValue : public System::ICloneable
 | [get_Code](./get_code/)() | Informations RTTI. |
 | [get_Date](./get_date/)() | Renvoie la date et l'heure de l'avertissement. |
 | [get_Text](./get_text/)() | Renvoie le texte de l'avertissement. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | static [GetWarningLength](./getwarninglength/)(String, int32_t, System::SharedPtr\<Object\>\&) | Convertit une chaîne passée à partir de l'index spécifié en une instance de la classe [WarningHeaderValue](./). |
 | static [Parse](./parse/)(String) | Convertit une chaîne passée en une instance de la classe [WarningHeaderValue](./). |
 | [ToString](./tostring/)() const override | Analogue de la méthode C# [Object.ToString()](../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne. |

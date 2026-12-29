@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_ConformanceLevel-Methode"
+title: "System::Xml::XmlReaderSettings::get_ConformanceLevel Methode"
 linktitle: "get_ConformanceLevel"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::get_ConformanceLevel-Methode. Gibt das Konformitätsniveau zurück, dem der XmlReader in C++ entspricht."
+description: "System::Xml::XmlReaderSettings::get_ConformanceLevel Methode. Gibt das Konformitätsniveau zurück, dem der XmlReader in C++ entsprechen wird."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlreadersettings/get_conformancelevel/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/get_conformancelevel/
 ## XmlReaderSettings::get_ConformanceLevel method
 
 
-Gibt das Konformitätsniveau zurück, dem der [XmlReader](../../xmlreader/) entspricht.
+Gibt das Konformitätsniveau zurück, dem der [XmlReader](../../xmlreader/) entsprechen wird.
 
 ```cpp
 System::Xml::ConformanceLevel System::Xml::XmlReaderSettings::get_ConformanceLevel()
@@ -19,7 +19,7 @@ System::Xml::ConformanceLevel System::Xml::XmlReaderSettings::get_ConformanceLev
 
 ### ReturnValue
 
-Einer der Aufzählungswerte, der das Konformitätsniveau angibt, das der XML-Reader durchsetzt. Der Standardwert ist [ConformanceLevel::Document](../../conformancelevel/).
+Einer der Aufzählungswerte, der das Konformitätsniveau angibt, das der XML-Leser durchsetzen wird. Der Standardwert ist [ConformanceLevel::Document](../../conformancelevel/).
 
 ## Siehe auch
 

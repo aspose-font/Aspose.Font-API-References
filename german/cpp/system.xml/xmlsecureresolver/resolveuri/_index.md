@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSecureResolver::ResolveUri Methode"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlSecureResolver::ResolveUri Methode. Löst die absolute URI aus den Basis‑ und relativen URIs, indem ResolveUri auf dem zugrunde liegenden XmlResolver in C++ aufgerufen wird."
+description: "System::Xml::XmlSecureResolver::ResolveUri Methode. Löst den absoluten URI aus dem Basis‑ und relativen URI, indem ResolveUri auf dem zugrunde liegenden XmlResolver in C++ aufgerufen wird."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlsecureresolver/resolveuri/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlsecureresolver/resolveuri/
 ## XmlSecureResolver::ResolveUri method
 
 
-Löst die absolute URI aus den Basis‑ und relativen URIs, indem **ResolveUri** auf dem zugrunde liegenden [XmlResolver](../../xmlresolver/) aufgerufen wird.
+Löst den absoluten URI aus dem Basis‑ und relativen URI, indem **ResolveUri** auf dem zugrunde liegenden [XmlResolver](../../xmlresolver/) aufgerufen wird.
 
 ```cpp
 SharedPtr<Uri> System::Xml::XmlSecureResolver::ResolveUri(SharedPtr<Uri> baseUri, String relativeUri) override
@@ -20,11 +20,11 @@ SharedPtr<Uri> System::Xml::XmlSecureResolver::ResolveUri(SharedPtr<Uri> baseUri
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | baseUri | SharedPtr\<Uri\> | Die Basis-URI, die zum Auflösen der relativen URI verwendet wird. |
-| relativeUri | String | Die aufzulösende URI. Die URI kann absolut oder relativ sein. Wenn sie absolut ist, ersetzt dieser Wert effektiv den **baseUri**-Wert. Wenn sie relativ ist, wird sie mit dem **baseUri** kombiniert, um eine absolute URI zu erzeugen. |
+| relativeUri | String | Der URI zum Auflösen. Der URI kann absolut oder relativ sein. Wenn er absolut ist, ersetzt dieser Wert effektiv den **baseUri**-Wert. Wenn er relativ ist, wird er mit dem **baseUri** kombiniert, um einen absoluten URI zu erzeugen. |
 
 ### ReturnValue
 
-Die absolute URI oder **nullptr**, falls die relative URI nicht aufgelöst werden kann (zurückgegeben durch Aufruf von **ResolveUri** auf dem zugrunde liegenden [XmlResolver](../../xmlresolver/)).
+Der absolute URI oder **nullptr**, wenn der relative URI nicht aufgelöst werden kann (zurückgegeben durch Aufrufen von **ResolveUri** auf dem zugrunde liegenden [XmlResolver](../../xmlresolver/)).
 
 ## Siehe auch
 

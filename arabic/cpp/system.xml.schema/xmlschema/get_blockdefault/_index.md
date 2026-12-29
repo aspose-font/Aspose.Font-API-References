@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::get_BlockDefault"
+title: "System::Xml::Schema::XmlSchema::get_BlockDefault طريقة"
 linktitle: "get_BlockDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::get_BlockDefault. تُرجع الخاصية blockDefault التي تحدد القيمة الافتراضية لخاصية block على العنصر والأنواع المركبة في مساحة الاسم المستهدفة للمخطط في C++."
+description: "System::Xml::Schema::XmlSchema::get_BlockDefault طريقة. يعيد سمة blockDefault التي تحدد القيمة الافتراضية لسمة block على العنصر والأنواع المركبة في مساحة الاسم الهدف للمخطط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschema/get_blockdefault/

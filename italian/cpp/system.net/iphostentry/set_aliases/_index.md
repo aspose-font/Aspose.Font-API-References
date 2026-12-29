@@ -10,7 +10,7 @@ url: /it/cpp/system.net/iphostentry/set_aliases/
 ## IPHostEntry::set_Aliases method
 
 
-Imposta una raccolta di alias dell'host.
+Imposta una collezione di alias dell'host.
 
 ```cpp
 void System::Net::IPHostEntry::set_Aliases(System::ArrayPtr<String> value)

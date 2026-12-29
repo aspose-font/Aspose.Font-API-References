@@ -23,7 +23,7 @@ static bool System::Char::IsHighSurrogate(char_t c)
 
 ### ReturnValue
 
-True, wenn das angegebene Zeichen ein High‑Surrogate ist, sonst - false
+True, wenn das angegebene Zeichen ein High‑Surrogate ist, andernfalls - false
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ static bool System::Char::IsHighSurrogate(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein High‑Surrogate ist, sonst - false
+True, wenn das Zeichen am angegebenen Index ein High‑Surrogate ist, andernfalls - false
 
 ## Siehe auch
 
@@ -57,7 +57,7 @@ True, wenn das Zeichen am angegebenen Index ein High‑Surrogate ist, sonst - fa
 ## Char::IsHighSurrogate(const String\&, int) method
 
 
-Bestimmt, ob das Zeichen am angegebenen Index im angegebenen String ein UTF-16 High-Surrogate-Codeeinheit ist.
+Bestimmt, ob das Zeichen am angegebenen Index in der angegebenen Zeichenkette eine UTF-16-High-Surrogate-Codeeinheit ist.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(const String &s, int index)

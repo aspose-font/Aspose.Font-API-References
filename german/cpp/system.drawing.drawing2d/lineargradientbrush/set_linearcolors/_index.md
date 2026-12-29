@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors-Methode"
 linktitle: "set_LinearColors"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors Methode. Legt die Anfangs- und Endfarben dieses Farbverlaufs in C++ fest."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors-Methode. Legt die Start- und Endfarben dieses Farbverlaufs in C++ fest."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/set_linearcolors/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/set_linearcolors/
 ## LinearGradientBrush::set_LinearColors method
 
 
-Legt die Start- und Endfarben dieses Verlaufs fest.
+Legt die Start- und Endfarben dieses Farbverlaufs fest.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors(const ArrayPtr<Color> &value)

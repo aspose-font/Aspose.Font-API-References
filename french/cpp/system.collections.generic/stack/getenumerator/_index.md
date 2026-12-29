@@ -2,7 +2,7 @@
 title: "Méthode System::Collections::Generic::Stack::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::Stack::GetEnumerator. Obtient un énumérateur pour parcourir la pile actuelle en C++."
+description: "System::Collections::Generic::Stack::GetEnumerator method. Obtient un énumérateur pour parcourir la pile actuelle en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.generic/stack/getenumerator/

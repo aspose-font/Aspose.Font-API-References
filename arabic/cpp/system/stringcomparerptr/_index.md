@@ -1,10 +1,10 @@
 ---
-title: "تعريف نوع System::StringComparerPtr"
+title: "System::StringComparerPtr typedef"
 linktitle: "StringComparerPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::StringComparerPtr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من فئة StringComparer في C++."
 type: docs
-weight: 13200
+weight: 14500
 url: /ar/cpp/system/stringcomparerptr/
 ---
 ## StringComparerPtr typedef

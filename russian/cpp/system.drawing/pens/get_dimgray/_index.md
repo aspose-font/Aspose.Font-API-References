@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_DimGray метод"
 linktitle: "get_DimGray"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_DimGray метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF696969 в C++."
+description: "System::Drawing::Pens::get_DimGray метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF696969 в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.drawing/pens/get_dimgray/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_dimgray/
 ## Pens::get_DimGray method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF696969.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF696969.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DimGray()

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PaperSize::get_Height"
+title: "System::Drawing::Printing::PaperSize::get_Height metodo"
 linktitle: "get_Height"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Printing::PaperSize::get_Height. Restituisce l'altezza della carta, in centesimi di pollice, in C++."
+description: "System::Drawing::Printing::PaperSize::get_Height metodo. Restituisce l'altezza della carta, in centesimi di pollice in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.printing/papersize/get_height/

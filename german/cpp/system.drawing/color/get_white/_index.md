@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_White-Methode"
+title: "System::Drawing::Color::get_White Methode"
 linktitle: "get_White"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_White-Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFFFF in C++ ist."
+description: "System::Drawing::Color::get_White Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFFFF in C++ ist."
 type: docs
 weight: 15900
 url: /de/cpp/system.drawing/color/get_white/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_white/
 ## Color::get_White method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFFFFFF ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFFFF ist.
 
 ```cpp
 static Color System::Drawing::Color::get_White()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_White()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

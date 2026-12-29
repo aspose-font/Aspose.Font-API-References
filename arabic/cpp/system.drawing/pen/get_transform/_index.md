@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pen::get_Transform"
+title: "System::Drawing::Pen::get_Transform طريقة"
 linktitle: "get_Transform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::get_Transform. إرجاع نسخة من كائن Matrix يحدد التحويلات الهندسية للقلم الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Pen::get_Transform طريقة. إرجاع نسخة من كائن Matrix يحدد التحويلات الهندسية للقلم الممثل بالكيان الحالي في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing/pen/get_transform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/get_transform/
 ## Pen::get_Transform method
 
 
-يعيد نسخة من كائن Matrix يحدد التحويلات الهندسية للقلم الممثل في الكائن الحالي.
+يعيد نسخة من كائن Matrix يحدد التحويلات الهندسية للقلم الممثل بواسطة الكائن الحالي.
 
 ```cpp
 SharedPtr<Drawing2D::Matrix> System::Drawing::Pen::get_Transform()

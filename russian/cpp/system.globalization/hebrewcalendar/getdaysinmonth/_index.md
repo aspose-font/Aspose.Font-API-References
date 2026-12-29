@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar::GetDaysInMonth метод"
+title: "System::Globalization::HebrewCalendar::GetDaysInMonth method"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::HebrewCalendar::GetDaysInMonth метод. Получает количество дней в конкретном месяце в C++."
+description: "System::Globalization::HebrewCalendar::GetDaysInMonth method. Получает количество дней в конкретном месяце в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/hebrewcalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/hebrewcalendar/getdaysinmonth/
 ## HebrewCalendar::GetDaysInMonth method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -25,7 +25,7 @@ int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, i
 
 ### ReturnValue
 
-Количество дней в указанном месяце указанного года указанной эры.
+Количество дней в указанном месяце указанного года указанной эпохи.
 
 ## См. также
 

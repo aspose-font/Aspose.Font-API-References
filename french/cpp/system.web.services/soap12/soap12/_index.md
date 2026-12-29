@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Web::Services::Soap12::Soap12"
+title: "System::Web::Services::Soap12::Soap12 constructeur"
 linktitle: "Soap12"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Web::Services::Soap12::Soap12. Le constructeur par défaut est supprimé en C++."
+description: "System::Web::Services::Soap12::Soap12 constructeur. Le constructeur par défaut est supprimé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services/soap12/soap12/

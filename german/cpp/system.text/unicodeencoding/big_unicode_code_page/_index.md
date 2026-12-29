@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UnicodeEncoding::BIG_UNICODE_CODE_PAGE‑Feld"
+title: "System::Text::UnicodeEncoding::BIG_UNICODE_CODE_PAGE Feld"
 linktitle: "BIG_UNICODE_CODE_PAGE"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UnicodeEncoding::BIG_UNICODE_CODE_PAGE‑Feld. Big‑Endian-Codepage‑Nummer in C++."
+description: "System::Text::UnicodeEncoding::BIG_UNICODE_CODE_PAGE Feld. Big‑Endian-Codepage‑Nummer in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.text/unicodeencoding/big_unicode_code_page/

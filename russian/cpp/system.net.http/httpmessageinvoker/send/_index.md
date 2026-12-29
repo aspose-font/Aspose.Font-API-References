@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMessageInvoker::Send метод"
-linktitle: "Отправка"
+linktitle: "Send"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::HttpMessageInvoker::Send метод. Отправляет указанный запрос в C++."
 type: docs
@@ -23,7 +23,7 @@ virtual System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpMessageInv
 
 ### ReturnValue
 
-Сообщение HTTP‑ответа.
+Сообщение HTTP-ответа.
 
 ## См. также
 

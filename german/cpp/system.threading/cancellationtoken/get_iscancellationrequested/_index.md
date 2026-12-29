@@ -2,7 +2,7 @@
 title: "System::Threading::CancellationToken::get_IsCancellationRequested Methode"
 linktitle: "get_IsCancellationRequested"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationToken::get_IsCancellationRequested Methode. Gibt an, ob für dieses Token in C++ eine Abbruchanforderung gestellt wurde."
+description: "System::Threading::CancellationToken::get_IsCancellationRequested Methode. Ermittelt, ob für dieses Token in C++ eine Abbruchanforderung gestellt wurde."
 type: docs
 weight: 300
 url: /de/cpp/system.threading/cancellationtoken/get_iscancellationrequested/
@@ -19,7 +19,7 @@ bool System::Threading::CancellationToken::get_IsCancellationRequested() const
 
 ### ReturnValue
 
-true, wenn für dieses Token ein Abbruch angefordert wurde; andernfalls false.
+true, wenn für dieses Token eine Abbruchanforderung gestellt wurde; andernfalls false.
 
 ## Siehe auch
 

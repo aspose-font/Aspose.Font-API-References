@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/get_calendarweekrule/
 ## DateTimeFormatInfo::get_CalendarWeekRule method
 
 
-Obtient la règle de semaine du calendrier associée au formateur.
+Obtient la règle de semaine du calendrier associée au formatteur.
 
 ```cpp
 CalendarWeekRule System::Globalization::DateTimeFormatInfo::get_CalendarWeekRule() const

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Drawing::Printing::PrintEventArgs::PrintEventArgs"
+title: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs constructeur"
 linktitle: "PrintEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::Printing::PrintEventArgs::PrintEventArgs. Crée une nouvelle instance de l'objet PrintEventArgs en C++."
+description: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs constructeur. Construit une nouvelle instance de l'objet PrintEventArgs en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.printing/printeventargs/printeventargs/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.printing/printeventargs/printeventargs/
 ## PrintEventArgs::PrintEventArgs constructor
 
 
-Crée une nouvelle instance de l'objet [PrintEventArgs](../).
+Construit une nouvelle instance de l'objet [PrintEventArgs](../).
 
 ```cpp
 System::Drawing::Printing::PrintEventArgs::PrintEventArgs()

@@ -1,7 +1,7 @@
 ---
 title: "CffFontMetrics.Ascender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "CffFontMetrics خاصية. يحصل على قيمة Ascender"
+description: "خاصية CffFontMetrics. تحصل على قيمة Ascender"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.cff/cfffontmetrics/ascender/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cff/cfffontmetrics/ascender/
 public override double Ascender { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFontMetrics](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

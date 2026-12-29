@@ -1,10 +1,10 @@
 ---
-title: "Метод System::Runtime::InteropServices::Marshal::ReadInt16"
+title: "System::Runtime::InteropServices::Marshal::ReadInt16 метод"
 linktitle: "ReadInt16"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::InteropServices::Marshal::ReadInt16. Считывает short из памяти в C++."
+description: "System::Runtime::InteropServices::Marshal::ReadInt16 метод. Считывает short из памяти в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.runtime.interopservices/marshal/readint16/
 ---
 ## Marshal::ReadInt16 method
@@ -19,7 +19,7 @@ static int16_t System::Runtime::InteropServices::Marshal::ReadInt16(IntPtr ptr, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | IntPtr | Буфер памяти. |
+| ptr | IntPtr | [Memory](../../../system/memory/) буфер. |
 | смещение | int | Смещение к буферу памяти. |
 
 ### ReturnValue

@@ -1,29 +1,29 @@
 ---
-title: "Aspose::Font::Font::Save method"
-linktitle: "Save"
+title: "طريقة Aspose::Font::Font::Save"
+linktitle: "حفظ"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::Save method. يحفظ الخط بالتنسيق الأصلي في C++."
+description: "طريقة Aspose::Font::Font::Save. يحفظ Font بالتنسيق الأصلي في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/aspose.font/font/save/
 ---
-## Font::Save(System::SharedPtr\<System::IO::Stream\>) method
+## Font::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 يحفظ [Font](../) بالتنسيق الأصلي.
 
 ```cpp
-void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) override
+void Aspose::Font::Font::Save(const System::SharedPtr<System::IO::Stream> &stream) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | System::SharedPtr\<System::IO::Stream\> | دفق لحفظ الخط. |
+| دفق | const System::SharedPtr\<System::IO::Stream\>\& | دفق لحفظ Font. |
 ## ملاحظات
 
 
-ملاحظة: الأنواع التالية من [Font](../) مدعومة للحفظ: خطوط TTF جديدة؛ مجموعات فرعية من خطوط TTF [Font](../)؛ مجموعات فرعية من خطوط CFF [Font](../)؛ مجموعات فرعية من خطوط [Type1](../../../aspose.font.type1/)[Font](../).
+ملاحظة: الأنواع التالية من [Font](../) مدعومة للحفظ: خطوط TTF جديدة؛ مجموعات فرعية من [Font](../) TTF؛ مجموعات فرعية من [Font](../) CFF؛ مجموعات فرعية من [Type1](../../../aspose.font.type1/)[Font](../).
 
 ## انظر أيضًا
 
@@ -32,23 +32,23 @@ void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) over
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Save(System::String) method
+## Font::Save(const System::String\&) method
 
 
 يحفظ [Font](../) بالتنسيق الأصلي.
 
 ```cpp
-void Aspose::Font::Font::Save(System::String fileName) override
+void Aspose::Font::Font::Save(const System::String &fileName) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | System::String | ملف لحفظ الخط. |
+| fileName | const System::String\& | ملف لحفظ الخط. |
 ## ملاحظات
 
 
-ملاحظة: الأنواع التالية من [Font](../) مدعومة للحفظ: خطوط TTF جديدة؛ مجموعات فرعية من خطوط TTF [Font](../)؛ مجموعات فرعية من خطوط CFF [Font](../)؛ مجموعات فرعية من خطوط [Type1](../../../aspose.font.type1/)[Font](../).
+ملاحظة: الأنواع التالية من [Font](../) مدعومة للحفظ: خطوط TTF جديدة؛ مجموعات فرعية من [Font](../) TTF؛ مجموعات فرعية من [Font](../) CFF؛ مجموعات فرعية من [Type1](../../../aspose.font.type1/)[Font](../).
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::SortVersion::get_FullVersion"
+title: "System::Globalization::SortVersion::get_FullVersion طريقة"
 linktitle: "get_FullVersion"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::SortVersion::get_FullVersion. يحصل على رقم الإصدار الكامل في C++."
+description: "System::Globalization::SortVersion::get_FullVersion طريقة. يحصل على رقم الإصدار الكامل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/sortversion/get_fullversion/

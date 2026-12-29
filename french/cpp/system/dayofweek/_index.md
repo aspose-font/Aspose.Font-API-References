@@ -1,10 +1,10 @@
 ---
-title: "System::DayOfWeek énum"
-linktitle: "JourDeLaSemaine"
+title: "System::DayOfWeek enum"
+linktitle: "DayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "System::DayOfWeek énum. Énumération qui représente un jour de la semaine en C++."
+description: "System::DayOfWeek enum. Énumération qui représente un jour de la semaine en C++."
 type: docs
-weight: 8100
+weight: 9000
 url: /fr/cpp/system/dayofweek/
 ---
 ## DayOfWeek enum

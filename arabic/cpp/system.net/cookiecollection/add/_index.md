@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieCollection::Add"
-linktitle: "Add"
+title: "System::Net::CookieCollection::Add طريقة"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieCollection::Add. تُضيف ملف تعريف ارتباط إلى المجموعة في C++."
+description: "System::Net::CookieCollection::Add طريقة. يضيف ملف تعريف الارتباط إلى المجموعة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/cookiecollection/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookiecollection/add/
 ## CookieCollection::Add(const System::SharedPtr\<Cookie\>\&) method
 
 
-يضيف ملف تعريف ارتباط إلى المجموعة.
+يضيف ملف تعريف الارتباط إلى المجموعة.
 
 ```cpp
 void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie) override
@@ -19,7 +19,7 @@ void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ملف تعريف الارتباط | const System::SharedPtr\<Cookie\>\& | ملف تعريف الارتباط المراد إضافته. |
+| ملف تعريف ارتباط | const System::SharedPtr\<Cookie\>\& | ملف تعريف الارتباط المراد إضافته. |
 
 ## انظر أيضًا
 
@@ -40,12 +40,11 @@ void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cook
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ملفات تعريف الارتباط | System::SharedPtr\<CookieCollection\> | المجموعة التي سيتم نسخ ملفات تعريف الارتباط منها إلى المجموعة الحالية. |
+| ملفات تعريف الارتباط | System::SharedPtr\<CookieCollection\> | المجموعة التي سيتم نسخ ملفات تعريف الارتباط منها إلى الحالية. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieCollection](../)
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

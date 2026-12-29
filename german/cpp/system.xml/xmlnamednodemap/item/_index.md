@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::Item-Methode"
-linktitle: "Item"
+title: "System::Xml::XmlNamedNodeMap::Item Methode"
+linktitle: "Element"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamedNodeMap::Item-Methode. Ruft den Knoten am angegebenen Index im XmlNamedNodeMap in C++ ab."
+description: "System::Xml::XmlNamedNodeMap::Item Methode. Ruft den Knoten am angegebenen Index im XmlNamedNodeMap in C++ ab."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlnamednodemap/item/

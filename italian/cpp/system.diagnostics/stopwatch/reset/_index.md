@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::Stopwatch::Reset"
+title: "System::Diagnostics::Stopwatch::Reset metodo"
 linktitle: "Reset"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::Stopwatch::Reset. Ferma la misurazione del tempo, imposta l'intervallo misurato a zero in C++."
+description: "System::Diagnostics::Stopwatch::Reset metodo. Ferma la misurazione del tempo, imposta l'intervallo misurato a zero in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.diagnostics/stopwatch/reset/

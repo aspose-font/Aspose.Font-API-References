@@ -1,16 +1,16 @@
 ---
-title: "System::Array::FindAll method"
+title: "طريقة System::Array::FindAll"
 linktitle: "FindAll"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::FindAll method. يسترجع جميع العناصر التي تطابق الشروط المحددة بواسطة الدالة الشرطية المحددة في C++."
+description: "طريقة System::Array::FindAll. تسترجع جميع العناصر التي تطابق الشروط المحددة بواسطة التابع المحدد في C++."
 type: docs
-weight: 5200
+weight: 5400
 url: /ar/cpp/system/array/findall/
 ---
 ## Array::FindAll method
 
 
-يسترجع جميع العناصر التي تطابق الشروط المحددة بواسطة الدالة الشرطية المحددة.
+يسترجع جميع العناصر التي تطابق الشروط المحددة بواسطة الشرط المحدد.
 
 ```cpp
 static System::ArrayPtr<T> System::Array<T>::FindAll(System::ArrayPtr<T> arr, System::Predicate<T> match)
@@ -20,11 +20,11 @@ static System::ArrayPtr<T> System::Array<T>::FindAll(System::ArrayPtr<T> arr, Sy
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | arr | System::ArrayPtr\<T\> | [Array](../) للبحث عن عناصر في |
-| مطابقة | System::Predicate\<T\> | دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة |
+| دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة ضدها | نسخة من العنصر الأول في المصفوفة الذي يحقق الشروط المحددة بواسطة الدالة الشرطية، وإلا القيمة الافتراضية من النوع T | طريقة System::Array::GetUpperBound |
 
 ### ReturnValue
 
-مصفوفة [Array](../) تحتوي على جميع العناصر التي تطابق الشروط المحددة بواسطة الدالة الشرطية المحددة، إذا وجدت؛ وإلا، مصفوفة [Array](../) فارغة.
+[Array](../) يحتوي على جميع العناصر التي تطابق الشروط المحددة بواسطة التابع المحدد، إذا وُجدت؛ وإلا، يكون [Array](../) فارغًا.
 
 ## انظر أيضًا
 

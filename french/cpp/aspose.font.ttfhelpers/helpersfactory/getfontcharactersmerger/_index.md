@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger méthode"
-linktitle: "ObtenirFusionneurCaractèresPolice"
+linktitle: "GetFontCharactersMerger"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfHelpers::GetFontCharactersMerger méthode. Crée une instance IFontCharactersMerger en C++."
+description: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger méthode. Crée une instance IFontCharactersMerger en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
@@ -10,17 +10,17 @@ url: /fr/cpp/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
 ## HelpersFactory::GetFontCharactersMerger method
 
 
-Crée l'instance [IFontCharactersMerger](../../ifontcharactersmerger/).
+Crée [IFontCharactersMerger](../../ifontcharactersmerger/) instance.
 
 ```cpp
-static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(System::SharedPtr<Ttf::TtfFont> font1, System::SharedPtr<Ttf::TtfFont> font2)
+static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(const System::SharedPtr<Ttf::TtfFont> &font1, const System::SharedPtr<Ttf::TtfFont> &font2)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| font1 | System::SharedPtr\<Ttf::TtfFont\> | Première police à fusionner, cette police sera considérée comme police principale |
-| font2 | System::SharedPtr\<Ttf::TtfFont\> | Deuxième police à fusionner |
+| font1 | const System::SharedPtr\<Ttf::TtfFont\>\& | Première police à fusionner, cette police sera considérée comme police principale |
+| font2 | const System::SharedPtr\<Ttf::TtfFont\>\& | Deuxième police à fusionner |
 
 ### ReturnValue
 

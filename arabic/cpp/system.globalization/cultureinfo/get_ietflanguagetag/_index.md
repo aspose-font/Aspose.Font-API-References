@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::get_IetfLanguageTag"
+title: "System::Globalization::CultureInfo::get_IetfLanguageTag طريقة"
 linktitle: "get_IetfLanguageTag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_IetfLanguageTag. يحصل على اسم RFC 4646 للغة في C++."
+description: "System::Globalization::CultureInfo::get_IetfLanguageTag طريقة. يحصل على اسم RFC 4646 للغة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.globalization/cultureinfo/get_ietflanguagetag/

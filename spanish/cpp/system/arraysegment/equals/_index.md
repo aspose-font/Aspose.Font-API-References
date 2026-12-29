@@ -1,0 +1,38 @@
+---
+title: "Método System::ArraySegment::Equals"
+linktitle: "Equals"
+second_title: "Aspose.Font para C++"
+description: "Cómo usar el método Equals de la clase System::ArraySegment en C++."
+type: docs
+weight: 200
+url: /es/cpp/system/arraysegment/equals/
+---
+## ArraySegment::Equals(ArraySegment\<T\>) method
+
+
+
+
+```cpp
+bool System::ArraySegment<T>::Equals(ArraySegment<T> obj)
+```
+
+## Ver también
+
+* Class [ArraySegment](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ArraySegment::Equals(System::SharedPtr\<Object\>) method
+
+
+
+
+```cpp
+virtual bool System::ArraySegment<T>::Equals(System::SharedPtr<Object> obj) override
+```
+
+## Ver también
+
+* Typedef [SharedPtr](../../sharedptr/)
+* Class [ArraySegment](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

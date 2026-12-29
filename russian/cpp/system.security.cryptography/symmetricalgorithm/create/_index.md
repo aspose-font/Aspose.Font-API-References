@@ -28,7 +28,6 @@ static SharedPtr<SymmetricAlgorithm> System::Security::Cryptography::SymmetricAl
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

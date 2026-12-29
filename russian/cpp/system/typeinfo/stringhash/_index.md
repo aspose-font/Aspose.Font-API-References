@@ -1,5 +1,5 @@
 ---
-title: "System::TypeInfo::StringHash метод"
+title: "Метод System::TypeInfo::StringHash"
 linktitle: "StringHash"
 second_title: "Aspose.Font для C++"
 description: "Метод System::TypeInfo::StringHash. Вычисляет хеш для указанной строки в C++."
@@ -19,11 +19,11 @@ static uint32_t System::TypeInfo::StringHash(const char_t *str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const char_t * | [String](../../string/) для вычисления хэша. |
+| str | const char_t * | [String](../../string/) для вычисления хеша. |
 
 ### ReturnValue
 
-Хеш‑значение.
+Значение хэша.
 
 ## См. также
 

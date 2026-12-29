@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes méthode"
-linktitle: "obtenir_UnhandledAttributes"
+linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes méthode. Retourne les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma actuel en C++."
 type: docs

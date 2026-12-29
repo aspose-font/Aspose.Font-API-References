@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_ValidationFlags metodo"
+title: "Metodo System::Xml::XmlReaderSettings::get_ValidationFlags"
 linktitle: "get_ValidationFlags"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::get_ValidationFlags method. Restituisce un valore che indica le impostazioni di convalida dello schema. Questa impostazione si applica agli oggetti XmlReader che convalidano gli schemi (XmlReaderSettings::get_ValidationType valore è ValidationType::Schema) in C++."
+description: "Metodo System::Xml::XmlReaderSettings::get_ValidationFlags. Restituisce un valore che indica le impostazioni di convalida dello schema. Questa impostazione si applica agli oggetti XmlReader che convalidano gli schemi (il valore di XmlReaderSettings::get_ValidationType è ValidationType::Schema) in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml/xmlreadersettings/get_validationflags/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreadersettings/get_validationflags/
 ## XmlReaderSettings::get_ValidationFlags method
 
 
-Restituisce un valore che indica le impostazioni di convalida dello schema. Questa impostazione si applica agli oggetti [XmlReader](../../xmlreader/) che convalidano gli schemi ([XmlReaderSettings::get_ValidationType](../get_validationtype/) valore è [ValidationType::Schema](../../validationtype/)).
+Restituisce un valore che indica le impostazioni di convalida dello schema. Questa impostazione si applica agli oggetti [XmlReader](../../xmlreader/) che convalidano gli schemi (il valore di [XmlReaderSettings::get_ValidationType](../get_validationtype/) è [ValidationType::Schema](../../validationtype/)).
 
 ```cpp
 Schema::XmlSchemaValidationFlags System::Xml::XmlReaderSettings::get_ValidationFlags()

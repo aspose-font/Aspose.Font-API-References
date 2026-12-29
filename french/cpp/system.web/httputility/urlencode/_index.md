@@ -19,11 +19,11 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI à encoder. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI à encoder. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 
@@ -44,13 +44,13 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI à encoder. |
-| décalage | int32_t | Décalage dans le tableau d'octets fourni. |
-| count | int32_t | Nombre d'octets à lire. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI à encoder. |
+| décalage | int32_t | Décalage dans le tableau d'octets donné. |
+| count | int32_t | Nombre d'octets à lire depuis. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 
@@ -71,11 +71,11 @@ static String System::Web::HttpUtility::UrlEncode(String str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | String | Fragment URI à encoder. |
+| str | Chaîne | Fragment d'URI à encoder. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 
@@ -95,12 +95,12 @@ static String System::Web::HttpUtility::UrlEncode(String str, const System::Shar
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | String | Fragment URI à encoder. |
+| str | Chaîne | Fragment d'URI à encoder. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Encodage à utiliser. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 

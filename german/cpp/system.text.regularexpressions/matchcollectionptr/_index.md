@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::MatchCollectionPtr Typedef"
+title: "System::Text::RegularExpressions::MatchCollectionPtr typedef"
 linktitle: "MatchCollectionPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::MatchCollectionPtr Typedef. Zeiger auf eine Match‑Sammlung in C++."
+description: "System::Text::RegularExpressions::MatchCollectionPtr typedef. Zeiger auf eine Match-Sammlung in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.text.regularexpressions/matchcollectionptr/

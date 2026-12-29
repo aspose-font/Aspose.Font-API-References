@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddMonths(DateTime time, int m
 
 ### ReturnValue
 
-Момент времени после выполнения вычисления.
+Момент времени после выполнения расчёта.
 
 ## См. также
 

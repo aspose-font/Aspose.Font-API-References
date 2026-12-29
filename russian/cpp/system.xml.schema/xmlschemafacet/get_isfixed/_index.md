@@ -19,7 +19,7 @@ virtual bool System::Xml::Schema::XmlSchemaFacet::get_IsFixed()
 
 ### ReturnValue
 
-Если **true**, значение фиксировано; иначе, **false**. Значение по умолчанию — **false**. Необязательно.
+Если **true**, значение фиксировано; иначе **false**. По умолчанию **false**. Необязательно.
 
 ## См. также
 

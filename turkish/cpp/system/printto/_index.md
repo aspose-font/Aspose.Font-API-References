@@ -1,16 +1,16 @@
 ---
-title: "System::PrintTo yöntemi"
+title: "System::PrintTo metodu"
 linktitle: "PrintTo"
-second_title: "Aspose.Font için C++"
-description: "System::PrintTo yöntemi. Belirtilen nesnenin temsil ettiği değeri C++'da belirtilen çıktı akışına yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::PrintTo metodu. Belirtilen nesnenin temsil ettiği değeri, C++'da belirtilen çıktı akışına yazar."
 type: docs
-weight: 35400
+weight: 37400
 url: /tr/cpp/system/printto/
 ---
 ## System::PrintTo(const Decimal\&, ::std::ostream *) method
 
 
-Belirtilen nesnenin temsil ettiği değeri belirtilen çıktı akışına yazar.
+Belirtilen nesnenin temsil ettiği değeri, belirtilen çıktı akışına yazar.
 
 ```cpp
 void System::PrintTo(const Decimal &d, ::std::ostream *os)
@@ -88,7 +88,7 @@ template<typename T> void System::PrintTo(const Nullable<T> &value, std::ostream
 Değeri ostream'a yazar. Çoğunlukla hata ayıklama için kullanılır.
 
 ```cpp
-template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
 ## Ayrıca Bakınız
@@ -102,7 +102,7 @@ template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, v
 Değeri ostream'a yazar. Çoğunlukla hata ayıklama için kullanılır.
 
 ```cpp
-template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
 ## Ayrıca Bakınız
@@ -136,7 +136,7 @@ void System::PrintTo(const System::String &value, std::ostream *os)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const System::String\& | yazdırmak için. |
+| value | const System::String\& | yazdırmak için. |
 | os | std::ostream * | hedef ostream. |
 
 ## Ayrıca Bakınız

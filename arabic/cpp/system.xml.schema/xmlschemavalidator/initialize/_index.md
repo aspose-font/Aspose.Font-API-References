@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::Initialize"
-linktitle: "Initialize"
+title: "System::Xml::Schema::XmlSchemaValidator::Initialize طريقة"
+linktitle: "تهيئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::Initialize. تُهيئ حالة كائن XmlSchemaValidator في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::Initialize طريقة. يهيئ حالة كائن XmlSchemaValidator في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/initialize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemavalidator/initialize/
 ## XmlSchemaValidator::Initialize() method
 
 
-تُهيئ حالة كائن [XmlSchemaValidator](../).
+تهيئ حالة كائن [XmlSchemaValidator](../).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::Initialize()
@@ -25,7 +25,7 @@ void System::Xml::Schema::XmlSchemaValidator::Initialize()
 ## XmlSchemaValidator::Initialize(const SharedPtr\<XmlSchemaObject\>\&) method
 
 
-تُهيئ حالة كائن [XmlSchemaValidator](../) باستخدام [XmlSchemaObject](../../xmlschemaobject/) المحدد للتحقق الجزئي.
+تهيئ حالة كائن [XmlSchemaValidator](../) باستخدام [XmlSchemaObject](../../xmlschemaobject/) المحدد للتحقق الجزئي.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::Initialize(const SharedPtr<XmlSchemaObject> &partialValidationType)
@@ -34,7 +34,7 @@ void System::Xml::Schema::XmlSchemaValidator::Initialize(const SharedPtr<XmlSche
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| partialValidationType | const SharedPtr\<XmlSchemaObject\>\& | كائن [XmlSchemaElement](../../xmlschemaelement/)، أو [XmlSchemaAttribute](../../xmlschemaattribute/)، أو [XmlSchemaType](../../xmlschematype/) يُستخدم لتهيئة سياق التحقق لكائن [XmlSchemaValidator](../) للتحقق الجزئي. |
+| partialValidationType | const SharedPtr\<XmlSchemaObject\>\& | كائن [XmlSchemaElement](../../xmlschemaelement/)، [XmlSchemaAttribute](../../xmlschemaattribute/)، أو [XmlSchemaType](../../xmlschematype/) يُستخدم لتهيئة سياق التحقق لكائن [XmlSchemaValidator](../) للتحقق الجزئي. |
 
 ## انظر أيضًا
 

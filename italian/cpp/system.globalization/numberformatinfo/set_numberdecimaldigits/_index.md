@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_NumberDecimalDigits metodo"
+title: "Metodo set_NumberDecimalDigits di System::Globalization::NumberFormatInfo"
 linktitle: "set_NumberDecimalDigits"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::set_NumberDecimalDigits metodo. Imposta il numero di cifre decimali in C++."
+description: "Metodo set_NumberDecimalDigits di System::Globalization::NumberFormatInfo. Imposta il numero di cifre decimali in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.globalization/numberformatinfo/set_numberdecimaldigits/

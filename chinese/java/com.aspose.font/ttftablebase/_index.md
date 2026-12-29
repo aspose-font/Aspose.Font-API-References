@@ -1,9 +1,9 @@
 ---
 title: "TtfTableBase"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 表定义。"
 type: docs
-weight: 110
+weight: 119
 url: /zh/java/com.aspose.font/ttftablebase/
 ---
 **Inheritance:**

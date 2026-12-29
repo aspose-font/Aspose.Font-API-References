@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::SetSpecialValue طريقة"
 linktitle: "SetSpecialValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetSpecialValue طريقة. يحدد \"قيمة خاصة\" في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetSpecialValue طريقة. يعيّن \"قيمة خاصة\" في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/setspecialvalue/

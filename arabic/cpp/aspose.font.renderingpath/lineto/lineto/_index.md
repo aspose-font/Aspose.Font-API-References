@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo::LineTo منشئ"
+title: "منشئ Aspose::Font::RenderingPath::LineTo::LineTo"
 linktitle: "LineTo"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::RenderingPath::LineTo::LineTo منشئ. يقوم بتهيئة كائن LineTo جديد في C++."
+description: "منشئ Aspose::Font::RenderingPath::LineTo::LineTo. يهيئ كائن LineTo جديد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/lineto/lineto/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/lineto/lineto/
 ## LineTo::LineTo constructor
 
 
-يقوم بتهيئة كائن [LineTo](../) جديد.
+يهيئ كائنًا جديدًا من [LineTo](../).
 
 ```cpp
 Aspose::Font::RenderingPath::LineTo::LineTo(double x, double y)

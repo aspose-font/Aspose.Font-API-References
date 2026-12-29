@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::MoveToAttribute metodo"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextReader::MoveToAttribute metodo. Si sposta all'attributo con l'indice specificato in C++."
+description: "System::Xml::XmlTextReader::MoveToAttribute method. Si sposta all'attributo con l'indice specificato in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.xml/xmltextreader/movetoattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/movetoattribute/
 ## XmlTextReader::MoveToAttribute(int32_t) method
 
 
-Si sposta sull'attributo con l'indice specificato.
+Sposta al attributo con l'indice specificato.
 
 ```cpp
 void System::Xml::XmlTextReader::MoveToAttribute(int32_t i) override
@@ -29,7 +29,7 @@ void System::Xml::XmlTextReader::MoveToAttribute(int32_t i) override
 ## XmlTextReader::MoveToAttribute(String, String) method
 
 
-Si sposta sull'attributo con il nome locale e l'URI dello spazio dei nomi specificati.
+Sposta al attributo con il nome locale e l'URI dello spazio dei nomi specificati.
 
 ```cpp
 bool System::Xml::XmlTextReader::MoveToAttribute(String localName, String namespaceURI) override
@@ -39,7 +39,7 @@ bool System::Xml::XmlTextReader::MoveToAttribute(String localName, String namesp
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 
@@ -54,7 +54,7 @@ bool System::Xml::XmlTextReader::MoveToAttribute(String localName, String namesp
 ## XmlTextReader::MoveToAttribute(String) method
 
 
-Si sposta sull'attributo con il nome specificato.
+Sposta al attributo con il nome specificato.
 
 ```cpp
 bool System::Xml::XmlTextReader::MoveToAttribute(String name) override

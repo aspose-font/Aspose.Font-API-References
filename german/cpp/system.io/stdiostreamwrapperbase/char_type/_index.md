@@ -13,7 +13,7 @@ url: /de/cpp/system.io/stdiostreamwrapperbase/char_type/
 RTTI-Informationen.
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::char_type =  typename T::char_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::char_type = typename T::char_type
 ```
 
 ## Siehe auch

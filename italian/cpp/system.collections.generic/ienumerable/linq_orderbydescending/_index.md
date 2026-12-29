@@ -4,7 +4,7 @@ linktitle: "LINQ_OrderByDescending"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo LINQ_OrderByDescending della classe System::Collections::Generic::IEnumerable in C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /it/cpp/system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<Source, Key\>\&) method
@@ -40,7 +40,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 ### ReturnValue
 
-Un IOrderedEnumerable i cui elementi sono ordinati in ordine discendente della chiave
+Un IOrderedEnumerable i cui elementi sono ordinati in ordine decrescente della chiave
 
 ## Vedi anche
 

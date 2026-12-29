@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::Broadcast الحقل"
+title: "حقل System::Net::IPAddress::Broadcast"
 linktitle: "Broadcast"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::Broadcast الحقل. عنوان البث IPv4 في C++."
+description: "حقل System::Net::IPAddress::Broadcast. عنوان البث IPv4 في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.net/ipaddress/broadcast/

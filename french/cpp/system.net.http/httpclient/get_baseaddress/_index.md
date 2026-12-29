@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpClient::get_BaseAddress méthode"
-linktitle: "obtenir_AdresseDeBase"
+linktitle: "get_BaseAddress"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpClient::get_BaseAddress méthode. Obtient l'adresse de base de la ressource utilisée pour envoyer des requêtes en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/httpclient/get_baseaddress/
 ## HttpClient::get_BaseAddress method
 
 
-Obtient l'adresse de base de la ressource utilisée pour l'envoi des requêtes.
+Obtient l'adresse de base de la ressource utilisée pour envoyer des requêtes.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Http::HttpClient::get_BaseAddress()

@@ -1,8 +1,8 @@
 ---
-title: "Typedef reverse_iterator de System::Collections::ObjectModel::Collection"
+title: "System::Collections::ObjectModel::Collection::reverse_iterator typedef"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser le typedef reverse_iterator de System::Collections::ObjectModel::Collection de la classe System::Collections::ObjectModel::Collection en C++."
+description: "Comment utiliser le typedef System::Collections::ObjectModel::Collection::reverse_iterator de la classe System::Collections::ObjectModel::Collection en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.collections.objectmodel/collection/reverse_iterator/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNodeIterator::XPathNodeIterator constructor"
+title: "System::Xml::XPath::XPathNodeIterator::XPathNodeIterator مُنشئ"
 linktitle: "XPathNodeIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNodeIterator::XPathNodeIterator constructor. يُنشئ مثيلاً جديدًا لفئة XPathNodeIterator في C++."
+description: "System::Xml::XPath::XPathNodeIterator::XPathNodeIterator مُنشئ. يهيئ نسخة جديدة من فئة XPathNodeIterator في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xpath/xpathnodeiterator/xpathnodeiterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnodeiterator/xpathnodeiterator/
 ## XPathNodeIterator::XPathNodeIterator constructor
 
 
-يُنشئ مثيلاً جديدًا لفئة [XPathNodeIterator](../).
+يهيئ نسخة جديدة من فئة [XPathNodeIterator](../).
 
 ```cpp
 System::Xml::XPath::XPathNodeIterator::XPathNodeIterator()

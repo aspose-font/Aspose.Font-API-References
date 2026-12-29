@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::CopyTo méthode"
+title: "System::Collections::Generic::BaseSet::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::CopyTo méthode. Copie le contenu du hachage dans les éléments de tableau existants en C++."
+description: "System::Collections::Generic::BaseSet::CopyTo method. Copie le contenu du hachage dans les éléments existants du tableau en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/baseset/copyto/
@@ -20,7 +20,7 @@ void System::Collections::Generic::BaseSet<T, SET_T>::CopyTo(ArrayPtr<T> arr, in
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | ArrayPtr\<T\> | Tableau de destination. |
-| indice | int | Indice de début du tableau de destination. |
+| indice | int | Indice de départ du tableau de destination. |
 
 ## Voir aussi
 

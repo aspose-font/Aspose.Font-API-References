@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::EventWaitHandle::Reset metodo"
+title: "Metodo System::Threading::EventWaitHandle::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::EventWaitHandle::Reset metodo. Imposta l'evento nello stato non segnalante in C++."
+description: "Metodo System::Threading::EventWaitHandle::Reset. Imposta l'evento nello stato non segnalante in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading/eventwaithandle/reset/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/eventwaithandle/reset/
 ## EventWaitHandle::Reset method
 
 
-Imposta l'evento nello stato non segnalante.
+Imposta l'evento in stato non segnalante.
 
 ```cpp
 virtual bool System::Threading::EventWaitHandle::Reset()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Rectangle::get_Size"
+title: "System::Drawing::Rectangle::get_Size طريقة"
 linktitle: "get_Size"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Rectangle::get_Size. تُرجع كائنًا من فئة Size يحدد عرض وارتفاع المستطيل المُمَثَّل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Rectangle::get_Size طريقة. تُرجع كائنًا من فئة Size يحدد عرض وارتفاع المستطيل الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing/rectangle/get_size/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/get_size/
 ## Rectangle::get_Size method
 
 
-تُرجع كائنًا من فئة [Size](../../size/) يحدد عرض وارتفاع المستطيل المُمَثَّل بواسطة الكائن الحالي.
+تُرجع كائنًا من فئة [Size](../../size/) يحدد عرض وارتفاع المستطيل الممثَّل بواسطة الكائن الحالي.
 
 ```cpp
 Size System::Drawing::Rectangle::get_Size() const

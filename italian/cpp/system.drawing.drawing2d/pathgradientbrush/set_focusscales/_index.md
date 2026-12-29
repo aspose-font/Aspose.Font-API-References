@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales metodo"
 linktitle: "set_FocusScales"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales metodo. Imposta il punto focale per la diminuzione del gradiente in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales method. Imposta il punto focale per la caduta del gradiente in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_focusscales/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_focusscales/
 ## PathGradientBrush::set_FocusScales method
 
 
-Imposta il punto focale per la caduta della sfumatura.
+Imposta il punto focale per l'attenuazione del gradiente.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales(const PointF &value)

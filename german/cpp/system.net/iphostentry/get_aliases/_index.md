@@ -2,7 +2,7 @@
 title: "System::Net::IPHostEntry::get_Aliases Methode"
 linktitle: "get_Aliases"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPHostEntry::get_Aliases Methode. Ruft die Sammlung von Aliasen des Hosts in C++ ab."
+description: "System::Net::IPHostEntry::get_Aliases Methode. Gibt die Sammlung von Aliasen des Hosts in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net/iphostentry/get_aliases/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/iphostentry/get_aliases/
 ## IPHostEntry::get_Aliases method
 
 
-Ruft die Sammlung der Aliasnamen des Hosts ab.
+Liefert die Sammlung von Aliasen des Hosts.
 
 ```cpp
 System::ArrayPtr<String> System::Net::IPHostEntry::get_Aliases()

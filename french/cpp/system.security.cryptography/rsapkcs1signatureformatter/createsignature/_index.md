@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::CreateSignature méthode"
-linktitle: "CréerSignature"
+linktitle: "CreateSignature"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::CreateSignature méthode. Signe les données en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::RSAPKCS1Signat
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | Hachage des données à signer. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | Hash pour les données à signer. |
 
 ### ReturnValue
 

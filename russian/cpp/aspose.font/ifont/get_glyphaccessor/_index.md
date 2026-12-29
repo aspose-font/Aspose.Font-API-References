@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFont::get_GlyphAccessor метод"
 linktitle: "get_GlyphAccessor"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFont::get_GlyphAccessor метод. Получает доступ к глифам шрифта. Извлекает глифы и их идентификаторы в C++."
+description: "Aspose::Font::IFont::get_GlyphAccessor метод. Получает доступ к глифам шрифта. Извлекает глифы и идентификаторы глифов в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/aspose.font/ifont/get_glyphaccessor/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifont/get_glyphaccessor/
 ## IFont::get_GlyphAccessor method
 
 
-Получает доступ к глифам [Font](../../font/). Извлекает глифы и их идентификаторы.
+Получает доступ к глифам [Font](../../font/). Возвращает глифы и их идентификаторы.
 
 ```cpp
 virtual System::SharedPtr<Glyphs::IGlyphAccessor> Aspose::Font::IFont::get_GlyphAccessor()=0

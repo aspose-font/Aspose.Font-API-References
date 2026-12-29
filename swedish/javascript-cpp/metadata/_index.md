@@ -1,7 +1,7 @@
 ---
-title: "Metadata Font-funktioner"
+title: "Metadata Font‑funktioner"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Funktioner för att arbeta med Metadata Font-filer"
+description: "Funktioner för att arbeta med Metadata Font‑filer"
 type: docs
 url: /sv/javascript-cpp/metadata/
 ---
@@ -11,11 +11,12 @@ url: /sv/javascript-cpp/metadata/
 | Namn | Beskrivning |
 | -------------- | -------------- |
 | [AsposeFontGetInfo](./asposefontgetinfo/) | Hämta information (metadata) från en teckensnittsfil. |
-| [AsposeFontSetInfo](./asposefontsetinfo/) | Sätt information (metadata) i en Font-fil. |
+| [AsposeFontSetInfo](./asposefontsetinfo/) | Ställ in information (metadata) i en Font‑fil. |
+| [AsposeFontGetBasicProperties](./asposefontgetbasicproperties/) | Returnerar grundläggande teckensnittsegenskaper: familjenamn, stil och teckensnittstyp. |
 
 ## Detailed Description
 
-Funktioner för att arbeta med Metadata Font-filer.
+Funktioner för att arbeta med Metadata Font‑filer.
 
 ```js
 /* Web Worker*/

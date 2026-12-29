@@ -4,7 +4,7 @@ linktitle: "get_IsCanceled"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Tasks::Task::get_IsCanceled méthode. Indique si la tâche s'est terminée en raison d'une annulation en C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /fr/cpp/system.threading.tasks/task/get_iscanceled/
 ---
 ## Task::get_IsCanceled method

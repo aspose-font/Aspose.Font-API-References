@@ -4,7 +4,7 @@ linktitle: "Is"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::ObjectExt::Is. Implémente la traduction de l'opérateur ''is''. Spécialisation pour les littéraux de chaîne en C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /fr/cpp/system/objectext/is/
 ---
 ## ObjectExt::Is(const char16_t *) method
@@ -23,11 +23,11 @@ template<class T> static bool System::ObjectExt::Is(const char16_t *str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const char16_t * | [String](../../string/) littéral. |
+| str | const char16_t * | Littéral [String](../../string/). |
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -54,7 +54,7 @@ template<class T,class U> static std::enable_if<IsExceptionWrapper<T>::value, bo
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -82,39 +82,11 @@ template<class T,class U> static bool System::ObjectExt::Is(const Nullable<U> &v
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
 * Class [Nullable](../../nullable/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const Object\&) method
-
-
-Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types valeur.
-
-```cpp
-template<class T> static std::enable_if<std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type cible. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const Object\& | [Object](../../object/) pour tester l'opérateur 'is'. |
-
-### ReturnValue
-
-Vrai si 'is' renvoie vrai, faux sinon.
-
-## Voir aussi
-
-* Class [Object](../../object/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -138,7 +110,35 @@ template<class T> static std::enable_if<!std::is_convertible<T, Object>::value, 
 
 ### ReturnValue
 
-Renvoie toujours faux car les types sont non convertibles.
+Renvoie toujours false car les types ne sont pas convertibles.
+
+## Voir aussi
+
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const Object\&) method
+
+
+Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types valeur.
+
+```cpp
+template<class T> static std::enable_if<std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type cible. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const Object\& | [Object](../../object/) pour tester l'opérateur 'is'. |
+
+### ReturnValue
+
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -149,10 +149,10 @@ Renvoie toujours faux car les types sont non convertibles.
 ## ObjectExt::Is(const SmartPtr\<Object\>\&) method
 
 
-Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types nullable.
+Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pouvant être boxés sans == défini.
 
 ```cpp
-template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
 ```
 
 
@@ -166,7 +166,7 @@ template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -195,7 +195,7 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -207,10 +207,10 @@ Vrai si 'is' renvoie vrai, faux sinon.
 ## ObjectExt::Is(const SmartPtr\<Object\>\&) method
 
 
-Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pouvant être boxés sans == défini.
+Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types nullable.
 
 ```cpp
-template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
 ```
 
 
@@ -224,40 +224,12 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const SmartPtr\<U\>\&) method
-
-
-Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pointeur.
-
-```cpp
-template<class T,class U> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<U> &obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type cible. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const SmartPtr\<U\>\& | [Object](../../object/) pour tester l'opérateur 'is'. |
-
-### ReturnValue
-
-Vrai si 'is' renvoie vrai, faux sinon.
-
-## Voir aussi
-
-* Class [SmartPtr](../../smartptr/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -282,7 +254,35 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
+
+## Voir aussi
+
+* Class [SmartPtr](../../smartptr/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const SmartPtr\<U\>\&) method
+
+
+Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pointeur.
+
+```cpp
+template<class T,class U> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<U> &obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type cible. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const SmartPtr\<U\>\& | [Object](../../object/) pour tester l'opérateur 'is'. |
+
+### ReturnValue
+
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -311,7 +311,7 @@ template<class T,class V> static std::enable_if<System::IsBoxable<T>::value &&!I
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -323,7 +323,7 @@ Vrai si 'is' renvoie vrai, faux sinon.
 ## ObjectExt::Is(const T\&) method
 
 
-Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pouvant être boxés (valeur) qui sont exactement cela.
+Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pouvant être encapsulés (valeur) qui sont exactement cela.
 
 ```cpp
 template<class T> static std::enable_if<System::IsBoxable<T>::value, bool>::type System::ObjectExt::Is(const T &obj)
@@ -350,35 +350,6 @@ Toujours vrai
 ## ObjectExt::Is(const U\&) method
 
 
-Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pointeur optimisés pour les classes 'final'.
-
-```cpp
-template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type cible. |
-| U | Type testé. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const U\& | [Object](../../object/) pour tester l'opérateur 'is'. |
-
-### ReturnValue
-
-Vrai si 'is' renvoie vrai, faux sinon.
-
-## Voir aussi
-
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const U\&) method
-
-
 Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pointeur.
 
 ```cpp
@@ -397,7 +368,36 @@ template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
+
+## Voir aussi
+
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const U\&) method
+
+
+Implémente la traduction de l'opérateur 'is'. Spécialisation pour les types pointeur optimisés pour les classes 'final'.
+
+```cpp
+template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type cible. |
+| U | Type testé. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const U\& | [Object](../../object/) pour tester l'opérateur 'is'. |
+
+### ReturnValue
+
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -426,7 +426,7 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 
@@ -454,7 +454,7 @@ template<class T> static bool System::ObjectExt::Is(int32_t value)
 
 ### ReturnValue
 
-Vrai si 'is' renvoie vrai, faux sinon.
+Vrai si 'is' renvoie true, false sinon.
 
 ## Voir aussi
 

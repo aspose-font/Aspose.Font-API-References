@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::FrameDimension::FrameDimension constructor"
+title: "System::Drawing::Imaging::FrameDimension::FrameDimension costruttore"
 linktitle: "FrameDimension"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::FrameDimension::FrameDimension constructor. Costruisce un nuovo oggetto FrameDimension e lo inizializza con il GUID specificato in C++."
+description: "System::Drawing::Imaging::FrameDimension::FrameDimension costruttore. Costruisce un nuovo oggetto FrameDimension e lo inizializza con il GUID specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.imaging/framedimension/framedimension/
@@ -19,7 +19,7 @@ System::Drawing::Imaging::FrameDimension::FrameDimension(const System::Guid &gui
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| guid | const System::Guid\& | Un GUID da associare all'oggetto che viene creato |
+| guid | const System::Guid\& | Un GUID da associare all'oggetto in fase di creazione |
 
 ## Vedi anche
 

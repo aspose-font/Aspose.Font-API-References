@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::get_Encoding méthode"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfFont::get_Encoding méthode. Obtient l'encodage de la police en C++."
+description: "Aspose::Font::Ttf::TtfFont::get_Encoding method. Obtient l'encodage de la police en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttf/ttffont/get_encoding/

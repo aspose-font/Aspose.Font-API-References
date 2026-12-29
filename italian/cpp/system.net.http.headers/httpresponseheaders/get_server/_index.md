@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Server"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Server metodo"
 linktitle: "get_Server"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Server. Restituisce un valore dell'intestazione ''Server'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Server metodo. Restituisce un valore dell'intestazione ''Server'' in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.net.http.headers/httpresponseheaders/get_server/

@@ -1,16 +1,16 @@
 ---
 title: "Metodo System::ObjectExt::Equals"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::Equals. Sostituzione delle chiamate C# Object.Equals funzionante per qualsiasi tipo in C++. Sovraccarico per i literal stringa con confronto di stringhe in C++."
+description: "Metodo System::ObjectExt::Equals. Sostituzione per le chiamate C# Object.Equals che funzionano per qualsiasi tipo in C++. Sovraccarico per i letterali stringa con confronto di stringhe in C++."
 type: docs
-weight: 800
+weight: 900
 url: /it/cpp/system/objectext/equals/
 ---
 ## ObjectExt::Equals(const char_t(&), String) method
 
 
-Sostituzione delle chiamate C# [Object.Equals](../../object/equals/) funzionante per qualsiasi tipo in C++. Sovraccarico per i literal stringa con confronto di stringhe.
+Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per i letterali stringa con confronto di stringhe.
 
 ```cpp
 template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], String another)
@@ -19,7 +19,7 @@ template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], St
 
 | Parametro | Descrizione |
 | --- | --- |
-| N | [String](../../string/) dimensione letterale. |
+| N | [String](../../string/) dimensione del letterale. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -48,8 +48,8 @@ bool System::ObjectExt::Equals(const double &obj, const double &another)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const double\& | Valore a virgola mobile LHS. |
-| un altro | const double\& | Valore a virgola mobile RHS. |
+| obj | const double\& | Valore in virgola mobile LHS. |
+| un altro | const double\& | Valore in virgola mobile RHS. |
 
 ### ReturnValue
 
@@ -72,8 +72,8 @@ bool System::ObjectExt::Equals(const float &obj, const float &another)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const float\& | Valore a virgola mobile LHS. |
-| un altro | const float\& | Valore a virgola mobile RHS. |
+| obj | const float\& | Valore in virgola mobile LHS. |
+| un altro | const float\& | Valore in virgola mobile RHS. |
 
 ### ReturnValue
 
@@ -84,14 +84,44 @@ Vero se **obj** e **another** sono entrambi NaN o uguali, falso altrimenti.
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const System::String\&, const System::String\&) method
+
+
+[Object.Equals](../../object/equals/) for [System.String](../../string/).
+
+```cpp
+static bool System::ObjectExt::Equals(const System::String &obj, const System::String &another)
+```
+
+## Vedi anche
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::Equals(const T\&, const T2\&) method
 
 
-
+Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per i tipi scalari.
 
 ```cpp
-template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
 ```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Tipo del primo oggetto. |
+| T2 | Tipo del secondo oggetto. |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| obj | const T\& | Primo oggetto. |
+| un altro | const T2\& | Secondo oggetto. |
+
+### ReturnValue
+
+Vero se gli oggetti sono considerati uguali, falso altrimenti.
 
 ## Vedi anche
 
@@ -101,7 +131,7 @@ template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::va
 ## ObjectExt::Equals(const T\&, const T2\&) method
 
 
-Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per tipi di puntatore intelligente.
+Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per i tipi di puntatore intelligente.
 
 ```cpp
 template<typename T,typename T2> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
@@ -130,26 +160,11 @@ Vero se gli oggetti sono considerati uguali, falso altrimenti.
 ## ObjectExt::Equals(const T\&, const T2\&) method
 
 
-Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per tipi scalari.
+
 
 ```cpp
-template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
 ```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | Tipo del primo oggetto. |
-| T2 | Tipo del secondo oggetto. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| obj | const T\& | Primo oggetto. |
-| un altro | const T2\& | Secondo oggetto. |
-
-### ReturnValue
-
-Vero se gli oggetti sono considerati uguali, falso altrimenti.
 
 ## Vedi anche
 
@@ -159,7 +174,7 @@ Vero se gli oggetti sono considerati uguali, falso altrimenti.
 ## ObjectExt::Equals(T, const T2\&) method
 
 
-Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per tipi di struttura.
+Sostituzione per le chiamate C# [Object.Equals](../../object/equals/) che funzionano per qualsiasi tipo in C++. Sovraccarico per i tipi di struttura.
 
 ```cpp
 template<typename T,typename T2> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSmartPtr<T>::value &&!std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(T obj, const T2 &another)

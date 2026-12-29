@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap::get_Keys طريقة"
+title: "طريقة Aspose::Font::NameToCodeMap::get_Keys"
 linktitle: "get_Keys"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::NameToCodeMap::get_Keys طريقة. يرجع مجموعة أسماء السلاسل في C++."
+description: "طريقة Aspose::Font::NameToCodeMap::get_Keys. تُرجع مجموعة أسماء السلاسل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/nametocodemap/get_keys/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/nametocodemap/get_keys/
 ## NameToCodeMap::get_Keys method
 
 
-يرجع مجموعة أسماء السلاسل.
+يرجع مجموعة من أسماء السلاسل.
 
 ```cpp
 System::SharedPtr<System::Collections::Generic::Dictionary<System::String, int32_t>::KeyCollection> Aspose::Font::NameToCodeMap::get_Keys()

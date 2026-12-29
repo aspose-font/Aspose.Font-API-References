@@ -1,10 +1,10 @@
 ---
-title: "Поле System::String::Empty"
+title: "System::String::Empty поле"
 linktitle: "Пустой"
 second_title: "Aspose.Font для C++"
-description: "Поле System::String::Empty. Пустая строка в C++."
+description: "System::String::Empty поле. Пустая строка в C++."
 type: docs
-weight: 7400
+weight: 7500
 url: /ru/cpp/system/string/empty/
 ---
 ## Empty field

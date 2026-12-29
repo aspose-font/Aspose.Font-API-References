@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::get_Encoding طريقة"
+title: "طريقة Aspose::Font::Type1::Type1MetricFont::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_Encoding طريقة. الترميز معرف في ملف المقاييس. StandardAdobeEncoding: يتم ملء الترميز تلقائيًا في C++."
+description: "طريقة Aspose::Font::Type1::Type1MetricFont::get_Encoding. الترميز معرف في ملف المقاييس. StandardAdobeEncoding: يتم تعبئة الترميز تلقائيًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.type1/type1metricfont/get_encoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1metricfont/get_encoding/
 ## Type1MetricFont::get_Encoding method
 
 
-يتم تعريف الترميز في ملف المقاييس. StandardAdobeEncoding: يتم ملء الترميز تلقائيًا.
+يتم تعريف Encoding في ملف المقاييس. StandardAdobeEncoding: يتم تعبئة الترميز تلقائيًا.
 
 ```cpp
 System::SharedPtr<IFontEncoding> Aspose::Font::Type1::Type1MetricFont::get_Encoding() override

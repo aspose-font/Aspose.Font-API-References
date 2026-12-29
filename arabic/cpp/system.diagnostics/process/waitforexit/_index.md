@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::Process::WaitForExit"
 linktitle: "WaitForExit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Process::WaitForExit. ينتظر انتهاء العملية ولا يعود حتى ينتهي في C++."
+description: "System::Diagnostics::Process::WaitForExit طريقة. ينتظر انتهاء العملية، ولا يرجع حتى ينتهي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.diagnostics/process/waitforexit/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/process/waitforexit/
 ## Process::WaitForExit() method
 
 
-ينتظر انتهاء العملية، ولا يعود حتى ينتهي.
+ينتظر انتهاء العملية ولا يعود حتى ينتهي.
 
 ```cpp
 void System::Diagnostics::Process::WaitForExit()
@@ -33,7 +33,7 @@ bool System::Diagnostics::Process::WaitForExit(int milliseconds)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ميليثواني | int | أقصى تأخير للانتظار. |
+| ملليثواني | int | الحد الأقصى لتأخير الانتظار. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParametersString"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParametersString طريقة"
 linktitle: "GetKeyAlgorithmParametersString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParametersString. يحصل على معلومات المفتاح للشهادة الحالية كسلسلة سداسية عشرية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParametersString طريقة. يحصل على معلومات المفتاح للشهادة الحالية كسلسلة ست عشرية في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithmparametersstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getke
 ## X509Certificate::GetKeyAlgorithmParametersString method
 
 
-يحصل على معلومات المفتاح للشهادة الحالية كسلسلة سداسية عشرية.
+يسترجع معلومات المفتاح للشهادة الحالية كسلسلة ست عشرية.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParametersString() const

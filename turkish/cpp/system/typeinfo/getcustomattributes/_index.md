@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::GetCustomAttributes yöntemi"
 linktitle: "GetCustomAttributes"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetCustomAttributes yöntemi. Tipe C++'ta uygulanan tüm özel öznitelikleri temsil eden nesneleri içeren bir dizi döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetCustomAttributes yöntemi. Tipe C++'de uygulanan tüm özel öznitelikleri temsil eden nesneleri içeren bir dizi döndürür."
 type: docs
-weight: 3100
+weight: 3300
 url: /tr/cpp/system/typeinfo/getcustomattributes/
 ---
 ## TypeInfo::GetCustomAttributes() const method
@@ -19,7 +19,6 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes() const
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,13 +35,11 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes(const TypeInfo &attrib
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | attributeType | const TypeInfo\& | Aranacak öznitelik tipi. |
-| inherit | bool | Miras alınan özniteliklerin de aranıp aranmayacağını belirler. |
+| inherit | bool | Türetilmiş özniteliklerin de aranıp aranmayacağını belirtir. |
 
 ## Ayrıca Bakınız
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

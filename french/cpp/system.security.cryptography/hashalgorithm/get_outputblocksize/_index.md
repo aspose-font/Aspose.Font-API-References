@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::HashAlgorithm::get_OutputBlockSize"
+title: "System::Security::Cryptography::HashAlgorithm::get_OutputBlockSize méthode"
 linktitle: "get_OutputBlockSize"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::HashAlgorithm::get_OutputBlockSize. Taille du bloc de sortie en C++."
+description: "System::Security::Cryptography::HashAlgorithm::get_OutputBlockSize méthode. Taille du bloc de sortie en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.security.cryptography/hashalgorithm/get_outputblocksize/

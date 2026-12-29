@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NameTable::Get Methode"
-linktitle: "Holen"
+title: "System::Xml::NameTable::Get-Methode"
+linktitle: "Get"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::NameTable::Get Methode. Gibt die atomisierte Zeichenkette zurück, die dieselben Zeichen enthält wie der angegebene Zeichenbereich im übergebenen Array in C++."
+description: "System::Xml::NameTable::Get-Methode. Gibt die atomisierte Zeichenkette zurück, die dieselben Zeichen wie der angegebene Zeichenbereich im übergebenen Array in C++ enthält."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/nametable/get/
@@ -25,7 +25,7 @@ const String & System::Xml::NameTable::Get(const ArrayPtr<char16_t> &key, int32_
 
 ### ReturnValue
 
-Die atomisierte Zeichenkette oder **nullptr**, falls die Zeichenkette noch nicht atomisiert wurde. Wenn **len** null ist, wird [String::Empty](../../../system/string/empty/) zurückgegeben.
+Der atomisierte String oder **nullptr**, wenn der String noch nicht atomisiert wurde. Wenn **len** null ist, wird [String::Empty](../../../system/string/empty/) zurückgegeben.
 
 ## Siehe auch
 
@@ -50,7 +50,7 @@ const String & System::Xml::NameTable::Get(const String &value) override
 
 ### ReturnValue
 
-Das atomisierte Zeichenkettenobjekt oder **nullptr**, falls die Zeichenkette noch nicht atomisiert wurde.
+Das atomisierte String-Objekt oder **nullptr**, wenn der String noch nicht atomisiert wurde.
 
 ## Siehe auch
 

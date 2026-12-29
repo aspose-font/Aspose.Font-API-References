@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::wait_handle_t typedef"
 linktitle: "wait_handle_t"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Threading::wait_handle_t typedef. C++'de handle türü."
 type: docs
-weight: 2500
+weight: 2800
 url: /tr/cpp/system.threading/wait_handle_t/
 ---
 ## wait_handle_t typedef

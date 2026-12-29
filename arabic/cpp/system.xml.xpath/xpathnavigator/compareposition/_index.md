@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::ComparePosition method"
+title: "طريقة System::Xml::XPath::XPathNavigator::ComparePosition"
 linktitle: "ComparePosition"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::ComparePosition method. يقارن موضع الـ XPathNavigator الحالي بموضع الـ XPathNavigator المحدد في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::ComparePosition. يقارن موقع الـ XPathNavigator الحالي بموقع الـ XPathNavigator المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xpath/xpathnavigator/compareposition/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/compareposition/
 ## XPathNavigator::ComparePosition method
 
 
-يقارن موضع الـ [XPathNavigator](../) الحالي بموضع الـ [XPathNavigator](../) المحدد.
+يقارن موقع الـ [XPathNavigator](../) الحالي بموقع الـ [XPathNavigator](../) المحدد.
 
 ```cpp
 virtual XmlNodeOrder System::Xml::XPath::XPathNavigator::ComparePosition(SharedPtr<XPathNavigator> nav)
@@ -23,7 +23,7 @@ virtual XmlNodeOrder System::Xml::XPath::XPathNavigator::ComparePosition(SharedP
 
 ### ReturnValue
 
-قيمة [XmlNodeOrder](../../../system.xml/xmlnodeorder/) تمثل الموضع المقارن للكائنين [XPathNavigator](../).
+قيمة من نوع [XmlNodeOrder](../../../system.xml/xmlnodeorder/) تمثل الموقع المقارن للكائنين [XPathNavigator](../).
 
 ## انظر أيضًا
 

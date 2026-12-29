@@ -1,7 +1,7 @@
 ---
 title: "Metered.GetConsumptionQuantity"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة Metered. يحصل على حجم ملف الاستهلاك"
+description: "طريقة Metered. تحصل على حجم ملف الاستهلاك"
 type: docs
 weight: 40
 url: /ar/net/aspose.font/metered/getconsumptionquantity/
@@ -18,7 +18,7 @@ public static decimal GetConsumptionQuantity()
 
 كمية الاستهلاك
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Metered](../)
 * namespace [Aspose.Font](../../../aspose.font/)

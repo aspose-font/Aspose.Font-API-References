@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_PaleTurquoise Methode"
 linktitle: "get_PaleTurquoise"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_PaleTurquoise Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFAFEEEE ist, in C++."
+description: "System::Drawing::Brushes::get_PaleTurquoise Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFAFEEEE in C++ ist."
 type: docs
 weight: 10500
 url: /de/cpp/system.drawing/brushes/get_paleturquoise/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_paleturquoise/
 ## Brushes::get_PaleTurquoise method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFAFEEEE ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFAFEEEE ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_PaleTurquoise()

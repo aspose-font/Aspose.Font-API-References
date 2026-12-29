@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_GeoId طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_GeoId"
 linktitle: "get_GeoId"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::RegionInfo::get_GeoId طريقة. يحصل على معرف فريد لمنطقة في C++."
+description: "طريقة System::Globalization::RegionInfo::get_GeoId. يحصل على معرف فريد للمنطقة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/regioninfo/get_geoid/
@@ -19,7 +19,7 @@ virtual int System::Globalization::RegionInfo::get_GeoId() const
 
 ### ReturnValue
 
-معرف فريد 32-بت.
+معرّف فريد 32‑بت.
 
 ## انظر أيضًا
 

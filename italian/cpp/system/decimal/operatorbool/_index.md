@@ -2,7 +2,7 @@
 title: "System::Decimal::operator bool metodo"
 linktitle: "operator bool"
 second_title: "Aspose.Font per C++"
-description: "System::Decimal::operator bool metodo. Converte il valore rappresentato dall'oggetto corrente in un valore booleano in C++."
+description: "Metodo System::Decimal::operator bool. Converte il valore rappresentato dall'oggetto corrente in un valore booleano in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/decimal/operatorbool/

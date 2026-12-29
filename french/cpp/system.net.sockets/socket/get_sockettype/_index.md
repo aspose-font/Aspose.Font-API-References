@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::get_SocketType méthode"
-linktitle: "obtenir_TypeSocket"
+linktitle: "get_SocketType"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::get_SocketType méthode. Retourne le type de socket en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::GenerateKey метод"
 linktitle: "GenerateKey"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::GenerateKey метод. Генерирует случайный ключ для алгоритма. Переопределяет существующий (если есть) в C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::GenerateKey метод. Генерирует случайный ключ для алгоритма. Перезаписывает существующий (если есть) в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/generatekey/

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifont/fontdefinition/
 public FontDefinition FontDefinition { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * interface [IFont](../)

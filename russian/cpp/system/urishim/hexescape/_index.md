@@ -1,8 +1,8 @@
 ---
-title: "Метод System::UriShim::HexEscape"
+title: "System::UriShim::HexEscape method"
 linktitle: "HexEscape"
 second_title: "Aspose.Font для C++"
-description: "Метод System::UriShim::HexEscape. Преобразует символ в экранированную шестнадцатеричную форму в C++."
+description: "System::UriShim::HexEscape method. Преобразует символ в экранированную шестнадцатеричную форму в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/urishim/hexescape/

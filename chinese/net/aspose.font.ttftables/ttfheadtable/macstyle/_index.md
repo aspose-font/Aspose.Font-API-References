@@ -1,7 +1,7 @@
 ---
 title: "TtfHeadTable.MacStyle"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfHeadTable 属性。获取 uint16 macStyle。"
+description: "TtfHeadTable 属性。获取 uint16 macStyle"
 type: docs
 weight: 90
 url: /zh/net/aspose.font.ttftables/ttfheadtable/macstyle/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfheadtable/macstyle/
 public ushort MacStyle { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

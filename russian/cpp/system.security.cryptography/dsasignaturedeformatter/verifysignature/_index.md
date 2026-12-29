@@ -1,21 +1,30 @@
 ---
-title: "Метод System::Security::Cryptography::DSASignatureDeformatter::VerifySignature"
+title: "System::Security::Cryptography::DSASignatureDeformatter::VerifySignature метод"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::DSASignatureDeformatter::VerifySignature. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Security::Cryptography::DSASignatureDeformatter::VerifySignature метод. Проверяет DSA‑подпись указанного хеша в C++."
 type: docs
-weight: 300
+weight: 400
 url: /ru/cpp/system.security.cryptography/dsasignaturedeformatter/verifysignature/
 ---
 ## DSASignatureDeformatter::VerifySignature method
 
 
-НЕ РЕАЛИЗОВАНО.
+Проверяет [DSA](../../dsa/) подпись указанного хеша.
 
 ```cpp
 bool System::Security::Cryptography::DSASignatureDeformatter::VerifySignature(ArrayPtr<uint8_t> rgbHash, ArrayPtr<uint8_t> rgbSignature) override
 ```
 
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| rgbHash | ArrayPtr\<uint8_t\> | Хеш подписанных данных. |
+| rgbSignature | ArrayPtr\<uint8_t\> | Подпись для проверки. |
+
+### ReturnValue
+
+True, если подпись действительна, иначе false.
 
 ## См. также
 

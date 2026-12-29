@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextElementEnumerator::MoveNext method"
+title: "System::Globalization::TextElementEnumerator::MoveNext метод"
 linktitle: "MoveNext"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TextElementEnumerator::MoveNext method. Перемещается к следующему элементу в C++."
+description: "System::Globalization::TextElementEnumerator::MoveNext метод. Переходит к следующему элементу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/textelementenumerator/movenext/

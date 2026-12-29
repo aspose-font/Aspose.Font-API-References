@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::set_Y метод"
+title: "Метод System::Drawing::PointF::set_Y"
 linktitle: "set_Y"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::PointF::set_Y метод. Устанавливает значение координаты Y, представленной текущим объектом, в C++."
+description: "Метод System::Drawing::PointF::set_Y. Устанавливает значение координаты Y, представленной текущим объектом, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/pointf/set_y/
@@ -19,7 +19,7 @@ void System::Drawing::PointF::set_Y(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

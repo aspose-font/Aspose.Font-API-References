@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ValueTask::get_IsCompleted"
+title: "System::Threading::Tasks::ValueTask::get_IsCompleted method"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ValueTask::get_IsCompleted. Возвращает значение, указывающее, завершилась ли задача в C++."
+description: "System::Threading::Tasks::ValueTask::get_IsCompleted method. Возвращает значение, указывающее, завершилась ли задача в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading.tasks/valuetask/get_iscompleted/

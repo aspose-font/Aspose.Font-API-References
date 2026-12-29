@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_SendTimeout метод"
 linktitle: "set_SendTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::set_SendTimeout метод. Устанавливает период, после которого вызов ''Send'' завершится тайм‑аутом в C++."
+description: "System::Net::Sockets::Socket::set_SendTimeout метод. Устанавливает период, после которого вызов ''Send'' завершится тайм-аутом в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.net.sockets/socket/set_sendtimeout/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_SendTimeout(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение, которое должно быть установлено. |
+| value | int32_t | Значение, которое должно быть установлено. |
 
 ## См. также
 

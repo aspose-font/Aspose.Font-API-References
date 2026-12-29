@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::get_Seconds method"
+title: "Metodo System::TimeSpan::get_Seconds"
 linktitle: "get_Seconds"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::get_Seconds method. Restituisce la componente secondi dell'intervallo di tempo rappresentato dall'oggetto TimeSpan corrente in C++."
+description: "Metodo System::TimeSpan::get_Seconds. Restituisce la componente dei secondi dell'intervallo di tempo rappresentato dall'oggetto TimeSpan corrente in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system/timespan/get_seconds/

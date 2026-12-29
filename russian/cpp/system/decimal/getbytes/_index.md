@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::GetBytes метод"
+title: "Метод System::Decimal::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::GetBytes метод. Преобразует указанное значение Decimal в массив байтов в C++."
+description: "Метод System::Decimal::GetBytes. Преобразует указанное значение Decimal в массив байтов в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system/decimal/getbytes/
@@ -19,12 +19,11 @@ static void System::Decimal::GetBytes(const Decimal &value, const System::ArrayP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const Decimal\& | Значение [Decimal](../) для преобразования |
-| buffer | const System::ArrayPtr\<uint8_t\>\& | Выходной параметр, который, если преобразование успешно, содержит результат преобразования при возврате метода. |
+| value | const Decimal\& | Значение [Decimal](../), которое нужно преобразовать |
+| буфер | const System::ArrayPtr\<uint8_t\>\& | Выходной параметр, который при успешном преобразовании содержит результат преобразования после возврата метода. |
 
 ## См. также
 
-* Class [Decimal](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Decimal](../)
 * Namespace [System](../../)

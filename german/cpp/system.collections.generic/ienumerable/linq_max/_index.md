@@ -2,11 +2,30 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Max Methode"
 linktitle: "LINQ_Max"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LINQ_Max‑Methode der Klasse System::Collections::Generic::IEnumerable in C++ verwendet."
+description: "System::Collections::Generic::IEnumerable::LINQ_Max Methode. Gibt das maximale Element der Sequenz in C++ zurück."
 type: docs
-weight: 2000
+weight: 2200
 url: /de/cpp/system.collections.generic/ienumerable/linq_max/
 ---
+## IEnumerable::LINQ_Max() method
+
+
+Gibt das maximale Element der Sequenz zurück.
+
+```cpp
+Source System::Collections::Generic::IEnumerable<Source>::LINQ_Max()
+```
+
+
+### ReturnValue
+
+Der maximale Wert in der Sequenz.
+
+## Siehe auch
+
+* Class [IEnumerable](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
 ## IEnumerable::LINQ_Max(const Func\<Source, ResultType\>\&) method
 
 
@@ -25,7 +44,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 ## IEnumerable::LINQ_Max(const Func\<T, ResultType\>\&) method
 
 
-Ruft für jedes Element einer generischen Sequenz eine Transformationsfunktion auf und gibt den maximalen resultierenden Wert zurück.
+Ruft eine Transformationsfunktion für jedes Element einer generischen Sequenz auf und gibt den maximalen resultierenden Wert zurück.
 
 ```cpp
 template<typename ResultType> ResultType System::Collections::Generic::IEnumerable<T>::LINQ_Max(const Func<T, ResultType> &selector)
@@ -34,7 +53,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 
 | Parameter | Beschreibung |
 | --- | --- |
-| ResultType | Der Typ des von selector zurückgegebenen Werts. |
+| ResultType | Der Typ des von dem Selektor zurückgegebenen Werts. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -42,7 +61,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 
 ### ReturnValue
 
-Der maximale Wert in der Sequenz.
+Der Höchstwert in der Sequenz.
 
 ## Siehe auch
 

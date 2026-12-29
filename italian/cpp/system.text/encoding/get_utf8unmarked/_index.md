@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoding::get_UTF8Unmarked"
+title: "System::Text::Encoding::get_UTF8Unmarked metodo"
 linktitle: "get_UTF8Unmarked"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoding::get_UTF8Unmarked. Solo interno, da utilizzare dalle librerie di classe: non marcato e senza convalida dell'input in C++."
+description: "System::Text::Encoding::get_UTF8Unmarked metodo. Solo interno, da utilizzare dalle librerie di classe: Unmarked e non convalidante l'input in C++."
 type: docs
 weight: 4000
 url: /it/cpp/system.text/encoding/get_utf8unmarked/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoding/get_utf8unmarked/
 ## Encoding::get_UTF8Unmarked method
 
 
-Solo interno, da utilizzare dalle librerie di classi: non contrassegnato e non valida l'input.
+Solo interno, da utilizzare dalle librerie di classi: non contrassegnato e non convalidante l'input.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_UTF8Unmarked()

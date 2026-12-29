@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::Contains method. Vérifie si l'élément est présent dans la collection en C++."
+description: "System::Collections::Specialized::NameValueCollection::Contains méthode. Vérifie si l'élément est présent dans la collection en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.specialized/namevaluecollection/contains/

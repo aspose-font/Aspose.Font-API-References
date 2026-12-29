@@ -1,10 +1,10 @@
 ---
-title: "System::Text::ICUEncodingPtr تعريف نوع"
+title: "System::Text::ICUEncodingPtr typedef"
 linktitle: "ICUEncodingPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::ICUEncodingPtr تعريف نوع. مؤشر ترميز ICU في C++."
+description: "System::Text::ICUEncodingPtr typedef. مؤشر ترميز ICU في C++."
 type: docs
-weight: 3200
+weight: 3500
 url: /ar/cpp/system.text/icuencodingptr/
 ---
 ## ICUEncodingPtr typedef

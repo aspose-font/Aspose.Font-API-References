@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::set_DateTimeFormat"
+title: "System::Globalization::CultureInfo::set_DateTimeFormat طريقة"
 linktitle: "set_DateTimeFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::set_DateTimeFormat. يضبط معلومات تنسيق التاريخ في C++."
+description: "طريقة System::Globalization::CultureInfo::set_DateTimeFormat. يحدد معلومات تنسيق التاريخ في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.globalization/cultureinfo/set_datetimeformat/
@@ -19,7 +19,7 @@ virtual void System::Globalization::CultureInfo::set_DateTimeFormat(DateTimeForm
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | DateTimeFormatInfoPtr | معلومات تنسيق التاريخ والوقت. |
+| القيمة | DateTimeFormatInfoPtr | معلومات تنسيق التاريخ والوقت. |
 
 ## انظر أيضًا
 

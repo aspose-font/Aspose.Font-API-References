@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor(Color value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Color | Значение для установки |
+| value | Цвет | Значение для установки |
 
 ## См. также
 

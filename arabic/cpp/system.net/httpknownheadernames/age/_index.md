@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Age حقل"
 linktitle: "Age"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Age حقل. الاسم ''Age'' للرأس في C++."
+description: "System::Net::HttpKnownHeaderNames::Age حقل. اسم الرأس ''Age'' في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/httpknownheadernames/age/

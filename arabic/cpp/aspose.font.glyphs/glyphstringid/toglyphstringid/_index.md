@@ -19,12 +19,11 @@ System::SharedPtr<GlyphStringId> Aspose::Font::Glyphs::GlyphStringId::ToGlyphStr
 
 ### ReturnValue
 
-this
+هذا
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphStringId](../)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

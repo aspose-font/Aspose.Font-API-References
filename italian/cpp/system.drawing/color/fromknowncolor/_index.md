@@ -19,7 +19,7 @@ static Color System::Drawing::Color::FromKnownColor(KnownColor kc)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| kc | KnownColor | Un colore noto da rappresentare dall'oggetto in fase di creazione |
+| kc | KnownColor | Un colore noto da rappresentare dall'oggetto che viene creato |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Un'istanza della classe [Color](../) che rappresenta il colore **kc**
 
 ## Vedi anche
 
-* Class [Color](../)
 * Enum [KnownColor](../../knowncolor/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

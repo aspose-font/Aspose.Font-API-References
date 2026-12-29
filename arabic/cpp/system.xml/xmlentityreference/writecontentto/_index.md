@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlEntityReference::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlEntityReference::WriteContentTo. يحفظ جميع أبناء العقدة إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlEntityReference::WriteContentTo. تُحفظ جميع أبناء العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlentityreference/writecontentto/

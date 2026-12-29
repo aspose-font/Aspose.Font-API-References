@@ -1,7 +1,7 @@
 ---
 title: "AxisRecord"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la estructura de registro de eje."
+description: "Representa la estructura Axis Record."
 type: docs
 weight: 10
 url: /es/java/com.aspose.font/axisrecord/
@@ -12,7 +12,7 @@ java.lang.Object
 public class AxisRecord
 ```
 
-Representa la estructura Axis Record. Spec: el registro de eje proporciona información sobre un solo eje de diseño.
+Representa la estructura Axis Record. Especificación: el registro de eje proporciona información sobre un solo eje de diseño.
 ## Constructores
 
 | Constructor | Descripción |
@@ -45,9 +45,9 @@ Constructor
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| tag | java.lang.String | Etiqueta, spec: una etiqueta que identifica el eje de variación de diseño |
+| etiqueta | java.lang.String | Etiqueta, especificación: una etiqueta que identifica el eje de variación de diseño |
 | axisNameId | int | El ID de nombre para las entradas en la tabla 'name' que proporcionan una cadena de visualización para este eje |
-| axisOrdering | int | El valor que las aplicaciones pueden usar para determinar la ordenación primaria de los nombres de fuentes, o para ordenar etiquetas al componer nombres de familia o de fuente. |
+| axisOrdering | int | El valor que las aplicaciones pueden usar para determinar el ordenamiento primario de los nombres de fuentes, o para ordenar etiquetas al componer nombres de familia o de fuente. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -70,7 +70,7 @@ public int getAxisNameId()
 ```
 
 
-Devuelve el campo axisNameID. Spec: el campo axisNameID proporciona un ID de nombre que puede usarse para obtener cadenas de la tabla 'name' que pueden usarse para referirse al eje en las interfaces de usuario de la aplicación.
+Devuelve el campo axisNameID. Especificación: el campo axisNameID proporciona un ID de nombre que puede usarse para obtener cadenas de la tabla 'name' que pueden usarse para referirse al eje en las interfaces de usuario de la aplicación.
 
 **Returns:**
 int - El campo axisNameID.
@@ -80,7 +80,7 @@ public int getAxisOrdering()
 ```
 
 
-Devuelve el campo axisOrdering. Spec: un valor que las aplicaciones pueden usar para determinar la ordenación primaria de los nombres de fuentes, o para ordenar etiquetas al componer nombres de familia o de fuente.
+Devuelve el campo axisOrdering. Especificación: un valor que las aplicaciones pueden usar para determinar el ordenamiento primario de los nombres de fuentes, o para ordenar etiquetas al componer nombres de familia o de fuente.
 
 **Returns:**
 int - El campo axisOrdering.
@@ -100,7 +100,7 @@ public String getTag()
 ```
 
 
-Devuelve una etiqueta que identifica el eje de variación de diseño. Spec: cada registro de eje tiene una etiqueta que designa el eje. Los valores de etiqueta deben seguir las reglas para etiquetas de eje descritas en el Registro de Etiquetas de Eje de Variación de Diseño OpenType.
+Devuelve una etiqueta que identifica el eje de variación de diseño. Especificación: cada registro de eje tiene una etiqueta que designa el eje. Los valores de etiqueta deben seguir las reglas para etiquetas de eje descritas en el Registro de Etiquetas de Eje de Variación de Diseño OpenType.
 
 **Returns:**
 java.lang.String - Una etiqueta que identifica el eje de variación de diseño.

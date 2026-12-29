@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetInstance метод"
 linktitle: "GetInstance"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::GetInstance метод. Возвращает форматировщик, связанный с поставщиком формата, в C++."
+description: "System::Globalization::DateTimeFormatInfo::GetInstance метод. Получает форматировщик, связанный с поставщиком формата в C++."
 type: docs
 weight: 6600
 url: /ru/cpp/system.globalization/datetimeformatinfo/getinstance/
@@ -19,7 +19,7 @@ static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInsta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поставщик | const IFormatProviderPtr\& | Поставщик, для которого необходимо получить формат. |
+| provider | const IFormatProviderPtr\& | Провайдер для получения формата. |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "System::IO::BinaryWriter::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::BinaryWriter::Close méthode. Ferme l'objet BinaryWriter actuel et le flux de sortie sous-jacent en C++."
 type: docs

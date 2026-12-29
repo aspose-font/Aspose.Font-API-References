@@ -1,8 +1,8 @@
 ---
 title: "System::IO::MemoryStream::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::set_Position méthode. Définit la position du flux'' en C++."
+description: "System::IO::MemoryStream::set_Position méthode. Définit la position du flux en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.io/memorystream/set_position/

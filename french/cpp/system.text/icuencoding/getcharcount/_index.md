@@ -1,5 +1,5 @@
 ---
-title: "System::Text::ICUEncoding::GetCharCount méthode"
+title: "Méthode System::Text::ICUEncoding::GetCharCount"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Text::ICUEncoding::GetCharCount. Obtient le nombre de caractères nécessaires pour décoder un tampon d'octets en C++."

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlineThickness méthode"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlineThickness method"
 linktitle: "get_UnderlineThickness"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlineThickness méthode. Obtient/definit UnderlineThickness en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlineThickness method. Obtient/definit UnderlineThickness en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_underlinethickness/

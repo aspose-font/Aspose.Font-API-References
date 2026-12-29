@@ -19,12 +19,12 @@ T System::Threading::Tasks::ResultTask<T>::get_Result()
 
 ### ReturnValue
 
-T Der Ergebniswert, der von der Aufgabe erzeugt wird
+T Der vom Task erzeugte Ergebniswert
 ## Hinweise
 
 
 
-Diese Methode blockiert bei Bedarf, bis die Aufgabe abgeschlossen ist
+Diese Methode blockiert bei Bedarf, bis der Task abgeschlossen ist
 
 ## Siehe auch
 

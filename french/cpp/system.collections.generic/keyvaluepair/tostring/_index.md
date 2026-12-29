@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyValuePair::ToString méthode"
+title: "Méthode System::Collections::Generic::KeyValuePair::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::KeyValuePair::ToString méthode. Convertit la paire clé-valeur en chaîne en C++."
+description: "Méthode System::Collections::Generic::KeyValuePair::ToString. Convertit la paire clé-valeur en chaîne en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.generic/keyvaluepair/tostring/

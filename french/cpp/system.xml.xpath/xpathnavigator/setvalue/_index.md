@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::SetValue(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La nouvelle valeur du nœud. |
+| valeur | Chaîne | La nouvelle valeur du nœud. |
 
 ## Voir aussi
 

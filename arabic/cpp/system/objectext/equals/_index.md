@@ -4,13 +4,13 @@ linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ObjectExt::Equals. بديل لاستدعاءات C# Object.Equals يعمل مع أي نوع في C++. تحميل زائد للثابت النصي مع مقارنة النصوص في C++."
 type: docs
-weight: 800
+weight: 900
 url: /ar/cpp/system/objectext/equals/
 ---
 ## ObjectExt::Equals(const char_t(&), String) method
 
 
-بديل لاستدعاءات C# [Object.Equals](../../object/equals/) يعمل مع أي نوع في C++. تحميل زائد للثابت النصي مع مقارنة النصوص.
+بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. تحميل زائد للثابت النصي مع مقارنة السلاسل.
 
 ```cpp
 template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], String another)
@@ -19,7 +19,7 @@ template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], St
 
 | معامل | الوصف |
 | --- | --- |
-| N | [String](../../string/) حجم النص الحرفي. |
+| N | حجم الثابت النصي [String](../../string/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], St
 ## ObjectExt::Equals(const double\&, const double\&) method
 
 
-يحاكي مقارنة النقطة العائمة بأسلوب C# حيث يُعتبر NaNانان متساويين رغم أنه وفقًا للمعيار IEC 60559:1989 لا يُعتبر NaN مساويًا لأي قيمة، بما في ذلك NaN.
+يحاكي مقارنة النقطة العائمة بأسلوب C# حيث تُعتبر قيمتا NaN متساويتين رغم أن معيار IEC 60559:1989 يحدد أن NaN لا يساوي أي قيمة، بما في ذلك NaN.
 
 ```cpp
 bool System::ObjectExt::Equals(const double &obj, const double &another)
@@ -48,8 +48,8 @@ bool System::ObjectExt::Equals(const double &obj, const double &another)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const double\& | قيمة النقطة العائمة للجانب الأيسر. |
-| آخر | const double\& | قيمة النقطة العائمة للجانب الأيمن. |
+| obj | const double\& | قيمة النقطة العائمة للجهة اليسرى. |
+| آخر | const double\& | قيمة النقطة العائمة للجهة اليمنى. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ bool System::ObjectExt::Equals(const double &obj, const double &another)
 ## ObjectExt::Equals(const float\&, const float\&) method
 
 
-يحاكي مقارنة النقطة العائمة بأسلوب C# حيث يُعتبر NaNانان متساويين رغم أنه وفقًا للمعيار IEC 60559:1989 لا يُعتبر NaN مساويًا لأي قيمة، بما في ذلك NaN.
+يحاكي مقارنة النقطة العائمة بأسلوب C# حيث تُعتبر قيمتا NaN متساويتين رغم أن معيار IEC 60559:1989 يحدد أن NaN لا يساوي أي قيمة، بما في ذلك NaN.
 
 ```cpp
 bool System::ObjectExt::Equals(const float &obj, const float &another)
@@ -72,12 +72,85 @@ bool System::ObjectExt::Equals(const float &obj, const float &another)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const float\& | قيمة النقطة العائمة للجانب الأيسر. |
-| آخر | const float\& | قيمة النقطة العائمة للجانب الأيمن. |
+| obj | const float\& | قيمة النقطة العائمة للجهة اليسرى. |
+| آخر | const float\& | قيمة النقطة العائمة للجهة اليمنى. |
 
 ### ReturnValue
 
 صحيح إذا كان **obj** و **another** كلاهما NaN أو متساويين، خطأ خلاف ذلك.
+
+## انظر أيضًا
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const System::String\&, const System::String\&) method
+
+
+[Object.Equals](../../object/equals/) for [System.String](../../string/).
+
+```cpp
+static bool System::ObjectExt::Equals(const System::String &obj, const System::String &another)
+```
+
+## انظر أيضًا
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const T\&, const T2\&) method
+
+
+بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. تحميل زائد للأنواع العددية.
+
+```cpp
+template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع الكائن الأول. |
+| T2 | نوع الكائن الثاني. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| obj | const T\& | الكائن الأول. |
+| آخر | const T2\& | الكائن الثاني. |
+
+### ReturnValue
+
+صحيح إذا تم اعتبار الكائنات متساوية، خطأ خلاف ذلك.
+
+## انظر أيضًا
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const T\&, const T2\&) method
+
+
+بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. تحميل زائد لأنواع المؤشرات الذكية.
+
+```cpp
+template<typename T,typename T2> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع الكائن الأول. |
+| T2 | نوع الكائن الثاني. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| obj | const T\& | الكائن الأول. |
+| آخر | const T2\& | الكائن الثاني. |
+
+### ReturnValue
+
+صحيح إذا تم اعتبار الكائنات متساوية، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -98,68 +171,10 @@ template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::va
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::Equals(const T\&, const T2\&) method
-
-
-بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. إصدار زائد لأنواع المؤشرات الذكية.
-
-```cpp
-template<typename T,typename T2> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | نوع الكائن الأول. |
-| T2 | نوع الكائن الثاني. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| obj | const T\& | الكائن الأول. |
-| آخر | const T2\& | الكائن الثاني. |
-
-### ReturnValue
-
-صحيح إذا اعتُبرت الكائنات متساوية، خطأ خلاف ذلك.
-
-## انظر أيضًا
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Equals(const T\&, const T2\&) method
-
-
-بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. إصدار زائد لأنواع القيم الأساسية.
-
-```cpp
-template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | نوع الكائن الأول. |
-| T2 | نوع الكائن الثاني. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| obj | const T\& | الكائن الأول. |
-| آخر | const T2\& | الكائن الثاني. |
-
-### ReturnValue
-
-صحيح إذا اعتُبرت الكائنات متساوية، خطأ خلاف ذلك.
-
-## انظر أيضًا
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::Equals(T, const T2\&) method
 
 
-بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. إصدار زائد لأنواع البنى.
+بديل لاستدعاءات C# [Object.Equals](../../object/equals/) التي تعمل مع أي نوع في C++. تحميل زائد لأنواع البنى.
 
 ```cpp
 template<typename T,typename T2> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSmartPtr<T>::value &&!std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(T obj, const T2 &another)
@@ -178,7 +193,7 @@ template<typename T,typename T2> static std::enable_if<!IsExceptionWrapper<T>::v
 
 ### ReturnValue
 
-صحيح إذا اعتُبرت الكائنات متساوية، خطأ خلاف ذلك.
+صحيح إذا تم اعتبار الكائنات متساوية، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

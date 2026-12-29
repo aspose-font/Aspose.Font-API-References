@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Graphics::get_InterpolationMode"
+title: "System::Drawing::Graphics::get_InterpolationMode méthode"
 linktitle: "get_InterpolationMode"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Graphics::get_InterpolationMode. Retourne une valeur qui indique le mode d'interpolation associé à l'objet actuel en C++."
+description: "System::Drawing::Graphics::get_InterpolationMode méthode. Retourne une valeur qui indique le mode d'interpolation associé à l'objet actuel en C++."
 type: docs
 weight: 4700
 url: /fr/cpp/system.drawing/graphics/get_interpolationmode/

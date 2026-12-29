@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::ThaiBuddhistCalendar::GetMonth"
+title: "System::Globalization::ThaiBuddhistCalendar::GetMonth method"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::ThaiBuddhistCalendar::GetMonth. تحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetMonth method. يحصل على الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/getmonth/
@@ -23,7 +23,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetMonth(DateTime time) const o
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

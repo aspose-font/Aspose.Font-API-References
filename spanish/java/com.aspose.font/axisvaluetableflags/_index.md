@@ -17,7 +17,7 @@ Especifica los indicadores de la tabla de valores del eje.
 
 | Campo | Descripción |
 | --- | --- |
-| [ElidableAxisValueName](#ElidableAxisValueName) | Si está establecido, indica que el valor del eje representa el valor \"normal\" del eje y puede omitirse al componer cadenas de nombre. |
+| [ElidableAxisValueName](#ElidableAxisValueName) | Si está establecido, indica que el valor del eje representa el valor \"normal\" para el eje y puede omitirse al componer cadenas de nombres. |
 | [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Si está establecido, esta tabla de valores del eje proporciona información de valores del eje que es aplicable a otras fuentes dentro de la misma familia de fuentes. |
 | [Reserved](#Reserved) | Reservado para uso futuro |
 ## Métodos
@@ -47,7 +47,7 @@ public static final TtfStatTable.AxisValueTableFlags ElidableAxisValueName
 ```
 
 
-Si está establecido, indica que el valor del eje representa el valor \"normal\" del eje y puede omitirse al componer cadenas de nombre.
+Si está establecido, indica que el valor del eje representa el valor \"normal\" para el eje y puede omitirse al componer cadenas de nombres.
 
 ### OlderSiblingFontAttribute {#OlderSiblingFontAttribute}
 ```
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-Si está establecido, esta tabla de valores del eje proporciona información de valores del eje que es aplicable a otras fuentes dentro de la misma familia de fuentes. Esto se utiliza si las otras fuentes se lanzaron antes y no incluían información sobre los valores de algunos ejes. Si versiones más recientes de las otras fuentes incluyen la información por sí mismas y están presentes, entonces esta tabla se ignora.
+Si está configurado, esta tabla de valores de eje proporciona información de valores de eje que es aplicable a otras fuentes dentro de la misma familia de fuentes. Se utiliza si las otras fuentes se lanzaron antes y no incluían información sobre valores para algún eje. Si versiones más recientes de las otras fuentes incluyen la información por sí mismas y están presentes, entonces esta tabla se ignora.
 
 ### Reserved {#Reserved}
 ```

@@ -1,6 +1,6 @@
 ---
 title: "Метод System::IO::FileInfo::Encrypt"
-linktitle: "Encrypt"
+linktitle: "Шифровать"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IO::FileInfo::Encrypt. НЕ РЕАЛИЗОВАН в C++."
 type: docs

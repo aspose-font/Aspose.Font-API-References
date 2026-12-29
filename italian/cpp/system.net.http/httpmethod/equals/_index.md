@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::HttpMethod::Equals metodo. Determina se l'oggetto corrente e quello specificato sono uguali in C++."
 type: docs
@@ -29,7 +29,6 @@ Vero se gli oggetti sono uguali, altrimenti - falso
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../)
-* Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)
 ## HttpMethod::Equals(System::SharedPtr\<Object\>) method
@@ -44,7 +43,7 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<Object> obj) overri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) a cui confrontare quello corrente. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -53,7 +52,6 @@ True se gli oggetti sono considerati uguali e false altrimenti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

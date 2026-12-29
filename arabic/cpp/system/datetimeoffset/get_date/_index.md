@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Date طريقة"
+title: "طريقة System::DateTimeOffset::get_Date"
 linktitle: "get_Date"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_Date طريقة. يحصل على مكوّن التاريخ للكائن الحالي في C++."
+description: "طريقة System::DateTimeOffset::get_Date. يحصل على مكوّن التاريخ للكائن الحالي في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system/datetimeoffset/get_date/

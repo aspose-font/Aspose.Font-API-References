@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::Remove méthode"
+title: "Méthode System::Xml::Resolvers::XmlPreloadedResolver::Remove"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::Remove méthode. Supprime les données qui correspondent à l'URI du XmlPreloadedResolver en C++."
+description: "Méthode System::Xml::Resolvers::XmlPreloadedResolver::Remove. Supprime les données qui correspondent à l'URI du XmlPreloadedResolver en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/remove/
@@ -19,7 +19,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Remove(const SharedPtr<Uri> &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | L'URI des données qui doivent être supprimées du magasin [XmlPreloadedResolver](../). |
+| uri | const SharedPtr\<Uri\>\& | L'URI des données qui doivent être supprimées du magasin du [XmlPreloadedResolver](../). |
 
 ## Voir aussi
 

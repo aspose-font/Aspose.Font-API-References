@@ -1,8 +1,8 @@
 ---
-title: "typedef System::IO::MemoryStream::Ptr"
+title: "System::IO::MemoryStream::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::IO::MemoryStream::Ptr. Псевдоним для shared pointer к самому объекту в C++."
+description: "System::IO::MemoryStream::Ptr typedef. Псевдоним для shared pointer к самому объекту в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.io/memorystream/ptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/memorystream/ptr/
 ## Ptr typedef
 
 
-Псевдоним для shared pointer на текущий объект.
+Псевдоним для shared pointer на себя.
 
 ```cpp
 typedef System::SharedPtr<System::IO::MemoryStream> System::IO::MemoryStream::Ptr

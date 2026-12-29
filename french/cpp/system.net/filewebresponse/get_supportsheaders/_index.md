@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::get_SupportsHeaders méthode"
+title: "méthode System::Net::FileWebResponse::get_SupportsHeaders"
 linktitle: "get_SupportsHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::FileWebResponse::get_SupportsHeaders méthode. Retourne une valeur indiquant si la réponse actuelle prend en charge les en-têtes en C++."
+description: "méthode System::Net::FileWebResponse::get_SupportsHeaders. Renvoie une valeur indiquant si la réponse actuelle prend en charge les en‑têtes en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net/filewebresponse/get_supportsheaders/

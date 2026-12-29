@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/get_d/
 ## TransformationMatrix::get_D method
 
 
-يحصل على قيمة D في مصفوفة التحويل.
+يحصل على قيمة مصفوفة التحويل D.
 
 ```cpp
 double Aspose::Font::TransformationMatrix::get_D() const

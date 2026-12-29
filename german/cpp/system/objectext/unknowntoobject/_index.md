@@ -1,10 +1,10 @@
 ---
-title: "System::ObjectExt::UnknownToObject-Methode"
+title: "System::ObjectExt::UnknownToObject Methode"
 linktitle: "UnknownToObject"
 second_title: "Aspose.Font für C++"
-description: "System::ObjectExt::UnknownToObject-Methode. Konvertiert einen unbekannten Typ zu Object und behandelt sowohl Smart‑Pointer‑Typen als auch Werttyp‑Situationen in C++."
+description: "System::ObjectExt::UnknownToObject Methode. Konvertiert einen unbekannten Typ zu Object und behandelt sowohl Smart‑Pointer‑Typen als auch Werttyp‑Situationen in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /de/cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method

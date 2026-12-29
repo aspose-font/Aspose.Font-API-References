@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::MoveTo::get_Y"
+title: "Aspose::Font::RenderingPath::MoveTo::get_Y طريقة"
 linktitle: "get_Y"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::MoveTo::get_Y. يحصل على الإحداثي y في C++."
+description: "Aspose::Font::RenderingPath::MoveTo::get_Y طريقة. يحصل على الإحداثي y في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.renderingpath/moveto/get_y/

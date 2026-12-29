@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Resolvers::XmlPreloadedResolver::Ptr =  SharedPtr<XmlPreloadedResolver>
+using System::Xml::Resolvers::XmlPreloadedResolver::Ptr = SharedPtr<XmlPreloadedResolver>
 ```
 
 ## См. также

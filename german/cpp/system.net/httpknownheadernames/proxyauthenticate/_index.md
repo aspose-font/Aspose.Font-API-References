@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate Feld"
 linktitle: "ProxyAuthenticate"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate Feld. Der ''Proxy-Authenticate'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate Feld. Der ''Proxy-Authenticate''-Headername in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system.net/httpknownheadernames/proxyauthenticate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/proxyauthenticate/
 ## ProxyAuthenticate field
 
 
-Der 'Proxy-Authenticate'-Header-Name.
+Der 'Proxy-Authenticate'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyAuthenticate

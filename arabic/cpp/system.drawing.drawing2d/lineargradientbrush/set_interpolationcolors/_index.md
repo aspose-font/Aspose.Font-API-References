@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors"
 linktitle: "set_InterpolationColors"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors. تقوم بتعيين كائن ColorBlend يحدد تدرجًا خطيًا متعدد الألوان في C++."
+description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors. يحدد كائن ColorBlend يُعرّف تدرجًا خطيًا متعدد الألوان في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/set_interpolationcolors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/set_interpolationcolor
 ## LinearGradientBrush::set_InterpolationColors method
 
 
-تقوم بتعيين كائن [ColorBlend](../../colorblend/) يحدد تدرجًا خطيًا متعدد الألوان.
+يحدد كائن [ColorBlend](../../colorblend/) يُعرّف تدرجًا خطيًا متعدد الألوان.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors(const SharedPtr<ColorBlend> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors(co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<ColorBlend\>\& | قيمة للتعيين |
+| القيمة | const SharedPtr\<ColorBlend\>\& | قيمة لتعيينها |
 
 ## انظر أيضًا
 

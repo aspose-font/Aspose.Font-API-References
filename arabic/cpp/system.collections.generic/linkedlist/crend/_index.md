@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::crend method"
+title: "System::Collections::Generic::LinkedList::crend طريقة"
 linktitle: "crend"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::crend method. يحصل على مكرر عكسي لعنصر غير موجود مؤهل بالثابت قبل بداية المجموعة في C++."
+description: "System::Collections::Generic::LinkedList::crend طريقة. يحصل على مكرر عكسي لعنصر غير موجود مؤهل بالثابت قبل بداية المجموعة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.collections.generic/linkedlist/crend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/linkedlist/crend/
 ## LinkedList::crend method
 
 
-يحصل على مكرر عكسي لعنصر غير موجود مؤهل كـ const قبل بداية المجموعة.
+يحصل على مكرّر عكسي لعنصر غير موجود مؤهل كـ const قبل بداية المجموعة.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::crend() const noexcept

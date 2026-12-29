@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version method"
 linktitle: "get_Version"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version طريقة. يحصل على نسخة تنسيق الشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version method. يحصل على نسخة تنسيق الشهادة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_version/
@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::X509Certificates::X509Certificate2::get_
 
 ### ReturnValue
 
-نسخة الشهادة.
+إصدار الشهادة.
 
 ## انظر أيضًا
 

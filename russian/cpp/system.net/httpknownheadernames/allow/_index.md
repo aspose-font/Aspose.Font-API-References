@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/allow/
 ## Allow field
 
 
-Заголовок 'Allow'.
+Имя заголовка 'Allow'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Allow

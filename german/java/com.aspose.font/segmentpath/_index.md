@@ -1,9 +1,9 @@
 ---
 title: "SegmentPath"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt den Rendering-Pfad dar."
 type: docs
-weight: 73
+weight: 81
 url: /de/java/com.aspose.font/segmentpath/
 ---
 **Inheritance:**
@@ -20,7 +20,7 @@ Stellt den Rendering-Pfad dar.
 
 | Methode | Beschreibung |
 | --- | --- |
-| [clone()](#clone--) | Kloniert Pfad. |
+| [clone()](#clone--) | Klont Pfad. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getSegments()](#getSegments--) | Ermittelt Pfadsegmente. |
@@ -37,10 +37,10 @@ public Object clone()
 ```
 
 
-Kloniert Pfad.
+Klont Pfad.
 
 **Returns:**
-java.lang.Object - Kopie des Pfads.
+java.lang.Object – Kopie des Pfads.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

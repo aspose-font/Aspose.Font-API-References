@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource.ByteContentStreamSource"
 second_title: "Aspose.Font for .NET API 参考"
-description: "ByteContentStreamSource 构造函数。初始化新的 ByteContentStreamSource 对象"
+description: "ByteContentStreamSource 构造函数。初始化新的 ByteContentStreamSource 对象。"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.sources/bytecontentstreamsource/bytecontentstreamsource/
@@ -18,7 +18,7 @@ public ByteContentStreamSource(byte[] fileContent)
 | --- | --- | --- |
 | fileContent | Byte[] | 文件字节。 |
 
-### 另见
+### 另请参阅
 
 * class [ByteContentStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ASCIIEncoding::GetMaxCharCount‑Methode"
+title: "System::Text::ASCIIEncoding::GetMaxCharCount Methode"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ASCIIEncoding::GetMaxCharCount‑Methode. Gibt die maximale Anzahl von Zeichen zurück, die zum Dekodieren einer angegebenen Byte‑Anzahl in C++ benötigt werden."
+description: "System::Text::ASCIIEncoding::GetMaxCharCount Methode. Gibt die maximale Anzahl von Zeichen zurück, die zum Dekodieren einer angegebenen Byte-Anzahl in C++ benötigt werden."
 type: docs
 weight: 300
 url: /de/cpp/system.text/asciiencoding/getmaxcharcount/
@@ -23,7 +23,7 @@ int System::Text::ASCIIEncoding::GetMaxCharCount(int byteCount) override
 
 ### ReturnValue
 
-Anzahl der Zeichen, die ausreicht, um eine beliebige Sequenz von **byteCount** Zeichen zu halten.
+Anzahl der Zeichen, die ausreicht, um jede Sequenz von **byteCount** Zeichen zu halten.
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::CopyFromScreen méthode"
+title: "System::Drawing::Graphics::CopyFromScreen method"
 linktitle: "CopyFromScreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::CopyFromScreen method. NON IMPLEMENTÉ en C++."

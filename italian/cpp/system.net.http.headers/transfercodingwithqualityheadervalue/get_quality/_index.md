@@ -23,7 +23,7 @@ Il valore di qualità dell'intestazione 'Accept-Encoding'.
 ## Osservazioni
 
 
-Ottiene il valore di qualità dell'intestazione 'Accept-Encoding'.
+Restituisce il valore di qualità dell'intestazione 'Accept-Encoding'.
 ## Vedi anche
 
 * Class [Nullable](../../../system/nullable/)

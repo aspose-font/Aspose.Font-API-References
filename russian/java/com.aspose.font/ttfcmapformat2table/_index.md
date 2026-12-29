@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormat2Table"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет подтаблицу CMap формата 2 файла шрифта TTF."
 type: docs
-weight: 84
+weight: 92
 url: /ru/java/com.aspose.font/ttfcmapformat2table/
 ---
 **Inheritance:**
@@ -79,7 +79,7 @@ public long getGlyphIndex(long charCode)
 | charCode | long | Код символа. |
 
 **Returns:**
-long - индекс глифа.
+long - Индекс глифа.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()

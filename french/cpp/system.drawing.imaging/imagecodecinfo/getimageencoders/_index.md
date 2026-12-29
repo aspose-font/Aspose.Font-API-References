@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::Imaging::ImageCodecInfo::GetImageEncoders méthode"
-linktitle: "ObtenirEncodeursImage"
+title: "Méthode System::Drawing::Imaging::ImageCodecInfo::GetImageEncoders"
+linktitle: "GetImageEncoders"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Imaging::ImageCodecInfo::GetImageEncoders. Retourne un tableau d'objets ImageCodecInfo qui représentent les encodeurs d'images pris en charge en C++."
 type: docs

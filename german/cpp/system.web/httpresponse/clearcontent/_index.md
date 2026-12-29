@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpResponse::ClearContent-Methode"
+title: "System::Web::HttpResponse::ClearContent Methode"
 linktitle: "ClearContent"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpResponse::ClearContent-Methode. Nicht in C++ implementiert."
+description: "System::Web::HttpResponse::ClearContent Methode. Nicht implementiert in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.web/httpresponse/clearcontent/

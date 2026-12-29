@@ -1,7 +1,7 @@
 ---
 title: "CffEncoding.GetSidName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة CffEncoding. يحصل على الاسم للـ SID المحدد"
+description: "طريقة CffEncoding. تحصل على الاسم للمعرف SID المحدد"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.cff/cffencoding/getsidname/
@@ -20,9 +20,9 @@ public string GetSidName(int sid)
 
 ### قيمة الإرجاع
 
-الاسم من فهرس السلسلة إذا وجد.
+الاسم من السلسلة INDEX إذا تم العثور عليه.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffEncoding](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

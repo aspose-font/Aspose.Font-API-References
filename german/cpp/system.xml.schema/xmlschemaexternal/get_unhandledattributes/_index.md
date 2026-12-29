@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaexternal/get_unhandledattributes/
 ## XmlSchemaExternal::get_UnhandledAttributes method
 
 
-Gibt die qualifizierten Attribute zurück, die nicht zum Ziel‑Namespace des Schemas gehören.
+Gibt die qualifizierten Attribute zurück, die nicht zum Ziel‑Namensraum des Schemas gehören.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchemaExternal::get_UnhandledAttributes()

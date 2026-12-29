@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition طريقة"
 linktitle: "set_ContentDisposition"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition طريقة. تعيين قيمة رأس ''Content-Disposition'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition طريقة. يحدد قيمة رأس ''Content-Disposition'' في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/set_contentdisposition/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition(Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ContentDispositionHeaderValue\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<ContentDispositionHeaderValue\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

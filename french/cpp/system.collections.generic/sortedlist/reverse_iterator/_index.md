@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::reverse_iterator typedef"
+title: "Typedef System::Collections::Generic::SortedList::reverse_iterator"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedList::reverse_iterator typedef. Type d'itérateur inversé en C++."
+description: "System::Collections::Generic::SortedList::reverse_iterator typedef. Type d'itérateur inverse en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.collections.generic/sortedlist/reverse_iterator/

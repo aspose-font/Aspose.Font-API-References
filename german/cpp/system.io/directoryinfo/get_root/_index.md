@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::get_Root-Methode"
+title: "System::IO::DirectoryInfo::get_Root Methode"
 linktitle: "get_Root"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::get_Root-Methode. Gibt einen Shared-Pointer auf ein DirectoryInfo-Objekt zurück, das einen Pfad darstellt, der auf das Stammverzeichnis des Verzeichnisses verweist, das durch das aktuelle Objekt repräsentiert wird, in C++."
+description: "System::IO::DirectoryInfo::get_Root Methode. Gibt einen Shared Pointer auf ein DirectoryInfo‑Objekt zurück, das einen Pfad darstellt, der auf das Stammverzeichnis des von dem aktuellen Objekt repräsentierten Verzeichnisses verweist, in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/directoryinfo/get_root/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/get_root/
 ## DirectoryInfo::get_Root method
 
 
-Gibt einen Shared-Pointer auf ein [DirectoryInfo](../)-Objekt zurück, das einen Pfad darstellt, der auf das Stammverzeichnis des Verzeichnisses verweist, das durch das aktuelle Objekt repräsentiert wird.
+Gibt einen Shared Pointer auf das [DirectoryInfo](../)‑Objekt zurück, das einen Pfad darstellt, der auf das Stammverzeichnis des von dem aktuellen Objekt repräsentierten Verzeichnisses verweist.
 
 ```cpp
 DirectoryInfoPtr System::IO::DirectoryInfo::get_Root()

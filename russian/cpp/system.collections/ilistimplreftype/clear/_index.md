@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Clear метод"
-linktitle: "Clear"
+title: "Метод System::Collections::IListImplRefType::Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListImplRefType::Clear метод. Удаляет все элементы в C++."
+description: "Метод System::Collections::IListImplRefType::Clear. Удаляет все элементы в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections/ilistimplreftype/clear/

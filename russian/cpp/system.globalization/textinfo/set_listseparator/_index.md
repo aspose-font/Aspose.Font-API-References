@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::set_ListSeparator метод"
+title: "Метод System::Globalization::TextInfo::set_ListSeparator"
 linktitle: "set_ListSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TextInfo::set_ListSeparator метод. Устанавливает разделитель списка в C++."
+description: "Метод System::Globalization::TextInfo::set_ListSeparator. Устанавливает разделитель списка в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/textinfo/set_listseparator/
@@ -19,7 +19,7 @@ virtual void System::Globalization::TextInfo::set_ListSeparator(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Разделитель списка. |
+| value | Строка | Разделитель списка. |
 
 ## См. также
 

@@ -1,10 +1,10 @@
 ---
 title: "System::Drawing::Image::set_Tag yöntemi"
 linktitle: "set_Tag"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::set_Tag yöntemi. Görüntü hakkında ek veri sağlayan bir nesneyi C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::set_Tag yöntemi. C++'ta görüntü hakkında ek veri sağlayan bir nesneyi ayarlar."
 type: docs
-weight: 2600
+weight: 2700
 url: /tr/cpp/system.drawing/image/set_tag/
 ---
 ## Image::set_Tag method

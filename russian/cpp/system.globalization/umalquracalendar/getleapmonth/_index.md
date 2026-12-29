@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::UmAlQuraCalendar::GetLeapMonth"
+title: "System::Globalization::UmAlQuraCalendar::GetLeapMonth метод"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::UmAlQuraCalendar::GetLeapMonth. Информация RTTI в C++."
+description: "System::Globalization::UmAlQuraCalendar::GetLeapMonth метод. Информация RTTI в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/umalquracalendar/getleapmonth/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## UmAlQuraCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::UmAlQuraCalendar::GetLeapMonth(int year, int era) const override

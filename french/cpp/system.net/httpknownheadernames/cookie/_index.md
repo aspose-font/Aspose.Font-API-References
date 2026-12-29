@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::Cookie"
+title: "System::Net::HttpKnownHeaderNames::Cookie champ"
 linktitle: "Cookie"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::HttpKnownHeaderNames::Cookie. Le nom d'en-tête ''Cookie'' en C++."
+description: "System::Net::HttpKnownHeaderNames::Cookie champ. Le nom d'en-tête ''Cookie'' en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net/httpknownheadernames/cookie/

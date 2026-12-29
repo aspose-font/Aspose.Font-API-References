@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType конструктор"
+title: "System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType constructor"
 linktitle: "XmlSchemaSimpleType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType конструктор. Инициализирует новый экземпляр класса XmlSchemaSimpleType в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType constructor. Инициализирует новый экземпляр класса XmlSchemaSimpleType в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemasimpletype/xmlschemasimpletype/

@@ -19,13 +19,13 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, int count, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| startIndex | int | Indice da cui iniziare la ricerca. |
+| startIndex | int | [Index](../../../system/index/) da cui iniziare la ricerca. |
 | count | int | Numero di elementi da esaminare. |
-| match | System::Predicate\<T\> | [Predicato](../../../system/predicate/) per verificare gli elementi. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) per verificare gli elementi. |
 
 ### ReturnValue
 
-Indice dell'elemento corrispondente o -1 se non trovato.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Vedi anche
 
@@ -45,12 +45,12 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, System::Pre
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| startIndex | int | Indice da cui iniziare la ricerca. |
-| match | System::Predicate\<T\> | [Predicato](../../../system/predicate/) per verificare gli elementi. |
+| startIndex | int | [Index](../../../system/index/) da cui iniziare la ricerca. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) per verificare gli elementi. |
 
 ### ReturnValue
 
-Indice dell'elemento corrispondente o -1 se non trovato.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Vedi anche
 
@@ -70,11 +70,11 @@ int System::Collections::Generic::List<T>::FindIndex(System::Predicate<T> match)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicato](../../../system/predicate/) per verificare gli elementi. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) per verificare gli elementi. |
 
 ### ReturnValue
 
-Indice dell'elemento corrispondente o -1 se non trovato.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Vedi anche
 

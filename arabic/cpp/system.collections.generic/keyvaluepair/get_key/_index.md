@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::KeyValuePair::get_Key"
+title: "System::Collections::Generic::KeyValuePair::get_Key طريقة"
 linktitle: "get_Key"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::KeyValuePair::get_Key. تحصل على المفتاح في C++."
+description: "System::Collections::Generic::KeyValuePair::get_Key طريقة. يحصل على المفتاح في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/keyvaluepair/get_key/

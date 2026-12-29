@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::set_LastWriteTimeUtc метод"
 linktitle: "set_LastWriteTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileSystemInfo::set_LastWriteTimeUtc метод. Устанавливает время последней записи сущности, представленной текущим объектом, как время UTC, в C++."
+description: "System::IO::FileSystemInfo::set_LastWriteTimeUtc метод. Устанавливает время последней записи сущности, представленной текущим объектом, в виде времени UTC в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.io/filesysteminfo/set_lastwritetimeutc/
@@ -19,7 +19,7 @@ void System::IO::FileSystemInfo::set_LastWriteTimeUtc(DateTime value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | DateTime | Объект [DateTime](../../../system/datetime/) , представляющий время, которое нужно установить как UTC‑время |
+| value | DateTime | Объект [DateTime](../../../system/datetime/) , представляющий время, которое нужно установить как UTC |
 
 ## См. также
 

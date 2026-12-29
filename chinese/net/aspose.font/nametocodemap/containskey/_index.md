@@ -1,7 +1,7 @@
 ---
 title: "NameToCodeMap.ContainsKey"
 second_title: "Aspose.Font for .NET API 参考"
-description: "NameToCodeMap 方法。若键已在映射中则返回 true"
+description: "NameToCodeMap 方法。若键已存在于映射中则返回 true"
 type: docs
 weight: 40
 url: /zh/net/aspose.font/nametocodemap/containskey/
@@ -22,7 +22,7 @@ public bool ContainsKey(string name)
 
 True 或 false。
 
-### 另见
+### 另请参阅
 
 * class [NameToCodeMap](../)
 * namespace [Aspose.Font](../../../aspose.font/)

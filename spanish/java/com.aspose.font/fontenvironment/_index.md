@@ -3,7 +3,7 @@ title: "FontEnvironment"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Proporciona información sobre el entorno y la plataforma actuales."
 type: docs
-weight: 39
+weight: 41
 url: /es/java/com.aspose.font/fontenvironment/
 ---
 **Inheritance:**
@@ -23,11 +23,11 @@ Proporciona información sobre el entorno y la plataforma actuales.
 | [getCurrent()](#getCurrent--) | Obtiene el entorno actual. |
 | [getCurrentPlatformId()](#getCurrentPlatformId--) | Obtiene el id de plataforma actual. |
 | [getFontSpecificEncodings()](#getFontSpecificEncodings--) | Almacena codificaciones específicas para fuentes conscientes del consumidor. |
-| [getStrictness()](#getStrictness--) | Algunas fuentes pueden contener datos inesperados, características no especificadas o pueden estar recortadas de forma aproximada. |
+| [getStrictness()](#getStrictness--) | Algunas fuentes pueden contener datos inesperados, características no especificadas o estar recortadas de forma aproximada. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | Algunas fuentes pueden contener datos inesperados, características no especificadas o pueden estar recortadas de forma aproximada. |
+| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | Algunas fuentes pueden contener datos inesperados, características no especificadas o estar recortadas de forma aproximada. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -93,7 +93,7 @@ public FontSpecificEncodings getFontSpecificEncodings()
 ```
 
 
-Almacena codificaciones específicas para fuentes conscientes del consumidor. Por ejemplo, PDF usa codificaciones específicas de Adobe Symbol y ZapfDingbats.
+Almacena codificaciones específicas para fuentes conscientes del consumidor. Por ejemplo, PDF utiliza codificaciones específicas de Adobe Symbol y ZapfDingbats.
 
 **Returns:**
 [FontSpecificEncodings](../../com.aspose.font/fontspecificencodings) - Specific encodings for consumer-aware Fonts.
@@ -103,7 +103,7 @@ public FontEnvironment.ParsingStrictness getStrictness()
 ```
 
 
-Algunas fuentes pueden contener datos inesperados, características no especificadas o pueden estar recortadas de forma aproximada. Se recomienda una configuración tolerante para los usuarios que desean abrir cualquier fuente sin importar la posible insuficiencia de la fuente. No se garantiza que las estructuras internas de la fuente sean consistentes. Se recomienda una configuración estricta para los usuarios que desean abrir fuentes mayormente válidas y sólidas.
+Algunas fuentes pueden contener datos inesperados, características no especificadas o estar recortadas de forma aproximada. Se recomienda una configuración tolerante para los consumidores que desean abrir cualquier fuente sin importar la posible insuficiencia de la fuente. Las estructuras internas de la fuente no garantizan ser consistentes. Se recomienda una configuración estricta para los consumidores que desean abrir principalmente fuentes válidas y sólidas.
 
 **Returns:**
 [ParsingStrictness](../../com.aspose.font/parsingstrictness) - Strictness.
@@ -139,7 +139,7 @@ public void setStrictness(FontEnvironment.ParsingStrictness value)
 ```
 
 
-Algunas fuentes pueden contener datos inesperados, características no especificadas o pueden estar recortadas de forma aproximada. Se recomienda una configuración tolerante para los usuarios que desean abrir cualquier fuente sin importar la posible insuficiencia de la fuente. No se garantiza que las estructuras internas de la fuente sean consistentes. Se recomienda una configuración estricta para los usuarios que desean abrir fuentes mayormente válidas y sólidas.
+Algunas fuentes pueden contener datos inesperados, características no especificadas o estar recortadas de forma aproximada. Se recomienda una configuración tolerante para los consumidores que desean abrir cualquier fuente sin importar la posible insuficiencia de la fuente. Las estructuras internas de la fuente no garantizan ser consistentes. Se recomienda una configuración estricta para los consumidores que desean abrir principalmente fuentes válidas y sólidas.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

@@ -1,10 +1,10 @@
 ---
-title: "System::Array::SetTemplateWeakPtr yöntemi"
+title: "System::Array::SetTemplateWeakPtr method"
 linktitle: "SetTemplateWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Array::SetTemplateWeakPtr yöntemi. Dizi, C++'ta (uygunsa) saklanan göstericileri zayıf olarak ele alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::SetTemplateWeakPtr method. C++'da dizi saklanan işaretçileri zayıf olarak ele alır (uygunsa)."
 type: docs
-weight: 4000
+weight: 4100
 url: /tr/cpp/system/array/settemplateweakptr/
 ---
 ## Array::SetTemplateWeakPtr method

@@ -1,8 +1,8 @@
 ---
 title: "System::Nullable::operator- yöntemi"
 linktitle: "operator-"
-second_title: "Aspose.Font için C++"
-description: "System::Nullable::operator- yöntemi. C++'ta nullable değerleri çıkarır."
+second_title: "Aspose.Font C++ için"
+description: "System::Nullable::operator- yöntemi. C++'da nullable değerleri çıkarır."
 type: docs
 weight: 1400
 url: /tr/cpp/system/nullable/operator-/
@@ -19,7 +19,7 @@ template<typename T1> System::Nullable<decltype(get_Value() - other.get_Value())
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Sağ operand türü. |
+| T1 | Sağ operand tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ template<typename T1,typename> Nullable<decltype(get_Value() - other)> System::N
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Sağ operand türü. |
+| T1 | Sağ operand tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -59,7 +59,6 @@ template<typename T1,typename> Nullable<decltype(get_Value() - other)> System::N
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -83,7 +82,6 @@ Boş [Nullable](../) nesnesi.
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

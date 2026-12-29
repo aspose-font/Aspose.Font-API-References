@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webclient/downloaddata/
 ## WebClient::DownloadData(const SharedPtr\<Uri\>\&) const method
 
 
-Lädt die angegebene Ressource als Byte‑Array herunter.
+Lädt die angegebene Ressource als Byte-Array herunter.
 
 ```cpp
 ByteArrayPtr System::Net::WebClient::DownloadData(const SharedPtr<Uri> &address) const
@@ -19,7 +19,7 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const SharedPtr<Uri> &address)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | const SharedPtr\<Uri\>\& | Der URI der Ressource. |
+| Adresse | const SharedPtr\<Uri\>\& | Die URI der Ressource. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Das Byte-Array, das die angeforderte Ressource enthält.
 ## WebClient::DownloadData(const String\&) const method
 
 
-Lädt die angegebene Ressource als Byte‑Array herunter.
+Lädt die angegebene Ressource als Byte-Array herunter.
 
 ```cpp
 ByteArrayPtr System::Net::WebClient::DownloadData(const String &address) const
@@ -45,7 +45,7 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const String &address) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | const String\& | Der URI der Ressource. |
+| Adresse | const String\& | Die URI der Ressource. |
 
 ### ReturnValue
 

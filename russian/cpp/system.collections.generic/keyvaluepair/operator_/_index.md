@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::KeyValuePair::operator<"
+title: "System::Collections::Generic::KeyValuePair::operator< метод"
 linktitle: "operator<"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::KeyValuePair::operator<. Заплатка для классов, наследуемых от IComparer<KeyValuePair<TKey, TValue>>, не сравнивает ничего в C++."
+description: "System::Collections::Generic::KeyValuePair::operator< метод. Заплатка для классов, наследующих IComparer<KeyValuePair<TKey, TValue>>, doesn''t сравнивает ничего в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/keyvaluepair/operator_/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/keyvaluepair/operator_/
 ## KeyValuePair::operator< method
 
 
-Заплатка для классов, наследуемых от [IComparer<KeyValuePair<TKey, TValue>>](../../icomparer/), не сравнивает ничего.
+Заплатка для классов, наследующих [IComparer<KeyValuePair<TKey, TValue>>](../../icomparer/), не сравнивает ничего.
 
 ```cpp
 bool System::Collections::Generic::KeyValuePair<TKey, TValue>::operator<(const KeyValuePair &kvp) const
@@ -27,7 +27,6 @@ bool System::Collections::Generic::KeyValuePair<TKey, TValue>::operator<(const K
 
 ## См. также
 
-* Class [KeyValuePair](../)
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

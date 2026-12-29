@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::CffPrivateDictDataProvider classe"
+title: "Aspose::Font::CffDataProviders::CffPrivateDictDataProvider class"
 linktitle: "CffPrivateDictDataProvider"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la classe Aspose::Font::CffDataProviders::CffPrivateDictDataProvider en C++."
@@ -20,7 +20,7 @@ class CffPrivateDictDataProvider : public Aspose::Font::CffDataProviders::Privat
 
 | Méthode | Description |
 | --- | --- |
-| [CffPrivateDictDataProvider](./cffprivatedictdataprovider/)(System::SharedPtr\<Cff::Internals::CffCidChildFont\>) |  |
+| [CffPrivateDictDataProvider](./cffprivatedictdataprovider/)(const System::SharedPtr\<Cff::Internals::CffCidChildFont\>\&) |  |
 ## Voir aussi
 
 * Class [PrivateDictDataProvider](../privatedictdataprovider/)

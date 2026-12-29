@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 Methode"
+title: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 method"
 linktitle: "get_IsSoap12"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 Methode. Gibt einen Wert zurück, der angibt, ob SOAP-Version 1.2 in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 method. Gibt einen Wert zurück, der anzeigt, ob die SOAP-Version 1.2 in C++ verwendet wird."
 type: docs
 weight: 1000
 url: /de/cpp/system.web.services.protocols/soapmessage/get_issoap12/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapmessage/get_issoap12/
 ## SoapMessage::get_IsSoap12 method
 
 
-Gibt einen Wert zurück, der angibt, ob SOAP‑Version 1.2 verwendet wird.
+Gibt einen Wert zurück, der angibt, ob SOAP-Version 1.2 verwendet wird.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapMessage::get_IsSoap12()
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::SoapMessage::get_IsSoap12()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob SOAP-Version 1.2 verwendet wird.
+Ein Wert, der anzeigt, ob die SOAP-Version 1.2 verwendet wird.
 
 ## Siehe auch
 

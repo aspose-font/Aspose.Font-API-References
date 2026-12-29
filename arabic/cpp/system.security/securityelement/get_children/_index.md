@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecurityElement::get_Children"
+title: "System::Security::SecurityElement::get_Children طريقة"
 linktitle: "get_Children"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::get_Children. يحصل على كائنات الأطفال للعلامة في C++."
+description: "System::Security::SecurityElement::get_Children طريقة. يحصل على كائنات الأطفال للعلامة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security/securityelement/get_children/
@@ -24,7 +24,6 @@ System::Collections::Generic::List<SecurityElement> System::Security::SecurityEl
 ## انظر أيضًا
 
 * Class [List](../../../system.collections.generic/list/)
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

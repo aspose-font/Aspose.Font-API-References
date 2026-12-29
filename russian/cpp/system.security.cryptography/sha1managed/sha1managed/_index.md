@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA1Managed::SHA1Managed конструктор"
+title: "Конструктор System::Security::Cryptography::SHA1Managed::SHA1Managed"
 linktitle: "SHA1Managed"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SHA1Managed::SHA1Managed конструктор. Конструктор на C++."
+description: "Конструктор System::Security::Cryptography::SHA1Managed::SHA1Managed. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/sha1managed/sha1managed/

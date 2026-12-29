@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WaitAny طريقة"
+title: "طريقة System::Threading::Tasks::WaitAny"
 linktitle: "WaitAny"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::WaitAny طريقة. ينتظر أيًا من كائنات Task المقدمة لإكمال التنفيذ في C++."
+description: "طريقة System::Threading::Tasks::WaitAny. تنتظر أيًا من كائنات Task المقدمة لتكتمل تنفيذها في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.threading.tasks/waitany/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/waitany/
 ## System::Threading::Tasks::WaitAny(const ArrayPtr\<TaskPtr\>\&) method
 
 
-ينتظر أيًا من كائنات [Task](../task/) المقدمة لإكمال التنفيذ.
+ينتظر أيًا من كائنات [Task](../task/) المقدمة لتكتمل تنفيذها.
 
 ```cpp
 int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks)
@@ -34,7 +34,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks)
 ## System::Threading::Tasks::WaitAny(const ArrayPtr\<TaskPtr\>\&, const CancellationToken\&) method
 
 
-ينتظر أيًا من كائنات [Task](../task/) المقدمة لإكمال التنفيذ.
+ينتظر أيًا من كائنات [Task](../task/) المقدمة لتكتمل تنفيذها.
 
 ```cpp
 int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks, const CancellationToken &cancellationToken)
@@ -44,7 +44,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks, const 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | tasks | const ArrayPtr\<TaskPtr\>\& | مصفوفة من مثيلات [Task](../task/) التي يجب الانتظار عليها. |
-| cancellationToken | const CancellationToken\& | [CancellationToken](../../system.threading/cancellationtoken/) لمراقبته أثناء انتظار إكمال المهام. |
+| cancellationToken | const CancellationToken\& | ‏[CancellationToken](../../system.threading/cancellationtoken/) لمراقبته أثناء انتظار إكمال المهام. |
 
 ### ReturnValue
 

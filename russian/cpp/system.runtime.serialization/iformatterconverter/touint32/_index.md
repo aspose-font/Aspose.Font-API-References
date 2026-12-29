@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToUInt32 метод"
+title: "System::Runtime::Serialization::IFormatterConverter::ToUInt32 method"
 linktitle: "ToUInt32"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToUInt32 метод. Преобразует значение в uint32_t в C++."
+description: "System::Runtime::Serialization::IFormatterConverter::ToUInt32 method. Преобразует значение в uint32_t в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.runtime.serialization/iformatterconverter/touint32/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/iformatterconverter/touint32/
 ## IFormatterConverter::ToUInt32 method
 
 
-Преобразует значение в uint32_t.
+Преобразует значение в тип uint32_t.
 
 ```cpp
 virtual uint32_t System::Runtime::Serialization::IFormatterConverter::ToUInt32(System::SharedPtr<Object> value)=0
@@ -19,7 +19,7 @@ virtual uint32_t System::Runtime::Serialization::IFormatterConverter::ToUInt32(S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual uint32_t System::Runtime::Serialization::IFormatterConverter::ToUInt32(S
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

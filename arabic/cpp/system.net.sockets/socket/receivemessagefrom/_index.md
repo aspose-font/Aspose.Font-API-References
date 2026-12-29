@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::Socket::ReceiveMessageFrom"
+title: "System::Net::Sockets::Socket::ReceiveMessageFrom طريقة"
 linktitle: "ReceiveMessageFrom"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::ReceiveMessageFrom. تستقبل البيانات من نقطة النهاية المحددة وتكتبها إلى مصفوفة البايتات المحددة في C++."
+description: "System::Net::Sockets::Socket::ReceiveMessageFrom طريقة. يتلقى البيانات من نقطة النهاية المحددة ويكتبها إلى مصفوفة البايت المحددة في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system.net.sockets/socket/receivemessagefrom/
@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::ArrayPtr<uint8_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags\& | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 | ipPacketInformation | IPPacketInformation\& | معامل الإخراج حيث سيتم تعيين معلومات الحزمة. |
 
 ### ReturnValue
@@ -52,11 +52,11 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::Details::ArrayV
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags\& | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 | ipPacketInformation | IPPacketInformation\& | معامل الإخراج حيث سيتم تعيين معلومات الحزمة. |
 
 ### ReturnValue
@@ -84,11 +84,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags\& | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 | ipPacketInformation | IPPacketInformation\& | معامل الإخراج حيث سيتم تعيين معلومات الحزمة. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::InsertAfter méthode"
+title: "Méthode System::Xml::XmlAttribute::InsertAfter"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::InsertAfter méthode. Insère le nœud spécifié immédiatement après le nœud de référence spécifié en C++."
+description: "Méthode System::Xml::XmlAttribute::InsertAfter. Insère le nœud spécifié immédiatement après le nœud de référence spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml/xmlattribute/insertafter/

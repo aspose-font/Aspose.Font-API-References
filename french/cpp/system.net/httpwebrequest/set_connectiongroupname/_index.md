@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::set_ConnectionGroupName méthode"
-linktitle: "définir_NomGroupeConnexion"
+linktitle: "set_ConnectionGroupName"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::set_ConnectionGroupName méthode. Définit le nom du groupe de connexion en C++."
 type: docs

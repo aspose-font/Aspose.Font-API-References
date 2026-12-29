@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Namespaces‑Methode"
+title: "System::Xml::XmlValidatingReader::get_Namespaces Methode"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_Namespaces‑Methode. Gibt einen Wert zurück, der angibt, ob Namespace-Unterstützung in C++ durchgeführt werden soll."
+description: "System::Xml::XmlValidatingReader::get_Namespaces Methode. Gibt einen Wert zurück, der angibt, ob Namespace-Unterstützung in C++ aktiviert werden soll."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml/xmlvalidatingreader/get_namespaces/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_namespaces/
 ## XmlValidatingReader::get_Namespaces method
 
 
-Gibt einen Wert zurück, der angibt, ob Namespace-Unterstützung verwendet werden soll.
+Gibt einen Wert zurück, der angibt, ob Namespace‑Unterstützung aktiviert ist.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::get_Namespaces()

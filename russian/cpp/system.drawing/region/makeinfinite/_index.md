@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Region::MakeInfinite"
+title: "System::Drawing::Region::MakeInfinite метод"
 linktitle: "MakeInfinite"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Region::MakeInfinite. Инициализирует объект региона бесконечным внутренним пространством в C++."
+description: "System::Drawing::Region::MakeInfinite метод. Инициализирует объект региона бесконечным внутренним пространством в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/region/makeinfinite/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/region/makeinfinite/
 ## Region::MakeInfinite method
 
 
-Инициализирует этот объект региона бесконечной внутренней частью.
+Инициализирует этот объект области бесконечным внутренним пространством.
 
 ```cpp
 void System::Drawing::Region::MakeInfinite()

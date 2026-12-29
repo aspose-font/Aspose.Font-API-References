@@ -18,7 +18,7 @@ public override GlyphStringId ToGlyphStringId()
 
 this
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

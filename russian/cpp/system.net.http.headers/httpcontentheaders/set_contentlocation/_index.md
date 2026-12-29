@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation(System:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<Uri\> | Значение, которое будет установлено. |
 
 ## См. также
 

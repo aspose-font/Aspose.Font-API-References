@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Host الحقل"
+title: "System::Net::HttpKnownHeaderNames::Host حقل"
 linktitle: "Host"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Host الحقل. اسم الرأس ''Host'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Host حقل. اسم الترويسة ''Host'' في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.net/httpknownheadernames/host/

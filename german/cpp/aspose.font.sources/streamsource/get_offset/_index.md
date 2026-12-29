@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/streamsource/get_offset/
 ## StreamSource::get_Offset method
 
 
-Liest den Offset innerhalb der Quelle.
+Liefert den Offset innerhalb der Quelle.
 
 ```cpp
 int64_t Aspose::Font::Sources::StreamSource::get_Offset() const

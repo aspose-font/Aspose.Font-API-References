@@ -1,9 +1,9 @@
 ---
 title: "RenderingUtils"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет вспомогательные методы для рендеринга."
 type: docs
-weight: 72
+weight: 80
 url: /ru/java/com.aspose.font/renderingutils/
 ---
 **Inheritance:**
@@ -17,10 +17,10 @@ public class RenderingUtils
 
 | Метод | Описание |
 | --- | --- |
-| [drawText(Font font, GlyphId[] glyphIds, double fontSize)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-) | Отрисовка текста в Bitmap. |
-| [drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Отрисовка текста в Bitmap. |
-| [drawText(Font font, String text, double fontSize)](#drawText-com.aspose.font.Font-java.lang.String-double-) | Отрисовка текста в Bitmap. |
-| [drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Отрисовка текста в Bitmap. |
+| [drawText(Font font, GlyphId[] glyphIds, double fontSize)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-) | Отрисовка текста в BitMap. |
+| [drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Отрисовка текста в BitMap. |
+| [drawText(Font font, String text, double fontSize)](#drawText-com.aspose.font.Font-java.lang.String-double-) | Отрисовка текста в BitMap. |
+| [drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)](#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-) | Отрисовка текста в BitMap. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
@@ -36,74 +36,74 @@ public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSiz
 ```
 
 
-Отрисовка текста в Bitmap. Возвращает результат в формате PNG в виде потока байтов.
+Отрисовка текста в BitMap. Возвращает результат в формате PNG в виде потока байтов.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Шрифт |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Текст, представленный как массив идентификаторов глифов |
-| fontSize | double | Размер шрифта |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Текст, представленный в виде массива идентификаторов глифов. |
+| fontSize | double | Размер шрифта. |
 
 **Returns:**
-java.io.InputStream — изображение в формате PNG в виде потока байтов
+java.io.InputStream - изображение в формате PNG в виде потока байтов.
 ### drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
 ```
 
 
-Отрисовка текста в Bitmap. Возвращает результат в формате PNG в виде потока байтов.
+Отрисовка текста в BitMap. Возвращает результат в формате PNG в виде потока байтов.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Шрифт |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Текст, представленный как массив идентификаторов глифов |
-| fontSize | double | Размер шрифта |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Тип межстрочного интервала. Количество пикселей или процент от высоты шрифта |
-| lineSpacingValue | int | Значение межстрочного интервала |
-| maxWidth | int | Максимальная ширина в пикселях для изображения |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Текст, представленный в виде массива идентификаторов глифов. |
+| fontSize | double | Размер шрифта. |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Тип межстрочного интервала. Количество пикселей или процент от высоты шрифта. |
+| lineSpacingValue | int | Значение межстрочного интервала. |
+| maxWidth | int | Максимальная ширина изображения в пикселях. |
 
 **Returns:**
-java.io.InputStream — изображение в формате PNG в виде потока байтов
+java.io.InputStream - изображение в формате PNG в виде потока байтов.
 ### drawText(Font font, String text, double fontSize) {#drawText-com.aspose.font.Font-java.lang.String-double-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize)
 ```
 
 
-Отрисовка текста в Bitmap.
+Отрисовка текста в BitMap.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Шрифт. |
-| text | java.lang.String | Текст. |
+| текст | java.lang.String | Текст. |
 | fontSize | double | Размер шрифта. |
 
 **Returns:**
-java.io.InputStream — PNG‑изображение с текстом в виде потока байтов.
+java.io.InputStream - PNG‑изображение с текстом в виде потока байтов.
 ### drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
 ```
 
 
-Отрисовка текста в Bitmap.
+Отрисовка текста в BitMap.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Шрифт. |
-| text | java.lang.String | Текст. |
+| текст | java.lang.String | Текст. |
 | fontSize | double | Размер шрифта. |
 | lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Тип межстрочного интервала. Количество пикселей или процент от высоты шрифта. |
 | lineSpacingValue | int | Значение межстрочного интервала. |
-| maxWidth | int | Максимальная ширина в пикселях для результирующего изображения. |
+| maxWidth | int | Максимальная ширина в пикселях результирующего изображения. |
 
 **Returns:**
-java.io.InputStream — PNG‑изображение с текстом в виде потока байтов.
+java.io.InputStream - PNG‑изображение с текстом в виде потока байтов.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

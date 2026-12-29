@@ -19,7 +19,7 @@ virtual void System::Xml::Serialization::IXmlSerializable::WriteXml(System::Shar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schreiber | System::SharedPtr\<System::Xml::XmlWriter\> | Der Stream, in den die XML-Darstellung des aktuellen Objekts geschrieben wird |
+| writer | System::SharedPtr\<System::Xml::XmlWriter\> | Der Stream, in den die XML-Darstellung des aktuellen Objekts geschrieben wird |
 
 ## Siehe auch
 

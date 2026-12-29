@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::ReplaceRange"
+title: "System::Xml::XPath::XPathNavigator::ReplaceRange طريقة"
 linktitle: "ReplaceRange"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::ReplaceRange. يستبدل نطاقًا من العقد الشقيقة من العقدة الحالية إلى العقدة المحددة في C++."
+description: "System::Xml::XPath::XPathNavigator::ReplaceRange طريقة. يستبدل نطاقًا من العقد الشقيقة من العقدة الحالية إلى العقدة المحددة في C++."
 type: docs
 weight: 6900
 url: /ar/cpp/system.xml.xpath/xpathnavigator/replacerange/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::ReplaceRange(Sh
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| lastSiblingToReplace | SharedPtr\<XPathNavigator\> | [XPathNavigator](../) موضع على العقدة الشقيقة الأخيرة في النطاق المراد استبداله. |
+| lastSiblingToReplace | SharedPtr\<XPathNavigator\> | ـ [XPathNavigator](../) موضع على العقدة الشقيقة الأخيرة في النطاق الذي سيتم استبداله. |
 
 ### ReturnValue
 
-[XmlWriter](../../../system.xml/xmlwriter/) كائن يُستخدم لتحديد نطاق الاستبدال.
+كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لتحديد نطاق الاستبدال.
 
 ## انظر أيضًا
 

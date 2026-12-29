@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::idx_get"
+title: "System::Collections::BitArray::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::idx_get. دالة جلب في C++."
+description: "System::Collections::BitArray::idx_get method. دالة جلب في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections/bitarray/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/idx_get/
 ## BitArray::idx_get method
 
 
-دالة جلب.
+دالة جالب.
 
 ```cpp
 bool System::Collections::BitArray::idx_get(int index) const
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس البت لاستخراجه. |
+| index | int | [Index](../../../system/index/) للبت المراد استخراجها. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.io/stream/beginwrite/
 ## Stream::BeginWrite method
 
 
-Startet einen asynchronen Schreibvorgang.
+Startet eine asynchrone Schreiboperation.
 
 ```cpp
 virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(System::ArrayPtr<uint8_t> buffer, int offset, int count, System::AsyncCallback callback, System::SharedPtr<System::Object> state)
@@ -19,15 +19,15 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Ein Puffer, der zu schreibende Daten enthält |
-| Offset | int | Ein 0-basierter Offset in **buffer**, der die Position angibt, ab der die zu schreibenden Daten beginnen |
-| count | int | Die Anzahl der zu schreibenden Bytes |
-| Rückruf | System::AsyncCallback | Ein Rückruf, der aufgerufen wird, wenn die Operation abgeschlossen ist |
+| Puffer | System::ArrayPtr\<uint8_t\> | Ein Puffer, der zu schreibende Daten enthält |
+| Versatz | int | Ein 0-basierter Versatz in **buffer**, der die Position angibt, ab der die zu schreibenden Daten beginnen |
+| Anzahl | int | Die Anzahl der zu schreibenden Bytes |
+| Callback | System::AsyncCallback | Ein Rückruf, der aufgerufen wird, wenn die Operation abgeschlossen ist |
 | Zustand | System::SharedPtr\<System::Object\> | Vom Benutzer bereitgestellte Daten, die verwendet werden, um jede asynchrone Schreiboperation eindeutig zu identifizieren |
 
 ### ReturnValue
 
-Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das die initiierte asynchrone Schreiboperation darstellt
+Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das die initiierte asynchrone Schreiboperation darstellt
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_FontDefinition-Methode"
+title: "Aspose::Font::Font::get_FontDefinition Methode"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Font::get_FontDefinition-Methode. Gibt die Font-Definition in C++ zurück."
+description: "Aspose::Font::Font::get_FontDefinition Methode. Ruft die Font‑Definition in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/font/get_fontdefinition/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/font/get_fontdefinition/
 ## Font::get_FontDefinition method
 
 
-Gibt die [Font](../)-Definition zurück.
+Ruft die [Font](../)‑Definition ab.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::Font::get_FontDefinition() override=0

@@ -1,16 +1,16 @@
 ---
-title: "classe System::Net::UriScheme"
+title: "System::Net::UriScheme class"
 linktitle: "UriScheme"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::UriScheme. Rappresenta lo schema per URI. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "Classe System::Net::UriScheme. Rappresenta lo schema per URI. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 3400
+weight: 3500
 url: /it/cpp/system.net/urischeme/
 ---
 ## UriScheme class
 
 
-Rappresenta lo schema per URI. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Rappresenta lo schema per URI. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class UriScheme : public System::Object
@@ -21,10 +21,10 @@ class UriScheme : public System::Object
 | Campo | Descrizione |
 | --- | --- |
 | static [Http](./http/) | Informazioni RTTI. |
-| static [Https](./https/) | La rappresentazione stringa HTTPS. |
+| static [Https](./https/) | La rappresentazione stringa di HTTPS. |
 | static [SchemeDelimiter](./schemedelimiter/) | La stringa che rappresenta il delimitatore dello schema. |
-| static [Ws](./ws/) | La rappresentazione stringa WS. |
-| static [Wss](./wss/) | La rappresentazione stringa WSS. |
+| static [Ws](./ws/) | La rappresentazione stringa di WS. |
+| static [Wss](./wss/) | La rappresentazione stringa di WSS. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

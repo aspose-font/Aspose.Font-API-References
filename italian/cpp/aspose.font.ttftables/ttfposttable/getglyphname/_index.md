@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphName method"
+title: "Metodo Aspose::Font::TtfTables::TtfPostTable::GetGlyphName"
 linktitle: "GetGlyphName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphName method. Ottiene il nome del glifo tramite l'indice del glifo in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfPostTable::GetGlyphName. Restituisce il nome del glifo in base all'indice del glifo in C++."
 type: docs
 weight: 1500
 url: /it/cpp/aspose.font.ttftables/ttfposttable/getglyphname/
@@ -23,7 +23,7 @@ System::String Aspose::Font::TtfTables::TtfPostTable::GetGlyphName(uint32_t glyp
 
 ### ReturnValue
 
-Nome del glifo. Quando non è fornita alcuna informazione sul nome PostScript per i glifi in questo file di font, restituisce null.
+Nome del glifo. Quando non viene fornita alcuna informazione sul nome PostScript per i glifi in questo file di carattere, restituisce null.
 
 ## Vedi anche
 

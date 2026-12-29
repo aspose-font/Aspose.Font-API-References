@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/soap12/code/rpcbadargumentssubcode/
 ## RpcBadArgumentsSubcode field
 
 
-Строковое представление кода 'BadArguments' версии SOAP 1.2.
+Строковое представление кода SOAP версии 1.2 'BadArguments'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::RpcBadArgumentsSubcode

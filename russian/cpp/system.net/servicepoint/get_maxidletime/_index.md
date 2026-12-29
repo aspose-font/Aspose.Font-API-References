@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepoint/get_maxidletime/
 ## ServicePoint::get_MaxIdleTime method
 
 
-Получает количество времени в миллисекундах, после которого простаивающее соединение будет закрыто.
+Получает количество времени в миллисекундах, после которого простоявшее соединение будет закрыто.
 
 ```cpp
 int32_t System::Net::ServicePoint::get_MaxIdleTime()

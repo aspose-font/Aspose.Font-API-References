@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_keycollection/virtualizebeginiterator/
 ## _KeyCollection::virtualizeBeginIterator method
 
 
-Liefert die Implementierung des begin‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<TKey> * System::Collections::Generic::_KeyCollection<Dict>::virtualizeBeginIterator() override

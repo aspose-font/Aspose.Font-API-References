@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::ToString метод"
+title: "Метод System::Collections::Specialized::BitVector32::Section::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::BitVector32::Section::ToString метод. Преобразует значение, представленное текущим объектом, в строку в C++."
+description: "Метод System::Collections::Specialized::BitVector32::Section::ToString. Преобразует значение, представленное текущим объектом, в строку в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.specialized/bitvector32/section/tostring/
@@ -35,7 +35,7 @@ static String System::Collections::Specialized::BitVector32::Section::ToString(B
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | BitVector32::Section | объект для преобразования |
+| value | BitVector32::Section | объект для преобразования |
 
 ## См. также
 

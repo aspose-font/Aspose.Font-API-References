@@ -1,5 +1,5 @@
 ---
-title: "méthode System::GC::GetTotalMemory"
+title: "System::GC::GetTotalMemory méthode"
 linktitle: "GetTotalMemory"
 second_title: "Aspose.Font pour C++"
 description: "System::GC::GetTotalMemory méthode. Retourne le nombre d'octets de mémoire privée actuellement allouée par le processus en cours en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system/gc/gettotalmemory/
 ## GC::GetTotalMemory method
 
 
-Renvoie le nombre d'octets de mémoire privée actuellement alloués par le processus en cours.
+Retourne le nombre d'octets de mémoire privée actuellement alloués par le processus en cours.
 
 ```cpp
 static int64_t System::GC::GetTotalMemory(bool force_full_collection)
@@ -23,7 +23,7 @@ static int64_t System::GC::GetTotalMemory(bool force_full_collection)
 
 ### ReturnValue
 
-Le nombre d'octets de mémoire privée actuellement allouée par le processus en cours.
+Le nombre d'octets de mémoire privée actuellement alloués par le processus en cours.
 
 ## Voir aussi
 

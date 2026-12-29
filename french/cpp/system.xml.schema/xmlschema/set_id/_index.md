@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Xml::Schema::XmlSchema::set_Id"
-linktitle: "définir_Id"
+linktitle: "set_Id"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchema::set_Id. Définit l'ID chaîne en C++."
+description: "Méthode System::Xml::Schema::XmlSchema::set_Id. Définit l’ID chaîne en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.xml.schema/xmlschema/set_id/

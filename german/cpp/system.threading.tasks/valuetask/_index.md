@@ -25,7 +25,7 @@ class ValueTask : public System::IEquatable<ValueTask>,
 | [ConfigureAwait](./configureawait/)(bool) const | Konfiguriert einen Awaiter für diese Aufgabe. |
 | [Equals](./equals/)(ValueTask) override | Bestimmt, ob diese Instanz einer anderen [ValueTask](./)-Instanz entspricht. |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Bestimmt, ob diese Instanz einem anderen Objekt entspricht. |
-| [get_IsCanceled](./get_iscanceled/)() const | Gibt einen Wert zurück, der angibt, ob die Aufgabe wegen Abbruch beendet wurde. |
+| [get_IsCanceled](./get_iscanceled/)() const | Gibt einen Wert zurück, der angibt, ob die Aufgabe aufgrund einer Stornierung beendet wurde. |
 | [get_IsCompleted](./get_iscompleted/)() const | Gibt einen Wert zurück, der angibt, ob die Aufgabe abgeschlossen ist. |
 | [get_IsCompletedSuccessfully](./get_iscompletedsuccessfully/)() const | Gibt einen Wert zurück, der angibt, ob die Aufgabe erfolgreich abgeschlossen wurde. |
 | [get_IsFaulted](./get_isfaulted/)() const | Gibt einen Wert zurück, der angibt, ob die Aufgabe aufgrund einer nicht behandelten Ausnahme beendet wurde. |
@@ -33,7 +33,7 @@ class ValueTask : public System::IEquatable<ValueTask>,
 | [operator!=](./operator!=/)(const ValueTask\&) const | Ungleichheitsoperator für [ValueTask](./). |
 | [operator==](./operator==/)(const ValueTask\&) const | Gleichheitsoperator für [ValueTask](./). |
 | [ValueTask](./valuetask/)() | Konstruiert ein leeres, nicht initialisiertes [ValueTask](./). |
-| [ValueTask](./valuetask/)(const TaskPtr\&) | Konstruiert ein [ValueTask](./) aus einem Shared Pointer zu einem [Task](../task/). |
+| [ValueTask](./valuetask/)(const TaskPtr\&) | Konstruiert ein [ValueTask](./) aus einem gemeinsam genutzten Zeiger auf einen [Task](../task/). |
 ## Siehe auch
 
 * Class [IEquatable](../../system/iequatable/)

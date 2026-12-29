@@ -2,7 +2,7 @@
 title: "System::Drawing::Size::get_Width метод"
 linktitle: "get_Width"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Size::get_Width метод. Возвращает значение ширины, представленной текущим объектом в C++."
+description: "System::Drawing::Size::get_Width метод. Возвращает значение ширины, представленной текущим объектом, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/size/get_width/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/get_width/
 ## Size::get_Width method
 
 
-Возвращает значение ширины, представленное текущим объектом.
+Возвращает значение ширины, представленной текущим объектом.
 
 ```cpp
 int System::Drawing::Size::get_Width() const

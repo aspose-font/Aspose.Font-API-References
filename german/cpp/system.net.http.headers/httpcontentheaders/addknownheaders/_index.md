@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::AddKnownHeaders method"
+title: "System::Net::Http::Headers::HttpContentHeaders::AddKnownHeaders Methode"
 linktitle: "AddKnownHeaders"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::AddKnownHeaders method. Fügt die bekannten Header zur angegebenen Sammlung in C++ hinzu."
+description: "System::Net::Http::Headers::HttpContentHeaders::AddKnownHeaders Methode. Fügt die bekannten Header zur angegebenen Sammlung in C++ hinzu."
 type: docs
 weight: 2100
 url: /de/cpp/system.net.http.headers/httpcontentheaders/addknownheaders/

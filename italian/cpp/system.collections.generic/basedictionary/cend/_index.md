@@ -19,7 +19,7 @@ stl_const_iterator System::Collections::Generic::BaseDictionary<Map>::cend() con
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico const-qualificato posizionato dopo l'ultimo elemento della collezione.
+Un iteratore che punta all'elemento teorico const-qualificato posizionato dopo l'elemento finale della collezione.
 
 ## Vedi anche
 

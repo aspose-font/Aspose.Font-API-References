@@ -1,9 +1,9 @@
 ---
 title: "FontException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine allgemeine, mit der Font-Verarbeitung verbundene Ausnahme dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine allgemeine Font‑Verarbeitungs‑Ausnahme dar."
 type: docs
-weight: 40
+weight: 42
 url: /de/java/com.aspose.font/fontexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontException extends IllegalStateException
 ```
 
-Stellt eine allgemeine, mit der Font-Verarbeitung verbundene Ausnahme dar.
+Stellt eine allgemeine Font‑Verarbeitungs‑Ausnahme dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [FontException()](#FontException--) | Initialisiert ein neues  FontException  Objekt. |
-| [FontException(String message)](#FontException-java.lang.String-) | Initialisiert ein neues  FontException  Objekt. |
-| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues  FontException  Objekt. |
+| [FontException()](#FontException--) | Initialisiert ein neues FontException-Objekt. |
+| [FontException(String message)](#FontException-java.lang.String-) | Initialisiert ein neues FontException-Objekt. |
+| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontException-Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -51,7 +51,7 @@ public FontException()
 ```
 
 
-Initialisiert ein neues  FontException  Objekt.
+Initialisiert ein neues FontException-Objekt.
 
 ### FontException(String message) {#FontException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontException(String message)
 ```
 
 
-Initialisiert ein neues  FontException  Objekt.
+Initialisiert ein neues FontException-Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -72,7 +72,7 @@ public FontException(String message, RuntimeException innerException)
 ```
 
 
-Initialisiert ein neues  FontException  Objekt.
+Initialisiert ein neues FontException-Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

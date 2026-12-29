@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Multiply méthode"
+title: "Méthode System::Drawing::Drawing2D::Matrix::Multiply"
 linktitle: "Multiplier"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::Multiply méthode. Multiplie la matrice représentée par l'objet actuel par la matrice spécifiée en C++."
+description: "System::Drawing::Drawing2D::Matrix::Multiply method. Multiplie la matrice représentée par l'objet actuel par la matrice spécifiée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing.drawing2d/matrix/multiply/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/multiply/
 ## Matrix::Multiply(const SharedPtr\<Matrix\>\&) method
 
 
-Multiplie la matrice représentée par l’objet actuel par la matrice spécifiée.
+Multiplie la matrice représentée par l'objet actuel par la matrice spécifiée.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Multiply(const SharedPtr<Matrix> &matrix)
@@ -25,13 +25,12 @@ void System::Drawing::Drawing2D::Matrix::Multiply(const SharedPtr<Matrix> &matri
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../)
-* Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Matrix::Multiply(const SharedPtr\<Matrix\>\&, MatrixOrder) method
 
 
-Multiplie la matrice représentée par l’objet actuel par la matrice spécifiée.
+Multiplie la matrice représentée par l'objet actuel par la matrice spécifiée.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Multiply(const SharedPtr<Matrix> &matrix, MatrixOrder order)
@@ -46,7 +45,6 @@ void System::Drawing::Drawing2D::Matrix::Multiply(const SharedPtr<Matrix> &matri
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Matrix](../)
 * Enum [MatrixOrder](../../matrixorder/)
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)

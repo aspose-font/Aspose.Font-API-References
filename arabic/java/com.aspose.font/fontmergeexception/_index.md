@@ -1,9 +1,9 @@
 ---
 title: "FontMergeException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء دمج Font."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء دمج الخط."
 type: docs
-weight: 43
+weight: 45
 url: /ar/java/com.aspose.font/fontmergeexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontMergeException extends FontException
 ```
 
-يمثل استثناء دمج الخطوط. قد يُرمى الاستثناء في حالة حدوث أخطاء أثناء دمج الخطوط.
-## المنشئات
+يمثل استثناء دمج الخطوط. قد يتم رمي الاستثناء في حالة حدوث أخطاء أثناء دمج الخطوط.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [FontMergeException()](#FontMergeException--) | يُهيئ كائن  FontMergeException  جديد. |
-| [FontMergeException(String message)](#FontMergeException-java.lang.String-) | يُهيئ كائن  FontMergeException  جديد. |
-| [FontMergeException(String message, RuntimeException innerException)](#FontMergeException-java.lang.String-java.lang.RuntimeException-) | يُهيئ كائن  FontMergeException  جديد. |
+| [FontMergeException()](#FontMergeException--) | يُهيئ كائن FontMergeException جديد. |
+| [FontMergeException(String message)](#FontMergeException-java.lang.String-) | يُهيئ كائن FontMergeException جديد. |
+| [FontMergeException(String message, RuntimeException innerException)](#FontMergeException-java.lang.String-java.lang.RuntimeException-) | يُهيئ كائن FontMergeException جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public FontMergeException()
 ```
 
 
-يُهيئ كائن  FontMergeException  جديد.
+يُهيئ كائن FontMergeException جديد.
 
 ### FontMergeException(String message) {#FontMergeException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public FontMergeException(String message)
 ```
 
 
-يُهيئ كائن  FontMergeException  جديد.
+يُهيئ كائن FontMergeException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### FontMergeException(String message, RuntimeException innerException) {#FontMergeException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public FontMergeException(String message, RuntimeException innerException)
 ```
 
 
-يُهيئ كائن  FontMergeException  جديد.
+يُهيئ كائن FontMergeException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

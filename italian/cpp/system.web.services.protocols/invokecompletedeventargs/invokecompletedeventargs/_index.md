@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs costruttore"
+title: "Costruttore System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs"
 linktitle: "InvokeCompletedEventArgs"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs costruttore. Costruisce una nuova istanza in C++."
+description: "Costruttore System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services.protocols/invokecompletedeventargs/invokecompletedeventargs/
@@ -19,7 +19,7 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| errore | Exception | Qualsiasi errore che si è verificato durante un'operazione asincrona. |
+| errore | Exception | Qualsiasi errore verificatosi durante un'operazione asincrona. |
 | annullato | bool | Un valore che indica se un'operazione asincrona è annullata. |
 | userState | System::SharedPtr\<Object\> | L'oggetto di stato opzionale fornito dall'utente passato al metodo [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
 | risultati | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Una raccolta di risultati di operazioni asincrone. |
@@ -28,7 +28,6 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 
 * Typedef [Exception](../../../system/exception/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)

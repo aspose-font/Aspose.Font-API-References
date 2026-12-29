@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaInference::InferSchema"
+title: "System::Xml::Schema::XmlSchemaInference::InferSchema méthode"
 linktitle: "InferSchema"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInference::InferSchema méthode. Infère un schéma XML Schema Definition Language (XSD) à partir du document XML contenu dans l'objet XmlReader spécifié en C++."
+description: "System::Xml::Schema::XmlSchemaInference::InferSchema méthode. Déduit un schéma XML Schema Definition Language (XSD) à partir du document XML contenu dans l'objet XmlReader spécifié en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemainference/inferschema/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemainference/inferschema/
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&) method
 
 
-Infère un schéma XML [Schema](../../) Definition Language (XSD) à partir du document XML contenu dans l'objet [XmlReader](../../../system.xml/xmlreader/) spécifié.
+Déduit un schéma XML [Schema](../../) Definition Language (XSD) à partir du document XML contenu dans l'objet [XmlReader](../../../system.xml/xmlreader/) spécifié.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 
 ### ReturnValue
 
-Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas inférés.
+Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas déduits.
 
 ## Voir aussi
 
@@ -36,7 +36,7 @@ Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas inférés.
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&, SharedPtr\<XmlSchemaSet\>) method
 
 
-Infère un schéma XML [Schema](../../) Definition Language (XSD) à partir du document XML contenu dans l'objet [XmlReader](../../../system.xml/xmlreader/) spécifié, et affine le schéma inféré en utilisant un schéma existant dans l'objet [XmlSchemaSet](../../xmlschemaset/) spécifié avec le même espace de noms cible.
+Déduit un schéma XML [Schema](../../) Definition Language (XSD) à partir du document XML contenu dans l'objet [XmlReader](../../../system.xml/xmlreader/) spécifié, et affine le schéma déduit en utilisant un schéma existant dans l'objet [XmlSchemaSet](../../xmlschemaset/) spécifié avec le même espace de noms cible.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument, SharedPtr<XmlSchemaSet> schemas)
@@ -50,7 +50,7 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 
 ### ReturnValue
 
-Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas inférés.
+Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas déduits.
 
 ## Voir aussi
 

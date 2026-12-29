@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentType::get_Notations metodo"
 linktitle: "get_Notations"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocumentType::get_Notations metodo. Restituisce la raccolta di nodi XmlNotation presenti nella dichiarazione del tipo di documento in C++."
+description: "System::Xml::XmlDocumentType::get_Notations metodo. Restituisce la raccolta dei nodi XmlNotation presenti nella dichiarazione del tipo di documento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmldocumenttype/get_notations/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocumenttype/get_notations/
 ## XmlDocumentType::get_Notations method
 
 
-Restituisce la raccolta di nodi [XmlNotation](../../xmlnotation/) presenti nella dichiarazione del tipo di documento.
+Restituisce la raccolta dei nodi [XmlNotation](../../xmlnotation/) presenti nella dichiarazione del tipo di documento.
 
 ```cpp
 SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Notations()

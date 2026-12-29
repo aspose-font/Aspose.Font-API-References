@@ -1,8 +1,8 @@
 ---
-title: "System::String::String конструктор"
-linktitle: "String"
+title: "Конструктор System::String::String"
+linktitle: "Строка"
 second_title: "Aspose.Font для C++"
-description: "System::String::String конструктор. Конструктор по умолчанию. Создаёт объект строки, который считается null в C++."
+description: "Конструктор System::String::String. Конструктор по умолчанию. Создаёт объект строки, который считается null в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/string/string/
@@ -74,7 +74,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 | --- | --- | --- |
 | arr | const ArrayPtr\<char16_t\>\& | Массив символов. |
 | смещение | int | Индекс начала подмассива. |
-| len | int | Длина подпоследовательности. |
+| len | int | Длина подмассива. |
 
 ## См. также
 
@@ -85,7 +85,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 ## String::String(const char *, int) constructor
 
 
-Создаёт строку из указателя на символьную строку и явной длины.
+Создаёт строку из указателя на строку символов и явной длины.
 
 ```cpp
 System::String::String(const char *str, int length)
@@ -105,7 +105,7 @@ System::String::String(const char *str, int length)
 ## String::String(const char16_t *, int) constructor
 
 
-Создаёт строку из указателя на символьную строку и явной длины.
+Создаёт строку из указателя на строку символов и явной длины.
 
 ```cpp
 System::String::String(const char16_t *str, int length)
@@ -125,7 +125,7 @@ System::String::String(const char16_t *str, int length)
 ## String::String(const char16_t *, int, int) constructor
 
 
-Создаёт строку из указателя на символьную строку, начиная с позиции, используя длину.
+Создаёт строку из указателя на строку символов, начиная с позиции, используя длину.
 
 ```cpp
 System::String::String(const char16_t *str, int start, int length)
@@ -135,7 +135,7 @@ System::String::String(const char16_t *str, int start, int length)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const char16_t * | [String](../) указатель, может быть литералом или массивом. |
-| начало | int | Начальная позиция. |
+| start | int | Начальная позиция. |
 | length | int | [String](../) длина. |
 
 ## См. также
@@ -179,6 +179,26 @@ System::String::String(const codeporting_icu::UnicodeString &str)
 
 ## См. также
 
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::String(const ReadOnlySpan\<char16_t\>\&) constructor
+
+
+Инициализирует новый экземпляр класса [System.String](../) символами Unicode, указанными в заданном только для чтения диапазоне.
+
+```cpp
+System::String::String(const ReadOnlySpan<char16_t> &value)
+```
+
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | const ReadOnlySpan\<char16_t\>\& | Только для чтения диапазон символов Unicode. |
+
+## См. также
+
+* Class [ReadOnlySpan](../../readonlyspan/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -275,13 +295,12 @@ System::String::String(const String &str)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) constructor
 
 
-Создаёт строку на основе указателя на символьную строку. Рассматривает указанную строку как нуль-терминированную в UTF8, вычисляет длину целевой строки по нулевому символу.
+Создаёт строку на основе указателя на строку символов. Рассматривает указываемую строку как нуль-терминированную в UTF8, вычисляет длину целевой строки по нулевому символу.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char>::value>::type *=nullptr)
@@ -290,7 +309,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Указатель на строку символов. |
+| value | const T\& | Указатель на строку символов. |
 
 ## См. также
 
@@ -300,7 +319,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) constructor
 
 
-Создаёт строку на основе указателя на символьную строку. Рассматривает указанную строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу.
+Создаёт строку на основе указателя на строку символов. Рассматривает указываемую строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char16_t>::value>::type *=nullptr)
@@ -309,7 +328,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Указатель на строку символов. |
+| value | const T\& | Указатель на строку символов. |
 
 ## См. также
 
@@ -319,7 +338,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) constructor
 
 
-Создаёт строку на основе указателя на широкую символьную строку. Рассматривает указанную строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования.
+Создаёт строку на основе указателя на широкую строку символов. Рассматривает указываемую строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, wchar_t>::value>::type *=nullptr)
@@ -328,7 +347,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Указатель на строку символов. |
+| value | const T\& | Указатель на строку символов. |
 
 ## См. также
 
@@ -351,7 +370,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | nullptr |
+| value | const T\& | nullptr |
 
 ## См. также
 
@@ -361,7 +380,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const wchar_t *, int) constructor
 
 
-Создаёт строку из указателя на широкую символьную строку и явной длины. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования.
+Создаёт строку из указателя на широкую строку символов и явной длины. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования.
 
 ```cpp
 System::String::String(const wchar_t *str, int length)
@@ -414,7 +433,6 @@ System::String::String(String &&str) noexcept
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

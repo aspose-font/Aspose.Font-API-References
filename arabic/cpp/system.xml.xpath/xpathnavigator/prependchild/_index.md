@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::PrependChild"
+title: "System::Xml::XPath::XPathNavigator::PrependChild method"
 linktitle: "PrependChild"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::PrependChild. تُرجع كائن XmlWriter يُستخدم لإنشاء عقدة فرعية جديدة في بداية قائمة العقد الفرعية للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::PrependChild method. Returns an XmlWriter object used to create a new child node at the beginning of the list of child nodes of the current node in C++."
 type: docs
 weight: 6600
 url: /ar/cpp/system.xml.xpath/xpathnavigator/prependchild/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/prependchild/
 ## XPathNavigator::PrependChild() method
 
 
-تُرجع كائنًا من نوع [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقدة فرعية جديدة في بداية قائمة العقد الفرعية للعقدة الحالية.
+Returns an [XmlWriter](../../../system.xml/xmlwriter/) object used to create a new child node at the beginning of the list of child nodes of the current node.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
 
 ### ReturnValue
 
-كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقدة فرعية جديدة في بداية قائمة العقد الفرعية للعقدة الحالية.
+An [XmlWriter](../../../system.xml/xmlwriter/) object used to create a new child node at the beginning of the list of child nodes of the current node.
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
 ## XPathNavigator::PrependChild(SharedPtr\<XmlReader\>) method
 
 
-ينشئ عقدة فرعية جديدة في بداية قائمة العقد الفرعية للعقدة الحالية باستخدام محتويات XML لكائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
+Creates a new child node at the beginning of the list of child nodes of the current node using the XML contents of the [XmlReader](../../../system.xml/xmlreader/) object specified.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReader> newChild)
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReade
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضّح على بيانات XML للعقدة الابن الجديدة. |
+| newChild | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضع على بيانات XML للعقدة الفرعية الجديدة. |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReade
 ## XPathNavigator::PrependChild(SharedPtr\<XPathNavigator\>) method
 
 
-ينشئ عقدة فرعية جديدة في بداية قائمة العقد الفرعية للعقدة الحالية باستخدام العقد الموجودة في كائن [XPathNavigator](../) المحدد.
+Creates a new child node at the beginning of the list of child nodes of the current node using the nodes in the [XPathNavigator](../) object specified.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNavigator> newChild)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNav
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضعه على العقدة التي ستُضاف كعقدة فرعية جديدة. |
+| newChild | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضع على العقدة التي ستُضاف كعقدة فرعية جديدة. |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(String newChild)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | String | سلسلة بيانات XML للعقدة الفرعية الجديدة. |
+| newChild | سلسلة | سلسلة بيانات XML للعقدة الفرعية الجديدة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::DataRelation::get_ParentTable"
+title: "System::Data::DataRelation::get_ParentTable metodo"
 linktitle: "get_ParentTable"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::DataRelation::get_ParentTable. Informazioni RTTI in C++."
+description: "System::Data::DataRelation::get_ParentTable metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/datarelation/get_parenttable/
@@ -19,11 +19,11 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Paren
 
 ### ReturnValue
 
-Oggetto Table.
+Oggetto tabella.
 ## Osservazioni
 
 
-Ottiene le informazioni della tabella genitore.
+Ottiene le informazioni della tabella padre.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

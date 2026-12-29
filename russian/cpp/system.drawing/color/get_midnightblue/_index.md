@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_MidnightBlue метод"
 linktitle: "get_MidnightBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_MidnightBlue метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF191970 в C++."
+description: "System::Drawing::Color::get_MidnightBlue метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF191970 в C++."
 type: docs
 weight: 11200
 url: /ru/cpp/system.drawing/color/get_midnightblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MidnightBlue()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

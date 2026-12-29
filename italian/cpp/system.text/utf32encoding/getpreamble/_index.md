@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::UTF32Encoding::GetPreamble"
+title: "System::Text::UTF32Encoding::GetPreamble metodo"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::UTF32Encoding::GetPreamble. Ottiene il preambolo della pagina di codice in C++."
+description: "System::Text::UTF32Encoding::GetPreamble metodo. Ottieni il preambolo della pagina di codice in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.text/utf32encoding/getpreamble/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/utf32encoding/getpreamble/
 ## UTF32Encoding::GetPreamble method
 
 
-Ottiene il preambolo della pagina di codice.
+Ottieni il preambolo della pagina di codice.
 
 ```cpp
 ArrayPtr<uint8_t> System::Text::UTF32Encoding::GetPreamble() override

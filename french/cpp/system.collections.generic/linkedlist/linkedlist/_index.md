@@ -33,7 +33,7 @@ System::Collections::Generic::LinkedList<T>::LinkedList(const SharedPtr<IEnumera
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| collection | const SharedPtr\<IEnumerable\<T\>\>\& | Collection à partir de laquelle copier les données. |
+| collection | const SharedPtr\<IEnumerable\<T\>\>\& | Collection dont il faut copier les données. |
 
 ## Voir aussi
 

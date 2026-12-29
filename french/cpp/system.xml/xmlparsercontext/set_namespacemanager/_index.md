@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_NamespaceManager méthode"
+title: "System::Xml::XmlParserContext::set_NamespaceManager method"
 linktitle: "set_NamespaceManager"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlParserContext::set_NamespaceManager méthode. Définit le XmlNamespaceManager en C++."
+description: "System::Xml::XmlParserContext::set_NamespaceManager method. Définit le XmlNamespaceManager en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml/xmlparsercontext/set_namespacemanager/

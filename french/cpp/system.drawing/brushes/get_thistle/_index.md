@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_Thistle"
-linktitle: "obtenir_Thistle"
+title: "System::Drawing::Brushes::get_Thistle méthode"
+linktitle: "get_Thistle"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_Thistle. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFD8BFD8 en C++."
+description: "System::Drawing::Brushes::get_Thistle méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFD8BFD8 en C++."
 type: docs
 weight: 13200
 url: /fr/cpp/system.drawing/brushes/get_thistle/

@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::operator== Methode. Vergleicht zwei Schlüssel-Wert-Paare mit ''equals''-Semantik. Verwendet den Operator == oder die EqualsTo-Methode für sowohl Schlüssel als auch Werte, je nachdem, was in C++ definiert ist."
+description: "System::Collections::Generic::operator== Methode. Vergleicht zwei Schlüssel‑Wert‑Paare anhand der ''equals''‑Semantik. Verwendet den Operator == oder die EqualsTo‑Methode für Schlüssel und Werte, je nachdem, was in C++ definiert ist."
 type: docs
-weight: 5600
+weight: 6100
 url: /de/cpp/system.collections.generic/operator==/
 ---
 ## System::Collections::Generic::operator== method
 
 
-Vergleicht zwei Schlüssel-Wert-Paare mit 'equals'-Semantik. Verwendet den Operator == oder die EqualsTo-Methode für sowohl Schlüssel als auch Werte, je nachdem, was definiert ist.
+Vergleicht zwei Schlüssel‑Wert‑Paare anhand der 'equals'‑Semantik. Verwendet den Operator == oder die EqualsTo‑Methode für Schlüssel und Werte, je nachdem, was definiert ist.
 
 ```cpp
 template<typename TKey,typename TValue> bool System::Collections::Generic::operator==(const KeyValuePair<TKey, TValue> &left, const KeyValuePair<TKey, TValue> &right)
@@ -24,8 +24,8 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| links | const KeyValuePair\<TKey, TValue\>\& | LHS-Operand. |
-| rechts | const KeyValuePair\<TKey, TValue\>\& | RHS-Operand. |
+| links | const KeyValuePair\<TKey, TValue\>\& | LHS‑Operand. |
+| rechts | const KeyValuePair\<TKey, TValue\>\& | RHS‑Operand. |
 
 ### ReturnValue
 

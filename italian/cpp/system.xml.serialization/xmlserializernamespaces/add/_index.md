@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::Add metodo"
-linktitle: "Add"
+title: "Metodo System::Xml::Serialization::XmlSerializerNamespaces::Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::Add metodo. Aggiunge una coppia prefisso e namespace a un oggetto Serialization::XmlSerializerNamespaces in C++."
+description: "Metodo System::Xml::Serialization::XmlSerializerNamespaces::Add. Aggiunge una coppia prefisso e namespace a un oggetto Serialization::XmlSerializerNamespaces in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.serialization/xmlserializernamespaces/add/
@@ -19,8 +19,8 @@ void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &pref
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso associato a un namespace XML. |
-| ns | const String\& | Un namespace XML. |
+| prefisso | const String\\& | Il prefisso associato a un namespace XML. |
+| ns | const String\\& | Un namespace XML. |
 
 ## Vedi anche
 

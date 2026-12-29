@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::Load Methode"
-linktitle: "Load"
+title: "inStream"
+linktitle: "SharedPtr\\<IO::Stream\\>"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::Load Methode. Lädt das XML‑Dokument aus dem angegebenen Stream in C++."
+description: "Der Stream, der das zu ladende XML‑Dokument enthält."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmldocument/load/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocument/load/
 ## XmlDocument::Load(SharedPtr\<IO::Stream\>) method
 
 
-Lädt das XML-Dokument aus dem angegebenen Stream.
+Lädt das XML-Dokument vom angegebenen Stream.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| inStream | SharedPtr\<IO::Stream\> | Der Stream, der das zu ladende XML‑Dokument enthält. |
+| inStream | SharedPtr\<IO::Stream\> | Der Stream, der das XML-Dokument zum Laden enthält. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
 ## XmlDocument::Load(SharedPtr\<IO::TextReader\>) method
 
 
-Lädt das XML-Dokument aus dem angegebenen TextReader.
+Lädt das XML-Dokument vom angegebenen TextReader.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| txtReader | SharedPtr\<IO::TextReader\> | Der TextReader, der verwendet wird, um die XML‑Daten in das Dokument einzulesen. |
+| txtReader | SharedPtr\<IO::TextReader\> | Der TextReader, der verwendet wird, um die XML-Daten in das Dokument einzulesen. |
 
 ## Siehe auch
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
 ## XmlDocument::Load(SharedPtr\<XmlReader\>) method
 
 
-Lädt das XML‑Dokument aus dem angegebenen [XmlReader](../../xmlreader/).
+Lädt das XML-Dokument aus dem angegebenen [XmlReader](../../xmlreader/).
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
@@ -61,7 +61,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| reader | SharedPtr\<XmlReader\> | Der [XmlReader](../../xmlreader/) wird verwendet, um die XML‑Daten in das Dokument einzulesen. |
+| reader | SharedPtr\<XmlReader\> | Der [XmlReader](../../xmlreader/) wird verwendet, um die XML-Daten in das Dokument zu speisen. |
 
 ## Siehe auch
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XmlDocument::Load(String filename)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | String | URL für die Datei, die das zu ladende XML‑Dokument enthält. Die URL kann entweder eine lokale Datei oder eine HTTP‑URL (eine [Web](../../../system.web/) Adresse) sein. |
+| filename | String | URL für die Datei, die das zu ladende XML-Dokument enthält. Die URL kann entweder eine lokale Datei oder eine HTTP-URL (eine [Web](../../../system.web/)-Adresse) sein. |
 
 ## Siehe auch
 

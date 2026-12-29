@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::end"
+title: "System::Array::end metodo"
 linktitle: "end"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::end. Restituisce un iteratore all'elemento successivo all'ultimo elemento del contenitore qualificato come const. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
+description: "Metodo System::Array::end. Restituisce un iteratore all'elemento che segue l'ultimo elemento del contenitore qualificato come const. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/array/end/
@@ -19,7 +19,7 @@ const_iterator System::Array<T>::end() const noexcept
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico posizionato dopo l'ultimo elemento del contenitore qualificato const.
+Un iteratore che punta all'elemento teorico posizionato dopo l'ultimo elemento del contenitore qualificato come const.
 
 ## Vedi anche
 

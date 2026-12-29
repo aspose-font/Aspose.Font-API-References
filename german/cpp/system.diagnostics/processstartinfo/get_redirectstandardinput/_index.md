@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/get_redirectstandardinput/
 ## ProcessStartInfo::get_RedirectStandardInput method
 
 
-Liest die RedirectStandardInput-Eigenschaft.
+Liest RedirectStandardInput-Eigenschaft.
 
 ```cpp
 bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput() const
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput() const
 
 ### ReturnValue
 
-Wenn true, wird die Standardeingabe umgeleitet, andernfalls false.
+Wenn true, wird die Standardeingabe umgeleitet, sonst false.
 
 ## Siehe auch
 

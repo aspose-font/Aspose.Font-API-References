@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::RemoveAt yöntemi"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollection::RemoveAt yöntemi. C++'da belirtilen konumdaki öğeyi kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollection::RemoveAt yöntemi. C++'de belirtilen konumdaki öğeyi kaldırır."
 type: docs
 weight: 2300
 url: /tr/cpp/system.collections.specialized/stringcollection/removeat/
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::RemoveAt(int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin kaldırılacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi kaldırmak için. |
 
 ## Ayrıca Bakınız
 

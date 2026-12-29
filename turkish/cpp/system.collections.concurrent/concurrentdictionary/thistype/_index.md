@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef'i"
+title: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef"
 linktitle: "ThisType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef'i. Bu tip C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef. Bu tip C++'ta."
 type: docs
 weight: 900
 url: /tr/cpp/system.collections.concurrent/concurrentdictionary/thistype/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.concurrent/concurrentdictionary/thistype/
 Bu tip.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType =  ConcurrentDictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType = ConcurrentDictionary<TKey, TValue>
 ```
 
 ## Ayrıca Bakınız

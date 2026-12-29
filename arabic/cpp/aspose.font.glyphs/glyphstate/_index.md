@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphState enum"
 linktitle: "GlyphState"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphState enum. يحدد حالة glyph في C++."
+description: "Aspose::Font::Glyphs::GlyphState enum. يحدد حالة الشكل في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.glyphs/glyphstate/
@@ -21,7 +21,7 @@ enum class GlyphState
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | Success | 0 | [Glyph](../glyph/) تم تحليله بنجاح. |
-| ParsedWithErrors | 1 | [Glyph](../glyph/) تم تحليله مع أخطاء. |
+| ParsedWithErrors | 1 | تم تحليل [Glyph](../glyph/) مع أخطاء. |
 
 ## انظر أيضًا
 

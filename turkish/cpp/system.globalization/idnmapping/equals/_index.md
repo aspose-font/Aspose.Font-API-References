@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::Equals yöntemi"
+title: "System::Globalization::IdnMapping::Equals metodu"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::IdnMapping::Equals yöntemi. C++'de iki IdnMapping nesnesini karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::IdnMapping::Equals metodu. C++'ta iki IdnMapping nesnesini karşılaştırır."
 type: docs
 weight: 200
 url: /tr/cpp/system.globalization/idnmapping/equals/
@@ -19,16 +19,15 @@ bool System::Globalization::IdnMapping::Equals(SharedPtr<Object> value) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | SharedPtr\<Object\> | Geçerli nesneyle karşılaştırılacak nesne. |
+| value | SharedPtr\<Object\> | Geçerli nesneyle karşılaştırılacak nesne. |
 
 ### ReturnValue
 
-İki nesne eşitse true, aksi takdirde false.
+iki nesne eşitse doğru, aksi takdirde - yanlış.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

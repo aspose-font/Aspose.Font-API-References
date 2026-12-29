@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseLunisolarCalendarPtr تعريف نوع"
+title: "System::Globalization::JapaneseLunisolarCalendarPtr تعريف النوع"
 linktitle: "JapaneseLunisolarCalendarPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JapaneseLunisolarCalendarPtr تعريف نوع. نوع مؤشر JapaneseLunisolarCalendar في C++."
+description: "System::Globalization::JapaneseLunisolarCalendarPtr تعريف النوع. نوع مؤشر JapaneseLunisolarCalendar في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.globalization/japaneselunisolarcalendarptr/

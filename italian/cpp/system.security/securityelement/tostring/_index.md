@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::ToString"
+title: "System::Security::SecurityElement::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::ToString. Converte il tag in stringa in C++."
+description: "System::Security::SecurityElement::ToString metodo. Converte il tag in stringa in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.security/securityelement/tostring/

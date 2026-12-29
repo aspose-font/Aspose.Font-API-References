@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::Remove(const SharedPtr<XmlS
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | Das [XmlSchemaObject](../../xmlschemaobject/) zum Entfernen. |
+| item | const SharedPtr\<XmlSchemaObject\>\& | Das zu entfernende [XmlSchemaObject](../../xmlschemaobject/). |
 
 ## Siehe auch
 

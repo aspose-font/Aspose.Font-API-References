@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::Flatten метод"
-linktitle: "Сгладить"
+title: "Метод System::Drawing::Drawing2D::GraphicsPath::Flatten"
+linktitle: "Flatten"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Flatten метод. Сглаживает каждую кривую в пути, преобразуя их в серию соединённых линий. Значение плоскостности 0.25 используется в C++."
+description: "Метод System::Drawing::Drawing2D::GraphicsPath::Flatten. Приводит каждую кривую в пути к серии соединённых линий, преобразуя их. В C++ используется значение flatness, равное 0.25."
 type: docs
 weight: 2100
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/flatten/
@@ -33,7 +33,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const MatrixPtr\& | Матрица преобразования, применяемая к пути перед сглаживанием |
+| матрица | const MatrixPtr\& | Матрица преобразования, применяемая к пути перед сглаживанием |
 
 ## См. также
 
@@ -53,8 +53,8 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const MatrixPtr\& | Матрица преобразования, применяемая к пути перед сглаживанием |
-| плоскостность | float | Указывает максимальную допустимую ошибку между кривой и её сглаженной аппроксимацией |
+| матрица | const MatrixPtr\& | Матрица преобразования, применяемая к пути перед сглаживанием |
+| flatness | float | Указывает максимальную допустимую ошибку между кривой и её уплощённым приближением |
 
 ## См. также
 

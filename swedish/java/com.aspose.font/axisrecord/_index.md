@@ -23,8 +23,8 @@ Representerar Axis Record-strukturen. Spec: axis-posten ger information om en en
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisNameId()](#getAxisNameId--) | Returnerar fältet axisNameID. |
-| [getAxisOrdering()](#getAxisOrdering--) | Returnerar fältet axisOrdering. |
+| [getAxisNameId()](#getAxisNameId--) | Returnerar axisNameID-fältet. |
+| [getAxisOrdering()](#getAxisOrdering--) | Returnerar axisOrdering-fältet. |
 | [getClass()](#getClass--) |  |
 | [getTag()](#getTag--) | Returnerar en tagg som identifierar designvariationsaxeln. |
 | [hashCode()](#hashCode--) |  |
@@ -45,9 +45,9 @@ Konstruktor
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| tag | java.lang.String | Tagg, spec: En tagg som identifierar designvariationsaxeln |
+| tagg | java.lang.String | Tagg, spec: En tagg som identifierar designvariationsaxeln |
 | axisNameId | int | Namnet ID för poster i 'name'-tabellen som tillhandahåller en visningssträng för denna axel |
-| axisOrdering | int | Värdet som applikationer kan använda för att bestämma primär sortering av ansiktsnamn, eller för att ordna etiketter när familje- eller ansiktsnamn komponeras. |
+| axisOrdering | int | Värdet som applikationer kan använda för att bestämma primär sortering av teckensnittsnamn, eller för att ordna etiketter när familje- eller teckensnittsnamn komponeras. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -70,7 +70,7 @@ public int getAxisNameId()
 ```
 
 
-Returnerar fältet axisNameID. Spec: axisNameID-fältet tillhandahåller ett namn-ID som kan användas för att hämta strängar från 'name'-tabellen som kan användas för att referera till axeln i applikationens användargränssnitt.
+Returnerar axisNameID-fältet. Spec: axisNameID-fältet tillhandahåller ett namn-ID som kan användas för att hämta strängar från 'name'-tabellen som kan användas för att referera till axeln i applikationens användargränssnitt.
 
 **Returns:**
 int - axisNameID-fältet.
@@ -80,7 +80,7 @@ public int getAxisOrdering()
 ```
 
 
-Returnerar fältet axisOrdering. Spec: Ett värde som applikationer kan använda för att bestämma primär sortering av ansiktsnamn, eller för att ordna etiketter när familje- eller ansiktsnamn komponeras.
+Returnerar axisOrdering-fältet. Spec: Ett värde som applikationer kan använda för att bestämma primär sortering av teckensnittsnamn, eller för att ordna etiketter när familje- eller teckensnittsnamn komponeras.
 
 **Returns:**
 int - axisOrdering-fältet.

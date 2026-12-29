@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue costruttore"
+title: "Costruttore System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue"
 linktitle: "NameValueWithParametersHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue costruttore. Costruisce una nuova istanza in C++."
+description: "Costruttore System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/namevaluewithparametersheadervalue/

@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::Component class"
+title: "System::ComponentModel::Component classe"
 linktitle: "Component"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::Component class. Classe fittizia per rendere compilabile il codice tradotto che utilizza la classe Component. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::ComponentModel::Component classe. Classe fittizia per rendere compilabile il codice tradotto che utilizza la classe Component. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.componentmodel/component/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/component/
 ## Component class
 
 
-Classe fittizia per rendere compilabile il codice tradotto che utilizza la classe [Component](./). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Classe fittizia per rendere compilabile il codice tradotto che utilizza la classe [Component](./). Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Component : public System::MarshalByRefObject,
@@ -22,7 +22,7 @@ class Component : public System::MarshalByRefObject,
 | Metodo | Descrizione |
 | --- | --- |
 | [Component](./component/)() | Informazioni RTTI. |
-| [Dispose](./dispose/)(bool) | Supporto al pattern Disposable; non fa nulla. |
+| [Dispose](./dispose/)(bool) | Supporto al pattern disposable; non fa nulla. |
 | [get_DesignMode](./get_designmode/)() | Verifica se il componente è in modalità di progettazione. |
 ## Vedi anche
 

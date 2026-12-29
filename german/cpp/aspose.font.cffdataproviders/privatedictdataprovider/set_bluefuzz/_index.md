@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_bluefuzz/
 ## PrivateDictDataProvider::set_BlueFuzz method
 
 
-Liest/Schreibt BlueFuzz.
+Liest/Setzt BlueFuzz.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueFuzz(int32_t value)

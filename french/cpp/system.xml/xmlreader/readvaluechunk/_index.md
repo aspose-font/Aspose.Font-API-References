@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlReader::ReadValueChunk"
+title: "Méthode System::Xml::XmlReader::ReadValueChunk"
 linktitle: "ReadValueChunk"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlReader::ReadValueChunk. Lit de grands flux de texte intégrés dans un document XML en C++."
+description: "Méthode System::Xml::XmlReader::ReadValueChunk. Lit de grands flux de texte intégrés dans un document XML en C++."
 type: docs
 weight: 7400
 url: /fr/cpp/system.xml/xmlreader/readvaluechunk/

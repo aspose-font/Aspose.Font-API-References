@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltArgumentList::RemoveParam"
+title: "System::Xml::Xsl::XsltArgumentList::RemoveParam method"
 linktitle: "RemoveParam"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltArgumentList::RemoveParam. يزيل المعامل من XsltArgumentList في C++."
+description: "System::Xml::Xsl::XsltArgumentList::RemoveParam method. يزيل المعامل من XsltArgumentList في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/removeparam/
@@ -19,8 +19,8 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveParam(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | اسم المعامل المراد إزالته. لا يتحقق [XsltArgumentList](../) من أن الاسم الممرَّر هو اسم محلي صالح؛ ومع ذلك، لا يمكن أن يكون الاسم **nullptr**. |
-| namespaceUri | const String\& | معرف مساحة الاسم URI للمعامل المراد إزالته. |
+| name | const String\& | اسم المعامل الذي سيتم إزالته. لا يتحقق [XsltArgumentList](../) من صحة الاسم الممرَّر كاسم محلي صالح؛ ومع ذلك، لا يمكن أن يكون الاسم **nullptr**. |
+| namespaceUri | const String\& | معرف URI للمساحة الاسمية للمعامل الذي سيتم إزالته. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveParam(const String &
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

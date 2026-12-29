@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::rbegin method"
+title: "System::Collections::Generic::SortedList::rbegin طريقة"
 linktitle: "rbegin"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::rbegin method. يحصل على مكرر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي) في C++."
+description: "System::Collections::Generic::SortedList::rbegin طريقة. يحصل على مكرر عكسي إلى العنصر الأخير من المجموعة المؤهلة بالثابت (الأول في العكس) في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.generic/sortedlist/rbegin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedlist/rbegin/
 ## SortedList::rbegin() const method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rbegin() const noexcept
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::r
 ## SortedList::rbegin() method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rbegin() noexcept

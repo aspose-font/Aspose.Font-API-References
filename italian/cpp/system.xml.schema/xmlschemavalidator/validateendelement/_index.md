@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::ValidateEndElement"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateEndElement method"
 linktitle: "ValidateEndElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaValidator::ValidateEndElement. Verifica se il contenuto testuale dell'elemento è valido secondo il suo tipo di dato per gli elementi con contenuto semplice, e verifica se il contenuto dell'elemento corrente è completo per gli elementi con contenuto complesso in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateEndElement method. Verifica se il contenuto testuale dell'elemento è valido secondo il suo tipo di dati per gli elementi con contenuto semplice e verifica se il contenuto dell'elemento corrente è completo per gli elementi con contenuto complesso in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml.schema/xmlschemavalidator/validateendelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemavalidator/validateendelement/
 ## XmlSchemaValidator::ValidateEndElement(const SharedPtr\<XmlSchemaInfo\>\&) method
 
 
-Verifica se il contenuto testuale dell'elemento è valido in base al suo tipo di dati per gli elementi con contenuto semplice, e verifica se il contenuto dell'elemento corrente è completo per gli elementi con contenuto complesso.
+Verifica se il contenuto testuale dell'elemento è valido secondo il suo tipo di dati per gli elementi con contenuto semplice, e verifica se il contenuto dell'elemento corrente è completo per gli elementi con contenuto complesso.
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(const SharedPtr<XmlSchemaInfo> &schemaInfo)
@@ -23,12 +23,11 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(co
 
 ### ReturnValue
 
-Il valore testuale analizzato e tipizzato dell'elemento se l'elemento ha contenuto semplice.
+Il valore testuale tipizzato e analizzato dell'elemento se l'elemento ha contenuto semplice.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
@@ -36,7 +35,7 @@ Il valore testuale analizzato e tipizzato dell'elemento se l'elemento ha contenu
 ## XmlSchemaValidator::ValidateEndElement(const SharedPtr\<XmlSchemaInfo\>\&, const SharedPtr\<Object\>\&) method
 
 
-Verifica se il contenuto testuale dell'elemento specificato è valido in base al suo tipo di dati.
+Verifica se il contenuto testuale dell'elemento specificato è valido secondo il suo tipo di dati.
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(const SharedPtr<XmlSchemaInfo> &schemaInfo, const SharedPtr<Object> &typedValue)
@@ -50,12 +49,11 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(co
 
 ### ReturnValue
 
-Il contenuto semplice analizzato e tipizzato dell'elemento.
+Il contenuto semplice tipizzato e analizzato dell'elemento.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)

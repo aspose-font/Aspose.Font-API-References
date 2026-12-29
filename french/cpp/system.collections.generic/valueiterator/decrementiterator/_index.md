@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::DecrementIterator méthode"
+title: "méthode System::Collections::Generic::ValueIterator::DecrementIterator"
 linktitle: "DecrementIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ValueIterator::DecrementIterator méthode. Déplace l'itérateur d'un pas en arrière en C++."
+description: "méthode System::Collections::Generic::ValueIterator::DecrementIterator. Déplace l'itérateur d'un pas en arrière en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/valueiterator/decrementiterator/

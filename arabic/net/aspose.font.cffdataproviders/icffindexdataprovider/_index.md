@@ -1,14 +1,14 @@
 ---
-title: "الواجهة ICffIndexDataProvider"
+title: "واجهة ICffIndexDataProvider"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "واجهة Aspose.Font.CffDataProviders.ICffIndexDataProvider. واجهة أساسية للوصول إلى هياكل الفهرس في خطوط CFF."
+description: "Aspose.Font.CffDataProviders.ICffIndexDataProvider الواجهة. الواجهة الأساسية للوصول إلى هياكل INDEX لخطوط CFF"
 type: docs
 weight: 80
 url: /ar/net/aspose.font.cffdataproviders/icffindexdataprovider/
 ---
 ## ICffIndexDataProvider interface
 
-واجهة أساسية للوصول إلى بنى INDEX لخطوط CFF.
+واجهة أساسية للوصول إلى هياكل INDEX لخطوط CFF.
 
 ```csharp
 public interface ICffIndexDataProvider
@@ -26,7 +26,7 @@ public interface ICffIndexDataProvider
 | --- | --- |
 | [GetRawBytes](../../aspose.font.cffdataproviders/icffindexdataprovider/getrawbytes/)() | يحصل على جميع بايتات بنية CFF INDEX. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.CffDataProviders](../../aspose.font.cffdataproviders/)
 * assembly [Aspose.Font](../../)

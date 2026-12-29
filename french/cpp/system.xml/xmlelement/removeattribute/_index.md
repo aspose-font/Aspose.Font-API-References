@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAttribute méthode"
+title: "Méthode System::Xml::XmlElement::RemoveAttribute"
 linktitle: "RemoveAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlElement::RemoveAttribute méthode. Supprime un attribut avec le nom local et l'URI d'espace de noms spécifiés. (Si l'attribut supprimé possède une valeur par défaut, elle est immédiatement remplacée) en C++."
+description: "Méthode System::Xml::XmlElement::RemoveAttribute. Supprime un attribut avec le nom local et l'URI d'espace de noms spécifiés. (Si l'attribut supprimé possède une valeur par défaut, elle est immédiatement remplacée) en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml/xmlelement/removeattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlelement/removeattribute/
 ## XmlElement::RemoveAttribute(String, String) method
 
 
-Supprime un attribut avec le nom local et l'URI d'espace de noms spécifiés. (Si l'attribut supprimé a une valeur par défaut, elle est immédiatement remplacée).
+Supprime un attribut avec le nom local et l'URI d'espace de noms spécifiés. (Si l'attribut supprimé possède une valeur par défaut, elle est immédiatement remplacée).
 
 ```cpp
 virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String n
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'attribut à supprimer. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut à supprimer. |
+| localName | Chaîne | Le nom local de l'attribut à supprimer. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut à supprimer. |
 
 ## Voir aussi
 
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'attribut à supprimer. Il s'agit d'un nom qualifié. Il est comparé à la valeur **get_Name** du nœud correspondant. |
+| nom | Chaîne | Le nom de l'attribut à supprimer. Il s'agit d'un nom qualifié. Il est comparé à la valeur **get_Name** du nœud correspondant. |
 
 ## Voir aussi
 

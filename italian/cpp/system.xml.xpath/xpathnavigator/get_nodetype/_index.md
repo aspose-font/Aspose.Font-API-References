@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::get_NodeType"
+title: "System::Xml::XPath::XPathNavigator::get_NodeType method"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::get_NodeType. Quando sovrascritto in una classe derivata, restituisce il XPathNodeType del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::get_NodeType method. Quando sovrascritto in una classe derivata, ottiene lo XPathNodeType del nodo corrente in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
 ## XPathNavigator::get_NodeType method
 
 
-Quando sovrascritto in una classe derivata, restituisce il [XPathNodeType](../../xpathnodetype/) del nodo corrente.
+Quando sovrascritto in una classe derivata, ottiene il [XPathNodeType](../../xpathnodetype/) del nodo corrente.
 
 ```cpp
 virtual XPathNodeType System::Xml::XPath::XPathNavigator::get_NodeType()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format metodo"
-linktitle: "Formato"
+title: "Metodo System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format"
+linktitle: "Format"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format metodo. Formatta il nome per la stampa in C++."
+description: "Metodo System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format. Formatta il nome per la stampa in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography.x509certificates/x500distinguishedname/format/
@@ -23,7 +23,7 @@ virtual String System::Security::Cryptography::X509Certificates::X500Distinguish
 
 ### ReturnValue
 
-Nome distinto X509 in una forma leggibile.
+Nome distinto X509 in forma leggibile.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::HttpWebResponse costruttore"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebResponse::HttpWebResponse costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::HttpWebResponse::HttpWebResponse costruttore. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/httpwebresponse/httpwebresponse/
@@ -21,7 +21,7 @@ System::Net::HttpWebResponse::HttpWebResponse(System::SharedPtr<Http::HttpRespon
 | --- | --- | --- |
 | _message | System::SharedPtr\<Http::HttpResponseMessage\> | Il messaggio di risposta. |
 | requestUri | System::SharedPtr\<Uri\> | L'URI della risorsa. |
-| cookieContainer | System::SharedPtr\<CookieContainer\> | Il contenitore di cookie. |
+| cookieContainer | System::SharedPtr\<CookieContainer\> | Il contenitore dei cookie. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::Queue::Dequeue"
-linktitle: "Dequeue"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Queue::Dequeue. يحصل على العنصر من بداية الطابور في C++."
+description: "طريقة System::Collections::Generic::Queue::Dequeue. تحصل على العنصر من بداية الطابور في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/queue/dequeue/

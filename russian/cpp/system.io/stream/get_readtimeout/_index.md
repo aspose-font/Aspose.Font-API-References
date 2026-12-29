@@ -2,7 +2,7 @@
 title: "Метод System::IO::Stream::get_ReadTimeout"
 linktitle: "get_ReadTimeout"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::Stream::get_ReadTimeout. Возвращает значение в миллисекундах, определяющее, как долго поток будет пытаться читать до истечения времени ожидания в C++."
+description: "Метод System::IO::Stream::get_ReadTimeout. Получает значение в миллисекундах, определяющее, как долго поток будет пытаться читать до истечения времени ожидания на C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.io/stream/get_readtimeout/
@@ -19,7 +19,7 @@ virtual int System::IO::Stream::get_ReadTimeout() const
 
 ### ReturnValue
 
-Значение в миллисекундах, определяющее, как долго поток будет пытаться читать до истечения тайм‑аута.
+Значение в миллисекундах, определяющее, как долго поток будет пытаться читать до истечения времени ожидания.
 
 ## См. также
 

@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToWOFF"
-second_title: "Aspose.Font para Node.js mediante C++"
-description: "Convierte la fuente al formato woff"
+second_title: "Aspose.Font para Node.js vía C++"
+description: "Convierte la Fuente al formato woff"
 type: docs
 weight: 10
 url: /es/nodejs-cpp/convert/asposefontconverttowoff/
 ---
 ## AsposeFontConvertToWOFF function
 
-Convierte la fuente al formato WOFF.
+Convierte la Fuente al formato WOFF.
 
 ```js
 function AsposeFontConvertToWOFF(
@@ -22,14 +22,14 @@ function AsposeFontConvertToWOFF(
 | fileName | string | Nombre de archivo. |
 | fontType | FontType | Tipo de fuente a convertir. |
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |
 | ----- | ----------- |
-|  | errorCode | error de código (0 sin error) |
-|  | errorText | error de texto (\"\" sin error) |
-|  | fileNameResult | nombre de archivo de resultado |
+|  | errorCode | código de error (0 sin error) |
+|  | errorText | texto de error ("" sin error) |
+|  | fileNameResult | nombre del archivo de resultado |
 
 ### Ejemplos
 

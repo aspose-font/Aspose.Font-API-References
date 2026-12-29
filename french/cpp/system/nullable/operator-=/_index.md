@@ -2,7 +2,7 @@
 title: "System::Nullable::operator-= méthode"
 linktitle: "operator-="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Nullable::operator-=. Applique operator-=() à la valeur représentée par l'objet actuel en utilisant la valeur représentée par l'objet Nullable spécifié comme argument du côté droit en C++."
+description: "System::Nullable::operator-= méthode. Applique operator-=() à la valeur représentée par l'objet actuel en utilisant la valeur représentée par l'objet Nullable spécifié comme argument du côté droit en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/nullable/operator-=/
@@ -23,7 +23,7 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) dont la valeur représentée est utilisée comme argument du côté droit de [operator-=()](./) appliqué à la valeur représentée par l'objet actuel. |
+| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) dont la valeur représentée est utilisée comme argument du côté droit de l'[operator-=()](./) appliqué à la valeur représentée par l'objet actuel. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Une référence à l'objet lui-même
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -51,7 +50,7 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const T1\& | Une référence constante à la valeur qui est utilisée comme valeur du côté droit de [operator-=()](./) appliquée à la valeur représentée par l'objet actuel. |
+| other | const T1\& | Une référence constante à la valeur qui est utilisée comme valeur du côté droit de l'[operator-=()](./) appliqué à la valeur représentée par l'objet actuel. |
 
 ### ReturnValue
 
@@ -59,7 +58,6 @@ Une référence à l'objet lui-même
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -74,7 +72,6 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-=(T1)
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,9 +1,9 @@
 ---
 title: "TtfVmtxTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar vmtx-tabellen i TTF-fontfilen."
+description: "Representerar vmtx‑tabellen i TTF‑fontfilen."
 type: docs
-weight: 113
+weight: 124
 url: /sv/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -20,10 +20,10 @@ Representerar "vmtx"-tabellen i TTF-typsnittsfilen.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTopSideBearings()](#getTopSideBearings--) | Hämtar övre sidbärare. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getVMetrics()](#getVMetrics--) | Hämtar vertikala mått. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTopSideBearings()](#getTopSideBearings--) | Hämtar Top Side Bearings. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getVMetrics()](#getVMetrics--) | Hämtar vertical metrics. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -72,7 +72,7 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
 java.lang.String - Tabellens tagg.
@@ -82,17 +82,17 @@ public short[] getTopSideBearings()
 ```
 
 
-Hämtar övre sidbärare. Array av övre sidbärare för tecknet.
+Hämtar Top Side Bearings. Array av top side bearings för glyphen.
 
 **Returns:**
-short[] - De övre sidobäringarna.
+short[] - De Top Side Bearings.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -102,10 +102,10 @@ public TtfVmtxTable.LongVerMetric[] getVMetrics()
 ```
 
 
-Hämtar vertikala mått.
+Hämtar vertical metrics.
 
 **Returns:**
-com.aspose.font.TtfVmtxTable.LongVerMetric[] - De vertikala måtten.
+com.aspose.font.TtfVmtxTable.LongVerMetric[] - De vertical metrics.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

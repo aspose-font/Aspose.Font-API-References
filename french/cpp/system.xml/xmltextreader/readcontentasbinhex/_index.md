@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::ReadContentAsBinHex méthode"
-linktitle: "LireContenuEnBinHex"
+linktitle: "ReadContentAsBinHex"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlTextReader::ReadContentAsBinHex méthode. Lit le contenu et renvoie les octets binaires décodés en BinHex en C++."
 type: docs

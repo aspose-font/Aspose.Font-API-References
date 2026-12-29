@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Clear метод"
-linktitle: "Clear"
+title: "Метод System::Array::Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Clear метод. Не поддерживается, потому что массив, представляемый текущим объектом, является только для чтения в C++."
+description: "Метод System::Array::Clear. Не поддерживается, поскольку массив, представленный текущим объектом, является только для чтения в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/array/clear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/array/clear/
 ## Array::Clear() method
 
 
-Не поддерживается, поскольку массив, представляемый текущим объектом, доступен только для чтения.
+Не поддерживается, потому что массив, представляемый текущим объектом, только для чтения.
 
 ```cpp
 virtual void System::Array<T>::Clear() override
@@ -39,7 +39,7 @@ template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type>
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Целевой массив |
-| startIndex | int | Индекс, с которого начинать замену элементов |
+| startIndex | int | [Index](../../index/) с которого начинать замену элементов |
 | count | int | Количество элементов для замены |
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::InternalGetCookies method"
+title: "System::Net::CookieContainer::InternalGetCookies Methode"
 linktitle: "InternalGetCookies"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieContainer::InternalGetCookies method. Gibt eine Sammlung von Cookies zurück, die mit dem angegebenen URI in C++ verknüpft sind."
+description: "System::Net::CookieContainer::InternalGetCookies Methode. Gibt eine Sammlung von Cookies zurück, die mit der angegebenen URI in C++ verknüpft sind."
 type: docs
 weight: 1000
 url: /de/cpp/system.net/cookiecontainer/internalgetcookies/
@@ -19,11 +19,11 @@ System::SharedPtr<CookieCollection> System::Net::CookieContainer::InternalGetCoo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | Ein URI, für den Cookies gesucht werden. |
+| uri | System::SharedPtr\<Uri\> | Eine URI, für die Cookies gesucht werden. |
 
 ### ReturnValue
 
-Eine Sammlung von Cookies, die mit dem angegebenen URI verknüpft sind.
+Eine Sammlung von Cookies, die mit der angegebenen URI verknüpft sind.
 
 ## Siehe auch
 

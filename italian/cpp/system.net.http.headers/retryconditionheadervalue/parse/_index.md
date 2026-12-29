@@ -28,7 +28,6 @@ Un'istanza della classe [RangeHeaderValue](../../rangeheadervalue/).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

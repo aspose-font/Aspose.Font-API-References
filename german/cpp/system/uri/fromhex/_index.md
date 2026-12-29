@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::FromHex-Methode"
+title: "System::Uri::FromHex Methode"
 linktitle: "FromHex"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::FromHex-Methode. Gibt den Dezimalwert einer hexadezimalen Ziffer in C++ zurück."
+description: "System::Uri::FromHex Methode. Gibt den Dezimalwert einer hexadezimalen Ziffer in C++ zurück."
 type: docs
 weight: 3800
 url: /de/cpp/system/uri/fromhex/
@@ -19,7 +19,7 @@ static int32_t System::Uri::FromHex(char16_t digit)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| digit | char16_t | Die zu konvertierende hexadezimale Ziffer |
+| Ziffer | char16_t | Die zu konvertierende hexadezimale Ziffer |
 
 ### ReturnValue
 

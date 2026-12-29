@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_USLastCharIndex метод"
+title: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USLastCharIndex"
 linktitle: "get_USLastCharIndex"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_USLastCharIndex метод. Получает значение USLastCharIndex в C++."
+description: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USLastCharIndex. Получает значение USLastCharIndex в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/aspose.font.ttftables/ttfos2table/get_uslastcharindex/

@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable::GetAwaiter-Methode"
+title: "System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable::GetAwaiter‑Methode"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetAwaiter-Methode der Klasse System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable in C++ verwendet."
+description: "Wie man die GetAwaiter‑Methode der Klasse System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/getawaiter/
@@ -13,12 +13,12 @@ url: /de/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/
 
 
 ```cpp
-Runtime::CompilerServices::ResultTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
+Runtime::CompilerServices::ResultValueTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
 ```
 
 ## Siehe auch
 
-* Class [ResultTaskAwaiter](../../resulttaskawaiter/)
+* Class [ResultValueTaskAwaiter](../../resultvaluetaskawaiter/)
 * Class [ConfiguredResultValueTaskAwaitable](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

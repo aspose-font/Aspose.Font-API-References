@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Gainsboro Methode"
 linktitle: "get_Gainsboro"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Gainsboro Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFDCDCDC in C++ ist."
+description: "System::Drawing::Brushes::get_Gainsboro Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFDCDCDC ist, in C++."
 type: docs
 weight: 4700
 url: /de/cpp/system.drawing/brushes/get_gainsboro/

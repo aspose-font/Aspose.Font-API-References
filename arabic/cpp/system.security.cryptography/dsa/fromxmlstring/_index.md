@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::FromXmlString"
+title: "System::Security::Cryptography::DSA::FromXmlString طريقة"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::FromXmlString. تهيئ الكائن باستخدام معلمات مشفرة بصيغة XML في C++."
+description: "System::Security::Cryptography::DSA::FromXmlString طريقة. يهيئ الكائن باستخدام معلمات مشفرة بصيغة XML في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/dsa/fromxmlstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/dsa/fromxmlstring/
 ## DSA::FromXmlString method
 
 
-يُهيئ الكائن باستخدام معلمات مشفرة بصيغة XML.
+تهيئة الكائن باستخدام معلمات مشفرة بصيغة XML.
 
 ```cpp
 virtual void System::Security::Cryptography::DSA::FromXmlString(String xml_string) override
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::DSA::FromXmlString(String xml_strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xml_string | String | معلمات بصيغة XML. |
+| xml_string | سلسلة | معلمات بصيغة XML. |
 
 ## انظر أيضًا
 

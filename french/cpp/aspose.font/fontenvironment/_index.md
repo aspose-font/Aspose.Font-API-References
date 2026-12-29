@@ -2,7 +2,7 @@
 title: "classe Aspose::Font::FontEnvironment"
 linktitle: "FontEnvironment"
 second_title: "Aspose.Font pour C++"
-description: "classe Aspose::Font::FontEnvironment. Fournit des informations sur l'environnement et la plateforme actuels en C++."
+description: "classe Aspose::Font::FontEnvironment. Fournit des informations sur l'environnement actuel et la plateforme en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font/fontenvironment/

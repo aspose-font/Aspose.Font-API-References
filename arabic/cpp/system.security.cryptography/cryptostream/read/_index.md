@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Read طريقة"
-linktitle: "Read"
+title: "الطريقة System::Security::Cryptography::CryptoStream::Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CryptoStream::Read طريقة. يقرأ البيانات من الدفق في C++."
+description: "الطريقة System::Security::Cryptography::CryptoStream::Read. يقرأ البيانات من التدفق في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/cryptostream/read/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/read/
 ## CryptoStream::Read(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يقرأ البيانات من الدفق.
+يقرأ البيانات من التدفق.
 
 ```cpp
 int32_t System::Security::Cryptography::CryptoStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -19,13 +19,13 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const ArrayPtr<uint8_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مخزن بيانات الوجهة. |
-| إزاحة | int32_t | الإزاحة في المخزن المؤقت الوجهة. |
-| count | int32_t | عدد البايتات للقراءة. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مخزن بيانات الوجهة. |
+| الإزاحة | int32_t | الإزاحة في مخزن الوجهة. |
+| عدد | int32_t | عدد البايتات للقراءة. |
 
 ### ReturnValue
 
-عدد البايتات التي يتم قراءتها فعليًا.
+عدد البايتات التي تم قراءتها فعليًا.
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const ArrayPtr<uint8_
 ## CryptoStream::Read(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يقرأ البيانات من الدفق.
+يقرأ البيانات من التدفق.
 
 ```cpp
 int32_t System::Security::Cryptography::CryptoStream::Read(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -45,13 +45,13 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | مخزن بيانات الوجهة. |
-| إزاحة | int32_t | الإزاحة في المخزن المؤقت الوجهة. |
-| count | int32_t | عدد البايتات للقراءة. |
+| الذاكرة المؤقتة | const System::Details::ArrayView\<uint8_t\>\& | مخزن بيانات الوجهة. |
+| الإزاحة | int32_t | الإزاحة في مخزن الوجهة. |
+| عدد | int32_t | عدد البايتات للقراءة. |
 
 ### ReturnValue
 
-عدد البايتات التي يتم قراءتها فعليًا.
+عدد البايتات التي تم قراءتها فعليًا.
 
 ## انظر أيضًا
 

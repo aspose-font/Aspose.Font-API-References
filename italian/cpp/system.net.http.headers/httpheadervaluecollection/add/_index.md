@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::Add metodo"
-linktitle: "Add"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::Add method"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::Add metodo. Aggiunge un elemento alla collezione in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::Add method. Aggiunge l'elemento nella collezione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http.headers/httpheadervaluecollection/add/

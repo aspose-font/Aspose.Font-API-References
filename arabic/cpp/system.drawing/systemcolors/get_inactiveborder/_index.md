@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_InactiveBorder طريقة"
 linktitle: "get_InactiveBorder"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::SystemColors::get_InactiveBorder طريقة. يرجع كائن Color يمثل لون حد نافذة غير نشطة في C++."
+description: "System::Drawing::SystemColors::get_InactiveBorder طريقة. يعيد كائن Color يمثل لون حد نافذة غير نشطة في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing/systemcolors/get_inactiveborder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_inactiveborder/
 ## SystemColors::get_InactiveBorder method
 
 
-يرجع كائن [Color](../../color/) يمثل لون حد نافذة غير نشطة.
+يعيد كائن [Color](../../color/) يمثل لون حد نافذة غير نشطة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_InactiveBorder()

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions метод"
 linktitle: "get_Extensions"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions метод. Возвращает коллекцию токенов расширения кэша в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions метод. Возвращает коллекцию токенов расширения кеша в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/get_extensions/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 ### ReturnValue
 
-Коллекция токенов расширения кэша.
+Коллекция токенов расширения кеша.
 
 ## См. также
 

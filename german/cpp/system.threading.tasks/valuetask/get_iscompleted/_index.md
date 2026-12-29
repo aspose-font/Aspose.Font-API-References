@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ValueTask::get_IsCompleted-Methode"
+title: "System::Threading::Tasks::ValueTask::get_IsCompleted Methode"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ValueTask::get_IsCompleted-Methode. Gibt einen Wert zurück, der angibt, ob die Aufgabe in C++ abgeschlossen ist."
+description: "System::Threading::Tasks::ValueTask::get_IsCompleted Methode. Gibt einen Wert zurück, der angibt, ob die Aufgabe in C++ abgeschlossen ist."
 type: docs
 weight: 600
 url: /de/cpp/system.threading.tasks/valuetask/get_iscompleted/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsCompleted() const
 
 ### ReturnValue
 
-bool True, wenn die zugrunde liegende Aufgabe abgeschlossen ist; andernfalls false.
+bool true, wenn die zugrunde liegende Aufgabe abgeschlossen ist; andernfalls false.
 
 ## Siehe auch
 

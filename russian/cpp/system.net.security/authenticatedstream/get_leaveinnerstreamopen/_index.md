@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen метод"
+title: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen method"
 linktitle: "get_LeaveInnerStreamOpen"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen метод. Информация RTTI в C++."
+description: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen method. Информация RTTI в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.security/authenticatedstream/get_leaveinnerstreamopen/
@@ -19,11 +19,11 @@ bool System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen() cons
 
 ### ReturnValue
 
-Поток, используемый текущими экземплярами класса для отправки и получения данных.
+Поток, который используется текущими экземплярами класса для отправки и получения данных.
 ## Примечания
 
 
-Возвращает поток, используемый текущими экземплярами класса для отправки и получения данных.
+Возвращает поток, который используется текущими экземплярами класса для отправки и получения данных.
 ## См. также
 
 * Class [AuthenticatedStream](../)

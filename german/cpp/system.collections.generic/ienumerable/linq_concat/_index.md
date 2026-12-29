@@ -4,7 +4,7 @@ linktitle: "LINQ_Concat"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Concat Methode. Fügt zwei Sequenzen in C++ zusammen."
 type: docs
-weight: 1000
+weight: 1100
 url: /de/cpp/system.collections.generic/ienumerable/linq_concat/
 ---
 ## IEnumerable::LINQ_Concat method
@@ -23,7 +23,7 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 ### ReturnValue
 
-Ein [IEnumerable](../), das die zusammengeführten Elemente der beiden Eingabesequenzen enthält.
+Ein [IEnumerable](../), das die zusammengefügten Elemente der beiden Eingabesequenzen enthält.
 
 ## Siehe auch
 

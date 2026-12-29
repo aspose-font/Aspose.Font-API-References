@@ -19,7 +19,7 @@ bool System::Drawing::FontFamily::IsStyleAvailable(FontStyle style)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النمط | FontStyle | نمط الخط للاختبار |
+| نمط | FontStyle | نمط الخط لاختباره |
 
 ### ReturnValue
 

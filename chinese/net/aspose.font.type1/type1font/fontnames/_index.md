@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1font/fontnames/
 public override MultiLanguageString FontNames { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * class [Type1Font](../)

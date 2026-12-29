@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Azure méthode"
-linktitle: "obtenir_Azur"
+linktitle: "get_Azure"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Azure méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF0FFFF en C++."
 type: docs

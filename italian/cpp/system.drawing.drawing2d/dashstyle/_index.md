@@ -20,12 +20,12 @@ enum class DashStyle
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Solido | 0 | Linea solida. |
-| Tratto | 1 | Linea tratteggiata. |
-| Punto | 2 | Una linea composta da punti. |
-| TrattoPunto | 3 | Una linea tratto-punto. |
-| TrattoPuntoPunto | 4 | Una linea tratto-punto-punto. |
-| Personalizzato | 5 | Stile di tratto personalizzato. |
+| Solid | 0 | Linea solida. |
+| Dash | 1 | Linea tratteggiata. |
+| Dot | 2 | Una linea composta da punti. |
+| DashDot | 3 | Una linea tratto-punto. |
+| DashDotDot | 4 | Una linea tratto-punto-punto. |
+| Custom | 5 | Stile di tratteggio personalizzato. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::IsInherited."
+title: "System::Globalization::CultureInfo::IsInherited méthode"
 linktitle: "IsInherited"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::IsInherited. Obtient le drapeau d'héritage. POUR USAGE INTERNE en C++."
+description: "System::Globalization::CultureInfo::IsInherited method. Obtient le drapeau d'héritage. POUR USAGE INTERNE en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.globalization/cultureinfo/isinherited/

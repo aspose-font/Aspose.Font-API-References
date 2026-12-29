@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::MakeTuple"
-linktitle: "MakeTuple"
+linktitle: "إنشاء زوجي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MakeTuple. تنشئ Tuple على المكدس في C++."
+description: "طريقة System::MakeTuple. تُنشئ Tuple على المكدس في C++."
 type: docs
-weight: 25100
+weight: 26900
 url: /ar/cpp/system/maketuple/
 ---
 ## System::MakeTuple method
@@ -19,7 +19,7 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 | معامل | الوصف |
 | --- | --- |
-| Args | أنواع أعضاء [Tuple](../tuple/). |
+| Args | أنواع الأعضاء في [Tuple](../tuple/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 ### ReturnValue
 
-الزوج المُنشأ حديثًا.
+Tuple تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

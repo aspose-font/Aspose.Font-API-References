@@ -1,5 +1,5 @@
 ---
-title: "Classe System::Xml::Serialization::XmlSerializationReader"
+title: "System::Xml::Serialization::XmlSerializationReader classe"
 linktitle: "XmlSerializationReader"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Xml::Serialization::XmlSerializationReader. Classe de service améliorant l'expérience XmlReader en C++."

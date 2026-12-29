@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::set_Uri طريقة"
 linktitle: "set_Uri"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri طريقة. يحدد URI خدمة الويب XML في C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri طريقة. يحدد عنوان URI لخدمة الويب XML في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.web.services.protocols/webclientprotocol/set_uri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/webclientprotocol/set_uri/
 ## WebClientProtocol::set_Uri method
 
 
-يحدد URI خدمة [Web](../../../system.web/) XML.
+يحدد عنوان URI لخدمة [الويب](../../../system.web/) XML.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_Uri(System::SharedPtr<Uri> uri)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_Uri(System::Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI الذي يجب تعيينه. |
+| uri | System::SharedPtr\<Uri\> | عنوان URI الذي يجب تحديده. |
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::operator<= method"
+title: "Metodo System::TimeSpan::operator<="
 linktitle: "operator<="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator<= della classe System::TimeSpan in C++."
@@ -33,7 +33,7 @@ bool System::TimeSpan::operator<=(TimeSpan value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | TimeSpan | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| value | TimeSpan | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
@@ -42,16 +42,15 @@ Vero se l'intervallo di tempo rappresentato dall'oggetto corrente è più breve 
 ## Vedi anche
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titolo: System::TimeSpan::operator>= method
-linktitle: operator>=
-second_title: Aspose.Font for C++
+title: Metodo System::TimeSpan::operator>=
+titolo collegamento: operator>=
+secondo_titolo: Aspose.Font per C++
 description: 'Come utilizzare il metodo operator>= della classe System::TimeSpan in C++.'
-type: docs
-peso: 3200
+tipo: docs
+weight: 3200
 url: /cpp/system/timespan/operator_=/
 ---
 ## TimeSpan::operator>=(std::nullptr_t) const method
@@ -80,7 +79,7 @@ bool System::TimeSpan::operator>=(TimeSpan value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | TimeSpan | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| value | TimeSpan | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
@@ -88,7 +87,6 @@ Vero se l'intervallo di tempo rappresentato dall'oggetto corrente è più lungo 
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType"
+title: "Méthode System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType. Obtient le type d'algorithme en C++."
+description: "Méthode System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType. Obtient le type d'algorithme en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/get_algorithmtype/

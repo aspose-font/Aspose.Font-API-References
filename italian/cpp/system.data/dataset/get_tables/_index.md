@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataSet::get_Tables metodo"
+title: "Metodo System::Data::DataSet::get_Tables"
 linktitle: "get_Tables"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataSet::get_Tables metodo. Informazioni RTTI in C++."
+description: "Metodo System::Data::DataSet::get_Tables. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/dataset/get_tables/
@@ -19,11 +19,11 @@ System::SharedPtr<DataTableCollection> System::Data::DataSet::get_Tables()
 
 ### ReturnValue
 
-Oggetto collezione Table.
+Oggetto della raccolta di tabelle.
 ## Osservazioni
 
 
-Ottiene le tabelle presenti nel data set.
+Ottiene le tabelle presenti nel set di dati.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

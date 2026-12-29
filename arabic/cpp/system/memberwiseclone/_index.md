@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::MemberwiseClone"
-linktitle: "MemberwiseClone"
+linktitle: "نسخ عضوي"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::MemberwiseClone. تقوم بالاستنساخ العضوي باستخدام مُنشئ النسخ في C++."
 type: docs
-weight: 25600
+weight: 27600
 url: /ar/cpp/system/memberwiseclone/
 ---
 ## System::MemberwiseClone method
 
 
-تقوم بالاستنساخ العضوي باستخدام مُنشئ النسخ.
+ينفّذ استنساخًا للعضو باستخدام مُنشئ النسخ.
 
 ```cpp
 template<typename T> SmartPtr<Object> System::MemberwiseClone(T *ptr)

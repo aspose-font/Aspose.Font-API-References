@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Http::Post حقل"
 linktitle: "Post"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Http::Post حقل. تمثيل السلسلة للطريقة ''POST'' لبروتوكول HTTP في C++."
+description: "System::Net::WebRequestMethods::Http::Post حقل. تمثيل السلسلة للطريقة ''POST'' في HTTP بلغة C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/webrequestmethods/http/post/

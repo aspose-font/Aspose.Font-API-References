@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::get_NamespaceURI() override
 
 ### ReturnValue
 
-Der Namespace‑URI des aktuellen Knotens; andernfalls eine leere Zeichenkette.
+Die Namespace-URI des aktuellen Knotens; andernfalls ein leerer String.
 
 ## Siehe auch
 

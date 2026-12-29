@@ -1,5 +1,5 @@
 ---
-title: "Constructeur System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable::ConfiguredResultValueTaskAwaitable"
+title: "System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable::ConfiguredResultValueTaskAwaitable constructeur"
 linktitle: "ConfiguredResultValueTaskAwaitable"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur ConfiguredResultValueTaskAwaitable de la classe System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable en C++."

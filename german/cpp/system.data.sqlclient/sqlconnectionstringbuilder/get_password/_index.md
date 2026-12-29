@@ -10,7 +10,7 @@ url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_password/
 ## SqlConnectionStringBuilder::get_Password method
 
 
-Ruft das zum Verbinden mit der Datenbank verwendete Passwort ab.
+Liest das Passwort, das für die Verbindung zur Datenbank verwendet wird.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_Password() const
@@ -19,7 +19,7 @@ String System::Data::SqlClient::SqlConnectionStringBuilder::get_Password() const
 
 ### ReturnValue
 
-Passwortzeichenkette.
+Passwortzeichenfolge.
 
 ## Siehe auch
 

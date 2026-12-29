@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IEncodingParameters class"
+title: "Classe Aspose::Font::IEncodingParameters"
 linktitle: "IEncodingParameters"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IEncodingParameters class. Interface commune pour prendre en charge les paramètres d'encodage. Certains types de police peuvent avoir plusieurs algorithmes/cartes d'encodage. Ainsi, cette interface doit être utilisée pour créer des paramètres d'encodage de police concrets en C++."
+description: "Classe Aspose::Font::IEncodingParameters. Interface commune pour prendre en charge les paramètres d'encodage. Certains types de Font peuvent avoir plusieurs algorithmes/cartes d'encodage. Ainsi, cette interface doit être utilisée pour créer des paramètres d'encodage de police concrets en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/aspose.font/iencodingparameters/

@@ -19,7 +19,7 @@ virtual DialogResult System::Windows::Forms::IButtonControl::get_DialogResult()=
 ## Hinweise
 
 
-Gibt das mit dem Button verknüpfte Dialogergebnis zurück.
+Ermittelt das mit der Schaltfläche verknüpfte Dialogergebnis.
 ## Siehe auch
 
 * Enum [DialogResult](../../dialogresult/)

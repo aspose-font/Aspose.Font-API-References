@@ -1,10 +1,10 @@
 ---
-title: "System::ValueTuple::tuple yöntemi"
-linktitle: "tuple"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::ValueTuple sınıfının tuple yöntemini nasıl kullanılır."
+title: "System::ValueTuple::tuple metodu"
+linktitle: "demet"
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple sınıfının tuple metodunu C++'ta nasıl kullanılır."
 type: docs
-weight: 900
+weight: 1300
 url: /tr/cpp/system/valuetuple/tuple/
 ---
 ## ValueTuple::tuple() method

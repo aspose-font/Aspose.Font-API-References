@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToRoot طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::MoveToRoot"
 linktitle: "MoveToRoot"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToRoot طريقة. ينقل الـ XPathNavigator إلى عقدة الجذر التي تنتمي إليها العقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToRoot method. Moves the XPathNavigator to the root node that the current node belongs to in C++."
 type: docs
 weight: 6500
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoroot/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoroot/
 ## XPathNavigator::MoveToRoot method
 
 
-ينقل الـ [XPathNavigator](../) إلى عقدة الجذر التي تنتمي إليها العقدة الحالية.
+Moves the [XPathNavigator](../) to the root node that the current node belongs to.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::MoveToRoot()

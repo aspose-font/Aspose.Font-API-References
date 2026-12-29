@@ -1,9 +1,9 @@
 ---
 title: "TtfStatTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: 
 type: docs
-weight: 109
+weight: 118
 url: /it/java/com.aspose.font/ttfstattable/
 ---
 **Inheritance:**
@@ -20,15 +20,15 @@ public class TtfStatTable extends TtfTableBase
 | [clearAxisRecords()](#clearAxisRecords--) | Rimuove tutti i record degli assi dalla tabella. |
 | [clearAxisValueTables()](#clearAxisValueTables--) | Rimuove tutte le tabelle dei valori degli assi dalla tabella. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisRecords()](#getAxisRecords--) | Restituisce l'array degli assi di design. |
+| [getAxisRecords()](#getAxisRecords--) | Restituisce l'array degli assi di progetto. |
 | [getAxisValueCount()](#getAxisValueCount--) | Restituisce il numero di tabelle dei valori degli assi. |
 | [getAxisValueTables()](#getAxisValueTables--) | Restituisce l'array di Axis Value Tables. |
 | [getClass()](#getClass--) |  |
 | [getDesignAxisCount()](#getDesignAxisCount--) | Restituisce il numero di record degli assi. |
-| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottoclasse contenente solo elementi elidibili. |
-| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: ID nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottoclasse contenente solo elementi elidibili. |
+| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Nome usato come fallback quando la proiezione dei nomi in un particolare modello di font produce un nome di sottogruppo contenente solo elementi elidibili. |
+| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: ID nome usato come fallback quando la proiezione dei nomi in un particolare modello di font produce un nome di sottogruppo contenente solo elementi elidibili. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -100,10 +100,10 @@ public AxisRecord[] getAxisRecords()
 ```
 
 
-Restituisce l'array degli assi di design. L'array degli assi è un array di strutture di tipo Axis Record. Spec: il record dell'asse fornisce informazioni su un singolo asse di design.
+Restituisce l'array degli assi di progetto. L'array degli assi è un array di strutture di tipo Axis Record. Spec: il record dell'asse fornisce informazioni su un singolo asse di progetto.
 
 **Returns:**
-com.aspose.font.AxisRecord[] - L'array degli assi di design.
+com.aspose.font.AxisRecord[] - L'array degli assi di progetto.
 ### getAxisValueCount() {#getAxisValueCount--}
 ```
 public int getAxisValueCount()
@@ -120,10 +120,10 @@ public AxisValueTableBase[] getAxisValueTables()
 ```
 
 
-Restituisce l'array di Axis Value Tables. Spec: le Axis Value Tables forniscono dettagli riguardo a un valore di attributo di stile specifico su un asse specifico di variazione di design, o una combinazione di valori di assi di variazione di design, e la relazione di tali valori con le etichette usate come elementi nei nomi di sottoclasse.
+Restituisce l'array di Axis Value Tables. Spec: le Axis Value Tables forniscono dettagli riguardo a un valore di attributo di stile specifico su un asse specifico di variazione di progetto, o una combinazione di valori di assi di variazione di progetto, e la relazione di tali valori con le etichette usate come elementi nei nomi di sottogruppo.
 
 **Returns:**
-com.aspose.font.AxisValueTableBase[] - L'array di tabelle dei valori dell'asse.
+com.aspose.font.AxisValueTableBase[] - L'array di Axis Value Tables.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -140,27 +140,27 @@ public int getDesignAxisCount()
 ```
 
 
-Restituisce il numero di record dell'asse. Specifica: in un font con una tabella 'fvar', questo valore deve essere maggiore o uguale al valore axisCount nella tabella 'fvar'. In tutti i font, deve essere maggiore di zero se axisValueCount è maggiore di zero.
+Restituisce il numero di record degli assi. Spec: in un font con una tabella 'fvar', questo valore deve essere maggiore o uguale al valore axisCount nella tabella 'fvar'. In tutti i font, deve essere maggiore di zero se axisValueCount è maggiore di zero.
 
 **Returns:**
-int - Il numero di record dell'asse.
+int - Il numero di record degli assi.
 ### getElidedFallbackName() {#getElidedFallbackName--}
 ```
 public String getElidedFallbackName()
 ```
 
 
-Spec: Nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottoclasse contenente solo elementi elidibili.
+Spec: Nome usato come fallback quando la proiezione dei nomi in un particolare modello di font produce un nome di sottogruppo contenente solo elementi elidibili.
 
 **Returns:**
-java.lang.String - Il nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottogruppo contenente solo elementi elidibili.
+java.lang.String - Il nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottoclasse contenente solo elementi elidibili.
 ### getElidedFallbackNameId() {#getElidedFallbackNameId--}
 ```
 public int getElidedFallbackNameId()
 ```
 
 
-Spec: ID nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottoclasse contenente solo elementi elidibili.
+Spec: ID nome usato come fallback quando la proiezione dei nomi in un particolare modello di font produce un nome di sottogruppo contenente solo elementi elidibili.
 
 **Returns:**
 int - L'ID del nome.
@@ -180,10 +180,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

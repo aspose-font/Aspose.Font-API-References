@@ -19,7 +19,7 @@ System::Drawing::FontFamily::FontFamily(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Un nome di famiglia di caratteri |
+| nome | const String\\& | Un nome di famiglia di caratteri |
 
 ## Vedi anche
 
@@ -39,8 +39,8 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Un nome di famiglia di caratteri |
-| font_collection | const SharedPtr\\<Text::FontCollection\\>\\& | La FontCollection che contiene questa istanza. |
+| nome | const String\\& | Un nome di famiglia di caratteri |
+| font_collection | const SharedPtr\<Text::FontCollection\>\& | La FontCollection che contiene questa istanza. |
 
 ## Vedi anche
 
@@ -62,7 +62,7 @@ System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| generic_family | Text::GenericFontFamilies | Il valore GenericFontFamilies per costruire il [FontFamily](../). |
+| generic_family | Text::GenericFontFamilies | Il valore GenericFontFamilies da utilizzare per costruire il [FontFamily](../). |
 
 ## Vedi anche
 

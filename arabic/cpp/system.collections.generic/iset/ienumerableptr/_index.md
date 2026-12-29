@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IEnumerablePtr تعريف نوع"
+title: "System::Collections::Generic::ISet::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ISet::IEnumerablePtr تعريف نوع. معلومات RTTI في C++."
+description: "System::Collections::Generic::ISet::IEnumerablePtr typedef. معلومات RTTI في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.generic/iset/ienumerableptr/
@@ -19,7 +19,7 @@ typedef SharedPtr<IEnumerable<T> > System::Collections::Generic::ISet< T >::IEnu
 ## ملاحظات
 
 
-نوع قابل للتعداد لمقارنة محتويات المجموعة الحالية به.
+نوع Enumerable لمقارنة محتويات المجموعة الحالية بـ.
 ## انظر أيضًا
 
 * Class [ISet](../)

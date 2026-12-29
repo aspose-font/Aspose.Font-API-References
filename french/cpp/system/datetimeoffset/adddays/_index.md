@@ -1,6 +1,6 @@
 ---
 title: "System::DateTimeOffset::AddDays méthode"
-linktitle: "AjouterJours"
+linktitle: "AddDays"
 second_title: "Aspose.Font pour C++"
 description: "System::DateTimeOffset::AddDays méthode. Ajoute un nombre spécifié de jours à l'objet DateTimeOffset en C++."
 type: docs
@@ -27,7 +27,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::GetMaxThreads méthode"
+title: "Méthode System::Threading::ThreadPoolImpl::GetMaxThreads"
 linktitle: "GetMaxThreads"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::ThreadPoolImpl::GetMaxThreads méthode. Obtient le nombre maximal de threads concurrents en C++."
+description: "Méthode System::Threading::ThreadPoolImpl::GetMaxThreads. Obtient le nombre maximal de threads concurrents en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading/threadpoolimpl/getmaxthreads/

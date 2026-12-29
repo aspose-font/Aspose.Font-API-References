@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriter::Dispose"
+title: "System::Xml::XmlWriter::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::Dispose. تُحرّر جميع الموارد المستخدمة من قبل النسخة الحالية من فئة XmlWriter في C++."
+description: "System::Xml::XmlWriter::Dispose طريقة. يحرر جميع الموارد المستخدمة من قبل النسخة الحالية من فئة XmlWriter في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlwriter/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/dispose/
 ## XmlWriter::Dispose method
 
 
-تُحرّر جميع الموارد المستخدمة من قبل النسخة الحالية من فئة [XmlWriter](../).
+يحرر جميع الموارد المستخدمة من قبل النسخة الحالية من فئة [XmlWriter](../).
 
 ```cpp
 void System::Xml::XmlWriter::Dispose() override

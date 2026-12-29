@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::StackFrame::~StackFrame"
+title: "System::Diagnostics::StackFrame::~StackFrame طريقة"
 linktitle: "~StackFrame"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackFrame::~StackFrame. المُدمّر في C++."
+description: "System::Diagnostics::StackFrame::~StackFrame طريقة. المدمر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.diagnostics/stackframe/~stackframe/

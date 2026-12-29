@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::WaitAll"
+title: "System::Threading::Tasks::WaitAll metodo"
 linktitle: "WaitAll"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::WaitAll. Attende che tutti gli oggetti Task forniti completino l'esecuzione in C++."
+description: "System::Threading::Tasks::WaitAll metodo. Attende che tutti gli oggetti Task forniti completino l'esecuzione in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.threading.tasks/waitall/
@@ -19,7 +19,7 @@ void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tasks | const ArrayPtr\<TaskPtr\>\& | Un array di istanze [Task](../task/) su cui attendere. |
+| tasks | const ArrayPtr\<TaskPtr\>\& | Un array di istanze di [Task](../task/) su cui attendere. |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks, const Can
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tasks | const ArrayPtr\<TaskPtr\>\& | Un array di istanze [Task](../task/) su cui attendere. |
+| tasks | const ArrayPtr\<TaskPtr\>\& | Un array di istanze di [Task](../task/) su cui attendere. |
 | cancellationToken | const CancellationToken\& | Un [CancellationToken](../../system.threading/cancellationtoken/) da osservare mentre si attende il completamento dei task. |
 
 ## Vedi anche

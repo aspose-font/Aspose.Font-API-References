@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Http class"
+title: "Класс System::Net::WebRequestMethods::Http"
 linktitle: "Http"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequestMethods::Http class. Представляет строковые константы HTTP в C++."
+description: "Класс System::Net::WebRequestMethods::Http. Представляет строковые константы HTTP в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/webrequestmethods/http/
@@ -25,8 +25,8 @@ class Http
 
 | Поле | Описание |
 | --- | --- |
-| static [Connect](./connect/) | Строковое представление метода 'CONNECT' протокола HTTP. |
-| static [Get](./get/) | Строковое представление метода 'GET' протокола HTTP. |
+| static [Connect](./connect/) | Строковое представление метода 'CONNECT' HTTP. |
+| static [Get](./get/) | Строковое представление метода 'GET' HTTP. |
 | static [Head](./head/) | Строковое представление метода 'HEAD' протокола HTTP. |
 | static [MkCol](./mkcol/) | Строковое представление метода 'MKCOL' протокола HTTP. |
 | static [Post](./post/) | Строковое представление метода 'POST' протокола HTTP. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::FindHeader méthode"
+title: "System::Web::Services::Protocols::SoapMessage::FindHeader method"
 linktitle: "FindHeader"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessage::FindHeader méthode. Trouve le mappage d'en-tête par le type d'en-tête spécifié en C++."
+description: "System::Web::Services::Protocols::SoapMessage::FindHeader method. Trouve la correspondance d’en-tête par le type d’en-tête spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.web.services.protocols/soapmessage/findheader/
@@ -19,12 +19,12 @@ System::SharedPtr<SoapHeaderMapping> System::Web::Services::Protocols::SoapMessa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | La collection des mappages d'en-tête. |
-| headerType | const TypeInfo\& | Le type d'en-tête à rechercher. |
+| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | La collection des correspondances d’en-têtes. |
+| headerType | const TypeInfo\& | Le type d’en-tête à rechercher. |
 
 ### ReturnValue
 
-Le mappage d'en-tête.
+La correspondance d’en-tête.
 
 ## Voir aussi
 

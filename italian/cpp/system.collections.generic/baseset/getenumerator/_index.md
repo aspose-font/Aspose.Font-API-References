@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::GetEnumerator metodo"
+title: "Metodo System::Collections::Generic::BaseSet::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::GetEnumerator metodo. Crea un enumeratore in C++."
+description: "Metodo System::Collections::Generic::BaseSet::GetEnumerator. Crea un enumeratore in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections.generic/baseset/getenumerator/

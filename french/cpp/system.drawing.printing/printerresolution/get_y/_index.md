@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrinterResolution::get_Y"
+title: "System::Drawing::Printing::PrinterResolution::get_Y méthode"
 linktitle: "get_Y"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrinterResolution::get_Y. Retourne la résolution verticale en C++."
+description: "System::Drawing::Printing::PrinterResolution::get_Y méthode. Renvoie la résolution verticale en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.printing/printerresolution/get_y/

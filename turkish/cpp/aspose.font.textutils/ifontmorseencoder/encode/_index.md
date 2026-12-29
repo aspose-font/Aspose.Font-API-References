@@ -1,27 +1,27 @@
 ---
-title: "Aspose::Font::TextUtils::IFontMorseEncoder::Encode yöntemi"
+title: "Aspose::Font::TextUtils::IFontMorseEncoder::Encode metodu"
 linktitle: "Encode"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TextUtils::IFontMorseEncoder::Encode yöntemi. Metni Morse koduyla kodlar ve sonucu glifler(glyphId) kümesi olarak döndürür. Girdi metninin alfabesini hesaplamak için C++'da sezgisel analiz kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TextUtils::IFontMorseEncoder::Encode metodu. Metni Morse kodunda kodlar ve sonucu glifler(glyphId) kümesi olarak döndürür. Girdi metninin alfabesini hesaplamak için C++'ta sezgisel analiz kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.textutils/ifontmorseencoder/encode/
 ---
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, char16_t, char16_t) method
 
 
-Metni Morse kodu ile kodlar ve sonucu glifler (glyphId) kümesi olarak döndürür. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır.
+Metni Morse kodunda kodlar ve sonucu glifler (glyphId) kümesi olarak döndürür. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Morse koduyla kodlanacak metin |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
-| inputSeparator | char16_t | Girdi metnindeki kelimeleri ayırmak için kullanılan sembol |
+| text | const System::String\& | Morse kodu ile kodlanacak metin |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
+| inputSeparator | char16_t | Girdi metninde kelimeleri ayırmak için kullanılan sembol |
 | outputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue
@@ -38,30 +38,30 @@ virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextU
 * Class [IFontMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, char16_t, char16_t) method
 
 
-Metni Morse kodu ile kodlar ve sonucu PNG formatında çizer. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır.
+Metni Morse kodunda kodlar ve sonucu PNG formatında çizer. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır.
 
 ```cpp
-virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Morse koduyla kodlanacak metin |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
-| fontSize | double | [Yazı Tipi](../../../aspose.font/font/) boyutu |
+| text | const System::String\& | Morse kodu ile kodlanacak metin |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
+| fontSize | double | [Font](../../../aspose.font/font/) boyutu |
 | lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Satır aralığı türü. Piksel sayısı veya yazı tipi yüksekliğinin yüzdesi |
 | lineSpacingValue | int32_t | Satır aralığının değeri |
 | maxWidth | int32_t | Görüntü için piksel cinsinden maksimum genişlik |
-| inputSeparator | char16_t | Girdi metnindeki kelimeleri ayırmak için kullanılan sembol |
+| inputSeparator | char16_t | Girdi metninde kelimeleri ayırmak için kullanılan sembol |
 | outputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue
 
-Morse koduyla kodlanmış metin, PNG formatında bayt akışı olarak
+Morse kodu ile kodlanmış metin, PNG formatında bayt akışı olarak
 
 ## Ayrıca Bakınız
 
@@ -73,31 +73,31 @@ Morse koduyla kodlanmış metin, PNG formatında bayt akışı olarak
 * Class [IFontMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) method
 
 
-Metni Morse kodu ile kodlar ve sonucu PNG formatında çizer.
+Metni Morse koduyla kodlar ve sonucu PNG formatında çizer.
 
 ```cpp
-virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Morse koduyla kodlanacak metin |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
-| fontSize | double | [Yazı Tipi](../../../aspose.font/font/) boyutu |
+| text | const System::String\& | Morse kodu ile kodlanacak metin |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
+| fontSize | double | [Font](../../../aspose.font/font/) boyutu |
 | lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Satır aralığı türü. Piksel sayısı veya yazı tipi yüksekliğinin yüzdesi |
 | lineSpacingValue | int32_t | Satır aralığının değeri |
 | maxWidth | int32_t | Görüntü için piksel cinsinden maksimum genişlik |
-| alfabe | MorseAlphabets | Morse kodu alfabesi |
-| inputSeparator | char16_t | Girdi metnindeki kelimeleri ayırmak için kullanılan sembol |
+| alfabe | MorseAlphabets | Morse kodunun alfabesi |
+| inputSeparator | char16_t | Girdi metninde kelimeleri ayırmak için kullanılan sembol |
 | outputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue
 
-Morse koduyla kodlanmış metin, PNG formatında bayt akışı olarak
+Morse kodu ile kodlanmış metin, PNG formatında bayt akışı olarak
 
 ## Ayrıca Bakınız
 
@@ -110,22 +110,22 @@ Morse koduyla kodlanmış metin, PNG formatında bayt akışı olarak
 * Class [IFontMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseEncoder::Encode(System::String, System::SharedPtr\<IFont\>, MorseAlphabets, char16_t, char16_t) method
+## IFontMorseEncoder::Encode(const System::String\&, const System::SharedPtr\<IFont\>\&, MorseAlphabets, char16_t, char16_t) method
 
 
-Metni Morse kodu ile kodlar ve sonucu glifler (glif tanımlayıcıları) kümesi olarak döndürür.
+Metni Morse koduyla kodlar ve sonucu glifler (glif tanımlayıcıları) kümesi olarak döndürür.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(System::String text, System::SharedPtr<IFont> font, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseEncoder::Encode(const System::String &text, const System::SharedPtr<IFont> &font, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Morse koduyla kodlanacak metin |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
-| alfabe | MorseAlphabets | Morse kodu alfabesi |
-| inputSeparator | char16_t | Girdi metnindeki kelimeleri ayırmak için kullanılan sembol |
+| text | const System::String\& | Morse kodu ile kodlanacak metin |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) nokta ve tire sembollerine ilişkin glifleri almak için |
+| alfabe | MorseAlphabets | Morse kodunun alfabesi |
+| inputSeparator | char16_t | Girdi metninde kelimeleri ayırmak için kullanılan sembol |
 | outputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue

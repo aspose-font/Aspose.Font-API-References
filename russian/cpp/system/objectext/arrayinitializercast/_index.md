@@ -1,8 +1,8 @@
 ---
-title: "Метод System::ObjectExt::ArrayInitializerCast"
+title: "System::ObjectExt::ArrayInitializerCast метод"
 linktitle: "ArrayInitializerCast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::ArrayInitializerCast. Преобразует фундаментальные значения массива (что C# делает неявно, но, по-видимому, C++ не делает) в C++."
+description: "System::ObjectExt::ArrayInitializerCast метод. Преобразует фундаментальные значения массива (что C# делает неявно, но C++ очевидно не делает) в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/objectext/arrayinitializercast/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/objectext/arrayinitializercast/
 ## ObjectExt::ArrayInitializerCast method
 
 
-Преобразует фундаментальные значения массивов (что C# делает неявно, но C++ очевидно не делает).
+Преобразует фундаментальные значения массивов (что C# делает неявно, а C++ очевидно не делает).
 
 ```cpp
 template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To>::value), std::array<To, sizeof...(From)>>::type System::ObjectExt::ArrayInitializerCast(From ...args)
@@ -19,7 +19,7 @@ template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To
 
 | Параметр | Описание |
 | --- | --- |
-| To | Целевой тип. |
+| To | Тип назначения. |
 | From | Типы источника. |
 
 | Параметр | Тип | Описание |

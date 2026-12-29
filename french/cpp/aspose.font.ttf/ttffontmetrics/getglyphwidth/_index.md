@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth méthode"
+title: "méthode Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth"
 linktitle: "GetGlyphWidth"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth méthode. Renvoie la largeur du glyphe par identifiant de glyphe en C++."
+description: "Méthode Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth. Retourne la largeur du glyphe par identifiant de glyphe en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font.ttf/ttffontmetrics/getglyphwidth/
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font.ttf/ttffontmetrics/getglyphwidth/
 ## TtfFontMetrics::GetGlyphWidth method
 
 
-Renvoie la largeur des glyphes par identifiant de glyphe.
+Renvoie la largeur du glyphe par identifiant de glyphe.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Identifiant du glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identifiant du glyphe. |
 
 ### ReturnValue
 

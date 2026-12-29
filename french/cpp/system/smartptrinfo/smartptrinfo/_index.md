@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::SmartPtrInfo::SmartPtrInfo"
+title: "System::SmartPtrInfo::SmartPtrInfo constructeur"
 linktitle: "SmartPtrInfo"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::SmartPtrInfo::SmartPtrInfo. Crée un objet SmartPtrInfo vide en C++."
+description: "System::SmartPtrInfo::SmartPtrInfo constructeur. Crée un objet SmartPtrInfo vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/smartptrinfo/smartptrinfo/
@@ -33,11 +33,11 @@ template<typename T> System::SmartPtrInfo::SmartPtrInfo(const SmartPtr<T> &ptr)
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type pointeur. |
+| T | Type pointé. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | const SmartPtr\<T\>\& | Pointeur intelligent pour lequel créer les informations. |
+| ptr | const SmartPtr\<T\>\& | Pointeur intelligent pour créer les informations. |
 
 ## Voir aussi
 

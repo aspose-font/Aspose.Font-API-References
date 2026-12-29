@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::FieldInfo::get_FieldType метод"
+title: "Метод System::Reflection::FieldInfo::get_FieldType"
 linktitle: "get_FieldType"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::FieldInfo::get_FieldType метод. Возвращает тип свойства в C++."
+description: "Метод System::Reflection::FieldInfo::get_FieldType. Возвращает тип свойства в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.reflection/fieldinfo/get_fieldtype/

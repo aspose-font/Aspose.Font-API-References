@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextElementEnumerator::GetTextElement"
+title: "System::Globalization::TextElementEnumerator::GetTextElement طريقة"
 linktitle: "GetTextElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextElementEnumerator::GetTextElement. يحصل على العنصر الحالي في C++."
+description: "System::Globalization::TextElementEnumerator::GetTextElement طريقة. يحصل على العنصر الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/textelementenumerator/gettextelement/

@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/systemiostreamwrapper/
 Специализации [BasicSystemIOStreamWrapper](../basicsystemiostreamwrapper/) для символьных типов char.
 
 ```cpp
-using System::IO::SystemIOStreamWrapper =  BasicSystemIOStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIOStreamWrapper = BasicSystemIOStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## См. также

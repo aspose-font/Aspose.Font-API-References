@@ -1,7 +1,7 @@
 ---
 title: "Glyph.State"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Glyph 属性。获取字形状态"
+description: "Glyph 属性。获取字形状态。"
 type: docs
 weight: 70
 url: /zh/net/aspose.font.glyphs/glyph/state/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyph/state/
 public GlyphState State { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [GlyphState](../../glyphstate/)
 * class [Glyph](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::get_AddressFamily method"
+title: "System::Net::IPAddress::get_AddressFamily метод"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::get_AddressFamily method. Возвращает семейство адресов в C++."
+description: "System::Net::IPAddress::get_AddressFamily метод. Возвращает семейство адресов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/ipaddress/get_addressfamily/

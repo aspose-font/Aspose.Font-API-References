@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::set_DashCap"
+title: "System::Drawing::Pen::set_DashCap method"
 linktitle: "set_DashCap"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::set_DashCap. Imposta un valore che specifica il cap usato alle due estremità di una linea tratteggiata in C++."
+description: "System::Drawing::Pen::set_DashCap method. Imposta un valore che specifica il cappuccio usato alle due estremità di una linea tratteggiata in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.drawing/pen/set_dashcap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pen/set_dashcap/
 ## Pen::set_DashCap method
 
 
-Imposta un valore che specifica il cap usato alle due estremità di una linea tratteggiata.
+Imposta un valore che specifica l'estremità usata a entrambe le estremità di una linea tratteggiata.
 
 ```cpp
 void System::Drawing::Pen::set_DashCap(Drawing2D::DashCap value)

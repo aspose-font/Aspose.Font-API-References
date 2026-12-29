@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanCalendar::GetDayOfYear method"
+title: "Metodo System::Globalization::KoreanCalendar::GetDayOfYear"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanCalendar::GetDayOfYear method. Ottiene il giorno dell'anno per il punto temporale specificato in C++."
+description: "Metodo System::Globalization::KoreanCalendar::GetDayOfYear. Ottiene il giorno dell'anno per il punto temporale specificato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/koreancalendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/koreancalendar/getdayofyear/
 ## KoreanCalendar::GetDayOfYear method
 
 
-Restituisce il giorno dell'anno per il punto temporale specificato.
+Ottiene il giorno dell'anno per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDayOfYear(DateTime time) const override

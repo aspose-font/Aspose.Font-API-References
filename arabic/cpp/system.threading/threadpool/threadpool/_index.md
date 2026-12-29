@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::ThreadPool منشئ"
+title: "منشئ System::Threading::ThreadPool::ThreadPool"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool::ThreadPool منشئ. لا نسخ في C++."
+description: "منشئ System::Threading::ThreadPool::ThreadPool. لا توجد نسخة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.threading/threadpool/threadpool/
@@ -18,7 +18,6 @@ System::Threading::ThreadPool::ThreadPool(const ThreadPool &)=delete
 
 ## انظر أيضًا
 
-* Class [ThreadPool](../)
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

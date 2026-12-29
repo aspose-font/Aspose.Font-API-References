@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToInt64 méthode"
+title: "Méthode System::Runtime::Serialization::IFormatterConverter::ToInt64"
 linktitle: "ToInt64"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToInt64 méthode. Convertit une valeur en un int64_t en C++."
+description: "Méthode System::Runtime::Serialization::IFormatterConverter::ToInt64. Convertit une valeur en int64_t en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.runtime.serialization/iformatterconverter/toint64/
@@ -28,7 +28,6 @@ La valeur convertie.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

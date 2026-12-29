@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::FromXmlString"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::FromXmlString. تهيئ الكائن باستخدام معلمات مشفرة بصيغة XML. غير مُنفّذة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::FromXmlString. تهيئ الكائن باستخدام معلمات مشفرة بصيغة XML. غير مُنفذ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/ecdsabotan/fromxmlstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/ecdsabotan/fromxmlstring/
 ## ECDsaBotan::FromXmlString(const String\&, ECKeyXmlFormat) method
 
 
-يُهيئ الكائن باستخدام معلمات مُشفّرة بصيغة XML. غير مُنفّذ.
+يُهيئ الكائن باستخدام معلمات مُشفَّرة بصيغة XML. غير مُطبق.
 
 ```cpp
 void System::Security::Cryptography::ECDsaBotan::FromXmlString(const String &xml_string, ECKeyXmlFormat format)
@@ -20,7 +20,7 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(const String &xml
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | xml_string | const String\& | معلمات بصيغة XML. |
-| صيغة | ECKeyXmlFormat | تنسيق سلسلة XML. |
+| صيغة | ECKeyXmlFormat | صيغة سلسلة XML. |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(const String &xml
 ## ECDsaBotan::FromXmlString(String) method
 
 
-يُهيئ الكائن باستخدام معلمات مُشفّرة بصيغة XML. غير مُنفّذ.
+يُهيئ الكائن باستخدام معلمات مُشفَّرة بصيغة XML. غير مُطبق.
 
 ```cpp
 void System::Security::Cryptography::ECDsaBotan::FromXmlString(String xml_string) override
@@ -41,7 +41,7 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(String xml_string
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xml_string | String | معلمات بصيغة XML. |
+| xml_string | سلسلة | معلمات بصيغة XML. |
 
 ## انظر أيضًا
 

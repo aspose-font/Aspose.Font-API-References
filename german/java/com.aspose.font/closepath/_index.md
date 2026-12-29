@@ -1,6 +1,6 @@
 ---
 title: "ClosePath"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die ClosePath-Operation dar."
 type: docs
 weight: 24
@@ -24,12 +24,12 @@ Stellt die ClosePath-Operation dar.
 | [copy()](#copy--) | Erstellt eine Kopie des Segmentobjekts. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getX()](#getX--) | Liefert die x‑Koordinate. |
-| [getY()](#getY--) | Liefert die y‑Koordinate. |
+| [getX()](#getX--) | Liefert die Koordinate x. |
+| [getY()](#getY--) | Liefert die Koordinate y. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [shift(double dx, double dy)](#shift-double-double-) | Führt Verschiebung um x- und y-Koordinaten durch. |
+| [shift(double dx, double dy)](#shift-double-double-) | Führt eine Verschiebung um die x- und y-Koordinaten durch. |
 | [toString()](#toString--) |  |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | Transformiert Koordinaten mit der Transformationsmatrix. |
 | [wait()](#wait--) |  |
@@ -44,7 +44,7 @@ public Object clone()
 Erstellt ein neues Objekt, das eine Kopie der aktuellen Instanz ist.
 
 **Returns:**
-java.lang.Object – Ein neues Objekt, das eine Kopie dieser Instanz ist.
+java.lang.Object - Ein neues Objekt, das eine Kopie dieser Instanz ist.
 ### copy() {#copy--}
 ```
 public IPathSegment copy()
@@ -86,7 +86,7 @@ public double getX()
 ```
 
 
-Liefert die x‑Koordinate.
+Liefert die Koordinate x.
 
 **Returns:**
 double - Koordinate x.
@@ -96,7 +96,7 @@ public double getY()
 ```
 
 
-Liefert die y‑Koordinate.
+Liefert die Koordinate y.
 
 **Returns:**
 double - Koordinate y.
@@ -132,7 +132,7 @@ public void shift(double dx, double dy)
 ```
 
 
-Führt Verschiebung um x- und y-Koordinaten durch.
+Führt eine Verschiebung um die x- und y-Koordinaten durch.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -161,7 +161,7 @@ Transformiert Koordinaten mit der Transformationsmatrix.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| matrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Transformationsmatrix. |
+| matrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Transformations-Transformationsmatrix. |
 
 ### wait() {#wait--}
 ```

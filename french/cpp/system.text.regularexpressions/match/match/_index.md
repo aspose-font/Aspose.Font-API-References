@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::Match constructeur"
+title: "Constructeur System::Text::RegularExpressions::Match::Match"
 linktitle: "Match"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Match::Match constructeur. Constructeur en C++."
+description: "Constructeur System::Text::RegularExpressions::Match::Match. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text.regularexpressions/match/match/

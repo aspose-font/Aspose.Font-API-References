@@ -19,6 +19,6 @@ Anger PlatformId.
 | Namn | Värde | Beskrivning |
 | --- | --- | --- |
 |  | Unicode | `0` | Unicode |
-|  | Macintosh | `1` | Macintosh Script Manager‑kod. |
-|  | ISO | `2` | Apple-spec: (reserverad; får ej användas) MS-spec: ISO‑kodning. Observera att plattforms‑ID 2 (ISO) har avskrivits sedan OpenType Specification v1.3. Det var avsett att representera ISO/IEC 10646, i motsats till Unicode; båda standarderna har identiska teckenkodstilldelningar. |
-|  | Microsoft | `3` | Microsoft‑kodning. |
+|  | Macintosh | `1` | Macintosh Script Manager-kod. |
+|  | ISO | `2` | Apple-spec: (reserverad; använd inte) MS-spec: ISO-kodning. Observera att plattforms-ID 2 (ISO) har föråldrats enligt OpenType Specification v1.3. Det var avsett att representera ISO/IEC 10646, i motsats till Unicode; båda standarderna har identiska teckenkodstilldelningar |
+|  | Microsoft | `3` | Microsoft-kodning. |

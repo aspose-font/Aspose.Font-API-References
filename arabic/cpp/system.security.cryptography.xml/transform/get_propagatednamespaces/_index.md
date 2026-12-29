@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::Transform::get_PropagatedNamespaces"
+title: "طريقة get_PropagatedNamespaces في فئة System::Security::Cryptography::Xml::Transform"
 linktitle: "get_PropagatedNamespaces"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_PropagatedNamespaces من الفئة System::Security::Cryptography::Xml::Transform في C++."
+description: "كيفية استخدام طريقة get_PropagatedNamespaces في فئة System::Security::Cryptography::Xml::Transform بلغة C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.xml/transform/get_propagatednamespaces/

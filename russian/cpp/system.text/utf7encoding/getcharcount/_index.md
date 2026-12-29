@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF7Encoding::GetCharCount"
+title: "System::Text::UTF7Encoding::GetCharCount метод"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF7Encoding::GetCharCount. Получить количество символов, необходимых для декодирования буфера байтов в C++."
+description: "System::Text::UTF7Encoding::GetCharCount метод. Получить количество символов, необходимых для декодирования байтового буфера в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.text/utf7encoding/getcharcount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/utf7encoding/getcharcount/
 ## UTF7Encoding::GetCharCount(ArrayPtr\<uint8_t\>) method
 
 
-Получить количество символов, необходимых для декодирования буфера байтов.
+Получите количество символов, необходимых для декодирования буфера байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
@@ -19,7 +19,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 ## UTF7Encoding::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Получить количество символов, необходимых для декодирования буфера байтов.
+Получите количество символов, необходимых для декодирования буфера байтов.
 
 ```cpp
 int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count) override
@@ -43,7 +43,7 @@ int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | индекс | int | Начало среза. |
 | count | int | Размер среза. |
 
@@ -60,7 +60,7 @@ int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index,
 ## UTF7Encoding::GetCharCount(const uint8_t *, int) method
 
 
-Получить количество символов, необходимых для декодирования буфера байтов.
+Получите количество символов, необходимых для декодирования буфера байтов.
 
 ```cpp
 int System::Text::UTF7Encoding::GetCharCount(const uint8_t *bytes, int count) override

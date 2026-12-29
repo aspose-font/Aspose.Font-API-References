@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Brushes::get_Firebrick"
-linktitle: "obtenir_BriqueFeu"
+linktitle: "get_Firebrick"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Brushes::get_Firebrick. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFB22222 en C++."
 type: docs

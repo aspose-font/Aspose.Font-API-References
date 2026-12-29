@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::HebrewCalendar::GetMonthsInYear"
+title: "System::Globalization::HebrewCalendar::GetMonthsInYear method"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::HebrewCalendar::GetMonthsInYear метод. Получает количество месяцев в указанном году в C++."
+description: "System::Globalization::HebrewCalendar::GetMonthsInYear method. Получает количество месяцев в указанном году в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/hebrewcalendar/getmonthsinyear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/hebrewcalendar/getmonthsinyear/
 ## HebrewCalendar::GetMonthsInYear(int) const method
 
 
-Получает количество месяцев в указанном году.
+Возвращает количество месяцев в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## HebrewCalendar::GetMonthsInYear(int, int) const method
 
 
-Получает количество месяцев в указанном году.
+Возвращает количество месяцев в указанном году.
 
 ```cpp
 int System::Globalization::HebrewCalendar::GetMonthsInYear(int year, int era) const override

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::NameToCodeMap sınıfı"
 linktitle: "NameToCodeMap"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::NameToCodeMap sınıfı. C++'ta ad‑kod haritasını temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::NameToCodeMap sınıfı. C++'da ad‑kod haritasını temsil eder."
 type: docs
 weight: 2900
 url: /tr/cpp/aspose.font/nametocodemap/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font/nametocodemap/
 ## NameToCodeMap class
 
 
-İsimden koda haritasını temsil eder.
+Ad‑kod haritasını temsil eder.
 
 ```cpp
 class NameToCodeMap : public System::Object
@@ -20,10 +20,10 @@ class NameToCodeMap : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [ContainsKey](./containskey/)(System::String) | Anahtar zaten haritada ise true döndürür. |
-| [get_Count](./get_count/)() | Haritada ad‑kod çiftlerinin sayısını alır. |
+| [ContainsKey](./containskey/)(const System::String\&) | Anahtar zaten haritada ise true döndürür. |
+| [get_Count](./get_count/)() | Haritadaki ad‑kod çiftlerinin sayısını alır. |
 | [get_Keys](./get_keys/)() | Dize adları koleksiyonunu döndürür. |
-| [idx_get](./idx_get/)(System::String) | Kodu ada göre alır. |
+| [idx_get](./idx_get/)(const System::String\&) | Ada göre kodu alır. |
 ## Ayrıca Bakınız
 
 * Class [Object](../../system/object/)

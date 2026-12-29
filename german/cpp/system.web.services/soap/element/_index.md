@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element-Klasse"
+title: "System::Web::Services::Soap::Element Klasse"
 linktitle: "Element"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Element-Klasse. Enthält die Namen der SOAP-Elemente in C++."
+description: "System::Web::Services::Soap::Element Klasse. Enthält die Namen der SOAP-Elemente in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.web.services/soap/element/
@@ -25,17 +25,17 @@ class Element
 
 | Feld | Beschreibung |
 | --- | --- |
-| static [Body](./body/) | Die Zeichenkettenrepräsentation des Elementnamens 'Body'. |
-| static [Claim](./claim/) | Die Zeichenkettenrepräsentation des Elementnamens 'Claim'. |
-| static [Envelope](./envelope/) | Die Zeichenkettenrepräsentation des Elementnamens 'Envelope'. |
-| static [Fault](./fault/) | Die Zeichenkettenrepräsentation des Elementnamens 'Fault'. |
-| static [FaultActor](./faultactor/) | Die Zeichenkettenrepräsentation des Elementnamens 'faultactor'. |
-| static [FaultCode](./faultcode/) | Die Zeichenkettenrepräsentation des Elementnamens 'faultcode'. |
-| static [FaultDetail](./faultdetail/) | Die Zeichenkettenrepräsentation des Elementnamens 'detail'. |
-| static [FaultString](./faultstring/) | Die Zeichenkettenrepräsentation des Elementnamens 'faultstring'. |
-| static [Header](./header/) | Die Zeichenkettenrepräsentation des Elementnamens 'Header'. |
-| static [Message](./message/) | Die Zeichenkettenrepräsentation des Elementnamens 'Message'. |
-| static [StackTrace](./stacktrace/) | Die Zeichenkettenrepräsentation des Elementnamens 'StackTrace'. |
+| static [Body](./body/) | Die String-Darstellung des Elementnamens 'Body'. |
+| static [Claim](./claim/) | Die String-Darstellung des Elementnamens 'Claim'. |
+| static [Envelope](./envelope/) | Die String-Darstellung des Elementnamens 'Envelope'. |
+| static [Fault](./fault/) | Die String-Darstellung des Elementnamens 'Fault'. |
+| static [FaultActor](./faultactor/) | Die String-Darstellung des Elementnamens 'faultactor'. |
+| static [FaultCode](./faultcode/) | Die String-Darstellung des Elementnamens 'faultcode'. |
+| static [FaultDetail](./faultdetail/) | Die String-Darstellung des Elementnamens 'detail'. |
+| static [FaultString](./faultstring/) | Die String-Darstellung des Elementnamens 'faultstring'. |
+| static [Header](./header/) | Die String-Darstellung des Elementnamens 'Header'. |
+| static [Message](./message/) | Die String-Darstellung des Elementnamens 'Message'. |
+| static [StackTrace](./stacktrace/) | Die String-Darstellung des Elementnamens 'StackTrace'. |
 ## Siehe auch
 
 * Class [Soap](../)

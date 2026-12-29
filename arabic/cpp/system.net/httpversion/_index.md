@@ -1,10 +1,10 @@
 ---
-title: "الفئة System::Net::HttpVersion"
+title: "System::Net::HttpVersion فئة"
 linktitle: "HttpVersion"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Net::HttpVersion. تحتوي على إصدارات HTTP في C++."
+description: "System::Net::HttpVersion فئة. يحتوي على إصدارات HTTP في C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ar/cpp/system.net/httpversion/
 ---
 ## HttpVersion class
@@ -20,7 +20,7 @@ class HttpVersion
 
 | طريقة | الوصف |
 | --- | --- |
-| [HttpVersion](./httpversion/)() | المنشئ الافتراضي المحذوف. |
+| [HttpVersion](./httpversion/)() | البناء الافتراضي المحذوف. |
 ## الحقول
 
 | حقل | الوصف |

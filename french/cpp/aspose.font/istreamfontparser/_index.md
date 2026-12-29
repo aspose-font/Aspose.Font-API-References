@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IStreamFontParser classe"
+title: "Aspose::Font::IStreamFontParser class"
 linktitle: "IStreamFontParser"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IStreamFontParser classe. Conçu pour analyser les polices en se basant sur les octets du flux, qui sont fournis par l'objet Stream en C++."
+description: "Aspose::Font::IStreamFontParser class. Conçu pour analyser les polices en se basant sur les octets du flux, qui sont fournis par l'objet Stream en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/aspose.font/istreamfontparser/

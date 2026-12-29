@@ -1,6 +1,6 @@
 ---
 title: "Costruttore Aspose::Font::Metered::Metered"
-linktitle: "Tariffato"
+linktitle: "Metered"
 second_title: "Aspose.Font per C++"
 description: "Costruttore Aspose::Font::Metered::Metered. Inizializza una nuova istanza di questa classe in C++."
 type: docs

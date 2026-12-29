@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IStreamFontParser::get_Font метод"
+title: "Метод Aspose::Font::IStreamFontParser::get_Font"
 linktitle: "get_Font"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_Font класса Aspose::Font::IStreamFontParser в C++."

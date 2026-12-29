@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::HttpClientHandler::set_Proxy"
+title: "System::Net::Http::HttpClientHandler::set_Proxy метод"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::HttpClientHandler::set_Proxy. Устанавливает информацию о прокси в C++."
+description: "System::Net::Http::HttpClientHandler::set_Proxy метод. Устанавливает информацию о прокси в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http/httpclienthandler/set_proxy/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_Proxy(System::SharedPtr<IWebProxy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<IWebProxy\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<IWebProxy\> | Значение, которое будет установлено. |
 
 ## См. также
 

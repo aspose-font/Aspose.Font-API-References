@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::CheckSignature طريقة"
+title: "طريقة System::Security::Cryptography::Xml::SignedXml::CheckSignature"
 linktitle: "CheckSignature"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CheckSignature لفئة System::Security::Cryptography::Xml::SignedXml في C++."
+description: "كيفية استخدام طريقة CheckSignature من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.xml/signedxml/checksignature/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Indigo méthode"
-linktitle: "obtenir_Indigo"
+linktitle: "get_Indigo"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Indigo méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF4B0082 en C++."
 type: docs

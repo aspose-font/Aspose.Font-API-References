@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::get_PostscriptNames طريقة"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Ttf::TtfFont::get_PostscriptNames طريقة. يحصل على أسماء خط Postscript في C++."
+description: "Aspose::Font::Ttf::TtfFont::get_PostscriptNames طريقة. يحصل على أسماء الخط Postscript في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font.ttf/ttffont/get_postscriptnames/

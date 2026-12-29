@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Directory::SetLastAccessTimeUtc"
+title: "System::IO::Directory::SetLastAccessTimeUtc طريقة"
 linktitle: "SetLastAccessTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::SetLastAccessTimeUtc. تقوم بتعيين وقت الوصول الأخير للكيان المحدد كوقت UTC في C++."
+description: "System::IO::Directory::SetLastAccessTimeUtc طريقة. يضبط وقت الوصول الأخير للكيان المحدد كوقت UTC في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.io/directory/setlastaccesstimeutc/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directory/setlastaccesstimeutc/
 ## Directory::SetLastAccessTimeUtc method
 
 
-يضبط وقت الوصول الأخير للكيان المحدد كوقت UTC.
+يضبط وقت آخر وصول للكيان المحدد كوقت UTC.
 
 ```cpp
 static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, DateTime date)
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, Date
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | الكيان الذي سيتم تعيين وقت الوصول الأخير له |
+| مسار | const String\& | الكيان الذي يُراد تعيين وقت وصوله الأخير |
 | date | DateTime | كائن [DateTime](../../../system/datetime/) يمثل الوقت الذي سيُحدد كوقت UTC |
 
 ## انظر أيضًا

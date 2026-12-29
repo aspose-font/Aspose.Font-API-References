@@ -2,7 +2,7 @@
 title: "System::Timers::Timer::get_AutoReset metodo"
 linktitle: "get_AutoReset"
 second_title: "Aspose.Font per C++"
-description: "System::Timers::Timer::get_AutoReset metodo. Verifica se il timer è in modalità auto-reset in C++."
+description: "System::Timers::Timer::get_AutoReset metodo. Verifica se il timer è in modalità auto‑reset in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.timers/timer/get_autoreset/

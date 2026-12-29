@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::set_WidthScale metodo"
+title: "System::Drawing::Drawing2D::CustomLineCap::set_WidthScale method"
 linktitle: "set_WidthScale"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::set_WidthScale metodo. Imposta il valore di scala di questo cap personalizzato in C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::set_WidthScale method. Imposta il valore di scala di questo cap personalizzato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing.drawing2d/customlinecap/set_widthscale/

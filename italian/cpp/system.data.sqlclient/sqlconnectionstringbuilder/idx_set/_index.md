@@ -10,7 +10,7 @@ url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/idx_set/
 ## SqlConnectionStringBuilder::idx_set method
 
 
-Imposta l'oggetto chiave.
+Imposta l'oggetto con chiave.
 
 ```cpp
 virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_set(String key, Object::ptr value) override
@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_set
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | Stringa | Chiave dell'elemento. |
+| key | Stringa | Chiave dell'elemento. |
 | valore | Object::ptr | Elemento da associare alla chiave specificata. |
 
 ## Vedi anche

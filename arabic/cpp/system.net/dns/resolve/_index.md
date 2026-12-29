@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Dns::Resolve"
 linktitle: "Resolve"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Dns::Resolve. تُنشئ مثيلًا جديدًا من الفئة IPHostEntry‑class باستخدام اسم المضيف المحدد في C++."
+description: "طريقة System::Net::Dns::Resolve. تنشئ مثيلًا جديدًا من الفئة IPHostEntry-class باستخدام اسم المضيف المحدد في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/dns/resolve/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/dns/resolve/
 ## Dns::Resolve method
 
 
-ينشئ مثيلًا جديدًا من الفئة IPHostEntry-class باستخدام اسم المضيف المحدد.
+ينشئ نسخة جديدة من فئة IPHostEntry باستخدام اسم المضيف المحدد.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
@@ -23,7 +23,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
 
 ### ReturnValue
 
-كائن جديد تم إنشاؤه من فئة IPHostEntry-class.
+مثيل جديد من فئة IPHostEntry.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::AllowNatTraversal Methode"
 linktitle: "AllowNatTraversal"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpListener::AllowNatTraversal-Methode. Aktiviert oder deaktiviert die NAT-Weiterleitung in C++."
+description: "System::Net::Sockets::TcpListener::AllowNatTraversal Methode. Aktiviert oder deaktiviert das NAT-Traversal in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.sockets/tcplistener/allownattraversal/
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpListener::AllowNatTraversal(bool allowed)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| erlaubt | bool | Ein Wert, der angibt, ob die NAT-Weiterleitung aktiviert oder deaktiviert werden muss. |
+| erlaubt | bool | Ein Wert, der angibt, ob das NAT-Traversal aktiviert oder deaktiviert werden muss. |
 
 ## Siehe auch
 

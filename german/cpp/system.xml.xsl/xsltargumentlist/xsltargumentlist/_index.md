@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::XsltArgumentList Konstruktor"
+title: "System::Xml::Xsl::XsltArgumentList::XsltArgumentList-Konstruktor"
 linktitle: "XsltArgumentList"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltArgumentList::XsltArgumentList Konstruktor. Implementiert eine neue Instanz der XsltArgumentList in C++."
+description: "System::Xml::Xsl::XsltArgumentList::XsltArgumentList-Konstruktor. Erstellt eine neue Instanz der XsltArgumentList in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.xsl/xsltargumentlist/xsltargumentlist/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xsltargumentlist/xsltargumentlist/
 ## XsltArgumentList::XsltArgumentList constructor
 
 
-Implementiert eine neue Instanz der [XsltArgumentList](../).
+Erstellt eine neue Instanz des [XsltArgumentList](../).
 
 ```cpp
 System::Xml::Xsl::XsltArgumentList::XsltArgumentList()

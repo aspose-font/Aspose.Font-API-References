@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::HttpVersion-Konstruktor"
+title: "System::Net::HttpVersion::HttpVersion Konstruktor"
 linktitle: "HttpVersion"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpVersion::HttpVersion-Konstruktor. Der gelöschte Standardkonstruktor in C++."
+description: "System::Net::HttpVersion::HttpVersion Konstruktor. Der gelöschte Standardkonstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/httpversion/httpversion/

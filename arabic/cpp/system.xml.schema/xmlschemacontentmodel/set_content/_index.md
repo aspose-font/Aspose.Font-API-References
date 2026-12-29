@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaContentModel::set_Content طريقة"
 linktitle: "set_Content"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaContentModel::set_Content طريقة. يضبط محتوى النوع في C++."
+description: "System::Xml::Schema::XmlSchemaContentModel::set_Content طريقة. يحدد محتوى النوع في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemacontentmodel/set_content/
@@ -19,7 +19,7 @@ virtual void System::Xml::Schema::XmlSchemaContentModel::set_Content(SharedPtr<X
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<XmlSchemaContent\> | القيمة التي سيتم تعيينها. |
+| القيمة | SharedPtr\<XmlSchemaContent\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

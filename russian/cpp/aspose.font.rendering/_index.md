@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Rendering"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::Rendering в C++."
 type: docs
-weight: 1200
+weight: 1400
 url: /ru/cpp/aspose.font.rendering/
 ---
 

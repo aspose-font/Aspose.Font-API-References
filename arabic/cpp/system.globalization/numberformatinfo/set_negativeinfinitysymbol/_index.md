@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol طريقة"
+title: "طريقة set_NegativeInfinitySymbol في System::Globalization::NumberFormatInfo"
 linktitle: "set_NegativeInfinitySymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol طريقة. يضبط رمز اللانهاية السالبة في C++."
+description: "طريقة set_NegativeInfinitySymbol في System::Globalization::NumberFormatInfo. تعيين رمز اللانهاية السالبة في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.globalization/numberformatinfo/set_negativeinfinitysymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | رمز اللانهاية السالبة. |
+| القيمة | const String\& | رمز اللانهاية السالبة. |
 
 ## انظر أيضًا
 

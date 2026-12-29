@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::get_IsDefault méthode"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_IsDefault méthode. Retourne une valeur indiquant si ce nœud XML validé a été défini comme résultat d'une valeur par défaut appliquée lors de la validation du schéma XML Schema Definition Language (XSD) en C++."
+description: "System::Xml::Schema::XmlSchemaInfo::get_IsDefault méthode. Retourne une valeur indiquant si ce nœud XML validé a été défini comme le résultat d'une valeur par défaut appliquée lors de la validation du schéma XML Schema Definition Language (XSD) en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemainfo/get_isdefault/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemainfo/get_isdefault/
 ## XmlSchemaInfo::get_IsDefault method
 
 
-Retourne une valeur indiquant si ce nœud XML validé a été défini comme résultat d'une valeur par défaut appliquée lors de la validation du [Schema](../../) Definition Language (XSD).
+Retourne une valeur indiquant si ce nœud XML validé a été défini comme le résultat d'une valeur par défaut appliquée lors de la validation du XML [Schema](../../) Definition Language (XSD).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaInfo::get_IsDefault() override

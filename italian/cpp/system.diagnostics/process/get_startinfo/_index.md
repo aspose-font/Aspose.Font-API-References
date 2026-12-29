@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/process/get_startinfo/
 ## Process::get_StartInfo method
 
 
-Ottiene le informazioni di avvio del processo.
+Restituisce le informazioni di avvio del processo.
 
 ```cpp
 SharedPtr<ProcessStartInfo> System::Diagnostics::Process::get_StartInfo() const

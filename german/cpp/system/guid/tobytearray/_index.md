@@ -2,7 +2,7 @@
 title: "System::Guid::ToByteArray Methode"
 linktitle: "ToByteArray"
 second_title: "Aspose.Font für C++"
-description: "System::Guid::ToByteArray Methode. Konvertiert die von dem aktuellen Objekt dargestellte GUID in ein Byte-Array in C++."
+description: "System::Guid::ToByteArray Methode. Konvertiert das vom aktuellen Objekt dargestellte GUID in ein Byte-Array in C++."
 type: docs
 weight: 900
 url: /de/cpp/system/guid/tobytearray/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Guid::ToByteArray() const
 
 ### ReturnValue
 
-Ein Byte-Array, das die Bytes enthält, aus denen die vom aktuellen Objekt dargestellte GUID besteht
+Ein Byte-Array, das die Bytes enthält, aus denen das vom aktuellen Objekt dargestellte GUID besteht
 
 ## Siehe auch
 

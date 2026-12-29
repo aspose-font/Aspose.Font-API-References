@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/get_baseuri/
 ## XPathNavigator::get_BaseURI method
 
 
-При переопределении в производном классе возвращает базовый URI для текущего узла.
+При переопределении в производном классе получает базовый URI для текущего узла.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_BaseURI()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_BaseURI()=0
 
 ### ReturnValue
 
-Местоположение, из которого был загружен узел, или [String::Empty](../../../system/string/empty/) если значение отсутствует.
+Местоположение, из которого был загружен узел, или [String::Empty](../../../system/string/empty/), если значение отсутствует.
 
 ## См. также
 

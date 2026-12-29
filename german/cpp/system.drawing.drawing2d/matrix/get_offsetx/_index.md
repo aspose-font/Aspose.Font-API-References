@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::get_OffsetX Methode"
 linktitle: "get_OffsetX"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::get_OffsetX Methode. Gibt den X-Translationswert der von dem aktuellen Objekt dargestellten Matrix in C++ zurück."
+description: "System::Drawing::Drawing2D::Matrix::get_OffsetX Methode. Gibt den X-Translationswert der durch das aktuelle Objekt dargestellten Matrix in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing.drawing2d/matrix/get_offsetx/

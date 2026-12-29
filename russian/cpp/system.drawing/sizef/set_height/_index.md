@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::set_Height метод"
 linktitle: "set_Height"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SizeF::set_Height метод. Устанавливает значение высоты, представленной текущим объектом, в C++."
+description: "System::Drawing::SizeF::set_Height метод. Устанавливает значение высоты, представленной текущим объектом в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/sizef/set_height/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/sizef/set_height/
 ## SizeF::set_Height method
 
 
-Устанавливает значение высоты, представленное текущим объектом.
+Устанавливает значение высоты, представленной текущим объектом.
 
 ```cpp
 void System::Drawing::SizeF::set_Height(float value)
@@ -19,7 +19,7 @@ void System::Drawing::SizeF::set_Height(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

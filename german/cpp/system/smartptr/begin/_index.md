@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::begin-Methode"
+title: "System::SmartPtr::begin Methode"
 linktitle: "begin"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::begin-Methode. Zugriffsmethode für die begin()-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn SmartPtr_ ein spezialisierter Typ mit einer begin()-Methode in C++ ist."
+description: "System::SmartPtr::begin Methode. Zugriff auf die begin()-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn SmartPtr_ ein Spezialisierungstyp mit einer begin()-Methode in C++ ist."
 type: docs
 weight: 300
 url: /de/cpp/system/smartptr/begin/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/begin/
 ## SmartPtr::begin() method
 
 
-Zugriffsmethode für die [begin()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein spezialisierter Typ mit einer [begin()](./)-Methode ist.
+Zugriff auf die [begin()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein Spezialisierungstyp mit einer [begin()](./)-Methode ist.
 
 ```cpp
 template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::begin()
@@ -29,7 +29,7 @@ Iterator zum Beginn der Sammlung
 ## SmartPtr::begin() const method
 
 
-Zugriffsmethode für die [begin()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein spezialisierter Typ mit einer [begin()](./)-Methode ist.
+Zugriff auf die [begin()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein Spezialisierungstyp mit einer [begin()](./)-Methode ist.
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().begin()) System::SmartPtr<T>::begin() const

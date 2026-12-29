@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_DarkOrange method"
+title: "Metodo System::Drawing::Brushes::get_DarkOrange"
 linktitle: "get_DarkOrange"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_DarkOrange method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFFF8C00 in C++."
+description: "Metodo System::Drawing::Brushes::get_DarkOrange. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFFF8C00 in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.drawing/brushes/get_darkorange/

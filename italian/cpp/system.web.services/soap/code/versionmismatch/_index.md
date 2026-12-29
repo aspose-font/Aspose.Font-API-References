@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Code::VersionMismatch campo"
+title: "Campo System::Web::Services::Soap::Code::VersionMismatch"
 linktitle: "VersionMismatch"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Code::VersionMismatch campo. La rappresentazione stringa del codice SOAP ''VersionMismatch'' in C++."
+description: "Campo System::Web::Services::Soap::Code::VersionMismatch. La rappresentazione stringa del codice SOAP ''VersionMismatch'' in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.web.services/soap/code/versionmismatch/

@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Utils"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::Utils en C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /fr/cpp/aspose.font.utils/
 ---
 

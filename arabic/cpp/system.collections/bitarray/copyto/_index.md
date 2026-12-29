@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::BitArray::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::CopyTo. ينسخ البيانات إلى عناصر المصفوفة الموجودة في C++."
+description: "طريقة System::Collections::BitArray::CopyTo. تنسخ البيانات إلى عناصر المصفوفة الموجودة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections/bitarray/copyto/
@@ -19,8 +19,8 @@ void System::Collections::BitArray::CopyTo(System::ArrayPtr<bool> array, int arr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::ArrayPtr\<bool\> | مصفوفة الوجهة. |
-| arrayIndex | int | فهرس بداية مصفوفة الوجهة. |
+| مصفوفة | System::ArrayPtr\<bool\> | المصفوفة الوجهة. |
+| arrayIndex | int | فهرس بداية المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

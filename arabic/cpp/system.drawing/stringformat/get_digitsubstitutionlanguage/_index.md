@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/get_digitsubstitutionlanguage/
 ## StringFormat::get_DigitSubstitutionLanguage method
 
 
-يعيد قيمة تشير إلى اللغة المستخدمة عندما يتم استبدال الأرقام المحلية بالأرقام الغربية.
+يرجع قيمة تشير إلى اللغة المستخدمة عندما يتم استبدال الأرقام المحلية بالأرقام الغربية.
 
 ```cpp
 int32_t System::Drawing::StringFormat::get_DigitSubstitutionLanguage() const

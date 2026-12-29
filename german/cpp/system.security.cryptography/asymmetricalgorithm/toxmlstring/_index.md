@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString Methode"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString Methode. Schreibt Algorithmusparameter in einen XML-String in C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString Methode. Schreibt Algorithmusparameter in einen XML‑String in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/toxmlstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricalgorithm/toxmlstring/
 ## AsymmetricAlgorithm::ToXmlString method
 
 
-Schreibt Algorithmusparameter in eine XML-Zeichenkette.
+Schreibt Algorithmus‑Parameter in einen XML‑String.
 
 ```cpp
 virtual String System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString(bool include_private_parameters)
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString(
 
 ### ReturnValue
 
-Parameterzeichenkette im XML-Format.
+Parameterzeichenfolge im XML-Format.
 
 ## Siehe auch
 

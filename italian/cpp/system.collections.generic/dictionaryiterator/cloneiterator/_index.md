@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::DictionaryIterator::CloneIterator"
+title: "System::Collections::Generic::DictionaryIterator::CloneIterator metodo"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::DictionaryIterator::CloneIterator. Clona l'iteratore corrente in C++."
+description: "System::Collections::Generic::DictionaryIterator::CloneIterator metodo. Clona l'iteratore corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/dictionaryiterator/cloneiterator/

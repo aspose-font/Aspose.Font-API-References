@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Attribute class"
+title: "System::Web::Services::Soap12::Attribute فئة"
 linktitle: "Attribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Attribute class. يحتوي على أسماء سمات SOAP الإصدار 1.2 في C++."
+description: "System::Web::Services::Soap12::Attribute فئة. يحتوي على أسماء سمات SOAP الإصدار 1.2 في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web.services/soap12/attribute/
@@ -20,7 +20,7 @@ class Attribute
 
 | طريقة | الوصف |
 | --- | --- |
-| [Attribute](./attribute/)() | المنشئ الافتراضي محذوف. |
+| [Attribute](./attribute/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |

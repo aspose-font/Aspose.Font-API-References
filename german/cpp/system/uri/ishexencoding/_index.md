@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsHexEncoding Methode"
+title: "System::Uri::IsHexEncoding-Methode"
 linktitle: "IsHexEncoding"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::IsHexEncoding Methode. Bestimmt, ob ein Zeichen in der angegebenen Zeichenkette an der angegebenen Position in C++ hexadezimal kodiert ist."
+description: "System::Uri::IsHexEncoding-Methode. Bestimmt, ob ein Zeichen in der angegebenen Zeichenkette an der angegebenen Position in C++ hexadezimal codiert ist."
 type: docs
 weight: 4200
 url: /de/cpp/system/uri/ishexencoding/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/ishexencoding/
 ## Uri::IsHexEncoding method
 
 
-Bestimmt, ob ein Zeichen in der angegebenen Zeichenkette an der angegebenen Position hexadezimal codiert ist.
+Bestimmt, ob ein Zeichen in der angegebenen Zeichenkette an der angegebenen Position hexadezimal kodiert ist.
 
 ```cpp
 static bool System::Uri::IsHexEncoding(const String &pattern, int32_t index)
@@ -24,7 +24,7 @@ static bool System::Uri::IsHexEncoding(const String &pattern, int32_t index)
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Zeichen hexadezimal kodiert ist, sonst - falsch
+True, wenn das angegebene Zeichen hexadezimal codiert ist, sonst false
 
 ## Siehe auch
 

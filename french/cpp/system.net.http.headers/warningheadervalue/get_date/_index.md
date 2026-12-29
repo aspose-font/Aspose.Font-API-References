@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::WarningHeaderValue::get_Date méthode"
-linktitle: "obtenir_Date"
+linktitle: "get_Date"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::WarningHeaderValue::get_Date méthode. Renvoie la date et l'heure de l'avertissement en C++."
 type: docs

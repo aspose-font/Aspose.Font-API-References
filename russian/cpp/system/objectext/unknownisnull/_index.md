@@ -1,39 +1,12 @@
 ---
-title: "System::ObjectExt::UnknownIsNull метод"
+title: "Метод System::ObjectExt::UnknownIsNull"
 linktitle: "UnknownIsNull"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::UnknownIsNull. Проверяет, является ли объект неизвестного типа nullptr. Перегрузка для не скалярных типов в C++."
+description: "Метод System::ObjectExt::UnknownIsNull. Проверяет, является ли объект неизвестного типа nullptr. Перегрузка для скалярных типов в C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ru/cpp/system/objectext/unknownisnull/
 ---
-## ObjectExt::UnknownIsNull(T) method
-
-
-Проверяет, является ли объект неизвестного типа nullptr. Перегрузка для не скалярных типов.
-
-```cpp
-template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип [Object](../../object/). |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | T | [Object](../../object/) для проверки. |
-
-### ReturnValue
-
-Истина, если 'obj == nullptr' истинно, иначе ложь.
-
-## См. также
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::UnknownIsNull(T) method
 
 
@@ -46,7 +19,7 @@ template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип [Object](../../object/). |
+| T | [Object](../../object/) тип. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -55,6 +28,33 @@ template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type
 ### ReturnValue
 
 Всегда возвращает false.
+
+## См. также
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::UnknownIsNull(T) method
+
+
+Проверяет, является ли объект неизвестного типа nullptr. Перегрузка для не‑скалярных типов.
+
+```cpp
+template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | [Object](../../object/) тип. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | T | [Object](../../object/) для проверки. |
+
+### ReturnValue
+
+Истина, если 'obj == nullptr' истинно, иначе ложь.
 
 ## См. также
 

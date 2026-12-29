@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::DrawString"
+title: "System::Drawing::Graphics::DrawString method"
 linktitle: "DrawString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::DrawString. Disegna la stringa specificata nella posizione specificata utilizzando il font e il brush specificati in C++."
+description: "System::Drawing::Graphics::DrawString method. Disegna la stringa specificata nella posizione specificata usando il font e il pennello specificati in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.drawing/graphics/drawstring/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa da disegnare |
+| str | const String\\& | La stringa da disegnare |
 | font | const SharedPtr\<Font\>\& | Un font da utilizzare |
 | brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il disegno |
 | x | float | La coordinata X della posizione dell'angolo superiore sinistro della stringa disegnata |
@@ -30,7 +30,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -48,7 +47,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa da disegnare |
+| str | const String\\& | La stringa da disegnare |
 | font | const SharedPtr\<Font\>\& | Un font da utilizzare |
 | brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il disegno |
 | topLeft | PointF | Specifica la posizione dell'angolo superiore sinistro della stringa disegnata |
@@ -58,7 +57,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
@@ -77,7 +75,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa da disegnare |
+| str | const String\\& | La stringa da disegnare |
 | font | const SharedPtr\<Font\>\& | Un font da utilizzare |
 | brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il disegno |
 | layoutRectangle | RectangleF | Specifica un rettangolo in cui disegnare la stringa |
@@ -87,7 +85,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [RectangleF](../../rectanglef/)
 * Class [StringFormat](../../stringformat/)

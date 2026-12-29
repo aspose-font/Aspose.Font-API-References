@@ -23,7 +23,7 @@ bool System::Drawing::Imaging::FrameDimension::Equals(FrameDimensionPtr format)
 
 ### ReturnValue
 
-Истина, если текущий объект эквивалентен **format**, иначе — false
+Истина, если текущий объект эквивалентен **format**, иначе - false
 
 ## См. также
 

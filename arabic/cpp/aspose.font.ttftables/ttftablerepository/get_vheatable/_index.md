@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable طريقة"
 linktitle: "get_VheaTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable. يحصل على جدول vhea في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable طريقة. يحصل على جدول vhea في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_vheatable/

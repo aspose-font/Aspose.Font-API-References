@@ -2,7 +2,7 @@
 title: "Méthode System::Array::Count"
 linktitle: "Nombre"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Array::Count. Retourne un nombre qui représente le nombre total de tous les éléments dans toutes les dimensions du tableau en C++."
+description: "Méthode System::Array::Count. Retourne un nombre représentant le nombre total de tous les éléments dans toutes les dimensions du tableau en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/array/count/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::FontEnvironment::get_FontSpecificEncodings"
+title: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings metodo"
 linktitle: "get_FontSpecificEncodings"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::FontEnvironment::get_FontSpecificEncodings. Memorizza le codifiche specifiche per i font orientati al consumatore. Per esempio, i documenti PDF utilizzano le codifiche specifiche Adobe Symbol e ZapfDingbats in C++."
+description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings metodo. Memorizza le codifiche specifiche per i Font consapevoli del consumatore. Ad esempio, i documenti PDF utilizzano le codifiche specifiche Adobe Symbol e ZapfDingbats in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
 ## FontEnvironment::get_FontSpecificEncodings method
 
 
-Memorizza codifiche specifiche per i Font orientati al consumatore. Ad esempio, i documenti PDF utilizzano codifiche specifiche Adobe Symbol e ZapfDingbats.
+Memorizza codifiche specifiche per i font orientati al consumatore. Ad esempio, i documenti PDF utilizzano codifiche specifiche Adobe Symbol e ZapfDingbats.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Type1::FontSpecificEncodings> Aspose::Font::FontEnvironment::get_FontSpecificEncodings() const

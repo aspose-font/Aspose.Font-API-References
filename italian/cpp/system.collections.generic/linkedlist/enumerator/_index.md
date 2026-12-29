@@ -22,8 +22,8 @@ class Enumerator : public virtual System::Object,
 | Metodo | Descrizione |
 | --- | --- |
 | [Enumerator](./enumerator/)(const SharedPtr\<LinkedList\<T\>\>\&) | Crea enumeratore. |
-| [get_Current](./get_current/)() const override | Restituisce l'elemento corrente. |
-| [MoveNext](./movenext/)() override | Enumeratore di punti al prossimo elemento (se presente). |
+| [get_Current](./get_current/)() const override | Ottiene l'elemento corrente. |
+| [MoveNext](./movenext/)() override | Sposta l'enumeratore al prossimo elemento (se presente). |
 ## Vedi anche
 
 * Class [Object](../../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocumentType::get_Entities"
+title: "System::Xml::XmlDocumentType::get_Entities طريقة"
 linktitle: "get_Entities"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocumentType::get_Entities. تُرجع مجموعة عقد XmlEntity المعلنة في تعريف نوع المستند في C++."
+description: "System::Xml::XmlDocumentType::get_Entities طريقة. تُعيد مجموعة عقد XmlEntity المُعلنة في تعريف نوع المستند في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmldocumenttype/get_entities/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocumenttype/get_entities/
 ## XmlDocumentType::get_Entities method
 
 
-تُرجع مجموعة عقد [XmlEntity](../../xmlentity/) المعلنة في تعريف نوع المستند.
+تُعيد مجموعة عقد [XmlEntity](../../xmlentity/) المُعلنة في تعريف نوع المستند.
 
 ```cpp
 SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Entities()
@@ -19,7 +19,7 @@ SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Entities()
 
 ### ReturnValue
 
-خريطة عقد مسماة [XmlNamedNodeMap](../../xmlnamednodemap/) تحتوي على عقد [XmlEntity](../../xmlentity/). الـ [XmlNamedNodeMap](../../xmlnamednodemap/) المعاد للقراءة فقط.
+خريطة [XmlNamedNodeMap](../../xmlnamednodemap/) تحتوي على عقد [XmlEntity](../../xmlentity/). الـ [XmlNamedNodeMap](../../xmlnamednodemap/) المُرجعة للقراءة فقط.
 
 ## انظر أيضًا
 

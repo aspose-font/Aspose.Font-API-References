@@ -3,7 +3,7 @@ title: "FontCreationException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar Font-skapandeundantag."
 type: docs
-weight: 37
+weight: 39
 url: /sv/java/com.aspose.font/fontcreationexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontCreationException extends FontException
 ```
 
-Representerar Font‑skapandeundantag. Undantaget kan kastas vid fel under font‑skapandeprocessen.
+Representerar ett undantag vid teckensnittsskapande. Undantaget kan kastas vid fel under teckensnittsskapandeprocessen.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |

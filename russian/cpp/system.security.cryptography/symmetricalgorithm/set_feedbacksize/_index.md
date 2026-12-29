@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSiz
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Размер обратной связи в битах. |
+| value | int | Размер обратной связи в битах. |
 
 ## См. также
 

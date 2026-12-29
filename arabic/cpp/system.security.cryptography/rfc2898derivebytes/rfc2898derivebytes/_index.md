@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes منشئ"
 linktitle: "Rfc2898DeriveBytes"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes. معلومات RTTI في C++."
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/rfc2898derivebytes/rfc2898derivebytes/
@@ -19,7 +19,7 @@ System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes(ArrayPtr<
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

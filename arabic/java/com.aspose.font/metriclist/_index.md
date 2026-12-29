@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.MetricList"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل قائمة القياسات"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل قائمة المقاييس"
 type: docs
 weight: 11
 url: /ar/java/com.aspose.font/ttfhmtxtable.metriclist/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfHmtxTable.MetricList
 ```
 
-يمثل قائمة القياسات
+يمثل قائمة المقاييس
 ## الطرق
 
 | طريقة | الوصف |

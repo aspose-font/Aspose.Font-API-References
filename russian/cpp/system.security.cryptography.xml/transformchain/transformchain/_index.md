@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::TransformChain::TransformChain конструктор"
+title: "Конструктор System::Security::Cryptography::Xml::TransformChain::TransformChain"
 linktitle: "TransformChain"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор TransformChain класса System::Security::Cryptography::Xml::TransformChain в C++."

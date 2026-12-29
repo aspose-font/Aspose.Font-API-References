@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_AliceBlue metodo"
+title: "Metodo System::Drawing::Pens::get_AliceBlue"
 linktitle: "get_AliceBlue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_AliceBlue metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF0F8FF in C++."
+description: "Metodo System::Drawing::Pens::get_AliceBlue. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF0F8FF in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/pens/get_aliceblue/

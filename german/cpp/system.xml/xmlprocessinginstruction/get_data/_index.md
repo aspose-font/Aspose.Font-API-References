@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Data-Methode"
+title: "System::Xml::XmlProcessingInstruction::get_Data Methode"
 linktitle: "get_Data"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlProcessingInstruction::get_Data-Methode. Gibt den Inhalt der Verarbeitungsanweisung zurück, ohne das Ziel in C++."
+description: "System::Xml::XmlProcessingInstruction::get_Data Methode. Gibt den Inhalt der Verarbeitungsanweisung zurück, ohne das Ziel, in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/xmlprocessinginstruction/get_data/

@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_percentgroupsizes/
 ## NumberFormatInfo::get_PercentGroupSizes method
 
 
-Gibt die Anzahl der Ziffern pro Prozentwertgruppe zurück.
+Ermittelt die Anzahl der Ziffern pro Prozentwertgruppe.
 
 ```cpp
 ArrayPtr<int> System::Globalization::NumberFormatInfo::get_PercentGroupSizes() const

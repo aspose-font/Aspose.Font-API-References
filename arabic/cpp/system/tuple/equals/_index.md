@@ -2,7 +2,7 @@
 title: "طريقة System::Tuple::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Tuple::Equals. تحدد ما إذا كان الكائن الحالي والكائن المحدد متطابقين في C++."
+description: "طريقة System::Tuple::Equals. تحدد ما إذا كان الكائنان الحالي والمحدّد متطابقان في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/tuple/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/tuple/equals/
 ## Tuple::Equals method
 
 
-يحدد ما إذا كان الكائنان الحالي والمحدد متطابقان.
+يحدد ما إذا كان الكائنان الحالي والمحدد متطابقين.
 
 ```cpp
 bool System::Tuple<Args>::Equals(SharedPtr<Object> obj) override
@@ -23,7 +23,7 @@ bool System::Tuple<Args>::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي والكائن المحدد متطابقين، وإلا - خطأ
+صحيح إذا كان الكائنان الحالي والمحدد متطابقان، وإلا - خطأ
 
 ## انظر أيضًا
 

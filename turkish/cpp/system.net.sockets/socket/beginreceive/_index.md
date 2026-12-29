@@ -1,7 +1,7 @@
 ---
-title: "System::Net::Sockets::Socket::BeginReceive yöntemi"
+title: "System::Net::Sockets::Socket::BeginReceive method"
 linktitle: "BeginReceive"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::Sockets::Socket::BeginReceive yöntemi. C++'ta bir asenkron yazma işlemi başlatır."
 type: docs
 weight: 800
@@ -19,16 +19,16 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginReceive(Syste
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Alınan verinin atanacağı bir tampon. |
-| offset | int32_t | Belirtilen dizideki bayt cinsinden ofset. |
-| size | int32_t | Belirtilen dizide, 'offset' parametresinden başlayan bayt sayısı. |
+| tampon | System::ArrayPtr\<uint8_t\> | Alınan verilerin atanacağı bir tampon. |
+| ofset | int32_t | Belirtilen dizideki bayt cinsinden ofset. |
+| size | int32_t | Belirtilen dizideki, 'offset' parametresinden başlayan bayt sayısı. |
 | socketFlags | SocketFlags | Alma davranışı. |
-| geri arama | AsyncCallback | İşlem tamamlandığında çağrılacak bir callback. |
-| durum | System::SharedPtr\<Object\> | Her bir asenkron alım işlemini benzersiz şekilde tanımlamak için kullanıcı tarafından sağlanan veri. |
+| geri arama | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri arama. |
+| durum | System::SharedPtr\<Object\> | Her asenkron alma işlemini benzersiz şekilde tanımlamak için kullanıcı tarafından sağlanan veri. |
 
 ### ReturnValue
 
-Başlatılan asenkron alım işlemini temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
+Başlatılan asenkron alma işlemini temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
 
 ## Ayrıca Bakınız
 
@@ -37,7 +37,6 @@ Başlatılan asenkron alım işlemini temsil eden bir [IAsyncResult](../../../sy
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

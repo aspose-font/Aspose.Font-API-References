@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::virtualizeEndIterator метод"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::BaseDictionary::virtualizeEndIterator. Получает реализацию конечного итератора для текущего контейнера в C++."
+description: "System::Collections::Generic::BaseDictionary::virtualizeEndIterator метод. Получает реализацию конечного итератора для текущего контейнера в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.collections.generic/basedictionary/virtualizeenditerator/

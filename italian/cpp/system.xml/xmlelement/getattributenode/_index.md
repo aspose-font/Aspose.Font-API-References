@@ -20,11 +20,11 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 
-L'[XmlAttribute](../../xmlattribute/) specificato o **nullptr** se non è stato trovato alcun attributo corrispondente.
+L'[XmlAttribute](../../xmlattribute/) specificato o **nullptr** se non è stato trovato un attributo corrispondente.
 
 ## Vedi anche
 
@@ -50,7 +50,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 ### ReturnValue
 
-L'[XmlAttribute](../../xmlattribute/) specificato o **nullptr** se non è stato trovato alcun attributo corrispondente.
+L'[XmlAttribute](../../xmlattribute/) specificato o **nullptr** se non è stato trovato un attributo corrispondente.
 
 ## Vedi anche
 

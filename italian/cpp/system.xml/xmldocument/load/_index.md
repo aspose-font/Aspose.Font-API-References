@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| txtReader | SharedPtr\<IO::TextReader\> | Il TextReader usato per fornire i dati XML al documento. |
+| txtReader | SharedPtr\<IO::TextReader\> | Il TextReader usato per alimentare i dati XML nel documento. |
 
 ## Vedi anche
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
 ## XmlDocument::Load(SharedPtr\<XmlReader\>) method
 
 
-Carica il documento XML dal [XmlReader](../../xmlreader/) specificato.
+Carica il documento XML dallo [XmlReader](../../xmlreader/) specificato.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
@@ -61,7 +61,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| reader | SharedPtr\<XmlReader\> | Il [XmlReader](../../xmlreader/) usato per fornire i dati XML al documento. |
+| reader | SharedPtr\<XmlReader\> | Il [XmlReader](../../xmlreader/) usato per alimentare i dati XML nel documento. |
 
 ## Vedi anche
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XmlDocument::Load(String filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | String | URL del file contenente il documento XML da caricare. L'URL può essere sia un file locale sia un URL HTTP (un indirizzo [Web](../../../system.web/)). |
+| filename | String | URL per il file contenente il documento XML da caricare. L'URL può essere un file locale o un URL HTTP (un indirizzo [Web](../../../system.web/)). |
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::GetFileSize حقل"
 linktitle: "GetFileSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::GetFileSize حقل. تمثيل السلسلة للطريقة ''SIZE'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::GetFileSize حقل. التمثيل النصي للطريقة ''SIZE'' لبروتوكول FTP في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/webrequestmethods/ftp/getfilesize/

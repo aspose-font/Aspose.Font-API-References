@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/begin/
 ## LinkedList::begin() const method
 
 
-Erhält einen Iterator zum ersten Element der const‑qualifizierten Sammlung.
+Gibt einen Iterator auf das erste Element der const‑qualifizierten Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::begin() const noexcept

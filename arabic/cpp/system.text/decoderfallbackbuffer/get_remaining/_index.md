@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::DecoderFallbackBuffer::get_Remaining"
+title: "System::Text::DecoderFallbackBuffer::get_Remaining طريقة"
 linktitle: "get_Remaining"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::DecoderFallbackBuffer::get_Remaining. يحصل على عدد الأحرف المتبقية التي سيتم معالجتها في C++."
+description: "System::Text::DecoderFallbackBuffer::get_Remaining طريقة. يحصل على عدد الأحرف المتبقية التي سيتم معالجتها في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/decoderfallbackbuffer/get_remaining/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoderfallbackbuffer/get_remaining/
 ## DecoderFallbackBuffer::get_Remaining method
 
 
-تحصل على عدد الأحرف المتبقية التي سيتم معالجتها.
+يحصل على عدد الأحرف المتبقية التي سيتم معالجتها.
 
 ```cpp
 virtual int System::Text::DecoderFallbackBuffer::get_Remaining() const =0

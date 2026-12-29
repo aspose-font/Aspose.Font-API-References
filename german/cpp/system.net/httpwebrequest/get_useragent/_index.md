@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_UserAgent Methode"
 linktitle: "get_UserAgent"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_UserAgent Methode. Gibt einen Wert des ''User-Agent''-Headers in C++ zurück."
+description: "System::Net::HttpWebRequest::get_UserAgent Methode. Ruft einen Wert des ''User-Agent''-Headers in C++ ab."
 type: docs
 weight: 3300
 url: /de/cpp/system.net/httpwebrequest/get_useragent/

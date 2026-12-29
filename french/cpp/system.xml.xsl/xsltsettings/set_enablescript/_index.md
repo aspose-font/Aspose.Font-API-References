@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::set_EnableScript méthode"
+title: "Méthode System::Xml::Xsl::XsltSettings::set_EnableScript"
 linktitle: "set_EnableScript"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltSettings::set_EnableScript méthode. Définit une valeur indiquant s'il faut activer la prise en charge des blocs de script intégrés en C++."
+description: "Méthode System::Xml::Xsl::XsltSettings::set_EnableScript. Définit une valeur indiquant s'il faut activer la prise en charge des blocs de script intégrés en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.xsl/xsltsettings/set_enablescript/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/xsltsettings/set_enablescript/
 ## XsltSettings::set_EnableScript method
 
 
-Définit une valeur indiquant s'il faut activer la prise en charge des blocs de script intégrés.
+Définit une valeur indiquant s’il faut activer le support des blocs de script intégrés.
 
 ```cpp
 void System::Xml::Xsl::XsltSettings::set_EnableScript(bool value)

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_dtdprocessing/
 ## XmlReaderSettings::set_DtdProcessing method
 
 
-Setzt einen Wert, der die Verarbeitung von DTDs bestimmt.
+Legt einen Wert fest, der die Verarbeitung von DTDs bestimmt.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_DtdProcessing(System::Xml::DtdProcessing value)

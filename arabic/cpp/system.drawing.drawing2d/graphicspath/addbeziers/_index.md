@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers طريقة"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method"
 linktitle: "AddBeziers"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddBeziers. تضيف تسلسلاً من منحنيات بيزيه المكعبة المتصلة إلى الشكل الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method. يضيف سلسلة من منحنيات بيزيه المكعبة المتصلة إلى الشكل الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addbeziers/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/addbeziers/
 ## GraphicsPath::AddBeziers(const ArrayPtr\<Point\>\&) method
 
 
-يضيف تسلسلًا من المنحنيات المكعبة Bezier المتصلة إلى الشكل الحالي.
+يضيف تسلسلًا من منحنيات بيزيه المكعبة المتصلة إلى الشكل الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<Point> &points)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<Point> 
 ## GraphicsPath::AddBeziers(const ArrayPtr\<PointF\>\&) method
 
 
-يضيف تسلسلًا من المنحنيات المكعبة Bezier المتصلة إلى الشكل الحالي.
+يضيف تسلسلًا من منحنيات بيزيه المكعبة المتصلة إلى الشكل الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<PointF> &points)

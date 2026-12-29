@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffontmetrics/get_typoascender/
 ## TtfFontMetrics::get_TypoAscender method
 
 
-Gibt den TypoAscender-Wert zurück.
+Liefert den TypoAscender-Wert.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_TypoAscender() override

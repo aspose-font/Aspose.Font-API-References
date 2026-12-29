@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializer::CanDeserialize Methode"
 linktitle: "CanDeserialize"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializer::CanDeserialize Methode. Prüft, ob ein bestimmter Reader im deserialisierbaren Zustand ist, in C++."
+description: "System::Xml::Serialization::XmlSerializer::CanDeserialize Methode. Prüft, ob ein bestimmter Reader im deserialisierbaren Zustand ist in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.serialization/xmlserializer/candeserialize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializer/candeserialize/
 ## XmlSerializer::CanDeserialize method
 
 
-Überprüft, ob ein bestimmter Reader sich im deserialisierbaren Zustand befindet.
+Überprüft, ob ein bestimmter Reader sich in einem deserialisierbaren Zustand befindet.
 
 ```cpp
 virtual bool System::Xml::Serialization::XmlSerializer::CanDeserialize(System::SharedPtr<XmlReader> xmlReader)

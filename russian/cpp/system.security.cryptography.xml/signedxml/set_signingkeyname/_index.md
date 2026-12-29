@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::set_SigningKeyName метод"
+title: "Метод System::Security::Cryptography::Xml::SignedXml::set_SigningKeyName"
 linktitle: "set_SigningKeyName"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод set_SigningKeyName класса System::Security::Cryptography::Xml::SignedXml в C++."

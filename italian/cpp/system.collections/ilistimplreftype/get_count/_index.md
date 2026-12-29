@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplRefType::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplRefType::get_Count metodo. Implementazione del metodo ICollection.get_Count() che ottiene il numero di elementi nella collezione in C++."
+description: "System::Collections::IListImplRefType::get_Count metodo. Implementazione dei metodi ICollection.get_Count() Ottiene il numero di elementi nella collezione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections/ilistimplreftype/get_count/

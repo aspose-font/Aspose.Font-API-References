@@ -19,7 +19,7 @@ void System::Security::Cryptography::Oid::set_FriendlyName(const String &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const String\& | Nom convivial de l'objet. |
+| valeur | const String\& | Nom d'objet convivial. |
 
 ## Voir aussi
 

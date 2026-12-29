@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/adjustablearrowcap/get_filled/
 ## AdjustableArrowCap::get_Filled method
 
 
-Renvoie une valeur indiquant si la flèche représentée par l’objet actuel est remplie.
+Renvoie une valeur indiquant si la flèche représentée par l'objet actuel est remplie.
 
 ```cpp
 bool System::Drawing::Drawing2D::AdjustableArrowCap::get_Filled() const
@@ -19,7 +19,7 @@ bool System::Drawing::Drawing2D::AdjustableArrowCap::get_Filled() const
 
 ### ReturnValue
 
-Vrai si la flèche est remplie, sinon - faux
+Vrai si la flèche est remplie, sinon - false
 
 ## Voir aussi
 

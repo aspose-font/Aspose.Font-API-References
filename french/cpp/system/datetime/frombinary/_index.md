@@ -2,7 +2,7 @@
 title: "System::DateTime::FromBinary méthode"
 linktitle: "FromBinary"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::FromBinary méthode. Désérialise la valeur de date et d'heure à partir de l'entier non signé 64 bits spécifié et définit la nouvelle instance de la classe DateTime à cette valeur en C++."
+description: "System::DateTime::FromBinary méthode. Désérialise la valeur de date et d'heure à partir de l'entier non signé de 64 bits spécifié et définit la nouvelle instance de la classe DateTime sur cette valeur en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system/datetime/frombinary/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/frombinary/
 ## DateTime::FromBinary method
 
 
-Désérialise la valeur de date et d'heure à partir de l'entier non signé 64 bits spécifié et définit la nouvelle instance de la classe [DateTime](../) à cette valeur.
+Désérialise la valeur de date et d'heure à partir de l'entier non signé de 64 bits spécifié et définit la nouvelle instance de la classe [DateTime](../) sur cette valeur.
 
 ```cpp
 static DateTime System::DateTime::FromBinary(int64_t value)
@@ -23,11 +23,10 @@ static DateTime System::DateTime::FromBinary(int64_t value)
 
 ### ReturnValue
 
-Une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure désérialisée à partir de la valeur entière non signée de 64 bits spécifiée
+Une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure désérialisée à partir de l'entier non signé de 64 bits spécifié
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

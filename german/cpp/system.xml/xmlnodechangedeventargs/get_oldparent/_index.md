@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_OldParent()
 
 ### ReturnValue
 
-Der Wert des **ParentNode** bevor die Operation begann. Diese Methode gibt **nullptr** zurück, wenn der Knoten keinen Elternteil hatte. Für Attributknoten gibt diese Methode den Wert von [XmlAttribute::get_OwnerElement](../../xmlattribute/get_ownerelement/) zurück.
+Der Wert des **ParentNode** vor Beginn der Operation. Diese Methode gibt **nullptr** zurück, wenn der Knoten keinen Elternteil hatte. Für Attributknoten gibt diese Methode den Wert von [XmlAttribute::get_OwnerElement](../../xmlattribute/get_ownerelement/) zurück.
 
 ## Siehe auch
 

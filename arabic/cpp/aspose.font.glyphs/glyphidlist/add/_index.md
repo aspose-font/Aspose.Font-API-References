@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Add طريقة"
-linktitle: "Add"
+title: "طريقة Aspose::Font::Glyphs::GlyphIdList::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Add طريقة. يضيف معرف glyph إلى القائمة في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphIdList::Add. تُضيف معرف glyph إلى القائمة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.glyphs/glyphidlist/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphidlist/add/
 ## GlyphIdList::Add method
 
 
-يضيف معرف الرمز إلى القائمة.
+يضيف معرف الحرف إلى القائمة.
 
 ```cpp
 void Aspose::Font::Glyphs::GlyphIdList::Add(const System::SharedPtr<GlyphId> &glyphId) override
@@ -19,7 +19,7 @@ void Aspose::Font::Glyphs::GlyphIdList::Add(const System::SharedPtr<GlyphId> &gl
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | const System::SharedPtr\<GlyphId\>\& | معرف glyph |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | معرف الشكل |
 
 ## انظر أيضًا
 

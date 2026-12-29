@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::get_DataAvailable"
+title: "System::Net::Sockets::NetworkStream::get_DataAvailable метод"
 linktitle: "get_DataAvailable"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::get_DataAvailable. Возвращает значение, указывающее, есть ли доступные данные для чтения в C++."
+description: "System::Net::Sockets::NetworkStream::get_DataAvailable метод. Возвращает значение, указывающее, есть ли доступные данные для чтения в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.sockets/networkstream/get_dataavailable/

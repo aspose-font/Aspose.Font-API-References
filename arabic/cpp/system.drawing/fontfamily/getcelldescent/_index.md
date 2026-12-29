@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::FontFamily::GetCellDescent"
+title: "System::Drawing::FontFamily::GetCellDescent طريقة"
 linktitle: "GetCellDescent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::FontFamily::GetCellDescent. تُرجع انخفاض الخلية لعائلة الخطوط الممثلة بالكائن الحالي للنمط الخط المحدد في C++."
+description: "System::Drawing::FontFamily::GetCellDescent طريقة. تُرجع انخفاض الخلية لعائلة الخطوط التي يمثلها الكائن الحالي للنمط الخط المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing/fontfamily/getcelldescent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/fontfamily/getcelldescent/
 ## FontFamily::GetCellDescent method
 
 
-يرجع انخفاض الخلية لعائلة الخطوط التي يمثلها الكائن الحالي للنمط الخط المحدد.
+يعيد انخفاض الخلية لعائلة الخط التي يمثلها الكائن الحالي للنمط الخط المحدد.
 
 ```cpp
 int System::Drawing::FontFamily::GetCellDescent(FontStyle style)
@@ -19,11 +19,11 @@ int System::Drawing::FontFamily::GetCellDescent(FontStyle style)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النمط | FontStyle | نمط الخط |
+| نمط | FontStyle | نمط الخط |
 
 ### ReturnValue
 
-الانحدار الخلوي لعائلة الخط التي يمثلها الكائن الحالي للنمط الخط المحدد.
+انخفاض الخلية لعائلة الخطوط التي يمثلها الكائن الحالي للنمط الخط المحدد.
 
 ## انظر أيضًا
 

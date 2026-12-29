@@ -1,5 +1,5 @@
 ---
-title: "Перечисление Aspose::Font::TextUtils::LetterPosition"
+title: "Aspose::Font::TextUtils::LetterPosition перечисление"
 linktitle: "LetterPosition"
 second_title: "Aspose.Font для C++"
 description: "Как использовать перечисление Aspose::Font::TextUtils::LetterPosition в C++."

@@ -2,7 +2,7 @@
 title: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch Methode"
 linktitle: "GetTerrestrialBranch"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch Methode. Gibt den Erdbzweig zurück in C++."
+description: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch Methode. Gibt den Erdbzweig in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.globalization/eastasianlunisolarcalendar/getterrestrialbranch/

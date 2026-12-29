@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::PointF::operator bool"
+title: "System::Drawing::PointF::operator bool طريقة"
 linktitle: "operator bool"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::operator bool. تُرجع دائمًا true في C++."
+description: "System::Drawing::PointF::operator bool طريقة. دائمًا تُعيد true في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing/pointf/operatorbool/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/operatorbool/
 ## PointF::operator bool method
 
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ```cpp
 System::Drawing::PointF::operator bool()

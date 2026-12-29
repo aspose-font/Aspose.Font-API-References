@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::Add-Methode"
-linktitle: "Add"
+title: "System::Text::RegularExpressions::GroupCollection::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::GroupCollection::Add-Methode. Deaktiviert das Hinzufügen von Elementen zur Sammlung in C++."
+description: "System::Text::RegularExpressions::GroupCollection::Add Methode. Deaktiviert das Hinzufügen von Elementen zur Sammlung in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.text.regularexpressions/groupcollection/add/

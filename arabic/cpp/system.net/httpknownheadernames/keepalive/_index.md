@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/keepalive/
 ## KeepAlive field
 
 
-اسم الرأس 'Keep-Alive'.
+اسم رأس 'Keep-Alive'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::KeepAlive

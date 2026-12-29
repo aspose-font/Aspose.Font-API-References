@@ -19,7 +19,6 @@ System::IO::FileStream::FileStream(const FileStream &)=delete
 ## انظر أيضًا
 
 * Class [FileStream](../)
-* Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## FileStream::FileStream(const String\&, FileMode) constructor
@@ -34,7 +33,7 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف المراد فتحه. |
+| مسار | const String\& | مسار الملف الذي سيتم فتحه. |
 | mode | FileMode | يحدد الوضع الذي يُفتح به الملف. |
 
 ## انظر أيضًا
@@ -56,17 +55,17 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف المراد فتحه. |
+| مسار | const String\& | مسار الملف الذي سيتم فتحه. |
 | mode | FileMode | يحدد الوضع الذي يُفتح به الملف. |
 | وصول | FileAccess | نوع الوصول المطلوب. |
 | share | FileShare | نوع الوصول الذي تمتلكه كائنات [FileStream](../) الأخرى للملف المفتوح. |
 | buffer_size | int32_t | عدد البايتات المخزنة مؤقتًا أثناء عمليات القراءة والكتابة. |
-| useAsync | bool | يحدد ما إذا كان يجب استخدام الإدخال/الإخراج غير المتزامن أو الإدخال/الإخراج المتزامن. |
+| useAsync | bool | يحدد ما إذا كان سيتم استخدام I/O غير متزامن أو I/O متزامن. |
 ## ملاحظات
 
 
 
-قد لا يدعم نظام التشغيل الأساسي الإدخال/الإخراج غير المتزامن.
+قد لا يدعم نظام التشغيل الأساسي I/O غير المتزامن.
 
 ## انظر أيضًا
 
@@ -89,12 +88,12 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف المراد فتحه. |
+| مسار | const String\& | مسار الملف الذي سيتم فتحه. |
 | mode | FileMode | يحدد الوضع الذي يُفتح به الملف. |
 | وصول | FileAccess | نوع الوصول المطلوب. |
 | share | FileShare | نوع الوصول الذي تمتلكه كائنات [FileStream](../) الأخرى للملف المفتوح. |
 | buffer_size | int32_t | عدد البايتات المخزنة مؤقتًا أثناء عمليات القراءة والكتابة. |
-| الخيارات | FileOptions | خيارات إضافية. |
+| خيارات | FileOptions | خيارات إضافية. |
 
 ## انظر أيضًا
 

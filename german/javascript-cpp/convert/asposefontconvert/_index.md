@@ -23,7 +23,7 @@ function AsposeFontConvert(
 | --------- | ---- | ----------- |
 | fileBlob | Blob-Objekt | Inhalt der Quellschrift für die Konvertierung. |
 | fileName | string | Dateiname. |
-| fontType | FontType | Schriftarttyp zum Konvertieren. |
+| fontType | FontType | Schrifttyp zum Konvertieren. |
 | fontSavingFormat | FontSavingFormats | Schriftartformat, in das konvertiert werden soll. |
 
 ### Rückgabewert
@@ -32,12 +32,12 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
 |  | fileNameResult | Ergebnisdateiname |
 
 ### Hinweise
 
-Hinweis: TTF-Schriftarttyp wird jetzt nur noch unterstützt.
+Hinweis: Der TTF-Schriftarttyp wird jetzt ausschließlich unterstützt.
 
 ### Beispiele
 

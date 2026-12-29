@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen"
+title: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen méthode"
 linktitle: "get_LeaveInnerStreamOpen"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen. Informations RTTI en C++."
+description: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen méthode. Informations RTTI en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.security/authenticatedstream/get_leaveinnerstreamopen/
@@ -19,11 +19,11 @@ bool System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen() cons
 
 ### ReturnValue
 
-Le flux utilisé par les instances de la classe actuelle pour l'envoi et la réception de données.
+Le flux qui est utilisé par les instances de classe actuelles pour l'envoi et la réception de données.
 ## Remarques
 
 
-Retourne le flux utilisé par les instances de la classe actuelle pour l'envoi et la réception de données.
+Renvoie le flux qui est utilisé par les instances de classe actuelles pour l'envoi et la réception de données.
 ## Voir aussi
 
 * Class [AuthenticatedStream](../)

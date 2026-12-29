@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MediumOrchid metodo"
+title: "Metodo System::Drawing::Pens::get_MediumOrchid"
 linktitle: "get_MediumOrchid"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_MediumOrchid metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFBA55D3 in C++."
+description: "Metodo System::Drawing::Pens::get_MediumOrchid. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFBA55D3 in C++."
 type: docs
 weight: 8400
 url: /it/cpp/system.drawing/pens/get_mediumorchid/

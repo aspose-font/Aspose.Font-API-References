@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Uri::UriSchemeHttps"
+title: "System::Uri::UriSchemeHttps حقل"
 linktitle: "UriSchemeHttps"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Uri::UriSchemeHttps. يحدد أن الـ Uri يتم الوصول إليه عبر بروتوكول نقل النص الفائق الآمن في C++."
+description: "System::Uri::UriSchemeHttps حقل. يحدد أن الـ Uri يتم الوصول إليه عبر بروتوكول نقل النص الفائق الآمن في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system/uri/urischemehttps/

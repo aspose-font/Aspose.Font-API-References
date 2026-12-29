@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/canceleventargs/get_cancel/
 ## CancelEventArgs::get_Cancel method
 
 
-يحصل على القيمة التي تشير إلى ما إذا كان يجب إلغاء الحدث.
+يحصل على قيمة تشير إلى ما إذا كان يجب إلغاء الحدث.
 
 ```cpp
 bool System::ComponentModel::CancelEventArgs::get_Cancel()
@@ -19,7 +19,7 @@ bool System::ComponentModel::CancelEventArgs::get_Cancel()
 
 ### ReturnValue
 
-صحيح إذا كان يجب إلغاء الحدث، خاطئ خلاف ذلك.
+True إذا كان يجب إلغاء الحدث، false وإلا.
 
 ## انظر أيضًا
 

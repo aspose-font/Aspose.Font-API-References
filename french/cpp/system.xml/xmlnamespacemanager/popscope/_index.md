@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::XmlNamespaceManager::PopScope"
-linktitle: "RetirerPortée"
+linktitle: "PopScope"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XmlNamespaceManager::PopScope. Retire une portée d'espace de noms de la pile en C++."
 type: docs

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffexceptions/cfffontexception/cfffontexception/
 public CffFontException()
 ```
 
-### 另见
+### 另请参阅
 
 * class [CffFontException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)
@@ -34,7 +34,7 @@ public CffFontException(string message)
 | --- | --- | --- |
 | 消息 | String | 描述错误的消息。 |
 
-### 另见
+### 另请参阅
 
 * class [CffFontException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)
@@ -53,9 +53,9 @@ public CffFontException(string message, Exception innerException)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 消息 | String | 描述错误的消息。 |
-| 内部异常 | Exception | 导致当前异常的根本异常。 |
+| innerException | Exception | 导致当前异常的异常。 |
 
-### 另见
+### 另请参阅
 
 * class [CffFontException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)
@@ -73,10 +73,10 @@ public CffFontException(SerializationInfo info, StreamingContext context)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 信息 | SerializationInfo | 保存序列化对象数据的对象。 |
+| 信息 | SerializationInfo | 该对象保存序列化对象的数据。 |
 | 上下文 | StreamingContext | 关于源或目标的上下文信息。 |
 
-### 另见
+### 另请参阅
 
 * class [CffFontException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)

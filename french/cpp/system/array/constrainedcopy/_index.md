@@ -4,7 +4,7 @@ linktitle: "ConstrainedCopy"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Array::ConstrainedCopy. Copie une plage d'éléments d'un System.Array à partir de la source spécifiée en C++."
 type: docs
-weight: 4700
+weight: 4900
 url: /fr/cpp/system/array/constrainedcopy/
 ---
 ## Array::ConstrainedCopy method
@@ -20,19 +20,19 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Constr
 | Paramètre | Description |
 | --- | --- |
 | SrcType | Type des éléments dans le tableau source |
-| DstType | Type des éléments dans le tableau de destination |
+| DstType | Type d'éléments dans le tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Tableau source |
-| srcIndex | int64_t | Indice dans le tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | const ArrayPtr\<DstType\>\& | Tableau de destination |
-| dstIndex | int64_t | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 ## Remarques
 
 
-IMPLEMENTATION BRUTE TEMPORAIRE SANS AUCUNE RÉVISION !
+IMPLEMENTATION BRUTE TEMPORAIRE SANS AUCUNE ANNULATION !
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Aggregate метод"
+title: "Метод System::Collections::Generic::IEnumerable::LINQ_Aggregate"
 linktitle: "LINQ_Aggregate"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Aggregate метод. Применяет функцию‑аккумулятор к последовательности в C++."
+description: "Метод System::Collections::Generic::IEnumerable::LINQ_Aggregate. Применяет функцию-аккумулятор к последовательности в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/ienumerable/linq_aggregate/
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_Aggregate(const Func<T, T, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| функция | const Func\<T, T, T\>\& | Функция‑аккумулятор, вызываемая для каждого элемента. |
+| func | const Func\<T, T, T\>\& | Функция-аккумулятор, вызываемая для каждого элемента. |
 
 ### ReturnValue
 

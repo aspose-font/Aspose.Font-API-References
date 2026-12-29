@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1font/getallglyphids/
 ## Type1Font::GetAllGlyphIds method
 
 
-Возвращает массив всех идентификаторов глифов, доступных в [Font](../../../aspose.font/font/). Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. [Type1](../../)[Font](../../../aspose.font/font/) идентификатор глифа может быть экземпляром класса ([GlyphStringId](../)) или класса ([GlyphUInt32Id](../)).
+Возвращает массив всех идентификаторов глифов, доступных в [Font](../../../aspose.font/font/). Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа [Type1](../../)[Font](../../../aspose.font/font/) может быть экземпляром класса ([GlyphStringId](../)) или класса ([GlyphUInt32Id](../)).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1Font::GetAllGlyphIds() override

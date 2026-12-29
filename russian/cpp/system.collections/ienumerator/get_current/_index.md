@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IEnumerator::get_Current"
+title: "System::Collections::IEnumerator::get_Current метод"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IEnumerator::get_Current. Возвращает текущий элемент в C++."
+description: "System::Collections::IEnumerator::get_Current метод. Получает текущий элемент в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections/ienumerator/get_current/

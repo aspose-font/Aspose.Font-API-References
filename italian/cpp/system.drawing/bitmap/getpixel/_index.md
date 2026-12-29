@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Bitmap::GetPixel"
+title: "System::Drawing::Bitmap::GetPixel metodo"
 linktitle: "GetPixel"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Bitmap::GetPixel. Restituisce il colore del pixel specificato in C++."
+description: "System::Drawing::Bitmap::GetPixel metodo. Restituisce il colore del pixel specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing/bitmap/getpixel/

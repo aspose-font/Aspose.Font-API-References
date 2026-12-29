@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlConvert::ToBoolean метод"
+title: "Метод System::Xml::XmlConvert::ToBoolean"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlConvert::ToBoolean метод. Преобразует String в эквивалент Boolean в C++."
@@ -19,7 +19,7 @@ static bool System::Xml::XmlConvert::ToBoolean(String s)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Строка для преобразования. |
+| s | Строка | Строка для преобразования. |
 
 ### ReturnValue
 

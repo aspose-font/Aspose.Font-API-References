@@ -1,8 +1,8 @@
 ---
-title: "Enumération System::Xml::DtdProcessing"
+title: "System::Xml::DtdProcessing enum"
 linktitle: "DtdProcessing"
 second_title: "Aspose.Font pour C++"
-description: "Enumération System::Xml::DtdProcessing. Spécifie les options de traitement des DTD. L'énumération DtdProcessing est utilisée par la classe XmlReaderSettings en C++."
+description: "System::Xml::DtdProcessing enum. Spécifie les options de traitement des DTD. L'énumération DtdProcessing est utilisée par la classe XmlReaderSettings en C++."
 type: docs
 weight: 4700
 url: /fr/cpp/system.xml/dtdprocessing/
@@ -22,7 +22,7 @@ enum class DtdProcessing
 | --- | --- | --- |
 | Prohibit | 0 | Spécifie que lorsqu'un DTD est rencontré, une [XmlException](../xmlexception/) est levée avec un message indiquant que les DTD sont interdits. C'est le comportement par défaut. |
 | Ignorer | 1 | Force l'élément DOCTYPE à être ignoré. Aucun traitement de DTD ne se produit, et le DTD/DOCTYPE est perdu en sortie. |
-| Analyser | 2 | Utilisé pour analyser les DTD. |
+| Analyser | 2 | Utilisé pour l'analyse des DTD. |
 
 ## Voir aussi
 

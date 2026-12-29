@@ -10,7 +10,7 @@ url: /it/cpp/system.io/file/getlastaccesstime/
 ## File::GetLastAccessTime method
 
 
-Restituisce l'ultima ora di accesso dell'entità specificata in ora locale.
+Restituisce l'ultimo orario di accesso dell'entità specificata in ora locale.
 
 ```cpp
 static DateTime System::IO::File::GetLastAccessTime(const String &path)
@@ -19,7 +19,7 @@ static DateTime System::IO::File::GetLastAccessTime(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui recuperare l'ora dell'ultimo accesso |
+| percorso | const String\\& | L'entità di cui recuperare l'ora dell'ultimo accesso |
 
 ### ReturnValue
 

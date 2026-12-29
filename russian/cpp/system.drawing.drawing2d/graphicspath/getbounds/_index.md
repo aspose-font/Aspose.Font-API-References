@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::GetBounds метод"
+title: "System::Drawing::Drawing2D::GraphicsPath::GetBounds method"
 linktitle: "GetBounds"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::GetBounds метод. Возвращает объект [RectangleF](../../../system.drawing/rectanglef/) , представляющий прямоугольник, ограничивающий путь, представленный текущим объектом, когда он трансформируется с указанной матрицей в C++."
+description: "Метод System::Drawing::Drawing2D::GraphicsPath::GetBounds. Возвращает объект RectangleF, который представляет прямоугольник, ограничивающий путь, представленный текущим объектом, когда он преобразуется с помощью указанной матрицы в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/getbounds/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/getbounds/
 ## GraphicsPath::GetBounds method
 
 
-Возвращает объект [RectangleF](../../../system.drawing/rectanglef/) , представляющий прямоугольник, ограничивающий путь, представленный текущим объектом, когда он трансформируется с указанной матрицей.
+Возвращает объект [RectangleF](../../../system.drawing/rectanglef/), который представляет прямоугольник, ограничивающий путь, представленный текущим объектом, когда он преобразуется с помощью указанной матрицы.
 
 ```cpp
 RectangleF System::Drawing::Drawing2D::GraphicsPath::GetBounds(const MatrixPtr &matrix=nullptr, const SharedPtr<Pen> &pen=nullptr) const
@@ -19,7 +19,7 @@ RectangleF System::Drawing::Drawing2D::GraphicsPath::GetBounds(const MatrixPtr &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const MatrixPtr\& | Матрица преобразования |
+| матрица | const MatrixPtr\& | Матрица преобразования |
 | pen | const SharedPtr\<Pen\>\& | Объект [Pen](../../../system.drawing/pen/) для вычисления ограничивающего прямоугольника. |
 
 ## См. также

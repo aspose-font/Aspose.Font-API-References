@@ -19,7 +19,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | ArrayPtr\<uint8_t\> | البايتات للفك. |
+| بايتات | ArrayPtr\<uint8_t\> | بايتات لفك الترميز. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | ArrayPtr\<uint8_t\> | البايتات للفك. |
-| الفهرس | int | بداية القطعة. |
-| count | int | حجم القطعة. |
+| بايتات | ArrayPtr\<uint8_t\> | بايتات لفك الترميز. |
+| المؤشر | int | بداية الشريحة. |
+| عدد | int | حجم الجزء. |
 
 ### ReturnValue
 
@@ -69,8 +69,8 @@ virtual int System::Text::Encoding::GetCharCount(const uint8_t *bytes, int count
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | const uint8_t * | البايتات للفك. |
-| count | int | عدد البايتات. |
+| بايتات | const uint8_t * | بايتات لفك الترميز. |
+| عدد | int | عدد البايتات. |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::IsSamePosition(SharedPtr<XPathN
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | SharedPtr\<XPathNavigator\> | Lo [XPathNavigator](../) da confrontare con questo [XPathNavigator](../). |
+| other | SharedPtr\<XPathNavigator\> | Il [XPathNavigator](../) da confrontare con questo [XPathNavigator](../). |
 
 ### ReturnValue
 

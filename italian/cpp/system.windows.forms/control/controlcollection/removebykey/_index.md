@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::RemoveByKey metodo"
+title: "Metodo System::Windows::Forms::Control::ControlCollection::RemoveByKey"
 linktitle: "RemoveByKey"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Control::ControlCollection::RemoveByKey metodo. Rimuove il controllo dalla collezione in C++."
+description: "Metodo System::Windows::Forms::Control::ControlCollection::RemoveByKey. Rimuove il controllo dalla collezione in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.windows.forms/control/controlcollection/removebykey/
@@ -10,7 +10,7 @@ url: /it/cpp/system.windows.forms/control/controlcollection/removebykey/
 ## ControlCollection::RemoveByKey method
 
 
-Rimuove il controllo dalla collezione.
+Rimuove il controllo dalla raccolta.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::RemoveByKey(System::String key)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_Form метод"
 linktitle: "get_Form"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_Form метод. Возвращает форму для атрибута в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_Form метод. Возвращает форму атрибута в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/get_form/

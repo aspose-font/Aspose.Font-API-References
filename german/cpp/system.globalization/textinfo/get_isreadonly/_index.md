@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_IsReadOnly-Methode"
+title: "System::Globalization::TextInfo::get_IsReadOnly Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::get_IsReadOnly-Methode. Prüft, ob das Format schreibgeschützt ist in C++."
+description: "System::Globalization::TextInfo::get_IsReadOnly Methode. Prüft, ob das Format in C++ schreibgeschützt ist."
 type: docs
 weight: 700
 url: /de/cpp/system.globalization/textinfo/get_isreadonly/

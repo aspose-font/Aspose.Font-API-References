@@ -1,10 +1,10 @@
 ---
-title: "System::Data::SqlClient namespace"
+title: "Namespace System::Data::SqlClient"
 linktitle: "System::Data::SqlClient"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie das System::Data::SqlClient‑Namespace in C++."
+description: "Wie man den Namespace System::Data::SqlClient in C++ verwendet."
 type: docs
-weight: 3500
+weight: 3900
 url: /de/cpp/system.data.sqlclient/
 ---
 
@@ -14,4 +14,4 @@ url: /de/cpp/system.data.sqlclient/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [SqlConnectionStringBuilder](./sqlconnectionstringbuilder/) | SQL‑basierter Verbindungs‑Builder. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
+| [SqlConnectionStringBuilder](./sqlconnectionstringbuilder/) | SQL-basierter Verbindungs-Builder. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |

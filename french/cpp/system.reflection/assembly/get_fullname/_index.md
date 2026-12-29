@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::get_FullName méthode"
+title: "Méthode System::Reflection::Assembly::get_FullName"
 linktitle: "get_FullName"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::Assembly::get_FullName méthode. Obtient le nom complet de l'assembly en C++."
+description: "Méthode System::Reflection::Assembly::get_FullName. Obtient le nom complet de l'assembly en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.reflection/assembly/get_fullname/

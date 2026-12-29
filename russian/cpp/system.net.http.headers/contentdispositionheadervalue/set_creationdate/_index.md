@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<DateTimeOffset\> | Значение, которое будет установлено. |
+| value | Nullable\<DateTimeOffset\> | Значение, которое будет установлено. |
 
 ## См. также
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Color::Equals metodo. Determina se l'oggetto Color corrente e quello specificato rappresentano lo stesso colore in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/color/equals/
 ## Color::Equals method
 
 
-Determina se l'oggetto [Color](../) corrente e quello specificato rappresentano lo stesso colore.
+Determina se gli oggetti [Color](../) corrente e specificato rappresentano lo stesso colore.
 
 ```cpp
 bool System::Drawing::Color::Equals(const Color &color) const
@@ -23,11 +23,10 @@ bool System::Drawing::Color::Equals(const Color &color) const
 
 ### ReturnValue
 
-Vero se sia l'oggetto corrente sia quello specificato rappresentano lo stesso colore, altrimenti - falso
+True se sia l'oggetto corrente sia quello specificato rappresentano lo stesso colore, altrimenti - false
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

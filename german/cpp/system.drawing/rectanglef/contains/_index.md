@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::Contains-Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::Contains-Methode. Bestimmt, ob der angegebene Punkt innerhalb des vom aktuellen Objekt in C++ dargestellten Rechtecks liegt."
+description: "System::Drawing::RectangleF::Contains-Methode. Bestimmt, ob der angegebene Punkt innerhalb des durch das aktuelle Objekt dargestellten Rechtecks in C++ liegt."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/rectanglef/contains/
@@ -23,7 +23,7 @@ bool System::Drawing::RectangleF::Contains(const PointF &point)
 
 ### ReturnValue
 
-True, wenn der angegebene Punkt innerhalb des vom aktuellen Objekt dargestellten Rechtecks liegt, andernfalls - false
+Wahr, wenn der angegebene Punkt innerhalb des durch das aktuelle Objekt dargestellten Rechtecks liegt, sonst - falsch
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ True, wenn der angegebene Punkt innerhalb des vom aktuellen Objekt dargestellten
 ## RectangleF::Contains(const RectangleF\&) method
 
 
-Bestimmt, ob das angegebene Rechteck innerhalb des durch das aktuelle Objekt dargestellten Rechtecks liegt.
+Bestimmt, ob das angegebene Rechteck innerhalb des vom aktuellen Objekt dargestellten Rechtecks liegt.
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
@@ -47,11 +47,10 @@ bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
 
 ### ReturnValue
 
-True, wenn das angegebene Rechteck innerhalb des vom aktuellen Objekt dargestellten Rechtecks liegt, andernfalls - false
+Wahr, wenn das angegebene Rechteck innerhalb des durch das aktuelle Objekt dargestellten Rechtecks liegt, sonst - falsch
 
 ## Siehe auch
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,7 +71,7 @@ bool System::Drawing::RectangleF::Contains(float x, float y)
 
 ### ReturnValue
 
-True, wenn der angegebene Punkt innerhalb des vom aktuellen Objekt dargestellten Rechtecks liegt, andernfalls - false
+Wahr, wenn der angegebene Punkt innerhalb des durch das aktuelle Objekt dargestellten Rechtecks liegt, sonst - falsch
 
 ## Siehe auch
 

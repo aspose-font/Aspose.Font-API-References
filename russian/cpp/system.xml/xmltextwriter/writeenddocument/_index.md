@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteEndDocument метод"
 linktitle: "WriteEndDocument"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlTextWriter::WriteEndDocument. Закрывает все открытые элементы или атрибуты и переводит писатель в состояние Start в C++."
+description: "System::Xml::XmlTextWriter::WriteEndDocument метод. Закрывает все открытые элементы или атрибуты и возвращает писатель в состояние Start в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.xml/xmltextwriter/writeenddocument/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writeenddocument/
 ## XmlTextWriter::WriteEndDocument method
 
 
-Закрывает любые открытые элементы или атрибуты и возвращает писатель в состояние Start.
+Закрывает все открытые элементы или атрибуты и возвращает писатель в состояние Start.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteEndDocument() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UnicodeEncoding::GetMaxCharCount‑Methode"
+title: "System::Text::UnicodeEncoding::GetMaxCharCount Methode"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UnicodeEncoding::GetMaxCharCount‑Methode. Gibt die maximale Anzahl von Zeichen zurück, die zum Dekodieren einer angegebenen Anzahl von Bytes in C++ benötigt werden."
+description: "System::Text::UnicodeEncoding::GetMaxCharCount Methode. Gibt die maximale Anzahl von Zeichen zurück, die zum Dekodieren einer angegebenen Anzahl von Bytes in C++ benötigt werden."
 type: docs
 weight: 600
 url: /de/cpp/system.text/unicodeencoding/getmaxcharcount/

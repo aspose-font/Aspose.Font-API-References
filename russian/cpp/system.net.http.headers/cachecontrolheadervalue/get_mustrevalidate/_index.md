@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate метод"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate method"
 linktitle: "get_MustRevalidate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate метод. Получает значение, определяющее, требуется ли серверу переоценка кэш‑записи, когда она становится устаревшей в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate method. Получает значение, определяющее, требует ли сервер повторной проверки кэш‑записи, когда она становится устаревшей, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/get_mustrevalidate/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate()
 
 ### ReturnValue
 
-Значение, определяющее, требуется ли серверу переоценка кэш‑записи, когда она становится устаревшей.
+Значение, определяющее, требует ли сервер повторной проверки кэш‑записи, когда она становится устаревшей.
 
 ## См. также
 

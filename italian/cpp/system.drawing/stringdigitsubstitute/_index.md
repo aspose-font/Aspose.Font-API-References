@@ -20,10 +20,10 @@ enum class StringDigitSubstitute
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| User | 0 | Sostituzione definita dall'utente. |
-| None | 1 | La sostituzione è disabilitata. |
-| National | 2 | Sostituisci le cifre che corrispondono alla lingua nazionale ufficiale della locale dell'utente. |
-| Traditional | 3 | Sostituisci le cifre che corrispondono alla scrittura o lingua nativa dell'utente, che potrebbe non essere la stessa della lingua nazionale ufficiale della locale dell'utente. |
+| Utente | 0 | Sostituzione definita dall'utente. |
+| Nessuno | 1 | La sostituzione è disabilitata. |
+| Nazionale | 2 | Sostituisci le cifre che corrispondono alla lingua nazionale ufficiale della locale dell'utente. |
+| Tradizionale | 3 | Sostituisci le cifre che corrispondono alla scrittura o lingua nativa dell'utente, che potrebbe non essere la stessa della lingua nazionale ufficiale della locale dell'utente. |
 
 ## Vedi anche
 

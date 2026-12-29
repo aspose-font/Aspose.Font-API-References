@@ -1,7 +1,7 @@
 ---
 title: "TtfLocaTable.OffsetsList"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar lista över glyf-förskjutningar."
+description: "Representerar lista över glyf‑förskjutningar."
 type: docs
 weight: 10
 url: /sv/java/com.aspose.font/ttflocatable.offsetslist/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfLocaTable.OffsetsList
 ```
 
-Representerar lista över glyf-förskjutningar.
+Representerar lista över glyf‑förskjutningar.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -23,7 +23,7 @@ Representerar lista över glyf-förskjutningar.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | Hämtar antalet teckenoffset. |
+| [size()](#size--) | Hämtar antalet glyfoffset. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,10 +54,10 @@ Hämtar offset efter index.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | int | Offset-index. |
+| index | int | Offset‑index. |
 
 **Returns:**
-long - Teckenoffset.
+long - Glyfoffset.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -100,10 +100,10 @@ public int size()
 ```
 
 
-Hämtar antalet teckenoffset.
+Hämtar antalet glyfoffset.
 
 **Returns:**
-int - Antal teckenoffset.
+int - Antal glyfoffset.
 ### toString() {#toString--}
 ```
 public String toString()

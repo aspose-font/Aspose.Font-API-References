@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsSuffix method"
+title: "طريقة System::Globalization::CompareInfo::IsSuffix"
 linktitle: "IsSuffix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareInfo::IsSuffix method. يتحقق مما إذا كانت السلسلة المحددة تنتهي باللاحقة المحددة في C++."
+description: "طريقة System::Globalization::CompareInfo::IsSuffix. تتحقق مما إذا كانت السلسلة المحددة تنتهي باللاحقة المحددة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.globalization/compareinfo/issuffix/
@@ -20,7 +20,7 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| suffix | const String\& | سلسلة اللاحقة. |
+| لاحقة | const String\& | سلسلة اللاحقة. |
 
 ### ReturnValue
 
@@ -45,8 +45,8 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| suffix | const String\& | سلسلة اللاحقة. |
-| الخيارات | CompareOptions | خيارات المقارنة. |
+| لاحقة | const String\& | سلسلة اللاحقة. |
+| خيارات | CompareOptions | خيارات المقارنة. |
 
 ### ReturnValue
 

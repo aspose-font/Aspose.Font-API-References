@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature"
+title: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature méthode"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature. Vérifie la signature sur les données en C++."
+description: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature méthode. Vérifie la signature des données en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/asymmetricsignaturedeformatter/verifysignature/

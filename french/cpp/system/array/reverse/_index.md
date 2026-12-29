@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Reverse method"
-linktitle: "Inverser"
+title: "Méthode System::Array::Reverse"
+linktitle: "Reverse"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Reverse method. Renverse les éléments du tableau spécifié en C++."
+description: "Méthode System::Array::Reverse. Inverse les éléments du tableau spécifié en C++."
 type: docs
-weight: 5700
+weight: 5900
 url: /fr/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -30,7 +30,7 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 ## Array::Reverse(const ArrayPtr\<Type\>\&, int, int) method
 
 
-Inverse une plage d'éléments dans le tableau spécifié.
+Inverse une plage d'éléments du tableau spécifié.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Type> &arr, int startIndex, int count)
@@ -40,8 +40,8 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Tableau cible |
-| startIndex | int | Indice dans le tableau où la plage à renverser commence |
-| count | int | La taille de la plage à renverser |
+| startIndex | int | [Index](../../index/) dans le tableau à l'endroit où la plage à inverser commence |
+| count | int | La taille de la plage à inverser |
 
 ## Voir aussi
 

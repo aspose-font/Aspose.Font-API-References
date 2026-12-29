@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Thread::MemoryBarrier"
 linktitle: "MemoryBarrier"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::MemoryBarrier. تُزامن الوصول إلى الذاكرة في C++."
+description: "طريقة System::Threading::Thread::MemoryBarrier. يزامن الوصول إلى الذاكرة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.threading/thread/memorybarrier/

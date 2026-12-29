@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::set_EntityHandling метод"
+title: "Метод System::Xml::XmlTextReader::set_EntityHandling"
 linktitle: "set_EntityHandling"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::set_EntityHandling метод. Устанавливает значение, которое определяет, как читатель обрабатывает сущности в C++."
+description: "Метод System::Xml::XmlTextReader::set_EntityHandling. Устанавливает значение, определяющее, как читатель обрабатывает сущности в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.xml/xmltextreader/set_entityhandling/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextreader/set_entityhandling/
 ## XmlTextReader::set_EntityHandling method
 
 
-Устанавливает значение, определяющее, как считыватель обрабатывает сущности.
+Устанавливает значение, определяющее, как читатель обрабатывает сущности.
 
 ```cpp
 void System::Xml::XmlTextReader::set_EntityHandling(System::Xml::EntityHandling value)
@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_EntityHandling(System::Xml::EntityHandling 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::EntityHandling | Значение для установки. |
+| value | System::Xml::EntityHandling | Значение для установки. |
 
 ## См. также
 

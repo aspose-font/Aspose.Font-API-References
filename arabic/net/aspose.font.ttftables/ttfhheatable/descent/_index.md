@@ -1,7 +1,7 @@
 ---
 title: "TtfHheaTable.Descent"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfHheaTable. يحصل على descent"
+description: "خاصية TtfHheaTable. تسترجع الانحدار"
 type: docs
 weight: 60
 url: /ar/net/aspose.font.ttftables/ttfhheatable/descent/
@@ -16,9 +16,9 @@ public short Descent { get; }
 
 ### Property Value
 
-ال descent.
+الانحدار.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

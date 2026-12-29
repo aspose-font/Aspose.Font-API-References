@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender yöntemi"
+title: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender metodu"
 linktitle: "set_ValidationEventSender"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender yöntemi. C++'da bir doğrulama olayının gönderici nesnesi olarak gönderilen nesneyi ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender metodu. C++'ta bir doğrulama olayının gönderici nesnesi olarak gönderilen nesneyi ayarlar."
 type: docs
 weight: 1300
 url: /tr/cpp/system.xml.schema/xmlschemavalidator/set_validationeventsender/
@@ -19,12 +19,11 @@ void System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender(const Sh
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<Object\>\& | Ayarlanacak değer. |
+| value | const SharedPtr\<Object\>\& | Ayarlanacak değer. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::get_Credentials طريقة"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebProxy::get_Credentials. يحصل على بيانات الاعتماد التي تُرسل إلى خادم الوكيل للمصادقة في C++."
+description: "System::Net::WebProxy::get_Credentials طريقة. يحصل على الاعتمادات التي يتم إرسالها إلى خادم الوكيل للمصادقة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/webproxy/get_credentials/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webproxy/get_credentials/
 ## WebProxy::get_Credentials method
 
 
-يحصل على بيانات الاعتماد التي تُرسل إلى خادم البروكسي للمصادقة.
+يحصل على بيانات الاعتماد التي تُرسل إلى خادم الوكيل للمصادقة.
 
 ```cpp
 System::SharedPtr<ICredentials> System::Net::WebProxy::get_Credentials()
@@ -19,7 +19,7 @@ System::SharedPtr<ICredentials> System::Net::WebProxy::get_Credentials()
 
 ### ReturnValue
 
-بيانات الاعتماد التي يتم إرسالها إلى خادم الوكيل للمصادقة.
+بيانات الاعتماد التي تُرسل إلى خادم الوكيل للمصادقة.
 
 ## انظر أيضًا
 

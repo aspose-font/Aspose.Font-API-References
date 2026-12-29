@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::CharacterRange::operator== yöntemi"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::CharacterRange::operator== yöntemi. Geçerli ve belirtilen nesnelerin C++ içinde aynı aralığı temsil edip etmediğini belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::CharacterRange::operator== yöntemi. C++'ta geçerli ve belirtilen nesnelerin aynı aralığı temsil edip etmediğini belirler."
 type: docs
 weight: 500
 url: /tr/cpp/system.drawing/characterrange/operator==/
@@ -23,11 +23,10 @@ bool System::Drawing::CharacterRange::operator==(const CharacterRange &cr) const
 
 ### ReturnValue
 
-Eğer hem **cr** hem de geçerli nesneler aynı aralığı temsil ediyorsa true, aksi takdirde - false
+Eğer hem **cr** hem de geçerli nesneler aynı aralığı temsil ediyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [CharacterRange](../)
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

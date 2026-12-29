@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::set_Alignment"
+title: "System::Drawing::Pen::set_Alignment метод"
 linktitle: "set_Alignment"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::set_Alignment. Устанавливает выравнивание текущего объекта Pen в C++."
+description: "System::Drawing::Pen::set_Alignment метод. Устанавливает выравнивание текущего объекта Pen в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing/pen/set_alignment/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_Alignment(Drawing2D::PenAlignment value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Drawing2D::PenAlignment | Значение для установки |
+| value | Drawing2D::PenAlignment | Значение для установки |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/hijricalendar/get_minsupporteddatetime/
 ## HijriCalendar::get_MinSupportedDateTime method
 
 
-النقطة الزمنية الدنيا التي يدعمها التقويم.
+أدنى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::HijriCalendar::get_MinSupportedDateTime() const override

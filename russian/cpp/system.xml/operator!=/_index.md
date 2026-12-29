@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::operator!= метод"
+title: "Метод System::Xml::operator!= "
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "System::Xml::operator!= метод. Сравнивает два объекта XmlQualifiedName в C++."
+description: "Метод System::Xml::operator!=. Сравнивает два объекта XmlQualifiedName в C++."
 type: docs
 weight: 6900
 url: /ru/cpp/system.xml/operator!=/

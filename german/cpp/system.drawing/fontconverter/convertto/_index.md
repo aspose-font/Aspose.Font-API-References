@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontConverter::ConvertTo method"
+title: "System::Drawing::FontConverter::ConvertTo Methode"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontConverter::ConvertTo method. Konvertiert ein Objekt in einen bestimmten Typ in C++."
+description: "System::Drawing::FontConverter::ConvertTo Methode. Konvertiert das Objekt in einen bestimmten Typ in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/fontconverter/convertto/

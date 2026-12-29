@@ -2,7 +2,7 @@
 title: "System::IO::Stream::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::Dispose طريقة. يحرر جميع الموارد المستخدمة بواسطة الكائن الحالي ويغلق التدفق في C++."
+description: "System::IO::Stream::Dispose طريقة. يحرر جميع الموارد المستخدمة بواسطة الكائن الحالي ويغلق الـ stream في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/stream/dispose/

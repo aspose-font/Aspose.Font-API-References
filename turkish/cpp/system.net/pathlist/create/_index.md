@@ -1,8 +1,8 @@
 ---
 title: "System::Net::PathList::Create yöntemi"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
-description: "System::Net::PathList::Create yöntemi. C++'da yeni bir örnek oluşturur."
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::PathList::Create yöntemi. C++'ta yeni bir örnek oluşturur."
 type: docs
 weight: 700
 url: /tr/cpp/system.net/pathlist/create/
@@ -24,7 +24,6 @@ Yeni oluşturulmuş bir örnek.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PathList](../)
 * Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

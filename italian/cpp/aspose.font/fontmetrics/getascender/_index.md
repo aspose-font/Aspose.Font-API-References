@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/fontmetrics/getascender/
 ## FontMetrics::GetAscender method
 
 
-Restituisce l'ascendente per una dimensione specifica del [Font](../../font/).
+Restituisce l'ascendente per una dimensione specifica del [Font](../../font/) .
 
 ```cpp
 double Aspose::Font::FontMetrics::GetAscender(double fontSize) override
@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetAscender(double fontSize) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontSize | double | Dimensione del [Font](../../font/). |
+| fontSize | double | [Font](../../font/) dimensione. |
 
 ### ReturnValue
 

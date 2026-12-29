@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestElementName метод"
 linktitle: "set_RequestElementName"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestElementName метод. Устанавливает имя XML‑элемента, связанного с SOAP‑запросом, который определяется в описании сервиса как операция, в C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestElementName метод. Устанавливает имя XML‑элемента, связанного с SOAP‑запросом, который определён в описании сервиса как операция, в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_requestelementname/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestE
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

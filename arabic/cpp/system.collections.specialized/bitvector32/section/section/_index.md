@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::Section مُنشئ"
-linktitle: "القسم"
+title: "منشئ System::Collections::Specialized::BitVector32::Section::Section"
+linktitle: "Section"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::BitVector32::Section::Section مُنشئ. ينشئ كائنًا فارغًا في C++."
+description: "منشئ System::Collections::Specialized::BitVector32::Section::Section. يُنشئ كائنًا فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.specialized/bitvector32/section/section/
@@ -25,7 +25,7 @@ System::Collections::Specialized::BitVector32::Section::Section()
 ## Section::Section(int16_t, int16_t) constructor
 
 
-ينشئ كائن [Section](../) مع القناع المحدد والإزاحة.
+ينشئ كائن [Section](../) مع قناع محدد وإزاحة محددة.
 
 ```cpp
 System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, int16_t offset)
@@ -34,8 +34,8 @@ System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قناع | int16_t | القناع المحدد |
-| إزاحة | int16_t | الإزاحة المحددة |
+| قناع | int16_t | قناع محدد |
+| الإزاحة | int16_t | إزاحة محددة |
 
 ## انظر أيضًا
 

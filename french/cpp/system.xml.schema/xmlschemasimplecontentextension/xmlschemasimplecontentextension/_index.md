@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension constructeur"
+title: "Constructeur System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension"
 linktitle: "XmlSchemaSimpleContentExtension"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension constructeur. Initialise une nouvelle instance de la classe XmlSchemaSimpleContentExtension en C++."
+description: "Constructeur System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension. Initialise une nouvelle instance de la classe XmlSchemaSimpleContentExtension en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/xmlschemasimplecontentextension/

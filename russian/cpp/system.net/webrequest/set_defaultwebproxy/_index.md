@@ -19,7 +19,7 @@ static void System::Net::WebRequest::set_DefaultWebProxy(System::SharedPtr<IWebP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<IWebProxy\> | Прокси для установки. |
+| value | System::SharedPtr\<IWebProxy\> | Прокси для установки. |
 
 ## См. также
 

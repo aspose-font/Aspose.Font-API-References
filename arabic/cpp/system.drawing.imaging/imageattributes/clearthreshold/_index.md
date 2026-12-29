@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearThreshold طريقة"
+title: "System::Drawing::Imaging::ImageAttributes::ClearThreshold method"
 linktitle: "ClearThreshold"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ImageAttributes::ClearThreshold. غير مطبق في C++."
+description: "طريقة System::Drawing::Imaging::ImageAttributes::ClearThreshold. غير مُنفَّذة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing.imaging/imageattributes/clearthreshold/

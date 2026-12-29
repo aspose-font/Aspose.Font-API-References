@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Close Methode"
+title: "System::Net::Sockets::Socket::Close method"
 linktitle: "Close"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Close Methode. Schließt die Socket-Verbindung in C++."
+description: "System::Net::Sockets::Socket::Close method. Schließt die Socket-Verbindung in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.sockets/socket/close/
@@ -33,7 +33,7 @@ void System::Net::Sockets::Socket::Close(int timeout)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| timeout | int | Eine Anzahl von Millisekunden zum Warten. |
+| Zeitüberschreitung | int | Eine Anzahl von Millisekunden zum Warten. |
 
 ## Siehe auch
 

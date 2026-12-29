@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_EOF method"
+title: "System::Xml::XmlValidatingReader::get_EOF طريقة"
 linktitle: "get_EOF"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_EOF method. يرجع قيمة تشير إلى ما إذا كان القارئ في نهاية الدفق في C++."
+description: "System::Xml::XmlValidatingReader::get_EOF طريقة. يرجع قيمة تشير إلى ما إذا كان القارئ متموضعًا في نهاية الدفق في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_eof/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlvalidatingreader/get_eof/
 ## XmlValidatingReader::get_EOF method
 
 
-يعيد قيمة تشير إلى ما إذا كان القارئ في نهاية الدفق.
+يعيد قيمة تشير إلى ما إذا كان القارئ في وضعية نهاية التدفق.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::get_EOF() override

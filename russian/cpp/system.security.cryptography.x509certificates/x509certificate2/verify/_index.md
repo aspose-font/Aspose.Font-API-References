@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify method"
 linktitle: "Verify"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify метод. Проверяет цепочку сертификатов в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify method. Проверяет цепочку сертификатов в C++."
 type: docs
-weight: 3000
+weight: 2400
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/verify/
 ---
 ## X509Certificate2::Verify method
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::Verify(
 
 ### ReturnValue
 
-True, если сертификат действителен, иначе false.
+Истина, если сертификат действителен, иначе ложь.
 
 ## См. также
 

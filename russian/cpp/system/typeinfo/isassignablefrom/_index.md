@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::IsAssignableFrom метод"
+title: "System::TypeInfo::IsAssignableFrom method"
 linktitle: "IsAssignableFrom"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::IsAssignableFrom метод. Определяет, может ли экземпляр указанного типа быть присвоен переменной текущего типа в C++."
+description: "System::TypeInfo::IsAssignableFrom method. Определяет, может ли экземпляр указанного типа быть присвоен переменной текущего типа в C++."
 type: docs
-weight: 4300
+weight: 4600
 url: /ru/cpp/system/typeinfo/isassignablefrom/
 ---
 ## TypeInfo::IsAssignableFrom method
@@ -23,7 +23,6 @@ bool System::TypeInfo::IsAssignableFrom(const TypeInfo &type) const
 
 ## См. также
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

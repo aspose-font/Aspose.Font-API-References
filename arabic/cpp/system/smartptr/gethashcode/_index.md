@@ -1,8 +1,8 @@
 ---
 title: "System::SmartPtr::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtr::GetHashCode طريقة. يستدعي GetHashCode() على الكائن المشار إليه في C++."
+description: "طريقة System::SmartPtr::GetHashCode. تستدعي GetHashCode() على الكائن المشار إليه في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system/smartptr/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/gethashcode/
 ## SmartPtr::GetHashCode method
 
 
-يستدعي [GetHashCode()](./) على الكائن المشار إليه.
+تستدعي [GetHashCode()](./) على الكائن المشار إليه.
 
 ```cpp
 int System::SmartPtr<T>::GetHashCode() const

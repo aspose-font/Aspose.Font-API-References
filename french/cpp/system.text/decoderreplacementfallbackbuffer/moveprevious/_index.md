@@ -19,7 +19,7 @@ virtual bool System::Text::DecoderReplacementFallbackBuffer::MovePrevious() over
 
 ### ReturnValue
 
-Vrai s'il y a un caractère précédent dans la chaîne de remplacement et qu'un pas en arrière a réussi, faux sinon.
+Vrai s'il y a un caractère précédent dans la chaîne de remplacement et qu'un retour en arrière a réussi, faux sinon.
 
 ## Voir aussi
 

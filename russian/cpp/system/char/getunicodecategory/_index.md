@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::GetUnicodeCategory"
+title: "System::Char::GetUnicodeCategory метод"
 linktitle: "GetUnicodeCategory"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::GetUnicodeCategory. Возвращает значение, представляющее категорию Unicode указанного символа в C++."
+description: "System::Char::GetUnicodeCategory метод. Возвращает значение, представляющее категорию Unicode указанного символа в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/char/getunicodecategory/

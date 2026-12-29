@@ -43,8 +43,8 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| charUnknownHigh | char_t | Parte alta della coppia surrogata che ha causato l'errore. |
-| charUnknownLow | char_t | Parte bassa della coppia surrogata che ha causato l'errore. |
+| charUnknownHigh | char_t | Parte alta della coppia surrogata che ha generato l'errore. |
+| charUnknownLow | char_t | Parte bassa della coppia surrogata che ha generato l'errore. |
 | indice | int | Posizione del carattere sconosciuta; ignorata. |
 
 ### ReturnValue

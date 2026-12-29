@@ -19,6 +19,5 @@ static DateTime System::DateTime::get_Today()
 ## Voir aussi
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.HmtxTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول hmtx"
+description: "خاصية TtfTableRepository. يحصل على جدول hmtx"
 type: docs
 weight: 90
 url: /ar/net/aspose.font.ttftables/ttftablerepository/hmtxtable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/hmtxtable/
 public TtfHmtxTable HmtxTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHmtxTable](../../ttfhmtxtable/)
 * class [TtfTableRepository](../)

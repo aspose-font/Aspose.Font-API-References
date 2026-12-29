@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::SignHash"
 linktitle: "SignHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::SignHash. تحسب التوقيع للقيمة المدخلة المحددة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::SignHash. تحسب توقيع القيمة المدخلة المحددة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security.cryptography/ecdsabotan/signhash/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignHash(const ByteArra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | const ByteArrayPtr\& | قيمة التجزئة للبيانات التي سيتم توقيعها. |
+| تجزئة | const ByteArrayPtr\& | قيمة التجزئة للبيانات التي سيتم توقيعها. |
 
 ### ReturnValue
 

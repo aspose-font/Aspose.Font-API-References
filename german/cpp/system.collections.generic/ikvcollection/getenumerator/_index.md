@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::GetEnumerator-Methode"
+title: "System::Collections::Generic::IKVCollection::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IKVCollection::GetEnumerator-Methode. RTTI-Informationen in C++."
+description: "System::Collections::Generic::IKVCollection::GetEnumerator Methode. RTTI-Informationen in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/ikvcollection/getenumerator/
@@ -23,7 +23,7 @@ Neu erstelltes Enumerator-Objekt.
 ## Hinweise
 
 
-Gibt einen Enumerator für den Container zurück.
+Gibt den Enumerator für den Container zurück.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -1,9 +1,9 @@
 ---
 title: "SvgConversionException"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 SVG 格式的字体转换异常。"
 type: docs
-weight: 76
+weight: 84
 url: /zh/java/com.aspose.font/svgconversionexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class SvgConversionException extends FontException
 ```
 
-表示 SVG 格式的字体转换异常。若在字体转换过程中出现错误，则会抛出此异常。
+表示 SVG 格式的字体转换异常。出现字体转换过程中的错误时可能会抛出此异常。
 ## 构造函数
 
 | 构造函数 | 描述 |
@@ -78,7 +78,7 @@ public SvgConversionException(String message, RuntimeException innerException)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | message | java.lang.String | 描述错误的消息。 |
-| innerException | java.lang.RuntimeException | 导致当前异常的根本异常。 |
+| innerException | java.lang.RuntimeException | 导致当前异常的异常。 |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

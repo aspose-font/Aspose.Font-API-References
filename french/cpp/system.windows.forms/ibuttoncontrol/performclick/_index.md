@@ -1,5 +1,5 @@
 ---
-title: "System::Windows::Forms::IButtonControl::PerformClick méthode"
+title: "méthode System::Windows::Forms::IButtonControl::PerformClick"
 linktitle: "PerformClick"
 second_title: "Aspose.Font pour C++"
 description: "System::Windows::Forms::IButtonControl::PerformClick méthode. Effectue un clic sur le bouton en C++."

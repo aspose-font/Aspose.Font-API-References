@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue метод"
+title: "Метод System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue"
 linktitle: "get_ExpectContinue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue метод. Получает значение, которое указывает, содержит ли значение заголовка ''Expect'' ''Continue'' в C++."
+description: "Метод System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue. Получает значение, указывающее, содержит ли значение заголовка ''Expect'' строку ''Continue'' в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.http.headers/httprequestheaders/get_expectcontinue/
@@ -19,7 +19,7 @@ Nullable<bool> System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinu
 
 ### ReturnValue
 
-True, когда значение заголовка 'Expect' содержит 'Continue', иначе false.
+Истина, когда значение заголовка 'Expect' содержит 'Continue', иначе ложь.
 
 ## См. также
 

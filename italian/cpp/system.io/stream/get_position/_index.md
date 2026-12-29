@@ -2,7 +2,7 @@
 title: "System::IO::Stream::get_Position metodo"
 linktitle: "get_Position"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Stream::get_Position metodo. Restituisce la posizione corrente del flusso in C++."
+description: "System::IO::Stream::get_Position metodo. Restituisce la posizione corrente dello stream in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.io/stream/get_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/get_position/
 ## Stream::get_Position method
 
 
-Restituisce la posizione corrente del flusso.
+Restituisce la posizione corrente dello stream.
 
 ```cpp
 virtual int64_t System::IO::Stream::get_Position() const =0
@@ -19,7 +19,7 @@ virtual int64_t System::IO::Stream::get_Position() const =0
 
 ### ReturnValue
 
-La posizione corrente dello stream.
+La posizione corrente del flusso.
 
 ## Vedi anche
 

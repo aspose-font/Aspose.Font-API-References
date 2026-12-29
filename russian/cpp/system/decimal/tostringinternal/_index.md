@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::ToStringInternal"
+title: "System::Decimal::ToStringInternal метод"
 linktitle: "ToStringInternal"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::ToStringInternal. Возвращает строковое представление значения, представленного объектом. Для внутреннего использования в C++."
+description: "System::Decimal::ToStringInternal метод. Возвращает строковое представление значения, представленного объектом. Для внутреннего использования в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system/decimal/tostringinternal/

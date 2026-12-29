@@ -4,13 +4,13 @@ linktitle: "operator/"
 second_title: "Aspose.Font für C++"
 description: "System::operator/ Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Division des angegebenen Wertes und des durch das angegebene Decimal-Objekt in C++ dargestellten Wertes ist."
 type: docs
-weight: 28600
+weight: 30600
 url: /de/cpp/system/operator/
 ---
 ## System::operator/ method
 
 
-Gibt eine neue Instanz der [Decimal](../decimal/) Klasse zurück, die einen Wert darstellt, der das Ergebnis der Division des angegebenen Wertes und des durch das angegebene [Decimal](../decimal/) Objekt dargestellten Wertes ist.
+Gibt eine neue Instanz der [Decimal](../decimal/) Klasse zurück, die einen Wert darstellt, der das Ergebnis der Division des angegebenen Wertes und des von dem angegebenen [Decimal](../decimal/) Objekt dargestellten Wertes ist.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator/(const T &x, const Decimal &d)
@@ -24,7 +24,7 @@ template<typename T,typename _> Decimal System::operator/(const T &x, const Deci
 
 ### ReturnValue
 
-Eine neue Instanz der [Decimal](../decimal/) Klasse, die einen Wert darstellt, der das Ergebnis der Division von **x** durch den durch **d** dargestellten Wert ist.
+Eine neue Instanz der [Decimal](../decimal/) Klasse, die einen Wert darstellt, der das Ergebnis der Division von **x** durch den von **d** dargestellten Wert ist.
 
 ## Siehe auch
 

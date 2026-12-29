@@ -10,7 +10,7 @@ url: /ar/cpp/system/eventargs/eventargs/
 ## EventArgs::EventArgs constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::EventArgs::EventArgs()

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Security::Cryptography::RSACryptoServiceProvider"
+title: "System::Security::Cryptography::RSACryptoServiceProvider класс"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Security::Cryptography::RSACryptoServiceProvider. Алгоритм RSA в форме CSP. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider класс. Алгоритм RSA в форме CSP. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/
@@ -30,10 +30,10 @@ class RSACryptoServiceProvider : public System::Security::Cryptography::RSA,
 | [ExportParameters](./exportparameters/)(bool) override | Экспортирует параметры CSP. |
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | Получает объект [CspKeyContainerInfo](../cspkeycontainerinfo/). |
 | [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Проверяет алгоритм обмена ключами, связанный с объектом. |
-| [get_KeySize](./get_keysize/)() override | Получает размер ключа, используемый алгоритмом. |
-| [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Проверяет, сохранён ли ключ в объекте CSP. |
+| [get_KeySize](./get_keysize/)() override | Получает размер ключа, используемого алгоритмом. |
+| [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Проверяет, сохраняется ли ключ в объекте CSP. |
 | [get_PublicOnly](./get_publiconly/)() const | Проверяет, присутствует ли только открытый ключ в объекте CSP. |
-| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Получает алгоритм подписи, связанный с объектом CSP. |
+| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Возвращает алгоритм подписи, связанный с объектом CSP. |
 | static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | Проверяет, сохраняется ли ключ в хранилище машины вместо пользовательского хранилища. |
 | [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | Импортирует блоб с информацией о ключе. Не реализовано. |
 | [ImportParameters](./importparameters/)(RSAParameters) override | Импортирует параметры CSP. |

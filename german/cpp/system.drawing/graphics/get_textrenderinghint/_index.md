@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_TextRenderingHint Methode"
+title: "System::Drawing::Graphics::get_TextRenderingHint-Methode"
 linktitle: "get_TextRenderingHint"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::get_TextRenderingHint Methode. Gibt einen Wert zurück, der die Qualität der Textdarstellung in C++ angibt."
+description: "System::Drawing::Graphics::get_TextRenderingHint-Methode. Gibt einen Wert zurück, der die Qualität der Textdarstellung in C++ angibt."
 type: docs
 weight: 5600
 url: /de/cpp/system.drawing/graphics/get_textrenderinghint/

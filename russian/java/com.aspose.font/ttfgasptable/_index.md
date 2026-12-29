@@ -1,9 +1,9 @@
 ---
 title: "TtfGaspTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу gasp файла шрифта TTF."
 type: docs
-weight: 97
+weight: 106
 url: /ru/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfGaspTable extends TtfTableBase
 ```
 
-Представляет "gasp" таблицу файла шрифта TTF.
+Представляет таблицу "gasp" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -23,8 +23,8 @@ public class TtfGaspTable extends TtfTableBase
 | [getNumRanges()](#getNumRanges--) | Получает записи GaspRange. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
-| [getVersion()](#getVersion--) | Получает версию таблицы. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
+| [getVersion()](#getVersion--) | Получает \_версию таблицы. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -66,7 +66,7 @@ public List<GaspRange> getGaspRanges()
 Получает список записей GaspRange, предоставляющих рекомендуемое поведение для различных размеров ppem.
 
 **Returns:**
-java.util.List<com.aspose.font.GaspRange> — список GaspRange.
+java.util.List<com.aspose.font.GaspRange> - Список GaspRange.
 ### getNumRanges() {#getNumRanges--}
 ```
 public int getNumRanges()
@@ -76,7 +76,7 @@ public int getNumRanges()
 Получает записи GaspRange.
 
 **Returns:**
-int — записи GaspRange.
+int - Записи GaspRange.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -86,7 +86,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -96,14 +96,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String — тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-Получает версию таблицы.
+Получает \_версию таблицы.
 
 **Returns:**
-int - Версия таблицы.
+int — \_версия таблицы.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

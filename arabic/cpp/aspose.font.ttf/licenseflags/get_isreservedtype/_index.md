@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsReservedType method"
+title: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsReservedType"
 linktitle: "get_IsReservedType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsReservedType. يكتشف ما إذا كان البت المحجوز (البت 0) مُحددًا لـ fsType في C++."
+description: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsReservedType. يكتشف ما إذا كان البت المحجوز (البت 0) مُعيّنًا لـ fsType في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttf/licenseflags/get_isreservedtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/licenseflags/get_isreservedtype/
 ## LicenseFlags::get_IsReservedType method
 
 
-يكشف عما إذا كان البت المحجوز (البت 0) مضبوطًا لـ fsType.
+يكشف ما إذا كان البت المحجوز (bit 0) مضبوطًا لـ fsType.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsReservedType()

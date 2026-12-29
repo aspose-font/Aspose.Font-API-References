@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached method"
 linktitle: "set_OnlyIfCached"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached method. Устанавливает значение, определяющее, должен ли клиент использовать только кэшированные записи, в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached method. Устанавливает значение, определяющее, должен ли клиент использовать только кэшированные записи, на C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_onlyifcached/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_OnlyIfCached(bool 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

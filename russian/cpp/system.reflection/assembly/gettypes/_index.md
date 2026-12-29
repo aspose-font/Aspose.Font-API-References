@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetTypes метод"
+title: "Метод System::Reflection::Assembly::GetTypes"
 linktitle: "GetTypes"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::GetTypes метод. Возвращает типы, объявленные в сборке, в C++."
+description: "Метод System::Reflection::Assembly::GetTypes. Получает типы, объявленные в сборке, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.reflection/assembly/gettypes/

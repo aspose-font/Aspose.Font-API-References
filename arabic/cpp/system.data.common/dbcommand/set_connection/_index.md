@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbCommand::set_Connection(SharedPtr<System::D
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<System::Data::Common::DbConnection\> | اتصال قاعدة البيانات. |
+| القيمة | SharedPtr\<System::Data::Common::DbConnection\> | اتصال قاعدة البيانات. |
 
 ## انظر أيضًا
 

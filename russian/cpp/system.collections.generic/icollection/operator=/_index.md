@@ -24,7 +24,6 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(const ICol
 ## См. также
 
 * Class [ICollection](../)
-* Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ICollection::operator=(ICollection\&&) method
@@ -43,7 +42,6 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(ICollectio
 
 ## См. также
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

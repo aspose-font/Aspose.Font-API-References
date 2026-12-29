@@ -2,7 +2,7 @@
 title: "Méthode System::Threading::Tasks::WhenAny"
 linktitle: "WhenAny"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::WhenAny. Crée une tâche qui se terminera lorsque l'une des tâches fournies sera terminée en C++."
+description: "Méthode System::Threading::Tasks::WhenAny. Crée une tâche qui se terminera lorsque l'une des tâches fournies aura terminé en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.threading.tasks/whenany/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/whenany/
 ## System::Threading::Tasks::WhenAny(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-Crée une tâche qui se terminera lorsque l'une des tâches fournies sera terminée.
+Crée une tâche qui se terminera lorsque l'une des tâches fournies aura terminé.
 
 ```cpp
 template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks::WhenAny(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -27,7 +27,7 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 ### ReturnValue
 
-Une tâche qui renvoie la première tâche terminée lorsqu'une tâche se termine.
+Une tâche qui renvoie la première tâche terminée lorsque n'importe quelle tâche se termine.
 
 ## Voir aussi
 
@@ -38,7 +38,7 @@ Une tâche qui renvoie la première tâche terminée lorsqu'une tâche se termin
 ## System::Threading::Tasks::WhenAny(const ArrayPtr\<TaskPtr\>\&) method
 
 
-Crée une tâche qui se terminera lorsque l'une des tâches fournies sera terminée.
+Crée une tâche qui se terminera lorsque l'une des tâches fournies aura terminé.
 
 ```cpp
 RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tasks)
@@ -51,7 +51,7 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tas
 
 ### ReturnValue
 
-Une tâche qui représente l'achèvement de l'une des tâches fournies.
+Une tâche qui représente la fin de l'une des tâches fournies.
 
 ## Voir aussi
 
@@ -63,7 +63,7 @@ Une tâche qui représente l'achèvement de l'une des tâches fournies.
 ## System::Threading::Tasks::WhenAny(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-Crée une tâche qui se terminera lorsque l'une des tâches fournies sera terminée.
+Crée une tâche qui se terminera lorsque l'une des tâches fournies aura terminé.
 
 ```cpp
 template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks::WhenAny(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -80,7 +80,7 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 ### ReturnValue
 
-Une tâche qui renvoie la première tâche terminée lorsqu'une tâche se termine.
+Une tâche qui renvoie la première tâche terminée lorsque n'importe quelle tâche se termine.
 
 ## Voir aussi
 
@@ -92,7 +92,7 @@ Une tâche qui renvoie la première tâche terminée lorsqu'une tâche se termin
 ## System::Threading::Tasks::WhenAny(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-Crée une tâche qui se terminera lorsque l'une des tâches fournies sera terminée.
+Crée une tâche qui se terminera lorsque l'une des tâches fournies aura terminé.
 
 ```cpp
 RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -105,7 +105,7 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections:
 
 ### ReturnValue
 
-Une tâche qui représente l'achèvement de l'une des tâches fournies.
+Une tâche qui représente la fin de l'une des tâches fournies.
 
 ## Voir aussi
 

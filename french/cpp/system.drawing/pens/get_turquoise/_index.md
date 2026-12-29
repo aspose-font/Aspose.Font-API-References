@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_Turquoise"
-linktitle: "obtenir_Turquoise"
+title: "System::Drawing::Pens::get_Turquoise méthode"
+linktitle: "get_Turquoise"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_Turquoise. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF40E0D0 en C++."
+description: "System::Drawing::Pens::get_Turquoise méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF40E0D0 en C++."
 type: docs
 weight: 13500
 url: /fr/cpp/system.drawing/pens/get_turquoise/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_turquoise/
 ## Pens::get_Turquoise method
 
 
-Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF40E0D0.
+Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF40E0D0.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Turquoise()

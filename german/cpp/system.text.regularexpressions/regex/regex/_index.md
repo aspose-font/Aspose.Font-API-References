@@ -54,7 +54,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Muster | const String\& | C#-syntaktisches Muster. |
-| options | RegexOptions | [Regex](../) Übereinstimmungsoptionen. |
+| options | RegexOptions | [Regex](../) Matching-Optionen. |
 
 ## Siehe auch
 
@@ -76,8 +76,8 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Muster | const String\& | C#-syntaktisches Muster. |
-| options | RegexOptions | [Regex](../) Übereinstimmungsoptionen. |
-| matchTimeout | TimeSpan | Timeout, um das Matching abzubrechen. |
+| options | RegexOptions | [Regex](../) Matching-Optionen. |
+| matchTimeout | TimeSpan | Timeout zum Abbrechen des Matchings. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::ECDsaBotan::SignData"
+title: "System::Security::Cryptography::ECDsaBotan::SignData méthode"
 linktitle: "SignData"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::ECDsaBotan::SignData. Calcule la valeur de hachage du tableau de données spécifié et signe le résultat en C++."
+description: "System::Security::Cryptography::ECDsaBotan::SignData méthode. Calcule la valeur de hachage du tableau de données spécifié et signe le résultat en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.security.cryptography/ecdsabotan/signdata/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/ecdsabotan/signdata/
 ## ECDsaBotan::SignData(const ByteArrayPtr\&) method
 
 
-Calcule la valeur de hachage du tableau de données spécifié, puis signe le résultat.
+Calcule la valeur de hachage du tableau de données spécifié et signe le résultat.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArrayPtr &data)
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| données | const ByteArrayPtr\& | Tableau de données d'entrée. Retourne la signature ECDSA pour les données d'entrée. |
+| données | const ByteArrayPtr\& | Tableau de données d'entrée. renvoie la signature ECDSA pour les données d'entrée. |
 
 ## Voir aussi
 
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsaBotan::SignData(const ByteArrayPtr\&, int32_t, int32_t) method
 
 
-Calcule la valeur de hachage du tableau de données spécifié, puis signe le résultat.
+Calcule la valeur de hachage du tableau de données spécifié et signe le résultat.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count)
@@ -56,7 +56,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Tableau de données d'entrée. |
 | décalage | int32_t | Décalage dans **data**. |
-| count | int32_t | Nombre d'octets à utiliser comme données d'entrée. Retourne la signature ECDSA pour les données d'entrée. |
+| count | int32_t | Nombre d'octets à utiliser comme données d'entrée. renvoie la signature ECDSA pour les données d'entrée. |
 
 ## Voir aussi
 
@@ -82,7 +82,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsaBotan::SignData(const StreamPtr\&) method
 
 
-Calcule la valeur de hachage du flux binaire spécifié, puis signe le résultat.
+Calcule la valeur de hachage du flux binaire spécifié et signe le résultat.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPtr &stream)
@@ -91,7 +91,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const StreamPtr\& | Flux binaire. Retourne la signature ECDSA pour les données d'entrée. |
+| flux | const StreamPtr\& | Flux binaire. renvoie la signature ECDSA pour les données d'entrée. |
 
 ## Voir aussi
 

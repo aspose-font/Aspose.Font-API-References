@@ -1,16 +1,16 @@
 ---
 title: "System::Comparison sınıfı"
 linktitle: "Karşılaştırma"
-second_title: "Aspose.Font için C++"
-description: "System::Comparison sınıfı. Aynı türdeki iki nesneyi karşılaştıran yönteme işaretçi temsil eder. Bu tür yığına (stack) tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tür nesneleri yönetmek için C++'ta System::SmartPtr sınıfını asla kullanmayın."
+second_title: "Aspose.Font C++ için"
+description: "System::Comparison sınıfı. Aynı tipteki iki nesneyi karşılaştıran yönteme bir işaretçi temsil eder. Bu tip yığıt (stack) üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'da bu tipteki nesneleri yönetmek için System::SmartPtr sınıfını asla kullanmayın."
 type: docs
-weight: 1300
+weight: 1500
 url: /tr/cpp/system/comparison/
 ---
 ## Comparison class
 
 
-Aynı türdeki iki nesneyi karşılaştıran yönteme işaretçi temsil eder. Bu tür yığına tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tür nesneleri yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
+Aynı tipteki iki nesneyi karşılaştıran yönteme bir işaretçi temsil eder. Bu tip yığıt üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tipteki nesneleri yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
 
 ```cpp
 template<typename T>class Comparison : public System::MulticastDelegate<int(T, T)>
@@ -19,13 +19,12 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Yöntemin karşılaştırdığı nesnelerin türü |
+| T | Yöntemin karşılaştırdığı nesnelerin tipi |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | Belirtilen çalıştırılabilir varlığa işaretçi temsil eden bir [Comparison](./) temsilcisi örneği oluşturur. |
-| [operator()](./operator()/)(T, T) | Mevcut nesne tarafından işaret edilen çalıştırılabilir nesneyi çağırır. |
+| [operator()](./operator()/)(T, T) | Geçerli nesnenin işaret ettiği çağrılabilir nesneyi çalıştırır. |
 ## Açıklamalar
 
 
@@ -52,7 +51,7 @@ public:
   // Dinamik dizimizin yeni bir örneğini oluşturur.
   MyArray(const std::initializer_list<T>& source) : m_data(source) {};
 
-  // Dizi verilerini sıralamak için kullanılır. Bu yöntem, şunun bir örneğini kabul eder:
+  // Dizi verilerini sıırlamak için kullanılır. Bu yöntem bir örneğini kabul eder
   // 'System::Comparison' şablon sınıfı.
   void Sort(Comparison<T> comparison)
   {
@@ -63,7 +62,7 @@ public:
     std::sort(m_data.begin(), m_data.end(), comparison);
   }
 
-  // Dinamik dizimizin sakladığı öğe sayısını döndürür.
+  // Dinamik dizimizin depoladığı eleman sayısını döndürür.
   size_t get_Size()
   {
     return m_data.size();
@@ -84,7 +83,7 @@ int main() {
   // Belirtilen öğelerle MyArray sınıfının bir örneğini oluştur.
   MyArray<String> arr = {u"a", u"e", u"c", u"b", u"d"};
 
-  // Dinamik dizinin öğelerini artan sırayla sıralar.
+  // Dinamik dizinin artan öğelerine göre sırala.
   arr.Sort([](const String &a, const String &b) -> int
   {
     return String::Compare(a, b);

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderReplacementFallback::CreateFallbackBuffer-Methode"
+title: "System::Text::EncoderReplacementFallback::CreateFallbackBuffer‑Methode"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderReplacementFallback::CreateFallbackBuffer-Methode. Erstellt einen Fallback-Puffer in C++."
+description: "System::Text::EncoderReplacementFallback::CreateFallbackBuffer‑Methode. Erstellt einen Fallback‑Puffer in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.text/encoderreplacementfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderreplacementfallback/createfallbackbuffer/
 ## EncoderReplacementFallback::CreateFallbackBuffer method
 
 
-Erstellt den Rückfallpuffer.
+Erstellt einen Fallback-Puffer.
 
 ```cpp
 virtual EncoderFallbackBufferPtr System::Text::EncoderReplacementFallback::CreateFallbackBuffer() override
@@ -19,7 +19,7 @@ virtual EncoderFallbackBufferPtr System::Text::EncoderReplacementFallback::Creat
 
 ### ReturnValue
 
-Neu erstelltes Fallback-Puffer-Objekt.
+Neu erstelltes Fallback-Pufferobjekt.
 
 ## Siehe auch
 

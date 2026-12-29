@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeheadervalue/tryparse/
 ## RangeHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [RangeHeaderValue](../)‑Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [RangeHeaderValue](../) Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::RangeHeaderValue::TryParse(String input, System::SharedPtr<RangeHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::RangeHeaderValue::TryParse(String input,
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

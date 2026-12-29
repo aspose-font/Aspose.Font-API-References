@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SocketShutdown enum"
+title: "System::Net::Sockets::SocketShutdown Enum"
 linktitle: "SocketShutdown"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::SocketShutdown enum. Definiert Konstanten, die von der Socket.Shutdown‑Methode in C++ verwendet werden."
+description: "System::Net::Sockets::SocketShutdown Enum. Definiert Konstanten, die von der Socket.Shutdown‑Methode in C++ verwendet werden."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.sockets/socketshutdown/
@@ -20,9 +20,9 @@ enum class SocketShutdown
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Receive | 0 | Deaktiviert den Socket für das Empfangen. |
-| Send | 1 | Deaktiviert den Socket für das Senden. |
-| Both | 2 | Deaktiviert den Socket sowohl für das Senden als auch für das Empfangen. |
+| Empfangen | 0 | Deaktiviert den Socket für das Empfangen. |
+| Senden | 1 | Deaktiviert den Socket für das Senden. |
+| Beide | 2 | Deaktiviert den Socket sowohl für das Senden als auch für das Empfangen. |
 
 ## Siehe auch
 

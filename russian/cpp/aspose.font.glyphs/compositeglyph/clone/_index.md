@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::CompositeGlyph::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Glyphs::CompositeGlyph::Clone метод. Возвращает копию глифа в C++."
 type: docs

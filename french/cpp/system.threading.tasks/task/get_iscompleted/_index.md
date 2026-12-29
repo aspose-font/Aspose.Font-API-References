@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_IsCompleted méthode"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Task::get_IsCompleted méthode. Indique si la tâche est terminée en C++."
+description: "System::Threading::Tasks::Task::get_IsCompleted méthode. Obtient si la tâche est terminée en C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /fr/cpp/system.threading.tasks/task/get_iscompleted/
 ---
 ## Task::get_IsCompleted method

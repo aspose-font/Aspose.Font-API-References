@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightseagreen/
 ## Brushes::get_LightSeaGreen method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF20B2AA.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF20B2AA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSeaGreen()

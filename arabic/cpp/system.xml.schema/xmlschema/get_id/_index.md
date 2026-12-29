@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_Id طريقة"
+title: "طريقة System::Xml::Schema::XmlSchema::get_Id"
 linktitle: "get_Id"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::get_Id طريقة. تُرجع معرف السلسلة في C++."
+description: "طريقة System::Xml::Schema::XmlSchema::get_Id. تُرجع معرف السلسلة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.schema/xmlschema/get_id/

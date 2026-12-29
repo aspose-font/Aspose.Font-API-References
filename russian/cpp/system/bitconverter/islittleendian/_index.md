@@ -2,7 +2,7 @@
 title: "Поле System::BitConverter::IsLittleEndian"
 linktitle: "IsLittleEndian"
 second_title: "Aspose.Font для C++"
-description: "Поле System::BitConverter::IsLittleEndian. Указывает порядок байтов текущей архитектуры. true, если архитектура использует порядок little endian, false в противном случае в C++."
+description: "Поле System::BitConverter::IsLittleEndian. Указывает порядок байтов текущей архитектуры. true, если архитектура little endian, false — иначе в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system/bitconverter/islittleendian/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/bitconverter/islittleendian/
 ## IsLittleEndian field
 
 
-Указывает порядок байтов текущей архитектуры. true, если архитектура использует порядок little endian, false в противном случае.
+Указывает порядок байтов текущей архитектуры. true, если архитектура использует порядок little endian, иначе false.
 
 ```cpp
 static const bool System::BitConverter::IsLittleEndian

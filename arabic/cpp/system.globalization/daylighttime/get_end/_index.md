@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DaylightTime::get_End"
+title: "System::Globalization::DaylightTime::get_End method"
 linktitle: "get_End"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DaylightTime::get_End. يحصل على التاريخ والوقت عندما ينتهي التوقيت الصيفي في C++."
+description: "System::Globalization::DaylightTime::get_End method. يحصل على التاريخ والوقت عندما ينتهي التوقيت الصيفي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/daylighttime/get_end/

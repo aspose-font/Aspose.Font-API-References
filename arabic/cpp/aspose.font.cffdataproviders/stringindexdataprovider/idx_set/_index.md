@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set method. يحصل/يضبط السلسلة عند الفهرس المحدد في C++."
+description: "طريقة Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set. يحصل/يضبط السلسلة في الفهرس المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_set/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_set/
 ## StringIndexDataProvider::idx_set method
 
 
-يحصل/يضبط السلسلة في الفهرس المحدد.
+يحصل/يضبط سلسلة في الفهرس المحدد.
 
 ```cpp
 virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set(int32_t index, System::String value)=0
@@ -19,8 +19,8 @@ virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set(in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | فهرس السلسلة، الفهرس يعني رقمًا ترتيبيًا في بنية CFF INDEX، وليس SID |
-| قيمة | System::String | String |
+| المؤشر | int32_t | فهرس السلسلة، الفهرس يعني رقمًا ترتيبيًا في بنية CFF INDEX، وليس SID |
+| القيمة | System::String | سلسلة |
 
 ## انظر أيضًا
 

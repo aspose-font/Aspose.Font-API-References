@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::FlushIntention Enum"
+title: "System::Drawing::Drawing2D::FlushIntention enum"
 linktitle: "FlushIntention"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::FlushIntention Enum. Gibt an, ob Befehle im Grafik-Stack sofort beendet werden oder so schnell wie möglich in C++ ausgeführt werden."
+description: "System::Drawing::Drawing2D::FlushIntention enum. Gibt an, ob Befehle im Grafik‑Stack sofort beendet oder so schnell wie möglich ausgeführt werden sollen in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.drawing.drawing2d/flushintention/
@@ -21,7 +21,7 @@ enum class FlushIntention
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Flush | 0 | Sofort beenden. |
-| Synchronisieren | 1 | So schnell wie möglich ausführen. |
+| Sync | 1 | So schnell wie möglich ausführen. |
 
 ## Siehe auch
 

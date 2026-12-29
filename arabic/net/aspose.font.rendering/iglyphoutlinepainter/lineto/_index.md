@@ -1,7 +1,7 @@
 ---
 title: "IGlyphOutlinePainter.LineTo"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IGlyphOutlinePainter. تقوم بمعالجة عملية LineTo"
+description: "طريقة IGlyphOutlinePainter. تعالج عملية LineTo"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.rendering/iglyphoutlinepainter/lineto/
@@ -18,7 +18,7 @@ public void LineTo(LineTo lineTo)
 | --- | --- | --- |
 | lineTo | LineTo | مرجع LineTo |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [LineTo](../../../aspose.font.renderingpath/lineto/)
 * interface [IGlyphOutlinePainter](../)

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::Schema::XmlSchemaAnnotation"
+title: "System::Xml::Schema::XmlSchemaAnnotation класс"
 linktitle: "XmlSchemaAnnotation"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::Schema::XmlSchemaAnnotation. Представляет элемент аннотации World Wide Web Consortium (W3C) в C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation класс. Представляет элемент аннотации World Wide Web Consortium (W3C) в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemaannotation/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaannotation/
 ## XmlSchemaAnnotation class
 
 
-Представляет элемент **annotation** консорциума World Wide [Web](../../system.web/) (W3C).
+Представляет элемент **annotation** World Wide [Web](../../system.web/) Consortium (W3C).
 
 ```cpp
 class XmlSchemaAnnotation : public System::Xml::Schema::XmlSchemaObject
@@ -28,14 +28,14 @@ class XmlSchemaAnnotation : public System::Xml::Schema::XmlSchemaObject
 | [XmlSchemaAnnotation](./xmlschemaannotation/)() | Инициализирует новый экземпляр класса [XmlSchemaAnnotation](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

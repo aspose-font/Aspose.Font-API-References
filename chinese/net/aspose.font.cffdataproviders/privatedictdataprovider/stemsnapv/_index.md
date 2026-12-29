@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/privatedictdataprovider/stemsnapv/
 public int[] StemSnapV { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [PrivateDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

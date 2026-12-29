@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Offset طريقة"
+title: "طريقة System::DateTimeOffset::get_Offset"
 linktitle: "get_Offset"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_Offset طريقة. يحصل على الإزاحة من توقيت UTC في C++."
+description: "طريقة System::DateTimeOffset::get_Offset. يحصل على الإزاحة من التوقيت العالمي (UTC) في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system/datetimeoffset/get_offset/

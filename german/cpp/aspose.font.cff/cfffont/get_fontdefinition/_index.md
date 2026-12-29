@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/get_fontdefinition/
 ## CffFont::get_FontDefinition method
 
 
-Erhält die Definition des [Font](../../../aspose.font/font/).
+Gibt die [Font](../../../aspose.font/font/) Definition zurück.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::Cff::CffFont::get_FontDefinition() override

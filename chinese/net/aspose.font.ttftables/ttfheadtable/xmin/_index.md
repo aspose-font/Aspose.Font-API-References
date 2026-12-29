@@ -1,7 +1,7 @@
 ---
 title: "TtfHeadTable.XMin"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfHeadTable 属性。获取所有字形边界框的 FWord xMin。"
+description: "TtfHeadTable 属性。获取所有字形边界框的 FWord xMin"
 type: docs
 weight: 150
 url: /zh/net/aspose.font.ttftables/ttfheadtable/xmin/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfheadtable/xmin/
 public short XMin { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

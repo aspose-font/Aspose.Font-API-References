@@ -1,7 +1,7 @@
 ---
 title: "IGlyphRenderer.RenderGlyph"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IGlyphRenderer 方法。渲染 glyph"
+description: "IGlyphRenderer 方法。渲染字形"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.renderers/iglyphrenderer/renderglyph/
@@ -17,9 +17,9 @@ public void RenderGlyph(IFont font, uint glyphIndex)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 字体 | IFont | 包含该字形的字体。 |
-| glyphIndex | UInt32 | 字体内部的物理 glyph 索引。注意，这不是 Unicode。 |
+| glyphIndex | UInt32 | 字体内部的物理字形索引。注意，这不是 Unicode。 |
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../../../aspose.font/ifont/)
 * interface [IGlyphRenderer](../)
@@ -39,10 +39,10 @@ public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphP
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 字体 | IFont | 包含该字形的字体。 |
-| glyphIndex | UInt32 | 字体内部的物理 glyph 索引。注意，这不是 Unicode。 |
+| glyphIndex | UInt32 | 字体内部的物理字形索引。注意，这不是 Unicode。 |
 | glyphPlacementMatrix | TransformationMatrix | 应用于字形坐标的矩阵。 |
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
@@ -63,9 +63,9 @@ public void RenderGlyph(IFont font, GlyphId glyphId)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 字体 | IFont | 包含该字形的字体。 |
-| glyphId | GlyphId | 字体内部的物理 glyph 索引。注意，这不是 Unicode。 |
+| glyphId | GlyphId | 字体内部的物理字形索引。注意，这不是 Unicode。 |
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
@@ -86,10 +86,10 @@ public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphP
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 字体 | IFont | 包含该字形的字体。 |
-| glyphId | GlyphId | 字体内部的物理 glyph 索引。注意，这不是 Unicode。 |
+| glyphId | GlyphId | 字体内部的物理字形索引。注意，这不是 Unicode。 |
 | glyphPlacementMatrix | TransformationMatrix | 应用于字形坐标的矩阵。 |
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
@@ -112,11 +112,11 @@ public void RenderGlyph(IFont font, GlyphId glyphId, Glyph glyph,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 字体 | IFont | 包含该字形的字体。 |
-| glyphId | GlyphId | 字体内部的物理 glyph 索引。注意，这不是 Unicode。 |
-| 字形 | 字形 | 待渲染的字形。 |
+| glyphId | GlyphId | 字体内部的物理字形索引。注意，这不是 Unicode。 |
+| 字形 | 字形 | 要渲染的字形。 |
 | glyphPlacementMatrix | TransformationMatrix | 应用于字形坐标的矩阵。 |
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

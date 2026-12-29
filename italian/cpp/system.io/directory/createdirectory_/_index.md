@@ -10,7 +10,7 @@ url: /it/cpp/system.io/directory/createdirectory_/
 ## Directory::CreateDirectory_ method
 
 
-Crea tutte le directory nel percorso specificato se non esistono.
+Crea tutte le directory nel percorso specificato se queste non esistono.
 
 ```cpp
 static void System::IO::Directory::CreateDirectory_(const String &path)
@@ -19,7 +19,7 @@ static void System::IO::Directory::CreateDirectory_(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso contenente le directory da creare |
+| percorso | const String\\& | Il percorso contenente le directory da creare |
 
 ## Vedi anche
 

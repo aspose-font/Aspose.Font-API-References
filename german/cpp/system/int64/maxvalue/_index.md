@@ -2,7 +2,7 @@
 title: "System::Int64::MaxValue Feld"
 linktitle: "MaxValue"
 second_title: "Aspose.Font für C++"
-description: "System::Int64::MaxValue Feld. Größtmöglicher Wert in C++."
+description: "System::Int64::MaxValue Feld. Größter möglicher Wert in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/int64/maxvalue/

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_MintCream méthode"
-linktitle: "obtenir_CrèmeMenthe"
+linktitle: "get_MintCream"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_MintCream méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF5FFFA en C++."
+description: "System::Drawing::Brushes::get_MintCream méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFF5FFFA en C++."
 type: docs
 weight: 9200
 url: /fr/cpp/system.drawing/brushes/get_mintcream/

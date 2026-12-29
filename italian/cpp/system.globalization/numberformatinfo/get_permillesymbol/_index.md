@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::get_PerMilleSymbol"
+title: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol method"
 linktitle: "get_PerMilleSymbol"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::get_PerMilleSymbol. Ottiene il simbolo per mille in C++."
+description: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol metodo. Ottiene il simbolo per mille in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.globalization/numberformatinfo/get_permillesymbol/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_permillesymbol/
 ## NumberFormatInfo::get_PerMilleSymbol method
 
 
-Ottiene il simbolo del per mille.
+Ottiene il simbolo per mille.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PerMilleSymbol() const

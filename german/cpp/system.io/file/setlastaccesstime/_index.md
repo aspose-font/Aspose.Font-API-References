@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::SetLastAccessTime Methode"
+title: "System::IO::File::SetLastAccessTime-Methode"
 linktitle: "SetLastAccessTime"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::SetLastAccessTime Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::IO::File::SetLastAccessTime-Methode. NICHT IN C++ IMPLEMENTIERT."
 type: docs
 weight: 3100
 url: /de/cpp/system.io/file/setlastaccesstime/

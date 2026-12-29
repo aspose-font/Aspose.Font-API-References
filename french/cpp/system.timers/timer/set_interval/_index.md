@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Timers::Timer::set_Interval"
-linktitle: "définir_Interval"
+title: "System::Timers::Timer::set_Interval méthode"
+linktitle: "set_Interval"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Timers::Timer::set_Interval. Définit l'intervalle du minuteur en C++."
+description: "System::Timers::Timer::set_Interval méthode. Définit l'intervalle du minuteur en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.timers/timer/set_interval/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/set_interval/
 ## Timer::set_Interval method
 
 
-Définit l'intervalle de la minuterie.
+Définit l'intervalle du minuteur.
 
 ```cpp
 void System::Timers::Timer::set_Interval(double ms)

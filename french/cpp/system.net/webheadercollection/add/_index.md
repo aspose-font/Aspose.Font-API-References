@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::Add méthode"
-linktitle: "Add"
+title: "Méthode System::Net::WebHeaderCollection::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebHeaderCollection::Add méthode. Ajoute la paire spécifiée d'en-tête et de valeur d'en-tête à la collection en C++."
+description: "Méthode System::Net::WebHeaderCollection::Add. Ajoute la paire spécifiée d'en-tête et de valeur d'en-tête à la collection en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/webheadercollection/add/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webheadercollection/add/
 ## WebHeaderCollection::Add(HttpRequestHeader, String) method
 
 
-Ajoute la paire spécifiée de l'en‑tête et de la valeur d'en‑tête à la collection.
+Ajoute la paire spécifiée de l'en-tête et de la valeur d'en-tête à la collection.
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String value)
@@ -20,7 +20,7 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | en-tête | HttpRequestHeader | L'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 
@@ -32,7 +32,7 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 ## WebHeaderCollection::Add(HttpResponseHeader, String) method
 
 
-Ajoute la paire spécifiée de l'en‑tête et de la valeur d'en‑tête à la collection.
+Ajoute la paire spécifiée de l'en-tête et de la valeur d'en-tête à la collection.
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String value)
@@ -42,7 +42,7 @@ void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String val
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | en-tête | HttpResponseHeader | L'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 
@@ -54,7 +54,7 @@ void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String val
 ## WebHeaderCollection::Add(String, String) method
 
 
-Ajoute la paire spécifiée du nom d'en‑tête et de la valeur d'en‑tête à la collection.
+Ajoute la paire spécifiée du nom d'en-tête et de la valeur d'en-tête à la collection.
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(String header, String value)
@@ -63,8 +63,8 @@ void System::Net::WebHeaderCollection::Add(String header, String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| en-tête | String | Le nom de l'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| en-tête | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 

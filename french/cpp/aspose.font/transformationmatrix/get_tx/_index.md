@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TransformationMatrix::get_TX méthode"
+title: "Méthode Aspose::Font::TransformationMatrix::get_TX"
 linktitle: "get_TX"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TransformationMatrix::get_TX méthode. Obtient la valeur de la matrice de transformation TX en C++."
+description: "Méthode Aspose::Font::TransformationMatrix::get_TX. Obtient la valeur de la matrice de transformation TX en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font/transformationmatrix/get_tx/

@@ -23,7 +23,7 @@ V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const T &key) 
 
 ### ReturnValue
 
-Referenz auf den Wert, der dem übergebenen Schlüssel entspricht, vorhandener oder neu erstellter.
+Referenz auf den Wert, der dem übergebenen Schlüssel entspricht, vorhandenen oder neu erstellten.
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Referenz auf den Wert, der dem übergebenen Schlüssel entspricht, vorhandener o
 ## DictionaryPtr::operator[](const X\&) const method
 
 
-Zugriffsoperator, um mit der Schlüsseltyp‑Konvertierung zu arbeiten.
+Zugriffsoperator zur Arbeit mit Schlüsseltypkonvertierung.
 
 ```cpp
 template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const X &key) const
@@ -50,7 +50,7 @@ template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operato
 
 ### ReturnValue
 
-Referenz auf den Wert, der dem übergebenen Schlüssel entspricht, vorhandener oder neu erstellter.
+Referenz auf den Wert, der dem übergebenen Schlüssel entspricht, vorhandenen oder neu erstellten.
 
 ## Siehe auch
 

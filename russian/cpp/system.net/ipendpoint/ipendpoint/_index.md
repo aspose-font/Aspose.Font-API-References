@@ -20,7 +20,7 @@ System::Net::IPEndPoint::IPEndPoint(int64_t address, int32_t port)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | address | int64_t | IP-адрес хоста. |
-| port | int32_t | Номер порта. |
+| порт | int32_t | Номер порта. |
 
 ## См. также
 
@@ -40,7 +40,7 @@ System::Net::IPEndPoint::IPEndPoint(System::SharedPtr<IPAddress> address, int32_
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | address | System::SharedPtr\<IPAddress\> | IP-адрес хоста. |
-| port | int32_t | Номер порта. |
+| порт | int32_t | Номер порта. |
 
 ## См. также
 

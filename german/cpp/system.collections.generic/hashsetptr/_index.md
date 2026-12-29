@@ -4,13 +4,13 @@ linktitle: "HashSetPtr"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::HashSetPtr Klasse. Zeiger zum Halten von HashSet-Referenzen. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const-Referenz in C++ übergeben werden."
 type: docs
-weight: 1800
+weight: 1900
 url: /de/cpp/system.collections.generic/hashsetptr/
 ---
 ## HashSetPtr class
 
 
-Zeiger zum Halten von [HashSet](../hashset/)-Referenzen. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const-Referenz übergeben werden.
+Zeiger zum Halten von [HashSet](../hashset/) Referenzen. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const-Referenz übergeben werden.
 
 ```cpp
 template<typename T>class HashSetPtr : public System::SmartPtr<T0>

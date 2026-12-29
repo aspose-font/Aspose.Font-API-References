@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_password/
 ## SqlConnectionStringBuilder::get_Password method
 
 
-Получает пароль, используемый для подключения к базе данных.
+Возвращает пароль, используемый для подключения к базе данных.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_Password() const

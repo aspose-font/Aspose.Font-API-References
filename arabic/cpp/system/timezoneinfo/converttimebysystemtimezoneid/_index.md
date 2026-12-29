@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId"
+title: "System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId طريقة"
 linktitle: "ConvertTimeBySystemTimeZoneId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId. يحول الوقت إلى الوقت في منطقة زمنية محددة في C++."
+description: "System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId طريقة. تحويل الوقت إلى الوقت في منطقة زمنية محددة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/timezoneinfo/converttimebysystemtimezoneid/
@@ -20,11 +20,11 @@ static DateTimeOffset System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId(const 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time_offset | const DateTimeOffset\& | التاريخ والوقت للتحويل. |
-| destination_time_zone_id | const String\& | معرف المنطقة الزمنية الوجهة. |
+| destination_time_zone_id | const String\& | معرف منطقة الوقت الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 
@@ -46,11 +46,11 @@ static DateTime System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId(DateTime dat
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت للتحويل. |
-| destination_time_zone_id | const String\& | معرف المنطقة الزمنية الوجهة. |
+| destination_time_zone_id | const String\& | معرف منطقة الوقت الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 
@@ -72,12 +72,12 @@ static DateTime System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId(DateTime dat
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت للتحويل. |
-| source_time_zone_id | const String\& | معرّف المنطقة الزمنية المصدر. |
-| destination_time_zone_id | const String\& | معرف المنطقة الزمنية الوجهة. |
+| source_time_zone_id | const String\& | معرف منطقة الوقت المصدر. |
+| destination_time_zone_id | const String\& | معرف منطقة الوقت الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 

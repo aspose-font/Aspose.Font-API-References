@@ -19,7 +19,7 @@ String System::Security::Cryptography::Oid::get_FriendlyName() const
 
 ### ReturnValue
 
-Nom convivial de l'objet.
+Nom d'objet convivial.
 
 ## Voir aussi
 

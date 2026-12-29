@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::ColorBlend::set_Positions Methode"
 linktitle: "set_Positions"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::ColorBlend::set_Positions-Methode. Legt das Array der Mischpositionen entlang eines Farbverlaufs in C++ fest."
+description: "System::Drawing::Drawing2D::ColorBlend::set_Positions Methode. Legt das Array der Blend-Positionen entlang eines Farbverlaufs in C++ fest."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.drawing2d/colorblend/set_positions/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::ColorBlend::set_Positions(const ArrayPtr<float>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const ArrayPtr\<float\>\& | Das zu setzende Array. |
+| Wert | const ArrayPtr\<float\>\& | Das zu setzende Array |
 
 ## Siehe auch
 

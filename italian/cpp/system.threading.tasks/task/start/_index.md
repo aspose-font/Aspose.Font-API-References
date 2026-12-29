@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Threading::Tasks::Task::Start"
-linktitle: "Start"
+title: "System::Threading::Tasks::Task::Start method"
+linktitle: "Inizio"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::Task::Start. Avvia l'esecuzione del task utilizzando lo scheduler predefinito in C++."
+description: "System::Threading::Tasks::Task::Start method. Avvia l'esecuzione del task utilizzando lo scheduler predefinito in C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /it/cpp/system.threading.tasks/task/start/
 ---
 ## Task::Start() method
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::Start(const SharedPtr<TaskScheduler> &sched
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | Lo scheduler da utilizzare per l'esecuzione |
+| scheduler | const SharedPtr\<TaskScheduler\>\& | Lo scheduler da utilizzare per l'esecuzione. |
 
 ## Vedi anche
 

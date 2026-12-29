@@ -23,7 +23,7 @@ virtual String System::ComponentModel::PropertyChangedEventArgs::get_PropertyNam
 ## Hinweise
 
 
-Liefert den Namen der mit dem Ereignis verknüpften Eigenschaft.
+Ermittelt den Namen der Eigenschaft, die mit dem Ereignis verknüpft ist.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

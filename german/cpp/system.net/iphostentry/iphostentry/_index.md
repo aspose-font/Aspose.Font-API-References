@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::IPHostEntry-Konstruktor"
+title: "System::Net::IPHostEntry::IPHostEntry Konstruktor"
 linktitle: "IPHostEntry"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPHostEntry::IPHostEntry-Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::IPHostEntry::IPHostEntry Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/iphostentry/iphostentry/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/iphostentry/iphostentry/
 ## IPHostEntry::IPHostEntry constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPHostEntry::IPHostEntry()

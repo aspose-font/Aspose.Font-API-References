@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::get_ScopeId method"
+title: "System::Net::IPAddress::get_ScopeId метод"
 linktitle: "get_ScopeId"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::get_ScopeId method. Получает идентификатор области IPv6-адреса в C++."
+description: "Метод System::Net::IPAddress::get_ScopeId. Получает идентификатор области IPv6-адреса в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net/ipaddress/get_scopeid/

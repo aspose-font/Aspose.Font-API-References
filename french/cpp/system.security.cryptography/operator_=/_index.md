@@ -25,7 +25,7 @@ titre: System::Security::Cryptography::operator>= méthode
 titreLien: operator>=
 deuxième_titre: Aspose.Font pour C++
 description: 'Comment utiliser la méthode operator>= de la classe en C++.'
-type: documentation
+type: docs
 poids: 7300
 url: /cpp/system.security.cryptography/operator_=/
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::TransformationMatrix::Multiply yöntemi"
 linktitle: "Çarp"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::TransformationMatrix::Multiply yöntemi. Başka bir dönüşüm matrisiyle çarpar. Orijinal dönüşüm matrisini değiştirmez, C++'ta yeni bir TransformationMatrix nesnesi döndürür."
 type: docs
 weight: 900
@@ -28,7 +28,6 @@ Yeni [TransformationMatrix](../) nesnesi.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransformationMatrix](../)
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

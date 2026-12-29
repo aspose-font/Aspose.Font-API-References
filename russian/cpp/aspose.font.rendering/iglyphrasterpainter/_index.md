@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphRasterPainter класс"
+title: "Класс Aspose::Font::Rendering::IGlyphRasterPainter"
 linktitle: "IGlyphRasterPainter"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Rendering::IGlyphRasterPainter класс. Определяет растровый способ отрисовки глифов в C++."
+description: "Класс Aspose::Font::Rendering::IGlyphRasterPainter. Определяет растровый способ отрисовки глифов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.rendering/iglyphrasterpainter/

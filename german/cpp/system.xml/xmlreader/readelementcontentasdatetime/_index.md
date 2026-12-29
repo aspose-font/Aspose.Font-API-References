@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsDateTime-Methode"
+title: "System::Xml::XmlReader::ReadElementContentAsDateTime Methode"
 linktitle: "ReadElementContentAsDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadElementContentAsDateTime-Methode. Liest das aktuelle Element und gibt den Inhalt als DateTime-Objekt in C++ zurück."
+description: "System::Xml::XmlReader::ReadElementContentAsDateTime Methode. Liest das aktuelle Element und gibt den Inhalt als DateTime‑Objekt in C++ zurück."
 type: docs
 weight: 5600
 url: /de/cpp/system.xml/xmlreader/readelementcontentasdatetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readelementcontentasdatetime/
 ## XmlReader::ReadElementContentAsDateTime() method
 
 
-Liest das aktuelle Element und gibt den Inhalt als [DateTime](../../../system/datetime/)-Objekt zurück.
+Liest das aktuelle Element und gibt den Inhalt als [DateTime](../../../system/datetime/) Objekt zurück.
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
@@ -19,7 +19,7 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
 
 ### ReturnValue
 
-Der Elementinhalt als [DateTime](../../../system/datetime/)-Objekt.
+Der Elementinhalt als [DateTime](../../../system/datetime/) Objekt.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Der Elementinhalt als [DateTime](../../../system/datetime/)-Objekt.
 ## XmlReader::ReadElementContentAsDateTime(String, String) method
 
 
-Überprüft, ob der angegebene lokale Name und die Namespace-URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als [DateTime](../../../system/datetime/)-Objekt zurück.
+Prüft, ob der angegebene lokale Name und der Namespace‑URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als [DateTime](../../../system/datetime/) Objekt zurück.
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String localName, String namespaceURI)
@@ -44,7 +44,7 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String loc
 
 ### ReturnValue
 
-Der Elementinhalt als [DateTime](../../../system/datetime/)-Objekt.
+Der Elementinhalt als [DateTime](../../../system/datetime/) Objekt.
 
 ## Siehe auch
 

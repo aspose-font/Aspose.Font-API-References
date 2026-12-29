@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::idx_get method"
+title: "System::Text::StringBuilder::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::StringBuilder::idx_get method. يحصل على الحرف في الموضع المحدد في C++."
+description: "System::Text::StringBuilder::idx_get طريقة. يحصل على الحرف في الموضع المحدد في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system.text/stringbuilder/idx_get/
 ---
 ## StringBuilder::idx_get method
@@ -19,7 +19,7 @@ char_t System::Text::StringBuilder::idx_get(int index) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الموضع في المُنشئ. |
+| المؤشر | int | الموضع في المُنشئ. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoX509Data::AddIssuerSerial Methode"
 linktitle: "AddIssuerSerial"
 second_title: "Aspose.Font für C++"
-description: "Wie man die AddIssuerSerial‑Methode der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++ verwendet."
+description: "Wie man die Methode AddIssuerSerial der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.xml/keyinfox509data/addissuerserial/

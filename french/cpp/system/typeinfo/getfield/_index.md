@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::GetField méthode"
+title: "Méthode System::TypeInfo::GetField"
 linktitle: "GetField"
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::GetField méthode. Recherche le champ spécifié, en utilisant les contraintes de liaison spécifiées en C++."
+description: "Méthode System::TypeInfo::GetField. Recherche le champ spécifié, en utilisant les contraintes de liaison spécifiées en C++."
 type: docs
-weight: 3300
+weight: 3500
 url: /fr/cpp/system/typeinfo/getfield/
 ---
 ## TypeInfo::GetField method

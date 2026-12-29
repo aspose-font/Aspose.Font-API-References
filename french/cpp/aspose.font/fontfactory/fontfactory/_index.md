@@ -1,8 +1,8 @@
 ---
-title: "Constructeur Aspose::Font::FontFactory::FontFactory"
+title: "Aspose::Font::FontFactory::FontFactory constructeur"
 linktitle: "FontFactory"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur Aspose::Font::FontFactory::FontFactory. Constructeur en C++."
+description: "Aspose::Font::FontFactory::FontFactory constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/fontfactory/fontfactory/

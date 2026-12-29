@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_SteelBlue"
+title: "System::Drawing::Brushes::get_SteelBlue طريقة"
 linktitle: "get_SteelBlue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_SteelBlue. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF4682B4 في C++."
+description: "System::Drawing::Brushes::get_SteelBlue طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF4682B4 في C++."
 type: docs
 weight: 12900
 url: /ar/cpp/system.drawing/brushes/get_steelblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_steelblue/
 ## Brushes::get_SteelBlue method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FF4682B4.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FF4682B4.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_SteelBlue()

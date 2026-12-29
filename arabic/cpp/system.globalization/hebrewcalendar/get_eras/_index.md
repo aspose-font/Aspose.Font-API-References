@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::get_Eras طريقة"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HebrewCalendar::get_Eras طريقة. يحصل على قائمة الفترات الموجودة في التقويم في C++."
+description: "System::Globalization::HebrewCalendar::get_Eras طريقة. يحصل على قائمة العصور الموجودة في التقويم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/hebrewcalendar/get_eras/

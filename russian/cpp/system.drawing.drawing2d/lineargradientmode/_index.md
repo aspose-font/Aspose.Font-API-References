@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Drawing::Drawing2D::LinearGradientMode"
+title: "System::Drawing::Drawing2D::LinearGradientMode enum"
 linktitle: "LinearGradientMode"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Drawing::Drawing2D::LinearGradientMode. Представляет направление линейного градиента в C++."
+description: "System::Drawing::Drawing2D::LinearGradientMode enum. Представляет направление линейного градиента в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.drawing.drawing2d/lineargradientmode/

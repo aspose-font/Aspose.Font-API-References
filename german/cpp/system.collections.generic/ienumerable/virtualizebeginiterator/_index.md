@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator Methode"
+title: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator-Methode"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator Methode. Gibt die Implementierung des Begin-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator-Methode. Gibt die Implementierung des Begin‑Iterators für den aktuellen Container in C++ zurück."
 type: docs
-weight: 3300
+weight: 4100
 url: /de/cpp/system.collections.generic/ienumerable/virtualizebeginiterator/
 ---
 ## IEnumerable::virtualizeBeginIterator method
 
 
-Liefert die Implementierung des begin‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück.
 
 ```cpp
 virtual virtualized_iterator * System::Collections::Generic::IEnumerable<T>::virtualizeBeginIterator()

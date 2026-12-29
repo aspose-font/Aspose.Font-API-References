@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::get_HotkeyPrefix metodo"
+title: "System::Drawing::StringFormat::get_HotkeyPrefix method"
 linktitle: "get_HotkeyPrefix"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::get_HotkeyPrefix metodo. Restituisce il valore che indica come viene visualizzato il prefisso del tasto di scelta rapida in C++."
+description: "System::Drawing::StringFormat::get_HotkeyPrefix method. Restituisce il valore che indica come viene visualizzato il prefisso del tasto di scelta rapida in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/stringformat/get_hotkeyprefix/

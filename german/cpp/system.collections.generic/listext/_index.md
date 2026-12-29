@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::ListExt Klasse"
+title: "System::Collections::Generic::ListExt‑Klasse"
 linktitle: "ListExt"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ListExt Klasse. Generische List‑Klasse, die das IListWrapper‑Interface in C++ implementiert."
+description: "System::Collections::Generic::ListExt‑Klasse. Generische List‑Klasse, die das IListWrapper‑Interface in C++ implementiert."
 type: docs
-weight: 3400
+weight: 3800
 url: /de/cpp/system.collections.generic/listext/
 ---
 ## ListExt class
 
 
-Generische [List](../list/) Klasse, die das [IListWrapper](../../system.collections/ilistwrapper/) Interface implementiert.
+Generische [List](../list/)-Klasse, die das [IListWrapper](../../system.collections/ilistwrapper/)-Interface implementiert
 
 ```cpp
 template<typename T>class ListExt : public System::Collections::Generic::List<T>,
@@ -22,12 +22,12 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | Methode | Beschreibung |
 | --- | --- |
 | [CreateIListWrapper](./createilistwrapper/)() override | RTTI-Informationen. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) Implementierungshilfe für Referenztypen. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) Implementierungshilfe für Werttypen. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) Implementierungshilfe für andere Typen. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/)-Implementierungshilfe für Referenztypen. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/)-Implementierungshilfe für Werttypen. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/)-Implementierungshilfe für andere Typen. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [BaseType](./basetype/) |  |
 | [BaseTypes](./basetypes/) |  |

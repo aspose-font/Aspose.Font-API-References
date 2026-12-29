@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetValues-Methode"
+title: "System::Net::Http::Headers::HttpHeaders::GetValues Methode"
 linktitle: "GetValues"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetValues-Methode. Gibt die entsprechenden Werte für den angegebenen Namen in C++ zurück."
+description: "System::Net::Http::Headers::HttpHeaders::GetValues Methode. Gibt die entsprechenden Werte nach dem angegebenen Namen in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http.headers/httpheaders/getvalues/

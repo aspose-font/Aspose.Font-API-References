@@ -2,15 +2,15 @@
 title: "Classe System::Random"
 linktitle: "Random"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Random. Représente un générateur de nombres pseudo-aléatoires. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() fonction. Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Random. Représente un générateur de nombres pseudo‑aléatoires. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 5200
+weight: 5800
 url: /fr/cpp/system/random/
 ---
 ## Random class
 
 
-Représente un générateur de nombres pseudo-aléatoires. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente un générateur de nombres pseudo‑aléatoires. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class Random : public System::Object
@@ -20,14 +20,14 @@ class Random : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [IsNull](./isnull/)() const | Retourne toujours false. |
+| [IsNull](./isnull/)() const | Renvoie toujours faux. |
 | virtual [Next](./next/)() | Renvoie un nombre aléatoire non négatif inférieur à la valeur maximale int32. |
 | virtual [Next](./next/)(int32_t) | Renvoie un nombre aléatoire non négatif inférieur au maximum spécifié. |
 | virtual [Next](./next/)(int32_t, int32_t) | Renvoie un nombre aléatoire dans la plage spécifiée. |
 | virtual [NextBytes](./nextbytes/)(const ArrayPtr\<uint8_t\>\&) | Remplit les éléments du tableau d'octets spécifié avec des nombres aléatoires. |
 | virtual [NextDouble](./nextdouble/)() | Renvoie un nombre aléatoire compris entre 0.0 et 1.0. |
 | [Random](./random/)() | Initialise une nouvelle instance en utilisant une valeur de graine par défaut dépendante du temps. |
-| [Random](./random/)(int32_t) | Initialise une nouvelle instance de la classe [System.Random](./) en utilisant la valeur de graine spécifiée. |
+| [Random](./random/)(int32_t) | Initialise une nouvelle instance de la classe [System.Random](./), en utilisant la valeur de graine spécifiée. |
 ## Remarques
 
 
@@ -41,7 +41,7 @@ int main()
 {
   const auto rnd = System::MakeObject<System::Random>();
 
-  // Obtenez un numéro de mois aléatoire et affichez-le.
+  // Obtenez un numéro de mois aléatoire et affichez‑le.
   auto monthNumber = rnd->Next(1, 13);
   std::cout << "Month: " << monthNumber << std::endl;
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_ContinueTimeout Methode"
 linktitle: "set_ContinueTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_ContinueTimeout Methode. Legt eine Zeitüberschreitung fest, um zu warten, bis der Statuscode 100-Continue empfangen wird, in C++."
+description: "System::Net::HttpWebRequest::set_ContinueTimeout Methode. Legt einen Timeout fest, um zu warten, bis der Statuscode 100-Continue empfangen wird, in C++."
 type: docs
 weight: 4400
 url: /de/cpp/system.net/httpwebrequest/set_continuetimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_continuetimeout/
 ## HttpWebRequest::set_ContinueTimeout method
 
 
-Setzt einen Timeout, um zu warten, bis der Statuscode 100-Continue empfangen wird.
+Legt ein Timeout fest, um zu warten, bis der Statuscode 100‑Continue empfangen wird.
 
 ```cpp
 void System::Net::HttpWebRequest::set_ContinueTimeout(int32_t value)

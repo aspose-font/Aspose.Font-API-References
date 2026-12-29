@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Array::Contains"
+title: "System::Array::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::Contains. تحدد ما إذا كان العنصر المحدد موجودًا في المصفوفة في C++."
+description: "System::Array::Contains method. يحدِّد ما إذا كان العنصر المحدد موجودًا في المصفوفة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system/array/contains/

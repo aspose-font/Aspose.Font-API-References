@@ -1,8 +1,8 @@
 ---
-title: "метод System::Drawing::SystemFonts::get_MenuFont"
+title: "System::Drawing::SystemFonts::get_MenuFont метод"
 linktitle: "get_MenuFont"
 second_title: "Aspose.Font для C++"
-description: "метод System::Drawing::SystemFonts::get_MenuFont. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::SystemFonts::get_MenuFont метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing/systemfonts/get_menufont/

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedSet::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedSet::ThisType typedef. Сам тип в C++."
+description: "System::Collections::Generic::SortedSet::ThisType typedef. Тип самого себя в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/sortedset/thistype/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/sortedset/thistype/
 Тип самого себя.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisType =  System::Collections::Generic::SortedSet<T>
+using System::Collections::Generic::SortedSet< T >::ThisType = System::Collections::Generic::SortedSet<T>
 ```
 
 ## См. также

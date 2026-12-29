@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo класс"
 linktitle: "CompareInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo класс. Выполняет сравнение строк с учётом культуры. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Globalization::CompareInfo класс. Выполняет сравнение строк с учётом культуры. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/compareinfo/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/compareinfo/
 ## CompareInfo class
 
 
-Выполняет сравнение строк с учётом культуры. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Выполняет сравнение строк с учётом культуры. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class CompareInfo : public virtual System::Object
@@ -23,13 +23,13 @@ class CompareInfo : public virtual System::Object
 | virtual [Compare](./compare/)(const String\&, const String\&) const | Сравнивает строки. Не реализовано. |
 | virtual [Compare](./compare/)(const String\&, const String\&, CompareOptions) const | Сравнивает строки. Поддерживаются только режимы Ordinal и OrdinalIgnoreCase. |
 | virtual [Compare](./compare/)(const String\&, int, int, const String\&, int, int) const | Сравнивает часть одной строки с частью второй строки. Не реализовано. |
-| virtual [Compare](./compare/)(const String\&, int, const String\&, int, CompareOptions) const | Сравнивает конечный раздел одной строки с конечным разделом второй строки, используя методы сравнения строк. Не реализовано. |
+| virtual [Compare](./compare/)(const String\&, int, const String\&, int, CompareOptions) const | Сравнивает конечный раздел одной строки с конечным разделом второй строки с использованием методов сравнения строк. Не реализовано. |
 | virtual [Compare](./compare/)(const String\&, int, const String\&, int) const | Сравнивает конечный раздел одной строки с конечным разделом второй строки. Не реализовано. |
-| virtual [Compare](./compare/)(const String\&, int, int, const String\&, int, int, CompareOptions) const | Сравнивает часть одной строки с частью второй строки, используя методы сравнения строк. Не реализовано. |
+| virtual [Compare](./compare/)(const String\&, int, int, const String\&, int, int, CompareOptions) const | Сравнивает часть одной строки с частью второй строки с использованием методов сравнения строк. Не реализовано. |
 | [CompareInfo](./compareinfo/)(const CompareInfo\&) | Информация RTTI. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override |  |
 | [get_LCID](./get_lcid/)() const | Получает LCID культуры, связанной с компаратором. |
-| virtual [get_Name](./get_name/)() const | Получает имя культуры, связанной с компаратором. |
+| virtual [get_Name](./get_name/)() const | Получает название культуры, связанной с компаратором. |
 | [get_Version](./get_version/)() const | Получает информацию о версии сортировки. |
 | static [GetCompareInfo](./getcompareinfo/)(int, const SharedPtr\<Reflection::Assembly\>\&) | Получает [CompareInfo](./), связанный с указанной культурой и использующий методы сравнения строк в указанной сборке. |
 | static [GetCompareInfo](./getcompareinfo/)(const String\&, const SharedPtr\<Reflection::Assembly\>\&) | Получает [CompareInfo](./), связанный с указанной культурой и использующий методы сравнения строк в указанной сборке. |
@@ -53,8 +53,8 @@ class CompareInfo : public virtual System::Object
 | virtual [IndexOf](./indexof/)(const String\&, char16_t, CompareOptions) const | Ищет указанный символ. Поддерживается только режим Ordinal. |
 | virtual [IsPrefix](./isprefix/)(const String\&, const String\&, CompareOptions) const | Проверяет, начинается ли указанная строка с указанного префикса, используя указанные параметры сравнения. |
 | virtual [IsPrefix](./isprefix/)(const String\&, const String\&) const | Проверяет, начинается ли указанная строка с указанного префикса. |
-| static [IsSortable](./issortable/)(char16_t) | Проверяет, может ли указанный символ быть отсортирован. |
-| static [IsSortable](./issortable/)(const String\&) | Проверяет, может ли указанная строка быть отсортирована. |
+| static [IsSortable](./issortable/)(char16_t) | Проверяет, можно ли сортировать указанный символ. |
+| static [IsSortable](./issortable/)(const String\&) | Проверяет, можно ли сортировать указанную строку. |
 | virtual [IsSuffix](./issuffix/)(const String\&, const String\&, CompareOptions) const | Проверяет, заканчивается ли указанная строка указанным суффиксом, используя указанные параметры сравнения. |
 | virtual [IsSuffix](./issuffix/)(const String\&, const String\&) const | Проверяет, заканчивается ли указанная строка указанным суффиксом. |
 | virtual [LastIndexOf](./lastindexof/)(const String\&, const String\&) const | Ищет последнее вхождение указанной подстроки. |

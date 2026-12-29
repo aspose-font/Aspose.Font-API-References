@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::Wait metodu"
-linktitle: "Bekle"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::Wait metodu. Görevin tamamlanmasını C++'ta bekler."
+title: "System::Threading::Tasks::Task::Wait yöntemi"
+linktitle: "Wait"
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::Wait yöntemi. Görevin C++'da tamamlanmasını bekler."
 type: docs
-weight: 2500
+weight: 2600
 url: /tr/cpp/system.threading.tasks/task/wait/
 ---
 ## Task::Wait() method
@@ -25,7 +25,7 @@ void System::Threading::Tasks::Task::Wait()
 ## Task::Wait(const CancellationToken\&) method
 
 
-İptal desteğiyle görevin tamamlanmasını bekler.
+Görevin iptal desteğiyle tamamlanmasını bekler.
 
 ```cpp
 void System::Threading::Tasks::Task::Wait(const CancellationToken &cancellationToken)

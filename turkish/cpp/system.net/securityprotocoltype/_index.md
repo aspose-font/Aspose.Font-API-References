@@ -1,24 +1,24 @@
 ---
 title: "System::Net::SecurityProtocolType enum"
 linktitle: "SecurityProtocolType"
-second_title: "Aspose.Font için C++"
-description: "System::Net::SecurityProtocolType enum. C++'ta güvenlik protokolü türlerini listeler."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::SecurityProtocolType enum. C++'de güvenlik protokolü türlerini listeler."
 type: docs
-weight: 4700
+weight: 4800
 url: /tr/cpp/system.net/securityprotocoltype/
 ---
 ## SecurityProtocolType enum
 
 
-Güvenlik protokol türlerini listeler.
+Güvenlik protokolü türlerini listeler.
 
 ```cpp
 enum class SecurityProtocolType
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | SystemDefault | 0 | Varsayılan sistem değeri kullanılmalıdır. |
 | Ssl3 | 48 | SSL 3.0 protokolü. |

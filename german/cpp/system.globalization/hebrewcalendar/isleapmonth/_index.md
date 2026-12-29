@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar::IsLeapMonth-Methode"
+title: "System::Globalization::HebrewCalendar::IsLeapMonth Methode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HebrewCalendar::IsLeapMonth-Methode. Prüft, ob der Monat ein Schaltmonat ist in C++."
+description: "System::Globalization::HebrewCalendar::IsLeapMonth Methode. Prüft, ob der Monat in C++ ein Schaltmonat ist."
 type: docs
 weight: 1400
 url: /de/cpp/system.globalization/hebrewcalendar/isleapmonth/

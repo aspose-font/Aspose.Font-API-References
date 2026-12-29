@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey metodu"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method"
 linktitle: "InitKey"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey metodu. C++'ta anahtar genişletmeyi başlat."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey yöntemi. C++'ta anahtar genişletmeyi başlatır."
 type: docs
 weight: 700
 url: /tr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
 Anahtar genişletmeyi başlat.
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(System::ArrayPtr<uint8_t> key)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(const System::ArrayPtr<uint8_t> &key)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| anahtar | System::ArrayPtr\<uint8_t\> | Anahtar değeri. |
+| anahtar | const System::ArrayPtr\<uint8_t\>\& | Anahtar değeri. |
 
 ## Ayrıca Bakınız
 

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::RenderingPath::IPathSegment::Transform-Methode"
-linktitle: "Transformation"
+linktitle: "Transform"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::RenderingPath::IPathSegment::Transform-Methode. Transformiert Koordinaten mit der Transformationsmatrix in C++."
 type: docs
@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font.renderingpath/ipathsegment/transform/
 Transformiert Koordinaten mit der Transformationsmatrix.
 
 ```cpp
-virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(System::SharedPtr<TransformationMatrix> matrix)=0
+virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(const System::SharedPtr<TransformationMatrix> &matrix)=0
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Matrix | System::SharedPtr\<TransformationMatrix\> | Transformationsmatrix. |
+| Matrix | const System::SharedPtr\<TransformationMatrix\>\& | Transformationsmatrix. |
 
 ## Siehe auch
 

@@ -18,7 +18,7 @@ public override int GetHashCode()
 
 对象的哈希码
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

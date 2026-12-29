@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::set_MulticastLoopback méthode"
-linktitle: "définir_RetourMultidiffusion"
+linktitle: "set_MulticastLoopback"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::set_MulticastLoopback méthode. Définit une valeur qui indique si le socket reçoit les paquets multicast sortants en C++."
 type: docs

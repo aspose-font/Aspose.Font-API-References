@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Remainder metodu"
+title: "System::Decimal::Remainder yöntemi"
 linktitle: "Kalan"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::Remainder metodu. C++'da iki Decimal değerinin bölünmesinden sonra kalanını hesaplar."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::Remainder yöntemi. C++'ta iki Decimal değerinin bölünmesinden sonra kalanını hesaplar."
 type: docs
 weight: 4300
 url: /tr/cpp/system/decimal/remainder/
@@ -19,16 +19,15 @@ static Decimal System::Decimal::Remainder(const Decimal &d1, const Decimal &d2)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d1 | const Decimal\& | Bölünen. |
+| d1 | const Decimal\& | Pay. |
 | d2 | const Decimal\& | Bölen. |
 
 ### ReturnValue
 
-**d1**'i **d2**'ye bölerek elde edilen kalan.
+**d1**'in **d2**'ye bölünmesinden sonraki kalan.
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

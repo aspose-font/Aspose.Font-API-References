@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::TaskStatus enum"
 linktitle: "TaskStatus"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعداد System::Threading::Tasks::TaskStatus في C++."
+description: "كيفية استخدام System::Threading::Tasks::TaskStatus enum في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.threading.tasks/taskstatus/
@@ -20,7 +20,7 @@ enum class TaskStatus
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Created | 0 |  |
+| تم الإنشاء | 0 |  |
 | WaitingForActivation | 1 |  |
 | WaitingToRun | 2 |  |
 | Running | 3 |  |

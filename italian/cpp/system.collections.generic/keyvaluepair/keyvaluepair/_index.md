@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KeyValuePair::KeyValuePair costruttore"
 linktitle: "KeyValuePair"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::KeyValuePair::KeyValuePair costruttore. Inizializzatore di coppia chiave-valore nulla in C++."
+description: "System::Collections::Generic::KeyValuePair::KeyValuePair costruttore. Inizializzatore di coppia chiave-valore nullo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/keyvaluepair/keyvaluepair/
@@ -38,7 +38,7 @@ template<typename OtherK,typename OtherV> System::Collections::Generic::KeyValue
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pair | const std::pair\<OtherK, OtherV\>\& | Valore della coppia. |
+| coppia | const std::pair\<OtherK, OtherV\>\& | Valore della coppia. |
 
 ## Vedi anche
 
@@ -57,7 +57,7 @@ System::Collections::Generic::KeyValuePair<TKey, TValue>::KeyValuePair(const TKe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const TKey\& | Chiave. |
+| key | const TKey\& | Chiave. |
 | valore | const TValue\& | Valore. |
 
 ## Vedi anche

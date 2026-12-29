@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA384Managed::SHA384Managed costruttore"
+title: "Costruttore System::Security::Cryptography::SHA384Managed::SHA384Managed"
 linktitle: "SHA384Managed"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SHA384Managed::SHA384Managed costruttore. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::SHA384Managed::SHA384Managed. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/sha384managed/sha384managed/

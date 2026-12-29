@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PrintPageEventArgs::get_Graphics"
+title: "System::Drawing::Printing::PrintPageEventArgs::get_Graphics طريقة"
 linktitle: "get_Graphics"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PrintPageEventArgs::get_Graphics. غير مُنفَّذة في C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::get_Graphics طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.printing/printpageeventargs/get_graphics/

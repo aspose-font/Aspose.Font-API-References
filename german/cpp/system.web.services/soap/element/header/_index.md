@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::Header Feld"
 linktitle: "Kopfzeile"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Element::Header Feld. Die Zeichenkettenrepräsentation des ''Header'' Elementnamens in C++."
+description: "System::Web::Services::Soap::Header Feld. Die Zeichenkettenrepräsentation des ''Header'' Elementnamens in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.web.services/soap/element/header/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/element/header/
 ## Header field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'Header'.
+Die String-Darstellung des Elementnamens 'Header'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::Header

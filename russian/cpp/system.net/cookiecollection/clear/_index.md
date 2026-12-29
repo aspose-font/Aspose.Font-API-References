@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::CookieCollection::Clear"
-linktitle: "Clear"
+title: "System::Net::CookieCollection::Clear метод"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::CookieCollection::Clear. Удаляет все cookie из коллекции в C++."
+description: "System::Net::CookieCollection::Clear метод. Удаляет все cookie из коллекции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/cookiecollection/clear/

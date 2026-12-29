@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::PtrToStringAnsi metodo"
 linktitle: "PtrToStringAnsi"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAnsi metodo. Crea una String gestita da una stringa UTF8 non gestita terminata con zero in C++."
+description: "System::Runtime::InteropServices::Marshal::PtrToStringAnsi method. Crea una String gestita da una stringa UTF8 terminata da zero non gestita in C++."
 type: docs
-weight: 500
+weight: 600
 url: /it/cpp/system.runtime.interopservices/marshal/ptrtostringansi/
 ---
 ## Marshal::PtrToStringAnsi(IntPtr) method
 
 
-Crea una [String](../../../system/string/) gestita da una stringa UTF8 non gestita terminata con zero.
+Crea una [String](../../../system/string/) gestita da una stringa UTF8 terminata con zero non gestita.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr ptr)

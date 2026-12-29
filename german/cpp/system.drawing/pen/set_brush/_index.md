@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Pen::set_Brush Methode"
+title: "System::Drawing::Pen::set_Brush-Methode"
 linktitle: "set_Brush"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Pen::set_Brush Methode. Setzt das Brush-Objekt dieses Stifts in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_brush/
 ## Pen::set_Brush method
 
 
-Setzt das [Brush](../../brush/)-Objekt dieses Stifts.
+Setzt das [Brush](../../brush/) Objekt dieses Stifts.
 
 ```cpp
 void System::Drawing::Pen::set_Brush(const SharedPtr<Brush> &brush)
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_Brush(const SharedPtr<Brush> &brush)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Der zu setzende Wert |
+| Pinsel | const SharedPtr\<Brush\>\& | Der zu setzende Wert |
 
 ## Siehe auch
 

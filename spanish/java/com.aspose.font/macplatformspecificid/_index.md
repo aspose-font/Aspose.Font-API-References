@@ -3,7 +3,7 @@ title: "MacPlatformSpecificId"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la enumeración PlatformSpecificId de la plataforma Macintosh."
 type: docs
-weight: 140
+weight: 151
 url: /es/java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**
@@ -17,39 +17,39 @@ Representa la enumeración PlatformSpecificId de la plataforma Macintosh.
 
 | Campo | Descripción |
 | --- | --- |
-| [Arabic](#Arabic) | Valor específico de plataforma Árabe. |
-| [Armenian](#Armenian) | Valor específico de plataforma Armenia. |
-| [Bengali](#Bengali) | Valor específico de plataforma Bengalí. |
-| [Burmese](#Burmese) | Valor específico de plataforma Birmano. |
-| [Devanagari](#Devanagari) | Valor específico de plataforma Devanagari. |
-| [Geez](#Geez) | Valor específico de plataforma Geez. |
-| [Georgian](#Georgian) | Valor específico de plataforma Georgiano. |
-| [Greek](#Greek) | Valor específico de plataforma Griego. |
-| [Gujarati](#Gujarati) | Valor específico de plataforma Gujarati. |
-| [Gurmukhi](#Gurmukhi) | Valor específico de plataforma Gurmukhi. |
-| [Hebrew](#Hebrew) | Valor específico de plataforma Hebreo. |
-| [Japanese](#Japanese) | Valor específico de plataforma Japonés. |
-| [Kannada](#Kannada) | Valor específico de plataforma Kannada. |
-| [Khmer](#Khmer) | Valor específico de plataforma Jemer. |
-| [Korean](#Korean) | Valor específico de plataforma Coreano. |
-| [Laotian](#Laotian) | Valor específico de plataforma Lao. |
-| [Malayalam](#Malayalam) | Valor específico de plataforma Malayalam. |
-| [Mongolian](#Mongolian) | Valor específico de plataforma Mongol. |
-| [Oriya](#Oriya) | Valor específico de plataforma Oriya. |
+| [Arabic](#Arabic) | Arabic valor específico de la plataforma. |
+| [Armenian](#Armenian) | Valor específico de plataforma armenio. |
+| [Bengali](#Bengali) | Valor específico de plataforma bengalí. |
+| [Burmese](#Burmese) | Valor específico de plataforma birmano. |
+| [Devanagari](#Devanagari) | Valor específico de plataforma devanagari. |
+| [Geez](#Geez) | Valor específico de plataforma geez. |
+| [Georgian](#Georgian) | Valor específico de plataforma georgiano. |
+| [Greek](#Greek) | Valor específico de plataforma griego. |
+| [Gujarati](#Gujarati) | Valor específico de plataforma gujarati. |
+| [Gurmukhi](#Gurmukhi) | Valor específico de plataforma gurmukhi. |
+| [Hebrew](#Hebrew) | Valor específico de plataforma hebreo. |
+| [Japanese](#Japanese) | Valor específico de plataforma japonés. |
+| [Kannada](#Kannada) | Valor específico de plataforma canarés. |
+| [Khmer](#Khmer) | Valor específico de plataforma jemer. |
+| [Korean](#Korean) | Valor específico de plataforma coreano. |
+| [Laotian](#Laotian) | Valor específico de plataforma laosiano. |
+| [Malayalam](#Malayalam) | Valor específico de plataforma malayalam. |
+| [Mongolian](#Mongolian) | Valor específico de plataforma mongol. |
+| [Oriya](#Oriya) | Valor específico de plataforma oriya. |
 | [RSymbol](#RSymbol) | Valor específico de plataforma RSymbol. |
-| [Roman](#Roman) | Valor específico de plataforma Romano. |
-| [Russian](#Russian) | Valor específico de plataforma Ruso. |
-| [Simplified_Chinese](#Simplified-Chinese) | Valor específico de plataforma Chino simplificado. |
-| [Sindhi](#Sindhi) | Valor específico de la plataforma Sindhi. |
-| [Sinhalese](#Sinhalese) | Valor específico de la plataforma Cingalés. |
-| [Slavic](#Slavic) | Valor específico de la plataforma eslava. |
+| [Roman](#Roman) | Valor específico de plataforma romano. |
+| [Russian](#Russian) | Valor específico de plataforma ruso. |
+| [Simplified_Chinese](#Simplified-Chinese) | Valor específico de plataforma chino simplificado. |
+| [Sindhi](#Sindhi) | Valor específico de plataforma sindhi. |
+| [Sinhalese](#Sinhalese) | Valor específico de plataforma cingalés. |
+| [Slavic](#Slavic) | Valor específico de plataforma eslavo. |
 | [Tamil](#Tamil) | Valor específico de la plataforma Tamil. |
 | [Telugu](#Telugu) | Valor específico de la plataforma Telugu. |
-| [Thai](#Thai) | Valor específico de la plataforma tailandés. |
-| [Tibetan](#Tibetan) | Valor específico de la plataforma tibetano. |
-| [Traditional_Chinese](#Traditional-Chinese) | Valor específico de la plataforma chino tradicional. |
+| [Thai](#Thai) | Valor específico de la plataforma Thai. |
+| [Tibetan](#Tibetan) | Valor específico de la plataforma Tibetana. |
+| [Traditional_Chinese](#Traditional-Chinese) | Valor específico de la plataforma Chino tradicional. |
 | [Uninterpreted](#Uninterpreted) | Valor específico de la plataforma no interpretado. |
-| [Vietnamese](#Vietnamese) | Valor específico de la plataforma vietnamita. |
+| [Vietnamese](#Vietnamese) | Valor específico de la plataforma Vietnamita. |
 ## Métodos
 
 | Método | Descripción |
@@ -77,7 +77,7 @@ public static final MacPlatformSpecificId Arabic
 ```
 
 
-Valor específico de plataforma Árabe.
+Arabic valor específico de la plataforma.
 
 ### Armenian {#Armenian}
 ```
@@ -85,7 +85,7 @@ public static final MacPlatformSpecificId Armenian
 ```
 
 
-Valor específico de plataforma Armenia.
+Valor específico de plataforma armenio.
 
 ### Bengali {#Bengali}
 ```
@@ -93,7 +93,7 @@ public static final MacPlatformSpecificId Bengali
 ```
 
 
-Valor específico de plataforma Bengalí.
+Valor específico de plataforma bengalí.
 
 ### Burmese {#Burmese}
 ```
@@ -101,7 +101,7 @@ public static final MacPlatformSpecificId Burmese
 ```
 
 
-Valor específico de plataforma Birmano.
+Valor específico de plataforma birmano.
 
 ### Devanagari {#Devanagari}
 ```
@@ -109,7 +109,7 @@ public static final MacPlatformSpecificId Devanagari
 ```
 
 
-Valor específico de plataforma Devanagari.
+Valor específico de plataforma devanagari.
 
 ### Geez {#Geez}
 ```
@@ -117,7 +117,7 @@ public static final MacPlatformSpecificId Geez
 ```
 
 
-Valor específico de plataforma Geez.
+Valor específico de plataforma geez.
 
 ### Georgian {#Georgian}
 ```
@@ -125,7 +125,7 @@ public static final MacPlatformSpecificId Georgian
 ```
 
 
-Valor específico de plataforma Georgiano.
+Valor específico de plataforma georgiano.
 
 ### Greek {#Greek}
 ```
@@ -133,7 +133,7 @@ public static final MacPlatformSpecificId Greek
 ```
 
 
-Valor específico de plataforma Griego.
+Valor específico de plataforma griego.
 
 ### Gujarati {#Gujarati}
 ```
@@ -141,7 +141,7 @@ public static final MacPlatformSpecificId Gujarati
 ```
 
 
-Valor específico de plataforma Gujarati.
+Valor específico de plataforma gujarati.
 
 ### Gurmukhi {#Gurmukhi}
 ```
@@ -149,7 +149,7 @@ public static final MacPlatformSpecificId Gurmukhi
 ```
 
 
-Valor específico de plataforma Gurmukhi.
+Valor específico de plataforma gurmukhi.
 
 ### Hebrew {#Hebrew}
 ```
@@ -157,7 +157,7 @@ public static final MacPlatformSpecificId Hebrew
 ```
 
 
-Valor específico de plataforma Hebreo.
+Valor específico de plataforma hebreo.
 
 ### Japanese {#Japanese}
 ```
@@ -165,7 +165,7 @@ public static final MacPlatformSpecificId Japanese
 ```
 
 
-Valor específico de plataforma Japonés.
+Valor específico de plataforma japonés.
 
 ### Kannada {#Kannada}
 ```
@@ -173,7 +173,7 @@ public static final MacPlatformSpecificId Kannada
 ```
 
 
-Valor específico de plataforma Kannada.
+Valor específico de plataforma canarés.
 
 ### Khmer {#Khmer}
 ```
@@ -181,7 +181,7 @@ public static final MacPlatformSpecificId Khmer
 ```
 
 
-Valor específico de plataforma Jemer.
+Valor específico de plataforma jemer.
 
 ### Korean {#Korean}
 ```
@@ -189,7 +189,7 @@ public static final MacPlatformSpecificId Korean
 ```
 
 
-Valor específico de plataforma Coreano.
+Valor específico de plataforma coreano.
 
 ### Laotian {#Laotian}
 ```
@@ -197,7 +197,7 @@ public static final MacPlatformSpecificId Laotian
 ```
 
 
-Valor específico de plataforma Lao.
+Valor específico de plataforma laosiano.
 
 ### Malayalam {#Malayalam}
 ```
@@ -205,7 +205,7 @@ public static final MacPlatformSpecificId Malayalam
 ```
 
 
-Valor específico de plataforma Malayalam.
+Valor específico de plataforma malayalam.
 
 ### Mongolian {#Mongolian}
 ```
@@ -213,7 +213,7 @@ public static final MacPlatformSpecificId Mongolian
 ```
 
 
-Valor específico de plataforma Mongol.
+Valor específico de plataforma mongol.
 
 ### Oriya {#Oriya}
 ```
@@ -221,7 +221,7 @@ public static final MacPlatformSpecificId Oriya
 ```
 
 
-Valor específico de plataforma Oriya.
+Valor específico de plataforma oriya.
 
 ### RSymbol {#RSymbol}
 ```
@@ -237,7 +237,7 @@ public static final MacPlatformSpecificId Roman
 ```
 
 
-Valor específico de plataforma Romano.
+Valor específico de plataforma romano.
 
 ### Russian {#Russian}
 ```
@@ -245,7 +245,7 @@ public static final MacPlatformSpecificId Russian
 ```
 
 
-Valor específico de plataforma Ruso.
+Valor específico de plataforma ruso.
 
 ### Simplified_Chinese {#Simplified-Chinese}
 ```
@@ -253,7 +253,7 @@ public static final MacPlatformSpecificId Simplified_Chinese
 ```
 
 
-Valor específico de plataforma Chino simplificado.
+Valor específico de plataforma chino simplificado.
 
 ### Sindhi {#Sindhi}
 ```
@@ -261,7 +261,7 @@ public static final MacPlatformSpecificId Sindhi
 ```
 
 
-Valor específico de la plataforma Sindhi.
+Valor específico de plataforma sindhi.
 
 ### Sinhalese {#Sinhalese}
 ```
@@ -269,7 +269,7 @@ public static final MacPlatformSpecificId Sinhalese
 ```
 
 
-Valor específico de la plataforma Cingalés.
+Valor específico de plataforma cingalés.
 
 ### Slavic {#Slavic}
 ```
@@ -277,7 +277,7 @@ public static final MacPlatformSpecificId Slavic
 ```
 
 
-Valor específico de la plataforma eslava.
+Valor específico de plataforma eslavo.
 
 ### Tamil {#Tamil}
 ```
@@ -301,7 +301,7 @@ public static final MacPlatformSpecificId Thai
 ```
 
 
-Valor específico de la plataforma tailandés.
+Valor específico de la plataforma Thai.
 
 ### Tibetan {#Tibetan}
 ```
@@ -309,7 +309,7 @@ public static final MacPlatformSpecificId Tibetan
 ```
 
 
-Valor específico de la plataforma tibetano.
+Valor específico de la plataforma Tibetana.
 
 ### Traditional_Chinese {#Traditional-Chinese}
 ```
@@ -317,7 +317,7 @@ public static final MacPlatformSpecificId Traditional_Chinese
 ```
 
 
-Valor específico de la plataforma chino tradicional.
+Valor específico de la plataforma Chino tradicional.
 
 ### Uninterpreted {#Uninterpreted}
 ```
@@ -333,7 +333,7 @@ public static final MacPlatformSpecificId Vietnamese
 ```
 
 
-Valor específico de la plataforma vietnamita.
+Valor específico de la plataforma Vietnamita.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

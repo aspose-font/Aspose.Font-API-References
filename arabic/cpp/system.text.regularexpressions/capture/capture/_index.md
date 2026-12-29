@@ -2,7 +2,7 @@
 title: "منشئ System::Text::RegularExpressions::Capture::Capture"
 linktitle: "Capture"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Text::RegularExpressions::Capture::Capture. منشئ في C++."
+description: "منشئ System::Text::RegularExpressions::Capture::Capture. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text.regularexpressions/capture/capture/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/capture/capture/
 ## Capture::Capture constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::Capture::Capture(const UStringPtr &source, int index, int length)
@@ -20,7 +20,7 @@ System::Text::RegularExpressions::Capture::Capture(const UStringPtr &source, int
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const UStringPtr\& | سلسلة المصدر. |
-| الفهرس | int | بداية الجزء الملتقط. |
+| المؤشر | int | بداية الجزء الملتقط. |
 | الطول | int | طول الجزء الملتقط. |
 
 ## انظر أيضًا

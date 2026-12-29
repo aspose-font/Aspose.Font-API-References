@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_EnglishName-Methode"
+title: "System::Globalization::CultureInfo::get_EnglishName Methode"
 linktitle: "get_EnglishName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_EnglishName-Methode. Gibt den englischen Namen der Kultur in C++ zurück."
+description: "System::Globalization::CultureInfo::get_EnglishName Methode. Gibt den englischen Namen der Kultur in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/cultureinfo/get_englishname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_englishname/
 ## CultureInfo::get_EnglishName method
 
 
-Gibt den englischen Namen der Kultur zurück.
+Ermittelt den englischen Namen der Kultur.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_EnglishName() const

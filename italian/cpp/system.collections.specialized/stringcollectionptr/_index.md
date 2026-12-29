@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/stringcollectionptr/
 ## StringCollectionPtr class
 
 
-Raccolta di stringhe puntatore con operatore di accesso.
+Puntatore a collezione di stringhe con operatore di accesso.
 
 ```cpp
 class StringCollectionPtr : public System::SmartPtr<T0>
@@ -21,8 +21,8 @@ class StringCollectionPtr : public System::SmartPtr<T0>
 | Metodo | Descrizione |
 | --- | --- |
 | [operator[]](./operator[]/)(int) const | Funzione di accesso. |
-| [StringCollectionPtr](./stringcollectionptr/)() | Costruisce un puntatore nullo. |
-| [StringCollectionPtr](./stringcollectionptr/)(const SharedPtr\<StringCollection\>\&) | Costruisce un puntatore a una collezione specifica. |
+| [StringCollectionPtr](./stringcollectionptr/)() | Crea un puntatore nullo. |
+| [StringCollectionPtr](./stringcollectionptr/)(const SharedPtr\<StringCollection\>\&) | Crea un puntatore a una collezione specifica. |
 ## Vedi anche
 
 * Class [SmartPtr](../../system/smartptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::GetEnumerator‑Methode"
+title: "System::Collections::Generic::SortedList::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::GetEnumerator‑Methode. Gibt einen Enumerator zurück, der durch die aktuelle Liste in C++ iteriert."
+description: "System::Collections::Generic::SortedList::GetEnumerator Methode. Gibt den Enumerator zurück, der durch die aktuelle Liste in C++ iteriert."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/sortedlist/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sortedlist/getenumerator/
 ## SortedList::GetEnumerator method
 
 
-Ruft den Enumerator ab, der durch die aktuelle Liste iteriert.
+Gibt den Enumerator zurück, der durch die aktuelle Liste iteriert.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumerator() override

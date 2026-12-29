@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Close metodo"
+title: "Metodo System::IO::StreamWriter::Close"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamWriter::Close metodo. Chiude lo stream e rilascia le risorse acquisite in C++."
+description: "Metodo System::IO::StreamWriter::Close. Chiude lo stream e rilascia le risorse acquisite in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/streamwriter/close/

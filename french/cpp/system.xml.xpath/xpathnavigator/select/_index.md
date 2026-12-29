@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Select méthode"
-linktitle: "Sélectionner"
+title: "Méthode System::Xml::XPath::XPathNavigator::Select"
+linktitle: "Sélection"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::Select méthode. Sélectionne un ensemble de nœuds en utilisant le XPathExpression spécifié en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::Select. Sélectionne un ensemble de nœuds en utilisant l'expression XPathExpression spécifiée en C++."
 type: docs
 weight: 7100
 url: /fr/cpp/system.xml.xpath/xpathnavigator/select/
@@ -62,7 +62,7 @@ Un [XPathNodeIterator](../../xpathnodeiterator/) pointant vers l'ensemble de nœ
 ## XPathNavigator::Select(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Sélectionne un ensemble de nœuds en utilisant l'expression [XPath](../../) spécifiée avec l'objet [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) spécifié pour résoudre les préfixes d'espace de noms.
+Sélectionne un ensemble de nœuds en utilisant l'expression [XPath](../../) spécifiée avec l'objet [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indiqué pour résoudre les préfixes d'espace de noms.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)

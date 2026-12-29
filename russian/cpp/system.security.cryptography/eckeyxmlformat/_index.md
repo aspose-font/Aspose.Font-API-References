@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECKeyXmlFormat перечисление"
 linktitle: "ECKeyXmlFormat"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECKeyXmlFormat перечисление. XML-формат для эллиптических кривых ключей в C++."
+description: "System::Security::Cryptography::ECKeyXmlFormat перечисление. XML‑формат для ключей эллиптической кривой в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.security.cryptography/eckeyxmlformat/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/eckeyxmlformat/
 ## ECKeyXmlFormat enum
 
 
-Формат XML для ключей эллиптической кривой.
+XML-формат для ключей эллиптических кривых.
 
 ```cpp
 enum class ECKeyXmlFormat

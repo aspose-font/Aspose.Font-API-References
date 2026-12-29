@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture"
+title: "System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture طريقة"
 linktitle: "set_DefaultThreadCurrentUICulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture. يحدد الثقافة الافتراضية لواجهة المستخدم في نطاق التطبيق الحالي في C++."
+description: "System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture طريقة. يحدد الثقافة الافتراضية لواجهة المستخدم في نطاق التطبيق الحالي في C++."
 type: docs
 weight: 4900
 url: /ar/cpp/system.globalization/cultureinfo/set_defaultthreadcurrentuiculture/
@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_DefaultThreadCurrentUICultur
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const CultureInfoPtr\& | الثقافة المراد تعيينها. |
+| القيمة | const CultureInfoPtr\& | الثقافة لتعيينها. |
 
 ## انظر أيضًا
 

@@ -22,10 +22,10 @@ enum class MetafileType
 | --- | --- | --- |
 | Invalid | 0 | Недопустимый метафайл. |
 | Wmf | 1 | Стандартный WMF. |
-| WmfPlaceable | 2 | Формат размещаемого [Metafile](../metafile/). |
+| WmfPlaceable | 2 | Размещаемый формат [Metafile](../metafile/). |
 | Emf | 3 | EMF (не EMF+). |
-| EmfPlusOnly | 4 | EMF+ без двойных, устаревших записей. |
-| EmfPlusDual | 5 | EMF+ с двойными, устаревшими записями. |
+| EmfPlusOnly | 4 | EMF+ без двойного, записей более низкого уровня. |
+| EmfPlusDual | 5 | EMF+ с двойным, записями более низкого уровня. |
 
 ## См. также
 

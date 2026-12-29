@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::cend метод"
 linktitle: "cend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::cend метод. Возвращает итератор для несуществующего константно‑квалифицированного элемента за концом коллекции в C++."
+description: "System::Collections::Generic::LinkedList::cend метод. Получает итератор для несуществующего константного элемента, расположенного за концом коллекции в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections.generic/linkedlist/cend/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/linkedlist/cend/
 ## LinkedList::cend method
 
 
-Получает итератор для несуществующего константно-квалифицированного элемента за пределами коллекции.
+Получает итератор для несуществующего константно-квалифицированного элемента за концом коллекции.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::cend() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::cend() const noexcep
 
 ### ReturnValue
 
-Итератор, указывающий на теоретический const‑квалифицированный элемент, расположенный после конечного элемента в связанном списке.
+Итератор, указывающий на теоретический константный элемент, расположенный после конечного элемента в связанном списке.
 
 ## См. также
 

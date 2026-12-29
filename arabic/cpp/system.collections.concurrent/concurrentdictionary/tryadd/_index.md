@@ -19,8 +19,8 @@ bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::TryAdd
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | المفتاح للإضافة. |
-| قيمة | const TValue\& | القيمة للإضافة. |
+| key | const TKey\& | المفتاح للإضافة. |
+| القيمة | const TValue\& | القيمة للإضافة. |
 
 ### ReturnValue
 

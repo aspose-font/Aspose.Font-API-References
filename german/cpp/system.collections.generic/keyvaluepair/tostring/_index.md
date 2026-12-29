@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KeyValuePair::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::KeyValuePair::ToString-Methode. Konvertiert Schlüssel‑Wert‑Paar in einen String in C++."
+description: "System::Collections::Generic::KeyValuePair::ToString-Methode. Konvertiert Schlüssel-Wert-Paar zu einer Zeichenkette in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/keyvaluepair/tostring/

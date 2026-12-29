@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_protected/
 ## CspKeyContainerInfo::get_Protected method
 
 
-Ottiene un flag che indica se una chiave è protetta dalla copia.
+Restituisce un flag che indica se una chiave è protetta dalla copia.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Protected() const

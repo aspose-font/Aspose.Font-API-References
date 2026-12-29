@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
 Ottiene/imposta [FontBBox](../../../aspose.font/fontbbox/).
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(System::SharedPtr<Aspose::Font::FontBBox> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(const System::SharedPtr<Aspose::Font::FontBBox> &value)
 ```
 
 ## Vedi anche

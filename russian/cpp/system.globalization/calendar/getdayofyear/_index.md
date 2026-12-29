@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getdayofyear/
 ## Calendar::GetDayOfYear method
 
 
-Получает день года для указанной точки во времени.
+Возвращает день года для указанного момента времени.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDayOfYear(DateTime time) const

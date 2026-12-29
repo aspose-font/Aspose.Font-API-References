@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::DoubleToInt64Bits"
+title: "System::BitConverter::DoubleToInt64Bits method"
 linktitle: "DoubleToInt64Bits"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::DoubleToInt64Bits. Возвращает 64-битное целочисленное значение, двоичное представление которого равно двоичному представлению указанного числа с двойной точностью в C++."
+description: "System::BitConverter::DoubleToInt64Bits method. Возвращает 64-битное целочисленное значение, бинарное представление которого равно бинарному представлению указанного значения двойной точности с плавающей запятой в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/bitconverter/doubletoint64bits/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/bitconverter/doubletoint64bits/
 ## BitConverter::DoubleToInt64Bits method
 
 
-Возвращает 64-битное целочисленное значение, двоичное представление которого равно двоичному представлению указанного значения двойной точности с плавающей запятой.
+Возвращает 64‑битное целочисленное значение, бинарное представление которого равно бинарному представлению указанного двойного точного числа с плавающей запятой.
 
 ```cpp
 static int64_t System::BitConverter::DoubleToInt64Bits(double value)
@@ -19,11 +19,11 @@ static int64_t System::BitConverter::DoubleToInt64Bits(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение числа с двойной точностью |
+| value | double | Значение двойной точности с плавающей запятой |
 
 ### ReturnValue
 
-64-битное целочисленное значение, двоичное представление которого равно двоичному представлению указанного значения
+64-битное целочисленное значение, бинарное представление которого равно бинарному представлению указанного значения
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/basicstdistreamwrapper/operator=/
 ## BasicSTDIStreamWrapper::operator= method
 
 
-Opérateur d'affectation par copie. Supprimé.
+Opérateur d'affectation de copie. Supprimé.
 
 ```cpp
 BasicSTDIStreamWrapper & System::IO::BasicSTDIStreamWrapper<T, typename>::operator=(const BasicSTDIStreamWrapper &)=delete
@@ -18,7 +18,6 @@ BasicSTDIStreamWrapper & System::IO::BasicSTDIStreamWrapper<T, typename>::operat
 
 ## Voir aussi
 
-* Class [BasicSTDIStreamWrapper](../)
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

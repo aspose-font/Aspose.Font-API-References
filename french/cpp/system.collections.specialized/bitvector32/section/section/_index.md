@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::Section constructeur"
+title: "Constructeur System::Collections::Specialized::BitVector32::Section::Section"
 linktitle: "Section"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::BitVector32::Section::Section constructeur. Crée un objet vide en C++."
+description: "Constructeur System::Collections::Specialized::BitVector32::Section::Section. Crée un objet vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.specialized/bitvector32/section/section/

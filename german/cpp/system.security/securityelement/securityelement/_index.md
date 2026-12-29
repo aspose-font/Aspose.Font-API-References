@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::SecurityElement Konstruktor"
 linktitle: "SecurityElement"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::SecurityElement Konstruktor. Konstruktor in C++."
+description: "System::Security::SecurityElement::SecurityElement constructor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security/securityelement/securityelement/

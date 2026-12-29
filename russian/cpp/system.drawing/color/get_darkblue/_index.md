@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Color::get_DarkBlue"
+title: "System::Drawing::Color::get_DarkBlue метод"
 linktitle: "get_DarkBlue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Color::get_DarkBlue. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации #FF00008B, в C++."
+description: "System::Drawing::Color::get_DarkBlue метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF00008B, в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.drawing/color/get_darkblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkBlue()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

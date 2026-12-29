@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::ToString metodo"
+title: "metodo System::Net::Cache::HttpRequestCachePolicy::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::ToString metodo. Analogo del metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
+description: "metodo System::Net::Cache::HttpRequestCachePolicy::ToString. Analogo del metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.cache/httprequestcachepolicy/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.cache/httprequestcachepolicy/tostring/
 ## HttpRequestCachePolicy::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::Cache::HttpRequestCachePolicy::ToString() const override

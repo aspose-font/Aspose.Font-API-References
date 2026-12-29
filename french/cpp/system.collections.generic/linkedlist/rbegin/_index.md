@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/rbegin/
 ## LinkedList::rbegin() const method
 
 
-Obtient un itérateur inverse vers le dernier élément de la collection const (premier en sens inverse).
+Obtient un itérateur inverse vers le dernier élément de la collection const-qualified (premier en sens inverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() const noexcept

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::Contains metodo"
+title: "Metodo Contains di System::Collections::Generic::_ValueCollection"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_ValueCollection::Contains metodo. Verifica se l'elemento è presente nel contenitore in C++."
+description: "Metodo Contains di System::Collections::Generic::_ValueCollection. Verifica se l'elemento è presente nel contenitore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/_valuecollection/contains/

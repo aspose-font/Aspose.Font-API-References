@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_HaveResponse metodo"
+title: "System::Net::HttpWebRequest::get_HaveResponse method"
 linktitle: "get_HaveResponse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_HaveResponse metodo. Restituisce un valore che indica se è stata ricevuta una risposta in C++."
+description: "System::Net::HttpWebRequest::get_HaveResponse method. Restituisce un valore che indica se è stata ricevuta una risposta in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net/httpwebrequest/get_haveresponse/

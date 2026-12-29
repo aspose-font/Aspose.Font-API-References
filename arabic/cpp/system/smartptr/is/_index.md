@@ -1,8 +1,8 @@
 ---
 title: "System::SmartPtr::Is طريقة"
-linktitle: "هو"
+linktitle: "هل"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtr::Is طريقة. يتحقق مما إذا كان الكائن المشار إليه من نوع محدد أو من نوع فرعي له. يتبع دلالات ''is'' في C# في C++."
+description: "طريقة System::SmartPtr::Is. تتحقق مما إذا كان الكائن المشار إليه من نوع محدد أو من نوع فرعي له. تتبع دلالات ''is'' في C# في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system/smartptr/is/
@@ -23,7 +23,7 @@ bool System::SmartPtr<T>::Is(const System::TypeInfo &target) const
 
 ### ReturnValue
 
-صحيح إذا كان الفحص بنمط 'is' في C# إيجابيًا وخطأ خلاف ذلك.
+صحيح إذا كان الفحص بنمط 'is' في C# إيجابيًا وخاطئًا خلاف ذلك.
 ## ملاحظات
 
 

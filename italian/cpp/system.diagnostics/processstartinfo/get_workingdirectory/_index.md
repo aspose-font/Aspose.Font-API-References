@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory metodo"
+title: "Metodo System::Diagnostics::ProcessStartInfo::get_WorkingDirectory"
 linktitle: "get_WorkingDirectory"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory metodo. Ottiene la directory di lavoro del processo in C++."
+description: "Metodo System::Diagnostics::ProcessStartInfo::get_WorkingDirectory. Ottiene la directory di lavoro del processo in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.diagnostics/processstartinfo/get_workingdirectory/

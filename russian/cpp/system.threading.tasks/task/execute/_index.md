@@ -4,7 +4,7 @@ linktitle: "Выполнить"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::Execute метод. Выполняет функцию задачи в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.threading.tasks/task/execute/
 ---
 ## Task::Execute method

@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::Cookie::DomainAttributeName"
+title: "System::Net::Cookie::DomainAttributeName champ"
 linktitle: "DomainAttributeName"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::Cookie::DomainAttributeName. Le nom de l'attribut ''Domain'' en C++."
+description: "System::Net::Cookie::DomainAttributeName champ. Le nom de l'attribut ''Domain'' en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system.net/cookie/domainattributename/

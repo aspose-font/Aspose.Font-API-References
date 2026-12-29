@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawImageUnscaledAndClipped méthode"
 linktitle: "DrawImageUnscaledAndClipped"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawImageUnscaledAndClipped méthode. NON IMPLÉMENTÉ en C++."
+description: "System::Drawing::Graphics::DrawImageUnscaledAndClipped méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing/graphics/drawimageunscaledandclipped/

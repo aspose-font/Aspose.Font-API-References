@@ -19,7 +19,7 @@ int System::Net::CookieComparer::Compare(args_type left, args_type right) const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | args_type | Первый объект для сравнения. |
+| левый | args_type | Первый объект для сравнения. |
 | право | args_type | Второй объект для сравнения. |
 
 ### ReturnValue

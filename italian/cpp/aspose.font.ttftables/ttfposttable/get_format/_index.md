@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::get_Format metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfPostTable::get_Format"
 linktitle: "get_Format"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_Format metodo. Ottiene il formato fisso (versione) di questa tabella. Obsoleto, utilizzare la proprietà TableFormat in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfPostTable::get_Format. Ottiene il formato fisso (versione) di questa tabella. Obsoleto, utilizzare la proprietà TableFormat in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfposttable/get_format/

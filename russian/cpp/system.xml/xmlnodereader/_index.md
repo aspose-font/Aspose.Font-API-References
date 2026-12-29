@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::XmlNodeReader"
+title: "System::Xml::XmlNodeReader class"
 linktitle: "XmlNodeReader"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::XmlNodeReader. Представляет читатель, который обеспечивает быстрый, некешированный, только прямой доступ к XML-данным в XmlNode на C++."
+description: "System::Xml::XmlNodeReader class. Представляет читатель, который обеспечивает быстрый, некешированный, только прямой доступ к XML-данным в XmlNode в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.xml/xmlnodereader/
@@ -24,9 +24,9 @@ class XmlNodeReader : public System::Xml::XmlReader,
 | [Close](./close/)() override | Изменяет [XmlNodeReader::get_ReadState](./get_readstate/) на [ReadState::Closed](../readstate/). |
 | [get_AttributeCount](./get_attributecount/)() override | Возвращает количество атрибутов текущего узла. |
 | [get_BaseURI](./get_baseuri/)() override | Возвращает базовый URI текущего узла. |
-| [get_CanReadBinaryContent](./get_canreadbinarycontent/)() override | Возвращает значение, указывающее, реализует ли [XmlNodeReader](./) методы чтения бинарного содержимого. |
+| [get_CanReadBinaryContent](./get_canreadbinarycontent/)() override | Возвращает значение, указывающее, реализует ли [XmlNodeReader](./) методы чтения двоичного содержимого. |
 | [get_CanResolveEntity](./get_canresolveentity/)() override | Возвращает значение, указывающее, может ли этот читатель разбирать и разрешать сущности. |
-| [get_Depth](./get_depth/)() override | Возвращает глубину текущего узла в XML-документе. |
+| [get_Depth](./get_depth/)() override | Возвращает глубину текущего узла в XML‑документе. |
 | [get_EOF](./get_eof/)() override | Возвращает значение, указывающее, находится ли читатель в конце потока. |
 | [get_HasAttributes](./get_hasattributes/)() override | Возвращает значение, указывающее, имеет ли текущий узел какие-либо атрибуты. |
 | [get_HasValue](./get_hasvalue/)() override | Возвращает значение, указывающее, может ли текущий узел иметь значение [XmlNodeReader::get_Value](./get_value/). |
@@ -35,14 +35,14 @@ class XmlNodeReader : public System::Xml::XmlReader,
 | [get_LocalName](./get_localname/)() override | Возвращает локальное имя текущего узла. |
 | [get_Name](./get_name/)() override | Возвращает квалифицированное имя текущего узла. |
 | [get_NamespaceURI](./get_namespaceuri/)() override | Возвращает URI пространства имён (как определено в спецификации W3C Namespace) узла, на котором находится читатель. |
-| [get_NameTable](./get_nametable/)() override | Возвращает [XmlNameTable](../xmlnametable/), связанную с этой реализацией. |
+| [get_NameTable](./get_nametable/)() override | Возвращает [XmlNameTable](../xmlnametable/), связанный с этой реализацией. |
 | [get_NodeType](./get_nodetype/)() override | Возвращает тип текущего узла. |
 | [get_Prefix](./get_prefix/)() override | Возвращает префикс пространства имён, связанный с текущим узлом. |
 | [get_ReadState](./get_readstate/)() override | Возвращает состояние читателя. |
 | [get_SchemaInfo](./get_schemainfo/)() override | Возвращает информацию схемы, назначенную текущему узлу. |
 | [get_Value](./get_value/)() override | Возвращает текстовое значение текущего узла. |
 | [get_XmlLang](./get_xmllang/)() override | Возвращает текущую область **xml:lang**. |
-| [get_XmlSpace](./get_xmlspace/)() override | Возвращает текущую область действия **xml:space**. |
+| [get_XmlSpace](./get_xmlspace/)() override | Возвращает текущий диапазон **xml:space**. |
 | [GetAttribute](./getattribute/)(String) override | Возвращает значение атрибута с указанным именем. |
 | [GetAttribute](./getattribute/)(String, String) override | Возвращает значение атрибута с указанным локальным именем и URI пространства имён. |
 | [GetAttribute](./getattribute/)(int32_t) override | Возвращает значение атрибута с указанным индексом. |
@@ -54,25 +54,25 @@ class XmlNodeReader : public System::Xml::XmlReader,
 | [MoveToFirstAttribute](./movetofirstattribute/)() override | Переходит к первому атрибуту. |
 | [MoveToNextAttribute](./movetonextattribute/)() override | Переходит к следующему атрибуту. |
 | [Read](./read/)() override | Читает следующий узел из потока. |
-| [ReadAttributeValue](./readattributevalue/)() override | Разбирает значение атрибута в один или несколько **[Text](../../system.text/)**, **EntityReference**, или **EndEntity** узлов. |
-| [ReadContentAsBase64](./readcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Читает содержимое и возвращает бинарные байты, декодированные из Base64. |
-| [ReadContentAsBinHex](./readcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Читает содержимое и возвращает бинарные байты, декодированные из BinHex. |
-| [ReadElementContentAsBase64](./readelementcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Читает элемент и декодирует содержимое Base64. |
-| [ReadElementContentAsBinHex](./readelementcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Читает элемент и декодирует содержимое BinHex. |
-| [ReadString](./readstring/)() override | Читает содержимое элемента или текстового узла как строку. |
-| [ResolveEntity](./resolveentity/)() override | Разрешает ссылку на сущность для узлов **EntityReference**. |
+| [ReadAttributeValue](./readattributevalue/)() override | Разбирает значение атрибута в один или несколько узлов **[Text](../../system.text/)**, **EntityReference** или **EndEntity**. |
+| [ReadContentAsBase64](./readcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Считывает содержимое и возвращает двоичные байты, декодированные из Base64. |
+| [ReadContentAsBinHex](./readcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Считывает содержимое и возвращает двоичные байты, декодированные из BinHex. |
+| [ReadElementContentAsBase64](./readelementcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Считывает элемент и декодирует содержимое Base64. |
+| [ReadElementContentAsBinHex](./readelementcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Считывает элемент и декодирует содержимое BinHex. |
+| [ReadString](./readstring/)() override | Считывает содержимое элемента или текстового узла как строку. |
+| [ResolveEntity](./resolveentity/)() override | Разрешает ссылку сущности для узлов **EntityReference**. |
 | [Skip](./skip/)() override | Пропускает дочерние узлы текущего узла. |
 | [XmlNodeReader](./xmlnodereader/)(const SharedPtr\<XmlNode\>\&) | Создаёт экземпляр класса [XmlNodeReader](./), используя указанный [XmlNode](../xmlnode/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

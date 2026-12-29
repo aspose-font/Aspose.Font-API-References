@@ -1,8 +1,8 @@
 ---
-title: "System::Random::Random costruttore"
+title: "Costruttore System::Random::Random"
 linktitle: "Random"
 second_title: "Aspose.Font per C++"
-description: "System::Random::Random costruttore. Inizializza una nuova istanza, utilizzando un valore di seed predefinito dipendente dal tempo in C++."
+description: "Costruttore System::Random::Random. Inizializza una nuova istanza, utilizzando un valore di seed predefinito dipendente dal tempo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/random/random/
@@ -10,7 +10,7 @@ url: /it/cpp/system/random/random/
 ## Random::Random() constructor
 
 
-Inizializza una nuova istanza, utilizzando un valore di seme predefinito dipendente dal tempo.
+Inizializza una nuova istanza, usando un valore di seed predefinito dipendente dal tempo.
 
 ```cpp
 System::Random::Random()

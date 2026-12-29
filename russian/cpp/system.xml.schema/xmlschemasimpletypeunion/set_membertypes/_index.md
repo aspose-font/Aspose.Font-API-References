@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes метод"
 linktitle: "set_MemberTypes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes. Устанавливает массив квалифицированных имён членов встроенных типов данных или элементов simpleType, определённых в этой схеме (или в другой схеме, указанной указанным пространством имён) в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes метод. Устанавливает массив квалифицированных имён членов встроенных типов данных или элементов simpleType, определённых в этой схеме (или в другой схеме, указанной указанным пространством имён) в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemasimpletypeunion/set_membertypes/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes(const ArrayP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Значение для установки. |
+| value | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Значение для установки. |
 
 ## См. также
 

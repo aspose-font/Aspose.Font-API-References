@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::SortedSet::get_Max"
+title: "System::Collections::Generic::SortedSet::get_Max طريقة"
 linktitle: "get_Max"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::SortedSet::get_Max. يحصل على القيمة القصوى في SortedSet في C++."
+description: "System::Collections::Generic::SortedSet::get_Max طريقة. يسترجع القيمة القصوى في SortedSet في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/sortedset/get_max/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedset/get_max/
 ## SortedSet::get_Max method
 
 
-يحصل على القيمة القصوى في [SortedSet](../).
+يسترجع القيمة القصوى في [SortedSet](../).
 
 ```cpp
 T System::Collections::Generic::SortedSet<T>::get_Max() const

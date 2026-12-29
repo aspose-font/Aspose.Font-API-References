@@ -20,7 +20,7 @@ class XmlLinkedNode : public System::Xml::XmlNode
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## انظر أيضًا
 
 * Class [XmlNode](../xmlnode/)

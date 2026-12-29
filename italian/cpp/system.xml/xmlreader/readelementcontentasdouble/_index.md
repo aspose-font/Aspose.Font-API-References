@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadElementContentAsDouble metodo"
 linktitle: "ReadElementContentAsDouble"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadElementContentAsDouble. Legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a doppia precisione in C++."
+description: "System::Xml::XmlReader::ReadElementContentAsDouble metodo. Legge l'elemento corrente e restituisce il contenuto come un numero a virgola mobile a doppia precisione in C++."
 type: docs
 weight: 5800
 url: /it/cpp/system.xml/xmlreader/readelementcontentasdouble/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readelementcontentasdouble/
 ## XmlReader::ReadElementContentAsDouble() method
 
 
-Legge l'elemento corrente e restituisce il contenuto come un numero a virgola mobile a doppia precisione.
+Legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a doppia precisione.
 
 ```cpp
 virtual double System::Xml::XmlReader::ReadElementContentAsDouble()
@@ -19,7 +19,7 @@ virtual double System::Xml::XmlReader::ReadElementContentAsDouble()
 
 ### ReturnValue
 
-Il contenuto dell'elemento come numero a virgola mobile a doppia precisione.
+Il contenuto dell'elemento come un numero a virgola mobile a doppia precisione.
 
 ## Vedi anche
 
@@ -29,7 +29,7 @@ Il contenuto dell'elemento come numero a virgola mobile a doppia precisione.
 ## XmlReader::ReadElementContentAsDouble(String, String) method
 
 
-Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come un numero a virgola mobile a doppia precisione.
+Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a doppia precisione.
 
 ```cpp
 virtual double System::Xml::XmlReader::ReadElementContentAsDouble(String localName, String namespaceURI)
@@ -43,7 +43,7 @@ virtual double System::Xml::XmlReader::ReadElementContentAsDouble(String localNa
 
 ### ReturnValue
 
-Il contenuto dell'elemento come numero a virgola mobile a doppia precisione.
+Il contenuto dell'elemento come un numero a virgola mobile a doppia precisione.
 
 ## Vedi anche
 

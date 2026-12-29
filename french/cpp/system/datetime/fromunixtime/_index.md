@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::FromUnixTime méthode"
+title: "Méthode System::DateTime::FromUnixTime"
 linktitle: "FromUnixTime"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::FromUnixTime méthode. Convertit la valeur de temps Unix spécifiée en une instance de la classe DateTime. POUR USAGE INTERNE en C++."
+description: "Méthode System::DateTime::FromUnixTime. Convertit la valeur de temps Unix spécifiée en une instance de la classe DateTime. POUR USAGE INTERNE en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system/datetime/fromunixtime/
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la même date e
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

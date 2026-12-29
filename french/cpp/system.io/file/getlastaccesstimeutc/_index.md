@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::GetLastAccessTimeUtc méthode"
+title: "Méthode System::IO::File::GetLastAccessTimeUtc"
 linktitle: "GetLastAccessTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::GetLastAccessTimeUtc méthode. Retourne l'heure du dernier accès de l'entité spécifiée en temps UTC en C++."
+description: "Méthode System::IO::File::GetLastAccessTimeUtc. Retourne la dernière heure d'accès de l'entité spécifiée en temps UTC en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.io/file/getlastaccesstimeutc/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/getlastaccesstimeutc/
 ## File::GetLastAccessTimeUtc method
 
 
-Renvoie la dernière heure d'accès de l'entité spécifiée en temps UTC.
+Renvoie la dernière heure d'accès de l'entité spécifiée en heure UTC.
 
 ```cpp
 static DateTime System::IO::File::GetLastAccessTimeUtc(const String &path)
@@ -19,11 +19,11 @@ static DateTime System::IO::File::GetLastAccessTimeUtc(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont l'heure du dernier accès doit être récupérée |
+| chemin | const String\& | L'entité dont il faut récupérer la dernière heure d'accès |
 
 ### ReturnValue
 
-Un objet [DateTime](../../../system/datetime/) représentant l'heure du dernier accès de l'entité spécifiée en temps UTC
+Un objet [DateTime](../../../system/datetime/) représentant la dernière heure d'accès de l'entité spécifiée en temps UTC
 
 ## Voir aussi
 

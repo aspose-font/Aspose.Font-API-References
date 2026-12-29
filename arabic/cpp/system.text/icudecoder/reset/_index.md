@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Text::ICUDecoder::Reset"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::ICUDecoder::Reset. يضبط المتغيرات الداخلية إلى الحالة الأولية في C++."
+description: "طريقة System::Text::ICUDecoder::Reset. تعيين المتغيّرات الداخلية إلى الحالة الأولية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/icudecoder/reset/

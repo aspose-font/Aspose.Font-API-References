@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_Location(Point value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Point | Значение для установки |
+| value | Point | Значение для установки |
 
 ## См. также
 

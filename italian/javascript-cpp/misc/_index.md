@@ -9,7 +9,7 @@ url: /it/javascript-cpp/misc/
 
 | Nome | Descrizione |
 | -------------- | -------------- |
-| [AsposeFontAbout](./asposeFontabout/) | Ottieni informazioni sul Prodotto. |
+| [AsposeFontAbout](./asposeFontabout/) | Ottieni informazioni su Product. |
 | [DownloadFile](./downloadfile/) | Crea un collegamento in HTML per scaricare il file. |
 | [DownloadFileAuto](./downloadfileauto/) | Crea un collegamento in HTML per scaricare il file e avvia il download dopo 2 secondi. |
 

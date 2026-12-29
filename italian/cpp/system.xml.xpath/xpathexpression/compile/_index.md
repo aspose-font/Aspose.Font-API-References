@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::Compile metodo"
+title: "Metodo System::Xml::XPath::XPathExpression::Compile"
 linktitle: "Compile"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathExpression::Compile metodo. Compila l'espressione XPath specificata e restituisce un oggetto XPathExpression che rappresenta l'espressione XPath in C++."
+description: "Metodo System::Xml::XPath::XPathExpression::Compile. Compila l'espressione XPath specificata e restituisce un oggetto XPathExpression che rappresenta l'espressione XPath in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.xpath/xpathexpression/compile/
@@ -36,7 +36,7 @@ Un oggetto [XPathExpression](../).
 ## XPathExpression::Compile(const String\&, const SharedPtr\<IXmlNamespaceResolver\>\&) method
 
 
-Compila l'espressione [XPath](../../) specificata, con l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) specificato per la risoluzione dei namespace, e restituisce un oggetto [XPathExpression](../) che rappresenta l'espressione [XPath](../../).
+Compila l'espressione [XPath](../../) specificata, con l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indicato per la risoluzione dei namespace, e restituisce un oggetto [XPathExpression](../) che rappresenta l'espressione [XPath](../../).
 
 ```cpp
 static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(const String &xpath, const SharedPtr<IXmlNamespaceResolver> &nsResolver)

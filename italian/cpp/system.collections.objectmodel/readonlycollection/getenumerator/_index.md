@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator metodo"
+title: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator metodo. Ottiene l'enumeratore della collezione in C++."
+description: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator. Ottiene l'enumeratore della collezione in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.objectmodel/readonlycollection/getenumerator/
@@ -19,7 +19,7 @@ virtual IEnumeratorPtr System::Collections::ObjectModel::ReadOnlyCollection<T>::
 
 ### ReturnValue
 
-Puntatore all'enumeratore appena creato.
+Puntatore al nuovo enumeratore creato.
 
 ## Vedi anche
 

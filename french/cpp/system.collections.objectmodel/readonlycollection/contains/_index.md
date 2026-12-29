@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::Contains méthode"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::Contains méthode. Vérifie si le conteneur contient un élément spécifique en C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::Contains method. Vérifie si le conteneur contient un élément spécifique en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.objectmodel/readonlycollection/contains/
@@ -23,7 +23,7 @@ virtual bool System::Collections::ObjectModel::ReadOnlyCollection<T>::Contains(c
 
 ### ReturnValue
 
-true si l'élément est trouvé, false sinon.
+vrai si l'élément est trouvé, faux sinon.
 
 ## Voir aussi
 

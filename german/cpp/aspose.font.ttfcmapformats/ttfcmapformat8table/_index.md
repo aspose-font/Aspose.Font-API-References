@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttfcmapformats/ttfcmapformat8table/
 ## TtfCMapFormat8Table class
 
 
-Stellt das Format8 CMap-Untertabelle der TTF [Font](../../aspose.font/font/) Datei dar.
+Stellt die Format8 CMap‑Untertabelle der TTF [Font](../../aspose.font/font/) Datei dar.
 
 ```cpp
 class TtfCMapFormat8Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable
@@ -20,7 +20,7 @@ class TtfCMapFormat8Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBa
 
 | Methode | Beschreibung |
 | --- | --- |
-| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Ermittelt einen Glyphenindex für einen gegebenen Zeichencode. |
+| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Liefert einen Glyphen‑Index für einen gegebenen Zeichencode. |
 ## Siehe auch
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Insert method"
-linktitle: "Вставить"
+title: "System::Collections::Generic::List::Insert метод"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::Insert. Вставляет элемент в указанную позицию в C++."
+description: "System::Collections::Generic::List::Insert метод. Вставляет элемент в указанную позицию в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.collections.generic/list/insert/
@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::Insert(int index, const T &item) ove
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в который вставлять элемент. |
-| элемент | const T\& | Элемент для вставки. |
+| index | int | [Index](../../../system/index/) для вставки элемента в |
+| item | const T\& | Элемент для вставки. |
 
 ## См. также
 

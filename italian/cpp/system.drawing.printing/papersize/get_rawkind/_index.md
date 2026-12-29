@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PaperSize::get_RawKind"
+title: "System::Drawing::Printing::PaperSize::get_RawKind metodo"
 linktitle: "get_RawKind"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Printing::PaperSize::get_RawKind. Restituisce un intero che rappresenta uno dei valori System::Drawing::Printing::PaperSize o un valore personalizzato in C++."
+description: "System::Drawing::Printing::PaperSize::get_RawKind metodo. Restituisce un intero che rappresenta uno dei valori System::Drawing::Printing::PaperSize o un valore personalizzato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.printing/papersize/get_rawkind/

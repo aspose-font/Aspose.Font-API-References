@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Drawing::Image::GetPixelFormatSize"
-linktitle: "ObtenirTailleFormatPixel"
+title: "System::Drawing::Image::GetPixelFormatSize méthode"
+linktitle: "GetPixelFormatSize"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Image::GetPixelFormatSize. Retourne le nombre de bits utilisés pour représenter la profondeur de couleur dans le format de pixel spécifié en C++."
+description: "System::Drawing::Image::GetPixelFormatSize méthode. Retourne le nombre de bits utilisés pour représenter la profondeur de couleur dans le format de pixel spécifié en C++."
 type: docs
-weight: 3000
+weight: 3200
 url: /fr/cpp/system.drawing/image/getpixelformatsize/
 ---
 ## Image::GetPixelFormatSize method
@@ -19,7 +19,7 @@ static int System::Drawing::Image::GetPixelFormatSize(Imaging::PixelFormat pixfm
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fmtpix | Imagerie::FormatPixel | Un format de pixel pour lequel déterminer la taille |
+| pixfmt | Imaging::PixelFormat | Un format de pixel pour lequel déterminer la taille |
 
 ### ReturnValue
 

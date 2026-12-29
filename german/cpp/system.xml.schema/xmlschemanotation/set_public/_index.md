@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemanotation/set_public/
 ## XmlSchemaNotation::set_Public method
 
 
-Setzt den **public**-Bezeichner.
+Setzt den **public**‑Identifier.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaNotation::set_Public(const String &value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::data method"
+title: "System::Collections::BitArray::data méthode"
 linktitle: "données"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::data method. Accès à la structure de données sous-jacente en C++."
+description: "System::Collections::BitArray::data méthode. Accès à la structure de données sous-jacente en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections/bitarray/data/

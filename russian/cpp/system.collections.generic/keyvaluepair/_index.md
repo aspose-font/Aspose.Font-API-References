@@ -4,7 +4,7 @@ linktitle: "KeyValuePair"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::KeyValuePair класс. Пара ключа и значения. Этот тип должен выделяться в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
-weight: 2900
+weight: 3300
 url: /ru/cpp/system.collections.generic/keyvaluepair/
 ---
 ## KeyValuePair class
@@ -22,7 +22,7 @@ template<typename TKey,typename TValue>class KeyValuePair
 | --- | --- |
 | [get_Key](./get_key/)() const | Получает ключ. |
 | [get_Value](./get_value/)() const | Получает значение. |
-| [GetHashCode](./gethashcode/)() const | Вычисляет хеш пары ключ‑значение, выполняя XOR хешей ключа и значения. |
+| [GetHashCode](./gethashcode/)() const | Вычисляет хеш пары ключ‑значение, используя XOR хешей ключа и значения. |
 | [IsNull](./isnull/)() const | Всегда возвращает false. |
 | [KeyValuePair](./keyvaluepair/)() | Инициализатор нулевой пары ключ‑значение. |
 | [KeyValuePair](./keyvaluepair/)(const TKey\&, const TValue\&) | Конструктор. |

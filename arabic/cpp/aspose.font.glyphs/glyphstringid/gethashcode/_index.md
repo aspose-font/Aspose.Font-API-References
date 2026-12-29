@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::CompositeGlyphComponentList::SetTemplateWeakPtr"
-linktitle: "احصل على رمز التجزئة"
+title: "Aspose::Font::Glyphs::GlyphStringId::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::CompositeGlyphComponentList::SetTemplateWeakPtr. تنفيذ GetHashCode في C++."
+description: "Aspose::Font::Glyphs::GlyphStringId::GetHashCode طريقة. تنفيذ GetHashCode في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.glyphs/glyphstringid/gethashcode/

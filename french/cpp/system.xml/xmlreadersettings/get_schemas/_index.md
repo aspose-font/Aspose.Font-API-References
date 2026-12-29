@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::obtenir_Schemas méthode"
-linktitle: "obtenir_Schemas"
+title: "Méthode System::Xml::XmlReaderSettings::get_Schemas"
+linktitle: "get_Schemas"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::get_Schemas method. Retourne le XmlSchemaSet à utiliser lors de la validation de schéma en C++."
+description: "Méthode System::Xml::XmlReaderSettings::get_Schemas. Retourne le XmlSchemaSet à utiliser lors de la validation de schéma en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml/xmlreadersettings/get_schemas/

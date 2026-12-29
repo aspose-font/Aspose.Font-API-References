@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Comparer classe"
+title: "System::Collections::Generic::Comparer class"
 linktitle: "Comparatore"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Comparer classe. Fornisce una classe base per le implementazioni dell'interfaccia generica System.Collections.Generic.IComparer in C++."
+description: "System::Collections::Generic::Comparer class. Fornisce una classe base per le implementazioni dell'interfaccia generica System.Collections.Generic.IComparer in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/comparer/
@@ -24,10 +24,10 @@ template<class T>class Comparer : public System::Collections::Generic::IComparer
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [get_Default](./get_default/)() | Restituisce un comparatore di ordinamento predefinito per il tipo specificato dall'argomento generico. |
+| static [get_Default](./get_default/)() | Restituisce un comparatore di ordine di ordinamento predefinito per il tipo specificato dall'argomento generico. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [BaseType](./basetype/) | Interfaccia implementata. |
 | [ThisType](./thistype/) | Tipo corrente. |

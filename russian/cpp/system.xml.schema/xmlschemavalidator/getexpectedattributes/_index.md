@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes"
+title: "System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes method"
 linktitle: "GetExpectedAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes. Возвращает ожидаемые атрибуты для текущего контекста элемента в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes method. Возвращает ожидаемые атрибуты для текущего контекста элемента в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/getexpectedattributes/

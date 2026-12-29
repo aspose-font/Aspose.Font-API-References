@@ -4,7 +4,7 @@ linktitle: "Int64"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Int64. Contient des méthodes pour travailler avec l'entier 64 bits en C++."
 type: docs
-weight: 4200
+weight: 4600
 url: /fr/cpp/system/int64/
 ---
 ## Int64 class
@@ -39,7 +39,7 @@ class Int64
 | Champ | Description |
 | --- | --- |
 | static constexpr [MaxValue](./maxvalue/) | Valeur maximale possible. |
-| static constexpr [MinValue](./minvalue/) | Valeur la plus petite possible. |
+| static constexpr [MinValue](./minvalue/) | Valeur minimale possible. |
 ## Voir aussi
 
 * Namespace [System](../)

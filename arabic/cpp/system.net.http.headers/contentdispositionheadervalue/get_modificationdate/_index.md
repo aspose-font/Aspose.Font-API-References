@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate طريقة"
 linktitle: "get_ModificationDate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate method. يحصل على تاريخ تعديل الملف في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate طريقة. يحصل على تاريخ تعديل الملف في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificationdate/

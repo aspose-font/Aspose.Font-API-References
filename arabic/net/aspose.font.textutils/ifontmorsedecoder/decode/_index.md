@@ -1,7 +1,7 @@
 ---
 title: "IFontMorseDecoder.Decode"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFontMorseDecoder. تقوم بفك شفرة مورس إلى رموز الخط المحدد"
+description: "طريقة IFontMorseDecoder. تفك شيفرة مورس إلى رموز الخط المحدد"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.textutils/ifontmorsedecoder/decode/
@@ -18,17 +18,17 @@ public GlyphId[] Decode(string morseText, IFont font,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| morseText | String | نص مشفر بشفرة مورس، أي نص مثل "... --- ..." (SOS) |
-| الخط | IFont | الخط الذي تُؤخذ منه الرموز المتعلقة بالنص المفكك |
-| alphabet | MorseAlphabets | أبجدية شفرة مورس |
-| inputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المفكك |
+| morseText | سلسلة | نص مشفر بشيفرة مورس، أي نص مثل "... --- ..."(SOS) |
+| الخط | IFont | الخط لاستخراج الرموز المتعلقة بالنص المفكك منه |
+| أبجدية | MorseAlphabets | أبجدية شيفرة مورس |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المفكك |
 
 ### قيمة الإرجاع
 
 الرموز (معرفات الرموز) المتعلقة بالنص المفكك
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFont](../../../aspose.font/ifont/)
@@ -52,21 +52,21 @@ public Stream Decode(string morseText, IFont font, double fontSize,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| morseText | String | نص مشفر بشفرة مورس، أي نص مثل "... --- ..." (SOS) |
-| الخط | IFont | الخط الذي تُؤخذ منه الرموز المتعلقة بالنص المفكك |
+| morseText | سلسلة | نص مشفر بشيفرة مورس، أي نص مثل "... --- ..."(SOS) |
+| الخط | IFont | الخط لاستخراج الرموز المتعلقة بالنص المفكك منه |
 | fontSize | Double | حجم الخط |
-| lineSpacingType | LineSpacingType | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط |
-| lineSpacingValue | Int32 | قيمة تباعد الأسطر |
-| maxWidth | Int32 | العرض الأقصى بالبكسل للصورة |
-| alphabet | MorseAlphabets | أبجدية شفرة مورس |
-| inputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المفكك |
+| lineSpacingType | LineSpacingType | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط |
+| lineSpacingValue | Int32 | قيمة تباعد السطر |
+| maxWidth | Int32 | العرض الأقصى بالبكسلات للصورة |
+| أبجدية | MorseAlphabets | أبجدية شيفرة مورس |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المفكك |
 
 ### قيمة الإرجاع
 
-النص المفكك بصيغة PNG كتيار من البايتات
+نص مفكك بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * enum [LineSpacingType](../../../aspose.font.renderers/renderingutils.linespacingtype/)

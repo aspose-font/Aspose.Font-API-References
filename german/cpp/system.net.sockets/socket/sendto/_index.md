@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::SendTo Methode"
+title: "System::Net::Sockets::Socket::SendTo-Methode"
 linktitle: "SendTo"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::SendTo Methode. Sendet die angegebenen Daten an den angegebenen Endpunkt in C++."
+description: "System::Net::Sockets::Socket::SendTo-Methode. Sendet die angegebenen Daten an den angegebenen Endpunkt in C++."
 type: docs
 weight: 4700
 url: /de/cpp/system.net.sockets/socket/sendto/
@@ -19,15 +19,15 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -50,14 +50,14 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -80,13 +80,13 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -109,12 +109,12 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -136,15 +136,15 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -166,14 +166,14 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -195,13 +195,13 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -223,12 +223,12 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -249,15 +249,15 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -279,14 +279,14 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -308,13 +308,13 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -336,12 +336,12 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Der entfernte Endpunkt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 

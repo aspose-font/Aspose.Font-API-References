@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsCanceled() const
 
 ### ReturnValue
 
-`bool` True إذا تم إلغاء المهمة؛ وإلا false.
+bool صحيح إذا تم إلغاء المهمة؛ وإلا، خطأ.
 
 ## انظر أيضًا
 

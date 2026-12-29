@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RSA::get_SignatureAlgorithm"
+title: "System::Security::Cryptography::RSA::get_SignatureAlgorithm method"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::get_SignatureAlgorithm. Получает алгоритм подписи, связанный с объектом CSP, в C++."
+description: "System::Security::Cryptography::RSA::get_SignatureAlgorithm method. Получает алгоритм подписи, связанный с объектом CSP в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.security.cryptography/rsa/get_signaturealgorithm/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/rsa/get_signaturealgorithm/
 ## RSA::get_SignatureAlgorithm method
 
 
-Получает алгоритм подписи, связанный с объектом CSP.
+Возвращает алгоритм подписи, связанный с объектом CSP.
 
 ```cpp
 String System::Security::Cryptography::RSA::get_SignatureAlgorithm() override

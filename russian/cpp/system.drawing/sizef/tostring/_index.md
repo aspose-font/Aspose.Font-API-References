@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::SizeF::ToString"
+title: "System::Drawing::SizeF::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::SizeF::ToString. Возвращает строковое представление пары значений ширины и высоты, представленных текущим объектом, в C++."
+description: "System::Drawing::SizeF::ToString метод. Возвращает строковое представление пары значений ширины и высоты, представленных текущим объектом в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/sizef/tostring/

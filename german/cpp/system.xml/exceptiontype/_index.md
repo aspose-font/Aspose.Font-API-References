@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::ExceptionType Enum"
+title: "System::Xml::ExceptionType‑Enum"
 linktitle: "ExceptionType"
 second_title: "Aspose.Font für C++"
-description: "Wie man das System::Xml::ExceptionType Enum in C++ verwendet."
+description: "So verwenden Sie das System::Xml::ExceptionType‑Enum in C++."
 type: docs
 weight: 4900
 url: /de/cpp/system.xml/exceptiontype/

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle Methode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle method"
 linktitle: "get_ParameterStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle Methode. Gibt einen Wert zurück, der anzeigt, ob Parameter in einem einzigen XML-Element unterhalb des ''Body''-Elements in C++ gekapselt sind."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle method. Gibt einen Wert zurück, der angibt, ob Parameter innerhalb eines einzigen XML-Elements unterhalb des ''Body''-Elements in C++ gekapselt sind."
 type: docs
 weight: 500
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_parameterstyle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_param
 ## SoapDocumentMethodAttribute::get_ParameterStyle method
 
 
-Gibt einen Wert zurück, der angibt, ob Parameter innerhalb eines einzelnen XML-Elements unterhalb des 'Body'-Elements gekapselt sind.
+Liefert einen Wert, der angibt, ob Parameter innerhalb eines einzelnen XML-Elements unter dem 'Body'-Element gekapselt sind.
 
 ```cpp
 SoapParameterStyle System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle()
@@ -19,7 +19,7 @@ SoapParameterStyle System::Web::Services::Protocols::SoapDocumentMethodAttribute
 
 ### ReturnValue
 
-Ein Wert, der anzeigt, ob Parameter in einem einzigen XML-Element unterhalb des 'Body' gekapselt sind
+Ein Wert, der angibt, ob Parameter innerhalb eines einzigen XML-Elements unterhalb des 'Body' gekapselt sind.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue costruttore"
 linktitle: "MediaTypeWithQualityHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue. Costruisce una nuova istanza in C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/mediatypewithqualityheadervalue/mediatypewithqualityheadervalue/

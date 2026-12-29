@@ -1,9 +1,9 @@
 ---
 title: "TtfGaspTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول gasp لملف خط TTF."
 type: docs
-weight: 97
+weight: 106
 url: /ar/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -24,7 +24,7 @@ public class TtfGaspTable extends TtfTableBase
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
-| [getVersion()](#getVersion--) | يحصل على نسخة الجدول. |
+| [getVersion()](#getVersion--) | يحصل على نسخة الجدول \_version. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -86,7 +86,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-يحصل على نسخة الجدول.
+يحصل على نسخة الجدول \_version.
 
 **Returns:**
-int - إصدار الجدول.
+int - ال \_version.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

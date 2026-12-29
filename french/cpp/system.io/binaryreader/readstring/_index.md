@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadString méthode"
-linktitle: "LireChaîne"
+title: "Méthode System::IO::BinaryReader::ReadString"
+linktitle: "ReadString"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadString méthode. Lit une chaîne depuis le flux actuel. La chaîne est préfixée par sa longueur, encodée comme un entier de sept bits à la fois en C++."
+description: "Méthode System::IO::BinaryReader::ReadString. Lit une chaîne depuis le flux actuel. La chaîne est préfixée par sa longueur, encodée comme un entier de sept bits à la fois en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.io/binaryreader/readstring/

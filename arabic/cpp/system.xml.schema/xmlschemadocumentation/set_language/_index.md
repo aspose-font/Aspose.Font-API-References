@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::set_Language طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDocumentation::set_Language"
 linktitle: "set_Language"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::set_Language طريقة. يضبط سمة **xml:lang**. تُستخدم كمؤشر للغة المستخدمة في المحتويات في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDocumentation::set_Language. تعيين سمة xml:lang. هذا يعمل كمؤشر للغة المستخدمة في المحتوى في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemadocumentation/set_language/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemadocumentation/set_language/
 ## XmlSchemaDocumentation::set_Language method
 
 
-يضبط السمة **xml:lang**. تُستخدم هذه كدلالة على اللغة المستخدمة في المحتوى.
+يضبط السمة **xml:lang**. تُستخدم كمؤشر للغة المستخدمة في المحتوى.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaDocumentation::set_Language(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaDocumentation::set_Language(const String &val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

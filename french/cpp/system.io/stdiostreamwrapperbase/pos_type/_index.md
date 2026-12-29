@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::pos_type typedef"
+title: "Typedef System::IO::STDIOStreamWrapperBase::pos_type"
 linktitle: "pos_type"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::IO::STDIOStreamWrapperBase::pos_type de la classe System::IO::STDIOStreamWrapperBase en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/stdiostreamwrapperbase/pos_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::pos_type =  typename T::pos_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::pos_type = typename T::pos_type
 ```
 
 ## Voir aussi

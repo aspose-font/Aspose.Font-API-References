@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Printing::PrintDocument::set_DocumentName"
+title: "System::Drawing::Printing::PrintDocument::set_DocumentName метод"
 linktitle: "set_DocumentName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PrintDocument::set_DocumentName. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Printing::PrintDocument::set_DocumentName метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing.printing/printdocument/set_documentname/

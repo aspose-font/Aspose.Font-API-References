@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::GetBuffer طريقة"
 linktitle: "GetBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::GetBuffer طريقة. تُرجِع مؤشرًا إلى المخزن المؤقت الأساسي في C++."
+description: "System::IO::MemoryStream::GetBuffer طريقة. يُرجع مؤشرًا إلى المخزن المؤقت الأساسي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.io/memorystream/getbuffer/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkMagenta méthode"
-linktitle: "obtenir_MagentaFoncé"
+linktitle: "get_DarkMagenta"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkMagenta méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF8B008B en C++."
 type: docs

@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ISet<T>::IsSupersetOf(IEnumerablePtr 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| altro | IEnumerablePtr | Sottoinsieme da verificare. |
+| altro | IEnumerablePtr | Sottoinsieme contro cui verificare. |
 
 ### ReturnValue
 

@@ -1,10 +1,10 @@
 ---
-title: "System::StringHashCompiletime classe"
+title: "Classe System::StringHashCompiletime"
 linktitle: "StringHashCompiletime"
 second_title: "Aspose.Font per C++"
-description: "System::StringHashCompiletime classe. Una classe di supporto che genera un valore hash da una c-string in C++."
+description: "Classe System::StringHashCompiletime. Una classe di supporto che genera un valore hash da una c-string in C++."
 type: docs
-weight: 6000
+weight: 6900
 url: /it/cpp/system/stringhashcompiletime/
 ---
 ## StringHashCompiletime class

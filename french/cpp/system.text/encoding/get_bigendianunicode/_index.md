@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::get_BigEndianUnicode méthode"
+title: "Méthode System::Text::Encoding::get_BigEndianUnicode"
 linktitle: "get_BigEndianUnicode"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::get_BigEndianUnicode méthode. Obtient l'objet d'encodage Unicode big-endian standard en C++."
+description: "Méthode System::Text::Encoding::get_BigEndianUnicode. Obtient l'objet d'encodage Unicode big-endian standard en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.text/encoding/get_bigendianunicode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/get_bigendianunicode/
 ## Encoding::get_BigEndianUnicode method
 
 
-Obtient l'objet d'encodage Unicode standard big-endian.
+Obtient l'objet d'encodage [Unicode](../../../system.text.unicode/) big-endian standard.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUnicode()

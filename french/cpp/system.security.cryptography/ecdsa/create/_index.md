@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::ECDsa::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::ECDsa::Create méthode. Crée l'implémentation par défaut de l'algorithme ECDSA en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/ecdsa/create/
 ## ECDsa::Create() method
 
 
-Crée une implémentation par défaut de l'algorithme ECDSA.
+Crée l'implémentation par défaut de l'algorithme ECDSA.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
@@ -25,13 +25,12 @@ Objet d'algorithme ECDSA.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECCurve\&) method
 
 
-Crée une implémentation par défaut de l'algorithme ECDSA avec une clé nouvellement créée sur la courbe spécifiée.
+Crée l'implémentation par défaut de l'algorithme ECDSA avec une clé nouvellement créée sur la courbe spécifiée.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCurve &curve)
@@ -40,7 +39,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| curve | const ECCurve\& | Courbe à utiliser pour la création de la clé. |
+| courbe | const ECCurve\& | Courbe à utiliser pour la création de la clé. |
 
 ### ReturnValue
 
@@ -50,13 +49,12 @@ Objet d'algorithme ECDSA.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECParameters\&) method
 
 
-Crée une implémentation par défaut de l'algorithme ECDSA en utilisant les paramètres spécifiés.
+Crée l'implémentation par défaut de l'algorithme ECDSA en utilisant les paramètres spécifiés.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECParameters &parameters)
@@ -74,7 +72,6 @@ Objet d'algorithme ECDSA.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -99,7 +96,6 @@ Objet d'algorithme ECDSA.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

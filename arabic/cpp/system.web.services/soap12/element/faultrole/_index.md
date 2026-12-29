@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element::FaultRole حقل"
+title: "حقل System::Web::Services::Soap12::Element::FaultRole"
 linktitle: "FaultRole"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Element::FaultRole حقل. تمثيل السلسلة لاسم العنصر ''Role'' في C++."
+description: "حقل System::Web::Services::Soap12::Element::FaultRole. تمثيل السلسلة النصية لاسم العنصر ''Role'' في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.web.services/soap12/element/faultrole/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/element/faultrole/
 ## FaultRole field
 
 
-التمثيل النصي لاسم العنصر 'Role'.
+التمثيل النصي لاسم العنصر 'Role'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultRole

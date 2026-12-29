@@ -1,25 +1,25 @@
 ---
 title: "Aspose::Font::Cff::CffFont::GetGlyphById yöntemi"
 linktitle: "GetGlyphById"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Cff::CffFont::GetGlyphById yöntemi. Glifi glif kimliğiyle döndürür. Glif kimliği, glif için benzersiz bir sayıdır ve font tipine bağlıdır. CFF Font glif kimliği, C++'da (GlyphStringId) sınıfının ya da (GlyphUInt32Id) sınıfının bir örneği olabilir."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Cff::CffFont::GetGlyphById yöntemi. Glif id'sine göre glifi döndürür. Glif id'si, font tipine bağlı benzersiz bir sayıdır. CFF Font glif id'si C++'da (GlyphStringId) sınıfının ya da (GlyphUInt32Id) sınıfının bir örneği olabilir."
 type: docs
 weight: 1800
 url: /tr/cpp/aspose.font.cff/cfffont/getglyphbyid/
 ---
-## CffFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## CffFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Glifi glif kimliğiyle döndürür. Glif kimliği, glif için benzersiz bir sayıdır ve font tipine bağlıdır. CFF [Font](../../../aspose.font/font/) glif kimliği, ([GlyphStringId](../)) sınıfının ya da ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir.
+Glif id'sine göre glifi döndürür. Glif id'si, font tipine bağlı benzersiz bir sayıdır. CFF [Font](../../../aspose.font/font/) glif id'si ([GlyphStringId](../)) sınıfının ya da ([GlyphUInt32Id](../)) sınıfının bir örneği olabilir.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kimlik | System::SharedPtr\<Glyphs::GlyphId\> | Glif kimliği. |
+| kimlik | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph kimliği. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glif.
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)
 * Library [Aspose.Font for C++](../../../)
-## CffFont::GetGlyphById(System::String) method
+## CffFont::GetGlyphById(const System::String\&) method
 
 
 Glifi glif adına göre döndürür.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System::String glyphName)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const System::String &glyphName)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphName | System::String | Glif adı. |
+| glyphName | const System::String\& | Glif adı. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ Glif.
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)
 * Library [Aspose.Font for C++](../../../)
-## CffFont::GetGlyphById(uint32_t) method
+## CffFont::GetGlyphById(const uint32_t\&) method
 
 
 Glif kimliğiyle glifi döndürür.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kimlik | uint32_t | Glif kimliği. |
+| kimlik | const uint32_t\& | Glyph kimliği. |
 
 ### ReturnValue
 

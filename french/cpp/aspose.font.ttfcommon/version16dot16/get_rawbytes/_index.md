@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes méthode"
+title: "Méthode Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes"
 linktitle: "get_RawBytes"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes méthode. Obtient tous les bits bruts pour le numéro de version Version16Dot16 sous forme de tableau d'octets de taille 4 octets en C++."

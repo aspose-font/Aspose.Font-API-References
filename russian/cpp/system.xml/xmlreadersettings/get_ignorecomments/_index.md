@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/get_ignorecomments/
 ## XmlReaderSettings::get_IgnoreComments method
 
 
-Возвращает значение, указывающее, игнорировать ли комментарии.
+Возвращает значение, указывающее, следует ли игнорировать комментарии.
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_IgnoreComments()

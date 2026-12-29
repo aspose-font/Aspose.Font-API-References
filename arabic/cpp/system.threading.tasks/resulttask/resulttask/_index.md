@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Threading::Tasks::ResultTask::ResultTask"
+title: "System::Threading::Tasks::ResultTask::ResultTask constructor"
 linktitle: "ResultTask"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::Tasks::ResultTask::ResultTask. تنفيذ داخلي. ليس للاستخدام في كود المستخدم في C++."
+description: "System::Threading::Tasks::ResultTask::ResultTask constructor. تنفيذ داخلي. ليس للاستخدام من قبل كود المستخدم في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading.tasks/resulttask/resulttask/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resulttask/resulttask/
 ## ResultTask::ResultTask() constructor
 
 
-تنفيذ داخلي. ليس للاستخدام من قبل المستخدم.
+تنفيذ داخلي. ليس للاستخدام في كود المستخدم.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask()
@@ -28,7 +28,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask()
 ## ResultTask::ResultTask(const Func\<T\>\&) constructor
 
 
-يبني [ResultTask](../) باستخدام دالة تُعيد قيمة.
+ينشئ [ResultTask](../) باستخدام دالة تُعيد قيمة.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
@@ -37,7 +37,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دالة | const Func\<T\>\& | الدالة التي تُنفّذ بشكل غير متزامن وتُعيد نتيجة |
+| function | const Func\<T\>\& | الدالة التي تُنفّذ بشكل غير متزامن وتُعيد نتيجة |
 
 ## انظر أيضًا
 

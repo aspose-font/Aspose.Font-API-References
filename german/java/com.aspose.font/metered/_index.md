@@ -1,9 +1,9 @@
 ---
 title: "Gemessen"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Methoden zum Festlegen des gemessenen Schlüssels bereit."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Methoden bereit, um den abgerechneten Schlüssel zu setzen."
 type: docs
-weight: 64
+weight: 67
 url: /de/java/com.aspose.font/metered/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public final class Metered
 ```
 
-Stellt Methoden zum Festlegen des gemessenen Schlüssels bereit.
+Stellt Methoden bereit, um den abgerechneten Schlüssel zu setzen.
 
 --------------------
 
@@ -35,12 +35,12 @@ The component jar file:
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getConsumptionCredit()](#getConsumptionCredit--) | Ruft das Verbrauchsguthaben ab. |
-| [getConsumptionQuantity()](#getConsumptionQuantity--) | Ruft die Dateigröße des Verbrauchs ab. |
+| [getConsumptionCredit()](#getConsumptionCredit--) | Liefert Verbrauchsguthaben |
+| [getConsumptionQuantity()](#getConsumptionQuantity--) | Liefert Verbrauchsdateigröße |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setMeteredKey(String publicKey, String privateKey)](#setMeteredKey-java.lang.String-java.lang.String-) | Setzt den gemessenen öffentlichen und privaten Schlüssel. |
+| [setMeteredKey(String publicKey, String privateKey)](#setMeteredKey-java.lang.String-java.lang.String-) | Setzt gemessenen öffentlichen und privaten Schlüssel |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -84,20 +84,20 @@ public static double getConsumptionCredit()
 ```
 
 
-Ruft das Verbrauchsguthaben ab.
+Liefert Verbrauchsguthaben
 
 **Returns:**
-double - Verbrauchsmenge
+double – Verbrauchsmenge
 ### getConsumptionQuantity() {#getConsumptionQuantity--}
 ```
 public static double getConsumptionQuantity()
 ```
 
 
-Ruft die Dateigröße des Verbrauchs ab.
+Liefert Verbrauchsdateigröße
 
 **Returns:**
-double - Verbrauchsmenge
+double – Verbrauchsmenge
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -130,7 +130,7 @@ public void setMeteredKey(String publicKey, String privateKey)
 ```
 
 
-Setzt den gemessenen öffentlichen und privaten Schlüssel.
+Setzt gemessenen öffentlichen und privaten Schlüssel
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

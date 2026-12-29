@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::WebRequestMethods::File::File"
+title: "System::Net::WebRequestMethods::File::File costruttore"
 linktitle: "File"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::WebRequestMethods::File::File. Il costruttore predefinito eliminato in C++."
+description: "System::Net::WebRequestMethods::File::File costruttore. Il costruttore predefinito eliminato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/webrequestmethods/file/file/

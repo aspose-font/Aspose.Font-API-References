@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::Http::HttpContent::MaxBufferSize"
+title: "System::Net::Http::HttpContent::MaxBufferSize champ"
 linktitle: "MaxBufferSize"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::Http::HttpContent::MaxBufferSize. Le nombre maximal d'octets en C++."
+description: "System::Net::Http::HttpContent::MaxBufferSize champ. Le nombre maximal d'octets en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.http/httpcontent/maxbuffersize/

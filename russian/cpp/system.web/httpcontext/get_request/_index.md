@@ -2,7 +2,7 @@
 title: "System::Web::HttpContext::get_Request метод"
 linktitle: "get_Request"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpContext::get_Request метод. Не реализовано в C++."
+description: "Метод System::Web::HttpContext::get_Request. Не реализовано в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web/httpcontext/get_request/

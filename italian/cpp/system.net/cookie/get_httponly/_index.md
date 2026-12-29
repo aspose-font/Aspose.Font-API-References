@@ -1,5 +1,5 @@
 ---
-title: "metodo System::Net::Cookie::get_HttpOnly"
+title: "System::Net::Cookie::get_HttpOnly metodo"
 linktitle: "get_HttpOnly"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Cookie::get_HttpOnly metodo. Ottiene il valore dell'attributo ''HttpOnly'' in C++."
@@ -19,7 +19,7 @@ bool System::Net::Cookie::get_HttpOnly() const
 
 ### ReturnValue
 
-Il valore dell'attributo ''HttpOnly''.
+Il valore dell'attributo 'HttpOnly'.
 
 ## Vedi anche
 

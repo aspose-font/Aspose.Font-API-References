@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RijndaelManaged::GenerateIV"
+title: "System::Security::Cryptography::RijndaelManaged::GenerateIV طريقة"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RijndaelManaged::GenerateIV. ينشئ قيمة أولية عشوائية ويخزنها في داخل الخوارزمية في C++."
+description: "System::Security::Cryptography::RijndaelManaged::GenerateIV طريقة. ينشئ قيمة أولية عشوائية ويخزّنه في البنية الداخلية للخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/rijndaelmanaged/generateiv/

@@ -1,6 +1,6 @@
 ---
-title: "System::Net::HttpWebRequest::get_SendChunked méthode"
-linktitle: "obtenir_SendChunked"
+title: "Méthode System::Net::HttpWebRequest::get_SendChunked"
+linktitle: "get_SendChunked"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::get_SendChunked méthode. Obtient une valeur qui indique si les données doivent être envoyées en segments en C++."
 type: docs

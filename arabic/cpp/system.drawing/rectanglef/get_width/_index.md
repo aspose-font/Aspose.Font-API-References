@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::get_Width"
 linktitle: "get_Width"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::get_Width. تُرجع عرض المستطيل الممثل بالكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::get_Width. تُعيد عرض المستطيل المُمَثَّل بالكيان الحالي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing/rectanglef/get_width/

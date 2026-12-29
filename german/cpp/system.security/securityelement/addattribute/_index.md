@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::AddAttribute-Methode"
+title: "System::Security::SecurityElement::AddAttribute Methode"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::AddAttribute-Methode. Fügt ein Attribut zum Tag in C++ hinzu."
+description: "System::Security::SecurityElement::AddAttribute Methode. Fügt ein Attribut zu einem Tag in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.security/securityelement/addattribute/

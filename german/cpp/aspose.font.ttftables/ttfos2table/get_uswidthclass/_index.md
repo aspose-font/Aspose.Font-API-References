@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_USWidthClass Methode"
 linktitle: "get_USWidthClass"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_USWidthClass Methode. Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Schriftgestalter für die Glyphen in einer Schrift in C++ festgelegt wurde."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_USWidthClass Methode. Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Font‑Designer für die Glyphen in einer Schriftart in C++ festgelegt wurde."
 type: docs
 weight: 2300
 url: /de/cpp/aspose.font.ttftables/ttfos2table/get_uswidthclass/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_uswidthclass/
 ## TtfOs2Table::get_USWidthClass method
 
 
-Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Schriftgestalter für die Glyphen in einer [Font](../../../aspose.font/font/) festgelegt wurde.
+Gibt eine relative Änderung des normalen Seitenverhältnisses (Breite‑zu‑Höhe‑Verhältnis) an, wie sie von einem Font‑Designer für die Glyphen in einem [Font](../../../aspose.font/font/) festgelegt wurde.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USWidthClass() const

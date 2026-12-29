@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::ReadByte метод"
+title: "System::IO::MemoryStream::ReadByte method"
 linktitle: "ReadByte"
 second_title: "Aspose.Font для C++"
-description: "System::IO::MemoryStream::ReadByte метод. Считывает один байт из потока и возвращает 32-битное целое значение, эквивалентное значению считанного байта, в C++."
+description: "System::IO::MemoryStream::ReadByte method. Считывает один байт из потока и возвращает 32-битное целочисленное значение, эквивалентное значению считанного байта, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/memorystream/readbyte/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/memorystream/readbyte/
 ## MemoryStream::ReadByte method
 
 
-Читает один байт из потока и возвращает 32-битное целое значение, эквивалентное значению прочитанного байта.
+Читает один байт из потока и возвращает 32-битное целочисленное значение, эквивалентное значению прочитанного байта.
 
 ```cpp
 int System::IO::MemoryStream::ReadByte() override

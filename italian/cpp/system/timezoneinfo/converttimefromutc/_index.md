@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::ConvertTimeFromUtc method"
+title: "System::TimeZoneInfo::ConvertTimeFromUtc metodo"
 linktitle: "ConvertTimeFromUtc"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::ConvertTimeFromUtc method. Converte l'ora UTC nell'ora di un fuso orario specificato in C++."
+description: "System::TimeZoneInfo::ConvertTimeFromUtc metodo. Converte l'ora UTC nell'ora di un fuso orario specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/timezoneinfo/converttimefromutc/
@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/converttimefromutc/
 ## TimeZoneInfo::ConvertTimeFromUtc method
 
 
-Converte l'ora UTC nell'orario di un fuso orario specificato.
+Converte l'ora UTC nell'ora di un fuso orario specificato.
 
 ```cpp
 static DateTime System::TimeZoneInfo::ConvertTimeFromUtc(DateTime date_time, const TimeZoneInfoPtr &destination_time_zone)

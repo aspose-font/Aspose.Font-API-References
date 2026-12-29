@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Security::SslStream::get_KeyExchangeStrength metodo"
+title: "System::Net::Security::SslStream::get_KeyExchangeStrength method"
 linktitle: "get_KeyExchangeStrength"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Security::SslStream::get_KeyExchangeStrength metodo. Restituisce la forza dell'algoritmo di scambio chiavi utilizzato in C++."

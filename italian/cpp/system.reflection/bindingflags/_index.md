@@ -1,16 +1,16 @@
 ---
-title: "System::Reflection::BindingFlags enum"
+title: "Enum System::Reflection::BindingFlags"
 linktitle: "BindingFlags"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::BindingFlags enum. Definisce i membri e le modalità di ricerca dei tipi e i binding in C++."
+description: "Enum System::Reflection::BindingFlags. Definisce i membri e le modalità di ricerca dei tipi e i binding in C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /it/cpp/system.reflection/bindingflags/
 ---
 ## BindingFlags enum
 
 
-Definisce i membri e le modalità di ricerca dei tipi e i binding.
+Definisce i membri, le modalità di ricerca dei tipi e i binding.
 
 ```cpp
 enum class BindingFlags
@@ -20,8 +20,8 @@ enum class BindingFlags
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 | Nessuna opzione speciale. |
-| IgnoreCase | 1 | Ignora il maiuscolo/minuscolo del nome durante la ricerca dell'elemento. |
+| Default | 0 | Nessuna opzione speciale. |
+| IgnoreCase | 1 | Ignora la differenza tra maiuscole e minuscole del nome durante la ricerca dell'elemento. |
 | DeclaredOnly | 2 | Cerca solo i membri dichiarati nel tipo e non nei tipi base. |
 | Instance | 4 | Esamina i membri di istanza. |
 | Static | 8 | Esamina i membri statici. |

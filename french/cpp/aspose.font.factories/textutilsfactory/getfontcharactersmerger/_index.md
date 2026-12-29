@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger"
-linktitle: "ObtenirFusionneurCaractèresPolice"
+title: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger méthode"
+linktitle: "GetFontCharactersMerger"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger. Obtient une instance de la classe FontCharactersMerger en C++."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger méthode. Obtient une instance de la classe FontCharactersMerger en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
@@ -10,17 +10,17 @@ url: /fr/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
 ## TextUtilsFactory::GetFontCharactersMerger method
 
 
-Obtient une instance de la classe [FontCharactersMerger](../).
+Obtient l'instance de la classe [FontCharactersMerger](../).
 
 ```cpp
-System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(System::SharedPtr<Font> primaryFont, System::SharedPtr<Font> secondaryFont, FontType outType)
+System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(const System::SharedPtr<Font> &primaryFont, const System::SharedPtr<Font> &secondaryFont, FontType outType)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| primaryFont | System::SharedPtr\<Font\> | Police principale dont les glyphes sont extraits |
-| secondaryFont | System::SharedPtr\<Font\> | Police secondaire dont les glyphes sont extraits |
+| primaryFont | const System::SharedPtr\<Font\>\& | Police principale à partir de laquelle prendre les glyphes |
+| secondaryFont | const System::SharedPtr\<Font\>\& | Police secondaire à partir de laquelle prendre les glyphes |
 | outType | FontType | Le format de la police fusionnée en sortie. |
 
 ### ReturnValue

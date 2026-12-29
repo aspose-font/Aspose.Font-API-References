@@ -1,10 +1,10 @@
 ---
-title: "System::String::Copy طريقة"
+title: "طريقة System::String::Copy"
 linktitle: "Copy"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::Copy. تنشئ نسخة من السلسلة في C++."
 type: docs
-weight: 6500
+weight: 6600
 url: /ar/cpp/system/string/copy/
 ---
 ## String::Copy method
@@ -27,7 +27,6 @@ static String System::String::Copy(const String &str)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

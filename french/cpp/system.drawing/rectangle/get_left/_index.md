@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_Left méthode"
+title: "Méthode System::Drawing::Rectangle::get_Left"
 linktitle: "get_Left"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Rectangle::get_Left méthode. Retourne la coordonnée X du bord gauche du rectangle représenté par l'objet actuel en C++."
+description: "Méthode System::Drawing::Rectangle::get_Left. Retourne la coordonnée X du bord gauche du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/rectangle/get_left/

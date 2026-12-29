@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicsystemiostreamwrapper/basicsystemiostreamwrapper/
 ## BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper(BasicSystemIOStreamWrapper\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper(BasicSystemIOStreamWrapper &&right) noexcept
@@ -23,7 +23,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 
 ## Siehe auch
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,7 +37,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 
 ## Siehe auch
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,7 +53,7 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | Der Zeiger auf den Stream |
-| mode | SystemIOStreamWrappingMode | Wrap‑Modus |
+| Modus | SystemIOStreamWrappingMode | Wrapper-Modus |
 
 ## Siehe auch
 

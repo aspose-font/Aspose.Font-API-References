@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Specialized::NameValueCollection::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::idx_set. تعيين قيمة إدخال في C++."
+description: "طريقة System::Collections::Specialized::NameValueCollection::idx_set. يحدد قيمة إدخال في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.collections.specialized/namevaluecollection/idx_set/
@@ -20,7 +20,7 @@ void System::Collections::Specialized::NameValueCollection::idx_set(const String
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const String\& | اسم الإدخال. |
-| قيمة | const String\& | القيمة لتعيينها عند الاسم. |
+| القيمة | const String\& | القيمة لتعيينها عند الاسم. |
 
 ## انظر أيضًا
 

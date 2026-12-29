@@ -3,7 +3,7 @@ title: License
 second_title: Aspose.Font for Java API Reference
 description: Provides methods to license the component.
 type: docs
-weight: 58
+weight: 61
 url: /java/com.aspose.font/license/
 ---
 **Inheritance:**

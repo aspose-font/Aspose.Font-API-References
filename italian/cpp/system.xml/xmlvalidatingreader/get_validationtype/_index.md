@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_ValidationType metodo"
 linktitle: "get_ValidationType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_ValidationType metodo. Restituisce un valore che indica il tipo di convalida da eseguire in C++."
+description: "Metodo System::Xml::XmlValidatingReader::get_ValidationType. Restituisce un valore che indica il tipo di convalida da eseguire in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmlvalidatingreader/get_validationtype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/get_validationtype/
 ## XmlValidatingReader::get_ValidationType method
 
 
-Restituisce un valore che indica il tipo di convalida da eseguire.
+Restituisce un valore che indica il tipo di validazione da eseguire.
 
 ```cpp
 System::Xml::ValidationType System::Xml::XmlValidatingReader::get_ValidationType()

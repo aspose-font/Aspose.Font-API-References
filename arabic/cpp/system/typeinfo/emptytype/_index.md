@@ -1,10 +1,10 @@
 ---
-title: "حقل System::TypeInfo::EmptyType"
+title: "System::TypeInfo::EmptyType حقل"
 linktitle: "EmptyType"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::TypeInfo::EmptyType. ثابت يمثل قائمة فارغة من TypeInfo في C++."
+description: "System::TypeInfo::EmptyType حقل. ثابت يمثل قائمة فارغة من TypeInfo في C++."
 type: docs
-weight: 5400
+weight: 5800
 url: /ar/cpp/system/typeinfo/emptytype/
 ---
 ## EmptyType field

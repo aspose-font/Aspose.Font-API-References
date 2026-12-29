@@ -1,8 +1,8 @@
 ---
 title: "Énumération System::Xml::XmlNodeChangedAction"
-linktitle: "Action de changement de nœud XML"
+linktitle: "XmlNodeChangedAction"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeChangedAction enum. Spécifie le type de modification de nœud en C++."
+description: "Énumération System::Xml::XmlNodeChangedAction. Spécifie le type de modification de nœud en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system.xml/xmlnodechangedaction/
@@ -20,9 +20,9 @@ enum class XmlNodeChangedAction
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Insérer | 0 | Un nœud est en cours d’insertion dans l’arbre. |
-| Supprimer | 1 | Un nœud est en cours de suppression de l’arbre. |
-| Modification | 2 | La valeur d’un nœud est en cours de modification. |
+| Insérer | 0 | Un nœud est en cours d'insertion dans l'arbre. |
+| Supprimer | 1 | Un nœud est en cours de suppression de l'arbre. |
+| Modifier | 2 | La valeur d'un nœud est en cours de modification. |
 
 ## Voir aussi
 

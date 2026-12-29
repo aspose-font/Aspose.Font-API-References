@@ -1,8 +1,8 @@
 ---
-title: "System::TestPredicates::TypeTraits::IsArray typedef"
+title: "typedef System::TestPredicates::TypeTraits::IsArray"
 linktitle: "IsArray"
 second_title: "Aspose.Font لـ C++"
-description: "System::TestPredicates::TypeTraits::IsArray typedef. يتحقق مما إذا كان النوع تخصصًا لـ System::Array. إذا كان كذلك، يتم تعيين قيمة العضو إلى true، وإلا يتم تعيينها إلى false في C++."
+description: "typedef System::TestPredicates::TypeTraits::IsArray. يتحقق مما إذا كان النوع تخصصًا لـ System::Array. إذا كان كذلك، يتم تعيين عضو القيمة إلى true، وإلا يتم تعيينه إلى false في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.testpredicates.typetraits/isarray/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.testpredicates.typetraits/isarray/
 ## IsArray typedef
 
 
-يتحقق مما إذا كان النوع تخصصًا لـ [System::Array](../../system/array/). إذا كان كذلك، يتم تعيين قيمة العضو إلى true، وإلا يتم تعيينها إلى false.
+يتحقق مما إذا كان النوع تخصصًا لـ [System::Array](../../system/array/). إذا كان كذلك، يتم تعيين عضو القيمة إلى true، وإلا يتم تعيينه إلى false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::IsArray =  std::is_same<T, System::Array<typename T::ValueType>>
+using System::TestPredicates::TypeTraits::IsArray = std::is_same<T, System::Array<typename T::ValueType>>
 ```
 
 

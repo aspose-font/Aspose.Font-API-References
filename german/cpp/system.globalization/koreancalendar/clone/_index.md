@@ -23,7 +23,6 @@ Erstellt eine Kopie des aktuellen Objekts und gibt einen Shared Pointer darauf z
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [KoreanCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

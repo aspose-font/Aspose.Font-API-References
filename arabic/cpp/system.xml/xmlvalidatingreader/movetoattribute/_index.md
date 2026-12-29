@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::MoveToAttribute"
+title: "System::Xml::XmlValidatingReader::MoveToAttribute طريقة"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::MoveToAttribute. ينتقل إلى السمة ذات الفهرس المحدد في C++."
+description: "System::Xml::XmlValidatingReader::MoveToAttribute طريقة. ينتقل إلى السمة ذات الفهرس المحدد في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.xml/xmlvalidatingreader/movetoattribute/
@@ -29,7 +29,7 @@ void System::Xml::XmlValidatingReader::MoveToAttribute(int32_t i) override
 ## XmlValidatingReader::MoveToAttribute(String, String) method
 
 
-ينتقل إلى السمة ذات الاسم المحلي المحدد ومعرف المورد الموحد (URI) للمساحة الاسمية.
+ينتقل إلى السمة ذات الاسم المحلي المحدد ومساحة الاسم معرف المورد الموحد (URI).
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String namespaceURI) override
@@ -38,8 +38,8 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String name) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 

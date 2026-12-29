@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::Convert"
-linktitle: "Convert"
+title: "System::Text::Encoding::Convert طريقة"
+linktitle: "تحويل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::Convert. تقوم بتحويل البايتات بين ترميزين في C++."
+description: "System::Text::Encoding::Convert طريقة. يحول البايتات بين ترميزين في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.text/encoding/convert/
@@ -49,8 +49,8 @@ static ArrayPtr<uint8_t> System::Text::Encoding::Convert(const EncodingPtr &src_
 | src_encoding | const EncodingPtr\& | ترميز المصدر. |
 | dst_encoding | const EncodingPtr\& | ترميز الوجهة. |
 | بايتات | const ArrayPtr\<uint8_t\>\& | البايتات للتحويل. |
-| الفهرس | int | بداية القطعة. |
-| count | int | حجم القطعة. |
+| المؤشر | int | بداية الشريحة. |
+| عدد | int | حجم الجزء. |
 
 ### ReturnValue
 

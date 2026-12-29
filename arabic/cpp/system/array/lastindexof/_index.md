@@ -1,16 +1,16 @@
 ---
-title: "System::Array::LastIndexOf method"
+title: "طريقة System::Array::LastIndexOf"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::LastIndexOf method. يحدد فهرس آخر ظهور للعنصر المحدد في نطاق من عناصر المصفوفة المحدد بواسطة فهرس البداية وعدد العناصر في النطاق في C++."
+description: "طريقة System::Array::LastIndexOf. تحدد فهرس آخر ظهور للعنصر المحدد في نطاق من العناصر في المصفوفة المحدد بواسطة فهرس البداية وعدد العناصر في النطاق في C++."
 type: docs
-weight: 5500
+weight: 5700
 url: /ar/cpp/system/array/lastindexof/
 ---
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-يحدد فهرس آخر ظهور للعنصر المحدد في نطاق من عناصر المصفوفة المحددة بواسطة فهرس البداية وعدد العناصر في النطاق.
+يحدد فهرس آخر ظهور للعنصر المحدد في نطاق من العناصر في المصفوفة المحددة بواسطة فهرس البداية وعدد العناصر في النطاق.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -19,19 +19,19 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | معامل | الوصف |
 | --- | --- |
-| ArrayType | نوع العناصر في المصفوفة الهدف |
+| ArrayType | نوع العناصر في المصفوفة المستهدفة |
 | ValueType | نوع العنصر للبحث عنه في المصفوفة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد في |
-| قيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
-| startIndex | int | الفهرس الذي يبدأ عنده البحث |
-| count | int | عدد العناصر في النطاق للبحث فيه |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد فيه |
+| القيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
+| startIndex | int | [Index](../../index/) الذي يبدأ عنده البحث |
+| عدد | int | عدد العناصر في النطاق المراد البحث فيه |
 
 ### ReturnValue
 
-فهرس آخر ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 
@@ -52,17 +52,17 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | معامل | الوصف |
 | --- | --- |
-| ArrayType | نوع العناصر في المصفوفة الهدف |
+| ArrayType | نوع العناصر في المصفوفة المستهدفة |
 | ValueType | نوع العنصر للبحث عنه في المصفوفة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد في |
-| قيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد فيه |
+| القيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
 
 ### ReturnValue
 
-فهرس آخر ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 
@@ -83,18 +83,18 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | معامل | الوصف |
 | --- | --- |
-| ArrayType | نوع العناصر في المصفوفة الهدف |
+| ArrayType | نوع العناصر في المصفوفة المستهدفة |
 | ValueType | نوع العنصر للبحث عنه في المصفوفة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد في |
-| قيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
-| startIndex | int | الفهرس الذي يبدأ عنده البحث |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد فيه |
+| القيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
+| startIndex | int | [Index](../../index/) الذي يبدأ عنده البحث |
 
 ### ReturnValue
 
-فهرس آخر ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 

@@ -19,7 +19,7 @@ System::Text::RegularExpressions::GroupCollection::GroupCollection(const WeakPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| match | const WeakPtr\<Match\>\& | [Match](../../match/) для захвата групп. |
+| match | const WeakPtr\<Match\>\& | Для захвата групп используется [Match](../../match/). |
 
 ## См. также
 

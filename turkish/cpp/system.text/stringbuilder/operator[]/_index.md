@@ -1,10 +1,10 @@
 ---
 title: "System::Text::StringBuilder::operator[] yöntemi"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::operator[] yöntemi. Belirtilen konumdaki karakteri C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::operator[] yöntemi. C++'ta belirtilen konumdaki karakteri alır."
 type: docs
-weight: 1300
+weight: 1400
 url: /tr/cpp/system.text/stringbuilder/operator[]/
 ---
 ## StringBuilder::operator[] method

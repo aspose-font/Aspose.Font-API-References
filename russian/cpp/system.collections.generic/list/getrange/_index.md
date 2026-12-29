@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::GetRange метод"
+title: "Метод System::Collections::Generic::List::GetRange"
 linktitle: "GetRange"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::GetRange метод. Создаёт срез списка в C++."
+description: "Метод System::Collections::Generic::List::GetRange. Создаёт срез списка в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.collections.generic/list/getrange/
@@ -19,8 +19,8 @@ ThisPtr System::Collections::Generic::List<T>::GetRange(int index, int count)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс начала диапазона. |
-| count | int | Размер диапазона. |
+| index | int | [Range](../../../system/range/) начальный индекс. |
+| count | int | [Range](../../../system/range/) размер. |
 
 ### ReturnValue
 

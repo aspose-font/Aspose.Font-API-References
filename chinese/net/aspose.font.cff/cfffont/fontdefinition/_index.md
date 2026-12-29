@@ -1,7 +1,7 @@
 ---
 title: "CffFont.FontDefinition"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CffFont 属性。获取字体定义"
+description: "CffFont 属性。获取字体定义。"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.cff/cfffont/fontdefinition/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffont/fontdefinition/
 public override FontDefinition FontDefinition { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [CffFont](../)

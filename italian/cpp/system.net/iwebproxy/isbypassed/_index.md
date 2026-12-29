@@ -19,11 +19,11 @@ virtual bool System::Net::IWebProxy::IsBypassed(System::SharedPtr<Uri> host)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| host | System::SharedPtr\<Uri\> | L'URI host da verificare. |
+| host | System::SharedPtr\<Uri\> | L'URI dell'host da verificare. |
 
 ### ReturnValue
 
-Vero quando il server proxy non deve essere usato, altrimenti falso.
+True quando il server proxy non deve essere usato, altrimenti false.
 
 ## Vedi anche
 

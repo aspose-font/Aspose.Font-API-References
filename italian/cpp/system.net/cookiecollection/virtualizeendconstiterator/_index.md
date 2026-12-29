@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::virtualizeEndConstIterator method"
+title: "System::Net::CookieCollection::virtualizeEndConstIterator metodo"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::virtualizeEndConstIterator method. Ottiene l'implementazione dell'iteratore const di fine per il contenitore corrente in C++."
+description: "System::Net::CookieCollection::virtualizeEndConstIterator metodo. Ottiene l'implementazione dell'iteratore const end per il contenitore corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/cookiecollection/virtualizeendconstiterator/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteEndDocument метод"
 linktitle: "WriteEndDocument"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlWriter::WriteEndDocument метод. При переопределении в производном классе закрывает все открытые элементы или атрибуты и возвращает писателя в состояние Start в C++."
+description: "System::Xml::XmlWriter::WriteEndDocument метод. При переопределении в производном классе закрывает все открытые элементы или атрибуты и возвращает запись в состояние Start в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml/xmlwriter/writeenddocument/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writeenddocument/
 ## XmlWriter::WriteEndDocument method
 
 
-При переопределении в производном классе, закрывает все открытые элементы или атрибуты и возвращает записывающий объект в состояние Start.
+При переопределении в производном классе закрывает все открытые элементы или атрибуты и возвращает записывающий объект в состояние Start.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndDocument()=0

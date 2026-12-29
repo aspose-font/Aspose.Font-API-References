@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Drawing::PointF::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::Add. تُضيف قيم العرض والارتفاع لكائن Size المحدد إلى قيم إحداثيات X و Y لكائن PointF المحدد على التوالي في C++."
+description: "طريقة System::Drawing::PointF::Add. إضافة قيم العرض والارتفاع لكائن Size المحدد إلى قيم إحداثيات X و Y لكائن PointF المحدد بشكل متطابق في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing/pointf/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/add/
 ## PointF::Add(const PointF\&, const Size\&) method
 
 
-تُضيف قيم العرض والارتفاع لكائن [Size](../../size/) المحدد إلى قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
+يضيف قيم العرض والارتفاع لكائن [Size](../../size/) المحدد إلى قيم إحداثيات X و Y لكائن [PointF](../) المحدد بشكل متطابق.
 
 ```cpp
 static PointF System::Drawing::PointF::Add(const PointF &point, const Size &size)
@@ -19,16 +19,15 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const Size &size
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقطة | const PointF\& | النقطة للترجمة |
+| نقطة | const PointF\& | النقطة المراد نقلها |
 | size | const Size\& | كائن [Size](../../size/) الذي يحدد القيم لإضافتها إلى قيم إحداثيات **point** |
 
 ### ReturnValue
 
-كائن جديد من نوع [PointF](../) تكون قيمة إحداثي X فيه مساوية لمجموع قيمة إحداثي X للـ **point** وقيمة العرض للـ **size**، وقيمة إحداثي Y تكون مساوية لمجموع قيمة إحداثي Y للـ **point** وارتفاع الـ **size**
+كائن [PointF](../) جديد تكون قيمة إحداثي X فيه مساوية لمجموع قيمة إحداثي X لـ **point** وقيمة العرض لـ **size**، وقيمة إحداثي Y تكون مساوية لمجموع قيمة إحداثي Y لـ **point** وقيمة الارتفاع لـ **size**
 
 ## انظر أيضًا
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -36,7 +35,7 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const Size &size
 ## PointF::Add(const PointF\&, const SizeF\&) method
 
 
-تُضيف قيم العرض والارتفاع لكائن [SizeF](../../sizef/) المحدد إلى قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
+يضيف قيم العرض والارتفاع لكائن [SizeF](../../sizef/) المحدد إلى قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
 
 ```cpp
 static PointF System::Drawing::PointF::Add(const PointF &point, const SizeF &size)
@@ -45,16 +44,15 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const SizeF &siz
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقطة | const PointF\& | النقطة للترجمة |
+| نقطة | const PointF\& | النقطة المراد نقلها |
 | size | const SizeF\& | كائن [SizeF](../../sizef/) الذي يحدد القيم لإضافتها إلى قيم إحداثيات **point** |
 
 ### ReturnValue
 
-كائن جديد من نوع [PointF](../) تكون قيمة إحداثي X فيه مساوية لمجموع قيمة إحداثي X للـ **point** وقيمة العرض للـ **size**، وقيمة إحداثي Y تكون مساوية لمجموع قيمة إحداثي Y للـ **point** وارتفاع الـ **size**
+كائن [PointF](../) جديد تكون قيمة إحداثي X فيه مساوية لمجموع قيمة إحداثي X لـ **point** وقيمة العرض لـ **size**، وقيمة إحداثي Y تكون مساوية لمجموع قيمة إحداثي Y لـ **point** وقيمة الارتفاع لـ **size**
 
 ## انظر أيضًا
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

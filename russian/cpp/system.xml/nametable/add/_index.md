@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::NameTable::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::NameTable::Add метод. Атомизирует указанную строку и добавляет её в NameTable в C++."
 type: docs
@@ -19,8 +19,8 @@ const String & System::Xml::NameTable::Add(const ArrayPtr<char16_t> &key, int32_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий строку для добавления. |
-| начало | int32_t | Нулевой индекс в массиве, указывающий первый символ строки. |
+| key | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий строку для добавления. |
+| start | int32_t | Индекс массива, начинающийся с нуля, указывающий первый символ строки. |
 | len | int32_t | Количество символов в строке. |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ const String & System::Xml::NameTable::Add(const String &key) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const String\& | Строка для добавления. |
+| key | const String\& | Строка для добавления. |
 
 ### ReturnValue
 

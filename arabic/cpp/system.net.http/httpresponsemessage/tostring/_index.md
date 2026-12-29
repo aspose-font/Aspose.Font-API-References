@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::ToString طريقة"
+title: "طريقة System::Net::Http::HttpResponseMessage::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpResponseMessage::ToString طريقة. System::Object::ToString في C++."
+description: "طريقة System::Net::Http::HttpResponseMessage::ToString. System::Object::ToString في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net.http/httpresponsemessage/tostring/

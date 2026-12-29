@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count Methode"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count Methode. Ermittelt die Anzahl der Elemente in der Sammlung in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count method. Ermittelt die Anzahl der Elemente in der Sammlung in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/string_/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/string_/get_count/
 ## String >::get_Count method
 
 
-Ermittelt die Anzahl der Elemente in der Sammlung.
+Liefert die Anzahl der Elemente in der Sammlung.
 
 ```cpp
 int32_t System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::get_Count() const override

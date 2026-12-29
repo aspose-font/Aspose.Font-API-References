@@ -23,7 +23,7 @@ virtual System::Net::Sockets::AddressFamily System::Net::EndPoint::get_AddressFa
 ## ملاحظات
 
 
-تُرجِع عائلة العناوين التي تنتمي إليها النسخة الحالية.
+تُرجع عائلة العناوين التي تنتمي إليها النسخة الحالية.
 ## انظر أيضًا
 
 * Enum [AddressFamily](../../../system.net.sockets/addressfamily/)

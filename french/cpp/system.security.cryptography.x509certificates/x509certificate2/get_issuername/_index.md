@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_IssuerName method
 
 
-Obtient le nom de l'entité qui a délivré le certificat.
+Obtient le nom de l'entité qui a émis le certificat.
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName() const

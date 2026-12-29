@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebRequest::set_CachePolicy méthode"
+title: "Méthode System::Net::WebRequest::set_CachePolicy"
 linktitle: "set_CachePolicy"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::WebRequest::set_CachePolicy. Définit la politique de cache en C++."

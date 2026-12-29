@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue costruttore"
 linktitle: "AuthenticationHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue. Costruttore in C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/authenticationheadervalue/authenticationheadervalue/

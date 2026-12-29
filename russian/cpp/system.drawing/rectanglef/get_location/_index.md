@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::get_Location метод"
+title: "Метод System::Drawing::RectangleF::get_Location"
 linktitle: "get_Location"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::get_Location метод. Возвращает экземпляр класса PointF, который указывает расположение верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
+description: "Метод System::Drawing::RectangleF::get_Location. Возвращает экземпляр класса PointF, указывающий расположение верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing/rectanglef/get_location/

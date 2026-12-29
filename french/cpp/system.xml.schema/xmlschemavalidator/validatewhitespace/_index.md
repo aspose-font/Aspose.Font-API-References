@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace méthode"
 linktitle: "ValidateWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace méthode. Vérifie si l'espace blanc dans la chaîne spécifiée est autorisé dans le contexte de l'élément actuel, et accumule l'espace blanc pour la validation si l'élément actuel possède un contenu simple en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace. Vérifie si les espaces blancs dans la chaîne spécifiée sont autorisés dans le contexte de l'élément actuel, et accumule les espaces blancs pour la validation si l'élément actuel possède un contenu simple en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
 ## XmlSchemaValidator::ValidateWhitespace(const String\&) method
 
 
-Valide si l'espace blanc dans la **string** spécifiée est autorisé dans le contexte de l'élément actuel, et accumule l'espace blanc pour la validation si l'élément actuel a un contenu simple.
+Valide si les espaces blancs dans la **string** spécifiée sont autorisés dans le contexte de l'élément actuel, et accumule les espaces blancs pour la validation si l'élément actuel possède un contenu simple.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &elementValue)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &e
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| elementValue | const String\& | Une **string** d'espace blanc à valider dans le contexte de l'élément actuel. |
+| elementValue | const String\& | Une **string** d'espaces blancs à valider dans le contexte de l'élément actuel. |
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &e
 ## XmlSchemaValidator::ValidateWhitespace(XmlValueGetter) method
 
 
-Vérifie si l'espace blanc renvoyé par l'objet [XmlValueGetter](../../xmlvaluegetter/) spécifié est autorisé dans le contexte de l'élément actuel, et accumule l'espace blanc pour la validation si l'élément actuel possède un contenu simple.
+Vérifie si les espaces blancs renvoyés par l'objet [XmlValueGetter](../../xmlvaluegetter/) spécifié sont autorisés dans le contexte de l'élément actuel, et accumule les espaces blancs pour la validation si l'élément actuel possède un contenu simple.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter elementValue)
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | Un rappel [XmlValueGetter](../../xmlvaluegetter/) utilisé pour transmettre la valeur d'espace blanc sous une forme compatible avec le type du langage de définition XML [Schema](../../) (XSD) de l'attribut. |
+| elementValue | XmlValueGetter | Un rappel [XmlValueGetter](../../xmlvaluegetter/) utilisé pour transmettre la valeur d'espacement blanc sous une forme compatible avec le type du langage de définition XML [Schema](../../) (XSD) de l'attribut. |
 
 ## Voir aussi
 

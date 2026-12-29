@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::StackPtr::StackPtr Konstruktor"
+title: "System::Collections::Generic::StackPtr::StackPtr-Konstruktor"
 linktitle: "StackPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::StackPtr::StackPtr Konstruktor. Erstellt einen Nullzeiger in C++."
+description: "System::Collections::Generic::StackPtr::StackPtr-Konstruktor. Erstellt einen Nullzeiger in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/stackptr/stackptr/
@@ -33,7 +33,7 @@ System::Collections::Generic::StackPtr<T>::StackPtr(const SharedPtr<Stack<T>> &o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | const SharedPtr\<Stack\<T\>\>\& | [Stack](../../stack/) zur Referenz. |
+| obj | const SharedPtr\<Stack\<T\>\>\& | [Stack](../../stack/) zum Referenzieren. |
 
 ## Siehe auch
 

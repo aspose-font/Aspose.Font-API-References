@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::Queue::queue_t"
+title: "System::Collections::Generic::Queue::queue_t typedef"
 linktitle: "queue_t"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::Generic::Queue::queue_t. Информация RTTI в C++."
+description: "System::Collections::Generic::Queue::queue_t typedef. Информация RTTI в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.collections.generic/queue/queue_t/

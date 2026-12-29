@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_NameTable metodo"
+title: "System::Xml::XmlParserContext::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlParserContext::get_NameTable metodo. Restituisce l'XmlNameTable utilizzato per atomizzare le stringhe. Per ulteriori informazioni sulle stringhe atomizzate, vedere XmlNameTable in C++."
+description: "System::Xml::XmlParserContext::get_NameTable method. Restituisce l'XmlNameTable usato per atomizzare le stringhe. Per ulteriori informazioni sulle stringhe atomizzate, vedere XmlNameTable in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlparsercontext/get_nametable/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlparsercontext/get_nametable/
 ## XmlParserContext::get_NameTable method
 
 
-Restituisce l'[XmlNameTable](../../xmlnametable/) utilizzato per atomizzare le stringhe. Per ulteriori informazioni sulle stringhe atomizzate, vedere [XmlNameTable](../../xmlnametable/).
+Restituisce il [XmlNameTable](../../xmlnametable/) usato per atomizzare le stringhe. Per ulteriori informazioni sulle stringhe atomizzate, vedere [XmlNameTable](../../xmlnametable/).
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlParserContext::get_NameTable()
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlParserContext::get_NameTable()
 
 ### ReturnValue
 
-L'[XmlNameTable](../../xmlnametable/).
+Il [XmlNameTable](../../xmlnametable/).
 
 ## Vedi anche
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Invalidatable::GetState метод"
-linktitle: "ПолучитьСостояние"
+linktitle: "GetState"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Invalidatable::GetState метод. Возвращает текущее состояние в C++."
 type: docs

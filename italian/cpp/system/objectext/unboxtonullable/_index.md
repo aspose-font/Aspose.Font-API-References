@@ -1,10 +1,10 @@
 ---
-title: "System::ObjectExt::UnboxToNullable method"
+title: "System::ObjectExt::UnboxToNullable metodo"
 linktitle: "UnboxToNullable"
 second_title: "Aspose.Font per C++"
-description: "System::ObjectExt::UnboxToNullable method. Deincapsula l'oggetto in un tipo nullable in C++."
+description: "System::ObjectExt::UnboxToNullable metodo. Estrae l'object in tipo nullable in C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /it/cpp/system/objectext/unboxtonullable/
 ---
 ## ObjectExt::UnboxToNullable method
@@ -28,7 +28,7 @@ template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const Sm
 
 ### ReturnValue
 
-Valore nullable deincapsulato (può essere null).
+Valore nullable non incapsulato (potrebbe essere null).
 
 ## Vedi anche
 

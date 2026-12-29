@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::set_ContentType-Methode"
+title: "System::Web::Services::Protocols::SoapMessage::set_ContentType Methode"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_ContentType-Methode. Setzt einen Wert des ''Content-Type''-Headers in C++."
+description: "System::Web::Services::Protocols::SoapMessage::set_ContentType Methode. Setzt einen Wert des ''Content-Type''-Headers in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.web.services.protocols/soapmessage/set_contenttype/

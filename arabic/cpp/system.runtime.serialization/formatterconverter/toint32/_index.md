@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::FormatterConverter::ToInt32"
 linktitle: "ToInt32"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::FormatterConverter::ToInt32. يقوم بتحويل قيمة إلى int32_t في C++."
+description: "طريقة System::Runtime::Serialization::FormatterConverter::ToInt32. يحول قيمة إلى int32_t في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.runtime.serialization/formatterconverter/toint32/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/formatterconverter/toint32/
 ## FormatterConverter::ToInt32 method
 
 
-يقوم بتحويل قيمة إلى int32_t.
+يحوّل قيمة إلى int32_t.
 
 ```cpp
 int32_t System::Runtime::Serialization::FormatterConverter::ToInt32(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ int32_t System::Runtime::Serialization::FormatterConverter::ToInt32(System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ int32_t System::Runtime::Serialization::FormatterConverter::ToInt32(System::Shar
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

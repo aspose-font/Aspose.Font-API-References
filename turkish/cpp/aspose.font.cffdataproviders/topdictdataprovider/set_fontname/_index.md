@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName metodu"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName yöntemi"
 linktitle: "set_FontName"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName metodu. C++'ta FontName'i alır/ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName yöntemi. C++'ta FontName'i alır/ayarlar."
 type: docs
 weight: 3700
 url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
 FontName'yi alır/ayarlar.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(const System::String &value)
 ```
 
 ## Ayrıca Bakınız

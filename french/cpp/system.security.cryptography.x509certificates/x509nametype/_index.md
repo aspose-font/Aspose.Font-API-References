@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509NameType énum"
+title: "System::Security::Cryptography::X509Certificates::X509NameType énumération"
 linktitle: "X509NameType"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509NameType enum. Type de nom contenu dans le certificat X.509 qui se rapporte soit à l'émetteur, soit au sujet du certificat en C++."
 type: docs
-weight: 2300
+weight: 2600
 url: /fr/cpp/system.security.cryptography.x509certificates/x509nametype/
 ---
 ## X509NameType enum

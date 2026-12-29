@@ -1,9 +1,9 @@
 ---
 title: "Glyph"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar ett teckensnittsglyf."
+description: "Representerar ett typsnittsglyf."
 type: docs
-weight: 49
+weight: 51
 url: /sv/java/com.aspose.font/glyph/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Cloneable
 public class Glyph implements Cloneable
 ```
 
-Representerar ett teckensnittsglyf.
+Representerar ett typsnittsglyf.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -24,15 +24,15 @@ Representerar ett teckensnittsglyf.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getGlyphBBox()](#getGlyphBBox--) | Hämtar glyph BBox. |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | Hämtar tecknets sidobäring x-koordinat. |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | Hämtar tecknets sidobäring y-koordinat. |
-| [getPath()](#getPath--) | Hämtar tecknets bana. |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | Hämtar glyph sidobäring x-koordinat. |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | Hämtar glyph sidobäring y-koordinat. |
+| [getPath()](#getPath--) | Hämtar glyph-sökväg. |
 | [getSourceResolution()](#getSourceResolution--) | Hämtar upplösning för källkommandosatsen. |
-| [getState()](#getState--) | Hämtar tecknets tillstånd. |
-| [getWidthVectorX()](#getWidthVectorX--) | Hämtar tecknets breddvektor. |
-| [getWidthVectorY()](#getWidthVectorY--) | Hämtar tecknets breddvektor. |
+| [getState()](#getState--) | Hämtar glyph-tillstånd. |
+| [getWidthVectorX()](#getWidthVectorX--) | Hämtar glyph breddvektor. |
+| [getWidthVectorY()](#getWidthVectorY--) | Hämtar glyph breddvektor. |
 | [hashCode()](#hashCode--) |  |
-| [isEmpty()](#isEmpty--) | Sant om tecknet inte innehåller ritinstruktioner. |
+| [isEmpty()](#isEmpty--) | Sant om glyphen inte innehåller ritinstruktioner. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -48,7 +48,7 @@ public Object clone()
 Returnerar en kopia av glyph.
 
 **Returns:**
-java.lang.Object - Kopia av tecken.
+java.lang.Object - Kopia av Glyph.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -90,27 +90,27 @@ public double getLeftSidebearingX()
 ```
 
 
-Hämtar tecknets sidobäring x-koordinat.
+Hämtar glyph sidobäring x-koordinat.
 
 **Returns:**
-double - Tecknets sidobäring x-koordinat.
+double - Glyph sidobäring x-koordinat.
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-Hämtar tecknets sidobäring y-koordinat.
+Hämtar glyph sidobäring y-koordinat.
 
 **Returns:**
-double - Tecknets sidobäring y-koordinat.
+double - Glyph sidobäring y-koordinat.
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()
 ```
 
 
-Hämtar tecknets bana.
+Hämtar glyph-sökväg.
 
 **Returns:**
 [SegmentPath](../../com.aspose.font/segmentpath) - Glyph path.
@@ -130,7 +130,7 @@ public GlyphState getState()
 ```
 
 
-Hämtar tecknets tillstånd.
+Hämtar glyph-tillstånd.
 
 **Returns:**
 [GlyphState](../../com.aspose.font/glyphstate) - Glyph state.
@@ -140,20 +140,20 @@ public double getWidthVectorX()
 ```
 
 
-Hämtar tecknets breddvektor. Koordinat x.
+Hämtar glyph breddvektor. Koordinat x.
 
 **Returns:**
-double - Tecknets breddvektor. Koordinat x.
+double - Glyph breddvektor. Koordinat x.
 ### getWidthVectorY() {#getWidthVectorY--}
 ```
 public double getWidthVectorY()
 ```
 
 
-Hämtar tecknets breddvektor. Koordinat y.
+Hämtar glyph breddvektor. Koordinat y.
 
 **Returns:**
-double - Tecknets breddvektor. Koordinat y.
+double - Glyph breddvektor. Koordinat y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -170,10 +170,10 @@ public boolean isEmpty()
 ```
 
 
-Sant om tecknet inte innehåller ritinstruktioner.
+Sant om glyphen inte innehåller ritinstruktioner.
 
 **Returns:**
-boolean - Sant om tecknet inte innehåller ritinstruktioner.
+boolean - Sant om glyphen inte innehåller ritinstruktioner.
 ### notify() {#notify--}
 ```
 public final native void notify()

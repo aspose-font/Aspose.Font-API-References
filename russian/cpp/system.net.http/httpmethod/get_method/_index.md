@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpmethod/get_method/
 ## HttpMethod::get_Method method
 
 
-Возвращает строковое представление HTTP-метода.
+Возвращает строковое представление HTTP‑метода.
 
 ```cpp
 String System::Net::Http::HttpMethod::get_Method()

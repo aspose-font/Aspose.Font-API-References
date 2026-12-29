@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid"
-linktitle: "définir_Xuid"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid méthode"
+linktitle: "set_Xuid"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid. Obtient/definit XUID en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid méthode. Obtient/definit XUID en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_xuid/
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_xuid/
 Obtient/Définit XUID.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(System::ArrayPtr<double> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(const System::ArrayPtr<double> &value)
 ```
 
 ## Voir aussi

@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/get_persistke
 ## DSACryptoServiceProvider::get_PersistKeyInCsp method
 
 
-Prüft, ob der Schlüssel im CSP‑Objekt persistiert ist.
+Prüft, ob der Schlüssel im CSP-Objekt gespeichert ist.
 
 ```cpp
 bool System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp() const

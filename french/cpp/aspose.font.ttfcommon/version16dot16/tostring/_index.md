@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCommon::Version16Dot16::ToString méthode"
+title: "Aspose::Font::TtfCommon::Version16Dot16::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfCommon::Version16Dot16::ToString méthode. Renvoie la valeur de version sous forme de chaîne formatée. Par exemple \"0.5\", \"1.1\", \"3.0\", etc en C++."
+description: "Aspose::Font::TtfCommon::Version16Dot16::ToString method. Retourne la valeur de version sous forme de chaîne formatée. Par exemple \"0.5\", \"1.1\", \"3.0\" etc en C++."
 type: docs
 weight: 800
 url: /fr/cpp/aspose.font.ttfcommon/version16dot16/tostring/

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/fontfamily/
 public abstract string FontFamily { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)

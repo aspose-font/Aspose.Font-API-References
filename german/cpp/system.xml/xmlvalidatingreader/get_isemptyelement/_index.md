@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_IsEmptyElement Methode"
 linktitle: "get_IsEmptyElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_IsEmptyElement Methode. Gibt einen Wert zurück, der angibt, ob das aktuelle Knoten ein leeres Element ist (zum Beispiel <MyElement/>) in C++."
+description: "System::Xml::XmlValidatingReader::get_IsEmptyElement Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein leeres Element ist (zum Beispiel <MyElement/>) in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml/xmlvalidatingreader/get_isemptyelement/

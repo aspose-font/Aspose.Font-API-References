@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpWebResponse classe"
+title: "Classe System::Net::HttpWebResponse"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebResponse class. Rappresenta la risposta web HTTP. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò può provocare errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::HttpWebResponse. Rappresenta la risposta web HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /it/cpp/system.net/httpwebresponse/
 ---
 ## HttpWebResponse class
 
 
-Rappresenta la risposta web HTTP. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò può provocare errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta la risposta web HTTP. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpWebResponse : public System::Net::WebResponse
@@ -32,7 +32,7 @@ class HttpWebResponse : public System::Net::WebResponse
 | virtual [get_StatusDescription](./get_statusdescription/)() | Restituisce la rappresentazione stringa del codice di stato. |
 | [get_SupportsHeaders](./get_supportsheaders/)() override | Restituisce un valore che indica se la risposta corrente supporta le intestazioni. |
 | [GetResponseHeader](./getresponseheader/)(String) | Restituisce il valore corrispondente per il nome dell'intestazione specificato. |
-| [GetResponseStream](./getresponsestream/)() override | Restituisce lo stream della risposta. |
+| [GetResponseStream](./getresponsestream/)() override | Restituisce lo stream di risposta. |
 | [HttpWebResponse](./httpwebresponse/)(System::SharedPtr\<Http::HttpResponseMessage\>, System::SharedPtr\<Uri\>, System::SharedPtr\<CookieContainer\>) | Crea una nuova istanza. |
 ## Vedi anche
 

@@ -28,6 +28,5 @@ Un nuovo oggetto [TimeSpan](../) che rappresenta l'intervallo specificato.
 ## Vedi anche
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

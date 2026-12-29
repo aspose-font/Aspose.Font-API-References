@@ -1,10 +1,10 @@
 ---
-title: "تعريف نوع System::DecoderFallbackBufferPtr"
+title: "System::DecoderFallbackBufferPtr تعريف نوع"
 linktitle: "DecoderFallbackBufferPtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::DecoderFallbackBufferPtr. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::DecoderFallbackBuffer في C++."
+description: "System::DecoderFallbackBufferPtr تعريف نوع. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::DecoderFallbackBuffer في C++."
 type: docs
-weight: 10100
+weight: 11300
 url: /ar/cpp/system/decoderfallbackbufferptr/
 ---
 ## DecoderFallbackBufferPtr typedef

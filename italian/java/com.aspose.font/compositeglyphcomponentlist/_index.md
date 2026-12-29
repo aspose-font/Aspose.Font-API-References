@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyphComponentList"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'elenco dei componenti del glifo composito."
 type: docs
 weight: 27

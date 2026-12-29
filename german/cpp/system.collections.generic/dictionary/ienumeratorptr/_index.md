@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Dictionary::IEnumeratorPtr typedef. Zeiger auf Enumerator in C++."
+description: "System::Collections::Generic::Dictionary::IEnumeratorPtr typedef. Zeiger auf den Enumerator in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/dictionary/ienumeratorptr/

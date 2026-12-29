@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Timers::Timer::Timer"
+title: "System::Timers::Timer::Timer constructor"
 linktitle: "Timer"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Timers::Timer::Timer. Informazioni RTTI in C++."
+description: "System::Timers::Timer::Timer constructor. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.timers/timer/timer/
@@ -28,7 +28,7 @@ Crea un timer fermo con intervallo non specificato.
 ## Timer::Timer(double) constructor
 
 
-Costruisce un timer fermato con l'intervallo specificato.
+Crea un timer fermo con l'intervallo specificato.
 
 ```cpp
 System::Timers::Timer::Timer(double interval)
@@ -37,7 +37,7 @@ System::Timers::Timer::Timer(double interval)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| intervallo | double | Intervallo tra le invocazioni consecutive del timer o tra l'avvio del timer e la prima invocazione, in millisecondi. |
+| interval | double | Intervallo tra invocazioni consecutive del timer o tra l’avvio del timer e la prima invocazione, in millisecondi. |
 
 ## Vedi anche
 

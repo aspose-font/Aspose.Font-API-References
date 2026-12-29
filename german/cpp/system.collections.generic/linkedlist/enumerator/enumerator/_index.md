@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor"
+title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator Konstruktor"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor. Erstellt einen Enumerator in C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator Konstruktor. Erstellt einen Enumerator in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
@@ -24,7 +24,6 @@ System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const Shared
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [LinkedList](../../)
 * Class [Enumerator](../)
 * Class [LinkedList](../../)
 * Namespace [System::Collections::Generic](../../../)

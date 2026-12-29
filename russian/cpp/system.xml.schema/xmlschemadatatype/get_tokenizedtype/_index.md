@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType метод"
 linktitle: "get_TokenizedType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType метод. При переопределении в производном классе получает тип строки, указанный в спецификации World Wide Web Consortium (W3C) XML 1.0, в C++."
+description: "System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType метод. При переопределении в производном классе получает тип для строки, как указано в спецификации World Wide Web Consortium (W3C) XML 1.0 в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemadatatype/get_tokenizedtype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemadatatype/get_tokenizedtype/
 ## XmlSchemaDatatype::get_TokenizedType method
 
 
-При переопределении в производном классе получает тип **string**, указанный в спецификации World Wide [Web](../../../system.web/) Consortium (W3C) XML 1.0.
+При переопределении в производном классе получает тип для **string**, как указано в World Wide [Web](../../../system.web/) Consortium (W3C) XML 1.0 спецификации.
 
 ```cpp
 virtual XmlTokenizedType System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType()=0

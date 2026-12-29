@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_CanRead méthode"
+title: "Méthode System::IO::STDIOStreamWrapperBase::get_CanRead"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::STDIOStreamWrapperBase::get_CanRead méthode. Détermine si le flux prend en charge la lecture en C++."
+description: "Méthode System::IO::STDIOStreamWrapperBase::get_CanRead. Détermine si le flux prend en charge la lecture en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.io/stdiostreamwrapperbase/get_canread/

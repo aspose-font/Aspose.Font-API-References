@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/assemblytyperegistrationbase/
 ## AssemblyTypeRegistrationBase class
 
 
-النوع الأساسي للكائنات الأحادية لتسجيل النوع في التجميع التنفيذي.
+النوع الأساسي للكيانات المفردة لتسجيل النوع في التجميع الجاري.
 
 ```cpp
 class AssemblyTypeRegistrationBase

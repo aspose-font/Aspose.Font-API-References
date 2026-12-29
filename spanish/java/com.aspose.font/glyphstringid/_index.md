@@ -1,9 +1,9 @@
 ---
 title: "GlyphStringId"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el ID de glifo de cadena."
+description: "Representa el identificador de glifo de cadena."
 type: docs
-weight: 54
+weight: 56
 url: /es/java/com.aspose.font/glyphstringid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 public class GlyphStringId extends GlyphId
 ```
 
-Representa el ID de glifo de cadena.
+Representa el identificador de glifo de cadena.
 ## Constructores
 
 | Constructor | Descripción |
@@ -29,12 +29,12 @@ Representa el ID de glifo de cadena.
 | [hashCode()](#hashCode--) | Implementación de GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifo son iguales. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifo no son iguales. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifos son iguales. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Devuelve verdadero si dos ID de glifos no son iguales. |
 | [setValue(String value)](#setValue-java.lang.String-) | Establece el valor de la cadena. |
 | [toGlyphStringId()](#toGlyphStringId--) | Convertir GlyphId a GlyphStringId |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Conversión virtual a GlyphUInt32Id. |
-| [toString()](#toString--) | Devuelve el valor de cadena del id del glifo. |
+| [toString()](#toString--) | Devuelve el valor de cadena del ID de glifo. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -62,7 +62,7 @@ Devuelve verdadero si los ID de cadena son iguales.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| obj | java.lang.Object | Identificador de cadena de glifo para comparar con. |
+| obj | java.lang.Object | Identificador de cadena de glifo para comparar. |
 
 **Returns:**
 boolean - Resultado de la comparación
@@ -128,7 +128,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Devuelve verdadero si dos ID de glifo son iguales.
+Devuelve verdadero si dos ID de glifos son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -144,7 +144,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Devuelve verdadero si dos ID de glifo no son iguales.
+Devuelve verdadero si dos ID de glifos no son iguales.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -193,7 +193,7 @@ public String toString()
 ```
 
 
-Devuelve el valor de cadena del id del glifo.
+Devuelve el valor de cadena del ID de glifo.
 
 **Returns:**
 java.lang.String - Identificador de glifo.

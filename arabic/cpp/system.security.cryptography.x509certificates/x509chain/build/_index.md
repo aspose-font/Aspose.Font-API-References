@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Chain::Build طريقة"
+title: "طريقة Build في System::Security::Cryptography::X509Certificates::X509Chain"
 linktitle: "Build"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Chain::Build طريقة. غير مُنفَّذ في C++."
+description: "طريقة Build في System::Security::Cryptography::X509Certificates::X509Chain. غير مُنفَّذ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509chain/build/

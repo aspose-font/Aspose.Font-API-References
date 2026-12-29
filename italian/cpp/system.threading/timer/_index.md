@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Timer classe"
+title: "Classe System::Threading::Timer"
 linktitle: "Timer"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Timer classe. Classe Timer che esegue un elemento di lavoro in un thread separato dopo un ritardo. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Threading::Timer. Classe timer che esegue un elemento di lavoro in un thread separato dopo un ritardo. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 1500
+weight: 1800
 url: /it/cpp/system.threading/timer/
 ---
 ## Timer class
@@ -22,7 +22,7 @@ class Timer : public System::Object
 | --- | --- |
 | [Change](./change/)(int64_t, int64_t) | Riprogramma o annulla il timer. |
 | [Change](./change/)(System::TimeSpan, System::TimeSpan) | Riprogramma o annulla il timer. |
-| [Dispose](./dispose/)() | Annulla la programmazione del timer. |
+| [Dispose](./dispose/)() | Rimuove la programmazione del timer. |
 | [Timer](./timer/)(TimerCallback) | Costruttore. |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) | Costruttore. |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, System::TimeSpan, System::TimeSpan) | Costruttore. |

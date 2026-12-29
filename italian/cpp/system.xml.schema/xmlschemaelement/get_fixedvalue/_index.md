@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaElement::get_FixedValue()
 
 ### ReturnValue
 
-Il valore fisso, predeterminato e immutabile. Il valore predefinito è **nullptr**. Facoltativo.
+Il valore fisso che è predeterminato e immutabile. Il valore predefinito è **nullptr**. Opzionale.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_IsReadOnly metodo"
+title: "Metodo get_IsReadOnly di System::Globalization::NumberFormatInfo"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_IsReadOnly metodo. Verifica se il formato è di sola lettura in C++."
+description: "Metodo get_IsReadOnly di System::Globalization::NumberFormatInfo. Verifica se il formato è di sola lettura in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/numberformatinfo/get_isreadonly/

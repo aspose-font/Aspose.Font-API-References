@@ -19,7 +19,7 @@ static System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::Entit
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::Entit
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,9 +1,9 @@
 ---
 title: "FontType"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "指定字体类型。"
 type: docs
-weight: 136
+weight: 147
 url: /zh/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**

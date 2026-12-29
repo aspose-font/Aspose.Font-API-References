@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_FinalDefault Methode"
+title: "System::Xml::Schema::XmlSchema::set_FinalDefault-Methode"
 linktitle: "set_FinalDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::set_FinalDefault Methode. Setzt das Attribut finalDefault, das den Standardwert des Attributs final für Elemente und komplexe Typen im Ziel-Namespace des Schemas in C++ festlegt."
+description: "System::Xml::Schema::XmlSchema::set_FinalDefault-Methode. Setzt das Attribut finalDefault, das den Standardwert des Attributs final für Elemente und komplexe Typen im Ziel‑Namespace des Schemas in C++ festlegt."
 type: docs
 weight: 2300
 url: /de/cpp/system.xml.schema/xmlschema/set_finaldefault/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/set_finaldefault/
 ## XmlSchema::set_FinalDefault method
 
 
-Setzt das Attribut **finalDefault**, das den Standardwert des Attributs **final** für Elemente und komplexe Typen im Zielnamensraum des Schemas festlegt.
+Setzt das Attribut **finalDefault**, das den Standardwert des Attributs **final** für Elemente und komplexe Typen im Ziel‑Namespace des Schemas festlegt.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_FinalDefault(XmlSchemaDerivationMethod value)

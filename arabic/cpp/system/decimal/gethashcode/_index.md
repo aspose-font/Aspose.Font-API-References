@@ -1,6 +1,6 @@
 ---
 title: "System::Decimal::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Decimal::GetHashCode طريقة. تُرجع رمز تجزئة للكائن الحالي في C++."
 type: docs

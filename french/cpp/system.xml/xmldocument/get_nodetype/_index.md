@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlDocument::get_NodeType"
+title: "System::Xml::XmlDocument::get_NodeType méthode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlDocument::get_NodeType. Retourne le type du nœud actuel en C++."
+description: "System::Xml::XmlDocument::get_NodeType méthode. Retourne le type du nœud actuel en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.xml/xmldocument/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlDocument::get_NodeType() override
 
 ### ReturnValue
 
-Le type de nœud. Pour les nœuds [XmlDocument](../), cette valeur est [XmlNodeType::Document](../../xmlnodetype/).
+Le type du nœud. Pour les nœuds [XmlDocument](../), cette valeur est [XmlNodeType::Document](../../xmlnodetype/).
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue method"
+title: "Metodo System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue"
 linktitle: "get_ExpectContinue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue method. Ottiene un valore che indica se il valore dell'intestazione ''Expect'' contiene ''Continue'' in C++."
+description: "Metodo System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue. Ottiene un valore che indica se il valore dell'intestazione ''Expect'' contiene ''Continue'' in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_expectcontinue/
@@ -19,7 +19,7 @@ Nullable<bool> System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinu
 
 ### ReturnValue
 
-Vero quando il valore dell'intestazione 'Expect' contiene 'Continue', altrimenti falso.
+True quando il valore dell'intestazione 'Expect' contiene 'Continue', altrimenti false.
 
 ## Vedi anche
 

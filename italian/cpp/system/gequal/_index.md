@@ -1,10 +1,10 @@
 ---
-title: "System::GEqual metodo"
-linktitle: "MaggioreUguale"
+title: "metodo System::GEqual"
+linktitle: "GEqual"
 second_title: "Aspose.Font per C++"
-description: "System::GEqual metodo. Implementa la traduzione del pattern relativo ''>='' in C++."
+description: "Metodo System::GEqual. Implementa la traduzione del pattern relativo ''>='' in C++."
 type: docs
-weight: 20700
+weight: 22200
 url: /it/cpp/system/gequal/
 ---
 ## System::GEqual method
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::GEqual(const Expression
 
 | Parametro | Descrizione |
 | --- | --- |
-| ExpressionT | tipo di espressione sinistra. |
+| ExpressionT | tipo di espressione a sinistra. |
 | ConstantT | tipo di espressione costante. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sinistra | const ExpressionT\& | espressione che sarà verificata. |
+| sinistra | const ExpressionT\& | espressione che sarà controllata. |
 | costante | const ConstantT\& | espressione che sarà confrontata con quella di sinistra. |
 
 ### ReturnValue
 
-vero se il controllo del tipo ha esito positivo, falso altrimenti.
+vero se il controllo del tipo ha successo, falso altrimenti.
 
 ## Vedi anche
 

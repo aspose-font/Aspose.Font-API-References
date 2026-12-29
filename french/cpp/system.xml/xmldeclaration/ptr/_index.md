@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmldeclaration/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlDeclaration::Ptr =  SharedPtr<XmlDeclaration>
+using System::Xml::XmlDeclaration::Ptr = SharedPtr<XmlDeclaration>
 ```
 
 ## Voir aussi

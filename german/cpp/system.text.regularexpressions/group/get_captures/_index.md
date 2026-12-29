@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Group::get_Captures Methode"
+title: "System::Text::RegularExpressions::Group::get_Captures-Methode"
 linktitle: "get_Captures"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Group::get_Captures Methode. Gibt verfügbare Captures in C++ zurück."
+description: "System::Text::RegularExpressions::Group::get_Captures-Methode. Gibt die verfügbaren Captures in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.text.regularexpressions/group/get_captures/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/group/get_captures/
 ## Group::get_Captures method
 
 
-Liefert verfügbare Erfassungen.
+Erhält verfügbare Captures.
 
 ```cpp
 CaptureCollectionPtr System::Text::RegularExpressions::Group::get_Captures()

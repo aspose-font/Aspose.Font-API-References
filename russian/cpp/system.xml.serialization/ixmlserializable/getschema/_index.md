@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Serialization::IXmlSerializable::GetSchema"
+title: "System::Xml::Serialization::IXmlSerializable::GetSchema метод"
 linktitle: "GetSchema"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Serialization::IXmlSerializable::GetSchema. Объект XmlSchema, описывающий XML-представление объекта, которое возвращается методом WriteXml() и принимается методом ReadXml() в C++."
+description: "System::Xml::Serialization::IXmlSerializable::GetSchema метод. Объект XmlSchema, описывающий XML-представление объекта, которое возвращается методом WriteXml() и принимается методом ReadXml() в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.serialization/ixmlserializable/getschema/

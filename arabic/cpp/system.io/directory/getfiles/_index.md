@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Directory::GetFiles"
+title: "System::IO::Directory::GetFiles طريقة"
 linktitle: "GetFiles"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::GetFiles. تبحث عن الملفات التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد في C++."
+description: "System::IO::Directory::GetFiles طريقة. يبحث عن الملفات التي تُلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.io/directory/getfiles/
@@ -20,7 +20,7 @@ static ArrayPtr<String> System::IO::Directory::GetFiles(const String &path, cons
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مسار | const String\& | المسار الكامل أو النسبي إلى الدليل المراد البحث فيه |
-| searchPattern | const String\& | نمط الاسم للملفات التي يتم البحث عنها |
+| searchPattern | const String\& | نمط اسم الملفات المراد البحث عنها |
 | searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في الدليل المحدد فقط أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد |
 
 ### ReturnValue

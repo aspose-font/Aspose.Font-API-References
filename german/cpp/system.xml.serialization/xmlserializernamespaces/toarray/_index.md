@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray Methode"
 linktitle: "ToArray"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray Methode. Gibt das Array von Präfix‑ und Namespace‑Paaren in einem Serialization::XmlSerializerNamespaces‑Objekt in C++ zurück."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray Methode. Gibt das Array der Präfix‑ und Namensraum‑Paare in einem Serialization::XmlSerializerNamespaces‑Objekt in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.serialization/xmlserializernamespaces/toarray/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializernamespaces/toarray/
 ## XmlSerializerNamespaces::ToArray method
 
 
-Gibt das Array von Präfix‑ und Namespace‑Paaren in einem [Serialization::XmlSerializerNamespaces](../)‑Objekt zurück.
+Gibt das Array der Präfix‑ und Namensraum‑Paare in einem [Serialization::XmlSerializerNamespaces](../)-Objekt zurück.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Serialization::XmlSerializerNamespaces::ToArray()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Serialization::XmlSerializerN
 
 ### ReturnValue
 
-Ein Array von [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) Objekten, die als qualifizierte Namen in einem XML‑Dokument verwendet werden.
+Ein Array von [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)-Objekten, die als qualifizierte Namen in einem XML‑Dokument verwendet werden.
 
 ## Siehe auch
 

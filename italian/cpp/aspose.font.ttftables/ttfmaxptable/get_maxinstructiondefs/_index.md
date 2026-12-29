@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxInstructionDefs"
+title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxInstructionDefs metodo"
 linktitle: "get_MaxInstructionDefs"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxInstructionDefs metodo. Ottiene il numero uint16 maxInstructionDefs di IDEFs in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxInstructionDefs metodo. Ottiene uint16 maxInstructionDefs numero di IDEF in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxinstructiondefs/

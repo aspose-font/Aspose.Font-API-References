@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter::Convert metodo"
-linktitle: "Convert"
+title: "System::Runtime::Serialization::FormatterConverter::Convert method"
+linktitle: "Converti"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::Serialization::FormatterConverter::Convert metodo. Informazioni RTTI in C++."
+description: "System::Runtime::Serialization::FormatterConverter::Convert method. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.runtime.serialization/formatterconverter/convert/
@@ -28,11 +28,10 @@ Il valore convertito.
 ## Osservazioni
 
 
-Converte un valore nel [System::TypeInfo](../../../system/typeinfo/).
+Converte un valore nel [System::TypeInfo](../../../system/typeinfo/) specificato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -40,7 +39,7 @@ Converte un valore nel [System::TypeInfo](../../../system/typeinfo/).
 ## FormatterConverter::Convert(System::SharedPtr\<Object\>, TypeCode) method
 
 
-Converte un valore nel [System::TypeCode](../../../system/typecode/).
+Converte un valore nel [System::TypeCode](../../../system/typecode/) specificato.
 
 ```cpp
 System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Convert(System::SharedPtr<Object> value, TypeCode typeCode) override
@@ -59,7 +58,6 @@ Il valore convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

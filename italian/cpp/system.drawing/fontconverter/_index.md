@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontConverter classe"
+title: "classe System::Drawing::FontConverter"
 linktitle: "FontConverter"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::FontConverter classe. Converte gli oggetti Font da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Drawing::FontConverter. Converte gli oggetti Font da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing/fontconverter/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/fontconverter/
 ## FontConverter class
 
 
-Converte gli oggetti [Font](../font/) da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Converte gli oggetti [Font](../font/) da un tipo di dati a un altro. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class FontConverter : public System::ComponentModel::TypeConverter

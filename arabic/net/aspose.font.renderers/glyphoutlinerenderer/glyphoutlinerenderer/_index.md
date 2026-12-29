@@ -1,14 +1,14 @@
 ---
 title: "GlyphOutlineRenderer.GlyphOutlineRenderer"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "منشئ GlyphOutlineRenderer. يهيئ كائن GlyphOutlineRenderer جديد"
+description: "GlyphOutlineRenderer المُنشئ. يُنشئ كائنًا جديدًا من GlyphOutlineRenderer"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
 ---
 ## GlyphOutlineRenderer constructor
 
-يهيئ كائنًا جديدًا [`GlyphOutlineRenderer`](../).
+يُنشئ كائنًا جديدًا من [`GlyphOutlineRenderer`](../).
 
 ```csharp
 public GlyphOutlineRenderer(IGlyphOutlinePainter painter)
@@ -16,9 +16,9 @@ public GlyphOutlineRenderer(IGlyphOutlinePainter painter)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسام | IGlyphOutlinePainter | رسام الحرف. |
+| رسام | IGlyphOutlinePainter | رسام Glyph. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IGlyphOutlinePainter](../../../aspose.font.rendering/iglyphoutlinepainter/)
 * class [GlyphOutlineRenderer](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::operator<< méthode"
+title: "Méthode System::Drawing::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::operator<< méthode. Insérez des données dans le flux en utilisant l'encodage UTF-8 en C++."
+description: "Méthode System::Drawing::operator<<. Insérez des données dans le flux en utilisant l’encodage UTF-8 en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.drawing/operator__/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/operator__/
 ## System::Drawing::operator<<(std::ostream\&, Color) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
@@ -34,7 +34,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, Color color)
 ## System::Drawing::operator<<(std::ostream\&, const Point\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &point)
@@ -58,7 +58,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Point &po
 ## System::Drawing::operator<<(std::ostream\&, const PointF\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &point)
@@ -82,7 +82,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const PointF &p
 ## System::Drawing::operator<<(std::ostream\&, const Rectangle\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle &rectangle)
@@ -106,7 +106,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 ## System::Drawing::operator<<(std::ostream\&, const RectangleF\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::Drawing::operator<<(std::ostream &stream, const RectangleF &rectangle)
@@ -130,7 +130,7 @@ std::ostream & System::Drawing::operator<<(std::ostream &stream, const Rectangle
 ## System::Drawing::operator<<(std::wostream\&, Color) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, Color color)
@@ -154,7 +154,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, Color color)
 ## System::Drawing::operator<<(std::wostream\&, const Point\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const Point &point)
@@ -178,7 +178,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Point &
 ## System::Drawing::operator<<(std::wostream\&, const PointF\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const PointF &point)
@@ -202,7 +202,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const PointF 
 ## System::Drawing::operator<<(std::wostream\&, const Rectangle\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectangle &rectangle)
@@ -226,7 +226,7 @@ std::wostream & System::Drawing::operator<<(std::wostream &stream, const Rectang
 ## System::Drawing::operator<<(std::wostream\&, const RectangleF\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::Drawing::operator<<(std::wostream &stream, const RectangleF &rectangle)

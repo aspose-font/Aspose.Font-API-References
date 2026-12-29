@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::RemoveString method"
+title: "Metodo Aspose::Font::CffDataProviders::StringIndexDataProvider::RemoveString"
 linktitle: "RemoveString"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::RemoveString method. Rimuove la stringa dalla struttura CFF String Index all'indice specificato in C++."

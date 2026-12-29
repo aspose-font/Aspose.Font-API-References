@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebClient::set_UseDefaultCredentials طريقة"
+title: "طريقة System::Net::WebClient::set_UseDefaultCredentials"
 linktitle: "set_UseDefaultCredentials"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebClient::set_UseDefaultCredentials طريقة. غير مُنفَّذ في C++."
+description: "طريقة System::Net::WebClient::set_UseDefaultCredentials. غير مُنفَّذ في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/webclient/set_usedefaultcredentials/

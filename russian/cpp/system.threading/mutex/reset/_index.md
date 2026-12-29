@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Mutex::Reset метод"
+title: "Метод System::Threading::Mutex::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Mutex::Reset метод. Сбрасывает состояние мьютекса. Не реализовано в C++."
+description: "Метод System::Threading::Mutex::Reset. Сбрасывает состояние мьютекса. Не реализовано в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading/mutex/reset/

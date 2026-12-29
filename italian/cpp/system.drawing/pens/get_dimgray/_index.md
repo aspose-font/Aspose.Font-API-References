@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_DimGray"
+title: "System::Drawing::Pens::get_DimGray metodo"
 linktitle: "get_DimGray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_DimGray. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF696969 in C++."
+description: "System::Drawing::Pens::get_DimGray metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF696969 in C++."
 type: docs
 weight: 4100
 url: /it/cpp/system.drawing/pens/get_dimgray/

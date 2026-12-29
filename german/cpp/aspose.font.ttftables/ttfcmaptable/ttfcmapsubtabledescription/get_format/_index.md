@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format Methode"
 linktitle: "get_Format"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format Methode. Gibt das Subtabellenformat in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format Methode. Ruft das Subtabellenformat in C++ ab."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_format/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_f
 ## TtfCMapSubtableDescription::get_Format method
 
 
-Ruft das Untertabellenformat ab.
+Liefert das Subtabellenformat.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format() const

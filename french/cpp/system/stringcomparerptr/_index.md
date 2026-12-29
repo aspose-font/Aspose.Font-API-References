@@ -1,10 +1,10 @@
 ---
-title: "System::StringComparerPtr typedef"
+title: "typedef System::StringComparerPtr"
 linktitle: "StringComparerPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::StringComparerPtr typedef. Un alias pour un pointeur partagé vers une instance de la classe StringComparer en C++."
+description: "typedef System::StringComparerPtr. Un alias pour un pointeur partagé vers une instance de la classe StringComparer en C++."
 type: docs
-weight: 13200
+weight: 14500
 url: /fr/cpp/system/stringcomparerptr/
 ---
 ## StringComparerPtr typedef

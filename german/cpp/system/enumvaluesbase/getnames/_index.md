@@ -23,7 +23,7 @@ static ArrayPtr<String> System::EnumValuesBase::GetNames(const TypeInfo &type)
 
 ### ReturnValue
 
-Ein String-Array mit den Namen der Konstanten in enumType.
+Ein String‑Array mit den Namen der Konstanten in enumType.
 
 ## Siehe auch
 

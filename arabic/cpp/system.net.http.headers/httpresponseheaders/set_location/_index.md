@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/set_location/
 ## HttpResponseHeaders::set_Location method
 
 
-يضبط قيمة رأس 'Location'.
+تعيين قيمة لرأس 'Location'.
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_Location(System::SharedPtr<Uri> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_Location(System::Share
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Uri\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<Uri\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

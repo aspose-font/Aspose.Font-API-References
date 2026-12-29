@@ -23,7 +23,7 @@ int System::Globalization::KoreanCalendar::GetYear(DateTime time) const override
 
 ### ReturnValue
 
-Год в переданном моменте времени.
+Год в переданной точке времени.
 
 ## См. также
 

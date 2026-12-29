@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieParser::CheckQuoted méthode"
+title: "Méthode System::Net::CookieParser::CheckQuoted"
 linktitle: "CheckQuoted"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieParser::CheckQuoted méthode. Vérifie si la chaîne spécifiée est entourée de guillemets en C++."
+description: "Méthode System::Net::CookieParser::CheckQuoted. Vérifie si la chaîne spécifiée est entourée de guillemets en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/cookieparser/checkquoted/
@@ -19,7 +19,7 @@ static String System::Net::CookieParser::CheckQuoted(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La chaîne à vérifier. |
+| valeur | Chaîne | La chaîne à vérifier. |
 
 ### ReturnValue
 

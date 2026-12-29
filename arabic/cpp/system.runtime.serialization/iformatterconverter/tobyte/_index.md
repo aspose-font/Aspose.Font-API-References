@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::IFormatterConverter::ToByte"
 linktitle: "ToByte"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::IFormatterConverter::ToByte. يقوم بتحويل قيمة إلى uint8_t في C++."
+description: "طريقة System::Runtime::Serialization::IFormatterConverter::ToByte. يحول قيمة إلى uint8_t في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.runtime.serialization/iformatterconverter/tobyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/iformatterconverter/tobyte/
 ## IFormatterConverter::ToByte method
 
 
-يقوم بتحويل قيمة إلى uint8_t.
+يحوّل قيمة إلى uint8_t.
 
 ```cpp
 virtual uint8_t System::Runtime::Serialization::IFormatterConverter::ToByte(System::SharedPtr<Object> value)=0
@@ -19,7 +19,7 @@ virtual uint8_t System::Runtime::Serialization::IFormatterConverter::ToByte(Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual uint8_t System::Runtime::Serialization::IFormatterConverter::ToByte(Syst
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

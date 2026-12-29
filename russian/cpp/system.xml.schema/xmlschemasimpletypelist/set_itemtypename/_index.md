@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtypename/
 ## XmlSchemaSimpleTypeList::set_ItemTypeName method
 
 
-Устанавливает имя встроенного типа данных или элемента **simpleType**, определённого в этой схеме (или в другой схеме, указанной заданным пространством имён).
+Устанавливает имя встроенного типа данных или элемента **simpleType**, определённого в этой схеме (или в другой схеме, указанной в заданном пространстве имён).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName(const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

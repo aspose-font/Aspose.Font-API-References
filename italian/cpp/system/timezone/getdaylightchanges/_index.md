@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZone::GetDaylightChanges metodo"
+title: "Metodo System::TimeZone::GetDaylightChanges"
 linktitle: "GetDaylightChanges"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZone::GetDaylightChanges metodo. Restituisce il periodo dell'ora legale per un anno particolare in C++."
+description: "Metodo System::TimeZone::GetDaylightChanges. Restituisce il periodo dell'ora legale per un anno specifico in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/timezone/getdaylightchanges/
@@ -10,7 +10,7 @@ url: /it/cpp/system/timezone/getdaylightchanges/
 ## TimeZone::GetDaylightChanges method
 
 
-Restituisce il periodo dell'ora legale per un anno particolare.
+Restituisce il periodo dell'ora legale per un anno specifico.
 
 ```cpp
 virtual Globalization::DaylightTimePtr System::TimeZone::GetDaylightChanges(int32_t year)=0

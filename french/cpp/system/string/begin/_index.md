@@ -1,6 +1,6 @@
 ---
-title: "méthode System::String::begin"
-linktitle: "début"
+title: "Méthode System::String::begin"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::String::begin. Retourne un pointeur vers le début du tampon de chaîne réel. Ne réalloue jamais rien. Ne garantit pas que le tampon soit terminé par un caractère nul en C++."
 type: docs

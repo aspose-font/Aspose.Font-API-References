@@ -20,10 +20,10 @@ enum class XmlNodeType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Questo è restituito da [XmlReader](../xmlreader/) se non è stato chiamato il metodo **Read**. |
-| Element | 1 | Un elemento (ad esempio, **<item>**). |
-| Attribute | 2 | Un attributo (ad esempio, **id='123'**). |
-| Text | 3 | Il contenuto testuale di un nodo. Un nodo [XmlNodeType::Text](./) non può avere nodi figli. Può apparire come nodo figlio dei nodi [XmlNodeType::Attribute](./), [XmlNodeType::DocumentFragment](./), [XmlNodeType::Element](./) e [XmlNodeType::EntityReference](./). |
+| None | 0 | Questo viene restituito da [XmlReader](../xmlreader/) se non è stato chiamato il metodo **Read**. |
+| Elemento | 1 | Un elemento (ad esempio, **<item>**). |
+| Attributo | 2 | Un attributo (ad esempio, **id='123'**). |
+| Text | 3 | Il contenuto testuale di un nodo. Un nodo [XmlNodeType::Text](./) non può avere nodi figli. Può apparire come nodo figlio dei nodi [XmlNodeType::Attribute](./), [XmlNodeType::DocumentFragment](./), [XmlNodeType::Element](./) e [XmlNodeType::EntityReference](./) nodi. |
 | CDATA | 4 | Una sezione CDATA (ad esempio, **my escaped text**). |
 | EntityReference | 5 | Un riferimento a un'entità (ad esempio, **&num;**). |
 | Entity | 6 | Una dichiarazione di entità (ad esempio, **<!ENTITY...>**). |
@@ -37,7 +37,7 @@ enum class XmlNodeType
 | SignificantWhitespace | 14 | Spazio bianco tra i markup in un modello di contenuto misto o spazio bianco all'interno dell'ambito **xml:space=\"preserve\"**. |
 | EndElement | 15 | Un tag di chiusura elemento (ad esempio, ****). |
 | EndEntity | 16 | Restituito quando [XmlReader](../xmlreader/) arriva alla fine della sostituzione dell'entità a seguito di una chiamata a [XmlReader::ResolveEntity](../xmlreader/resolveentity/). |
-| XmlDeclaration | 17 | La dichiarazione XML (ad esempio, **<?xml version='1.0'?>**). Il nodo [XmlNodeType::XmlDeclaration](./) deve essere il primo nodo del documento. Non può avere figli. È un figlio del nodo [XmlNodeType::Document](./). Può avere attributi che forniscono informazioni sulla versione e sulla codifica. |
+| XmlDeclaration | 17 | La dichiarazione XML (ad esempio, **<?xml version='1.0'?>**). Il nodo [XmlNodeType::XmlDeclaration](./) deve essere il primo nodo nel documento. Non può avere figli. È un figlio del nodo [XmlNodeType::Document](./). Può avere attributi che forniscono informazioni sulla versione e sulla codifica. |
 
 ## Vedi anche
 

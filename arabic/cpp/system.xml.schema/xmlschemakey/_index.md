@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Xml::Schema::XmlSchemaKey"
+title: "System::Xml::Schema::XmlSchemaKey فئة"
 linktitle: "XmlSchemaKey"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Xml::Schema::XmlSchemaKey. تمثل هذه الفئة عنصر key من XMLSchema كما هو محدد من قبل اتحاد الويب العالمي (W3C) في C++."
+description: "System::Xml::Schema::XmlSchemaKey فئة. تمثل هذه الفئة عنصر المفتاح من XMLSchema كما حددته مجموعة الويب العالمية (W3C) في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.xml.schema/xmlschemakey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemakey/
 ## XmlSchemaKey class
 
 
-تمثل هذه الفئة عنصر **key** من XMLSchema كما هو محدد من قبل اتحاد الويب العالمي [Web](../../system.web/) (W3C).
+هذه الفئة تمثل العنصر **key** من XMLSchema كما هو محدد من قبل الاتحاد العالمي للويب [Web](../../system.web/) (W3C).
 
 ```cpp
 class XmlSchemaKey : public System::Xml::Schema::XmlSchemaIdentityConstraint
@@ -20,12 +20,12 @@ class XmlSchemaKey : public System::Xml::Schema::XmlSchemaIdentityConstraint
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

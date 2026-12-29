@@ -1,7 +1,7 @@
 ---
-title: "دوال تحويل الخط."
+title: "دوال تحويل الخط"
 second_title: "Aspose.Font لـ Node.js عبر C++"
-description: "دوال لتحويل الخط إلى صيغ TrueType."
+description: "دوال لتحويل الخط إلى صيغ True Type."
 type: docs
 url: /ar/nodejs-cpp/convert/
 ---
@@ -10,7 +10,7 @@ url: /ar/nodejs-cpp/convert/
 
 | دالة | الوصف |
 | -------- | ----------- |
-| [AsposeFontConvert](./asposefontconvert) | تحويل الخط إلى الصيغ المدعومة. |
+| [AsposeFontConvert](./asposefontconvert) | تحويل خط إلى صيغ مدعومة. |
 | [AsposeFontConvertToTTF](./asposefontconverttottf/) | تحويل خط إلى تنسيق TTF. |
 | [AsposeFontConvertToWOFF](./asposefontconverttowoff/) | تحويل خط إلى تنسيق WOFF. |
 | [AsposeFontConvertToWOFF2](./asposefontconverttowoff2/) | تحويل خط إلى تنسيق WOFF2. |
@@ -18,5 +18,5 @@ url: /ar/nodejs-cpp/convert/
 
 ## Detailed Description
 
-دوال لتحويل الخط إلى صيغ TrueType.
+دوال لتحويل الخط إلى صيغ True Type.
 

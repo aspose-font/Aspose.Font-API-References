@@ -1,5 +1,5 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::LineTo::CompareTo"
+title: "Aspose::Font::RenderingPath::LineTo::CompareTo метод"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод CompareTo класса Aspose::Font::RenderingPath::LineTo в C++."

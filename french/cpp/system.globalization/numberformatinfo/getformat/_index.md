@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetFormat de System::Globalization::NumberFormatInfo"
+title: "Méthode System::Globalization::NumberFormatInfo::GetFormat"
 linktitle: "GetFormat"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetFormat de System::Globalization::NumberFormatInfo. Obtient le formateur d'un type spécifique en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::GetFormat. Obtient le formateur d'un type spécifique en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.globalization/numberformatinfo/getformat/
@@ -28,7 +28,6 @@ Formateur ou null si non disponible.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

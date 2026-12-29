@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::GenerateKey(const ECCurve &curv
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| curve | const ECCurve\& | Kurve, die zum Erzeugen der Schlüssel verwendet wird. |
+| Kurve | const ECCurve\& | Kurve, die zum Erzeugen der Schlüssel verwendet wird. |
 
 ## Siehe auch
 

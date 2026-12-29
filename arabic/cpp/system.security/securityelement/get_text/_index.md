@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecurityElement::get_Text"
+title: "System::Security::SecurityElement::get_Text طريقة"
 linktitle: "get_Text"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::get_Text. يحصل على النص الداخلي للعلامة في C++."
+description: "System::Security::SecurityElement::get_Text طريقة. يحصل على النص الداخلي للعلامة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security/securityelement/get_text/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/get_text/
 ## SecurityElement::get_Text method
 
 
-يحصل على النص الداخلي للعلامة.
+يحصل على النص الداخلي للوسم.
 
 ```cpp
 String System::Security::SecurityElement::get_Text()
@@ -19,7 +19,7 @@ String System::Security::SecurityElement::get_Text()
 
 ### ReturnValue
 
-النص الداخلي للعلامة.
+نص داخل العلامة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::get_Mask метод"
+title: "Метод System::Collections::Specialized::BitVector32::Section::get_Mask"
 linktitle: "get_Mask"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::BitVector32::Section::get_Mask метод. Получает маску, изолирующую этот раздел внутри BitVector32 в C++."
+description: "Метод System::Collections::Specialized::BitVector32::Section::get_Mask. Возвращает маску, изолирующую эту секцию внутри BitVector32 в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.specialized/bitvector32/section/get_mask/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/bitvector32/section/get_mask/
 ## Section::get_Mask method
 
 
-Получает маску, изолирующую этот раздел внутри [BitVector32](../../).
+Возвращает маску, изолирующую эту секцию внутри [BitVector32](../../).
 
 ```cpp
 int16_t System::Collections::Specialized::BitVector32::Section::get_Mask()

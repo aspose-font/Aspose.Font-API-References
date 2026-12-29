@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle méthode"
 linktitle: "get_ContentTypeParticle"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle méthode. Retourne la particule qui contient la valeur post‑compilation du particle XmlSchemaComplexType::get_ContentType en C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle méthode. Retourne la particule qui contient la valeur post‑compilation du particule XmlSchemaComplexType::get_ContentType en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_contenttypeparticle/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_contenttypeparticle/
 ## XmlSchemaComplexType::get_ContentTypeParticle method
 
 
-Retourne la particule qui contient la valeur post‑compilation du particle [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
+Retourne la particule qui contient la valeur post‑compilation du particule [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_Cont
 
 ### ReturnValue
 
-La particule pour le type de contenu. La valeur post‑compilation du particle [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
+La particule pour le type de contenu. La valeur post‑compilation du particule [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
 
 ## Voir aussi
 

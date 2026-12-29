@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes(const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<int\>\& | Количество десятичных знаков валюты в группе. |
+| value | const ArrayPtr\<int\>\& | Количество десятичных знаков валюты в группе. |
 
 ## См. также
 

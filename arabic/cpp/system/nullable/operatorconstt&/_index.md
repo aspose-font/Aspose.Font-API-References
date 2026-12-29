@@ -2,7 +2,7 @@
 title: "System::Nullable::operator const T & method"
 linktitle: "operator const T &"
 second_title: "Aspose.Font لـ C++"
-description: "System::Nullable::operator const T & method. يرجع إشارة ثابتة إلى القيمة التي يمثلها الكائن الحالي في C++."
+description: "System::Nullable::operator const T & method. يُرجع مرجعًا ثابتًا للقيمة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/nullable/operatorconstt&/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/nullable/operatorconstt&/
 ## Nullable::operator const T & method
 
 
-يرجع إشارة ثابتة إلى القيمة الممثلة بواسطة الكائن الحالي.
+يعيد إشارة ثابتة إلى القيمة التي يمثلها الكائن الحالي.
 
 ```cpp
 System::Nullable<T>::operator const T &() const
@@ -19,7 +19,7 @@ System::Nullable<T>::operator const T &() const
 
 ### ReturnValue
 
-إشارة ثابتة إلى القيمة التي يمثلها الكائن الحالي
+مرجع ثابت للقيمة التي يمثلها الكائن الحالي
 
 ## انظر أيضًا
 

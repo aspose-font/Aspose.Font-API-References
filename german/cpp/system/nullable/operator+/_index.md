@@ -2,7 +2,7 @@
 title: "System::Nullable::operator+ Methode"
 linktitle: "operator+"
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::operator+ Methode. Addiert nullable Werte in C++."
+description: "System::Nullable::operator+ Methode. Summiert nullable Werte in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system/nullable/operator+/
@@ -23,11 +23,11 @@ template<typename T1> System::Nullable<decltype(get_Value()+other.get_Value())> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const Nullable\<T1\>\& | Wert zum Hinzufügen. |
+| anderes | const Nullable\<T1\>\& | Wert zum Hinzufügen. |
 
 ### ReturnValue
 
-Summierungsergebnis.
+Summierergebnis.
 
 ## Siehe auch
 
@@ -51,15 +51,14 @@ template<typename T1,typename> Nullable<decltype(get_Value()+other)> System::Nul
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const T1\& | Wert zum Hinzufügen. |
+| anderes | const T1\& | Wert zum Hinzufügen. |
 
 ### ReturnValue
 
-Summierungsergebnis.
+Summierergebnis.
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -74,7 +73,6 @@ Nullable<T> System::Nullable<T>::operator+(std::nullptr_t) const
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
 title: "System::MemberwiseClone method"
 linktitle: "MemberwiseClone"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::MemberwiseClone yöntemi. C++'da kopya yapıcı kullanarak üye bazlı kopyalama gerçekleştirir."
 type: docs
-weight: 25600
+weight: 27600
 url: /tr/cpp/system/memberwiseclone/
 ---
 ## System::MemberwiseClone method
@@ -19,15 +19,15 @@ template<typename T> SmartPtr<Object> System::MemberwiseClone(T *ptr)
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Kopya yapıcıyla oluşturulacak sınıf. Alt sınıf bilgileri kaybediliyor. |
+| T | Kopya oluşturulacak sınıf. Alt sınıf bilgisi kaybediliyor. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | T * | Kopyalanacak nesneye işaretçi. |
+| ptr | T * | Klonlanacak nesneye işaretçi. |
 
 ### ReturnValue
 
-Kopyalanmış nesneye işaretçi.
+Klonlanmış nesneye işaretçi.
 
 ## Ayrıca Bakınız
 

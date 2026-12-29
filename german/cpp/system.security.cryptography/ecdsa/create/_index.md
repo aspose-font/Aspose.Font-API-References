@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsa::Create Methode"
+title: "System::Security::Cryptography::ECDsa::Create-Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ECDsa::Create Methode. Erstellt die Standard‑ECDSA‑Algorithmus‑Implementierung in C++."
+description: "System::Security::Cryptography::ECDsa::Create-Methode. Erstellt die Standard-Implementierung des ECDSA-Algorithmus in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography/ecdsa/create/
@@ -19,12 +19,11 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
 
 ### ReturnValue
 
-ECDSA‑Algorithmus‑Objekt.
+ECDSA-Algorithmusobjekt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| curve | const ECCurve\& | Kurve, die zur Schlüsselerstellung verwendet wird. |
+| Kurve | const ECCurve\& | Kurve, die zur Schlüsselerstellung verwendet wird. |
 
 ### ReturnValue
 
-ECDSA‑Algorithmus‑Objekt.
+ECDSA-Algorithmusobjekt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,12 +67,11 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECPa
 
 ### ReturnValue
 
-ECDSA‑Algorithmus‑Objekt.
+ECDSA-Algorithmusobjekt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -90,16 +87,15 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| algorithm | const String\& | Algorithmusname. |
+| Algorithmus | const String\& | Algorithmusname. |
 
 ### ReturnValue
 
-ECDSA‑Algorithmus‑Objekt.
+ECDSA-Algorithmusobjekt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -19,7 +19,7 @@ V & System::Collections::Generic::SortedDictionaryPtr<T, V>::operator[](const T 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const T\& | Ключ для доступа к элементу. |
+| key | const T\& | Ключ для доступа к элементу. |
 
 ### ReturnValue
 

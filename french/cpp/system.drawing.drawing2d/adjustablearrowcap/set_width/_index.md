@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Width méthode"
+title: "Méthode System::Drawing::Drawing2D::AdjustableArrowCap::set_Width"
 linktitle: "set_Width"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Width méthode. Définit la largeur de la flèche représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::AdjustableArrowCap::set_Width. Définit la largeur de la flèche représentée par l'objet actuel en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing.drawing2d/adjustablearrowcap/set_width/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/adjustablearrowcap/set_width/
 ## AdjustableArrowCap::set_Width method
 
 
-Définit la largeur de la flèche représentée par l’objet actuel.
+Définit la largeur de la flèche représentée par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::AdjustableArrowCap::set_Width(float value)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version طريقة"
 linktitle: "set_Version"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version. يحصل/يضبط version في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version طريقة. يحصل/يضبط version في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_version/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_version/
 يحصل/يضبط version.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(const System::String &value)
 ```
 
 ## انظر أيضًا

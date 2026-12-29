@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/fontbbox/
 public FontBBox FontBBox { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontBBox](../../../aspose.font/fontbbox/)
 * class [TopDictDataProvider](../)

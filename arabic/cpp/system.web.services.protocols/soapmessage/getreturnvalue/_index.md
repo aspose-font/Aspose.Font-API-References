@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapmessage/getreturnvalue/
 ## SoapMessage::GetReturnValue method
 
 
-يحصل على قيمة الإرجاع لطريقة خدمة XML [Web](../../../system.web/)
+يحصل على قيمة الإرجاع لطريقة خدمة [Web](../../../system.web/) XML.
 
 ```cpp
 System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetReturnValue()
@@ -19,12 +19,11 @@ System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetRetu
 
 ### ReturnValue
 
-قيمة الإرجاع لطريقة خدمة XML [Web](../../../system.web/)
+قيمة الإرجاع لطريقة خدمة [Web](../../../system.web/) XML.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

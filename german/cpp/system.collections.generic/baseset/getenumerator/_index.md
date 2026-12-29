@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::GetEnumerator Methode. Erstellt einen Enumerator in C++."
+description: "System::Collections::Generic::BaseSet::GetEnumerator Methode. Erstellt Enumerator in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.collections.generic/baseset/getenumerator/

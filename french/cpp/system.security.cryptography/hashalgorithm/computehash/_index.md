@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::HashAlgorithm::ComputeHash"
+title: "System::Security::Cryptography::HashAlgorithm::ComputeHash méthode"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::HashAlgorithm::ComputeHash. Hache le tampon en C++."
+description: "System::Security::Cryptography::HashAlgorithm::ComputeHash méthode. Hache le tampon en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography/hashalgorithm/computehash/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/hashalgorithm/computehash/
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&) method
 
 
-Calcule le hachage du tampon.
+Hache le tampon.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer)
@@ -34,7 +34,7 @@ Valeur de hachage calculée.
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-Calcule le hachage d'une tranche du tampon.
+Hache la tranche du tampon.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer, int offset, int count)
@@ -44,8 +44,8 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Tampon source. |
-| décalage | int | Décalage dans le tampon source. |
-| count | int | Nombre d'octets à utiliser du tampon source. |
+| décalage | int | Offset dans le tampon source. |
+| count | int | Nombre d'octets à utiliser depuis le tampon source. |
 
 ### ReturnValue
 
@@ -69,7 +69,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(Sha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| inputStream | SharedPtr\<IO::Stream\> const\& | Flux à partir duquel lire les données. |
+| inputStream | SharedPtr\<IO::Stream\> const\& | Flux à lire depuis. |
 
 ### ReturnValue
 

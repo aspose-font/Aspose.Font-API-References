@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::get_StandardName Methode"
 linktitle: "get_StandardName"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::get_StandardName Methode. Gibt den Namen für die Standardzeit der aktuellen Zeitzone in C++ zurück."
+description: "System::TimeZoneInfo::get_StandardName Methode. Gibt den Namen der Standardzeit der aktuellen Zeitzone in C++ zurück."
 type: docs
 weight: 1900
 url: /de/cpp/system/timezoneinfo/get_standardname/

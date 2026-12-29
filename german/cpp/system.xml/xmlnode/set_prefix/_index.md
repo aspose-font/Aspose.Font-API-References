@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::set_Prefix Methode"
 linktitle: "set_Prefix"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::set_Prefix method. Setzt das Namensraum-Präfix dieses Knotens in C++."
+description: "System::Xml::XmlNode::set_Prefix Methode. Legt das Namensraum‑Präfix dieses Knotens in C++ fest."
 type: docs
 weight: 4200
 url: /de/cpp/system.xml/xmlnode/set_prefix/

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_MonthDayPattern Methode"
 linktitle: "get_MonthDayPattern"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_MonthDayPattern Methode. Ermittelt das Monat‑Tag‑Muster in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_MonthDayPattern Methode. Gibt das Monat‑Tag‑Muster in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.globalization/datetimeformatinfo/get_monthdaypattern/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_monthdaypattern/
 ## DateTimeFormatInfo::get_MonthDayPattern method
 
 
-Liefert das Monat‑Tag‑Format.
+Liefert das Monat‑Tag‑Muster.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_MonthDayPattern() const

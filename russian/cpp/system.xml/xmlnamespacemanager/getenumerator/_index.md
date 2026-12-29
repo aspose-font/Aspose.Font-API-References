@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlNamespaceManager::GetEnumerator"
+title: "System::Xml::XmlNamespaceManager::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlNamespaceManager::GetEnumerator. Возвращает перечислитель, который можно использовать для перебора пространств имён в XmlNamespaceManager в C++."
+description: "System::Xml::XmlNamespaceManager::GetEnumerator метод. Возвращает перечислитель, который можно использовать для перебора пространств имён в XmlNamespaceManager в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlnamespacemanager/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<String>> System::Xml::XmlNamespaceMa
 
 ### ReturnValue
 
-IEnumerator, содержащий префиксы, хранящиеся в [XmlNamespaceManager](../).
+IEnumerator, содержащий префиксы, сохранённые в [XmlNamespaceManager](../).
 
 ## См. также
 

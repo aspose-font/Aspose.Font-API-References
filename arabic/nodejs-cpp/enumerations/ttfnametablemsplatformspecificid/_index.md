@@ -1,7 +1,7 @@
 ---
 title: "تعداد TtfNameTableMSPlatformSpecificId"
-second_title: "مرجع Aspose.Font لـ .NET API"
-description: "تعداد Aspose.Font.TtfNameTableMSPlatformSpecificId. يحدد MSPlatformSpecificId"
+second_title: "مرجع API لـ Aspose.Font لـ .NET"
+description: "Aspose.Font.TtfNameTableMSPlatformSpecificId تعداد. يحدد MSPlatformSpecificId"
 type: docs
 weight: 132
 url: /ar/nodejs-cpp/enumerations/ttfnametablemsplatformspecificid/
@@ -18,7 +18,7 @@ url: /ar/nodejs-cpp/enumerations/ttfnametablemsplatformspecificid/
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-|  | Symbol | `0` | Symbol MS PlatformSpecificId. |
+|  | Symbol | `0` | رمز MS PlatformSpecificId. |
 |  | Unicode_BMP_UCS2 | `1` | Unicode BMP (UCS2) MS PlatformSpecificId. |
 |  | ShiftJIS | `2` | ShiftJIS MS PlatformSpecificId. |
 |  | PRC | `3` | PRC MS PlatformSpecificId. |

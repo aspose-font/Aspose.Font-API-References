@@ -29,7 +29,7 @@ template<typename RT1,typename RT2,typename F> static std::conditional<std::is_c
 
 ### ReturnValue
 
-Si la valeur LHS n'est pas null, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
+Si la valeur LHS n'est pas nulle, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
 
 ## Voir aussi
 

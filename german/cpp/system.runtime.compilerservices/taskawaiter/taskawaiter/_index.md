@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::TaskAwaiter::TaskAwaiter Konstruktor"
 linktitle: "TaskAwaiter"
 second_title: "Aspose.Font für C++"
-description: "Wie man den TaskAwaiter-Konstruktor der Klasse System::Runtime::CompilerServices::TaskAwaiter in C++ verwendet."
+description: "Wie man den TaskAwaiter‑Konstruktor der Klasse System::Runtime::CompilerServices::TaskAwaiter in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.runtime.compilerservices/taskawaiter/taskawaiter/

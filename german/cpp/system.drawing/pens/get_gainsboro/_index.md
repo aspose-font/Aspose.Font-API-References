@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Gainsboro Methode"
 linktitle: "get_Gainsboro"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_Gainsboro Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFDCDCDC in C++ hat."
+description: "System::Drawing::Pens::get_Gainsboro Methode. Gibt ein Pen‑Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFDCDCDC in C++ hat."
 type: docs
 weight: 4700
 url: /de/cpp/system.drawing/pens/get_gainsboro/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_gainsboro/
 ## Pens::get_Gainsboro method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFDCDCDC hat.
+Gibt ein [Pen](../../pen/)‑Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFDCDCDC hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Gainsboro()

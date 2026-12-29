@@ -2,7 +2,7 @@
 title: "System::IO::FileOptions enum"
 linktitle: "FileOptions"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileOptions enum. Stellt erweiterte Optionen zum Erstellen eines FileStream-Objekts in C++ dar."
+description: "System::IO::FileOptions enum. Stellt erweiterte Optionen für die Erstellung eines FileStream‑Objekts in C++ dar."
 type: docs
 weight: 3200
 url: /de/cpp/system.io/fileoptions/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/fileoptions/
 ## FileOptions enum
 
 
-Stellt erweiterte Optionen zum Erstellen eines [FileStream](../filestream/) Objekts dar.
+Stellt erweiterte Optionen für die Erstellung des [FileStream](../filestream/) Objekts dar.
 
 ```cpp
 enum class FileOptions
@@ -20,13 +20,13 @@ enum class FileOptions
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Keine zusätzlichen Optionen. |
-| Verschlüsselt | 16384 | Die Datei ist verschlüsselt. NICHT IMPLEMENTIERT. |
+| None | 0 | Keine zusätzlichen Optionen. |
+| Encrypted | 16384 | Die Datei ist verschlüsselt. NICHT IMPLEMENTIERT. |
 | DeleteOnClose | 67108864 | Die Datei sollte automatisch gelöscht werden, wenn sie nicht mehr verwendet wird. |
 | SequentialScan | 134217728 | Die Datei sollte sequenziell zugegriffen werden. |
 | RandomAccess | 268435456 | Auf die Datei wird zufällig zugegriffen. |
 | Asynchronous | 1073741824 | Die Datei kann für asynchrone I/O-Operationen verwendet werden. |
-| WriteThrough | n/a | Alle Schreibvorgänge sollten direkt auf die Festplatte gehen und dabei jeglichen Zwischenspeicher umgehen. |
+| WriteThrough | n/a | Alle Schreibvorgänge sollten direkt auf die Festplatte gehen und dabei jeden Zwischenspeicher umgehen. |
 
 ## Siehe auch
 

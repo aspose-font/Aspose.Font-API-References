@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Text::EncoderReplacementFallbackBuffer class"
+title: "فئة System::Text::EncoderReplacementFallbackBuffer"
 linktitle: "EncoderReplacementFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Text::EncoderReplacementFallbackBuffer. مخزن لاستبدال استراتيجية الرجوع في الترميز. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل في C++."
+description: "فئة System::Text::EncoderReplacementFallbackBuffer. مخزن مؤقت لاستبدال استراتيجية التراجع عن الترميز. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء تشغيلية و/أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/
 ---
 ## EncoderReplacementFallbackBuffer class
@@ -20,13 +20,13 @@ class EncoderReplacementFallbackBuffer : public System::Text::EncoderFallbackBuf
 
 | طريقة | الوصف |
 | --- | --- |
-| [EncoderReplacementFallbackBuffer](./encoderreplacementfallbackbuffer/)(const EncoderReplacementFallbackPtr\&) | المُنشئ. |
+| [EncoderReplacementFallbackBuffer](./encoderreplacementfallbackbuffer/)(const EncoderReplacementFallbackPtr\&) | منشئ. |
 | [Fallback](./fallback/)(char_t, int) override | يتعامل مع فشل الترميز. |
 | [Fallback](./fallback/)(char_t, char_t, int) override | يتعامل مع فشل الترميز. |
 | [get_Remaining](./get_remaining/)() const override | يحصل على عدد الأحرف المتبقية في المخزن. |
 | [GetNextChar](./getnextchar/)() override | يحصل على الحرف التالي المتاح. |
 | [MovePrevious](./moveprevious/)() override | ينتقل إلى الحرف السابق. |
-| [Reset](./reset/)() override | يعيد تعيين المخزن إلى الحالة الأولية (قبل استدعاء [Fallback()](./fallback/)). |
+| [Reset](./reset/)() override | يعيد ضبط المخزن إلى الحالة الأولية (قبل استدعاء [Fallback()](./fallback/)). |
 ## انظر أيضًا
 
 * Class [EncoderFallbackBuffer](../encoderfallbackbuffer/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RangeHeaderValue::Parse method"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::Parse method. Geçirilen bir dizeyi C++ içinde RangeHeaderValue sınıfının bir örneğine dönüştürür."
+title: "System::Net::Http::Headers::RangeHeaderValue::Parse yöntemi"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::RangeHeaderValue::Parse yöntemi. Verilen bir dizeyi C++'ta RangeHeaderValue sınıfının bir örneğine dönüştürür."
 type: docs
 weight: 900
 url: /tr/cpp/system.net.http.headers/rangeheadervalue/parse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/rangeheadervalue/parse/
 ## RangeHeaderValue::Parse method
 
 
-Geçirilen bir dizeyi [RangeHeaderValue](../) sınıfının bir örneğine dönüştürür.
+Verilen bir dizeyi [RangeHeaderValue](../) sınıfının bir örneğine dönüştürür.
 
 ```cpp
 static System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::RangeHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::RangeHead
 
 ### ReturnValue
 
-Bir [RangeHeaderValue](../) sınıfının örneği.
+[RangeHeaderValue](../) sınıfının bir örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

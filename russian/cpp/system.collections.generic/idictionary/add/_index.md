@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Collections::Generic::IDictionary::Add"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::Generic::IDictionary::Add. Добавляет пару ключ‑значение в контейнер в C++."
 type: docs
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::Add(const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для добавления. |
-| значение | const TValue\& | Значение для добавления. |
+| key | const TKey\& | Ключ для добавления. |
+| value | const TValue\& | Значение для добавления. |
 
 ## См. также
 

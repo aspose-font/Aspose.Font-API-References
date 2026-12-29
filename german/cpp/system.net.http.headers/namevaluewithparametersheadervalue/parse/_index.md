@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse-Methode"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse-Methode. Konvertiert einen übergebenen String in eine Instanz der Klasse NameValueWithParametersHeaderValue in C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der Klasse NameValueWithParametersHeaderValue in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/namevaluewithparametersheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevaluewithparametersheadervalue/parse/
 ## NameValueWithParametersHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [NameValueWithParametersHeaderValue](../)-Klasse.
+Konvertiert einen übergebenen String in eine Instanz der Klasse [NameValueWithParametersHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::
 
 ### ReturnValue
 
-Eine Instanz der [NameValueWithParametersHeaderValue](../)-Klasse.
+Eine Instanz der Klasse [NameValueWithParametersHeaderValue](../).
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueWithParametersHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

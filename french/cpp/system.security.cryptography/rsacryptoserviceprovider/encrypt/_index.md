@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(B
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) tableau à chiffrer. |
-| padding | SharedPtr\<RSAEncryptionPadding\> | Mode de remplissage. |
+| remplissage | SharedPtr\<RSAEncryptionPadding\> | Mode de remplissage. |
 
 ### ReturnValue
 

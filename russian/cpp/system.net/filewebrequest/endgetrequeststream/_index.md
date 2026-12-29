@@ -19,7 +19,7 @@ System::SharedPtr<IO::Stream> System::Net::FileWebRequest::EndGetRequestStream(S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий асинхронную операцию получения потока. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию получения потока. |
 
 ### ReturnValue
 

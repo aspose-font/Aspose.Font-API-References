@@ -4,7 +4,7 @@ linktitle: "EmptyTypes"
 second_title: "Aspose.Font per C++"
 description: "Campo System::TypeInfo::EmptyTypes. Costante che rappresenta un elenco vuoto di TypeInfo in C++."
 type: docs
-weight: 5500
+weight: 5900
 url: /it/cpp/system/typeinfo/emptytypes/
 ---
 ## EmptyTypes field

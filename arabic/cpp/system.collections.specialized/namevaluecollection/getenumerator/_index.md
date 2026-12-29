@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::NameValueCollection::GetEnumerator"
+title: "System::Collections::Specialized::NameValueCollection::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::GetEnumerator. يحصل على المكرّر للتنقل عبر المجموعة في C++."
+description: "System::Collections::Specialized::NameValueCollection::GetEnumerator طريقة. يجلب المُعدِّد للتنقل عبر المجموعة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.specialized/namevaluecollection/getenumerator/
@@ -19,7 +19,7 @@ System::SharedPtr<Generic::IEnumerator<String>> System::Collections::Specialized
 
 ### ReturnValue
 
-تم إنشاء مكرّر يتنقل عبر المجموعة الحالية.
+تم إنشاء المُعدِّد الذي يتنقل عبر المجموعة الحالية.
 
 ## انظر أيضًا
 

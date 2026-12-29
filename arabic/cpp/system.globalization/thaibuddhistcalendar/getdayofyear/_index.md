@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetDayOfYear في System::Globalization::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear طريقة"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetDayOfYear في System::Globalization::ThaiBuddhistCalendar. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear طريقة. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/getdayofyear/
@@ -23,7 +23,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetDayOfYear(DateTime time) con
 
 ### ReturnValue
 
-يوم السنة في النقطة الزمنية الممررة.
+اليوم من السنة في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

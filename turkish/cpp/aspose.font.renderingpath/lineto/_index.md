@@ -1,7 +1,7 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo sınıfı"
+title: "Aspose::Font::RenderingPath::LineTo class"
 linktitle: "LineTo"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::RenderingPath::LineTo sınıfı. C++'da LineTo işlemini temsil eder."
 type: docs
 weight: 400
@@ -20,14 +20,14 @@ class LineTo : public Aspose::Font::RenderingPath::IPathSegment
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Clone](./clone/)() override | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [Clone](./clone/)() override | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
 | [CompareTo](./compareto/)(System::SharedPtr\<IPathSegment\>) override |  |
 | [Copy](./copy/)() override | Segment nesnesinin bir kopyasını oluşturur. |
 | [get_X](./get_x/)() const | x koordinatını alır. |
-| [get_Y](./get_y/)() const | y koordinatını alır. |
+| [get_Y](./get_y/)() const | Y koordinatını alır. |
 | [LineTo](./lineto/)(double, double) | Yeni [LineTo](./) nesnesini başlatır. |
 | [Shift](./shift/)(double, double) override | x ve y koordinatlarıyla kaydırma gerçekleştirir. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Koordinatları dönüşüm matrisiyle dönüştürür. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Koordinatları dönüşüm matrisiyle dönüştürür. |
 ## Ayrıca Bakınız
 
 * Class [IPathSegment](../ipathsegment/)

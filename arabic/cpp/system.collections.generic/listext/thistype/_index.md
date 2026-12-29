@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::Collections::Generic::ListExt::ThisType typedef"
+title: "System::Collections::Generic::ListExt::ThisType تعريف نوع"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع System::Collections::Generic::ListExt::ThisType الخاص بفئة System::Collections::Generic::ListExt في C++."
+description: "كيفية استخدام تعريف النوع System::Collections::Generic::ListExt::ThisType للصف System::Collections::Generic::ListExt في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/listext/thistype/

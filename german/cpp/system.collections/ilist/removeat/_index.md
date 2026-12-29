@@ -2,7 +2,7 @@
 title: "System::Collections::IList::RemoveAt-Methode"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IList::RemoveAt-Methode. Entfernt das Element aus der Liste an dem angegebenen Index in C++."
+description: "System::Collections::IList::RemoveAt-Methode. Entfernt das Element aus der Liste an der angegebenen Position in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.collections/ilist/removeat/

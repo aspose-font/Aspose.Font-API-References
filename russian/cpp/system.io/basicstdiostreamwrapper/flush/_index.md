@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::BasicSTDIOStreamWrapper::Flush"
+title: "System::IO::BasicSTDIOStreamWrapper::Flush метод"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::BasicSTDIOStreamWrapper::Flush. Очищает буферы этого потока'' и записывает все буферизованные данные в подлежащее хранилище в C++."
+description: "System::IO::BasicSTDIOStreamWrapper::Flush метод. Очищает буферы этого потока и записывает все буферизованные данные в базовое хранилище в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/basicstdiostreamwrapper/flush/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicstdiostreamwrapper/flush/
 ## BasicSTDIOStreamWrapper::Flush method
 
 
-Очищает буферы этого потока и записывает все буферизованные данные в базовое хранилище.
+Очищает буферы этого потока и записывает все буферизованные данные во внутреннее хранилище.
 
 ```cpp
 virtual void System::IO::BasicSTDIOStreamWrapper<T, typename>::Flush() override

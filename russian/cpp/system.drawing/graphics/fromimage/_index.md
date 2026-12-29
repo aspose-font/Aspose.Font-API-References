@@ -19,7 +19,7 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromImage(const SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Объект [Image](../../image/) из которого должен быть создан объект [Graphics](../) |
+| image | const SharedPtr\<Image\>\& | Объект [Image](../../image/), из которого должен быть создан объект [Graphics](../) |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromImage(const SharedPtr<
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Image](../../image/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

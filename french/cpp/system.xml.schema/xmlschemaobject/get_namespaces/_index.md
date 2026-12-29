@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_Namespaces méthode"
+title: "System::Xml::Schema::XmlSchemaObject::get_Namespaces method"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_Namespaces méthode. Retourne le XmlSerializerNamespaces à utiliser avec cet objet de schéma en C++."
+description: "System::Xml::Schema::XmlSchemaObject::get_Namespaces method. Renvoie les XmlSerializerNamespaces à utiliser avec cet objet de schéma en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaobject/get_namespaces/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaobject/get_namespaces/
 ## XmlSchemaObject::get_Namespaces method
 
 
-Renvoie le XmlSerializerNamespaces à utiliser avec cet objet de schéma.
+Renvoie les XmlSerializerNamespaces à utiliser avec cet objet de schéma.
 
 ```cpp
 SharedPtr<System::Xml::Serialization::XmlSerializerNamespaces> System::Xml::Schema::XmlSchemaObject::get_Namespaces()

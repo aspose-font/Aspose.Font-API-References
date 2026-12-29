@@ -2,7 +2,7 @@
 title: "منشئ System::Xml::XmlSecureResolver::XmlSecureResolver"
 linktitle: "XmlSecureResolver"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::XmlSecureResolver::XmlSecureResolver. يهيئ مثيلاً جديداً لفئة XmlSecureResolver باستخدام XmlResolver وعنوان URL المقدم في C++."
+description: "منشئ System::Xml::XmlSecureResolver::XmlSecureResolver. يهيئ نسخة جديدة من فئة XmlSecureResolver باستخدام XmlResolver و URL المقدمين في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlsecureresolver/xmlsecureresolver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlsecureresolver/xmlsecureresolver/
 ## XmlSecureResolver::XmlSecureResolver constructor
 
 
-يهيئ مثيلاً جديداً للفئة [XmlSecureResolver](../) باستخدام [XmlResolver](../../xmlresolver/) وعنوان URL المقدم.
+يهيئ نسخة جديدة من فئة [XmlSecureResolver](../) باستخدام [XmlResolver](../../xmlresolver/) و URL المقدم.
 
 ```cpp
 System::Xml::XmlSecureResolver::XmlSecureResolver(const SharedPtr<XmlResolver> &resolver, const String &securityUrl)
@@ -19,8 +19,8 @@ System::Xml::XmlSecureResolver::XmlSecureResolver(const SharedPtr<XmlResolver> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| resolver | const SharedPtr\<XmlResolver\>\& | محلول XML الذي يتم تغليفه بواسطة [XmlSecureResolver](../). |
-| securityUrl | const String\& | غير مستخدم حالياً. |
+| resolver | const SharedPtr\<XmlResolver\>\& | محلل XML الذي يتم تغليفه بواسطة [XmlSecureResolver](../). |
+| securityUrl | const String\& | غير مستخدم حاليًا. |
 
 ## انظر أيضًا
 

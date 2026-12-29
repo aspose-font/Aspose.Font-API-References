@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Semaphore constructeur"
-linktitle: "Sémaphore"
+title: "constructeur Semaphore de System::Threading::Semaphore"
+linktitle: "Semaphore"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Semaphore::Semaphore constructor. Informations RTTI en C++."
+description: "constructeur Semaphore de System::Threading::Semaphore. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/semaphore/semaphore/
@@ -67,7 +67,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | initialCount | int | Nombre initial d'entrées actives. |
 | maximumCount | int | Nombre maximal d'entrées autorisées. |
 | name | const String\& | [Semaphore](../) nom. |
-| createdNew | bool\& | Référence à la variable qui est définie sur true si le sémaphore a été créé et sur false si un sémaphore existant portant le même nom a été réutilisé |
+| createdNew | bool\& | Référence à la variable qui est définie à true si le sémaphore a été créé et à false si un sémaphore existant portant le même nom a été réutilisé |
 
 ## Voir aussi
 

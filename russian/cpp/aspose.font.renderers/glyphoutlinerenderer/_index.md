@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::Renderers::GlyphOutlineRenderer"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer class"
 linktitle: "GlyphOutlineRenderer"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::Renderers::GlyphOutlineRenderer. Представляет рендерер контура глифа в C++."
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer class. Представляет рендерер контуров глифов в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.renderers/glyphoutlinerenderer/
@@ -20,7 +20,7 @@ class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
 
 | Метод | Описание |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(System::SharedPtr\<Rendering::IGlyphOutlinePainter\>) | Инициализирует новый объект [GlyphOutlineRenderer](./). |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\&) | Инициализирует новый объект [GlyphOutlineRenderer](./). |
 ## См. также
 
 * Class [GlyphRendererBase](../glyphrendererbase/)

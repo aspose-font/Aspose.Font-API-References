@@ -4,7 +4,7 @@ linktitle: "WebException"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام System::Net::WebException typedef في C++."
 type: docs
-weight: 5300
+weight: 5400
 url: /ar/cpp/system.net/webexception/
 ---
 ## WebException typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system.net/webexception/
 
 
 ```cpp
-using System::Net::WebException =  System::ExceptionWrapper<Details_WebException>
+using System::Net::WebException = System::ExceptionWrapper<Details_WebException>
 ```
 
 ## انظر أيضًا

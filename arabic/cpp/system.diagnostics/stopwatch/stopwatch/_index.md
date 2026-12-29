@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Diagnostics::Stopwatch::Stopwatch"
+title: "System::Diagnostics::Stopwatch::Stopwatch منشئ"
 linktitle: "Stopwatch"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Diagnostics::Stopwatch::Stopwatch. معلومات RTTI في C++."
+description: "System::Diagnostics::Stopwatch::Stopwatch منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.diagnostics/stopwatch/stopwatch/
@@ -19,7 +19,7 @@ System::Diagnostics::Stopwatch::Stopwatch()
 ## ملاحظات
 
 
-ينشئ كائن [Stopwatch](../).
+يبني كائن [Stopwatch](../).
 ## انظر أيضًا
 
 * Class [Stopwatch](../)

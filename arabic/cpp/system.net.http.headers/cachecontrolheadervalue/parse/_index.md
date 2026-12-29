@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::Parse method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::Parse طريقة"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::Parse method. يحول سلسلة مُمرَّرة إلى نسخة من فئة CacheControlHeaderValue في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::Parse طريقة. يحول سلسلة مُمرَّرة إلى نسخة من فئة CacheControlHeaderValue في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::Ca
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::Ca
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

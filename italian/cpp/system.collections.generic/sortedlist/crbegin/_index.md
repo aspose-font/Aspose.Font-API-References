@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sortedlist/crbegin/
 ## SortedList::crbegin method
 
 
-Ottiene un iteratore inverso all'ultimo elemento qualificato const della raccolta (primo in ordine inverso).
+Ottiene un iteratore inverso all'ultimo elemento qualificato come const della collezione (primo in ordine inverso).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::c
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'ultimo elemento const-qualificato nella mappa (primo in ordine inverso).
+Un iteratore inverso che punta all'ultimo elemento qualificato come const nella mappa (primo in ordine inverso).
 
 ## Vedi anche
 

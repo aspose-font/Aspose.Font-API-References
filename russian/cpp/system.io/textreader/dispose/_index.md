@@ -1,5 +1,5 @@
 ---
-title: "Метод System::IO::TextReader::Dispose"
+title: "метод System::IO::TextReader::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IO::TextReader::Dispose. Освобождает все ресурсы, используемые текущим объектом, и закрывает базовый поток в C++."

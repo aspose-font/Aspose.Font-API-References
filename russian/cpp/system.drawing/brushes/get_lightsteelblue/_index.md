@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightSteelBlue метод"
 linktitle: "get_LightSteelBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_LightSteelBlue метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFB0C4DE в C++."
+description: "Метод System::Drawing::Brushes::get_LightSteelBlue. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFB0C4DE в C++."
 type: docs
 weight: 7500
 url: /ru/cpp/system.drawing/brushes/get_lightsteelblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightsteelblue/
 ## Brushes::get_LightSteelBlue method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFB0C4DE.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFB0C4DE.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSteelBlue()

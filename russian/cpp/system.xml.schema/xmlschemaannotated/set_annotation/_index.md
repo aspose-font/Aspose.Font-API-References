@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnnotated::set_Annotation(const SharedPtr<Xml
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaAnnotation\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaAnnotation\>\& | Значение для установки. |
 
 ## См. также
 

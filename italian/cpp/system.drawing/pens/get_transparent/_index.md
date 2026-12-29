@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Transparent metodo"
+title: "Metodo System::Drawing::Pens::get_Transparent"
 linktitle: "get_Transparent"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Transparent metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #00FFFFFF in C++."
+description: "Metodo System::Drawing::Pens::get_Transparent. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #00FFFFFF in C++."
 type: docs
 weight: 13400
 url: /it/cpp/system.drawing/pens/get_transparent/

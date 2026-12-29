@@ -31,11 +31,11 @@ Implementación de métricas de fuentes CFF
 | [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | Devuelve el valor de kerning para el par de glifos. |
 | [getLineGap()](#getLineGap--) | Obtiene el valor de LineGap. |
 | [getTypoAscender()](#getTypoAscender--) | Obtiene el valor de TypoAscender. |
-| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Devuelve el ascendente tipográfico para un tamaño de fuente específico. |
+| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | Devuelve el ascendente tipográfico para un tamaño de Font específico. |
 | [getTypoDescender()](#getTypoDescender--) | Obtiene el valor de TypoDescender. |
 | [getTypoDescender(double fontSize)](#getTypoDescender-double-) | Devuelve el descendente tipográfico para un tamaño de fuente específico |
 | [getTypoLineGap()](#getTypoLineGap--) | Obtiene el valor de TypoLineGap. |
-| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Devuelve el espacio entre líneas para un tamaño de fuente específico. |
+| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | Devuelve el espacio entre líneas para un tamaño de Font específico. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Obtiene el valor de UnitsPerEM. |
 | [hashCode()](#hashCode--) |  |
 | [isFixedPitch()](#isFixedPitch--) | Obtiene el valor de IsFixedPitch. |
@@ -88,7 +88,7 @@ Devuelve el ascender para un tamaño de fuente específico.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fontSize | double | Tamaño de fuente. |
+| fontSize | double | Tamaño de Font. |
 
 **Returns:**
 double - valor de Ascender.
@@ -123,7 +123,7 @@ Devuelve el descender para un tamaño de fuente específico.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fontSize | double | Tamaño de fuente. |
+| fontSize | double | Tamaño de Font. |
 
 **Returns:**
 double - valor de Descender.
@@ -168,7 +168,7 @@ public FontBBox getGlyphBBox(GlyphId glyphId)
 ```
 
 
-Devuelve el Bbox del glifo. Devuelve FontBBox si el Bbox no estaba definido para el glifo. Puede ser sobrescrito por herederos de codificación de fuente específicos.
+Devuelve el Bbox del glifo. Devuelve FontBBox si BBox no fue definido para el glifo. Puede ser sobrescrito por herederos de codificación de fuente específicos.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -183,7 +183,7 @@ public double getGlyphWidth(GlyphId glyphId)
 ```
 
 
-Devuelve el ancho del glifo. Puede ser sobrescrito por herederos de codificación de fuente específicos.
+Devuelve el ancho del glifo. Puede ser sobrescrito por herederos específicos de codificación de fuente.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -191,7 +191,7 @@ Devuelve el ancho del glifo. Puede ser sobrescrito por herederos de codificació
 | glyphId | [GlyphId](../../com.aspose.font/glyphid) | Identificador de glifo. |
 
 **Returns:**
-double - Ancho del glifo.
+double - ancho de Glyph.
 ### getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId) {#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-}
 ```
 public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
@@ -204,10 +204,10 @@ Devuelve el valor de kerning para el par de glifos.
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | prevGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Primer glifo en el par. |
-| nextGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Tamaño de fuente. |
+| nextGlyphId | [GlyphId](../../com.aspose.font/glyphid) | Tamaño de Font. |
 
 **Returns:**
-double - Valor de interletraje.
+double - valor de Kerning.
 ### getLineGap() {#getLineGap--}
 ```
 public double getLineGap()
@@ -217,7 +217,7 @@ public double getLineGap()
 Obtiene el valor de LineGap.
 
 **Returns:**
-double - Valor de LineGap.
+double - valor de LineGap.
 ### getTypoAscender() {#getTypoAscender--}
 ```
 public double getTypoAscender()
@@ -227,22 +227,22 @@ public double getTypoAscender()
 Obtiene el valor de TypoAscender.
 
 **Returns:**
-double - Valor de TypoAscender.
+double - valor de TypoAscender.
 ### getTypoAscender(double fontSize) {#getTypoAscender-double-}
 ```
 public double getTypoAscender(double fontSize)
 ```
 
 
-Devuelve el ascendente tipográfico para un tamaño de fuente específico.
+Devuelve el ascendente tipográfico para un tamaño de Font específico.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fontSize | double | Tamaño de fuente. |
+| fontSize | double | Tamaño de Font. |
 
 **Returns:**
-double - Valor del ascendente tipográfico.
+double - valor de ascendente tipográfico.
 ### getTypoDescender() {#getTypoDescender--}
 ```
 public double getTypoDescender()
@@ -252,7 +252,7 @@ public double getTypoDescender()
 Obtiene el valor de TypoDescender.
 
 **Returns:**
-double - Valor de TypoDescender.
+double - valor de TypoDescender.
 ### getTypoDescender(double fontSize) {#getTypoDescender-double-}
 ```
 public double getTypoDescender(double fontSize)
@@ -261,7 +261,7 @@ public double getTypoDescender(double fontSize)
 
 Devuelve el descendente tipográfico para un tamaño de fuente específico
 
-param fontSize Tamaño de fuente.
+param fontSize tamaño de fuente.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -269,7 +269,7 @@ param fontSize Tamaño de fuente.
 | fontSize | double |  |
 
 **Returns:**
-double - Valor del descendente tipográfico.
+double - valor de descendente tipográfico.
 ### getTypoLineGap() {#getTypoLineGap--}
 ```
 public double getTypoLineGap()
@@ -279,22 +279,22 @@ public double getTypoLineGap()
 Obtiene el valor de TypoLineGap.
 
 **Returns:**
-double - Valor de TypoLineGap.
+double - valor de TypoLineGap.
 ### getTypoLineGap(double fontSize) {#getTypoLineGap-double-}
 ```
 public double getTypoLineGap(double fontSize)
 ```
 
 
-Devuelve el espacio entre líneas para un tamaño de fuente específico.
+Devuelve el espacio entre líneas para un tamaño de Font específico.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fontSize | double | Tamaño de fuente. |
+| fontSize | double | Tamaño de Font. |
 
 **Returns:**
-double - Valor del espacio de línea.
+double - valor de espacio de línea.
 ### getUnitsPerEM() {#getUnitsPerEM--}
 ```
 public long getUnitsPerEM()
@@ -304,7 +304,7 @@ public long getUnitsPerEM()
 Obtiene el valor de UnitsPerEM.
 
 **Returns:**
-long - Valor de UnitsPerEM.
+long - valor de UnitsPerEM.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -324,7 +324,7 @@ public boolean isFixedPitch()
 Obtiene el valor de IsFixedPitch.
 
 **Returns:**
-boolean - Valor de IsFixedPitch.
+boolean - valor de IsFixedPitch.
 ### measureString(String unicode, double fontSize) {#measureString-java.lang.String-double-}
 ```
 public double measureString(String unicode, double fontSize)
@@ -336,11 +336,11 @@ Mide la cadena y devuelve el ancho de la cadena.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| unicode | java.lang.String | Cadena Unicode. |
-| fontSize | double | Tamaño de fuente. |
+| unicode | java.lang.String | cadena Unicode. |
+| fontSize | double | Tamaño de Font. |
 
 **Returns:**
-double - Ancho de la cadena.
+double - ancho de cadena.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -368,7 +368,7 @@ Establece el valor de Ascender.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | double | Valor del ascendente. |
+| valor | double | valor de Ascender. |
 
 ### setDescender(double value) {#setDescender-double-}
 ```
@@ -381,7 +381,7 @@ Establece el valor de Descender.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | double | Valor del descendente. |
+| valor | double | valor de Descender. |
 
 ### setGlyphWidth(GlyphId glyphId, double value) {#setGlyphWidth-com.aspose.font.GlyphId-double-}
 ```
@@ -408,7 +408,7 @@ Establece el valor de TypoAscender.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | double | Valor de TypoAscender. |
+| valor | double | valor de TypoAscender. |
 
 ### setTypoDescender(double value) {#setTypoDescender-double-}
 ```
@@ -421,7 +421,7 @@ Establece el valor de TypoDescender.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | double | Valor de TypoDescender. |
+| valor | double | valor de TypoDescender. |
 
 ### setUnitsPerEM(long value) {#setUnitsPerEM-long-}
 ```
@@ -434,7 +434,7 @@ Establece el valor de UnitsPerEM.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | long | Valor de UnitsPerEM. |
+| valor | long | valor de UnitsPerEM. |
 
 ### toString() {#toString--}
 ```

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::get_InnerText Methode"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::get_InnerText Methode. Gibt die verketteten Werte des Knotens und aller seiner Kindknoten in C++ zurück."
+description: "System::Xml::XmlElement::get_InnerText Methode. Gibt die zusammengefügten Werte des Knotens und aller seiner Kinder in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlelement/get_innertext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/get_innertext/
 ## XmlElement::get_InnerText method
 
 
-Gibt die zusammengefügten Werte des Knotens und aller seiner Kindknoten zurück.
+Gibt die verketteten Werte des Knotens und aller seiner Kindknoten zurück.
 
 ```cpp
 String System::Xml::XmlElement::get_InnerText() override
@@ -19,7 +19,7 @@ String System::Xml::XmlElement::get_InnerText() override
 
 ### ReturnValue
 
-Die verketteten Werte des Knotens und aller seiner Kindknoten.
+Die zusammengefügten Werte des Knotens und aller seiner Kinder.
 
 ## Siehe auch
 

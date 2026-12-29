@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::EndWrite(System::SharedPtr<IAsyncResult> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das einen asynchronen Schreibvorgang darstellt |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)‑Objekt, das einen asynchronen Schreibvorgang darstellt |
 
 ## Siehe auch
 

@@ -20,8 +20,13 @@ class MethodInfo : public System::Reflection::MemberInfo
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_MemberType](./get_membertype/)() const override | Gibt einen [MemberTypes](../membertypes/) Wert zurück, der anzeigt, dass dieses Mitglied eine Methode ist. |
-| [MethodInfo](./methodinfo/)(const String\&) | Initialisiert eine neue Instanz der [MethodInfo](./) Klasse. |
+| [AddParameter](./addparameter/)(const SharedPtr\<ParameterInfo\>\&) | Fügt der Methode einen Parameter hinzu. |
+| [get_MemberType](./get_membertype/)() const override | Liefert einen [MemberTypes](../membertypes/)‑Wert, der anzeigt, dass dieses Mitglied eine Methode ist. |
+| [get_ReturnType](./get_returntype/)() const | Liefert den Rückgabetyp der Methode. |
+| [GetParameters](./getparameters/)() const | Gibt die Parameter der Methode zurück. |
+| [MethodInfo](./methodinfo/)(const String\&) | Initialisiert eine neue Instanz der [MethodInfo](./)-Klasse. |
+| [SetMemberType](./setmembertype/)(MemberTypes) | Setzt den Member-Typ (überschreibt abstrakt). |
+| [SetReturnType](./setreturntype/)(const TypeInfo\&) | Setzt den Rückgabetyp der Methode. |
 ## Siehe auch
 
 * Class [MemberInfo](../memberinfo/)

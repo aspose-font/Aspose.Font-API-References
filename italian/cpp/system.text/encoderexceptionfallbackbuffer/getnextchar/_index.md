@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::EncoderExceptionFallbackBuffer::GetNextChar"
+title: "System::Text::EncoderExceptionFallbackBuffer::GetNextChar metodo"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::EncoderExceptionFallbackBuffer::GetNextChar. Restituisce il prossimo carattere disponibile in C++."
+description: "System::Text::EncoderExceptionFallbackBuffer::GetNextChar metodo. Ottiene il prossimo carattere disponibile in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text/encoderexceptionfallbackbuffer/getnextchar/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoderexceptionfallbackbuffer/getnextchar/
 ## EncoderExceptionFallbackBuffer::GetNextChar method
 
 
-Ottiene il prossimo carattere disponibile.
+Restituisce il prossimo carattere disponibile.
 
 ```cpp
 virtual char_t System::Text::EncoderExceptionFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::EncoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-Restituisce sempre un valore segnaposto poiché nulla è effettivamente memorizzato nel buffer.
+Restituisce sempre un valore segnaposto poiché nulla viene effettivamente memorizzato in buffer.
 
 ## Vedi anche
 

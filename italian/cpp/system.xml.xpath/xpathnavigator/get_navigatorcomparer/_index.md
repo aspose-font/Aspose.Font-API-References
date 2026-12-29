@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::get_NavigatorComparer"
+title: "System::Xml::XPath::XPathNavigator::get_NavigatorComparer method"
 linktitle: "get_NavigatorComparer"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::get_NavigatorComparer. Restituisce un Collections::IEqualityComparer utilizzato per il confronto di uguaglianza degli oggetti XPathNavigator in C++."
+description: "System::Xml::XPath::XPathNavigator::get_NavigatorComparer method. Restituisce un Collections::IEqualityComparer utilizzato per il confronto di uguaglianza degli oggetti XPathNavigator in C++."
 type: docs
 weight: 8300
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_navigatorcomparer/

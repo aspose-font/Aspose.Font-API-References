@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::SetAllDateTimePatterns Methode"
 linktitle: "SetAllDateTimePatterns"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::SetAllDateTimePatterns Methode. Legt Muster für das angegebene Format in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::SetAllDateTimePatterns Methode. Setzt Muster für das angegebene Format in C++."
 type: docs
 weight: 6300
 url: /de/cpp/system.globalization/datetimeformatinfo/setalldatetimepatterns/

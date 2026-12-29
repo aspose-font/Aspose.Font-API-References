@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontbbox/ymax/
 public double YMax { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontBBox](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -10,7 +10,7 @@ url: /de/cpp/system/boolean/tryparse/
 ## Boolean::TryParse method
 
 
-Konvertiert die angegebene Zeichenkette in einen Wert des bool-Typs.
+Konvertiert die angegebene Zeichenkette in einen bool‑Wert.
 
 ```cpp
 static bool System::Boolean::TryParse(const String &value, bool &result)
@@ -19,12 +19,12 @@ static bool System::Boolean::TryParse(const String &value, bool &result)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| result | bool\& | Die Referenz auf eine bool-Variable, in die das Ergebnis der Konvertierung geschrieben wird; das Ergebnis ist true, wenn die angegebene Zeichenkette gleich \"True\" ist, und false, wenn die angegebene Zeichenkette gleich \"False\" ist. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| Ergebnis | bool\& | Die Referenz auf eine bool-Variable, in die das Ergebnis der Konvertierung geschrieben wird; das Ergebnis ist true, wenn die angegebene Zeichenkette gleich \"True\" ist, und false, wenn die angegebene Zeichenkette gleich \"False\" ist. |
 
 ### ReturnValue
 
-True, wenn die angegebene Zeichenkette entweder \"True\" oder \"False\" entspricht, sonst - false.
+True, wenn die angegebene Zeichenkette entweder \"True\" oder \"False\" entspricht, sonst false.
 
 ## Siehe auch
 

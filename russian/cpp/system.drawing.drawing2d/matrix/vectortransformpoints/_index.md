@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/
 ## Matrix::VectorTransformPoints(const ArrayPtr\<Point\>\&) method
 
 
-Умножает каждый вектор в массиве на матрицу, представляемую текущим объектом.
+Умножает каждый вектор в массиве на матрицу, представленную текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const ArrayPtr<Point> &pts)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const ArrayPtr<Po
 ## Matrix::VectorTransformPoints(const System::Details::ArrayView\<Point\>\&) method
 
 
-Умножает каждый вектор в массиве на матрицу, представляемую текущим объектом.
+Умножает каждый вектор в массиве на матрицу, представленную текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const System::Details::ArrayView<Point> &pts)

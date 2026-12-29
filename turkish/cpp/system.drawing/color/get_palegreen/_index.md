@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_PaleGreen yöntemi"
+title: "System::Drawing::Color::get_PaleGreen metodu"
 linktitle: "get_PaleGreen"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_PaleGreen yöntemi. #FF98FB98 onaltılık gösterimde ARGB değerine sahip bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_PaleGreen metodu. #FF98FB98 hexadesimal gösterimdeki ARGB değerine sahip bir rengi C++'da döndürür."
 type: docs
 weight: 12500
 url: /tr/cpp/system.drawing/color/get_palegreen/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_palegreen/
 ## Color::get_PaleGreen method
 
 
-Hexadecimal gösterimde ARGB değeri #FF98FB98 olan bir rengi döndürür.
+#FF98FB98 hexadesimal gösterimdeki ARGB değerine sahip bir rengi döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_PaleGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PaleGreen()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

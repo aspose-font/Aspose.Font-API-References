@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::HttpWebRequest::set_Proxy"
+title: "System::Net::HttpWebRequest::set_Proxy метод"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::set_Proxy. Устанавливает HTTP‑прокси в C++."
+description: "System::Net::HttpWebRequest::set_Proxy метод. Устанавливает HTTP‑прокси в C++."
 type: docs
 weight: 5300
 url: /ru/cpp/system.net/httpwebrequest/set_proxy/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Proxy(System::SharedPtr<IWebProxy> value) 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<IWebProxy\> | Прокси для установки. |
+| value | System::SharedPtr\<IWebProxy\> | Прокси для установки. |
 
 ## См. также
 

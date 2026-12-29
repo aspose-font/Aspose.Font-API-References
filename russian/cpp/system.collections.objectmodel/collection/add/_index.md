@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::Collection::Add"
-linktitle: "Add"
+title: "System::Collections::ObjectModel::Collection::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::Add. Добавляет значение в контейнер в C++."
+description: "System::Collections::ObjectModel::Collection::Add метод. Добавляет значение в контейнер в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.objectmodel/collection/add/
@@ -19,7 +19,7 @@ virtual void System::Collections::ObjectModel::Collection<T>::Add(const T &item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для добавления. |
+| item | const T\& | Элемент для добавления. |
 
 ## См. также
 

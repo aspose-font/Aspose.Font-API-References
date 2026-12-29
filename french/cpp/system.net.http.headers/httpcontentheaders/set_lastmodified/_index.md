@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified méthode"
-linktitle: "définir_DernièreModification"
+linktitle: "set_LastModified"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified method. Définit une valeur de l'en-tête ''Last-Modified'' en C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified méthode. Définit une valeur de l'en-tête ''Last-Modified'' en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_lastmodified/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_lastmodified/
 ## HttpContentHeaders::set_LastModified method
 
 
-Définit une valeur de l'en-tête 'Last-Modified'.
+Définit une valeur pour l'en-tête 'Last-Modified'.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_LastModified(Nullable<DateTimeOffset> value)

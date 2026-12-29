@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Remove метод"
-linktitle: "Удалить"
+title: "Метод System::Collections::Generic::BaseSet::Remove"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::Remove метод. Удаляет элемент из набора в C++."
+description: "Метод System::Collections::Generic::BaseSet::Remove. Удаляет элемент из множества в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections.generic/baseset/remove/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseset/remove/
 ## BaseSet::Remove method
 
 
-Удаляет элемент из множества.
+Удаляет элемент из набора.
 
 ```cpp
 bool System::Collections::Generic::BaseSet<T, SET_T>::Remove(const T &item) override
@@ -19,11 +19,11 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::Remove(const T &item) over
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для удаления. |
+| item | const T\& | Элемент для удаления. |
 
 ### ReturnValue
 
-Истина, если элемент найден и удалён, иначе ложь.
+Истина, если элемент был найден и удалён, иначе ложь.
 
 ## См. также
 

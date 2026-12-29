@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType"
 linktitle: "get_TokenizedType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType طريقة. عند تجاوزها في فئة مشتقة، تحصل على النوع للـ **string** كما هو محدد في مواصفة World Wide Web Consortium (W3C) XML 1.0 في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType. عند تجاوزها في فئة مشتقة، تحصل على النوع للـ **string** كما هو محدد في اتحاد الويب العالمي (W3C) مواصفة XML 1.0 في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_tokenizedtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_tokenizedtype/
 ## XmlSchemaDatatype::get_TokenizedType method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على النوع للـ **string** كما هو محدد في World Wide [Web](../../../system.web/) Consortium (W3C) XML 1.0.
+عند تجاوزها في فئة مشتقة، تحصل على النوع للـ **string** كما هو محدد في اتحاد الويب العالمي [Web](../../../system.web/) (W3C) مواصفة XML 1.0.
 
 ```cpp
 virtual XmlTokenizedType System::Xml::Schema::XmlSchemaDatatype::get_TokenizedType()=0
@@ -19,7 +19,7 @@ virtual XmlTokenizedType System::Xml::Schema::XmlSchemaDatatype::get_TokenizedTy
 
 ### ReturnValue
 
-‏[XmlTokenizedType](../../../system.xml/xmltokenizedtype/) قيمة للـ **string**.
+قيمة [XmlTokenizedType](../../../system.xml/xmltokenizedtype/) للـ **string**.
 
 ## انظر أيضًا
 

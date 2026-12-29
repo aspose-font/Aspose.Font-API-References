@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::set_CheckCharacters"
+title: "System::Xml::XmlWriterSettings::set_CheckCharacters метод"
 linktitle: "set_CheckCharacters"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriterSettings::set_CheckCharacters. Устанавливает значение, указывающее, должен ли XML‑записыватель проверять, что все символы в документе соответствуют разделу \"2.2 Characters\" спецификации W3C в C++."
+description: "System::Xml::XmlWriterSettings::set_CheckCharacters метод. Устанавливает значение, указывающее, должен ли XML‑писатель проверять, что все символы в документе соответствуют разделу \\\"2.2 Characters\\\" спецификации W3C в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml/xmlwritersettings/set_checkcharacters/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwritersettings/set_checkcharacters/
 ## XmlWriterSettings::set_CheckCharacters method
 
 
-Устанавливает значение, указывающее, должен ли XML‑писатель проверять, что все символы в документе соответствуют разделу "2.2 Characters" W3C [XML 1.0 Recommendation](https://www.w3.org/TR/REC-xml/#charsets).
+Устанавливает значение, указывающее, должен ли XML‑писатель проверять, что все символы в документе соответствуют разделу "2.2 Characters" рекомендации W3C [XML 1.0 Recommendation](https://www.w3.org/TR/REC-xml/#charsets).
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_CheckCharacters(bool value)
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_CheckCharacters(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

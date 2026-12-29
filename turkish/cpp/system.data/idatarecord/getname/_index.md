@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::GetName metodu"
+title: "System::Data::IDataRecord::GetName yöntemi"
 linktitle: "GetName"
-second_title: "Aspose.Font için C++"
-description: "System::Data::IDataRecord::GetName metodu. C++'da belirtilen konumdaki alanın adını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Data::IDataRecord::GetName yöntemi. C++'da belirtilen konumdaki alanın adını alır."
 type: docs
 weight: 200
 url: /tr/cpp/system.data/idatarecord/getname/
@@ -19,7 +19,7 @@ virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | const int32_t | Alan adını almak için indeks. |
+| index | const int32_t | [Index](../../../system/index/) alan adını almak için. |
 
 ### ReturnValue
 

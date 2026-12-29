@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::~FontFamily méthode"
 linktitle: "~FontFamily"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::FontFamily::~FontFamily method. Destructeur en C++."
+description: "System::Drawing::FontFamily::~FontFamily méthode. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing/fontfamily/~fontfamily/

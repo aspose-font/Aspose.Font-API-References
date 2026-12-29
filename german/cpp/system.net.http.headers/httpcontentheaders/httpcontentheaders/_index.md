@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders constructor"
+title: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders Konstruktor"
 linktitle: "HttpContentHeaders"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders constructor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/httpcontentheaders/httpcontentheaders/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/httpcontentheaders/
 ## HttpContentHeaders::HttpContentHeaders constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders(HeaderFunc<Nullable<int64_t>> calculateLengthFunc)
@@ -19,7 +19,7 @@ System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders(HeaderFunc<Nu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| calculateLengthFunc | HeaderFunc\<Nullable\<int64_t\>\> | Die Funktion, die verwendet wird, um die Inhaltlänge zu berechnen. |
+| calculateLengthFunc | HeaderFunc\<Nullable\<int64_t\>\> | Die Funktion, die verwendet wird, um die Inhaltslänge zu berechnen. |
 
 ## Siehe auch
 

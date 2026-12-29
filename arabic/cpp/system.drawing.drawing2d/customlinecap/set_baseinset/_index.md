@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::CustomLineCap::set_BaseInset"
 linktitle: "set_BaseInset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::CustomLineCap::set_BaseInset. تحدد المسافة بين الخط والقمة في C++."
+description: "طريقة System::Drawing::Drawing2D::CustomLineCap::set_BaseInset. يضبط المسافة بين الخط والقبعة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing.drawing2d/customlinecap/set_baseinset/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::CustomLineCap::set_BaseInset(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | قيمة المسافة الجديدة |
+| القيمة | float | قيمة المسافة الجديدة |
 
 ## انظر أيضًا
 

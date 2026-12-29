@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::طريقة GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Drawing::Point::GetHashCode method"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Point::طريقة GetHashCode. يُرجع رمز تجزئة للكائن الحالي في C++."
+description: "System::Drawing::Point::GetHashCode method. يُرجع رمز تجزئة للكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/point/gethashcode/

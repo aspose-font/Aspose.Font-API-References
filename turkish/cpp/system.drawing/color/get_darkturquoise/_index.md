@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_DarkTurquoise yöntemi"
+title: "System::Drawing::Color::get_DarkTurquoise metodu"
 linktitle: "get_DarkTurquoise"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_DarkTurquoise yöntemi. ARGB değeri onaltılık gösterimde #FF00CED1 olan bir rengi C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_DarkTurquoise metodu. ARGB değeri onaltılık gösterimde #FF00CED1 olan bir rengi C++'da döndürür."
 type: docs
 weight: 5800
 url: /tr/cpp/system.drawing/color/get_darkturquoise/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkTurquoise()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

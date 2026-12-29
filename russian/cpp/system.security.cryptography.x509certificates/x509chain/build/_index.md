@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Chain::Build метод"
 linktitle: "Build"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Chain::Build метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Chain::Build метод. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509chain/build/

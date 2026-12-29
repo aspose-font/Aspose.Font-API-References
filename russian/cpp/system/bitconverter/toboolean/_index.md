@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::ToBoolean"
+title: "System::BitConverter::ToBoolean метод"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::ToBoolean. Преобразует один байт из указанного массива, начиная с указанного индекса, в логическое значение в C++."
+description: "System::BitConverter::ToBoolean метод. Преобразует один байт из указанного массива, начиная с указанного индекса, в логическое значение в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/bitconverter/toboolean/
@@ -20,7 +20,7 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::Details::ArrayView\<uint8_t\>\& | ArrayView содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| value | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, содержащий байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 

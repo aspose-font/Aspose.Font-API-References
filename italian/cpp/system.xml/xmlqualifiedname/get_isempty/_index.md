@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlqualifiedname/get_isempty/
 ## XmlQualifiedName::get_IsEmpty method
 
 
-Restituisce un valore che indica se lo [XmlQualifiedName](../) è vuoto.
+Restituisce un valore che indica se il [XmlQualifiedName](../) è vuoto.
 
 ```cpp
 bool System::Xml::XmlQualifiedName::get_IsEmpty() const

@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_RedirectStandardInput(bool value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Если true, стандартный ввод перенаправлен, иначе false. |
+| value | bool | Если true, стандартный ввод перенаправлен, иначе false. |
 
 ## См. также
 

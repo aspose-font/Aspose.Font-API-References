@@ -4,7 +4,7 @@ linktitle: "Int16"
 second_title: "Aspose.Font для C++"
 description: "System::Int16 класс. Содержит методы для работы с 16‑битным целым числом в C++."
 type: docs
-weight: 4000
+weight: 4400
 url: /ru/cpp/system/int16/
 ---
 ## Int16 class

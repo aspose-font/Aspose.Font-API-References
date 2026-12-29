@@ -19,7 +19,7 @@ System::Net::Http::Headers::ObjectCollection<T>::ObjectCollection()
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Class [ObjectCollection](../)
@@ -28,7 +28,7 @@ Erstellt eine neue Instanz.
 ## ObjectCollection::ObjectCollection(Action\<T\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ObjectCollection<T>::ObjectCollection(Action<T> validator)

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XmlComment"
+title: "System::Xml::XmlComment class"
 linktitle: "XmlComment"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::XmlComment. Rappresenta il contenuto di un commento XML in C++."
+description: "System::Xml::XmlComment class. Rappresenta il contenuto di un commento XML in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlcomment/
@@ -24,18 +24,18 @@ class XmlComment : public System::Xml::XmlCharacterData
 | [get_LocalName](./get_localname/)() override | Restituisce il nome locale del nodo. |
 | [get_Name](./get_name/)() override | Restituisce il nome qualificato del nodo. |
 | [get_NodeType](./get_nodetype/)() override | Restituisce il tipo del nodo corrente. |
-| [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) override | Salva tutti i figli del nodo nello [XmlWriter](../xmlwriter/) specificato. Poiché i nodi commento non hanno figli, questo metodo non ha alcun effetto. |
+| [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) override | Salva tutti i figli del nodo nello [XmlWriter](../xmlwriter/) specificato. Poiché i nodi commento non hanno figli, questo metodo non ha effetto. |
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Salva il nodo nello [XmlWriter](../xmlwriter/) specificato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

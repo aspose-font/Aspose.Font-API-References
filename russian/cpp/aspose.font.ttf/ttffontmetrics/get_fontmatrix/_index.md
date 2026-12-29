@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFontMetrics::get_FontMatrix метод"
+title: "Aspose::Font::Ttf::TtfFontMetrics::get_FontMatrix method"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::get_FontMatrix метод. Получает значение FontBBox в C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics::get_FontMatrix method. Получает значение FontBBox в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttf/ttffontmetrics/get_fontmatrix/

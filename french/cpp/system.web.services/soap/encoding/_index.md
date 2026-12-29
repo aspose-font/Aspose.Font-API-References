@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/encoding/
 ## Encoding field
 
 
-La valeur de l'attribut 'xmlns:soapenc'.
+La valeur de l’attribut 'xmlns:soapenc'.
 
 ```cpp
 static const String System::Web::Services::Soap::Encoding

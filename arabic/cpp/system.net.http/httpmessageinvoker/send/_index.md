@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMessageInvoker::Send طريقة"
-linktitle: "إرسال"
+linktitle: "يعطل المقبس للإرسال."
 second_title: "Aspose.Font لـ C++"
 description: "System::Net::Http::HttpMessageInvoker::Send طريقة. يرسل الطلب المحدد في C++."
 type: docs

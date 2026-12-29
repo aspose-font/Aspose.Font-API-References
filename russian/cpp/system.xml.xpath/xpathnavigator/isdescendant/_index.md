@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::IsDescendant(SharedPtr<XPathNav
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nav | SharedPtr\<XPathNavigator\> | Экземпляр [XPathNavigator](../), с которым сравнивается данный [XPathNavigator](../). |
+| nav | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), сравниваемый с этим [XPathNavigator](../). |
 
 ### ReturnValue
 

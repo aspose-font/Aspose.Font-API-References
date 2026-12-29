@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.Os2Table"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول OS/2"
+description: "خاصية TtfTableRepository. يحصل على جدول OS/2"
 type: docs
 weight: 140
 url: /ar/net/aspose.font.ttftables/ttftablerepository/os2table/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/os2table/
 public TtfOs2Table Os2Table { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../../ttfos2table/)
 * class [TtfTableRepository](../)

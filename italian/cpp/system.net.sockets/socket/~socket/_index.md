@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::~Socket method"
+title: "System::Net::Sockets::Socket::~Socket metodo"
 linktitle: "~Socket"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::~Socket method. Distrugge l'istanza corrente in C++."
+description: "System::Net::Sockets::Socket::~Socket metodo. Distrugge l'istanza corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.sockets/socket/~socket/

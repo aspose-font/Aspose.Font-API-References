@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::get_Value"
+title: "System::Xml::XmlAttribute::get_Value طريقة"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_Value. تُرجع قيمة العقدة في C++."
+description: "System::Xml::XmlAttribute::get_Value طريقة. تُرجِع قيمة العقدة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlattribute/get_value/
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_Value() override
 
 ### ReturnValue
 
-القيمة المُرجعة تعتمد على [XmlNode::get_NodeType](../../xmlnode/get_nodetype/) للعقدة. بالنسبة لعقد [XmlAttribute](../)، تُرجع قيمة السمة.
+القيمة المُرجَعة تعتمد على [XmlNode::get_NodeType](../../xmlnode/get_nodetype/) للعقدة. بالنسبة لعقد [XmlAttribute](../)، تُرجَع قيمة السمة.
 
 ## انظر أيضًا
 

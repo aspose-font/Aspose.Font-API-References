@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() метод"
+title: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() метод. Вызывает все делегаты, находящиеся в текущей коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Оператор блокирует выполнение, пока делегаты исполняются в C++."
+description: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator(). Вызывает все делегаты, находящиеся в текущей коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Оператор блокирует выполнение, пока делегаты исполняются в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-Вызывает все делегаты, находящиеся в текущей коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Оператор блокируется, пока делегаты выполняются.
+Вызывает все делегаты, присутствующие в текущий момент в коллекции делегатов. Делегаты вызываются в том же порядке, в котором они были добавлены в коллекцию. Оператор блокируется, пока делегаты выполняются.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const

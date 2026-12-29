@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::set_RequestUri méthode"
 linktitle: "set_RequestUri"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpRequestMessage::set_RequestUri method. Définit l'URI de la ressource demandée en C++."
+description: "System::Net::Http::HttpRequestMessage::set_RequestUri méthode. Définit l'URI de la ressource demandée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.http/httprequestmessage/set_requesturi/

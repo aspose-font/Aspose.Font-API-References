@@ -1,8 +1,8 @@
 ---
 title: "System::String::IndexOf method"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::String::IndexOf yöntemi. C++'ta alt dizede karakter ileri araması."
+second_title: "Aspose.Font C++ için"
+description: "System::String::IndexOf yöntemi. C++'da alt dizede karakter ileri arama."
 type: docs
 weight: 1500
 url: /tr/cpp/system/string/indexof/
@@ -20,12 +20,12 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | c | char_t | Aranacak karakter. |
-| startIndex | int | Aramaya başlanacak indeks. |
-| count | int | Aranacak karakter sayısı. |
+| startIndex | int | [Index](../../index/) aramaya başlanacak konum. |
+| sayım | int | Aranacak karakter sayısı. |
 
 ### ReturnValue
 
-startIndex'ten itibaren ilk karakter konumunun indeksi veya bulunamazsa -1.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -45,11 +45,11 @@ int System::String::IndexOf(char_t c, int startIndex=0) const
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | c | char_t | Aranacak karakter. |
-| startIndex | int | Aramaya başlanacak indeks. |
+| startIndex | int | [Index](../../index/) aramaya başlanacak konum. |
 
 ### ReturnValue
 
-startIndex'ten itibaren ilk karakter konumunun indeksi veya bulunamazsa -1.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -70,15 +70,14 @@ int System::String::IndexOf(const String &str, int startIndex, int count) const
 | --- | --- | --- |
 | str | const String\& | Aranacak alt dize. |
 | startIndex | int | Kaynak dizede aramaya başlanacak konum. |
-| count | int | Aranacak karakter sayısı. |
+| sayım | int | İçinde bakılacak karakter sayısı. |
 
 ### ReturnValue
 
-Bulunan ilk alt dizenin indeksi veya bulunamazsa -1. Boş arama dizesi için her zaman startIndex döndürür.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -100,11 +99,10 @@ int System::String::IndexOf(const String &str, int startIndex, System::StringCom
 
 ### ReturnValue
 
-Bulunan ilk alt dizenin indeksi veya bulunamazsa -1. Boş arama dizesi için her zaman startIndex döndürür.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -126,11 +124,10 @@ int System::String::IndexOf(const String &str, int startIndex=0) const
 
 ### ReturnValue
 
-Bulunan ilk alt dizenin indeksi veya bulunamazsa -1. Boş arama dizesi için her zaman startIndex döndürür.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -151,11 +148,10 @@ int System::String::IndexOf(const String &str, System::StringComparison comparis
 
 ### ReturnValue
 
-Bulunan ilk alt dizenin indeksi veya bulunamazsa -1. Boş arama dizesi için her zaman 0 döndürür.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns 0.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -172,18 +168,17 @@ int System::String::IndexOf(const String &value, int startIndex, int count, Syst
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Aranacak alt dize. |
+| value | const String\& | Aranacak alt dize. |
 | startIndex | int | Kaynak dizede aramaya başlanacak konum. |
-| count | int | Aranacak karakter sayısı. |
+| sayım | int | İçinde bakılacak karakter sayısı. |
 | comparisonType | System::StringComparison | [Comparison](../../comparison/) modu. |
 
 ### ReturnValue
 
-Bulunan ilk alt dizenin indeksi veya bulunamazsa -1. Boş arama dizesi için her zaman startIndex döndürür.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

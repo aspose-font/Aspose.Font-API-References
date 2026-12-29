@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::set_Transform méthode"
+title: "Méthode System::Drawing::TextureBrush::set_Transform"
 linktitle: "set_Transform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::TextureBrush::set_Transform méthode. Définit un objet Matrix qui spécifie les transformations géométriques pour le pinceau représenté par l'objet actuel en C++."
+description: "Méthode System::Drawing::TextureBrush::set_Transform. Définit un objet Matrix qui spécifie les transformations géométriques pour le pinceau représenté par l'objet actuel en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.drawing/texturebrush/set_transform/
@@ -19,7 +19,7 @@ void System::Drawing::TextureBrush::set_Transform(const System::SharedPtr<Drawin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| matrice | const System::SharedPtr\<Drawing2D::Matrix\>\& | La valeur à définir |
+| matrice | const System::SharedPtr\\<Drawing2D::Matrix\\>\\& | La valeur à définir |
 
 ## Voir aussi
 

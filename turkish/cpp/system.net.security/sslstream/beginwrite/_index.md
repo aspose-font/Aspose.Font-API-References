@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Security::SslStream::BeginWrite yöntemi"
 linktitle: "BeginWrite"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Security::SslStream::BeginWrite yöntemi. C++'ta eşzamansız bir yazma işlemi başlatır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Security::SslStream::BeginWrite yöntemi. C++'da asenkron bir yazma işlemi başlatır."
 type: docs
 weight: 400
 url: /tr/cpp/system.net.security/sslstream/beginwrite/
@@ -19,15 +19,15 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(Sys
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Verinin yazılacağı bayt dizisi. |
-| offset | int32_t | Belirtilen dizideki bayt cinsinden ofset. |
-| count | int32_t | Yazılacak bayt sayısı. |
-| asyncCallback | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri çağırma. |
-| asyncState | System::SharedPtr\<Object\> | Her bir eşzamanlı olmayan yazma işlemini benzersiz şekilde tanımlamak için kullanılan kullanıcı tarafından sağlanan veri. |
+| tampon | System::ArrayPtr\<uint8_t\> | Veri yazılacak bayt dizisi. |
+| ofset | int32_t | Belirtilen dizideki bayt cinsinden ofset. |
+| sayım | int32_t | Yazılacak bayt sayısı. |
+| asyncCallback | AsyncCallback | İşlem tamamlandığında çağrılacak bir geri arama. |
+| asyncState | System::SharedPtr\<Object\> | Her asenkron yazma işlemini benzersiz şekilde tanımlamak için kullanıcı tarafından sağlanan veri. |
 
 ### ReturnValue
 
-Başlatılan eşzamanlı olmayan yazma işlemini temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
+Başlatılan asenkron yazma işlemini temsil eden bir [IAsyncResult](../../../system/iasyncresult/) nesnesi.
 
 ## Ayrıca Bakınız
 
@@ -35,7 +35,6 @@ Başlatılan eşzamanlı olmayan yazma işlemini temsil eden bir [IAsyncResult](
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

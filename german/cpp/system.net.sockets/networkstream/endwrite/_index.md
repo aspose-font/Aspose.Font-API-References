@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::EndWrite Methode"
 linktitle: "EndWrite"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::NetworkStream::EndWrite Methode. Beendet einen asynchronen Schreibvorgang. Wartet, bis der angegebene asynchrone Schreibvorgang in C++ abgeschlossen ist."
+description: "System::Net::Sockets::NetworkStream::EndWrite-Methode. Beendet einen asynchronen Schreibvorgang. Wartet, bis der angegebene asynchrone Schreibvorgang in C++ abgeschlossen ist."
 type: docs
 weight: 700
 url: /de/cpp/system.net.sockets/networkstream/endwrite/
@@ -19,7 +19,7 @@ void System::Net::Sockets::NetworkStream::EndWrite(System::SharedPtr<IAsyncResul
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das einen asynchronen Schreibvorgang darstellt |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)‑Objekt, das einen asynchronen Schreibvorgang darstellt |
 
 ## Siehe auch
 

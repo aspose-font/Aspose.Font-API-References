@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::get_AlgorithmType Methode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::get_AlgorithmType Methode. Gibt den Algorithmustyp in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::get_AlgorithmType Methode. Ermittelt den Algorithmustyp in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/taiwancalendar/get_algorithmtype/

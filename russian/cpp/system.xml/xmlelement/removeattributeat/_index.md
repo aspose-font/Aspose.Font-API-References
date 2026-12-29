@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::RemoveAttributeAt метод"
 linktitle: "RemoveAttributeAt"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::RemoveAttributeAt метод. Удаляет узел атрибута с указанным индексом из элемента. (Если удалённый атрибут имеет значение по умолчанию, оно сразу заменяется) в C++."
+description: "System::Xml::XmlElement::RemoveAttributeAt метод. Удаляет узел‑атрибут с указанным индексом из элемента. (Если удалённый атрибут имеет значение по умолчанию, оно сразу заменяется) в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml/xmlelement/removeattributeat/
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
 
 ### ReturnValue
 
-Удалённый узел атрибута или **nullptr**, если в заданном индексе нет узла.
+Удалённый узел‑атрибут или **nullptr**, если в указанном индексе нет узла.
 
 ## См. также
 

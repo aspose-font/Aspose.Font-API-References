@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters metodo"
+title: "Metodo System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters"
 linktitle: "ExportExplicitParameters"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters metodo. Esporta parametri espliciti in C++."
+description: "Metodo System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters. Esporta parametri espliciti in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/ecdsabotan/exportexplicitparameters/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/ecdsabotan/exportexplicitparameters/
 ## ECDsaBotan::ExportExplicitParameters method
 
 
-Esporta i parametri espliciti.
+Esporta parametri espliciti.
 
 ```cpp
 ECParameters System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters(bool include_private_parameters) override
@@ -19,7 +19,7 @@ ECParameters System::Security::Cryptography::ECDsaBotan::ExportExplicitParameter
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| include_private_parameters | bool | True per esportare sia i parametri privati che quelli pubblici, false per esportare solo i parametri pubblici. |
+| include_private_parameters | bool | True per esportare sia i parametri privati che pubblici, false per esportare solo i parametri pubblici. |
 
 ### ReturnValue
 

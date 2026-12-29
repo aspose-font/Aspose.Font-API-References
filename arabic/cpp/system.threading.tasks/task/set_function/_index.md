@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::set_Function طريقة"
+title: "طريقة System::Threading::Tasks::Task::set_Function"
 linktitle: "set_Function"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::set_Function طريقة. يضبط الدالة الداخلية للتنفيذ في C++."
+description: "System::Threading::Tasks::Task::set_Function طريقة. يحدد الدالة الداخلية للتنفيذ في C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /ar/cpp/system.threading.tasks/task/set_function/
 ---
 ## Task::set_Function method

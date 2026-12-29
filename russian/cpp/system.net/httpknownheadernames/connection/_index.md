@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/connection/
 ## Connection field
 
 
-Заголовок 'Connection'.
+Имя заголовка 'Connection'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Connection

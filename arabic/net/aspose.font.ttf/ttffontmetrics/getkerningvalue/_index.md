@@ -1,14 +1,14 @@
 ---
 title: "TtfFontMetrics.GetKerningValue"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfFontMetrics. تُرجع قيمة التتباعد للزوج من الرموز"
+description: "طريقة TtfFontMetrics. تُرجع قيمة التباعد للزوج من الرموز"
 type: docs
 weight: 110
 url: /ar/net/aspose.font.ttf/ttffontmetrics/getkerningvalue/
 ---
 ## TtfFontMetrics.GetKerningValue method
 
-يعيد قيمة الترصيع للزوج من الرموز.
+يعيد قيمة kerning للزوج glyph.
 
 ```csharp
 public override double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
@@ -21,9 +21,9 @@ public override double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 
 ### قيمة الإرجاع
 
-قيمة التتباعد.
+قيمة التباعد.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfFontMetrics](../)

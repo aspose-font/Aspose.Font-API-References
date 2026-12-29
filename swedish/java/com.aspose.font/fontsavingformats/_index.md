@@ -1,9 +1,9 @@
 ---
 title: "FontSavingFormats"
 second_title: "Aspose.Font för Java API-referens"
-description: "Specificerar teckensnittstyp."
+description: "Specificerar typsnittstyp."
 type: docs
-weight: 135
+weight: 146
 url: /sv/java/com.aspose.font/fontsavingformats/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object, java.lang.Enum
 public enum FontSavingFormats extends Enum<FontSavingFormats>
 ```
 
-Specificerar teckensnittstyp.
+Specificerar typsnittstyp.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
-| [OTF](#OTF) | OpenType‑teckensnitt. |
-| [SVG](#SVG) | SVG(Scalable Vector Graphics) teckensnittformat |
-| [TTF](#TTF) | TTF (TrueType) teckensnittformat. |
+| [OTF](#OTF) | OpenType-teckensnitt. |
+| [SVG](#SVG) | SVG(Scalable Vector Graphics) teckensnittsformat |
+| [TTF](#TTF) | TTF (TrueType) teckensnittsformat. |
 | [WOFF](#WOFF) | WOFF(Web Open Font Format). |
-| [WOFF2](#WOFF2) | WOFF filformat 2.0 |
+| [WOFF2](#WOFF2) | WOFF-filformat 2.0 |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -49,7 +49,7 @@ public static final FontSavingFormats OTF
 ```
 
 
-OpenType‑teckensnitt. OpenType‑teckensnittformatet är en utökning av TrueType‑teckensnittformatet och lägger till stöd för PostScript‑teckensnittsdata.
+OpenType-teckensnitt. OpenType-teckensnittformatet är en utökning av TrueType-teckensnittformatet och lägger till stöd för PostScript-teckensnittsdata.
 
 ### SVG {#SVG}
 ```
@@ -57,7 +57,7 @@ public static final FontSavingFormats SVG
 ```
 
 
-SVG(Scalable Vector Graphics) teckensnittformat
+SVG(Scalable Vector Graphics) teckensnittsformat
 
 ### TTF {#TTF}
 ```
@@ -65,7 +65,7 @@ public static final FontSavingFormats TTF
 ```
 
 
-TTF (TrueType) teckensnittformat.
+TTF (TrueType) teckensnittsformat.
 
 ### WOFF {#WOFF}
 ```
@@ -81,7 +81,7 @@ public static final FontSavingFormats WOFF2
 ```
 
 
-WOFF filformat 2.0
+WOFF-filformat 2.0
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

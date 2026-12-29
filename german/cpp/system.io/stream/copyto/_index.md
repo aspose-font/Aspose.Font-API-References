@@ -19,7 +19,7 @@ void System::IO::Stream::CopyTo(const SharedPtr<Stream> &destination)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| destination | const SharedPtr\<Stream\>\& | [Stream](../) in den Daten kopiert werden. |
+| destination | const SharedPtr\<Stream\>\& | [Stream](../) zu dem die Daten kopiert werden. |
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ void System::IO::Stream::CopyTo(const SharedPtr<Stream> &destination, int32_t bu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| destination | const SharedPtr\<Stream\>\& | [Stream](../) in den Daten kopiert werden. |
+| destination | const SharedPtr\<Stream\>\& | [Stream](../) zu dem die Daten kopiert werden. |
 | buffer_size | int32_t | Größe des Puffers. |
 
 ## Siehe auch

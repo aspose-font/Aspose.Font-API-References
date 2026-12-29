@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermission::set_Flags metodo"
+title: "Metodo System::Security::Permissions::SecurityPermission::set_Flags"
 linktitle: "set_Flags"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Permissions::SecurityPermission::set_Flags metodo. Imposta i flag associati al permesso in C++."
+description: "Metodo System::Security::Permissions::SecurityPermission::set_Flags. Imposta i flag associati all'autorizzazione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.permissions/securitypermission/set_flags/

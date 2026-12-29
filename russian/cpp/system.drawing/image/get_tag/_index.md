@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Image::get_Tag"
+title: "System::Drawing::Image::get_Tag метод"
 linktitle: "get_Tag"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Image::get_Tag. Получает объект, предоставляющий дополнительные данные об изображении, в C++."
+description: "System::Drawing::Image::get_Tag метод. Получает объект, предоставляющий дополнительные данные об изображении в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/image/get_tag/

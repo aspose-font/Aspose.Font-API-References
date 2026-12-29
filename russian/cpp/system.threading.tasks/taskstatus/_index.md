@@ -20,7 +20,7 @@ enum class TaskStatus
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Created | 0 |  |
+| Создано | 0 |  |
 | WaitingForActivation | 1 |  |
 | WaitingToRun | 2 |  |
 | Running | 3 |  |

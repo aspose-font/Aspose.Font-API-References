@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::CompareTo metodu"
+title: "System::Guid::CompareTo yöntemi"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "System::Guid::CompareTo metodu. C++'de geçerli ve belirtilen nesneler tarafından temsil edilen GUID'lerin aritmetik karşılaştırmasını gerçekleştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Guid::CompareTo yöntemi. C++'ta mevcut ve belirtilen nesneler tarafından temsil edilen GUID'lerin aritmetik karşılaştırmasını yapar."
 type: docs
 weight: 300
 url: /tr/cpp/system/guid/compareto/
@@ -27,7 +27,6 @@ int System::Guid::CompareTo(const Guid &g) const
 
 ## Ayrıca Bakınız
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

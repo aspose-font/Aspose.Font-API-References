@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::GetEnumerator method"
+title: "System::Net::CookieCollection::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::GetEnumerator method. Ottiene l'enumeratore in C++."
+description: "System::Net::CookieCollection::GetEnumerator metodo. Ottiene l'enumeratore in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/cookiecollection/getenumerator/

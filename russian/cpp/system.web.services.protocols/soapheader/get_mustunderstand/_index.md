@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand метод"
 linktitle: "get_MustUnderstand"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand метод. Получает значение, указывающее, должен ли заголовок SOAP быть понят в C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand метод. Получает значение, указывающее, должен ли заголовок SOAP быть понят."
 type: docs
 weight: 700
 url: /ru/cpp/system.web.services.protocols/soapheader/get_mustunderstand/

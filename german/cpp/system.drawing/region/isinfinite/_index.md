@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::IsInfinite Methode"
 linktitle: "IsInfinite"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::IsInfinite Methode. Bestimmt, ob die von dem aktuellen Objekt dargestellte Region ein unendliches Inneres auf der angegebenen Zeichenfläche in C++ hat."
+description: "System::Drawing::Region::IsInfinite Methode. Bestimmt, ob die vom aktuellen Objekt dargestellte Region auf der angegebenen Zeichenfläche in C++ ein unendliches Inneres hat."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing/region/isinfinite/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/isinfinite/
 ## Region::IsInfinite method
 
 
-Bestimmt, ob die von dem aktuellen Objekt dargestellte Region auf der angegebenen Zeichenfläche ein unendliches Inneres hat.
+Bestimmt, ob die vom aktuellen Objekt dargestellte Region auf der angegebenen Zeichenfläche ein unendliches Inneres hat.
 
 ```cpp
 bool System::Drawing::Region::IsInfinite(const SharedPtr<Graphics> &g) const
@@ -24,7 +24,6 @@ bool System::Drawing::Region::IsInfinite(const SharedPtr<Graphics> &g) const
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

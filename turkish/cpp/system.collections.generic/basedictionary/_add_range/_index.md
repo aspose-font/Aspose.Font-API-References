@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::_add_range yöntemi"
 linktitle: "_add_range"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseDictionary::_add_range yöntemi. C++'de C++'e özgüdür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseDictionary::_add_range yöntemi. C++'ta C++'a özgü."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.generic/basedictionary/_add_range/
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseDictionary<Map>::_add_range(std::initiali
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| liste | std::initializer_list\<typename Map::value_type\> | Konteynere eklenecek aralık. |
+| list | std::initializer_list\<typename Map::value_type\> | [Range](../../../system/range/) konteynere eklemek için. |
 
 ## Ayrıca Bakınız
 

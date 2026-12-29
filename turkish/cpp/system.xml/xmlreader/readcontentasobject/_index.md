@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsObject yöntemi"
+title: "System::Xml::XmlReader::ReadContentAsObject metodu"
 linktitle: "ReadContentAsObject"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlReader::ReadContentAsObject yöntemi. Geçerli konumdaki metin içeriğini C++'ta bir Object olarak okur."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlReader::ReadContentAsObject metodu. Geçerli konumdaki metin içeriğini C++'da bir Object olarak okur."
 type: docs
 weight: 5000
 url: /tr/cpp/system.xml/xmlreader/readcontentasobject/
@@ -19,12 +19,11 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAsObject()
 
 ### ReturnValue
 
-Metin içeriği, en uygun nesne türü olarak.
+Metin içeriği en uygun nesne türü olarak.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

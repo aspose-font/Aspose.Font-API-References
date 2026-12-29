@@ -7,7 +7,7 @@ url: /ru/nodejs-cpp/metadata/asposefontsetinfo/
 ---
 ## AsposeFontSetInfo function
 
-_Установить информацию (метаданные) в файл шрифта._
+_Установить информацию (метаданные) в Font-file._
 
 ```js
 function AsposeFontSetInfo(
@@ -23,19 +23,19 @@ function AsposeFontSetInfo(
 | Параметр | Тип | Описание |
 | --------- | ---- | ----------- |
 | fileName | string | Имя файла. |
-| nameId | TtfNameTableNameId | Идентификатор имени, логическая категория строки, указанная перечислением [`NameId`](../../enumerations/ttfnametablenameid/) |
+| nameId | TtfNameTableNameId | Идентификатор имени, логическая строковая категория, указанные в перечислении [`NameId`](../../enumerations/ttfnametablenameid/). |
 |  | platformId | TtfNameTablePlatformId | Идентификатор платформы |
-| platformSpecificId | int | Идентификатор кодировки, специфичной для платформы. Пожалуйста, используйте значение из одного из следующих перечислений — [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Какое перечисление использовать, определяется контекстом (параметр *platformId*). |
-| languageId | int | Идентификатор языка. Пожалуйста, используйте значение из перечислений [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) или [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/), в зависимости от контекста, определяемого параметром *platformId*. |
+| platformSpecificId | int | Идентификатор кодировки, специфичный для платформы. Пожалуйста, используйте значение из одного из перечислений — [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Какое перечисление использовать, определяется контекстом (параметр *platformId*). |
+| languageId | int | Идентификатор языка. Пожалуйста, используйте значение из перечислений [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) или [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/), выбор зависит от контекста, определяемого параметром *platformId*. |
 |  | текст | string | Фактические данные строки |
 
 ### Возвращаемое значение
 
-JSON-объект
+Объект JSON
 | Поле | Описание |
 | ----- | ----------- |
-|  | errorCode | код ошибки (0 нет ошибки) |
-|  | errorText | текстовая ошибка (\"\" нет ошибки) |
+|  | errorCode | код ошибки (0 — нет ошибки) |
+|  | errorText | текст ошибки ("" — нет ошибки) |
 |  | fileNameResult | имя результирующего файла |
 
 ### Примеры

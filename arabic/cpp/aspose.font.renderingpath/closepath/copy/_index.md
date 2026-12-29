@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::ClosePath::Copy"
+title: "Aspose::Font::RenderingPath::ClosePath::Copy طريقة"
 linktitle: "Copy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::ClosePath::Copy. تُنشئ نسخة من كائن الجزء في C++."
+description: "Aspose::Font::RenderingPath::ClosePath::Copy طريقة. ينشئ نسخة من كائن القطعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.renderingpath/closepath/copy/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlsecureresolver/getentity/
 ## XmlSecureResolver::GetEntity method
 
 
-يربط معرف URI بكائن يحتوي على المورد الفعلي.
+يربط معرف الموارد (URI) بكائن يحتوي على المورد الفعلي.
 
 ```cpp
 SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absoluteUri, String role, const TypeInfo &ofObjectToReturn) override
@@ -19,9 +19,9 @@ SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absol
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | عنوان URI الذي يتم إرجاعه من استدعاء [XmlSecureResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
-| دور | String | غير مستخدم حالياً. |
-| ofObjectToReturn | const TypeInfo\& | نوع الكائن المراد إرجاعه. النسخة الحالية تُعيد فقط كائنات Stream. |
+| absoluteUri | SharedPtr\<Uri\> | معرف URI الذي يتم إرجاعه من استدعاء [XmlSecureResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
+| دور | سلسلة | غير مستخدم حاليًا. |
+| ofObjectToReturn | const TypeInfo\& | نوع الكائن المراد إرجاعه. الإصدار الحالي يُعيد فقط كائنات Stream. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absol
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

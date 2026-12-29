@@ -3,7 +3,7 @@ title: "Version16Dot16"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa el tipo de dato Version16Dot16"
 type: docs
-weight: 118
+weight: 129
 url: /es/java/com.aspose.font/version16dot16/
 ---
 **Inheritance:**
@@ -29,15 +29,15 @@ Representa el tipo de dato Version16Dot16
 | [clone()](#clone--) | Crear una copia del objeto Version16Dot16. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMajorNumber()](#getMajorNumber--) | Obtiene el número de versión mayor. |
-| [getMinorNumber()](#getMinorNumber--) | Obtiene el número de versión menor. |
-| [getRawBytes()](#getRawBytes--) | Obtiene todos los bits sin procesar para el número de versión Version16Dot16 como una matriz de bytes de tamaño 4 bytes. |
+| [getMajorNumber()](#getMajorNumber--) | Obtiene el número mayor \_version. |
+| [getMinorNumber()](#getMinorNumber--) | Obtiene el número menor \_version. |
+| [getRawBytes()](#getRawBytes--) | Obtiene todos los bits sin procesar para el número \_version de Version16Dot16 como una matriz de bytes de tamaño 4 bytes. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setMajorNumber(int value)](#setMajorNumber-int-) | Establece el número de versión mayor. |
-| [setMinorNumber(int value)](#setMinorNumber-int-) | Establece el número de versión menor. |
-| [toString()](#toString--) | Devuelve el valor de la versión como una cadena formateada. Por ejemplo "0.5", "1.1", "3.0", etc. |
+| [setMajorNumber(int value)](#setMajorNumber-int-) | Establece el número mayor \_version. |
+| [setMinorNumber(int value)](#setMinorNumber-int-) | Establece el número menor \_version. |
+| [toString()](#toString--) | Devuelve el valor \_version como una cadena formateada. Por ejemplo "0.5", "1.1", "3.0", etc. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -60,8 +60,8 @@ Constructor
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| majorNumber | int | Número de versión mayor |
-| minorNumber | int | Número de versión menor |
+| majorNumber | int | Número mayor \_version |
+| minorNumber | int | Número menor \_version |
 
 ### clone() {#clone--}
 ```
@@ -72,7 +72,7 @@ public Object clone()
 Crear una copia del objeto Version16Dot16.
 
 **Returns:**
-java.lang.Object - Objeto del tipo Version16Dot16
+java.lang.Object - Objeto de tipo  Version16Dot16
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -104,30 +104,30 @@ public int getMajorNumber()
 ```
 
 
-Obtiene el número de versión mayor. El valor tiene sentido solo en notación hexadecimal, por ejemplo la versión 0.5 para 'maxp' en los archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer esta versión del archivo de fuentes, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
+Obtiene el número mayor \_version. El valor tiene sentido solo en notación hexadecimal, por ejemplo \_version 0.5 para 'maxp' en archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer este \_version del archivo de fuente, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
 
 **Returns:**
-int - Número de versión mayor.
+int - Número mayor \_version.
 ### getMinorNumber() {#getMinorNumber--}
 ```
 public int getMinorNumber()
 ```
 
 
-Obtiene el número de versión menor. El valor tiene sentido solo en notación hexadecimal, por ejemplo la versión 0.5 para 'maxp' en los archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer esta versión del archivo de fuentes, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
+Obtiene el número menor \_version. El valor tiene sentido solo en notación hexadecimal, por ejemplo \_version 0.5 para 'maxp' en archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer este \_version del archivo de fuente, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
 
 **Returns:**
-int - Número de versión menor.
+int - Número menor \_version.
 ### getRawBytes() {#getRawBytes--}
 ```
 public byte[] getRawBytes()
 ```
 
 
-Obtiene todos los bits sin procesar para el número de versión Version16Dot16 como una matriz de bytes de tamaño 4 bytes.
+Obtiene todos los bits sin procesar para el número \_version de Version16Dot16 como una matriz de bytes de tamaño 4 bytes.
 
 **Returns:**
-byte[] - Todos los bits sin procesar para el número de versión Version16Dot16 como una matriz de bytes de tamaño 4 bytes.
+byte[] - Todos los bits sin procesar para el número \_version de Version16Dot16 como una matriz de bytes de tamaño 4 bytes.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -160,12 +160,12 @@ public void setMajorNumber(int value)
 ```
 
 
-Establece el número de versión mayor. El valor tiene sentido solo en notación hexadecimal, por ejemplo la versión 0.5 para 'maxp' en los archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer esta versión del archivo de fuentes, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
+Establece el número mayor \_version. El valor tiene sentido solo en notación hexadecimal, por ejemplo \_version 0.5 para 'maxp' en archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer este \_version del archivo de fuente, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | int | Número de versión mayor. |
+| valor | int | Número mayor \_version. |
 
 ### setMinorNumber(int value) {#setMinorNumber-int-}
 ```
@@ -173,12 +173,12 @@ public void setMinorNumber(int value)
 ```
 
 
-Establece el número de versión menor. El valor tiene sentido solo en notación hexadecimal, por ejemplo la versión 0.5 para 'maxp' en los archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer esta versión del archivo de fuentes, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
+Establece el número menor \_version. El valor tiene sentido solo en notación hexadecimal, por ejemplo \_version 0.5 para 'maxp' en archivos de fuentes reales son 4 bytes: \{0, 0, 80, 0\}, que tiene la representación hexadecimal 0x00005000. Después de leer este \_version del archivo de fuente, los números mayor y menor para el objeto Version16Dot16 serán 0 y 20480 respectivamente. Y estos valores en forma hexadecimal son 0x0000 y 0x5000.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| valor | int | Número de versión menor. |
+| valor | int | Número menor \_version. |
 
 ### toString() {#toString--}
 ```
@@ -186,10 +186,10 @@ public String toString()
 ```
 
 
-Devuelve el valor de la versión como una cadena formateada. Por ejemplo "0.5", "1.1", "3.0", etc.
+Devuelve el valor \_version como una cadena formateada. Por ejemplo "0.5", "1.1", "3.0", etc.
 
 **Returns:**
-java.lang.String - Objeto del tipo String
+java.lang.String - Objeto de tipo String
 ### wait() {#wait--}
 ```
 public final void wait()

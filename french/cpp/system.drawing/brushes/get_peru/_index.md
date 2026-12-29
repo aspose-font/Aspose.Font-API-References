@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Peru méthode"
-linktitle: "obtenir_Pérou"
+linktitle: "get_Peru"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Peru méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFCD853F en C++."
 type: docs

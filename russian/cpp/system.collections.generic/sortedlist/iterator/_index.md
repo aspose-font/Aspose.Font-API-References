@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::iterator typedef"
-linktitle: "iterator"
+title: "System::Collections::Generic::iterator typedef"
+linktitle: "итератор"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList::iterator typedef. Тип итератора в C++."
+description: "System::Collections::Generic::iterator typedef. Тип итератора в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.collections.generic/sortedlist/iterator/

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwritersettings/set_omitxmldeclaration/
 ## XmlWriterSettings::set_OmitXmlDeclaration method
 
 
-Legt einen Wert fest, der angibt, ob eine XML‑Deklaration weggelassen werden soll.
+Legt einen Wert fest, der angibt, ob eine XML-Deklaration weggelassen werden soll.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_OmitXmlDeclaration(bool value)

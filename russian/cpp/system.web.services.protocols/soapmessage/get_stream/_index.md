@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapmessage/get_stream/
 ## SoapMessage::get_Stream method
 
 
-Получает поток, содержащий данные SOAP‑сообщения.
+Получает поток, содержащий данные сообщения SOAP.
 
 ```cpp
 System::SharedPtr<System::IO::Stream> System::Web::Services::Protocols::SoapMessage::get_Stream()

@@ -22,7 +22,7 @@ public FontBBox GetGlyphBBox(GlyphId glyphId)
 
 BBox الحرف
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../../fontbbox/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

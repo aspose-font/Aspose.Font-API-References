@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/timespanstyles/
 ## TimeSpanStyles enum
 
 
-Specifica le opzioni di formattazione che personalizzano l'analisi delle stringhe per i metodi che convertono una rappresentazione testuale di un intervallo di tempo in un oggetto Timespan.
+Specifica le opzioni di formattazione che personalizzano l'analisi della stringa per i metodi che convertono una rappresentazione testuale di un intervallo di tempo in un oggetto Timespan.
 
 ```cpp
 enum class TimeSpanStyles : int32_t
@@ -20,7 +20,7 @@ enum class TimeSpanStyles : int32_t
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | L'intervallo di tempo rappresentato dalla stringa inptut viene interpretato come intervallo di tempo negativo solo se è presente un segno negativo. |
+| Nessuno | 0 | L'intervallo di tempo rappresentato dalla stringa inptut viene interpretato come intervallo di tempo negativo solo se è presente un segno meno. |
 | AssumeNegative | 1 | L'intervallo di tempo rappresentato dalla stringa inptut viene interpretato come intervallo di tempo negativo sempre. |
 
 ## Vedi anche

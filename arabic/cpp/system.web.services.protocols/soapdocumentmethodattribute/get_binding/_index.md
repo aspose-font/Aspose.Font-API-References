@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding طريقة"
+title: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding"
 linktitle: "get_Binding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding طريقة. يحصل على الربط الذي تنفذ من أجله طريقة خدمة الويب XML عملية في C++."
+description: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding. يحصل على الربط الذي تنفذ من أجله طريقة خدمة الويب XML عملية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_binding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_bindi
 ## SoapDocumentMethodAttribute::get_Binding method
 
 
-يحصل على الربط الذي تنفّذ من خلاله طريقة خدمة الويب XML عملية.
+يحصل على الربط الذي تنفّذ منه طريقة خدمة الويب XML عملية.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding()

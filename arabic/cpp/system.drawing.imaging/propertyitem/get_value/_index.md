@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/propertyitem/get_value/
 ## PropertyItem::get_Value method
 
 
-يعيد قيمة الخاصية التي يمثلها الكائن الحالي بالبايت.
+يرجع قيمة الخاصية التي تمثلها الكائن الحالي بالبايت.
 
 ```cpp
 ArrayPtr<uint8_t> System::Drawing::Imaging::PropertyItem::get_Value() const

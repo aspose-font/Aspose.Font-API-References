@@ -1,16 +1,16 @@
 ---
-title: "System::Byte class"
+title: "System::Byte sınıfı"
 linktitle: "Byte"
-second_title: "Aspose.Font için C++"
-description: "System::Byte sınıfı. C++'ta işaretsiz 8-bit tam sayı ile çalışmak için yöntemler içerir."
+second_title: "Aspose.Font C++ için"
+description: "System::Byte sınıfı. C++'da işaretsiz 8-bit tam sayı ile çalışmak için yöntemler içerir."
 type: docs
-weight: 1100
+weight: 1300
 url: /tr/cpp/system/byte/
 ---
 ## Byte class
 
 
-İşaretsiz 8-bit tam sayı ile çalışmak için yöntemler içerir.
+İşaretsiz 8-bit tamsayıyla çalışmak için yöntemler içerir.
 
 ```cpp
 class Byte
@@ -20,17 +20,17 @@ class Byte
 
 | Yöntem | Açıklama |
 | --- | --- |
-| static [Parse](./parse/)(const String\&) | Belirtilen sayının dize temsilini içeren dizgeyi eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsilini içeren dizgeyi, sağlanan biçimlendirme bilgilerini kullanarak eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&) | Belirtilen, bir sayının dize temsilini içeren dizeyi eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen, bir sayının dize temsilini içeren dizeyi, sağlanan biçimlendirme bilgilerini kullanarak eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, std::nullptr_t) |  |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsilini içeren dizgeyi, sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Belirtilen, bir sayının dize temsilini içeren dizeyi, sağlanan biçimlendirme bilgileri ve sayı biçimi kullanarak eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, std::nullptr_t) |  |
-| static [TryParse](./tryparse/)(const String\&, uint8_t\&) | Belirtilen sayının dize temsilini içeren dizgeyi eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) | Belirtilen sayının dize temsilini içeren dizgeyi, sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
+| static [TryParse](./tryparse/)(const String\&, uint8_t\&) | Belirtilen, bir sayının dize temsilini içeren dizeyi eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) | Belirtilen, bir sayının dize temsilini içeren dizeyi, sağlanan biçimlendirme bilgileri ve sayı biçimi kullanarak eşdeğer 8-bit işaretsiz tam sayıya dönüştürür. |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&, uint8_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&, uint8_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, std::nullptr_t, uint8_t\&) |  |
@@ -38,8 +38,8 @@ class Byte
 
 | Alan | Açıklama |
 | --- | --- |
-| static constexpr [MaxValue](./maxvalue/) | Alınabilecek en büyük değer. |
-| static constexpr [MinValue](./minvalue/) | Alınabilecek en küçük değer. |
+| static constexpr [MaxValue](./maxvalue/) | Mümkün olan en büyük değer. |
+| static constexpr [MinValue](./minvalue/) | Mümkün olan en küçük değer. |
 ## Açıklamalar
 
 

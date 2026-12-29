@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::InsertBefore metodo"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNode::InsertBefore. Inserisce il nodo specificato immediatamente prima del nodo di riferimento specificato in C++."
+description: "System::Xml::XmlNode::InsertBefore metodo. Inserisce il nodo specificato immediatamente prima del nodo di riferimento specificato in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmlnode/insertbefore/

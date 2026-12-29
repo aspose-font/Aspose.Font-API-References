@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::DecoderFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::DecoderFallbackBuffer::Fallback метод"
+linktitle: "Откат"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::DecoderFallbackBuffer::Fallback. Реализует фактическую процедуру отката в C++."
+description: "System::Text::DecoderFallbackBuffer::Fallback метод. Реализует фактическую процедуру fallback в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/decoderfallbackbuffer/fallback/
@@ -20,11 +20,11 @@ virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> byt
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) байтов, включая тот, который декодер не может декодировать. |
-| индекс | int | Индекс байта, вызвавшего ошибку. |
+| index | int | [Index](../../../system/index/) байта, вызвавшего ошибку. |
 
 ### ReturnValue
 
-True, если буфер обрабатывает неизвестные байты, false, если игнорирует их.
+True если буфер обрабатывает неизвестные байты, false если игнорирует их.
 
 ## См. также
 

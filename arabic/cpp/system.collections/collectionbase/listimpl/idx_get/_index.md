@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/collectionbase/listimpl/idx_get/
 ## ListImpl::idx_get method
 
 
-يعيد العنصر عند الفهرس المحدد.
+يرجع العنصر عند الفهرس المحدد.
 
 ```cpp
 T System::Collections::CollectionBase<T>::ListImpl::idx_get(int32_t index)
@@ -19,7 +19,7 @@ T System::Collections::CollectionBase<T>::ListImpl::idx_get(int32_t index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | الفهرس الصفري للعنصر المراد الحصول عليه أو تعيينه. |
+| المؤشر | int32_t | الفهرس الصفري للعنصر المراد الحصول عليه أو تعيينه. |
 
 ### ReturnValue
 

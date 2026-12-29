@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendarPtr typedef"
 linktitle: "PersianCalendarPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::PersianCalendarPtr typedef. Tipo puntatore PersianCalendar in C++."
+description: "System::Globalization::PersianCalendarPtr typedef. Tipo di puntatore PersianCalendar in C++."
 type: docs
 weight: 5800
 url: /it/cpp/system.globalization/persiancalendarptr/

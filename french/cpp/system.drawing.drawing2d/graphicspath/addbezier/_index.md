@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBezier méthode"
+title: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddBezier"
 linktitle: "AddBezier"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBezier méthode. Ajoute la courbe cubique de Bézier spécifiée au chemin représenté par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddBezier. Ajoute la courbe de Bézier cubique spécifiée au chemin représenté par l'objet actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/addbezier/
@@ -22,7 +22,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const
 | pt1 | const Point\& | Le point de départ de la courbe à ajouter |
 | pt2 | const Point\& | Le premier point de contrôle de la courbe à ajouter |
 | pt3 | const Point\& | Le deuxième point de contrôle de la courbe à ajouter |
-| pt4 | const Point\& | Le point final de la courbe à ajouter |
+| pt4 | const Point\& | Le point d'arrivée de la courbe à ajouter |
 
 ## Voir aussi
 
@@ -45,7 +45,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, cons
 | pt1 | const PointF\& | Le point de départ de la courbe à ajouter |
 | pt2 | const PointF\& | Le premier point de contrôle de la courbe à ajouter |
 | pt3 | const PointF\& | Le deuxième point de contrôle de la courbe à ajouter |
-| pt4 | const PointF\& | Le point final de la courbe à ajouter |
+| pt4 | const PointF\& | Le point d'arrivée de la courbe à ajouter |
 
 ## Voir aussi
 
@@ -71,8 +71,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, flo
 | y2 | float | La coordonnée Y du premier point de contrôle de la courbe à ajouter |
 | x3 | float | La coordonnée X du deuxième point de contrôle de la courbe à ajouter |
 | y3 | float | La coordonnée Y du deuxième point de contrôle de la courbe à ajouter |
-| x4 | float | La coordonnée X du point final de la courbe à ajouter |
-| y4 | float | La coordonnée Y du point final de la courbe à ajouter |
+| x4 | float | La coordonnée X du point d'arrivée de la courbe à ajouter |
+| y4 | float | La coordonnée Y du point d'arrivée de la courbe à ajouter |
 
 ## Voir aussi
 
@@ -97,8 +97,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(int x1, int y1, int x2,
 | y2 | int | La coordonnée Y du premier point de contrôle de la courbe à ajouter |
 | x3 | int | La coordonnée X du deuxième point de contrôle de la courbe à ajouter |
 | y3 | int | La coordonnée Y du deuxième point de contrôle de la courbe à ajouter |
-| x4 | int | La coordonnée X du point final de la courbe à ajouter |
-| y4 | int | La coordonnée Y du point final de la courbe à ajouter |
+| x4 | int | La coordonnée X du point d'arrivée de la courbe à ajouter |
+| y4 | int | La coordonnée Y du point d'arrivée de la courbe à ajouter |
 
 ## Voir aussi
 

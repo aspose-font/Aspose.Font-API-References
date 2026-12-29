@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::LookupPrefix"
+title: "System::Xml::XmlWriter::LookupPrefix метод"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::LookupPrefix. При переопределении в производном классе возвращает ближайший префикс, определённый в текущей области пространства имён для указанного URI пространства имён, в C++."
+description: "System::Xml::XmlWriter::LookupPrefix метод. При переопределении в производном классе возвращает ближайший префикс, определённый в текущей области видимости пространства имён для URI пространства имён в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml/xmlwriter/lookupprefix/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/lookupprefix/
 ## XmlWriter::LookupPrefix method
 
 
-При переопределении в производном классе, возвращает ближайший префикс, определённый в текущей области пространства имён для URI пространства имён.
+При переопределении в производном классе возвращает ближайший префикс, определённый в текущей области пространства имён для URI пространства имён.
 
 ```cpp
 virtual String System::Xml::XmlWriter::LookupPrefix(String ns)=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlWriter::LookupPrefix(String ns)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ns | String | URI пространства имён, префикс которого вы хотите найти. |
+| ns | Строка | URI пространства имён, префикс которого вы хотите найти. |
 
 ### ReturnValue
 

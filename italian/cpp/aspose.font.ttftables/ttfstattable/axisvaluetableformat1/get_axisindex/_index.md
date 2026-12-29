@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex metodo"
 linktitle: "get_AxisIndex"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex method. Ottiene l'indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex metodo. Restituisce l'indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat1/get_axisindex/

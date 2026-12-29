@@ -3,7 +3,7 @@ title: MacPlatformSpecificId
 second_title: Aspose.Font for Java API Reference
 description: Represents Macintosh platform PlatformSpecificId enumeration.
 type: docs
-weight: 140
+weight: 151
 url: /java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**

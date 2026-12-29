@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand12 طريقة"
 linktitle: "get_EncodedMustUnderstand12"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand12 طريقة. يحصل على قيمة الخاصية ''mustUnderstand'' عندما يتم استخدام نسخة SOAP 1.2 في C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand12 طريقة. يحصل على قيمة السمة ''mustUnderstand'' عندما يتم استخدام نسخة SOAP 1.2 في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services.protocols/soapheader/get_encodedmustunderstand12/
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand12
 
 ### ReturnValue
 
-قيمة الخاصية 'mustUnderstand' عندما يتم استخدام نسخة SOAP 1.2.
+قيمة سمة 'mustUnderstand' عندما يتم استخدام نسخة SOAP 1.2.
 
 ## انظر أيضًا
 

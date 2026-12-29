@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM Methode"
+title: "Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM-Methode"
 linktitle: "set_UnitsPerEM"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM Methode. Ermittelt den unterstrichenen UnitsPerEM‑Wert in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM-Methode. Gibt den Unterstreichungs‑UnitsPerEM‑Wert in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/aspose.font.type1/type1fontmetrics/set_unitsperem/

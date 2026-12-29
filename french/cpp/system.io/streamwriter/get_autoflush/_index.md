@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::get_AutoFlush méthode"
+title: "Méthode System::IO::StreamWriter::get_AutoFlush"
 linktitle: "get_AutoFlush"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamWriter::get_AutoFlush méthode. Retourne une valeur qui indique si le StreamWriter videra les données vers le flux sous-jacent chaque fois que la méthode StreamWriter::Write est appelée en C++."
+description: "Méthode System::IO::StreamWriter::get_AutoFlush. Retourne une valeur qui indique si le StreamWriter videra les données vers le flux sous-jacent chaque fois que la méthode StreamWriter::Write est appelée en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/streamwriter/get_autoflush/

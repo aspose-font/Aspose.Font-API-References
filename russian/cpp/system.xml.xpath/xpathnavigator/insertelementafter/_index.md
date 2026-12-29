@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::InsertElementAfter"
+title: "System::Xml::XPath::XPathNavigator::InsertElementAfter метод"
 linktitle: "InsertElementAfter"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::InsertElementAfter. Создаёт новый элемент‑сиблинг после текущего узла, используя указанные префикс пространства имён, локальное имя и URI пространства имён, со значением, указанным в C++."
+description: "System::Xml::XPath::XPathNavigator::InsertElementAfter метод. Создаёт новый соседний элемент после текущего узла, используя указанные префикс пространства имён, локальное имя и URI пространства имён, со значением, указанным в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.xml.xpath/xpathnavigator/insertelementafter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/insertelementafter/
 ## XPathNavigator::InsertElementAfter method
 
 
-Создаёт новый соседний элемент после текущего узла, используя указанные префикс пространства имён, локальное имя и URI пространства имён, с указанным значением.
+Создает новый соседний элемент после текущего узла, используя указанный префикс пространства имен, локальное имя и указанный URI пространства имен, со указанным значением.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertElementAfter(String prefix, String localName, String namespaceURI, String value)
@@ -19,10 +19,10 @@ virtual void System::Xml::XPath::XPathNavigator::InsertElementAfter(String prefi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | String | Префикс пространства имён нового дочернего элемента (если указан). |
-| localName | String | Локальное имя нового дочернего элемента (если указано). |
-| namespaceURI | String | URI пространства имён нового дочернего элемента (если указан). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
-| value | String | Значение нового дочернего элемента. Если передано [String::Empty](../../../system/string/empty/) или **nullptr**, создаётся пустой элемент. |
+| prefix | Строка | Префикс пространства имен нового дочернего элемента (если есть). |
+| localName | Строка | Локальное имя нового дочернего элемента (если есть). |
+| namespaceURI | String | URI пространства имен нового дочернего элемента (если есть). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
+| value | String | Значение нового дочернего элемента. Если переданы [String::Empty](../../../system/string/empty/) или **nullptr**, создаётся пустой элемент. |
 
 ## См. также
 

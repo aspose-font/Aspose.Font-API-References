@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::SynchronizationContext::Post"
+title: "System::Threading::SynchronizationContext::Post method"
 linktitle: "Post"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::SynchronizationContext::Post. تنفّذ callback بشكل غير متزامن في C++."
+description: "System::Threading::SynchronizationContext::Post method. ينفّذ callback بشكل غير متزامن في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/synchronizationcontext/post/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/synchronizationcontext/post/
 ## SynchronizationContext::Post method
 
 
-يشغل رد النداء بشكل غير متزامن.
+ينفذ رد النداء بشكل غير متزامن.
 
 ```cpp
 virtual void System::Threading::SynchronizationContext::Post(SendOrPostCallback d, SharedPtr<Object> state)
@@ -20,13 +20,12 @@ virtual void System::Threading::SynchronizationContext::Post(SendOrPostCallback 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | d | SendOrPostCallback | Callback للتنفيذ. |
-| state | SharedPtr\<Object\> | [Object](../../../system/object/) لتمريره كمعامل للـ callback. |
+| state | SharedPtr\<Object\> | [Object](../../../system/object/) لتمريره كمعامل callback. |
 
 ## انظر أيضًا
 
 * Typedef [SendOrPostCallback](../../sendorpostcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.common_fontmerger/fontcharactersmerger/secondaryfont/
 public abstract Font SecondaryFont { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * class [FontCharactersMerger](../)

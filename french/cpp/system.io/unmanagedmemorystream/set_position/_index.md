@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::UnmanagedMemoryStream::set_Position"
-linktitle: "définir_Position"
+title: "System::IO::UnmanagedMemoryStream::set_Position method"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::UnmanagedMemoryStream::set_Position. Définit la position du flux en C++."
+description: "System::IO::UnmanagedMemoryStream::set_Position method. Définit la position du flux en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.io/unmanagedmemorystream/set_position/

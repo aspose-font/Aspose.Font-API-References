@@ -20,7 +20,7 @@ System::Collections::Generic::BaseEnumerator<Container, Element>::BaseEnumerator
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | proprietario | const Object::ptr\& | Puntatore al contenitore proprietario. |
-| cont | Container\& | Riferimento all'implementazione reale del contenitore. |
+| cont | Contenitore\& | Riferimento all'implementazione reale del contenitore. |
 
 ## Vedi anche
 

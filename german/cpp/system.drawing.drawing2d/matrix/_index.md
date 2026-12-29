@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix Klasse"
+title: "System::Drawing::Drawing2D::Matrix class"
 linktitle: "Matrix"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix Klasse. Stellt eine 3×3‑Matrix dar, die Transformationsoperationen definiert. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Drawing::Drawing2D::Matrix‑Klasse. Stellt eine 3×3‑Matrix dar, die Transformationsoperationen definiert. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing.drawing2d/matrix/
@@ -29,13 +29,13 @@ class Matrix : public System::Object
 | [get_OffsetX](./get_offsetx/)() const | Gibt den X‑Translationswert der von dem aktuellen Objekt dargestellten Matrix zurück. |
 | [get_OffsetY](./get_offsety/)() const | Gibt den Y‑Translationswert der von dem aktuellen Objekt dargestellten Matrix zurück. |
 | [Invert](./invert/)() | Invertiert die von dem aktuellen Objekt dargestellte Matrix. |
-| [Matrix](./matrix/)() | Erstellt eine neue Instanz der [Matrix](./)‑Klasse, die eine Einheitsmatrix darstellt. |
-| [Matrix](./matrix/)(float, float, float, float, float, float) | Erstellt eine neue Instanz der [Matrix](./)‑Klasse und initialisiert sie mit den angegebenen Werten. |
-| [Matrix](./matrix/)(const Rectangle\&, const ArrayPtr\<Point\>\&) | Erstellt eine neue Instanz der [Matrix](./)‑Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punkte‑Array definiert ist. |
-| [Matrix](./matrix/)(const RectangleF\&, const ArrayPtr\<PointF\>\&) | Erstellt eine neue Instanz der [Matrix](./)‑Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punkte‑Array definiert ist. |
+| [Matrix](./matrix/)() | Erstellt eine neue Instanz der [Matrix](./)-Klasse, die eine Einheitsmatrix darstellt. |
+| [Matrix](./matrix/)(float, float, float, float, float, float) | Erstellt eine neue Instanz der [Matrix](./)-Klasse und initialisiert sie mit den angegebenen Werten. |
+| [Matrix](./matrix/)(const Rectangle\&, const ArrayPtr\<Point\>\&) | Erstellt eine neue Instanz der [Matrix](./)-Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punkt‑Array definiert ist. |
+| [Matrix](./matrix/)(const RectangleF\&, const ArrayPtr\<PointF\>\&) | Erstellt eine neue Instanz der [Matrix](./)-Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punkt‑Array definiert ist. |
 | [Multiply](./multiply/)(const SharedPtr\<Matrix\>\&) | Multipliziert die von dem aktuellen Objekt dargestellte Matrix mit der angegebenen Matrix. |
 | [Multiply](./multiply/)(const SharedPtr\<Matrix\>\&, MatrixOrder) | Multipliziert die von dem aktuellen Objekt dargestellte Matrix mit der angegebenen Matrix. |
-| [Reset](./reset/)() | Setzt die von dem aktuellen Objekt dargestellte Matrix zurück, sodass sie eine Einheitsmatrix wird. |
+| [Reset](./reset/)() | Setzt die von dem aktuellen Objekt dargestellte Matrix zurück, sodass sie zu einer Einheitsmatrix wird. |
 | [Rotate](./rotate/)(float) | Dreht die von dem aktuellen Objekt dargestellte Matrix im Uhrzeigersinn um den angegebenen Winkel. |
 | [Rotate](./rotate/)(float, MatrixOrder) | Dreht die von dem aktuellen Objekt dargestellte Matrix im Uhrzeigersinn um den Ursprung herum um den angegebenen Winkel. |
 | [RotateAt](./rotateat/)(float, const PointF\&) | Dreht die von dem aktuellen Objekt dargestellte Matrix im Uhrzeigersinn um den angegebenen Punkt herum um den angegebenen Winkel. |
@@ -48,14 +48,14 @@ class Matrix : public System::Object
 | [TransformPoints](./transformpoints/)(const System::Details::ArrayView\<Point\>\&) | Wendet die durch die von dem aktuellen Objekt dargestellte Matrix definierte geometrische Transformation auf die angegebenen Punkte an. |
 | [TransformPoints](./transformpoints/)(const ArrayPtr\<PointF\>\&) | Wendet die durch die von dem aktuellen Objekt dargestellte Matrix definierte geometrische Transformation auf die angegebenen Punkte an. |
 | [TransformPoints](./transformpoints/)(const System::Details::ArrayView\<PointF\>\&) | Wendet die durch die von dem aktuellen Objekt dargestellte Matrix definierte geometrische Transformation auf die angegebenen Punkte an. |
-| [TransformVectors](./transformvectors/)(const ArrayPtr\<Point\>\&) | Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
-| [TransformVectors](./transformvectors/)(const System::Details::ArrayView\<Point\>\&) | Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
-| [TransformVectors](./transformvectors/)(const ArrayPtr\<PointF\>\&) | Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
-| [TransformVectors](./transformvectors/)(const System::Details::ArrayView\<PointF\>\&) | Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
-| [Translate](./translate/)(float, float) | Wendet den angegebenen Translationsvektor auf die durch das aktuelle Objekt dargestellte Matrix an. |
-| [Translate](./translate/)(float, float, MatrixOrder) | Wendet den angegebenen Translationsvektor auf die durch das aktuelle Objekt dargestellte Matrix an. |
-| [VectorTransformPoints](./vectortransformpoints/)(const ArrayPtr\<Point\>\&) | Multipliziert jeden Vektor in einem Array mit der durch das aktuelle Objekt dargestellten Matrix. |
-| [VectorTransformPoints](./vectortransformpoints/)(const System::Details::ArrayView\<Point\>\&) | Multipliziert jeden Vektor in einem Array mit der durch das aktuelle Objekt dargestellten Matrix. |
+| [TransformVectors](./transformvectors/)(const ArrayPtr\<Point\>\&) | Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
+| [TransformVectors](./transformvectors/)(const System::Details::ArrayView\<Point\>\&) | Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
+| [TransformVectors](./transformvectors/)(const ArrayPtr\<PointF\>\&) | Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
+| [TransformVectors](./transformvectors/)(const System::Details::ArrayView\<PointF\>\&) | Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an. |
+| [Translate](./translate/)(float, float) | Wendet den angegebenen Translationsvektor auf die von dem aktuellen Objekt dargestellte Matrix an. |
+| [Translate](./translate/)(float, float, MatrixOrder) | Wendet den angegebenen Translationsvektor auf die von dem aktuellen Objekt dargestellte Matrix an. |
+| [VectorTransformPoints](./vectortransformpoints/)(const ArrayPtr\<Point\>\&) | Multipliziert jeden Vektor in einem Array mit der von dem aktuellen Objekt dargestellten Matrix. |
+| [VectorTransformPoints](./vectortransformpoints/)(const System::Details::ArrayView\<Point\>\&) | Multipliziert jeden Vektor in einem Array mit der von dem aktuellen Objekt dargestellten Matrix. |
 | virtual [~Matrix](./~matrix/)() | Destruktor. |
 ## Siehe auch
 

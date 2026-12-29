@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::Namespace поле"
 linktitle: "Пространство имён"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::Namespace поле. Пространство имён XML-схемы. Это поле является константой в C++."
+description: "System::Xml::Schema::XmlSchema::Namespace поле. Пространство имён XML‑схемы. Это поле является константой в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.xml.schema/xmlschema/namespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschema/namespace/
 ## Namespace field
 
 
-Пространство имён XML‑схемы. Это поле является константой.
+Пространство имён XML-схемы. Это поле является константой.
 
 ```cpp
 static const String System::Xml::Schema::XmlSchema::Namespace

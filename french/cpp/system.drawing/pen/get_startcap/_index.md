@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/get_startcap/
 ## Pen::get_StartCap method
 
 
-Renvoie une valeur qui indique l'extrémité de ligne de départ de l'objet [Pen](../) actuel.
+Renvoie une valeur qui indique le cap de ligne de départ de l'objet [Pen](../) actuel.
 
 ```cpp
 Drawing2D::LineCap System::Drawing::Pen::get_StartCap() const

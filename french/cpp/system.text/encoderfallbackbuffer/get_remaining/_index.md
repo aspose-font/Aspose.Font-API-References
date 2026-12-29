@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Text::EncoderFallbackBuffer::get_Remaining"
+title: "System::Text::EncoderFallbackBuffer::get_Remaining méthode"
 linktitle: "get_Remaining"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Text::EncoderFallbackBuffer::get_Remaining. Obtient le nombre restant de caractères à traiter en C++."
+description: "System::Text::EncoderFallbackBuffer::get_Remaining méthode. Obtient le nombre restant de caractères à traiter en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/encoderfallbackbuffer/get_remaining/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition method"
+title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition Methode"
 linktitle: "get_ContentDisposition"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition method. Erhält einen Wert des ''Content-Disposition''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition Methode. Gibt einen Wert des ''Content-Disposition''-Headers in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentdisposition/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentdisposition/
 ## HttpContentHeaders::get_ContentDisposition method
 
 
-Ruft einen Wert des 'Content-Disposition'-Headers ab.
+Liest den Wert des 'Content-Disposition'-Headers.
 
 ```cpp
 System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition()

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::CreateCustomTimeZone method"
+title: "System::TimeZoneInfo::CreateCustomTimeZone طريقة"
 linktitle: "CreateCustomTimeZone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::CreateCustomTimeZone. تنشئ منطقة زمنية مخصصة في C++."
+description: "System::TimeZoneInfo::CreateCustomTimeZone طريقة. ينشئ منطقة زمنية مخصصة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/timezoneinfo/createcustomtimezone/
@@ -19,9 +19,9 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | const String\& | معرّف المنطقة الزمنية. |
+| id | const String\& | معرف المنطقة الزمنية. |
 | base_utc_offset | TimeSpan | الفاصل الزمني بين الوقت القياسي للمنطقة الزمنية الحالية والوقت بتوقيت UTC. |
-| display_name | const String\& | الاسم المعروض. |
+| display_name | const String\& | اسم العرض. |
 | standard_display_name | const String\& | اسم الوقت القياسي. |
 
 ### ReturnValue
@@ -48,12 +48,12 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | const String\& | معرّف المنطقة الزمنية. |
+| id | const String\& | معرف المنطقة الزمنية. |
 | base_utc_offset | TimeSpan | الفاصل الزمني بين الوقت القياسي للمنطقة الزمنية الحالية والوقت بتوقيت UTC. |
-| display_name | const String\& | الاسم المعروض. |
+| display_name | const String\& | اسم العرض. |
 | standard_display_name | const String\& | اسم الوقت القياسي. |
 | daylight_display_name | const String\& | اسم التوقيت الصيفي. |
-| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) لقواعد التعديل. |
+| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) من قواعد التعديل. |
 
 ### ReturnValue
 
@@ -81,13 +81,13 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | const String\& | معرّف المنطقة الزمنية. |
+| id | const String\& | معرف المنطقة الزمنية. |
 | base_utc_offset | TimeSpan | الفاصل الزمني بين الوقت القياسي للمنطقة الزمنية الحالية والوقت بتوقيت UTC. |
-| display_name | const String\& | الاسم المعروض. |
+| display_name | const String\& | اسم العرض. |
 | standard_display_name | const String\& | اسم الوقت القياسي. |
 | daylight_display_name | const String\& | اسم التوقيت الصيفي. |
-| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) لقواعد التعديل. |
-| disable_daylight_saving_time | bool | صحيح لتجاهل أي معلومات توفير الوقت الصيفي موجودة في adjustment_rules. |
+| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) من قواعد التعديل. |
+| disable_daylight_saving_time | bool | صحيح لتجاهل أي معلومات عن التوقيت الصيفي موجودة في adjustment_rules. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::ClearCachedData method"
+title: "metodo System::TimeZoneInfo::ClearCachedData"
 linktitle: "ClearCachedData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TimeZoneInfo::ClearCachedData. Cancella i dati della zona oraria memorizzati nella cache in C++."
+description: "metodo System::TimeZoneInfo::ClearCachedData. Cancella i dati della cache del fuso orario in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/timezoneinfo/clearcacheddata/
@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/clearcacheddata/
 ## TimeZoneInfo::ClearCachedData method
 
 
-Cancella i dati del fuso orario memorizzati nella cache.
+Cancella i dati della cache del fuso orario.
 
 ```cpp
 static void System::TimeZoneInfo::ClearCachedData()

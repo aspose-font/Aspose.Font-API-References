@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWhitespace::WriteTo méthode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWhitespace::WriteTo method. Enregistre le nœud dans le XmlWriter spécifié en C++."
+description: "System::Xml::XmlWhitespace::WriteTo méthode. Enregistre le nœud dans le XmlWriter spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmlwhitespace/writeto/

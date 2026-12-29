@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Char::IsLower"
+title: "System::Char::IsLower metodo"
 linktitle: "IsLower"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::IsLower. Determina se il carattere specificato è classificato come lettera minuscola in C++."
+description: "System::Char::IsLower metodo. Determina se il carattere specificato è classificato come lettera minuscola in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/char/islower/
@@ -10,7 +10,7 @@ url: /it/cpp/system/char/islower/
 ## Char::IsLower(char_t) method
 
 
-Determina se il carattere specificato è classificato come lettera minuscola.
+Determina se il carattere specificato è classificato come una lettera minuscola.
 
 ```cpp
 static bool System::Char::IsLower(char_t c)
@@ -33,7 +33,7 @@ True se il carattere specificato è una lettera minuscola, altrimenti - false
 ## Char::IsLower(const char_t *, int) method
 
 
-Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come lettera minuscola.
+Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come una lettera minuscola.
 
 ```cpp
 static bool System::Char::IsLower(const char_t *str, int idx)
@@ -57,7 +57,7 @@ True se il carattere all'indice specificato è una lettera minuscola, altrimenti
 ## Char::IsLower(const String\&, int) method
 
 
-Determina se il carattere all'indice specificato nella stringa specificata è classificato come lettera minuscola.
+Determina se il carattere all'indice specificato nella stringa specificata è classificato come una lettera minuscola.
 
 ```cpp
 static bool System::Char::IsLower(const String &str, int idx)
@@ -66,7 +66,7 @@ static bool System::Char::IsLower(const String &str, int idx)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Una stringa |
+| str | const String\\& | Una stringa |
 | idx | int | Un indice basato su zero nella stringa specificata da testare |
 
 ### ReturnValue

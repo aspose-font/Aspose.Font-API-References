@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::FontFamily::GetLineSpacing"
 linktitle: "GetLineSpacing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::FontFamily::GetLineSpacing. تُرجع تباعد السطر لعائلة الخط التي يمثلها الكائن الحالي للنمط الخط المحدد في C++."
+description: "طريقة System::Drawing::FontFamily::GetLineSpacing. إرجاع تباعد السطر لعائلة الخط التي يمثلها الكائن الحالي للنمط الخط المحدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing/fontfamily/getlinespacing/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/fontfamily/getlinespacing/
 ## FontFamily::GetLineSpacing method
 
 
-يرجع تباعد الأسطر لعائلة الخطوط التي يمثلها الكائن الحالي للنمط الخط المحدد.
+يعيد تباعد السطر لعائلة الخط التي يمثلها الكائن الحالي للنمط الخط المحدد.
 
 ```cpp
 int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)
@@ -19,7 +19,7 @@ int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النمط | FontStyle | نمط الخط |
+| نمط | FontStyle | نمط الخط |
 
 ### ReturnValue
 

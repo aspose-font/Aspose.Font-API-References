@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap::ClaimPrefix"
+title: "System::Web::Services::Soap::ClaimPrefix حقل"
 linktitle: "ClaimPrefix"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap::ClaimPrefix. بادئة WS-I في C++."
+description: "System::Web::Services::Soap::ClaimPrefix حقل. البادئة WS-I في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services/soap/claimprefix/

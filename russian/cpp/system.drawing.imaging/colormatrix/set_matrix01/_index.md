@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix01 метод"
 linktitle: "set_Matrix01"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix01 метод. Устанавливает значение в 0‑й строке и 1‑м столбце в C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix01 метод. Устанавливает значение в 0‑й строке и 1‑й столбце в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.drawing.imaging/colormatrix/set_matrix01/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix01(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

@@ -1,7 +1,7 @@
 ---
 title: "System::Xml::Xsl::IXsltContextVariable::Evaluate yöntemi"
-linktitle: "Evaluate"
-second_title: "Aspose.Font için C++"
+linktitle: "Değerlendir"
+second_title: "Aspose.Font C++ için"
 description: "System::Xml::Xsl::IXsltContextVariable::Evaluate yöntemi. Değişkeni çalışma zamanında değerlendirir ve C++'ta değişkenin değerini temsil eden bir nesne döndürür."
 type: docs
 weight: 100
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextVariable::Evaluate(Share
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| xsltContext | SharedPtr\<XsltContext\> | Değişkenin yürütme bağlamını temsil eden bir [XsltContext](../../xsltcontext/) nesnesi. |
+| xsltContext | SharedPtr\<XsltContext\> | Değişkenin yürütme bağlamını temsil eden bir [XsltContext](../../xsltcontext/) |
 
 ### ReturnValue
 
-Değişkenin değerini temsil eden bir [Object](../../../system/object/) nesnesi. Olası dönüş tipleri arasında sayı, dize, [Boolean](../../../system/boolean/), belge parçacığı veya düğüm kümesi bulunur.
+Değişkenin değerini temsil eden bir [Object](../../../system/object/). Olası dönüş tipleri arasında sayı, metin, [Boolean](../../../system/boolean/), belge parçacığı veya düğüm kümesi bulunur.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Class [IXsltContextVariable](../)
 * Namespace [System::Xml::Xsl](../../)

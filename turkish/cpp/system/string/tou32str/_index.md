@@ -1,10 +1,10 @@
 ---
 title: "System::String::ToU32Str method"
 linktitle: "ToU32Str"
-second_title: "Aspose.Font için C++"
-description: "System::String::ToU32Str yöntemi. C++'ta dizeyi std::u32string'e dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::String::ToU32Str yöntemi. C++'da dizeyi std::u32string'e dönüştürür."
 type: docs
-weight: 5300
+weight: 5400
 url: /tr/cpp/system/string/tou32str/
 ---
 ## String::ToU32Str method

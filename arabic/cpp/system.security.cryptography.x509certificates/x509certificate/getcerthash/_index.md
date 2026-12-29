@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash طريقة"
+title: "طريقة GetCertHash في System::Security::Cryptography::X509Certificates::X509Certificate"
 linktitle: "GetCertHash"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash طريقة. يحصل على التجزئة للكائن الحالي كمصفوفة من البايتات في C++."
+description: "طريقة GetCertHash في System::Security::Cryptography::X509Certificates::X509Certificate. يحصل على التجزئة (hash) للكائن الحالي كمصفوفة من البايتات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getcerthash/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getce
 ## X509Certificate::GetCertHash() const method
 
 
-يحصل على التجزئة للكائن الحالي كمصفوفة بايت.
+يسترجع التجزئة للكائن الحالي كمصفوفة من البايتات.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash() const
@@ -30,7 +30,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 ## X509Certificate::GetCertHash(const HashAlgorithmName\&) const method
 
 
-يحصل على التجزئة للكائن الحالي كمصفوفة بايت.
+يسترجع التجزئة للكائن الحالي كمصفوفة من البايتات.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash(const HashAlgorithmName &hash_algorithm) const

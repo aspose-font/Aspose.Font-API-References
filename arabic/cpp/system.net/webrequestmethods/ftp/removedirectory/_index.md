@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::RemoveDirectory حقل"
 linktitle: "RemoveDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::RemoveDirectory حقل. تمثيل النص لسلسلة الطريقة ''RMD'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::RemoveDirectory حقل. التمثيل النصي للطريقة ''RMD'' لبروتوكول FTP في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/webrequestmethods/ftp/removedirectory/

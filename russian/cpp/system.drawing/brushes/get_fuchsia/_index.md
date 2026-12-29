@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Fuchsia метод"
+title: "Метод System::Drawing::Brushes::get_Fuchsia"
 linktitle: "get_Fuchsia"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Fuchsia метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFF00FF в C++."
+description: "Метод System::Drawing::Brushes::get_Fuchsia. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF00FF в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.drawing/brushes/get_fuchsia/

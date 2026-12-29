@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::Broadcast campo"
 linktitle: "Broadcast"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPAddress::Broadcast campo. L'indirizzo broadcast IPv4 in C++."
+description: "System::Net::IPAddress::Broadcast campo. L'indirizzo di broadcast IPv4 in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.net/ipaddress/broadcast/

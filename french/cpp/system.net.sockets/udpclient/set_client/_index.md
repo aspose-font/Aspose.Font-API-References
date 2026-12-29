@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Sockets::UdpClient::set_Client"
+title: "System::Net::Sockets::UdpClient::set_Client méthode"
 linktitle: "set_Client"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::UdpClient::set_Client method. Utilisé pour fournir le socket réseau sous-jacent en C++."
+description: "System::Net::Sockets::UdpClient::set_Client méthode. Utilisée pour fournir le socket réseau sous-jacent en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.sockets/udpclient/set_client/

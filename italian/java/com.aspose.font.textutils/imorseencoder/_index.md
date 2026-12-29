@@ -1,7 +1,7 @@
 ---
 title: "IMorseEncoder"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Dichiara la funzionalità di codificare il testo in codice Morse."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Dichiara la funzionalità per codificare il testo in codice Morse."
 type: docs
 weight: 14
 url: /it/java/com.aspose.font.textutils/imorseencoder/

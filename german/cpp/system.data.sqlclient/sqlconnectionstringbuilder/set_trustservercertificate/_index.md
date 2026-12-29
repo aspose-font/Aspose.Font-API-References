@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate Methode"
 linktitle: "set_TrustServerCertificate"
 second_title: "Aspose.Font für C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate method. Bestimmt, ob die Verbindung mithilfe eines vertrauenswürdigen Serverzertifikats in C++ geschützt ist."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate Methode. Bestimmt, ob die Verbindung in C++ mithilfe eines vertrauenswürdigen Serverzertifikats geschützt ist."
 type: docs
 weight: 1500
 url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercertificate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercer
 ## SqlConnectionStringBuilder::set_TrustServerCertificate method
 
 
-Bestimmt, ob die Verbindung mithilfe eines vertrauenswürdigen Serverzertifikats geschützt ist.
+Bestimmt, ob die Verbindung mittels vertrauenswürdigem Serverzertifikat geschützt ist.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate(bool value)

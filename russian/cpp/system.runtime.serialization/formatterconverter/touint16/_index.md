@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Runtime::Serialization::FormatterConverter::ToUInt16"
+title: "System::Runtime::Serialization::FormatterConverter::ToUInt16 метод"
 linktitle: "ToUInt16"
 second_title: "Aspose.Font для C++"
 description: "System::Runtime::Serialization::FormatterConverter::ToUInt16 метод. Преобразует значение в uint16_t в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/touint16/
 ## FormatterConverter::ToUInt16 method
 
 
-Преобразует значение в uint16_t.
+Преобразует значение в тип uint16_t.
 
 ```cpp
 uint16_t System::Runtime::Serialization::FormatterConverter::ToUInt16(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ uint16_t System::Runtime::Serialization::FormatterConverter::ToUInt16(System::Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ uint16_t System::Runtime::Serialization::FormatterConverter::ToUInt16(System::Sh
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

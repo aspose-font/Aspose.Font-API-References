@@ -1,10 +1,10 @@
 ---
-title: "Classe System::ObjectType"
+title: "classe System::ObjectType"
 linktitle: "ObjectType"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::ObjectType. Fournit des méthodes statiques qui implémentent les getters de type d'objet. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit en C++."
+description: "Classe System::ObjectType. Fournit des méthodes statiques qui implémentent les getters de type d'objet. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui‑ci par quelque moyen que ce soit en C++."
 type: docs
-weight: 5000
+weight: 5600
 url: /fr/cpp/system/objecttype/
 ---
 ## ObjectType class
@@ -31,13 +31,13 @@ class ObjectType
 | static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Nullable](../nullable/). |
 | static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour MutlicastDelegate. |
 | static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour les structures et les pointeurs. |
-| static [GetType](./gettype/)(const String\&) | Implémente la traduction de typeof(). Surcharge pour le type string. |
-| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour uint8_t. |
-| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour uint8_t. |
-| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour uint8_t. |
-| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour uint8_t. |
-| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour uint8_t. |
-| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour uint8_t. |
+| static [GetType](./gettype/)(const String\&) | Implémente la traduction de typeof(). Surcharge pour le type chaîne. |
+| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Void](../void/). |
+| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Void](../void/). |
+| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Void](../void/). |
+| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Void](../void/). |
+| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Void](../void/). |
+| static [GetType](./gettype/)() | Implémente la traduction de typeof(). Surcharge pour [Void](../void/). |
 ## Voir aussi
 
 * Namespace [System](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrappingMode énum"
+title: "Énumération System::IO::STDIOStreamWrappingMode"
 linktitle: "STDIOStreamWrappingMode"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::STDIOStreamWrappingMode énum. Spécifie le mode des opérations d'E/S que les wrappers effectueront sur les flux de type std::iostream en C++."
+description: "Énumération System::IO::STDIOStreamWrappingMode. Spécifie le mode des opérations d'E/S que les wrappers effectueront sur des flux de type std::iostream en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.io/stdiostreamwrappingmode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stdiostreamwrappingmode/
 ## STDIOStreamWrappingMode enum
 
 
-Spécifie le mode des opérations d'E/S que les wrappers exécuteront sur des flux de type std::iostream.
+Spécifie le mode des opérations d'E/S que les wrappers exécuteront sur les flux de type std::iostreams.
 
 ```cpp
 enum class STDIOStreamWrappingMode

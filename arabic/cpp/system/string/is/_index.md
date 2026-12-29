@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::String::Is"
-linktitle: "هو"
+title: "System::String::Is طريقة"
+linktitle: "هل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Is. تتحقق مما إذا كان كائن السلسلة من النوع المحدد بواسطة TypeInfo الممررة في C++."
+description: "System::String::Is طريقة. يتحقق مما إذا كان كائن السلسلة من النوع المحدد بواسطة TypeInfo الممررة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/string/is/
@@ -23,7 +23,7 @@ bool System::String::Is(const System::TypeInfo &target) const
 
 ### ReturnValue
 
-صحيح إذا كان الهدف هو [TypeInfo](../../typeinfo/) من فئة [String](../)، وإلا خطأ.
+صحيح إذا كان الهدف هو [TypeInfo](../../typeinfo/) من فئة [String](../)، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

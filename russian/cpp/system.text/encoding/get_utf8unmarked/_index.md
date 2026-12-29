@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_utf8unmarked/
 ## Encoding::get_UTF8Unmarked method
 
 
-Только внутреннее, используется библиотеками классов: немаркированное и без проверки ввода.
+Только внутреннее, для использования библиотеками классов: без маркировки и без проверки ввода.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_UTF8Unmarked()

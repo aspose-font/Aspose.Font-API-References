@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern metodu"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern yöntemi"
 linktitle: "get_CurrencyPositivePattern"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern metodu. C++'de para birimi pozitif desenini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern yöntemi. C++'ta para birimi pozitif desenini alır."
 type: docs
 weight: 800
 url: /tr/cpp/system.globalization/numberformatinfo/get_currencypositivepattern/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern() const
 
 ### ReturnValue
 
-Desenin dizideki indeksi {"$n", "n$", "$ n", "n $"}, burada "n" sayı ve "$" para birimi simgesidir.
+[Index](../../../system/index/) of the pattern in array {"$n", "n$", "$ n", "n $"}, where "n" is number and "$" is currency symbol.
 
 ## Ayrıca Bakınız
 

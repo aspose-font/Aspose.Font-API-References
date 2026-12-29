@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt Methode"
 linktitle: "set_Encrypt"
 second_title: "Aspose.Font für C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt method. Schaltet die Verschlüsselung in C++ ein oder aus."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt Methode. Schaltet die Verschlüsselung in C++ ein oder aus."
 type: docs
 weight: 1100
 url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_encrypt/

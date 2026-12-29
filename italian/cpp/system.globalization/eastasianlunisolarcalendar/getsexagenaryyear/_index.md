@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/eastasianlunisolarcalendar/getsexagenaryyear/
 ## EastAsianLunisolarCalendar::GetSexagenaryYear method
 
 
-Restituisce l'anno nel ciclo sessagenario.
+Ottiene l'anno nel ciclo sessagenario.
 
 ```cpp
 virtual int System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear(DateTime time) const

@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_YearMonthPattern(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка формата. |
+| value | const String\& | Строка формата. |
 
 ## См. также
 

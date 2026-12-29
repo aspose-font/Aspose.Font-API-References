@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Ceiling Methode"
+title: "System::Decimal::Ceiling-Methode"
 linktitle: "Ceiling"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Ceiling Methode. Gibt den kleinsten ganzzahligen Wert zurück, der größer oder gleich dem angegebenen Wert in C++ ist."
+description: "System::Decimal::Ceiling-Methode. Gibt den kleinsten ganzzahligen Wert zurück, der größer als oder gleich dem angegebenen Wert in C++ ist."
 type: docs
 weight: 3300
 url: /de/cpp/system/decimal/ceiling/
@@ -23,11 +23,10 @@ static Decimal System::Decimal::Ceiling(const Decimal &d)
 
 ### ReturnValue
 
-Der kleinste ganzzahlige Wert, der größer oder gleich **d** ist
+Der kleinste ganzzahlige Wert, der größer als oder gleich **d** ist
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

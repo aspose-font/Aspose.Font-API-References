@@ -1,0 +1,26 @@
+---
+title: "Método System::Text::Json::Serialization::Metadata::JsonMetadataServices::get_JsonObjectConverter"
+linktitle: "get_JsonObjectConverter"
+second_title: "Aspose.Font para C++"
+description: "Cómo usar el método get_JsonObjectConverter de la clase System::Text::Json::Serialization::Metadata::JsonMetadataServices en C++."
+type: docs
+weight: 3000
+url: /es/cpp/system.text.json.serialization.metadata/jsonmetadataservices/get_jsonobjectconverter/
+---
+## JsonMetadataServices::get_JsonObjectConverter method
+
+
+
+
+```cpp
+static System::SharedPtr<JsonConverter<System::SharedPtr<Nodes::JsonObject>>> System::Text::Json::Serialization::Metadata::JsonMetadataServices::get_JsonObjectConverter()
+```
+
+## Ver también
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [JsonConverter](../../../system.text.json.serialization/jsonconverter/)
+* Class [JsonObject](../../../system.text.json.nodes/jsonobject/)
+* Class [JsonMetadataServices](../)
+* Namespace [System::Text::Json::Serialization::Metadata](../../)
+* Library [Aspose.Font for C++](../../../)

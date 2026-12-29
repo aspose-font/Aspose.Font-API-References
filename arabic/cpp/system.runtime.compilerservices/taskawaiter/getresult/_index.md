@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Runtime::CompilerServices::TaskAwaiter::GetResult"
+title: "System::Runtime::CompilerServices::TaskAwaiter::GetResult طريقة"
 linktitle: "GetResult"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetResult من الفئة System::Runtime::CompilerServices::TaskAwaiter في C++."
+description: "كيفية استخدام طريقة GetResult في فئة System::Runtime::CompilerServices::TaskAwaiter في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.runtime.compilerservices/taskawaiter/getresult/

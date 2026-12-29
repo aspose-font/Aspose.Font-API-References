@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteStartAttribute Methode"
+title: "System::Xml::XmlWriter::WriteStartAttribute‑Methode"
 linktitle: "WriteStartAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteStartAttribute Methode. Schreibt den Beginn eines Attributs mit dem angegebenen lokalen Namen in C++."
+description: "System::Xml::XmlWriter::WriteStartAttribute‑Methode. Schreibt den Beginn eines Attributs mit dem angegebenen lokalen Namen in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml/xmlwriter/writestartattribute/
@@ -60,9 +60,9 @@ virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Präfix | const String\& | Das Namespace-Präfix des Attributs. |
+| Präfix | const String\& | Das Namespace‑Präfix des Attributs. |
 | localName | const String\& | Der lokale Name des Attributs. |
-| ns | const String\& | Der Namespace-URI für das Attribut. |
+| ns | const String\& | Der Namespace‑URI für das Attribut. |
 
 ## Siehe auch
 

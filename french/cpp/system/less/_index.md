@@ -1,10 +1,10 @@
 ---
 title: "Méthode System::Less"
-linktitle: "Moins"
+linktitle: "Less"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Less. Implémente la traduction du motif relatif ''<'' en C++."
 type: docs
-weight: 24000
+weight: 25800
 url: /fr/cpp/system/less/
 ---
 ## System::Less method

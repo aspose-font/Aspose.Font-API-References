@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::GetRegionScans méthode"
 linktitle: "GetRegionScans"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Region::GetRegionScans méthode. Retourne un tableau de structures RectangleF qui approximent cette Region après l'application de la transformation matricielle spécifiée en C++."
+description: "System::Drawing::Region::GetRegionScans méthode. Retourne un tableau de structures RectangleF qui approximent cette Région après l'application de la transformation matricielle spécifiée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/region/getregionscans/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/region/getregionscans/
 ## Region::GetRegionScans method
 
 
-Retourne un tableau de structures [RectangleF](../../rectanglef/) qui approximent cette [Region](../) après l'application de la transformation matricielle spécifiée.
+Retourne un tableau de structures [RectangleF](../../rectanglef/) qui approximent ce [Region](../) après l'application de la transformation matricielle spécifiée.
 
 ```cpp
 ArrayPtr<RectangleF> System::Drawing::Region::GetRegionScans(const SharedPtr<Drawing2D::Matrix> &matrix) const

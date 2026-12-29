@@ -1,6 +1,6 @@
 ---
-title: "Metodo System::Globalization::CompareInfo::Equals"
-linktitle: "Uguali"
+title: "System::Globalization::CompareInfo::Equals method"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo Equals della classe System::Globalization::CompareInfo in C++."
 type: docs
@@ -19,7 +19,6 @@ bool System::Globalization::CompareInfo::Equals(SharedPtr<Object> other) overrid
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

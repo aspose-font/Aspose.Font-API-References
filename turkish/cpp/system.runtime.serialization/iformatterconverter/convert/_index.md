@@ -1,8 +1,8 @@
 ---
 title: "System::Runtime::Serialization::IFormatterConverter::Convert yöntemi"
-linktitle: "Convert"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::Serialization::IFormatterConverter::Convert yöntemi. C++'ta RTTI bilgisi."
+linktitle: "Dönüştür"
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::Serialization::IFormatterConverter::Convert yöntemi. C++'da RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.runtime.serialization/iformatterconverter/convert/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 | type | const TypeInfo\& | Değerin dönüştürüleceği [System::TypeInfo](../../../system/typeinfo/). |
 
 ### ReturnValue
@@ -32,7 +32,6 @@ Bir değeri verilen [System::TypeInfo](../../../system/typeinfo/) tipine dönü�
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -40,7 +39,7 @@ Bir değeri verilen [System::TypeInfo](../../../system/typeinfo/) tipine dönü�
 ## IFormatterConverter::Convert(System::SharedPtr\<Object\>, TypeCode) method
 
 
-Bir değeri verilen [System::TypeCode](../../../system/typecode/) tipine dönüştürür.
+Bir değeri verilen [System::TypeCode](../../../system/typecode/) koduna dönüştürür.
 
 ```cpp
 virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConverter::Convert(System::SharedPtr<Object> value, TypeCode typeCode)=0
@@ -49,7 +48,7 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
+| value | System::SharedPtr\<Object\> | Dönüştürülecek nesne. |
 | typeCode | TypeCode | Değerin dönüştürüleceği [System::TypeCode](../../../system/typecode/). |
 
 ### ReturnValue
@@ -59,7 +58,6 @@ Dönüştürülmüş değer.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

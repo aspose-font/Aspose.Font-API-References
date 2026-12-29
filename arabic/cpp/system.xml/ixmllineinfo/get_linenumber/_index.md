@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::IXmlLineInfo::get_LineNumber"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::IXmlLineInfo::get_LineNumber. تُعيد رقم السطر الحالي في C++."
+description: "طريقة System::Xml::IXmlLineInfo::get_LineNumber. تُرجع رقم السطر الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/ixmllineinfo/get_linenumber/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ixmllineinfo/get_linenumber/
 ## IXmlLineInfo::get_LineNumber method
 
 
-يعيد رقم السطر الحالي.
+يرجع رقم السطر الحالي.
 
 ```cpp
 virtual int32_t System::Xml::IXmlLineInfo::get_LineNumber()=0

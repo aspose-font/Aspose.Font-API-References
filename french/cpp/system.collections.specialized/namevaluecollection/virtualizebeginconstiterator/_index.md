@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::virtualizeBeginConstIterator méthode"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::virtualizeBeginConstIterator méthode. Récupère l'implémentation de l'itérateur const begin pour le conteneur actuel en C++."
+description: "System::Collections::Specialized::NameValueCollection::virtualizeBeginConstIterator méthode. Obtient l'implémentation de l'itérateur const begin pour le conteneur actuel en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.collections.specialized/namevaluecollection/virtualizebeginconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::String> * System::Collections::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

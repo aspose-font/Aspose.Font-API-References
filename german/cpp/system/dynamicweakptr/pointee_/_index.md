@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::Pointee_ typedef"
 linktitle: "Pointee_"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicWeakPtr::Pointee_ typedef. Gepointerter Typ in C++."
+description: "System::DynamicWeakPtr::Pointee_ typedef. Pointee-Typalias in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/dynamicweakptr/pointee_/
@@ -10,7 +10,7 @@ url: /de/cpp/system/dynamicweakptr/pointee_/
 ## Pointee_ typedef
 
 
-Typ, auf den gezeigt wird.
+Pointee-Typ-Alias.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::GetHashCode méthode"
+title: "Méthode System::Drawing::PointF::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::PointF::GetHashCode method. Renvoie un code de hachage pour l'objet actuel en C++."
+description: "Méthode System::Drawing::PointF::GetHashCode. Retourne un code de hachage pour l'objet actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing/pointf/gethashcode/

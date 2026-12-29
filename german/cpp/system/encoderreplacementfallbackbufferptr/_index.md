@@ -4,7 +4,7 @@ linktitle: "EncoderReplacementFallbackBufferPtr"
 second_title: "Aspose.Font für C++"
 description: "System::EncoderReplacementFallbackBufferPtr typedef. Ein Alias für einen Smart‑Pointer, der auf eine Instanz der Klasse System::Text::EncoderReplacementFallbackBuffer in C++ zeigt."
 type: docs
-weight: 10900
+weight: 12100
 url: /de/cpp/system/encoderreplacementfallbackbufferptr/
 ---
 ## EncoderReplacementFallbackBufferPtr typedef

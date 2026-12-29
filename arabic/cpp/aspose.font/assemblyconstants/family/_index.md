@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::AssemblyConstants::Family حقل"
-linktitle: "العائلة"
+title: "حقل Aspose::Font::AssemblyConstants::Family"
+linktitle: "Family"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل العائلة في فئة Aspose::Font::AssemblyConstants في C++."
+description: "كيفية استخدام حقل Family من الفئة Aspose::Font::AssemblyConstants في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/assemblyconstants/family/

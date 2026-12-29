@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::IsLeapDay"
+title: "System::Globalization::HebrewCalendar::IsLeapDay méthode"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::IsLeapDay. Vérifie si le jour est bissextile en C++."
+description: "System::Globalization::HebrewCalendar::IsLeapDay méthode. Vérifie si le jour est bissextile en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.globalization/hebrewcalendar/isleapday/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/hebrewcalendar/isleapday/
 ## HebrewCalendar::IsLeapDay(int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -35,7 +35,7 @@ Vrai si la date spécifiée est bissextile, faux sinon.
 ## HebrewCalendar::IsLeapDay(int, int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 bool System::Globalization::HebrewCalendar::IsLeapDay(int year, int month, int day, int era) const override

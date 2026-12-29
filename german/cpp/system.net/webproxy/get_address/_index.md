@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webproxy/get_address/
 ## WebProxy::get_Address method
 
 
-Ruft die Adresse des aktuellen Proxy‑Servers ab.
+Liefert die Adresse des aktuellen Proxy-Servers.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::WebProxy::get_Address()

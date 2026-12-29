@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::ObjectExt::CoalesceAssign"
+title: "System::ObjectExt::CoalesceAssign طريقة"
 linktitle: "CoalesceAssign"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ObjectExt::CoalesceAssign. تنفيذ ترجمة العامل ''??='' في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system/objectext/coalesceassign/
 ## ObjectExt::CoalesceAssign method
 
 
-تنفيذ ترجمة العامل '??='.
+تنفيذ ترجمة عامل '??='.
 
 ```cpp
 template<typename T0,typename T1> static T0 & System::ObjectExt::CoalesceAssign(T0 &value, T1 func)
@@ -20,16 +20,16 @@ template<typename T0,typename T1> static T0 & System::ObjectExt::CoalesceAssign(
 | معامل | الوصف |
 | --- | --- |
 | T0 | نوع قيمة الجانب الأيسر. |
-| T1 | نوع الدالة اللامية التي تغلف تعبير الجانب الأيمن. |
+| T1 | نوع الدالة اللامبادية التي تغلف تعبير الجانب الأيمن. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | T0\\& | قيمة الجانب الأيسر. |
-| دالة | T1 | تعبير RHS. |
+| القيمة | T0\& | قيمة الجانب الأيسر. |
+| func | T1 | تعبير الجانب الأيمن. |
 
 ### ReturnValue
 
-إذا لم تكن قيمة LHS فارغة (null)، تُرجع LHS، وإلا تحسب تعبير RHS وتُرجع النتيجة.
+إذا كانت قيمة LHS غير فارغة، تُرجع LHS، وإلا تحسب تعبير RHS وتُرجع النتيجة.
 
 ## انظر أيضًا
 

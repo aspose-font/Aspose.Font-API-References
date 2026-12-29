@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ICollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::CopyTo method. ينسخ جميع عناصر المجموعة إلى عناصر المصفوفة الموجودة في C++."
+description: "طريقة System::Collections::Generic::ICollection::CopyTo. ينسخ جميع عناصر المجموعة إلى عناصر مصفوفة موجودة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/icollection/copyto/
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::ICollection<T>::CopyTo(System::ArrayP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::ArrayPtr\<T\> | مصفوفة الوجهة. |
-| arrayIndex | int | فهرس بدء مصفوفة الوجهة. |
+| مصفوفة | System::ArrayPtr\<T\> | المصفوفة الوجهة. |
+| arrayIndex | int | فهرس بدء المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

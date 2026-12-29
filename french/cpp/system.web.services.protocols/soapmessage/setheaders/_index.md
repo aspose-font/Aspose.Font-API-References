@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::SetHeaders méthode"
 linktitle: "SetHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetHeaders méthode. Définit la collection des en-têtes SOAP en C++."
+description: "System::Web::Services::Protocols::SoapMessage::SetHeaders method. Définit la collection des en-têtes SOAP en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.web.services.protocols/soapmessage/setheaders/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetHeaders(System::SharedPtr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headers | System::SharedPtr\<SoapHeaderCollection\> | La collection des en-têtes SOAP à définir. |
+| en-têtes | System::SharedPtr\<SoapHeaderCollection\> | La collection des en-têtes SOAP à définir. |
 
 ## Voir aussi
 

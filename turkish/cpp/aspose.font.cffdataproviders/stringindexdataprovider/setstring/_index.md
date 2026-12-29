@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString metodu"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString yöntemi"
 linktitle: "SetString"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString metodu. Belirtilen dizindeki CFF String Index yapısına C++'ta dize ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString yöntemi. C++'ta belirtilen indeksde CFF String Index yapısına dize ayarlar."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
@@ -10,17 +10,17 @@ url: /tr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
 ## StringIndexDataProvider::SetString method
 
 
-Belirtilen dizindeki CFF String Index yapısına dizeyi ayarlar.
+Belirtilen indeksteki dizeyi CFF String Index yapısına ayarlar.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(System::String value, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(const System::String &value, int32_t index)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::String | Dize değeri |
-| indeks | int32_t | Dizenin indeksi, indeks CFF INDEX yapısındaki sıralı numara anlamına gelir, SID değildir |
+| value | const System::String\& | Dize değeri |
+| indeks | int32_t | Dizenin indeksi, indeks CFF INDEX yapısındaki sıra numarasını ifade eder, SID değildir. |
 
 ## Ayrıca Bakınız
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Text::ICUDecoder::Base typedef"
-linktitle: "Base"
+linktitle: "База"
 second_title: "Aspose.Font для C++"
 description: "System::Text::ICUDecoder::Base typedef. Базовый тип в C++."
 type: docs

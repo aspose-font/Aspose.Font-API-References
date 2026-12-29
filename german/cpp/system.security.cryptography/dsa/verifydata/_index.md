@@ -42,8 +42,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der zu hashenden Bytes. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der zu hashenden Bytes. |
 | Signatur | const ByteArrayPtr\& | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
 

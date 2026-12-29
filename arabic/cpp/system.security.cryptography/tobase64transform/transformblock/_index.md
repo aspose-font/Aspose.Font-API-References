@@ -21,9 +21,9 @@ int32_t System::Security::Cryptography::ToBase64Transform::TransformBlock(System
 | --- | --- | --- |
 | inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البيانات من. |
 | inputOffset | int32_t | إزاحة مخزن الإدخال. |
-| inputCount | int32_t | عدد البايتات للمعالجة. |
-| outputBuffer | System::ArrayPtr\<uint8_t\> | المخزن المؤقت للإخراج لنسخ البيانات إليه؛ nullptr لعدم النسخ. |
-| outputOffset | int32_t | إزاحة المخزن المؤقت للإخراج. |
+| inputCount | int32_t | عدد البايتات التي سيتم معالجتها. |
+| outputBuffer | System::ArrayPtr\<uint8_t\> | مخزن الإخراج لنسخ البيانات إليه؛ nullptr لعدم النسخ. |
+| outputOffset | int32_t | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 

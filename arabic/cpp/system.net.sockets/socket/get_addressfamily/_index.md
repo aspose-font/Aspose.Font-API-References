@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_AddressFamily طريقة"
+title: "طريقة System::Net::Sockets::Socket::get_AddressFamily"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::get_AddressFamily طريقة. تُرجع عائلة العناوين في C++."
+description: "طريقة System::Net::Sockets::Socket::get_AddressFamily. تُرجع عائلة العناوين في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.sockets/socket/get_addressfamily/
@@ -19,7 +19,7 @@ System::Net::Sockets::AddressFamily System::Net::Sockets::Socket::get_AddressFam
 
 ### ReturnValue
 
-عائلة العناوين.
+فئة العنوان.
 
 ## انظر أيضًا
 

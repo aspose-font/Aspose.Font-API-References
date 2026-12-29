@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::get_NamespaceURI"
+title: "System::Xml::XmlReader::get_NamespaceURI metodo"
 linktitle: "get_NamespaceURI"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::get_NamespaceURI. Quando sovrascritto in una classe derivata, restituisce l'URI dello spazio dei nomi (come definito nella specifica W3C Namespace) del nodo su cui il lettore è posizionato in C++."
+description: "System::Xml::XmlReader::get_NamespaceURI metodo. Quando sovrascritto in una classe derivata, ottiene l'URI dello spazio dei nomi (come definito nella specifica W3C Namespace) del nodo su cui è posizionato il lettore in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlreader/get_namespaceuri/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::get_NamespaceURI()=0
 
 ### ReturnValue
 
-L'URI di spazio dei nomi del nodo corrente; altrimenti una stringa vuota.
+L'URI dello spazio dei nomi del nodo corrente; altrimenti una stringa vuota.
 
 ## Vedi anche
 

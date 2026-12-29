@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Navy"
+title: "System::Drawing::Brushes::get_Navy طريقة"
 linktitle: "get_Navy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Navy. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF000080 في C++."
+description: "System::Drawing::Brushes::get_Navy طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF000080 في C++."
 type: docs
 weight: 9600
 url: /ar/cpp/system.drawing/brushes/get_navy/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_navy/
 ## Brushes::get_Navy method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF000080.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF000080.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Navy()

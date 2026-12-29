@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::Pens::get_LightYellow"
 linktitle: "get_LightYellow"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_LightYellow. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричном представлении, имеющим значение #FFFFFFE0 в C++."
+description: "Метод System::Drawing::Pens::get_LightYellow. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFFFFE0 в C++."
 type: docs
 weight: 7600
 url: /ru/cpp/system.drawing/pens/get_lightyellow/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_lightyellow/
 ## Pens::get_LightYellow method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричном представлении, имеющим значение #FFFFFFE0.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFFFFE0.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightYellow()

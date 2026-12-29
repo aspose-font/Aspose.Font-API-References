@@ -4,13 +4,13 @@ linktitle: "ListExt"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::ListExt класс. Обобщённый класс List, реализующий интерфейс IListWrapper в C++."
 type: docs
-weight: 3400
+weight: 3800
 url: /ru/cpp/system.collections.generic/listext/
 ---
 ## ListExt class
 
 
-Обобщённый класс [List](../list/) реализующий интерфейс [IListWrapper](../../system.collections/ilistwrapper/)
+универсальный класс [List](../list/), реализующий интерфейс [IListWrapper](../../system.collections/ilistwrapper/)
 
 ```cpp
 template<typename T>class ListExt : public System::Collections::Generic::List<T>,
@@ -22,12 +22,12 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | Метод | Описание |
 | --- | --- |
 | [CreateIListWrapper](./createilistwrapper/)() override | Информация RTTI. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | вспомогательный класс реализации [IListWrapper](../../system.collections/ilistwrapper/) для ссылочных типов. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | вспомогательный класс реализации [IListWrapper](../../system.collections/ilistwrapper/) для типов-значений. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | вспомогательный класс реализации [IListWrapper](../../system.collections/ilistwrapper/) для остальных типов. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Помощник реализации [IListWrapper](../../system.collections/ilistwrapper/) для ссылочных типов. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Помощник реализации [IListWrapper](../../system.collections/ilistwrapper/) для значимых типов. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Помощник реализации [IListWrapper](../../system.collections/ilistwrapper/) для остальных типов. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [BaseType](./basetype/) |  |
 | [BaseTypes](./basetypes/) |  |

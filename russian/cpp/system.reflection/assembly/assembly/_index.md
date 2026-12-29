@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::Assembly конструктор"
+title: "Конструктор System::Reflection::Assembly::Assembly"
 linktitle: "Assembly"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::Assembly конструктор. Конструктор в C++."
+description: "Конструктор System::Reflection::Assembly::Assembly. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.reflection/assembly/assembly/

@@ -2,7 +2,7 @@
 title: "طريقة System::Random::Next"
 linktitle: "التالي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Random::Next. تُرجع رقمًا عشوائيًا غير سالب أصغر من الحد الأقصى لقيمة int32 في C++."
+description: "طريقة System::Random::Next. تُرجع عددًا عشوائيًا غير سالب أصغر من الحد الأقصى int32 في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/random/next/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/random/next/
 ## Random::Next() method
 
 
-تُرجع عددًا عشوائيًا غير سالب أصغر من القيمة القصوى int32.
+يعيد رقمًا عشوائيًا غير سالب أقل من القيمة القصوى int32.
 
 ```cpp
 virtual int32_t System::Random::Next()
@@ -24,7 +24,7 @@ virtual int32_t System::Random::Next()
 ## Random::Next(int32_t) method
 
 
-تُرجع عددًا عشوائيًا غير سالب أصغر من الحد الأقصى المحدد.
+يعيد رقمًا عشوائيًا غير سالب أقل من الحد الأقصى المحدد.
 
 ```cpp
 virtual int32_t System::Random::Next(int32_t maxValue)
@@ -43,7 +43,7 @@ virtual int32_t System::Random::Next(int32_t maxValue)
 ## Random::Next(int32_t, int32_t) method
 
 
-تُرجع عددًا عشوائيًا ضمن النطاق المحدد.
+يعيد رقمًا عشوائيًا ضمن النطاق المحدد.
 
 ```cpp
 virtual int32_t System::Random::Next(int32_t minValue, int32_t maxValue)

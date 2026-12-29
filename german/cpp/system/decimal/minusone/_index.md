@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::MinusOne-Feld"
+title: "System::Decimal::MinusOne Feld"
 linktitle: "MinusOne"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::MinusOne-Feld. Stellt die Zahl -1 in C++ dar."
+description: "System::Decimal::MinusOne Feld. Stellt die Zahl -1 in C++ dar."
 type: docs
 weight: 6100
 url: /de/cpp/system/decimal/minusone/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders-Methode"
 linktitle: "get_PrivateHeaders"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders Methode. Gibt die Sammlung von Feldnamen in der ''private''-Direktive im ''Cache-Control''-Header in C++ zurück."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders method. Ruft die Sammlung von Feldnamen in der ''private''-Direktive im ''Cache-Control''-Header in C++ ab."
 type: docs
 weight: 1500
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_privateheaders/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_privateheaders/
 ## CacheControlHeaderValue::get_PrivateHeaders method
 
 
-Ermittelt die Sammlung von Feldnamen in der 'private'-Direktive im 'Cache-Control'-Header.
+Ermittelt die Sammlung von Feldnamen in der 'private'-Direktive des 'Cache-Control'-Headers.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders()

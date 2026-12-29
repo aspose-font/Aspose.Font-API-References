@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_Block(XmlSchemaDerivationMet
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaDerivationMethod | Значение для установки. |
+| value | XmlSchemaDerivationMethod | Значение для установки. |
 
 ## См. также
 

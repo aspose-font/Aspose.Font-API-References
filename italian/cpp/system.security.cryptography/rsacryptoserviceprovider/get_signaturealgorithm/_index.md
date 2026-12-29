@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm metodo"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm method"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm metodo. Ottiene l'algoritmo di firma associato all'oggetto CSP in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm method. Ottiene l'algoritmo di firma associato all'oggetto CSP in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/get_signaturealgorithm/

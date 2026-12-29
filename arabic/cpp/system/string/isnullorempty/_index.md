@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/isnullorempty/
 ## String::IsNullOrEmpty() const method
 
 
-يتحقق مما إذا كانت السلسلة فارغة أو تُعتبر null.
+يتحقق مما إذا كانت السلسلة فارغة أو تُعَدّ null.
 
 ```cpp
 bool System::String::IsNullOrEmpty() const
@@ -29,7 +29,7 @@ bool System::String::IsNullOrEmpty() const
 ## String::IsNullOrEmpty(const String\&) method
 
 
-يتحقق مما إذا كانت السلسلة الممررة null أو فارغة.
+يتحقق مما إذا كانت السلسلة المُمرَّرة null أو فارغة.
 
 ```cpp
 static bool System::String::IsNullOrEmpty(const String &str)
@@ -46,7 +46,6 @@ static bool System::String::IsNullOrEmpty(const String &str)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

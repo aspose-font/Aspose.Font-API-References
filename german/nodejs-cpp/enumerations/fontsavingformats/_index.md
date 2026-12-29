@@ -19,7 +19,7 @@ public enum FontSavingFormats
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | TTF | `0` | TTF (TrueType) Font-Format. |
-| WOFF | `1` | WOFF(Web Open Font Format). |
+| WOFF | `1` | WOFF (Web Open Font Format). |
 | WOFF2 | `2` | WOFF-Dateiformat 2.0 |
-| SVG | `3` | SVG(Scalable Vector Graphics) Font-Format |
+| SVG | `3` | SVG (Scalable Vector Graphics) Font-Format |
 | OTF | `4` | OTF (OpenType) Font-Format |

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::Blend constructor"
+title: "System::Drawing::Drawing2D::Blend::Blend costruttore"
 linktitle: "Blend"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Blend::Blend constructor. Crea una nuova istanza della classe Blend in C++."
+description: "System::Drawing::Drawing2D::Blend::Blend costruttore. Costruisce una nuova istanza della classe Blend in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.drawing2d/blend/blend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/blend/blend/
 ## Blend::Blend() constructor
 
 
-Crea una nuova istanza della classe [Blend](../).
+Costruisce una nuova istanza della classe [Blend](../).
 
 ```cpp
 System::Drawing::Drawing2D::Blend::Blend()
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::Blend::Blend()
 ## Blend::Blend(int) constructor
 
 
-Crea una nuova istanza della classe [Blend](../).
+Costruisce una nuova istanza della classe [Blend](../).
 
 ```cpp
 System::Drawing::Drawing2D::Blend::Blend(int count)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::QueueUserWorkItem-Methode"
+title: "System::Threading::ThreadPool::QueueUserWorkItem Methode"
 linktitle: "QueueUserWorkItem"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPool::QueueUserWorkItem-Methode. Fügt ein Arbeitselement in die Warteschlange ein, das einen Callback ohne Parameter in C++ verwendet."
+description: "System::Threading::ThreadPool::QueueUserWorkItem Methode. Fügt ein Arbeitselement in die Warteschlange ein, das mit einem Rückruf ohne Parameter in C++ bereitgestellt wird."
 type: docs
 weight: 600
 url: /de/cpp/system.threading/threadpool/queueuserworkitem/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/threadpool/queueuserworkitem/
 ## ThreadPool::QueueUserWorkItem(WaitCallback) method
 
 
-Legt ein Arbeitselement in die Warteschlange, das mit einem Callback ohne Parameter vorhanden ist.
+Legt ein Arbeitselement in die Warteschlange, das mit einem Rückruf ohne Parameter vorhanden ist.
 
 ```cpp
 static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callback)
@@ -19,7 +19,7 @@ static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callba
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | WaitCallback | Callback-Funktion, die als Job verwendet wird. |
+| Callback | WaitCallback | Rückruffunktion, die als Job verwendet wird. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ Gibt immer true zurück.
 ## ThreadPool::QueueUserWorkItem(WaitCallback, const System::SharedPtr\<System::Object\>\&) method
 
 
-Legt ein Arbeitselement in die Warteschlange, das mit einem Callback ohne Parameter vorhanden ist.
+Legt ein Arbeitselement in die Warteschlange, das mit einem Rückruf ohne Parameter vorhanden ist.
 
 ```cpp
 static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callback, const System::SharedPtr<System::Object> &state)
@@ -43,8 +43,8 @@ static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callba
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | WaitCallback | Callback-Funktion, die als Job verwendet wird. |
-| Zustand | const System::SharedPtr\<System::Object\>\& | Parameter der Job-Funktion. |
+| Callback | WaitCallback | Rückruffunktion, die als Job verwendet wird. |
+| Zustand | const System::SharedPtr\<System::Object\>\& | Jobfunktionsparameter. |
 
 ### ReturnValue
 

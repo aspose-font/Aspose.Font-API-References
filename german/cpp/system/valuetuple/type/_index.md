@@ -1,16 +1,16 @@
 ---
-title: "Methode System::ValueTuple::Type"
+title: "System::ValueTuple::Type Methode"
 linktitle: "Typ"
 second_title: "Aspose.Font für C++"
-description: "System::ValueTuple::Type-Methode. Gibt eine Referenz auf das TypeInfo-Objekt zurück, das die Typinformationen der Klasse ValueTuple in C++ darstellt."
+description: "System::ValueTuple::Type Methode. Gibt eine Referenz auf das TypeInfo-Objekt zurück, das die Typinformationen der ValueTuple-Klasse in C++ darstellt."
 type: docs
-weight: 1000
+weight: 1400
 url: /de/cpp/system/valuetuple/type/
 ---
 ## ValueTuple::Type method
 
 
-Gibt eine Referenz auf das [TypeInfo](../../typeinfo/)-Objekt zurück, das die Typinformationen der Klasse [ValueTuple](../) darstellt.
+Gibt eine Referenz auf das [TypeInfo](../../typeinfo/)-Objekt zurück, das die Typinformationen der [ValueTuple](../)-Klasse darstellt.
 
 ```cpp
 static const TypeInfo & System::ValueTuple<Args>::Type()

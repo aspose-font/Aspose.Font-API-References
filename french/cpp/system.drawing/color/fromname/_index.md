@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::FromName"
-linktitle: "DepuisNom"
+title: "System::Drawing::Color::FromName méthode"
+linktitle: "FromName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::FromName. Construit une instance de la classe Color qui représente une couleur avec le nom spécifié en C++."
+description: "System::Drawing::Color::FromName méthode. Construit une instance de la classe Color qui représente une couleur avec le nom spécifié en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing/color/fromname/
@@ -27,7 +27,6 @@ Une instance de la classe [Color](../) qui représente une couleur nommée **nam
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [String](../../../system/string/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

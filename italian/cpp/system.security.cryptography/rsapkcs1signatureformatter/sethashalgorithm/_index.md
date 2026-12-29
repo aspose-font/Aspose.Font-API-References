@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHashAlgorithm"
+title: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHashAlgorithm method"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHashAlgorithm. Imposta l'algoritmo di hash da usare in C++."
+description: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHashAlgorithm method. Imposta l'algoritmo hash da usare in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/rsapkcs1signatureformatter/sethashalgorithm/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHash
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strName | System::String | Nome dell'algoritmo di hash. Deve essere "SHA1", "SHA256", "SHA384" o "SHA512". |
+| strName | System::String | Nome dell'algoritmo hash. Deve essere "SHA1", "SHA256", "SHA384" o "SHA512". |
 
 ## Vedi anche
 

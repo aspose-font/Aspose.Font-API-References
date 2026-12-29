@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainfo/get_validity/
 ## XmlSchemaInfo::get_Validity method
 
 
-Gibt den [XmlSchemaValidity](../../xmlschemavalidity/) Wert dieses validierten XML-Knotens zurück.
+Gibt den [XmlSchemaValidity](../../xmlschemavalidity/)-Wert dieses validierten XML-Knotens zurück.
 
 ```cpp
 XmlSchemaValidity System::Xml::Schema::XmlSchemaInfo::get_Validity() override

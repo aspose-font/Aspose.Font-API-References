@@ -1,16 +1,16 @@
 ---
 title: "System::Array::Remove method"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Remove method. Не поддерживается, поскольку массив, представленный текущим объектом, является только для чтения в C++."
+description: "System::Array::Remove method. Не поддерживается, потому что массив, представленный текущим объектом, является только для чтения в C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /ru/cpp/system/array/remove/
 ---
 ## Array::Remove method
 
 
-Не поддерживается, поскольку массив, представляемый текущим объектом, доступен только для чтения.
+Не поддерживается, потому что массив, представляемый текущим объектом, только для чтения.
 
 ```cpp
 virtual bool System::Array<T>::Remove(const T &) override

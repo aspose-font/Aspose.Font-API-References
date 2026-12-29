@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Capture::get_Length méthode"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::RegularExpressions::Capture::get_Length. Obtient la longueur de la sous-chaîne capturée en C++."
+description: "System::Text::RegularExpressions::Capture::get_Length méthode. Obtient la longueur de la sous-chaîne capturée en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text.regularexpressions/capture/get_length/

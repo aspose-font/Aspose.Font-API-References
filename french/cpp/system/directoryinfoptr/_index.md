@@ -1,10 +1,10 @@
 ---
-title: "System::DirectoryInfoPtr typedef"
+title: "typedef System::DirectoryInfoPtr"
 linktitle: "DirectoryInfoPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::DirectoryInfoPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::DirectoryInfo en C++."
+description: "typedef System::DirectoryInfoPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::DirectoryInfo en C++."
 type: docs
-weight: 10500
+weight: 11700
 url: /fr/cpp/system/directoryinfoptr/
 ---
 ## DirectoryInfoPtr typedef

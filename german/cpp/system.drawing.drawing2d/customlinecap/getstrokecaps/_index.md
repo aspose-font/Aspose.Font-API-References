@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps Methode"
+title: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps-Methode"
 linktitle: "GetStrokeCaps"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps Methode. Ruft die Start- und End-Linienenden des benutzerdefinierten Endes ab, das durch das aktuelle Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps-Methode. Ruft die Start- und Endlinienenden des benutzerdefinierten Endes ab, das durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing.drawing2d/customlinecap/getstrokecaps/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/customlinecap/getstrokecaps/
 ## CustomLineCap::GetStrokeCaps method
 
 
-Ermittelt die Anfangs- und Endlinienabschlüsse des durch das aktuelle Objekt dargestellten benutzerdefinierten Abschlusses.
+Liefert die Start- und Endlinienkappen der vom aktuellen Objekt dargestellten benutzerdefinierten Kappe.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps(LineCap &startCap, LineCap &endCap)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps(LineCap &startCap,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| startCap | LineCap\& | Das Ausgabeargument; enthält den Start-Cap |
-| endCap | LineCap\& | Das Ausgabeargument; enthält den End-Cap |
+| startCap | LineCap\& | Das Ausgabeargument; enthält den Startkap |
+| endCap | LineCap\& | Das Ausgabeargument; enthält den Endkap |
 
 ## Siehe auch
 

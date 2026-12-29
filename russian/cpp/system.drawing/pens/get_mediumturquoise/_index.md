@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MediumTurquoise метод"
+title: "System::Drawing::Pens::get_MediumTurquoise method"
 linktitle: "get_MediumTurquoise"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_MediumTurquoise метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF48D1CC в C++."
+description: "System::Drawing::Pens::get_MediumTurquoise method. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF48D1CC в C++."
 type: docs
 weight: 8900
 url: /ru/cpp/system.drawing/pens/get_mediumturquoise/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_mediumturquoise/
 ## Pens::get_MediumTurquoise method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF48D1CC.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF48D1CC.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumTurquoise()

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkSalmon метод"
 linktitle: "get_DarkSalmon"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DarkSalmon метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFE9967A в C++."
+description: "System::Drawing::Brushes::get_DarkSalmon метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFE9967A, в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.drawing/brushes/get_darksalmon/

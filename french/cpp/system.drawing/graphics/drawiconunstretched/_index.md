@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::DrawIconUnstretched"
+title: "méthode System::Drawing::Graphics::DrawIconUnstretched"
 linktitle: "DrawIconUnstretched"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::DrawIconUnstretched. NON IMPLEMENTÉE en C++."
+description: "méthode System::Drawing::Graphics::DrawIconUnstretched. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.drawing/graphics/drawiconunstretched/

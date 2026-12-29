@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Security::Cryptography::CspParameters::CspParameters"
+title: "System::Security::Cryptography::CspParameters::CspParameters constructor"
 linktitle: "CspParameters"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Security::Cryptography::CspParameters::CspParameters. Costruttore in C++."
+description: "System::Security::Cryptography::CspParameters::CspParameters constructor. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/cspparameters/cspparameters/

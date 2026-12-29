@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::KoreanLunisolarCalendar::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Globalization::KoreanLunisolarCalendar::Clone метод. Информация RTTI в C++."
 type: docs
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Globalization::KoreanLunisolarCalendar::Clone() overri
 ## Примечания
 
 
-Создаёт копию текущего объекта и возвращает shared pointer на него.
+Создаёт копию текущего объекта и возвращает shared pointer на неё.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

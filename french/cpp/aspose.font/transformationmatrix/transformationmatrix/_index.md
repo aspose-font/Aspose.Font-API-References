@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::TransformationMatrix constructeur"
 linktitle: "TransformationMatrix"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TransformationMatrix::TransformationMatrix constructeur. Crée une matrice de transformation standard 1 à 1 : [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] en C++."
+description: "Aspose::Font::TransformationMatrix::TransformationMatrix constructeur. Crée une matrice de transformation standard 1 à 1 : [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/transformationmatrix/transformationmatrix/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/transformationmatrix/
 ## TransformationMatrix::TransformationMatrix() constructor
 
 
-Crée une matrice de transformation standard 1 à 1 : [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0].
+Crée une matrice de transformation standard 1 à 1 : [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0].
 
 ```cpp
 Aspose::Font::TransformationMatrix::TransformationMatrix()
@@ -24,7 +24,7 @@ Aspose::Font::TransformationMatrix::TransformationMatrix()
 ## TransformationMatrix::TransformationMatrix(const System::ArrayPtr\<double\>\&) constructor
 
 
-Accepte une matrice de transformation avec la représentation de tableau suivante : [ A B C D TX TY ].
+Accepte une matrice de transformation avec la représentation de tableau suivante : [ A B C D TX TY ].
 
 ```cpp
 Aspose::Font::TransformationMatrix::TransformationMatrix(const System::ArrayPtr<double> &matrixArray)
@@ -33,7 +33,7 @@ Aspose::Font::TransformationMatrix::TransformationMatrix(const System::ArrayPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| matrixArray | const System::ArrayPtr\<double\>\& | Tableau contenant les valeurs de la matrice de transformation, doit contenir 6 éléments. |
+| matrixArray | const System::ArrayPtr\<double\>\& | Tableau contenant les valeurs de la matrice de transformation, doit comporter 6 éléments. |
 
 ## Voir aussi
 

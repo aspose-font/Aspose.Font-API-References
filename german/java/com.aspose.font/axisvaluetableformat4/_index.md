@@ -1,7 +1,7 @@
 ---
 title: "AxisValueTableFormat4"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt das Axis‑Value‑Table‑Format 4 dar"
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt das Axis‑Value‑Tabellenformat 4 dar"
 type: docs
 weight: 16
 url: /de/java/com.aspose.font/axisvaluetableformat4/
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axi
 public class AxisValueTableFormat4 extends AxisValueTableBase
 ```
 
-Stellt das Axis‑Value‑Table‑Format 4 dar
+Stellt das Axis‑Value‑Tabellenformat 4 dar
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -23,12 +23,12 @@ Stellt das Axis‑Value‑Table‑Format 4 dar
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisValues()](#getAxisValues--) | Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils einer für jede beitragende Achse. |
+| [getAxisValues()](#getAxisValues--) | Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils für jede beitragende Achse. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Liefert das Flags‑Feld der Achsenwerttabelle. |
-| [getFormat()](#getFormat--) | Liefert den Formatbezeichner (Versionsnummer). |
-| [getValueName()](#getValueName--) | Liefert den Namen aus der 'name'-Tabelle, der eine Anzeigekette für diesen Attributwert bereitstellt. |
-| [getValueNameId()](#getValueNameId--) | Liefert die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigekette für diesen Attributwert bereitstellen. |
+| [getFormat()](#getFormat--) | Liefert die Format‑Kennung (\_version number). |
+| [getValueName()](#getValueName--) | Liefert den Namen aus der 'name'-Tabelle, der eine Anzeigestring für diesen Attributwert bereitstellt. |
+| [getValueNameId()](#getValueNameId--) | Liefert die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigestring für diesen Attributwert bereitstellen. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -48,8 +48,8 @@ Konstruktor
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | flags | int | Flags |
-| valueNameId | int | Die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigekette für diesen Attributwert bereitstellen. |
-| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils einer für jede beitragende Achse. |
+| valueNameId | int | Die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigestring für diesen Attributwert bereitstellen |
+| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils für jede beitragende Achse. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -72,10 +72,10 @@ public AxisValue[] getAxisValues()
 ```
 
 
-Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils einer für jede beitragende Achse.
+Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils für jede beitragende Achse.
 
 **Returns:**
-com.aspose.font.AxisValue[] - Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils einer für jede beitragende Achse.
+com.aspose.font.AxisValue[] - Array von AxisValue‑Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils für jede beitragende Achse.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -95,24 +95,24 @@ public int getFlags()
 Liefert das Flags‑Feld der Achsenwerttabelle.
 
 **Returns:**
-int - Das Feld für die Achsenwerttabellen-Flags.
+int - Das Flags‑Feld der Achsenwerttabelle.
 ### getFormat() {#getFormat--}
 ```
 public int getFormat()
 ```
 
 
-Liefert den Formatbezeichner (Versionsnummer).
+Liefert die Format‑Kennung (\_version number).
 
 **Returns:**
-int - Der Formatbezeichner (Versionsnummer).
+int - Die Format‑Kennung (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-Liefert den Namen aus der 'name'-Tabelle, der eine Anzeigekette für diesen Attributwert bereitstellt.
+Liefert den Namen aus der 'name'-Tabelle, der eine Anzeigestring für diesen Attributwert bereitstellt.
 
 **Returns:**
 java.lang.String - Der Name aus der 'name'-Tabelle, der eine Anzeigekette für diesen Attributwert bereitstellt.
@@ -122,7 +122,7 @@ public int getValueNameId()
 ```
 
 
-Liefert die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigekette für diesen Attributwert bereitstellen.
+Liefert die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigestring für diesen Attributwert bereitstellen.
 
 **Returns:**
 int - Die Namens-ID für Einträge in der 'name'-Tabelle, die eine Anzeigekette für diesen Attributwert bereitstellen.

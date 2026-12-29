@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::EncodeLocalName méthode"
+title: "Méthode System::Xml::XmlConvert::EncodeLocalName"
 linktitle: "EncodeLocalName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::EncodeLocalName méthode. Convertit le nom en un nom local XML valide en C++."
+description: "Méthode System::Xml::XmlConvert::EncodeLocalName. Convertit le nom en un nom local XML valide en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlconvert/encodelocalname/

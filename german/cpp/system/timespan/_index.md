@@ -1,16 +1,16 @@
 ---
-title: "System::TimeSpan class"
+title: "Klasse System::TimeSpan"
 linktitle: "TimeSpan"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan class. Stellt ein Zeitintervall dar. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die System::SmartPtr‑Klasse, um Objekte dieses Typs in C++ zu verwalten."
+description: "Klasse System::TimeSpan. Stellt ein Zeitintervall dar. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die Klasse System::SmartPtr, um Objekte dieses Typs in C++ zu verwalten."
 type: docs
-weight: 6100
+weight: 7000
 url: /de/cpp/system/timespan/
 ---
 ## TimeSpan class
 
 
-Stellt ein Zeitintervall dar. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die [System::SmartPtr](../smartptr/) Klasse, um Objekte dieses Typs zu verwalten.
+Stellt ein Zeitintervall dar. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die Klasse [System::SmartPtr](../smartptr/), um Objekte dieses Typs zu verwalten.
 
 ```cpp
 class TimeSpan
@@ -20,11 +20,11 @@ class TimeSpan
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Add](./add/)(TimeSpan) const | Gibt eine neue Instanz der [TimeSpan](./) Klasse zurück, die ein Zeitintervall darstellt, das die Summe der von dem aktuellen und dem angegebenen Objekt dargestellten Zeitintervalle ist. |
+| [Add](./add/)(TimeSpan) const | Gibt eine neue Instanz der Klasse [TimeSpan](./) zurück, die ein Zeitintervall darstellt, das die Summe der von dem aktuellen und dem angegebenen Objekt dargestellten Zeitintervalle ist. |
 | static [Compare](./compare/)(TimeSpan, TimeSpan) | Vergleicht zwei [TimeSpan](./)-Objekte. |
 | [CompareTo](./compareto/)(TimeSpan) const | Vergleicht das aktuelle und das angegebene Objekt. |
 | [CompareTo](./compareto/)(const SharedPtr\<Object\>\&) const | Vergleicht das aktuelle und das angegebene Objekt. |
-| [Duration](./duration/)() const | Gibt eine neue Instanz des [TimeSpan](./)-Objekts zurück, dessen Wert der absolute Wert des aktuellen Objekts ist. |
+| [Duration](./duration/)() const | Gibt eine neue Instanz des [TimeSpan](./)-Objekts zurück, dessen Wert der Absolutwert des aktuellen Objekts ist. |
 | [Equals](./equals/)(TimeSpan) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall dem vom angegebenen Objekt dargestellten Zeitintervall entspricht. |
 | [Equals](./equals/)(const SharedPtr\<Object\>\&) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall dem vom angegebenen Objekt dargestellten Zeitintervall entspricht. |
 | static [Equals](./equals/)(TimeSpan, TimeSpan) | Gibt true zurück, wenn die angegebenen Objekte dasselbe Zeitintervall darstellen, andernfalls false. |
@@ -34,27 +34,27 @@ class TimeSpan
 | static [FromMinutes](./fromminutes/)(double) | Gibt ein neues [TimeSpan](./)-Objekt zurück, das das angegebene Intervall darstellt. |
 | static [FromSeconds](./fromseconds/)(double) | Gibt ein neues [TimeSpan](./)-Objekt zurück, das das angegebene Intervall darstellt. |
 | static [FromTicks](./fromticks/)(int64_t) | Gibt ein neues [TimeSpan](./)-Objekt zurück, das das angegebene Intervall darstellt. |
-| [get_Days](./get_days/)() const | Gibt die Tageskomponente des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
-| [get_Hours](./get_hours/)() const | Gibt die Stundenkomponente des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
-| [get_Milliseconds](./get_milliseconds/)() const | Gibt die Millisekundenkomponente des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
-| [get_Minutes](./get_minutes/)() const | Gibt die Minutenkomponente des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
-| [get_Seconds](./get_seconds/)() const | Gibt die Sekundenkomponente des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
+| [get_Days](./get_days/)() const | Gibt den Tagesanteil des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
+| [get_Hours](./get_hours/)() const | Gibt den Stundenanteil des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
+| [get_Milliseconds](./get_milliseconds/)() const | Gibt den Millisekundenanteil des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
+| [get_Minutes](./get_minutes/)() const | Gibt den Minutenanteil des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
+| [get_Seconds](./get_seconds/)() const | Gibt den Sekundenanteil des vom aktuellen [TimeSpan](./)-Objekt dargestellten Zeitintervalls zurück. |
 | [get_Ticks](./get_ticks/)() const | Gibt die Anzahl der 100‑Nanosekunden‑Intervalle zurück, aus denen das vom aktuellen [TimeSpan](./)-Objekt dargestellte Zeitintervall besteht. |
-| [get_TotalDays](./get_totaldays/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts zurück, ausgedrückt in ganzen und Bruchteil‑Tagen. |
-| [get_TotalHours](./get_totalhours/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts zurück, ausgedrückt in ganzen und Bruchteil‑Stunden. |
-| [get_TotalMilliseconds](./get_totalmilliseconds/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts zurück, ausgedrückt in ganzen und Bruchteil‑Millisekunden. |
-| [get_TotalMinutes](./get_totalminutes/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts zurück, ausgedrückt in ganzen und Bruchteil‑Minuten. |
-| [get_TotalSeconds](./get_totalseconds/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts zurück, ausgedrückt in ganzen und Bruchteil‑Sekunden. |
+| [get_TotalDays](./get_totaldays/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts in ganzen und gebrochenen Tagen zurück. |
+| [get_TotalHours](./get_totalhours/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts in ganzen und gebrochenen Stunden zurück. |
+| [get_TotalMilliseconds](./get_totalmilliseconds/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts in ganzen und gebrochenen Millisekunden zurück. |
+| [get_TotalMinutes](./get_totalminutes/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts in ganzen und gebrochenen Minuten zurück. |
+| [get_TotalSeconds](./get_totalseconds/)() const | Gibt den Wert des aktuellen [TimeSpan](./)-Objekts zurück, ausgedrückt in ganzen und Bruchsekunden. |
 | [GetHashCode](./gethashcode/)() const | Gibt einen Hashcode für das aktuelle Objekt zurück. |
 | [IsNull](./isnull/)() const |  |
-| [Negate](./negate/)() const | Gibt eine neue Instanz des [TimeSpan](./)-Objekts zurück, das den negierten Wert des aktuellen [TimeSpan](./)-Objekts darstellt. |
-| [operator!=](./operator!=/)(TimeSpan) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall nicht dem vom angegebenen Objekt dargestellten Zeitintervall entspricht. |
+| [Negate](./negate/)() const | Gibt eine neue Instanz des [TimeSpan](./)-Objekts zurück, die den negierten Wert des aktuellen [TimeSpan](./)-Objekts darstellt. |
+| [operator!=](./operator!=/)(TimeSpan) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall nicht gleich dem vom angegebenen Objekt dargestellten Zeitintervall ist. |
 | [operator!=](./operator!=/)(std::nullptr_t) const |  |
-| [operator+](./operator+/)(TimeSpan) const | Gibt eine neue Instanz der [TimeSpan](./) Klasse zurück, die ein Zeitintervall darstellt, das die Summe der von dem aktuellen und dem angegebenen Objekt dargestellten Zeitintervalle ist. |
+| [operator+](./operator+/)(TimeSpan) const | Gibt eine neue Instanz der Klasse [TimeSpan](./) zurück, die ein Zeitintervall darstellt, das die Summe der von dem aktuellen und dem angegebenen Objekt dargestellten Zeitintervalle ist. |
 | [operator+](./operator+/)() const | Gibt sich selbst zurück. |
 | [operator+=](./operator+=/)(TimeSpan) | Weist dem aktuellen Objekt das Zeitintervall zu, das die Summe der vom aktuellen und vom angegebenen Objekt dargestellten Zeitintervalle ist. |
 | [operator-](./operator-/)(TimeSpan) const | Gibt eine neue Instanz der [TimeSpan](./)-Klasse zurück, die ein Zeitintervall darstellt, das sich aus der Subtraktion des vom angegebenen Objekt dargestellten Zeitintervalls vom vom aktuellen Objekt dargestellten Zeitintervall ergibt. |
-| [operator-](./operator-/)() const | Gibt eine neue Instanz des [TimeSpan](./)-Objekts zurück, das den negierten Wert des aktuellen [TimeSpan](./)-Objekts darstellt. |
+| [operator-](./operator-/)() const | Gibt eine neue Instanz des [TimeSpan](./)-Objekts zurück, die den negierten Wert des aktuellen [TimeSpan](./)-Objekts darstellt. |
 | [operator-=](./operator-=/)(TimeSpan) | Weist dem aktuellen Objekt das Zeitintervall zu, das das Ergebnis der Subtraktion des vom angegebenen Objekt dargestellten Zeitintervalls vom vom aktuellen Objekt dargestellten Zeitintervall ist. |
 | [operator/](./operator//)(double) const |  |
 | [operator/](./operator//)(TimeSpan) const |  |
@@ -63,7 +63,7 @@ class TimeSpan
 | [operator<](./operator_/)(std::nullptr_t) const |  |
 | [operator<=](./operator_=/)(TimeSpan) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall kürzer oder gleich dem vom angegebenen Objekt dargestellten Zeitintervall ist. |
 | [operator<=](./operator_=/)(std::nullptr_t) const |  |
-| [operator=](./operator=/)(const TimeSpan\&) | Setzt das Zeitintervall, das vom angegebenen [TimeSpan](./)-Objekt repräsentiert wird, auf das aktuelle [TimeSpan](./)-Objekt. |
+| [operator=](./operator=/)(const TimeSpan\&) | Setzt das vom angegebenen [TimeSpan](./)-Objekt dargestellte Zeitintervall auf das aktuelle [TimeSpan](./)-Objekt. |
 | [operator==](./operator==/)(TimeSpan) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall dem vom angegebenen Objekt dargestellten Zeitintervall entspricht. |
 | [operator==](./operator==/)(std::nullptr_t) const |  |
 | [operator>](./operator_/)(TimeSpan) const | Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall länger ist als das vom angegebenen Objekt dargestellte Zeitintervall. |
@@ -84,10 +84,10 @@ class TimeSpan
 | static [ParseExact](./parseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles) |  |
 | static [ParseExact](./parseexact/)(const String\&, const String\&, std::nullptr_t, Globalization::TimeSpanStyles) |  |
 | [Subtract](./subtract/)(TimeSpan) const | Gibt eine neue Instanz der [TimeSpan](./)-Klasse zurück, die ein Zeitintervall darstellt, das sich aus der Subtraktion des vom angegebenen Objekt dargestellten Zeitintervalls vom vom aktuellen Objekt dargestellten Zeitintervall ergibt. |
-| [TimeSpan](./timespan/)() | Erstellt ein [TimeSpan](./)-Objekt, das ein Nullzeitintervall darstellt. |
+| [TimeSpan](./timespan/)() | Erstellt ein [TimeSpan](./)-Objekt, das ein Zeitintervall von Null darstellt. |
 | explicit [TimeSpan](./timespan/)(int64_t) | Erstellt eine Instanz der [TimeSpan](./)-Klasse, die das angegebene Zeitintervall darstellt. |
-| [TimeSpan](./timespan/)(int, int, int) | Erstellt eine Instanz der [TimeSpan](./)-Klasse, die das Zeitintervall darstellt, das der Summe der angegebenen Anzahl von Stunden, Minuten und Sekunden entspricht. |
-| [TimeSpan](./timespan/)(int, int, int, int, int) | Erstellt eine Instanz der [TimeSpan](./)-Klasse, die das Zeitintervall darstellt, das der Summe der angegebenen Anzahl von Stunden, Minuten, Sekunden und Millisekunden entspricht. |
+| [TimeSpan](./timespan/)(int, int, int) | Erstellt eine Instanz der [TimeSpan](./)-Klasse, die das Zeitintervall darstellt, das der Summe der angegebenen Stunden, Minuten und Sekunden entspricht. |
+| [TimeSpan](./timespan/)(int, int, int, int, int) | Erstellt eine Instanz der [TimeSpan](./)-Klasse, die das Zeitintervall darstellt, das der Summe der angegebenen Stunden, Minuten, Sekunden und Millisekunden entspricht. |
 | [TimeSpan](./timespan/)(const TimeSpan\&) | Erstellt ein [TimeSpan](./)-Objekt, das das Zeitintervall darstellt, das dem vom angegebenen [TimeSpan](./)-Objekt dargestellten Zeitintervall entspricht. |
 | [ToString](./tostring/)() const | Gibt die Zeichenkettenrepräsentation des vom aktuellen Objekt dargestellten Zeitintervalls zurück. |
 | [ToString](./tostring/)(const String\&) const | Konvertiert den Wert des aktuellen Objekts in eine entsprechende Zeichenkettenrepräsentation unter Verwendung des angegebenen Formats. |
@@ -95,24 +95,24 @@ class TimeSpan
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, std::nullptr_t) const |  |
-| static [TryParse](./tryparse/)(const String\&, TimeSpan\&) | Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](./)-Objekt und gibt das Ergebnis der Konvertierung zurück. |
-| static [TryParse](./tryparse/)(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](./)-Objekt unter Verwendung des angegebenen Formatproviders und gibt das Ergebnis der Konvertierung zurück. |
+| static [TryParse](./tryparse/)(const String\&, TimeSpan\&) | Konvertiert einen String in das entsprechende [TimeSpan](./)-Objekt und gibt das Ergebnis der Konvertierung zurück. |
+| static [TryParse](./tryparse/)(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Konvertiert einen String in das entsprechende [TimeSpan](./)-Objekt unter Verwendung des angegebenen Formatproviders und gibt das Ergebnis der Konvertierung zurück. |
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParse](./tryparse/)(const String\&, std::nullptr_t, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](./)-Objekt unter Verwendung der angegebenen Formate und des Formatproviders und gibt das Ergebnis der Konvertierung zurück. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Konvertiert einen String in das entsprechende [TimeSpan](./)-Objekt unter Verwendung der angegebenen Formate und des Formatproviders und gibt das Ergebnis der Konvertierung zurück. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](./)-Objekt unter Verwendung des angegebenen Formats, des Formatproviders und der Stile und gibt das Ergebnis der Konvertierung zurück. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Konvertiert einen String in das entsprechende [TimeSpan](./)-Objekt unter Verwendung des angegebenen Formats, des Formatproviders und der Stile und gibt das Ergebnis der Konvertierung zurück. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, std::nullptr_t, Globalization::TimeSpanStyles, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](./)-Objekt unter Verwendung der angegebenen Formate, des Formatproviders und der Stile und gibt das Ergebnis der Konvertierung zurück. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Konvertiert einen String in das entsprechende [TimeSpan](./)-Objekt unter Verwendung der angegebenen Formate, des Formatproviders und der Stile und gibt das Ergebnis der Konvertierung zurück. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, Globalization::TimeSpanStyles, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](./)-Objekt unter Verwendung des angegebenen Formats und des Formatproviders und gibt das Ergebnis der Konvertierung zurück. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Konvertiert einen String in das entsprechende [TimeSpan](./)-Objekt unter Verwendung des angegebenen Formats und des Formatproviders und gibt das Ergebnis der Konvertierung zurück. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, std::nullptr_t, TimeSpan\&) |  |
@@ -123,12 +123,12 @@ class TimeSpan
 | --- | --- |
 | static [MaxValue](./maxvalue/) | Das [TimeSpan](./)-Objekt, das das längstmögliche Intervall darstellt. |
 | static [MinValue](./minvalue/) | /// Das [TimeSpan](./)-Objekt, das das kürzestmögliche Intervall darstellt. |
-| static constexpr [TicksPerDay](./ticksperday/) | Die Anzahl der 100‑Nanosekunden‑Intervalle in einem Tag (24‑Stunden‑Intervall). |
-| static constexpr [TicksPerHour](./ticksperhour/) | Die Anzahl der 100‑Nanosekunden‑Intervalle in einer Stunde. |
-| static constexpr [TicksPerMillisecond](./tickspermillisecond/) | Die Anzahl der 100‑Nanosekunden‑Intervalle in einer Millisekunde. |
-| static constexpr [TicksPerMinute](./ticksperminute/) | Die Anzahl der 100‑Nanosekunden‑Intervalle in einer Minute. |
-| static constexpr [TicksPerSecond](./tickspersecond/) | Die Anzahl der 100‑Nanosekunden‑Intervalle in einer Sekunde. |
-| static [Zero](./zero/) | Das [TimeSpan](./)-Objekt, das ein Null‑Intervall darstellt. |
+| static constexpr [TicksPerDay](./ticksperday/) | Die Anzahl der 100-nanosekunden-Intervalle in einem Tag (24-Stunden-Intervall). |
+| static constexpr [TicksPerHour](./ticksperhour/) | Die Anzahl der 100-nanosekunden-Intervalle in einer Stunde. |
+| static constexpr [TicksPerMillisecond](./tickspermillisecond/) | Die Anzahl der 100-nanosekunden-Intervalle in einer Millisekunde. |
+| static constexpr [TicksPerMinute](./ticksperminute/) | Die Anzahl der 100-nanosekunden-Intervalle in einer Minute. |
+| static constexpr [TicksPerSecond](./tickspersecond/) | Die Anzahl der 100-nanosekunden-Intervalle in einer Sekunde. |
+| static [Zero](./zero/) | Das [TimeSpan](./)-Objekt, das ein Null-Intervall darstellt. |
 ## Hinweise
 
 

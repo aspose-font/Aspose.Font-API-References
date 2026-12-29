@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform метод"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform метод. Умножает текущую матрицу преобразования объекта'' на указанную матрицу в C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform метод. Умножает текущую матрицу преобразования объекта''s на указанную матрицу в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/multiplytransform/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform(const Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
-| order | MatrixOrder | Указывает порядок операции |
+| матрица | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
+| порядок | MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

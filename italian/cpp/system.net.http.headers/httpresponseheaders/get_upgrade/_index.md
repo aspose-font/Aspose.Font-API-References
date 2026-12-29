@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Upgrade"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Upgrade metodo"
 linktitle: "get_Upgrade"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Upgrade. Restituisce un valore dell'intestazione ''Upgrade'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Upgrade metodo. Restituisce un valore dell'intestazione ''Upgrade'' in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.net.http.headers/httpresponseheaders/get_upgrade/

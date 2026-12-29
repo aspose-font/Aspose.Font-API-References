@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::ListPtr::operator[] yöntemi"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::ListPtr::operator[] yöntemi. C++'de erişici."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::ListPtr::operator[] yöntemi. C++'ta erişici."
 type: docs
 weight: 300
 url: /tr/cpp/system.collections.generic/listptr/operator[]/
@@ -19,7 +19,7 @@ std::vector<T>::reference System::Collections::Generic::ListPtr<T>::operator[](i
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| idx | int | Öğeye erişmek için indeks. |
+| idx | int | [Index](../../../system/index/) öğeye erişmek için. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ std::vector<T>::const_reference System::Collections::Generic::ListPtr<T>::operat
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| idx | int | Öğeye erişmek için indeks. |
+| idx | int | [Index](../../../system/index/) öğeye erişmek için. |
 
 ### ReturnValue
 

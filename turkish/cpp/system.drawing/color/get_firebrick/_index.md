@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_Firebrick yöntemi"
+title: "System::Drawing::Color::get_Firebrick metodu"
 linktitle: "get_Firebrick"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Firebrick yöntemi. C++'da hexadecimal gösterimde ARGB değeri #FFB22222 olan bir rengi döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Firebrick metodu. ARGB değeri onaltılık gösterimde #FFB22222 olan bir rengi C++'da döndürür."
 type: docs
 weight: 6400
 url: /tr/cpp/system.drawing/color/get_firebrick/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Firebrick()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlConvert::EncodeNmToken"
+title: "System::Xml::XmlConvert::EncodeNmToken метод"
 linktitle: "EncodeNmToken"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlConvert::EncodeNmToken. Проверяет, что имя соответствует спецификации XML в C++."
+description: "System::Xml::XmlConvert::EncodeNmToken метод. Проверяет, что имя действительно соответствует спецификации XML в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlconvert/encodenmtoken/
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeNmToken(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя, которое нужно закодировать. |
+| name | const String\& | Имя, которое нужно закодировать. |
 
 ### ReturnValue
 

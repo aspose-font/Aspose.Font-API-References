@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_MaximumAutomaticRedirections طريقة"
 linktitle: "set_MaximumAutomaticRedirections"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_MaximumAutomaticRedirections طريقة. يحدد الحد الأقصى لعدد عمليات إعادة التوجيه المسموح بها في C++."
+description: "System::Net::HttpWebRequest::set_MaximumAutomaticRedirections طريقة. يضبط الحد الأقصى لعدد عمليات إعادة التوجيه المسموح بها في C++."
 type: docs
 weight: 4900
 url: /ar/cpp/system.net/httpwebrequest/set_maximumautomaticredirections/
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_MaximumAutomaticRedirections(int v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة التي يجب تعيينها. |
+| القيمة | int | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

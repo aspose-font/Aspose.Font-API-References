@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Threading::CancellationTokenSource"
+title: "System::Threading::CancellationTokenSource class"
 linktitle: "CancellationTokenSource"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Threading::CancellationTokenSource. Una sorgente di token di cancellazione che può essere usata per attivare notifiche di cancellazione in C++."
+description: "System::Threading::CancellationTokenSource class. Una fonte di token di cancellazione che può essere usata per attivare notifiche di cancellazione in C++."
 type: docs
-weight: 400
+weight: 500
 url: /it/cpp/system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemOStreamWrapper::swap метод"
+title: "System::IO::BasicSystemOStreamWrapper::swap method"
 linktitle: "swap"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BasicSystemOStreamWrapper::swap метод. Вызов swap *this и right, если они не равны, в C++."
+description: "System::IO::BasicSystemOStreamWrapper::swap method. Вызов swap *this и right, если они не равны в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/basicsystemostreamwrapper/swap/
@@ -23,7 +23,6 @@ void System::IO::BasicSystemOStreamWrapper<Elem, Traits>::swap(BasicSystemOStrea
 
 ## См. также
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

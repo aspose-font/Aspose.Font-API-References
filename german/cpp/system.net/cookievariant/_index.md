@@ -1,10 +1,10 @@
 ---
-title: "System::Net::CookieVariant Enum"
+title: "System::Net::CookieVariant Aufzählung"
 linktitle: "CookieVariant"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieVariant Enum. Enumeriert die Cookie‑Spezifikationen in C++."
+description: "System::Net::CookieVariant Aufzählung. Enumeriert die Cookie‑Spezifikationen in C++."
 type: docs
-weight: 4200
+weight: 4300
 url: /de/cpp/system.net/cookievariant/
 ---
 ## CookieVariant enum
@@ -21,10 +21,10 @@ enum class CookieVariant
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Unbekannt | 0 | Die unbekannte Cookie‑Spezifikation. |
-| Plain | 1 | Die einfache Cookie‑Spezifikation. |
+| Plain | 1 | Die Plain‑Cookie‑Spezifikation. |
 | Rfc2109 | 2 | Die 'RFC 2109' Cookie‑Spezifikation. |
 | Rfc2965 | 3 | Die 'RFC 2965' Cookie‑Spezifikation. |
-| Standard | n/a | Der Standardwert entspricht 'Rfc2109'. |
+| Default | n/a | Der Standardwert ist gleich 'Rfc2109'. |
 
 ## Siehe auch
 

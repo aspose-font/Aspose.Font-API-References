@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/webclientprotocol/set_requestencoding
 ## WebClientProtocol::set_RequestEncoding method
 
 
-يضبط الترميز المستخدم لإنشاء طلبات العميل.
+يضبط الترميز المستخدم لإجراء طلبات العميل.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding(System::SharedPtr<Text::Encoding> value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_RequestEncoding(Sy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Text::Encoding\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<Text::Encoding\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

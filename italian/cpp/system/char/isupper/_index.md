@@ -10,7 +10,7 @@ url: /it/cpp/system/char/isupper/
 ## Char::IsUpper(char_t) method
 
 
-Determina se il carattere specificato è classificato come lettera maiuscola.
+Determina se il carattere specificato è classificato come una lettera maiuscola.
 
 ```cpp
 static bool System::Char::IsUpper(char_t c)
@@ -33,7 +33,7 @@ Vero se il carattere specificato è una lettera maiuscola, altrimenti - falso
 ## Char::IsUpper(const char_t *, int) method
 
 
-Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come lettera maiuscola.
+Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come una lettera maiuscola.
 
 ```cpp
 static bool System::Char::IsUpper(const char_t *str, int idx)
@@ -57,7 +57,7 @@ Vero se il carattere all'indice specificato è una lettera maiuscola, altrimenti
 ## Char::IsUpper(const String\&, int) method
 
 
-Determina se il carattere all'indice specificato nella stringa specificata è classificato come lettera maiuscola.
+Determina se il carattere all'indice specificato nella stringa specificata è classificato come una lettera maiuscola.
 
 ```cpp
 static bool System::Char::IsUpper(const String &str, int idx)
@@ -66,7 +66,7 @@ static bool System::Char::IsUpper(const String &str, int idx)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa contenente un carattere. |
+| str | const String\\& | La stringa contenente un carattere. |
 | idx | int | Un indice basato su zero nella stringa specificata da testare |
 
 ### ReturnValue

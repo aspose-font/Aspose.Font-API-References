@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_DayNames metodo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::set_DayNames"
 linktitle: "set_DayNames"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::set_DayNames metodo. Imposta i nomi dei giorni in C++."
+description: "Metodo System::Globalization::DateTimeFormatInfo::set_DayNames. Imposta i nomi dei giorni in C++."
 type: docs
 weight: 4900
 url: /it/cpp/system.globalization/datetimeformatinfo/set_daynames/

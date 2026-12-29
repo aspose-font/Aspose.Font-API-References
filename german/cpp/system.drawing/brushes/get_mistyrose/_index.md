@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_mistyrose/
 ## Brushes::get_MistyRose method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFE4E1 ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FFFFE4E1 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MistyRose()

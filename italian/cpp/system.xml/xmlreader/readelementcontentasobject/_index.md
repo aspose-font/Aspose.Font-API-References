@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::ReadElementContentAsObject"
+title: "System::Xml::XmlReader::ReadElementContentAsObject metodo"
 linktitle: "ReadElementContentAsObject"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadElementContentAsObject. Legge l'elemento corrente e restituisce il contenuto come un Object in C++."
+description: "System::Xml::XmlReader::ReadElementContentAsObject method. Legge l'elemento corrente e restituisce il contenuto come un Object in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.xml/xmlreader/readelementcontentasobject/
@@ -24,7 +24,6 @@ Un oggetto boxed del tipo più appropriato. Il valore [XmlReader::get_ValueType]
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,7 +49,6 @@ Un oggetto boxed del tipo più appropriato. Il valore [XmlReader::get_ValueType]
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlDocument::CreateEntityReference"
 linktitle: "CreateEntityReference"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDocument::CreateEntityReference. Создаёт XmlEntityReference с указанным именем в C++."
+description: "Метод System::Xml::XmlDocument::CreateEntityReference. Создает XmlEntityReference с указанным именем в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmldocument/createentityreference/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/createentityreference/
 ## XmlDocument::CreateEntityReference method
 
 
-Создаёт [XmlEntityReference](../../xmlentityreference/) с указанным именем.
+Создает [XmlEntityReference](../../xmlentityreference/) с указанным именем.
 
 ```cpp
 virtual SharedPtr<XmlEntityReference> System::Xml::XmlDocument::CreateEntityReference(const String &name)
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlEntityReference> System::Xml::XmlDocument::CreateEntityRefe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя ссылки на сущность. |
+| name | const String\& | Имя ссылки на сущность. |
 
 ### ReturnValue
 

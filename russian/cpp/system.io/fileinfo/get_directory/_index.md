@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::get_Directory метод"
+title: "Метод System::IO::FileInfo::get_Directory"
 linktitle: "get_Directory"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileInfo::get_Directory метод. Возвращает объект DirectoryInfo, представляющий каталог, в котором находится файл, представленный текущим объектом, в C++."
+description: "Метод System::IO::FileInfo::get_Directory. Возвращает объект DirectoryInfo, представляющий каталог, в котором находится файл, представленный текущим объектом, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.io/fileinfo/get_directory/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/fileinfo/get_directory/
 ## FileInfo::get_Directory method
 
 
-Возвращает объект [DirectoryInfo](../../directoryinfo/), представляющий каталог, в котором находится файл, представленный текущим объектом.
+Возвращает объект [DirectoryInfo](../../directoryinfo/), который представляет каталог, в котором находится файл, представленный текущим объектом.
 
 ```cpp
 DirectoryInfoPtr System::IO::FileInfo::get_Directory()

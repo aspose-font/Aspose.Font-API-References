@@ -20,22 +20,22 @@ enum class FileAttributes
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Archiv | 32 | Das Dateisystemobjekt ist ein Kandidat für Entfernung oder Sicherung. |
-| Komprimiert | 2048 | Das Dateisystemobjekt ist komprimiert. |
+| Archive | 32 | Das Dateisystemobjekt ist ein Kandidat für Entfernung oder Sicherung. |
+| Compressed | 2048 | Das Dateisystemobjekt ist komprimiert. |
 | Gerät | 64 | Nicht verwendet. |
-| Verzeichnis | 16 | Das Dateisystemobjekt ist ein Verzeichnis. |
-| Verschlüsselt | 16384 | Das Dateisystemobjekt ist verschlüsselt. |
-| Versteckt | 2 | Das Dateisystemobjekt ist verborgen. |
-| Integritätsstrom | 32768 | Das Dateisystemobjekt enthält Unterstützung für Datenintegrität. |
-| Normal | 128 | Das Dateisystemobjekt ist eine Datei ohne besondere Attribute. |
-| NichtInhaltIndiziert | 8192 | Das Dateisystemobjekt wird vom Inhaltsindizierungsdienst nicht indiziert. |
-| KeineBereinigungDaten | 131072 | Das Dateisystemobjekt ist nicht im Datenintegritätsscan enthalten. |
-| Offline | 4096 | Das Dateisystemobjekt ist offline und seine Daten sind nicht sofort verfügbar. |
-| ReadOnly | 1 | Das Dateisystemobjekt ist schreibgeschützt. |
-| Neuverarbeitungspunkt | 1024 | Das Dateisystemobjekt ist eine Datei, die einen Neuverarbeitungspunkt enthält. |
-| Sparse-Datei | 512 | Das Dateisystemobjekt ist eine Sparse-Datei. |
-| System | 4 | Das Dateisystemobjekt ist eine Systemdatei. |
-| Temporär | 256 | Das Dateisystemobjekt ist eine temporäre Datei. |
+| Directory | 16 | Das Dateisystemobjekt ist ein Verzeichnis. |
+| Encrypted | 16384 | Das Dateisystemobjekt ist verschlüsselt. |
+| Hidden | 2 | Das Dateisystemobjekt ist versteckt. |
+| IntegrityStream | 32768 | Das Dateisystemobjekt enthält Unterstützung für Datenintegrität. |
+| Normal | 128 | Das Dateisystemobjekt ist eine Datei, die keine besonderen Attribute hat. |
+| NotContentIndexed | 8192 | Das Dateisystemobjekt wird vom Inhaltsindizierungsdienst nicht indiziert. |
+| NoScrubData | 131072 | Die Dateisystem-Entität ist nicht im Scan zur Datenintegrität enthalten. |
+| Offline | 4096 | Die Dateisystem-Entität ist offline und ihre Daten sind nicht sofort verfügbar. |
+| ReadOnly | 1 | Die Dateisystem-Entität ist schreibgeschützt. |
+| ReparsePoint | 1024 | Die Dateisystem-Entität ist eine Datei, die einen Reparse-Punkt enthält. |
+| SparseFile | 512 | Die Dateisystem-Entität ist eine Sparse-Datei. |
+| System | 4 | Die Dateisystem-Entität ist eine Systemdatei. |
+| Temporär | 256 | Die Dateisystem-Entität ist eine temporäre Datei. |
 | Invalid | 0 | Ungültiger Wert. |
 
 ## Siehe auch

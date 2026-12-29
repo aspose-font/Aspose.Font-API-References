@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing méthode"
 linktitle: "get_LeftSideBearing"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing méthode. Obtient la valeur du débordement côté gauche en C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing méthode. Obtient la valeur du débordement du côté gauche en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearing/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearin
 ## LongHorMetric::get_LeftSideBearing method
 
 
-Obtient la valeur du débordement côté gauche.
+Obtient la valeur du retrait latéral gauche.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing() const

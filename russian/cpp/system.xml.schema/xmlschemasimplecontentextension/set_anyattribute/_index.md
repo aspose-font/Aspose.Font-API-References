@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentextension/set_anyattribute/
 ## XmlSchemaSimpleContentExtension::set_AnyAttribute method
 
 
-Устанавливает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/), используемый для значения атрибута.
+Устанавливает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) для использования в качестве значения атрибута.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute(cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
 
 ## См. также
 

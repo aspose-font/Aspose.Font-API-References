@@ -1,19 +1,19 @@
 ---
-title: "System::Threading::WaitCallback تعريف نوع"
+title: "System::Threading::WaitCallback typedef"
 linktitle: "WaitCallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::WaitCallback typedef. عنصر رد النداء يتم تنفيذه بمجرد توفر مساحة في C++."
+description: "System::Threading::WaitCallback typedef. عنصر رد نداء يُنفّذ بمجرد توفر مساحة في C++."
 type: docs
-weight: 2600
+weight: 2900
 url: /ar/cpp/system.threading/waitcallback/
 ---
 ## WaitCallback typedef
 
 
-عنصر رد الاتصال الذي يُنفّذ بمجرد توفر مساحة.
+عنصر رد نداء يُنفّذ بمجرد توفر مساحة.
 
 ```cpp
-using System::Threading::WaitCallback =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::WaitCallback = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## انظر أيضًا

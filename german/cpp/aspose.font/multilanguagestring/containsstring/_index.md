@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::ContainsString Methode"
+title: "Aspose::Font::MultiLanguageString::ContainsString-Methode"
 linktitle: "ContainsString"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::MultiLanguageString::ContainsString Methode. Gibt true zurück, wenn die Zeichenkette in allen Sprachzeichenketten in C++ enthalten ist."
+description: "Aspose::Font::MultiLanguageString::ContainsString-Methode. Gibt true zurück, wenn die Zeichenkette in allen Sprachzeichenketten in C++ vorhanden ist."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/multilanguagestring/containsstring/
@@ -10,20 +10,20 @@ url: /de/cpp/aspose.font/multilanguagestring/containsstring/
 ## MultiLanguageString::ContainsString method
 
 
-Gibt true zurück, wenn die Zeichenkette in allen Sprachzeichenketten enthalten ist.
+Gibt true zurück, wenn der String in allen Sprach-Strings enthalten ist.
 
 ```cpp
-bool Aspose::Font::MultiLanguageString::ContainsString(System::String str)
+bool Aspose::Font::MultiLanguageString::ContainsString(const System::String &str)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | System::String | Zu prüfende Zeichenkette. |
+| str | const System::String\& | Zu prüfende Zeichenkette. |
 
 ### ReturnValue
 
-True, wenn die Zeichenkette in allen Sprachzeichenketten enthalten ist.
+True, wenn die Zeichenkette in allen Sprachzeichenketten vorhanden ist.
 
 ## Siehe auch
 

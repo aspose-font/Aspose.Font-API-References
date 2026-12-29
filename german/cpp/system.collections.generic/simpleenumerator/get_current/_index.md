@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SimpleEnumerator::get_Current Methode"
+title: "System::Collections::Generic::SimpleEnumerator::get_Current-Methode"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SimpleEnumerator::get_Current Methode. Gibt das ''current''-Element in C++ zurück."
+description: "System::Collections::Generic::SimpleEnumerator::get_Current-Methode. Gibt das ''current''-Element in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/simpleenumerator/get_current/
@@ -19,7 +19,7 @@ MakeConstRef_t<Element> System::Collections::Generic::SimpleEnumerator<Container
 
 ### ReturnValue
 
-Aktuelles Element (falls vorhanden) oder andernfalls ein standardmäßig konstruiertes Element.
+Aktuelles Element (falls vorhanden) oder andernfalls ein standardkonstruiertes Element.
 
 ## Siehe auch
 

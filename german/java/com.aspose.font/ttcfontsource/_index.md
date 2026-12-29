@@ -1,9 +1,9 @@
 ---
 title: "TtcFontSource"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die TTC Schriftart-Quelle dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die TTC-Schriftquelle dar."
 type: docs
-weight: 80
+weight: 88
 url: /de/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -15,20 +15,20 @@ com.aspose.font.IFontSource
 public class TtcFontSource implements IFontSource
 ```
 
-Stellt die TTC Schriftart-Quelle dar.
+Stellt die TTC-Schriftquelle dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Erstellt eine TTC-Schriftquelle basierend auf einem IStreamSource‑Stream‑bereitstellenden Objekt. |
-| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Erstellt eine TTC-Schriftquelle basierend auf dem Dateipfad einer TTC-Schriftartsammlung. |
+| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Erstellt TTC Font-Quelle basierend auf dem IStreamSource-Stream, der ein Objekt bereitstellt. |
+| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Erstellt TTC Font source basierend auf dem ttc font collection file path. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontDefinitions()](#getFontDefinitions--) | Gibt ein Array von Schriftdefinitionen der TTC-Schriftquelle zurück. |
+| [getFontDefinitions()](#getFontDefinitions--) | Gibt ein Font-Definitionsarray der TTC Font source zurück. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,12 +42,12 @@ public TtcFontSource(StreamSource source)
 ```
 
 
-Erstellt eine TTC-Schriftquelle basierend auf einem IStreamSource‑Stream‑bereitstellenden Objekt.
+Erstellt TTC Font-Quelle basierend auf dem IStreamSource-Stream, der ein Objekt bereitstellt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| source | [StreamSource](../../com.aspose.font/streamsource) | Quell‑Stream, aus dem TTC‑Schriftartsammlungsdaten extrahiert werden. |
+| source | [StreamSource](../../com.aspose.font/streamsource) | Quell-Stream, um TTC Font collection-Daten zu extrahieren. |
 
 ### TtcFontSource(String filePath) {#TtcFontSource-java.lang.String-}
 ```
@@ -55,7 +55,7 @@ public TtcFontSource(String filePath)
 ```
 
 
-Erstellt eine TTC-Schriftquelle basierend auf dem Dateipfad einer TTC-Schriftartsammlung.
+Erstellt TTC Font source basierend auf dem ttc font collection file path.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -93,10 +93,10 @@ public FontDefinition[] getFontDefinitions()
 ```
 
 
-Gibt ein Array von Schriftdefinitionen der TTC-Schriftquelle zurück.
+Gibt ein Font-Definitionsarray der TTC Font source zurück.
 
 **Returns:**
-com.aspose.font.FontDefinition[] - Alle Schriftartdefinitionen aus der TTC-Schriftartquelle.
+com.aspose.font.FontDefinition[] - Alle Font-Definitionen aus TTC Font source.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

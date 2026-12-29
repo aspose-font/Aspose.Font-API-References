@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::get_TotalMinutes طريقة"
+title: "طريقة System::TimeSpan::get_TotalMinutes"
 linktitle: "get_TotalMinutes"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeSpan::get_TotalMinutes. تُرجع قيمة كائن TimeSpan الحالي معبرًا عنها بالدقائق الكاملة والجزئية في C++."

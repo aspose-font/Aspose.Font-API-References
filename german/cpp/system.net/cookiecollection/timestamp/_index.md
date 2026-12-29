@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::TimeStamp Methode"
 linktitle: "TimeStamp"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieCollection::TimeStamp Methode. Aktualisiert den Zeitstempel gemäß dem angegebenen Szenario und gibt einen neuen Wert in C++ zurück."
+description: "System::Net::CookieCollection::TimeStamp Methode. Aktualisiert den Zeitstempel anhand des angegebenen Szenarios und gibt einen neuen Wert in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/system.net/cookiecollection/timestamp/

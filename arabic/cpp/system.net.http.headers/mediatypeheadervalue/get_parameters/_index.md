@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::get_Parameters طريقة"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_Parameters طريقة. يرجع معلمات القيمة لرأس نوع الوسائط في C++."
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_Parameters طريقة. يُرجِع معلمات القيمة لرأس نوع الوسائط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/mediatypeheadervalue/get_parameters/

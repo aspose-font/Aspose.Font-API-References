@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob Methode"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob Methode. Importiert Schlüssel­informationen aus einem Daten‑Blob in C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob Methode. Importiert Schlüsselinformationen aus einem Daten-Blob in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/icspasymmetricalgorithm/importcspblob/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/icspasymmetricalgorithm/importcspblob/
 ## ICspAsymmetricAlgorithm::ImportCspBlob method
 
 
-Importiert Schlüsselinformationen aus Daten‑Blob.
+Importiert Schlüsselinformationen aus Daten-Blob.
 
 ```cpp
 virtual void System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob(ByteArrayPtr raw_data)=0
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspB
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| raw_data | ByteArrayPtr | Zuvor importierte CSP‑Daten. |
+| raw_data | ByteArrayPtr | Zuvor importierte CSP-Daten. |
 
 ## Siehe auch
 

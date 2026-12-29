@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Collections::Concurrent::ConcurrentDictionary"
+title: "الفئة System::Collections::Concurrent::ConcurrentDictionary"
 linktitle: "ConcurrentDictionary"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Concurrent::ConcurrentDictionary. تنفيذ قاموس آمن للخطوط المتعددة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "الفئة System::Collections::Concurrent::ConcurrentDictionary. تنفيذ قاموس آمن للخيوط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.concurrent/concurrentdictionary/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.concurrent/concurrentdictionary/
 ## ConcurrentDictionary class
 
 
-تنفيذ قاموس آمن للخطوط المتعددة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تنفيذ قاموس آمن للخيوط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 template<class TKey,class TValue>class ConcurrentDictionary : public System::Collections::Generic::Dictionary<TKey, TValue>
@@ -53,10 +53,10 @@ int main()
 {
   const int itemsCount = 32;
 
-  // إنشاء مثال لفئة ConcurrentDictionary.
+  // إنشاء مثال من الفئة ConcurrentDictionary.
   auto concurrentDictionary = MakeObject<ConcurrentDictionary<int, int>>();
 
-  // املأ القاموس المتزامن.
+  // ملء القاموس المتزامن.
   for (auto i = 0; i < itemsCount; ++i)
   {
     concurrentDictionary->Add(i, i * i);

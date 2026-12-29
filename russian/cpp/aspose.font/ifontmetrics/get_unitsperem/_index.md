@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::get_UnitsPerEM"
+title: "Aspose::Font::IFontMetrics::get_UnitsPerEM метод"
 linktitle: "get_UnitsPerEM"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::get_UnitsPerEM. Получает количество единиц на em в C++."
+description: "Aspose::Font::IFontMetrics::get_UnitsPerEM метод. Получает количество единиц на em в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/aspose.font/ifontmetrics/get_unitsperem/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontmetrics/get_unitsperem/
 ## IFontMetrics::get_UnitsPerEM method
 
 
-Получает количество единиц на em.
+Получает количество единиц на один em.
 
 ```cpp
 virtual uint32_t Aspose::Font::IFontMetrics::get_UnitsPerEM()=0

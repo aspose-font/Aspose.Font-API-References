@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ContentRangeHeaderValue::get_Unit()
 
 ### ReturnValue
 
-Im Bereich verwendete Einheiten.
+Verwendete Einheiten im Bereich.
 ## Hinweise
 
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::Stack::Stack"
-linktitle: "المكدس"
+title: "System::Collections::Generic::Stack::Stack منشئ"
+linktitle: "Stack"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::Stack::Stack. ينشئ مكدسًا فارغًا في C++."
+description: "System::Collections::Generic::Stack::Stack منشئ. ينشئ مكدسًا فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/stack/stack/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/stack/stack/
 ## Stack::Stack() constructor
 
 
-يبني مكدسًا فارغًا.
+ينشئ مكدسًا فارغًا.
 
 ```cpp
 System::Collections::Generic::Stack<T>::Stack()
@@ -33,7 +33,7 @@ System::Collections::Generic::Stack<T>::Stack(IEnumerablePtr collection)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | IEnumerablePtr | المجموعة التي سيتم نسخ العناصر منها. |
+| collection | IEnumerablePtr | المجموعة لنسخ العناصر منها. |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ System::Collections::Generic::Stack<T>::Stack(IEnumerablePtr collection)
 ## Stack::Stack(int) constructor
 
 
-يبني مكدسًا فارغًا.
+ينشئ مكدسًا فارغًا.
 
 ```cpp
 System::Collections::Generic::Stack<T>::Stack(int capacity)
@@ -53,7 +53,7 @@ System::Collections::Generic::Stack<T>::Stack(int capacity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السعة | int | عدد العناصر التي سيتم حجزها؛ يتم تجاهله. |
+| السعة | int | عدد العناصر المراد حجزها؛ يتم تجاهله. |
 
 ## انظر أيضًا
 

@@ -19,7 +19,7 @@ System::ArrayPtr<uint8_t> System::Security::Cryptography::ToBase64Transform::Tra
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных. |
+| inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных из. |
 | inputOffset | int32_t | Смещение входного буфера. |
 | inputCount | int32_t | Количество байтов для обработки. |
 

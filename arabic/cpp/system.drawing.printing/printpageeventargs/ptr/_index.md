@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintPageEventArgs::ptr typedef"
+title: "System::Drawing::Printing::PrintPageEventArgs::ptr تعريف نوع"
 linktitle: "ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Printing::PrintPageEventArgs::ptr typedef. اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة في C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.printing/printpageeventargs/ptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/printpageeventargs/ptr/
 ## ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
 typedef SharedPtr<PrintPageEventArgs> System::Drawing::Printing::PrintPageEventArgs::ptr

@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Take metodu"
+title: "System::Collections::Generic::IEnumerable::LINQ_Take yöntemi"
 linktitle: "LINQ_Take"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Take metodu. C++'ta bir dizinin başlangıcından belirli sayıda ardışık öğe döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_Take yöntemi. C++'da bir dizinin başlangıcından belirli sayıda ardışık elemanı döndürür."
 type: docs
-weight: 2800
+weight: 3500
 url: /tr/cpp/system.collections.generic/ienumerable/linq_take/
 ---
 ## IEnumerable::LINQ_Take method
 
 
-Bir dizinin başlangıcından belirli sayıda ardışık öğeyi döndürür.
+Bir dizinin başlangıcından belirtilen sayıda ardışık elemanı döndürür.
 
 ```cpp
 SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>::LINQ_Take(int32_t count)
@@ -19,11 +19,11 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| count | int32_t | Döndürülecek öğe sayısı. |
+| sayım | int32_t | Döndürülecek eleman sayısı. |
 
 ### ReturnValue
 
-Giriş dizisinin başlangıcından belirtilen sayıda öğe içeren bir [System.Collections.Generic.IEnumerable](../).
+Girdi dizisinin başlangıcından belirtilen sayıda eleman içeren bir [System.Collections.Generic.IEnumerable](../).
 
 ## Ayrıca Bakınız
 

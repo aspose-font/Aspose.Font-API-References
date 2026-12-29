@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Rectangle::set_Y"
+title: "System::Drawing::Rectangle::set_Y метод"
 linktitle: "set_Y"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Rectangle::set_Y. Устанавливает координату Y верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
+description: "System::Drawing::Rectangle::set_Y метод. Устанавливает координату Y верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.drawing/rectangle/set_y/
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_Y(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для установки |
+| value | int | Значение для установки |
 
 ## См. также
 

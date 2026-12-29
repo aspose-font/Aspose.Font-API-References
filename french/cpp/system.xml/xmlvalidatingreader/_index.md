@@ -1,8 +1,8 @@
 ---
-title: "classe System::Xml::XmlValidatingReader"
-linktitle: "Lecteur de validation XML"
+title: "Classe System::Xml::XmlValidatingReader"
+linktitle: "XmlValidatingReader"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader class. Représente un lecteur qui fournit la validation de la définition de type de document (DTD), du schéma XML-Data Reduced (XDR) et du langage de définition de schéma XML (XSD) en C++."
+description: "Classe System::Xml::XmlValidatingReader. Représente un lecteur qui fournit la validation de la définition de type de document (DTD), du schéma XML-Data Reduced (XDR) et du langage de définition de schéma XML (XSD) en C++."
 type: docs
 weight: 4200
 url: /fr/cpp/system.xml/xmlvalidatingreader/
@@ -31,7 +31,7 @@ class XmlValidatingReader : public System::Xml::XmlReader,
 | [get_Encoding](./get_encoding/)() | Renvoie l'attribut d'encodage du document. |
 | [get_EntityHandling](./get_entityhandling/)() | Renvoie une valeur qui spécifie comment le lecteur gère les entités. |
 | [get_EOF](./get_eof/)() override | Renvoie une valeur indiquant si le lecteur est positionné à la fin du flux. |
-| [get_HasValue](./get_hasvalue/)() override | Renvoie une valeur indiquant si le nœud actuel peut avoir un [XmlValidatingReader::get_Value](./get_value/) autre que [String::Empty](../../system/string/empty/). |
+| [get_HasValue](./get_hasvalue/)() override | Renvoie une valeur indiquant si le nœud actuel peut avoir une [XmlValidatingReader::get_Value](./get_value/) différente de [String::Empty](../../system/string/empty/). |
 | [get_IsDefault](./get_isdefault/)() override | Renvoie une valeur indiquant si le nœud actuel est un attribut généré à partir de la valeur par défaut définie dans la définition de type de document (DTD) ou le schéma. |
 | [get_IsEmptyElement](./get_isemptyelement/)() override | Renvoie une valeur indiquant si le nœud actuel est un élément vide (par exemple, **<MyElement/>**). |
 | [get_LineNumber](./get_linenumber/)() override | Renvoie le numéro de ligne actuel. |
@@ -47,37 +47,37 @@ class XmlValidatingReader : public System::Xml::XmlReader,
 | [get_Reader](./get_reader/)() | Renvoie le [XmlReader](../xmlreader/) utilisé pour construire ce [XmlValidatingReader](./). |
 | [get_ReadState](./get_readstate/)() override | Renvoie l'état du lecteur. |
 | [get_Schemas](./get_schemas/)() | Renvoie une XmlSchemaCollection à utiliser pour la validation. |
-| [get_SchemaType](./get_schematype/)() | Renvoie un objet de type de schéma. |
+| [get_SchemaType](./get_schematype/)() | Renvoie un objet de type schéma. |
 | [get_ValidationType](./get_validationtype/)() | Renvoie une valeur indiquant le type de validation à effectuer. |
 | [get_Value](./get_value/)() override | Renvoie la valeur texte du nœud actuel. |
 | [get_XmlLang](./get_xmllang/)() override | Renvoie la portée actuelle de **xml:lang**. |
 | [get_XmlSpace](./get_xmlspace/)() override | Renvoie la portée actuelle de **xml:space**. |
 | [GetAttribute](./getattribute/)(String) override | Renvoie la valeur de l'attribut avec le nom spécifié. |
 | [GetAttribute](./getattribute/)(String, String) override | Renvoie la valeur de l'attribut avec le nom local spécifié et l'identifiant uniforme de ressource (URI) de l'espace de noms. |
-| [GetAttribute](./getattribute/)(int32_t) override | Renvoie la valeur de l'attribut avec l'index spécifié. |
+| [GetAttribute](./getattribute/)(int32_t) override | Renvoie la valeur de l'attribut à l'index spécifié. |
 | [HasLineInfo](./haslineinfo/)() override | Renvoie une valeur indiquant si la classe peut renvoyer des informations de ligne. |
 | [LookupNamespace](./lookupnamespace/)(const String\&) override | Résout un préfixe d'espace de noms dans la portée de l'élément actuel. |
 | [MoveToAttribute](./movetoattribute/)(String) override | Se déplace vers l'attribut avec le nom spécifié. |
 | [MoveToAttribute](./movetoattribute/)(String, String) override | Se déplace vers l'attribut avec le nom local spécifié et l'identifiant uniforme de ressource (URI) de l'espace de noms. |
-| [MoveToAttribute](./movetoattribute/)(int32_t) override | Se déplace vers l'attribut avec l'index spécifié. |
+| [MoveToAttribute](./movetoattribute/)(int32_t) override | Se déplace vers l'attribut à l'index spécifié. |
 | [MoveToElement](./movetoelement/)() override | Se déplace vers l'élément qui contient le nœud d'attribut actuel. |
 | [MoveToFirstAttribute](./movetofirstattribute/)() override | Se déplace vers le premier attribut. |
 | [MoveToNextAttribute](./movetonextattribute/)() override | Se déplace vers l'attribut suivant. |
 | [Read](./read/)() override | Lit le nœud suivant du flux. |
-| [ReadAttributeValue](./readattributevalue/)() override | Analyse la valeur de l'attribut en un ou plusieurs nœuds **[Text](../../system.text/)**, **EntityReference**, ou **EndEntity**. |
+| [ReadAttributeValue](./readattributevalue/)() override | Analyse la valeur de l'attribut en un ou plusieurs nœuds **[Text](../../system.text/)**, **EntityReference** ou **EndEntity**. |
 | [ReadContentAsBase64](./readcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Lit le contenu et renvoie les octets binaires décodés en Base64. |
 | [ReadContentAsBinHex](./readcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Lit le contenu et renvoie les octets binaires décodés en BinHex. |
-| [ReadElementContentAsBase64](./readelementcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Lit l'élément et décode le contenu Base64. |
-| [ReadElementContentAsBinHex](./readelementcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Lit l'élément et décode le contenu BinHex. |
+| [ReadElementContentAsBase64](./readelementcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Lit l'élément et décode le contenu en Base64. |
+| [ReadElementContentAsBinHex](./readelementcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | Lit l'élément et décode le contenu en BinHex. |
 | [ReadString](./readstring/)() override | Lit le contenu d'un élément ou d'un nœud texte sous forme de chaîne. |
 | [ReadTypedValue](./readtypedvalue/)() | Renvoie le type d'exécution pour le type de langage de définition XML [Schema](../../system.xml.schema/) (XSD) spécifié. |
 | [ResolveEntity](./resolveentity/)() override | Résout la référence d'entité pour les nœuds **EntityReference**. |
 | [set_EntityHandling](./set_entityhandling/)(System::Xml::EntityHandling) | Définit une valeur qui spécifie comment le lecteur gère les entités. |
 | [set_Namespaces](./set_namespaces/)(bool) | Définit une valeur indiquant s'il faut activer la prise en charge des espaces de noms. |
 | [set_ValidationType](./set_validationtype/)(System::Xml::ValidationType) | Définit une valeur indiquant le type de validation à effectuer. |
-| [set_XmlResolver](./set_xmlresolver/)(const SharedPtr\<System::Xml::XmlResolver\>\&) | Définit le [XmlResolver](../xmlresolver/) utilisé pour résoudre les références externes de définition de type de document (DTD) et d'emplacement de schéma. Le [XmlResolver](../xmlresolver/) est également utilisé pour gérer tout élément import ou include trouvé dans les schémas XML [Schema](../../system.xml.schema/) (XSD). |
-| [ValidationEventHandler_add](./validationeventhandler_add/)(Args...) | Ajoute un gestionnaire d'événement pour recevoir des informations sur les erreurs de validation de définition de type de document (DTD), de schéma XML-Data Reduced (XDR) et de schéma XML [Schema](../../system.xml.schema/) (XSD). |
-| [ValidationEventHandler_remove](./validationeventhandler_remove/)(Args...) | Supprime un gestionnaire d'événement pour recevoir des informations sur les erreurs de validation de définition de type de document (DTD), de schéma XML-Data Reduced (XDR) et de schéma XML [Schema](../../system.xml.schema/) (XSD). |
+| [set_XmlResolver](./set_xmlresolver/)(const SharedPtr\<System::Xml::XmlResolver\>\&) | Définit le [XmlResolver](../xmlresolver/) utilisé pour résoudre les références externes de définition de type de document (DTD) et d'emplacements de schéma. Le [XmlResolver](../xmlresolver/) est également utilisé pour gérer tout élément d'importation ou d'inclusion trouvé dans les schémas XML [Schema](../../system.xml.schema/) (XSD). |
+| [ValidationEventHandler_add](./validationeventhandler_add/)(Args...) | Ajoute un gestionnaire d'événement pour recevoir des informations sur les erreurs de validation de définition de type de document (DTD), de schéma XML-Data Reduced (XDR) et de langage de définition de schéma XML [Schema](../../system.xml.schema/) (XSD). |
+| [ValidationEventHandler_remove](./validationeventhandler_remove/)(Args...) | Supprime un gestionnaire d'événement pour recevoir des informations sur les erreurs de validation de définition de type de document (DTD), de schéma XML-Data Reduced (XDR) et de langage de définition de schéma XML [Schema](../../system.xml.schema/) (XSD). |
 | [XmlValidatingReader](./xmlvalidatingreader/)(const SharedPtr\<XmlReader\>\&) | Initialise une nouvelle instance de la classe [XmlValidatingReader](./) qui valide le contenu renvoyé par le [XmlReader](../xmlreader/) fourni. |
 | [XmlValidatingReader](./xmlvalidatingreader/)(const String\&, XmlNodeType, const SharedPtr\<XmlParserContext\>\&) | Initialise une nouvelle instance de la classe [XmlValidatingReader](./) avec les valeurs spécifiées. |
 | [XmlValidatingReader](./xmlvalidatingreader/)(const SharedPtr\<IO::Stream\>\&, XmlNodeType, const SharedPtr\<XmlParserContext\>\&) | Initialise une nouvelle instance de la classe [XmlValidatingReader](./) avec les valeurs spécifiées. |
@@ -92,7 +92,7 @@ class XmlValidatingReader : public System::Xml::XmlReader,
 ## Deprecated
 Cette classe est obsolète. Il est recommandé d'utiliser la classe XmlReaderSettings et la méthode XmlReader::Create pour créer un lecteur XML de validation.
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

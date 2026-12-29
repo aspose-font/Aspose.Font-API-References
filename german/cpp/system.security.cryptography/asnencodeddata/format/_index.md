@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::Format-Methode"
+title: "System::Security::Cryptography::AsnEncodedData::Format Methode"
 linktitle: "Format"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsnEncodedData::Format-Methode. Formatiert Daten in menschenlesbarer Form in C++."
+description: "System::Security::Cryptography::AsnEncodedData::Format Methode. Formatiert Daten in menschenlesbarer Form in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/asnencodeddata/format/

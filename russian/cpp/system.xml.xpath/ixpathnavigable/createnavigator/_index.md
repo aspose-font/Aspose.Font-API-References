@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::IXPathNavigable::CreateNavigator method"
+title: "System::Xml::XPath::IXPathNavigable::CreateNavigator метод"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::IXPathNavigable::CreateNavigator method. Возвращает новый объект XPathNavigator в C++."
+description: "System::Xml::XPath::IXPathNavigable::CreateNavigator метод. Возвращает новый объект XPathNavigator в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.xpath/ixpathnavigable/createnavigator/

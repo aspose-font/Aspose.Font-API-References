@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Printing::PageSettings::PageSettings"
+title: "System::Drawing::Printing::PageSettings::PageSettings منشئ"
 linktitle: "PageSettings"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Printing::PageSettings::PageSettings. ينشئ مثيلاً جديدًا لفئة PageSettings في C++."
+description: "System::Drawing::Printing::PageSettings::PageSettings منشئ. ينشئ مثالًا جديدًا من فئة PageSettings في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.printing/pagesettings/pagesettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/pagesettings/pagesettings/
 ## PageSettings::PageSettings() constructor
 
 
-ينشئ مثيلاً جديدًا للفئة [PageSettings](../).
+ينشئ مثالًا جديدًا من فئة [PageSettings](../).
 
 ```cpp
 System::Drawing::Printing::PageSettings::PageSettings()
@@ -24,7 +24,7 @@ System::Drawing::Printing::PageSettings::PageSettings()
 ## PageSettings::PageSettings(const SharedPtr\<PrinterSettings\>\&) constructor
 
 
-ينشئ مثيلاً جديدًا للفئة [PageSettings](../).
+ينشئ مثالًا جديدًا من فئة [PageSettings](../).
 
 ```cpp
 System::Drawing::Printing::PageSettings::PageSettings(const SharedPtr<PrinterSettings> &)

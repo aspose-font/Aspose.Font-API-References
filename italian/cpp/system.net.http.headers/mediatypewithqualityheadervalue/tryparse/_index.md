@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse metodo"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse. Tenta di convertire una stringa fornita in un'istanza della classe MediaTypeWithQualityHeaderValue in C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse metodo. Tenta di convertire una stringa passata in un'istanza della classe MediaTypeWithQualityHeaderValue in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.http.headers/mediatypewithqualityheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/mediatypewithqualityheadervalue/tryparse/
 ## MediaTypeWithQualityHeaderValue::TryParse method
 
 
-Tenta di convertire una stringa fornita in un'istanza della classe [MediaTypeWithQualityHeaderValue](../).
+Tenta di convertire una stringa passata in un'istanza della classe [MediaTypeWithQualityHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse(String input, System::SharedPtr<MediaTypeWithQualityHeaderValue> &parsedValue)
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeWithQualityHeaderValue](../)
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

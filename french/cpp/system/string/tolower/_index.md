@@ -1,10 +1,10 @@
 ---
-title: "méthode System::String::ToLower"
-linktitle: "EnMinuscule"
+title: "System::String::ToLower méthode"
+linktitle: "ToLower"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::String::ToLower. Convertit tous les caractères de la chaîne en minuscules en C++."
+description: "System::String::ToLower méthode. Convertit tous les caractères de la chaîne en minuscules en C++."
 type: docs
-weight: 4900
+weight: 5000
 url: /fr/cpp/system/string/tolower/
 ---
 ## String::ToLower() const method
@@ -23,7 +23,6 @@ Chaîne convertie.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,6 @@ Chaîne convertie.
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

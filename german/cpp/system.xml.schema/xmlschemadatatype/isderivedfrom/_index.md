@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom Methode"
 linktitle: "IsDerivedFrom"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom Methode. Diese Methode gibt immer false in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom-Methode. Diese Methode gibt immer false in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemadatatype/isderivedfrom/

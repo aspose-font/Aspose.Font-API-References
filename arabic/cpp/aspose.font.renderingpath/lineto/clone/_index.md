@@ -1,8 +1,8 @@
 ---
 title: "طريقة Aspose::Font::RenderingPath::LineTo::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::LineTo::Clone. تنشئ كائنًا جديدًا يكون نسخة من المثيل الحالي في C++."
+description: "طريقة Aspose::Font::RenderingPath::LineTo::Clone. تُنشئ كائنًا جديدًا هو نسخة من المثيل الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.renderingpath/lineto/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/lineto/clone/
 ## LineTo::Clone method
 
 
-ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي.
+ينشئ كائنًا جديدًا نسخة من المثيل الحالي.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::RenderingPath::LineTo::Clone() override
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::LineTo::Clone() o
 
 ### ReturnValue
 
-كائن جديد يكون نسخة من هذا المثيل.
+كائن جديد هو نسخة من هذا المثيل.
 
 ## انظر أيضًا
 

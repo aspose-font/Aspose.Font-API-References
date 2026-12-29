@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::Exists"
-linktitle: "Exists"
+title: "System::IO::File::Exists метод"
+linktitle: "Существует"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::Exists. Определяет, указывает ли указанный путь на существующий файл в C++."
+description: "System::IO::File::Exists метод. Определяет, указывает ли указанный путь на существующий файл в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.io/file/exists/
@@ -19,11 +19,11 @@ static bool System::IO::File::Exists(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь для проверки |
+| path | const String\& | Путь для проверки |
 
 ### ReturnValue
 
-True, если **path** указывает на существующий файл, иначе — false
+True если **path** указывает на существующий файл, иначе — false
 
 ## См. также
 

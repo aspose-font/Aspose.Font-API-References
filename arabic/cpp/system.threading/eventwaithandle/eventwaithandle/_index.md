@@ -20,11 +20,11 @@ System::Threading::EventWaitHandle::EventWaitHandle(bool initialState, EventRese
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | initialState | bool | صحيح للإشارة، خطأ لعدم الإشارة. |
-| mode | EventResetMode | إعادة ضبط خيط الحدث. |
+| mode | EventResetMode | إعادة تعيين خيط الحدث. |
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Enum [EventResetMode](../../eventresetmode/)

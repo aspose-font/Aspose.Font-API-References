@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphId::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::Glyphs::GlyphId::GetHashCode metodo. Restituisce l'hashcode dell'oggetto in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyphid/gethashcode/
 ## GlyphId::GetHashCode method
 
 
-Restituisce l'hashcode dell'oggetto.
+Restituisce il codice hash dell'oggetto.
 
 ```cpp
 int32_t Aspose::Font::Glyphs::GlyphId::GetHashCode() const override=0

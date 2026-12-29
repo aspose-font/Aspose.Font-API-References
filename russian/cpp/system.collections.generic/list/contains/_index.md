@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Contains метод"
+title: "Метод System::Collections::Generic::List::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::Contains метод. Проверяет, присутствует ли элемент в списке в C++."
+description: "Метод System::Collections::Generic::List::Contains. Проверяет, присутствует ли элемент в списке в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.collections.generic/list/contains/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::List<T>::Contains(const T &item) const overri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

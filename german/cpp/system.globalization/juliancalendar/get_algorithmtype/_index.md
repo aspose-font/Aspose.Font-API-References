@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::get_AlgorithmType Methode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JulianCalendar::get_AlgorithmType Methode. Gibt den Algorithmustyp zurück in C++."
+description: "System::Globalization::JulianCalendar::get_AlgorithmType Methode. Gibt den Algorithmustyp in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/juliancalendar/get_algorithmtype/

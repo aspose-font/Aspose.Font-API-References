@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollectionPtr class"
+title: "System::Text::RegularExpressions::GroupCollectionPtr فئة"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Text::RegularExpressions::GroupCollectionPtr. مؤشر مجموعة المجموعات. هذا النوع هو مؤشر لإدارة حذف كائنات أخرى. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr فئة. مؤشر مجموعة المجموعات. هذا النوع هو مؤشر لإدارة حذف الكائنات الأخرى. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text.regularexpressions/groupcollectionptr/
@@ -20,9 +20,9 @@ class GroupCollectionPtr : public System::SmartPtr<T0>
 
 | طريقة | الوصف |
 | --- | --- |
-| [GroupCollectionPtr](./groupcollectionptr/)() | منشئ مؤشر فارغ. |
+| [GroupCollectionPtr](./groupcollectionptr/)() | منشئ المؤشر الفارغ. |
 | [GroupCollectionPtr](./groupcollectionptr/)(const SharedPtr\<GroupCollection\>\&) | منشئ تحويل النوع. |
-| [operator[]](./operator[]/)(size_t) const | الوصول إلى [Group](../group/). |
+| [operator[]](./operator[]/)(size_t) const | [Group](../group/) مستخرج. |
 ## انظر أيضًا
 
 * Class [SmartPtr](../../system/smartptr/)

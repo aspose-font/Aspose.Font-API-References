@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Array::cbegin"
+title: "System::Array::cbegin method"
 linktitle: "cbegin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::cbegin. تُرجع مكررًا إلى العنصر الأول المؤهل كـ const في الحاوية. إذا كانت الحاوية فارغة، سيكون المكرر المُرجع مساويًا لـ cend() في C++."
+description: "System::Array::cbegin method. تُرجِع مكررًا إلى العنصر الأول المؤهل كـ const في الحاوية. إذا كانت الحاوية فارغة، سيكون المكرر المُرجَع مساويًا لـ cend() في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/array/cbegin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/array/cbegin/
 ## Array::cbegin method
 
 
-يعيد مكرِّرًا إلى العنصر الأول المؤهل بـ const في الحاوية. إذا كانت الحاوية فارغة، فإن المكرِّر المعاد سيكون مساويًا لـ [cend()](../cend/).
+يُرجِع مُكرِّرًا إلى العنصر الأول المؤهل كـ const في الحاوية. إذا كانت الحاوية فارغة، فسيكون المُكرِّر المُرجَع مساويًا لـ [cend()](../cend/).
 
 ```cpp
 const_iterator System::Array<T>::cbegin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Array<T>::cbegin() const noexcept
 
 ### ReturnValue
 
-مكرِّر يشير إلى العنصر الأول المؤهل بـ const في الحاوية.
+مُكرِّر يشير إلى العنصر الأول المؤهل كـ const في الحاوية.
 
 ## انظر أيضًا
 

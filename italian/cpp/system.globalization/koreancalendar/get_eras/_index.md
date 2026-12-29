@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::KoreanCalendar::get_Eras method"
+title: "Metodo System::Globalization::KoreanCalendar::get_Eras"
 linktitle: "get_Eras"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Globalization::KoreanCalendar::get_Eras. Ottiene l'elenco delle ere esistenti nel calendario in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/koreancalendar/get_eras/
 ## KoreanCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::KoreanCalendar::get_Eras() const override

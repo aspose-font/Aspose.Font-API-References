@@ -1,8 +1,8 @@
 ---
-title: "System::TupleFactory::Create method"
+title: "System::TupleFactory::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::TupleFactory::Create method. Создаёт новый объект кортежа в C++."
+description: "System::TupleFactory::Create метод. Создаёт новый объект кортежа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/tuplefactory/create/

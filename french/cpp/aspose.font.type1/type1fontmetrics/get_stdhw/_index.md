@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_StdHW method"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_StdHW méthode"
 linktitle: "get_StdHW"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_StdHW method. Obtient la valeur StdHW en C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_StdHW méthode. Obtient la valeur StdHW en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.type1/type1fontmetrics/get_stdhw/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.type1/type1fontmetrics/get_stdhw/
 ## Type1FontMetrics::get_StdHW method
 
 
-Obtient la valeur StdHW.
+Obtient la valeur de StdHW.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_StdHW() const

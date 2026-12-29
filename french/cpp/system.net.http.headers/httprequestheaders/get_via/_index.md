@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Via méthode"
 linktitle: "get_Via"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Via méthode. Renvoie la valeur de l'en-tête ''Via'' en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Via méthode. Renvoie une valeur de l'en-tête ''Via'' en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_via/

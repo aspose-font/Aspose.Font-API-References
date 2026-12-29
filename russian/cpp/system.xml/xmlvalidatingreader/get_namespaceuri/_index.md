@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_NamespaceURI метод"
+title: "System::Xml::XmlValidatingReader::get_NamespaceURI method"
 linktitle: "get_NamespaceURI"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_NamespaceURI метод. Возвращает Uniform Resource Identifier (URI) пространства имён (как определено в спецификации пространства имён World Wide Web Consortium (W3C)) узла, на котором находится читатель, в C++."
+description: "System::Xml::XmlValidatingReader::get_NamespaceURI method. Возвращает Uniform Resource Identifier (URI) пространства имён (как определено в спецификации пространств имён World Wide Web Consortium (W3C)) узла, на котором находится читатель, в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_namespaceuri/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/get_namespaceuri/
 ## XmlValidatingReader::get_NamespaceURI method
 
 
-Возвращает Uniform Resource Identifier (URI) пространства имён (как определено в спецификации пространства имён World Wide [Web](../../../system.web/) Consortium (W3C)) узла, на котором находится читатель.
+Возвращает пространство имён Uniform Resource Identifier (URI) (как определено в спецификации пространства имён World Wide [Web](../../../system.web/) Consortium (W3C)) узла, на котором находится читатель.
 
 ```cpp
 String System::Xml::XmlValidatingReader::get_NamespaceURI() override
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::get_NamespaceURI() override
 
 ### ReturnValue
 
-URI пространства имён текущего узла; в противном случае — пустая строка.
+URI пространства имён текущего узла; в противном случае пустая строка.
 
 ## См. также
 

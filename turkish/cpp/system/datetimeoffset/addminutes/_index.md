@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddMinutes metodu"
+title: "System::DateTimeOffset::AddMinutes yöntemi"
 linktitle: "AddMinutes"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::AddMinutes metodu. C++'ta DateTimeOffset nesnesine belirtilen dakika sayısını ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::AddMinutes yöntemi. Belirtilen sayıda dakikayı DateTimeOffset nesnesine C++'ta ekler."
 type: docs
 weight: 600
 url: /tr/cpp/system/datetimeoffset/addminutes/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/addminutes/
 ## DateTimeOffset::AddMinutes method
 
 
-Belirtilen dakika sayısını [DateTimeOffset](../) nesnesine ekler.
+Belirtilen sayıda dakikayı [DateTimeOffset](../) nesnesine ekler.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddMinutes(double minutes) const
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddMinutes(double minutes) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

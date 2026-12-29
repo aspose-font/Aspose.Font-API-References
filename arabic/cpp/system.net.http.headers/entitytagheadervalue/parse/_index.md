@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::EntityTagHeaderValue::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::EntityTagHeaderValue::Parse. تحول السلسلة المُمرَّرة إلى نسخة من فئة EntityTagHeaderValue في C++."
+description: "طريقة System::Net::Http::Headers::EntityTagHeaderValue::Parse. يحول السلسلة المُمرَّرة إلى مثيل من فئة EntityTagHeaderValue في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.http.headers/entitytagheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/entitytagheadervalue/parse/
 ## EntityTagHeaderValue::Parse method
 
 
-تحول السلسلة المُمرَّرة إلى نسخة من فئة [EntityTagHeaderValue](../).
+يحول السلسلة المُمرَّرة إلى مثيل من فئة [EntityTagHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::EntityTagHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::Entit
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-نسخة من فئة [EntityTagHeaderValue](../).
+مثيل من فئة [EntityTagHeaderValue](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

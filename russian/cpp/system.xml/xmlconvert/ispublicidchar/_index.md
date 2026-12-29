@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::IsPublicIdChar метод"
 linktitle: "IsPublicIdChar"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::IsPublicIdChar метод. Возвращает переданный объект символа, если символ в аргументе является допустимым символом публичного идентификатора, иначе **nullptr** в C++."
+description: "System::Xml::XmlConvert::IsPublicIdChar метод. Возвращает переданный экземпляр символа, если символ в аргументе является допустимым символом публичного идентификатора, иначе nullptr в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmlconvert/ispublicidchar/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::ICollection::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::ICollection::Clear метод. Удаляет все элементы из коллекции в C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::XmlNamespaceManager-Konstruktor"
 linktitle: "XmlNamespaceManager"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamespaceManager::XmlNamespaceManager-Konstruktor. Initialisiert eine neue Instanz der XmlNamespaceManager‑Klasse mit der angegebenen XmlNameTable in C++."
+description: "System::Xml::XmlNamespaceManager::XmlNamespaceManager-Konstruktor. Initialisiert eine neue Instanz der XmlNamespaceManager-Klasse mit der angegebenen XmlNameTable in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlnamespacemanager/xmlnamespacemanager/

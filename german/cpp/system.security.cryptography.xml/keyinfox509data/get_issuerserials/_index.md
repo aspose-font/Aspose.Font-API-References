@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoX509Data::get_IssuerSerials Methode"
 linktitle: "get_IssuerSerials"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die Methode get_IssuerSerials der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++."
+description: "Wie man die Methode get_IssuerSerials der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++ verwendet."
 type: docs
 weight: 700
 url: /de/cpp/system.security.cryptography.xml/keyinfox509data/get_issuerserials/

@@ -1,8 +1,8 @@
 ---
-title: "System::IAsyncResult::get_CompletedSynchronously метод"
+title: "Метод System::IAsyncResult::get_CompletedSynchronously"
 linktitle: "get_CompletedSynchronously"
 second_title: "Aspose.Font для C++"
-description: "System::IAsyncResult::get_CompletedSynchronously метод. Возвращает значение, указывающее, завершилась ли асинхронная операция синхронно в C++."
+description: "Метод System::IAsyncResult::get_CompletedSynchronously. Возвращает значение, указывающее, завершилась ли асинхронная операция синхронно в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/iasyncresult/get_completedsynchronously/

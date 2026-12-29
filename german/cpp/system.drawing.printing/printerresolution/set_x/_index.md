@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrinterResolution::set_X‑Methode"
+title: "System::Drawing::Printing::PrinterResolution::set_X Methode"
 linktitle: "set_X"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PrinterResolution::set_X‑Methode. Legt die horizontale Auflösung in C++ fest."
+description: "System::Drawing::Printing::PrinterResolution::set_X Methode. Setzt die horizontale Auflösung in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.printing/printerresolution/set_x/

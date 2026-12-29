@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::get_ReadState méthode"
-linktitle: "obtenir_ÉtatLecture"
+linktitle: "get_ReadState"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlTextReader::get_ReadState méthode. Retourne l'état du lecteur en C++."
 type: docs

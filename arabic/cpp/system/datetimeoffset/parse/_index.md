@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Parse طريقة"
+title: "طريقة System::DateTimeOffset::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::Parse طريقة. يحول السلسلة المحددة إلى ما يعادل DateTimeOffset في C++."
+description: "طريقة System::DateTimeOffset::Parse. تقوم بتحويل السلسلة المحددة إلى ما يعادل DateTimeOffset في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system/datetimeoffset/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/parse/
 ## DateTimeOffset::Parse(const String\&) method
 
 
-يحول السلسلة المحددة إلى ما يعادل [DateTimeOffset](../).
+يقوم بتحويل السلسلة المحددة إلى ما يعادل [DateTimeOffset](../).
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
@@ -27,7 +27,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -35,7 +34,7 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 ## DateTimeOffset::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-يحول السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام موفر الصيغة المحدد ونمط التنسيق.
+يقوم بتحويل السلسلة المحددة إلى كائن [DateTimeOffset](../) باستخدام موفر التنسيق المحدد ونمط التنسيق.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -45,8 +44,8 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) للتحويل. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
-| الأنماط | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
+| styles | Globalization::DateTimeStyles | أنماط تنسيق التاريخ والوقت. |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

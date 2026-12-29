@@ -1,9 +1,9 @@
 ---
 title: "IFontMetrics"
 second_title: "Aspose.Font för Java API-referens"
-description: "Definierar ett gränssnitt för verktyg för teckensnittsmått."
+description: "Definierar ett gränssnitt för verktyg för typsnittsmått."
 type: docs
-weight: 125
+weight: 136
 url: /sv/java/com.aspose.font/ifontmetrics/
 ---```
 public interface IFontMetrics

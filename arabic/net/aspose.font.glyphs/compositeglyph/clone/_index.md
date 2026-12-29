@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.glyphs/compositeglyph/clone/
 ---
 ## CompositeGlyph.Clone method
 
-يرجع نسخة من الحرف.
+يعيد نسخة من الحرف.
 
 ```csharp
 public override object Clone()
@@ -18,7 +18,7 @@ public override object Clone()
 
 نسخة من Glyph.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CompositeGlyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::Stack Klasse"
-linktitle: "Stack"
+title: "Klasse System::Collections::Generic::Stack"
+linktitle: "Stapel"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Stack Klasse. Vorwärtsdeklaration der Stack-Klasse in C++."
 type: docs
-weight: 4600
+weight: 5100
 url: /de/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -29,25 +29,25 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 | --- | --- |
 | [AddRange](./addrange/)(IEnumerablePtr) | Fügt Elemente in den Stack ein. |
 | virtual [Clear](./clear/)() | Löscht alle Elemente aus dem Stack. |
-| virtual [Contains](./contains/)(const T\&) const | Prüft, ob ein bestimmtes Element im Container vorhanden ist; verwendet den Operator == zum Vergleich. |
-| [data](./data/)() | Interner Zugriff auf die Datenstruktur. |
-| [data](./data/)() const | Interner Zugriff auf die Datenstruktur. |
+| virtual [Contains](./contains/)(const T\&) const | Überprüft, ob ein bestimmtes Element im Container vorhanden ist; verwendet den Operator == zum Vergleich. |
+| [data](./data/)() | Interner Datenstruktur‑Zugriff. |
+| [data](./data/)() const | Interner Datenstruktur‑Zugriff. |
 | virtual [get_Count](./get_count/)() const | Ermittelt die Anzahl der Elemente im Stack. |
 | [GetEnumerator](./getenumerator/)() override | Gibt einen Enumerator zurück, um durch den aktuellen Stack zu iterieren. |
-| [Peek](./peek/)() | Liefert das Element vom oberen Ende des Stacks, lässt es aber im Stack. |
-| [Pop](./pop/)() | Liefert das Element vom oberen Ende des Stacks. |
-| [Push](./push/)(const T\&) | Legt das Element am oberen Ende des Stacks ab. |
+| [Peek](./peek/)() | Liest das Element vom oberen Stack, lässt es aber im Stack. |
+| [Pop](./pop/)() | Liest das Element vom oberen Ende des Stacks. |
+| [Push](./push/)(const T\&) | Fügt das Element oben im Stack ein. |
 | [Stack](./stack/)() | Erstellt einen leeren Stack. |
 | [Stack](./stack/)(int) | Erstellt einen leeren Stack. |
 | [Stack](./stack/)(IEnumerablePtr) | Kopierkonstruktor. |
 | virtual [ToArray](./toarray/)() | Konvertiert den Stack in ein Array. |
-| [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container. |
-| [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Liefert die Implementierung des begin‑Iterators für den aktuellen Container. |
-| [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Liefert die Implementierung des end‑const‑Iterators für den aktuellen Container. |
-| [virtualizeEndIterator](./virtualizeenditerator/)() override | Liefert die Implementierung des end‑Iterators für den aktuellen Container. |
+| [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück. |
+| [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück. |
+| [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Gibt die Implementierung des end const-Iterators für den aktuellen Container zurück. |
+| [virtualizeEndIterator](./virtualizeenditerator/)() override | Gibt die Implementierung des end-Iterators für den aktuellen Container zurück. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Sammlung, die Elemente desselben Typs enthält. |
 | [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) Typ. |
@@ -85,11 +85,11 @@ int main()
   stack->Push(2);
   stack->Push(3);
 
-  // Gib das letzte Element des Stacks aus. Die Peek-Methode entfernt kein Element aus dem Stack.
+  // Gibt das letzte Element des Stacks aus. Die Peek-Methode entfernt kein Element aus dem Stack.
   std::cout << stack->Peek() << std::endl;
   PrintItems(stack);
 
-  // Gib das letzte Element des Stacks aus. Die Pop-Methode entfernt ein Element aus dem Stack.
+  // Gibt das letzte Element des Stacks aus. Die Pop-Methode entfernt ein Element aus dem Stack.
   std::cout << stack->Pop() << std::endl;
   PrintItems(stack);
 

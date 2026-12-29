@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax Methode"
 linktitle: "get_XMax"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax Methode. Liest FWord xMax für alle Glyph-Begrenzungsrahmen in C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax Methode. Gibt das FWord xMax für alle Glyph-Bounding-Boxen in C++ zurück."
 type: docs
 weight: 1500
 url: /de/cpp/aspose.font.ttftables/ttfheadtable/get_xmax/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfheadtable/get_xmax/
 ## TtfHeadTable::get_XMax method
 
 
-Liest FWord xMax für alle Glyph‑Bounding‑Boxen.
+Liest FWord xMax für alle Glyphenbegrenzungsrahmen.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_XMax() const

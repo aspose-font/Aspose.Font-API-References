@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::set_SourceUri"
+title: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri method"
 linktitle: "set_SourceUri"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::set_SourceUri. تُعيّن عنوان URI المصدر للعقدة XML التي يتم التحقق منها في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri method. يضبط عنوان URI المصدر للعقدة XML التي يتم التحقق منها في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/set_sourceuri/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::set_SourceUri(const SharedPtr<Uri>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Uri\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<Uri\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

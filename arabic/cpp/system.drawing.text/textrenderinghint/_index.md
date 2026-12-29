@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::TextRenderingHint عدد"
+title: "System::Drawing::Text::TextRenderingHint enum"
 linktitle: "TextRenderingHint"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Text::TextRenderingHint عدد. يحدد جودة عرض النص في C++."
+description: "System::Drawing::Text::TextRenderingHint enum. يحدد جودة عرض النص في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.text/textrenderinghint/
@@ -21,11 +21,11 @@ enum class TextRenderingHint
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | SystemDefault | 0 | حرف مع تلميح العرض الافتراضي للنظام. |
-| SingleBitPerPixelGridFit | 1 | صورة نقطية للحرف مع التلميح. |
-| SingleBitPerPixel | 2 | صورة نقطية للحرف بدون تلميح. |
-| AntiAliasGridFit | 3 | مضاد التعرج مع التلميح. |
-| AntiAlias | 4 | صورة نقطية مضادة للتعرج للحرف بدون تلميح. |
-| ClearTypeGridFit | 5 | صورة نقطية CT للحرف مع التلميح. |
+| SingleBitPerPixelGridFit | 1 | صورة نقطية للحرف مع التلميحات. |
+| SingleBitPerPixel | 2 | صورة نقطية للحرف بدون تلميحات. |
+| AntiAliasGridFit | 3 | مضاد التعرج مع التلميحات. |
+| AntiAlias | 4 | صورة نقطية مضادة للتعرج للحرف بدون تلميحات. |
+| ClearTypeGridFit | 5 | صورة نقطية CT للحرف مع التلميحات. |
 
 ## انظر أيضًا
 

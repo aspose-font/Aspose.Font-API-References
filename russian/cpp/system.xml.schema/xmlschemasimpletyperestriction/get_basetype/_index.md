@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType метод"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType method"
 linktitle: "get_BaseType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType метод. Возвращает информацию о базовом типе в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType method. Возвращает информацию о базовом типе в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_basetype/

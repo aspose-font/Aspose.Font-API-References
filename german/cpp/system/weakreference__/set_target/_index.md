@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference<>::set_Target Methode"
+title: "System::WeakReference<>::set_Target-Methode"
 linktitle: "set_Target"
 second_title: "Aspose.Font für C++"
-description: "System::WeakReference<>::set_Target Methode. Setzt das Objekt (das Ziel), das vom aktuellen WeakReference-Objekt in C++ referenziert wird."
+description: "System::WeakReference<>::set_Target-Methode. Setzt das Objekt (das Ziel), das vom aktuellen WeakReference-Objekt in C++ referenziert wird."
 type: docs
 weight: 400
 url: /de/cpp/system/weakreference__/set_target/
@@ -10,7 +10,7 @@ url: /de/cpp/system/weakreference__/set_target/
 ## WeakReference<>::set_Target method
 
 
-Setzt das Objekt (das Ziel), das vom aktuellen [WeakReference](../../weakreference/) Objekt referenziert wird.
+Setzt das Objekt (das Ziel), das vom aktuellen [WeakReference](../../weakreference/)-Objekt referenziert wird.
 
 ```cpp
 void System::WeakReference<>::set_Target(const SmartPtr<Object> &data)

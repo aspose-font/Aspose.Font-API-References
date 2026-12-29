@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::BaseDictionary::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::BaseDictionary::Remove. يزيل المفتاح المحدد من القاموس في C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseDictionary<Map>::Remove(const key_t &key)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const key_t\& | المفتاح للإزالة. |
+| key | const key_t\& | المفتاح للإزالة. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::const_iterator-typedef"
+title: "System::Collections::Generic::BaseDictionary::const_iterator typedef"
 linktitle: "const_iterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::const_iterator-typedef. Const‑Iterator‑Typ in C++."
+description: "System::Collections::Generic::BaseDictionary::const_iterator typedef. Const-Iterator Typ in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.collections.generic/basedictionary/const_iterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/const_iterator/
 ## const_iterator typedef
 
 
-Typ des konstanten Iterators.
+Konstanter Iterator-Typ.
 
 ```cpp
 typedef KVPairIterator<KVPair, Map> System::Collections::Generic::BaseDictionary< Map >::const_iterator

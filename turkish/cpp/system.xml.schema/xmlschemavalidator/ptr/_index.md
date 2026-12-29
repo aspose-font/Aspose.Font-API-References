@@ -1,19 +1,19 @@
 ---
 title: "System::Xml::Schema::XmlSchemaValidator::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaValidator::Ptr typedef. Bu sınıfın bir örneğine ortak gösterici için bir takma addır C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaValidator::Ptr typedef. Bu sınıfın bir örneğine ait paylaşımlı gösterici için bir takma addır C++'da."
 type: docs
-weight: 2200
+weight: 2300
 url: /tr/cpp/system.xml.schema/xmlschemavalidator/ptr/
 ---
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaValidator::Ptr =  SharedPtr<XmlSchemaValidator>
+using System::Xml::Schema::XmlSchemaValidator::Ptr = SharedPtr<XmlSchemaValidator>
 ```
 
 ## Ayrıca Bakınız

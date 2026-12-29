@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator!= метод"
+title: "Метод System::Decimal::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::operator!= метод. Определяет, не равны ли значения, представленные текущим объектом и указанным объектом, в C++."
+description: "Метод System::Decimal::operator!=. Определяет, не равны ли значения, представленные текущим объектом и указанным объектом, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/decimal/operator!=/
@@ -23,11 +23,10 @@ bool System::Decimal::operator!=(const Decimal &d) const
 
 ### ReturnValue
 
-Истина, если значения, представленные текущим и указанным объектами, не равны, иначе — ложь
+True, если значения, представленные текущим и указанным объектами, не равны, иначе — false
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::Decimal::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-Истина, если значение, представляемое текущим объектом, отличается от 0, иначе — ложь
+True, если значение, представленное текущим объектом, отличается от 0, иначе — false
 
 ## См. также
 

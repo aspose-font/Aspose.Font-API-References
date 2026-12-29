@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/stringformat/set_trimming/
 ## StringFormat::set_Trimming method
 
 
-Imposta un valore che specifica come la stringa viene troncata.
+Imposta un valore che specifica come viene troncata la stringa.
 
 ```cpp
 void System::Drawing::StringFormat::set_Trimming(StringTrimming value)

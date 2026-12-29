@@ -4,7 +4,7 @@ linktitle: "EncodingInfoPtr"
 second_title: "Aspose.Font для C++"
 description: "System::EncodingInfoPtr typedef. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::EncodingInfo в C++."
 type: docs
-weight: 11100
+weight: 12300
 url: /ru/cpp/system/encodinginfoptr/
 ---
 ## EncodingInfoPtr typedef

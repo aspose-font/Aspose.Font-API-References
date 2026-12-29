@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/set_focusscales/
 ## PathGradientBrush::set_FocusScales method
 
 
-Définit le point de focalisation pour la chute du dégradé.
+Définit le point focal pour l'atténuation du dégradé.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales(const PointF &value)

@@ -1,5 +1,5 @@
 ---
-title: "Enum System::Threading::Tasks::TaskStatus"
+title: "System::Threading::Tasks::TaskStatus enum"
 linktitle: "TaskStatus"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare l'enumerazione System::Threading::Tasks::TaskStatus in C++."

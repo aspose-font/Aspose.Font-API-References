@@ -1,16 +1,16 @@
 ---
-title: "Класс System::WeakReference<>"
+title: "System::WeakReference<> class"
 linktitle: "WeakReference<>"
 second_title: "Aspose.Font для C++"
-description: "System::WeakReference<> класс. Представляет слабую ссылку, которая ссылается на объект, позволяя при этом объекту быть удалённым в C++."
+description: "Класс System::WeakReference<>. Представляет слабую ссылку, которая ссылается на объект, позволяя при этом удалять этот объект в C++."
 type: docs
-weight: 7800
+weight: 8700
 url: /ru/cpp/system/weakreference__/
 ---
 ## WeakReference<> class
 
 
-Представляет слабую ссылку, которая ссылается на объект, позволяя при этом объекту быть удалённым.
+Представляет слабую ссылку, которая ссылается на объект, позволяя при этом удалять этот объект.
 
 ```cpp
 class WeakReference<> : public System::WeakReference<System::Object>
@@ -20,8 +20,8 @@ class WeakReference<> : public System::WeakReference<System::Object>
 
 | Метод | Описание |
 | --- | --- |
-| [get_IsAlive](./get_isalive/)() const | Получает информацию о том, был ли объект, на который ссылается текущий объект [WeakReference](../weakreference/), удалён. |
-| [get_Target](./get_target/)() const | Получает объект (цель), на который ссылается текущий объект [WeakReference](../weakreference/). |
+| [get_IsAlive](./get_isalive/)() const | Возвращает указание, был ли удалён объект, на который ссылается текущий объект [WeakReference](../weakreference/). |
+| [get_Target](./get_target/)() const | Возвращает объект (цель), на который ссылается текущий объект [WeakReference](../weakreference/). |
 | [set_Target](./set_target/)(const SmartPtr\<Object\>\&) | Устанавливает объект (цель), на который ссылается текущий объект [WeakReference](../weakreference/). |
 | [WeakReference](./weakreference/)() | Конструктор по умолчанию. |
 | [WeakReference](./weakreference/)(std::nullptr_t) | Конструктор из nullptr. |

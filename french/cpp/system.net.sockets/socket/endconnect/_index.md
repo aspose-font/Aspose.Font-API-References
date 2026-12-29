@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::EndConnect méthode"
-linktitle: "TerminerConnexion"
+linktitle: "EndConnect"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::EndConnect méthode. Attend jusqu'à ce que l'opération de connexion asynchrone spécifiée soit terminée en C++."
+description: "System::Net::Sockets::Socket::EndConnect méthode. Attend que l'opération de connexion asynchrone spécifiée se termine en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.net.sockets/socket/endconnect/

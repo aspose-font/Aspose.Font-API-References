@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Contains method"
+title: "System::Xml::Schema::XmlSchemaSet::Contains Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::Contains method. Gibt an, ob das angegebene XML Schema-Definitionssprache (XSD) XmlSchema-Objekt im XmlSchemaSet in C++ enthalten ist."
+description: "System::Xml::Schema::XmlSchemaSet::Contains Methode. Gibt an, ob das angegebene XML Schema-Definitionssprache (XSD) XmlSchema-Objekt im XmlSchemaSet in C++ enthalten ist."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemaset/contains/
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &sch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Das [XmlSchema](../../xmlschema/)-Objekt. |
+| schema | const SharedPtr\<XmlSchema\>\& | Das [XmlSchema](../../xmlschema/) Objekt. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| targetNamespace | String | Die **targetNamespace**-Eigenschaft des Schemas. |
+| targetNamespace | String | Die Eigenschaft **targetNamespace** des Schemas. |
 
 ### ReturnValue
 

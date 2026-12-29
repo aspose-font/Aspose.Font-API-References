@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::KeyCollection typedef"
 linktitle: "KeyCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::KeyCollection typedef. Typ der Schlüsselsammlung in C++."
+description: "System::Collections::Generic::SortedList::KeyCollection typedef. Schlüsselsammlungs-Typ in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.collections.generic/sortedlist/keycollection/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sortedlist/keycollection/
 ## KeyCollection typedef
 
 
-Schlüssel‑Sammlungstyp.
+Typ der Schlüsselsammlung.
 
 ```cpp
 typedef ICollection<TKey> System::Collections::Generic::SortedList< TKey, TValue >::KeyCollection

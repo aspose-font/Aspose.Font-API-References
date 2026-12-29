@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_InnerText(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

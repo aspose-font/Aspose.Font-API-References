@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.security/sslstream/get_writetimeout/
 ## SslStream::get_WriteTimeout method
 
 
-Obtient une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera d'écrire avant d'expirer.
+Obtient une valeur, en millisecondes, qui détermine pendant combien de temps le flux tentera d'écrire avant d'expirer.
 
 ```cpp
 int32_t System::Net::Security::SslStream::get_WriteTimeout() const override

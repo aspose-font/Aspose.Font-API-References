@@ -1,14 +1,14 @@
 ---
-title: TtfFont
-second_title: Aspose.Font für .NET-API-Referenz
-description: steht für TrueTypeSchriftarten TTF.
+title: "Klasse TtfFont"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.Ttf.TtfFont class. Stellt TrueType Font TTF dar"
 type: docs
-weight: 630
+weight: 910
 url: /de/net/aspose.font.ttf/ttffont/
 ---
 ## TtfFont class
 
-steht für TrueType-Schriftarten (TTF).
+Stellt die TrueType-Schrift (TTF) dar.
 
 ```csharp
 public class TtfFont : Font
@@ -18,45 +18,48 @@ public class TtfFont : Font
 
 | Name | Beschreibung |
 | --- | --- |
-| virtual [CffFont](../../aspose.font.ttf/ttffont/cfffont) { get; } | Ruft CFF-Schriftart ab, falls vorhanden. |
-| override [Encoding](../../aspose.font.ttf/ttffont/encoding) { get; } | Ruft die Schriftartcodierung ab. |
-| override [FontDefinition](../../aspose.font.ttf/ttffont/fontdefinition) { get; } | Ruft die Schriftartdefinition ab. |
-| override [FontFamily](../../aspose.font.ttf/ttffont/fontfamily) { get; set; } | Ruft die Schriftfamilie ab oder legt sie fest. |
-| override [FontName](../../aspose.font.ttf/ttffont/fontname) { get; set; } | Ruft den Namen der Schriftart ab oder legt ihn fest. |
-| override [FontNames](../../aspose.font.ttf/ttffont/fontnames) { get; } | Ruft Schriftnamen ab. |
-| [FontSaver](../../aspose.font/font/fontsaver) { get; } | Ruft die Funktion zum Speichern von Schriftarten ab. |
-| override [FontStyle](../../aspose.font.ttf/ttffont/fontstyle) { get; } | Ruft den Schriftstil ab. Dies ist ein Wert, der in verallgemeinertem Typ berechnet und dargestellt wird. |
-| override [FontType](../../aspose.font.ttf/ttffont/fonttype) { get; } | Ruft den Schriftarttyp ab. Gibt den FontType.TTF-Wert zurück. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor) { get; } | Font-Glyphen-Accessor. Ruft Glyphen und Glyphenkennungen ab. |
-| override [GlyphIdType](../../aspose.font.ttf/ttffont/glyphidtype) { get; } | Ruft die Spezifikation des Glyphen-ID-Typs ab. |
-| [IsSymbolic](../../aspose.font.ttf/ttffont/issymbolic) { get; } | Gibt wahr zurück, falls Font symbolisch ist. |
-| override [Metrics](../../aspose.font.ttf/ttffont/metrics) { get; } | Ruft Schriftartmetriken ab. |
-| override [NumGlyphs](../../aspose.font.ttf/ttffont/numglyphs) { get; } | Ruft die Anzahl der Glyphen in der Schriftart ab. |
-| override [PostscriptNames](../../aspose.font.ttf/ttffont/postscriptnames) { get; } | Ruft Postscript-Schriftartennamen ab. |
-| override [Style](../../aspose.font.ttf/ttffont/style) { get; set; } | Ruft den Schriftstil ab oder legt ihn fest. Dies ist ein roher Zeichenfolgenwert, der von der Schriftdatei bereitgestellt wird. |
-| virtual [TtfTables](../../aspose.font.ttf/ttffont/ttftables) { get; } | Ruft TTF-Tabellen ab. |
+| virtual [CffFont](../../aspose.font.ttf/ttffont/cfffont/) { get; } | Liefert CFF-Schrift, falls vorhanden. |
+| override [Encoding](../../aspose.font.ttf/ttffont/encoding/) { get; } | Liefert Schriftkodierung. |
+| override [FontDefinition](../../aspose.font.ttf/ttffont/fontdefinition/) { get; } | Liefert Schriftdefinition. |
+| override [FontFamily](../../aspose.font.ttf/ttffont/fontfamily/) { get; set; } | Liefert oder setzt Schriftfamilie. |
+| override [FontName](../../aspose.font.ttf/ttffont/fontname/) { get; set; } | Liefert oder setzt Schriftartnamen. |
+| override [FontNames](../../aspose.font.ttf/ttffont/fontnames/) { get; } | Liefert Schriftnamen. |
+| [FontSaver](../../aspose.font/font/fontsaver/) { get; } | Liefert Speicherfunktionalität für Schrift. |
+| override [FontStyle](../../aspose.font.ttf/ttffont/fontstyle/) { get; } | Liefert Schriftstil. Dies ist ein berechneter Wert, der in einem verallgemeinerten Typ dargestellt wird. |
+| override [FontType](../../aspose.font.ttf/ttffont/fonttype/) { get; } | Liefert Schriftart. Gibt den Wert FontType.TTF zurück. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | Schriftzeichen-Zugriff. Ruft Glyphen und Glyphenkennungen ab. |
+| override [GlyphIdType](../../aspose.font.ttf/ttffont/glyphidtype/) { get; } | Liefert Glyphen-ID-Typenspezifikation. |
+| [IsSymbolic](../../aspose.font.ttf/ttffont/issymbolic/) { get; } | Gibt true zurück, falls die Schrift symbolisch ist. |
+| override [Metrics](../../aspose.font.ttf/ttffont/metrics/) { get; } | Liefert Schriftmetriken. |
+| override [NumGlyphs](../../aspose.font.ttf/ttffont/numglyphs/) { get; } | Liefert die Anzahl der Glyphen in der Schrift. |
+| override [PostscriptNames](../../aspose.font.ttf/ttffont/postscriptnames/) { get; } | Liefert Postscript-Schriftnamen. |
+| override [Style](../../aspose.font.ttf/ttffont/style/) { get; set; } | Liefert oder setzt Schriftstil. Dies ist ein Rohzeichenkettenwert, der von der Schriftdatei bereitgestellt wird. |
+| virtual [TtfTables](../../aspose.font.ttf/ttffont/ttftables/) { get; } | Liefert TTF-Tabellen. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| override [Convert](../../aspose.font.ttf/ttffont/convert)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
-| override [GetAllGlyphIds](../../aspose.font.ttf/ttffont/getallglyphids)() | Gibt ein Array aller Glyphen-IDs zurück, die in der Schriftart verfügbar sind. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Die TTF-Schriftart-Glyphen-ID kann eine Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) )-Klasse. Name (String)-Glyphenadressierung wird für TTF-Schriftarten über Post-Tabellenzuordnung unterstützt. Falls CFF-Schriftarten darin enthalten sind, werden die CFF-Strukturen verwendet, um Glyphen nach Namen zu adressieren. |
-| override [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid#getglyphbyid)(GlyphId) | Gibt Glyphe nach Glyphen-ID zurück. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Die TTF-Schriftart-Glyphen-ID kann eine Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) )-Klasse. Name (String)-Glyphenadressierung wird für TTF-Schriftarten über Post-Tabellenzuordnung unterstützt. Falls CFF-Schriftarten darin enthalten sind, werden die CFF-Strukturen verwendet, um Glyphen nach Namen zu adressieren. |
-| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid#getglyphbyid_1)(string) | Gibt Glyphe nach Glyphnamen zurück. Name (String)-Glyphenadressierung wird für TTF-Schriftarten über Post-Tabellenzuordnung unterstützt. Falls CFF-Schriftarten darin enthalten sind, werden die CFF-Strukturen verwendet, um Glyphen nach Namen zu adressieren. |
-| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid#getglyphbyid_2)(uint) | Gibt Glyphe nach Glyphen-ID zurück. |
-| virtual [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid#getglyphcomponentsbyid)(GlyphId, GlyphIdList) | Ruft eine Glyphe nach übergebener Glyphenkennung ab und füllt die übergebene Liste von Glyphenkennungen mit Komponenten dieser Glyphe. Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. TTF Schriftart-Glyphen-ID kann Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) )-Klasse. Name (String)-Glyphenadressierung wird für TTF-Schriftarten über Post-Tabellenzuordnung unterstützt. Falls CFF-Schriftarten darin enthalten sind, werden die CFF-Strukturen verwendet, um Glyphen nach Namen zu adressieren. |
-| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid#getglyphcomponentsbyid_1)(string, GlyphIdList) | Ruft eine Glyphe anhand des übergebenen Glyphennamens ab und füllt die übergebene Liste der Glyphenkennungen mit Komponenten dieser Glyphe. |
-| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid#getglyphcomponentsbyid_2)(uint, GlyphIdList) | Ruft eine Glyphe nach Glyphenindex ab und füllt die übergebene Liste von Glyphenkennungen mit Komponenten dieser Glyphe. |
-| override [GetGlyphsForText](../../aspose.font.ttf/ttffont/getglyphsfortext)(string) | Glyphendarstellung für Text abrufen. |
-| virtual [Save](../../aspose.font/font/save)(Stream) | Speichert die Schriftart im Originalformat. |
-| virtual [Save](../../aspose.font/font/save)(string) | Speichert die Schriftart im Originalformat. |
-| [SaveToFormat](../../aspose.font/font/savetoformat)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
+| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert_2)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
+| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert)(FontType, ConversionOptions) | Konvertiert die Schriftart in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen. |
+| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_3)(FontType, ICollection&lt;uint&gt;) | Konvertiert die Schriftart in ein anderes Format mit eingeschränktem Zeichensatz |
+| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_1)(FontType, ICollection&lt;uint&gt;, ConversionOptions) | Konvertiert die Schriftart in ein anderes Format mit eingeschränktem Zeichensatz unter Verwendung der angegebenen Konvertierungsoptionen. |
+| override [GetAllGlyphIds](../../aspose.font.ttf/ttffont/getallglyphids/)() | Gibt ein Array aller Glyph‑IDs zurück, die in der Schriftart verfügbar sind. Eine Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Eine TTF‑Schriftart‑Glyph‑ID kann eine Instanz der ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) Klasse oder der ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) Klasse sein. Die Namens‑(String‑)Glyph‑Adressierung wird für TTF‑Schriftarten über die Post‑Tabellenzuordnung unterstützt. Im Fall einer CFF‑Schriftart werden die CFF‑Strukturen verwendet, um Glyphs per Name zu adressieren. |
+| override [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid)(GlyphId) | Gibt das Glyph anhand der Glyph‑ID zurück. Eine Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Eine TTF‑Schriftart‑Glyph‑ID kann eine Instanz der ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) Klasse oder der ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) Klasse sein. Die Namens‑(String‑)Glyph‑Adressierung wird für TTF‑Schriftarten über die Post‑Tabellenzuordnung unterstützt. Im Fall einer CFF‑Schriftart werden die CFF‑Strukturen verwendet, um Glyphs per Name zu adressieren. |
+| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_1)(string) | Gibt das Glyph anhand des Glyph‑Namens zurück. Die Namens‑(String‑)Glyph‑Adressierung wird für TTF‑Schriftarten über die Post‑Tabellenzuordnung unterstützt. Im Fall einer CFF‑Schriftart werden die CFF‑Strukturen verwendet, um Glyphs per Name zu adressieren. |
+| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_2)(uint) | Gibt das Glyph anhand der Glyph‑ID zurück. |
+| virtual [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid)(GlyphId, GlyphIdList) | Liefert ein Glyph anhand der übergebenen Glyph‑Kennung und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs. Eine Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Eine TTF‑Schriftart‑Glyph‑ID kann eine Instanz der ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) Klasse oder der ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) Klasse sein. Die Namens‑(String‑)Glyph‑Adressierung wird für TTF‑Schriftarten über die Post‑Tabellenzuordnung unterstützt. Im Fall einer CFF‑Schriftart werden die CFF‑Strukturen verwendet, um Glyphs per Name zu adressieren. |
+| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid_1)(string, GlyphIdList) | Liefert ein Glyph anhand des übergebenen Glyph‑Namens und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs. |
+| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid_2)(uint, GlyphIdList) | Liefert ein Glyph anhand des übergebenen Glyph‑Index und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs. |
+| override [GetGlyphsForText](../../aspose.font.ttf/ttffont/getglyphsfortext/)(string) | Erhalte die Glyph‑Darstellung für Text. |
+| virtual [Save](../../aspose.font/font/save/)(Stream) | Speichert die Schriftart im Originalformat. |
+| virtual [Save](../../aspose.font/font/save/)(string) | Speichert die Schriftart im Originalformat. |
+| [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
 
 ### Siehe auch
 
-* class [Font](../../aspose.font/font)
-* namensraum [Aspose.Font.Ttf](../../aspose.font.ttf)
-* Montage [Aspose.Font](../../)
+* class [Font](../../aspose.font/font/)
+* namespace [Aspose.Font.Ttf](../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

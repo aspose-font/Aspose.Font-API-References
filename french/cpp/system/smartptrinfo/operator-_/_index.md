@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::SmartPtrInfo::operator->"
+title: "System::SmartPtrInfo::operator-> méthode"
 linktitle: "operator->"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::SmartPtrInfo::operator->. Permet d'appeler les méthodes de l'Object pointé par le pointeur référencé en C++."
+description: "System::SmartPtrInfo::operator-> méthode. Permet d'appeler les méthodes de l'Object pointé par le pointeur référencé en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/smartptrinfo/operator-_/
@@ -19,7 +19,7 @@ Object * System::SmartPtrInfo::operator->() const
 
 ### ReturnValue
 
-Objet pointé du pointeur référencé.
+Objet pointeur du pointeur référencé.
 
 ## Voir aussi
 

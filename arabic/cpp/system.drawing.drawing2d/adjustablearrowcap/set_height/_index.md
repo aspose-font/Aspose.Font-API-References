@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Height طريقة"
 linktitle: "set_Height"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Height طريقة. يحدد ارتفاع السهم الممثّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::AdjustableArrowCap::set_Height. تحدد ارتفاع السهم الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing.drawing2d/adjustablearrowcap/set_height/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::AdjustableArrowCap::set_Height(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تعيينها |
+| القيمة | float | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::Calendar::AddMilliseconds"
 linktitle: "AddMilliseconds"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::AddMilliseconds. يضيف الميليثانية إلى النقطة الزمنية في C++."
+description: "طريقة System::Globalization::Calendar::AddMilliseconds. تضيف الملليثواني إلى نقطة الوقت في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/calendar/addmilliseconds/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/addmilliseconds/
 ## Calendar::AddMilliseconds method
 
 
-يضيف ميليثوانٍ إلى نقطة الزمن.
+يضيف ميليثواني إلى نقطة الوقت.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddMilliseconds(DateTime time, double milliseconds) const
@@ -19,12 +19,12 @@ virtual DateTime System::Globalization::Calendar::AddMilliseconds(DateTime time,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوقت | DateTime | قيمة النقطة الزمنية الأصلية. |
-| ميليثواني | double | عدد الميليثواني للإضافة. |
+| الوقت | DateTime | قيمة نقطة الوقت الأصلية. |
+| ملليثواني | double | عدد الملليثواني للإضافة. |
 
 ### ReturnValue
 
-النقطة الزمنية بعد إتمام الحساب.
+نقطة الوقت بعد إتمام الحساب.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism"
+title: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism метод"
 linktitle: "set_MaxDegreeOfParallelism"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism. Устанавливает максимальную степень параллелизма, включённую в этом экземпляре ParallelOptions в C++."
+description: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism метод. Устанавливает максимальную степень параллелизма, включённую для этого экземпляра ParallelOptions в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading.tasks/paralleloptions/set_maxdegreeofparallelism/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/paralleloptions/set_maxdegreeofparallelism/
 ## ParallelOptions::set_MaxDegreeOfParallelism method
 
 
-Устанавливает максимальную степень параллелизма, включённую в этом экземпляре [ParallelOptions](../).
+Устанавливает максимальную степень параллелизма, включённую для этого экземпляра [ParallelOptions](../).
 
 ```cpp
 void System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism(int32_t value)
@@ -19,7 +19,7 @@ void System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism(int32
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Максимальное количество одновременно выполняемых задач (должно быть положительным). |
+| value | int32_t | Максимальное количество одновременно выполняемых задач (должно быть положительным). |
 
 ## См. также
 

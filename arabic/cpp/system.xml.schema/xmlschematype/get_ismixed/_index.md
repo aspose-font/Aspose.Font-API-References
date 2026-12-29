@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_IsMixed طريقة"
 linktitle: "get_IsMixed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaType::get_IsMixed طريقة. تُرجع قيمة تشير إلى ما إذا كان لهذا النوع نموذج محتوى مختلط. هذه الدعوة صالحة فقط في نوع مركب في C++."
+description: "System::Xml::Schema::XmlSchemaType::get_IsMixed طريقة. يُرجع قيمة تشير إلى ما إذا كان لهذا النوع نموذج محتوى مختلط. هذا الاستدعاء صالح فقط في نوع مركب في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschematype/get_ismixed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/get_ismixed/
 ## XmlSchemaType::get_IsMixed method
 
 
-يرجع قيمة تشير إلى ما إذا كان لهذا النوع نموذج محتوى مختلط. هذه الدعوة صالحة فقط في نوع مركب.
+يعيد قيمة تشير إلى ما إذا كان لهذا النوع نموذج محتوى مختلط. هذه الدعوة صالحة فقط في نوع مركب.
 
 ```cpp
 virtual bool System::Xml::Schema::XmlSchemaType::get_IsMixed()

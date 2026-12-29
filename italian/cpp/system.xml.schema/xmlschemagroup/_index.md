@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup classe"
+title: "System::Xml::Schema::XmlSchemaGroup class"
 linktitle: "XmlSchemaGroup"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaGroup classe. Rappresenta l'elemento group dello XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe definisce gruppi a livello di schema che sono referenziati dai tipi complessi. Raggruppa un insieme di dichiarazioni di elementi in modo che possano essere incorporati come gruppo nelle definizioni di tipi complessi in C++."
+description: "System::Xml::Schema::XmlSchemaGroup class. Rappresenta l'elemento group da XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe definisce gruppi a livello di schema che sono referenziati dai tipi complessi. Raggruppa un insieme di dichiarazioni di elementi in modo che possano essere incorporate come gruppo nelle definizioni di tipi complessi in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.xml.schema/xmlschemagroup/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemagroup/
 ## XmlSchemaGroup class
 
 
-Rappresenta l'elemento **group** dello XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe definisce gruppi a livello di **schema** che sono referenziati dai tipi complessi. Raggruppa un insieme di dichiarazioni di elementi in modo che possano essere incorporati come gruppo nelle definizioni di tipi complessi.
+Rappresenta l'elemento **group** da XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe definisce gruppi a livello di **schema** che sono referenziati dai tipi complessi. Raggruppa un insieme di dichiarazioni di elementi in modo che possano essere incorporate come gruppo nelle definizioni di tipi complessi.
 
 ```cpp
 class XmlSchemaGroup : public System::Xml::Schema::XmlSchemaAnnotated
@@ -28,14 +28,14 @@ class XmlSchemaGroup : public System::Xml::Schema::XmlSchemaAnnotated
 | [XmlSchemaGroup](./xmlschemagroup/)() | Inizializza una nuova istanza della classe [XmlSchemaGroup](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

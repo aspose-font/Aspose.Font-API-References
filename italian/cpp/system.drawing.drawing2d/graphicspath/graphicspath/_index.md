@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/graphicspath/graphicspath/
 ## GraphicsPath::GraphicsPath(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) constructor
 
 
-Costruisce una nuova istanza dell'oggetto [GraphicsPath](../) che rappresenta il percorso specificato.
+Crea una nuova istanza dell'oggetto [GraphicsPath](../) che rappresenta il percorso specificato.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pts, const ArrayPtr<uint8_t> &types, FillMode fillMode=FillMode::Alternate)
@@ -34,7 +34,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pt
 ## GraphicsPath::GraphicsPath(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) constructor
 
 
-Costruisce una nuova istanza dell'oggetto [GraphicsPath](../) che rappresenta il percorso specificato.
+Crea una nuova istanza dell'oggetto [GraphicsPath](../) che rappresenta il percorso specificato.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &pts, const ArrayPtr<uint8_t> &types, FillMode fillMode=FillMode::Alternate)
@@ -72,7 +72,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const SkPath &path)
 ## GraphicsPath::GraphicsPath(FillMode) constructor
 
 
-Costruisce una nuova istanza della classe [GraphicsPath](../) con la modalità di riempimento specificata.
+Crea una nuova istanza della classe [GraphicsPath](../) con la modalità di riempimento specificata.
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(FillMode fillMode=FillMode::Alternate)

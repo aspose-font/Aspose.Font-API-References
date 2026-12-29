@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/ifunmodifiedsince/
 ## IfUnmodifiedSince field
 
 
-اسم الرأس 'If-Unmodified-Since'.
+اسم رأس 'If-Unmodified-Since'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfUnmodifiedSince

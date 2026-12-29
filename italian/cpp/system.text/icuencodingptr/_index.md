@@ -4,7 +4,7 @@ linktitle: "ICUEncodingPtr"
 second_title: "Aspose.Font per C++"
 description: "System::Text::ICUEncodingPtr typedef. Puntatore di codifica ICU in C++."
 type: docs
-weight: 3200
+weight: 3500
 url: /it/cpp/system.text/icuencodingptr/
 ---
 ## ICUEncodingPtr typedef

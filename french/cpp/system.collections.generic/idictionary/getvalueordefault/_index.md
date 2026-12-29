@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IDictionary::GetValueOrDefault méthode"
 linktitle: "GetValueOrDefault"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IDictionary::GetValueOrDefault méthode. Retourne la valeur si trouvée ; ou Value() sinon en C++."
+description: "System::Collections::Generic::IDictionary::GetValueOrDefault méthode. Retourne la valeur si trouvée ; sinon Value() en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.generic/idictionary/getvalueordefault/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/idictionary/getvalueordefault/
 ## IDictionary::GetValueOrDefault(const TKey\&) const method
 
 
-Renvoie la valeur si trouvée ; sinon **Value()**.
+Renvoie la valeur si trouvée ; sinon **Value()**.
 
 ```cpp
 virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::GetValueOrDefault(const TKey &key) const
@@ -24,7 +24,7 @@ virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::GetValue
 ## IDictionary::GetValueOrDefault(const TKey\&, const TValue\&) const method
 
 
-Renvoie la valeur si trouvée ; sinon **defaultValue**.
+Renvoie la valeur si trouvée ; sinon **defaultValue**.
 
 ```cpp
 virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::GetValueOrDefault(const TKey &key, const TValue &defaultValue) const

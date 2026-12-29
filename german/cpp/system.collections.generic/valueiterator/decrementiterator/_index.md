@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ValueIterator::DecrementIterator method"
+title: "System::Collections::Generic::ValueIterator::DecrementIterator Methode"
 linktitle: "DecrementIterator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::ValueIterator::DecrementIterator Methode. Bewegt den Iterator einen Schritt zurück in C++."

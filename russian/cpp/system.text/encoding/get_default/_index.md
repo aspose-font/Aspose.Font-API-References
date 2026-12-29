@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::Encoding::get_Default"
+title: "System::Text::Encoding::get_Default method"
 linktitle: "get_Default"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::Encoding::get_Default. Получает кодировку по умолчанию в C++."
+description: "System::Text::Encoding::get_Default method. Получает кодировку по умолчанию в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.text/encoding/get_default/

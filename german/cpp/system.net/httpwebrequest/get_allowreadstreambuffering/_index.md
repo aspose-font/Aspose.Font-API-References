@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/get_allowreadstreambuffering/
 ## HttpWebRequest::get_AllowReadStreamBuffering method
 
 
-Liest einen Wert, der angibt, ob die von der Ressource empfangenen Daten gepuffert werden müssen.
+Gibt einen Wert zurück, der angibt, ob die von der Ressource empfangenen Daten gepuffert werden müssen.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_AllowReadStreamBuffering()

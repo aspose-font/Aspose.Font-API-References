@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::MatchPtr Typedef"
 linktitle: "MatchPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::MatchPtr Typedef. Match‑Zeiger in C++."
+description: "System::Text::RegularExpressions::MatchPtr Typedef. Match-Zeiger in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.text.regularexpressions/matchptr/

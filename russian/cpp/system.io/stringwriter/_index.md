@@ -1,8 +1,8 @@
 ---
-title: "Класс System::IO::StringWriter"
+title: "System::IO::StringWriter class"
 linktitle: "StringWriter"
 second_title: "Aspose.Font для C++"
-description: "Класс System::IO::StringWriter. Реализует TextWriter, который записывает информацию в строку. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::IO::StringWriter class. Реализует TextWriter, который записывает информацию в строку. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.io/stringwriter/
@@ -25,10 +25,10 @@ class StringWriter : public System::IO::TextWriter
 | [StringWriter](./stringwriter/)(const System::SharedPtr\<Text::StringBuilder\>\&, const IFormatProviderPtr\&) | Создаёт новый экземпляр [StringWriter](./), используя указанный StringBuilder и [IFormatProvider](../../system/iformatprovider/). |
 | [StringWriter](./stringwriter/)(const System::SharedPtr\<Text::StringBuilder\>\&) | Создаёт новый экземпляр [StringWriter](./), используя указанный StringBuilder и [IFormatProvider](../../system/iformatprovider/) из текущей культуры. |
 | [StringWriter](./stringwriter/)(const IFormatProviderPtr\&) | Создаёт новый экземпляр [StringWriter](./), используя указанный [IFormatProvider](../../system/iformatprovider/). |
-| [StringWriter](./stringwriter/)() | Создаёт новый экземпляр [StringWriter](./), используя [IFormatProvider](../../system/iformatprovider/) из текущей культуры. |
+| [StringWriter](./stringwriter/)() | Создает новый экземпляр [StringWriter](./), используя [IFormatProvider](../../system/iformatprovider/) из текущей культуры. |
 | [ToString](./tostring/)() const override | Возвращает базовую строку. |
 | [Write](./write/)(char_t) override | Записывает указанный символ в поток. |
-| [Write](./write/)(const ArrayPtr\<char_t\>\&, int32_t, int32_t) override | Записывает указанный поддиапазон символов из заданного массива символов в поток. |
+| [Write](./write/)(const ArrayPtr\<char_t\>\&, int32_t, int32_t) override | Записывает указанный поддиапазон символов из указанного массива символов в поток. |
 | [Write](./write/)(const String\&) override | Записывает указанную строку в поток. |
 ## См. также
 

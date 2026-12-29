@@ -1,6 +1,6 @@
 ---
 title: "System::Uri::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Uri::Equals metodo. Determina se gli URI rappresentati dall'oggetto corrente e da quello specificato sono uguali in C++."
 type: docs
@@ -28,7 +28,6 @@ Vero se gli URI sono uguali, altrimenti - falso
 ## Vedi anche
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

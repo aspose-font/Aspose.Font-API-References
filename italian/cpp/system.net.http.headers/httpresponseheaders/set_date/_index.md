@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::set_Date"
+title: "System::Net::Http::Headers::HttpResponseHeaders::set_Date metodo"
 linktitle: "set_Date"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::set_Date. Imposta un valore dell'intestazione ''Date'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_Date metodo. Imposta un valore dell'intestazione ''Date'' in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.net.http.headers/httpresponseheaders/set_date/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Point::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Point::Equals metodo. Determina se l'oggetto corrente e l'oggetto specificato sono uguali, cioè rappresentano la stessa coppia di valori delle coordinate X e Y in C++."
 type: docs
@@ -27,7 +27,6 @@ Vero se gli oggetti sono uguali, altrimenti - falso
 
 ## Vedi anche
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

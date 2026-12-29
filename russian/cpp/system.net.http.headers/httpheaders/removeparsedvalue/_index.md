@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::RemoveParsedValue(String name, Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | System::SharedPtr\<Object\> | Значение, которое должно быть удалено. |
+| name | Строка | Имя заголовка. |
+| value | System::SharedPtr\<Object\> | Значение, которое необходимо удалить. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ True, когда значение было успешно удалено, ина
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

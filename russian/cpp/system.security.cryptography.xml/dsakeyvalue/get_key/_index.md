@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::Xml::DSAKeyValue::get_Key"
+title: "System::Security::Cryptography::Xml::DSAKeyValue::get_Key метод"
 linktitle: "get_Key"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_Key класса System::Security::Cryptography::Xml::DSAKeyValue в C++."

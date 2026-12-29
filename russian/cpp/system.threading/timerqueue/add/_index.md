@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::TimerQueue::Add"
-linktitle: "Add"
+title: "System::Threading::TimerQueue::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::TimerQueue::Add. Регистрирует таймер в очереди в C++."
+description: "System::Threading::TimerQueue::Add метод. Регистрирует таймер в очереди в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading/timerqueue/add/

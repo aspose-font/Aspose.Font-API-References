@@ -1,6 +1,6 @@
 ---
-title: "Méthode set_TransformChain de System::Security::Cryptography::Xml::Reference"
-linktitle: "définir_TransformChain"
+title: "Méthode System::Security::Cryptography::Xml::Reference::set_TransformChain"
+linktitle: "set_TransformChain"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_TransformChain de la classe System::Security::Cryptography::Xml::Reference en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials méthode"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials méthode. Obtient une valeur indiquant si la propriété ''Credential'' est égale à la propriété ''DefaultCredentials'' en C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials méthode. Obtient une valeur qui indique si la propriété ''Credential'' est égale à la propriété ''DefaultCredentials'' en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.web.services.protocols/webclientprotocol/get_usedefaultcredentials/

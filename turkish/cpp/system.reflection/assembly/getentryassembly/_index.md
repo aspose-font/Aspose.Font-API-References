@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetEntryAssembly metodu"
+title: "System::Reflection::Assembly::GetEntryAssembly yöntemi"
 linktitle: "GetEntryAssembly"
-second_title: "Aspose.Font için C++"
-description: "System::Reflection::Assembly::GetEntryAssembly metodu. C++'de giriş derlemesini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Reflection::Assembly::GetEntryAssembly yöntemi. C++'ta giriş derlemesini alır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.reflection/assembly/getentryassembly/
@@ -19,12 +19,11 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetEntryAssembl
 
 ### ReturnValue
 
-Giriş aseembly işaretçisi.
+Giriş derlemeye işaretçi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

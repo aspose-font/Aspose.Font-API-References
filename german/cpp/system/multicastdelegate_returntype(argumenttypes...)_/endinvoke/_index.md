@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke-Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke Methode"
 linktitle: "EndInvoke"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke-Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 800
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/endinvoke/

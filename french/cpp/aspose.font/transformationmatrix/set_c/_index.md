@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/set_c/
 ## TransformationMatrix::set_C method
 
 
-Définit la valeur de la matrice de transformation C.
+Définit la valeur C de la matrice de transformation.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::set_C(double value)

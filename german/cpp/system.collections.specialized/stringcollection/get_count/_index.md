@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/get_count/
 ## StringCollection::get_Count method
 
 
-Ermittelt die Anzahl der Elemente in der Sammlung.
+Liefert die Anzahl der Elemente in der Sammlung.
 
 ```cpp
 int System::Collections::Specialized::StringCollection::get_Count() const

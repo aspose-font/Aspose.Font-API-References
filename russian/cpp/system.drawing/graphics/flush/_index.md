@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::Flush метод"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::Flush метод. Запускает немедленное выполнение всех отложенных операций отрисовки в C++."
+description: "System::Drawing::Graphics::Flush метод. Запускает немедленное выполнение всех отложенных операций рисования в C++."
 type: docs
 weight: 4000
 url: /ru/cpp/system.drawing/graphics/flush/

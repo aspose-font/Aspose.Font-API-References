@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute metodo. Imposta il componente XmlSchemaAnyAttribute del modello di contenuto complesso in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute. Imposta il componente XmlSchemaAnyAttribute del modello di contenuto complesso in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_anyattribute/

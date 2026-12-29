@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNodeReader::Skip Methode"
-linktitle: "Skip"
+linktitle: "Überspringen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::Skip Methode. Überspringt die Kindknoten des aktuellen Knotens in C++."
+description: "System::Xml::XmlNodeReader::Skip Methode. Überspringt die Kinder des aktuellen Knotens in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system.xml/xmlnodereader/skip/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnodereader/skip/
 ## XmlNodeReader::Skip method
 
 
-Überspringt die Kindknoten des aktuellen Knotens.
+Überspringt die Kinder des aktuellen Knotens.
 
 ```cpp
 void System::Xml::XmlNodeReader::Skip() override

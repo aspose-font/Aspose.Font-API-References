@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Imaging::BitmapData::set_Scan0"
 linktitle: "set_Scan0"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::BitmapData::set_Scan0. تحدد عنوان بيانات البكسل الأول في الصورة النقطية في C++."
+description: "طريقة System::Drawing::Imaging::BitmapData::set_Scan0. تُحدد عنوان بيانات البكسل الأول في الصورة النقطية في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing.imaging/bitmapdata/set_scan0/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::BitmapData::set_Scan0(IntPtr value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | IntPtr | القيمة المراد تعيينها |
+| القيمة | IntPtr | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

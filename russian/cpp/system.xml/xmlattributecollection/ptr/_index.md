@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlattributecollection/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlAttributeCollection::Ptr =  SharedPtr<XmlAttributeCollection>
+using System::Xml::XmlAttributeCollection::Ptr = SharedPtr<XmlAttributeCollection>
 ```
 
 ## См. также

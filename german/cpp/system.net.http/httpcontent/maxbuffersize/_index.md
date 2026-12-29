@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpcontent/maxbuffersize/
 ## MaxBufferSize field
 
 
-Die maximale Anzahl an Bytes.
+Die maximale Anzahl von Bytes.
 
 ```cpp
 static const int64_t System::Net::Http::HttpContent::MaxBufferSize

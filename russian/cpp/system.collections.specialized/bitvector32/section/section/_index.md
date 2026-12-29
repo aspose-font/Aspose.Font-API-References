@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::Section::Section конструктор"
-linktitle: "Section"
+linktitle: "Раздел"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::BitVector32::Section::Section конструктор. Создает пустой объект в C++."
 type: docs

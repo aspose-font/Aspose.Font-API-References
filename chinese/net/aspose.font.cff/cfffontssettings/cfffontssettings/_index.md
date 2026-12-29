@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffontssettings/cfffontssettings/
 public CffFontsSettings()
 ```
 
-### 另见
+### 另请参阅
 
 * class [CffFontsSettings](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

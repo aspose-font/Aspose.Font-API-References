@@ -23,11 +23,11 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 
 ### ReturnValue
 
-Element, das mit dem angegebenen Schlüssel verknüpft ist.
+Element, das dem angegebenen Schlüssel zugeordnet ist.
 ## Hinweise
 
 
-Ruft das indizierte Objekt ab.
+Ruft das Schlüsselobjekt ab.
 ## Siehe auch
 
 * Typedef [ptr](../../../system/object/ptr/)

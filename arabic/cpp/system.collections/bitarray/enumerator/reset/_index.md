@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::Enumerator::Reset method"
-linktitle: "إعادة تعيين"
+title: "طريقة System::Collections::BitArray::Enumerator::Reset"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::Enumerator::Reset method. يعيد عدّاد التعداد إلى الموضع قبل العنصر الأول في C++."
+description: "طريقة System::Collections::BitArray::Enumerator::Reset. يعيد ضبط المُعدِّد إلى الموضع قبل العنصر الأول في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections/bitarray/enumerator/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/enumerator/reset/
 ## Enumerator::Reset method
 
 
-يعيد ضبط العداد إلى الموضع قبل العنصر الأول.
+يعيد عداد التكرار إلى الموضع قبل العنصر الأول.
 
 ```cpp
 void System::Collections::BitArray::Enumerator::Reset() override

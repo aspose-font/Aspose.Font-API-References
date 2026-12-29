@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ISet::UnionWith méthode"
 linktitle: "UnionWith"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ISet::UnionWith méthode. Ajoute des éléments de la collection spécifiée qui ne sont pas encore présents dans l'ensemble actuel en C++."
+description: "System::Collections::Generic::ISet::UnionWith méthode. Ajoute les éléments de la collection spécifiée qui ne sont pas encore présents dans l'ensemble actuel en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.collections.generic/iset/unionwith/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::ISet<T>::UnionWith(IEnumerablePtr oth
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | IEnumerablePtr | Collection dont il faut ajouter les éléments. |
+| autre | IEnumerablePtr | Collection dont les éléments doivent être ajoutés. |
 
 ## Voir aussi
 

@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_LocalName() override
 
 ### ReturnValue
 
-Для узлов [XmlDeclaration](../) локальное имя — **xml**.
+Для узлов [XmlDeclaration](../) локальное имя равно **xml**.
 
 ## См. также
 

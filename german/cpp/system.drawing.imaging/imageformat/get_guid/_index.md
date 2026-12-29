@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::get_Guid Methode"
 linktitle: "get_Guid"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Guid Methode. Gibt die GUID zurück, die dem Bildformat zugeordnet ist, das vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::Imaging::ImageFormat::get_Guid Methode. Gibt die GUID zurück, die dem von dem aktuellen Objekt dargestellten Bildformat in C++ zugeordnet ist."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.imaging/imageformat/get_guid/

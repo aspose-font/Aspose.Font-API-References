@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/isweak/
 ## SmartPtr::IsWeak method
 
 
-يتحقق مما إذا كان المؤشر في وضع الضعف.
+يتحقق مما إذا كان المؤشر في وضع ضعيف.
 
 ```cpp
 bool System::SmartPtr<T>::IsWeak() const
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::IsWeak() const
 
 ### ReturnValue
 
-صحيح إذا كان المؤشر في وضع الضعف، وإلا خطأ.
+صحيح إذا كان المؤشر في وضع الضعف، وإلا خاطئ.
 
 ## انظر أيضًا
 

@@ -5,12 +5,12 @@ description: "Obtener información (metadatos) de un archivo de fuente."
 type: docs
 url: /es/javascript-cpp/glyph/asposefontgetmetrics/
 ---
-## FontGetFontMetrics function
+## AsposeFontGetMetrics function
 
-_Obtener el recuento de glifos de la fuente._
+_Obtener recuento de glifos de la fuente._
 
 ```js
-function FontGetFontMetrics(
+function AsposeFontGetMetrics(
     fileBlob,
     fileName
 )
@@ -18,10 +18,10 @@ function FontGetFontMetrics(
 
 | Parámetro | Tipo | Descripción |
 | --------- | ---- | ----------- |
-| fileBlob | Objeto Blob | Contenido de la fuente de origen para convertir. |
+| fileBlob | Objeto Blob | Contenido de la fuente de origen para la conversión. |
 | fileName | string | Nombre de archivo. |
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |
@@ -32,10 +32,10 @@ Objeto JSON
 | * ascenso |
 | * descenso |
 | * espacio entre líneas |
-| * anchoAvanceMáximo |
+| * anchoMáximoDeAvance |
 | * margenIzquierdoMínimo |
 | * margenDerechoMínimo |
-| * extensiónXMáxima |
+| * extensiónMáximaX |
 
 ### Ejemplos
 
@@ -68,7 +68,7 @@ Objeto JSON
   var ffileFontGetGlyphCount = function (e) {
     const file_reader = new FileReader();
     file_reader.onload = (event) => {
-      const json = FontGetFontMetrics(event.target.result, e.target.files[0].name);
+      const json = AsposeFontGetMetrics(event.target.result, e.target.files[0].name);
       if (json.errorCode == 0) {
         document.getElementById('output').textContent = "Glyph count: " + json.glyphCount;
       }

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifrange/
 ## HttpRequestHeaders::get_IfRange method
 
 
-يحصل على قيمة رأس 'If-Range'.
+يحصل على قيمة من رأس 'If-Range'.
 
 ```cpp
 System::SharedPtr<RangeConditionHeaderValue> System::Net::Http::Headers::HttpRequestHeaders::get_IfRange()

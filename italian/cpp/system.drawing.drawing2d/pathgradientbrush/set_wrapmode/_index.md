@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode method"
 linktitle: "set_WrapMode"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode metodo. Imposta la modalità di avvolgimento in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode method. Imposta la modalità di avvolgimento in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_wrapmode/

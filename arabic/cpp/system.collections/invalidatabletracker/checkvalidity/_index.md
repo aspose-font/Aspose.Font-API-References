@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::InvalidatableTracker::CheckValidity طريقة"
+title: "طريقة System::Collections::InvalidatableTracker::CheckValidity"
 linktitle: "CheckValidity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::InvalidatableTracker::CheckValidity طريقة. يتحقق مما إذا كانت حالة الكائن المتتبع قد تغيرت في C++."
+description: "طريقة System::Collections::InvalidatableTracker::CheckValidity. يتحقق مما إذا كانت حالة الكائن المتتبع قد تغيرت في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections/invalidatabletracker/checkvalidity/

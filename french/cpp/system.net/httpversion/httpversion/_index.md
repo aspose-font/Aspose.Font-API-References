@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::HttpVersion constructeur"
+title: "Constructeur System::Net::HttpVersion::HttpVersion"
 linktitle: "HttpVersion"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpVersion::HttpVersion constructeur. Le constructeur par défaut supprimé en C++."
+description: "Constructeur System::Net::HttpVersion::HttpVersion. Le constructeur par défaut supprimé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/httpversion/httpversion/

@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlCDataSection::CloneNode(bool deep) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Poiché i nodi CDATA non hanno figli, indipendentemente dall'impostazione del parametro, il nodo clonato includerà sempre il contenuto dei dati. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Poiché i nodi CDATA non hanno figli, indipendentemente dall'impostazione del parametro, il nodo clonato includerà sempre il contenuto dei dati. |
 
 ### ReturnValue
 

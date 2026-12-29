@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/stringformat/get_trimming/
 ## StringFormat::get_Trimming method
 
 
-Restituisce un valore che indica come la stringa viene troncata.
+Restituisce un valore che indica come viene troncata la stringa.
 
 ```cpp
 StringTrimming System::Drawing::StringFormat::get_Trimming() const

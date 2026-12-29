@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::NetworkStream::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::set_Position méthode. Définit la position du flux'' en C++."
+description: "System::Net::Sockets::NetworkStream::set_Position méthode. Définit la position du flux en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.net.sockets/networkstream/set_position/

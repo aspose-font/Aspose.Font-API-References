@@ -1,10 +1,10 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509IncludeOption enum"
 linktitle: "X509IncludeOption"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509IncludeOption enum. Zincirde hangi sertifikaların dahil edileceğini C++'da belirtir."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509IncludeOption enum. C++'ta zincirde hangi sertifikaların dahil edileceğini belirtir."
 type: docs
-weight: 2000
+weight: 2300
 url: /tr/cpp/system.security.cryptography.x509certificates/x509includeoption/
 ---
 ## X509IncludeOption enum
@@ -16,11 +16,11 @@ Zincirde hangi sertifikaların dahil edileceğini belirtir.
 enum class X509IncludeOption
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Yok | 0 | Yalnızca zincir bilgisi. |
+| Hiçbiri | 0 | Yalnızca zincir bilgisi. |
 | ExcludeRoot | 1 | Kök sertifikası hariç tüm zincir. |
 | EndCertOnly | 2 | Son sertifika hariç tüm zincir. |
 | WholeChain | 3 | Tüm zincir. |

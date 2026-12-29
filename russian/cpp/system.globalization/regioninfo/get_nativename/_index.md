@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_NativeName метод"
 linktitle: "get_NativeName"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::RegionInfo::get_NativeName метод. Получает родное название региона в C++."
+description: "System::Globalization::RegionInfo::get_NativeName метод. Получает собственное название региона в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/regioninfo/get_nativename/

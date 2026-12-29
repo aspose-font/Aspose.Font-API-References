@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemanotation/get_system/
 ## XmlSchemaNotation::get_System method
 
 
-Gibt den **system**-Bezeichner zurück.
+Gibt den **system**‑Identifier zurück.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaNotation::get_System()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaNotation::get_System()
 
 ### ReturnValue
 
-Der **system** Bezeichner. Der Wert muss eine gültige URI sein.
+Der **system** Bezeichner. Der Wert muss ein gültiger URI sein.
 
 ## Siehe auch
 

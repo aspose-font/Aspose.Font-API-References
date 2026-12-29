@@ -1,6 +1,6 @@
 ---
 title: "System::Version::Version конструктор"
-linktitle: "Версия"
+linktitle: "Version"
 second_title: "Aspose.Font для C++"
 description: "System::Version::Version конструктор. Создаёт экземпляр, представляющий номер версии 0.0.-1.-1 в C++."
 type: docs
@@ -53,8 +53,8 @@ System::Version::Version(int major, int minor)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| major | int | Основной номер версии |
-| minor | int | Нижний номер |
+| major | int | Главный номер версии |
+| minor | int | Минорный номер версии |
 
 ## См. также
 
@@ -73,8 +73,8 @@ System::Version::Version(int major, int minor, int build)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| major | int | Основной номер версии |
-| minor | int | Нижний номер |
+| major | int | Главный номер версии |
+| minor | int | Минорный номер версии |
 | build | int | Номер сборки |
 
 ## См. также
@@ -85,7 +85,7 @@ System::Version::Version(int major, int minor, int build)
 ## Version::Version(int, int, int, int) constructor
 
 
-Создаёт экземпляр, представляющий указанные значения major, minor, build и revsion.
+Создаёт экземпляр, представляющий указанные значения major, minor, build и revision.
 
 ```cpp
 System::Version::Version(int major, int minor, int build, int revision)
@@ -94,10 +94,10 @@ System::Version::Version(int major, int minor, int build, int revision)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| major | int | Основной номер версии |
-| minor | int | Нижний номер |
+| major | int | Главный номер версии |
+| minor | int | Минорный номер версии |
 | build | int | Номер сборки |
-| revision | int | Номер ревизии |
+| ревизия | int | Номер ревизии |
 
 ## См. также
 

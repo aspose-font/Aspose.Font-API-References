@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/textreader/readblock/
 ## TextReader::ReadBlock method
 
 
-Lit le nombre maximal de caractères spécifié du lecteur de texte actuel et écrit les données dans un tampon, à partir de l'index spécifié.
+Lit le nombre maximal de caractères spécifié depuis le lecteur de texte actuel et écrit les données dans un tampon, en commençant à l'index spécifié.
 
 ```cpp
 virtual int System::IO::TextReader::ReadBlock(ArrayPtr<char_t> buffer, int index, int count)
@@ -19,8 +19,8 @@ virtual int System::IO::TextReader::ReadBlock(ArrayPtr<char_t> buffer, int index
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | ArrayPtr\<char_t\> | Un tampon de caractères dans lequel écrire les données lues |
-| indice | int | Un index basé sur 0 dans **buffer** où commencer l'écriture |
+| tampon | ArrayPtr\<char_t\> | Un tampon de caractères où écrire les données lues |
+| indice | int | Un indice basé sur 0 dans **buffer** où commencer l'écriture |
 | count | int | Le nombre maximal de caractères à lire |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs méthode"
-linktitle: "obtenir_NbGlyphes"
+title: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs method"
+linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs méthode. Nombre de glyphes (à partir de « numGlyphs » dans la table ''maxp'') en C++."
+description: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs method. Nombre de glyphes (à partir de “numGlyphs” dans la table ''maxp'') en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
 ## TtfLtshTable::get_NumGlyphs method
 
 
-Nombre de glyphes (à partir de « numGlyphs » dans la table 'maxp')
+Nombre de glyphes (à partir de « numGlyphs » dans la table 'maxp').
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs()

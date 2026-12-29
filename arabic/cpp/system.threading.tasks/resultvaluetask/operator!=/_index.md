@@ -19,15 +19,14 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator!=(const ResultValueT
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const ResultValueTask\& | الكائن الآخر [ResultValueTask](../) للمقارنة مع هذه الحالة. |
+| other | const ResultValueTask\& | الـ [ResultValueTask](../) الآخر للمقارنة مع هذه المثيلة. |
 
 ### ReturnValue
 
-`bool` True إذا لم تكن المثيلات متساوية؛ وإلا false.
+bool صحيح إذا كانت الحالات غير متساوية؛ وإلا، خطأ.
 
 ## انظر أيضًا
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

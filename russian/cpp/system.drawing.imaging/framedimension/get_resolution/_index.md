@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Imaging::FrameDimension::get_Resolution"
+title: "System::Drawing::Imaging::FrameDimension::get_Resolution метод"
 linktitle: "get_Resolution"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Imaging::FrameDimension::get_Resolution метод. Возвращает размер разрешения в C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::begin-Methode"
+title: "System::Collections::Generic::BaseDictionary::begin Methode"
 linktitle: "begin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::begin-Methode. Gibt einen Iterator zum KVPair-Wrapper für das Schlüssel‑Wert‑Element des Containers zurück. Implementiert im C#‑Stil – der Iterator sollte das KVPair‑Objekt mit den Schnittstellen get_Key() und get_Value() zurückgeben. Ist der Container leer, ist der zurückgegebene Iterator gleich end() in C++."
+description: "System::Collections::Generic::BaseDictionary::begin Methode. Gibt einen Iterator zum KVPair-Wrapper für das Schlüssel-Wert-Element des Containers zurück. Implementiert im C#-Stil - der Iterator sollte das KVPair-Objekt mit den Schnittstellen get_Key() und get_Value() zurückgeben. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich end() in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/basedictionary/begin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/begin/
 ## BaseDictionary::begin method
 
 
-Gibt einen Iterator zum KVPair-Wrapper für das Schlüssel‑Wert‑Element des Containers zurück. Implementiert im C#‑Stil – der Iterator sollte das KVPair‑Objekt mit den Schnittstellen get_Key() und get_Value() zurückgeben. Ist der Container leer, ist der zurückgegebene Iterator gleich [end()](../../ienumerable/end/).
+Gibt einen Iterator zum KVPair-Wrapper für das Schlüssel-Wert-Element des Containers zurück. Implementiert im C#-Stil - der Iterator sollte das KVPair-Objekt mit den Schnittstellen get_Key() und get_Value() zurückgeben. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich [end()](../../ienumerable/end/).
 
 ```cpp
 const_iterator System::Collections::Generic::BaseDictionary<Map>::begin() const noexcept

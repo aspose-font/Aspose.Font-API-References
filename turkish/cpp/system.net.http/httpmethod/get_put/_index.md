@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMethod::get_Put yöntemi"
+title: "System::Net::Http::HttpMethod::get_Put metodu"
 linktitle: "get_Put"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::HttpMethod::get_Put yöntemi. C++'ta ''PUT'' HTTP yöntemini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::HttpMethod::get_Put metodu. C++ içinde ''PUT'' HTTP yöntemini döndürür."
 type: docs
 weight: 600
 url: /tr/cpp/system.net.http/httpmethod/get_put/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http/httpmethod/get_put/
 ## HttpMethod::get_Put method
 
 
-'PUT' HTTP yöntemini döndürür.
+''PUT'' HTTP yöntemini döndürür.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Put()
@@ -24,7 +24,6 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Put()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

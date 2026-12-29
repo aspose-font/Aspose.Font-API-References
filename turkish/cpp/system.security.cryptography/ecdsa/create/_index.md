@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::ECDsa::Create metodu"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::ECDsa::Create metodu. C++'de varsayılan ECDSA algoritması uygulamasını oluşturur."
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::ECDsa::Create metodu. C++'da varsayılan ECDSA algoritması uygulamasını oluşturur."
 type: docs
 weight: 1100
 url: /tr/cpp/system.security.cryptography/ecdsa/create/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/ecdsa/create/
 ## ECDsa::Create() method
 
 
-Varsayılan ECDSA algoritma uygulamasını oluşturur.
+Varsayılan ECDSA algoritması uygulamasını oluşturur.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
@@ -25,13 +25,12 @@ ECDSA algoritma nesnesi.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECCurve\&) method
 
 
-Belirtilen eğri üzerinde yeni oluşturulmuş anahtar ile varsayılan ECDSA algoritma uygulamasını oluşturur.
+Belirtilen eğri üzerinde yeni oluşturulan anahtar ile varsayılan ECDSA algoritması uygulamasını oluşturur.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCurve &curve)
@@ -40,7 +39,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| eğri | const ECCurve\& | Anahtar oluşturma için kullanılacak eğri. |
+| curve | const ECCurve\& | Anahtar oluşturma için kullanılacak eğri. |
 
 ### ReturnValue
 
@@ -50,13 +49,12 @@ ECDSA algoritma nesnesi.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECParameters\&) method
 
 
-Belirtilen parametreleri kullanarak varsayılan ECDSA algoritma uygulamasını oluşturur.
+Belirtilen parametreleri kullanarak varsayılan ECDSA algoritması uygulamasını oluşturur.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECParameters &parameters)
@@ -75,13 +73,12 @@ ECDSA algoritma nesnesi.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const String\&) method
 
 
-Belirtilen ECDSA algoritma uygulamasını oluşturur.
+Belirtilen ECDSA algoritması uygulamasını oluşturur.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const String &algorithm)
@@ -99,7 +96,6 @@ ECDSA algoritma nesnesi.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

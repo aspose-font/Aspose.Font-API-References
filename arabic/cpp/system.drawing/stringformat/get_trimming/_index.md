@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::StringFormat::get_Trimming"
+title: "System::Drawing::StringFormat::get_Trimming طريقة"
 linktitle: "get_Trimming"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::StringFormat::get_Trimming. تُرجع قيمة تُشير إلى كيفية تقليم السلسلة في C++."
+description: "System::Drawing::StringFormat::get_Trimming طريقة. تُرجع قيمة تُشير إلى طريقة تقليم السلسلة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/stringformat/get_trimming/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/get_trimming/
 ## StringFormat::get_Trimming method
 
 
-يعيد قيمة تشير إلى كيفية تقليم النص.
+يعيد قيمة تشير إلى كيفية تقليم السلسلة.
 
 ```cpp
 StringTrimming System::Drawing::StringFormat::get_Trimming() const

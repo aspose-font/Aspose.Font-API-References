@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveTo طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::MoveTo"
 linktitle: "MoveTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::MoveTo طريقة. عند تجاوزها في فئة مشتقة، تنقل XPathNavigator إلى نفس الموقع كما هو محدد في XPathNavigator المحدد في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveTo. عند تجاوزها في فئة مشتقة، تنقل XPathNavigator إلى نفس الموضع كما هو في XPathNavigator المحدد في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/system.xml.xpath/xpathnavigator/moveto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/moveto/
 ## XPathNavigator::MoveTo method
 
 
-عند تجاوزها في فئة مشتقة، تنقل الـ [XPathNavigator](../) إلى نفس الموقع كما هو محدد في [XPathNavigator](../).
+عند تجاوزها في فئة مشتقة، تنقل [XPathNavigator](../) إلى نفس الموضع كما هو في [XPathNavigator](../) المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveTo(SharedPtr<XPathNavigator> other)=0
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveTo(SharedPtr<XPathNavigator
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | SharedPtr\<XPathNavigator\> | الـ [XPathNavigator](../) الموضّح على العقدة التي تريد الانتقال إليها. |
+| other | SharedPtr\<XPathNavigator\> | [XPathNavigator](../) الموجود على العقدة التي تريد الانتقال إليها. |
 
 ### ReturnValue
 

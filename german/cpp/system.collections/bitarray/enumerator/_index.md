@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Enumerator-Klasse"
+title: "System::Collections::BitArray::Enumerator Klasse"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Enumerator-Klasse. Enumerator-Typ für Iterationszwecke in C++."
+description: "System::Collections::BitArray::Enumerator Klasse. Enumerator-Typ für Iterationszwecke in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.collections/bitarray/enumerator/

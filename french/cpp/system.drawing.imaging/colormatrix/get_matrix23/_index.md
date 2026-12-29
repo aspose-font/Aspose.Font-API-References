@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix23 méthode"
 linktitle: "get_Matrix23"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix23 méthode. Retourne une valeur dans la 2e ligne et la 3e colonne en C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix23 méthode. Renvoie une valeur dans la 2e ligne et la 3e colonne en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix23/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix23/
 ## ColorMatrix::get_Matrix23 method
 
 
-Renvoie une valeur dans la 2e ligne et la 3e colonne.
+Renvoie une valeur dans la 2ᵉ ligne et la 3ᵉ colonne.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix23() const

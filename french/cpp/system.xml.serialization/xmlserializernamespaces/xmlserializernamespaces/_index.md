@@ -1,8 +1,8 @@
 ---
-title: "constructeur System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces"
+title: "Constructeur System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces"
 linktitle: "XmlSerializerNamespaces"
 second_title: "Aspose.Font pour C++"
-description: "constructeur System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces. Initialise une nouvelle instance de la classe Serialization::XmlSerializerNamespaces en C++."
+description: "Constructeur System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces. Initialise une nouvelle instance de la classe Serialization::XmlSerializerNamespaces en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernamespaces/
@@ -33,7 +33,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Un tableau de [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) objets. |
+| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | Un tableau d'objets [XmlQualifiedName](../../../system.xml/xmlqualifiedname/). |
 
 ## Voir aussi
 
@@ -55,12 +55,11 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | Une instance de [Serialization::XmlSerializerNamespaces](../) contenant les paires d'espaces de noms et de préfixes. |
+| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | Une instance de [Serialization::XmlSerializerNamespaces](../) contenant les paires d'espace de noms et de préfixe. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

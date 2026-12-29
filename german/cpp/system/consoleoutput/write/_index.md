@@ -1,8 +1,8 @@
 ---
 title: "System::ConsoleOutput::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
-description: "System::ConsoleOutput::Write Methode. Gibt die Zeichenkettenrepräsentation des angegebenen booleschen Wertes an den Ausgabestream aus, der durch das aktuelle Objekt in C++ repräsentiert wird."
+description: "System::ConsoleOutput::Write Methode. Gibt die Zeichenkettenrepräsentation des angegebenen bool‑Werts an den Ausgabestream aus, der durch das aktuelle Objekt in C++ repräsentiert wird."
 type: docs
 weight: 200
 url: /de/cpp/system/consoleoutput/write/
@@ -10,7 +10,7 @@ url: /de/cpp/system/consoleoutput/write/
 ## ConsoleOutput::Write(bool) method
 
 
-Gibt die Zeichenkettenrepräsentation des angegebenen booleschen Werts in den vom aktuellen Objekt dargestellten Ausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des angegebenen bool‑Werts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(bool value) override
@@ -29,7 +29,7 @@ void System::ConsoleOutput::Write(bool value) override
 ## ConsoleOutput::Write(char_t) method
 
 
-Gibt den angegebenen Zeichenwert in den vom aktuellen Objekt dargestellten Ausgabestream aus.
+Gibt den angegebenen Zeichenwert in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(char_t value) override
@@ -48,7 +48,7 @@ void System::ConsoleOutput::Write(char_t value) override
 ## ConsoleOutput::Write(const ArrayPtr\<char_t\>\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des angegebenen Zeichen‑Arrays im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation des angegebenen Zeichenarray in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
@@ -57,7 +57,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das auszugebende Array |
+| Puffer | const ArrayPtr\<char_t\>\& | Das auszugebende Array |
 
 ## Siehe auch
 
@@ -68,7 +68,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
 ## ConsoleOutput::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Gibt die Zeichenkettenrepräsentation eines Wertebereichs des angegebenen Zeichen‑Arrays im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation eines Wertebereichs des angegebenen Zeichenarray in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -77,9 +77,9 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die auszugebenden Werte enthält |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die auszugebenden Werte enthält |
 | Index | int32_t | Der Index, an dem der Bereich der auszugebenden Elemente beginnt |
-| count | int32_t | Die Anzahl der Elemente im Bereich der auszugebenden Elemente |
+| Anzahl | int32_t | Die Anzahl der Elemente im Bereich der auszugebenden Elemente |
 
 ## Siehe auch
 
@@ -104,7 +104,7 @@ void System::ConsoleOutput::Write(const char *)=delete
 ## ConsoleOutput::Write(const char_t *) method
 
 
-Gibt die angegebene C‑Zeichenkette im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die angegebene C‑Zeichenkette in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(const char_t *value) override
@@ -113,7 +113,7 @@ void System::ConsoleOutput::Write(const char_t *value) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const char_t * | Der auszugebende C-String |
+| Wert | const char_t * | Die auszugebende C‑Zeichenkette |
 
 ## Siehe auch
 
@@ -123,7 +123,7 @@ void System::ConsoleOutput::Write(const char_t *value) override
 ## ConsoleOutput::Write(const SharedPtr\<Object\>\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des angegebenen Objekts in den vom aktuellen Objekt dargestellten Ausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des angegebenen Objekts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
@@ -144,7 +144,7 @@ void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
 ## ConsoleOutput::Write(const String\&) method
 
 
-Gibt das angegebene Zeichenkettenobjekt im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt das angegebene Zeichenkettenobjekt in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(const String &value) override
@@ -153,7 +153,7 @@ void System::ConsoleOutput::Write(const String &value) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Das auszugebende Zeichenkettenobjekt |
+| Wert | const String\& | Das auszugebende String‑Objekt |
 
 ## Siehe auch
 
@@ -184,7 +184,7 @@ void System::ConsoleOutput::Write(const TypeInfo &value) override
 ## ConsoleOutput::Write(Decimal) method
 
 
-Gibt die Zeichenkettenrepräsentation des [Decimal](../../decimal/) Werts in den Ausgabestream aus, der vom aktuellen Objekt dargestellt wird.
+Gibt die Zeichenkettenrepräsentation des [Decimal](../../decimal/) Werts an den Ausgabestream aus, der durch das aktuelle Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(Decimal value) override
@@ -204,7 +204,7 @@ void System::ConsoleOutput::Write(Decimal value) override
 ## ConsoleOutput::Write(double) method
 
 
-Gibt die Zeichenkettenrepräsentation eines double‑genauen Gleitkommawerts in den vom aktuellen Objekt dargestellten Ausgabestream aus.
+Gibt die Zeichenkettenrepräsentation eines double‑Präzisions‑Gleitkommawerts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(double value) override
@@ -223,7 +223,7 @@ void System::ConsoleOutput::Write(double value) override
 ## ConsoleOutput::Write(float) method
 
 
-Gibt die Zeichenkettenrepräsentation des single‑Präzisions‑Gleitkommawerts im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation eines single‑Präzisions‑Gleitkommawerts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(float value) override
@@ -242,7 +242,7 @@ void System::ConsoleOutput::Write(float value) override
 ## ConsoleOutput::Write(int32_t) method
 
 
-Gibt die Zeichenkettenrepräsentation des 32‑Bit‑Ganzzahlwerts im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation eines 32‑Bit‑Ganzzahlwerts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(int32_t value) override
@@ -261,7 +261,7 @@ void System::ConsoleOutput::Write(int32_t value) override
 ## ConsoleOutput::Write(int64_t) method
 
 
-Gibt die Zeichenkettenrepräsentation des 64‑Bit‑Ganzzahlwerts im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation eines 64‑Bit‑Ganzzahlwerts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(int64_t value) override
@@ -280,7 +280,7 @@ void System::ConsoleOutput::Write(int64_t value) override
 ## ConsoleOutput::Write(uint32_t) method
 
 
-Gibt die Zeichenkettenrepräsentation des unsigned 32‑Bit‑Ganzzahlwerts im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation eines vorzeichenlosen 32‑Bit‑Ganzzahlwerts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(uint32_t value) override
@@ -299,7 +299,7 @@ void System::ConsoleOutput::Write(uint32_t value) override
 ## ConsoleOutput::Write(uint64_t) method
 
 
-Gibt die Zeichenkettenrepräsentation des unsigned 64‑Bit‑Ganzzahlwerts im Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
+Gibt die Zeichenkettenrepräsentation eines vorzeichenlosen 64‑Bit‑Ganzzahlwerts in den Ausgabestream aus, der vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::ConsoleOutput::Write(uint64_t value) override

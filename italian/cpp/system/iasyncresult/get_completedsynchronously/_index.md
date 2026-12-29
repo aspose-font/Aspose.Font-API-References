@@ -1,5 +1,5 @@
 ---
-title: "metodo System::IAsyncResult::get_CompletedSynchronously"
+title: "System::IAsyncResult::get_CompletedSynchronously metodo"
 linktitle: "get_CompletedSynchronously"
 second_title: "Aspose.Font per C++"
 description: "System::IAsyncResult::get_CompletedSynchronously metodo. Restituisce un valore che indica se l'operazione asincrona è stata completata in modo sincrono in C++."

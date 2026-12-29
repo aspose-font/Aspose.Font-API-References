@@ -1,9 +1,9 @@
 ---
 title: "TtfVmtxTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول vmtx لملف خط TTF."
 type: docs
-weight: 113
+weight: 124
 url: /ar/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -21,7 +21,7 @@ public class TtfVmtxTable extends TtfTableBase
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
-| [getTopSideBearings()](#getTopSideBearings--) | يحصل على الحوامل العلوية الجانبية. |
+| [getTopSideBearings()](#getTopSideBearings--) | يحصل على حدود الجانب العلوي. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
 | [getVMetrics()](#getVMetrics--) | يحصل على المقاييس العمودية. |
 | [hashCode()](#hashCode--) |  |
@@ -65,7 +65,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -82,10 +82,10 @@ public short[] getTopSideBearings()
 ```
 
 
-يحصل على الحوامل العلوية الجانبية. مصفوفة من الحوامل العلوية الجانبية للحرف.
+يحصل على حدود الجانب العلوي. مصفوفة من حدود الجانب العلوي للرمز.
 
 **Returns:**
-short[] - الحوامل العلوية الجانبية.
+short[] - حدود الجانب العلوي.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

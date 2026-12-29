@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IKVCollection::Remove"
-linktitle: "Удалить"
+title: "System::Collections::Generic::IKVCollection::Remove метод"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IKVCollection::Remove. Удаляет элемент из контейнера в C++."
+description: "System::Collections::Generic::IKVCollection::Remove метод. Удаляет элемент из контейнера в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections.generic/ikvcollection/remove/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::IKVCollection<T>::Remove(const T &ite
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для удаления. |
+| item | const T\& | Элемент для удаления. |
 
 ### ReturnValue
 
-True, если элемент найден и удалён, иначе false.
+True если элемент найден и удалён, false в противном случае.
 
 ## См. также
 

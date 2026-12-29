@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::get_CspKeyContainerInfo"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_CspKeyContainerInfo metodo"
 linktitle: "get_CspKeyContainerInfo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::get_CspKeyContainerInfo. Ottiene un oggetto CspKeyContainerInfo in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_CspKeyContainerInfo metodo. Ottiene un oggetto CspKeyContainerInfo in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/get_cspkeycontainerinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/get_cspkeycon
 ## RSACryptoServiceProvider::get_CspKeyContainerInfo method
 
 
-Ottiene un oggetto [CspKeyContainerInfo](../../cspkeycontainerinfo/) .
+Ottiene un oggetto [CspKeyContainerInfo](../../cspkeycontainerinfo/).
 
 ```cpp
 SharedPtr<CspKeyContainerInfo> System::Security::Cryptography::RSACryptoServiceProvider::get_CspKeyContainerInfo() override

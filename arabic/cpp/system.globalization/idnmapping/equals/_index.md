@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::IdnMapping::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::IdnMapping::Equals. مقارنة كائنين من IdnMapping في C++."
+description: "طريقة System::Globalization::IdnMapping::Equals. يقارن كائني IdnMapping في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/idnmapping/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/idnmapping/equals/
 ## IdnMapping::Equals method
 
 
-يقارن كائنين من [IdnMapping](../).
+يقارن كائني [IdnMapping](../).
 
 ```cpp
 bool System::Globalization::IdnMapping::Equals(SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ bool System::Globalization::IdnMapping::Equals(SharedPtr<Object> value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<Object\> | الكائن للمقارنة مع الكائن الحالي. |
+| القيمة | SharedPtr\<Object\> | الكائن للمقارنة مع الكائن الحالي. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ bool System::Globalization::IdnMapping::Equals(SharedPtr<Object> value) override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::ToDateTime-Methode"
+title: "System::Globalization::JapaneseCalendar::ToDateTime Methode"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseCalendar::ToDateTime-Methode. Erstellt ein DateTime-Objekt aus Komponenten in C++."
+description: "System::Globalization::JapaneseCalendar::ToDateTime Methode. Erstellt ein DateTime-Objekt aus den Komponenten in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.globalization/japanesecalendar/todatetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/japanesecalendar/todatetime/
 ## JapaneseCalendar::ToDateTime(int, int, int, int, int, int, int) const method
 
 
-Erstellt ein [DateTime](../../../system/datetime/)-Objekt aus Komponenten.
+Konstruiert ein [DateTime](../../../system/datetime/) Objekt aus Komponenten.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond) const
@@ -40,7 +40,7 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 ## JapaneseCalendar::ToDateTime(int, int, int, int, int, int, int, int) const method
 
 
-Erstellt ein [DateTime](../../../system/datetime/)-Objekt aus Komponenten.
+Konstruiert ein [DateTime](../../../system/datetime/) Objekt aus Komponenten.
 
 ```cpp
 DateTime System::Globalization::JapaneseCalendar::ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, int era) const override

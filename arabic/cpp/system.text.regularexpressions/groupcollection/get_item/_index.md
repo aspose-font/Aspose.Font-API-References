@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::get_Item طريقة"
+title: "طريقة System::Text::RegularExpressions::GroupCollection::get_Item"
 linktitle: "get_Item"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::get_Item طريقة. مُستخرج المجموعة في C++."
+description: "طريقة System::Text::RegularExpressions::GroupCollection::get_Item. مُدخل المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text.regularexpressions/groupcollection/get_item/
@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | [Group](../../group/) الاسم. |
+| name | const String\& | اسم [Group](../../group/). |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(int index) 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| index | int | [Group](../../group/) فهرس. |
+| index | int | فهرس [Group](../../group/). |
 
 ### ReturnValue
 

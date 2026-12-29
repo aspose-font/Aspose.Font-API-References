@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttfcmapformats/ttfcmapformat4table/
 ## TtfCMapFormat4Table class
 
 
-Représente la sous-table CMap Format4 du fichier TTF [Font](../../aspose.font/font/).
+Représente la sous-table CMap Format4 du fichier TTF [Font](../../aspose.font/font/) file.
 
 ```cpp
 class TtfCMapFormat4Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable
@@ -21,7 +21,7 @@ class TtfCMapFormat4Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBa
 | Méthode | Description |
 | --- | --- |
 | [GetAllCodes](./getallcodes/)() override | Obtient tous les codes de la sous-table CMap actuelle. |
-| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Obtient un indice de glyphe pour un code de caractère donné. |
+| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Obtient l'index d'un glyphe pour un code de caractère donné. |
 ## Voir aussi
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)

@@ -19,14 +19,13 @@ void System::Net::Http::Headers::HttpHeaders::SetOrRemoveParsedValue(String name
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | System::SharedPtr\<Object\> | Значение заголовка. |
+| name | Строка | Имя заголовка. |
+| value | System::SharedPtr\<Object\> | Значение заголовка. |
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

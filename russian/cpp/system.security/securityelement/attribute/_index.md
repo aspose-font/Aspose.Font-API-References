@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/attribute/
 ## SecurityElement::Attribute method
 
 
-Возвращает значение атрибута.
+Получает значение атрибута.
 
 ```cpp
 String System::Security::SecurityElement::Attribute(const String &name)

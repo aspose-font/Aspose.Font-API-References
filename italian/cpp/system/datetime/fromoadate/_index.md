@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::FromOADate metodo"
+title: "Metodo System::DateTime::FromOADate"
 linktitle: "FromOADate"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::FromOADate metodo. Restituisce un'istanza della classe DateTime che rappresenta il valore di data e ora equivalente alla OLE Automation Date specificata in C++."
+description: "Metodo System::DateTime::FromOADate. Restituisce un'istanza della classe DateTime che rappresenta il valore di data e ora equivalente alla OLE Automation Date specificata in C++."
 type: docs
 weight: 6000
 url: /it/cpp/system/datetime/fromoadate/
@@ -27,7 +27,6 @@ Una nuova istanza della classe [DateTime](../) che rappresenta la stessa data e 
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

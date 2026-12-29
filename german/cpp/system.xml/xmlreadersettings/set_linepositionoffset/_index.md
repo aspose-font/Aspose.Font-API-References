@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::set_LinePositionOffset Methode"
 linktitle: "set_LinePositionOffset"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::set_LinePositionOffset Methode. Legt den Zeilenpositionsversatz des XmlReader-Objekts in C++ fest."
+description: "System::Xml::XmlReaderSettings::set_LinePositionOffset Methode. Setzt den Zeilenpositions-Offset des XmlReader-Objekts in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.xml/xmlreadersettings/set_linepositionoffset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_linepositionoffset/
 ## XmlReaderSettings::set_LinePositionOffset method
 
 
-Legt den Zeilenpositionsversatz des [XmlReader](../../xmlreader/)-Objekts fest.
+Setzt den Zeilenpositions-Offset des [XmlReader](../../xmlreader/) Objekts.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_LinePositionOffset(int32_t value)

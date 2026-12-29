@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Remove طريقة"
-linktitle: "Remove"
+title: "System::Collections::Specialized::StringCollection::Remove method"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::Remove طريقة. يزيل أول ظهور للسلسلة المحددة في C++."
+description: "System::Collections::Specialized::StringCollection::Remove method. يزيل أول ظهور للسلسلة المحددة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.collections.specialized/stringcollection/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/remove/
 ## StringCollection::Remove method
 
 
-يزيل الظهور الأول للسلسلة المحددة.
+يزيل أول ظهور للسلسلة المحددة.
 
 ```cpp
 void System::Collections::Specialized::StringCollection::Remove(const System::String &value)

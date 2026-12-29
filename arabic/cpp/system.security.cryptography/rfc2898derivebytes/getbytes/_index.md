@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes طريقة"
 linktitle: "GetBytes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes طريقة. يملأ عناصر المصفوفة الموجودة ببايتات مفتاح عشوائية شبه عشوائية في C++."
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes طريقة. يملأ عناصر المصفوفة الحالية ببايتات مفتاح شبه عشوائية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rfc2898derivebytes/getbytes/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlElement::get_NamespaceURI"
+title: "System::Xml::XmlElement::get_NamespaceURI méthode"
 linktitle: "get_NamespaceURI"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlElement::get_NamespaceURI. Retourne l'URI d'espace de noms de ce nœud en C++."
+description: "System::Xml::XmlElement::get_NamespaceURI méthode. Retourne l'URI d'espace de noms de ce nœud en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlelement/get_namespaceuri/
@@ -19,7 +19,7 @@ String System::Xml::XmlElement::get_NamespaceURI() override
 
 ### ReturnValue
 
-L'URI d'espace de noms de ce nœud. S'il n'y a pas d'URI d'espace de noms, cette méthode renvoie [String::Empty](../../../system/string/empty/).
+L'URI d'espace de noms de ce nœud. S'il n'y a pas d'URI d'espace de noms, cette méthode retourne [String::Empty](../../../system/string/empty/).
 
 ## Voir aussi
 

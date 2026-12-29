@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::VerifyHash طريقة"
+title: "طريقة System::Security::Cryptography::ECDsaBotan::VerifyHash"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::ECDsaBotan::VerifyHash طريقة. يتحقق من توقيع البيانات في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::VerifyHash. تتحقق من توقيع البيانات في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography/ecdsabotan/verifyhash/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyHash(ByteArrayPtr hash, B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | ByteArrayPtr | الهاش المحسوب للبيانات المستلمة. |
+| تجزئة | ByteArrayPtr | تم حساب التجزئة للبيانات المستلمة. |
 | التوقيع | ByteArrayPtr | التوقيع كما تم استلامه. |
 
 ### ReturnValue

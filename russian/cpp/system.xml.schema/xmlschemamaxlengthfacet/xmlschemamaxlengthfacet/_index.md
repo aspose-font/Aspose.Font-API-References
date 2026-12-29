@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet конструктор"
+title: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor"
 linktitle: "XmlSchemaMaxLengthFacet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet конструктор. Инициализирует новый экземпляр класса XmlSchemaMaxLengthFacet в C++."
+description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor. Инициализирует новый экземпляр класса XmlSchemaMaxLengthFacet в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemamaxlengthfacet/xmlschemamaxlengthfacet/

@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_dayofyear/
 ## DateTimeOffset::get_DayOfYear method
 
 
-Ottiene il giorno dell'anno dell'oggetto corrente.
+Restituisce il giorno dell'anno dell'oggetto corrente.
 
 ```cpp
 int System::DateTimeOffset::get_DayOfYear() const

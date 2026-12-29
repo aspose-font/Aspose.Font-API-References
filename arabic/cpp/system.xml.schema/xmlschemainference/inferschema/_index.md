@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaInference::InferSchema"
+title: "System::Xml::Schema::XmlSchemaInference::InferSchema method"
 linktitle: "InferSchema"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaInference::InferSchema method. تستنتج مخطط تعريف لغة XML (XSD) من مستند XML الموجود في كائن XmlReader المحدد في C++."
+description: "System::Xml::Schema::XmlSchemaInference::InferSchema method. يستنتج مخطط لغة تعريف مخطط XML (XSD) من مستند XML الموجود في كائن XmlReader المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemainference/inferschema/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainference/inferschema/
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&) method
 
 
-تستنتج مخطط XML [Schema](../../) Definition Language (XSD) من مستند XML الموجود في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
+يستنتج مخطط لغة تعريف مخطط XML (XSD) من مستند XML الموجود في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument)
@@ -36,7 +36,7 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&, SharedPtr\<XmlSchemaSet\>) method
 
 
-تستنتج مخطط XML [Schema](../../) Definition Language (XSD) من مستند XML الموجود في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد، وتقوم بتحسين المخطط المستنتج باستخدام مخطط موجود في كائن [XmlSchemaSet](../../xmlschemaset/) المحدد بنفس مساحة الاسم المستهدفة.
+يستنتج مخطط لغة تعريف مخطط XML (XSD) من مستند XML الموجود في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد، ويُحسّن المخطط المستنتج باستخدام مخطط موجود في كائن [XmlSchemaSet](../../xmlschemaset/) المحدد مع نفس مساحة الاسم الهدف.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument, SharedPtr<XmlSchemaSet> schemas)

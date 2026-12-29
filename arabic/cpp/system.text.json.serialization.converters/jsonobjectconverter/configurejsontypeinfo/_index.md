@@ -1,0 +1,26 @@
+---
+title: "طريقة System::Text::Json::Serialization::Converters::JsonObjectConverter::ConfigureJsonTypeInfo"
+linktitle: "ConfigureJsonTypeInfo"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة ConfigureJsonTypeInfo من الفئة System::Text::Json::Serialization::Converters::JsonObjectConverter في C++."
+type: docs
+weight: 100
+url: /ar/cpp/system.text.json.serialization.converters/jsonobjectconverter/configurejsontypeinfo/
+---
+## JsonObjectConverter::ConfigureJsonTypeInfo method
+
+
+
+
+```cpp
+void System::Text::Json::Serialization::Converters::JsonObjectConverter::ConfigureJsonTypeInfo(System::SharedPtr<Metadata::JsonTypeInfoBase> jsonTypeInfo, System::SharedPtr<JsonSerializerOptions> options) override
+```
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [JsonTypeInfoBase](../../../system.text.json.serialization.metadata/jsontypeinfobase/)
+* Class [JsonSerializerOptions](../../../system.text.json/jsonserializeroptions/)
+* Class [JsonObjectConverter](../)
+* Namespace [System::Text::Json::Serialization::Converters](../../)
+* Library [Aspose.Font for C++](../../../)

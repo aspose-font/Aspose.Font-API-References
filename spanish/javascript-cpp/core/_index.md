@@ -1,7 +1,7 @@
 ---
 title: "Funciones principales"
 second_title: "Aspose.Font para JavaScript vía C++"
-description: "Funciones principales para trabajar con archivos de fuente."
+description: "Funciones principales para trabajar con archivos de fuentes."
 type: docs
 url: /es/javascript-cpp/core/
 ---
@@ -15,7 +15,7 @@ url: /es/javascript-cpp/core/
 
 ## Detailed Description
 
-Funciones principales para trabajar con archivos de fuente.
+Funciones principales para trabajar con archivos de fuentes.
 
 ```js
 /* Web Worker*/

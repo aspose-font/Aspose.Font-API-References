@@ -1,16 +1,16 @@
 ---
 title: "System::Runtime::CompilerServices::ITuple sınıfı"
 linktitle: "ITuple"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::CompilerServices::ITuple sınıfı. C++'ta temel Tuple tipini bilmeden Tuple örnek üyelerine erişim sağlayan genel amaçlı bir Tuple uygulaması tanımlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::CompilerServices::ITuple sınıfı. Genel amaçlı bir Tuple uygulamasını tanımlar; bu, C++'ta temel Tuple tipini bilmeden Tuple örnek üyelerine erişim sağlar."
 type: docs
-weight: 500
+weight: 600
 url: /tr/cpp/system.runtime.compilerservices/ituple/
 ---
 ## ITuple class
 
 
-Genel amaçlı bir [Tuple](../../system/tuple/) uygulaması tanımlar; temel [Tuple](../../system/tuple/) tipini bilmeden [Tuple](../../system/tuple/) örnek üyelerine erişim sağlar.
+Genel amaçlı bir [Tuple](../../system/tuple/) uygulamasını tanımlar; bu, temel [Tuple](../../system/tuple/) tipini bilmeden [Tuple](../../system/tuple/) örnek üyelerine erişim sağlar.
 
 ```cpp
 class ITuple : public virtual System::Object

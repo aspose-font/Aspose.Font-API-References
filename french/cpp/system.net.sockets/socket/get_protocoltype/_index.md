@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_ProtocolType méthode"
+title: "Méthode System::Net::Sockets::Socket::get_ProtocolType"
 linktitle: "get_ProtocolType"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::get_ProtocolType méthode. Retourne le type de protocole en C++."
+description: "Méthode System::Net::Sockets::Socket::get_ProtocolType. Retourne le type de protocole dans C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.net.sockets/socket/get_protocoltype/

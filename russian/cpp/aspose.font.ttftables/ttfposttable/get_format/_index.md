@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::get_Format method"
+title: "Aspose::Font::TtfTables::TtfPostTable::get_Format метод"
 linktitle: "get_Format"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TtfTables::TtfPostTable::get_Format method. Получает фиксированный формат (версию) этой таблицы. Устарело, используйте свойство TableFormat в C++."

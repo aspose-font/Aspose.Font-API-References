@@ -2,7 +2,7 @@
 title: "System::Threading::CancellationToken::get_None Methode"
 linktitle: "get_None"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationToken::get_None Methode. Gibt einen leeren System::Threading::CancellationToken‑Wert in C++ zurück."
+description: "System::Threading::CancellationToken::get_None Methode. Gibt einen leeren System::Threading::CancellationToken-Wert in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.threading/cancellationtoken/get_none/
@@ -19,16 +19,15 @@ static CancellationToken System::Threading::CancellationToken::get_None()
 
 ### ReturnValue
 
-Ein leerer Abbruch‑Token, der nicht abgebrochen werden kann.
+Ein leerer Abbruch-Token, der nicht abgebrochen werden kann.
 ## Hinweise
 
 
 
-Der zurückgegebene Token wird niemals in einen abgebrochenen Zustand wechseln.
+Der zurückgegebene Token wird niemals in einen abgebrochenen Zustand übergehen.
 
 ## Siehe auch
 
-* Class [CancellationToken](../)
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

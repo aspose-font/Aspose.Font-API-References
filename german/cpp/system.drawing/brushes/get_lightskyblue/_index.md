@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightSkyBlue Methode"
 linktitle: "get_LightSkyBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightSkyBlue Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF87CEFA in C++ ist."
+description: "System::Drawing::Brushes::get_LightSkyBlue Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF87CEFA in C++ ist."
 type: docs
 weight: 7300
 url: /de/cpp/system.drawing/brushes/get_lightskyblue/

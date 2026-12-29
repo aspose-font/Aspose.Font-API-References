@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEqualityComparer::GetHashCode метод"
+title: "System::Collections::IEqualityComparer::GetHashCode method"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IEqualityComparer::GetHashCode метод. Получает хеш‑код для некоторого объекта в C++."
+description: "System::Collections::IEqualityComparer::GetHashCode method. Получает хеш‑код для некоторого объекта в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections/iequalitycomparer/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-Получает хеш-код для некоторого объекта.
+Получает хеш‑код для некоторого объекта.
 
 ```cpp
 virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<Object> &obj) const =0
@@ -28,7 +28,6 @@ virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

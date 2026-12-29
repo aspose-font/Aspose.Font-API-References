@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::idx_get метод"
+title: "Метод System::Data::Common::DbDataReader::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbDataReader::idx_get метод. Получает элемент по индексу в C++."
+description: "Метод System::Data::Common::DbDataReader::idx_get. Получает элемент по индексу в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data.common/dbdatareader/idx_get/
@@ -28,7 +28,6 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(int ordina
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,7 +43,7 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(String nam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя элемента. |
+| name | Строка | Имя элемента. |
 
 ### ReturnValue
 
@@ -53,7 +52,6 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(String nam
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)

@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::Encrypt"
-linktitle: "Encrypt"
+linktitle: "Шифровать"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::Encrypt. Шифрует входные данные, используя указанный режим заполнения, в C++."
 type: docs
@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(B
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) массив для шифрования. |
-| padding | SharedPtr\<RSAEncryptionPadding\> | Режим заполнения. |
+| заполнение | SharedPtr\<RSAEncryptionPadding\> | Режим заполнения. |
 
 ### ReturnValue
 
@@ -47,7 +47,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | rgb | const ByteArrayPtr\& | [Data](../../../system.data/) для шифрования. |
-| use_oaep | bool | True — использовать заполнение OAEP, false — использовать заполнение PKCS#1 v1.5. |
+| use_oaep | bool | True для использования заполнения OAEP, false для использования заполнения PKCS#1 v1.5. |
 
 ### ReturnValue
 

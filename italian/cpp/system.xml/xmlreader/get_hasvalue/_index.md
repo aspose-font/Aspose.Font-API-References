@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::get_HasValue"
+title: "System::Xml::XmlReader::get_HasValue metodo"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::get_HasValue. Quando sovrascritto in una classe derivata, ottiene un valore che indica se il nodo corrente può avere un valore XmlReader::get_Value in C++."
+description: "System::Xml::XmlReader::get_HasValue metodo. Quando sovrascritto in una classe derivata, ottiene un valore che indica se il nodo corrente può avere un valore XmlReader::get_Value in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlreader/get_hasvalue/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::get_IsIdentity Methode"
 linktitle: "get_IsIdentity"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::get_IsIdentity Methode. Bestimmt, ob die von dem aktuellen Objekt dargestellte Matrix eine Einheitsmatrix ist in C++."
+description: "System::Drawing::Drawing2D::Matrix::get_IsIdentity Methode. Bestimmt, ob die durch das aktuelle Objekt dargestellte Matrix eine Einheitsmatrix in C++ ist."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing.drawing2d/matrix/get_isidentity/

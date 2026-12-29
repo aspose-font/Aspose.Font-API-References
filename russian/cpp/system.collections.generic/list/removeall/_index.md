@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::List::RemoveAll"
+title: "System::Collections::Generic::List::RemoveAll метод"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::RemoveAll. Удаляет все элементы, соответствующие заданному предикату, в C++."
+description: "System::Collections::Generic::List::RemoveAll метод. Удаляет все элементы, соответствующие заданному предикату, в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.collections.generic/list/removeall/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/removeall/
 ## List::RemoveAll method
 
 
-Удаляет все элементы, соответствующие заданному предикату.
+Удаляет все элементы, соответствующие указанному предикату.
 
 ```cpp
 int System::Collections::Generic::List<T>::RemoveAll(Predicate<T> match)

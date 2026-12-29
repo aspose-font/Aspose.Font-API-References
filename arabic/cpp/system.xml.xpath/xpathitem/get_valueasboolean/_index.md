@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsBoolean طريقة"
+title: "طريقة System::Xml::XPath::XPathItem::get_ValueAsBoolean"
 linktitle: "get_ValueAsBoolean"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsBoolean طريقة. عند تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ Boolean في C++."
+description: "طريقة System::Xml::XPath::XPathItem::get_ValueAsBoolean. عند تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ Boolean في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.xpath/xpathitem/get_valueasboolean/

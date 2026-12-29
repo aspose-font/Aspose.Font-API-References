@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate Methode"
 linktitle: "set_CreationDate"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate Methode. Legt das Erstellungsdatum der Datei in C++ fest."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate Methode. Setzt das Erstellungsdatum der Datei in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/set_creationdate/

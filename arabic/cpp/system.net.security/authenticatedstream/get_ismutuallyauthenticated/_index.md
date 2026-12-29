@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated"
+title: "System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated طريقة"
 linktitle: "get_IsMutuallyAuthenticated"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated. تُرجع قيمة تُشير إلى ما إذا كان الخادم والعميل قد تم توثيقهما في C++."
+description: "System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated طريقة. يعيد قيمة تشير إلى ما إذا كان الخادم والعميل قد تم مصادقتهما في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.security/authenticatedstream/get_ismutuallyauthenticated/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/authenticatedstream/get_ismutuallyauthenticated
 ## AuthenticatedStream::get_IsMutuallyAuthenticated method
 
 
-يعيد قيمة تشير إلى ما إذا كان الخادم والعميل قد تم مصادقتهما.
+يرجع قيمة تشير إلى ما إذا كان الخادم والعميل قد تم مصادقتهما.
 
 ```cpp
 virtual bool System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated() const =0
@@ -19,7 +19,7 @@ virtual bool System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthentic
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كان الخادم والعميل مُوثَّقين.
+قيمة تشير إلى ما إذا كان الخادم والعميل قد تم مصادقتهما.
 
 ## انظر أيضًا
 

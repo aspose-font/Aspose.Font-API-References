@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::ResetTransform"
+title: "méthode System::Drawing::Graphics::ResetTransform"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::ResetTransform. Réinitialise la matrice de transformation du monde de l'objet actuel afin qu'elle devienne une matrice identité en C++."
+description: "méthode System::Drawing::Graphics::ResetTransform. Réinitialise la matrice de transformation du monde de l'objet actuel afin qu'elle devienne une matrice identité en C++."
 type: docs
 weight: 6900
 url: /fr/cpp/system.drawing/graphics/resettransform/

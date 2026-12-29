@@ -1,5 +1,5 @@
 ---
-title: "Перечисление System::Xml::ExceptionType"
+title: "System::Xml::ExceptionType enum"
 linktitle: "ExceptionType"
 second_title: "Aspose.Font для C++"
 description: "Как использовать перечисление System::Xml::ExceptionType в C++."

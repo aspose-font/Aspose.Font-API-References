@@ -19,7 +19,7 @@ bool System::Globalization::Calendar::get_IsReadOnly() const
 
 ### ReturnValue
 
-صحيح إذا كان التقويم للقراءة فقط، خطأ خلاف ذلك.
+صحيح إذا كان التقويم للقراءة فقط، خطأ إذا لم يكن كذلك.
 
 ## انظر أيضًا
 

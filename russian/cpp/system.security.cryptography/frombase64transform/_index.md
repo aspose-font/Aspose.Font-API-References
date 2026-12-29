@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::FromBase64Transform класс"
 linktitle: "FromBase64Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::FromBase64Transform класс. Преобразует экземпляр класса CryptoStream из base64. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью operator new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::FromBase64Transform класс. Преобразует экземпляр класса CryptoStream из base 64. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.security.cryptography/frombase64transform/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/frombase64transform/
 ## FromBase64Transform class
 
 
-Преобразует экземпляр класса [CryptoStream](../cryptostream/) из base64. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью operator new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Преобразует экземпляр класса [CryptoStream](../cryptostream/) из base 64. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class FromBase64Transform : public System::Security::Cryptography::ICryptoTransform

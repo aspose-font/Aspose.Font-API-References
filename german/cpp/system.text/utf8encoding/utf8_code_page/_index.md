@@ -19,7 +19,7 @@ static int System::Text::UTF8Encoding::UTF8_CODE_PAGE
 ## Hinweise
 
 
-Magische Zahl, die von [Windows](../../../system.windows/) für die UTF-8-Codepage-ID verwendet wird.
+Magic‑Number, das von [Windows](../../../system.windows/) für die UTF-8-Codepage-ID verwendet wird.
 ## Siehe auch
 
 * Class [UTF8Encoding](../)

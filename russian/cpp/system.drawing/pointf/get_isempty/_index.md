@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::get_IsEmpty метод"
+title: "System::Drawing::PointF::get_IsEmpty method"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::PointF::get_IsEmpty метод. Определяет, равны ли значения координат X и Y нулю в C++."
+description: "System::Drawing::PointF::get_IsEmpty method. Определяет, равны ли значения координат X и Y нулю в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing/pointf/get_isempty/
@@ -19,7 +19,7 @@ bool System::Drawing::PointF::get_IsEmpty() const
 
 ### ReturnValue
 
-True если обе координаты X и Y, представленные текущим объектом, равны 0; иначе — false
+True, если обе координаты X и Y, представленные текущим объектом, равны 0; иначе — false
 
 ## См. также
 

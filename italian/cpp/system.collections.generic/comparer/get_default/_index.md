@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/comparer/get_default/
 ## Comparer::get_Default method
 
 
-Restituisce un comparatore di ordinamento predefinito per il tipo specificato dall'argomento generico.
+Restituisce un comparatore di ordine di ordinamento predefinito per il tipo specificato dall'argomento generico.
 
 ```cpp
 static SharedPtr<IComparer<T>> System::Collections::Generic::Comparer<T>::get_Default()

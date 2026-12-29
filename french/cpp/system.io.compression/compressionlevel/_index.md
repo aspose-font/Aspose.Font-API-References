@@ -1,28 +1,20 @@
 ---
-title: "System::IO::Compression::CompressionLevel énumération"
+title: "typedef System::IO::Compression::CompressionLevel"
 linktitle: "CompressionLevel"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Compression::CompressionLevel enum. Spécifie les valeurs qui indiquent si une opération de compression privilégie la vitesse ou la taille de compression en C++."
+description: "System::IO::Compression::CompressionLevel typedef. Un alias pour l'énumération Aspose::Zip::CompressionLevel en C++."
 type: docs
-weight: 100
+weight: 200
 url: /fr/cpp/system.io.compression/compressionlevel/
 ---
-## CompressionLevel enum
+## CompressionLevel typedef
 
 
-Spécifie les valeurs qui indiquent si une opération de compression privilégie la vitesse ou la taille de compression.
+Un alias pour l’énumération **Aspose::Zip::CompressionLevel**.
 
 ```cpp
-enum class CompressionLevel
+using System::IO::Compression::CompressionLevel = Aspose::Zip::CompressionLevel
 ```
-
-### Valeurs
-
-| Nom | Valeur | Description |
-| --- | --- | --- |
-| Optimal | 0 |  |
-| Le plus rapide | 1 |  |
-| PasDeCompression | 2 |  |
 
 ## Voir aussi
 

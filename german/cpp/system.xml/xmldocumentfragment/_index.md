@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment Klasse"
 linktitle: "XmlDocumentFragment"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentFragment Klasse. Stellt ein leichtgewichtiges Objekt dar, das für Baum-Einfügeoperationen in C++ nützlich ist."
+description: "System::Xml::XmlDocumentFragment Klasse. Stellt ein leichtgewichtiges Objekt dar, das für Baum‑Einfügeoperationen in C++ nützlich ist."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmldocumentfragment/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocumentfragment/
 ## XmlDocumentFragment class
 
 
-Stellt ein leichtgewichtiges Objekt dar, das für Baum‑Einfügeoperationen nützlich ist.
+Stellt ein leichtgewichtiges Objekt dar, das für Baum-Einfügeoperationen nützlich ist.
 
 ```cpp
 class XmlDocumentFragment : public System::Xml::XmlNode
@@ -31,14 +31,14 @@ class XmlDocumentFragment : public System::Xml::XmlNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Speichert den Knoten im angegebenen [XmlWriter](../xmlwriter/). |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Hinweise
 
 
 
-Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

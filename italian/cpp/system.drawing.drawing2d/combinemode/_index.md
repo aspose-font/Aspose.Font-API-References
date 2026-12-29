@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/combinemode/
 ## CombineMode enum
 
 
-Specifica come vengono combinati i regioni di ritaglio.
+Specifica come le regioni di ritaglio vengono combinate.
 
 ```cpp
 enum class CombineMode
@@ -20,12 +20,12 @@ enum class CombineMode
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Sostituisci | 0 | Una regione di ritaglio viene sostituita da un'altra. |
+| Replace | 0 | Una regione di ritaglio viene sostituita da un'altra. |
 | Intersect | 1 | Le due regioni di ritaglio vengono combinate prendendo la loro intersezione. |
-| Unione | 2 | Le due regioni di ritaglio vengono combinate prendendo l'unione di entrambe. |
+| Union | 2 | Le due regioni di ritaglio vengono combinate prendendo l'unione di entrambe. |
 | Xor | 3 | Le due regioni di ritaglio vengono combinate prendendo solo l'area racchiusa da una delle due regioni, ma non da entrambe. |
-| Escludi | 4 | Due regioni di ritaglio vengono combinate prendendo l'area della prima regione che non interseca la seconda. |
-| Complemento | 5 | Due regioni di ritaglio vengono combinate prendendo l'area della seconda regione che non interseca la prima. |
+| Exclude | 4 | Due regioni di ritaglio vengono combinate prendendo l'area della prima regione che non interseca la seconda. |
+| Complement | 5 | Due regioni di ritaglio vengono combinate prendendo l'area della seconda regione che non interseca la prima. |
 
 ## Vedi anche
 

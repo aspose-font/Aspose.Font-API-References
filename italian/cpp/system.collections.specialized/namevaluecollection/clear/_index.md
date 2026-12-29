@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Clear metodo"
-linktitle: "Clear"
+title: "System::Collections::Specialized::NameValueCollection::Clear method"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::Clear metodo. Elimina tutti gli elementi in C++."
+description: "System::Collections::Specialized::NameValueCollection::Clear method. Elimina tutti gli elementi in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.specialized/namevaluecollection/clear/

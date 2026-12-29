@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::get_CanWrite"
+title: "System::IO::UnmanagedMemoryStream::get_CanWrite metodo"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::get_CanWrite. Determina se lo stream è scrivibile in C++."
+description: "System::IO::UnmanagedMemoryStream::get_CanWrite metodo. Determina se lo stream è scrivibile in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.io/unmanagedmemorystream/get_canwrite/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/unmanagedmemorystream/get_canwrite/
 ## UnmanagedMemoryStream::get_CanWrite method
 
 
-Determina se il flusso è scrivibile.
+Determina se lo stream è scrivibile.
 
 ```cpp
 virtual bool System::IO::UnmanagedMemoryStream::get_CanWrite() const override
@@ -19,7 +19,7 @@ virtual bool System::IO::UnmanagedMemoryStream::get_CanWrite() const override
 
 ### ReturnValue
 
-True se lo stream è scrivibile; altrimenti - false
+True se il flusso è scrivibile; altrimenti - false
 
 ## Vedi anche
 

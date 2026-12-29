@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.FontType"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Type1Font 属性。获取 字体类型。返回 FontType.Type1 值。"
+description: "Type1Font 属性。获取字体类型。返回 FontType.Type1 值。"
 type: docs
 weight: 70
 url: /zh/net/aspose.font.type1/type1font/fonttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.type1/type1font/fonttype/
 public override FontType FontType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [Type1Font](../)

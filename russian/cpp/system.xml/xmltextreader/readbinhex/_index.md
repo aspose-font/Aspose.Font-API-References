@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextreader/readbinhex/
 ## XmlTextReader::ReadBinHex method
 
 
-Декодирует **BinHex** и возвращает декодированные двоичные байты.
+Декодирует **BinHex** и возвращает декодированные бинарные байты.
 
 ```cpp
 int32_t System::Xml::XmlTextReader::ReadBinHex(const ArrayPtr<uint8_t> &array, int32_t offset, int32_t len)
@@ -19,8 +19,8 @@ int32_t System::Xml::XmlTextReader::ReadBinHex(const ArrayPtr<uint8_t> &array, i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const ArrayPtr\<uint8_t\>\& | Массив байтов, который служит буфером, в который записываются декодированные бинарные байты. |
-| смещение | int32_t | Нулевой индекс в массиве, указывающий, где метод может начать запись в буфер. |
+| массив | const ArrayPtr\<uint8_t\>\& | Массив байтов, который служит буфером, в который записываются декодированные бинарные байты. |
+| смещение | int32_t | Нулевой индекс массива, указывающий, где метод может начать запись в буфер. |
 | len | int32_t | Количество байтов для записи в буфер. |
 
 ### ReturnValue

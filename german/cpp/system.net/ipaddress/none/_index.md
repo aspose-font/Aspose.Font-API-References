@@ -1,8 +1,8 @@
 ---
 title: "System::Net::IPAddress::None Feld"
-linktitle: "Keine"
+linktitle: "None"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::None Feld. Die IPv4‑Adresse, die angibt, dass der Server keine Netzwerk‑Schnittstelle in C++ abhören darf."
+description: "System::Net::IPAddress::None Feld. Die IPv4-Adresse, die angibt, ob der Server keine Netzwerk‑Schnittstelle in C++ abhören darf."
 type: docs
 weight: 2900
 url: /de/cpp/system.net/ipaddress/none/

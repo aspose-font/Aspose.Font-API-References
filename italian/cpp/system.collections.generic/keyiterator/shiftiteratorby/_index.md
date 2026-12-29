@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Collections::Generic::KeyIterator::ShiftIteratorBy"
+title: "System::Collections::Generic::KeyIterator::ShiftIteratorBy metodo"
 linktitle: "ShiftIteratorBy"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Collections::Generic::KeyIterator::ShiftIteratorBy. Sposta l'iteratore del numero specificato di passi in C++."

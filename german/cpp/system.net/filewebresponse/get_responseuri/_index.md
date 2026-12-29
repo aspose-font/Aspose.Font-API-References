@@ -19,7 +19,7 @@ System::SharedPtr<Uri> System::Net::FileWebResponse::get_ResponseUri() override
 
 ### ReturnValue
 
-Der URI der Ressource.
+Die URI der Ressource.
 
 ## Siehe auch
 

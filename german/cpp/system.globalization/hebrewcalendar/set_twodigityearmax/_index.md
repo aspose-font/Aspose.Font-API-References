@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar::set_TwoDigitYearMax-Methode"
+title: "System::Globalization::HebrewCalendar::set_TwoDigitYearMax Methode"
 linktitle: "set_TwoDigitYearMax"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HebrewCalendar::set_TwoDigitYearMax-Methode. Legt das letzte Jahr fest, das mit einer zweistelligen Angabe in C++ dargestellt werden kann."
+description: "System::Globalization::HebrewCalendar::set_TwoDigitYearMax Methode. Legt das letzte Jahr fest, das in C++ mit einer zweistelligen Angabe dargestellt werden kann."
 type: docs
 weight: 1600
 url: /de/cpp/system.globalization/hebrewcalendar/set_twodigityearmax/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/hebrewcalendar/set_twodigityearmax/
 ## HebrewCalendar::set_TwoDigitYearMax method
 
 
-Setzt das letzte Jahr, das mit einer zweistelligen Angabe dargestellt werden kann.
+Legt das letzte Jahr fest, das mit einer zweistelligen Angabe dargestellt werden kann.
 
 ```cpp
 void System::Globalization::HebrewCalendar::set_TwoDigitYearMax(int value) override
@@ -19,7 +19,7 @@ void System::Globalization::HebrewCalendar::set_TwoDigitYearMax(int value) overr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int | Letztes Jahr eines 100-Jahresbereichs. |
+| Wert | int | Letztes Jahr eines 100-Jahres‑Intervalls. |
 
 ## Siehe auch
 

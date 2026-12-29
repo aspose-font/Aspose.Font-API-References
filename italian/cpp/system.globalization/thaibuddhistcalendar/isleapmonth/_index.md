@@ -2,7 +2,7 @@
 title: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapMonth. Verifica se il mese è intercalare in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapMonth. Verifica se il mese è bisestile in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.globalization/thaibuddhistcalendar/isleapmonth/

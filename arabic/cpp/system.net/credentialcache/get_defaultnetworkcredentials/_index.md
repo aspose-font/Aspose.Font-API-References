@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CredentialCache::get_DefaultNetworkCredentials"
+title: "System::Net::CredentialCache::get_DefaultNetworkCredentials طريقة"
 linktitle: "get_DefaultNetworkCredentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CredentialCache::get_DefaultNetworkCredentials. يعيد بيانات الاعتماد الشبكية للمستخدم الحالي أو للتطبيق في C++."
+description: "طريقة System::Net::CredentialCache::get_DefaultNetworkCredentials. تُرجع بيانات الاعتماد الشبكية للمستخدم الحالي أو التطبيق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
 ## CredentialCache::get_DefaultNetworkCredentials method
 
 
-يرجع الاعتمادات الشبكية للمستخدم الحالي أو التطبيق.
+يعيد بيانات الاعتماد الشبكية للمستخدم الحالي أو التطبيق.
 
 ```cpp
 static System::SharedPtr<NetworkCredential> System::Net::CredentialCache::get_DefaultNetworkCredentials()

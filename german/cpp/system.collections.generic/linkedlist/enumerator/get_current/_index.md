@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::get_Current method"
+title: "System::Collections::Generic::LinkedList::Enumerator::get_Current Methode"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::get_Current method. Ermittelt das aktuelle Element in C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::get_Current Methode. Ruft das aktuelle Element in C++ ab."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/linkedlist/enumerator/get_current/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/enumerator/get_current/
 ## Enumerator::get_Current method
 
 
-Gibt das aktuelle Element zurück.
+Liest das aktuelle Element.
 
 ```cpp
 MakeConstRef_t<T> System::Collections::Generic::LinkedList<T>::Enumerator::get_Current() const override

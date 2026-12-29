@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor méthode"
-linktitle: "CréerEncryptor"
+linktitle: "CreateEncryptor"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor méthode. Crée un encryptor avec les paramètres associés à l'objet d'algorithme en C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor méthode. Crée un chiffreur avec les paramètres associés à l'objet d'algorithme en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography/symmetricalgorithm/createencryptor/
@@ -19,7 +19,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Objet encryptor nouvellement créé.
+Objet chiffreur nouvellement créé.
 
 ## Voir aussi
 
@@ -31,7 +31,7 @@ Objet encryptor nouvellement créé.
 ## SymmetricAlgorithm::CreateEncryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Crée un encryptor avec des paramètres explicites.
+Crée un chiffreur avec des paramètres explicites.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV)=0
@@ -40,12 +40,12 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rgbClé | System::ArrayPtr\<uint8_t\> | Clé à utiliser. |
+| rgbKey | System::ArrayPtr\<uint8_t\> | Clé à utiliser. |
 | rgbIV | System::ArrayPtr\<uint8_t\> | Valeur initiale à utiliser. |
 
 ### ReturnValue
 
-Objet encryptor nouvellement créé.
+Objet chiffreur nouvellement créé.
 
 ## Voir aussi
 

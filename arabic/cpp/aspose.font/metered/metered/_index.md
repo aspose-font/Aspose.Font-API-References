@@ -2,7 +2,7 @@
 title: "منشئ Aspose::Font::Metered::Metered"
 linktitle: "مقاس"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::Metered::Metered. يهيئ مثيلاً جديداً لهذه الفئة في C++."
+description: "منشئ Aspose::Font::Metered::Metered. يهيئ مثيلاً جديداً من هذه الفئة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/metered/metered/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/metered/metered/
 ## Metered::Metered constructor
 
 
-ينشئ نسخة جديدة من هذه الفئة.
+ينشئ مثيلًا جديدًا لهذه الفئة.
 
 ```cpp
 Aspose::Font::Metered::Metered()
